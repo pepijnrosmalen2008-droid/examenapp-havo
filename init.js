@@ -499,6 +499,7 @@ function _msStand(){
   try{const t=getCountdownTarget();if(t){const d=Math.ceil(((t.dt||new Date(t.datum))-new Date())/864e5);st.rooster={t:'nog '+d+' dagen'};}}catch(e){}
   try{st.winkel={t:getCoins()+' munten'};}catch(e){}
   try{const m=(typeof msStand==='function')?msStand():null;if(m){st.toetsen=m.toets?m:{t:'met aftelklok'};st.mijnstof=m.toets?{t:'kaartjes en quiz'}:m;}}catch(e){}
+  try{const d=(typeof doelStandMenu==='function')?doelStandMenu():null;if(d)st.toetsen=d;else if(!st.toetsen||st.toetsen.t==='met aftelklok')st.toetsen={t:'plan je weg'};}catch(e){}
   try{const L=ensureLeague();const d=LEAGUE_DIVISIONS[L.division];if(d)st.wedstrijd={t:d.naam};}catch(e){}
   try{const m=getMijnVakken();st.plan={t:m.length?'voor '+m.length+' vakken':'maak je plan'};}catch(e){}
   return st;
@@ -510,7 +511,7 @@ const _MS_GROEPEN=[
     ['herhalen','Herhalen',"openHerhalen()",''],
     ['fouten','Foutenboek',"openFoutenboek()",'','ms-rood'],
     ['vonk','Vraag Vonk',"openVonkChat()",'stel je vraag'],
-    ['toetsen','Mijn toetsen',"openMijnStof('toets')",'']]],
+    ['toetsen','Mijn toetsen',"openDoelen()",'']]],
   ['Plannen','ms-g-plan',[
     ['plan','Studieplan',"show('sc-studieplan');renderStudieplan()",''],
     ['rooster','Rooster',"show('sc-schedule');renderSchedule()",'je examens'],

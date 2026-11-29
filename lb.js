@@ -1017,7 +1017,7 @@ function renderVandaagHub(){
   const _row=(o)=>`<button class="vh2-row" onclick="${o.onclick}">
       <span class="vh2-ic${o.emoji?' vh2-ic-emoji':''}" style="--rc:${o.rc}">${o.ic}</span>
       <span class="vh2-tx"><b>${o.title}</b><small>${o.sub}</small></span>
-      <span class="vh2-go">Start${_arrow}</span></button>`;
+      <span class="vh2-go">${o.go||'Start'}${_arrow}</span></button>`;
 
   // ── Eén geprioriteerde lijst: eerst je concrete plantaken, dan slimme
   //    suggesties (zwakste leerdoelen), dan herhalen. Alles in dezelfde stijl. ──
@@ -1041,6 +1041,8 @@ function renderVandaagHub(){
   }catch(e){}
   // Eigen toets binnen een week (mijnstof.js): die stof gaat voor.
   try{ if(typeof msVandaagItems==='function') msVandaagItems().forEach(o=>items.unshift(o)); }catch(e){}
+  // Je geplande toets of examen (doelen.js): die stap gaat voor alles.
+  try{ if(typeof doelHubItems==='function') doelHubItems().slice().reverse().forEach(o=>items.unshift(o)); }catch(e){}
   leer.forEach(t=>{ const pct=Math.round(t.score*100);
     items.push({emoji:false, rc:t.color, ic:`<b>${pct}%</b>`, title:_esc(t.naam), sub:`${_esc(t.vakNaam)} · ${pct}% beheerst`, onclick:`focusStartLeerdoel('${t.vakId}','${_esc(t.ldId)}')`}); });
   if(herhaal>0) items.push({emoji:true, rc:'#22c55e', ic:'🔄', title:`Fris ${herhaal} ${herhaal===1?'onderdeel':'onderdelen'} op`, sub:'Deze zakken weg uit je geheugen', onclick:'herhaalOefen()'});
@@ -1049,7 +1051,9 @@ function renderVandaagHub(){
   try{const dc=(typeof getDailyChallenge==='function')?getDailyChallenge():null;
     if(dc&&!dc.done) items.push({emoji:true, rc:'#f59e0b', ic:'⚡', title:'Uitdaging van de dag', sub:`${_esc(dc.domeinNaam)} · ${_esc(dc.vakNaam)} · dubbele XP`, onclick:'startDailyChallenge()'});}catch(e){}
 
-  const shown=items.slice(0,4);
+  let shown=items.slice(0,4);
+  // Nog geen toets gepland: één rustige rij om dat te doen (doelen.js).
+  try{ const pr=(typeof doelPlanRij==='function')?doelPlanRij():null; if(pr) shown=items.slice(0,3).concat([pr]); }catch(e){}
   const n=shown.length;
   const vg=vgVoortgang(),morgen=herhaalMorgenCount();let agenda='';try{agenda=localStorage.getItem('slagio_agenda')||'';}catch(e){}
   // De grote knop bovenaan wordt je persoonlijke volgende stap.
@@ -1057,7 +1061,9 @@ function renderVandaagHub(){
 
   // ── Kop-ondertitel: concreet en persoonlijk ──
   let sub;
-  if(n>0) sub=`${n} ${n===1?'ding':'dingen'} om vandaag te doen`;
+  const _dsub=(typeof doelHubSub==='function')?doelHubSub():'';
+  if(_dsub) sub=_dsub;
+  else if(n>0) sub=`${n} ${n===1?'ding':'dingen'} om vandaag te doen`;
   else if(planAllDone) sub='Al je taken voor vandaag zijn af. Top bezig! 🎉';
   else sub='Je bent helemaal bij. Oefen vast wat extra.';
 
@@ -1094,6 +1100,7 @@ function renderVandaagHub(){
       ${streakChip}
     </div>
     ${vgTxt}
+    ${(typeof doelHubKaart==='function')?doelHubKaart():''}
     ${body}
     ${morgenTxt}
     ${foot}

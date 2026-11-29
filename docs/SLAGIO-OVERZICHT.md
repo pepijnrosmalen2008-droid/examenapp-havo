@@ -40,6 +40,7 @@ Vakken vmbo: {{VMBO_LIJST}}.
 - **Studieplan.** Een planning tot je examens op basis van je vakken en het officiële examenrooster.
 - **Examens.** Examen met klok, interactieve examens, proefexamens (heel of per vraag) en het archief met officiële oude examens.
 - **Vraag het Slagio.** Zoeken in alle stof: een vraag als "wat is osmose?" geeft de definitie en de uitleg uit de samenvatting. Pas als de stof het niet weet, kan een AI-antwoord worden gevraagd; dat beantwoordt alleen leer- en examenvragen.
+- **Toets of examen plannen.** Leerlingen kiezen een toets van school (per hoofdstuk van hun lesmethode, per domein of per leerdoel) of het centraal examen, met een datum en het cijfer dat ze willen halen. Slagio begint met een korte instaptoets, plant daarna elke dag een paar stappen tot de datum (lezen, oefenen, herhalen, examenvragen), laat zien op welk cijfer ze nu staan en sluit af met een proeftoets op maat.
 - **Mijn stof.** Leerlingen plakken hun eigen samenvatting van school (of maken een foto van hun schrift). Slagio maakt daar kaartjes en een quiz van en plant eigen toetsen in.
 - **Cijfers.** Schoolexamencijfers invullen en uitrekenen wat je op het CE nodig hebt.
 - **Motivatie.** XP en levels, streaks, munten, een maatje dat meegroeit, een weekwedstrijd in divisies en een Arcade met spellen op echte examenstof (Slagio Clash, een kaartgevecht met begrippen; Slagio Kingdom, een eiland dat groeit met je beheersing; zes minigames).
