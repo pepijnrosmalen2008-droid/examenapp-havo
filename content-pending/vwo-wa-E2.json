@@ -1,0 +1,682 @@
+{
+ "id": "E2",
+ "lo": "wa.E.2",
+ "gs": 2,
+ "naam": "Data visualiseren en interpreteren in tabellen en grafieken",
+ "beschrijving": "Je maakt een frequentietabel, kiest een passend diagram, tekent een histogram en een cumulatieve grafiek, leest er aantallen en percentages uit af en herkent misleidende presentaties.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Frequentietabel en relatieve frequentie",
+  "Het juiste diagram kiezen",
+  "Histogram en klassen",
+  "Cumulatieve frequentie",
+  "Misleidende presentaties"
+ ],
+ "sam": "Een frequentietabel laat zien hoe vaak elke waarde voorkomt en de relatieve frequentie is de frequentie gedeeld door het totaal. Kies een staafdiagram of cirkeldiagram voor categorieën, een lijndiagram voor verloop in de tijd en een histogram voor meetgetallen. De cumulatieve frequentie telt op en eindigt bij het totaal. Laat de verticale as bij 0 beginnen, zet er een titel en eenheid bij en controleer of de totalen kloppen. Interpreteer het resultaat altijd in de context.",
+ "begrippen": [
+  {
+   "t": "Frequentie",
+   "d": "Het aantal keer dat een waarde of klasse voorkomt."
+  },
+  {
+   "t": "Relatieve frequentie",
+   "d": "De frequentie gedeeld door het totaal, vaak als percentage."
+  },
+  {
+   "t": "Frequentietabel",
+   "d": "Een tabel met de waarden of klassen en hun frequenties."
+  },
+  {
+   "t": "Staafdiagram",
+   "d": "Een diagram met staven voor categorieën of losse waarden."
+  },
+  {
+   "t": "Cirkeldiagram",
+   "d": "Een diagram met taartpunten voor de delen van een geheel."
+  },
+  {
+   "t": "Lijndiagram",
+   "d": "Een diagram met een lijn voor het verloop in de tijd."
+  },
+  {
+   "t": "Histogram",
+   "d": "Een diagram met staven op klassen van een meetgetal."
+  },
+  {
+   "t": "Klassenbreedte",
+   "d": "Het bereik van één klasse, bijvoorbeeld 10 cm."
+  },
+  {
+   "t": "Cumulatieve frequentie",
+   "d": "Het aantal waarnemingen tot en met een bepaalde grens."
+  },
+  {
+   "t": "Frequentiepolygoon",
+   "d": "Een lijn door de punten van de (cumulatieve) frequenties."
+  },
+  {
+   "t": "Steelbladdiagram",
+   "d": "Een overzicht waarin elke waarde in steel en blad is gesplitst."
+  },
+  {
+   "t": "Misleidende as",
+   "d": "Een as die niet bij 0 begint of rekt en de verschillen groter doet lijken."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Wat is de relatieve frequentie van een waarde die 5 keer voorkomt bij 20 waarnemingen?",
+   "o": [
+    "\"5% (de frequentie zelf)\"",
+    "\"25%\"",
+    "\"400% (20 : 5 als percentage)\"",
+    "\"20% (5 : 25)\""
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Kies het diagram bij het soort variabele: categorieën met staaf of cirkel, verloop in de tijd met een lijn, meetgetallen met een histogram. Reken met frequenties en relatieve frequenties en controleer of de totalen kloppen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"5% (de frequentie zelf)\"\"? Dan zet dit je de frequentie om in een percentage. Deel door het totaal 20, dus 25%.",
+    "Klopt: 5 : 20 = 0,25 = 25%. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"400% (20 : 5 als percentage)\"\"? Dan draai je de deling om. Deel de frequentie door het totaal, dus 25%. Door de stappen goed na te lopen kom je uit op 25%.",
+    "Koos je \"\"20% (5 : 25)\"\"? Dan gebruik je een verkeerd totaal. Het totaal is 20, dus 25%. Controleer je stap: de juiste uitkomst is 25%."
+   ],
+   "uh": "Wat is de relatieve frequentie van een waarde die 5 keer voorkomt bij 20 waarnemingen?"
+  },
+  {
+   "v": "Welk diagram past bij het verloop van de temperatuur gedurende een jaar?",
+   "o": [
+    "\"een cirkeldiagram\"",
+    "\"een staafdiagram met categorieën\"",
+    "\"een kruistabel\"",
+    "\"een lijndiagram\""
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Kies het diagram bij het soort variabele: categorieën met staaf of cirkel, verloop in de tijd met een lijn, meetgetallen met een histogram. Reken met frequenties en relatieve frequenties en controleer of de totalen kloppen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"een cirkeldiagram\"\"? Dan kies je een diagram voor delen van een geheel. Hier gaat het om verloop, dus een lijndiagram.",
+    "Koos je \"\"een staafdiagram met categorieën\"\"? Dan zie je maanden als losse categorieën. Het verloop is het doel, dus een lijndiagram.",
+    "Koos je \"\"een kruistabel\"\"? Dan kies je een tabel voor twee kenmerken. Hier is er één meting per maand, dus een lijndiagram.",
+    "Klopt: een lijn laat het verloop in de tijd zien. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Welk diagram past bij het verloop van de temperatuur gedurende een jaar?"
+  },
+  {
+   "v": "Welk diagram laat de verdeling van een geheel in delen zien, zoals vervoermiddelen in procenten?",
+   "o": [
+    "\"een cirkeldiagram\"",
+    "\"een lijndiagram\"",
+    "\"een puntenwolk\"",
+    "\"een boxplot\""
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Kies het diagram bij het soort variabele: categorieën met staaf of cirkel, verloop in de tijd met een lijn, meetgetallen met een histogram. Reken met frequenties en relatieve frequenties en controleer of de totalen kloppen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: elke taartpunt is een deel van het geheel. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"een lijndiagram\"\"? Dan kies je een diagram voor verloop. Hier gaat het om delen van een geheel, dus een cirkeldiagram.",
+    "Koos je \"\"een puntenwolk\"\"? Dan kies je een diagram voor twee metingen. Hier is er één kenmerk, dus een cirkeldiagram. Door de stappen goed na te lopen kom je uit op een cirkeldiagram.",
+    "Koos je \"\"een boxplot\"\"? Dan kies je een diagram voor meetgetallen. Vervoermiddelen zijn categorieën, dus een cirkeldiagram."
+   ],
+   "uh": "Welk diagram laat de verdeling van een geheel in delen zien, zoals vervoermiddelen in procenten?"
+  },
+  {
+   "v": "Wat staat op de horizontale as van een histogram?",
+   "o": [
+    "\"de tijd\"",
+    "\"categorieën zonder volgorde\"",
+    "\"de klassen van de variabele\"",
+    "\"de relatieve frequenties\""
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 2,
+   "u": "Kies het diagram bij het soort variabele: categorieën met staaf of cirkel, verloop in de tijd met een lijn, meetgetallen met een histogram. Reken met frequenties en relatieve frequenties en controleer of de totalen kloppen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"de tijd\"\"? Dan koppel je de as aan de tijd. Dat geldt bij een lijndiagram, dus de klassen van de variabele. Het goede antwoord is de klassen van de variabele.",
+    "Koos je \"\"categorieën zonder volgorde\"\"? Dan verwar je het met een staafdiagram. Een histogram heeft klassen van meetgetallen, dus de klassen van de variabele.",
+    "Klopt: de staven staan op de klassen. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"de relatieve frequenties\"\"? Dan zet dit je de frequentie op de verkeerde as. Die staat verticaal, dus de klassen van de variabele."
+   ],
+   "uh": "Wat staat op de horizontale as van een histogram?"
+  },
+  {
+   "v": "Wat betekent een klassenbreedte van 10 bij lengtes in cm?",
+   "o": [
+    "\"er zijn 10 klassen\"",
+    "\"elke klasse omvat 10 cm\"",
+    "\"er zitten 10 leerlingen in elke klasse\"",
+    "\"alle leerlingen zijn 10 cm lang\""
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 2,
+   "u": "Kies het diagram bij het soort variabele: categorieën met staaf of cirkel, verloop in de tijd met een lijn, meetgetallen met een histogram. Reken met frequenties en relatieve frequenties en controleer of de totalen kloppen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"er zijn 10 klassen\"\"? Dan tel je de klassen. De breedte is het bereik per klasse, dus elke klasse omvat 10 cm.",
+    "Klopt: bijvoorbeeld 150 tot 160 cm. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"er zitten 10 leerlingen in elke klasse\"\"? Dan verwar je breedte met frequentie. Dat is het aantal waarnemingen, dus elke klasse omvat 10 cm.",
+    "Koos je \"\"alle leerlingen zijn 10 cm lang\"\"? Dan verwar je de breedte met de lengte. Het gaat om de klasse, dus elke klasse omvat 10 cm."
+   ],
+   "uh": "Wat betekent een klassenbreedte van 10 bij lengtes in cm?"
+  },
+  {
+   "v": "Wat geeft de cumulatieve frequentie bij een grens aan?",
+   "o": [
+    "\"het aantal waarnemingen in alleen die klasse\"",
+    "\"het gemiddelde tot die grens\"",
+    "\"de grootste waarneming\"",
+    "\"het aantal waarnemingen tot die grens\""
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 3,
+   "u": "Kies het diagram bij het soort variabele: categorieën met staaf of cirkel, verloop in de tijd met een lijn, meetgetallen met een histogram. Reken met frequenties en relatieve frequenties en controleer of de totalen kloppen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"het aantal waarnemingen in alleen die klasse\"\"? Dan verwar je cumulatief met de gewone frequentie. Cumulatief telt op, dus het aantal waarnemingen tot die grens.",
+    "Koos je \"\"het gemiddelde tot die grens\"\"? Dan reken je een gemiddelde. Cumulatief is een aantal, dus het aantal waarnemingen tot die grens.",
+    "Koos je \"\"de grootste waarneming\"\"? Dan neem je het maximum. Cumulatief telt waarnemingen, dus het aantal waarnemingen tot die grens.",
+    "Klopt: je telt alles op tot en met die klasse. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Wat geeft de cumulatieve frequentie bij een grens aan?"
+  },
+  {
+   "v": "Waarom kan een verticale as die niet bij 0 begint misleiden?",
+   "o": [
+    "\"omdat de verschillen tussen staven groter lijken dan ze zijn\"",
+    "\"omdat de staven dan breder worden\"",
+    "\"omdat de frequenties dan veranderen\"",
+    "\"omdat de as dan geen eenheid heeft\""
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 4,
+   "u": "Kies het diagram bij het soort variabele: categorieën met staaf of cirkel, verloop in de tijd met een lijn, meetgetallen met een histogram. Reken met frequenties en relatieve frequenties en controleer of de totalen kloppen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: de staven worden afgeknot. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"omdat de staven dan breder worden\"\"? Dan denk je dat de breedte verandert. De hoogte-verhouding verandert, dus omdat de verschillen tussen staven groter lijken dan ze zijn.",
+    "Koos je \"\"omdat de frequenties dan veranderen\"\"? Dan denk je dat de gegevens veranderen. Alleen de weergave verandert, dus omdat de verschillen tussen staven groter lijken dan ze zijn.",
+    "Koos je \"\"omdat de as dan geen eenheid heeft\"\"? Dan denk je dat de eenheid ontbreekt. Het gaat om de afgeknotte staven, dus omdat de verschillen tussen staven groter lijken dan ze zijn."
+   ],
+   "uh": "Waarom kan een verticale as die niet bij 0 begint misleiden?"
+  },
+  {
+   "v": "Bereken de relatieve frequentie van 2 telefoontjes per dag.",
+   "o": [
+    "\"8% (de frequentie als percentage)\"",
+    "\"25% (de waarde bij 1 telefoontje)\"",
+    "\"40%\"",
+    "\"20% (8 : 40)\""
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Kies het diagram bij het soort variabele: categorieën met staaf of cirkel, verloop in de tijd met een lijn, meetgetallen met een histogram. Reken met frequenties en relatieve frequenties en controleer of de totalen kloppen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"8% (de frequentie als percentage)\"\"? Dan zet dit je de frequentie om in een percentage. Deel door het totaal 20, dus 40%.",
+    "Koos je \"\"25% (de waarde bij 1 telefoontje)\"\"? Dan neem je een andere rij. 2 telefoontjes komt op 8 dagen voor, dus 40%.",
+    "Klopt: 8 : 20 = 0,40 = 40%. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"20% (8 : 40)\"\"? Dan gebruik je een verkeerd totaal. Het totaal is 20, dus 40%. Controleer je stap: de juiste uitkomst is 40%."
+   ],
+   "uh": "Bereken de relatieve frequentie van 2 telefoontjes per dag.",
+   "ctx": "Een leerling noteert gedurende 20 dagen het aantal telefoontjes per dag: 0 telefoontjes op 2 dagen, 1 op 5 dagen, 2 op 8 dagen, 3 op 3 dagen en 4 op 2 dagen. Hij maakt een frequentietabel en berekent relatieve frequenties."
+  },
+  {
+   "v": "Welke relatieve frequenties horen bij 0, 1, 2, 3 en 4 telefoontjes?",
+   "o": [
+    "\"2%, 5%, 8%, 3%, 2% (de frequenties als percentage)\"",
+    "\"10%, 25%, 40%, 15%, 10%\"",
+    "\"10%, 25%, 40%, 25%, 10% (symmetrisch)\"",
+    "\"20%, 50%, 80%, 30%, 20% (keer 10)\""
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Kies het diagram bij het soort variabele: categorieën met staaf of cirkel, verloop in de tijd met een lijn, meetgetallen met een histogram. Reken met frequenties en relatieve frequenties en controleer of de totalen kloppen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"2%, 5%, 8%, 3%, 2% (de frequenties als percentage)\"\"? Dan zet dit je de frequenties zonder delen om. Deel elk getal door 20, dus 10%, 25%, 40%, 15%, 10%.",
+    "Klopt: 2, 5, 8, 3 en 2 gedeeld door 20. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"10%, 25%, 40%, 25%, 10% (symmetrisch)\"\"? Dan maak je de rij symmetrisch. 3 telefoontjes komt op 3 dagen voor, dus 10%, 25%, 40%, 15%, 10%.",
+    "Koos je \"\"20%, 50%, 80%, 30%, 20% (keer 10)\"\"? Dan vermenigvuldig je met 10. Deel door het totaal 20, dus 10%, 25%, 40%, 15%, 10%."
+   ],
+   "uh": "Welke relatieve frequenties horen bij 0, 1, 2, 3 en 4 telefoontjes?",
+   "ctx": "Een leerling noteert gedurende 20 dagen het aantal telefoontjes per dag: 0 telefoontjes op 2 dagen, 1 op 5 dagen, 2 op 8 dagen, 3 op 3 dagen en 4 op 2 dagen. Hij maakt een frequentietabel en berekent relatieve frequenties."
+  },
+  {
+   "v": "Welke hoek heeft de sector van fietsers in het cirkeldiagram?",
+   "o": [
+    "\"15° (het aantal)\"",
+    "\"50° (het percentage)\"",
+    "\"90° (een kwart)\"",
+    "\"180°\""
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Kies het diagram bij het soort variabele: categorieën met staaf of cirkel, verloop in de tijd met een lijn, meetgetallen met een histogram. Reken met frequenties en relatieve frequenties en controleer of de totalen kloppen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"15° (het aantal)\"\"? Dan neem je het aantal als hoek. Deel door 30 en vermenigvuldig met 360, dus 180°. Het goede antwoord is 180°.",
+    "Koos je \"\"50° (het percentage)\"\"? Dan neem je het percentage als hoek. Vermenigvuldig met 360° in plaats van 100, dus 180°.",
+    "Koos je \"\"90° (een kwart)\"\"? Dan denk je dat 15 van 30 een kwart is. Het is de helft, dus 180°. Controleer je stap: de juiste uitkomst is 180°.",
+    "Klopt: 15 : 30 · 360° = 180°. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Welke hoek heeft de sector van fietsers in het cirkeldiagram?",
+   "ctx": "In een klas van 30 leerlingen komen 15 leerlingen met de fiets, 6 met de bus, 6 lopend en 3 met de auto. Een leerling berekent de hoeken van een cirkeldiagram en beoordeelt wat het diagram laat zien."
+  },
+  {
+   "v": "Hoeveel graden beslaat de sector voor de auto?",
+   "o": [
+    "\"36°\"",
+    "\"3° (het aantal)\"",
+    "\"10° (het percentage)\"",
+    "\"72° (bus of lopen)\""
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 1,
+   "u": "Kies het diagram bij het soort variabele: categorieën met staaf of cirkel, verloop in de tijd met een lijn, meetgetallen met een histogram. Reken met frequenties en relatieve frequenties en controleer of de totalen kloppen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: 3 : 30 · 360° = 36°. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"3° (het aantal)\"\"? Dan neem je het aantal als hoek. Deel door 30 en vermenigvuldig met 360, dus 36°. Het goede antwoord is 36°.",
+    "Koos je \"\"10° (het percentage)\"\"? Dan neem je het percentage als hoek. Vermenigvuldig met 360° in plaats van 100, dus 36°.",
+    "Koos je \"\"72° (bus of lopen)\"\"? Dan neem je de sector van bus of lopen. De auto komt drie keer voor, dus 36°. Controleer je stap: de juiste uitkomst is 36°."
+   ],
+   "uh": "Hoeveel graden beslaat de sector voor de auto?",
+   "ctx": "In een klas van 30 leerlingen komen 15 leerlingen met de fiets, 6 met de bus, 6 lopend en 3 met de auto. Een leerling berekent de hoeken van een cirkeldiagram en beoordeelt wat het diagram laat zien."
+  },
+  {
+   "v": "Welke klasse heeft de hoogste frequentie?",
+   "o": [
+    "\"150 tot 160 cm\"",
+    "\"160 tot 170 cm\"",
+    "\"170 tot 180 cm\"",
+    "\"180 tot 190 cm\""
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Kies het diagram bij het soort variabele: categorieën met staaf of cirkel, verloop in de tijd met een lijn, meetgetallen met een histogram. Reken met frequenties en relatieve frequenties en controleer of de totalen kloppen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"150 tot 160 cm\"\"? Dan kies je de eerste klasse. Die bevat maar 4 leerlingen, dus 170 tot 180 cm. Het goede antwoord is 170 tot 180 cm.",
+    "Koos je \"\"160 tot 170 cm\"\"? Dan kies je een klasse met 12 leerlingen. Er is een klasse met meer, dus 170 tot 180 cm. Door de stappen goed na te lopen kom je uit op 170 tot 180 cm.",
+    "Klopt: die klasse bevat 16 leerlingen. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"180 tot 190 cm\"\"? Dan kies je de laatste klasse. Die bevat 8 leerlingen, dus 170 tot 180 cm. Controleer je stap: de juiste uitkomst is 170 tot 180 cm."
+   ],
+   "uh": "Welke klasse heeft de hoogste frequentie?",
+   "ctx": "De lengtes van 40 leerlingen zijn ingedeeld in klassen met breedte 10 cm: 150 tot 160 cm bevat 4 leerlingen, 160 tot 170 cm bevat 12, 170 tot 180 cm bevat 16 en 180 tot 190 cm bevat 8. Een leerling tekent een histogram."
+  },
+  {
+   "v": "Bereken de relatieve frequentie van de klasse 160 tot 170 cm.",
+   "o": [
+    "\"12% (de frequentie als percentage)\"",
+    "\"30%\"",
+    "\"40% (de klasse 170 tot 180)\"",
+    "\"10% (de klasse 150 tot 160)\""
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Kies het diagram bij het soort variabele: categorieën met staaf of cirkel, verloop in de tijd met een lijn, meetgetallen met een histogram. Reken met frequenties en relatieve frequenties en controleer of de totalen kloppen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"12% (de frequentie als percentage)\"\"? Dan zet dit je 12 om in een percentage. Deel door het totaal 40, dus 30%.",
+    "Klopt: 12 : 40 = 0,30. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"40% (de klasse 170 tot 180)\"\"? Dan neem je de verkeerde klasse. 160 tot 170 heeft 12 leerlingen, dus 30%. Door de stappen goed na te lopen kom je uit op 30%.",
+    "Koos je \"\"10% (de klasse 150 tot 160)\"\"? Dan neem je de verkeerde klasse. 160 tot 170 heeft 12 leerlingen, dus 30%. Controleer je stap: de juiste uitkomst is 30%."
+   ],
+   "uh": "Bereken de relatieve frequentie van de klasse 160 tot 170 cm.",
+   "ctx": "De lengtes van 40 leerlingen zijn ingedeeld in klassen met breedte 10 cm: 150 tot 160 cm bevat 4 leerlingen, 160 tot 170 cm bevat 12, 170 tot 180 cm bevat 16 en 180 tot 190 cm bevat 8. Een leerling tekent een histogram."
+  },
+  {
+   "v": "Welke cumulatieve frequenties horen bij de klasse-einden 160, 170, 180 en 190?",
+   "o": [
+    "\"4, 12, 16, 8 (de gewone frequenties)\"",
+    "\"4, 12, 28, 36 (verkeerd opgeteld)\"",
+    "\"40, 36, 24, 8 (aflopend)\"",
+    "\"4, 16, 32, 40\""
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Kies het diagram bij het soort variabele: categorieën met staaf of cirkel, verloop in de tijd met een lijn, meetgetallen met een histogram. Reken met frequenties en relatieve frequenties en controleer of de totalen kloppen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"4, 12, 16, 8 (de gewone frequenties)\"\"? Dan neem je de frequenties per klasse. Cumulatief telt op, dus 4, 16, 32, 40.",
+    "Koos je \"\"4, 12, 28, 36 (verkeerd opgeteld)\"\"? Dan maak je een rekenfout bij het optellen. Tel steeds bij de vorige som op, dus 4, 16, 32, 40.",
+    "Koos je \"\"40, 36, 24, 8 (aflopend)\"\"? Dan zet dit je de rij aflopend. Cumulatief begint klein en loopt op, dus 4, 16, 32, 40.",
+    "Klopt: 4, 4 + 12, 16 + 16 en 32 + 8. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Welke cumulatieve frequenties horen bij de klasse-einden 160, 170, 180 en 190?",
+   "ctx": "Bij de lengtes van 40 leerlingen (klassen 150–160 met 4, 160–170 met 12, 170–180 met 16 en 180–190 met 8 leerlingen) maakt een leerling een cumulatieve frequentietabel en leest daarmee af hoeveel leerlingen onder een grens vallen."
+  },
+  {
+   "v": "Hoeveel leerlingen zijn kleiner dan 180 cm?",
+   "o": [
+    "\"32\"",
+    "\"16 (kleiner dan 170 cm)\"",
+    "\"8 (de klasse 180 tot 190)\"",
+    "\"40 (iedereen)\""
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 3,
+   "u": "Kies het diagram bij het soort variabele: categorieën met staaf of cirkel, verloop in de tijd met een lijn, meetgetallen met een histogram. Reken met frequenties en relatieve frequenties en controleer of de totalen kloppen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: 4 + 12 + 16 = 32. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"16 (kleiner dan 170 cm)\"\"? Dan neem je de som tot 170. Tel ook de klasse 170 tot 180 mee, dus 32. Het goede antwoord is 32.",
+    "Koos je \"\"8 (de klasse 180 tot 190)\"\"? Dan neem je de klasse erboven. Je zoekt de som eronder, dus 32. Door de stappen goed na te lopen kom je uit op 32.",
+    "Koos je \"\"40 (iedereen)\"\"? Dan neem je het totaal. De klasse 180 tot 190 telt niet mee, dus 32. Controleer je stap: de juiste uitkomst is 32."
+   ],
+   "uh": "Hoeveel leerlingen zijn kleiner dan 180 cm?",
+   "ctx": "Bij de lengtes van 40 leerlingen (klassen 150–160 met 4, 160–170 met 12, 170–180 met 16 en 180–190 met 8 leerlingen) maakt een leerling een cumulatieve frequentietabel en leest daarmee af hoeveel leerlingen onder een grens vallen."
+  },
+  {
+   "v": "Welke trend laat het lijndiagram zien van januari tot en met mei?",
+   "o": [
+    "\"het aantal bezoekers daalt\"",
+    "\"het aantal bezoekers blijft gelijk\"",
+    "\"het aantal bezoekers stijgt van 300 naar 800\"",
+    "\"alleen in mei is het aantal hoog\""
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 1,
+   "u": "Kies het diagram bij het soort variabele: categorieën met staaf of cirkel, verloop in de tijd met een lijn, meetgetallen met een histogram. Reken met frequenties en relatieve frequenties en controleer of de totalen kloppen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"het aantal bezoekers daalt\"\"? Dan draai je de trend om. De getallen worden groter, dus het aantal bezoekers stijgt van 300 naar 800.",
+    "Koos je \"\"het aantal bezoekers blijft gelijk\"\"? Dan zie je geen verandering. De aantallen verschillen elke maand, dus het aantal bezoekers stijgt van 300 naar 800.",
+    "Klopt: elke maand is het aantal groter. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"alleen in mei is het aantal hoog\"\"? Dan kijk je maar naar één maand. Het aantal stijgt al eerder, dus het aantal bezoekers stijgt van 300 naar 800."
+   ],
+   "uh": "Welke trend laat het lijndiagram zien van januari tot en met mei?",
+   "ctx": "Het aantal bezoekers van een museum per maand is in januari 300, in februari 350, in maart 500, in april 700, in mei 800 en in juni 750. Een leerling presenteert de gegevens in een diagram en beschrijft het verloop."
+  },
+  {
+   "v": "Hoeveel keer zo groot lijkt bedrijf B in het staafdiagram met de as vanaf 50?",
+   "o": [
+    "\"1,08 keer\"",
+    "\"3 keer\"",
+    "\"56 keer\"",
+    "\"2 keer\""
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 4,
+   "u": "Kies het diagram bij het soort variabele: categorieën met staaf of cirkel, verloop in de tijd met een lijn, meetgetallen met een histogram. Reken met frequenties en relatieve frequenties en controleer of de totalen kloppen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"1,08 keer\"\"? Dan neem je de echte verhouding 56 : 52. Het gaat om wat het diagram laat zien, dus 3 keer. Het goede antwoord is 3 keer.",
+    "Klopt: de staven boven 50 zijn 2 en 6 hoog. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"56 keer\"\"? Dan neem je de waarde van B. Je vergelijkt de staafhoogtes, dus 3 keer. Door de stappen goed na te lopen kom je uit op 3 keer.",
+    "Koos je \"\"2 keer\"\"? Dan reken je met verkeerde hoogtes. De staven zijn 2 en 6 hoog, dus 3 keer. Controleer je stap: de juiste uitkomst is 3 keer."
+   ],
+   "uh": "Hoeveel keer zo groot lijkt bedrijf B in het staafdiagram met de as vanaf 50?",
+   "ctx": "Een krant toont de omzet van twee bedrijven in een staafdiagram: bedrijf A 52 miljoen euro en bedrijf B 56 miljoen euro. De verticale as begint bij 50 miljoen. Een leerling beoordeelt of het diagram een eerlijk beeld geeft."
+  },
+  {
+   "v": "Hoeveel procent meer omzet heeft bedrijf B werkelijk dan A, afgerond op een decimaal?",
+   "o": [
+    "\"4% (het verschil in miljoen als percentage)\"",
+    "\"300% (de schijnbare verhouding)\"",
+    "\"7,1% (4 : 56)\"",
+    "\"7,7%\""
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Kies het diagram bij het soort variabele: categorieën met staaf of cirkel, verloop in de tijd met een lijn, meetgetallen met een histogram. Reken met frequenties en relatieve frequenties en controleer of de totalen kloppen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"4% (het verschil in miljoen als percentage)\"\"? Dan zet dit je het verschil om in een percentage. Deel door 52, dus 7,7%.",
+    "Koos je \"\"300% (de schijnbare verhouding)\"\"? Dan neem je de schijnbare verhouding. Reken met de echte waarden, dus 7,7%.",
+    "Koos je \"\"7,1% (4 : 56)\"\"? Dan deel je door de verkeerde waarde. Deel het verschil door A, dus 7,7%. Controleer je stap: de juiste uitkomst is 7,7%.",
+    "Klopt: (56 − 52) : 52 = 0,077. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Hoeveel procent meer omzet heeft bedrijf B werkelijk dan A, afgerond op een decimaal?",
+   "ctx": "Een krant toont de omzet van twee bedrijven in een staafdiagram: bedrijf A 52 miljoen euro en bedrijf B 56 miljoen euro. De verticale as begint bij 50 miljoen. Een leerling beoordeelt of het diagram een eerlijk beeld geeft."
+  },
+  {
+   "v": "Hoe maak je de presentatie eerlijker?",
+   "o": [
+    "\"laat de verticale as bij 0 beginnen\"",
+    "\"maak de staven van B dikker en de as korter\"",
+    "\"laat de as bij 50 beginnen en maak hem korter\"",
+    "\"gebruik alleen kleuren voor de staven\""
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Kies het diagram bij het soort variabele: categorieën met staaf of cirkel, verloop in de tijd met een lijn, meetgetallen met een histogram. Reken met frequenties en relatieve frequenties en controleer of de totalen kloppen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: dan zijn de staven in verhouding. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"maak de staven van B dikker en de as korter\"\"? Dan verander je de weergave. De verhouding blijft scheef, dus laat de verticale as bij 0 beginnen.",
+    "Koos je \"\"laat de as bij 50 beginnen en maak hem korter\"\"? Dan maak je het erger. De staven blijven afgeknot, dus laat de verticale as bij 0 beginnen.",
+    "Koos je \"\"gebruik alleen kleuren voor de staven\"\"? Dan denk je dat kleur het probleem oplost. Het gaat om de as, dus laat de verticale as bij 0 beginnen."
+   ],
+   "uh": "Hoe maak je de presentatie eerlijker?",
+   "ctx": "Een krant toont de omzet van twee bedrijven in een staafdiagram: bedrijf A 52 miljoen euro en bedrijf B 56 miljoen euro. De verticale as begint bij 50 miljoen. Een leerling beoordeelt of het diagram een eerlijk beeld geeft."
+  },
+  {
+   "v": "Wat gebeurt er als je de klassenbreedte te groot kiest?",
+   "o": [
+    "\"de frequenties worden kleiner\"",
+    "\"de variabele wordt kwalitatief\"",
+    "\"de verdeling is minder goed te zien doordat details verdwijnen\"",
+    "\"de steekproef wordt aselect\""
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 2,
+   "u": "Kies het diagram bij het soort variabele: categorieën met staaf of cirkel, verloop in de tijd met een lijn, meetgetallen met een histogram. Reken met frequenties en relatieve frequenties en controleer of de totalen kloppen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"de frequenties worden kleiner\"\"? Dan denk je dat het aantal verandert. Het aantal waarnemingen blijft gelijk, dus de verdeling is minder goed te zien doordat details verdwijnen.",
+    "Koos je \"\"de variabele wordt kwalitatief\"\"? Dan denk je dat de soort verandert. Dat blijft kwantitatief, dus de verdeling is minder goed te zien doordat details verdwijnen.",
+    "Klopt: je ziet minder van de vorm. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"de steekproef wordt aselect\"\"? Dan verwar je klassen met de keuze van de steekproef. Dat staat los van elkaar, dus de verdeling is minder goed te zien doordat details verdwijnen."
+   ],
+   "uh": "Wat gebeurt er als je de klassenbreedte te groot kiest?",
+   "ctx": "De lengtes van 40 leerlingen zijn ingedeeld in klassen met breedte 10 cm: 150 tot 160 cm bevat 4 leerlingen, 160 tot 170 cm bevat 12, 170 tot 180 cm bevat 16 en 180 tot 190 cm bevat 8. Een leerling tekent een histogram."
+  },
+  {
+   "v": "Hoeveel procent van de dagen waren er minstens 3 telefoontjes?",
+   "o": [
+    "\"15% (alleen 3 telefoontjes)\"",
+    "\"25%\"",
+    "\"10% (alleen 4 telefoontjes)\"",
+    "\"75% (minder dan 3)\""
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 0,
+   "u": "Kies het diagram bij het soort variabele: categorieën met staaf of cirkel, verloop in de tijd met een lijn, meetgetallen met een histogram. Reken met frequenties en relatieve frequenties en controleer of de totalen kloppen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"15% (alleen 3 telefoontjes)\"\"? Dan tel je alleen de dagen met precies 3. Tel ook 4 mee, dus 25%. Het goede antwoord is 25%.",
+    "Klopt: (3 + 2) : 20 = 0,25. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"10% (alleen 4 telefoontjes)\"\"? Dan tel je alleen de dagen met precies 4. Tel ook 3 mee, dus 25%. Door de stappen goed na te lopen kom je uit op 25%.",
+    "Koos je \"\"75% (minder dan 3)\"\"? Dan neem je het complement. Je zoekt minstens 3, dus 25%. Controleer je stap: de juiste uitkomst is 25%."
+   ],
+   "uh": "Hoeveel procent van de dagen waren er minstens 3 telefoontjes?",
+   "ctx": "Een leerling noteert gedurende 20 dagen het aantal telefoontjes per dag: 0 telefoontjes op 2 dagen, 1 op 5 dagen, 2 op 8 dagen, 3 op 3 dagen en 4 op 2 dagen. Hij maakt een frequentietabel en berekent relatieve frequenties."
+  },
+  {
+   "v": "Welk percentage van de leerlingen is kleiner dan 170 cm?",
+   "o": [
+    "\"16% (de cumulatieve frequentie als percentage)\"",
+    "\"30% (alleen de klasse 160 tot 170)\"",
+    "\"10% (alleen de klasse 150 tot 160)\"",
+    "\"40%\""
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "Kies het diagram bij het soort variabele: categorieën met staaf of cirkel, verloop in de tijd met een lijn, meetgetallen met een histogram. Reken met frequenties en relatieve frequenties en controleer of de totalen kloppen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"16% (de cumulatieve frequentie als percentage)\"\"? Dan zet dit je 16 om in een percentage. Deel door 40, dus 40%.",
+    "Koos je \"\"30% (alleen de klasse 160 tot 170)\"\"? Dan tel je maar één klasse. Tel ook 150 tot 160 mee, dus 40%. Door de stappen goed na te lopen kom je uit op 40%.",
+    "Koos je \"\"10% (alleen de klasse 150 tot 160)\"\"? Dan tel je maar één klasse. Tel ook 160 tot 170 mee, dus 40%. Controleer je stap: de juiste uitkomst is 40%.",
+    "Klopt: 16 : 40 = 0,40. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Welk percentage van de leerlingen is kleiner dan 170 cm?",
+   "ctx": "Bij de lengtes van 40 leerlingen (klassen 150–160 met 4, 160–170 met 12, 170–180 met 16 en 180–190 met 8 leerlingen) maakt een leerling een cumulatieve frequentietabel en leest daarmee af hoeveel leerlingen onder een grens vallen."
+  },
+  {
+   "v": "Hoeveel leerlingen zijn minstens 170 cm?",
+   "o": [
+    "\"24\"",
+    "\"16 (kleiner dan 170 cm)\"",
+    "\"32 (kleiner dan 180 cm)\"",
+    "\"8 (alleen 180 tot 190)\""
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "Kies het diagram bij het soort variabele: categorieën met staaf of cirkel, verloop in de tijd met een lijn, meetgetallen met een histogram. Reken met frequenties en relatieve frequenties en controleer of de totalen kloppen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: 40 − 16 = 24. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"16 (kleiner dan 170 cm)\"\"? Dan neem je het complement. Je zoekt minstens 170, dus 24. Het goede antwoord is 24.",
+    "Koos je \"\"32 (kleiner dan 180 cm)\"\"? Dan neem je een andere grens. Gebruik 170, dus 24. Door de stappen goed na te lopen kom je uit op 24.",
+    "Koos je \"\"8 (alleen 180 tot 190)\"\"? Dan tel je maar één klasse. Tel ook 170 tot 180 mee, dus 24. Controleer je stap: de juiste uitkomst is 24."
+   ],
+   "uh": "Hoeveel leerlingen zijn minstens 170 cm?",
+   "ctx": "Bij de lengtes van 40 leerlingen (klassen 150–160 met 4, 160–170 met 12, 170–180 met 16 en 180–190 met 8 leerlingen) maakt een leerling een cumulatieve frequentietabel en leest daarmee af hoeveel leerlingen onder een grens vallen."
+  },
+  {
+   "v": "Welke bewering volgt uit de gegevens van januari tot en met juni?",
+   "o": [
+    "\"de aantallen dalen elke maand\"",
+    "\"juni is de drukste maand\"",
+    "\"de aantallen stijgen tot mei en dalen daarna licht in juni\"",
+    "\"het aantal is steeds gelijk gebleven\""
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 1,
+   "u": "Kies het diagram bij het soort variabele: categorieën met staaf of cirkel, verloop in de tijd met een lijn, meetgetallen met een histogram. Reken met frequenties en relatieve frequenties en controleer of de totalen kloppen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"de aantallen dalen elke maand\"\"? Dan draai je het verloop om. De aantallen stijgen eerst, dus de aantallen stijgen tot mei en dalen daarna licht in juni.",
+    "Koos je \"\"juni is de drukste maand\"\"? Dan neem je de laatste maand. Mei heeft het hoogste aantal, dus de aantallen stijgen tot mei en dalen daarna licht in juni.",
+    "Klopt: 800 in mei en 750 in juni. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"het aantal is steeds gelijk gebleven\"\"? Dan zie je geen verandering. De aantallen verschillen elke maand, dus de aantallen stijgen tot mei en dalen daarna licht in juni."
+   ],
+   "uh": "Welke bewering volgt uit de gegevens van januari tot en met juni?",
+   "ctx": "Het aantal bezoekers van een museum per maand is in januari 300, in februari 350, in maart 500, in april 700, in mei 800 en in juni 750. Een leerling presenteert de gegevens in een diagram en beschrijft het verloop."
+  },
+  {
+   "v": "Waarom is een cirkeldiagram minder geschikt voor deze maandcijfers?",
+   "o": [
+    "\"omdat een cirkeldiagram maar 12 delen kan hebben\"",
+    "\"omdat het verloop in de tijd er niet in te zien is\"",
+    "\"omdat de aantallen te groot zijn\"",
+    "\"omdat bezoekers geen categorie zijn\""
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "Kies het diagram bij het soort variabele: categorieën met staaf of cirkel, verloop in de tijd met een lijn, meetgetallen met een histogram. Reken met frequenties en relatieve frequenties en controleer of de totalen kloppen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"omdat een cirkeldiagram maar 12 delen kan hebben\"\"? Dan denk je dat het aantal delen beperkt is. Het gaat om het verloop, dus omdat het verloop in de tijd er niet in te zien is.",
+    "Klopt: een cirkel toont delen van een geheel. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"omdat de aantallen te groot zijn\"\"? Dan denk je dat grote getallen niet kunnen. De vorm past niet bij verloop, dus omdat het verloop in de tijd er niet in te zien is.",
+    "Koos je \"\"omdat bezoekers geen categorie zijn\"\"? Dan verwar je de variabele met het diagram. Het gaat om de tijd, dus omdat het verloop in de tijd er niet in te zien is."
+   ],
+   "uh": "Waarom is een cirkeldiagram minder geschikt voor deze maandcijfers?",
+   "ctx": "Het aantal bezoekers van een museum per maand is in januari 300, in februari 350, in maart 500, in april 700, in mei 800 en in juni 750. Een leerling presenteert de gegevens in een diagram en beschrijft het verloop."
+  },
+  {
+   "v": "Welke klasse bevat de mediaan van de 40 lengtes?",
+   "o": [
+    "\"160 tot 170 cm\"",
+    "\"180 tot 190 cm\"",
+    "\"150 tot 160 cm\"",
+    "\"170 tot 180 cm\""
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "Kies het diagram bij het soort variabele: categorieën met staaf of cirkel, verloop in de tijd met een lijn, meetgetallen met een histogram. Reken met frequenties en relatieve frequenties en controleer of de totalen kloppen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"160 tot 170 cm\"\"? Dan kies je de klasse met cumulatief 16. De 20e waarde zit daarboven, dus 170 tot 180 cm. Het goede antwoord is 170 tot 180 cm.",
+    "Koos je \"\"180 tot 190 cm\"\"? Dan kies je de laatste klasse. De mediaan ligt in het midden, dus 170 tot 180 cm. Door de stappen goed na te lopen kom je uit op 170 tot 180 cm.",
+    "Koos je \"\"150 tot 160 cm\"\"? Dan kies je de eerste klasse. De mediaan ligt in het midden, dus 170 tot 180 cm. Controleer je stap: de juiste uitkomst is 170 tot 180 cm.",
+    "Klopt: de 20e en 21e waarde liggen daar, want 16 zit eronder en 32 erboven."
+   ],
+   "uh": "Welke klasse bevat de mediaan van de 40 lengtes?",
+   "ctx": "Bij de lengtes van 40 leerlingen (klassen 150–160 met 4, 160–170 met 12, 170–180 met 16 en 180–190 met 8 leerlingen) maakt een leerling een cumulatieve frequentietabel en leest daarmee af hoeveel leerlingen onder een grens vallen."
+  },
+  {
+   "v": "Wat moet er bij een cirkeldiagram altijd bij staan?",
+   "o": [
+    "\"het totaal en de aantallen of percentages bij de delen\"",
+    "\"alleen de kleuren van de delen\"",
+    "\"de mediaan van de gegevens\"",
+    "\"alleen de titel van de school\""
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Kies het diagram bij het soort variabele: categorieën met staaf of cirkel, verloop in de tijd met een lijn, meetgetallen met een histogram. Reken met frequenties en relatieve frequenties en controleer of de totalen kloppen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: anders weet je niet waar de delen voor staan. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"alleen de kleuren van de delen\"\"? Dan denk je dat kleur de verhoudingen voldoende uitlegt. De waarden moeten er ook bij, dus het totaal en de aantallen of percentages bij de delen.",
+    "Koos je \"\"de mediaan van de gegevens\"\"? Dan verwar je het diagram met een boxplot. Een cirkeldiagram toont delen, dus het totaal en de aantallen of percentages bij de delen.",
+    "Koos je \"\"alleen de titel van de school\"\"? Dan vergeet je dat een titel niet laat zien hoe groot de delen zijn, dus het totaal en de aantallen of percentages bij de delen."
+   ],
+   "uh": "Wat moet er bij een cirkeldiagram altijd bij staan?",
+   "ctx": "In een klas van 30 leerlingen komen 15 leerlingen met de fiets, 6 met de bus, 6 lopend en 3 met de auto. Een leerling berekent de hoeken van een cirkeldiagram en beoordeelt wat het diagram laat zien."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling noteert hoeveel boeken 25 klasgenoten vorige maand lazen: 0 boeken bij 5 leerlingen, 1 boek bij 10, 2 boeken bij 6 en 3 boeken bij 4. Hij maakt een frequentietabel, berekent de relatieve frequenties en geeft het meest voorkomende aantal.",
+   "v": "Bereken de relatieve frequenties en geef het meest voorkomende aantal boeken.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Relatieve frequenties 20%, 40%, 24%, 16% (1p). De som is 100% (1p). Het meest voorkomende aantal is 1 boek (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "In een klas van 24 leerlingen kiezen 12 leerlingen voor sport, 8 voor muziek en 4 voor toneel. Een leerling maakt een cirkeldiagram en berekent de hoek van elke sector. Hij controleert of de hoeken samen 360 graden zijn.",
+   "v": "Bereken de hoek van elke sector van het cirkeldiagram.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Sport 12/24 · 360° = 180° en muziek 8/24 · 360° = 120° (1p). Toneel 4/24 · 360° = 60° (1p). Samen 360° (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Het gewicht van 50 appels is ingedeeld in klassen van 10 gram: 100 tot 110 gram bevat 5 appels, 110 tot 120 bevat 15, 120 tot 130 bevat 20 en 130 tot 140 bevat 10. Een leerling tekent een histogram, geeft de klasse met de hoogste frequentie en berekent het percentage appels onder 120 gram.",
+   "v": "Teken het histogram, geef de modale klasse en bereken het percentage onder 120 gram.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Histogram met staven 5, 15, 20 en 10 (1p). Modale klasse 120 tot 130 gram (1p). Onder 120 gram: (5 + 15) : 50 = 40% (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Bij de gewichten van 50 appels zijn de cumulatieve frequenties 5, 20, 40 en 50 bij de klasse-einden 110, 120, 130 en 140 gram. Een leerling leest af hoeveel appels minstens 120 gram wegen en in welke klasse de mediaan ligt. Hij legt zijn antwoord uit.",
+   "v": "Bepaal hoeveel appels minstens 120 gram wegen en in welke klasse de mediaan ligt.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Onder 120 gram: 20 appels (1p). Minstens 120 gram: 50 − 20 = 30 appels (1p). De mediaan ligt in de klasse 120 tot 130 gram, want de 25e en 26e waarde zitten daar (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een krant toont het aantal inwoners van twee dorpen in een staafdiagram waarvan de as bij 9000 begint: dorp A heeft 9500 inwoners en dorp B 10000. Een leerling beoordeelt de presentatie en berekent het werkelijke verschil in procenten. Hij schrijft op hoe het diagram beter kan.",
+   "v": "Beoordeel de presentatie en bereken het werkelijke verschil in procenten.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Door de as bij 9000 lijkt dorp B twee keer zo groot als A (1p). Het werkelijke verschil is 500 inwoners, dat is 500/9500 ≈ 5,3% meer (1p). De as moet bij 0 beginnen (1p)."
+  }
+ ]
+}
