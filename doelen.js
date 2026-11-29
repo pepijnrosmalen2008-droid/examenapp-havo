@@ -246,21 +246,28 @@ function _examenDatum(vakId){
 function _woorden(s){return String(s||'').toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g,'').split(/[^a-z0-9]+/).filter(function(w){return w.length>=5;});}
 // Hoofdstuk → leerdoelen: de domeinen uit de lesmethode, daarbinnen de leerdoelen waarvan de naam
 // woorden met de hoofdstuktitel deelt. Geen overlap? Dan alle leerdoelen van die domeinen.
-function _unitsVanHoofdstuk(vak,h){
-  var uit=[],titel=_woorden(h.titel);
-  (h.domeinen||[]).forEach(function(did){var dom=(vak.domeinen||[]).find(function(d){return d.id===did;});if(!dom)return;
-    var alle=_unitsVanDomein(vak,dom);
-    var match=alle.filter(function(u){var o=_uObj(vak,u),ws=_woorden(u.n+' '+((o&&o.beschrijving)||'')+' '+(((o&&o.onderwerpen)||[]).join(' ')));
-      return titel.some(function(w){return ws.some(function(x){return x.indexOf(w.slice(0,6))===0||w.indexOf(x.slice(0,6))===0;});});});
-    (match.length?match:alle).forEach(function(u){uit.push(u);});});
+// Hoofdstuk → leerdoelen: eerst de vaste, met de hand nagelopen koppeling (LESMETHODE_LD in data.js);
+// anders alle leerdoelen van de domeinen van het hoofdstuk (domein zonder leerdoelen = het domein zelf).
+function _unitsVanHoofdstuk(vak,h,methodeId){
+  var uit=[],gezien={};var add=function(u){var k=_uid(u);if(!gezien[k]){gezien[k]=1;uit.push(u);}};
+  var vast=null;try{vast=(typeof LESMETHODE_LD!=='undefined')?LESMETHODE_LD[APP_LEVEL+'|'+vak.id+'|'+(methodeId||P&&P.methode)+'|'+h.nr]:null;}catch(e){}
+  if(vast&&vast.length){
+    vast.forEach(function(id){(vak.domeinen||[]).forEach(function(dom){
+      if(dom.id===id&&!(dom.leerdoelen&&dom.leerdoelen.length)){add({d:dom.id,l:null,n:dom.naam});return;}
+      var l=(dom.leerdoelen||[]).find(function(x){return x.id===id;});if(l)add({d:dom.id,l:l.id,n:l.naam});});});
+    if(uit.length)return uit;
+  }
+  (h.domeinen||[]).forEach(function(did){var dom=(vak.domeinen||[]).find(function(d){return d.id===did;});if(dom)_unitsVanDomein(vak,dom).forEach(add);});
   return uit;
 }
+function _telTxt(us){var ld=us.filter(function(u){return u.l;}).length,dm=us.length-ld,d=[];
+  if(ld)d.push(ld+' '+(ld===1?'leerdoel':'leerdoelen'));if(dm)d.push(dm===1?'heel domein':dm+' hele domeinen');return d.join(' + ')||'geen stof';}
 function _gekozenUnits(){
   if(!P||!P.vakId)return [];var vak=_vak(P.vakId);if(!vak)return [];
   if(P.soort==='examen'){var u=[];(vak.domeinen||[]).forEach(function(d){if(!d.ceStatus||/CE/.test(d.ceStatus))_unitsVanDomein(vak,d).forEach(function(x){u.push(x);});});return u;}
   var uit=[],gezien={};var add=function(x){var k=_uid(x);if(!gezien[k]){gezien[k]=1;uit.push(x);}};
   if(P.tab==='hfd'){var m=_lesmethodes(P.vakId).find(function(x){return x.id===P.methode;});
-    if(m)m.hoofdstukken.forEach(function(h){if(P.hfd[h.nr])_unitsVanHoofdstuk(vak,h).forEach(add);});}
+    if(m)m.hoofdstukken.forEach(function(h){if(P.hfd[h.nr])_unitsVanHoofdstuk(vak,h,m.id).forEach(add);});}
   else if(P.tab==='dom'){(vak.domeinen||[]).forEach(function(d){if(P.dom[d.id])_unitsVanDomein(vak,d).forEach(add);});}
   else{(vak.domeinen||[]).forEach(function(d){_unitsVanDomein(vak,d).forEach(function(u){if(P.ld[_uid(u)])add(u);});});}
   return uit;
@@ -347,17 +354,17 @@ function _render(){
     if(P.tab==='hfd'&&ms.length){
       if(ms.length>1)h+='<div class="dl-methodes">'+ms.map(function(m){return '<button class="'+(P.methode===m.id?'aan':'')+'" onclick="_dlMethode(\''+m.id+'\')">'+_esc(m.naam)+'</button>';}).join('')+'</div>';
       var m=ms.find(function(x){return x.id===P.methode;})||ms[0];
-      h+='<div class="dl-lijst">'+m.hoofdstukken.map(function(hf){var n=_unitsVanHoofdstuk(vak,hf).length;
-        return '<button class="dl-r" onclick="_dlVink(\'hfd\','+hf.nr+')"><span class="dl-vk'+(P.hfd[hf.nr]?' aan':'')+'"></span><span>H'+hf.nr+' '+_esc(hf.titel)+'<small>'+_esc(m.naam)+(hf.jaar?' · klas '+hf.jaar:'')+' · '+n+' '+(n===1?'leerdoel':'leerdoelen')+'</small></span></button>';}).join('')+'</div>';
+      h+='<div class="dl-lijst">'+m.hoofdstukken.map(function(hf){var us=_unitsVanHoofdstuk(vak,hf,m.id);
+        return '<button class="dl-r" onclick="_dlVink(\'hfd\','+hf.nr+')"><span class="dl-vk'+(P.hfd[hf.nr]?' aan':'')+'"></span><span>H'+hf.nr+' '+_esc(hf.titel)+'<small>'+_esc(m.naam)+(hf.jaar?' · klas '+hf.jaar:'')+' · '+_telTxt(us)+'</small></span></button>';}).join('')+'</div>';
     }else if(P.tab==='dom'){
       h+='<div class="dl-lijst">'+(vak.domeinen||[]).map(function(d){var n=_unitsVanDomein(vak,d).length;
-        return '<button class="dl-r" onclick="_dlVink(\'dom\',\''+d.id+'\')"><span class="dl-vk'+(P.dom[d.id]?' aan':'')+'"></span><span>'+_esc(d.naam)+'<small>Domein '+_esc(d.id)+(d.ceStatus?' · '+_esc(d.ceStatus):'')+' · '+n+' '+(n===1?'onderdeel':'leerdoelen')+'</small></span></button>';}).join('')+'</div>';
+        return '<button class="dl-r" onclick="_dlVink(\'dom\',\''+d.id+'\')"><span class="dl-vk'+(P.dom[d.id]?' aan':'')+'"></span><span>'+_esc(d.naam)+'<small>Domein '+_esc(d.id)+(d.ceStatus?' · '+_esc(d.ceStatus):'')+' · '+(d.leerdoelen&&d.leerdoelen.length?n+' '+(n===1?'leerdoel':'leerdoelen'):'heel domein')+'</small></span></button>';}).join('')+'</div>';
     }else{
       h+='<div class="dl-lijst">'+(vak.domeinen||[]).map(function(d){return '<div class="dl-dkop">'+_esc(d.naam)+'</div>'+_unitsVanDomein(vak,d).map(function(u){
         return '<button class="dl-r" onclick="_dlVink(\'ld\',\''+_esc(_uid(u))+'\')"><span class="dl-vk'+(P.ld[_uid(u)]?' aan':'')+'"></span><span>'+_esc(u.n)+'</span></button>';}).join('');}).join('')+'</div>';
     }
     if(P.tab!=='ld'&&units.length){h+='<div class="dl-preview"><div class="dl-preview-k"><b>Dit zit erin</b><button onclick="_dlPasAan()">Pas aan</button></div><div class="dl-preview-l">'+units.slice(0,8).map(function(u){return '<span>'+_esc(u.n)+'</span>';}).join('')+(units.length>8?'<span class="meer">+'+(units.length-8)+' meer</span>':'')+'</div></div>';}
-    h+='<p class="dl-hint">'+(P.tab==='hfd'?'Slagio zoekt bij elk hoofdstuk de leerdoelen die erbij horen. Klopt het niet precies? Kies dan Leerdoelen.':P.tab==='dom'?'Een domein is een deel van het examenprogramma. Weet je de hoofdstukken? Dan is Hoofdstuk preciezer.':'Vink precies aan wat er in je toets zit.')+'</p></section>';
+    h+='<p class="dl-hint">'+(P.tab==='hfd'?'Bij elk hoofdstuk staan de leerdoelen die erin zitten. Slaat je toets een deel over? Tik op Pas aan.':P.tab==='dom'?'Een domein is een deel van het examenprogramma. Weet je de hoofdstukken? Dan is Hoofdstuk preciezer.':'Vink precies aan wat er in je toets zit.')+'</p></section>';
   }else if(vak&&P.soort==='examen'){
     h+='<section class="ms-groep ms-g-leer"><h3 class="ms-groep-kop">De stof</h3><div class="dl-info"><b>Alle CE-domeinen van '+_esc(vak.naam)+'</b><span>'+units.length+' leerdoelen. Je oefent ze stuk voor stuk, met examenvragen en aan het eind een echt examen met klok.</span></div></section>';
   }
@@ -379,7 +386,7 @@ function _render(){
   }
   body.innerHTML=h;
   var ok=vak&&units.length&&P.datum&&_dagenTot(P.datum)>=1;
-  document.getElementById('dl-pvoet').innerHTML='<button class="dl-knop" '+(ok?'':'disabled')+' onclick="_dlMaak()">'+(P.id?'Bewaar mijn weg':'Maak mijn weg')+(units.length?' · '+units.length+' '+(units.length===1?'leerdoel':'leerdoelen'):'')+'</button>';
+  document.getElementById('dl-pvoet').innerHTML='<button class="dl-knop" '+(ok?'':'disabled')+' onclick="_dlMaak()">'+(P.id?'Bewaar mijn weg':'Maak mijn weg')+(units.length?' · '+_telTxt(units):'')+'</button>';
 }
 var MAANDL=['januari','februari','maart','april','mei','juni','juli','augustus','september','oktober','november','december'];
 function _kalender(){
@@ -412,7 +419,7 @@ window._dlMaak=function(){
   var t=_titel(vak),o=_laad();
   var d=P.id?_vind(P.id):null;
   if(!d)d={id:'d'+Date.now().toString(36),ts:Date.now(),plan:{},log:{},instap:null,proef:null,echt:null,af:false};
-  Object.assign(d,{soort:P.soort,vakId:P.vakId,titel:t.t,sub:t.s+' · '+units.length+' '+(units.length===1?'leerdoel':'leerdoelen'),units:units,datum:P.datum,cijfer:P.cijfer,min:P.min});
+  Object.assign(d,{soort:P.soort,vakId:P.vakId,titel:t.t,sub:t.s+' · '+_telTxt(units),units:units,datum:P.datum,cijfer:P.cijfer,min:P.min});
   d.plan={}; // opnieuw plannen met de nieuwe keuzes
   _slaOp(d);
   _ev(P.id?'doel_aangepast':'doel_gemaakt',{soort:P.soort,vak:P.vakId,n:units.length,dagen:_dagenTot(P.datum),cijfer:P.cijfer,via:P.tab});
