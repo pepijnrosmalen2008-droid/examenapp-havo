@@ -1,0 +1,682 @@
+{
+ "id": "E5",
+ "lo": "wa.E.5",
+ "gs": 2,
+ "naam": "Tellen met combinatoriek en kansen schatten met simulatie",
+ "beschrijving": "Je telt mogelijkheden met de productregel, faculteiten en combinaties, gebruikt de driehoek van Pascal, bepaalt kansen met combinaties en schat kansen met een simulatie.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Productregel bij tellen",
+  "Volgordes en faculteiten",
+  "Combinaties en de driehoek van Pascal",
+  "Kansen met combinaties",
+  "Simulatie en relatieve frequentie"
+ ],
+ "sam": "Bij keuzes na elkaar vermenigvuldig je de aantallen. Het aantal volgordes van n dingen is n! en het aantal keuzes zonder volgorde is C(n, k), dat je ook uit de driehoek van Pascal kunt aflezen. Een kans met combinaties is gunstige combinaties gedeeld door alle combinaties en minstens één bereken je met het complement. Een simulatie schat een kans met de relatieve frequentie bij veel herhalingen. Ga altijd na of de volgorde telt en of herhaling mag.",
+ "begrippen": [
+  {
+   "t": "Productregel bij tellen",
+   "d": "Het aantal mogelijkheden bij keuzes na elkaar is het product van de aantallen per keuze."
+  },
+  {
+   "t": "Faculteit n!",
+   "d": "Het product n · (n − 1) · … · 2 · 1; het aantal volgordes van n verschillende dingen."
+  },
+  {
+   "t": "Permutaties",
+   "d": "Het aantal volgordes waarin je dingen kunt zetten."
+  },
+  {
+   "t": "Combinaties",
+   "d": "Het aantal keuzes van k uit n zonder dat de volgorde telt."
+  },
+  {
+   "t": "C(n, k)",
+   "d": "Het aantal combinaties van k uit n: n! gedeeld door k! · (n − k)!."
+  },
+  {
+   "t": "Driehoek van Pascal",
+   "d": "Een driehoek met de getallen C(n, k); elk getal is de som van de twee erboven."
+  },
+  {
+   "t": "Met en zonder herhaling",
+   "d": "Met herhaling mag een keuze vaker voorkomen, zonder herhaling telt elke keuze maar één keer."
+  },
+  {
+   "t": "Volgorde telt",
+   "d": "Bij permutaties maakt de volgorde uit, bij combinaties niet."
+  },
+  {
+   "t": "Gunstige uitkomsten",
+   "d": "De uitkomsten waarbij de gevraagde gebeurtenis optreedt."
+  },
+  {
+   "t": "Complement",
+   "d": "Minstens één bereken je als 1 min de kans op geen."
+  },
+  {
+   "t": "Simulatie",
+   "d": "Een toevalsproces nabootsen en vaak herhalen om een kans te schatten."
+  },
+  {
+   "t": "Relatieve frequentie",
+   "d": "De frequentie gedeeld door het aantal herhalingen; nadert de kans bij veel herhalingen."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Een menu heeft 3 voorgerechten en 4 hoofdgerechten. Hoeveel menu's zijn mogelijk?",
+   "o": [
+    "\"7 (3 + 4)\"",
+    "\"12\"",
+    "\"34\"",
+    "\"81 (3⁴)\""
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Bepaal eerst of de volgorde telt en of herhaling mag. Vermenigvuldig de keuzes, gebruik n! voor volgordes en C(n, k) voor keuzes zonder volgorde. Een kans is gunstig gedeeld door alle mogelijkheden. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"7 (3 + 4)\"\"? Dan tel je de aantallen op. Elke keuze van de eerste hoort bij elke keuze van de tweede, dus 12. Het goede antwoord is 12.",
+    "Klopt: 3 · 4 = 12 combinaties van een voorgerecht en een hoofdgerecht.",
+    "Koos je \"\"34\"\"? Dan zet dit je de getallen naast elkaar. Vermenigvuldig ze, dus 12. Door de stappen goed na te lopen kom je uit op 12.",
+    "Koos je \"\"81 (3⁴)\"\"? Dan neem je een macht. Het zijn twee onafhankelijke keuzes, dus 12. Controleer je stap: de juiste uitkomst is 12."
+   ],
+   "uh": "Een menu heeft 3 voorgerechten en 4 hoofdgerechten. Hoeveel menu's zijn mogelijk?"
+  },
+  {
+   "v": "Hoeveel volgordes zijn er voor 4 verschillende boeken op een plank?",
+   "o": [
+    "\"16 (4 · 4)\"",
+    "\"10 (4 + 3 + 2 + 1)\"",
+    "\"4\"",
+    "\"24\""
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Bepaal eerst of de volgorde telt en of herhaling mag. Vermenigvuldig de keuzes, gebruik n! voor volgordes en C(n, k) voor keuzes zonder volgorde. Een kans is gunstig gedeeld door alle mogelijkheden. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"16 (4 · 4)\"\"? Dan neem je vier keer vier. Elk boek kan maar één keer staan, dus 24. Het goede antwoord is 24.",
+    "Koos je \"\"10 (4 + 3 + 2 + 1)\"\"? Dan tel je de aantallen op. Vermenigvuldig ze, dus 24. Door de stappen goed na te lopen kom je uit op 24.",
+    "Koos je \"\"4\"\"? Dan neem je het aantal boeken. Je zoekt het aantal volgordes, dus 24. Controleer je stap: de juiste uitkomst is 24.",
+    "Klopt: 4 · 3 · 2 · 1 = 24. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Hoeveel volgordes zijn er voor 4 verschillende boeken op een plank?"
+  },
+  {
+   "v": "Wat betekent 5! in de wiskunde?",
+   "o": [
+    "\"5 · 4 · 3 · 2 · 1\"",
+    "\"5 · 5\"",
+    "\"5 + 4 + 3 + 2 + 1\"",
+    "\"5 : 1\""
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Bepaal eerst of de volgorde telt en of herhaling mag. Vermenigvuldig de keuzes, gebruik n! voor volgordes en C(n, k) voor keuzes zonder volgorde. Een kans is gunstig gedeeld door alle mogelijkheden. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: faculteit is het product van alle getallen tot en met 5.",
+    "Koos je \"\"5 · 5\"\"? Dan vermenigvuldig je 5 met zichzelf. Faculteit telt af tot 1, dus 5 · 4 · 3 · 2 · 1. Het goede antwoord is 5 · 4 · 3 · 2 · 1.",
+    "Koos je \"\"5 + 4 + 3 + 2 + 1\"\"? Dan tel je op. Faculteit is een product, dus 5 · 4 · 3 · 2 · 1. Door de stappen goed na te lopen kom je uit op 5 · 4 · 3 · 2 · 1.",
+    "Koos je \"\"5 : 1\"\"? Dan deel je door 1. Faculteit is een product van alle getallen eronder, dus 5 · 4 · 3 · 2 · 1. Controleer je stap: de juiste uitkomst is 5 · 4 · 3 · 2 · 1."
+   ],
+   "uh": "Wat betekent 5! in de wiskunde?"
+  },
+  {
+   "v": "Op hoeveel manieren kies je 2 mensen uit 5 als de volgorde niet telt?",
+   "o": [
+    "\"20 (5 · 4)\"",
+    "\"25\"",
+    "\"10\"",
+    "\"7 (5 + 2)\""
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 2,
+   "u": "Bepaal eerst of de volgorde telt en of herhaling mag. Vermenigvuldig de keuzes, gebruik n! voor volgordes en C(n, k) voor keuzes zonder volgorde. Een kans is gunstig gedeeld door alle mogelijkheden. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"20 (5 · 4)\"\"? Dan laat je het delen door de volgorde weg. Deel door 2, dus 10. Het goede antwoord is 10.",
+    "Koos je \"\"25\"\"? Dan neem je 5 · 5. De mensen verschillen en worden niet herhaald, dus 10. Door de stappen goed na te lopen kom je uit op 10.",
+    "Klopt: C(5,2) = 5 · 4 : 2 = 10. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"7 (5 + 2)\"\"? Dan tel je op. Gebruik C(5, 2), dus 10. Controleer je stap: de juiste uitkomst is 10."
+   ],
+   "uh": "Op hoeveel manieren kies je 2 mensen uit 5 als de volgorde niet telt?"
+  },
+  {
+   "v": "Welk getal staat in het midden van rij 4 van de driehoek van Pascal?",
+   "o": [
+    "\"4\"",
+    "\"6\"",
+    "\"10\"",
+    "\"3\""
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 2,
+   "u": "Bepaal eerst of de volgorde telt en of herhaling mag. Vermenigvuldig de keuzes, gebruik n! voor volgordes en C(n, k) voor keuzes zonder volgorde. Een kans is gunstig gedeeld door alle mogelijkheden. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"4\"\"? Dan neem je een getal naast het midden. Het midden is 6, dus 6. Het goede antwoord is 6.",
+    "Klopt: rij 4 is 1, 4, 6, 4, 1. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"10\"\"? Dan neem je het midden van rij 5. Je zoekt rij 4, dus 6. Door de stappen goed na te lopen kom je uit op 6.",
+    "Koos je \"\"3\"\"? Dan neem je een verkeerd getal. Rij 4 is 1, 4, 6, 4, 1, dus 6. Controleer je stap: de juiste uitkomst is 6."
+   ],
+   "uh": "Welk getal staat in het midden van rij 4 van de driehoek van Pascal?"
+  },
+  {
+   "v": "Wat gebeurt er met de relatieve frequentie als je een toevalsproces vaker herhaalt?",
+   "o": [
+    "\"ze wordt steeds groter\"",
+    "\"ze wordt altijd 0,5\"",
+    "\"ze blijft precies gelijk aan die van het begin\"",
+    "\"ze komt doorgaans dichter bij de kans\""
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 4,
+   "u": "Bepaal eerst of de volgorde telt en of herhaling mag. Vermenigvuldig de keuzes, gebruik n! voor volgordes en C(n, k) voor keuzes zonder volgorde. Een kans is gunstig gedeeld door alle mogelijkheden. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"ze wordt steeds groter\"\"? Dan denk je dat herhalen de uitkomst opdrijft. De waarde schommelt rond de kans, dus ze komt doorgaans dichter bij de kans.",
+    "Koos je \"\"ze wordt altijd 0,5\"\"? Dan neem je een vaste waarde. De waarde nadert de echte kans, dus ze komt doorgaans dichter bij de kans.",
+    "Koos je \"\"ze blijft precies gelijk aan die van het begin\"\"? Dan denk je dat er niets verandert. Met meer herhalingen verandert ze, dus ze komt doorgaans dichter bij de kans.",
+    "Klopt: bij veel herhalingen middelt toeval uit. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Wat gebeurt er met de relatieve frequentie als je een toevalsproces vaker herhaalt?"
+  },
+  {
+   "v": "Hoe bereken je een kans met combinaties als alle keuzes even waarschijnlijk zijn?",
+   "o": [
+    "\"gunstige combinaties gedeeld door alle combinaties\"",
+    "\"alle combinaties gedeeld door gunstige combinaties\"",
+    "\"gunstige combinaties min alle combinaties\"",
+    "\"gunstige combinaties maal alle combinaties\""
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 3,
+   "u": "Bepaal eerst of de volgorde telt en of herhaling mag. Vermenigvuldig de keuzes, gebruik n! voor volgordes en C(n, k) voor keuzes zonder volgorde. Een kans is gunstig gedeeld door alle mogelijkheden. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: gunstig gedeeld door totaal. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"alle combinaties gedeeld door gunstige combinaties\"\"? Dan draai je de breuk om. Gunstig staat in de teller, dus gunstige combinaties gedeeld door alle combinaties.",
+    "Koos je \"\"gunstige combinaties min alle combinaties\"\"? Dan gebruik je een verschil van aantallen. Een kans is een verhouding en geen verschil, dus gunstige combinaties gedeeld door alle combinaties.",
+    "Koos je \"\"gunstige combinaties maal alle combinaties\"\"? Dan neem je het product van de aantallen. Dat geeft een getal groter dan 1 en geen kans, dus gunstige combinaties gedeeld door alle combinaties."
+   ],
+   "uh": "Hoe bereken je een kans met combinaties als alle keuzes even waarschijnlijk zijn?"
+  },
+  {
+   "v": "Hoeveel pincodes zijn er als cijfers herhaald mogen worden?",
+   "o": [
+    "\"40\"",
+    "\"5040 (zonder herhaling)\"",
+    "\"10 000\"",
+    "\"1000\""
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Bepaal eerst of de volgorde telt en of herhaling mag. Vermenigvuldig de keuzes, gebruik n! voor volgordes en C(n, k) voor keuzes zonder volgorde. Een kans is gunstig gedeeld door alle mogelijkheden. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"40\"\"? Dan tel je de plaatsen op. Elke plaats heeft 10 keuzes, dus 10 000. Het goede antwoord is 10 000.",
+    "Koos je \"\"5040 (zonder herhaling)\"\"? Dan gebruik je de regel zonder herhaling. Hier mag herhaald worden, dus 10 000. Door de stappen goed na te lopen kom je uit op 10 000.",
+    "Klopt: 10 · 10 · 10 · 10. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"1000\"\"? Dan reken je met drie plaatsen. Er zijn vier plaatsen, dus 10 000. Controleer je stap: de juiste uitkomst is 10 000."
+   ],
+   "uh": "Hoeveel pincodes zijn er als cijfers herhaald mogen worden?",
+   "ctx": "Een pincode bestaat uit vier cijfers van 0 tot en met 9. Een leerling telt het aantal codes als cijfers herhaald mogen worden en als alle cijfers verschillend moeten zijn, en onderzoekt codes die met een 7 beginnen."
+  },
+  {
+   "v": "Hoeveel pincodes zijn er als alle vier de cijfers verschillend moeten zijn?",
+   "o": [
+    "\"10 000\"",
+    "\"5040\"",
+    "\"40\"",
+    "\"5000\""
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Bepaal eerst of de volgorde telt en of herhaling mag. Vermenigvuldig de keuzes, gebruik n! voor volgordes en C(n, k) voor keuzes zonder volgorde. Een kans is gunstig gedeeld door alle mogelijkheden. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"10 000\"\"? Dan laat je de eis van verschillende cijfers vallen. Elke keuze telt een cijfer minder, dus 5040. Het goede antwoord is 5040.",
+    "Klopt: 10 · 9 · 8 · 7. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"40\"\"? Dan tel je de plaatsen op. Vermenigvuldig 10 · 9 · 8 · 7, dus 5040. Door de stappen goed na te lopen kom je uit op 5040.",
+    "Koos je \"\"5000\"\"? Dan rond je af. Reken 10 · 9 · 8 · 7 uit, dus 5040. Controleer je stap: de juiste uitkomst is 5040."
+   ],
+   "uh": "Hoeveel pincodes zijn er als alle vier de cijfers verschillend moeten zijn?",
+   "ctx": "Een pincode bestaat uit vier cijfers van 0 tot en met 9. Een leerling telt het aantal codes als cijfers herhaald mogen worden en als alle cijfers verschillend moeten zijn, en onderzoekt codes die met een 7 beginnen."
+  },
+  {
+   "v": "Op hoeveel manieren kunnen de zes vrienden op de bank zitten?",
+   "o": [
+    "\"36 (6 · 6)\"",
+    "\"21 (6 + 5 + 4 + 3 + 2 + 1)\"",
+    "\"120 (5!)\"",
+    "\"720\""
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Bepaal eerst of de volgorde telt en of herhaling mag. Vermenigvuldig de keuzes, gebruik n! voor volgordes en C(n, k) voor keuzes zonder volgorde. Een kans is gunstig gedeeld door alle mogelijkheden. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"36 (6 · 6)\"\"? Dan neem je zes keer zes. Elke vriend zit maar op één plek, dus 720. Het goede antwoord is 720.",
+    "Koos je \"\"21 (6 + 5 + 4 + 3 + 2 + 1)\"\"? Dan tel je op. Vermenigvuldig 6 · 5 · 4 · 3 · 2 · 1, dus 720. Door de stappen goed na te lopen kom je uit op 720.",
+    "Koos je \"\"120 (5!)\"\"? Dan neem je 5! in plaats van 6!. Er zijn zes vrienden, dus 720. Controleer je stap: de juiste uitkomst is 720.",
+    "Klopt: 6! = 720. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Op hoeveel manieren kunnen de zes vrienden op de bank zitten?",
+   "ctx": "Zes vrienden gaan naast elkaar op een bank zitten. Een leerling telt het aantal volgordes, het aantal volgordes als twee bepaalde vrienden naast elkaar willen zitten en het aantal manieren om de eerste drie plaatsen te vullen."
+  },
+  {
+   "v": "Op hoeveel manieren kan het als twee bepaalde vrienden naast elkaar willen zitten?",
+   "o": [
+    "\"240\"",
+    "\"120 (5!)\"",
+    "\"720 (alle volgordes)\"",
+    "\"360 (720 : 2)\""
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 1,
+   "u": "Bepaal eerst of de volgorde telt en of herhaling mag. Vermenigvuldig de keuzes, gebruik n! voor volgordes en C(n, k) voor keuzes zonder volgorde. Een kans is gunstig gedeeld door alle mogelijkheden. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: 5! · 2 = 240, want het paar telt als één blok dat op twee manieren kan zitten.",
+    "Koos je \"\"120 (5!)\"\"? Dan vergeet je de volgorde binnen het paar. Vermenigvuldig met 2, dus 240. Het goede antwoord is 240.",
+    "Koos je \"\"720 (alle volgordes)\"\"? Dan let je niet op de eis. Het paar moet naast elkaar zitten, dus 240. Door de stappen goed na te lopen kom je uit op 240.",
+    "Koos je \"\"360 (720 : 2)\"\"? Dan deel je door 2 in plaats van te vermenigvuldigen. Het paar kan op twee manieren zitten, dus 240."
+   ],
+   "uh": "Op hoeveel manieren kan het als twee bepaalde vrienden naast elkaar willen zitten?",
+   "ctx": "Zes vrienden gaan naast elkaar op een bank zitten. Een leerling telt het aantal volgordes, het aantal volgordes als twee bepaalde vrienden naast elkaar willen zitten en het aantal manieren om de eerste drie plaatsen te vullen."
+  },
+  {
+   "v": "Op hoeveel manieren kan de commissie van 3 leerlingen gekozen worden?",
+   "o": [
+    "\"6840 (20 · 19 · 18)\"",
+    "\"60 (20 · 3)\"",
+    "\"1140\"",
+    "\"23 (20 + 3)\""
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Bepaal eerst of de volgorde telt en of herhaling mag. Vermenigvuldig de keuzes, gebruik n! voor volgordes en C(n, k) voor keuzes zonder volgorde. Een kans is gunstig gedeeld door alle mogelijkheden. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"6840 (20 · 19 · 18)\"\"? Dan laat je het delen door 3! weg. In een commissie telt de volgorde niet, dus 1140. Het goede antwoord is 1140.",
+    "Koos je \"\"60 (20 · 3)\"\"? Dan vermenigvuldig je 20 met 3. Gebruik C(20, 3), dus 1140. Door de stappen goed na te lopen kom je uit op 1140.",
+    "Klopt: C(20,3) = 20 · 19 · 18 : 6 = 1140. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"23 (20 + 3)\"\"? Dan tel je op. Gebruik C(20, 3), dus 1140. Controleer je stap: de juiste uitkomst is 1140."
+   ],
+   "uh": "Op hoeveel manieren kan de commissie van 3 leerlingen gekozen worden?",
+   "ctx": "Uit een klas van 20 leerlingen, 12 meisjes en 8 jongens, wordt een commissie van 3 leerlingen gekozen. Een leerling telt de mogelijke commissies, de commissies met alleen meisjes en met minstens één jongen en berekent de bijbehorende kansen."
+  },
+  {
+   "v": "Op hoeveel manieren bestaat de commissie alleen uit meisjes?",
+   "o": [
+    "\"1320 (12 · 11 · 10)\"",
+    "\"220\"",
+    "\"36 (12 · 3)\"",
+    "\"56 (C(8, 3))\""
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Bepaal eerst of de volgorde telt en of herhaling mag. Vermenigvuldig de keuzes, gebruik n! voor volgordes en C(n, k) voor keuzes zonder volgorde. Een kans is gunstig gedeeld door alle mogelijkheden. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"1320 (12 · 11 · 10)\"\"? Dan laat je het delen door 3! weg. De volgorde telt niet, dus 220. Het goede antwoord is 220.",
+    "Klopt: C(12,3) = 12 · 11 · 10 : 6 = 220. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"36 (12 · 3)\"\"? Dan vermenigvuldig je 12 met 3. Gebruik C(12, 3), dus 220. Door de stappen goed na te lopen kom je uit op 220.",
+    "Koos je \"\"56 (C(8, 3))\"\"? Dan neem je de jongens. Je zoekt alleen meisjes, dus 220. Controleer je stap: de juiste uitkomst is 220."
+   ],
+   "uh": "Op hoeveel manieren bestaat de commissie alleen uit meisjes?",
+   "ctx": "Uit een klas van 20 leerlingen, 12 meisjes en 8 jongens, wordt een commissie van 3 leerlingen gekozen. Een leerling telt de mogelijke commissies, de commissies met alleen meisjes en met minstens één jongen en berekent de bijbehorende kansen."
+  },
+  {
+   "v": "Bereken de kans dat de commissie alleen uit meisjes bestaat.",
+   "o": [
+    "\"3/5 (12 : 20)\"",
+    "\"11/342 (220 : 6840)\"",
+    "\"12/20 · 12/20 · 12/20\"",
+    "\"11/57\""
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Bepaal eerst of de volgorde telt en of herhaling mag. Vermenigvuldig de keuzes, gebruik n! voor volgordes en C(n, k) voor keuzes zonder volgorde. Een kans is gunstig gedeeld door alle mogelijkheden. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"3/5 (12 : 20)\"\"? Dan deel je 12 door 20. Gebruik combinaties voor de commissie, dus 11/57. Het goede antwoord is 11/57.",
+    "Koos je \"\"11/342 (220 : 6840)\"\"? Dan tel je de totalen verkeerd. Het totaal is C(20, 3) = 1140, dus 11/57. Door de stappen goed na te lopen kom je uit op 11/57.",
+    "Koos je \"\"12/20 · 12/20 · 12/20\"\"? Dan neem je met teruglegging. Een leerling zit maar één keer in de commissie, dus 11/57.",
+    "Klopt: 220/1140 = 11/57. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Bereken de kans dat de commissie alleen uit meisjes bestaat.",
+   "ctx": "Uit een klas van 20 leerlingen, 12 meisjes en 8 jongens, wordt een commissie van 3 leerlingen gekozen. Een leerling telt de mogelijke commissies, de commissies met alleen meisjes en met minstens één jongen en berekent de bijbehorende kansen."
+  },
+  {
+   "v": "Bereken de kans dat beide gekochte loten een prijs winnen.",
+   "o": [
+    "\"1/15\"",
+    "\"9/100 (0,3 · 0,3)\"",
+    "\"3/10 (één lot)\"",
+    "\"1/3\""
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 3,
+   "u": "Bepaal eerst of de volgorde telt en of herhaling mag. Vermenigvuldig de keuzes, gebruik n! voor volgordes en C(n, k) voor keuzes zonder volgorde. Een kans is gunstig gedeeld door alle mogelijkheden. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: C(3,2) : C(10,2) = 3/45 = 1/15. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"9/100 (0,3 · 0,3)\"\"? Dan reken je met teruglegging. De loten zijn verschillend en je koopt ze tegelijk, dus 1/15.",
+    "Koos je \"\"3/10 (één lot)\"\"? Dan neem je de kans voor één lot. Er zijn twee loten, dus 1/15. Door de stappen goed na te lopen kom je uit op 1/15.",
+    "Koos je \"\"1/3\"\"? Dan neem je een verkeerde verhouding. Gebruik 3/45, dus 1/15. Controleer je stap: de juiste uitkomst is 1/15."
+   ],
+   "uh": "Bereken de kans dat beide gekochte loten een prijs winnen.",
+   "ctx": "Een loterij heeft 10 loten waarvan er 3 een prijs winnen. Een leerling koopt 2 loten tegelijk. Hij berekent de kans dat beide loten winnen en de kans op minstens één prijs met combinaties en met het complement."
+  },
+  {
+   "v": "Bereken de kans op minstens één prijs.",
+   "o": [
+    "\"7/15 (geen prijs)\"",
+    "\"3/5\"",
+    "\"8/15\"",
+    "\"1/15 (beide prijs)\""
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 3,
+   "u": "Bepaal eerst of de volgorde telt en of herhaling mag. Vermenigvuldig de keuzes, gebruik n! voor volgordes en C(n, k) voor keuzes zonder volgorde. Een kans is gunstig gedeeld door alle mogelijkheden. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"7/15 (geen prijs)\"\"? Dan neem je de kans op geen prijs. Je zoekt minstens één prijs, dus 8/15. Het goede antwoord is 8/15.",
+    "Koos je \"\"3/5\"\"? Dan neem je een kans voor één lot. Er zijn twee loten, dus 8/15. Door de stappen goed na te lopen kom je uit op 8/15.",
+    "Klopt: 1 − C(7,2)/C(10,2) = 1 − 21/45 = 24/45. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"1/15 (beide prijs)\"\"? Dan neem je de kans op twee prijzen. Minstens één is groter, dus 8/15. Controleer je stap: de juiste uitkomst is 8/15."
+   ],
+   "uh": "Bereken de kans op minstens één prijs.",
+   "ctx": "Een loterij heeft 10 loten waarvan er 3 een prijs winnen. Een leerling koopt 2 loten tegelijk. Hij berekent de kans dat beide loten winnen en de kans op minstens één prijs met combinaties en met het complement."
+  },
+  {
+   "v": "Welk getal is C(5, 2) volgens de driehoek van Pascal?",
+   "o": [
+    "\"5\"",
+    "\"10\"",
+    "\"6\"",
+    "\"20\""
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Bepaal eerst of de volgorde telt en of herhaling mag. Vermenigvuldig de keuzes, gebruik n! voor volgordes en C(n, k) voor keuzes zonder volgorde. Een kans is gunstig gedeeld door alle mogelijkheden. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"5\"\"? Dan neem je C(5, 1). Tel vanaf 0, dus 10. Het goede antwoord is 10.",
+    "Klopt: rij 5 is 1, 5, 10, 10, 5, 1 en C(5,2) staat op plaats 2.",
+    "Koos je \"\"6\"\"? Dan neem je een getal uit rij 4. Je zoekt rij 5, dus 10. Door de stappen goed na te lopen kom je uit op 10.",
+    "Koos je \"\"20\"\"? Dan neem je een getal uit rij 6. Je zoekt rij 5, dus 10. Controleer je stap: de juiste uitkomst is 10."
+   ],
+   "uh": "Welk getal is C(5, 2) volgens de driehoek van Pascal?",
+   "ctx": "Een leerling bekijkt de driehoek van Pascal: rij 4 is 1, 4, 6, 4, 1; rij 5 is 1, 5, 10, 10, 5, 1 en rij 6 is 1, 6, 15, 20, 15, 6, 1. Hij leest er combinaties C(n, k) uit af en onderzoekt de som van een rij."
+  },
+  {
+   "v": "Hoeveel is de som van de getallen in rij 5 van de driehoek van Pascal?",
+   "o": [
+    "\"25\"",
+    "\"16 (rij 4)\"",
+    "\"10\"",
+    "\"32\""
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Bepaal eerst of de volgorde telt en of herhaling mag. Vermenigvuldig de keuzes, gebruik n! voor volgordes en C(n, k) voor keuzes zonder volgorde. Een kans is gunstig gedeeld door alle mogelijkheden. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"25\"\"? Dan neem je 5² in plaats van 2⁵. De som van rij n is 2ⁿ, dus 32. Het goede antwoord is 32.",
+    "Koos je \"\"16 (rij 4)\"\"? Dan neem je de som van rij 4. Je zoekt rij 5, dus 32. Door de stappen goed na te lopen kom je uit op 32.",
+    "Koos je \"\"10\"\"? Dan neem je alleen een middengetal. Tel alle getallen op, dus 32. Controleer je stap: de juiste uitkomst is 32.",
+    "Klopt: 1 + 5 + 10 + 10 + 5 + 1 = 32 = 2⁵. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Hoeveel is de som van de getallen in rij 5 van de driehoek van Pascal?",
+   "ctx": "Een leerling bekijkt de driehoek van Pascal: rij 4 is 1, 4, 6, 4, 1; rij 5 is 1, 5, 10, 10, 5, 1 en rij 6 is 1, 6, 15, 20, 15, 6, 1. Hij leest er combinaties C(n, k) uit af en onderzoekt de som van een rij."
+  },
+  {
+   "v": "Welk getal staat in rij 6 op de plaats C(6, 3)?",
+   "o": [
+    "\"20\"",
+    "\"15\"",
+    "\"10\"",
+    "\"6\""
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Bepaal eerst of de volgorde telt en of herhaling mag. Vermenigvuldig de keuzes, gebruik n! voor volgordes en C(n, k) voor keuzes zonder volgorde. Een kans is gunstig gedeeld door alle mogelijkheden. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: rij 6 is 1, 6, 15, 20, 15, 6, 1. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"15\"\"? Dan neem je C(6, 2). Je zoekt C(6, 3), dus 20. Het goede antwoord is 20.",
+    "Koos je \"\"10\"\"? Dan neem je een getal uit rij 5. Je zoekt rij 6, dus 20. Door de stappen goed na te lopen kom je uit op 20.",
+    "Koos je \"\"6\"\"? Dan neem je C(6, 1). Je zoekt het middelste getal, dus 20. Controleer je stap: de juiste uitkomst is 20."
+   ],
+   "uh": "Welk getal staat in rij 6 op de plaats C(6, 3)?",
+   "ctx": "Een leerling bekijkt de driehoek van Pascal: rij 4 is 1, 4, 6, 4, 1; rij 5 is 1, 5, 10, 10, 5, 1 en rij 6 is 1, 6, 15, 20, 15, 6, 1. Hij leest er combinaties C(n, k) uit af en onderzoekt de som van een rij."
+  },
+  {
+   "v": "Welke relatieve frequentie hoort bij 108 zessen in 600 worpen?",
+   "o": [
+    "\"0,108\"",
+    "\"0,233 (14 : 60)\"",
+    "\"0,18\"",
+    "\"5,6 (600 : 108)\""
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Bepaal eerst of de volgorde telt en of herhaling mag. Vermenigvuldig de keuzes, gebruik n! voor volgordes en C(n, k) voor keuzes zonder volgorde. Een kans is gunstig gedeeld door alle mogelijkheden. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"0,108\"\"? Dan zet dit je het aantal om met een komma. Deel door 600, dus 0,18. Het goede antwoord is 0,18.",
+    "Koos je \"\"0,233 (14 : 60)\"\"? Dan neem je de uitkomst bij 60 worpen. Je zoekt 600 worpen, dus 0,18. Door de stappen goed na te lopen kom je uit op 0,18.",
+    "Klopt: 108 : 600 = 0,18. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"5,6 (600 : 108)\"\"? Dan draai je de deling om. Deel het aantal zessen door het aantal worpen, dus 0,18. Controleer je stap: de juiste uitkomst is 0,18."
+   ],
+   "uh": "Welke relatieve frequentie hoort bij 108 zessen in 600 worpen?",
+   "ctx": "Een leerling simuleert het gooien van een dobbelsteen met een rekenmachine. Bij 60 worpen komt de zes 14 keer voor, bij 600 worpen 108 keer en bij 6000 worpen 1010 keer. Hij berekent de relatieve frequenties en vergelijkt die met de kans 1/6."
+  },
+  {
+   "v": "Wat laat de reeks 0,233; 0,18; 0,168 zien?",
+   "o": [
+    "\"de kans op zes verandert met het aantal worpen\"",
+    "\"met meer worpen komt de relatieve frequentie dichter bij de kans 1/6\"",
+    "\"de dobbelsteen is niet zuiver\"",
+    "\"de zes komt steeds vaker voor\""
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Bepaal eerst of de volgorde telt en of herhaling mag. Vermenigvuldig de keuzes, gebruik n! voor volgordes en C(n, k) voor keuzes zonder volgorde. Een kans is gunstig gedeeld door alle mogelijkheden. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"de kans op zes verandert met het aantal worpen\"\"? Dan denk je dat de kans zelf verandert. De dobbelsteen blijft hetzelfde, dus met meer worpen komt de relatieve frequentie dichter bij de kans 1/6.",
+    "Klopt: de waarden naderen 1/6 ≈ 0,167. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"de dobbelsteen is niet zuiver\"\"? Dan denk je dat een afwijking op een fout wijst. Bij weinig worpen is dat toeval, dus met meer worpen komt de relatieve frequentie dichter bij de kans 1/6.",
+    "Koos je \"\"de zes komt steeds vaker voor\"\"? Dan lees je de dalende waarden verkeerd. De waarden worden kleiner, dus met meer worpen komt de relatieve frequentie dichter bij de kans 1/6."
+   ],
+   "uh": "Wat laat de reeks 0,233; 0,18; 0,168 zien?",
+   "ctx": "Een leerling simuleert het gooien van een dobbelsteen met een rekenmachine. Bij 60 worpen komt de zes 14 keer voor, bij 600 worpen 108 keer en bij 6000 worpen 1010 keer. Hij berekent de relatieve frequenties en vergelijkt die met de kans 1/6."
+  },
+  {
+   "v": "Waarom is de uitkomst bij 60 worpen minder betrouwbaar dan bij 6000 worpen?",
+   "o": [
+    "\"omdat de dobbelsteen dan kleiner wordt\"",
+    "\"omdat er bij 60 worpen geen zes mogelijk is\"",
+    "\"omdat de kans bij 6000 groter is\"",
+    "\"omdat toeval bij weinig worpen meer invloed heeft\""
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Bepaal eerst of de volgorde telt en of herhaling mag. Vermenigvuldig de keuzes, gebruik n! voor volgordes en C(n, k) voor keuzes zonder volgorde. Een kans is gunstig gedeeld door alle mogelijkheden. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"omdat de dobbelsteen dan kleiner wordt\"\"? Dan denk je dat het materiaal verandert. Het gaat om toeval, dus omdat toeval bij weinig worpen meer invloed heeft.",
+    "Koos je \"\"omdat er bij 60 worpen geen zes mogelijk is\"\"? Dan denk je dat een zes ontbreekt. Er kwam 14 keer een zes, dus omdat toeval bij weinig worpen meer invloed heeft.",
+    "Koos je \"\"omdat de kans bij 6000 groter is\"\"? Dan denk je dat de kans meeverandert. De kans is steeds 1/6, dus omdat toeval bij weinig worpen meer invloed heeft.",
+    "Klopt: bij veel worpen middelt toeval uit. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Waarom is de uitkomst bij 60 worpen minder betrouwbaar dan bij 6000 worpen?",
+   "ctx": "Een leerling simuleert het gooien van een dobbelsteen met een rekenmachine. Bij 60 worpen komt de zes 14 keer voor, bij 600 worpen 108 keer en bij 6000 worpen 1010 keer. Hij berekent de relatieve frequenties en vergelijkt die met de kans 1/6."
+  },
+  {
+   "v": "Op hoeveel manieren kun je 3 van de 6 vrienden op de eerste drie plaatsen zetten, met volgorde?",
+   "o": [
+    "\"120\"",
+    "\"20 (zonder volgorde)\"",
+    "\"216 (6³)\"",
+    "\"18 (6 · 3)\""
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 1,
+   "u": "Bepaal eerst of de volgorde telt en of herhaling mag. Vermenigvuldig de keuzes, gebruik n! voor volgordes en C(n, k) voor keuzes zonder volgorde. Een kans is gunstig gedeeld door alle mogelijkheden. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: 6 · 5 · 4 = 120. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"20 (zonder volgorde)\"\"? Dan laat je de volgorde weg. Hier telt de plaats, dus 120. Het goede antwoord is 120.",
+    "Koos je \"\"216 (6³)\"\"? Dan laat je herhaling toe. Een vriend zit maar op één plaats, dus 120. Door de stappen goed na te lopen kom je uit op 120.",
+    "Koos je \"\"18 (6 · 3)\"\"? Dan vermenigvuldig je 6 met 3. Reken 6 · 5 · 4, dus 120. Controleer je stap: de juiste uitkomst is 120."
+   ],
+   "uh": "Op hoeveel manieren kun je 3 van de 6 vrienden op de eerste drie plaatsen zetten, met volgorde?",
+   "ctx": "Zes vrienden gaan naast elkaar op een bank zitten. Een leerling telt het aantal volgordes, het aantal volgordes als twee bepaalde vrienden naast elkaar willen zitten en het aantal manieren om de eerste drie plaatsen te vullen."
+  },
+  {
+   "v": "Hoeveel van de pincodes met herhaling beginnen met een 7?",
+   "o": [
+    "\"10 000\"",
+    "\"504 (5040 : 10)\"",
+    "\"1000\"",
+    "\"7\""
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 0,
+   "u": "Bepaal eerst of de volgorde telt en of herhaling mag. Vermenigvuldig de keuzes, gebruik n! voor volgordes en C(n, k) voor keuzes zonder volgorde. Een kans is gunstig gedeeld door alle mogelijkheden. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"10 000\"\"? Dan neem je alle codes. De eerste plaats ligt vast, dus 1000. Het goede antwoord is 1000.",
+    "Koos je \"\"504 (5040 : 10)\"\"? Dan gebruik je de regel zonder herhaling. Herhaling is toegestaan, dus 1000. Door de stappen goed na te lopen kom je uit op 1000.",
+    "Klopt: de eerste plaats ligt vast en de andere drie hebben 10 keuzes.",
+    "Koos je \"\"7\"\"? Dan neem je de eerste plaats. Je zoekt het aantal codes, dus 1000. Controleer je stap: de juiste uitkomst is 1000."
+   ],
+   "uh": "Hoeveel van de pincodes met herhaling beginnen met een 7?",
+   "ctx": "Een pincode bestaat uit vier cijfers van 0 tot en met 9. Een leerling telt het aantal codes als cijfers herhaald mogen worden en als alle cijfers verschillend moeten zijn, en onderzoekt codes die met een 7 beginnen."
+  },
+  {
+   "v": "Op hoeveel manieren bestaat de commissie uit minstens één jongen?",
+   "o": [
+    "\"1140\"",
+    "\"920\"",
+    "\"220\"",
+    "\"560 (8 · 7 · 10)\""
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 2,
+   "u": "Bepaal eerst of de volgorde telt en of herhaling mag. Vermenigvuldig de keuzes, gebruik n! voor volgordes en C(n, k) voor keuzes zonder volgorde. Een kans is gunstig gedeeld door alle mogelijkheden. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"1140\"\"? Dan neem je alle commissies. Trek die met alleen meisjes af, dus 920. Het goede antwoord is 920.",
+    "Klopt: 1140 − 220 = 920. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"220\"\"? Dan neem je de commissies met alleen meisjes. Je zoekt minstens één jongen, dus 920. Door de stappen goed na te lopen kom je uit op 920.",
+    "Koos je \"\"560 (8 · 7 · 10)\"\"? Dan vermenigvuldig je willekeurige aantallen. Gebruik het complement, dus 920. Controleer je stap: de juiste uitkomst is 920."
+   ],
+   "uh": "Op hoeveel manieren bestaat de commissie uit minstens één jongen?",
+   "ctx": "Uit een klas van 20 leerlingen, 12 meisjes en 8 jongens, wordt een commissie van 3 leerlingen gekozen. Een leerling telt de mogelijke commissies, de commissies met alleen meisjes en met minstens één jongen en berekent de bijbehorende kansen."
+  },
+  {
+   "v": "Bereken de kans op minstens één jongen in de commissie.",
+   "o": [
+    "\"11/57 (alleen meisjes)\"",
+    "\"2/5 (8 : 20)\"",
+    "\"3/8 (3 : 8)\"",
+    "\"46/57\""
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "Bepaal eerst of de volgorde telt en of herhaling mag. Vermenigvuldig de keuzes, gebruik n! voor volgordes en C(n, k) voor keuzes zonder volgorde. Een kans is gunstig gedeeld door alle mogelijkheden. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"11/57 (alleen meisjes)\"\"? Dan neem je het complement. Trek het af van 1, dus 46/57. Het goede antwoord is 46/57.",
+    "Koos je \"\"2/5 (8 : 20)\"\"? Dan deel je 8 door 20. Gebruik combinaties voor de commissie, dus 46/57. Door de stappen goed na te lopen kom je uit op 46/57.",
+    "Koos je \"\"3/8 (3 : 8)\"\"? Dan deel je het aantal leden door de jongens. Gebruik gunstig gedeeld door totaal, dus 46/57. Controleer je stap: de juiste uitkomst is 46/57.",
+    "Klopt: 1 − 11/57 = 46/57 of 920 : 1140. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Bereken de kans op minstens één jongen in de commissie.",
+   "ctx": "Uit een klas van 20 leerlingen, 12 meisjes en 8 jongens, wordt een commissie van 3 leerlingen gekozen. Een leerling telt de mogelijke commissies, de commissies met alleen meisjes en met minstens één jongen en berekent de bijbehorende kansen."
+  },
+  {
+   "v": "Hoe kun je de kans op minstens één prijs ook berekenen?",
+   "o": [
+    "\"als 1 min de kans op geen prijs: 1 − 21/45\"",
+    "\"als de kans op één prijs maal 2\"",
+    "\"als 3/10 + 3/10\"",
+    "\"als de kans op beide prijs\""
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "Bepaal eerst of de volgorde telt en of herhaling mag. Vermenigvuldig de keuzes, gebruik n! voor volgordes en C(n, k) voor keuzes zonder volgorde. Een kans is gunstig gedeeld door alle mogelijkheden. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: dat is het complement. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"als de kans op één prijs maal 2\"\"? Dan denk je dat twee loten de kans verdubbelen. Dat klopt niet omdat gevallen elkaar overlappen, dus als 1 min de kans op geen prijs: 1 − 21/45.",
+    "Koos je \"\"als 3/10 + 3/10\"\"? Dan tel je de kans van twee loten op. Dan tel je de dubbele prijs twee keer, dus als 1 min de kans op geen prijs: 1 − 21/45.",
+    "Koos je \"\"als de kans op beide prijs\"\"? Dan kies je alleen het geval dat beide winnen. Minstens één omvat ook het geval met één prijs, dus als 1 min de kans op geen prijs: 1 − 21/45."
+   ],
+   "uh": "Hoe kun je de kans op minstens één prijs ook berekenen?",
+   "ctx": "Een loterij heeft 10 loten waarvan er 3 een prijs winnen. Een leerling koopt 2 loten tegelijk. Hij berekent de kans dat beide loten winnen en de kans op minstens één prijs met combinaties en met het complement."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een wachtwoord bestaat uit 3 letters van het alfabet van 26 letters, gevolgd door 2 cijfers van 0 tot en met 9. Letters en cijfers mogen herhaald worden. Een leerling telt het aantal mogelijke wachtwoorden en schrijft zijn stappen op.",
+   "v": "Bereken het aantal mogelijke wachtwoorden.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Letters: 26 · 26 · 26 = 17 576 (1p). Cijfers: 10 · 10 = 100 (1p). Totaal 17 576 · 100 = 1 757 600 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "In een groep van 7 mensen worden een voorzitter en een secretaris gekozen, twee verschillende mensen. Daarna wordt een commissie van 2 mensen gekozen. Een leerling telt beide mogelijkheden en legt uit waarom de uitkomsten verschillen.",
+   "v": "Bereken beide aantallen en leg het verschil uit.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Voorzitter en secretaris: 7 · 6 = 42 (1p). Commissie van 2: C(7,2) = 21 (1p). Bij de commissie telt de volgorde niet, dus 42 : 2 = 21 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Uit een bak met 8 rode en 4 blauwe knikkers worden 3 knikkers tegelijk gepakt. Een leerling berekent met combinaties de kans op drie rode knikkers. Hij schrijft het aantal gunstige en alle mogelijkheden op.",
+   "v": "Bereken de kans op drie rode knikkers.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "C(12,3) = 220 mogelijkheden (1p). C(8,3) = 56 gunstige (1p). De kans is 56/220 = 14/55 ≈ 0,25 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een loterij heeft 20 loten waarvan er 4 een prijs winnen. Bram koopt 2 loten tegelijk. Een leerling berekent met combinaties en het complement de kans dat Bram minstens één prijs wint. Hij laat zijn tussenstappen zien.",
+   "v": "Bereken de kans op minstens één prijs.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Totaal C(20,2) = 190 (1p). Geen prijs: C(16,2) = 120 (1p). Kans 1 − 120/190 = 70/190 = 7/19 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling simuleert 200 keer het gooien van twee munten en telt 52 keer twee keer kop. De theoretische kans op twee keer kop is 1/4. Hij berekent de relatieve frequentie, vergelijkt die met de kans en beoordeelt de simulatie.",
+   "v": "Bereken de relatieve frequentie en beoordeel de simulatie.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Relatieve frequentie 52/200 = 0,26 (1p). De theoretische kans is 1/4 = 0,25 (1p). De waarden liggen dicht bij elkaar; met meer herhalingen komt de relatieve frequentie dichter bij de kans (1p)."
+  }
+ ]
+}
