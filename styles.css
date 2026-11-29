@@ -12823,3 +12823,50 @@ body:has(#sc-voortgang.on) #vonk-corner{display:none}
   .hm-countdown.dl-cd .cd-box:first-child .cd-val{color:var(--or)!important}
   .hm-countdown.dl-cd .cd-unit{font:700 10px/1 var(--font)!important;letter-spacing:1px!important;text-transform:uppercase!important;color:rgba(255,255,255,.5)!important;margin-top:5px!important}
 }
+/* Doelen: plannen strakker. Geen zijwaarts scrollen, tekst blijft in zijn vak. */
+.dl-ov .ms-body{overflow-x:hidden;max-width:100%}
+.dl-ov .ms-body{overscroll-behavior:contain;touch-action:pan-y}
+.dl-ov .ms-body *{min-width:0}
+.dl-ov .ms-raster{grid-template-columns:repeat(2,minmax(0,1fr))}
+.dl-ov .ms-tegel{min-width:0;overflow:hidden}
+.dl-ov .ms-tt{min-width:0;flex:1}
+.dl-ov .ms-tt b,.dl-ov .ms-tt small{display:block;white-space:normal!important;overflow:visible!important;text-overflow:clip!important;overflow-wrap:anywhere;line-height:1.25}
+.dl-ov .ms-tt small{margin-top:2px}
+.dl-ov .dl-r>span:last-child{flex:1;min-width:0;overflow-wrap:anywhere}
+.dl-ov .dl-tabs button{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dl-ov .dl-methodes{flex-wrap:wrap}
+.dl-ov .dl-preview-l span{max-width:100%;overflow-wrap:anywhere}
+/* datum als brede tegel met uitklapbare kalender */
+.dl-datum{width:100%;text-align:left}
+.dl-pijl{flex-shrink:0;margin-left:auto;width:9px;height:9px;border-right:2.5px solid var(--mu);border-bottom:2.5px solid var(--mu);transform:rotate(45deg);margin-right:6px;transition:transform .2s}
+.dl-datum.open .dl-pijl{transform:rotate(-135deg)}
+.dl-kalender{margin:10px 0 0;padding:12px;border-radius:18px;background:var(--s);border:2px solid var(--bo);box-shadow:0 4px 0 var(--bo2)}
+.dl-kal-kop{display:flex;align-items:center;justify-content:space-between;margin:0 0 8px}
+.dl-kal-kop b{font:800 15px/1 var(--font-head);color:var(--dk);text-transform:capitalize}
+.dl-kal-kop button{all:unset;width:36px;height:36px;border-radius:12px;display:inline-flex;align-items:center;justify-content:center;font:700 22px/1 var(--font);color:var(--dk);background:var(--bg2);cursor:pointer}
+.dl-kal-kop button[disabled]{opacity:.3;cursor:default}
+.dl-kal-raster{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+.dl-kal-raster i{font:700 10.5px/1 var(--font);font-style:normal;text-transform:uppercase;letter-spacing:.4px;color:var(--mu);text-align:center;padding:4px 0 6px}
+.dl-kal-raster button{all:unset;box-sizing:border-box;aspect-ratio:1;display:flex;align-items:center;justify-content:center;border-radius:11px;font:700 14px/1 var(--font);color:var(--dk);cursor:pointer;position:relative;font-variant-numeric:tabular-nums}
+.dl-kal-raster button:hover:not([disabled]){background:rgba(var(--or-rgb),.08)}
+.dl-kal-raster button[disabled]{color:var(--mu);opacity:.4;cursor:default}
+.dl-kal-raster button.vandaag{box-shadow:inset 0 0 0 1.5px var(--bo2)}
+.dl-kal-raster button.ce::after{content:'';position:absolute;bottom:4px;left:50%;width:5px;height:5px;margin-left:-2.5px;border-radius:50%;background:#f59e0b}
+.dl-kal-raster button.aan{background:var(--or);color:#fff;box-shadow:0 3px 0 color-mix(in srgb,var(--or) 55%,#000)}
+.dl-kal-raster button.aan.ce::after{background:#fff}
+.dl-kal-raster button:focus-visible{outline:3px solid rgba(var(--or-rgb),.5);outline-offset:1px}
+.dl-kal-ce{display:flex;align-items:center;gap:6px;margin:10px 2px 0;font:600 12px/1 var(--font);color:var(--mu)}
+.dl-kal-ce span{width:7px;height:7px;border-radius:50%;background:#f59e0b}
+/* keuzes als knoppen op één rij */
+.dl-keuzes{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:7px}
+.dl-keuzes.vier{grid-template-columns:repeat(4,minmax(0,1fr))}
+.dl-keuzes button{all:unset;box-sizing:border-box;min-width:0;text-align:center;padding:12px 2px;border-radius:14px;background:var(--s);border:2px solid var(--bo);box-shadow:0 3px 0 var(--bo2);font:850 15px/1 var(--font-head);color:var(--dk);cursor:pointer}
+.dl-keuzes button small{display:block;font:600 10.5px/1 var(--font);color:var(--mu);margin-top:4px}
+.dl-keuzes button.aan{background:var(--or);border-color:var(--or);color:#fff;box-shadow:0 3px 0 color-mix(in srgb,var(--or) 55%,#000)}
+.dl-keuzes button.aan small{color:rgba(255,255,255,.8)}
+.dl-keuzes button:focus-visible{outline:3px solid rgba(var(--or-rgb),.5);outline-offset:2px}
+.dl-ov .ms-tt b,.dl-ov .ms-tt small,.dl-ov .dl-r>span:last-child,.dl-ov .dl-preview-l span{overflow-wrap:break-word;-webkit-hyphens:auto;hyphens:auto}
+.dl-vakken .ms-tegel{padding:9px 10px 9px 8px;gap:8px}
+.dl-vakken .ms-art{width:34px;height:34px;flex-shrink:0}
+.dl-vakken .ms-tt b{font-size:14px;line-height:1.2}
+@media(max-width:380px){.dl-vakken .ms-tt b{font-size:13.5px}}

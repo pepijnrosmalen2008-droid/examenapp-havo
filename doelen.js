@@ -364,18 +364,44 @@ function _render(){
   // datum, tijd, cijfer
   if(vak){
     var dagen=P.datum?_dagenTot(P.datum):0;
-    h+='<section class="ms-groep ms-g-plan"><h3 class="ms-groep-kop">Wanneer en welk cijfer?</h3><div class="ms-raster">'
-      +'<label class="ms-tegel dl-datum">'+(P.datum?_kal(P.datum):'<span class="ms-art">'+_art('toetsen')+'</span>')+'<span class="ms-tt"><b>'+(P.datum?DAGL[_dag(P.datum).getDay()].replace(/^./,function(c){return c.toUpperCase();}):'Kies een datum')+'</b><small>'+(P.datum?(dagen<=0?'kies een dag na vandaag':'over '+dagen+' '+(dagen===1?'dag':'dagen')):'tik om te kiezen')+'</small></span>'
-      +'<input type="date" value="'+_esc(P.datum)+'" min="'+_iso(new Date(Date.now()+864e5))+'" onchange="_dlZet(\'datum\',this.value)" aria-label="Datum van je toets"></label>'
-      +'<button class="ms-tegel" onclick="_dlTijd()"><span class="ms-art">'+_art('rooster')+'</span><span class="ms-tt"><b>'+P.min+' min</b><small>per dag · tik om te wisselen</small></span></button></div>'
-      +'<div class="dl-cijfers">'+[5.5,6,6.5,7,7.5,8].map(function(c){return '<button class="'+(P.cijfer===c?'aan':'')+'" onclick="_dlZet(\'cijfer\','+c+')">'+(c===8?'8+':_cijferTxt(c).replace(',0',''))+'</button>';}).join('')+'</div>'
-      +'<p class="dl-hint">Welk cijfer wil je halen? Slagio laat elke dag zien of je op koers ligt.</p></section>';
+    var dd=P.datum?_dag(P.datum):null;
+    h+='<section class="ms-groep ms-g-plan"><h3 class="ms-groep-kop">'+(P.soort==='examen'?'Wanneer is je examen?':'Wanneer is je toets?')+'</h3>'
+      +'<button class="ms-tegel dl-datum'+(P.kalOpen?' open':'')+'" onclick="_dlKal()" aria-expanded="'+(P.kalOpen?'true':'false')+'">'+(P.datum?_kal(P.datum):'<span class="ms-art">'+_art('toetsen')+'</span>')
+      +'<span class="ms-tt"><b>'+(dd?DAGL[dd.getDay()].replace(/^./,function(c){return c.toUpperCase();})+' '+dd.getDate()+' '+MAANDL[dd.getMonth()]:'Kies een datum')+'</b><small>'+(P.datum?(dagen<=0?'kies een dag na vandaag':'over '+dagen+' '+(dagen===1?'dag':'dagen')):'tik om te kiezen')+'</small></span>'
+      +'<span class="dl-pijl" aria-hidden="true"></span></button>'
+      +(P.kalOpen?_kalender():'')
+      +'</section>'
+      +'<section class="ms-groep ms-g-plan"><h3 class="ms-groep-kop">Hoeveel tijd per dag?</h3><div class="dl-keuzes vier">'
+      +[10,20,30,45].map(function(m){return '<button class="'+(P.min===m?'aan':'')+'" onclick="_dlZet(\'min\','+m+')">'+m+'<small>min</small></button>';}).join('')+'</div></section>'
+      +'<section class="ms-groep ms-g-plan"><h3 class="ms-groep-kop">Welk cijfer wil je halen?</h3><div class="dl-keuzes">'
+      +[5.5,6,6.5,7,7.5,8].map(function(c){return '<button class="'+(P.cijfer===c?'aan':'')+'" onclick="_dlZet(\'cijfer\','+c+')">'+(c===8?'8+':_cijferTxt(c).replace(',0',''))+'</button>';}).join('')+'</div>'
+      +'<p class="dl-hint">Slagio laat elke dag zien of je op koers ligt.</p></section>';
   }
   body.innerHTML=h;
   var ok=vak&&units.length&&P.datum&&_dagenTot(P.datum)>=1;
   document.getElementById('dl-pvoet').innerHTML='<button class="dl-knop" '+(ok?'':'disabled')+' onclick="_dlMaak()">'+(P.id?'Bewaar mijn weg':'Maak mijn weg')+(units.length?' · '+units.length+' '+(units.length===1?'leerdoel':'leerdoelen'):'')+'</button>';
 }
-window._dlZet=function(k,v){P[k]=v;if(k==='soort'&&P.vakId){var ed=v==='examen'?_examenDatum(P.vakId):'';if(ed)P.datum=ed;}_render();};
+var MAANDL=['januari','februari','maart','april','mei','juni','juli','augustus','september','oktober','november','december'];
+function _kalender(){
+  var morgen=_dag(_vandaag());morgen.setDate(morgen.getDate()+1);
+  var basis=P.kalMaand?_dag(P.kalMaand+'-01'):(P.datum?_dag(P.datum):morgen);basis=new Date(basis.getFullYear(),basis.getMonth(),1);
+  var jaar=basis.getFullYear(),mnd=basis.getMonth(),eerste=(new Date(jaar,mnd,1).getDay()+6)%7,aantal=new Date(jaar,mnd+1,0).getDate();
+  var kanTerug=new Date(jaar,mnd,1)>new Date(morgen.getFullYear(),morgen.getMonth(),1);
+  var ce=P.vakId?_examenDatum(P.vakId):'';
+  var h='<div class="dl-kalender"><div class="dl-kal-kop"><button '+(kanTerug?'':'disabled')+' onclick="_dlMaand(-1)" aria-label="Vorige maand">&#8249;</button><b>'+MAANDL[mnd]+' '+jaar+'</b><button onclick="_dlMaand(1)" aria-label="Volgende maand">&#8250;</button></div>'
+    +'<div class="dl-kal-raster">'+['ma','di','wo','do','vr','za','zo'].map(function(d){return '<i>'+d+'</i>';}).join('');
+  for(var x=0;x<eerste;x++)h+='<span></span>';
+  for(var d=1;d<=aantal;d++){var iso=_iso(new Date(jaar,mnd,d)),voor=new Date(jaar,mnd,d)<morgen;
+    h+='<button '+(voor?'disabled ':'')+'class="'+(iso===P.datum?'aan':'')+(iso===_vandaag()?' vandaag':'')+(iso===ce?' ce':'')+'" onclick="_dlDatum(\''+iso+'\')">'+d+'</button>';}
+  var ceHier=ce&&ce.slice(0,7)===(jaar+'-'+String(mnd+1).padStart(2,'0'));
+  h+='</div>'+(ceHier?'<div class="dl-kal-ce"><span></span>Centraal examen</div>':'')+'</div>';
+  return h;
+}
+function _herteken(){var b=document.getElementById('dl-pbody'),y=b?b.scrollTop:0;_render();if(b)b.scrollTop=y;}
+window._dlKal=function(){P.kalOpen=!P.kalOpen;P.kalMaand='';_herteken();};
+window._dlMaand=function(n){var b=P.kalMaand?_dag(P.kalMaand+'-01'):(P.datum?_dag(P.datum):new Date());var m=new Date(b.getFullYear(),b.getMonth()+n,1);P.kalMaand=m.getFullYear()+'-'+String(m.getMonth()+1).padStart(2,'0');_herteken();};
+window._dlDatum=function(iso){P.datum=iso;P.kalOpen=false;P.kalMaand='';_herteken();};
+window._dlZet=function(k,v){P[k]=v;if(k==='soort'&&P.vakId){var ed=v==='examen'?_examenDatum(P.vakId):'';if(ed)P.datum=ed;}_herteken();};
 window._dlVak=function(id){_kiesVak(id);setTimeout(function(){var b=document.getElementById('dl-pbody');var g=b&&b.querySelectorAll('.ms-groep')[2];if(g&&b)b.scrollTo({top:g.offsetTop-12,behavior:'smooth'});},30);};
 window._dlPasAan=function(){var u=_gekozenUnits();P.ld={};u.forEach(function(x){P.ld[_uid(x)]=1;});P.tab='ld';_render();};
 window._dlMethode=function(id){P.methode=id;P.hfd={};try{localStorage.setItem('slagio_methode_'+P.vakId,id);}catch(e){}_render();};
