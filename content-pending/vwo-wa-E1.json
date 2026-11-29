@@ -1,0 +1,682 @@
+{
+ "id": "E1",
+ "lo": "wa.E.1",
+ "gs": 2,
+ "naam": "Onderzoeksopzet, steekproef en variabelen kiezen bij een probleemstelling",
+ "beschrijving": "Je zet een statistisch onderzoek op met een duidelijke vraag, een populatie en variabelen, kiest een aselecte steekproef en beoordeelt of die representatief is.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Probleemstelling en populatie",
+  "Soorten variabelen",
+  "Aselect en representatief",
+  "Steekproefomvang en vertekening",
+  "Een onderzoeksplan maken"
+ ],
+ "sam": "Een statistisch onderzoek begint met een duidelijke probleemstelling, de populatie en de variabelen. Een variabele is kwantitatief (discreet of continu) of kwalitatief (nominaal of ordinaal). Een aselecte steekproef geeft elk element dezelfde kans en is het best representatief als de steekproefomvang groot genoeg is. Zelfaanmelding of een toevallige groep geeft vertekening. Maak een plan met twee vergelijkbare groepen als je een effect onderzoekt en schrijf je keuzes met een reden op.",
+ "begrippen": [
+  {
+   "t": "Probleemstelling",
+   "d": "De duidelijke vraag die je met een onderzoek wilt beantwoorden."
+  },
+  {
+   "t": "Populatie",
+   "d": "De hele groep waarover je een uitspraak wilt doen."
+  },
+  {
+   "t": "Steekproef",
+   "d": "Een deel van de populatie dat je echt onderzoekt."
+  },
+  {
+   "t": "Aselecte steekproef",
+   "d": "Een steekproef waarbij elk element van de populatie dezelfde kans heeft om gekozen te worden."
+  },
+  {
+   "t": "Representatieve steekproef",
+   "d": "Een steekproef die voor het onderzochte kenmerk een goed beeld van de populatie geeft."
+  },
+  {
+   "t": "Steekproefomvang",
+   "d": "Het aantal elementen in de steekproef."
+  },
+  {
+   "t": "Variabele",
+   "d": "Het kenmerk dat je meet of vraagt, zoals huiswerkuren of vervoermiddel."
+  },
+  {
+   "t": "Kwantitatief",
+   "d": "Een variabele met getallen waarmee je kunt rekenen."
+  },
+  {
+   "t": "Kwalitatief",
+   "d": "Een variabele met categorieën, zoals een vervoermiddel of een mening."
+  },
+  {
+   "t": "Nominaal",
+   "d": "Categorieën zonder vaste volgorde."
+  },
+  {
+   "t": "Ordinaal",
+   "d": "Categorieën met een vaste volgorde, zoals zeer ontevreden tot zeer tevreden."
+  },
+  {
+   "t": "Discreet en continu",
+   "d": "Discreet: telbare hele waarden; continu: alle waarden in een interval."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Wat is de populatie bij een onderzoek naar de lengte van alle leerlingen van een school?",
+   "o": [
+    "\"de leerlingen in een klas die meedoen\"",
+    "\"alle leerlingen van die school\"",
+    "\"de lengte van de leerlingen\"",
+    "\"het gemiddelde van de lengtes\""
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Bepaal eerst de populatie en de variabele, kies dan een aselecte steekproef die representatief is en let op de steekproefomvang. Noem het soort variabele met kwantitatief of kwalitatief en discreet, continu, nominaal of ordinaal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"de leerlingen in een klas die meedoen\"\"? Dan neem je een deel van de groep. Dat is de steekproef, dus alle leerlingen van die school.",
+    "Klopt: de populatie is de hele groep waarover je iets wilt weten.",
+    "Koos je \"\"de lengte van de leerlingen\"\"? Dan neem je het kenmerk dat je meet. Dat is de variabele, dus alle leerlingen van die school.",
+    "Koos je \"\"het gemiddelde van de lengtes\"\"? Dan neem je een uitkomst van het onderzoek. De populatie is een groep, dus alle leerlingen van die school."
+   ],
+   "uh": "Wat is de populatie bij een onderzoek naar de lengte van alle leerlingen van een school?"
+  },
+  {
+   "v": "Welke soort variabele is het aantal broers en zussen?",
+   "o": [
+    "\"kwantitatief en continu, met alle tussenwaarden\"",
+    "\"kwalitatief en nominaal, een categorie zonder volgorde\"",
+    "\"kwalitatief en ordinaal, een categorie met volgorde\"",
+    "\"kwantitatief en discreet\""
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Bepaal eerst de populatie en de variabele, kies dan een aselecte steekproef die representatief is en let op de steekproefomvang. Noem het soort variabele met kwantitatief of kwalitatief en discreet, continu, nominaal of ordinaal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"kwantitatief en continu, met alle tussenwaarden\"\"? Dan denk je dat tussenwaarden zoals 1,5 kunnen. Je telt hele personen, dus kwantitatief en discreet.",
+    "Koos je \"\"kwalitatief en nominaal, een categorie zonder volgorde\"\"? Dan zie je het als een categorie met een naam. Het is een telbaar getal, dus kwantitatief en discreet.",
+    "Koos je \"\"kwalitatief en ordinaal, een categorie met volgorde\"\"? Dan denk je aan een rangorde zoals bij schoolcijfers. Hier wordt gewoon geteld, dus kwantitatief en discreet.",
+    "Klopt: het is een getal dat je telt en alleen hele waarden aanneemt."
+   ],
+   "uh": "Welke soort variabele is het aantal broers en zussen?"
+  },
+  {
+   "v": "Lichaamslengte kan elke waarde in een interval aannemen. Welke soort variabele is dat?",
+   "o": [
+    "\"continu\"",
+    "\"discreet\"",
+    "\"nominaal\"",
+    "\"ordinaal\""
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Bepaal eerst de populatie en de variabele, kies dan een aselecte steekproef die representatief is en let op de steekproefomvang. Noem het soort variabele met kwantitatief of kwalitatief en discreet, continu, nominaal of ordinaal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: bij een continue variabele zijn alle tussenwaarden mogelijk.",
+    "Koos je \"\"discreet\"\"? Dan denk je dat je hele centimeters telt. Lengte is te meten met elke waarde, dus continu. Het goede antwoord is continu.",
+    "Koos je \"\"nominaal\"\"? Dan zie je lengte als een naam. Lengte is een getal, dus continu. Door de stappen goed na te lopen kom je uit op continu.",
+    "Koos je \"\"ordinaal\"\"? Dan zie je lengte als een rangorde. Lengte is een meetgetal, dus continu. Controleer je stap: de juiste uitkomst is continu."
+   ],
+   "uh": "Lichaamslengte kan elke waarde in een interval aannemen. Welke soort variabele is dat?"
+  },
+  {
+   "v": "Wanneer is een steekproef aselect?",
+   "o": [
+    "\"als de steekproef zo groot is dat bijna alle elementen van de populatie meedoen\"",
+    "\"als de onderzoeker zelf de deelnemers kiest die hij het meest geschikt vindt\"",
+    "\"als elk element van de populatie dezelfde kans heeft om gekozen te worden\"",
+    "\"als alleen vrijwilligers meedoen die zich zelf hebben aangemeld bij de onderzoeker\""
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 2,
+   "u": "Bepaal eerst de populatie en de variabele, kies dan een aselecte steekproef die representatief is en let op de steekproefomvang. Noem het soort variabele met kwantitatief of kwalitatief en discreet, continu, nominaal of ordinaal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"als de steekproef zo groot is dat bijna alle elementen van de populatie meedoen\"\"? Dan denk je dat de omvang bepaalt of het aselect is. Het gaat om gelijke kans, dus als elk element van de populatie dezelfde kans heeft om gekozen te worden.",
+    "Koos je \"\"als de onderzoeker zelf de deelnemers kiest die hij het meest geschikt vindt\"\"? Dan laat je de keuze aan de onderzoeker. Die kiest dan niet door toeval, dus als elk element van de populatie dezelfde kans heeft om gekozen te worden.",
+    "Klopt: dan is de keuze door toeval bepaald. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"als alleen vrijwilligers meedoen die zich zelf hebben aangemeld bij de onderzoeker\"\"? Dan gebruik je zelfaanmelding. Dat geeft ongelijke kansen, dus als elk element van de populatie dezelfde kans heeft om gekozen te worden."
+   ],
+   "uh": "Wanneer is een steekproef aselect?"
+  },
+  {
+   "v": "Wat betekent het dat een steekproef representatief is?",
+   "o": [
+    "\"de steekproef bestaat uit meer dan duizend personen uit de hele populatie\"",
+    "\"de steekproef geeft voor het kenmerk een goed beeld van de populatie\"",
+    "\"de steekproef is door de onderzoeker zelf gekozen en daarom betrouwbaar\"",
+    "\"de steekproef bestaat uit alle elementen van de populatie zonder uitzondering\""
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 2,
+   "u": "Bepaal eerst de populatie en de variabele, kies dan een aselecte steekproef die representatief is en let op de steekproefomvang. Noem het soort variabele met kwantitatief of kwalitatief en discreet, continu, nominaal of ordinaal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"de steekproef bestaat uit meer dan duizend personen uit de hele populatie\"\"? Dan denk je dat een getal de eis is. Het gaat om de samenstelling, dus de steekproef geeft voor het kenmerk een goed beeld van de populatie.",
+    "Klopt: de samenstelling lijkt op die van de populatie. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"de steekproef is door de onderzoeker zelf gekozen en daarom betrouwbaar\"\"? Dan laat je het kiezen aan de onderzoeker. Dat geeft vaak een scheef beeld, dus de steekproef geeft voor het kenmerk een goed beeld van de populatie.",
+    "Koos je \"\"de steekproef bestaat uit alle elementen van de populatie zonder uitzondering\"\"? Dan verwar je steekproef en populatie. Een steekproef is een deel, dus de steekproef geeft voor het kenmerk een goed beeld van de populatie."
+   ],
+   "uh": "Wat betekent het dat een steekproef representatief is?"
+  },
+  {
+   "v": "Welke verandering maakt een schatting doorgaans nauwkeuriger?",
+   "o": [
+    "\"alleen vrijwilligers vragen die graag aan een onderzoek meedoen\"",
+    "\"dezelfde mensen vaker vragen zodat er meer antwoorden zijn\"",
+    "\"alleen mensen uit één klas vragen om de steekproef te vergroten\"",
+    "\"een grotere steekproefomvang bij aselecte keuze\""
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 3,
+   "u": "Bepaal eerst de populatie en de variabele, kies dan een aselecte steekproef die representatief is en let op de steekproefomvang. Noem het soort variabele met kwantitatief of kwalitatief en discreet, continu, nominaal of ordinaal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"alleen vrijwilligers vragen die graag aan een onderzoek meedoen\"\"? Dan vraag je zelfaanmelders. Dat maakt de steekproef niet beter, dus een grotere steekproefomvang bij aselecte keuze.",
+    "Koos je \"\"dezelfde mensen vaker vragen zodat er meer antwoorden zijn\"\"? Dan tel je dezelfde mensen dubbel. Dat voegt geen informatie toe, dus een grotere steekproefomvang bij aselecte keuze.",
+    "Koos je \"\"alleen mensen uit één klas vragen om de steekproef te vergroten\"\"? Dan vraag je maar één groep. Dat geeft een scheef beeld, dus een grotere steekproefomvang bij aselecte keuze.",
+    "Klopt: toeval heeft dan minder invloed. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Welke verandering maakt een schatting doorgaans nauwkeuriger?"
+  },
+  {
+   "v": "Welke eis stel je aan een goede probleemstelling?",
+   "o": [
+    "\"ze is duidelijk en te beantwoorden met gegevens\"",
+    "\"ze bevat al het antwoord op de onderzoeksvraag in de zin zelf\"",
+    "\"ze gaat over iedereen op aarde in alle tijden en landen\"",
+    "\"ze is niet te meten met gegevens die je kunt verzamelen\""
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 0,
+   "u": "Bepaal eerst de populatie en de variabele, kies dan een aselecte steekproef die representatief is en let op de steekproefomvang. Noem het soort variabele met kwantitatief of kwalitatief en discreet, continu, nominaal of ordinaal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: zo weet je wat je moet meten. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"ze bevat al het antwoord op de onderzoeksvraag in de zin zelf\"\"? Dan zet dit je het antwoord in de vraag. Dan is er niets te onderzoeken, dus ze is duidelijk en te beantwoorden met gegevens.",
+    "Koos je \"\"ze gaat over iedereen op aarde in alle tijden en landen\"\"? Dan maak je de populatie te groot. Een onderzoek heeft een afgebakende groep, dus ze is duidelijk en te beantwoorden met gegevens.",
+    "Koos je \"\"ze is niet te meten met gegevens die je kunt verzamelen\"\"? Dan kies je een vraag zonder gegevens. Dan kun je niets uitrekenen, dus ze is duidelijk en te beantwoorden met gegevens."
+   ],
+   "uh": "Welke eis stel je aan een goede probleemstelling?"
+  },
+  {
+   "v": "Wat is hier de populatie?",
+   "o": [
+    "\"de leerlingen die de vragenlijst invullen\"",
+    "\"het aantal uren huiswerk\"",
+    "\"alle 1200 leerlingen van de school\"",
+    "\"de leerlingen van klas 5 die in de aula zitten\""
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Bepaal eerst de populatie en de variabele, kies dan een aselecte steekproef die representatief is en let op de steekproefomvang. Noem het soort variabele met kwantitatief of kwalitatief en discreet, continu, nominaal of ordinaal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"de leerlingen die de vragenlijst invullen\"\"? Dan neem je de steekproef. De populatie is de hele groep, dus alle 1200 leerlingen van de school.",
+    "Koos je \"\"het aantal uren huiswerk\"\"? Dan neem je de variabele. De populatie is een groep personen, dus alle 1200 leerlingen van de school.",
+    "Klopt: over hen wil de school iets weten. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"de leerlingen van klas 5 die in de aula zitten\"\"? Dan neem je een toevallig deel. De populatie is de hele school, dus alle 1200 leerlingen van de school."
+   ],
+   "uh": "Wat is hier de populatie?",
+   "ctx": "Een school wil weten hoeveel uur per week leerlingen aan huiswerk besteden. De school heeft 1200 leerlingen. Een leerling stelt de probleemstelling op, bepaalt de populatie en kiest de variabele die gemeten wordt."
+  },
+  {
+   "v": "Welke probleemstelling past bij dit onderzoek?",
+   "o": [
+    "\"Zijn leerlingen tevreden over school in het algemeen en over alles daarbuiten in hun leven?\"",
+    "\"Hoeveel uur per week besteden leerlingen van deze school gemiddeld aan huiswerk?\"",
+    "\"Hoeveel huiswerk wordt er in alle landen van de wereld door alle mensen gemaakt in een jaar?\"",
+    "\"Is huiswerk goed voor leerlingen en voor hun toekomst op lange termijn en hun gezondheid?\""
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Bepaal eerst de populatie en de variabele, kies dan een aselecte steekproef die representatief is en let op de steekproefomvang. Noem het soort variabele met kwantitatief of kwalitatief en discreet, continu, nominaal of ordinaal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"Zijn leerlingen tevreden over school in het algemeen en over alles daarbuiten in hun leven?\"\"? Dan kies je een vage vraag. Er is geen duidelijke variabele, dus Hoeveel uur per week besteden leerlingen van deze school gemiddeld aan huiswerk?.",
+    "Klopt: de vraag is duidelijk en met gegevens te beantwoorden.",
+    "Koos je \"\"Hoeveel huiswerk wordt er in alle landen van de wereld door alle mensen gemaakt in een jaar?\"\"? Dan kies je een veel te grote populatie. De school wil alleen haar leerlingen weten, dus Hoeveel uur per week besteden leerlingen van deze school gemiddeld aan huiswerk?.",
+    "Koos je \"\"Is huiswerk goed voor leerlingen en voor hun toekomst op lange termijn en hun gezondheid?\"\"? Dan kies je een oordeelsvraag. Die is niet direct met één getal te meten, dus Hoeveel uur per week besteden leerlingen van deze school gemiddeld aan huiswerk?."
+   ],
+   "uh": "Welke probleemstelling past bij dit onderzoek?",
+   "ctx": "Een school wil weten hoeveel uur per week leerlingen aan huiswerk besteden. De school heeft 1200 leerlingen. Een leerling stelt de probleemstelling op, bepaalt de populatie en kiest de variabele die gemeten wordt."
+  },
+  {
+   "v": "Welke variabele wordt gemeten?",
+   "o": [
+    "\"de school waar het onderzoek wordt gehouden (kwalitatief en nominaal)\"",
+    "\"het aantal leerlingen van de hele school (kwantitatief en discreet)\"",
+    "\"het cijfer van de leerling op school (kwantitatief en continu)\"",
+    "\"het aantal uren huiswerk per week (kwantitatief en continu)\""
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Bepaal eerst de populatie en de variabele, kies dan een aselecte steekproef die representatief is en let op de steekproefomvang. Noem het soort variabele met kwantitatief of kwalitatief en discreet, continu, nominaal of ordinaal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"de school waar het onderzoek wordt gehouden (kwalitatief en nominaal)\"\"? Dan denk je dat de plek zelf wordt gemeten. Er wordt iets bij de leerlingen gemeten, dus het aantal uren huiswerk per week (kwantitatief en continu).",
+    "Koos je \"\"het aantal leerlingen van de hele school (kwantitatief en discreet)\"\"? Dan verwar je de omvang van de populatie met een meting. Elke leerling levert een waarde, dus het aantal uren huiswerk per week (kwantitatief en continu).",
+    "Koos je \"\"het cijfer van de leerling op school (kwantitatief en continu)\"\"? Dan kies je een kenmerk dat niet gevraagd wordt. De vraag gaat over tijd, dus het aantal uren huiswerk per week (kwantitatief en continu).",
+    "Klopt: het is een meetgetal met alle tussenwaarden. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Welke variabele wordt gemeten?",
+   "ctx": "Een school wil weten hoeveel uur per week leerlingen aan huiswerk besteden. De school heeft 1200 leerlingen. Een leerling stelt de probleemstelling op, bepaalt de populatie en kiest de variabele die gemeten wordt."
+  },
+  {
+   "v": "Welke soort variabele is het vervoermiddel?",
+   "o": [
+    "\"kwalitatief en nominaal\"",
+    "\"kwantitatief en discreet\"",
+    "\"kwalitatief en ordinaal\"",
+    "\"kwantitatief en continu\""
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 1,
+   "u": "Bepaal eerst de populatie en de variabele, kies dan een aselecte steekproef die representatief is en let op de steekproefomvang. Noem het soort variabele met kwantitatief of kwalitatief en discreet, continu, nominaal of ordinaal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: het zijn categorieën zonder volgorde. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"kwantitatief en discreet\"\"? Dan zie je categorieën als getallen. Auto en fiets zijn geen aantallen, dus kwalitatief en nominaal.",
+    "Koos je \"\"kwalitatief en ordinaal\"\"? Dan denk je dat er een volgorde is. Auto, fiets en trein hebben geen rangorde, dus kwalitatief en nominaal.",
+    "Koos je \"\"kwantitatief en continu\"\"? Dan denk je dat er een meetgetal is. Het is een categorie, dus kwalitatief en nominaal."
+   ],
+   "uh": "Welke soort variabele is het vervoermiddel?",
+   "ctx": "Een gemeente wil weten welk vervoermiddel inwoners voor het woon-werkverkeer gebruiken: auto, fiets, trein, bus of anders. Een leerling bepaalt het soort variabele, kiest een presentatie en bedenkt hoe de gegevens verzameld worden."
+  },
+  {
+   "v": "Welke presentatie past het beste bij het vervoermiddel?",
+   "o": [
+    "\"een histogram met klassen op de horizontale as van de grafiek\"",
+    "\"een lijndiagram met de tijd op de horizontale as van de figuur\"",
+    "\"een staafdiagram of cirkeldiagram met aantallen of percentages\"",
+    "\"een puntenwolk met twee variabelen die samen gemeten zijn\""
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 1,
+   "u": "Bepaal eerst de populatie en de variabele, kies dan een aselecte steekproef die representatief is en let op de steekproefomvang. Noem het soort variabele met kwantitatief of kwalitatief en discreet, continu, nominaal of ordinaal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"een histogram met klassen op de horizontale as van de grafiek\"\"? Dan kies je een diagram voor een meetgetal. Het vervoermiddel is een categorie, dus een staafdiagram of cirkeldiagram met aantallen of percentages.",
+    "Koos je \"\"een lijndiagram met de tijd op de horizontale as van de figuur\"\"? Dan kies je een diagram voor een ontwikkeling in de tijd. Dat is hier niet gemeten, dus een staafdiagram of cirkeldiagram met aantallen of percentages.",
+    "Klopt: categorieën laat je zien met staven of taartpunten.",
+    "Koos je \"\"een puntenwolk met twee variabelen die samen gemeten zijn\"\"? Dan kies je een diagram voor samenhang. Hier is één variabele, dus een staafdiagram of cirkeldiagram met aantallen of percentages."
+   ],
+   "uh": "Welke presentatie past het beste bij het vervoermiddel?",
+   "ctx": "Een gemeente wil weten welk vervoermiddel inwoners voor het woon-werkverkeer gebruiken: auto, fiets, trein, bus of anders. Een leerling bepaalt het soort variabele, kiest een presentatie en bedenkt hoe de gegevens verzameld worden."
+  },
+  {
+   "v": "Waarom is deze steekproef niet aselect?",
+   "o": [
+    "\"omdat 50 klanten altijd te weinig zijn voor welke steekproef dan ook van een supermarkt\"",
+    "\"alleen de eerste 50 klanten van maandagochtend hebben kans om mee te doen\"",
+    "\"omdat de antwoorden woorden zijn en geen getallen waarmee je kunt rekenen of vergelijken\"",
+    "\"omdat er maar een supermarkt is gekozen en niet een heel land vol supermarkten\""
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Bepaal eerst de populatie en de variabele, kies dan een aselecte steekproef die representatief is en let op de steekproefomvang. Noem het soort variabele met kwantitatief of kwalitatief en discreet, continu, nominaal of ordinaal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"omdat 50 klanten altijd te weinig zijn voor welke steekproef dan ook van een supermarkt\"\"? Dan denk je dat het aantal bepaalt of het aselect is. Het gaat om gelijke kans, dus alleen de eerste 50 klanten van maandagochtend hebben kans om mee te doen.",
+    "Klopt: andere klanten worden nooit gekozen. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"omdat de antwoorden woorden zijn en geen getallen waarmee je kunt rekenen of vergelijken\"\"? Dan denk je dat de antwoordsoort de steekproef bepaalt. Dat staat los van de keuze, dus alleen de eerste 50 klanten van maandagochtend hebben kans om mee te doen.",
+    "Koos je \"\"omdat er maar een supermarkt is gekozen en niet een heel land vol supermarkten\"\"? Dan denk je dat één locatie nooit mag. De keuze binnen de klanten is het probleem, dus alleen de eerste 50 klanten van maandagochtend hebben kans om mee te doen."
+   ],
+   "uh": "Waarom is deze steekproef niet aselect?",
+   "ctx": "Een onderzoeker wil de tevredenheid van klanten van een supermarkt weten en vraagt dat aan de eerste 50 klanten die op maandagochtend binnenkomen. De antwoorden zijn zeer ontevreden, ontevreden, tevreden of zeer tevreden. Een leerling beoordeelt de opzet."
+  },
+  {
+   "v": "Welke verbetering maakt de steekproef beter?",
+   "o": [
+    "\"alleen meer klanten op maandagochtend vragen\"",
+    "\"alleen klanten vragen die er vriendelijk en tevreden uitzien bij de kassa\"",
+    "\"het aantal klanten verkleinen\"",
+    "\"klanten op verschillende dagen en tijden willekeurig kiezen\""
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 2,
+   "u": "Bepaal eerst de populatie en de variabele, kies dan een aselecte steekproef die representatief is en let op de steekproefomvang. Noem het soort variabele met kwantitatief of kwalitatief en discreet, continu, nominaal of ordinaal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"alleen meer klanten op maandagochtend vragen\"\"? Dan vraag je meer van dezelfde groep. De groep blijft scheef, dus klanten op verschillende dagen en tijden willekeurig kiezen.",
+    "Koos je \"\"alleen klanten vragen die er vriendelijk en tevreden uitzien bij de kassa\"\"? Dan kies je zelf op uiterlijk. Dat geeft een vertekend beeld, dus klanten op verschillende dagen en tijden willekeurig kiezen.",
+    "Koos je \"\"het aantal klanten verkleinen\"\"? Dan verkleint je de steekproef. Dat maakt de schatting minder nauwkeurig, dus klanten op verschillende dagen en tijden willekeurig kiezen.",
+    "Klopt: dan heeft elke klant ongeveer dezelfde kans. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Welke verbetering maakt de steekproef beter?",
+   "ctx": "Een onderzoeker wil de tevredenheid van klanten van een supermarkt weten en vraagt dat aan de eerste 50 klanten die op maandagochtend binnenkomen. De antwoorden zijn zeer ontevreden, ontevreden, tevreden of zeer tevreden. Een leerling beoordeelt de opzet."
+  },
+  {
+   "v": "Is de steekproef van 100 leerlingen aselect?",
+   "o": [
+    "\"ja, want elke leerling heeft dezelfde kans om geloot te worden\"",
+    "\"nee, want 100 leerlingen is minder dan 1200 en dus niet aselect, hoe je ook kiest\"",
+    "\"nee, want leerlingen worden niet persoonlijk gevraagd door de onderzoeker zelf\"",
+    "\"ja, maar alleen als alle 100 geloote leerlingen ook echt meedoen aan het onderzoek\""
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 3,
+   "u": "Bepaal eerst de populatie en de variabele, kies dan een aselecte steekproef die representatief is en let op de steekproefomvang. Noem het soort variabele met kwantitatief of kwalitatief en discreet, continu, nominaal of ordinaal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: loten uit de lijst geeft gelijke kansen. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"nee, want 100 leerlingen is minder dan 1200 en dus niet aselect, hoe je ook kiest\"\"? Dan denk je dat een deel nooit aselect is. Een deel kan prima aselect zijn, dus ja, want elke leerling heeft dezelfde kans om geloot te worden.",
+    "Koos je \"\"nee, want leerlingen worden niet persoonlijk gevraagd door de onderzoeker zelf\"\"? Dan koppel je aselect aan de manier van vragen. Het gaat om de keuze, dus ja, want elke leerling heeft dezelfde kans om geloot te worden.",
+    "Koos je \"\"ja, maar alleen als alle 100 geloote leerlingen ook echt meedoen aan het onderzoek\"\"? Dan verwar je aselect met respons. Het gaat om de keuze van de leerlingen, dus ja, want elke leerling heeft dezelfde kans om geloot te worden."
+   ],
+   "uh": "Is de steekproef van 100 leerlingen aselect?",
+   "ctx": "Een school loot 100 leerlingen uit de lijst van alle 1200 leerlingen en vraagt hen naar het aantal uren huiswerk per week. Een leerling beoordeelt de steekproef en bekijkt wat een grotere steekproefomvang verandert."
+  },
+  {
+   "v": "Wat gebeurt er met de nauwkeurigheid als je 400 in plaats van 100 leerlingen loot?",
+   "o": [
+    "\"de schatting wordt onnauwkeuriger omdat er meer toeval in zit\"",
+    "\"de steekproef is niet langer aselect vanwege het hogere aantal\"",
+    "\"de schatting wordt doorgaans nauwkeuriger\"",
+    "\"de populatie wordt groter doordat je meer leerlingen onderzoekt\""
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 3,
+   "u": "Bepaal eerst de populatie en de variabele, kies dan een aselecte steekproef die representatief is en let op de steekproefomvang. Noem het soort variabele met kwantitatief of kwalitatief en discreet, continu, nominaal of ordinaal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"de schatting wordt onnauwkeuriger omdat er meer toeval in zit\"\"? Dan draai je het om. Een grotere steekproef geeft meer informatie, dus de schatting wordt doorgaans nauwkeuriger.",
+    "Koos je \"\"de steekproef is niet langer aselect vanwege het hogere aantal\"\"? Dan denk je dat de omvang de aselectheid bepaalt. Loten blijft aselect, dus de schatting wordt doorgaans nauwkeuriger.",
+    "Klopt: een grotere steekproefomvang geeft minder invloed van toeval.",
+    "Koos je \"\"de populatie wordt groter doordat je meer leerlingen onderzoekt\"\"? Dan verwar je steekproef en populatie. De populatie blijft 1200, dus de schatting wordt doorgaans nauwkeuriger."
+   ],
+   "uh": "Wat gebeurt er met de nauwkeurigheid als je 400 in plaats van 100 leerlingen loot?",
+   "ctx": "Een school loot 100 leerlingen uit de lijst van alle 1200 leerlingen en vraagt hen naar het aantal uren huiswerk per week. Een leerling beoordeelt de steekproef en bekijkt wat een grotere steekproefomvang verandert."
+  },
+  {
+   "v": "Waarom zegt de uitkomst van de peiling weinig over alle kiezers?",
+   "o": [
+    "\"omdat 3000 antwoorden altijd te weinig zijn voor een uitspraak over alle kiezers\"",
+    "\"alleen bezoekers van die website doen mee, die zichzelf aanmelden\"",
+    "\"omdat online antwoorden altijd fout zijn en dus nooit iets over kiezers zeggen\"",
+    "\"omdat kiezers nooit eerlijk antwoorden in een vragenlijst op een nieuwswebsite van deze soort\""
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Bepaal eerst de populatie en de variabele, kies dan een aselecte steekproef die representatief is en let op de steekproefomvang. Noem het soort variabele met kwantitatief of kwalitatief en discreet, continu, nominaal of ordinaal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"omdat 3000 antwoorden altijd te weinig zijn voor een uitspraak over alle kiezers\"\"? Dan denk je dat een vast aantal te klein is. Het gaat om wie meedoet, dus alleen bezoekers van die website doen mee, die zichzelf aanmelden.",
+    "Klopt: de steekproef is niet aselect en niet representatief.",
+    "Koos je \"\"omdat online antwoorden altijd fout zijn en dus nooit iets over kiezers zeggen\"\"? Dan denk je dat online altijd fout is. Het probleem is de keuze van de deelnemers, dus alleen bezoekers van die website doen mee, die zichzelf aanmelden.",
+    "Koos je \"\"omdat kiezers nooit eerlijk antwoorden in een vragenlijst op een nieuwswebsite van deze soort\"\"? Dan denk je aan oneerlijkheid. Het probleem is wie er meedoet, dus alleen bezoekers van die website doen mee, die zichzelf aanmelden."
+   ],
+   "uh": "Waarom zegt de uitkomst van de peiling weinig over alle kiezers?",
+   "ctx": "Een online peiling over politieke voorkeur staat op een nieuwswebsite. Drieduizend bezoekers vullen de vragenlijst zelf in. Een leerling beoordeelt of de uitkomst iets zegt over alle kiezers in Nederland."
+  },
+  {
+   "v": "Welke variabelen horen in het onderzoeksplan?",
+   "o": [
+    "\"alleen de kleur en de prijs van de stoel die op kantoor is gekocht en geleverd\"",
+    "\"alleen het aantal medewerkers dat in het bedrijf werkt en een stoel heeft\"",
+    "\"de prijs van de stoel en de lengte van de directeur van het hele bedrijf\"",
+    "\"de mate van rugklachten en of de medewerker de nieuwe stoel heeft\""
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Bepaal eerst de populatie en de variabele, kies dan een aselecte steekproef die representatief is en let op de steekproefomvang. Noem het soort variabele met kwantitatief of kwalitatief en discreet, continu, nominaal of ordinaal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"alleen de kleur en de prijs van de stoel die op kantoor is gekocht en geleverd\"\"? Dan kies je een kenmerk dat niets met klachten te maken heeft. Er is ook een uitkomst nodig, dus de mate van rugklachten en of de medewerker de nieuwe stoel heeft.",
+    "Koos je \"\"alleen het aantal medewerkers dat in het bedrijf werkt en een stoel heeft\"\"? Dan kies je de omvang van de groep. Er moeten kenmerken gemeten worden, dus de mate van rugklachten en of de medewerker de nieuwe stoel heeft.",
+    "Koos je \"\"de prijs van de stoel en de lengte van de directeur van het hele bedrijf\"\"? Dan kies je kenmerken die niet bij de vraag horen. Je meet klachten bij medewerkers, dus de mate van rugklachten en of de medewerker de nieuwe stoel heeft.",
+    "Klopt: de uitkomst en de groep zijn nodig om te vergelijken."
+   ],
+   "uh": "Welke variabelen horen in het onderzoeksplan?",
+   "ctx": "Een bedrijf wil weten of een nieuwe bureaustoel de rugklachten van medewerkers vermindert. Een leerling maakt een onderzoeksplan met variabelen, groepen en metingen. Hij let erop dat de vergelijking eerlijk is."
+  },
+  {
+   "v": "Welke opzet is het beste om het effect van de stoel te onderzoeken?",
+   "o": [
+    "\"twee vergelijkbare groepen, één met de nieuwe stoel, met een meting voor en na\"",
+    "\"alleen medewerkers vragen die de nieuwe stoel mooi vinden en daarna hun klachten opschrijven\"",
+    "\"een keer meten bij de groep die de nieuwe stoel heeft gekregen, zonder iets te vergelijken\"",
+    "\"iedereen dezelfde nieuwe stoel geven en daarna de klachten onderling met elkaar vergelijken\""
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Bepaal eerst de populatie en de variabele, kies dan een aselecte steekproef die representatief is en let op de steekproefomvang. Noem het soort variabele met kwantitatief of kwalitatief en discreet, continu, nominaal of ordinaal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: zo vergelijk je de verandering met en zonder de stoel.",
+    "Koos je \"\"alleen medewerkers vragen die de nieuwe stoel mooi vinden en daarna hun klachten opschrijven\"\"? Dan kies je een groep die al positief is. De uitkomst is dan vertekend, dus twee vergelijkbare groepen, één met de nieuwe stoel, met een meting voor en na.",
+    "Koos je \"\"een keer meten bij de groep die de nieuwe stoel heeft gekregen, zonder iets te vergelijken\"\"? Dan mis je een vergelijking. Je weet niet hoe het vroeger was, dus twee vergelijkbare groepen, één met de nieuwe stoel, met een meting voor en na.",
+    "Koos je \"\"iedereen dezelfde nieuwe stoel geven en daarna de klachten onderling met elkaar vergelijken\"\"? Dan heb je geen controlegroep. Er is niets om mee te vergelijken, dus twee vergelijkbare groepen, één met de nieuwe stoel, met een meting voor en na."
+   ],
+   "uh": "Welke opzet is het beste om het effect van de stoel te onderzoeken?",
+   "ctx": "Een bedrijf wil weten of een nieuwe bureaustoel de rugklachten van medewerkers vermindert. Een leerling maakt een onderzoeksplan met variabelen, groepen en metingen. Hij let erop dat de vergelijking eerlijk is."
+  },
+  {
+   "v": "Hoe noem je de variabele tevredenheid met de antwoorden van zeer ontevreden tot zeer tevreden?",
+   "o": [
+    "\"kwalitatief en nominaal\"",
+    "\"kwantitatief en continu\"",
+    "\"kwalitatief en ordinaal\"",
+    "\"kwantitatief en discreet\""
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 1,
+   "u": "Bepaal eerst de populatie en de variabele, kies dan een aselecte steekproef die representatief is en let op de steekproefomvang. Noem het soort variabele met kwantitatief of kwalitatief en discreet, continu, nominaal of ordinaal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"kwalitatief en nominaal\"\"? Dan denk je dat er geen volgorde is. Zeer tevreden is meer dan tevreden, dus kwalitatief en ordinaal.",
+    "Koos je \"\"kwantitatief en continu\"\"? Dan zie je het als een meetgetal. Het zijn antwoordcategorieën, dus kwalitatief en ordinaal.",
+    "Klopt: het zijn categorieën met een volgorde. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"kwantitatief en discreet\"\"? Dan zie je de antwoorden als getallen. Het zijn woorden met een volgorde, dus kwalitatief en ordinaal."
+   ],
+   "uh": "Hoe noem je de variabele tevredenheid met de antwoorden van zeer ontevreden tot zeer tevreden?",
+   "ctx": "Een onderzoeker wil de tevredenheid van klanten van een supermarkt weten en vraagt dat aan de eerste 50 klanten die op maandagochtend binnenkomen. De antwoorden zijn zeer ontevreden, ontevreden, tevreden of zeer tevreden. Een leerling beoordeelt de opzet."
+  },
+  {
+   "v": "Welke populatie hoort bij het onderzoek naar de tevredenheid van klanten?",
+   "o": [
+    "\"de eerste 50 klanten op maandag\"",
+    "\"alle klanten van de supermarkt\"",
+    "\"alle supermarkten in Nederland\"",
+    "\"het aantal klanten\""
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 0,
+   "u": "Bepaal eerst de populatie en de variabele, kies dan een aselecte steekproef die representatief is en let op de steekproefomvang. Noem het soort variabele met kwantitatief of kwalitatief en discreet, continu, nominaal of ordinaal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"de eerste 50 klanten op maandag\"\"? Dan neem je de steekproef. De populatie is de hele groep klanten, dus alle klanten van de supermarkt.",
+    "Klopt: over deze groep wil de onderzoeker iets zeggen. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"alle supermarkten in Nederland\"\"? Dan kies je een veel te grote groep. De vraag gaat over één supermarkt, dus alle klanten van de supermarkt.",
+    "Koos je \"\"het aantal klanten\"\"? Dan neem je een getal. De populatie is een groep personen, dus alle klanten van de supermarkt."
+   ],
+   "uh": "Welke populatie hoort bij het onderzoek naar de tevredenheid van klanten?",
+   "ctx": "Een onderzoeker wil de tevredenheid van klanten van een supermarkt weten en vraagt dat aan de eerste 50 klanten die op maandagochtend binnenkomen. De antwoorden zijn zeer ontevreden, ontevreden, tevreden of zeer tevreden. Een leerling beoordeelt de opzet."
+  },
+  {
+   "v": "Waarom helpt loten uit de lijst van alle leerlingen bij een representatieve steekproef?",
+   "o": [
+    "\"omdat de steekproef dan altijd precies gelijk is aan de hele populatie van alle leerlingen\"",
+    "\"omdat leerlingen dan zelf kunnen kiezen of ze meedoen aan het onderzoek of niet\"",
+    "\"omdat de onderzoeker dan zelf de beste en meest geschikte leerlingen kan kiezen\"",
+    "\"omdat elke leerling dezelfde kans heeft en geen groep wordt voorgetrokken\""
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Bepaal eerst de populatie en de variabele, kies dan een aselecte steekproef die representatief is en let op de steekproefomvang. Noem het soort variabele met kwantitatief of kwalitatief en discreet, continu, nominaal of ordinaal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"omdat de steekproef dan altijd precies gelijk is aan de hele populatie van alle leerlingen\"\"? Dan denk je dat loten de populatie kopieert. Het geeft een deel met gelijke kansen, dus omdat elke leerling dezelfde kans heeft en geen groep wordt voorgetrokken.",
+    "Koos je \"\"omdat leerlingen dan zelf kunnen kiezen of ze meedoen aan het onderzoek of niet\"\"? Dan laat je zelfaanmelding toe. Dat geeft ongelijke kansen, dus omdat elke leerling dezelfde kans heeft en geen groep wordt voorgetrokken.",
+    "Koos je \"\"omdat de onderzoeker dan zelf de beste en meest geschikte leerlingen kan kiezen\"\"? Dan kies je de onderzoeker bewust. Loten laat het aan het toeval, dus omdat elke leerling dezelfde kans heeft en geen groep wordt voorgetrokken.",
+    "Klopt: toeval kiest en niemand wordt bevoordeeld. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Waarom helpt loten uit de lijst van alle leerlingen bij een representatieve steekproef?",
+   "ctx": "Een school loot 100 leerlingen uit de lijst van alle 1200 leerlingen en vraagt hen naar het aantal uren huiswerk per week. Een leerling beoordeelt de steekproef en bekijkt wat een grotere steekproefomvang verandert."
+  },
+  {
+   "v": "Waarom zegt een steekproef van 100 uit 1200 doorgaans meer dan een steekproef van 10?",
+   "o": [
+    "\"omdat toeval minder invloed heeft bij een grotere steekproefomvang\"",
+    "\"omdat 100 leerlingen altijd gelijk zijn aan de hele populatie van de school\"",
+    "\"omdat een grotere steekproef altijd vanzelf een aselecte steekproef wordt, ook zonder te loten\"",
+    "\"omdat de populatie kleiner wordt zodra je meer leerlingen hebt onderzocht\""
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "Bepaal eerst de populatie en de variabele, kies dan een aselecte steekproef die representatief is en let op de steekproefomvang. Noem het soort variabele met kwantitatief of kwalitatief en discreet, continu, nominaal of ordinaal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: grotere aantallen middelen toeval uit. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"omdat 100 leerlingen altijd gelijk zijn aan de hele populatie van de school\"\"? Dan verwar je het aantal met de populatie. De populatie blijft 1200, dus omdat toeval minder invloed heeft bij een grotere steekproefomvang.",
+    "Koos je \"\"omdat een grotere steekproef altijd vanzelf een aselecte steekproef wordt, ook zonder te loten\"\"? Dan denk je dat omvang aselect maakt. Dat doet de keuze door toeval, dus omdat toeval minder invloed heeft bij een grotere steekproefomvang.",
+    "Koos je \"\"omdat de populatie kleiner wordt zodra je meer leerlingen hebt onderzocht\"\"? Dan denk je dat de populatie meeverandert. De populatie blijft 1200, dus omdat toeval minder invloed heeft bij een grotere steekproefomvang."
+   ],
+   "uh": "Waarom zegt een steekproef van 100 uit 1200 doorgaans meer dan een steekproef van 10?",
+   "ctx": "Een school loot 100 leerlingen uit de lijst van alle 1200 leerlingen en vraagt hen naar het aantal uren huiswerk per week. Een leerling beoordeelt de steekproef en bekijkt wat een grotere steekproefomvang verandert."
+  },
+  {
+   "v": "Welk probleem treedt op doordat vooral geïnteresseerden de peiling invullen?",
+   "o": [
+    "\"een te grote steekproefomvang waardoor de uitkomst onbetrouwbaar zou zijn geworden bij peilingen\"",
+    "\"een continue variabele doordat de politieke voorkeur steeds een beetje verandert in de loop van de tijd\"",
+    "\"een niet-representatieve steekproef doordat deelnemers zichzelf aanmelden\"",
+    "\"een aselecte steekproef omdat iedereen op de website de peiling kon invullen\""
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Bepaal eerst de populatie en de variabele, kies dan een aselecte steekproef die representatief is en let op de steekproefomvang. Noem het soort variabele met kwantitatief of kwalitatief en discreet, continu, nominaal of ordinaal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"een te grote steekproefomvang waardoor de uitkomst onbetrouwbaar zou zijn geworden bij peilingen\"\"? Dan denk je dat 3000 te groot is. Grootte lost een scheve groep niet op, dus een niet-representatieve steekproef doordat deelnemers zichzelf aanmelden.",
+    "Koos je \"\"een continue variabele doordat de politieke voorkeur steeds een beetje verandert in de loop van de tijd\"\"? Dan verwar je de keuze van deelnemers met het soort variabele. Dat staat los van elkaar, dus een niet-representatieve steekproef doordat deelnemers zichzelf aanmelden.",
+    "Klopt: de deelnemers vormen een bijzondere groep. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"een aselecte steekproef omdat iedereen op de website de peiling kon invullen\"\"? Dan denk je dat zelfaanmelding toeval is. Dan is er juist geen gelijke kans, dus een niet-representatieve steekproef doordat deelnemers zichzelf aanmelden."
+   ],
+   "uh": "Welk probleem treedt op doordat vooral geïnteresseerden de peiling invullen?",
+   "ctx": "Een online peiling over politieke voorkeur staat op een nieuwswebsite. Drieduizend bezoekers vullen de vragenlijst zelf in. Een leerling beoordeelt of de uitkomst iets zegt over alle kiezers in Nederland."
+  },
+  {
+   "v": "Welke vraag in de vragenlijst meet het vervoermiddel goed?",
+   "o": [
+    "\"Vindt u de auto ook zo vervelend en slecht voor het milieu van onze gemeente?\"",
+    "\"Hoe reist u meestal naar uw werk? (auto, fiets, trein, bus, anders)\"",
+    "\"Wat vindt u van het milieu en van de maatregelen die de gemeente wil nemen?\"",
+    "\"Reist u veel en hoe vaak gebruikt u dan een vervoermiddel voor uw reis?\""
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Bepaal eerst de populatie en de variabele, kies dan een aselecte steekproef die representatief is en let op de steekproefomvang. Noem het soort variabele met kwantitatief of kwalitatief en discreet, continu, nominaal of ordinaal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"Vindt u de auto ook zo vervelend en slecht voor het milieu van onze gemeente?\"\"? Dan stuur je de respondent naar een antwoord. De vraag is niet neutraal, dus Hoe reist u meestal naar uw werk? (auto, fiets, trein, bus, anders).",
+    "Klopt: de vraag is duidelijk en geeft vaste antwoordcategorieën.",
+    "Koos je \"\"Wat vindt u van het milieu en van de maatregelen die de gemeente wil nemen?\"\"? Dan meet je een mening. Het gaat om het vervoermiddel, dus Hoe reist u meestal naar uw werk? (auto, fiets, trein, bus, anders).",
+    "Koos je \"\"Reist u veel en hoe vaak gebruikt u dan een vervoermiddel voor uw reis?\"\"? Dan is dit de vraag vaag. Er staat niet welk vervoermiddel gebruikt wordt, dus Hoe reist u meestal naar uw werk? (auto, fiets, trein, bus, anders)."
+   ],
+   "uh": "Welke vraag in de vragenlijst meet het vervoermiddel goed?",
+   "ctx": "Een gemeente wil weten welk vervoermiddel inwoners voor het woon-werkverkeer gebruiken: auto, fiets, trein, bus of anders. Een leerling bepaalt het soort variabele, kiest een presentatie en bedenkt hoe de gegevens verzameld worden."
+  },
+  {
+   "v": "Hoe kun je de gegevens het best aselect verzamelen?",
+   "o": [
+    "\"alleen bij het station vragen aan mensen die de trein nemen\"",
+    "\"een online vragenlijst plaatsen voor iedereen die wil meedoen aan de enquête\"",
+    "\"alleen de eerste 20 mensen op de markt vragen die langs de kraam lopen\"",
+    "\"een willekeurige steekproef uit het inwonersregister\""
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Bepaal eerst de populatie en de variabele, kies dan een aselecte steekproef die representatief is en let op de steekproefomvang. Noem het soort variabele met kwantitatief of kwalitatief en discreet, continu, nominaal of ordinaal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"alleen bij het station vragen aan mensen die de trein nemen\"\"? Dan kies je een plek waar vooral treinreizigers komen. Dat geeft een scheef beeld, dus een willekeurige steekproef uit het inwonersregister.",
+    "Koos je \"\"een online vragenlijst plaatsen voor iedereen die wil meedoen aan de enquête\"\"? Dan laat je zelfaanmelding toe. Dat geeft ongelijke kansen, dus een willekeurige steekproef uit het inwonersregister.",
+    "Koos je \"\"alleen de eerste 20 mensen op de markt vragen die langs de kraam lopen\"\"? Dan kies je een toevallige maar scheve groep. Niet iedereen heeft kans, dus een willekeurige steekproef uit het inwonersregister.",
+    "Klopt: elke inwoner heeft dan een gelijke kans. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Hoe kun je de gegevens het best aselect verzamelen?",
+   "ctx": "Een gemeente wil weten welk vervoermiddel inwoners voor het woon-werkverkeer gebruiken: auto, fiets, trein, bus of anders. Een leerling bepaalt het soort variabele, kiest een presentatie en bedenkt hoe de gegevens verzameld worden."
+  },
+  {
+   "v": "Waarom moet je de populatie vooraf afbakenen?",
+   "o": [
+    "\"omdat je anders niet weet over wie de uitspraak gaat en wie je kunt kiezen\"",
+    "\"omdat de populatie dan kleiner wordt\"",
+    "\"omdat de steekproef dan automatisch representatief is\"",
+    "\"omdat een probleemstelling dan niet nodig is\""
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 0,
+   "u": "Bepaal eerst de populatie en de variabele, kies dan een aselecte steekproef die representatief is en let op de steekproefomvang. Noem het soort variabele met kwantitatief of kwalitatief en discreet, continu, nominaal of ordinaal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: de populatie bepaalt de steekproef en de conclusie.",
+    "Koos je \"\"omdat de populatie dan kleiner wordt\"\"? Dan denk je dat afbakenen de omvang verandert. Het geeft juist duidelijkheid, dus omdat je anders niet weet over wie de uitspraak gaat en wie je kunt kiezen.",
+    "Koos je \"\"omdat de steekproef dan automatisch representatief is\"\"? Dan denk je dat afbakenen representativiteit regelt. De keuze moet ook goed zijn, dus omdat je anders niet weet over wie de uitspraak gaat en wie je kunt kiezen.",
+    "Koos je \"\"omdat een probleemstelling dan niet nodig is\"\"? Dan denk je dat de populatie de vraag vervangt. Beide zijn nodig, dus omdat je anders niet weet over wie de uitspraak gaat en wie je kunt kiezen."
+   ],
+   "uh": "Waarom moet je de populatie vooraf afbakenen?",
+   "ctx": "Een school wil weten hoeveel uur per week leerlingen aan huiswerk besteden. De school heeft 1200 leerlingen. Een leerling stelt de probleemstelling op, bepaalt de populatie en kiest de variabele die gemeten wordt."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een school met 800 leerlingen wil weten hoeveel tijd leerlingen per dag aan social media besteden. Een leerling stelt de probleemstelling op, geeft de populatie, de variabele en het soort variabele aan en schrijft zijn keuzes op.",
+   "v": "Geef de probleemstelling, de populatie en de variabele met het soort.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Probleemstelling: hoeveel minuten per dag besteden de 800 leerlingen gemiddeld aan social media (1p). Populatie: alle 800 leerlingen (1p). Variabele: aantal minuten per dag, kwantitatief en continu (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een gemeente stuurt een vragenlijst naar 500 willekeurig gekozen inwoners uit het bevolkingsregister over de tevredenheid met het afvalbeleid. De antwoorden zijn zeer ontevreden, ontevreden, tevreden of zeer tevreden. Een leerling beoordeelt de steekproef en het soort variabele.",
+   "v": "Beoordeel de steekproef en geef het soort variabele.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Elke inwoner heeft dezelfde kans, dus de steekproef is aselect (1p). Bij een hoge respons is ze waarschijnlijk representatief (1p). Tevredenheid is kwalitatief en ordinaal (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een webshop vraagt na elke bestelling om een beoordeling. Slechts 4% van de klanten reageert, vooral zeer tevreden en zeer ontevreden klanten. Een leerling beoordeelt of de uitkomst iets zegt over alle klanten van de webshop en legt zijn oordeel uit.",
+   "v": "Beoordeel of de uitkomst iets zegt over alle klanten.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "De deelnemers melden zichzelf aan, dus de steekproef is niet aselect (1p). Vooral extreme meningen reageren, dus niet representatief (1p). De uitkomst zegt weinig over alle klanten (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een school wil de gemiddelde schoenmaat van de 600 leerlingen schatten met een steekproef. Een leerling vergelijkt een steekproef van 20 leerlingen geloot uit de leerlinglijst met een steekproef van 120 leerlingen. Hij legt uit welke schatting doorgaans nauwkeuriger is.",
+   "v": "Leg uit welke steekproef doorgaans nauwkeuriger is.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Beide zijn aselect omdat er geloot wordt (1p). Bij 120 leerlingen heeft toeval minder invloed (1p). De steekproef van 120 geeft dus doorgaans een nauwkeuriger schatting (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een sportschool wil onderzoeken of een nieuw trainingsprogramma de conditie van leden verbetert. Een leerling maakt een onderzoeksplan met twee groepen leden, een voormeting en een nameting en een variabele voor de conditie. Hij legt uit waarom de opzet eerlijk is.",
+   "v": "Maak een onderzoeksplan voor het effect van het programma.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Twee vergelijkbare groepen: een met het nieuwe programma en een zonder (1p). Voor- en nameting van dezelfde variabele, bijvoorbeeld de hartslag na een test (1p). Vergelijk de verandering in beide groepen (1p)."
+  }
+ ]
+}

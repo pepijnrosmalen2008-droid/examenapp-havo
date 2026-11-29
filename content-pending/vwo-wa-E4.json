@@ -1,0 +1,682 @@
+{
+ "id": "E4",
+ "lo": "wa.E.4",
+ "gs": 2,
+ "naam": "Kansen bepalen met boomdiagram, wegendiagram, rooster en kansregels",
+ "beschrijving": "Je bepaalt kansen met een rooster, boomdiagram of wegendiagram, gebruikt de productregel, de somregel en het complement en onderscheidt trekken met en zonder teruglegging.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Uitkomsten en kans",
+  "Boomdiagram en wegendiagram",
+  "Complement en minstens één",
+  "Onafhankelijke gebeurtenissen",
+  "Met en zonder teruglegging"
+ ],
+ "sam": "Teken bij een toevalsproces een rooster of een boomdiagram. De kans op een pad is het product van de kansen op de takken en de kans op een gebeurtenis is de som van de bijbehorende paden. Bij minstens één gebruik je het complement: 1 min de kans op geen. Onafhankelijke gebeurtenissen vermenigvuldig je en bij uitsluitende gebeurtenissen tel je op. Zonder teruglegging verandert de kans bij de tweede trekking, met teruglegging niet. Alle kansen samen zijn 1: gebruik dat als controle.",
+ "begrippen": [
+  {
+   "t": "Uitkomstenruimte",
+   "d": "De verzameling van alle mogelijke uitkomsten van een toevalsproces."
+  },
+  {
+   "t": "Kans",
+   "d": "Het aantal gunstige uitkomsten gedeeld door het aantal mogelijke uitkomsten bij gelijke kansen."
+  },
+  {
+   "t": "Gebeurtenis",
+   "d": "Een of meer uitkomsten waarvan je de kans wilt weten."
+  },
+  {
+   "t": "Complement",
+   "d": "De gebeurtenis dat A niet optreedt; P(niet A) = 1 − P(A)."
+  },
+  {
+   "t": "Boomdiagram",
+   "d": "Een diagram met takken per stap; de kans op een pad is het product van de takken."
+  },
+  {
+   "t": "Wegendiagram",
+   "d": "Een diagram van mogelijke wegen of paden van begin naar einde."
+  },
+  {
+   "t": "Rooster",
+   "d": "Een tabel met alle uitkomsten van twee stappen, bijvoorbeeld twee dobbelstenen."
+  },
+  {
+   "t": "Onafhankelijke gebeurtenissen",
+   "d": "Gebeurtenissen die elkaar niet beïnvloeden; P(A en B) = P(A) · P(B)."
+  },
+  {
+   "t": "Uitsluitende gebeurtenissen",
+   "d": "Gebeurtenissen die nooit tegelijk optreden; P(A of B) = P(A) + P(B)."
+  },
+  {
+   "t": "Productregel",
+   "d": "Kansen langs een pad vermenigvuldig je."
+  },
+  {
+   "t": "Somregel",
+   "d": "Kansen van verschillende paden bij dezelfde gebeurtenis tel je op."
+  },
+  {
+   "t": "Met en zonder teruglegging",
+   "d": "Bij teruglegging blijft de kans gelijk; zonder teruglegging verandert de samenstelling."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Hoeveel mogelijke uitkomsten heeft het gooien van twee dobbelstenen?",
+   "o": [
+    "\"12 (6 + 6)\"",
+    "\"36\"",
+    "\"6\"",
+    "\"21\""
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Teken een rooster of boomdiagram. Vermenigvuldig de kansen langs een pad, tel de paden bij de gebeurtenis op en gebruik bij minstens een het complement. Controleer of alle kansen samen 1 zijn. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"12 (6 + 6)\"\"? Dan tel je de aantallen op. Elke uitkomst van de eerste hoort bij elke van de tweede, dus 36. Het goede antwoord is 36.",
+    "Klopt: 6 · 6 = 36 uitkomsten. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"6\"\"? Dan neem je één dobbelsteen. Er zijn er twee, dus 36. Door de stappen goed na te lopen kom je uit op 36.",
+    "Koos je \"\"21\"\"? Dan tel je de combinaties zonder volgorde. In het rooster zijn alle 36 paren verschillend, dus 36. Controleer je stap: de juiste uitkomst is 36."
+   ],
+   "uh": "Hoeveel mogelijke uitkomsten heeft het gooien van twee dobbelstenen?"
+  },
+  {
+   "v": "Wat is de kans op een zes bij het gooien van één zuivere dobbelsteen?",
+   "o": [
+    "\"6\"",
+    "\"1/5\"",
+    "\"1/12\"",
+    "\"1/6\""
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Teken een rooster of boomdiagram. Vermenigvuldig de kansen langs een pad, tel de paden bij de gebeurtenis op en gebruik bij minstens een het complement. Controleer of alle kansen samen 1 zijn. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"6\"\"? Dan neem je het aantal uitkomsten. Een kans is gunstig gedeeld door totaal, dus 1/6. Het goede antwoord is 1/6.",
+    "Koos je \"\"1/5\"\"? Dan deel je door het aantal andere uitkomsten. Deel door alle 6 uitkomsten, dus 1/6. Door de stappen goed na te lopen kom je uit op 1/6.",
+    "Koos je \"\"1/12\"\"? Dan deel je door twaalf. Een dobbelsteen heeft zes zijden, dus 1/6. Controleer je stap: de juiste uitkomst is 1/6.",
+    "Klopt: één gunstige uitkomst van zes. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Wat is de kans op een zes bij het gooien van één zuivere dobbelsteen?"
+  },
+  {
+   "v": "Wat doe je met de kansen langs één pad in een boomdiagram?",
+   "o": [
+    "\"vermenigvuldigen\"",
+    "\"optellen\"",
+    "\"aftrekken\"",
+    "\"delen\""
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Teken een rooster of boomdiagram. Vermenigvuldig de kansen langs een pad, tel de paden bij de gebeurtenis op en gebruik bij minstens een het complement. Controleer of alle kansen samen 1 zijn. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: de kans op een pad is het product van de kansen op de takken.",
+    "Koos je \"\"optellen\"\"? Dan tel je op. Optellen doe je bij verschillende paden, dus vermenigvuldigen. Het goede antwoord is vermenigvuldigen.",
+    "Koos je \"\"aftrekken\"\"? Dan trek je af. Dat gebruik je bij het complement, dus vermenigvuldigen. Door de stappen goed na te lopen kom je uit op vermenigvuldigen.",
+    "Koos je \"\"delen\"\"? Dan deel je. Je moet vermenigvuldigen, dus vermenigvuldigen. Controleer je stap: de juiste uitkomst is vermenigvuldigen."
+   ],
+   "uh": "Wat doe je met de kansen langs één pad in een boomdiagram?"
+  },
+  {
+   "v": "Wat doe je met de kansen van verschillende paden die allemaal bij dezelfde gebeurtenis horen?",
+   "o": [
+    "\"vermenigvuldigen\"",
+    "\"aftrekken\"",
+    "\"optellen\"",
+    "\"het gemiddelde nemen\""
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 1,
+   "u": "Teken een rooster of boomdiagram. Vermenigvuldig de kansen langs een pad, tel de paden bij de gebeurtenis op en gebruik bij minstens een het complement. Controleer of alle kansen samen 1 zijn. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"vermenigvuldigen\"\"? Dan vermenigvuldig je. Dat doe je langs één pad, dus optellen. Het goede antwoord is optellen.",
+    "Koos je \"\"aftrekken\"\"? Dan trek je af. Dat gebruik je bij het complement, dus optellen. Door de stappen goed na te lopen kom je uit op optellen.",
+    "Klopt: de paden sluiten elkaar uit. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"het gemiddelde nemen\"\"? Dan neem je het gemiddelde. Je moet de kansen optellen, dus optellen. Controleer je stap: de juiste uitkomst is optellen."
+   ],
+   "uh": "Wat doe je met de kansen van verschillende paden die allemaal bij dezelfde gebeurtenis horen?"
+  },
+  {
+   "v": "Wat is de kans op het complement van een gebeurtenis met kans 0,3?",
+   "o": [
+    "\"0,3\"",
+    "\"0,7\"",
+    "\"1,3\"",
+    "\"0,03\""
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 2,
+   "u": "Teken een rooster of boomdiagram. Vermenigvuldig de kansen langs een pad, tel de paden bij de gebeurtenis op en gebruik bij minstens een het complement. Controleer of alle kansen samen 1 zijn. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"0,3\"\"? Dan neem je dezelfde kans. Het complement is 1 min de kans, dus 0,7. Het goede antwoord is 0,7.",
+    "Klopt: 1 − 0,3 = 0,7. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"1,3\"\"? Dan tel je op bij 1. Trek de kans af van 1, dus 0,7. Door de stappen goed na te lopen kom je uit op 0,7.",
+    "Koos je \"\"0,03\"\"? Dan deel je door 10. Trek de kans af van 1, dus 0,7. Controleer je stap: de juiste uitkomst is 0,7."
+   ],
+   "uh": "Wat is de kans op het complement van een gebeurtenis met kans 0,3?"
+  },
+  {
+   "v": "Wanneer geldt P(A en B) = P(A) · P(B)?",
+   "o": [
+    "\"als A en B elkaar uitsluiten\"",
+    "\"altijd\"",
+    "\"als P(A) + P(B) = 1\"",
+    "\"als A en B onafhankelijk zijn\""
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 3,
+   "u": "Teken een rooster of boomdiagram. Vermenigvuldig de kansen langs een pad, tel de paden bij de gebeurtenis op en gebruik bij minstens een het complement. Controleer of alle kansen samen 1 zijn. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"als A en B elkaar uitsluiten\"\"? Dan denk je dat uitsluiten hetzelfde is. Bij uitsluiten is P(A en B) gelijk aan 0, dus als A en B onafhankelijk zijn.",
+    "Koos je \"\"altijd\"\"? Dan denk je dat de productregel altijd werkt. Alleen bij onafhankelijkheid, dus als A en B onafhankelijk zijn.",
+    "Koos je \"\"als P(A) + P(B) = 1\"\"? Dan koppel je het aan de som. De som zegt niets over onafhankelijkheid, dus als A en B onafhankelijk zijn.",
+    "Klopt: dan beïnvloeden ze elkaar niet. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Wanneer geldt P(A en B) = P(A) · P(B)?"
+  },
+  {
+   "v": "Wat is het verschil tussen trekken met en zonder teruglegging?",
+   "o": [
+    "\"zonder teruglegging verandert de kans bij de tweede trekking\"",
+    "\"met teruglegging verandert de kans bij de tweede trekking\"",
+    "\"er is geen verschil tussen de twee manieren\"",
+    "\"zonder teruglegging blijft de kans gelijk\""
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 4,
+   "u": "Teken een rooster of boomdiagram. Vermenigvuldig de kansen langs een pad, tel de paden bij de gebeurtenis op en gebruik bij minstens een het complement. Controleer of alle kansen samen 1 zijn. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: de samenstelling van de vaas verandert. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"met teruglegging verandert de kans bij de tweede trekking\"\"? Dan draai je het om. Met teruglegging blijft alles gelijk, dus zonder teruglegging verandert de kans bij de tweede trekking.",
+    "Koos je \"\"er is geen verschil tussen de twee manieren\"\"? Dan denk je dat teruglegging niets doet. De kansen veranderen, dus zonder teruglegging verandert de kans bij de tweede trekking.",
+    "Koos je \"\"zonder teruglegging blijft de kans gelijk\"\"? Dan denk je dat de vaas niet verandert. Er zit dan een bal minder in, dus zonder teruglegging verandert de kans bij de tweede trekking."
+   ],
+   "uh": "Wat is het verschil tussen trekken met en zonder teruglegging?"
+  },
+  {
+   "v": "Hoeveel van de 36 uitkomsten geven som 7?",
+   "o": [
+    "\"7\"",
+    "\"1\"",
+    "\"6\"",
+    "\"12\""
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Teken een rooster of boomdiagram. Vermenigvuldig de kansen langs een pad, tel de paden bij de gebeurtenis op en gebruik bij minstens een het complement. Controleer of alle kansen samen 1 zijn. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"7\"\"? Dan neem je de som. Tel de uitkomsten in het rooster, dus 6. Het goede antwoord is 6.",
+    "Koos je \"\"1\"\"? Dan tel je maar één paar. Elke volgorde telt apart, dus 6. Door de stappen goed na te lopen kom je uit op 6.",
+    "Klopt: (1,6), (2,5), (3,4), (4,3), (5,2) en (6,1). Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"12\"\"? Dan tel je dubbel. Er zijn 6 paren met som 7, dus 6. Controleer je stap: de juiste uitkomst is 6."
+   ],
+   "uh": "Hoeveel van de 36 uitkomsten geven som 7?",
+   "ctx": "Een leerling gooit met twee zuivere dobbelstenen. Hij tekent een rooster met 36 uitkomsten en bepaalt de kans op een som van 7, de kans op twee gelijke aantallen ogen en de kans op minstens één zes."
+  },
+  {
+   "v": "Bereken de kans op een som van 7.",
+   "o": [
+    "\"1/7\"",
+    "\"1/6\"",
+    "\"7/36\"",
+    "\"6/12\""
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Teken een rooster of boomdiagram. Vermenigvuldig de kansen langs een pad, tel de paden bij de gebeurtenis op en gebruik bij minstens een het complement. Controleer of alle kansen samen 1 zijn. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"1/7\"\"? Dan deel je door de som. Deel door 36 uitkomsten, dus 1/6. Het goede antwoord is 1/6.",
+    "Klopt: 6 : 36 = 1/6. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"7/36\"\"? Dan neem je de som als gunstige uitkomsten. Er zijn 6 paren, dus 1/6. Door de stappen goed na te lopen kom je uit op 1/6.",
+    "Koos je \"\"6/12\"\"? Dan deel je door 12. Het rooster heeft 36 uitkomsten, dus 1/6. Controleer je stap: de juiste uitkomst is 1/6."
+   ],
+   "uh": "Bereken de kans op een som van 7.",
+   "ctx": "Een leerling gooit met twee zuivere dobbelstenen. Hij tekent een rooster met 36 uitkomsten en bepaalt de kans op een som van 7, de kans op twee gelijke aantallen ogen en de kans op minstens één zes."
+  },
+  {
+   "v": "Bereken de kans op minstens één zes met twee dobbelstenen.",
+   "o": [
+    "\"12/36 (2 · 6/36)\"",
+    "\"1/6\"",
+    "\"25/36 (geen zes)\"",
+    "\"11/36\""
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 2,
+   "u": "Teken een rooster of boomdiagram. Vermenigvuldig de kansen langs een pad, tel de paden bij de gebeurtenis op en gebruik bij minstens een het complement. Controleer of alle kansen samen 1 zijn. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"12/36 (2 · 6/36)\"\"? Dan tel je het paar (6,6) dubbel. Dat is één uitkomst, dus 11/36. Het goede antwoord is 11/36.",
+    "Koos je \"\"1/6\"\"? Dan neem je één dobbelsteen. Er zijn er twee, dus 11/36. Door de stappen goed na te lopen kom je uit op 11/36.",
+    "Koos je \"\"25/36 (geen zes)\"\"? Dan neem je het complement. Je zoekt minstens één zes, dus 11/36. Controleer je stap: de juiste uitkomst is 11/36.",
+    "Klopt: 1 − 25/36 = 11/36. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Bereken de kans op minstens één zes met twee dobbelstenen.",
+   "ctx": "Een leerling gooit met twee zuivere dobbelstenen. Hij tekent een rooster met 36 uitkomsten en bepaalt de kans op een som van 7, de kans op twee gelijke aantallen ogen en de kans op minstens één zes."
+  },
+  {
+   "v": "Bereken de kans op twee rode ballen zonder teruglegging.",
+   "o": [
+    "\"5/14\"",
+    "\"25/64 (met teruglegging)\"",
+    "\"5/8 (alleen de eerste trekking)\"",
+    "\"20/64 (5 · 4 : 64)\""
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 1,
+   "u": "Teken een rooster of boomdiagram. Vermenigvuldig de kansen langs een pad, tel de paden bij de gebeurtenis op en gebruik bij minstens een het complement. Controleer of alle kansen samen 1 zijn. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: 5/8 · 4/7 = 20/56 = 5/14. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"25/64 (met teruglegging)\"\"? Dan vergeet je dat de bal niet teruggaat. De tweede kans is 4/7, dus 5/14. Het goede antwoord is 5/14.",
+    "Koos je \"\"5/8 (alleen de eerste trekking)\"\"? Dan neem je alleen de eerste kans. Vermenigvuldig met de tweede, dus 5/14. Door de stappen goed na te lopen kom je uit op 5/14.",
+    "Koos je \"\"20/64 (5 · 4 : 64)\"\"? Dan gebruik je 8 voor de tweede noemer. Er zijn dan 7 ballen, dus 5/14. Controleer je stap: de juiste uitkomst is 5/14."
+   ],
+   "uh": "Bereken de kans op twee rode ballen zonder teruglegging.",
+   "ctx": "Een vaas bevat 5 rode en 3 blauwe ballen. Er worden zonder teruglegging twee ballen getrokken. Een leerling tekent een boomdiagram en berekent de kans op twee rode, twee blauwe en twee ballen van verschillende kleur."
+  },
+  {
+   "v": "Bereken de kans op twee ballen van verschillende kleur zonder teruglegging.",
+   "o": [
+    "\"15/32 (met teruglegging)\"",
+    "\"15/56 (maar één volgorde)\"",
+    "\"15/28\"",
+    "\"5/14 (twee rode)\""
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 1,
+   "u": "Teken een rooster of boomdiagram. Vermenigvuldig de kansen langs een pad, tel de paden bij de gebeurtenis op en gebruik bij minstens een het complement. Controleer of alle kansen samen 1 zijn. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"15/32 (met teruglegging)\"\"? Dan vergeet je dat de bal niet teruggaat. De noemer van de tweede trekking is 7, dus 15/28.",
+    "Koos je \"\"15/56 (maar één volgorde)\"\"? Dan tel je maar één volgorde. Rood-blauw en blauw-rood tellen beide, dus 15/28. Door de stappen goed na te lopen kom je uit op 15/28.",
+    "Klopt: 2 · 5/8 · 3/7 = 30/56 = 15/28. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"5/14 (twee rode)\"\"? Dan neem je de kans op twee rode. Je zoekt verschillende kleuren, dus 15/28. Controleer je stap: de juiste uitkomst is 15/28."
+   ],
+   "uh": "Bereken de kans op twee ballen van verschillende kleur zonder teruglegging.",
+   "ctx": "Een vaas bevat 5 rode en 3 blauwe ballen. Er worden zonder teruglegging twee ballen getrokken. Een leerling tekent een boomdiagram en berekent de kans op twee rode, twee blauwe en twee ballen van verschillende kleur."
+  },
+  {
+   "v": "Hoe groot is de kans op rood en daarna weer rood als de bal wordt teruggelegd?",
+   "o": [
+    "\"5/14 (zonder teruglegging)\"",
+    "\"25/64\"",
+    "\"5/8\"",
+    "\"10/64 (5 + 5 : 64)\""
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Teken een rooster of boomdiagram. Vermenigvuldig de kansen langs een pad, tel de paden bij de gebeurtenis op en gebruik bij minstens een het complement. Controleer of alle kansen samen 1 zijn. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"5/14 (zonder teruglegging)\"\"? Dan gebruik je de kans zonder teruglegging. Nu blijft de tweede kans 5/8, dus 25/64.",
+    "Klopt: 5/8 · 5/8 = 25/64. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"5/8\"\"? Dan neem je alleen de eerste kans. Vermenigvuldig met de tweede, dus 25/64. Door de stappen goed na te lopen kom je uit op 25/64.",
+    "Koos je \"\"10/64 (5 + 5 : 64)\"\"? Dan tel je de tellers op. Vermenigvuldig de kansen, dus 25/64. Controleer je stap: de juiste uitkomst is 25/64."
+   ],
+   "uh": "Hoe groot is de kans op rood en daarna weer rood als de bal wordt teruggelegd?",
+   "ctx": "Een vaas bevat 5 rode en 3 blauwe ballen. Er worden met teruglegging twee ballen getrokken. Een leerling tekent een boomdiagram, vergelijkt het met trekken zonder teruglegging en berekent de kans op twee rode ballen."
+  },
+  {
+   "v": "Waarom blijft de kans op rood bij de tweede trekking 5/8?",
+   "o": [
+    "\"omdat de tweede bal altijd rood is\"",
+    "\"omdat de eerste bal niet bekeken wordt\"",
+    "\"omdat er maar 8 ballen zijn\"",
+    "\"omdat de eerste bal wordt teruggelegd en de samenstelling gelijk blijft\""
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 4,
+   "u": "Teken een rooster of boomdiagram. Vermenigvuldig de kansen langs een pad, tel de paden bij de gebeurtenis op en gebruik bij minstens een het complement. Controleer of alle kansen samen 1 zijn. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"omdat de tweede bal altijd rood is\"\"? Dan denk je dat de uitkomst vastligt. De tweede bal is ook toeval, dus omdat de eerste bal wordt teruggelegd en de samenstelling gelijk blijft.",
+    "Koos je \"\"omdat de eerste bal niet bekeken wordt\"\"? Dan denk je dat kijken iets uitmaakt. Het gaat om teruglegging, dus omdat de eerste bal wordt teruggelegd en de samenstelling gelijk blijft.",
+    "Koos je \"\"omdat er maar 8 ballen zijn\"\"? Dan denk je dat het aantal ballen genoeg is. Het gaat om wat er teruggaat, dus omdat de eerste bal wordt teruggelegd en de samenstelling gelijk blijft.",
+    "Klopt: de vaas is weer als vooraf. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Waarom blijft de kans op rood bij de tweede trekking 5/8?",
+   "ctx": "Een vaas bevat 5 rode en 3 blauwe ballen. Er worden met teruglegging twee ballen getrokken. Een leerling tekent een boomdiagram, vergelijkt het met trekken zonder teruglegging en berekent de kans op twee rode ballen."
+  },
+  {
+   "v": "Bereken de kans op minstens één munt bij drie worpen.",
+   "o": [
+    "\"7/8\"",
+    "\"1/8 (drie keer kop)\"",
+    "\"3/8 (precies twee keer kop)\"",
+    "\"1/2\""
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Teken een rooster of boomdiagram. Vermenigvuldig de kansen langs een pad, tel de paden bij de gebeurtenis op en gebruik bij minstens een het complement. Controleer of alle kansen samen 1 zijn. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: 1 − 1/8 = 7/8. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"1/8 (drie keer kop)\"\"? Dan neem je het complement. Je zoekt minstens één munt, dus 7/8. Het goede antwoord is 7/8.",
+    "Koos je \"\"3/8 (precies twee keer kop)\"\"? Dan neem je een andere gebeurtenis. Je zoekt minstens één munt, dus 7/8. Door de stappen goed na te lopen kom je uit op 7/8.",
+    "Koos je \"\"1/2\"\"? Dan neem je de kans bij één worp. Er zijn drie worpen, dus 7/8. Controleer je stap: de juiste uitkomst is 7/8."
+   ],
+   "uh": "Bereken de kans op minstens één munt bij drie worpen.",
+   "ctx": "Een leerling gooit drie keer met een zuivere munt. Hij tekent een boomdiagram met acht paden en berekent de kans op drie keer kop, de kans op precies twee keer kop en de kans op minstens één keer munt."
+  },
+  {
+   "v": "Bereken de kans op precies twee keer kop bij drie worpen.",
+   "o": [
+    "\"1/4 (1/2 · 1/2)\"",
+    "\"2/8 (twee paden)\"",
+    "\"3/8\"",
+    "\"1/8 (drie keer kop)\""
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 1,
+   "u": "Teken een rooster of boomdiagram. Vermenigvuldig de kansen langs een pad, tel de paden bij de gebeurtenis op en gebruik bij minstens een het complement. Controleer of alle kansen samen 1 zijn. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"1/4 (1/2 · 1/2)\"\"? Dan tel je maar één volgorde. Er zijn drie paden, dus 3/8. Het goede antwoord is 3/8.",
+    "Koos je \"\"2/8 (twee paden)\"\"? Dan tel je twee paden. Er zijn drie paden, dus 3/8. Door de stappen goed na te lopen kom je uit op 3/8.",
+    "Klopt: drie paden, elk 1/8. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"1/8 (drie keer kop)\"\"? Dan neem je één pad. Precies twee keer kop heeft drie paden, dus 3/8. Controleer je stap: de juiste uitkomst is 3/8."
+   ],
+   "uh": "Bereken de kans op precies twee keer kop bij drie worpen.",
+   "ctx": "Een leerling gooit drie keer met een zuivere munt. Hij tekent een boomdiagram met acht paden en berekent de kans op drie keer kop, de kans op precies twee keer kop en de kans op minstens één keer munt."
+  },
+  {
+   "v": "Bereken de kans dat de schutter beide keren raak schiet.",
+   "o": [
+    "\"1,4 (0,7 + 0,7)\"",
+    "\"0,49\"",
+    "\"0,7 (één schot)\"",
+    "\"0,09 (beide keer mis)\""
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Teken een rooster of boomdiagram. Vermenigvuldig de kansen langs een pad, tel de paden bij de gebeurtenis op en gebruik bij minstens een het complement. Controleer of alle kansen samen 1 zijn. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"1,4 (0,7 + 0,7)\"\"? Dan tel je de kansen op. Vermenigvuldig langs het pad, dus 0,49. Het goede antwoord is 0,49.",
+    "Klopt: 0,7 · 0,7 = 0,49. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"0,7 (één schot)\"\"? Dan neem je de kans op één schot. Er zijn twee schoten, dus 0,49. Door de stappen goed na te lopen kom je uit op 0,49.",
+    "Koos je \"\"0,09 (beide keer mis)\"\"? Dan neem je een ander pad. Je zoekt twee keer raak, dus 0,49. Controleer je stap: de juiste uitkomst is 0,49."
+   ],
+   "uh": "Bereken de kans dat de schutter beide keren raak schiet.",
+   "ctx": "Een schutter raakt bij elk schot met kans 0,7 en de schoten zijn onafhankelijk van elkaar. Een leerling tekent een boomdiagram van twee schoten en berekent kansen op twee keer raak, één keer raak en minstens één keer raak."
+  },
+  {
+   "v": "Bereken de kans op precies één keer raak.",
+   "o": [
+    "\"0,21 (maar één volgorde)\"",
+    "\"0,7 (de kans op raak)\"",
+    "\"0,3 (de kans op mis)\"",
+    "\"0,42\""
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Teken een rooster of boomdiagram. Vermenigvuldig de kansen langs een pad, tel de paden bij de gebeurtenis op en gebruik bij minstens een het complement. Controleer of alle kansen samen 1 zijn. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"0,21 (maar één volgorde)\"\"? Dan tel je maar één volgorde. Raak-mis en mis-raak tellen beide, dus 0,42. Het goede antwoord is 0,42.",
+    "Koos je \"\"0,7 (de kans op raak)\"\"? Dan neem je de kans op één schot. Er zijn twee schoten, dus 0,42. Door de stappen goed na te lopen kom je uit op 0,42.",
+    "Koos je \"\"0,3 (de kans op mis)\"\"? Dan neem je de kans op mis. Je zoekt precies één keer raak, dus 0,42. Controleer je stap: de juiste uitkomst is 0,42.",
+    "Klopt: 2 · 0,7 · 0,3 = 0,42. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Bereken de kans op precies één keer raak.",
+   "ctx": "Een schutter raakt bij elk schot met kans 0,7 en de schoten zijn onafhankelijk van elkaar. Een leerling tekent een boomdiagram van twee schoten en berekent kansen op twee keer raak, één keer raak en minstens één keer raak."
+  },
+  {
+   "v": "Bereken de kans op minstens één keer raak met het complement.",
+   "o": [
+    "\"0,91\"",
+    "\"0,49 (beide raak)\"",
+    "\"1,4 (0,7 + 0,7)\"",
+    "\"0,09 (beide mis)\""
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Teken een rooster of boomdiagram. Vermenigvuldig de kansen langs een pad, tel de paden bij de gebeurtenis op en gebruik bij minstens een het complement. Controleer of alle kansen samen 1 zijn. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: 1 − 0,3 · 0,3 = 0,91. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"0,49 (beide raak)\"\"? Dan neem je alleen twee keer raak. Minstens één is groter, dus 0,91. Het goede antwoord is 0,91.",
+    "Koos je \"\"1,4 (0,7 + 0,7)\"\"? Dan tel je de kansen op. Gebruik het complement, dus 0,91. Door de stappen goed na te lopen kom je uit op 0,91.",
+    "Koos je \"\"0,09 (beide mis)\"\"? Dan neem je het complement zelf. Trek het af van 1, dus 0,91. Controleer je stap: de juiste uitkomst is 0,91."
+   ],
+   "uh": "Bereken de kans op minstens één keer raak met het complement.",
+   "ctx": "Een schutter raakt bij elk schot met kans 0,7 en de schoten zijn onafhankelijk van elkaar. Een leerling tekent een boomdiagram van twee schoten en berekent kansen op twee keer raak, één keer raak en minstens één keer raak."
+  },
+  {
+   "v": "Bereken de kans dat het in het weekend niet regent.",
+   "o": [
+    "\"0,7 (alleen zaterdag)\"",
+    "\"0,12 (beide dagen regen)\"",
+    "\"0,42\"",
+    "\"0,58 (minstens één dag regen)\""
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 2,
+   "u": "Teken een rooster of boomdiagram. Vermenigvuldig de kansen langs een pad, tel de paden bij de gebeurtenis op en gebruik bij minstens een het complement. Controleer of alle kansen samen 1 zijn. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"0,7 (alleen zaterdag)\"\"? Dan neem je maar één dag. Vermenigvuldig met zondag, dus 0,42. Het goede antwoord is 0,42.",
+    "Koos je \"\"0,12 (beide dagen regen)\"\"? Dan neem je het pad regen-regen. Je zoekt geen regen, dus 0,42. Door de stappen goed na te lopen kom je uit op 0,42.",
+    "Klopt: 0,7 · 0,6 = 0,42. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"0,58 (minstens één dag regen)\"\"? Dan neem je het complement. Je zoekt geen regen, dus 0,42. Controleer je stap: de juiste uitkomst is 0,42."
+   ],
+   "uh": "Bereken de kans dat het in het weekend niet regent.",
+   "ctx": "De kans op regen is 0,3 op zaterdag en 0,4 op zondag. Een leerling neemt aan dat het weer van de twee dagen onafhankelijk is, tekent een boomdiagram en berekent de kans op regen op beide dagen en op minstens één dag."
+  },
+  {
+   "v": "Bereken de kans dat het minstens één dag regent.",
+   "o": [
+    "\"0,7 (0,3 + 0,4)\"",
+    "\"0,58\"",
+    "\"0,12 (beide dagen)\"",
+    "\"0,42 (geen regen)\""
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 2,
+   "u": "Teken een rooster of boomdiagram. Vermenigvuldig de kansen langs een pad, tel de paden bij de gebeurtenis op en gebruik bij minstens een het complement. Controleer of alle kansen samen 1 zijn. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"0,7 (0,3 + 0,4)\"\"? Dan tel je de kansen op. Dan tel je beide dagen regen dubbel, dus 0,58. Het goede antwoord is 0,58.",
+    "Klopt: 1 − 0,42 = 0,58. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"0,12 (beide dagen)\"\"? Dan neem je alleen het pad regen-regen. Minstens één dag is groter, dus 0,58. Door de stappen goed na te lopen kom je uit op 0,58.",
+    "Koos je \"\"0,42 (geen regen)\"\"? Dan neem je het complement. Trek het af van 1, dus 0,58. Controleer je stap: de juiste uitkomst is 0,58."
+   ],
+   "uh": "Bereken de kans dat het minstens één dag regent.",
+   "ctx": "De kans op regen is 0,3 op zaterdag en 0,4 op zondag. Een leerling neemt aan dat het weer van de twee dagen onafhankelijk is, tekent een boomdiagram en berekent de kans op regen op beide dagen en op minstens één dag."
+  },
+  {
+   "v": "Waarom mag je 0,3 · 0,4 gebruiken voor regen op beide dagen?",
+   "o": [
+    "\"omdat de kansen samen 1 zijn\"",
+    "\"omdat regen op zaterdag regen op zondag uitsluit\"",
+    "\"omdat 0,3 en 0,4 kleine getallen zijn\"",
+    "\"omdat het weer van de twee dagen als onafhankelijk wordt gezien\""
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "Teken een rooster of boomdiagram. Vermenigvuldig de kansen langs een pad, tel de paden bij de gebeurtenis op en gebruik bij minstens een het complement. Controleer of alle kansen samen 1 zijn. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"omdat de kansen samen 1 zijn\"\"? Dan verwar je de som van de kansen met onafhankelijkheid. De som 0,7 heeft er niets mee te maken, dus omdat het weer van de twee dagen als onafhankelijk wordt gezien.",
+    "Koos je \"\"omdat regen op zaterdag regen op zondag uitsluit\"\"? Dan verwar je uitsluiten met onafhankelijk. Dan zou de kans 0 zijn, dus omdat het weer van de twee dagen als onafhankelijk wordt gezien.",
+    "Koos je \"\"omdat 0,3 en 0,4 kleine getallen zijn\"\"? Dan neem je kleine kansen als reden. De echte reden is dat de dagen elkaar niet beïnvloeden, dus omdat het weer van de twee dagen als onafhankelijk wordt gezien.",
+    "Klopt: dan geldt de productregel. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Waarom mag je 0,3 · 0,4 gebruiken voor regen op beide dagen?",
+   "ctx": "De kans op regen is 0,3 op zaterdag en 0,4 op zondag. Een leerling neemt aan dat het weer van de twee dagen onafhankelijk is, tekent een boomdiagram en berekent de kans op regen op beide dagen en op minstens één dag."
+  },
+  {
+   "v": "Hoe groot is de kans dat beide getrokken ballen blauw zijn als er niet wordt teruggelegd?",
+   "o": [
+    "\"3/28\"",
+    "\"9/64 (met teruglegging)\"",
+    "\"3/8 (alleen de eerste trekking)\"",
+    "\"6/64 (3 · 2 : 64)\""
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Teken een rooster of boomdiagram. Vermenigvuldig de kansen langs een pad, tel de paden bij de gebeurtenis op en gebruik bij minstens een het complement. Controleer of alle kansen samen 1 zijn. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: 3/8 · 2/7 = 6/56 = 3/28. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"9/64 (met teruglegging)\"\"? Dan vergeet je dat de bal niet teruggaat. De tweede kans is 2/7, dus 3/28. Het goede antwoord is 3/28.",
+    "Koos je \"\"3/8 (alleen de eerste trekking)\"\"? Dan neem je alleen de eerste kans. Vermenigvuldig met de tweede, dus 3/28. Door de stappen goed na te lopen kom je uit op 3/28.",
+    "Koos je \"\"6/64 (3 · 2 : 64)\"\"? Dan gebruik je 8 voor de tweede noemer. Er zijn dan 7 ballen, dus 3/28. Controleer je stap: de juiste uitkomst is 3/28."
+   ],
+   "uh": "Hoe groot is de kans dat beide getrokken ballen blauw zijn als er niet wordt teruggelegd?",
+   "ctx": "Een vaas bevat 5 rode en 3 blauwe ballen. Er worden zonder teruglegging twee ballen getrokken. Een leerling tekent een boomdiagram en berekent de kans op twee rode, twee blauwe en twee ballen van verschillende kleur."
+  },
+  {
+   "v": "Welke drie kansen tellen op tot 1?",
+   "o": [
+    "\"RR 5/14, BB 3/28 en verschillend 15/56\"",
+    "\"RR 5/8, BB 3/8 en verschillend 15/28\"",
+    "\"RR 5/14, BB 3/28 en verschillend 15/28\"",
+    "\"RR 25/64, BB 9/64 en verschillend 15/64\""
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Teken een rooster of boomdiagram. Vermenigvuldig de kansen langs een pad, tel de paden bij de gebeurtenis op en gebruik bij minstens een het complement. Controleer of alle kansen samen 1 zijn. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"RR 5/14, BB 3/28 en verschillend 15/56\"\"? Dan tel je de kans van één volgorde. Beide volgordes tellen mee, dus RR 5/14, BB 3/28 en verschillend 15/28.",
+    "Koos je \"\"RR 5/8, BB 3/8 en verschillend 15/28\"\"? Dan gebruik je de eerste kans zonder verder te rekenen. Vermenigvuldig met de tweede, dus RR 5/14, BB 3/28 en verschillend 15/28.",
+    "Klopt: 10/28 + 3/28 + 15/28 = 1. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"RR 25/64, BB 9/64 en verschillend 15/64\"\"? Dan reken je met teruglegging en een verkeerde derde kans. Samen is het geen 1, dus RR 5/14, BB 3/28 en verschillend 15/28."
+   ],
+   "uh": "Welke drie kansen tellen op tot 1?",
+   "ctx": "Een vaas bevat 5 rode en 3 blauwe ballen. Er worden zonder teruglegging twee ballen getrokken. Een leerling tekent een boomdiagram en berekent de kans op twee rode, twee blauwe en twee ballen van verschillende kleur."
+  },
+  {
+   "v": "Bereken de kans dat beide dobbelstenen hetzelfde aantal ogen tonen.",
+   "o": [
+    "\"1/36 (maar één dubbele)\"",
+    "\"1/6\"",
+    "\"1/12\"",
+    "\"6/12\""
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 0,
+   "u": "Teken een rooster of boomdiagram. Vermenigvuldig de kansen langs een pad, tel de paden bij de gebeurtenis op en gebruik bij minstens een het complement. Controleer of alle kansen samen 1 zijn. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"1/36 (maar één dubbele)\"\"? Dan tel je maar één dubbele uitkomst. Er zijn er zes, dus 1/6. Het goede antwoord is 1/6.",
+    "Klopt: 6 van de 36 uitkomsten zijn dubbel. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"1/12\"\"? Dan deel je door twaalf. Het rooster heeft 36 uitkomsten, dus 1/6. Door de stappen goed na te lopen kom je uit op 1/6.",
+    "Koos je \"\"6/12\"\"? Dan deel je door twaalf. Deel door 36, dus 1/6. Controleer je stap: de juiste uitkomst is 1/6."
+   ],
+   "uh": "Bereken de kans dat beide dobbelstenen hetzelfde aantal ogen tonen.",
+   "ctx": "Een leerling gooit met twee zuivere dobbelstenen. Hij tekent een rooster met 36 uitkomsten en bepaalt de kans op een som van 7, de kans op twee gelijke aantallen ogen en de kans op minstens één zes."
+  },
+  {
+   "v": "Welke paden horen bij precies twee keer kop in een boomdiagram met drie worpen?",
+   "o": [
+    "\"alleen KKK\"",
+    "\"alleen KKM\"",
+    "\"KKM, MMK en MMM\"",
+    "\"KKM, KMK en MKK\""
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Teken een rooster of boomdiagram. Vermenigvuldig de kansen langs een pad, tel de paden bij de gebeurtenis op en gebruik bij minstens een het complement. Controleer of alle kansen samen 1 zijn. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"alleen KKK\"\"? Dan neem je drie keer kop. Je zoekt precies twee keer kop, dus KKM, KMK en MKK. Het goede antwoord is KKM, KMK en MKK.",
+    "Koos je \"\"alleen KKM\"\"? Dan neem je één pad. Er zijn drie volgordes, dus KKM, KMK en MKK. Door de stappen goed na te lopen kom je uit op KKM, KMK en MKK.",
+    "Koos je \"\"KKM, MMK en MMM\"\"? Dan neem je ook paden met te weinig kop. Je zoekt precies twee keer kop, dus KKM, KMK en MKK.",
+    "Klopt: de munt staat op drie plekken. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Welke paden horen bij precies twee keer kop in een boomdiagram met drie worpen?",
+   "ctx": "Een leerling gooit drie keer met een zuivere munt. Hij tekent een boomdiagram met acht paden en berekent de kans op drie keer kop, de kans op precies twee keer kop en de kans op minstens één keer munt."
+  },
+  {
+   "v": "Bereken de kans op twee keer raak als de kans per schot 0,8 is.",
+   "o": [
+    "\"0,64\"",
+    "\"0,16 (0,4 · 0,4)\"",
+    "\"1,6 (0,8 + 0,8)\"",
+    "\"0,8 (één schot)\""
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "Teken een rooster of boomdiagram. Vermenigvuldig de kansen langs een pad, tel de paden bij de gebeurtenis op en gebruik bij minstens een het complement. Controleer of alle kansen samen 1 zijn. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: 0,8 · 0,8 = 0,64. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"0,16 (0,4 · 0,4)\"\"? Dan neem je de kans op mis. Je zoekt twee keer raak, dus 0,64. Het goede antwoord is 0,64.",
+    "Koos je \"\"1,6 (0,8 + 0,8)\"\"? Dan tel je de kansen op. Vermenigvuldig langs het pad, dus 0,64. Door de stappen goed na te lopen kom je uit op 0,64.",
+    "Koos je \"\"0,8 (één schot)\"\"? Dan neem je de kans op één schot. Er zijn twee schoten, dus 0,64. Controleer je stap: de juiste uitkomst is 0,64."
+   ],
+   "uh": "Bereken de kans op twee keer raak als de kans per schot 0,8 is.",
+   "ctx": "Een schutter raakt bij elk schot met kans 0,7 en de schoten zijn onafhankelijk van elkaar. Een leerling tekent een boomdiagram van twee schoten en berekent kansen op twee keer raak, één keer raak en minstens één keer raak."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een tas bevat 4 rode en 6 groene knikkers. Er worden zonder teruglegging twee knikkers getrokken. Een leerling tekent een boomdiagram en berekent de kans op twee rode knikkers en de kans op twee knikkers van verschillende kleur.",
+   "v": "Bereken de kans op twee rode en op twee verschillende kleuren.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "P(twee rode) = 4/10 · 3/9 = 12/90 = 2/15 (1p). P(verschillend) = 2 · 4/10 · 6/9 (1p). Dat is 48/90 = 8/15 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een toets heeft 3 meerkeuzevragen met elk 4 antwoorden en één goed antwoord. Een leerling gokt bij alle vragen. Hij tekent een boomdiagram en berekent de kans op alle drie goed en op minstens één goed. Hij gebruikt het complement.",
+   "v": "Bereken de kans op alle drie goed en op minstens één goed.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Alle drie goed: (1/4)³ = 1/64 (1p). Geen enkele goed: (3/4)³ = 27/64 (1p). Minstens één goed: 1 − 27/64 = 37/64 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling gooit met twee zuivere dobbelstenen en tekent een rooster met 36 uitkomsten. Hij berekent de kans op een som van minstens 10 en de kans op een som die een priemgetal is. Hij schrijft de gunstige uitkomsten op.",
+   "v": "Bereken de kans op een som van minstens 10 en op een priemsom.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Minstens 10: (4,6), (5,5), (6,4), (5,6), (6,5), (6,6) is 6 van 36 = 1/6 (1p). Priemsom: 1 + 2 + 4 + 6 + 2 = 15 van 36 (1p). 15/36 = 5/12 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "De kans dat de bus op tijd is, is 0,8 en de kans dat de trein op tijd is, is 0,9. De twee gebeurtenissen zijn onafhankelijk. Een leerling berekent de kans dat beide op tijd zijn en de kans dat minstens één te laat is. Hij gebruikt het complement.",
+   "v": "Bereken de kans dat beide op tijd zijn en dat minstens één te laat is.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Beide op tijd: 0,8 · 0,9 = 0,72 (1p). Minstens één te laat is het complement (1p). 1 − 0,72 = 0,28 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "In een spel is de kans op winst 0,6 en de kans op verlies 0,4. Twee spelletjes zijn onafhankelijk. Een leerling tekent een boomdiagram en berekent de kans op precies één keer winst. Hij schrijft de paden op die bij de gebeurtenis horen.",
+   "v": "Bereken de kans op precies één keer winst bij twee spelletjes.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Paden winst-verlies en verlies-winst (1p). Elk pad 0,6 · 0,4 = 0,24 (1p). Samen 0,24 + 0,24 = 0,48 (1p)."
+  }
+ ]
+}
