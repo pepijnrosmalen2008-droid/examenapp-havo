@@ -140,7 +140,7 @@ function mascotSVG(mood, size) {
       <ellipse cx="49" cy="109" rx="9.5" ry="6.2" fill="${OR}"/><ellipse cx="49" cy="110.5" rx="5.8" ry="3.4" fill="${CR}" opacity=".92"/>
       <ellipse cx="71" cy="109" rx="9.5" ry="6.2" fill="${OR}"/><ellipse cx="71" cy="110.5" rx="5.8" ry="3.4" fill="${CR}" opacity=".92"/>
       <!-- linkerarm (per stemming) -->
-      ${leftArm}
+      <g class="m-armwrap">${leftArm}</g>
       <!-- lijf -->
       <path d="M60 64 C76 64 85 77 85 90 C85 104 74 110 60 110 C46 110 35 104 35 90 C35 77 44 64 60 64 Z" fill="${OR}"/>
       <path d="M60 66 C71 66 79 78 79 92 C79 103 71 107 60 107 C49 107 41 103 41 92 C41 78 49 66 60 66 Z" fill="${CR}"/>
@@ -188,7 +188,7 @@ function mascotSVG(mood, size) {
         </g>
       </g>
       <!-- rechterarm (per stemming) -->
-      ${rightArm}
+      <g class="m-armwrap">${rightArm}</g>
       ${s.spark ? `<g class="m-spark" fill="#facc15"><path d="M99 10 l2.3 5.6 5.6 2.3 -5.6 2.3 -2.3 5.6 -2.3 -5.6 -5.6 -2.3 5.6 -2.3z"/><circle cx="20" cy="24" r="2.4"/><circle cx="96" cy="38" r="1.8"/></g>` : ''}
       ${prop}
       ${_vonkSkinSVG(_vsk)}

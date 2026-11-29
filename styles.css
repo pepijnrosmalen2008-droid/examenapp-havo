@@ -12873,3 +12873,7 @@ body:has(#sc-voortgang.on) #vonk-corner{display:none}
 #sc-doel .nav .dl-menu-k{width:38px;height:38px;margin-right:8px}
 #sc-doel .nav .dl-menu-k+.theme-btn{margin-left:0!important}
 #sc-doel .dl-pagina{padding-top:16px}
+
+/* ═══════ VONK-SCÈNES (vonk-acts.js) ═══════ */
+.m-act .m-fig,.m-act .m-head,.m-act .m-ear-l,.m-act .m-ear-r,.m-act .m-tail,.m-act .m-shadow,.m-act .m-eyes,.m-act .m-pupils,.m-act .m-cap,.m-act .m-tassel,.m-act .m-act-arm-l,.m-act .m-act-arm-r,.m-act .m-act-fa-l,.m-act .m-act-fa-r{animation:none!important;transition:none!important}
+.m-act{overflow:visible}
