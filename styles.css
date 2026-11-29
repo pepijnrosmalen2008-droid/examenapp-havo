@@ -12870,3 +12870,6 @@ body:has(#sc-voortgang.on) #vonk-corner{display:none}
 .dl-vakken .ms-art{width:34px;height:34px;flex-shrink:0}
 .dl-vakken .ms-tt b{font-size:14px;line-height:1.2}
 @media(max-width:380px){.dl-vakken .ms-tt b{font-size:13.5px}}
+#sc-doel .nav .dl-menu-k{width:38px;height:38px;margin-right:8px}
+#sc-doel .nav .dl-menu-k+.theme-btn{margin-left:0!important}
+#sc-doel .dl-pagina{padding-top:16px}

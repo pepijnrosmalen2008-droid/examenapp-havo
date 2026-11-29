@@ -433,12 +433,21 @@ function _scherm(){
   var home=document.getElementById('sc-home');s=document.createElement('div');s.id='sc-doel';s.className='sc';
   (home&&home.parentNode?home.parentNode:document.body).appendChild(s);return s;
 }
+// Dezelfde topbalk als de andere schermen (logo, Terug, nachtmodus); de notch regelt styles.css
+// al voor .nav in de geïnstalleerde app. Extra knop (⋯) komt vóór de nachtmodusknop.
+function _topbalk(extra){
+  var bron=document.querySelector('#sc-schedule > nav.nav');
+  var html=bron?bron.outerHTML:'<nav class="nav"><div class="nav-inner"><button class="bk" onclick="terug()">Terug</button></div></nav>';
+  html=html.replace(/onclick="terug\(\)"/,'onclick="terug(()=>show(\'sc-home\'))"');
+  if(extra)html=html.replace(/<button class="theme-btn"/,extra+'<button class="theme-btn"');
+  return html;
+}
 window.openDoelen=function(){
   var lijst=doelActief();
   if(lijst.length===1){openDoel(lijst[0].id);return;}
   var s=_scherm();
   var oud=0;try{var m=(typeof msLaad==='function')?msLaad():null;oud=m&&m.t?m.t.length:0;}catch(e){}
-  var h='<div class="dl-pagina"><div class="dl-top"><button class="bk" onclick="terug(()=>show(\'sc-home\'))">Terug</button></div>'
+  var h=_topbalk('')+'<div class="dl-pagina">'
    +'<div class="pk ms-g-leer"><div class="pk-art">'+_art('toetsen')+'</div><div><h2>Mijn toetsen</h2><p>Plan een toets of je examen. Slagio maakt er een weg van, dag voor dag.</p></div></div>'
    +(lijst.length?'<div class="dl-overzicht">'+lijst.map(function(d){var st=doelStand(d),vak=_vak(d.vakId);
       return '<button class="dl-ov-kaart" onclick="openDoel(\''+d.id+'\')">'+_kal(d.datum)+'<span class="dl-ov-tx"><small>'+_esc((d.soort==='examen'?'Examen ':'Toets ')+(vak?vak.naam.toLowerCase():''))+'</small><b>'+_esc(d.titel)+'</b><span>'+(st.dagen>0?'nog '+st.dagen+' '+(st.dagen===1?'dag':'dagen'):st.dagen===0?'vandaag':'voorbij')+' · '+st.goed+'/'+st.n+' beheerst</span></span></button>';}).join('')+'</div>'
@@ -470,8 +479,7 @@ window.openDoel=function(id){
   var kop=_esc(naam+' · '+_datumKort(d.datum));
   var niv=(typeof APP_LEVEL!=='undefined'&&APP_LEVEL)||'havo';
   var vonk=(typeof mascotSVG==='function')?mascotSVG(dagen<0?'trots':st.onbekend?'kijk':'blij',46):'';
-  var h='<div class="dl-pagina"><div class="dl-top"><button class="bk" onclick="terug(()=>show(\'sc-home\'))">Terug</button>'
-    +'<button class="dl-menu-k" onclick="_dlActies(\''+d.id+'\')" aria-label="Meer"><svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="19" cy="12" r="1.8"/></svg></button></div>';
+  var h=_topbalk('<button class="dl-menu-k" onclick="_dlActies(\''+d.id+'\')" aria-label="Meer" style="margin-left:auto"><svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="19" cy="12" r="1.8"/></svg></button>')+'<div class="dl-pagina">';
   // aftelklok, maar voor jouw toets
   var cd=function(v,l){return '<div class="cd-box"><div class="cd-val">'+v+'</div><div class="cd-unit">'+l+'</div></div>';};
   h+='<div class="hm-countdown dl-cd cd-'+niv+'"><div class="cd-left" data-kop="'+kop+'"><div class="cd-label">'+_esc(d.titel)+'</div><div class="cd-title">'+_esc(d.titel)+'</div><div class="cd-sub">'+_esc(d.sub||'')+' · doel '+_cijferTxt(d.cijfer)+'</div></div>'
