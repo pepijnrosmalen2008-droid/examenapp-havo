@@ -1,0 +1,682 @@
+{
+ "id": "E3",
+ "lo": "wa.E.3",
+ "gs": 2,
+ "naam": "Centrum- en spreidingsmaten berekenen en interpreteren",
+ "beschrijving": "Je berekent het gemiddelde, de mediaan en de modus, bepaalt de spreiding met spreidingsbreedte, kwartielen en σ, leest een boxplot en kiest een passende maat bij uitschieters.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Gemiddelde, mediaan en modus",
+  "Spreidingsbreedte en kwartielen",
+  "Standaardafwijking interpreteren",
+  "De boxplot lezen",
+  "Maat kiezen en uitschieters"
+ ],
+ "sam": "Het gemiddelde, de mediaan en de modus zijn centrummaten. Het gemiddelde gebruikt alle waarden en wordt door uitschieters beïnvloed, de mediaan niet. De spreidingsbreedte is grootste min kleinste waarde, de interkwartielafstand is Q3 min Q1 en de standaardafwijking meet de gemiddelde afstand tot het gemiddelde. Een boxplot toont minimum, Q1, mediaan, Q3 en maximum. Sorteer de gegevens eerst, controleer op uitschieters en kies de maat die bij de vraag past.",
+ "begrippen": [
+  {
+   "t": "Centrummaat",
+   "d": "Een getal voor het midden van de gegevens: gemiddelde, mediaan of modus."
+  },
+  {
+   "t": "Gemiddelde",
+   "d": "De som van alle waarden gedeeld door het aantal waarden."
+  },
+  {
+   "t": "Mediaan",
+   "d": "De middelste waarde van de gesorteerde gegevens."
+  },
+  {
+   "t": "Modus",
+   "d": "De waarde die het vaakst voorkomt."
+  },
+  {
+   "t": "Spreidingsmaat",
+   "d": "Een getal voor hoe ver de gegevens uit elkaar liggen."
+  },
+  {
+   "t": "Spreidingsbreedte",
+   "d": "De grootste waarde min de kleinste waarde."
+  },
+  {
+   "t": "Kwartielen",
+   "d": "Q1 en Q3: de medianen van de onderste en bovenste helft van de gegevens."
+  },
+  {
+   "t": "Interkwartielafstand",
+   "d": "Q3 min Q1: de spreiding van de middelste helft."
+  },
+  {
+   "t": "Standaardafwijking",
+   "d": "Een maat voor de gemiddelde afstand tot het gemiddelde; groter betekent meer spreiding."
+  },
+  {
+   "t": "Boxplot",
+   "d": "Een diagram met minimum, Q1, mediaan, Q3 en maximum."
+  },
+  {
+   "t": "Uitschieter",
+   "d": "Een waarde die ver van de rest ligt en het gemiddelde sterk beïnvloedt."
+  },
+  {
+   "t": "Scheve verdeling",
+   "d": "Een verdeling waarbij de ene kant verder is uitgerekt dan de andere."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Hoe bereken je het gemiddelde van een rij getallen?",
+   "o": [
+    "\"neem de middelste waarde van de gesorteerde rij\"",
+    "\"tel alle waarden op en deel door het aantal\"",
+    "\"neem de waarde die het vaakst voorkomt in de rij\"",
+    "\"trek de kleinste waarde af van de grootste waarde\""
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Zet de gegevens eerst op volgorde. Bereken dan het centrum met gemiddelde, mediaan of modus en de spreiding met spreidingsbreedte, interkwartielafstand of standaardafwijking. Kies de maat die bij de gegevens en eventuele uitschieters past. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"neem de middelste waarde van de gesorteerde rij\"\"? Dan reken je de mediaan uit. Het gemiddelde gebruikt alle waarden, dus tel alle waarden op en deel door het aantal.",
+    "Klopt: som gedeeld door aantal. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"neem de waarde die het vaakst voorkomt in de rij\"\"? Dan bepaal je de modus. Het gemiddelde is een rekenkundige uitkomst, dus tel alle waarden op en deel door het aantal.",
+    "Koos je \"\"trek de kleinste waarde af van de grootste waarde\"\"? Dan bereken je de spreidingsbreedte. Dat is een spreidingsmaat, dus tel alle waarden op en deel door het aantal."
+   ],
+   "uh": "Hoe bereken je het gemiddelde van een rij getallen?"
+  },
+  {
+   "v": "Welke centrummaat is de waarde die het vaakst voorkomt?",
+   "o": [
+    "\"de mediaan\"",
+    "\"het gemiddelde\"",
+    "\"de spreidingsbreedte\"",
+    "\"de modus\""
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Zet de gegevens eerst op volgorde. Bereken dan het centrum met gemiddelde, mediaan of modus en de spreiding met spreidingsbreedte, interkwartielafstand of standaardafwijking. Kies de maat die bij de gegevens en eventuele uitschieters past. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"de mediaan\"\"? Dan neem je de middelste waarde. De modus is de meest voorkomende, dus de modus. Het goede antwoord is de modus.",
+    "Koos je \"\"het gemiddelde\"\"? Dan neem je de som gedeeld door het aantal. De modus is de meest voorkomende, dus de modus. Door de stappen goed na te lopen kom je uit op de modus.",
+    "Koos je \"\"de spreidingsbreedte\"\"? Dan neem je een spreidingsmaat. Het gaat om een centrummaat, dus de modus. Controleer je stap: de juiste uitkomst is de modus.",
+    "Klopt: de modus is de meest voorkomende waarde. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Welke centrummaat is de waarde die het vaakst voorkomt?"
+  },
+  {
+   "v": "Hoe bereken je de spreidingsbreedte?",
+   "o": [
+    "\"grootste waarde min kleinste waarde\"",
+    "\"grootste plus kleinste waarde, gedeeld door 2\"",
+    "\"het derde kwartiel min het eerste kwartiel\"",
+    "\"het gemiddelde min de mediaan\""
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Zet de gegevens eerst op volgorde. Bereken dan het centrum met gemiddelde, mediaan of modus en de spreiding met spreidingsbreedte, interkwartielafstand of standaardafwijking. Kies de maat die bij de gegevens en eventuele uitschieters past. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: zo meet je het hele bereik. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"grootste plus kleinste waarde, gedeeld door 2\"\"? Dan reken je het midden van de uiterste waarden uit. Trek ze van elkaar af, dus grootste waarde min kleinste waarde.",
+    "Koos je \"\"het derde kwartiel min het eerste kwartiel\"\"? Dan bereken je de interkwartielafstand. Dat is een andere maat, dus grootste waarde min kleinste waarde.",
+    "Koos je \"\"het gemiddelde min de mediaan\"\"? Dan reken je het verschil tussen twee centrummaten. Dat is geen spreiding, dus grootste waarde min kleinste waarde."
+   ],
+   "uh": "Hoe bereken je de spreidingsbreedte?"
+  },
+  {
+   "v": "Welke maat is Q3 − Q1?",
+   "o": [
+    "\"de spreidingsbreedte\"",
+    "\"de standaardafwijking\"",
+    "\"de interkwartielafstand\"",
+    "\"de mediaan\""
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 1,
+   "u": "Zet de gegevens eerst op volgorde. Bereken dan het centrum met gemiddelde, mediaan of modus en de spreiding met spreidingsbreedte, interkwartielafstand of standaardafwijking. Kies de maat die bij de gegevens en eventuele uitschieters past. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"de spreidingsbreedte\"\"? Dan neem je de uiterste waarden. Q3 − Q1 gaat over de middelste helft, dus de interkwartielafstand.",
+    "Koos je \"\"de standaardafwijking\"\"? Dan verwar je het met een andere spreidingsmaat. Q3 − Q1 is de interkwartielafstand, dus de interkwartielafstand.",
+    "Klopt: het verschil van het derde en eerste kwartiel. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"de mediaan\"\"? Dan neem je de middelste waarde. Q3 − Q1 is een verschil, dus de interkwartielafstand. Controleer je stap: de juiste uitkomst is de interkwartielafstand."
+   ],
+   "uh": "Welke maat is Q3 − Q1?"
+  },
+  {
+   "v": "Wat zegt een grotere standaardafwijking over een dataset?",
+   "o": [
+    "\"het gemiddelde is groter\"",
+    "\"de waarden liggen gemiddeld verder van het gemiddelde\"",
+    "\"er zijn meer waarnemingen\"",
+    "\"de mediaan is groter\""
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 2,
+   "u": "Zet de gegevens eerst op volgorde. Bereken dan het centrum met gemiddelde, mediaan of modus en de spreiding met spreidingsbreedte, interkwartielafstand of standaardafwijking. Kies de maat die bij de gegevens en eventuele uitschieters past. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"het gemiddelde is groter\"\"? Dan verwar je spreiding met centrum. Het gemiddelde meet het midden, dus de waarden liggen gemiddeld verder van het gemiddelde.",
+    "Klopt: de spreiding is groter. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"er zijn meer waarnemingen\"\"? Dan ga je ervan uit dat meer waarnemingen vanzelf meer spreiding geven. Dat hangt niet samen, dus de waarden liggen gemiddeld verder van het gemiddelde.",
+    "Koos je \"\"de mediaan is groter\"\"? Dan denk je dat het midden meeschuift. De standaardafwijking zegt iets over afstanden, niet over de plaats, dus de waarden liggen gemiddeld verder van het gemiddelde."
+   ],
+   "uh": "Wat zegt een grotere standaardafwijking over een dataset?"
+  },
+  {
+   "v": "Welk getal laat de streep in de box van een boxplot zien?",
+   "o": [
+    "\"het gemiddelde\"",
+    "\"de modus\"",
+    "\"het derde kwartiel\"",
+    "\"de mediaan\""
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 3,
+   "u": "Zet de gegevens eerst op volgorde. Bereken dan het centrum met gemiddelde, mediaan of modus en de spreiding met spreidingsbreedte, interkwartielafstand of standaardafwijking. Kies de maat die bij de gegevens en eventuele uitschieters past. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"het gemiddelde\"\"? Dan denk je dat het gemiddelde in de box staat. Dat is de mediaan, dus de mediaan. Het goede antwoord is de mediaan.",
+    "Koos je \"\"de modus\"\"? Dan neem je de vaakst voorkomende waarde. In de box staat de mediaan, dus de mediaan. Door de stappen goed na te lopen kom je uit op de mediaan.",
+    "Koos je \"\"het derde kwartiel\"\"? Dan neem je het rechteruiteinde van de box. De streep is de mediaan, dus de mediaan. Controleer je stap: de juiste uitkomst is de mediaan.",
+    "Klopt: de streep in de box is de mediaan. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Welk getal laat de streep in de box van een boxplot zien?"
+  },
+  {
+   "v": "Welke centrummaat verandert het sterkst door een uitschieter?",
+   "o": [
+    "\"het gemiddelde\"",
+    "\"de mediaan\"",
+    "\"de modus\"",
+    "\"het aantal waarnemingen\""
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 4,
+   "u": "Zet de gegevens eerst op volgorde. Bereken dan het centrum met gemiddelde, mediaan of modus en de spreiding met spreidingsbreedte, interkwartielafstand of standaardafwijking. Kies de maat die bij de gegevens en eventuele uitschieters past. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: een extreme waarde trekt het gemiddelde mee. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"de mediaan\"\"? Dan denk je dat de middelste waarde meebeweegt. De mediaan is robuust, dus het gemiddelde. Het goede antwoord is het gemiddelde.",
+    "Koos je \"\"de modus\"\"? Dan denk je dat de modus meebeweegt. De modus is robuust, dus het gemiddelde. Door de stappen goed na te lopen kom je uit op het gemiddelde.",
+    "Koos je \"\"het aantal waarnemingen\"\"? Dan neem je een aantal in plaats van een maat. Je zoekt een centrummaat, dus het gemiddelde."
+   ],
+   "uh": "Welke centrummaat verandert het sterkst door een uitschieter?"
+  },
+  {
+   "v": "Bereken het gemiddelde.",
+   "o": [
+    "\"7,5 (de mediaan)\"",
+    "\"62 (de som)\"",
+    "\"7,75\"",
+    "\"6,9 (62 : 9)\""
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Zet de gegevens eerst op volgorde. Bereken dan het centrum met gemiddelde, mediaan of modus en de spreiding met spreidingsbreedte, interkwartielafstand of standaardafwijking. Kies de maat die bij de gegevens en eventuele uitschieters past. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"7,5 (de mediaan)\"\"? Dan neem je de mediaan. Tel alle waarden op en deel door 8, dus 7,75. Het goede antwoord is 7,75.",
+    "Koos je \"\"62 (de som)\"\"? Dan vergeet je te delen door 8. Het gemiddelde is de som gedeeld door het aantal, dus 7,75. Door de stappen goed na te lopen kom je uit op 7,75.",
+    "Klopt: 62 : 8 = 7,75. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"6,9 (62 : 9)\"\"? Dan deel je door 9 in plaats van 8. Er zijn 8 waarden, dus 7,75. Controleer je stap: de juiste uitkomst is 7,75."
+   ],
+   "uh": "Bereken het gemiddelde.",
+   "ctx": "Een leerling noteert het aantal uren sport per week van 8 leerlingen: 4, 6, 6, 7, 8, 9, 10 en 12. Hij berekent het gemiddelde, de mediaan en de modus en bepaalt de spreiding met de spreidingsbreedte en de kwartielen."
+  },
+  {
+   "v": "Bepaal de mediaan.",
+   "o": [
+    "\"8 (de vijfde waarde)\"",
+    "\"7,5\"",
+    "\"7 (de vierde waarde)\"",
+    "\"6 (de modus)\""
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Zet de gegevens eerst op volgorde. Bereken dan het centrum met gemiddelde, mediaan of modus en de spreiding met spreidingsbreedte, interkwartielafstand of standaardafwijking. Kies de maat die bij de gegevens en eventuele uitschieters past. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"8 (de vijfde waarde)\"\"? Dan neem je maar één middelste waarde. Bij 8 waarden zijn er twee, dus 7,5. Het goede antwoord is 7,5.",
+    "Klopt: het gemiddelde van de vierde en vijfde waarde, 7 en 8.",
+    "Koos je \"\"7 (de vierde waarde)\"\"? Dan neem je maar één middelste waarde. Neem het gemiddelde van twee, dus 7,5. Door de stappen goed na te lopen kom je uit op 7,5.",
+    "Koos je \"\"6 (de modus)\"\"? Dan neem je de modus. De mediaan is de middelste waarde, dus 7,5. Controleer je stap: de juiste uitkomst is 7,5."
+   ],
+   "uh": "Bepaal de mediaan.",
+   "ctx": "Een leerling noteert het aantal uren sport per week van 8 leerlingen: 4, 6, 6, 7, 8, 9, 10 en 12. Hij berekent het gemiddelde, de mediaan en de modus en bepaalt de spreiding met de spreidingsbreedte en de kwartielen."
+  },
+  {
+   "v": "Bepaal de spreidingsbreedte.",
+   "o": [
+    "\"12 (de grootste waarde)\"",
+    "\"4 (de kleinste waarde)\"",
+    "\"16 (12 + 4)\"",
+    "\"8\""
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Zet de gegevens eerst op volgorde. Bereken dan het centrum met gemiddelde, mediaan of modus en de spreiding met spreidingsbreedte, interkwartielafstand of standaardafwijking. Kies de maat die bij de gegevens en eventuele uitschieters past. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"12 (de grootste waarde)\"\"? Dan neem je alleen het maximum. Trek het minimum af, dus 8. Het goede antwoord is 8.",
+    "Koos je \"\"4 (de kleinste waarde)\"\"? Dan neem je alleen het minimum. Trek dat af van het maximum, dus 8. Door de stappen goed na te lopen kom je uit op 8.",
+    "Koos je \"\"16 (12 + 4)\"\"? Dan tel je op in plaats van af te trekken. De breedte is het verschil, dus 8. Controleer je stap: de juiste uitkomst is 8.",
+    "Klopt: 12 − 4 = 8. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Bepaal de spreidingsbreedte.",
+   "ctx": "Een leerling noteert het aantal uren sport per week van 8 leerlingen: 4, 6, 6, 7, 8, 9, 10 en 12. Hij berekent het gemiddelde, de mediaan en de modus en bepaalt de spreiding met de spreidingsbreedte en de kwartielen."
+  },
+  {
+   "v": "Wat zijn Q1, Q3 en de interkwartielafstand van deze gegevens?",
+   "o": [
+    "\"Q1 = 6, Q3 = 9,5 en interkwartielafstand 3,5\"",
+    "\"Q1 = 4, Q3 = 12 en interkwartielafstand 8\"",
+    "\"Q1 = 6, Q3 = 9,5 en interkwartielafstand 15,5\"",
+    "\"Q1 = 6,5, Q3 = 9 en interkwartielafstand 2,5\""
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 1,
+   "u": "Zet de gegevens eerst op volgorde. Bereken dan het centrum met gemiddelde, mediaan of modus en de spreiding met spreidingsbreedte, interkwartielafstand of standaardafwijking. Kies de maat die bij de gegevens en eventuele uitschieters past. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: de mediaan van de onderste vier is 6 en van de bovenste vier 9,5.",
+    "Koos je \"\"Q1 = 4, Q3 = 12 en interkwartielafstand 8\"\"? Dan neem je de uiterste waarden. Kwartielen zijn de medianen van de helften, dus Q1 = 6, Q3 = 9,5 en interkwartielafstand 3,5.",
+    "Koos je \"\"Q1 = 6, Q3 = 9,5 en interkwartielafstand 15,5\"\"? Dan tel je Q1 en Q3 op. De interkwartielafstand is Q3 min Q1, dus Q1 = 6, Q3 = 9,5 en interkwartielafstand 3,5.",
+    "Koos je \"\"Q1 = 6,5, Q3 = 9 en interkwartielafstand 2,5\"\"? Dan neem je de verkeerde waarden. Bepaal de mediaan van elke helft, dus Q1 = 6, Q3 = 9,5 en interkwartielafstand 3,5."
+   ],
+   "uh": "Wat zijn Q1, Q3 en de interkwartielafstand van deze gegevens?",
+   "ctx": "Een leerling noteert het aantal uren sport per week van 8 leerlingen: 4, 6, 6, 7, 8, 9, 10 en 12. Hij berekent het gemiddelde, de mediaan en de modus en bepaalt de spreiding met de spreidingsbreedte en de kwartielen."
+  },
+  {
+   "v": "Welke centrummaat past het best bij deze gegevens?",
+   "o": [
+    "\"het gemiddelde, want alle waarden tellen mee\"",
+    "\"de modus, want 5 komt drie keer voor en dat is altijd het best\"",
+    "\"de mediaan, want 30 is een uitschieter\"",
+    "\"de spreidingsbreedte, want die meet de uitersten\""
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Zet de gegevens eerst op volgorde. Bereken dan het centrum met gemiddelde, mediaan of modus en de spreiding met spreidingsbreedte, interkwartielafstand of standaardafwijking. Kies de maat die bij de gegevens en eventuele uitschieters past. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"het gemiddelde, want alle waarden tellen mee\"\"? Dan let je niet op de uitschieter. Die trekt het gemiddelde omhoog, dus de mediaan, want 30 is een uitschieter.",
+    "Koos je \"\"de modus, want 5 komt drie keer voor en dat is altijd het best\"\"? Dan kies je de modus omdat hij vaak voorkomt. De mediaan past beter bij een uitschieter, dus de mediaan, want 30 is een uitschieter.",
+    "Klopt: de mediaan 5 wordt niet door de 30 beïnvloed. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"de spreidingsbreedte, want die meet de uitersten\"\"? Dan neem je een spreidingsmaat. Er wordt een centrummaat gevraagd, dus de mediaan, want 30 is een uitschieter."
+   ],
+   "uh": "Welke centrummaat past het best bij deze gegevens?",
+   "ctx": "Het aantal keren dat 9 leerlingen vorige maand te laat kwamen is 2, 3, 3, 4, 5, 5, 5, 6 en 30. Een leerling berekent het gemiddelde en de mediaan en beoordeelt welke maat het beste past bij deze gegevens."
+  },
+  {
+   "v": "Wat valt op als je het gemiddelde en de mediaan vergelijkt?",
+   "o": [
+    "\"de mediaan is groter dan het gemiddelde\"",
+    "\"het gemiddelde 7 is groter dan de mediaan 5 door de uitschieter 30\"",
+    "\"beide zijn gelijk aan 5\"",
+    "\"beide zijn gelijk aan 7\""
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 4,
+   "u": "Zet de gegevens eerst op volgorde. Bereken dan het centrum met gemiddelde, mediaan of modus en de spreiding met spreidingsbreedte, interkwartielafstand of standaardafwijking. Kies de maat die bij de gegevens en eventuele uitschieters past. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"de mediaan is groter dan het gemiddelde\"\"? Dan draai je de volgorde om. Het gemiddelde is 7 en de mediaan is 5, dus het gemiddelde 7 is groter dan de mediaan 5 door de uitschieter 30.",
+    "Klopt: 63 : 9 = 7 en de mediaan is 5. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"beide zijn gelijk aan 5\"\"? Dan reken je het gemiddelde zonder de som mee te nemen. Optellen geeft 63 en delen door 9 geeft 7, dus het gemiddelde 7 is groter dan de mediaan 5 door de uitschieter 30.",
+    "Koos je \"\"beide zijn gelijk aan 7\"\"? Dan neem je de verkeerde maat. De mediaan is de middelste waarde van de gesorteerde rij, dus het gemiddelde 7 is groter dan de mediaan 5 door de uitschieter 30."
+   ],
+   "uh": "Wat valt op als je het gemiddelde en de mediaan vergelijkt?",
+   "ctx": "Het aantal keren dat 9 leerlingen vorige maand te laat kwamen is 2, 3, 3, 4, 5, 5, 5, 6 en 30. Een leerling berekent het gemiddelde en de mediaan en beoordeelt welke maat het beste past bij deze gegevens."
+  },
+  {
+   "v": "Welke klas heeft cijfers die dichter bij het gemiddelde liggen?",
+   "o": [
+    "\"klas Y, want de standaardafwijking is groter\"",
+    "\"geen van beide, want de gemiddelden zijn gelijk\"",
+    "\"klas Y, want het gemiddelde is hoger\"",
+    "\"klas X, want de standaardafwijking is kleiner\""
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 2,
+   "u": "Zet de gegevens eerst op volgorde. Bereken dan het centrum met gemiddelde, mediaan of modus en de spreiding met spreidingsbreedte, interkwartielafstand of standaardafwijking. Kies de maat die bij de gegevens en eventuele uitschieters past. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"klas Y, want de standaardafwijking is groter\"\"? Dan draai je het om. Een kleinere standaardafwijking betekent dichter bij het gemiddelde, dus klas X, want de standaardafwijking is kleiner.",
+    "Koos je \"\"geen van beide, want de gemiddelden zijn gelijk\"\"? Dan kijk je alleen naar het gemiddelde. De spreiding verschilt, dus klas X, want de standaardafwijking is kleiner.",
+    "Koos je \"\"klas Y, want het gemiddelde is hoger\"\"? Dan verzin je een hoger gemiddelde. Beide zijn 6,5, dus klas X, want de standaardafwijking is kleiner.",
+    "Klopt: 0,5 is kleiner dan 1,8. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Welke klas heeft cijfers die dichter bij het gemiddelde liggen?",
+   "ctx": "De cijfers van twee klassen hebben allebei gemiddelde 6,5. Klas X heeft standaardafwijking 0,5 en klas Y heeft standaardafwijking 1,8. Een leerling vergelijkt de spreiding van de twee klassen en interpreteert de standaardafwijking."
+  },
+  {
+   "v": "Wat zegt het gelijke gemiddelde van 6,5 over de twee klassen?",
+   "o": [
+    "\"het centrum is gelijk, maar de spreiding verschilt\"",
+    "\"de klassen presteren precies hetzelfde\"",
+    "\"de cijfers zijn in beide klassen gelijk verdeeld\"",
+    "\"klas Y heeft de laagste cijfers\""
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Zet de gegevens eerst op volgorde. Bereken dan het centrum met gemiddelde, mediaan of modus en de spreiding met spreidingsbreedte, interkwartielafstand of standaardafwijking. Kies de maat die bij de gegevens en eventuele uitschieters past. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: de standaardafwijkingen zijn verschillend. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"de klassen presteren precies hetzelfde\"\"? Dan denk je dat een gelijk gemiddelde alles zegt. De spreiding verschilt, dus het centrum is gelijk, maar de spreiding verschilt.",
+    "Koos je \"\"de cijfers zijn in beide klassen gelijk verdeeld\"\"? Dan denk je aan dezelfde verdeling. De standaardafwijking verschilt, dus het centrum is gelijk, maar de spreiding verschilt.",
+    "Koos je \"\"klas Y heeft de laagste cijfers\"\"? Dan koppel je de spreiding aan lage cijfers. Het gemiddelde is gelijk, dus het centrum is gelijk, maar de spreiding verschilt."
+   ],
+   "uh": "Wat zegt het gelijke gemiddelde van 6,5 over de twee klassen?",
+   "ctx": "De cijfers van twee klassen hebben allebei gemiddelde 6,5. Klas X heeft standaardafwijking 0,5 en klas Y heeft standaardafwijking 1,8. Een leerling vergelijkt de spreiding van de twee klassen en interpreteert de standaardafwijking."
+  },
+  {
+   "v": "Bepaal de spreidingsbreedte uit de boxplot.",
+   "o": [
+    "\"30 (Q3)\"",
+    "\"18 (de interkwartielafstand)\"",
+    "\"50\"",
+    "\"55 (het maximum)\""
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 3,
+   "u": "Zet de gegevens eerst op volgorde. Bereken dan het centrum met gemiddelde, mediaan of modus en de spreiding met spreidingsbreedte, interkwartielafstand of standaardafwijking. Kies de maat die bij de gegevens en eventuele uitschieters past. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"30 (Q3)\"\"? Dan neem je het derde kwartiel. Trek het minimum af van het maximum, dus 50. Het goede antwoord is 50.",
+    "Koos je \"\"18 (de interkwartielafstand)\"\"? Dan neem je Q3 − Q1. De spreidingsbreedte gebruikt de uitersten, dus 50. Door de stappen goed na te lopen kom je uit op 50.",
+    "Klopt: 55 − 5 = 50. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"55 (het maximum)\"\"? Dan neem je alleen het maximum. Trek het minimum af, dus 50. Controleer je stap: de juiste uitkomst is 50."
+   ],
+   "uh": "Bepaal de spreidingsbreedte uit de boxplot.",
+   "ctx": "Een boxplot van de reistijden in minuten van forenzen toont minimum 5, eerste kwartiel 12, mediaan 20, derde kwartiel 30 en maximum 55. Een leerling leest uit de boxplot de spreiding en de verdeling af."
+  },
+  {
+   "v": "Bepaal de interkwartielafstand uit de boxplot.",
+   "o": [
+    "\"50 (de spreidingsbreedte)\"",
+    "\"18\"",
+    "\"20 (de mediaan)\"",
+    "\"10 (Q3 min mediaan)\""
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Zet de gegevens eerst op volgorde. Bereken dan het centrum met gemiddelde, mediaan of modus en de spreiding met spreidingsbreedte, interkwartielafstand of standaardafwijking. Kies de maat die bij de gegevens en eventuele uitschieters past. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"50 (de spreidingsbreedte)\"\"? Dan neem je het maximum min het minimum. Gebruik Q3 min Q1, dus 18. Het goede antwoord is 18.",
+    "Klopt: 30 − 12 = 18. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"20 (de mediaan)\"\"? Dan neem je de mediaan. Trek Q1 af van Q3, dus 18. Door de stappen goed na te lopen kom je uit op 18.",
+    "Koos je \"\"10 (Q3 min mediaan)\"\"? Dan neem je de verkeerde kwartielen. Trek Q1 af van Q3, dus 18. Controleer je stap: de juiste uitkomst is 18."
+   ],
+   "uh": "Bepaal de interkwartielafstand uit de boxplot.",
+   "ctx": "Een boxplot van de reistijden in minuten van forenzen toont minimum 5, eerste kwartiel 12, mediaan 20, derde kwartiel 30 en maximum 55. Een leerling leest uit de boxplot de spreiding en de verdeling af."
+  },
+  {
+   "v": "Hoeveel procent van de reistijden ligt tussen Q1 en Q3?",
+   "o": [
+    "\"25%\"",
+    "\"75%\"",
+    "\"100%\"",
+    "\"50%\""
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "Zet de gegevens eerst op volgorde. Bereken dan het centrum met gemiddelde, mediaan of modus en de spreiding met spreidingsbreedte, interkwartielafstand of standaardafwijking. Kies de maat die bij de gegevens en eventuele uitschieters past. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"25%\"\"? Dan neem je één kwart. De box bevat twee kwarten, dus 50%. Het goede antwoord is 50%.",
+    "Koos je \"\"75%\"\"? Dan neem je drie kwarten. De box bevat de middelste twee kwarten, dus 50%. Door de stappen goed na te lopen kom je uit op 50%.",
+    "Koos je \"\"100%\"\"? Dan neem je alle waarden. De box loopt alleen van Q1 tot Q3, dus 50%. Controleer je stap: de juiste uitkomst is 50%.",
+    "Klopt: de box bevat de middelste helft. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Hoeveel procent van de reistijden ligt tussen Q1 en Q3?",
+   "ctx": "Een boxplot van de reistijden in minuten van forenzen toont minimum 5, eerste kwartiel 12, mediaan 20, derde kwartiel 30 en maximum 55. Een leerling leest uit de boxplot de spreiding en de verdeling af."
+  },
+  {
+   "v": "Wat zegt de plaats van de mediaan in de box over de verdeling?",
+   "o": [
+    "\"de mediaan ligt iets dichter bij Q1 dan bij Q3, dus rechts is de verdeling iets meer uitgerekt\"",
+    "\"de verdeling is volkomen symmetrisch\"",
+    "\"de mediaan is gelijk aan het gemiddelde\"",
+    "\"de mediaan ligt buiten de box\""
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "Zet de gegevens eerst op volgorde. Bereken dan het centrum met gemiddelde, mediaan of modus en de spreiding met spreidingsbreedte, interkwartielafstand of standaardafwijking. Kies de maat die bij de gegevens en eventuele uitschieters past. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: 20 − 12 = 8 en 30 − 20 = 10. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"de verdeling is volkomen symmetrisch\"\"? Dan zie je geen verschil. De afstanden zijn 8 en 10, dus de mediaan ligt iets dichter bij Q1 dan bij Q3, dus rechts is de verdeling iets meer uitgerekt.",
+    "Koos je \"\"de mediaan is gelijk aan het gemiddelde\"\"? Dan verwar je mediaan en gemiddelde. De streep in de box is de mediaan, dus de mediaan ligt iets dichter bij Q1 dan bij Q3, dus rechts is de verdeling iets meer uitgerekt.",
+    "Koos je \"\"de mediaan ligt buiten de box\"\"? Dan plaats je de mediaan buiten de box. De box loopt van 12 tot 30 en de mediaan 20 ligt daartussen, dus de mediaan ligt iets dichter bij Q1 dan bij Q3, dus rechts is de verdeling iets meer uitgerekt."
+   ],
+   "uh": "Wat zegt de plaats van de mediaan in de box over de verdeling?",
+   "ctx": "Een boxplot van de reistijden in minuten van forenzen toont minimum 5, eerste kwartiel 12, mediaan 20, derde kwartiel 30 en maximum 55. Een leerling leest uit de boxplot de spreiding en de verdeling af."
+  },
+  {
+   "v": "Bereken het gemiddelde salaris in duizend euro.",
+   "o": [
+    "\"3 (de mediaan)\"",
+    "\"39 (de som)\"",
+    "\"4,875\"",
+    "\"4,3 (39 : 9)\""
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Zet de gegevens eerst op volgorde. Bereken dan het centrum met gemiddelde, mediaan of modus en de spreiding met spreidingsbreedte, interkwartielafstand of standaardafwijking. Kies de maat die bij de gegevens en eventuele uitschieters past. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"3 (de mediaan)\"\"? Dan neem je de mediaan. Tel alle salarissen op en deel door 8, dus 4,875. Het goede antwoord is 4,875.",
+    "Koos je \"\"39 (de som)\"\"? Dan vergeet je te delen door 8. Het gemiddelde is de som gedeeld door het aantal, dus 4,875. Door de stappen goed na te lopen kom je uit op 4,875.",
+    "Klopt: 39 : 8 = 4,875. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"4,3 (39 : 9)\"\"? Dan deel je door 9 in plaats van 8. Er zijn 8 salarissen, dus 4,875. Controleer je stap: de juiste uitkomst is 4,875."
+   ],
+   "uh": "Bereken het gemiddelde salaris in duizend euro.",
+   "ctx": "In een kleine firma zijn de maandsalarissen in duizend euro 2, 2, 2,5, 3, 3, 3, 3,5 en 20, waarbij de laatste het salaris van de directeur is. Een leerling berekent het gemiddelde en de mediaan en kiest een maat voor het gewone salaris."
+  },
+  {
+   "v": "Welke maat beschrijft het gewone salaris het best?",
+   "o": [
+    "\"het gemiddelde van 4,875 duizend euro, want alle salarissen tellen mee\"",
+    "\"de mediaan van 3 duizend euro, omdat de directeur het gemiddelde omhoog trekt\"",
+    "\"de spreidingsbreedte van 18 duizend euro\"",
+    "\"het maximum van 20 duizend euro\""
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Zet de gegevens eerst op volgorde. Bereken dan het centrum met gemiddelde, mediaan of modus en de spreiding met spreidingsbreedte, interkwartielafstand of standaardafwijking. Kies de maat die bij de gegevens en eventuele uitschieters past. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"het gemiddelde van 4,875 duizend euro, want alle salarissen tellen mee\"\"? Dan let je niet op de uitschieter. Het gemiddelde wordt omhoog getrokken, dus de mediaan van 3 duizend euro, omdat de directeur het gemiddelde omhoog trekt.",
+    "Klopt: de mediaan is robuust tegen de uitschieter 20. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"de spreidingsbreedte van 18 duizend euro\"\"? Dan neem je een spreidingsmaat. Er wordt een centrummaat gevraagd, dus de mediaan van 3 duizend euro, omdat de directeur het gemiddelde omhoog trekt.",
+    "Koos je \"\"het maximum van 20 duizend euro\"\"? Dan neem je het hoogste salaris. Dat is niet het gewone salaris, dus de mediaan van 3 duizend euro, omdat de directeur het gemiddelde omhoog trekt."
+   ],
+   "uh": "Welke maat beschrijft het gewone salaris het best?",
+   "ctx": "In een kleine firma zijn de maandsalarissen in duizend euro 2, 2, 2,5, 3, 3, 3, 3,5 en 20, waarbij de laatste het salaris van de directeur is. Een leerling berekent het gemiddelde en de mediaan en kiest een maat voor het gewone salaris."
+  },
+  {
+   "v": "Wat gebeurt er als de directeur 40 in plaats van 20 verdient?",
+   "o": [
+    "\"beide stijgen\"",
+    "\"beide blijven gelijk\"",
+    "\"de mediaan stijgt en het gemiddelde blijft gelijk\"",
+    "\"het gemiddelde stijgt en de mediaan blijft 3\""
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Zet de gegevens eerst op volgorde. Bereken dan het centrum met gemiddelde, mediaan of modus en de spreiding met spreidingsbreedte, interkwartielafstand of standaardafwijking. Kies de maat die bij de gegevens en eventuele uitschieters past. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"beide stijgen\"\"? Dan laat je de mediaan van de uitschieter afhangen. Alleen de volgorde telt voor de mediaan, dus het gemiddelde stijgt en de mediaan blijft 3.",
+    "Koos je \"\"beide blijven gelijk\"\"? Dan denk je dat het gemiddelde constant blijft. De som wordt groter, dus het gemiddelde stijgt en de mediaan blijft 3.",
+    "Koos je \"\"de mediaan stijgt en het gemiddelde blijft gelijk\"\"? Dan wissel je de twee maten om. Het gemiddelde stijgt omdat de som stijgt, dus het gemiddelde stijgt en de mediaan blijft 3.",
+    "Klopt: de mediaan hangt niet af van de grootte van de hoogste waarde."
+   ],
+   "uh": "Wat gebeurt er als de directeur 40 in plaats van 20 verdient?",
+   "ctx": "In een kleine firma zijn de maandsalarissen in duizend euro 2, 2, 2,5, 3, 3, 3, 3,5 en 20, waarbij de laatste het salaris van de directeur is. Een leerling berekent het gemiddelde en de mediaan en kiest een maat voor het gewone salaris."
+  },
+  {
+   "v": "Bepaal de modus van de cijfers.",
+   "o": [
+    "\"9\"",
+    "\"8 (de mediaan)\"",
+    "\"10 (het maximum)\"",
+    "\"7,56 (het gemiddelde)\""
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 0,
+   "u": "Zet de gegevens eerst op volgorde. Bereken dan het centrum met gemiddelde, mediaan of modus en de spreiding met spreidingsbreedte, interkwartielafstand of standaardafwijking. Kies de maat die bij de gegevens en eventuele uitschieters past. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: het cijfer 9 komt drie keer voor. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"8 (de mediaan)\"\"? Dan neem je de middelste waarde. De modus komt het vaakst voor, dus 9. Het goede antwoord is 9.",
+    "Koos je \"\"10 (het maximum)\"\"? Dan neem je het hoogste cijfer. De modus komt het vaakst voor, dus 9. Door de stappen goed na te lopen kom je uit op 9.",
+    "Koos je \"\"7,56 (het gemiddelde)\"\"? Dan neem je het gemiddelde. De modus is de meest voorkomende waarde, dus 9. Controleer je stap: de juiste uitkomst is 9."
+   ],
+   "uh": "Bepaal de modus van de cijfers.",
+   "ctx": "De cijfers van 9 leerlingen voor een toets zijn 5, 5, 6, 7, 8, 9, 9, 9 en 10. Een leerling bepaalt de modus, het gemiddelde, de kwartielen en de interkwartielafstand en beschrijft wat die maten zeggen."
+  },
+  {
+   "v": "Bereken het gemiddelde cijfer op twee decimalen.",
+   "o": [
+    "\"8 (de mediaan)\"",
+    "\"68 (de som)\"",
+    "\"7,56\"",
+    "\"6,8 (68 : 10)\""
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 0,
+   "u": "Zet de gegevens eerst op volgorde. Bereken dan het centrum met gemiddelde, mediaan of modus en de spreiding met spreidingsbreedte, interkwartielafstand of standaardafwijking. Kies de maat die bij de gegevens en eventuele uitschieters past. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"8 (de mediaan)\"\"? Dan neem je de mediaan. Tel op en deel door 9, dus 7,56. Het goede antwoord is 7,56.",
+    "Koos je \"\"68 (de som)\"\"? Dan vergeet je te delen door 9. Het gemiddelde is de som gedeeld door het aantal, dus 7,56. Door de stappen goed na te lopen kom je uit op 7,56.",
+    "Klopt: 68 : 9 ≈ 7,56. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"6,8 (68 : 10)\"\"? Dan deel je door 10 in plaats van 9. Er zijn 9 cijfers, dus 7,56. Controleer je stap: de juiste uitkomst is 7,56."
+   ],
+   "uh": "Bereken het gemiddelde cijfer op twee decimalen.",
+   "ctx": "De cijfers van 9 leerlingen voor een toets zijn 5, 5, 6, 7, 8, 9, 9, 9 en 10. Een leerling bepaalt de modus, het gemiddelde, de kwartielen en de interkwartielafstand en beschrijft wat die maten zeggen."
+  },
+  {
+   "v": "Geef de kwartielen en de interkwartielafstand van de cijfers.",
+   "o": [
+    "\"Q1 = 5, Q3 = 10 en interkwartielafstand 5\"",
+    "\"Q1 = 5,5, Q3 = 9 en interkwartielafstand 3,5\"",
+    "\"Q1 = 6, Q3 = 9 en interkwartielafstand 3\"",
+    "\"Q1 = 5,5, Q3 = 9 en interkwartielafstand 14,5\""
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "Zet de gegevens eerst op volgorde. Bereken dan het centrum met gemiddelde, mediaan of modus en de spreiding met spreidingsbreedte, interkwartielafstand of standaardafwijking. Kies de maat die bij de gegevens en eventuele uitschieters past. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"Q1 = 5, Q3 = 10 en interkwartielafstand 5\"\"? Dan neem je de uiterste waarden. Kwartielen zijn de medianen van de helften, dus Q1 = 5,5, Q3 = 9 en interkwartielafstand 3,5.",
+    "Klopt: de onderste vier hebben mediaan 5,5 en de bovenste vier mediaan 9.",
+    "Koos je \"\"Q1 = 6, Q3 = 9 en interkwartielafstand 3\"\"? Dan neem je de verkeerde waarde voor Q1. Bepaal de mediaan van de onderste vier, dus Q1 = 5,5, Q3 = 9 en interkwartielafstand 3,5.",
+    "Koos je \"\"Q1 = 5,5, Q3 = 9 en interkwartielafstand 14,5\"\"? Dan tel je Q1 en Q3 op. De interkwartielafstand is Q3 min Q1, dus Q1 = 5,5, Q3 = 9 en interkwartielafstand 3,5."
+   ],
+   "uh": "Geef de kwartielen en de interkwartielafstand van de cijfers.",
+   "ctx": "De cijfers van 9 leerlingen voor een toets zijn 5, 5, 6, 7, 8, 9, 9, 9 en 10. Een leerling bepaalt de modus, het gemiddelde, de kwartielen en de interkwartielafstand en beschrijft wat die maten zeggen."
+  },
+  {
+   "v": "Waarin verschilt de spreidingsbreedte van de interkwartielafstand?",
+   "o": [
+    "\"ze zijn hetzelfde en geven altijd dezelfde uitkomst\"",
+    "\"de interkwartielafstand gebruikt de uiterste waarden en de spreidingsbreedte de box\"",
+    "\"de spreidingsbreedte gebruikt alleen de middelste helft van de gegevens\"",
+    "\"de spreidingsbreedte gebruikt de uiterste waarden, de interkwartielafstand alleen de middelste helft\""
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Zet de gegevens eerst op volgorde. Bereken dan het centrum met gemiddelde, mediaan of modus en de spreiding met spreidingsbreedte, interkwartielafstand of standaardafwijking. Kies de maat die bij de gegevens en eventuele uitschieters past. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"ze zijn hetzelfde en geven altijd dezelfde uitkomst\"\"? Dan denk je dat het hetzelfde is. De uitkomsten 5 en 3,5 verschillen, dus de spreidingsbreedte gebruikt de uiterste waarden, de interkwartielafstand alleen de middelste helft.",
+    "Koos je \"\"de interkwartielafstand gebruikt de uiterste waarden en de spreidingsbreedte de box\"\"? Dan wissel je de twee maten om. De breedte van 5 loopt van minimum tot maximum, dus de spreidingsbreedte gebruikt de uiterste waarden, de interkwartielafstand alleen de middelste helft.",
+    "Koos je \"\"de spreidingsbreedte gebruikt alleen de middelste helft van de gegevens\"\"? Dan denk je dat de breedte alleen het midden meet. Dat is juist de interkwartielafstand, dus de spreidingsbreedte gebruikt de uiterste waarden, de interkwartielafstand alleen de middelste helft.",
+    "Klopt: de interkwartielafstand wordt niet door uitschieters beïnvloed."
+   ],
+   "uh": "Waarin verschilt de spreidingsbreedte van de interkwartielafstand?",
+   "ctx": "De cijfers van 9 leerlingen voor een toets zijn 5, 5, 6, 7, 8, 9, 9, 9 en 10. Een leerling bepaalt de modus, het gemiddelde, de kwartielen en de interkwartielafstand en beschrijft wat die maten zeggen."
+  },
+  {
+   "v": "Bij welke klas is een cijfer van 9 het meest uitzonderlijk?",
+   "o": [
+    "\"bij klas X, want de cijfers liggen daar dicht bij het gemiddelde\"",
+    "\"bij klas Y, want de spreiding is groter\"",
+    "\"bij beide even uitzonderlijk, want de gemiddelden zijn gelijk\"",
+    "\"bij geen van beide, want 9 is een hoog cijfer\""
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Zet de gegevens eerst op volgorde. Bereken dan het centrum met gemiddelde, mediaan of modus en de spreiding met spreidingsbreedte, interkwartielafstand of standaardafwijking. Kies de maat die bij de gegevens en eventuele uitschieters past. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: 9 ligt 2,5 boven 6,5, wat bij σ = 0,5 veel is. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"bij klas Y, want de spreiding is groter\"\"? Dan draai je het om. Bij grote spreiding komen grote afwijkingen vaker voor, dus bij klas X, want de cijfers liggen daar dicht bij het gemiddelde.",
+    "Koos je \"\"bij beide even uitzonderlijk, want de gemiddelden zijn gelijk\"\"? Dan kijk je alleen naar het gemiddelde. De spreiding verschilt, dus bij klas X, want de cijfers liggen daar dicht bij het gemiddelde.",
+    "Koos je \"\"bij geen van beide, want 9 is een hoog cijfer\"\"? Dan denk je dat het cijfer zelf bepaalt of het uitzonderlijk is. Het gaat om de spreiding, dus bij klas X, want de cijfers liggen daar dicht bij het gemiddelde."
+   ],
+   "uh": "Bij welke klas is een cijfer van 9 het meest uitzonderlijk?",
+   "ctx": "De cijfers van twee klassen hebben allebei gemiddelde 6,5. Klas X heeft standaardafwijking 0,5 en klas Y heeft standaardafwijking 1,8. Een leerling vergelijkt de spreiding van de twee klassen en interpreteert de standaardafwijking."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "De tijd die 7 leerlingen per dag aan hun telefoon besteden is 30, 45, 45, 60, 75, 90 en 150 minuten. Een leerling berekent het gemiddelde, de mediaan en de modus en kiest de maat die het best past bij het gewone gebruik.",
+   "v": "Bereken gemiddelde, mediaan en modus en kies de beste maat.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Gemiddelde 495 : 7 ≈ 70,7 minuten (1p). Mediaan 60 en modus 45 (1p). De mediaan past beter, omdat 150 het gemiddelde omhoog trekt (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "De reistijd van 9 mensen is 10, 12, 15, 15, 18, 20, 22, 25 en 40 minuten. Een leerling bepaalt de spreidingsbreedte, het eerste en derde kwartiel en de interkwartielafstand en schrijft op wat die getallen zeggen.",
+   "v": "Bepaal de spreidingsbreedte, Q1, Q3 en de interkwartielafstand.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Spreidingsbreedte 40 − 10 = 30 (1p). Q1 = 13,5 en Q3 = 23,5 (1p). Interkwartielafstand 23,5 − 13,5 = 10 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Twee machines vullen pakken van 500 gram. Machine A heeft gemiddelde 500 en standaardafwijking 2, machine B heeft gemiddelde 500 en standaardafwijking 8. Een leerling beoordeelt welke machine betrouwbaarder vult en legt uit waarom.",
+   "v": "Beoordeel welke machine betrouwbaarder vult en leg uit.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Het gemiddelde is gelijk (1p). Machine A heeft de kleinste standaardafwijking (1p). Dus vult machine A gelijkmatiger en is zij betrouwbaarder (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een boxplot van scores toont minimum 20, eerste kwartiel 35, mediaan 50, derde kwartiel 70 en maximum 95. Een leerling bepaalt de spreidingsbreedte en de interkwartielafstand en beschrijft de plaats van de mediaan in de box.",
+   "v": "Bepaal de spreidingsbreedte en de interkwartielafstand en beschrijf de verdeling.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Spreidingsbreedte 95 − 20 = 75 (1p). Interkwartielafstand 70 − 35 = 35 (1p). De mediaan ligt dichter bij Q1 (15) dan bij Q3 (20), dus de verdeling is naar rechts uitgerekt (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "In een firma verdienen 6 mensen in duizend euro per maand 2,5, 2,5, 3, 3, 3,5 en 12. Een leerling berekent het gemiddelde en de mediaan en legt uit welke maat het gewone salaris het best beschrijft.",
+   "v": "Bereken gemiddelde en mediaan en kies de beste maat.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Gemiddelde 26,5 : 6 ≈ 4,42 duizend euro (1p). Mediaan 3 duizend euro (1p). De mediaan beschrijft het gewone salaris beter, omdat 12 het gemiddelde omhoog trekt (1p)."
+  }
+ ]
+}
