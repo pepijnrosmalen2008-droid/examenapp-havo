@@ -58,7 +58,7 @@ function mascotSVG(mood, size) {
   // Uitgeruste Vonk-skin (leest de equip live, of een preview-override uit de winkel).
   // Kroon/feesthoed vervangen de standaard afstudeerpet; bril en sjaal komen er bovenop.
   const _vsk = _VONK_SKIN_PREVIEW || ((typeof getEquippedVonk === 'function') ? getEquippedVonk() : '');
-  const _KL = (typeof vonkKledingLagen === 'function') ? vonkKledingLagen(undefined, _VONK_SKIN_PREVIEW || undefined) : null;
+  const _KL = (typeof vonkKledingLagen === 'function') ? vonkKledingLagen(undefined, _VONK_SKIN_PREVIEW ? [_VONK_SKIN_PREVIEW] : undefined) : null;
   const _hideCap = _KL ? !!_KL.verbergPet : (_vsk === 'vk_crown' || _vsk === 'vk_party');
   const M = VONK_M;
   const s = M[mood] || M.blij;

@@ -12883,3 +12883,4 @@ body:has(#sc-voortgang.on) #vonk-corner{display:none}
 #sc-shop .shop-tile-outfit .st-ic svg{width:64px;height:64px}
 .shop-tile .m-svg-ico{width:60px;height:60px;overflow:hidden}
 .pv-vonk svg{overflow:visible}
+#sc-shop .shop-plek{margin:14px 2px 8px;font:800 12px var(--font-head);letter-spacing:.06em;text-transform:uppercase;color:var(--mu)}

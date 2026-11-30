@@ -69,7 +69,7 @@ function VonkPop(svg,opt){
   // kleding die meevervormt met het lijf: [element, padvorm|cirkel]
   this.klLijf=[];
   function klStuk(st,ouder){if(st.c){var c=mk('circle',{fill:st.f},ouder);if(st.o!=null)c.setAttribute('opacity',st.o);me0.klLijf.push({el:c,c:st.c});}
-    else{var e=mk('path',{fill:st.f},ouder);if(st.o!=null)e.setAttribute('opacity',st.o);me0.klLijf.push({el:e,v:padVorm(st.d)});}}
+    else{var e=mk('path',{fill:st.f},ouder);if(st.s){e.setAttribute('stroke',st.s);e.setAttribute('stroke-width',st.sw||2);e.setAttribute('stroke-linecap','round');}if(st.o!=null)e.setAttribute('opacity',st.o);me0.klLijf.push({el:e,v:padVorm(st.d)});}}
   if(KL&&KL.cape){E.capeIn=mk('path',{fill:KL.cape.binnen},svg);E.cape=mk('path',{fill:KL.cape.kleur},svg);}
   if(KL)(KL.achter||[]).forEach(function(st){klStuk(st,svg);});
   E.staart=mk('path',{fill:OR},svg);E.staartPunt=mk('path',{fill:CR},svg);

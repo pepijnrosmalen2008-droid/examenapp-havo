@@ -1616,12 +1616,9 @@ const COSMETICS_AV=[
   {id:'av_flower', naam:'Bloem',       emoji:'🌸', prijs:200},
   {id:'av_beanie', naam:'Muts',        emoji:'🧶', prijs:300},
 ];
-const COSMETICS_VONK=[
-  {id:'vk_glass', naam:'Vonk zonnebril', emoji:'🕶️', prijs:300},
-  {id:'vk_crown', naam:'Vonk kroon',     emoji:'👑', prijs:600},
-  {id:'vk_party', naam:'Vonk feesthoed', emoji:'🥳', prijs:350},
-  {id:'vk_scarf', naam:'Vonk sjaal',     emoji:'🧣', prijs:350},
-];
+// Losse kleding voor Vonk komt uit VONK_KLEDING (vonk-kleding.js): één stuk per plek.
+const VK_PLEKKEN=[['hoofd','Hoofd'],['oren','Oren'],['ogen','Ogen'],['nek','Nek'],['lijf','Lijf'],['voet','Voeten'],['rug','Rug']];
+const COSMETICS_VONK=(function(){const K=(typeof VONK_KLEDING!=='undefined')?VONK_KLEDING:{};return Object.keys(K).filter(k=>K[k].soort==='acc').map(k=>({id:k,naam:K[k].naam,prijs:K[k].prijs||300,plek:K[k].plek}));})();
 // Eigen SVG-iconen voor de winkel (viewBox 0 0 32 32) - vervangen de OS-emoji's.
 const _ICO={
   coin:`<circle cx="16" cy="16" r="12.5" fill="#f6c026"/><circle cx="16" cy="16" r="12.5" fill="none" stroke="#e0a200" stroke-width="2"/><circle cx="16" cy="16" r="8.6" fill="none" stroke="#ffdd77" stroke-width="1.5"/><text x="16" y="20.6" font-size="12.5" font-weight="900" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif">S</text><ellipse cx="12" cy="10.6" rx="3.2" ry="1.8" fill="#fff" opacity=".4"/>`,
@@ -1671,7 +1668,8 @@ function _cosmeticById(id){return COSMETICS_AV.concat(COSMETICS_VONK,_vonkOutfit
 function getOwnedCosmetics(){try{const a=JSON.parse(localStorage.getItem('slagio_cosmetics')||'[]');return Array.isArray(a)?a:[];}catch(e){return [];}}
 function cosmeticOwned(id){return getOwnedCosmetics().includes(id);}
 function getEquippedAv(){try{return localStorage.getItem('slagio_av_skin')||'';}catch(e){return '';}}
-function getEquippedVonk(){try{return localStorage.getItem('slagio_vonk_skin')||'';}catch(e){return '';}}
+function getEquippedVonk(){try{if(typeof vonkKastLijst==='function')return vonkKastLijst()[0]||'';return localStorage.getItem('slagio_vonk_skin')||'';}catch(e){return '';}}
+function vonkStukAan(id){try{const K=VONK_KLEDING[id];return !!K&&vonkKast()[K.plek]===id;}catch(e){return false;}}
 // Gedragen accessoire voor de speler-avatar: getekend in de 60x60-ruimte van het
 // dier, op het kop-anker, zodat het exact op elke avatar past en meeschaalt.
 // Accessoire als SVG-<g>-fragment in de 60x60-ruimte van het dier. Wordt door
@@ -1691,13 +1689,15 @@ function equipCosmetic(id){
   const isVonk=id.indexOf('vk_')===0,isOutfit=id.indexOf('vo_')===0;
   const key=isOutfit?'slagio_vonk_outfit':isVonk?'slagio_vonk_skin':'slagio_av_skin';
   const cur=isOutfit?getEquippedOutfit():isVonk?getEquippedVonk():getEquippedAv();
-  try{localStorage.setItem(key,cur===id?'':id);}catch(e){}       // nogmaals tikken = afzetten
+  if(isVonk){const kast=vonkKast(),plek=(VONK_KLEDING[id]||{}).plek||'hoofd',aan=kast[plek]===id;if(aan)delete kast[plek];else kast[plek]=id;
+    try{localStorage.setItem('slagio_vonk_kast',JSON.stringify(kast));localStorage.setItem('slagio_vonk_skin',getEquippedVonk());}catch(e){}}
+  else try{localStorage.setItem(key,cur===id?'':id);}catch(e){}       // nogmaals tikken = afzetten
   _winkelGewijzigd();
   try{renderShop();}catch(e){}
   try{renderXPHome();}catch(e){}
   try{renderLeagueHome();}catch(e){}
   try{if(typeof renderProfileAvatar==='function')renderProfileAvatar();}catch(e){}
-  if(isVonk||isOutfit){try{_vonkKledingVernieuw();}catch(e){}try{trackEvent('vonk_kleding',{id:id,aan:cur!==id});}catch(e){}}
+  if(isVonk||isOutfit){try{_vonkKledingVernieuw();}catch(e){}try{trackEvent('vonk_kleding',{id:id,aan:isVonk?vonkStukAan(id):cur!==id});}catch(e){}}
 }
 // Vonk die nu in beeld staat opnieuw tekenen met de nieuwe kleding.
 function _vonkKledingVernieuw(){document.querySelectorAll('svg.m-svg:not(.m-pop)').forEach(function(svg){
@@ -1711,7 +1711,7 @@ function buyCosmetic(id){
   if(!spendCoins(c.prijs)){showToast('Niet genoeg munten voor deze skin.','#ef4444');return;}
   const a=getOwnedCosmetics();a.push(id);try{localStorage.setItem('slagio_cosmetics',JSON.stringify(a));}catch(e){}
   try{playSound&&playSound('coin');}catch(e){}
-  equipCosmetic(id);showToast(id.indexOf('vo_')===0?'Outfit ontgrendeld. Vonk heeft hem meteen aan!':'Skin ontgrendeld en uitgerust!','#22c55e');
+  equipCosmetic(id);showToast(id.indexOf('vo_')===0?'Outfit ontgrendeld. Vonk heeft hem meteen aan!':id.indexOf('vk_')===0?'Ontgrendeld. Vonk heeft het meteen aan!':'Skin ontgrendeld en uitgerust!','#22c55e');
   try{trackEvent('shop_buy',{item:'cosmetic',id});}catch(e){}
 }
 
@@ -1720,7 +1720,7 @@ function buyCosmetic(id){
 function _winkelTs(){try{return +localStorage.getItem('slagio_winkel_ts')||0;}catch(e){return 0;}}
 function _winkelGewijzigd(){try{localStorage.setItem('slagio_winkel_ts',String(Date.now()));}catch(e){}try{if(typeof pushSyncBundle==='function')pushSyncBundle();}catch(e){}}
 function winkelBundel(){const g=k=>{try{return localStorage.getItem(k)||'';}catch(e){return '';}};
-  return {cos:getOwnedCosmetics(),thema:getOwnedThemes(),vk:g('slagio_vonk_skin'),vo:g('slagio_vonk_outfit'),av:g('slagio_av_skin'),th:g('slagio_theme_sel'),ts:_winkelTs()};}
+  return {cos:getOwnedCosmetics(),thema:getOwnedThemes(),vk:g('slagio_vonk_skin'),kast:g('slagio_vonk_kast'),vo:g('slagio_vonk_outfit'),av:g('slagio_av_skin'),th:g('slagio_theme_sel'),ts:_winkelTs()};}
 function winkelSamenvoegen(b){
   if(!b||typeof b!=='object')return;
   const uni=(a,c)=>Array.from(new Set([].concat(a||[],c||[])));
@@ -1728,11 +1728,11 @@ function winkelSamenvoegen(b){
   try{localStorage.setItem('slagio_themes',JSON.stringify(uni(getOwnedThemes(),b.thema)));}catch(e){}
   const lokaal=_winkelTs(),wint=(b.ts||0)>lokaal;
   const zet=(k,v)=>{try{if(wint||(!localStorage.getItem(k)&&v))localStorage.setItem(k,v||'');}catch(e){}};
-  const oud=getEquippedVonk()+'|'+getEquippedOutfit();
-  zet('slagio_vonk_skin',b.vk);zet('slagio_vonk_outfit',b.vo);zet('slagio_av_skin',b.av);if(b.th)zet('slagio_theme_sel',b.th);
+  const oud=JSON.stringify(vonkKast())+'|'+getEquippedOutfit();
+  zet('slagio_vonk_skin',b.vk);if(b.kast)zet('slagio_vonk_kast',b.kast);zet('slagio_vonk_outfit',b.vo);zet('slagio_av_skin',b.av);if(b.th)zet('slagio_theme_sel',b.th);
   if(wint)try{localStorage.setItem('slagio_winkel_ts',String(b.ts));}catch(e){}
   try{applyTheme();}catch(e){}
-  if(oud!==getEquippedVonk()+'|'+getEquippedOutfit()){try{_vonkKledingVernieuw();}catch(e){}}
+  if(oud!==JSON.stringify(vonkKast())+'|'+getEquippedOutfit()){try{_vonkKledingVernieuw();}catch(e){}}
   try{renderXPHome();}catch(e){}try{if(typeof renderProfileAvatar==='function')renderProfileAvatar();}catch(e){}
 }
 function openShop(){show('sc-shop');renderShop();}
@@ -1765,7 +1765,7 @@ function _shopMeta(id){
   const c=_cosmeticById(id);
   if(c){const isVk=id.indexOf('vk_')===0;
     const ico=isVk?(_vonkKledingIco('',id)||('<svg class="cos-ico no-ico" viewBox="2 8 56 44">'+_VK_ICON[id]+'</svg>')):('<svg class="cos-ico no-ico" viewBox="8 10 84 66">'+_AV_SKIN_SVG[id]+'</svg>');
-    return{cat:isVk?'vk':'av',naam:c.naam,prijs:c.prijs,ico:ico,desc:isVk?'Zet dit accessoire op Vonk.':'Zet dit accessoire op je eigen avatar.',owned:cosmeticOwned(id),active:(isVk?getEquippedVonk():getEquippedAv())===id,buy:"buyCosmetic('"+id+"')",canBuy:cosmeticOwned(id)||coins>=c.prijs};}
+    return{cat:isVk?'vk':'av',naam:c.naam,prijs:c.prijs,ico:ico,desc:isVk?'Los kledingstuk voor Vonk ('+((VK_PLEKKEN.find(x=>x[0]===c.plek)||[0,''])[1]).toLowerCase()+'). Combineer het met stukken op andere plekken; het beweegt mee met alles wat hij doet.':'Zet dit accessoire op je eigen avatar.',owned:cosmeticOwned(id),active:isVk?vonkStukAan(id):getEquippedAv()===id,buy:"buyCosmetic('"+id+"')",canBuy:cosmeticOwned(id)||coins>=c.prijs};}
   return null;
 }
 function _shopTile(id){
@@ -1793,8 +1793,8 @@ function renderShop(){
     <div class="shop-grid">${tiles(THEMES.map(t=>t.id))}</div>
     <div class="shop-cat">Avatar-skins <span class="shop-cat-sub">accessoire voor je dier</span></div>
     <div class="shop-grid">${tiles(COSMETICS_AV.map(c=>c.id))}</div>
-    <div class="shop-cat">Vonk-skins <span class="shop-cat-sub">geef Vonk een nieuwe look</span></div>
-    <div class="shop-grid">${tiles(COSMETICS_VONK.map(c=>c.id))}</div>
+    <div class="shop-cat">Kleding voor Vonk <span class="shop-cat-sub">één stuk per plek, combineer zoals je wilt</span></div>
+    ${VK_PLEKKEN.map(([pl,nm])=>{const ids=COSMETICS_VONK.filter(c=>c.plek===pl).map(c=>c.id);return ids.length?'<div class="shop-plek">'+nm+'</div><div class="shop-grid">'+tiles(ids)+'</div>':'';}).join('')}
     <div class="shop-cat shop-cat-outfit">Vonk-outfits <span class="shop-cat-sub">een complete outfit die meebeweegt</span></div>
     <div class="shop-grid shop-grid-outfit">${tiles(_vonkOutfits().map(c=>c.id))}</div>
     <p class="shop-foot">Meer volgt. Nieuwe skins en items voegen we geregeld toe.</p>`;
@@ -1827,8 +1827,9 @@ function openItemPreview(id){
   if(m.cat==='vk'||m.cat==='vo')setTimeout(()=>_vonkKledingShow(id),380);
 }
 // Preview: Vonk in de outfit (of met het accessoire) en laat hem een paar scènes spelen.
-function _vonkKledingLagenVoor(id){return id.indexOf('vo_')===0?vonkKledingLagen(id,getEquippedVonk()):vonkKledingLagen('',id);}
-function _vonkKledingPreview(id,size){try{const L=id.indexOf('vo_')===0?{outfit:id,acc:getEquippedVonk()}:{outfit:'',acc:id};_VONK_KLEDING_PREVIEW=L;const s=mascotSVG('blij',size);_VONK_KLEDING_PREVIEW=null;return s;}catch(e){_VONK_KLEDING_PREVIEW=null;return vonkPreviewHTML(id,size);}}
+function _vonkKastMet(id){const kast=vonkKast(),K=VONK_KLEDING[id];if(K)kast[K.plek]=id;return vonkKastLijst(kast);}
+function _vonkKledingLagenVoor(id){return id.indexOf('vo_')===0?vonkKledingLagen(id,vonkKastLijst()):vonkKledingLagen('',_vonkKastMet(id));}
+function _vonkKledingPreview(id,size){try{const L=id.indexOf('vo_')===0?{outfit:id,acc:vonkKastLijst()}:{outfit:'',acc:_vonkKastMet(id)};_VONK_KLEDING_PREVIEW=L;const s=mascotSVG('blij',size);_VONK_KLEDING_PREVIEW=null;return s;}catch(e){_VONK_KLEDING_PREVIEW=null;return vonkPreviewHTML(id,size);}}
 const _PV_SCENES=['hallo','hoera','trots','denken','vuur'];
 function _vonkKledingShow(id,i){
   const box=document.getElementById('pv-vonk'),el=document.getElementById('shop-preview');
