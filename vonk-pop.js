@@ -65,30 +65,41 @@ function VonkPop(svg,opt){
   mk('stop',{offset:'0','stop-color':'#ff8fa3','stop-opacity':'.8'},grad);mk('stop',{offset:'1','stop-color':'#ff8fa3','stop-opacity':'0'},grad);
   var E=this.e={};
   E.schaduw=mk('ellipse',{cx:60,cy:115,rx:30,ry:6,fill:'#2e2a39',opacity:'.12'},svg);
+  var KL=this.kl=opt.kleding||((typeof vonkKledingLagen==='function')?vonkKledingLagen():null);var me0=this;
+  // kleding die meevervormt met het lijf: [element, padvorm|cirkel]
+  this.klLijf=[];
+  function klStuk(st,ouder){if(st.c){var c=mk('circle',{fill:st.f},ouder);if(st.o!=null)c.setAttribute('opacity',st.o);me0.klLijf.push({el:c,c:st.c});}
+    else{var e=mk('path',{fill:st.f},ouder);if(st.o!=null)e.setAttribute('opacity',st.o);me0.klLijf.push({el:e,v:padVorm(st.d)});}}
+  if(KL&&KL.cape){E.capeIn=mk('path',{fill:KL.cape.binnen},svg);E.cape=mk('path',{fill:KL.cape.kleur},svg);}
+  if(KL)(KL.achter||[]).forEach(function(st){klStuk(st,svg);});
   E.staart=mk('path',{fill:OR},svg);E.staartPunt=mk('path',{fill:CR},svg);
   E.voetL=mk('g',{},svg);E.voetR=mk('g',{},svg);
-  [E.voetL,E.voetR].forEach(function(g){mk('ellipse',{cx:0,cy:0,rx:9.5,ry:6.2,fill:OR},g);mk('ellipse',{cx:0,cy:1.5,rx:5.8,ry:3.4,fill:CR,opacity:'.92'},g);});
+  [E.voetL,E.voetR].forEach(function(g){mk('ellipse',{cx:0,cy:0,rx:9.5,ry:6.2,fill:(KL&&KL.voet)||OR},g);mk('ellipse',{cx:0,cy:1.5,rx:5.8,ry:3.4,fill:(KL&&KL.voetKussen)||CR,opacity:'.92'},g);});
   E.lijf=mk('path',{fill:OR},svg);E.buik=mk('path',{fill:CR},svg);E.lijfSch=mk('path',{fill:SH,opacity:'.35'},svg);
   this.vLijf=padVorm('M60 64 C76 64 85 77 85 90 C85 104 74 110 60 110 C46 110 35 104 35 90 C35 77 44 64 60 64 Z');
   this.vBuik=padVorm('M60 66 C71 66 79 78 79 92 C79 103 71 107 60 107 C49 107 41 103 41 92 C41 78 49 66 60 66 Z');
   this.vSch=padVorm('M60 110 C74 110 85 104 85 90 C85 96 82 101 78 104 C72 108 66 109 60 109 C54 109 48 108 42 104 C38 101 35 96 35 90 C35 104 46 110 60 110 Z');
   // lijf-rekwisieten (boek e.d.) zitten tussen lijf en armen
+  if(KL){(KL.lijf||[]).forEach(function(st){klStuk(st,svg);});(KL.nek||[]).forEach(function(st){klStuk(st,svg);});}
   E.lijfProps=mk('g',{},svg);
   // kop
   var K=E.kop=mk('g',{},svg);
-  E.oorL=mk('g',{},K);mk('path',{d:'M43 27 C33 9 20 8 23 23 C25 33 37 34 43 27 Z',fill:OR},E.oorL);mk('path',{d:'M40 24 C34 15 28 15 30 23 C31 29 37 29 40 24 Z',fill:CR},E.oorL);
-  E.oorR=mk('g',{},K);mk('path',{d:'M77 27 C87 9 100 8 97 23 C95 33 83 34 77 27 Z',fill:OR},E.oorR);mk('path',{d:'M80 24 C86 15 92 15 90 23 C89 29 83 29 80 24 Z',fill:CR},E.oorR);
+  if(KL&&KL.kopAchter){var ka=mk('g',{},K);ka.innerHTML=KL.kopAchter;}
+  var ors=(KL&&KL.oren)||1;
+  E.oorL=mk('g',{},K);E.oorL=mk('g',{transform:'translate(33 24) scale('+ors+') translate(-33 -24)'},E.oorL);mk('path',{d:'M43 27 C33 9 20 8 23 23 C25 33 37 34 43 27 Z',fill:OR},E.oorL);mk('path',{d:'M40 24 C34 15 28 15 30 23 C31 29 37 29 40 24 Z',fill:CR},E.oorL);
+  E.oorR=mk('g',{},K);E.oorR=mk('g',{transform:'translate(87 24) scale('+ors+') translate(-87 -24)'},E.oorR);mk('path',{d:'M77 27 C87 9 100 8 97 23 C95 33 83 34 77 27 Z',fill:OR},E.oorR);mk('path',{d:'M80 24 C86 15 92 15 90 23 C89 29 83 29 80 24 Z',fill:CR},E.oorR);
   mk('path',{d:'M60 12 C39 12 27 27 27 45 C27 63 40 72 60 72 C80 72 93 63 93 45 C93 27 81 12 60 12 Z',fill:OR},K);
   mk('ellipse',{cx:47,cy:30,rx:15,ry:10,fill:'#ffb877',opacity:'.5'},K);
   mk('path',{d:'M31 50 C24 55 21 62 27 63 C33 64 36 58 35 53 Z',fill:CR},K);
   mk('path',{d:'M89 50 C96 55 99 62 93 63 C87 64 84 58 85 53 Z',fill:CR},K);
   E.pet=null;
-  if(!opt.geenPet){E.pet=mk('g',{},K);
+  if(!opt.geenPet&&!(KL&&KL.verbergPet)){E.pet=mk('g',{},K);
     mk('path',{d:'M60 3 L89 15 L60 27 L31 15 Z',fill:'#2e3350'},E.pet);mk('path',{d:'M60 3 L89 15 L60 20 Z',fill:'#3c4374'},E.pet);
     mk('circle',{cx:60,cy:15,r:2.5,fill:'#facc15'},E.pet);
     E.kwast=mk('path',{stroke:'#facc15','stroke-width':2,fill:'none','stroke-linecap':'round'},E.pet);E.kwastBol=mk('circle',{r:3.4,fill:'#f59e0b'},E.pet);}
   mk('path',{d:'M35 46 C40 41 47 41 51 45 C55 49 65 49 69 45 C73 41 80 41 85 46 C88 59 76 71 60 71 C44 71 32 59 35 46 Z',fill:CR},K);
   // ogen
+  if(KL&&KL.kopMidden){var km=mk('g',{},K);km.innerHTML=KL.kopMidden;}
   var self=this;E.oog=[47,73].map(function(cx,i){var o={cx:cx,zij:i?1:-1};
     var cp=mk('clipPath',{id:id+'oog'+i},defs);o.clip=mk('ellipse',{},cp);
     o.g=mk('g',{},K);var b=mk('g',{'clip-path':'url(#'+id+'oog'+i+')'},o.g);
@@ -114,13 +125,15 @@ function VonkPop(svg,opt){
   E.tong=mk('ellipse',{fill:'#ff8a9e'},mb);E.tanden=mk('path',{fill:'#fff'},mb);
   E.zweet=mk('path',{d:'M0 -7 C3.4 -1.6 4.4 1.6 0 4.4 C-4.4 1.6 -3.4 -1.6 0 -7 Z',fill:'#7cc7ff'},K);
   E.traan=mk('path',{d:'M0 -5 C2.6 -1 3.4 1.4 0 3.6 C-3.4 1.4 -2.6 -1 0 -5 Z',fill:'#7cc7ff'},K);
+  if(KL&&KL.kop){var kk=mk('g',{},K);kk.innerHTML=KL.kop;}
+  E.wiebel=[];if(KL)(KL.wiebel||[]).forEach(function(w){var g=mk('g',{},K);g.innerHTML=w.svg;E.wiebel.push({el:g,p:w.p});});
   E.kopProps=mk('g',{},K);
   // armen (voor lijf en kop)
-  E.arm=[0,1].map(function(i){var g=mk('g',{},svg);return {g:g,lijn:mk('path',{stroke:OR,'stroke-width':11.5,'stroke-linecap':'round',fill:'none'},g),
-    poot:mk('ellipse',{rx:6.3,ry:6.6,fill:OR},g),kussen:mk('ellipse',{rx:3.8,ry:2.9,fill:CR,opacity:'.92'},g)};});
+  E.arm=[0,1].map(function(i){var g=mk('g',{},svg);return {g:g,lijn:mk('path',{stroke:(KL&&KL.mouw)||OR,'stroke-width':11.5,'stroke-linecap':'round',fill:'none'},g),
+    poot:mk('ellipse',{rx:6.3,ry:6.6,fill:(KL&&KL.hand)||OR},g),kussen:mk('ellipse',{rx:3.8,ry:2.9,fill:(KL&&KL.kussen)||CR,opacity:'.92'},g)};});
   E.figProps=mk('g',{},svg);E.rootProps=mk('g',{},svg);
   // veren voor naveren
-  this.v={kop:new Veer(0,170,13),oorL:new Veer(0,230,9),oorR:new Veer(0,230,9),kwast:new Veer(0,70,4.5),
+  this.v={capeX:new Veer(0,60,5),capeY:new Veer(0,80,6),kop:new Veer(0,170,13),oorL:new Veer(0,230,9),oorR:new Veer(0,230,9),kwast:new Veer(0,70,4.5),
     hL:[new Veer(37,300,24),new Veer(103,300,24)],hR:[new Veer(83,300,24),new Veer(103,300,24)],
     staart:[0,1,2,3,4].map(function(i){return new Veer(0,150-i*18,9-i*.6);})};
   this.vorig={y:0,x:0,r:0,kop:0};this.t=0;
@@ -142,6 +155,9 @@ VonkPop.prototype.teken=function(S,dt){
   var lucht=S.y<-3,rek=lucht?klem(-vy*.0007,-.08,.1):0;
   var sxr=S.sx;if(Math.abs(sxr)<.3)sxr=(sxr<0?-.3:.3);var sx=sxr*(1-rek*.7-adem*.6),sy=S.sy*(1+rek+adem),hel=S.hel||0,rr=S.r*Math.PI/180,c=Math.cos(rr),s=Math.sin(rr);
   var lijf=function(x,y){var h=110-y,nx=60+(x-60)*sx+hel*h/46,ny=110-h*sy,dx=nx-60,dy=ny-112;return [60+dx*c-dy*s+S.x,112+dx*s+dy*c+S.y];};
+  this.klLijf.forEach(function(k){if(k.v)k.el.setAttribute('d',k.v(lijf));else{var q=lijf(k.c[0],k.c[1]);k.el.setAttribute('cx',r2(q[0]));k.el.setAttribute('cy',r2(q[1]));k.el.setAttribute('r',r2(k.c[2]*Math.abs(sx)));}});
+  if(E.cape){var cdx=V.capeX.stap(klem(-vx*.09-hel*.4,-14,14)+Math.sin(T*2.4)*1.5,dt),cdy=V.capeY.stap(klem(vy*.05,-10,8),dt),gl=Math.sin(T*5.2)*1.6;
+    E.cape.setAttribute('d',vonkCapePad(lijf,cdx,cdy,gl));E.capeIn.setAttribute('d',vonkCapePad(lijf,cdx*1.15,cdy+2.5,-gl*.8));}
   E.lijf.setAttribute('d',this.vLijf(lijf));E.buik.setAttribute('d',this.vBuik(lijf));E.lijfSch.setAttribute('d',this.vSch(lijf));
   // voeten: op de grond, behalve in de lucht of bij draaien
   var w=klem(Math.max(-S.y/6,Math.abs(S.r)/25),0,1);
@@ -160,7 +176,7 @@ VonkPop.prototype.teken=function(S,dt){
   if(E.pet){var pr=S.pet||0;E.pet.setAttribute('transform','rotate('+r2(pr)+' 60 15)');
     var kw=V.kwast.stap(-(S.r+kr+pr)*.7-vx*.25,dt)*Math.PI/180,kc=Math.cos(kw),ks=Math.sin(kw);
     var ex=60+15*kc-17*ks,ey=15+15*ks+17*kc,cx=60+14*kc-2*ks,cy=15+14*ks+2*kc;
-    E.kwast.setAttribute('d','M60 15 Q'+r2(cx)+' '+r2(cy)+' '+r2(ex)+' '+r2(ey));E.kwastBol.setAttribute('cx',r2(ex));E.kwastBol.setAttribute('cy',r2(ey+1));}
+    E.kwastHoek=kw;E.kwast.setAttribute('d','M60 15 Q'+r2(cx)+' '+r2(cy)+' '+r2(ex)+' '+r2(ey));E.kwastBol.setAttribute('cx',r2(ex));E.kwastBol.setAttribute('cy',r2(ey+1));}
   // ── staart: veerketting ──
   var basis=lijf(45,95),sw=(S.sw==null?1:S.sw),st=(S.st||0)+Math.sin(T*3.1)*6*sw;
   var hoek=172+S.r,pts=[basis],lens=[10,10.5,10,9,7.5],ww=[10,14,17,17.5,15,9];
@@ -175,6 +191,8 @@ VonkPop.prototype.teken=function(S,dt){
     var A=E.arm[a[0]];A.lijn.setAttribute('d','M'+r2(Sh[0])+' '+r2(Sh[1])+' Q'+r2(cx)+' '+r2(cy)+' '+r2(H[0])+' '+r2(H[1]));
     var rx=H[0]-cx,ry=H[1]-cy,rl=Math.hypot(rx,ry)||1;
     A.poot.setAttribute('cx',r2(H[0]));A.poot.setAttribute('cy',r2(H[1]));A.kussen.setAttribute('cx',r2(H[0]+rx/rl*2.4));A.kussen.setAttribute('cy',r2(H[1]+ry/rl*2.4));});
+  if(E.wiebel.length){var wh=this.v.wieb=(this.v.wieb||new Veer(0,90,5));var wa=wh.stap(-(S.r+kr)*.9-vx*.3+(oL-oR)*.2,dt);
+    E.wiebel.forEach(function(w){w.el.setAttribute('transform','rotate('+r2(wa)+' '+w.p[0]+' '+w.p[1]+')');});}
   E.figProps.setAttribute('transform','translate('+r2(S.x)+' '+r2(S.y)+') rotate('+r2(S.r)+' 60 112)');
   E.lijfProps.setAttribute('transform','translate('+r2(S.x)+' '+r2(S.y)+') rotate('+r2(S.r)+' 60 112)');
   // ── gezicht ──

@@ -326,7 +326,7 @@ window.vonkAct=function(doel,naam,opts){
   svg.parentNode.insertBefore(ps,svg.nextSibling);var oudDisplay=svg.style.display;svg.style.display='none';
   var body=svg._body;if(body)body._act=true;
   var pop,sp,raf=0,klaar=false,vorig=0,ctl={};
-  function maak(){ps.innerHTML='';pop=new VonkPop(ps,{geenPet:!svg.querySelector('.m-cap')});sp=new Speler(pop,act,basis,opts);}
+  function maak(){ps.innerHTML='';pop=new VonkPop(ps,{geenPet:!svg.querySelector('.m-cap')&&!(opts.kleding&&opts.kleding.verbergPet),kleding:opts.kleding});sp=new Speler(pop,act,basis,opts);}
   maak();
   function frame(nu){var dt=vorig?(nu-vorig)/1000:1/60;vorig=nu;if(dt>.1)dt=1/60;
     if(sp.stap(dt)){ctl.stop();return;}raf=requestAnimationFrame(frame);}

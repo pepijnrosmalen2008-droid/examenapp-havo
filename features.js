@@ -1661,7 +1661,13 @@ const _AV_ANCHORS={
   slijm:{y:22,w:29}, tijger:{y:18,w:30}, uil:{y:17,w:31}, vlinder:{y:21,w:23},
   vos:{y:18,w:28}, wolf:{y:18,w:28}
 };
-function _cosmeticById(id){return COSMETICS_AV.concat(COSMETICS_VONK).find(c=>c.id===id)||null;}
+// Outfits: een complete outfit over Vonk heen (vonk-kleding.js), eigen plek naast het accessoire.
+function _vonkOutfits(){const K=(typeof VONK_KLEDING!=='undefined')?VONK_KLEDING:{};return Object.keys(K).filter(k=>K[k].soort==='outfit').map(k=>({id:k,naam:K[k].naam,prijs:K[k].prijs}));}
+function getEquippedOutfit(){try{return localStorage.getItem('slagio_vonk_outfit')||'';}catch(e){return '';}}
+// Klein Vonk-portret met kleding, als winkeltegel (viewBox uitsnede: kop of hele lijf).
+function _vonkKledingIco(outfit,acc){try{_VONK_KLEDING_PREVIEW={outfit:outfit,acc:acc};const svg=mascotSVG('blij',60);_VONK_KLEDING_PREVIEW=null;
+  const vb='-8 -16 136 136';return svg.replace(/viewBox="[^"]*"/,'viewBox="'+vb+'"').replace('class="m-svg','class="cos-ico no-ico m-svg-ico');}catch(e){_VONK_KLEDING_PREVIEW=null;return '';}}
+function _cosmeticById(id){return COSMETICS_AV.concat(COSMETICS_VONK,_vonkOutfits()).find(c=>c.id===id)||null;}
 function getOwnedCosmetics(){try{const a=JSON.parse(localStorage.getItem('slagio_cosmetics')||'[]');return Array.isArray(a)?a:[];}catch(e){return [];}}
 function cosmeticOwned(id){return getOwnedCosmetics().includes(id);}
 function getEquippedAv(){try{return localStorage.getItem('slagio_av_skin')||'';}catch(e){return '';}}
@@ -1682,22 +1688,29 @@ function _myAnimal(){try{const p=JSON.parse(localStorage.getItem(PROF_KEY)||'{}'
 function avatarPreviewHTML(accId,size){const a=_myAnimal();size=size||120;const ov=accId?_avAccGroup(accId,a.id):'';return (typeof getAnimalDisplay==='function')?getAnimalDisplay(a.id,a.stage,size,ov):'';}
 function vonkPreviewHTML(accId,size){size=size||150;try{if(typeof _VONK_SKIN_PREVIEW!=='undefined')_VONK_SKIN_PREVIEW=accId||'';const svg=(typeof mascotSVG==='function')?mascotSVG('blij',size):'';if(typeof _VONK_SKIN_PREVIEW!=='undefined')_VONK_SKIN_PREVIEW='';return svg;}catch(e){try{_VONK_SKIN_PREVIEW='';}catch(_){}return '';}}
 function equipCosmetic(id){
-  const isVonk=id.indexOf('vk_')===0;
-  const key=isVonk?'slagio_vonk_skin':'slagio_av_skin';
-  const cur=isVonk?getEquippedVonk():getEquippedAv();
+  const isVonk=id.indexOf('vk_')===0,isOutfit=id.indexOf('vo_')===0;
+  const key=isOutfit?'slagio_vonk_outfit':isVonk?'slagio_vonk_skin':'slagio_av_skin';
+  const cur=isOutfit?getEquippedOutfit():isVonk?getEquippedVonk():getEquippedAv();
   try{localStorage.setItem(key,cur===id?'':id);}catch(e){}       // nogmaals tikken = afzetten
   try{renderShop();}catch(e){}
   try{renderXPHome();}catch(e){}
   try{renderLeagueHome();}catch(e){}
   try{if(typeof renderProfileAvatar==='function')renderProfileAvatar();}catch(e){}
+  if(isVonk||isOutfit){try{_vonkKledingVernieuw();}catch(e){}try{trackEvent('vonk_kleding',{id:id,aan:cur!==id});}catch(e){}}
 }
+// Vonk die nu in beeld staat opnieuw tekenen met de nieuwe kleding.
+function _vonkKledingVernieuw(){document.querySelectorAll('svg.m-svg:not(.m-pop)').forEach(function(svg){
+  if(svg.closest('#shop-preview,.shop-tile'))return;const m=(String(svg.getAttribute('class')).match(/m-mood-([a-z]+)/)||[])[1]||'blij';
+  const w=svg.getAttribute('width')||96,t=document.createElement('div');t.innerHTML=mascotSVG(svg.dataset.basis||m,+w);const n=t.firstElementChild;if(!n)return;
+  n.setAttribute('height',svg.getAttribute('height')||w);if(svg.getAttribute('style'))n.setAttribute('style',svg.getAttribute('style'));svg.replaceWith(n);
+  try{if(typeof vonkPhysics==='function'&&svg._body)vonkPhysics(n.parentNode);}catch(e){}});}
 function buyCosmetic(id){
   const c=_cosmeticById(id);if(!c)return;
   if(cosmeticOwned(id)){equipCosmetic(id);return;}
   if(!spendCoins(c.prijs)){showToast('Niet genoeg munten voor deze skin.','#ef4444');return;}
   const a=getOwnedCosmetics();a.push(id);try{localStorage.setItem('slagio_cosmetics',JSON.stringify(a));}catch(e){}
   try{playSound&&playSound('coin');}catch(e){}
-  equipCosmetic(id);showToast('Skin ontgrendeld en uitgerust!','#22c55e');
+  equipCosmetic(id);showToast(id.indexOf('vo_')===0?'Outfit ontgrendeld. Vonk heeft hem meteen aan!':'Skin ontgrendeld en uitgerust!','#22c55e');
   try{trackEvent('shop_buy',{item:'cosmetic',id});}catch(e){}
 }
 
@@ -1726,9 +1739,11 @@ function _shopMeta(id){
   const t=THEMES.find(x=>x.id===id);
   if(t){const desc=id==='niveau'?'Kleurt de app automatisch in de kleur van je niveau (havo blauw, vwo paars, vmbo teal).':'Kleurt de hele app in de kleur '+t.naam.toLowerCase()+'.';
     return{cat:'theme',naam:t.naam,prijs:t.prijs,hex:t.hex,ico:'<span class="sw-ico" style="background:'+t.hex+'"></span>',desc,owned:themeOwned(id),active:getSelectedTheme()===id,buy:"buyTheme('"+id+"')",canBuy:themeOwned(id)||coins>=t.prijs};}
+  if(id.indexOf('vo_')===0){const o=_cosmeticById(id);if(!o)return null;
+    return{cat:'vo',naam:o.naam,prijs:o.prijs,ico:_vonkKledingIco(id,''),desc:'Een complete outfit voor Vonk. Zit over hem heen en beweegt mee met alles wat hij doet.',owned:cosmeticOwned(id),active:getEquippedOutfit()===id,buy:"buyCosmetic('"+id+"')",canBuy:cosmeticOwned(id)||coins>=o.prijs};}
   const c=_cosmeticById(id);
   if(c){const isVk=id.indexOf('vk_')===0;
-    const ico=isVk?('<svg class="cos-ico no-ico" viewBox="2 8 56 44">'+_VK_ICON[id]+'</svg>'):('<svg class="cos-ico no-ico" viewBox="8 10 84 66">'+_AV_SKIN_SVG[id]+'</svg>');
+    const ico=isVk?(_vonkKledingIco('',id)||('<svg class="cos-ico no-ico" viewBox="2 8 56 44">'+_VK_ICON[id]+'</svg>')):('<svg class="cos-ico no-ico" viewBox="8 10 84 66">'+_AV_SKIN_SVG[id]+'</svg>');
     return{cat:isVk?'vk':'av',naam:c.naam,prijs:c.prijs,ico:ico,desc:isVk?'Zet dit accessoire op Vonk.':'Zet dit accessoire op je eigen avatar.',owned:cosmeticOwned(id),active:(isVk?getEquippedVonk():getEquippedAv())===id,buy:"buyCosmetic('"+id+"')",canBuy:cosmeticOwned(id)||coins>=c.prijs};}
   return null;
 }
@@ -1739,7 +1754,7 @@ function _shopTile(id){
   else if(m.full)chip='<span class="st-chip st-own">Vol</span>';
   else if(m.owned)chip='<span class="st-chip st-own">In bezit</span>';
   else chip=_coinPrice(m.prijs);
-  return `<button class="shop-tile${m.active?' shop-tile-on':''}" onclick="openItemPreview('${id}')">
+  return `<button class="shop-tile${m.active?' shop-tile-on':''}${m.cat==='vo'?' shop-tile-outfit':''}" onclick="openItemPreview('${id}')">
     <span class="st-ic">${m.ico}</span>
     <span class="st-name">${m.naam}</span>
     <span class="st-foot">${chip}</span></button>`;
@@ -1759,6 +1774,8 @@ function renderShop(){
     <div class="shop-grid">${tiles(COSMETICS_AV.map(c=>c.id))}</div>
     <div class="shop-cat">Vonk-skins <span class="shop-cat-sub">geef Vonk een nieuwe look</span></div>
     <div class="shop-grid">${tiles(COSMETICS_VONK.map(c=>c.id))}</div>
+    <div class="shop-cat shop-cat-outfit">Vonk-outfits <span class="shop-cat-sub">een complete outfit die meebeweegt</span></div>
+    <div class="shop-grid shop-grid-outfit">${tiles(_vonkOutfits().map(c=>c.id))}</div>
     <p class="shop-foot">Meer volgt. Nieuwe skins en items voegen we geregeld toe.</p>`;
 }
 // Tik op item → preview (op je eigen avatar / Vonk) met koop- of draagknop.
@@ -1766,7 +1783,7 @@ function openItemPreview(id){
   const m=_shopMeta(id);if(!m)return;
   let preview;
   if(m.cat==='av')preview=avatarPreviewHTML(id,134);
-  else if(m.cat==='vk')preview='<div class="pv-vonk">'+vonkPreviewHTML(id,152)+'</div>';
+  else if(m.cat==='vk'||m.cat==='vo')preview='<div class="pv-vonk" id="pv-vonk">'+_vonkKledingPreview(id,152)+'</div>';
   else if(m.cat==='theme')preview='<span class="pv-swatch" style="background:'+m.hex+'"></span>';
   else preview='<span class="pv-ico">'+_ico(m.bigIco,76)+'</span>';
   let btn;
@@ -1786,6 +1803,17 @@ function openItemPreview(id){
       <div class="pv-foot">${btn}</div>
     </div>`;
   requestAnimationFrame(()=>el.classList.add('on'));
+  if(m.cat==='vk'||m.cat==='vo')setTimeout(()=>_vonkKledingShow(id),380);
+}
+// Preview: Vonk in de outfit (of met het accessoire) en laat hem een paar scènes spelen.
+function _vonkKledingLagenVoor(id){return id.indexOf('vo_')===0?vonkKledingLagen(id,getEquippedVonk()):vonkKledingLagen('',id);}
+function _vonkKledingPreview(id,size){try{const L=id.indexOf('vo_')===0?{outfit:id,acc:getEquippedVonk()}:{outfit:'',acc:id};_VONK_KLEDING_PREVIEW=L;const s=mascotSVG('blij',size);_VONK_KLEDING_PREVIEW=null;return s;}catch(e){_VONK_KLEDING_PREVIEW=null;return vonkPreviewHTML(id,size);}}
+const _PV_SCENES=['hallo','hoera','trots','denken','vuur'];
+function _vonkKledingShow(id,i){
+  const box=document.getElementById('pv-vonk'),el=document.getElementById('shop-preview');
+  if(!box||!el||!el.classList.contains('on')||typeof vonkAct!=='function')return;
+  i=i||0;const naam=_PV_SCENES[i%_PV_SCENES.length];
+  vonkAct(box,naam,{kleding:_vonkKledingLagenVoor(id),klaar:()=>setTimeout(()=>_vonkKledingShow(id,i+1),500)});
 }
 function closePreview(){const el=document.getElementById('shop-preview');if(el)el.classList.remove('on');}
 function pvAction(id){

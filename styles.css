@@ -12877,3 +12877,9 @@ body:has(#sc-voortgang.on) #vonk-corner{display:none}
 /* ═══════ VONK-SCÈNES (vonk-acts.js) ═══════ */
 .m-act .m-fig,.m-act .m-head,.m-act .m-ear-l,.m-act .m-ear-r,.m-act .m-tail,.m-act .m-shadow,.m-act .m-eyes,.m-act .m-pupils,.m-act .m-cap,.m-act .m-tassel,.m-act .m-act-arm-l,.m-act .m-act-arm-r,.m-act .m-act-fa-l,.m-act .m-act-fa-r{animation:none!important;transition:none!important}
 .m-act{overflow:visible}
+/* Vonk-outfits in de winkel: eigen laag met een rand in de niveaukleur en een label */
+#sc-shop .shop-cat-outfit::after{content:'nieuw';margin-left:8px;padding:2px 8px;border-radius:99px;background:var(--or);color:#fff;font:800 11px var(--font-head);letter-spacing:.04em;text-transform:uppercase;vertical-align:2px}
+#sc-shop .shop-tile-outfit{background:linear-gradient(180deg,color-mix(in srgb,var(--or) 10%,var(--s)),var(--s))!important;border-color:color-mix(in srgb,var(--or) 30%,var(--bo))!important;box-shadow:0 4px 0 color-mix(in srgb,var(--or) 26%,var(--bo2))!important}
+#sc-shop .shop-tile-outfit .st-ic svg{width:64px;height:64px}
+.shop-tile .m-svg-ico{width:60px;height:60px;overflow:hidden}
+.pv-vonk svg{overflow:visible}

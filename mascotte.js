@@ -58,7 +58,8 @@ function mascotSVG(mood, size) {
   // Uitgeruste Vonk-skin (leest de equip live, of een preview-override uit de winkel).
   // Kroon/feesthoed vervangen de standaard afstudeerpet; bril en sjaal komen er bovenop.
   const _vsk = _VONK_SKIN_PREVIEW || ((typeof getEquippedVonk === 'function') ? getEquippedVonk() : '');
-  const _hideCap = (_vsk === 'vk_crown' || _vsk === 'vk_party');
+  const _KL = (typeof vonkKledingLagen === 'function') ? vonkKledingLagen(undefined, _VONK_SKIN_PREVIEW || undefined) : null;
+  const _hideCap = _KL ? !!_KL.verbergPet : (_vsk === 'vk_crown' || _vsk === 'vk_party');
   const M = VONK_M;
   const s = M[mood] || M.blij;
   const dy = (s.eyeUp ? -2.6 : (s.eyeDn ? 3.4 : 0.9));
@@ -88,8 +89,11 @@ function mascotSVG(mood, size) {
   const blushSVG = s.blush ? `<g class="m-blush" fill="#ff7a95"><ellipse cx="37" cy="55" rx="7.5" ry="4.6" opacity=".55"/><ellipse cx="83" cy="55" rx="7.5" ry="4.6" opacity=".55"/><path d="M33 53 l2 2 M37 52 l2 2 M41 53 l2 2" stroke="#ff6b8a" stroke-width="1.2" stroke-linecap="round"/><path d="M79 53 l2 2 M83 52 l2 2 M87 53 l2 2" stroke="#ff6b8a" stroke-width="1.2" stroke-linecap="round"/></g>` : '';
   // palet
   const OR = '#fb8c3e', SH = '#e9701f', CR = '#fff1dd', DK = '#2e2a39', NO = '#3b2a22';
+  const AR = (_KL && _KL.mouw) || OR, HA = (_KL && _KL.hand) || OR, HK = (_KL && _KL.kussen) || CR, VO = (_KL && _KL.voet) || OR, VK = (_KL && _KL.voetKussen) || CR;
+  const earT = (_KL && _KL.oren) ? (cx) => ` transform="translate(${cx} 24) scale(${_KL.oren}) translate(${-cx} -24)"` : () => '';
   // Paw = volle oranje poot met een crème kussentje (hoogwaardiger dan een platte cirkel).
   const paw = (cx, cy, r) => `<ellipse cx="${cx}" cy="${cy}" rx="${r}" ry="${(r * 1.04).toFixed(1)}" fill="${OR}"/><ellipse cx="${cx}" cy="${(cy + r * 0.36).toFixed(1)}" rx="${(r * 0.6).toFixed(1)}" ry="${(r * 0.46).toFixed(1)}" fill="${CR}" opacity=".92"/>`;
+  const pawA = (cx, cy, r) => `<ellipse cx="${cx}" cy="${cy}" rx="${r}" ry="${(r * 1.04).toFixed(1)}" fill="${HA}"/><ellipse cx="${cx}" cy="${(cy + r * 0.36).toFixed(1)}" rx="${(r * 0.6).toFixed(1)}" ry="${(r * 0.46).toFixed(1)}" fill="${HK}" opacity=".92"/>`;
   // props (denkwolk / zweetdruppel / hartjes / zzz)
   const PROPS = {
     think: `<g class="m-prop m-think"><circle cx="92" cy="34" r="3" fill="#fff" stroke="#d9dee8"/><circle cx="99" cy="27" r="4.5" fill="#fff" stroke="#d9dee8"/><ellipse cx="108" cy="16" rx="11" ry="8" fill="#fff" stroke="#d9dee8"/><text x="108" y="20" font-size="10" font-weight="700" text-anchor="middle" fill="#94a0b8">?</text></g>`,
@@ -110,14 +114,14 @@ function mascotSVG(mood, size) {
   };
   const prop = s.prop ? (PROPS[s.prop] || '') : '';
   // armen per stemming (niet altijd zwaaien)
-  const aDownL = `<g class="m-arm-l"><path d="M40 84 C32 88 31 96 37 100" stroke="${OR}" stroke-width="12" stroke-linecap="round" fill="none"/>${paw(37, 100, 6.3)}</g>`;
-  const aDownR = `<path d="M80 84 C88 88 89 96 83 100" stroke="${OR}" stroke-width="12" stroke-linecap="round" fill="none"/>${paw(83, 100, 6.3)}`;
-  const aWaveR = `<g class="m-wave"><path d="M80 82 C90 80 96 71 97 62" stroke="${OR}" stroke-width="12" stroke-linecap="round" fill="none"/>${paw(97, 60, 6.8)}</g>`;
-  const aCheerL = `<g class="m-cheer-l"><path d="M42 80 C32 71 29 61 32 51" stroke="${OR}" stroke-width="12" stroke-linecap="round" fill="none"/>${paw(32, 50, 6.8)}</g>`;
-  const aCheerR = `<g class="m-cheer-r"><path d="M78 80 C89 71 92 61 89 51" stroke="${OR}" stroke-width="12" stroke-linecap="round" fill="none"/>${paw(89, 50, 6.8)}</g>`;
-  const aHipL = `<path d="M42 82 C33 82 32 90 41 92" stroke="${OR}" stroke-width="12" stroke-linecap="round" fill="none"/>${paw(42, 92, 6.3)}`;
-  const aHipR = `<path d="M78 82 C87 82 88 90 79 92" stroke="${OR}" stroke-width="12" stroke-linecap="round" fill="none"/>${paw(78, 92, 6.3)}`;
-  const aChinR = `<path d="M80 82 C88 76 74 70 63 66" stroke="${OR}" stroke-width="10.5" stroke-linecap="round" fill="none"/>${paw(61, 65, 6)}`;
+  const aDownL = `<g class="m-arm-l"><path d="M40 84 C32 88 31 96 37 100" stroke="${AR}" stroke-width="12" stroke-linecap="round" fill="none"/>${pawA(37, 100, 6.3)}</g>`;
+  const aDownR = `<path d="M80 84 C88 88 89 96 83 100" stroke="${AR}" stroke-width="12" stroke-linecap="round" fill="none"/>${pawA(83, 100, 6.3)}`;
+  const aWaveR = `<g class="m-wave"><path d="M80 82 C90 80 96 71 97 62" stroke="${AR}" stroke-width="12" stroke-linecap="round" fill="none"/>${pawA(97, 60, 6.8)}</g>`;
+  const aCheerL = `<g class="m-cheer-l"><path d="M42 80 C32 71 29 61 32 51" stroke="${AR}" stroke-width="12" stroke-linecap="round" fill="none"/>${pawA(32, 50, 6.8)}</g>`;
+  const aCheerR = `<g class="m-cheer-r"><path d="M78 80 C89 71 92 61 89 51" stroke="${AR}" stroke-width="12" stroke-linecap="round" fill="none"/>${pawA(89, 50, 6.8)}</g>`;
+  const aHipL = `<path d="M42 82 C33 82 32 90 41 92" stroke="${AR}" stroke-width="12" stroke-linecap="round" fill="none"/>${pawA(42, 92, 6.3)}`;
+  const aHipR = `<path d="M78 82 C87 82 88 90 79 92" stroke="${AR}" stroke-width="12" stroke-linecap="round" fill="none"/>${pawA(78, 92, 6.3)}`;
+  const aChinR = `<path d="M80 82 C88 76 74 70 63 66" stroke="${AR}" stroke-width="10.5" stroke-linecap="round" fill="none"/>${pawA(61, 65, 6)}`;
   let leftArm, rightArm;
   switch (s.arms) {
     case 'read':  leftArm = ''; rightArm = ''; break; // armen zitten in het boek-prop (bovenlaag)
@@ -131,24 +135,27 @@ function mascotSVG(mood, size) {
     <defs><radialGradient id="mCheek" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ff8fa3" stop-opacity=".8"/><stop offset="1" stop-color="#ff8fa3" stop-opacity="0"/></radialGradient></defs>
     <ellipse class="m-shadow" cx="60" cy="115" rx="30" ry="6"/>
     <g class="m-fig">
+      ${_KL && _KL.cape ? `<path class="vk-cape" d="${vonkCapePad()}" fill="${_KL.cape.kleur}"/>` : ''}${_KL ? vonkKledingSvg(_KL.achter) : ''}
       <!-- staart -->
       <g class="m-tail">
         <path d="M44 96 C22 100 9 89 12 74 C14 63 28 62 31 74 C27 87 34 95 47 92 Z" fill="${OR}"/>
         <path d="M15 72 C8 74 7 84 13 87 C20 89 24 80 21 73 Z" fill="${CR}"/>
       </g>
       <!-- voetjes: volle oranje poot met crème kussentje (past bij de handen) -->
-      <ellipse cx="49" cy="109" rx="9.5" ry="6.2" fill="${OR}"/><ellipse cx="49" cy="110.5" rx="5.8" ry="3.4" fill="${CR}" opacity=".92"/>
-      <ellipse cx="71" cy="109" rx="9.5" ry="6.2" fill="${OR}"/><ellipse cx="71" cy="110.5" rx="5.8" ry="3.4" fill="${CR}" opacity=".92"/>
+      <ellipse cx="49" cy="109" rx="9.5" ry="6.2" fill="${VO}"/><ellipse cx="49" cy="110.5" rx="5.8" ry="3.4" fill="${VK}" opacity=".92"/>
+      <ellipse cx="71" cy="109" rx="9.5" ry="6.2" fill="${VO}"/><ellipse cx="71" cy="110.5" rx="5.8" ry="3.4" fill="${VK}" opacity=".92"/>
       <!-- linkerarm (per stemming) -->
       <g class="m-armwrap">${leftArm}</g>
       <!-- lijf -->
       <path d="M60 64 C76 64 85 77 85 90 C85 104 74 110 60 110 C46 110 35 104 35 90 C35 77 44 64 60 64 Z" fill="${OR}"/>
       <path d="M60 66 C71 66 79 78 79 92 C79 103 71 107 60 107 C49 107 41 103 41 92 C41 78 49 66 60 66 Z" fill="${CR}"/>
       <path d="M60 110 C74 110 85 104 85 90 C85 96 82 101 78 104 C72 108 66 109 60 109 C54 109 48 108 42 104 C38 101 35 96 35 90 C35 104 46 110 60 110 Z" fill="${SH}" opacity=".35"/>
+      ${_KL ? vonkKledingSvg(_KL.lijf) + vonkKledingSvg(_KL.nek) : ''}
       <!-- kop -->
       <g class="m-head">
-        <g class="m-ear-l"><path d="M43 27 C33 9 20 8 23 23 C25 33 37 34 43 27 Z" fill="${OR}"/><path d="M40 24 C34 15 28 15 30 23 C31 29 37 29 40 24 Z" fill="${CR}"/></g>
-        <g class="m-ear-r"><path d="M77 27 C87 9 100 8 97 23 C95 33 83 34 77 27 Z" fill="${OR}"/><path d="M80 24 C86 15 92 15 90 23 C89 29 83 29 80 24 Z" fill="${CR}"/></g>
+        ${_KL ? _KL.kopAchter : ''}
+        <g class="m-ear-l"><g${earT(33)}><path d="M43 27 C33 9 20 8 23 23 C25 33 37 34 43 27 Z" fill="${OR}"/><path d="M40 24 C34 15 28 15 30 23 C31 29 37 29 40 24 Z" fill="${CR}"/></g></g>
+        <g class="m-ear-r"><g${earT(87)}><path d="M77 27 C87 9 100 8 97 23 C95 33 83 34 77 27 Z" fill="${OR}"/><path d="M80 24 C86 15 92 15 90 23 C89 29 83 29 80 24 Z" fill="${CR}"/></g></g>
         <path d="M60 12 C39 12 27 27 27 45 C27 63 40 72 60 72 C80 72 93 63 93 45 C93 27 81 12 60 12 Z" fill="${OR}"/>
         <ellipse cx="47" cy="30" rx="15" ry="10" fill="#ffb877" opacity=".5"/>
         <path d="M31 50 C24 55 21 62 27 63 C33 64 36 58 35 53 Z" fill="${CR}"/>
@@ -162,6 +169,7 @@ function mascotSVG(mood, size) {
         </g>`}
         <!-- tweekleurige snuit -->
         <path d="M35 46 C40 41 47 41 51 45 C55 49 65 49 69 45 C73 41 80 41 85 46 C88 59 76 71 60 71 C44 71 32 59 35 46 Z" fill="${CR}"/>
+        ${_KL ? _KL.kopMidden : ''}
         <g class="m-eyes">${eyesInner}</g>
         ${shadesSVG}
         ${s.brow ? `<path class="m-brow" d="${vonkWenkbrauw(s.brow)}" fill="#a84a17"/>` : ''}
@@ -186,12 +194,13 @@ function mascotSVG(mood, size) {
           <ellipse cx="60" cy="64" rx="5.4" ry="6.6" fill="${NO}"/>
           <ellipse cx="60" cy="67" rx="3" ry="2.2" fill="#ff8a9e"/>
         </g>
+        ${_KL ? _KL.kop + vonkKledingWiebelSvg(_KL.wiebel) : ''}
       </g>
       <!-- rechterarm (per stemming) -->
       <g class="m-armwrap">${rightArm}</g>
       ${s.spark ? `<g class="m-spark" fill="#facc15"><path d="M99 10 l2.3 5.6 5.6 2.3 -5.6 2.3 -2.3 5.6 -2.3 -5.6 -5.6 -2.3 5.6 -2.3z"/><circle cx="20" cy="24" r="2.4"/><circle cx="96" cy="38" r="1.8"/></g>` : ''}
       ${prop}
-      ${_vonkSkinSVG(_vsk)}
+      ${_KL ? '' : _vonkSkinSVG(_vsk)}
     </g>
   </svg>`;
 }
