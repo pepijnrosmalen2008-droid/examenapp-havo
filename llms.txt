@@ -5,7 +5,7 @@
 Volledige beschrijving (functies, inhoud per niveau, prijs, wat Slagio niet is): https://slagio.nl/llms-full.txt
 
 ## In het kort
-- 12 vakken havo, 16 vakken vwo, 12 vakken vmbo; 29.650 oefenvragen en 4.346 begrippen.
+- 12 vakken havo, 16 vakken vwo, 12 vakken vmbo; 29.677 oefenvragen en 4.346 begrippen.
 - Adaptief oefenen: na een fout een vraag over hetzelfde onderwerp, een niveau makkelijker; uitleg bij elk fout antwoord.
 - Foutenboek en herhalen met gespreide herhaling, beheersing per leerdoel, studieplan tot het examen.
 - Examens met klok, proefexamens in examenstijl met modelantwoord en puntenverdeling, archief met officiële oude examens.
@@ -318,6 +318,7 @@ Volledige beschrijving (functies, inhoud per niveau, prijs, wat Slagio niet is):
 - [Toevalsvariabelen, verwachtingswaarde en spreiding (Wiskunde A VWO)](https://slagio.nl/leren/vwo/wiskunde-a/toevalsvariabelen-verwachtingswaarde-en-spreiding.html): Je stelt een kanstabel op, berekent verwachtingswaarde en spreiding (σ), herkent een binomiale verdeling met n en p en gebruikt de verwachte winst om een spel…
 - [De normale verdeling en de drie vuistregels (Wiskunde A VWO)](https://slagio.nl/leren/vwo/wiskunde-a/de-normale-verdeling-en-de-drie-vuistregels.html): Je herkent een normale verdeling, rekent uit hoeveel keer σ een waarde van het gemiddelde ligt en bepaalt met de drie vuistregels en symmetrie percentages en…
 - [Steekproef, betrouwbaarheidsinterval en conclusies over een populatie (Wiskunde A VWO)](https://slagio.nl/leren/vwo/wiskunde-a/steekproef-betrouwbaarheidsinterval-en-conclusies-over-een-populatie.html): Je schat een aandeel of gemiddelde met een steekproef, berekent de spreiding van die schatting, maakt een 95%-betrouwbaarheidsinterval en trekt een…
+- [Informatie zoeken, beoordelen en selecteren, en erover rapporteren (Wiskunde B VWO)](https://slagio.nl/leren/vwo/wiskunde-b/informatie-zoeken-beoordelen-en-selecteren-en-erover-rapporteren.html): Je zoekt gericht informatie, beoordeelt of een bron betrouwbaar en actueel is, selecteert de gegevens die je nodig hebt, rekent om en rondt af en rapporteert…
 - [Feit en mening onderscheiden (Nederlands VMBO)](https://slagio.nl/leren/vmbo/nederlands/feit-en-mening-onderscheiden.html): Je hoort of ziet een tekst en weet of een uitspraak een feit of een mening is. Je let op woorden die een oordeel geven en je controleert wat te controleren is.
 - [De hoofdzaak en de kernboodschap vinden (Nederlands VMBO)](https://slagio.nl/leren/vmbo/nederlands/de-hoofdzaak-en-de-kernboodschap-vinden.html): Je luistert naar een gesproken tekst en vindt de hoofdzaak, de bijzaken en de kernboodschap, zodat je die kort en volledig kunt samenvatten.
 - [Het doel van de spreker herkennen (Nederlands VMBO)](https://slagio.nl/leren/vmbo/nederlands/het-doel-van-de-spreker-herkennen.html): Je hoort of ziet een tekst en herkent wat de spreker wil: informeren, overtuigen of amuseren. Je let op signalen zoals oproepen, meningen en grapjes.
@@ -411,6 +412,7 @@ Volledige beschrijving (functies, inhoud per niveau, prijs, wat Slagio niet is):
 - [Begrippen Nederlands VWO](https://slagio.nl/leren/vwo/nederlands/begrippen.html)
 - [Begrippen Engels VWO](https://slagio.nl/leren/vwo/engels/begrippen.html)
 - [Begrippen Wiskunde A VWO](https://slagio.nl/leren/vwo/wiskunde-a/begrippen.html)
+- [Begrippen Wiskunde B VWO](https://slagio.nl/leren/vwo/wiskunde-b/begrippen.html)
 - [Begrippen Nederlands VMBO](https://slagio.nl/leren/vmbo/nederlands/begrippen.html)
 - [Begrippen Engels VMBO](https://slagio.nl/leren/vmbo/engels/begrippen.html)
 
