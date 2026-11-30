@@ -1,0 +1,682 @@
+{
+ "id": "E7",
+ "lo": "wa.E.7",
+ "gs": 2,
+ "naam": "De normale verdeling en de drie vuistregels",
+ "beschrijving": "Je herkent een normale verdeling, rekent uit hoeveel keer σ een waarde van het gemiddelde ligt en bepaalt met de drie vuistregels en symmetrie percentages en aantallen.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Klokvorm, gemiddelde en spreiding",
+  "De drie vuistregels",
+  "Percentages met symmetrie",
+  "Aantal standaardafwijkingen",
+  "Aantallen in een context"
+ ],
+ "sam": "Een normale verdeling is klokvormig en symmetrisch rond het gemiddelde μ met standaardafwijking σ. De drie vuistregels zeggen dat ongeveer 68% van de waarden binnen μ ± σ ligt, 95% binnen μ ± 2σ en 99,7% binnen μ ± 3σ. Bereken eerst het aantal standaardafwijkingen met (x − μ) : σ en gebruik de symmetrie voor staarten van 16%, 2,5% en 0,15%. Reken het verwacht aantal uit als percentage keer groepsgrootte en pas de vuistregels alleen toe bij een normale verdeling.",
+ "begrippen": [
+  {
+   "t": "Normale verdeling",
+   "d": "Een symmetrische, klokvormige verdeling die bepaald wordt door μ en σ."
+  },
+  {
+   "t": "Klokvormig",
+   "d": "Een verdeling met één top in het midden die naar twee kanten gelijk afneemt."
+  },
+  {
+   "t": "Gemiddelde μ",
+   "d": "Het midden van de normale verdeling; daar ligt de top."
+  },
+  {
+   "t": "Standaardafwijking σ",
+   "d": "De maat voor de breedte van de normale verdeling."
+  },
+  {
+   "t": "Symmetrisch",
+   "d": "Links en rechts van het gemiddelde liggen even veel waarnemingen."
+  },
+  {
+   "t": "Eerste vuistregel",
+   "d": "Ongeveer 68% van de waarden ligt tussen μ − σ en μ + σ."
+  },
+  {
+   "t": "Tweede vuistregel",
+   "d": "Ongeveer 95% van de waarden ligt tussen μ − 2σ en μ + 2σ."
+  },
+  {
+   "t": "Derde vuistregel",
+   "d": "Ongeveer 99,7% van de waarden ligt tussen μ − 3σ en μ + 3σ."
+  },
+  {
+   "t": "Staart",
+   "d": "Het uiteinde van de verdeling aan de rechter- of linkerkant."
+  },
+  {
+   "t": "Aantal standaardafwijkingen",
+   "d": "De afstand van een waarde tot μ gedeeld door σ: (x − μ) : σ."
+  },
+  {
+   "t": "Verwacht aantal",
+   "d": "Het percentage keer de grootte van de groep."
+  },
+  {
+   "t": "Scheve verdeling",
+   "d": "Een verdeling die niet symmetrisch is; de vuistregels gelden daar niet."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Welke vorm heeft de grafiek van een normale verdeling?",
+   "o": [
+    "\"een rechte lijn die stijgt\"",
+    "\"een klokvorm die symmetrisch is rond het gemiddelde\"",
+    "\"een trapvorm met gelijke stappen\"",
+    "\"een scheve piek met een lange staart\""
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Bereken eerst hoeveel standaardafwijkingen de waarde van het gemiddelde ligt: (x − μ) : σ. Gebruik dan de drie vuistregels 68%, 95% en 99,7% en de symmetrie van de normale verdeling. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"een rechte lijn die stijgt\"\"? Dan denk je aan een lineair verband. Een normale verdeling heeft een bult, dus een klokvorm die symmetrisch is rond het gemiddelde.",
+    "Klopt: de dichtheid is het hoogst bij het gemiddelde. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"een trapvorm met gelijke stappen\"\"? Dan denk je aan een staafdiagram. De normale verdeling loopt glad, dus een klokvorm die symmetrisch is rond het gemiddelde.",
+    "Koos je \"\"een scheve piek met een lange staart\"\"? Dan denk je aan een scheve verdeling. De normale verdeling is symmetrisch, dus een klokvorm die symmetrisch is rond het gemiddelde."
+   ],
+   "uh": "Welke vorm heeft de grafiek van een normale verdeling?"
+  },
+  {
+   "v": "Welke twee waarden bepalen een normale verdeling?",
+   "o": [
+    "\"de mediaan en de modus\"",
+    "\"alleen het gemiddelde\"",
+    "\"het minimum en het maximum\"",
+    "\"het gemiddelde μ en de standaardafwijking σ\""
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Bereken eerst hoeveel standaardafwijkingen de waarde van het gemiddelde ligt: (x − μ) : σ. Gebruik dan de drie vuistregels 68%, 95% en 99,7% en de symmetrie van de normale verdeling. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"de mediaan en de modus\"\"? Dan kies je twee centrummaten. Er is ook een spreidingsmaat nodig, dus het gemiddelde μ en de standaardafwijking σ.",
+    "Koos je \"\"alleen het gemiddelde\"\"? Dan vergeet je de spreiding. De breedte hangt van σ af, dus het gemiddelde μ en de standaardafwijking σ.",
+    "Koos je \"\"het minimum en het maximum\"\"? Dan neem je de uiterste waarden. De normale verdeling heeft geen vaste grenzen, dus het gemiddelde μ en de standaardafwijking σ.",
+    "Klopt: μ bepaalt het midden en σ de breedte. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Welke twee waarden bepalen een normale verdeling?"
+  },
+  {
+   "v": "Welk percentage hoort bij het interval van μ − σ tot μ + σ?",
+   "o": [
+    "\"68%\"",
+    "\"50%\"",
+    "\"95%\"",
+    "\"99,7%\""
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Bereken eerst hoeveel standaardafwijkingen de waarde van het gemiddelde ligt: (x − μ) : σ. Gebruik dan de drie vuistregels 68%, 95% en 99,7% en de symmetrie van de normale verdeling. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: dat is de eerste vuistregel. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"50%\"\"? Dan neem je de helft. Binnen één σ ligt meer, dus 68%. Het goede antwoord is 68%.",
+    "Koos je \"\"95%\"\"? Dan neem je twee σ. Hier is het één σ, dus 68%. Door de stappen goed na te lopen kom je uit op 68%.",
+    "Koos je \"\"99,7%\"\"? Dan neem je drie σ. Hier is het één σ, dus 68%. Controleer je stap: de juiste uitkomst is 68%."
+   ],
+   "uh": "Welk percentage hoort bij het interval van μ − σ tot μ + σ?"
+  },
+  {
+   "v": "Welk percentage hoort bij het interval van twee standaardafwijkingen aan beide kanten?",
+   "o": [
+    "\"68%\"",
+    "\"90%\"",
+    "\"95%\"",
+    "\"99,7%\""
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 1,
+   "u": "Bereken eerst hoeveel standaardafwijkingen de waarde van het gemiddelde ligt: (x − μ) : σ. Gebruik dan de drie vuistregels 68%, 95% en 99,7% en de symmetrie van de normale verdeling. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"68%\"\"? Dan neem je één σ. Hier zijn het twee σ, dus 95%. Het goede antwoord is 95%.",
+    "Koos je \"\"90%\"\"? Dan verzin je een rond getal. De vuistregel is 95%, dus 95%. Door de stappen goed na te lopen kom je uit op 95%.",
+    "Klopt: dat is de tweede vuistregel. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"99,7%\"\"? Dan neem je drie σ. Hier zijn het twee σ, dus 95%. Controleer je stap: de juiste uitkomst is 95%."
+   ],
+   "uh": "Welk percentage hoort bij het interval van twee standaardafwijkingen aan beide kanten?"
+  },
+  {
+   "v": "Welk percentage ligt links van het gemiddelde bij een normale verdeling?",
+   "o": [
+    "\"34%\"",
+    "\"50%\"",
+    "\"68%\"",
+    "\"16%\""
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 2,
+   "u": "Bereken eerst hoeveel standaardafwijkingen de waarde van het gemiddelde ligt: (x − μ) : σ. Gebruik dan de drie vuistregels 68%, 95% en 99,7% en de symmetrie van de normale verdeling. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"34%\"\"? Dan neem je het stuk tussen μ en μ + σ. Links ligt de helft, dus 50%. Het goede antwoord is 50%.",
+    "Klopt: de verdeling is symmetrisch. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"68%\"\"? Dan neem je het interval rond μ. Links ligt de helft, dus 50%. Door de stappen goed na te lopen kom je uit op 50%.",
+    "Koos je \"\"16%\"\"? Dan neem je een staart. Links van μ ligt de helft, dus 50%. Controleer je stap: de juiste uitkomst is 50%."
+   ],
+   "uh": "Welk percentage ligt links van het gemiddelde bij een normale verdeling?"
+  },
+  {
+   "v": "Wat betekent het dat een waarde 2σ boven het gemiddelde ligt?",
+   "o": [
+    "\"de waarde is twee keer zo groot als het gemiddelde\"",
+    "\"de waarde is 2 groter dan het gemiddelde\"",
+    "\"de waarde ligt 2% boven het gemiddelde\"",
+    "\"de waarde ligt twee standaardafwijkingen rechts van μ\""
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 3,
+   "u": "Bereken eerst hoeveel standaardafwijkingen de waarde van het gemiddelde ligt: (x − μ) : σ. Gebruik dan de drie vuistregels 68%, 95% en 99,7% en de symmetrie van de normale verdeling. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"de waarde is twee keer zo groot als het gemiddelde\"\"? Dan verwar je een afstand met een factor. Het gaat om σ als stap, dus de waarde ligt twee standaardafwijkingen rechts van μ.",
+    "Koos je \"\"de waarde is 2 groter dan het gemiddelde\"\"? Dan neem je 2 als eenheid. De eenheid is σ, dus de waarde ligt twee standaardafwijkingen rechts van μ.",
+    "Koos je \"\"de waarde ligt 2% boven het gemiddelde\"\"? Dan zet dit je 2σ om in procenten. Het is een afstand, dus de waarde ligt twee standaardafwijkingen rechts van μ.",
+    "Klopt: de afstand is 2σ. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Wat betekent het dat een waarde 2σ boven het gemiddelde ligt?"
+  },
+  {
+   "v": "Waarom past een normale verdeling bij de lengte van mensen?",
+   "o": [
+    "\"omdat de lengtes klokvormig rond het gemiddelde liggen\"",
+    "\"omdat alle lengtes gelijk zijn\"",
+    "\"omdat elke lengte dezelfde kans heeft\"",
+    "\"omdat lengtes scheef verdeeld zijn\""
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 4,
+   "u": "Bereken eerst hoeveel standaardafwijkingen de waarde van het gemiddelde ligt: (x − μ) : σ. Gebruik dan de drie vuistregels 68%, 95% en 99,7% en de symmetrie van de normale verdeling. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: de meeste lengtes liggen dicht bij het gemiddelde.",
+    "Koos je \"\"omdat alle lengtes gelijk zijn\"\"? Dan denk je dat er geen spreiding is. Lengtes verschillen, dus omdat de lengtes klokvormig rond het gemiddelde liggen.",
+    "Koos je \"\"omdat elke lengte dezelfde kans heeft\"\"? Dan denk je aan een uniforme verdeling. De lengtes zijn niet gelijk waarschijnlijk, dus omdat de lengtes klokvormig rond het gemiddelde liggen.",
+    "Koos je \"\"omdat lengtes scheef verdeeld zijn\"\"? Dan denk je aan een scheve verdeling. Lengte is symmetrisch, dus omdat de lengtes klokvormig rond het gemiddelde liggen."
+   ],
+   "uh": "Waarom past een normale verdeling bij de lengte van mensen?"
+  },
+  {
+   "v": "Tussen welke lengtes ligt 68% van de jongeren?",
+   "o": [
+    "\"154 tot 186 cm (95%)\"",
+    "\"170 tot 178 cm (34%)\"",
+    "\"162 tot 178 cm\"",
+    "\"146 tot 194 cm (99,7%)\""
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 1,
+   "u": "Bereken eerst hoeveel standaardafwijkingen de waarde van het gemiddelde ligt: (x − μ) : σ. Gebruik dan de drie vuistregels 68%, 95% en 99,7% en de symmetrie van de normale verdeling. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"154 tot 186 cm (95%)\"\"? Dan neem je twee σ. 68% hoort bij één σ, dus 162 tot 178 cm. Het goede antwoord is 162 tot 178 cm.",
+    "Koos je \"\"170 tot 178 cm (34%)\"\"? Dan neem je maar één kant. Het interval ligt aan beide kanten, dus 162 tot 178 cm. Door de stappen goed na te lopen kom je uit op 162 tot 178 cm.",
+    "Klopt: 170 ± 8. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"146 tot 194 cm (99,7%)\"\"? Dan neem je drie σ. 68% hoort bij één σ, dus 162 tot 178 cm. Controleer je stap: de juiste uitkomst is 162 tot 178 cm."
+   ],
+   "uh": "Tussen welke lengtes ligt 68% van de jongeren?",
+   "ctx": "De lengte van jongeren is normaal verdeeld met gemiddelde μ = 170 cm en standaardafwijking σ = 8 cm. Een leerling gebruikt de drie vuistregels om lengte-intervallen en percentages te bepalen en let op de symmetrie."
+  },
+  {
+   "v": "Welk lengte-interval hoort bij 95% van de jongeren?",
+   "o": [
+    "\"162 tot 178 cm (68%)\"",
+    "\"154 tot 186 cm\"",
+    "\"146 tot 194 cm (99,7%)\"",
+    "\"158 tot 182 cm (1,5σ)\""
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Bereken eerst hoeveel standaardafwijkingen de waarde van het gemiddelde ligt: (x − μ) : σ. Gebruik dan de drie vuistregels 68%, 95% en 99,7% en de symmetrie van de normale verdeling. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"162 tot 178 cm (68%)\"\"? Dan neem je één σ. 95% hoort bij twee σ, dus 154 tot 186 cm. Het goede antwoord is 154 tot 186 cm.",
+    "Klopt: 170 ± 2 · 8. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"146 tot 194 cm (99,7%)\"\"? Dan neem je drie σ. 95% hoort bij twee σ, dus 154 tot 186 cm. Door de stappen goed na te lopen kom je uit op 154 tot 186 cm.",
+    "Koos je \"\"158 tot 182 cm (1,5σ)\"\"? Dan neem je anderhalve σ. De vuistregel gebruikt twee σ, dus 154 tot 186 cm. Controleer je stap: de juiste uitkomst is 154 tot 186 cm."
+   ],
+   "uh": "Welk lengte-interval hoort bij 95% van de jongeren?",
+   "ctx": "De lengte van jongeren is normaal verdeeld met gemiddelde μ = 170 cm en standaardafwijking σ = 8 cm. Een leerling gebruikt de drie vuistregels om lengte-intervallen en percentages te bepalen en let op de symmetrie."
+  },
+  {
+   "v": "Hoeveel procent van de jongeren is langer dan 186 cm?",
+   "o": [
+    "\"5% (beide kanten)\"",
+    "\"16%\"",
+    "\"0,15%\"",
+    "\"2,5%\""
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 2,
+   "u": "Bereken eerst hoeveel standaardafwijkingen de waarde van het gemiddelde ligt: (x − μ) : σ. Gebruik dan de drie vuistregels 68%, 95% en 99,7% en de symmetrie van de normale verdeling. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"5% (beide kanten)\"\"? Dan tel je beide staarten. Je wilt alleen de bovenkant, dus 2,5%. Het goede antwoord is 2,5%.",
+    "Koos je \"\"16%\"\"? Dan neem je de staart bij één σ. 186 is twee σ boven μ, dus 2,5%. Door de stappen goed na te lopen kom je uit op 2,5%.",
+    "Koos je \"\"0,15%\"\"? Dan neem je de staart bij drie σ. 186 is twee σ boven μ, dus 2,5%. Controleer je stap: de juiste uitkomst is 2,5%.",
+    "Klopt: (100 − 95) : 2 = 2,5%. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Hoeveel procent van de jongeren is langer dan 186 cm?",
+   "ctx": "De lengte van jongeren is normaal verdeeld met gemiddelde μ = 170 cm en standaardafwijking σ = 8 cm. Een leerling gebruikt de drie vuistregels om lengte-intervallen en percentages te bepalen en let op de symmetrie."
+  },
+  {
+   "v": "Een jongere van 178 cm is langer dan welk deel van de groep?",
+   "o": [
+    "\"ongeveer 84%\"",
+    "\"68%\"",
+    "\"16%\"",
+    "\"50%\""
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Bereken eerst hoeveel standaardafwijkingen de waarde van het gemiddelde ligt: (x − μ) : σ. Gebruik dan de drie vuistregels 68%, 95% en 99,7% en de symmetrie van de normale verdeling. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: 50% + 34% = 84%. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"68%\"\"? Dan neem je het interval rond μ. Tel de linkerhelft erbij, dus ongeveer 84%. Het goede antwoord is ongeveer 84%.",
+    "Koos je \"\"16%\"\"? Dan neem je de rechterstaart. Je zoekt het deel eronder, dus ongeveer 84%. Door de stappen goed na te lopen kom je uit op ongeveer 84%.",
+    "Koos je \"\"50%\"\"? Dan neem je het gemiddelde. 178 ligt één σ erboven, dus ongeveer 84%. Controleer je stap: de juiste uitkomst is ongeveer 84%."
+   ],
+   "uh": "Een jongere van 178 cm is langer dan welk deel van de groep?",
+   "ctx": "De lengte van jongeren is normaal verdeeld met gemiddelde μ = 170 cm en standaardafwijking σ = 8 cm. Een leerling gebruikt de drie vuistregels om lengte-intervallen en percentages te bepalen en let op de symmetrie."
+  },
+  {
+   "v": "Hoeveel standaardafwijkingen ligt een 7,5 boven het gemiddelde van 6,5?",
+   "o": [
+    "\"7,5\"",
+    "\"0,5\"",
+    "\"1\"",
+    "\"2\""
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 3,
+   "u": "Bereken eerst hoeveel standaardafwijkingen de waarde van het gemiddelde ligt: (x − μ) : σ. Gebruik dan de drie vuistregels 68%, 95% en 99,7% en de symmetrie van de normale verdeling. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"7,5\"\"? Dan neem je de waarde zelf. Trek het gemiddelde af en deel door σ, dus 1. Het goede antwoord is 1.",
+    "Koos je \"\"0,5\"\"? Dan deel je door twee. σ is 1,0, dus 1. Door de stappen goed na te lopen kom je uit op 1.",
+    "Klopt: (7,5 − 6,5) : 1,0 = 1. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"2\"\"? Dan neem je een verkeerde afstand. Het verschil is 1,0, dus 1. Controleer je stap: de juiste uitkomst is 1."
+   ],
+   "uh": "Hoeveel standaardafwijkingen ligt een 7,5 boven het gemiddelde van 6,5?",
+   "ctx": "De cijfers voor een toets zijn normaal verdeeld met gemiddelde 6,5 en standaardafwijking 1,0. Een leerling bepaalt met de drie vuistregels welk percentage een bepaald cijfer haalt en welk interval 95% van de cijfers bevat."
+  },
+  {
+   "v": "Welk percentage haalt een cijfer hoger dan 7,5?",
+   "o": [
+    "\"34%\"",
+    "\"16%\"",
+    "\"32%\"",
+    "\"2,5%\""
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Bereken eerst hoeveel standaardafwijkingen de waarde van het gemiddelde ligt: (x − μ) : σ. Gebruik dan de drie vuistregels 68%, 95% en 99,7% en de symmetrie van de normale verdeling. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"34%\"\"? Dan neem je het stuk tussen μ en μ + σ. Je zoekt de staart, dus 16%. Het goede antwoord is 16%.",
+    "Klopt: 7,5 is één σ boven μ en rechts blijft 16% over. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"32%\"\"? Dan tel je beide staarten. Je wilt alleen de bovenkant, dus 16%. Door de stappen goed na te lopen kom je uit op 16%.",
+    "Koos je \"\"2,5%\"\"? Dan neem je de staart bij twee σ. 7,5 is één σ boven μ, dus 16%. Controleer je stap: de juiste uitkomst is 16%."
+   ],
+   "uh": "Welk percentage haalt een cijfer hoger dan 7,5?",
+   "ctx": "De cijfers voor een toets zijn normaal verdeeld met gemiddelde 6,5 en standaardafwijking 1,0. Een leerling bepaalt met de drie vuistregels welk percentage een bepaald cijfer haalt en welk interval 95% van de cijfers bevat."
+  },
+  {
+   "v": "Tussen welke cijfers ligt 95% van de leerlingen?",
+   "o": [
+    "\"5,5 tot 7,5 (68%)\"",
+    "\"3,5 tot 9,5 (99,7%)\"",
+    "\"6,5 tot 8,5 (maar één kant)\"",
+    "\"4,5 tot 8,5\""
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Bereken eerst hoeveel standaardafwijkingen de waarde van het gemiddelde ligt: (x − μ) : σ. Gebruik dan de drie vuistregels 68%, 95% en 99,7% en de symmetrie van de normale verdeling. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"5,5 tot 7,5 (68%)\"\"? Dan neem je één σ. 95% hoort bij twee σ, dus 4,5 tot 8,5. Het goede antwoord is 4,5 tot 8,5.",
+    "Koos je \"\"3,5 tot 9,5 (99,7%)\"\"? Dan neem je drie σ. 95% hoort bij twee σ, dus 4,5 tot 8,5. Door de stappen goed na te lopen kom je uit op 4,5 tot 8,5.",
+    "Koos je \"\"6,5 tot 8,5 (maar één kant)\"\"? Dan neem je alleen de rechterkant. Het interval ligt aan beide kanten, dus 4,5 tot 8,5.",
+    "Klopt: 6,5 ± 2 · 1,0. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Tussen welke cijfers ligt 95% van de leerlingen?",
+   "ctx": "De cijfers voor een toets zijn normaal verdeeld met gemiddelde 6,5 en standaardafwijking 1,0. Een leerling bepaalt met de drie vuistregels welk percentage een bepaald cijfer haalt en welk interval 95% van de cijfers bevat."
+  },
+  {
+   "v": "Tussen welke gewichten ligt 95% van de pakken suiker?",
+   "o": [
+    "\"990 tot 1010 gram\"",
+    "\"995 tot 1005 gram (68%)\"",
+    "\"985 tot 1015 gram (99,7%)\"",
+    "\"1000 tot 1010 gram (47,5%)\""
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "Bereken eerst hoeveel standaardafwijkingen de waarde van het gemiddelde ligt: (x − μ) : σ. Gebruik dan de drie vuistregels 68%, 95% en 99,7% en de symmetrie van de normale verdeling. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: 1000 ± 2 · 5. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"995 tot 1005 gram (68%)\"\"? Dan neem je één σ. 95% hoort bij twee σ, dus 990 tot 1010 gram. Het goede antwoord is 990 tot 1010 gram.",
+    "Koos je \"\"985 tot 1015 gram (99,7%)\"\"? Dan neem je drie σ. 95% hoort bij twee σ, dus 990 tot 1010 gram. Door de stappen goed na te lopen kom je uit op 990 tot 1010 gram.",
+    "Koos je \"\"1000 tot 1010 gram (47,5%)\"\"? Dan neem je maar één kant. Het interval ligt aan beide kanten, dus 990 tot 1010 gram."
+   ],
+   "uh": "Tussen welke gewichten ligt 95% van de pakken suiker?",
+   "ctx": "Het gewicht van pakken suiker is normaal verdeeld met gemiddelde 1000 gram en standaardafwijking 5 gram. Een leerling bepaalt met de drie vuistregels intervallen en het percentage pakken dat te licht of te zwaar is."
+  },
+  {
+   "v": "Welk percentage pakken weegt minder dan 995 gram?",
+   "o": [
+    "\"34%\"",
+    "\"2,5%\"",
+    "\"16%\"",
+    "\"32%\""
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Bereken eerst hoeveel standaardafwijkingen de waarde van het gemiddelde ligt: (x − μ) : σ. Gebruik dan de drie vuistregels 68%, 95% en 99,7% en de symmetrie van de normale verdeling. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"34%\"\"? Dan neem je het stuk tussen 995 en 1000. Je zoekt de staart, dus 16%. Het goede antwoord is 16%.",
+    "Koos je \"\"2,5%\"\"? Dan neem je de staart bij twee σ. 995 is één σ onder μ, dus 16%. Door de stappen goed na te lopen kom je uit op 16%.",
+    "Klopt: 995 is één σ onder het gemiddelde. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"32%\"\"? Dan tel je beide staarten. Je wilt alleen de onderkant, dus 16%. Controleer je stap: de juiste uitkomst is 16%."
+   ],
+   "uh": "Welk percentage pakken weegt minder dan 995 gram?",
+   "ctx": "Het gewicht van pakken suiker is normaal verdeeld met gemiddelde 1000 gram en standaardafwijking 5 gram. Een leerling bepaalt met de drie vuistregels intervallen en het percentage pakken dat te licht of te zwaar is."
+  },
+  {
+   "v": "Welk percentage pakken weegt meer dan 1015 gram?",
+   "o": [
+    "\"2,5%\"",
+    "\"0,15%\"",
+    "\"0,3%\"",
+    "\"5%\""
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 4,
+   "u": "Bereken eerst hoeveel standaardafwijkingen de waarde van het gemiddelde ligt: (x − μ) : σ. Gebruik dan de drie vuistregels 68%, 95% en 99,7% en de symmetrie van de normale verdeling. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"2,5%\"\"? Dan neem je de staart bij twee σ. 1015 is drie σ boven μ, dus 0,15%. Het goede antwoord is 0,15%.",
+    "Klopt: 1015 is drie σ boven het gemiddelde. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"0,3%\"\"? Dan tel je beide staarten. Je wilt alleen de bovenkant, dus 0,15%. Door de stappen goed na te lopen kom je uit op 0,15%.",
+    "Koos je \"\"5%\"\"? Dan neem je beide staarten bij twee σ. Hier is het drie σ en één kant, dus 0,15%. Controleer je stap: de juiste uitkomst is 0,15%."
+   ],
+   "uh": "Welk percentage pakken weegt meer dan 1015 gram?",
+   "ctx": "Het gewicht van pakken suiker is normaal verdeeld met gemiddelde 1000 gram en standaardafwijking 5 gram. Een leerling bepaalt met de drie vuistregels intervallen en het percentage pakken dat te licht of te zwaar is."
+  },
+  {
+   "v": "Hoeveel standaardafwijkingen ligt een score van 130 boven het gemiddelde?",
+   "o": [
+    "\"30\"",
+    "\"1\"",
+    "\"3\"",
+    "\"2\""
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "Bereken eerst hoeveel standaardafwijkingen de waarde van het gemiddelde ligt: (x − μ) : σ. Gebruik dan de drie vuistregels 68%, 95% en 99,7% en de symmetrie van de normale verdeling. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"30\"\"? Dan neem je het verschil zelf. Deel door σ = 15, dus 2. Het goede antwoord is 2.",
+    "Koos je \"\"1\"\"? Dan deel je door twee keer σ. Deel door 15, dus 2. Door de stappen goed na te lopen kom je uit op 2.",
+    "Koos je \"\"3\"\"? Dan neem je een verkeerde afstand. Het verschil is 30 en σ is 15, dus 2. Controleer je stap: de juiste uitkomst is 2.",
+    "Klopt: (130 − 100) : 15 = 2. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Hoeveel standaardafwijkingen ligt een score van 130 boven het gemiddelde?",
+   "ctx": "De scores van een intelligentietest zijn normaal verdeeld met gemiddelde 100 en standaardafwijking 15. Een leerling rekent uit hoeveel standaardafwijkingen een score van het gemiddelde ligt en bepaalt met de vuistregels percentages."
+  },
+  {
+   "v": "Welk percentage heeft een score boven 130?",
+   "o": [
+    "\"2,5%\"",
+    "\"5%\"",
+    "\"16%\"",
+    "\"0,15%\""
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Bereken eerst hoeveel standaardafwijkingen de waarde van het gemiddelde ligt: (x − μ) : σ. Gebruik dan de drie vuistregels 68%, 95% en 99,7% en de symmetrie van de normale verdeling. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: 130 is twee σ boven μ en rechts blijft 2,5% over.",
+    "Koos je \"\"5%\"\"? Dan tel je beide staarten. Je wilt alleen de bovenkant, dus 2,5%. Het goede antwoord is 2,5%.",
+    "Koos je \"\"16%\"\"? Dan neem je de staart bij één σ. 130 is twee σ boven μ, dus 2,5%. Door de stappen goed na te lopen kom je uit op 2,5%.",
+    "Koos je \"\"0,15%\"\"? Dan neem je de staart bij drie σ. 130 is twee σ boven μ, dus 2,5%. Controleer je stap: de juiste uitkomst is 2,5%."
+   ],
+   "uh": "Welk percentage heeft een score boven 130?",
+   "ctx": "De scores van een intelligentietest zijn normaal verdeeld met gemiddelde 100 en standaardafwijking 15. Een leerling rekent uit hoeveel standaardafwijkingen een score van het gemiddelde ligt en bepaalt met de vuistregels percentages."
+  },
+  {
+   "v": "Welk percentage heeft een score tussen 100 en 115?",
+   "o": [
+    "\"68%\"",
+    "\"16%\"",
+    "\"34%\"",
+    "\"47,5%\""
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 2,
+   "u": "Bereken eerst hoeveel standaardafwijkingen de waarde van het gemiddelde ligt: (x − μ) : σ. Gebruik dan de drie vuistregels 68%, 95% en 99,7% en de symmetrie van de normale verdeling. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"68%\"\"? Dan neem je het interval aan beide kanten. Je wilt één kant, dus 34%. Het goede antwoord is 34%.",
+    "Koos je \"\"16%\"\"? Dan neem je de staart. Je zoekt het stuk tussen μ en μ + σ, dus 34%. Door de stappen goed na te lopen kom je uit op 34%.",
+    "Klopt: dat is het stuk tussen μ en μ + σ. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"47,5%\"\"? Dan neem je het stuk tot μ + 2σ. 115 is één σ boven μ, dus 34%. Controleer je stap: de juiste uitkomst is 34%."
+   ],
+   "uh": "Welk percentage heeft een score tussen 100 en 115?",
+   "ctx": "De scores van een intelligentietest zijn normaal verdeeld met gemiddelde 100 en standaardafwijking 15. Een leerling rekent uit hoeveel standaardafwijkingen een score van het gemiddelde ligt en bepaalt met de vuistregels percentages."
+  },
+  {
+   "v": "Welk score-interval hoort bij 99,7%?",
+   "o": [
+    "\"70 tot 130 (95%)\"",
+    "\"55 tot 145\"",
+    "\"85 tot 115 (68%)\"",
+    "\"40 tot 160 (4σ)\""
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "Bereken eerst hoeveel standaardafwijkingen de waarde van het gemiddelde ligt: (x − μ) : σ. Gebruik dan de drie vuistregels 68%, 95% en 99,7% en de symmetrie van de normale verdeling. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"70 tot 130 (95%)\"\"? Dan neem je twee σ. 99,7% hoort bij drie σ, dus 55 tot 145. Het goede antwoord is 55 tot 145.",
+    "Klopt: 100 ± 3 · 15. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"85 tot 115 (68%)\"\"? Dan neem je één σ. 99,7% hoort bij drie σ, dus 55 tot 145. Door de stappen goed na te lopen kom je uit op 55 tot 145.",
+    "Koos je \"\"40 tot 160 (4σ)\"\"? Dan neem je vier σ. De vuistregel gebruikt drie σ, dus 55 tot 145. Controleer je stap: de juiste uitkomst is 55 tot 145."
+   ],
+   "uh": "Welk score-interval hoort bij 99,7%?",
+   "ctx": "De scores van een intelligentietest zijn normaal verdeeld met gemiddelde 100 en standaardafwijking 15. Een leerling rekent uit hoeveel standaardafwijkingen een score van het gemiddelde ligt en bepaalt met de vuistregels percentages."
+  },
+  {
+   "v": "Hoeveel procent van de lampen heeft een levensduur tussen 2000 en 2200 uur?",
+   "o": [
+    "\"95%\"",
+    "\"34%\"",
+    "\"13,5%\"",
+    "\"47,5%\""
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Bereken eerst hoeveel standaardafwijkingen de waarde van het gemiddelde ligt: (x − μ) : σ. Gebruik dan de drie vuistregels 68%, 95% en 99,7% en de symmetrie van de normale verdeling. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"95%\"\"? Dan neem je het interval aan beide kanten. Je wilt één kant, dus 47,5%. Het goede antwoord is 47,5%.",
+    "Koos je \"\"34%\"\"? Dan neem je alleen tot 2100. 2200 is twee σ boven μ, dus 47,5%. Door de stappen goed na te lopen kom je uit op 47,5%.",
+    "Koos je \"\"13,5%\"\"? Dan neem je alleen het stuk tussen 2100 en 2200. Tel 2000 tot 2100 erbij, dus 47,5%. Controleer je stap: de juiste uitkomst is 47,5%.",
+    "Klopt: 34% + 13,5% = 47,5%. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Hoeveel procent van de lampen heeft een levensduur tussen 2000 en 2200 uur?",
+   "ctx": "De levensduur van lampen is normaal verdeeld met gemiddelde 2000 uur en standaardafwijking 100 uur. Een leerling bepaalt met de drie vuistregels het percentage lampen met een kortere of langere levensduur dan een bepaalde grens."
+  },
+  {
+   "v": "Welk percentage lampen gaat korter mee dan 1800 uur?",
+   "o": [
+    "\"2,5%\"",
+    "\"5%\"",
+    "\"16%\"",
+    "\"0,15%\""
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Bereken eerst hoeveel standaardafwijkingen de waarde van het gemiddelde ligt: (x − μ) : σ. Gebruik dan de drie vuistregels 68%, 95% en 99,7% en de symmetrie van de normale verdeling. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: 1800 is twee σ onder het gemiddelde. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"5%\"\"? Dan tel je beide staarten. Je wilt alleen de onderkant, dus 2,5%. Het goede antwoord is 2,5%.",
+    "Koos je \"\"16%\"\"? Dan neem je de staart bij één σ. 1800 is twee σ onder μ, dus 2,5%. Door de stappen goed na te lopen kom je uit op 2,5%.",
+    "Koos je \"\"0,15%\"\"? Dan neem je de staart bij drie σ. 1800 is twee σ onder μ, dus 2,5%. Controleer je stap: de juiste uitkomst is 2,5%."
+   ],
+   "uh": "Welk percentage lampen gaat korter mee dan 1800 uur?",
+   "ctx": "De levensduur van lampen is normaal verdeeld met gemiddelde 2000 uur en standaardafwijking 100 uur. Een leerling bepaalt met de drie vuistregels het percentage lampen met een kortere of langere levensduur dan een bepaalde grens."
+  },
+  {
+   "v": "Welk percentage lampen heeft een levensduur tussen 1900 en 2200 uur?",
+   "o": [
+    "\"95%\"",
+    "\"68%\"",
+    "\"81,5%\"",
+    "\"84%\""
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 2,
+   "u": "Bereken eerst hoeveel standaardafwijkingen de waarde van het gemiddelde ligt: (x − μ) : σ. Gebruik dan de drie vuistregels 68%, 95% en 99,7% en de symmetrie van de normale verdeling. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"95%\"\"? Dan neem je twee σ aan beide kanten. De grenzen zijn ongelijk, dus 81,5%. Het goede antwoord is 81,5%.",
+    "Koos je \"\"68%\"\"? Dan neem je één σ aan beide kanten. De bovengrens is twee σ, dus 81,5%. Door de stappen goed na te lopen kom je uit op 81,5%.",
+    "Klopt: 34% + 47,5% = 81,5%. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"84%\"\"? Dan tel je 68% en 16% op. Reken vanaf het midden, dus 81,5%. Controleer je stap: de juiste uitkomst is 81,5%."
+   ],
+   "uh": "Welk percentage lampen heeft een levensduur tussen 1900 en 2200 uur?",
+   "ctx": "De levensduur van lampen is normaal verdeeld met gemiddelde 2000 uur en standaardafwijking 100 uur. Een leerling bepaalt met de drie vuistregels het percentage lampen met een kortere of langere levensduur dan een bepaalde grens."
+  },
+  {
+   "v": "Hoeveel van de 2000 jongeren zijn naar verwachting langer dan 186 cm?",
+   "o": [
+    "\"100 (5%)\"",
+    "\"50\"",
+    "\"320 (16%)\"",
+    "\"3 (0,15%)\""
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Bereken eerst hoeveel standaardafwijkingen de waarde van het gemiddelde ligt: (x − μ) : σ. Gebruik dan de drie vuistregels 68%, 95% en 99,7% en de symmetrie van de normale verdeling. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"100 (5%)\"\"? Dan tel je beide staarten. Je wilt alleen de bovenkant, dus 50. Het goede antwoord is 50.",
+    "Klopt: 2,5% van 2000 = 50. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"320 (16%)\"\"? Dan neem je de staart bij één σ. 186 is twee σ boven μ, dus 50. Door de stappen goed na te lopen kom je uit op 50.",
+    "Koos je \"\"3 (0,15%)\"\"? Dan neem je de staart bij drie σ. 186 is twee σ boven μ, dus 50. Controleer je stap: de juiste uitkomst is 50."
+   ],
+   "uh": "Hoeveel van de 2000 jongeren zijn naar verwachting langer dan 186 cm?",
+   "ctx": "De lengte van 2000 jongeren is normaal verdeeld met gemiddelde 170 cm en standaardafwijking 8 cm. Een leerling rekent met de drie vuistregels uit hoeveel jongeren naar verwachting in een bepaald lengte-interval vallen."
+  },
+  {
+   "v": "Hoeveel van de 2000 jongeren zijn naar verwachting tussen 162 en 178 cm?",
+   "o": [
+    "\"1900 (95%)\"",
+    "\"680 (34%)\"",
+    "\"1000 (de helft)\"",
+    "\"1360\""
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Bereken eerst hoeveel standaardafwijkingen de waarde van het gemiddelde ligt: (x − μ) : σ. Gebruik dan de drie vuistregels 68%, 95% en 99,7% en de symmetrie van de normale verdeling. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"1900 (95%)\"\"? Dan neem je twee σ. 162 tot 178 is één σ aan beide kanten, dus 1360. Het goede antwoord is 1360.",
+    "Koos je \"\"680 (34%)\"\"? Dan neem je maar één kant. Het interval ligt aan beide kanten, dus 1360. Door de stappen goed na te lopen kom je uit op 1360.",
+    "Koos je \"\"1000 (de helft)\"\"? Dan neem je de helft. Binnen één σ ligt 68%, dus 1360. Controleer je stap: de juiste uitkomst is 1360.",
+    "Klopt: 68% van 2000 = 1360. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Hoeveel van de 2000 jongeren zijn naar verwachting tussen 162 en 178 cm?",
+   "ctx": "De lengte van 2000 jongeren is normaal verdeeld met gemiddelde 170 cm en standaardafwijking 8 cm. Een leerling rekent met de drie vuistregels uit hoeveel jongeren naar verwachting in een bepaald lengte-interval vallen."
+  },
+  {
+   "v": "Welke bewering over de vuistregels is juist?",
+   "o": [
+    "\"ongeveer 99,7% van de waarden ligt binnen drie standaardafwijkingen van het gemiddelde\"",
+    "\"alle waarden liggen binnen drie standaardafwijkingen van het gemiddelde\"",
+    "\"ongeveer 50% van de waarden ligt binnen drie standaardafwijkingen van het gemiddelde\"",
+    "\"de vuistregels gelden voor elke verdeling\""
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 1,
+   "u": "Bereken eerst hoeveel standaardafwijkingen de waarde van het gemiddelde ligt: (x − μ) : σ. Gebruik dan de drie vuistregels 68%, 95% en 99,7% en de symmetrie van de normale verdeling. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: dat is de derde vuistregel. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"alle waarden liggen binnen drie standaardafwijkingen van het gemiddelde\"\"? Dan denk je dat het 100% is. Het is ongeveer 99,7%, dus ongeveer 99,7% van de waarden ligt binnen drie standaardafwijkingen van het gemiddelde.",
+    "Koos je \"\"ongeveer 50% van de waarden ligt binnen drie standaardafwijkingen van het gemiddelde\"\"? Dan verwar je je het met de linkerhelft. Binnen drie σ ligt bijna alles, dus ongeveer 99,7% van de waarden ligt binnen drie standaardafwijkingen van het gemiddelde.",
+    "Koos je \"\"de vuistregels gelden voor elke verdeling\"\"? Dan denk je dat ze altijd gelden. Ze gelden voor normale verdelingen, dus ongeveer 99,7% van de waarden ligt binnen drie standaardafwijkingen van het gemiddelde."
+   ],
+   "uh": "Welke bewering over de vuistregels is juist?",
+   "ctx": "De lengte van 2000 jongeren is normaal verdeeld met gemiddelde 170 cm en standaardafwijking 8 cm. Een leerling rekent met de drie vuistregels uit hoeveel jongeren naar verwachting in een bepaald lengte-interval vallen."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "De lengte van jongens is normaal verdeeld met gemiddelde 180 cm en standaardafwijking 7 cm. Een leerling bepaalt met de drie vuistregels tussen welke lengtes 68% en 95% van de jongens liggen en welk percentage langer is dan 194 cm.",
+   "v": "Bepaal de intervallen voor 68% en 95% en het percentage boven 194 cm.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "68%: 180 ± 7 geeft 173 tot 187 cm (1p). 95%: 180 ± 14 geeft 166 tot 194 cm (1p). Boven 194 cm ligt 2,5% (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "De cijfers voor een toets zijn normaal verdeeld met gemiddelde 6,0 en standaardafwijking 1,5. Een leerling bepaalt met de drie vuistregels welk percentage een cijfer lager dan 4,5 haalt en welk percentage een cijfer tussen 6 en 9 haalt.",
+   "v": "Bepaal het percentage lager dan 4,5 en het percentage tussen 6 en 9.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "4,5 ligt één σ onder het gemiddelde, dus 16% haalt lager dan 4,5 (1p). 9 ligt twee σ boven het gemiddelde (1p). Tussen 6 en 9 ligt 34% + 13,5% = 47,5% (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Het gewicht van pakken rijst is normaal verdeeld met gemiddelde 500 gram en standaardafwijking 4 gram. Er worden 10 000 pakken gemaakt. Een leerling berekent hoeveel pakken naar verwachting minder dan 492 gram wegen en hoeveel tussen 496 en 504 gram.",
+   "v": "Bereken de aantallen pakken minder dan 492 gram en tussen 496 en 504 gram.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "492 ligt twee σ onder het gemiddelde, dus 2,5% (1p). 2,5% van 10 000 is 250 pakken (1p). 496 tot 504 is 68%, dus 6800 pakken (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "De scores van een intelligentietest zijn normaal verdeeld met gemiddelde 100 en standaardafwijking 15. Iemand scoort 145. Een leerling berekent hoeveel standaardafwijkingen die score boven het gemiddelde ligt en welk percentage een hogere score heeft.",
+   "v": "Bereken het aantal standaardafwijkingen en het percentage met een hogere score.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "(145 − 100) : 15 = 3 standaardafwijkingen boven het gemiddelde (1p). Rechts van μ + 3σ ligt (100 − 99,7) : 2 = 0,15% (1p). Ongeveer 0,15% heeft een hogere score (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling zegt dat bij elke dataset ongeveer 95% van de waarden binnen twee standaardafwijkingen van het gemiddelde ligt. De salarissen in een bedrijf zijn sterk scheef verdeeld met enkele zeer hoge salarissen. Hij beoordeelt of zijn bewering klopt.",
+   "v": "Beoordeel de bewering en leg uit waarom of waarom niet.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "De vuistregels gelden voor een normale verdeling (1p). Een scheve verdeling met uitschieters volgt ze niet (1p). De bewering is dus niet algemeen juist (1p)."
+  }
+ ]
+}

@@ -1,0 +1,682 @@
+{
+ "id": "A2",
+ "lo": "wb.A.2",
+ "gs": 2,
+ "naam": "Een probleem analyseren, inperken en vertalen naar een wiskundig model",
+ "beschrijving": "Je analyseert wat er gegeven en gevraagd is, beperkt een realistisch probleem met aannames, stelt een formule als model op, rekent ermee en toetst of de uitkomst bij de situatie past.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Probleem analyseren",
+  "Inperken met aannames",
+  "Een model opstellen",
+  "Rekenen met het model",
+  "Het model toetsen"
+ ],
+ "sam": "Begin bij een probleem met de analyse van gegeven en gevraagd en beperk het met aannames. Kies variabelen en stel een formule op die de situatie benadert. Bereken de uitkomst zonder tussenafronding, vertaal haar terug naar de situatie met een eenheid en toets of ze realistisch is. Noem de beperkingen van het model, zoals een constante groei die in werkelijkheid verandert, en stel zo nodig een betere variant voor.",
+ "begrippen": [
+  {
+   "t": "Probleemanalyse",
+   "d": "Nagaan wat er in een probleem gegeven en gevraagd wordt."
+  },
+  {
+   "t": "Gegeven en gevraagd",
+   "d": "Wat je weet en wat je moet uitrekenen."
+  },
+  {
+   "t": "Aanname",
+   "d": "Een vereenvoudiging die je maakt om te kunnen rekenen."
+  },
+  {
+   "t": "Inperken",
+   "d": "Een probleem kleiner en hanteerbaar maken door bijzaken weg te laten."
+  },
+  {
+   "t": "Variabele",
+   "d": "Een letter voor een grootheid die kan veranderen, zoals x of t."
+  },
+  {
+   "t": "Wiskundig model",
+   "d": "Een formule of schema dat een situatie benadert."
+  },
+  {
+   "t": "Formule opstellen",
+   "d": "De verbanden tussen de grootheden in een formule zetten."
+  },
+  {
+   "t": "Modeluitkomst",
+   "d": "Het getal dat je met het model uitrekent."
+  },
+  {
+   "t": "Terugvertalen",
+   "d": "De uitkomst weer in de woorden en eenheden van de situatie zetten."
+  },
+  {
+   "t": "Model toetsen",
+   "d": "Controleren of de uitkomsten bij de werkelijkheid passen."
+  },
+  {
+   "t": "Beperking van het model",
+   "d": "Situaties waarin het model niet goed past."
+  },
+  {
+   "t": "Realistisch",
+   "d": "Een uitkomst die bij de situatie kan kloppen."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Wat doe je als eerste bij een realistisch probleem?",
+   "o": [
+    "\"direct een formule invullen met de eerste getallen die je tegenkomt\"",
+    "\"bepalen wat er gegeven is en wat er gevraagd wordt\"",
+    "\"alle getallen uit de tekst bij elkaar optellen en dat gebruiken\"",
+    "\"het antwoord schatten en de vraag overslaan om tijd te winnen\""
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Noteer eerst wat gegeven en gevraagd is, maak aannames om het probleem hanteerbaar te maken, stel een formule op, bereken de uitkomst, vertaal die terug naar de situatie en beoordeel of het model realistisch is. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"direct een formule invullen met de eerste getallen die je tegenkomt\"\"? Dan begin je met rekenen. Eerst moet duidelijk zijn wat gevraagd wordt, dus bepalen wat er gegeven is en wat er gevraagd wordt.",
+    "Klopt: eerst begrijpen, daarna rekenen. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"alle getallen uit de tekst bij elkaar optellen en dat gebruiken\"\"? Dan gebruik je gegevens zonder vraag. Veel getallen zijn niet nodig, dus bepalen wat er gegeven is en wat er gevraagd wordt.",
+    "Koos je \"\"het antwoord schatten en de vraag overslaan om tijd te winnen\"\"? Dan sla je de analyse over. Zonder vraag is het antwoord niet te toetsen, dus bepalen wat er gegeven is en wat er gevraagd wordt."
+   ],
+   "uh": "Wat doe je als eerste bij een realistisch probleem?"
+  },
+  {
+   "v": "Wat betekent het inperken van een probleem?",
+   "o": [
+    "\"het probleem groter maken met meer variabelen en meer gegevens\"",
+    "\"het probleem laten liggen tot er meer gegevens beschikbaar zijn\"",
+    "\"alleen het antwoord opschrijven zonder enige uitleg of stappen\"",
+    "\"het probleem kleiner en hanteerbaar maken met aannames\""
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Noteer eerst wat gegeven en gevraagd is, maak aannames om het probleem hanteerbaar te maken, stel een formule op, bereken de uitkomst, vertaal die terug naar de situatie en beoordeel of het model realistisch is. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"het probleem groter maken met meer variabelen en meer gegevens\"\"? Dan vergroot je het probleem. Inperken maakt het kleiner, dus het probleem kleiner en hanteerbaar maken met aannames.",
+    "Koos je \"\"het probleem laten liggen tot er meer gegevens beschikbaar zijn\"\"? Dan stel je de aanpak uit. Inperken maakt het juist oplosbaar, dus het probleem kleiner en hanteerbaar maken met aannames.",
+    "Koos je \"\"alleen het antwoord opschrijven zonder enige uitleg of stappen\"\"? Dan sla je de analyse over. Inperken is een stap in de aanpak, dus het probleem kleiner en hanteerbaar maken met aannames.",
+    "Klopt: je laat bijzaken weg en houdt de kern over. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Wat betekent het inperken van een probleem?"
+  },
+  {
+   "v": "Waarom maak je aannames bij een model?",
+   "o": [
+    "\"omdat je de werkelijkheid vereenvoudigt om te kunnen rekenen\"",
+    "\"omdat de werkelijkheid altijd precies klopt met de formule die je kiest\"",
+    "\"omdat aannames de uitkomst automatisch juist maken bij elke vraag\"",
+    "\"omdat het verplicht is zonder dat daar een reden voor nodig is\""
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Noteer eerst wat gegeven en gevraagd is, maak aannames om het probleem hanteerbaar te maken, stel een formule op, bereken de uitkomst, vertaal die terug naar de situatie en beoordeel of het model realistisch is. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: een model laat details weg. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"omdat de werkelijkheid altijd precies klopt met de formule die je kiest\"\"? Dan denk je dat het model gelijk is aan de werkelijkheid. Een model benadert, dus omdat je de werkelijkheid vereenvoudigt om te kunnen rekenen.",
+    "Koos je \"\"omdat aannames de uitkomst automatisch juist maken bij elke vraag\"\"? Dan denk je dat een aanname waarheid garandeert. Aannames kunnen fout zijn, dus omdat je de werkelijkheid vereenvoudigt om te kunnen rekenen.",
+    "Koos je \"\"omdat het verplicht is zonder dat daar een reden voor nodig is\"\"? Dan denk je dat het een regel zonder doel is. Aannames maken rekenen mogelijk, dus omdat je de werkelijkheid vereenvoudigt om te kunnen rekenen."
+   ],
+   "uh": "Waarom maak je aannames bij een model?"
+  },
+  {
+   "v": "Wat is een wiskundig model van een situatie?",
+   "o": [
+    "\"een precieze kopie van de werkelijkheid met alle details erin\"",
+    "\"een tekening of schets zonder getallen of formules erin\"",
+    "\"een formule of schema dat de situatie benadert\"",
+    "\"een uitgewerkt antwoord op een toetsvraag over een situatie\""
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 2,
+   "u": "Noteer eerst wat gegeven en gevraagd is, maak aannames om het probleem hanteerbaar te maken, stel een formule op, bereken de uitkomst, vertaal die terug naar de situatie en beoordeel of het model realistisch is. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"een precieze kopie van de werkelijkheid met alle details erin\"\"? Dan denk je dat een model alles weergeeft. Een model is een vereenvoudiging, dus een formule of schema dat de situatie benadert.",
+    "Koos je \"\"een tekening of schets zonder getallen of formules erin\"\"? Dan denk je aan een schets. Een model bevat wiskunde, dus een formule of schema dat de situatie benadert.",
+    "Klopt: je beschrijft de situatie wiskundig. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"een uitgewerkt antwoord op een toetsvraag over een situatie\"\"? Dan verwar je het model met een resultaat. Het model komt vóór het antwoord, dus een formule of schema dat de situatie benadert."
+   ],
+   "uh": "Wat is een wiskundig model van een situatie?"
+  },
+  {
+   "v": "Welke formule hoort bij een taxi met €3,00 instaptarief en €1,80 per kilometer?",
+   "o": [
+    "\"K = 3x + 1,8\"",
+    "\"K = 3 + 1,8x\"",
+    "\"K = 4,8x\"",
+    "\"K = 3 · 1,8^x\""
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 2,
+   "u": "Noteer eerst wat gegeven en gevraagd is, maak aannames om het probleem hanteerbaar te maken, stel een formule op, bereken de uitkomst, vertaal die terug naar de situatie en beoordeel of het model realistisch is. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"K = 3x + 1,8\"\"? Dan verwissel je het vaste bedrag en de prijs per kilometer. Het instaptarief is vast, dus K = 3 + 1,8x.",
+    "Klopt: vast bedrag plus prijs per kilometer maal afstand.",
+    "Koos je \"\"K = 4,8x\"\"? Dan tel je de bedragen op en vermenigvuldig met x. Het instaptarief hangt niet van x af, dus K = 3 + 1,8x.",
+    "Koos je \"\"K = 3 · 1,8^x\"\"? Dan maak je er een exponentieel model van. De prijs per kilometer is een vast bedrag, dus K = 3 + 1,8x."
+   ],
+   "uh": "Welke formule hoort bij een taxi met €3,00 instaptarief en €1,80 per kilometer?"
+  },
+  {
+   "v": "Wat doe je met een uitkomst van het model?",
+   "o": [
+    "\"alleen opschrijven zonder eenheid of uitleg in de context erbij\"",
+    "\"direct nog een formule bedenken voor een volgende berekening\"",
+    "\"de uitkomst als absolute waarheid aannemen zonder verder iets te controleren\"",
+    "\"terugvertalen naar de situatie en beoordelen of hij past\""
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 3,
+   "u": "Noteer eerst wat gegeven en gevraagd is, maak aannames om het probleem hanteerbaar te maken, stel een formule op, bereken de uitkomst, vertaal die terug naar de situatie en beoordeel of het model realistisch is. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"alleen opschrijven zonder eenheid of uitleg in de context erbij\"\"? Dan laat je de betekenis weg. De lezer weet niet wat het getal zegt, dus terugvertalen naar de situatie en beoordelen of hij past.",
+    "Koos je \"\"direct nog een formule bedenken voor een volgende berekening\"\"? Dan ga je door zonder te controleren. Beoordeel eerst de uitkomst, dus terugvertalen naar de situatie en beoordelen of hij past.",
+    "Koos je \"\"de uitkomst als absolute waarheid aannemen zonder verder iets te controleren\"\"? Dan vergeet je dat het model een benadering is. De werkelijkheid kan afwijken, dus terugvertalen naar de situatie en beoordelen of hij past.",
+    "Klopt: de uitkomst moet iets zeggen over de werkelijkheid."
+   ],
+   "uh": "Wat doe je met een uitkomst van het model?"
+  },
+  {
+   "v": "Wanneer is een model bruikbaar?",
+   "o": [
+    "\"als de uitkomsten voldoende bij de werkelijkheid passen\"",
+    "\"als de formule er heel ingewikkeld en wiskundig uitziet voor de lezer\"",
+    "\"als de uitkomst een mooi rond getal is, zonder te vergelijken\"",
+    "\"altijd, omdat een model gewoon een formule is die je opschrijft\""
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 4,
+   "u": "Noteer eerst wat gegeven en gevraagd is, maak aannames om het probleem hanteerbaar te maken, stel een formule op, bereken de uitkomst, vertaal die terug naar de situatie en beoordeel of het model realistisch is. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: je toetst het model aan de situatie. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"als de formule er heel ingewikkeld en wiskundig uitziet voor de lezer\"\"? Dan denk je dat complexiteit kwaliteit is. Het gaat om overeenstemming met de werkelijkheid, dus als de uitkomsten voldoende bij de werkelijkheid passen.",
+    "Koos je \"\"als de uitkomst een mooi rond getal is, zonder te vergelijken\"\"? Dan denk je dat een rond getal bewijs is. Het gaat om overeenstemming, dus als de uitkomsten voldoende bij de werkelijkheid passen.",
+    "Koos je \"\"altijd, omdat een model gewoon een formule is die je opschrijft\"\"? Dan denk je dat elke formule klopt. Een model moet getoetst worden, dus als de uitkomsten voldoende bij de werkelijkheid passen."
+   ],
+   "uh": "Wanneer is een model bruikbaar?"
+  },
+  {
+   "v": "Wat wordt hier gevraagd?",
+   "o": [
+    "\"de oppervlakte van de vloer van de kamer\"",
+    "\"de prijs van een blik verf in de winkel\"",
+    "\"de hoeveelheid verf voor de kamer\"",
+    "\"het aantal ramen in de kamer en de deur\""
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Noteer eerst wat gegeven en gevraagd is, maak aannames om het probleem hanteerbaar te maken, stel een formule op, bereken de uitkomst, vertaal die terug naar de situatie en beoordeel of het model realistisch is. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"de oppervlakte van de vloer van de kamer\"\"? Dan kies je een tussenstap die niet gevraagd wordt. De vraag gaat over verf, dus de hoeveelheid verf voor de kamer.",
+    "Koos je \"\"de prijs van een blik verf in de winkel\"\"? Dan kies je een gegeven dat niet in de tekst staat. De vraag gaat over de hoeveelheid, dus de hoeveelheid verf voor de kamer.",
+    "Klopt: het aantal liters verf. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"het aantal ramen in de kamer en de deur\"\"? Dan kies je een gegeven. Het is geen vraag, dus de hoeveelheid verf voor de kamer."
+   ],
+   "uh": "Wat wordt hier gevraagd?",
+   "ctx": "Een leerling wil weten hoeveel verf hij voor een kamer nodig heeft. De kamer is 4 m bij 5 m en 2,6 m hoog, met één deur van 2 m² en twee ramen van 1,5 m². Eén liter verf bedekt 8 m². Hij verft alleen de wanden en niet het plafond."
+  },
+  {
+   "v": "Welke gegevens zijn nodig voor de te verven oppervlakte?",
+   "o": [
+    "\"alleen de vloeroppervlakte van de kamer, zonder de hoogte of uitsparingen\"",
+    "\"de afmetingen van de kamer en de oppervlakte van deur en ramen\"",
+    "\"alleen het aantal liters dat in één blik verf zit en de prijs ervan\"",
+    "\"de kleur en het merk van de verf die je in de winkel wilt gaan kopen\""
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Noteer eerst wat gegeven en gevraagd is, maak aannames om het probleem hanteerbaar te maken, stel een formule op, bereken de uitkomst, vertaal die terug naar de situatie en beoordeel of het model realistisch is. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"alleen de vloeroppervlakte van de kamer, zonder de hoogte of uitsparingen\"\"? Dan gebruik je een deel van de gegevens. De hoogte en de uitsparingen ontbreken, dus de afmetingen van de kamer en de oppervlakte van deur en ramen.",
+    "Klopt: wandoppervlak min de delen die niet geverfd worden.",
+    "Koos je \"\"alleen het aantal liters dat in één blik verf zit en de prijs ervan\"\"? Dan neem je een gegeven dat niet in de tekst staat. Je hebt afmetingen nodig, dus de afmetingen van de kamer en de oppervlakte van deur en ramen.",
+    "Koos je \"\"de kleur en het merk van de verf die je in de winkel wilt gaan kopen\"\"? Dan neem je gegevens over het product. Die zeggen niets over de oppervlakte, dus de afmetingen van de kamer en de oppervlakte van deur en ramen."
+   ],
+   "uh": "Welke gegevens zijn nodig voor de te verven oppervlakte?",
+   "ctx": "Een leerling wil weten hoeveel verf hij voor een kamer nodig heeft. De kamer is 4 m bij 5 m en 2,6 m hoog, met één deur van 2 m² en twee ramen van 1,5 m². Eén liter verf bedekt 8 m². Hij verft alleen de wanden en niet het plafond."
+  },
+  {
+   "v": "Welke aanname vereenvoudigt het probleem?",
+   "o": [
+    "\"de kamer heeft geen deur en geen ramen, dus er is niets af te trekken\"",
+    "\"de muren zijn rond en hebben geen hoeken, zodat omtrek en hoogte volstaan\"",
+    "\"de verf dekt oneindig veel oppervlakte, zodat je altijd genoeg hebt\"",
+    "\"het plafond en de vloer worden niet geverfd\""
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Noteer eerst wat gegeven en gevraagd is, maak aannames om het probleem hanteerbaar te maken, stel een formule op, bereken de uitkomst, vertaal die terug naar de situatie en beoordeel of het model realistisch is. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"de kamer heeft geen deur en geen ramen, dus er is niets af te trekken\"\"? Dan laat je belangrijke gegevens weg. De deur en ramen staan in de opgave, dus het plafond en de vloer worden niet geverfd.",
+    "Koos je \"\"de muren zijn rond en hebben geen hoeken, zodat omtrek en hoogte volstaan\"\"? Dan verzin je een onrealistische aanname. Een kamer heeft rechte wanden, dus het plafond en de vloer worden niet geverfd.",
+    "Koos je \"\"de verf dekt oneindig veel oppervlakte, zodat je altijd genoeg hebt\"\"? Dan verzin je een aanname die niet klopt. Een liter dekt 8 m², dus het plafond en de vloer worden niet geverfd.",
+    "Klopt: alleen de wanden tellen mee. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Welke aanname vereenvoudigt het probleem?",
+   "ctx": "Een leerling wil weten hoeveel verf hij voor een kamer nodig heeft. De kamer is 4 m bij 5 m en 2,6 m hoog, met één deur van 2 m² en twee ramen van 1,5 m². Eén liter verf bedekt 8 m². Hij verft alleen de wanden en niet het plafond."
+  },
+  {
+   "v": "Welke berekening geeft de te verven wandoppervlakte?",
+   "o": [
+    "\"2 · (4 + 5) · 2,6 − 2 − 2 · 1,5 = 41,8\"",
+    "\"4 · 5 · 2,6 = 52 (volume)\"",
+    "\"2 · (4 + 5) · 2,6 = 46,8 (zonder aftrek)\"",
+    "\"4 · 5 = 20 (vloer)\""
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Noteer eerst wat gegeven en gevraagd is, maak aannames om het probleem hanteerbaar te maken, stel een formule op, bereken de uitkomst, vertaal die terug naar de situatie en beoordeel of het model realistisch is. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: omtrek keer hoogte min deur en ramen. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"4 · 5 · 2,6 = 52 (volume)\"\"? Dan bereken je het volume. Je zoekt een oppervlakte, dus 2 · (4 + 5) · 2,6 − 2 − 2 · 1,5 = 41,8.",
+    "Koos je \"\"2 · (4 + 5) · 2,6 = 46,8 (zonder aftrek)\"\"? Dan vergeet je de deur en ramen af te trekken. Die worden niet geverfd, dus 2 · (4 + 5) · 2,6 − 2 − 2 · 1,5 = 41,8.",
+    "Koos je \"\"4 · 5 = 20 (vloer)\"\"? Dan bereken je de vloeroppervlakte. Je zoekt de wanden, dus 2 · (4 + 5) · 2,6 − 2 − 2 · 1,5 = 41,8."
+   ],
+   "uh": "Welke berekening geeft de te verven wandoppervlakte?",
+   "ctx": "Een leerling wil weten hoeveel verf hij voor een kamer nodig heeft. De kamer is 4 m bij 5 m en 2,6 m hoog, met één deur van 2 m² en twee ramen van 1,5 m². Eén liter verf bedekt 8 m². Hij verft alleen de wanden en niet het plafond."
+  },
+  {
+   "v": "Hoeveel liter verf is nodig voor één laag, afgerond op één decimaal?",
+   "o": [
+    "\"41,8 (de oppervlakte)\"",
+    "\"10,5 (twee lagen)\"",
+    "\"5,2\"",
+    "\"0,2 (8 : 41,8)\""
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 3,
+   "u": "Noteer eerst wat gegeven en gevraagd is, maak aannames om het probleem hanteerbaar te maken, stel een formule op, bereken de uitkomst, vertaal die terug naar de situatie en beoordeel of het model realistisch is. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"41,8 (de oppervlakte)\"\"? Dan neem je de oppervlakte. Deel door de dekking van 8 m² per liter, dus 5,2. Het goede antwoord is 5,2.",
+    "Koos je \"\"10,5 (twee lagen)\"\"? Dan reken je met twee lagen. De vraag gaat over één laag, dus 5,2. Door de stappen goed na te lopen kom je uit op 5,2.",
+    "Klopt: 41,8 : 8 ≈ 5,2. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"0,2 (8 : 41,8)\"\"? Dan draai je de deling om. Deel de oppervlakte door de dekking, dus 5,2. Controleer je stap: de juiste uitkomst is 5,2."
+   ],
+   "uh": "Hoeveel liter verf is nodig voor één laag, afgerond op één decimaal?",
+   "ctx": "Een leerling wil weten hoeveel verf hij voor een kamer nodig heeft. De kamer is 4 m bij 5 m en 2,6 m hoog, met één deur van 2 m² en twee ramen van 1,5 m². Eén liter verf bedekt 8 m². Hij verft alleen de wanden en niet het plafond."
+  },
+  {
+   "v": "Hoeveel uur duurt het vullen van het zwembad?",
+   "o": [
+    "\"250 uur (500 · 0,5)\"",
+    "\"10 uur\"",
+    "\"5 uur (250 : 50)\"",
+    "\"0,1 uur (50 : 500)\""
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Noteer eerst wat gegeven en gevraagd is, maak aannames om het probleem hanteerbaar te maken, stel een formule op, bereken de uitkomst, vertaal die terug naar de situatie en beoordeel of het model realistisch is. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"250 uur (500 · 0,5)\"\"? Dan vermenigvuldig je. Deel het volume door de pompcapaciteit, dus 10 uur. Het goede antwoord is 10 uur.",
+    "Klopt: 25 · 10 · 2 = 500 m³ en 500 : 50 = 10. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"5 uur (250 : 50)\"\"? Dan gebruik je de verkeerde afmeting. Het volume is 25 · 10 · 2, dus 10 uur. Door de stappen goed na te lopen kom je uit op 10 uur.",
+    "Koos je \"\"0,1 uur (50 : 500)\"\"? Dan draai je de deling om. Deel het volume door de capaciteit, dus 10 uur. Controleer je stap: de juiste uitkomst is 10 uur."
+   ],
+   "uh": "Hoeveel uur duurt het vullen van het zwembad?",
+   "ctx": "Een zwembad van 25 m lang, 10 m breed en gemiddeld 2 m diep wordt gevuld met een pomp die 50 m³ water per uur levert. Een leerling stelt een model op voor de vultijd en neemt aan dat de pomp constant werkt."
+  },
+  {
+   "v": "Welk model geeft de kosten K(x) van een rit van x kilometer?",
+   "o": [
+    "\"K(x) = 3x + 1,8\"",
+    "\"K(x) = 4,8x\"",
+    "\"K(x) = 3 · 1,8^x\"",
+    "\"K(x) = 3 + 1,8x\""
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 2,
+   "u": "Noteer eerst wat gegeven en gevraagd is, maak aannames om het probleem hanteerbaar te maken, stel een formule op, bereken de uitkomst, vertaal die terug naar de situatie en beoordeel of het model realistisch is. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"K(x) = 3x + 1,8\"\"? Dan verwissel je de getallen. Het instaptarief is niet afhankelijk van x, dus K(x) = 3 + 1,8x.",
+    "Koos je \"\"K(x) = 4,8x\"\"? Dan tel je het instaptarief en de prijs per kilometer bij elkaar. Het instaptarief geldt maar één keer, dus K(x) = 3 + 1,8x.",
+    "Koos je \"\"K(x) = 3 · 1,8^x\"\"? Dan kies je een exponentieel model. De prijs stijgt met een vast bedrag per kilometer, dus K(x) = 3 + 1,8x.",
+    "Klopt: vast bedrag plus 1,80 per kilometer. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Welk model geeft de kosten K(x) van een rit van x kilometer?",
+   "ctx": "Een taxibedrijf rekent €3,00 instaptarief en €1,80 per kilometer. Een leerling stelt een formule op voor de kosten K(x) van een rit van x kilometer en gebruikt die om kosten en afstanden te berekenen."
+  },
+  {
+   "v": "Bereken de kosten van een rit van 10 km.",
+   "o": [
+    "\"€21\"",
+    "\"€18 (zonder instaptarief)\"",
+    "\"€48 (4,8 · 10)\"",
+    "\"€4,80 (3 + 1,8)\""
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 3,
+   "u": "Noteer eerst wat gegeven en gevraagd is, maak aannames om het probleem hanteerbaar te maken, stel een formule op, bereken de uitkomst, vertaal die terug naar de situatie en beoordeel of het model realistisch is. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: 3 + 1,8 · 10 = 21. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"€18 (zonder instaptarief)\"\"? Dan vergeet je het instaptarief. Tel €3 erbij, dus €21. Het goede antwoord is €21.",
+    "Koos je \"\"€48 (4,8 · 10)\"\"? Dan tel je het instaptarief per kilometer. Het geldt maar één keer, dus €21. Door de stappen goed na te lopen kom je uit op €21.",
+    "Koos je \"\"€4,80 (3 + 1,8)\"\"? Dan reken je met één kilometer. De rit is 10 km, dus €21. Controleer je stap: de juiste uitkomst is €21."
+   ],
+   "uh": "Bereken de kosten van een rit van 10 km.",
+   "ctx": "Een taxibedrijf rekent €3,00 instaptarief en €1,80 per kilometer. Een leerling stelt een formule op voor de kosten K(x) van een rit van x kilometer en gebruikt die om kosten en afstanden te berekenen."
+  },
+  {
+   "v": "Hoeveel kilometer kun je voor €40 rijden, afgerond op één decimaal?",
+   "o": [
+    "\"22,2 km (40 : 1,8)\"",
+    "\"37 km (40 − 3)\"",
+    "\"20,6 km\"",
+    "\"13,3 km (40 : 3)\""
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 3,
+   "u": "Noteer eerst wat gegeven en gevraagd is, maak aannames om het probleem hanteerbaar te maken, stel een formule op, bereken de uitkomst, vertaal die terug naar de situatie en beoordeel of het model realistisch is. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"22,2 km (40 : 1,8)\"\"? Dan vergeet je het instaptarief. Trek eerst 3 af, dus 20,6 km. Het goede antwoord is 20,6 km.",
+    "Koos je \"\"37 km (40 − 3)\"\"? Dan trek je het instaptarief af maar deel je niet. Deel door 1,8, dus 20,6 km. Door de stappen goed na te lopen kom je uit op 20,6 km.",
+    "Klopt: 3 + 1,8x = 40 geeft x ≈ 20,6. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"13,3 km (40 : 3)\"\"? Dan deel je door het instaptarief. Gebruik de prijs per kilometer, dus 20,6 km. Controleer je stap: de juiste uitkomst is 20,6 km."
+   ],
+   "uh": "Hoeveel kilometer kun je voor €40 rijden, afgerond op één decimaal?",
+   "ctx": "Een taxibedrijf rekent €3,00 instaptarief en €1,80 per kilometer. Een leerling stelt een formule op voor de kosten K(x) van een rit van x kilometer en gebruikt die om kosten en afstanden te berekenen."
+  },
+  {
+   "v": "Hoe goed past het model bij een kind van 10 jaar?",
+   "o": [
+    "\"goed, want het model is een rechte lijn en dat is altijd een goede keuze\"",
+    "\"slecht: het model geeft 110 cm en werkelijk is het ongeveer 140 cm\"",
+    "\"goed, want 110 cm is een mooi rond getal dat heel redelijk klinkt voor een kind\"",
+    "\"niet te beoordelen, want kinderen verschillen altijd en je kunt niet vergelijken\""
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 4,
+   "u": "Noteer eerst wat gegeven en gevraagd is, maak aannames om het probleem hanteerbaar te maken, stel een formule op, bereken de uitkomst, vertaal die terug naar de situatie en beoordeel of het model realistisch is. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"goed, want het model is een rechte lijn en dat is altijd een goede keuze\"\"? Dan denk je dat een rechte lijn altijd goed is. Vergelijk met de werkelijkheid, dus slecht: het model geeft 110 cm en werkelijk is het ongeveer 140 cm.",
+    "Klopt: de groei is niet constant. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"goed, want 110 cm is een mooi rond getal dat heel redelijk klinkt voor een kind\"\"? Dan vind je 110 cm een mooi getal. Een getal is pas goed als het bij de werkelijkheid past, dus slecht: het model geeft 110 cm en werkelijk is het ongeveer 140 cm.",
+    "Koos je \"\"niet te beoordelen, want kinderen verschillen altijd en je kunt niet vergelijken\"\"? Dan geef je op. Een gemiddelde waarde is wel te vergelijken, dus slecht: het model geeft 110 cm en werkelijk is het ongeveer 140 cm."
+   ],
+   "uh": "Hoe goed past het model bij een kind van 10 jaar?",
+   "ctx": "Een leerling gebruikt het model L(t) = 50 + 6t voor de lengte in cm van een kind van t jaar oud, met 0 ≤ t ≤ 18. Hij vergelijkt het model met de werkelijkheid en beoordeelt waar het model goed en minder goed past."
+  },
+  {
+   "v": "Bereken L(10) volgens het model L(t) = 50 + 6t.",
+   "o": [
+    "\"60 cm (6 · 10)\"",
+    "\"116 cm (50 + 6 · 11)\"",
+    "\"56 cm (50 + 6)\"",
+    "\"110 cm\""
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Noteer eerst wat gegeven en gevraagd is, maak aannames om het probleem hanteerbaar te maken, stel een formule op, bereken de uitkomst, vertaal die terug naar de situatie en beoordeel of het model realistisch is. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"60 cm (6 · 10)\"\"? Dan vergeet je de beginlengte. Tel 50 erbij, dus 110 cm. Het goede antwoord is 110 cm.",
+    "Koos je \"\"116 cm (50 + 6 · 11)\"\"? Dan gebruik je t = 11. Vul t = 10 in, dus 110 cm. Door de stappen goed na te lopen kom je uit op 110 cm.",
+    "Koos je \"\"56 cm (50 + 6)\"\"? Dan gebruik je t = 1. Vul t = 10 in, dus 110 cm. Controleer je stap: de juiste uitkomst is 110 cm.",
+    "Klopt: 50 + 6 · 10 = 110. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Bereken L(10) volgens het model L(t) = 50 + 6t.",
+   "ctx": "Een leerling gebruikt het model L(t) = 50 + 6t voor de lengte in cm van een kind van t jaar oud, met 0 ≤ t ≤ 18. Hij vergelijkt het model met de werkelijkheid en beoordeelt waar het model goed en minder goed past."
+  },
+  {
+   "v": "Welke reden verklaart dat het model bij een kind van 1 jaar niet klopt?",
+   "o": [
+    "\"omdat een kind in het eerste jaar veel sneller groeit dan 6 cm\"",
+    "\"omdat een kind van 1 jaar nog geen meetbare lengte heeft om te vergelijken\"",
+    "\"omdat het model alleen voor volwassenen en niet voor kinderen is bedoeld\"",
+    "\"omdat 6 cm per jaar veel te veel is voor een kind van die leeftijd\""
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Noteer eerst wat gegeven en gevraagd is, maak aannames om het probleem hanteerbaar te maken, stel een formule op, bereken de uitkomst, vertaal die terug naar de situatie en beoordeel of het model realistisch is. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: de groei is niet constant. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"omdat een kind van 1 jaar nog geen meetbare lengte heeft om te vergelijken\"\"? Dan ga je ervan uit dat een baby niet gemeten wordt. De lengte is bekend en vergelijkbaar, dus omdat een kind in het eerste jaar veel sneller groeit dan 6 cm.",
+    "Koos je \"\"omdat het model alleen voor volwassenen en niet voor kinderen is bedoeld\"\"? Dan denk je dat het model beperkt is tot volwassenen. Het geldt tot 18 jaar, dus omdat een kind in het eerste jaar veel sneller groeit dan 6 cm.",
+    "Koos je \"\"omdat 6 cm per jaar veel te veel is voor een kind van die leeftijd\"\"? Dan denk je dat het model te snel groeit. Het model groeit juist te langzaam in het eerste jaar, dus omdat een kind in het eerste jaar veel sneller groeit dan 6 cm."
+   ],
+   "uh": "Welke reden verklaart dat het model bij een kind van 1 jaar niet klopt?",
+   "ctx": "Een leerling gebruikt het model L(t) = 50 + 6t voor de lengte in cm van een kind van t jaar oud, met 0 ≤ t ≤ 18. Hij vergelijkt het model met de werkelijkheid en beoordeelt waar het model goed en minder goed past."
+  },
+  {
+   "v": "Welke verbetering is het meest zinvol?",
+   "o": [
+    "\"een model met een steeds sneller stijgende lengte tot de leeftijd van 18 jaar\"",
+    "\"een model met een vaste lengte na 1 jaar, want dan is een kind uitgegroeid\"",
+    "\"een model dat in de eerste jaren sneller groeit en later langzamer\"",
+    "\"hetzelfde model met een grotere beginlengte en dezelfde groei per jaar\""
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Noteer eerst wat gegeven en gevraagd is, maak aannames om het probleem hanteerbaar te maken, stel een formule op, bereken de uitkomst, vertaal die terug naar de situatie en beoordeel of het model realistisch is. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"een model met een steeds sneller stijgende lengte tot de leeftijd van 18 jaar\"\"? Dan kies je een model dat steeds sneller groeit. De werkelijke groei vlakt af, dus een model dat in de eerste jaren sneller groeit en later langzamer.",
+    "Koos je \"\"een model met een vaste lengte na 1 jaar, want dan is een kind uitgegroeid\"\"? Dan kies je stoppen met groeien. Een kind groeit tot 18 jaar, dus een model dat in de eerste jaren sneller groeit en later langzamer.",
+    "Klopt: de werkelijke groei vlakt af. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"hetzelfde model met een grotere beginlengte en dezelfde groei per jaar\"\"? Dan verander je alleen het beginpunt. Het probleem is de groeisnelheid, dus een model dat in de eerste jaren sneller groeit en later langzamer."
+   ],
+   "uh": "Welke verbetering is het meest zinvol?",
+   "ctx": "Een leerling gebruikt het model L(t) = 50 + 6t voor de lengte in cm van een kind van t jaar oud, met 0 ≤ t ≤ 18. Hij vergelijkt het model met de werkelijkheid en beoordeelt waar het model goed en minder goed past."
+  },
+  {
+   "v": "Welke aanname maakt het bakkersprobleem hanteerbaar?",
+   "o": [
+    "\"alle dagen zijn precies gelijk, ook de werkdagen en de weekenddagen\"",
+    "\"elke werkdag wordt evenveel verkocht, namelijk 80 broden\"",
+    "\"de verkoop is elke dag verschillend en onvoorspelbaar, dus een model is onmogelijk\"",
+    "\"er worden geen broden verkocht in het weekend, dus alleen werkdagen tellen\""
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "Noteer eerst wat gegeven en gevraagd is, maak aannames om het probleem hanteerbaar te maken, stel een formule op, bereken de uitkomst, vertaal die terug naar de situatie en beoordeel of het model realistisch is. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"alle dagen zijn precies gelijk, ook de werkdagen en de weekenddagen\"\"? Dan negeer je het verschil tussen werkdagen en weekend. De weekend-verkoop is hoger, dus elke werkdag wordt evenveel verkocht, namelijk 80 broden.",
+    "Klopt: je werkt met gemiddelden. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"de verkoop is elke dag verschillend en onvoorspelbaar, dus een model is onmogelijk\"\"? Dan maak je het probleem onoplosbaar. Een model gebruikt gemiddelden, dus elke werkdag wordt evenveel verkocht, namelijk 80 broden.",
+    "Koos je \"\"er worden geen broden verkocht in het weekend, dus alleen werkdagen tellen\"\"? Dan laat je gegevens weg. In het weekend zijn het 120 broden, dus elke werkdag wordt evenveel verkocht, namelijk 80 broden."
+   ],
+   "uh": "Welke aanname maakt het bakkersprobleem hanteerbaar?",
+   "ctx": "Een bakker wil weten hoeveel broden hij per week moet bakken. Op werkdagen verkoopt hij gemiddeld 80 broden per dag en in het weekend gemiddeld 120 broden per dag. Een leerling stelt een model op en beoordeelt de beperkingen."
+  },
+  {
+   "v": "Bereken het aantal broden per week volgens het model.",
+   "o": [
+    "\"560 (7 · 80)\"",
+    "\"840 (7 · 120)\"",
+    "\"200 (80 + 120)\"",
+    "\"640\""
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "Noteer eerst wat gegeven en gevraagd is, maak aannames om het probleem hanteerbaar te maken, stel een formule op, bereken de uitkomst, vertaal die terug naar de situatie en beoordeel of het model realistisch is. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"560 (7 · 80)\"\"? Dan gebruik je het werkdaggemiddelde voor alle dagen. Het weekend heeft 120, dus 640. Het goede antwoord is 640.",
+    "Koos je \"\"840 (7 · 120)\"\"? Dan gebruik je het weekendgemiddelde voor alle dagen. Werkdagen hebben 80, dus 640. Door de stappen goed na te lopen kom je uit op 640.",
+    "Koos je \"\"200 (80 + 120)\"\"? Dan tel je de twee gemiddelden maar één keer. Het zijn 5 werkdagen en 2 weekenddagen, dus 640.",
+    "Klopt: 5 · 80 + 2 · 120 = 640. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Bereken het aantal broden per week volgens het model.",
+   "ctx": "Een bakker wil weten hoeveel broden hij per week moet bakken. Op werkdagen verkoopt hij gemiddeld 80 broden per dag en in het weekend gemiddeld 120 broden per dag. Een leerling stelt een model op en beoordeelt de beperkingen."
+  },
+  {
+   "v": "Hoeveel broden bakt de bakker gemiddeld per dag, afgerond op één decimaal?",
+   "o": [
+    "\"91,4\"",
+    "\"100 (het gemiddelde van 80 en 120)\"",
+    "\"80 (de werkdagen)\"",
+    "\"120 (het weekend)\""
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "Noteer eerst wat gegeven en gevraagd is, maak aannames om het probleem hanteerbaar te maken, stel een formule op, bereken de uitkomst, vertaal die terug naar de situatie en beoordeel of het model realistisch is. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: 640 : 7 ≈ 91,4. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"100 (het gemiddelde van 80 en 120)\"\"? Dan neem je een ongewogen gemiddelde. Er zijn meer werkdagen, dus 91,4. Het goede antwoord is 91,4.",
+    "Koos je \"\"80 (de werkdagen)\"\"? Dan neem je alleen de werkdagen. Neem ook het weekend mee, dus 91,4. Door de stappen goed na te lopen kom je uit op 91,4.",
+    "Koos je \"\"120 (het weekend)\"\"? Dan neem je alleen het weekend. Neem ook de werkdagen mee, dus 91,4. Controleer je stap: de juiste uitkomst is 91,4."
+   ],
+   "uh": "Hoeveel broden bakt de bakker gemiddeld per dag, afgerond op één decimaal?",
+   "ctx": "Een bakker wil weten hoeveel broden hij per week moet bakken. Op werkdagen verkoopt hij gemiddeld 80 broden per dag en in het weekend gemiddeld 120 broden per dag. Een leerling stelt een model op en beoordeelt de beperkingen."
+  },
+  {
+   "v": "Wanneer geeft het model een minder goede uitkomst?",
+   "o": [
+    "\"op een gewone dinsdag in een gewone week zonder bijzondere gebeurtenissen\"",
+    "\"als de bakker besluit om meer broden te bakken dan hij gewoonlijk doet\"",
+    "\"bij een feestdag of slecht weer, want dan wijkt de verkoop sterk af\"",
+    "\"nooit, want een model klopt altijd en geeft precies de werkelijke verkoop\""
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Noteer eerst wat gegeven en gevraagd is, maak aannames om het probleem hanteerbaar te maken, stel een formule op, bereken de uitkomst, vertaal die terug naar de situatie en beoordeel of het model realistisch is. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"op een gewone dinsdag in een gewone week zonder bijzondere gebeurtenissen\"\"? Dan denk je dat een gewone dag afwijkt. Daarvoor is het model gemaakt, dus bij een feestdag of slecht weer, want dan wijkt de verkoop sterk af.",
+    "Koos je \"\"als de bakker besluit om meer broden te bakken dan hij gewoonlijk doet\"\"? Dan denk je dat bakken de uitkomst van het model beïnvloedt. Het gaat om de vraag, dus bij een feestdag of slecht weer, want dan wijkt de verkoop sterk af.",
+    "Klopt: het model gebruikt gemiddelden. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"nooit, want een model klopt altijd en geeft precies de werkelijke verkoop\"\"? Dan denk je dat een model onfeilbaar is. Een model benadert, dus bij een feestdag of slecht weer, want dan wijkt de verkoop sterk af."
+   ],
+   "uh": "Wanneer geeft het model een minder goede uitkomst?",
+   "ctx": "Een bakker wil weten hoeveel broden hij per week moet bakken. Op werkdagen verkoopt hij gemiddeld 80 broden per dag en in het weekend gemiddeld 120 broden per dag. Een leerling stelt een model op en beoordeelt de beperkingen."
+  },
+  {
+   "v": "Welk model past bij €1000 met 2% rente per jaar?",
+   "o": [
+    "\"B(t) = 1000 + 0,02t (lineair)\"",
+    "\"B(t) = 1000 · 1,02^t\"",
+    "\"B(t) = 1000 · 0,02^t (factor 0,02)\"",
+    "\"B(t) = 1000 · 2^t (factor 2)\""
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 2,
+   "u": "Noteer eerst wat gegeven en gevraagd is, maak aannames om het probleem hanteerbaar te maken, stel een formule op, bereken de uitkomst, vertaal die terug naar de situatie en beoordeel of het model realistisch is. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"B(t) = 1000 + 0,02t (lineair)\"\"? Dan maak je er een lineair model van. Rente groeit mee met het bedrag, dus B(t) = 1000 · 1,02^t.",
+    "Klopt: elk jaar 1,02 keer zoveel. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"B(t) = 1000 · 0,02^t (factor 0,02)\"\"? Dan vermenigvuldig je met alleen de rente. De factor is het oude bedrag plus de rente, dus B(t) = 1000 · 1,02^t.",
+    "Koos je \"\"B(t) = 1000 · 2^t (factor 2)\"\"? Dan neem je de factor van een verdubbeling. Bij 2% rente groeit het bedrag met 2% en niet met 100%, dus B(t) = 1000 · 1,02^t."
+   ],
+   "uh": "Welk model past bij €1000 met 2% rente per jaar?",
+   "ctx": "Iemand zet €1000 op een spaarrekening met 2% rente per jaar. Een leerling stelt een model B(t) op voor het bedrag na t jaar, rekent met het model en beoordeelt welke aannames in het model zitten."
+  },
+  {
+   "v": "Bereken B(5) afgerond op centen.",
+   "o": [
+    "\"€1100,00 (1000 + 5 · 20)\"",
+    "\"€1020,00 (1000 · 1,02)\"",
+    "\"€1104,00 (afgekapt)\"",
+    "\"€1104,08\""
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "Noteer eerst wat gegeven en gevraagd is, maak aannames om het probleem hanteerbaar te maken, stel een formule op, bereken de uitkomst, vertaal die terug naar de situatie en beoordeel of het model realistisch is. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"€1100,00 (1000 + 5 · 20)\"\"? Dan reken je lineair. Rente groeit mee, dus €1104,08. Het goede antwoord is €1104,08.",
+    "Koos je \"\"€1020,00 (1000 · 1,02)\"\"? Dan reken je maar één jaar. Er zijn vijf jaren, dus €1104,08. Door de stappen goed na te lopen kom je uit op €1104,08.",
+    "Koos je \"\"€1104,00 (afgekapt)\"\"? Dan kap je af in plaats van op centen af te ronden. Rond af op twee decimalen, dus €1104,08.",
+    "Klopt: 1000 · 1,02⁵ ≈ 1104,08. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Bereken B(5) afgerond op centen.",
+   "ctx": "Iemand zet €1000 op een spaarrekening met 2% rente per jaar. Een leerling stelt een model B(t) op voor het bedrag na t jaar, rekent met het model en beoordeelt welke aannames in het model zitten."
+  },
+  {
+   "v": "Welke aanname zit in het model B(t) = 1000 · 1,02^t?",
+   "o": [
+    "\"het rentepercentage blijft constant en er wordt niets opgenomen of bijgestort\"",
+    "\"de rente verandert elk jaar een beetje, afhankelijk van de inflatie en de markt\"",
+    "\"elk jaar wordt €20 bijgestort op de rekening, zoals de eigenaar altijd doet\"",
+    "\"het bedrag verdubbelt elk jaar, want de rente is 2% en dus tweemaal zoveel\""
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Noteer eerst wat gegeven en gevraagd is, maak aannames om het probleem hanteerbaar te maken, stel een formule op, bereken de uitkomst, vertaal die terug naar de situatie en beoordeel of het model realistisch is. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: anders verandert de formule. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"de rente verandert elk jaar een beetje, afhankelijk van de inflatie en de markt\"\"? Dan ga je uit van wisselende rente. Het model gebruikt een vast percentage, dus het rentepercentage blijft constant en er wordt niets opgenomen of bijgestort.",
+    "Koos je \"\"elk jaar wordt €20 bijgestort op de rekening, zoals de eigenaar altijd doet\"\"? Dan neem je een storting aan. In de formule staat alleen 1000 en een factor, dus het rentepercentage blijft constant en er wordt niets opgenomen of bijgestort.",
+    "Koos je \"\"het bedrag verdubbelt elk jaar, want de rente is 2% en dus tweemaal zoveel\"\"? Dan denk je aan een factor 2. De factor is 1,02, dus het rentepercentage blijft constant en er wordt niets opgenomen of bijgestort."
+   ],
+   "uh": "Welke aanname zit in het model B(t) = 1000 · 1,02^t?",
+   "ctx": "Iemand zet €1000 op een spaarrekening met 2% rente per jaar. Een leerling stelt een model B(t) op voor het bedrag na t jaar, rekent met het model en beoordeelt welke aannames in het model zitten."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling wil behang kopen voor een muur van 3,2 m breed en 2,5 m hoog met een raam van 1,2 m bij 1,0 m. Een rol behang dekt 2,5 m². Hij bepaalt het te behangen oppervlak, het aantal benodigde rollen en rondt af op hele rollen.",
+   "v": "Bepaal het te behangen oppervlak en het aantal rollen.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Wandoppervlak 3,2 · 2,5 = 8,0 en raam 1,2 · 1,0 = 1,2 (1p). Te behangen 6,8 m² (1p). 6,8 : 2,5 = 2,72, dus je hebt 3 rollen nodig (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een telefoonabonnement kost €15 per maand plus €0,10 per extra sms. Een leerling stelt een formule K(n) op voor de kosten bij n extra sms-jes, berekent de kosten bij 80 sms-jes en het aantal sms-jes waarbij de kosten €25 zijn.",
+   "v": "Stel een formule op en bereken de kosten en het aantal sms-jes.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "K(n) = 15 + 0,10n (1p). K(80) = 15 + 8 = €23 (1p). 15 + 0,10n = 25 geeft n = 100 sms-jes (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een auto verbruikt gemiddeld 6 liter per 100 km. Een leerling stelt een model V(x) = 0,06x op voor het verbruik in liters bij x kilometer en berekent het verbruik voor 450 km. Hij noemt een aanname van het model en beoordeelt de uitkomst.",
+   "v": "Bereken V(450) en noem een aanname.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "V(450) = 0,06 · 450 = 27 liter (1p). Aanname: het verbruik is constant (1p). In werkelijkheid hangt het verbruik af van snelheid en verkeer, dus de uitkomst is een schatting (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een pomp verpompt 2,5 m³ water per minuut. Een kelder van 6 m bij 4 m staat 0,3 m onder water. Een leerling stelt een model op voor de tijd om de kelder leeg te pompen en noemt zijn aanname over de pomp.",
+   "v": "Bereken de pomptijd in minuten en noem de aanname.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Volume 6 · 4 · 0,3 = 7,2 m³ (1p). Tijd 7,2 : 2,5 = 2,88 minuten (1p). Ongeveer 2,9 minuten, aangenomen dat de pomp constant 2,5 m³ per minuut levert (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling gebruikt het model N(t) = 100 · 1,5^t voor het aantal bacteriën na t uur. Hij berekent N(3) en beoordeelt of het model na 48 uur nog zinvol is. Hij legt uit welke aanname in het model zit.",
+   "v": "Bereken N(3) en beoordeel het model voor t = 48.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "N(3) = 100 · 3,375 = 337,5, dus ongeveer 338 (1p). Na 48 uur geeft het model ongeveer 2,8 · 10¹⁰ bacteriën (1p). Dat is onrealistisch, want de voeding raakt op en de groei vlakt af (1p)."
+  }
+ ]
+}

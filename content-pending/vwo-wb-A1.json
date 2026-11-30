@@ -1,0 +1,682 @@
+{
+ "id": "A1",
+ "lo": "wb.A.1",
+ "gs": 2,
+ "naam": "Informatie zoeken, beoordelen en selecteren, en erover rapporteren",
+ "beschrijving": "Je zoekt gericht informatie, beoordeelt of een bron betrouwbaar en actueel is, selecteert de gegevens die je nodig hebt, rekent om en rondt af en rapporteert met tussenstappen, eenheid en bronvermelding.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Gericht zoeken",
+  "Bronnen beoordelen",
+  "Gegevens selecteren",
+  "Omrekenen en afronden",
+  "Rapporteren met bron"
+ ],
+ "sam": "Zoek gericht met vaktermen en beoordeel een bron op auteur, herkomst, actualiteit en onafhankelijkheid. Selecteer alleen de gegevens die je voor de vraag nodig hebt, reken indien nodig om en rond pas aan het eind af op de gevraagde nauwkeurigheid. Een goed verslag bevat de vraag, de gegevens met bronvermelding, de uitwerking met tussenstappen, het antwoord met eenheid en een conclusie in woorden. Zonder bron of eenheid kan de lezer je werk niet controleren.",
+ "begrippen": [
+  {
+   "t": "Zoekopdracht",
+   "d": "De woorden waarmee je gericht informatie zoekt, bij voorkeur met vaktermen."
+  },
+  {
+   "t": "Bron",
+   "d": "Plaats of persoon waar informatie vandaan komt, zoals een boek, rapport of website."
+  },
+  {
+   "t": "Betrouwbaarheid",
+   "d": "Hoe goed je een bron kunt vertrouwen: auteur, herkomst en controleerbaarheid."
+  },
+  {
+   "t": "Actualiteit",
+   "d": "Hoe recent de gegevens zijn en of ze nog bij het onderwerp passen."
+  },
+  {
+   "t": "Onafhankelijke bron",
+   "d": "Een bron zonder eigen belang bij de uitkomst."
+  },
+  {
+   "t": "Relevantie",
+   "d": "Of een gegeven nodig is voor de vraag die je beantwoordt."
+  },
+  {
+   "t": "Selecteren",
+   "d": "Alleen de gegevens kiezen die je voor de vraag nodig hebt."
+  },
+  {
+   "t": "Omrekenen",
+   "d": "Een grootheid in een andere eenheid schrijven, zoals °F naar °C."
+  },
+  {
+   "t": "Afronden",
+   "d": "Een uitkomst op een voorgeschreven nauwkeurigheid noteren, pas aan het eind."
+  },
+  {
+   "t": "Significante cijfers",
+   "d": "De cijfers vanaf het eerste cijfer dat geen nul is."
+  },
+  {
+   "t": "Verslag",
+   "d": "Een schriftelijk overzicht van vraag, gegevens, uitwerking, antwoord en conclusie."
+  },
+  {
+   "t": "Bronvermelding",
+   "d": "Het noemen van de herkomst van gegevens of formules zodat de lezer kan controleren."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Welke zoekopdracht levert het snelst de formule voor de oppervlakte van een cirkelsector?",
+   "o": [
+    "\"meetkunde formules van alle vormen en lichamen\"",
+    "\"formule oppervlakte cirkelsector straal hoek\"",
+    "\"wiskunde cirkels leren en oefenen voor een toets\"",
+    "\"sector kijken en lezen over de sector van een cirkel\""
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Zoek gericht met vaktermen, kies een bron met een bekende auteur en actuele gegevens, selecteer alleen de gegevens die je nodig hebt en rapporteer met tussenstappen, eenheid en bron. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"meetkunde formules van alle vormen en lichamen\"\"? Dan zoek je veel te breed. Je krijgt honderden formules die je niet nodig hebt, dus formule oppervlakte cirkelsector straal hoek.",
+    "Klopt: vaktermen geven gerichte resultaten. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"wiskunde cirkels leren en oefenen voor een toets\"\"? Dan zoek je naar oefenmateriaal. Je wilt een formule, dus formule oppervlakte cirkelsector straal hoek.",
+    "Koos je \"\"sector kijken en lezen over de sector van een cirkel\"\"? Dan gebruik je losse woorden zonder vakterm. Je mist de term oppervlakte en formule, dus formule oppervlakte cirkelsector straal hoek."
+   ],
+   "uh": "Welke zoekopdracht levert het snelst de formule voor de oppervlakte van een cirkelsector?"
+  },
+  {
+   "v": "Welk kenmerk maakt een bron betrouwbaarder?",
+   "o": [
+    "\"veel likes en reacties van lezers onder het bericht op de pagina\"",
+    "\"een mooie opmaak met veel plaatjes en kleuren op de pagina\"",
+    "\"een korte en makkelijke tekst zonder bronvermelding of uitleg erbij\"",
+    "\"een bekende auteur of instantie met een duidelijke herkomst\""
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Zoek gericht met vaktermen, kies een bron met een bekende auteur en actuele gegevens, selecteer alleen de gegevens die je nodig hebt en rapporteer met tussenstappen, eenheid en bron. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"veel likes en reacties van lezers onder het bericht op de pagina\"\"? Dan koppel je betrouwbaarheid aan populariteit. Likes zeggen niets over de juistheid, dus een bekende auteur of instantie met een duidelijke herkomst.",
+    "Koos je \"\"een mooie opmaak met veel plaatjes en kleuren op de pagina\"\"? Dan koppel je betrouwbaarheid aan uiterlijk. Opmaak zegt niets over de juistheid, dus een bekende auteur of instantie met een duidelijke herkomst.",
+    "Koos je \"\"een korte en makkelijke tekst zonder bronvermelding of uitleg erbij\"\"? Dan kies je gemak boven controle. Zonder bron kun je niets nagaan, dus een bekende auteur of instantie met een duidelijke herkomst.",
+    "Klopt: je kunt controleren wie het zegt en waarop het gebaseerd is."
+   ],
+   "uh": "Welk kenmerk maakt een bron betrouwbaarder?"
+  },
+  {
+   "v": "Waarom is een bron uit 1995 soms niet geschikt voor een onderzoek naar het huidige internetgebruik?",
+   "o": [
+    "\"omdat de gegevens niet meer actueel zijn\"",
+    "\"omdat oude bronnen altijd fout zijn\"",
+    "\"omdat getallen uit 1995 niet te lezen zijn\"",
+    "\"omdat een bron nooit ouder mag zijn dan een jaar\""
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Zoek gericht met vaktermen, kies een bron met een bekende auteur en actuele gegevens, selecteer alleen de gegevens die je nodig hebt en rapporteer met tussenstappen, eenheid en bron. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: internetgebruik verandert snel. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"omdat oude bronnen altijd fout zijn\"\"? Dan denk je dat oud altijd fout is. Een oude bron kan wel kloppen voor die tijd, dus omdat de gegevens niet meer actueel zijn.",
+    "Koos je \"\"omdat getallen uit 1995 niet te lezen zijn\"\"? Dan denk je dat het leesbaarheid is. Het gaat om actualiteit, dus omdat de gegevens niet meer actueel zijn.",
+    "Koos je \"\"omdat een bron nooit ouder mag zijn dan een jaar\"\"? Dan maak je een vaste regel. De juiste leeftijd hangt van het onderwerp af, dus omdat de gegevens niet meer actueel zijn."
+   ],
+   "uh": "Waarom is een bron uit 1995 soms niet geschikt voor een onderzoek naar het huidige internetgebruik?"
+  },
+  {
+   "v": "Wat doe je als eerste bij een lange tekst met een opgave?",
+   "o": [
+    "\"alle getallen in de tekst bij elkaar optellen en dat getal gebruiken\"",
+    "\"direct een formule invullen met het eerste getal dat je in de tekst ziet\"",
+    "\"bepalen welke gegevens je nodig hebt voor de vraag\"",
+    "\"de tekst negeren en het antwoord gokken zonder erover na te denken\""
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 2,
+   "u": "Zoek gericht met vaktermen, kies een bron met een bekende auteur en actuele gegevens, selecteer alleen de gegevens die je nodig hebt en rapporteer met tussenstappen, eenheid en bron. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"alle getallen in de tekst bij elkaar optellen en dat getal gebruiken\"\"? Dan tel je zonder te kijken wat de vraag is. Veel getallen zijn niet nodig, dus bepalen welke gegevens je nodig hebt voor de vraag.",
+    "Koos je \"\"direct een formule invullen met het eerste getal dat je in de tekst ziet\"\"? Dan vul je in zonder nadenken. Eerst weten wat er gevraagd wordt, dus bepalen welke gegevens je nodig hebt voor de vraag.",
+    "Klopt: pas dan selecteer je uit de tekst. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"de tekst negeren en het antwoord gokken zonder erover na te denken\"\"? Dan sla je de informatie over. De gegevens staan in de tekst, dus bepalen welke gegevens je nodig hebt voor de vraag."
+   ],
+   "uh": "Wat doe je als eerste bij een lange tekst met een opgave?"
+  },
+  {
+   "v": "Hoe reken je graden Fahrenheit om naar graden Celsius?",
+   "o": [
+    "\"tel 32 op en vermenigvuldig met 9/5\"",
+    "\"trek 32 af en vermenigvuldig met 5/9\"",
+    "\"vermenigvuldig met 9/5 en tel daarna 32 erbij op\"",
+    "\"deel door 32 en vermenigvuldig daarna met 5\""
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 3,
+   "u": "Zoek gericht met vaktermen, kies een bron met een bekende auteur en actuele gegevens, selecteer alleen de gegevens die je nodig hebt en rapporteer met tussenstappen, eenheid en bron. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"tel 32 op en vermenigvuldig met 9/5\"\"? Dan gebruik je de verkeerde richting. Dat is een omrekening naar Fahrenheit, dus trek 32 af en vermenigvuldig met 5/9.",
+    "Klopt: dat is de omrekening van °F naar °C. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"vermenigvuldig met 9/5 en tel daarna 32 erbij op\"\"? Dan gebruik je de omgekeerde formule. Je rekent dan van Celsius naar Fahrenheit, dus trek 32 af en vermenigvuldig met 5/9.",
+    "Koos je \"\"deel door 32 en vermenigvuldig daarna met 5\"\"? Dan verzin je een formule. De omrekening trekt eerst 32 af, dus trek 32 af en vermenigvuldig met 5/9."
+   ],
+   "uh": "Hoe reken je graden Fahrenheit om naar graden Celsius?"
+  },
+  {
+   "v": "Welke onderdelen horen in een wiskundig verslag?",
+   "o": [
+    "\"alleen het eindantwoord op een regel, zonder enige verdere uitleg of stappen\"",
+    "\"alleen de formule en het antwoord erachter, zonder tussenstappen of conclusie\"",
+    "\"alleen een mooie tekening van het probleem zonder berekening, uitleg of conclusie\"",
+    "\"vraag, gegevens met bron, tussenstappen, antwoord met eenheid, conclusie\""
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 4,
+   "u": "Zoek gericht met vaktermen, kies een bron met een bekende auteur en actuele gegevens, selecteer alleen de gegevens die je nodig hebt en rapporteer met tussenstappen, eenheid en bron. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"alleen het eindantwoord op een regel, zonder enige verdere uitleg of stappen\"\"? Dan geef je de lezer geen enkele aanwijzing hoe je erbij kwam. Een verslag toont ook de weg, dus vraag, gegevens met bron, tussenstappen, antwoord met eenheid, conclusie.",
+    "Koos je \"\"alleen de formule en het antwoord erachter, zonder tussenstappen of conclusie\"\"? Dan vergeet je de redenering en de slotzin. Alleen formule en getal is te weinig, dus vraag, gegevens met bron, tussenstappen, antwoord met eenheid, conclusie.",
+    "Koos je \"\"alleen een mooie tekening van het probleem zonder berekening, uitleg of conclusie\"\"? Dan denk je dat een tekening genoeg is. Een verslag bevat ook een berekening en een conclusie, dus vraag, gegevens met bron, tussenstappen, antwoord met eenheid, conclusie.",
+    "Klopt: zo kan de lezer alles volgen. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Welke onderdelen horen in een wiskundig verslag?"
+  },
+  {
+   "v": "Waarom zet je bij een gevonden formule de bron erbij?",
+   "o": [
+    "\"zodat de lezer kan controleren waar de formule vandaan komt\"",
+    "\"zodat de formule dan zeker klopt en niet meer gecontroleerd hoeft te worden\"",
+    "\"omdat bij elk getal in het verslag een bron moet staan, ook bij eigen berekeningen\"",
+    "\"zodat de formule korter en makkelijker te lezen wordt voor de lezer\""
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 4,
+   "u": "Zoek gericht met vaktermen, kies een bron met een bekende auteur en actuele gegevens, selecteer alleen de gegevens die je nodig hebt en rapporteer met tussenstappen, eenheid en bron. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: een bronvermelding maakt je werk controleerbaar. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"zodat de formule dan zeker klopt en niet meer gecontroleerd hoeft te worden\"\"? Dan denk je dat een bron de formule bewijst. Een bron maakt controleren mogelijk, dus zodat de lezer kan controleren waar de formule vandaan komt.",
+    "Koos je \"\"omdat bij elk getal in het verslag een bron moet staan, ook bij eigen berekeningen\"\"? Dan maak je er een regel van. Het gaat om gegevens en formules die je overneemt, dus zodat de lezer kan controleren waar de formule vandaan komt.",
+    "Koos je \"\"zodat de formule korter en makkelijker te lezen wordt voor de lezer\"\"? Dan denk je dat het om de lengte gaat. Een bron verandert de formule niet, dus zodat de lezer kan controleren waar de formule vandaan komt."
+   ],
+   "uh": "Waarom zet je bij een gevonden formule de bron erbij?"
+  },
+  {
+   "v": "Welke zoekopdracht levert het meest gericht de formule voor de valafstand op?",
+   "o": [
+    "\"alles over vallen en zwaartekracht op aarde en de maan\"",
+    "\"hoe snel valt iets uit het raam van mijn huis\"",
+    "\"valafstand formule s = ½ g t² vrije val\"",
+    "\"natuurkunde les over bewegingen op school\""
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Zoek gericht met vaktermen, kies een bron met een bekende auteur en actuele gegevens, selecteer alleen de gegevens die je nodig hebt en rapporteer met tussenstappen, eenheid en bron. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"alles over vallen en zwaartekracht op aarde en de maan\"\"? Dan zoek je veel te breed. Je krijgt veel meer dan één formule, dus valafstand formule s = ½ g t² vrije val.",
+    "Koos je \"\"hoe snel valt iets uit het raam van mijn huis\"\"? Dan zoek je een alledaagse vraag. Je mist de vakterm en de formule, dus valafstand formule s = ½ g t² vrije val.",
+    "Klopt: vakterm en formulevorm staan in de zoekopdracht. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"natuurkunde les over bewegingen op school\"\"? Dan zoek je lesmateriaal. Je wilt een formule voor de valafstand, dus valafstand formule s = ½ g t² vrije val."
+   ],
+   "uh": "Welke zoekopdracht levert het meest gericht de formule voor de valafstand op?",
+   "ctx": "Een leerling zoekt voor een werkstuk de formule voor de valafstand van een voorwerp: s = ½ · g · t² met g ≈ 9,8 m/s². Hij vindt een natuurkundeboek met auteur en uitgever, een wikipedia-pagina met bronverwijzing en een forumbericht zonder bron."
+  },
+  {
+   "v": "Welke van de drie bronnen is het meest betrouwbaar?",
+   "o": [
+    "\"het forumbericht, want het geeft snel een formule zonder gedoe en uitleg\"",
+    "\"het natuurkundeboek, want het heeft een auteur en een uitgever\"",
+    "\"geen enkele bron, want alle bronnen kunnen fout zijn en moet je dus wantrouwen\"",
+    "\"de wikipedia-pagina, zonder naar de bronverwijzing te kijken\""
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Zoek gericht met vaktermen, kies een bron met een bekende auteur en actuele gegevens, selecteer alleen de gegevens die je nodig hebt en rapporteer met tussenstappen, eenheid en bron. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"het forumbericht, want het geeft snel een formule zonder gedoe en uitleg\"\"? Dan kies je snelheid boven betrouwbaarheid. Er is geen bron te controleren, dus het natuurkundeboek, want het heeft een auteur en een uitgever.",
+    "Klopt: de herkomst is te controleren. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"geen enkele bron, want alle bronnen kunnen fout zijn en moet je dus wantrouwen\"\"? Dan verwar je een kleine kans op fouten met onbetrouwbaar. Er zijn verschillen in betrouwbaarheid, dus het natuurkundeboek, want het heeft een auteur en een uitgever.",
+    "Koos je \"\"de wikipedia-pagina, zonder naar de bronverwijzing te kijken\"\"? Dan vertrouw je op de naam. Kijk of de bronverwijzing de formule bevestigt, dus het natuurkundeboek, want het heeft een auteur en een uitgever."
+   ],
+   "uh": "Welke van de drie bronnen is het meest betrouwbaar?",
+   "ctx": "Een leerling zoekt voor een werkstuk de formule voor de valafstand van een voorwerp: s = ½ · g · t² met g ≈ 9,8 m/s². Hij vindt een natuurkundeboek met auteur en uitgever, een wikipedia-pagina met bronverwijzing en een forumbericht zonder bron."
+  },
+  {
+   "v": "Bereken de valafstand na 3 seconden met g = 9,8 m/s².",
+   "o": [
+    "\"88,2 m (zonder de ½)\"",
+    "\"29,4 m (g · t)\"",
+    "\"14,7 m (½ · g · t)\"",
+    "\"44,1 m\""
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Zoek gericht met vaktermen, kies een bron met een bekende auteur en actuele gegevens, selecteer alleen de gegevens die je nodig hebt en rapporteer met tussenstappen, eenheid en bron. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"88,2 m (zonder de ½)\"\"? Dan laat je de factor ½ weg. De formule is ½ · g · t², dus 44,1 m. Het goede antwoord is 44,1 m.",
+    "Koos je \"\"29,4 m (g · t)\"\"? Dan vergeet je het kwadraat en de ½. De formule bevat t², dus 44,1 m. Door de stappen goed na te lopen kom je uit op 44,1 m.",
+    "Koos je \"\"14,7 m (½ · g · t)\"\"? Dan vergeet je het kwadraat. De formule bevat t², dus 44,1 m. Controleer je stap: de juiste uitkomst is 44,1 m.",
+    "Klopt: ½ · 9,8 · 3² = 44,1. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Bereken de valafstand na 3 seconden met g = 9,8 m/s².",
+   "ctx": "Een leerling zoekt voor een werkstuk de formule voor de valafstand van een voorwerp: s = ½ · g · t² met g ≈ 9,8 m/s². Hij vindt een natuurkundeboek met auteur en uitgever, een wikipedia-pagina met bronverwijzing en een forumbericht zonder bron."
+  },
+  {
+   "v": "Welke bron is het minst onafhankelijk?",
+   "o": [
+    "\"het persbericht van het museum, want het museum heeft belang\"",
+    "\"het CBS-rapport, want het CBS maakt altijd erg subjectieve statistieken\"",
+    "\"beide even, want beide bronnen noemen een getal over het museum\"",
+    "\"geen van beide, want bronnen zijn altijd neutraal en onpartijdig\""
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 1,
+   "u": "Zoek gericht met vaktermen, kies een bron met een bekende auteur en actuele gegevens, selecteer alleen de gegevens die je nodig hebt en rapporteer met tussenstappen, eenheid en bron. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: een belanghebbende bron is minder objectief. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"het CBS-rapport, want het CBS maakt altijd erg subjectieve statistieken\"\"? Dan denk je dat een statistiekbureau minder objectief is. Het CBS heeft geen belang bij dit museum, dus het persbericht van het museum, want het museum heeft belang.",
+    "Koos je \"\"beide even, want beide bronnen noemen een getal over het museum\"\"? Dan let je alleen op het getal. De herkomst telt, dus het persbericht van het museum, want het museum heeft belang.",
+    "Koos je \"\"geen van beide, want bronnen zijn altijd neutraal en onpartijdig\"\"? Dan denk je dat bronnen niet kleuren. Belang speelt een rol, dus het persbericht van het museum, want het museum heeft belang."
+   ],
+   "uh": "Welke bron is het minst onafhankelijk?",
+   "ctx": "Een krant meldt dat het aantal museumbezoekers is verdubbeld. De bron is een persbericht van het museum zelf. Een onafhankelijk rapport van het CBS noemt een stijging van 35%. Een leerling beoordeelt welke bewering hij mag gebruiken."
+  },
+  {
+   "v": "Welke bewering kun je met de bronnen het best verdedigen?",
+   "o": [
+    "\"het aantal is precies verdubbeld, want het museum weet het zelf het best\"",
+    "\"de stijging is 100%, omdat een krant het schrijft en lezers dat geloven\"",
+    "\"de stijging is waarschijnlijk 35%, want het CBS is onafhankelijk\"",
+    "\"de stijging is niet te bepalen, want bronnen verschillen altijd\""
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 1,
+   "u": "Zoek gericht met vaktermen, kies een bron met een bekende auteur en actuele gegevens, selecteer alleen de gegevens die je nodig hebt en rapporteer met tussenstappen, eenheid en bron. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"het aantal is precies verdubbeld, want het museum weet het zelf het best\"\"? Dan vertrouw je op de partij met belang. Het museum kan het positiever voorstellen, dus de stijging is waarschijnlijk 35%, want het CBS is onafhankelijk.",
+    "Koos je \"\"de stijging is 100%, omdat een krant het schrijft en lezers dat geloven\"\"? Dan vertrouw je op de krant zonder de herkomst. De krant citeert het persbericht, dus de stijging is waarschijnlijk 35%, want het CBS is onafhankelijk.",
+    "Klopt: de onafhankelijke bron weegt zwaarder. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"de stijging is niet te bepalen, want bronnen verschillen altijd\"\"? Dan geef je op. Een onafhankelijke bron geeft een goed uitgangspunt, dus de stijging is waarschijnlijk 35%, want het CBS is onafhankelijk."
+   ],
+   "uh": "Welke bewering kun je met de bronnen het best verdedigen?",
+   "ctx": "Een krant meldt dat het aantal museumbezoekers is verdubbeld. De bron is een persbericht van het museum zelf. Een onafhankelijk rapport van het CBS noemt een stijging van 35%. Een leerling beoordeelt welke bewering hij mag gebruiken."
+  },
+  {
+   "v": "Welke gegevens heb je nodig voor de opbrengst per vierkante meter paneel?",
+   "o": [
+    "\"de kosten van €210 en de levensduur van 25 jaar van het zonnepaneel\"",
+    "\"de jaaropbrengst van 270 kWh en het oppervlak van 1,7 m²\"",
+    "\"het vermogen van 300 Wp en het rendement van 18% van het zonnepaneel\"",
+    "\"alleen de levensduur van 25 jaar die onderaan in de tabel staat\""
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Zoek gericht met vaktermen, kies een bron met een bekende auteur en actuele gegevens, selecteer alleen de gegevens die je nodig hebt en rapporteer met tussenstappen, eenheid en bron. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"de kosten van €210 en de levensduur van 25 jaar van het zonnepaneel\"\"? Dan neem je gegevens over geld en tijd. Opbrengst en oppervlak zijn nodig, dus de jaaropbrengst van 270 kWh en het oppervlak van 1,7 m².",
+    "Klopt: opbrengst gedeeld door oppervlak. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"het vermogen van 300 Wp en het rendement van 18% van het zonnepaneel\"\"? Dan neem je technische gegevens. De opbrengst staat al in de tabel, dus de jaaropbrengst van 270 kWh en het oppervlak van 1,7 m².",
+    "Koos je \"\"alleen de levensduur van 25 jaar die onderaan in de tabel staat\"\"? Dan kies je één gegeven. Je hebt twee gegevens nodig, dus de jaaropbrengst van 270 kWh en het oppervlak van 1,7 m²."
+   ],
+   "uh": "Welke gegevens heb je nodig voor de opbrengst per vierkante meter paneel?",
+   "ctx": "Bij een tekst over een zonnepaneel staat een tabel: vermogen 300 Wp, oppervlak 1,7 m², rendement 18%, kosten €210, levensduur 25 jaar en jaaropbrengst 270 kWh. Een leerling selecteert de gegevens en berekent de opbrengst per vierkante meter."
+  },
+  {
+   "v": "Bereken de opbrengst per vierkante meter, afgerond op één decimaal.",
+   "o": [
+    "\"459 kWh/m² (270 · 1,7)\"",
+    "\"0,0063 kWh/m² (1,7 : 270)\"",
+    "\"270 kWh/m² (de jaaropbrengst)\"",
+    "\"158,8 kWh/m²\""
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Zoek gericht met vaktermen, kies een bron met een bekende auteur en actuele gegevens, selecteer alleen de gegevens die je nodig hebt en rapporteer met tussenstappen, eenheid en bron. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"459 kWh/m² (270 · 1,7)\"\"? Dan reken je de opbrengst keer het oppervlak. Een opbrengst per m² vraagt delen, dus 158,8 kWh/m².",
+    "Koos je \"\"0,0063 kWh/m² (1,7 : 270)\"\"? Dan zet dit je het oppervlak bovenaan. De opbrengst staat in de teller, dus 158,8 kWh/m².",
+    "Koos je \"\"270 kWh/m² (de jaaropbrengst)\"\"? Dan geef je de totale opbrengst van het hele paneel. Je zoekt de opbrengst per vierkante meter, dus 158,8 kWh/m².",
+    "Klopt: 270 : 1,7 ≈ 158,8. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Bereken de opbrengst per vierkante meter, afgerond op één decimaal.",
+   "ctx": "Bij een tekst over een zonnepaneel staat een tabel: vermogen 300 Wp, oppervlak 1,7 m², rendement 18%, kosten €210, levensduur 25 jaar en jaaropbrengst 270 kWh. Een leerling selecteert de gegevens en berekent de opbrengst per vierkante meter."
+  },
+  {
+   "v": "Reken 68 °F om naar graden Celsius.",
+   "o": [
+    "\"20 °C\"",
+    "\"36 °C (alleen 32 afgetrokken)\"",
+    "\"154,4 °C (de omgekeerde formule)\"",
+    "\"13,6 °C (68 : 5)\""
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 3,
+   "u": "Zoek gericht met vaktermen, kies een bron met een bekende auteur en actuele gegevens, selecteer alleen de gegevens die je nodig hebt en rapporteer met tussenstappen, eenheid en bron. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: (68 − 32) · 5/9 = 20. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"36 °C (alleen 32 afgetrokken)\"\"? Dan vergeet je het vermenigvuldigen met 5/9. Dat hoort erbij, dus 20 °C. Het goede antwoord is 20 °C.",
+    "Koos je \"\"154,4 °C (de omgekeerde formule)\"\"? Dan gebruik je de omrekening naar Fahrenheit. Je wilt naar Celsius, dus 20 °C.",
+    "Koos je \"\"13,6 °C (68 : 5)\"\"? Dan verzin je een deling. Trek eerst 32 af en vermenigvuldig met 5/9, dus 20 °C. Controleer je stap: de juiste uitkomst is 20 °C."
+   ],
+   "uh": "Reken 68 °F om naar graden Celsius.",
+   "ctx": "Een grafiek toont temperaturen in graden Fahrenheit, maar de opgave vraagt graden Celsius. Een leerling gebruikt de omrekening T in °C is (T in °F − 32) · 5/9 en rekent 14 °F, 68 °F en 104 °F om naar graden Celsius."
+  },
+  {
+   "v": "Welke temperatuur in graden Celsius hoort bij 14 °F?",
+   "o": [
+    "\"10 °C (zonder het minteken)\"",
+    "\"−18 °C (alleen 32 afgetrokken)\"",
+    "\"−10 °C\"",
+    "\"57,2 °C (de omgekeerde formule)\""
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 3,
+   "u": "Zoek gericht met vaktermen, kies een bron met een bekende auteur en actuele gegevens, selecteer alleen de gegevens die je nodig hebt en rapporteer met tussenstappen, eenheid en bron. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"10 °C (zonder het minteken)\"\"? Dan laat je het teken weg. 14 − 32 is negatief, dus −10 °C. Het goede antwoord is −10 °C.",
+    "Koos je \"\"−18 °C (alleen 32 afgetrokken)\"\"? Dan vergeet je het vermenigvuldigen met 5/9. Dat hoort erbij, dus −10 °C. Door de stappen goed na te lopen kom je uit op −10 °C.",
+    "Klopt: (14 − 32) · 5/9 = −10. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"57,2 °C (de omgekeerde formule)\"\"? Dan gebruik je de omrekening naar Fahrenheit. Je wilt naar Celsius, dus −10 °C."
+   ],
+   "uh": "Welke temperatuur in graden Celsius hoort bij 14 °F?",
+   "ctx": "Een grafiek toont temperaturen in graden Fahrenheit, maar de opgave vraagt graden Celsius. Een leerling gebruikt de omrekening T in °C is (T in °F − 32) · 5/9 en rekent 14 °F, 68 °F en 104 °F om naar graden Celsius."
+  },
+  {
+   "v": "Wat ontbreekt in de regel 'N(4) = 200 · 1,5⁴ = 1013'?",
+   "o": [
+    "\"niets, want het getal alleen is voldoende voor een verslag\"",
+    "\"de eenheid en een conclusie in woorden\"",
+    "\"alleen een extra formule voor N(5) en N(6) erachter\"",
+    "\"alleen de afronding op twee decimalen achter de komma\""
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 4,
+   "u": "Zoek gericht met vaktermen, kies een bron met een bekende auteur en actuele gegevens, selecteer alleen de gegevens die je nodig hebt en rapporteer met tussenstappen, eenheid en bron. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"niets, want het getal alleen is voldoende voor een verslag\"\"? Dan denk je dat een getal voldoende is. Zonder eenheid weet de lezer niet wat het is, dus de eenheid en een conclusie in woorden.",
+    "Klopt: schrijf op wat 1013 betekent. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"alleen een extra formule voor N(5) en N(6) erachter\"\"? Dan verzin je iets nieuws. Je mist de eenheid en een conclusie, dus de eenheid en een conclusie in woorden.",
+    "Koos je \"\"alleen de afronding op twee decimalen achter de komma\"\"? Dan denk je dat de afronding ontbreekt. Het gaat om eenheid en conclusie, dus de eenheid en een conclusie in woorden."
+   ],
+   "uh": "Wat ontbreekt in de regel 'N(4) = 200 · 1,5⁴ = 1013'?",
+   "ctx": "Een leerling schrijft een verslag over de groei van een bacteriekolonie met N(t) = 200 · 1,5^t, waarbij t in uren is. Hij berekent N(4) en schrijft het resultaat op met formule, tussenstappen, eenheid, bron en conclusie."
+  },
+  {
+   "v": "Welke zoekopdracht zoekt een onafhankelijke bron voor de stijging van het museumbezoek?",
+   "o": [
+    "\"museum website nieuws over bezoekers van dit jaar\"",
+    "\"is de stijging van museumbezoek echt zo groot\"",
+    "\"wat vindt de directeur van het museum over bezoekers\"",
+    "\"CBS museumbezoek stijging per jaar statistiek\""
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 0,
+   "u": "Zoek gericht met vaktermen, kies een bron met een bekende auteur en actuele gegevens, selecteer alleen de gegevens die je nodig hebt en rapporteer met tussenstappen, eenheid en bron. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"museum website nieuws over bezoekers van dit jaar\"\"? Dan zoek je bij het museum zelf. Dat is niet onafhankelijk, dus CBS museumbezoek stijging per jaar statistiek.",
+    "Koos je \"\"is de stijging van museumbezoek echt zo groot\"\"? Dan stel je een vraag zonder vaktermen. Je krijgt meningen, dus CBS museumbezoek stijging per jaar statistiek.",
+    "Koos je \"\"wat vindt de directeur van het museum over bezoekers\"\"? Dan zoek je een mening. Je wilt cijfers van een onafhankelijke bron, dus CBS museumbezoek stijging per jaar statistiek.",
+    "Klopt: je zoekt bij een onafhankelijke instantie met vaktermen."
+   ],
+   "uh": "Welke zoekopdracht zoekt een onafhankelijke bron voor de stijging van het museumbezoek?",
+   "ctx": "Een krant meldt dat het aantal museumbezoekers is verdubbeld. De bron is een persbericht van het museum zelf. Een onafhankelijk rapport van het CBS noemt een stijging van 35%. Een leerling beoordeelt welke bewering hij mag gebruiken."
+  },
+  {
+   "v": "Welke zoekopdracht past bij het controleren van het rendement van een zonnepaneel van 300 Wp?",
+   "o": [
+    "\"rendement zonnepaneel berekenen vermogen oppervlak\"",
+    "\"zonnepanelen kopen goedkoop vergelijken en bestellen\"",
+    "\"is een zonnepaneel goed voor het milieu volgens experts\"",
+    "\"leuke feiten over de zon en zonne-energie voor kinderen\""
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 0,
+   "u": "Zoek gericht met vaktermen, kies een bron met een bekende auteur en actuele gegevens, selecteer alleen de gegevens die je nodig hebt en rapporteer met tussenstappen, eenheid en bron. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: vakterm en benodigde grootheden staan erin. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"zonnepanelen kopen goedkoop vergelijken en bestellen\"\"? Dan zoek je een winkel. Je wilt een berekening, dus rendement zonnepaneel berekenen vermogen oppervlak.",
+    "Koos je \"\"is een zonnepaneel goed voor het milieu volgens experts\"\"? Dan zoek je een mening. Je wilt een berekening, dus rendement zonnepaneel berekenen vermogen oppervlak.",
+    "Koos je \"\"leuke feiten over de zon en zonne-energie voor kinderen\"\"? Dan zoek je algemene weetjes. Je wilt rendement berekenen, dus rendement zonnepaneel berekenen vermogen oppervlak."
+   ],
+   "uh": "Welke zoekopdracht past bij het controleren van het rendement van een zonnepaneel van 300 Wp?",
+   "ctx": "Bij een tekst over een zonnepaneel staat een tabel: vermogen 300 Wp, oppervlak 1,7 m², rendement 18%, kosten €210, levensduur 25 jaar en jaaropbrengst 270 kWh. Een leerling selecteert de gegevens en berekent de opbrengst per vierkante meter."
+  },
+  {
+   "v": "Welk gegeven in de tabel is niet nodig voor de opbrengst per vierkante meter?",
+   "o": [
+    "\"het oppervlak van 1,7 m²\"",
+    "\"de jaaropbrengst van 270 kWh\"",
+    "\"de kosten van €210\"",
+    "\"geen enkel gegeven, want alles is nodig\""
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 2,
+   "u": "Zoek gericht met vaktermen, kies een bron met een bekende auteur en actuele gegevens, selecteer alleen de gegevens die je nodig hebt en rapporteer met tussenstappen, eenheid en bron. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"het oppervlak van 1,7 m²\"\"? Dan laat je het oppervlak weg. Dat is nodig om te delen, dus de kosten van €210. Het goede antwoord is de kosten van €210.",
+    "Koos je \"\"de jaaropbrengst van 270 kWh\"\"? Dan laat je de opbrengst weg. Dat is de teller, dus de kosten van €210. Door de stappen goed na te lopen kom je uit op de kosten van €210.",
+    "Klopt: kosten spelen geen rol bij de opbrengst. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"geen enkel gegeven, want alles is nodig\"\"? Dan denk je dat alles meetelt. De kosten zijn niet nodig, dus de kosten van €210."
+   ],
+   "uh": "Welk gegeven in de tabel is niet nodig voor de opbrengst per vierkante meter?",
+   "ctx": "Bij een tekst over een zonnepaneel staat een tabel: vermogen 300 Wp, oppervlak 1,7 m², rendement 18%, kosten €210, levensduur 25 jaar en jaaropbrengst 270 kWh. Een leerling selecteert de gegevens en berekent de opbrengst per vierkante meter."
+  },
+  {
+   "v": "Rond 12,3456 af op twee decimalen.",
+   "o": [
+    "\"12,34 (afgekapt)\"",
+    "\"12,35\"",
+    "\"12,3 (één decimaal)\"",
+    "\"12,40 (nul bijgeschreven)\""
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Zoek gericht met vaktermen, kies een bron met een bekende auteur en actuele gegevens, selecteer alleen de gegevens die je nodig hebt en rapporteer met tussenstappen, eenheid en bron. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"12,34 (afgekapt)\"\"? Dan kap je af in plaats van af te ronden. Het derde cijfer is 5, dus 12,35. Het goede antwoord is 12,35.",
+    "Klopt: het derde cijfer is 5, dus naar boven afronden. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"12,3 (één decimaal)\"\"? Dan rond je af op één decimaal. Er zijn twee decimalen gevraagd, dus 12,35. Door de stappen goed na te lopen kom je uit op 12,35.",
+    "Koos je \"\"12,40 (nul bijgeschreven)\"\"? Dan rond je af op één decimaal en schrijf je een nul. Rond af op twee decimalen, dus 12,35."
+   ],
+   "uh": "Rond 12,3456 af op twee decimalen.",
+   "ctx": "Een leerling gebruikt een rekenmachine en spreadsheet voor een werkstuk en rondt uitkomsten af op een voorgeschreven nauwkeurigheid: twee decimalen of twee of drie significante cijfers. Hij let erop dat hij pas aan het eind afrondt."
+  },
+  {
+   "v": "Rond 0,004567 af op twee significante cijfers.",
+   "o": [
+    "\"0,00 (nullen meegeteld)\"",
+    "\"0,0045 (afgekapt)\"",
+    "\"0,005 (één cijfer)\"",
+    "\"0,0046\""
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "Zoek gericht met vaktermen, kies een bron met een bekende auteur en actuele gegevens, selecteer alleen de gegevens die je nodig hebt en rapporteer met tussenstappen, eenheid en bron. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"0,00 (nullen meegeteld)\"\"? Dan tel je de nullen als cijfers. Significante cijfers beginnen bij de 4, dus 0,0046.",
+    "Koos je \"\"0,0045 (afgekapt)\"\"? Dan kap je af. Het volgende cijfer is 6, dus 0,0046. Door de stappen goed na te lopen kom je uit op 0,0046.",
+    "Koos je \"\"0,005 (één cijfer)\"\"? Dan rond je af op één significant cijfer. Er zijn er twee gevraagd, dus 0,0046. Controleer je stap: de juiste uitkomst is 0,0046.",
+    "Klopt: de eerste twee cijfers zijn 4 en 5 en het volgende is 6."
+   ],
+   "uh": "Rond 0,004567 af op twee significante cijfers.",
+   "ctx": "Een leerling gebruikt een rekenmachine en spreadsheet voor een werkstuk en rondt uitkomsten af op een voorgeschreven nauwkeurigheid: twee decimalen of twee of drie significante cijfers. Hij let erop dat hij pas aan het eind afrondt."
+  },
+  {
+   "v": "Wat is 2¹⁰ = 1024 afgerond op drie significante cijfers?",
+   "o": [
+    "\"1020\"",
+    "\"1024 (niet afgerond)\"",
+    "\"1000 (één cijfer)\"",
+    "\"1030 (omhoog)\""
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "Zoek gericht met vaktermen, kies een bron met een bekende auteur en actuele gegevens, selecteer alleen de gegevens die je nodig hebt en rapporteer met tussenstappen, eenheid en bron. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: 1, 0, 2 en dan afronden op het vierde cijfer 4. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"1024 (niet afgerond)\"\"? Dan rond je niet af. Er zijn drie significante cijfers gevraagd, dus 1020. Het goede antwoord is 1020.",
+    "Koos je \"\"1000 (één cijfer)\"\"? Dan rond je af op één significant cijfer. Er zijn drie gevraagd, dus 1020. Door de stappen goed na te lopen kom je uit op 1020.",
+    "Koos je \"\"1030 (omhoog)\"\"? Dan rond je omhoog af. Het vierde cijfer is 4 en rond je naar beneden, dus 1020. Controleer je stap: de juiste uitkomst is 1020."
+   ],
+   "uh": "Wat is 2¹⁰ = 1024 afgerond op drie significante cijfers?",
+   "ctx": "Een leerling gebruikt een rekenmachine en spreadsheet voor een werkstuk en rondt uitkomsten af op een voorgeschreven nauwkeurigheid: twee decimalen of twee of drie significante cijfers. Hij let erop dat hij pas aan het eind afrondt."
+  },
+  {
+   "v": "Wat is N(4) afgerond op een geheel getal?",
+   "o": [
+    "\"1012 (afgekapt)\"",
+    "\"800 (200 · 4)\"",
+    "\"1013\"",
+    "\"1200 (geraden)\""
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Zoek gericht met vaktermen, kies een bron met een bekende auteur en actuele gegevens, selecteer alleen de gegevens die je nodig hebt en rapporteer met tussenstappen, eenheid en bron. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"1012 (afgekapt)\"\"? Dan kap je af. Bij 1012,5 rond je naar boven af, dus 1013. Het goede antwoord is 1013.",
+    "Koos je \"\"800 (200 · 4)\"\"? Dan vermenigvuldig je 200 met 4. Het is 200 · 1,5⁴, dus 1013. Door de stappen goed na te lopen kom je uit op 1013.",
+    "Klopt: 200 · 5,0625 = 1012,5 en dat rond je af naar 1013.",
+    "Koos je \"\"1200 (geraden)\"\"? Dan neem je een willekeurig getal. Reken 200 · 1,5⁴ uit, dus 1013. Controleer je stap: de juiste uitkomst is 1013."
+   ],
+   "uh": "Wat is N(4) afgerond op een geheel getal?",
+   "ctx": "Een leerling schrijft een verslag over de groei van een bacteriekolonie met N(t) = 200 · 1,5^t, waarbij t in uren is. Hij berekent N(4) en schrijft het resultaat op met formule, tussenstappen, eenheid, bron en conclusie."
+  },
+  {
+   "v": "Welke formulering van de conclusie is het best?",
+   "o": [
+    "\"1013, want dat is het getal dat uit de berekening van N(4) komt\"",
+    "\"na 4 uur zijn er ongeveer 1013 bacteriën, ruim vijf keer zoveel\"",
+    "\"de kolonie groeit enorm snel en dat is zeer opvallend en indrukwekkend\"",
+    "\"N is ongeveer 1013 bacteriën of zo in het totaal na de vier uur\""
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Zoek gericht met vaktermen, kies een bron met een bekende auteur en actuele gegevens, selecteer alleen de gegevens die je nodig hebt en rapporteer met tussenstappen, eenheid en bron. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"1013, want dat is het getal dat uit de berekening van N(4) komt\"\"? Dan geef je alleen een getal. De lezer weet niet wat het betekent, dus na 4 uur zijn er ongeveer 1013 bacteriën, ruim vijf keer zoveel.",
+    "Klopt: het antwoord staat in de context met eenheid en betekenis.",
+    "Koos je \"\"de kolonie groeit enorm snel en dat is zeer opvallend en indrukwekkend\"\"? Dan schrijf je een mening zonder cijfers. Een conclusie noemt het resultaat, dus na 4 uur zijn er ongeveer 1013 bacteriën, ruim vijf keer zoveel.",
+    "Koos je \"\"N is ongeveer 1013 bacteriën of zo in het totaal na de vier uur\"\"? Dan gebruik je vage taal. Schrijf precies wat je berekend hebt, dus na 4 uur zijn er ongeveer 1013 bacteriën, ruim vijf keer zoveel."
+   ],
+   "uh": "Welke formulering van de conclusie is het best?",
+   "ctx": "Een leerling schrijft een verslag over de groei van een bacteriekolonie met N(t) = 200 · 1,5^t, waarbij t in uren is. Hij berekent N(4) en schrijft het resultaat op met formule, tussenstappen, eenheid, bron en conclusie."
+  },
+  {
+   "v": "Waarom is een forumbericht zonder bron een zwakke bron?",
+   "o": [
+    "\"omdat forums geen formules mogen bevatten volgens de regels van de site\"",
+    "\"omdat forumberichten altijd te lang zijn om goed te kunnen lezen\"",
+    "\"omdat forums alleen over sport en spelletjes gaan en niet over wiskunde\"",
+    "\"omdat de herkomst van de formule niet te controleren is\""
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Zoek gericht met vaktermen, kies een bron met een bekende auteur en actuele gegevens, selecteer alleen de gegevens die je nodig hebt en rapporteer met tussenstappen, eenheid en bron. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"omdat forums geen formules mogen bevatten volgens de regels van de site\"\"? Dan denk je dat formules op een forum verboden zijn. Het probleem is de ontbrekende bron, dus omdat de herkomst van de formule niet te controleren is.",
+    "Koos je \"\"omdat forumberichten altijd te lang zijn om goed te kunnen lezen\"\"? Dan denk je dat de lengte telt. Het gaat om controleerbaarheid, dus omdat de herkomst van de formule niet te controleren is.",
+    "Koos je \"\"omdat forums alleen over sport en spelletjes gaan en niet over wiskunde\"\"? Dan denk je dat forums één onderwerp hebben. Dat klopt niet, dus omdat de herkomst van de formule niet te controleren is.",
+    "Klopt: zonder bron kun je de formule niet nagaan. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Waarom is een forumbericht zonder bron een zwakke bron?",
+   "ctx": "Een leerling zoekt voor een werkstuk de formule voor de valafstand van een voorwerp: s = ½ · g · t² met g ≈ 9,8 m/s². Hij vindt een natuurkundeboek met auteur en uitgever, een wikipedia-pagina met bronverwijzing en een forumbericht zonder bron."
+  },
+  {
+   "v": "Hoe vermeld je de formule s = ½gt² in je verslag?",
+   "o": [
+    "\"met de naam, de betekenis van de letters, de eenheden en de bron\"",
+    "\"alleen de formule zonder enige uitleg of bron, op een aparte regel in het verslag\"",
+    "\"met de formule en je eigen schatting van g, zonder te zeggen waar die vandaan komt\"",
+    "\"zonder bron, want formules zijn algemeen bekend en hoeven niet vermeld te worden\""
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Zoek gericht met vaktermen, kies een bron met een bekende auteur en actuele gegevens, selecteer alleen de gegevens die je nodig hebt en rapporteer met tussenstappen, eenheid en bron. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: zo is de formule begrijpelijk en controleerbaar. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"alleen de formule zonder enige uitleg of bron, op een aparte regel in het verslag\"\"? Dan laat je alle uitleg weg. De lezer weet niet wat de letters betekenen, dus met de naam, de betekenis van de letters, de eenheden en de bron.",
+    "Koos je \"\"met de formule en je eigen schatting van g, zonder te zeggen waar die vandaan komt\"\"? Dan voeg je een schatting toe. Gebruik de waarde uit de bron, dus met de naam, de betekenis van de letters, de eenheden en de bron.",
+    "Koos je \"\"zonder bron, want formules zijn algemeen bekend en hoeven niet vermeld te worden\"\"? Dan denk je dat een bekende formule geen bron nodig heeft. Een bron is altijd goed, dus met de naam, de betekenis van de letters, de eenheden en de bron."
+   ],
+   "uh": "Hoe vermeld je de formule s = ½gt² in je verslag?",
+   "ctx": "Een leerling zoekt voor een werkstuk de formule voor de valafstand van een voorwerp: s = ½ · g · t² met g ≈ 9,8 m/s². Hij vindt een natuurkundeboek met auteur en uitgever, een wikipedia-pagina met bronverwijzing en een forumbericht zonder bron."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling zoekt de formule voor het volume van een kegel en vindt een leerboek wiskunde met auteur en uitgever, een blog zonder auteur en een kookwebsite. Hij kiest een bron en verantwoordt zijn keuze in een korte zin.",
+   "v": "Kies de beste bron en leg uit waarom.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Het leerboek (1p). Het heeft een auteur en een uitgever, dus de herkomst is te controleren (1p). De blog heeft geen auteur en de kookwebsite gaat niet over wiskunde (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "In een tekst staat dat een auto 6,5 liter per 100 km verbruikt, dat een liter €1,90 kost en dat de reis 450 km is. De tekst noemt ook de kleur en het bouwjaar van de auto. Een leerling selecteert de nodige gegevens en berekent de brandstofkosten voor de reis.",
+   "v": "Noem de benodigde gegevens en bereken de kosten.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Nodig: verbruik 6,5 liter per 100 km, afstand 450 km en prijs €1,90 per liter (1p). Liters: 4,5 · 6,5 = 29,25 (1p). Kosten 29,25 · 1,90 ≈ €55,58 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "In een grafiek staat een snelheid in kilometer per uur, terwijl de opgave meters per seconde vraagt. Een leerling rekent 90 km/h om naar m/s en 15 m/s om naar km/h. Hij schrijft de omrekenfactor erbij en controleert zijn uitkomsten.",
+   "v": "Reken 90 km/h en 15 m/s om en noem de omrekenfactor.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "90 : 3,6 = 25 m/s (1p). 15 · 3,6 = 54 km/h (1p). De omrekenfactor is 3,6, want 1 m/s is 3,6 km/h (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling berekent 1/3 + 1/3 + 1/3 en rondt elk deel eerst af op 0,33. Hij krijgt 0,99 en vindt dat dit de uitkomst is. Hij beoordeelt zijn aanpak en legt uit wanneer je moet afronden.",
+   "v": "Beoordeel de aanpak en geef de juiste uitkomst.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Hij rondt eerst af, dus de uitkomst 0,99 is niet exact (1p). Rond pas aan het eind af (1p). Het exacte antwoord is 1 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling schrijft in zijn verslag: N(t) = 200 · 1,5^t, dus N(4) = 1013. De formule beschrijft een bacteriekolonie met t in uren. Hij beoordeelt wat er in dit stukje verslag ontbreekt en schrijft een betere versie.",
+   "v": "Noem wat ontbreekt en schrijf een betere conclusie.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "De eenheid (aantal bacteriën) en de tijd in uren ontbreken (1p). De bron van de formule ontbreekt (1p). Betere conclusie: na 4 uur zijn er ongeveer 1013 bacteriën (1p)."
+  }
+ ]
+}

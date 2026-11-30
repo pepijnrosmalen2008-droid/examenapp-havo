@@ -1,0 +1,682 @@
+{
+ "id": "E8",
+ "lo": "wa.E.8",
+ "gs": 2,
+ "naam": "Steekproef, betrouwbaarheidsinterval en conclusies over een populatie",
+ "beschrijving": "Je schat een aandeel of gemiddelde met een steekproef, berekent de spreiding van die schatting, maakt een 95%-betrouwbaarheidsinterval en trekt een voorzichtige conclusie over de populatie.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Steekproefproportie en steekproefgemiddelde",
+  "Spreiding van de schatting",
+  "Betrouwbaarheidsinterval voor een proportie",
+  "Betrouwbaarheidsinterval voor een gemiddelde",
+  "Conclusies en steekproefomvang"
+ ],
+ "sam": "Met een steekproef schat je een populatieproportie of een populatiegemiddelde. De spreiding van de schatting is √(p(1 − p)/n) bij een proportie en σ/√n bij een gemiddelde. Het 95%-betrouwbaarheidsinterval is ongeveer de schatting ± 2 keer die spreiding. Een grotere steekproefomvang geeft een kleinere marge: vier keer zoveel waarnemingen halveert die. Een conclusie trek je door te kijken of een waarde in het interval ligt. Zeg waarschijnlijk, nooit zeker, en formuleer het antwoord in de context.",
+ "begrippen": [
+  {
+   "t": "Populatieproportie",
+   "d": "Het echte aandeel in de hele populatie met een bepaald kenmerk; onbekend."
+  },
+  {
+   "t": "Steekproefproportie",
+   "d": "Het aandeel in de steekproef met dat kenmerk; een schatting van de populatieproportie."
+  },
+  {
+   "t": "Populatiegemiddelde",
+   "d": "Het echte gemiddelde van de hele populatie; onbekend."
+  },
+  {
+   "t": "Steekproefgemiddelde",
+   "d": "Het gemiddelde van de steekproef; een schatting van het populatiegemiddelde."
+  },
+  {
+   "t": "Steekproevenverdeling",
+   "d": "De verdeling van de steekproefproportie of het steekproefgemiddelde bij herhaalde steekproeven."
+  },
+  {
+   "t": "Spreiding van de schatting",
+   "d": "√(p(1 − p)/n) voor een proportie en σ/√n voor een gemiddelde."
+  },
+  {
+   "t": "Betrouwbaarheid",
+   "d": "Hoe groot de kans is dat de methode een interval met de echte waarde geeft."
+  },
+  {
+   "t": "Betrouwbaarheidsinterval",
+   "d": "Een interval rond de schatting; bij 95% ongeveer de schatting ± 2 keer de spreiding."
+  },
+  {
+   "t": "Marge",
+   "d": "De halve breedte van het betrouwbaarheidsinterval."
+  },
+  {
+   "t": "Betrouwbaarheidsniveau",
+   "d": "Het percentage, zoals 95%, dat de betrouwbaarheid aangeeft."
+  },
+  {
+   "t": "Steekproefomvang",
+   "d": "Het aantal waarnemingen n; groter betekent een kleinere marge."
+  },
+  {
+   "t": "Conclusie in de context",
+   "d": "Kijk of de te toetsen waarde in het interval ligt en formuleer dat in de situatie."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Wat is de steekproefproportie?",
+   "o": [
+    "\"het aandeel in de hele populatie met dat kenmerk\"",
+    "\"het aandeel in de steekproef met een bepaald kenmerk\"",
+    "\"het aantal personen in de steekproef\"",
+    "\"het gemiddelde van de steekproef\""
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Bereken de steekproefproportie of het steekproefgemiddelde en de spreiding √(p(1 − p)/n) of σ/√n. Het 95%-betrouwbaarheidsinterval is ongeveer de schatting ± 2 keer die spreiding. Kijk of de te toetsen waarde in het interval ligt. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"het aandeel in de hele populatie met dat kenmerk\"\"? Dan verwar je het met de populatieproportie. Die is onbekend, dus het aandeel in de steekproef met een bepaald kenmerk.",
+    "Klopt: het aantal met het kenmerk gedeeld door de steekproefomvang.",
+    "Koos je \"\"het aantal personen in de steekproef\"\"? Dan neem je de steekproefomvang. De proportie is een aandeel, dus het aandeel in de steekproef met een bepaald kenmerk.",
+    "Koos je \"\"het gemiddelde van de steekproef\"\"? Dan reken je met waarden in plaats van aandelen. Een gemiddelde gaat over getallen, een proportie over een deel, dus het aandeel in de steekproef met een bepaald kenmerk."
+   ],
+   "uh": "Wat is de steekproefproportie?"
+  },
+  {
+   "v": "Welke maat gebruik je als schatting voor het populatiegemiddelde?",
+   "o": [
+    "\"de steekproefomvang\"",
+    "\"de standaardafwijking van de steekproef\"",
+    "\"de steekproefproportie\"",
+    "\"het steekproefgemiddelde\""
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Bereken de steekproefproportie of het steekproefgemiddelde en de spreiding √(p(1 − p)/n) of σ/√n. Het 95%-betrouwbaarheidsinterval is ongeveer de schatting ± 2 keer die spreiding. Kijk of de te toetsen waarde in het interval ligt. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"de steekproefomvang\"\"? Dan neem je het aantal waarnemingen. Dat schat niets, dus het steekproefgemiddelde. Het goede antwoord is het steekproefgemiddelde.",
+    "Koos je \"\"de standaardafwijking van de steekproef\"\"? Dan neem je een spreidingsmaat. Je zoekt een gemiddelde, dus het steekproefgemiddelde.",
+    "Koos je \"\"de steekproefproportie\"\"? Dan neem je een aandeel. Je zoekt een gemiddelde, dus het steekproefgemiddelde. Controleer je stap: de juiste uitkomst is het steekproefgemiddelde.",
+    "Klopt: het steekproefgemiddelde schat μ. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Welke maat gebruik je als schatting voor het populatiegemiddelde?"
+  },
+  {
+   "v": "Wat gebeurt er met de spreiding van het steekproefgemiddelde als de steekproefomvang groter wordt?",
+   "o": [
+    "\"ze wordt kleiner\"",
+    "\"ze wordt groter\"",
+    "\"ze blijft gelijk\"",
+    "\"ze wordt nul\""
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Bereken de steekproefproportie of het steekproefgemiddelde en de spreiding √(p(1 − p)/n) of σ/√n. Het 95%-betrouwbaarheidsinterval is ongeveer de schatting ± 2 keer die spreiding. Kijk of de te toetsen waarde in het interval ligt. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: σ/√n wordt kleiner als n groter wordt. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"ze wordt groter\"\"? Dan draai je het om. Een grotere n geeft een kleinere spreiding, dus ze wordt kleiner. Het goede antwoord is ze wordt kleiner.",
+    "Koos je \"\"ze blijft gelijk\"\"? Dan denk je dat n er niet toe doet. n staat in de noemer, dus ze wordt kleiner. Door de stappen goed na te lopen kom je uit op ze wordt kleiner.",
+    "Koos je \"\"ze wordt nul\"\"? Dan denk je dat ze verdwijnt. Ze wordt kleiner maar nooit nul, dus ze wordt kleiner. Controleer je stap: de juiste uitkomst is ze wordt kleiner."
+   ],
+   "uh": "Wat gebeurt er met de spreiding van het steekproefgemiddelde als de steekproefomvang groter wordt?"
+  },
+  {
+   "v": "Welke formule geeft de spreiding van een steekproefproportie?",
+   "o": [
+    "\"p(1 − p)/n\"",
+    "\"√(p(1 − p)) · n\"",
+    "\"√(p(1 − p)/n)\"",
+    "\"p/√n\""
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 1,
+   "u": "Bereken de steekproefproportie of het steekproefgemiddelde en de spreiding √(p(1 − p)/n) of σ/√n. Het 95%-betrouwbaarheidsinterval is ongeveer de schatting ± 2 keer die spreiding. Kijk of de te toetsen waarde in het interval ligt. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"p(1 − p)/n\"\"? Dan vergeet je de wortel. Dat is de variantie, dus √(p(1 − p)/n). Het goede antwoord is √(p(1 − p)/n).",
+    "Koos je \"\"√(p(1 − p)) · n\"\"? Dan vermenigvuldig je met n. Je moet delen door n, dus √(p(1 − p)/n). Door de stappen goed na te lopen kom je uit op √(p(1 − p)/n).",
+    "Klopt: de wortel van p(1 − p) gedeeld door n. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"p/√n\"\"? Dan laat je de factor 1 − p weg. De formule bevat p(1 − p), dus √(p(1 − p)/n). Controleer je stap: de juiste uitkomst is √(p(1 − p)/n)."
+   ],
+   "uh": "Welke formule geeft de spreiding van een steekproefproportie?"
+  },
+  {
+   "v": "Wat betekent een 95%-betrouwbaarheidsinterval?",
+   "o": [
+    "\"95% van alle waarnemingen ligt in het interval\"",
+    "\"bij herhaling van de steekproef bevat ongeveer 95% van de intervallen de echte waarde\"",
+    "\"de steekproefproportie ligt zeker in het interval\"",
+    "\"het interval is 95% breed\""
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 2,
+   "u": "Bereken de steekproefproportie of het steekproefgemiddelde en de spreiding √(p(1 − p)/n) of σ/√n. Het 95%-betrouwbaarheidsinterval is ongeveer de schatting ± 2 keer die spreiding. Kijk of de te toetsen waarde in het interval ligt. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"95% van alle waarnemingen ligt in het interval\"\"? Dan lees je het interval als een bereik van losse metingen. Het interval hoort bij de schatting van de populatiewaarde, dus bij herhaling van de steekproef bevat ongeveer 95% van de intervallen de echte waarde.",
+    "Klopt: de methode werkt in ongeveer 95% van de gevallen.",
+    "Koos je \"\"de steekproefproportie ligt zeker in het interval\"\"? Dan ga je ervan uit dat de steekproefwaarde onzeker is. Die ligt altijd in het midden van het interval, dus bij herhaling van de steekproef bevat ongeveer 95% van de intervallen de echte waarde.",
+    "Koos je \"\"het interval is 95% breed\"\"? Dan denk je dat 95% de breedte is. Het is het betrouwbaarheidsniveau, dus bij herhaling van de steekproef bevat ongeveer 95% van de intervallen de echte waarde."
+   ],
+   "uh": "Wat betekent een 95%-betrouwbaarheidsinterval?"
+  },
+  {
+   "v": "Welke formule geeft het 95%-interval voor het gemiddelde als σ bekend is?",
+   "o": [
+    "\"x̄ ± 2 · σ\"",
+    "\"x̄ ± σ/√n\"",
+    "\"x̄ ± 2 · σ · √n\"",
+    "\"x̄ ± 2 · σ/√n\""
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 3,
+   "u": "Bereken de steekproefproportie of het steekproefgemiddelde en de spreiding √(p(1 − p)/n) of σ/√n. Het 95%-betrouwbaarheidsinterval is ongeveer de schatting ± 2 keer die spreiding. Kijk of de te toetsen waarde in het interval ligt. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"x̄ ± 2 · σ\"\"? Dan vergeet je te delen door √n. De spreiding van x̄ is σ/√n, dus x̄ ± 2 · σ/√n. Het goede antwoord is x̄ ± 2 · σ/√n.",
+    "Koos je \"\"x̄ ± σ/√n\"\"? Dan vergeet je de factor 2. Voor 95% gebruik je 2 keer de spreiding, dus x̄ ± 2 · σ/√n. Door de stappen goed na te lopen kom je uit op x̄ ± 2 · σ/√n.",
+    "Koos je \"\"x̄ ± 2 · σ · √n\"\"? Dan vermenigvuldig je met √n. Je moet delen door √n, dus x̄ ± 2 · σ/√n. Controleer je stap: de juiste uitkomst is x̄ ± 2 · σ/√n.",
+    "Klopt: gemiddelde plus en min twee keer σ/√n. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Welke formule geeft het 95%-interval voor het gemiddelde als σ bekend is?"
+  },
+  {
+   "v": "Wat doe je om een betrouwbaarheidsinterval smaller te maken?",
+   "o": [
+    "\"de steekproefomvang vergroten\"",
+    "\"de steekproefomvang verkleinen\"",
+    "\"een andere steekproefproportie kiezen\"",
+    "\"het gemiddelde veranderen\""
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 4,
+   "u": "Bereken de steekproefproportie of het steekproefgemiddelde en de spreiding √(p(1 − p)/n) of σ/√n. Het 95%-betrouwbaarheidsinterval is ongeveer de schatting ± 2 keer die spreiding. Kijk of de te toetsen waarde in het interval ligt. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: dan wordt de spreiding kleiner. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"de steekproefomvang verkleinen\"\"? Dan draai je het om. Een kleinere n geeft een breder interval, dus de steekproefomvang vergroten.",
+    "Koos je \"\"een andere steekproefproportie kiezen\"\"? Dan denk je dat de uitkomst te sturen is. De proportie volgt uit de steekproef, dus de steekproefomvang vergroten.",
+    "Koos je \"\"het gemiddelde veranderen\"\"? Dan denk je dat het gemiddelde de breedte bepaalt. De breedte hangt van σ en n af, dus de steekproefomvang vergroten."
+   ],
+   "uh": "Wat doe je om een betrouwbaarheidsinterval smaller te maken?"
+  },
+  {
+   "v": "Bereken de steekproefproportie.",
+   "o": [
+    "\"180\"",
+    "\"0,55\"",
+    "\"0,45\"",
+    "\"0,2\""
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Bereken de steekproefproportie of het steekproefgemiddelde en de spreiding √(p(1 − p)/n) of σ/√n. Het 95%-betrouwbaarheidsinterval is ongeveer de schatting ± 2 keer die spreiding. Kijk of de te toetsen waarde in het interval ligt. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"180\"\"? Dan neem je het aantal. Deel door 400, dus 0,45. Het goede antwoord is 0,45.",
+    "Koos je \"\"0,55\"\"? Dan neem je het aandeel van de anderen. Je zoekt voor partij A, dus 0,45. Door de stappen goed na te lopen kom je uit op 0,45.",
+    "Klopt: 180 : 400 = 0,45. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"0,2\"\"? Dan deel je door 900. De steekproefomvang is 400, dus 0,45. Controleer je stap: de juiste uitkomst is 0,45."
+   ],
+   "uh": "Bereken de steekproefproportie.",
+   "ctx": "Een peiling onder 400 willekeurig gekozen kiezers laat zien dat 180 kiezers op partij A willen stemmen. Een leerling berekent de steekproefproportie, de spreiding daarvan en het 95%-betrouwbaarheidsinterval voor het aandeel in alle kiezers."
+  },
+  {
+   "v": "Bereken de spreiding van de steekproefproportie, afgerond op drie decimalen.",
+   "o": [
+    "\"0,2475 (p(1 − p))\"",
+    "\"0,025\"",
+    "\"0,0006 (de variantie)\"",
+    "\"0,5\""
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Bereken de steekproefproportie of het steekproefgemiddelde en de spreiding √(p(1 − p)/n) of σ/√n. Het 95%-betrouwbaarheidsinterval is ongeveer de schatting ± 2 keer die spreiding. Kijk of de te toetsen waarde in het interval ligt. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"0,2475 (p(1 − p))\"\"? Dan vergeet je te delen door n en de wortel. Reken √(0,2475 : 400), dus 0,025. Het goede antwoord is 0,025.",
+    "Klopt: √(0,45 · 0,55 : 400) ≈ 0,025. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"0,0006 (de variantie)\"\"? Dan vergeet je de wortel. De spreiding is de wortel uit 0,0006, dus 0,025. Door de stappen goed na te lopen kom je uit op 0,025.",
+    "Koos je \"\"0,5\"\"? Dan neem je een willekeurig getal. Reken √(0,45 · 0,55 : 400), dus 0,025. Controleer je stap: de juiste uitkomst is 0,025."
+   ],
+   "uh": "Bereken de spreiding van de steekproefproportie, afgerond op drie decimalen.",
+   "ctx": "Een peiling onder 400 willekeurig gekozen kiezers laat zien dat 180 kiezers op partij A willen stemmen. Een leerling berekent de steekproefproportie, de spreiding daarvan en het 95%-betrouwbaarheidsinterval voor het aandeel in alle kiezers."
+  },
+  {
+   "v": "Bepaal het 95%-betrouwbaarheidsinterval voor het aandeel, afgerond op twee decimalen.",
+   "o": [
+    "\"0,43 tot 0,47 (met één σ)\"",
+    "\"0,38 tot 0,53 (met drie σ)\"",
+    "\"0,25 tot 0,65 (met p(1 − p))\"",
+    "\"0,40 tot 0,50\""
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 2,
+   "u": "Bereken de steekproefproportie of het steekproefgemiddelde en de spreiding √(p(1 − p)/n) of σ/√n. Het 95%-betrouwbaarheidsinterval is ongeveer de schatting ± 2 keer die spreiding. Kijk of de te toetsen waarde in het interval ligt. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"0,43 tot 0,47 (met één σ)\"\"? Dan stop je al bij één spreiding. Dat is een smaller interval met minder betrouwbaarheid dan 95%, dus 0,40 tot 0,50.",
+    "Koos je \"\"0,38 tot 0,53 (met drie σ)\"\"? Dan ga je door tot drie spreidingen. Dat geeft het bredere niveau van 99,7%, dus 0,40 tot 0,50.",
+    "Koos je \"\"0,25 tot 0,65 (met p(1 − p))\"\"? Dan gebruik je p(1 − p) als marge. De marge is 2 keer de spreiding, dus 0,40 tot 0,50.",
+    "Klopt: 0,45 ± 2 · 0,025. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Bepaal het 95%-betrouwbaarheidsinterval voor het aandeel, afgerond op twee decimalen.",
+   "ctx": "Een peiling onder 400 willekeurig gekozen kiezers laat zien dat 180 kiezers op partij A willen stemmen. Een leerling berekent de steekproefproportie, de spreiding daarvan en het 95%-betrouwbaarheidsinterval voor het aandeel in alle kiezers."
+  },
+  {
+   "v": "Hoe breed is dat 95%-betrouwbaarheidsinterval ongeveer?",
+   "o": [
+    "\"0,10\"",
+    "\"0,05\"",
+    "\"0,025\"",
+    "\"0,45\""
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "Bereken de steekproefproportie of het steekproefgemiddelde en de spreiding √(p(1 − p)/n) of σ/√n. Het 95%-betrouwbaarheidsinterval is ongeveer de schatting ± 2 keer die spreiding. Kijk of de te toetsen waarde in het interval ligt. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: 0,50 − 0,40 = 0,10. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"0,05\"\"? Dan neem je de halve breedte. De breedte is 4 keer de spreiding, dus 0,10. Het goede antwoord is 0,10.",
+    "Koos je \"\"0,025\"\"? Dan neem je de spreiding zelf. De breedte is 4 keer de spreiding, dus 0,10. Door de stappen goed na te lopen kom je uit op 0,10.",
+    "Koos je \"\"0,45\"\"? Dan neem je de steekproefproportie. Je zoekt de breedte van het interval, dus 0,10. Controleer je stap: de juiste uitkomst is 0,10."
+   ],
+   "uh": "Hoe breed is dat 95%-betrouwbaarheidsinterval ongeveer?",
+   "ctx": "Een peiling onder 400 willekeurig gekozen kiezers laat zien dat 180 kiezers op partij A willen stemmen. Een leerling berekent de steekproefproportie, de spreiding daarvan en het 95%-betrouwbaarheidsinterval voor het aandeel in alle kiezers."
+  },
+  {
+   "v": "Bepaal het 95%-interval bij steekproefproportie 0,52 en 1000 kiezers, op twee decimalen.",
+   "o": [
+    "\"0,50 tot 0,54 (met één σ)\"",
+    "\"0,42 tot 0,62 (met n = 100)\"",
+    "\"0,49 tot 0,55\"",
+    "\"0,47 tot 0,57 (met drie σ)\""
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Bereken de steekproefproportie of het steekproefgemiddelde en de spreiding √(p(1 − p)/n) of σ/√n. Het 95%-betrouwbaarheidsinterval is ongeveer de schatting ± 2 keer die spreiding. Kijk of de te toetsen waarde in het interval ligt. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"0,50 tot 0,54 (met één σ)\"\"? Dan stop je al bij één spreiding. Dat is een smaller interval met minder betrouwbaarheid dan 95%, dus 0,49 tot 0,55.",
+    "Koos je \"\"0,42 tot 0,62 (met n = 100)\"\"? Dan reken je met n = 100. Hier is n = 1000, dus 0,49 tot 0,55. Door de stappen goed na te lopen kom je uit op 0,49 tot 0,55.",
+    "Klopt: de spreiding is ongeveer 0,016 en de marge 0,032.",
+    "Koos je \"\"0,47 tot 0,57 (met drie σ)\"\"? Dan ga je door tot drie spreidingen. Dat geeft het bredere niveau van 99,7%, dus 0,49 tot 0,55."
+   ],
+   "uh": "Bepaal het 95%-interval bij steekproefproportie 0,52 en 1000 kiezers, op twee decimalen.",
+   "ctx": "Een peiling onder 1000 willekeurig gekozen kiezers geeft 52% voor partij A. Een leerling bepaalt het 95%-betrouwbaarheidsinterval en onderzoekt of hij daaruit mag concluderen dat partij A een meerderheid heeft."
+  },
+  {
+   "v": "Mag je concluderen dat partij A een meerderheid heeft?",
+   "o": [
+    "\"ja, want 0,52 is groter dan 0,50\"",
+    "\"nee, want 0,50 ligt in het interval\"",
+    "\"ja, want 1000 is een grote steekproef\"",
+    "\"nee, want het interval is te smal\""
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 4,
+   "u": "Bereken de steekproefproportie of het steekproefgemiddelde en de spreiding √(p(1 − p)/n) of σ/√n. Het 95%-betrouwbaarheidsinterval is ongeveer de schatting ± 2 keer die spreiding. Kijk of de te toetsen waarde in het interval ligt. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"ja, want 0,52 is groter dan 0,50\"\"? Dan kijk je alleen naar de steekproefproportie. Het interval telt, dus nee, want 0,50 ligt in het interval.",
+    "Klopt: een aandeel van precies 50% kan niet worden uitgesloten.",
+    "Koos je \"\"ja, want 1000 is een grote steekproef\"\"? Dan denk je dat een grote n genoeg is. Kijk of 0,50 in het interval ligt, dus nee, want 0,50 ligt in het interval.",
+    "Koos je \"\"nee, want het interval is te smal\"\"? Dan denk je dat een smal interval niet kan. Het ligt rond 0,50, dus nee, want 0,50 ligt in het interval."
+   ],
+   "uh": "Mag je concluderen dat partij A een meerderheid heeft?",
+   "ctx": "Een peiling onder 1000 willekeurig gekozen kiezers geeft 52% voor partij A. Een leerling bepaalt het 95%-betrouwbaarheidsinterval en onderzoekt of hij daaruit mag concluderen dat partij A een meerderheid heeft."
+  },
+  {
+   "v": "Bereken σ/√n voor de reistijden.",
+   "o": [
+    "\"8 (alleen σ)\"",
+    "\"0,125 (8 : 64)\"",
+    "\"2 (8 : 4)\"",
+    "\"1\""
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Bereken de steekproefproportie of het steekproefgemiddelde en de spreiding √(p(1 − p)/n) of σ/√n. Het 95%-betrouwbaarheidsinterval is ongeveer de schatting ± 2 keer die spreiding. Kijk of de te toetsen waarde in het interval ligt. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"8 (alleen σ)\"\"? Dan vergeet je te delen door √n. Deel door 8, dus 1. Het goede antwoord is 1.",
+    "Koos je \"\"0,125 (8 : 64)\"\"? Dan deel je door n in plaats van √n. Deel door 8, dus 1. Door de stappen goed na te lopen kom je uit op 1.",
+    "Koos je \"\"2 (8 : 4)\"\"? Dan gebruik je een verkeerde wortel. √64 is 8, dus 1. Controleer je stap: de juiste uitkomst is 1.",
+    "Klopt: 8 : √64 = 8 : 8 = 1. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Bereken σ/√n voor de reistijden.",
+   "ctx": "De reistijd van forenzen heeft populatiestandaardafwijking 8 minuten. In een steekproef van 64 forenzen is de gemiddelde reistijd 35 minuten. Een leerling bepaalt het 95%-betrouwbaarheidsinterval voor de gemiddelde reistijd van alle forenzen."
+  },
+  {
+   "v": "Bepaal het 95%-betrouwbaarheidsinterval voor de gemiddelde reistijd.",
+   "o": [
+    "\"33 tot 37 minuten\"",
+    "\"27 tot 43 minuten (met σ)\"",
+    "\"34 tot 36 minuten (met één σ/√n)\"",
+    "\"19 tot 51 minuten (met 2σ)\""
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 3,
+   "u": "Bereken de steekproefproportie of het steekproefgemiddelde en de spreiding √(p(1 − p)/n) of σ/√n. Het 95%-betrouwbaarheidsinterval is ongeveer de schatting ± 2 keer die spreiding. Kijk of de te toetsen waarde in het interval ligt. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: 35 ± 2 · 1. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"27 tot 43 minuten (met σ)\"\"? Dan gebruik je σ in plaats van σ/√n. De spreiding van het gemiddelde is 1, dus 33 tot 37 minuten.",
+    "Koos je \"\"34 tot 36 minuten (met één σ/√n)\"\"? Dan stop je al bij één spreiding. Dat is een smaller interval met minder betrouwbaarheid dan 95%, dus 33 tot 37 minuten.",
+    "Koos je \"\"19 tot 51 minuten (met 2σ)\"\"? Dan gebruik je twee keer σ. Gebruik twee keer σ/√n, dus 33 tot 37 minuten. Controleer je stap: de juiste uitkomst is 33 tot 37 minuten."
+   ],
+   "uh": "Bepaal het 95%-betrouwbaarheidsinterval voor de gemiddelde reistijd.",
+   "ctx": "De reistijd van forenzen heeft populatiestandaardafwijking 8 minuten. In een steekproef van 64 forenzen is de gemiddelde reistijd 35 minuten. Een leerling bepaalt het 95%-betrouwbaarheidsinterval voor de gemiddelde reistijd van alle forenzen."
+  },
+  {
+   "v": "Hoe verandert de breedte van het interval als n van 100 naar 400 gaat?",
+   "o": [
+    "\"ze wordt vier keer zo klein\"",
+    "\"ze blijft gelijk\"",
+    "\"ze wordt de helft\"",
+    "\"ze wordt twee keer zo groot\""
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Bereken de steekproefproportie of het steekproefgemiddelde en de spreiding √(p(1 − p)/n) of σ/√n. Het 95%-betrouwbaarheidsinterval is ongeveer de schatting ± 2 keer die spreiding. Kijk of de te toetsen waarde in het interval ligt. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"ze wordt vier keer zo klein\"\"? Dan reken je met n in plaats van √n. De breedte hangt van √n af, dus ze wordt de helft.",
+    "Koos je \"\"ze blijft gelijk\"\"? Dan denk je dat n er niet toe doet. n staat in de noemer, dus ze wordt de helft. Door de stappen goed na te lopen kom je uit op ze wordt de helft.",
+    "Klopt: √400 is twee keer √100. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"ze wordt twee keer zo groot\"\"? Dan draai je het om. Een grotere n geeft een smaller interval, dus ze wordt de helft."
+   ],
+   "uh": "Hoe verandert de breedte van het interval als n van 100 naar 400 gaat?",
+   "ctx": "Een leerling onderzoekt hoe de marge van een peiling afhangt van de steekproefomvang. Hij neemt steekproefproportie 0,5 en vergelijkt steekproeven van 100, 400 en 1600 personen en berekent de spreiding en het interval."
+  },
+  {
+   "v": "Welke steekproefomvang geeft een marge van 0,025 bij steekproefproportie 0,5?",
+   "o": [
+    "\"400\"",
+    "\"1600\"",
+    "\"800\"",
+    "\"3200\""
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 4,
+   "u": "Bereken de steekproefproportie of het steekproefgemiddelde en de spreiding √(p(1 − p)/n) of σ/√n. Het 95%-betrouwbaarheidsinterval is ongeveer de schatting ± 2 keer die spreiding. Kijk of de te toetsen waarde in het interval ligt. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"400\"\"? Dan neem je de n bij marge 0,05. De marge moet de helft zijn, dus 1600. Het goede antwoord is 1600.",
+    "Klopt: 2 · √(0,25 : n) = 1/√n = 0,025 geeft n = 1600. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"800\"\"? Dan denk je dat tweemaal n de marge halveert. Je hebt vier keer n nodig, dus 1600. Door de stappen goed na te lopen kom je uit op 1600.",
+    "Koos je \"\"3200\"\"? Dan neem je te veel. Vier keer 400 is 1600, dus 1600. Controleer je stap: de juiste uitkomst is 1600."
+   ],
+   "uh": "Welke steekproefomvang geeft een marge van 0,025 bij steekproefproportie 0,5?",
+   "ctx": "Een leerling onderzoekt hoe de marge van een peiling afhangt van de steekproefomvang. Hij neemt steekproefproportie 0,5 en vergelijkt steekproeven van 100, 400 en 1600 personen en berekent de spreiding en het interval."
+  },
+  {
+   "v": "Bereken de spreiding van de steekproefproportie bij p = 0,5 en n = 100.",
+   "o": [
+    "\"0,5\"",
+    "\"0,0025\"",
+    "\"0,25\"",
+    "\"0,05\""
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Bereken de steekproefproportie of het steekproefgemiddelde en de spreiding √(p(1 − p)/n) of σ/√n. Het 95%-betrouwbaarheidsinterval is ongeveer de schatting ± 2 keer die spreiding. Kijk of de te toetsen waarde in het interval ligt. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"0,5\"\"? Dan neem je p. Bereken √(p(1 − p) : n), dus 0,05. Het goede antwoord is 0,05.",
+    "Koos je \"\"0,0025\"\"? Dan vergeet je de wortel. Dat is de variantie, dus 0,05. Door de stappen goed na te lopen kom je uit op 0,05.",
+    "Koos je \"\"0,25\"\"? Dan neem je p(1 − p). Deel door n en neem de wortel, dus 0,05. Controleer je stap: de juiste uitkomst is 0,05.",
+    "Klopt: √(0,25 : 100) = 0,05. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Bereken de spreiding van de steekproefproportie bij p = 0,5 en n = 100.",
+   "ctx": "Een leerling onderzoekt hoe de marge van een peiling afhangt van de steekproefomvang. Hij neemt steekproefproportie 0,5 en vergelijkt steekproeven van 100, 400 en 1600 personen en berekent de spreiding en het interval."
+  },
+  {
+   "v": "Bepaal het 95%-interval als in een steekproef van 100 personen de proportie 0,5 is.",
+   "o": [
+    "\"0,40 tot 0,60\"",
+    "\"0,45 tot 0,55 (met één σ)\"",
+    "\"0,35 tot 0,65 (met drie σ)\"",
+    "\"0,48 tot 0,52 (met n = 400)\""
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Bereken de steekproefproportie of het steekproefgemiddelde en de spreiding √(p(1 − p)/n) of σ/√n. Het 95%-betrouwbaarheidsinterval is ongeveer de schatting ± 2 keer die spreiding. Kijk of de te toetsen waarde in het interval ligt. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: 0,5 ± 2 · 0,05. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"0,45 tot 0,55 (met één σ)\"\"? Dan stop je al bij één spreiding. Dat is een smaller interval met minder betrouwbaarheid dan 95%, dus 0,40 tot 0,60.",
+    "Koos je \"\"0,35 tot 0,65 (met drie σ)\"\"? Dan ga je door tot drie spreidingen. Dat geeft het bredere niveau van 99,7%, dus 0,40 tot 0,60.",
+    "Koos je \"\"0,48 tot 0,52 (met n = 400)\"\"? Dan reken je met n = 400. Hier is n = 100, dus 0,40 tot 0,60. Controleer je stap: de juiste uitkomst is 0,40 tot 0,60."
+   ],
+   "uh": "Bepaal het 95%-interval als in een steekproef van 100 personen de proportie 0,5 is.",
+   "ctx": "Een leerling onderzoekt hoe de marge van een peiling afhangt van de steekproefomvang. Hij neemt steekproefproportie 0,5 en vergelijkt steekproeven van 100, 400 en 1600 personen en berekent de spreiding en het interval."
+  },
+  {
+   "v": "Bepaal het 95%-interval voor het gemiddelde gewicht van de pakken.",
+   "o": [
+    "\"491 tot 503 gram (met σ)\"",
+    "\"496 tot 498 gram (met één σ/√n)\"",
+    "\"495 tot 499 gram\"",
+    "\"485 tot 509 gram (met 2σ)\""
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Bereken de steekproefproportie of het steekproefgemiddelde en de spreiding √(p(1 − p)/n) of σ/√n. Het 95%-betrouwbaarheidsinterval is ongeveer de schatting ± 2 keer die spreiding. Kijk of de te toetsen waarde in het interval ligt. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"491 tot 503 gram (met σ)\"\"? Dan gebruik je σ in plaats van σ/√n. De spreiding van het gemiddelde is 1, dus 495 tot 499 gram.",
+    "Koos je \"\"496 tot 498 gram (met één σ/√n)\"\"? Dan stop je al bij één spreiding. Dat is een smaller interval met minder betrouwbaarheid dan 95%, dus 495 tot 499 gram.",
+    "Klopt: σ/√n = 1 en 497 ± 2. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"485 tot 509 gram (met 2σ)\"\"? Dan gebruik je twee keer σ. Gebruik twee keer σ/√n, dus 495 tot 499 gram. Controleer je stap: de juiste uitkomst is 495 tot 499 gram."
+   ],
+   "uh": "Bepaal het 95%-interval voor het gemiddelde gewicht van de pakken.",
+   "ctx": "Een fabrikant zegt dat pakken 500 gram wegen. De populatiestandaardafwijking is 6 gram. In een steekproef van 36 pakken is het gemiddelde gewicht 497 gram. Een leerling bepaalt het 95%-interval en beoordeelt de bewering van de fabrikant."
+  },
+  {
+   "v": "Past een gemiddelde gewicht van 500 gram bij deze steekproef?",
+   "o": [
+    "\"ja, want 500 ligt dicht bij 497\"",
+    "\"nee, want 500 ligt niet in het interval\"",
+    "\"ja, want 36 pakken zijn te weinig voor een uitspraak\"",
+    "\"nee, want 497 is kleiner dan 500\""
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Bereken de steekproefproportie of het steekproefgemiddelde en de spreiding √(p(1 − p)/n) of σ/√n. Het 95%-betrouwbaarheidsinterval is ongeveer de schatting ± 2 keer die spreiding. Kijk of de te toetsen waarde in het interval ligt. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"ja, want 500 ligt dicht bij 497\"\"? Dan vergelijk je alleen de afstand van 3 gram. Het interval zegt of die afstand door toeval kan komen, dus nee, want 500 ligt niet in het interval.",
+    "Klopt: het interval loopt van 495 tot 499. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"ja, want 36 pakken zijn te weinig voor een uitspraak\"\"? Dan denk je dat n te klein is. Het interval houdt al rekening met n, dus nee, want 500 ligt niet in het interval.",
+    "Koos je \"\"nee, want 497 is kleiner dan 500\"\"? Dan gebruik je het steekproefgemiddelde 497 als bewijs. Een conclusie volgt uit het hele interval, dus nee, want 500 ligt niet in het interval."
+   ],
+   "uh": "Past een gemiddelde gewicht van 500 gram bij deze steekproef?",
+   "ctx": "Een fabrikant zegt dat pakken 500 gram wegen. De populatiestandaardafwijking is 6 gram. In een steekproef van 36 pakken is het gemiddelde gewicht 497 gram. Een leerling bepaalt het 95%-interval en beoordeelt de bewering van de fabrikant."
+  },
+  {
+   "v": "Bepaal het 95%-interval voor de kans op kop, afgerond op twee decimalen.",
+   "o": [
+    "\"0,59 tot 0,69 (met één σ)\"",
+    "\"0,50 tot 0,78 (met drie σ)\"",
+    "\"0,34 tot 0,94 (zonder n)\"",
+    "\"0,54 tot 0,74\""
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Bereken de steekproefproportie of het steekproefgemiddelde en de spreiding √(p(1 − p)/n) of σ/√n. Het 95%-betrouwbaarheidsinterval is ongeveer de schatting ± 2 keer die spreiding. Kijk of de te toetsen waarde in het interval ligt. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"0,59 tot 0,69 (met één σ)\"\"? Dan stop je al bij één spreiding. Dat is een smaller interval met minder betrouwbaarheid dan 95%, dus 0,54 tot 0,74.",
+    "Koos je \"\"0,50 tot 0,78 (met drie σ)\"\"? Dan ga je door tot drie spreidingen. Dat geeft het bredere niveau van 99,7%, dus 0,54 tot 0,74.",
+    "Koos je \"\"0,34 tot 0,94 (zonder n)\"\"? Dan laat je n weg uit de spreiding. Deel door n onder de wortel, dus 0,54 tot 0,74.",
+    "Klopt: de spreiding is ongeveer 0,048 en 0,64 ± 0,096. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Bepaal het 95%-interval voor de kans op kop, afgerond op twee decimalen.",
+   "ctx": "Een leerling gooit 100 keer met een munt en krijgt 64 keer kop. Hij berekent de steekproefproportie, bepaalt het 95%-betrouwbaarheidsinterval voor de kans op kop en beoordeelt of de munt eerlijk lijkt."
+  },
+  {
+   "v": "Wat concludeer je over de munt?",
+   "o": [
+    "\"0,5 ligt niet in het interval, dus de munt is waarschijnlijk niet eerlijk\"",
+    "\"de munt is zeker oneerlijk\"",
+    "\"de munt is zeker eerlijk omdat 0,64 dicht bij 0,5 ligt\"",
+    "\"je kunt niets zeggen omdat 100 worpen te weinig zijn\""
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Bereken de steekproefproportie of het steekproefgemiddelde en de spreiding √(p(1 − p)/n) of σ/√n. Het 95%-betrouwbaarheidsinterval is ongeveer de schatting ± 2 keer die spreiding. Kijk of de te toetsen waarde in het interval ligt. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: 0,5 ligt buiten 0,54 tot 0,74. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"de munt is zeker oneerlijk\"\"? Dan trek je een zekere conclusie. Je hebt alleen een kans-uitspraak, dus 0,5 ligt niet in het interval, dus de munt is waarschijnlijk niet eerlijk.",
+    "Koos je \"\"de munt is zeker eerlijk omdat 0,64 dicht bij 0,5 ligt\"\"? Dan let je niet op het interval. 0,5 ligt buiten het interval, dus 0,5 ligt niet in het interval, dus de munt is waarschijnlijk niet eerlijk.",
+    "Koos je \"\"je kunt niets zeggen omdat 100 worpen te weinig zijn\"\"? Dan denk je dat n te klein is. Het interval houdt al rekening met n, dus 0,5 ligt niet in het interval, dus de munt is waarschijnlijk niet eerlijk."
+   ],
+   "uh": "Wat concludeer je over de munt?",
+   "ctx": "Een leerling gooit 100 keer met een munt en krijgt 64 keer kop. Hij berekent de steekproefproportie, bepaalt het 95%-betrouwbaarheidsinterval voor de kans op kop en beoordeelt of de munt eerlijk lijkt."
+  },
+  {
+   "v": "Welke formulering over het interval 0,40 tot 0,50 is juist?",
+   "o": [
+    "\"95% van de kiezers stemt tussen 0,40 en 0,50\"",
+    "\"het echte aandeel ligt zeker tussen 0,40 en 0,50\"",
+    "\"als je de peiling vaak herhaalt, bevat ongeveer 95% van de intervallen het echte aandeel\"",
+    "\"0,45 ligt met kans 95% in het interval\""
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 2,
+   "u": "Bereken de steekproefproportie of het steekproefgemiddelde en de spreiding √(p(1 − p)/n) of σ/√n. Het 95%-betrouwbaarheidsinterval is ongeveer de schatting ± 2 keer die spreiding. Kijk of de te toetsen waarde in het interval ligt. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"95% van de kiezers stemt tussen 0,40 en 0,50\"\"? Dan lees je het interval als een aandeel van de kiezers. Het interval is een schatting van één aandeel, dus als je de peiling vaak herhaalt, bevat ongeveer 95% van de intervallen het echte aandeel.",
+    "Koos je \"\"het echte aandeel ligt zeker tussen 0,40 en 0,50\"\"? Dan maak je van 95% een zekerheid. De uitspraak gaat over de methode bij herhaling, dus als je de peiling vaak herhaalt, bevat ongeveer 95% van de intervallen het echte aandeel.",
+    "Klopt: de 95% gaat over de methode. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"0,45 ligt met kans 95% in het interval\"\"? Dan bedoel je 0,45 als echte waarde. De steekproefproportie 0,45 ligt altijd midden in het interval, dus als je de peiling vaak herhaalt, bevat ongeveer 95% van de intervallen het echte aandeel."
+   ],
+   "uh": "Welke formulering over het interval 0,40 tot 0,50 is juist?",
+   "ctx": "Een peiling onder 400 willekeurig gekozen kiezers laat zien dat 180 kiezers op partij A willen stemmen. Een leerling berekent de steekproefproportie, de spreiding daarvan en het 95%-betrouwbaarheidsinterval voor het aandeel in alle kiezers."
+  },
+  {
+   "v": "Welk getal is de steekproefproportie en welk getal is de populatieproportie?",
+   "o": [
+    "\"0,52 is de populatieproportie en 1000 de steekproefproportie\"",
+    "\"0,52 is de steekproefproportie; de populatieproportie is onbekend\"",
+    "\"beide zijn 0,52\"",
+    "\"de populatieproportie is 1000\""
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 0,
+   "u": "Bereken de steekproefproportie of het steekproefgemiddelde en de spreiding √(p(1 − p)/n) of σ/√n. Het 95%-betrouwbaarheidsinterval is ongeveer de schatting ± 2 keer die spreiding. Kijk of de te toetsen waarde in het interval ligt. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"0,52 is de populatieproportie en 1000 de steekproefproportie\"\"? Dan wissel je de begrippen om. 1000 is de steekproefomvang, dus 0,52 is de steekproefproportie; de populatieproportie is onbekend.",
+    "Klopt: het echte aandeel wordt geschat. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"beide zijn 0,52\"\"? Dan denk je dat de steekproef de populatie is. De populatieproportie is onbekend, dus 0,52 is de steekproefproportie; de populatieproportie is onbekend.",
+    "Koos je \"\"de populatieproportie is 1000\"\"? Dan neem je de steekproefomvang als aandeel. Een proportie ligt tussen 0 en 1, dus 0,52 is de steekproefproportie; de populatieproportie is onbekend."
+   ],
+   "uh": "Welk getal is de steekproefproportie en welk getal is de populatieproportie?",
+   "ctx": "Een peiling onder 1000 willekeurig gekozen kiezers geeft 52% voor partij A. Een leerling bepaalt het 95%-betrouwbaarheidsinterval en onderzoekt of hij daaruit mag concluderen dat partij A een meerderheid heeft."
+  },
+  {
+   "v": "Waarom wordt de schatting nauwkeuriger bij een grotere steekproef?",
+   "o": [
+    "\"omdat p(1 − p) kleiner wordt\"",
+    "\"omdat n in de teller staat\"",
+    "\"omdat de populatie kleiner wordt\"",
+    "\"omdat de spreiding √(p(1 − p)/n) kleiner wordt als n groter wordt\""
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Bereken de steekproefproportie of het steekproefgemiddelde en de spreiding √(p(1 − p)/n) of σ/√n. Het 95%-betrouwbaarheidsinterval is ongeveer de schatting ± 2 keer die spreiding. Kijk of de te toetsen waarde in het interval ligt. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"omdat p(1 − p) kleiner wordt\"\"? Dan ga je ervan uit dat p met n meegroeit. De echte p is een vaste waarde, dus omdat de spreiding √(p(1 − p)/n) kleiner wordt als n groter wordt.",
+    "Koos je \"\"omdat n in de teller staat\"\"? Dan zet dit je n in de teller. Het staat in de noemer, dus omdat de spreiding √(p(1 − p)/n) kleiner wordt als n groter wordt.",
+    "Koos je \"\"omdat de populatie kleiner wordt\"\"? Dan laat je de populatie kleiner worden. De steekproef wordt groter, de populatie blijft gelijk, dus omdat de spreiding √(p(1 − p)/n) kleiner wordt als n groter wordt.",
+    "Klopt: n staat in de noemer. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Waarom wordt de schatting nauwkeuriger bij een grotere steekproef?",
+   "ctx": "Een peiling onder 1000 willekeurig gekozen kiezers geeft 52% voor partij A. Een leerling bepaalt het 95%-betrouwbaarheidsinterval en onderzoekt of hij daaruit mag concluderen dat partij A een meerderheid heeft."
+  },
+  {
+   "v": "Hoeveel keer zoveel waarnemingen zijn nodig om het interval voor het gemiddelde twee keer zo smal te maken?",
+   "o": [
+    "\"vier keer zoveel\"",
+    "\"twee keer zoveel\"",
+    "\"de helft\"",
+    "\"tien keer zoveel\""
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "Bereken de steekproefproportie of het steekproefgemiddelde en de spreiding √(p(1 − p)/n) of σ/√n. Het 95%-betrouwbaarheidsinterval is ongeveer de schatting ± 2 keer die spreiding. Kijk of de te toetsen waarde in het interval ligt. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: √n moet twee keer zo groot worden. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"twee keer zoveel\"\"? Dan denk je dat n lineair werkt. De breedte hangt van √n af, dus vier keer zoveel. Het goede antwoord is vier keer zoveel.",
+    "Koos je \"\"de helft\"\"? Dan draai je het om. Meer waarnemingen geven een smaller interval, dus vier keer zoveel. Door de stappen goed na te lopen kom je uit op vier keer zoveel.",
+    "Koos je \"\"tien keer zoveel\"\"? Dan neem je een willekeurig getal. Vier keer n geeft twee keer √n, dus vier keer zoveel. Controleer je stap: de juiste uitkomst is vier keer zoveel."
+   ],
+   "uh": "Hoeveel keer zoveel waarnemingen zijn nodig om het interval voor het gemiddelde twee keer zo smal te maken?",
+   "ctx": "De reistijd van forenzen heeft populatiestandaardafwijking 8 minuten. In een steekproef van 64 forenzen is de gemiddelde reistijd 35 minuten. Een leerling bepaalt het 95%-betrouwbaarheidsinterval voor de gemiddelde reistijd van alle forenzen."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "In een steekproef van 900 leerlingen eet 54% een broodje bij de lunch. Een leerling berekent de spreiding van de steekproefproportie en het 95%-betrouwbaarheidsinterval voor het aandeel van alle leerlingen. Hij schrijft het interval in twee decimalen.",
+   "v": "Bepaal het 95%-betrouwbaarheidsinterval voor het aandeel.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "De spreiding is √(0,54 · 0,46 : 900) ≈ 0,0166 (1p). De marge is 2 · 0,0166 ≈ 0,033 (1p). Het interval is 0,51 tot 0,57 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "De gemiddelde lengte in een steekproef van 100 jongeren is 176 cm. De populatiestandaardafwijking is 7 cm. Een leerling bepaalt het 95%-betrouwbaarheidsinterval voor de gemiddelde lengte van alle jongeren en schrijft elke stap op.",
+   "v": "Bepaal het 95%-interval voor de gemiddelde lengte.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "De spreiding is σ/√n = 7 : 10 = 0,7 (1p). De marge is 2 · 0,7 = 1,4 (1p). Het interval is 174,6 tot 177,4 cm (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een peiling onder 500 kiezers geeft 30% voor partij B. Een leerling beweert dat partij B in werkelijkheid minder dan 35% haalt. Hij berekent de spreiding en het 95%-interval en beoordeelt zijn bewering met het interval.",
+   "v": "Beoordeel of partij B waarschijnlijk minder dan 35% haalt.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "De spreiding is √(0,3 · 0,7 : 500) ≈ 0,0205 (1p). Het interval is 0,30 ± 0,041, dus ongeveer 0,26 tot 0,34 (1p). 0,35 ligt buiten het interval, dus partij B haalt waarschijnlijk minder dan 35% (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een bedrijf vult pakken met het etiket 750 gram. De populatiestandaardafwijking van het gewicht is 10 gram. In een steekproef van 25 pakken is het gemiddelde 748 gram. Een leerling bepaalt het 95%-interval en beoordeelt of het gemiddelde van 750 gram aannemelijk is.",
+   "v": "Bepaal het interval en beoordeel of 750 gram aannemelijk is.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "De spreiding is σ/√n = 10 : 5 = 2 (1p). Het interval is 748 ± 4 = 744 tot 752 gram (1p). 750 ligt in het interval, dus er is geen aanwijzing dat het gemiddelde afwijkt (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een peiling onder 400 kiezers geeft een marge van 0,05 bij steekproefproportie 0,5. Een leerling wil een marge van 0,025 en berekent hoeveel kiezers hij moet vragen. Hij legt uit waarom het aantal niet gewoon verdubbeld hoeft te worden.",
+   "v": "Bereken het benodigde aantal kiezers en leg uit.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "De marge is evenredig met 1/√n (1p). Halveren vraagt dat √n twee keer zo groot wordt (1p). Dus n vier keer zo groot: 1600 kiezers (1p)."
+  }
+ ]
+}
