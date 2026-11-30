@@ -50,7 +50,7 @@ const OEFENEN = new Set(['minigame', 'quiz_completed', 'oud_examen_quiz', 'flash
 const FUNCTIES = { quiz_completed: 'Snelle quiz', studieplan_generated: 'Studieplan', oud_examen_quiz: 'Oud-examenquiz', oud_examen_pdf: 'Examenarchief (PDF)',
   foutenboek_open: 'Foutenboek', flashcard: 'Flashcards', proefexamen: 'Proefexamen', simulatietoets: 'Simulatietoets', ai_chat: 'Vraag Vonk (AI)',
   ai_nakijken: 'AI-nakijken', bot_race: 'Race tegen bot', multiplayer: 'Klassenquiz', dagmissie_voltooid: 'Dagmissie',
-  herinnering_agenda: 'Agenda-herinnering', arcade_open: 'Arcade geopend', clash_start: 'Clash: potje gestart', kingdom_open: 'Kingdom geopend', kingdom_bouw: 'Kingdom: gebouwd', doel_gemaakt: 'Toets of examen gepland', doel_stap: 'Toets: stap gedaan', doel_instap: 'Toets: instaptoets', doel_proeftoets: 'Toets: proeftoets' };
+  herinnering_agenda: 'Agenda-herinnering', arcade_open: 'Arcade geopend', clash_start: 'Clash: potje gestart', kingdom_open: 'Kingdom geopend', kingdom_bouw: 'Kingdom: gebouwd', doel_gemaakt: 'Toets of examen gepland', doel_stap: 'Toets: stap gedaan', doel_instap: 'Toets: instaptoets', doel_proeftoets: 'Toets: proeftoets', vonk_kleding: 'Vonk: kleding aan/uit', vonk_scene: 'Vonk: scène gespeeld' };
 // Minigames delen één event-type; het spel staat in meta.game.
 const functieVan = e => e.event_type === 'minigame' ? (e.meta?.game === 'clash' ? 'Clash: potje uitgespeeld' : e.meta?.game === 'clash_kist' ? 'Clash: kist geopend' : 'Arcade-minigame') : FUNCTIES[e.event_type] || null;
 

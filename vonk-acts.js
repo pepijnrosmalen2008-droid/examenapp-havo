@@ -338,6 +338,86 @@ window.vonkAct=function(doel,naam,opts){
   try{if(typeof trackEvent==='function'&&opts.meet)trackEvent('vonk_scene',{naam:naam});}catch(e){}
   return ctl;
 };
+// ═══════ SCÈNES IN DE APP ═══════
+// vonkScene(naam, {el, kans, dwing}) speelt een scène op de zichtbare Vonk, met rust ertussen:
+// hooguit één scène tegelijk, en ongevraagde scènes (idle, binnenkomst) minstens 40 s uit elkaar.
+var SC={tot:0,laatste:0,teller:{}};
+function zichtbaar(svg){if(!svg||!document.body.contains(svg))return false;if(svg.offsetParent===null)return false;var r=svg.getBoundingClientRect();return r.width>20&&r.bottom>0&&r.top<innerHeight;}
+function actiefSvg(el){try{if(el){var s=svgVan(el);if(s)return s;}}catch(e){}
+  try{if(typeof VonkFX!=='undefined'&&VonkFX.primary&&zichtbaar(VonkFX.primary))return VonkFX.primary;}catch(e){}
+  var c=document.querySelector('#vonk-corner svg.m-svg');return zichtbaar(c)?c:null;}
+window.vonkScene=function(naam,o){
+  o=o||{};try{
+    if(!A[naam])return false;
+    if(typeof window.slagioLite==='function'&&window.slagioLite())return false;
+    var nu=Date.now();if(nu<SC.tot&&!o.dwing)return false;
+    if(o.rustig&&nu-SC.laatste<40000)return false;
+    if(o.kans!=null&&Math.random()>o.kans)return false;
+    var svg=actiefSvg(o.el);if(!svg||!zichtbaar(svg))return false;
+    if(svg._act&&!o.dwing)return false;
+    var c=vonkAct(svg,naam,{geluid:!!o.geluid,klaar:o.klaar});if(!c)return false;
+    SC.tot=nu+A[naam].duur*1000+400;SC.laatste=nu;SC.teller[naam]=(SC.teller[naam]||0)+1;
+    try{if(typeof trackEvent==='function'&&(SC.teller[naam]===1))trackEvent('vonk_scene',{naam:naam});}catch(e){}
+    return true;
+  }catch(e){return false;}
+};
+// Gebeurtenissen uit de app → scène (bovenop de bestaande korte reactie).
+var EVENT_SCENE={combo_5:['vuur',.8],combo_8:['hoera',1],level_up:['hoera',1],promotion:['trots',1],streak:['trots',1],greet:['hallo',1],evolve:['hoera',1]};
+var _foutReeks=0;
+function haakEvents(){
+  if(typeof window.vonkEvent!=='function'||window.vonkEvent._scene)return;
+  var oud=window.vonkEvent;
+  window.vonkEvent=function(naam,opts){var r=oud.apply(this,arguments);
+    try{var m=EVENT_SCENE[naam];if(naam==='answer_wrong'){_foutReeks++;if(_foutReeks===2)m=['oeps',.6];}else if(naam==='answer_correct'||naam.indexOf('combo')===0)_foutReeks=0;
+      if(m)setTimeout(function(){vonkScene(m[0],{el:opts&&opts.el,kans:m[1]});},120);}catch(e){}
+    return r;};
+  window.vonkEvent._scene=1;
+}
+// Idle: na een tijdje stil een langere scène (passend bij het uur), niet te vaak.
+function idleScene(){
+  try{if(typeof VonkFX==='undefined')return;var stil=(Date.now()-(VonkFX.lastEvt||0))/1000;if(stil<18)return;
+    var h=new Date().getHours(),pool=(h>=22||h<7)?['slapen','gapen','slapen']:['gapen','staart','denken','hallo','lezen'];
+    if(stil>60)pool=pool.concat(['slapen','gapen']);
+    vonkScene(pool[Math.floor(Math.random()*pool.length)],{rustig:true,kans:.45});}catch(e){}
+}
+// Binnenkomst op schermen en momenten.
+function haakSchermen(){
+  if(typeof window.updateVonkCorner!=='function'||window.updateVonkCorner._scene)return;
+  var oud=window.updateVonkCorner;
+  window.updateVonkCorner=function(id){var r=oud.apply(this,arguments);
+    try{id=id||((document.querySelector('.sc.on')||{}).id);var na=function(n,ms,o){setTimeout(function(){vonkScene(n,o||{});},ms||900);};
+      if(id==='sc-res'){var a=(typeof ST!=='undefined'&&ST.antwrd)?ST.antwrd:[],som=0;a.forEach(function(x){som+=(x&&x.pts)||0;});var pct=a.length?som/a.length:0;
+        if(pct>=.85)na('hoera',800);else if(pct>=.6)na('trots',900,{kans:.6});else if(a.length)na('oeps',900,{kans:.4});}
+      else if(id==='sc-home'){var dag=new Date().toISOString().slice(0,10),k='slagio_vonk_hallo';var weg=0;
+        try{var vorig=localStorage.getItem('slagio_vonk_laatst');if(vorig)weg=(Date.now()-(+vorig))/864e5;localStorage.setItem('slagio_vonk_laatst',String(Date.now()));}catch(e){}
+        var gezien='';try{gezien=localStorage.getItem(k)||'';}catch(e){}
+        if(gezien!==dag){try{localStorage.setItem(k,dag);}catch(e){}na(weg>=3?'staart':'hallo',1100);}}
+      else if(id==='sc-zoek')na('denken',900,{rustig:true,kans:.5});
+      else if(id==='sc-shop')na('trots',900,{rustig:true,kans:.4});
+      else if(id==='sc-profiel')na('trots',900,{rustig:true,kans:.5});
+      else if(id==='sc-league')na('vuur',900,{rustig:true,kans:.4});
+    }catch(e){}
+    return r;};
+  window.updateVonkCorner._scene=1;
+}
+// Samenvatting open → Vonk pakt er ook een boek bij (soms).
+function haakLezen(){
+  if(typeof window.samMooi!=='function'||window.samMooi._scene)return;
+  var oud=window.samMooi;window.samMooi=function(){var r=oud.apply(this,arguments);try{setTimeout(function(){vonkScene('lezen',{rustig:true,kans:.5});},1400);}catch(e){}return r;};
+  window.samMooi._scene=1;
+}
+// Kleding gekocht → Vonk is er blij mee.
+function haakWinkel(){
+  if(typeof window.buyCosmetic!=='function'||window.buyCosmetic._scene)return;
+  var oud=window.buyCosmetic;window.buyCosmetic=function(id){var had=(typeof cosmeticOwned==='function')&&cosmeticOwned(id);var r=oud.apply(this,arguments);
+    try{if(!had&&cosmeticOwned(id))setTimeout(function(){vonkScene('liefde',{dwing:true});},900);}catch(e){}return r;};
+  window.buyCosmetic._scene=1;
+}
+function haakAlles(){haakEvents();haakSchermen();haakLezen();haakWinkel();}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){haakAlles();setTimeout(haakAlles,1500);});else{haakAlles();setTimeout(haakAlles,1500);}
+setInterval(idleScene,12000);
+window.vonkSceneTest=function(n){return vonkScene(n,{dwing:true,geluid:true});};
+
 // Het veermodel staat stil zolang er een scène loopt.
 function haakFysica(){try{if(typeof VonkBody==='function'&&!VonkBody.prototype._actHaak){var o=VonkBody.prototype.step;VonkBody.prototype.step=function(dt){if(this._act)return;return o.call(this,dt);};VonkBody.prototype._actHaak=1;}}catch(e){}}
 haakFysica();if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',haakFysica);

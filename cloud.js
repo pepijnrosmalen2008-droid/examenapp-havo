@@ -686,7 +686,9 @@ function buildSyncBundle(){
     plus_doel:_plusDoelBundle(),
     plus_tijd:(function(){try{return localStorage.getItem('slagio_plus_tijd')||null;}catch(e){return null;}})(),
     // Mijn stof gaat hier alleen mee zolang de kolom user_data.mijnstof nog niet bestaat.
-    ms:(typeof msCloudBundel==='function')?msCloudBundel():undefined
+    ms:(typeof msCloudBundel==='function')?msCloudBundel():undefined,
+    // Winkel: gekochte skins/outfits/thema's en wat je draagt, op elk apparaat hetzelfde.
+    winkel:(typeof winkelBundel==='function')?winkelBundel():undefined
   };
 }
 // Verzamel alle per-vak Plus-doelen (slagio_plus_doel_<vak>).
@@ -747,6 +749,7 @@ function restoreSyncBundle(bundle){
     if(bundle.plus_tijd && localStorage.getItem('slagio_plus_tijd')==null) localStorage.setItem('slagio_plus_tijd',bundle.plus_tijd);
   }catch(e){}
   try{ if(bundle.ms && typeof msCloudSamenvoegen==='function') msCloudSamenvoegen(bundle.ms,'bundel'); }catch(e){}
+  try{ if(bundle.winkel && typeof winkelSamenvoegen==='function') winkelSamenvoegen(bundle.winkel); }catch(e){}
 }
 async function pushSyncBundle(){
   if(!currentUser)return;

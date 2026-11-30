@@ -326,7 +326,7 @@ function _lgOpenRewardChest(onClose){
       const owned=(typeof getOwnedCosmetics==='function')?getOwnedCosmetics():[];
       const locked=all.filter(c=>owned.indexOf(c.id)===-1);
       if(locked.length){ item=locked[Math.floor(Math.random()*locked.length)];
-        try{owned.push(item.id);localStorage.setItem('slagio_cosmetics',JSON.stringify(owned));}catch(e){} }
+        try{owned.push(item.id);localStorage.setItem('slagio_cosmetics',JSON.stringify(owned));if(typeof _winkelGewijzigd==='function')_winkelGewijzigd();}catch(e){} }
     }catch(e){}
     // Legende: altijd óók een power-up bovenop het item. Gold: power-up alleen als
     // alles al in bezit is (dan is er geen item om te geven).

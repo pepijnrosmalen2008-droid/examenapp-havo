@@ -1106,7 +1106,7 @@ function _chestBurst(ov,reward,close,hint,box){
       revealHtml=_leagueReveal(reward);   // munten + item/power (al toegekend)
       try{if(typeof renderEconHome==='function')renderEconHome();}catch(e){}
     }else if(reward.rare&&reward.item){
-      try{ const owned=getOwnedCosmetics(); if(owned.indexOf(reward.item.id)===-1){owned.push(reward.item.id);localStorage.setItem('slagio_cosmetics',JSON.stringify(owned));} }catch(e){}
+      try{ const owned=getOwnedCosmetics(); if(owned.indexOf(reward.item.id)===-1){owned.push(reward.item.id);localStorage.setItem('slagio_cosmetics',JSON.stringify(owned));_winkelGewijzigd();} }catch(e){}
       const isVonk=(typeof COSMETICS_VONK!=='undefined')&&COSMETICS_VONK.some(c=>c.id===reward.item.id);
       const icon=isVonk?(_VK_ICON[reward.item.id]?`<svg viewBox="0 0 60 60" width="66" height="66">${_VK_ICON[reward.item.id]}</svg>`:reward.item.emoji)
                        :(_AV_SKIN_SVG[reward.item.id]?`<svg viewBox="0 0 100 100" width="70" height="70">${_AV_SKIN_SVG[reward.item.id]}</svg>`:reward.item.emoji);
@@ -1594,12 +1594,12 @@ function applyTheme(){try{
   if(!t||sel==='niveau'||!t.rgb){ root.removeProperty('--or'); root.removeProperty('--or-rgb'); return; }
   root.setProperty('--or',t.hex); root.setProperty('--or-rgb',t.rgb);
 }catch(e){}}
-function selectTheme(id){if(!themeOwned(id))return;try{localStorage.setItem('slagio_theme_sel',id);}catch(e){}applyTheme();try{renderShop();}catch(e){}}
+function selectTheme(id){if(!themeOwned(id))return;try{localStorage.setItem('slagio_theme_sel',id);}catch(e){}_winkelGewijzigd();applyTheme();try{renderShop();}catch(e){}}
 function buyTheme(id){
   const t=THEMES.find(x=>x.id===id);if(!t)return;
   if(themeOwned(id)){selectTheme(id);return;}
   if(!spendCoins(t.prijs)){showToast('Niet genoeg munten voor dit thema.','#ef4444');return;}
-  const a=getOwnedThemes();a.push(id);try{localStorage.setItem('slagio_themes',JSON.stringify(a));}catch(e){}
+  const a=getOwnedThemes();a.push(id);try{localStorage.setItem('slagio_themes',JSON.stringify(a));}catch(e){}_winkelGewijzigd();
   try{playSound&&playSound('coin');}catch(e){}
   selectTheme(id);showToast('Thema ontgrendeld!','#22c55e');
   try{trackEvent('shop_buy',{item:'theme',id});}catch(e){}
@@ -1692,6 +1692,7 @@ function equipCosmetic(id){
   const key=isOutfit?'slagio_vonk_outfit':isVonk?'slagio_vonk_skin':'slagio_av_skin';
   const cur=isOutfit?getEquippedOutfit():isVonk?getEquippedVonk():getEquippedAv();
   try{localStorage.setItem(key,cur===id?'':id);}catch(e){}       // nogmaals tikken = afzetten
+  _winkelGewijzigd();
   try{renderShop();}catch(e){}
   try{renderXPHome();}catch(e){}
   try{renderLeagueHome();}catch(e){}
@@ -1714,6 +1715,26 @@ function buyCosmetic(id){
   try{trackEvent('shop_buy',{item:'cosmetic',id});}catch(e){}
 }
 
+// ── Winkel synchroniseren met je account (via de sync-bundel in cloud.js) ──
+// Gekocht = altijd samenvoegen (nooit iets kwijt). Wat je draagt: de laatste keuze wint (tijdstempel).
+function _winkelTs(){try{return +localStorage.getItem('slagio_winkel_ts')||0;}catch(e){return 0;}}
+function _winkelGewijzigd(){try{localStorage.setItem('slagio_winkel_ts',String(Date.now()));}catch(e){}try{if(typeof pushSyncBundle==='function')pushSyncBundle();}catch(e){}}
+function winkelBundel(){const g=k=>{try{return localStorage.getItem(k)||'';}catch(e){return '';}};
+  return {cos:getOwnedCosmetics(),thema:getOwnedThemes(),vk:g('slagio_vonk_skin'),vo:g('slagio_vonk_outfit'),av:g('slagio_av_skin'),th:g('slagio_theme_sel'),ts:_winkelTs()};}
+function winkelSamenvoegen(b){
+  if(!b||typeof b!=='object')return;
+  const uni=(a,c)=>Array.from(new Set([].concat(a||[],c||[])));
+  try{localStorage.setItem('slagio_cosmetics',JSON.stringify(uni(getOwnedCosmetics(),b.cos)));}catch(e){}
+  try{localStorage.setItem('slagio_themes',JSON.stringify(uni(getOwnedThemes(),b.thema)));}catch(e){}
+  const lokaal=_winkelTs(),wint=(b.ts||0)>lokaal;
+  const zet=(k,v)=>{try{if(wint||(!localStorage.getItem(k)&&v))localStorage.setItem(k,v||'');}catch(e){}};
+  const oud=getEquippedVonk()+'|'+getEquippedOutfit();
+  zet('slagio_vonk_skin',b.vk);zet('slagio_vonk_outfit',b.vo);zet('slagio_av_skin',b.av);if(b.th)zet('slagio_theme_sel',b.th);
+  if(wint)try{localStorage.setItem('slagio_winkel_ts',String(b.ts));}catch(e){}
+  try{applyTheme();}catch(e){}
+  if(oud!==getEquippedVonk()+'|'+getEquippedOutfit()){try{_vonkKledingVernieuw();}catch(e){}}
+  try{renderXPHome();}catch(e){}try{if(typeof renderProfileAvatar==='function')renderProfileAvatar();}catch(e){}
+}
 function openShop(){show('sc-shop');renderShop();}
 function renderEconHome(){
   try{renderStatBar();}catch(e){}
