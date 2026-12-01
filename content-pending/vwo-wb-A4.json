@@ -1,0 +1,682 @@
+{
+ "id": "A4",
+ "lo": "wb.A.4",
+ "gs": 2,
+ "naam": "Een vakspecifiek onderzoek opzetten, uitvoeren en conclusies trekken",
+ "beschrijving": "Je formuleert een onderzoeksvraag en hypothese, plant metingen met variabelen, verwerkt de gegevens met berekeningen en trekt een conclusie die uit de gegevens volgt, met de beperkingen van het onderzoek.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Onderzoeksvraag en hypothese",
+  "Onderzoeksplan en variabelen",
+  "Metingen verwerken",
+  "Conclusies trekken",
+  "Beperkingen noemen"
+ ],
+ "sam": "Een onderzoek begint met een onderzoeksvraag en een hypothese. In het plan staan de onafhankelijke en de afhankelijke variabele, de metingen en de berekeningen. Verwerk metingen met berekeningen zoals t²/h of T²/L, neem het gemiddelde van herhaalde metingen en trek een conclusie die uit de gegevens volgt. Noem altijd de beperkingen, zoals weinig metingen of meetfouten, en schrijf het antwoord op met eenheid.",
+ "begrippen": [
+  {
+   "t": "Onderzoeksvraag",
+   "d": "De vraag die je met het onderzoek en met wiskunde wilt beantwoorden."
+  },
+  {
+   "t": "Deelvraag",
+   "d": "Een kleinere vraag die helpt om de onderzoeksvraag te beantwoorden."
+  },
+  {
+   "t": "Hypothese",
+   "d": "Een verwachting over het antwoord die je met het onderzoek toetst."
+  },
+  {
+   "t": "Onafhankelijke variabele",
+   "d": "De grootheid die je verandert, zoals de valhoogte."
+  },
+  {
+   "t": "Afhankelijke variabele",
+   "d": "De grootheid die je meet als antwoord, zoals de valtijd."
+  },
+  {
+   "t": "Onderzoeksplan",
+   "d": "Een beschrijving van variabelen, metingen, hulpmiddelen en berekeningen."
+  },
+  {
+   "t": "Meting",
+   "d": "Een waarneming die je noteert met een eenheid."
+  },
+  {
+   "t": "Gemiddelde van metingen",
+   "d": "De som van de metingen gedeeld door het aantal; verkleint toevallige fouten."
+  },
+  {
+   "t": "Meetfout",
+   "d": "Het verschil tussen een meting en de werkelijke waarde."
+  },
+  {
+   "t": "Conclusie",
+   "d": "Het antwoord op de onderzoeksvraag dat volgt uit de gegevens."
+  },
+  {
+   "t": "Beperking",
+   "d": "Iets wat de uitkomst minder zeker maakt, zoals weinig metingen."
+  },
+  {
+   "t": "Herhalen",
+   "d": "Een meting meerdere keren doen om de betrouwbaarheid te vergroten."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Welke eigenschap heeft een goede onderzoeksvraag?",
+   "o": [
+    "\"een vraag waar je alleen met ja of nee een mening over geeft\"",
+    "\"een vraag die met metingen en wiskunde te beantwoorden is\"",
+    "\"een vraag waarvan het antwoord al vaststaat voordat je meet\"",
+    "\"een vraag die te groot is om ooit te beantwoorden\""
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Formuleer een onderzoeksvraag en hypothese, benoem de variabelen, plan de metingen, verwerk de gegevens met berekeningen en trek een conclusie die uit de gegevens volgt. Noem ook een beperking van het onderzoek. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"een vraag waar je alleen met ja of nee een mening over geeft\"\"? Dan kies je een meningsvraag. Een onderzoeksvraag vraagt naar gegevens, dus een vraag die met metingen en wiskunde te beantwoorden is.",
+    "Klopt: zo kun je haar met gegevens onderzoeken. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"een vraag waarvan het antwoord al vaststaat voordat je meet\"\"? Dan kies je een vraag zonder onderzoek. Het antwoord moet uit je gegevens komen, dus een vraag die met metingen en wiskunde te beantwoorden is.",
+    "Koos je \"\"een vraag die te groot is om ooit te beantwoorden\"\"? Dan kies je een onhandelbare vraag. Een goede vraag is afgebakend, dus een vraag die met metingen en wiskunde te beantwoorden is."
+   ],
+   "uh": "Welke eigenschap heeft een goede onderzoeksvraag?"
+  },
+  {
+   "v": "Waarom splits je een onderzoeksvraag soms in deelvragen?",
+   "o": [
+    "\"zodat je meer vragen hebt dan de opdracht vraagt en indruk maakt\"",
+    "\"zodat je een deel van de vraag veilig kunt overslaan in je verslag\"",
+    "\"zodat de vraag minder duidelijk wordt voor de lezer van het verslag\"",
+    "\"zodat elk deel apart te onderzoeken en te beantwoorden is\""
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Formuleer een onderzoeksvraag en hypothese, benoem de variabelen, plan de metingen, verwerk de gegevens met berekeningen en trek een conclusie die uit de gegevens volgt. Noem ook een beperking van het onderzoek. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"zodat je meer vragen hebt dan de opdracht vraagt en indruk maakt\"\"? Dan denk je dat meer vragen beter is. Deelvragen maken het onderzoek hanteerbaar, dus zodat elk deel apart te onderzoeken en te beantwoorden is.",
+    "Koos je \"\"zodat je een deel van de vraag veilig kunt overslaan in je verslag\"\"? Dan sla je een deel over. Alle deelvragen horen bij de hoofdvraag, dus zodat elk deel apart te onderzoeken en te beantwoorden is.",
+    "Koos je \"\"zodat de vraag minder duidelijk wordt voor de lezer van het verslag\"\"? Dan maak je het vager. Deelvragen maken het juist duidelijker, dus zodat elk deel apart te onderzoeken en te beantwoorden is.",
+    "Klopt: de deelvragen leiden samen naar het antwoord. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Waarom splits je een onderzoeksvraag soms in deelvragen?"
+  },
+  {
+   "v": "Wat hoort in een onderzoeksplan?",
+   "o": [
+    "\"de variabelen, hoe je meet, de hulpmiddelen en hoe je gaat rekenen\"",
+    "\"alleen de uitkomst die je verwacht te vinden aan het einde van het onderzoek\"",
+    "\"alleen de naam van de leerling en de datum waarop het onderzoek is uitgevoerd\"",
+    "\"een lijst met leuke onderwerpen zonder metingen of berekeningen erbij\""
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Formuleer een onderzoeksvraag en hypothese, benoem de variabelen, plan de metingen, verwerk de gegevens met berekeningen en trek een conclusie die uit de gegevens volgt. Noem ook een beperking van het onderzoek. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: zo kan iemand anders het onderzoek herhalen. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"alleen de uitkomst die je verwacht te vinden aan het einde van het onderzoek\"\"? Dan noem je alleen het resultaat. Een plan beschrijft de aanpak, dus de variabelen, hoe je meet, de hulpmiddelen en hoe je gaat rekenen.",
+    "Koos je \"\"alleen de naam van de leerling en de datum waarop het onderzoek is uitgevoerd\"\"? Dan noem je alleen formaliteiten. Een plan beschrijft wat je doet, dus de variabelen, hoe je meet, de hulpmiddelen en hoe je gaat rekenen.",
+    "Koos je \"\"een lijst met leuke onderwerpen zonder metingen of berekeningen erbij\"\"? Dan kies je onderwerpen. Een plan beschrijft hoe je onderzoekt, dus de variabelen, hoe je meet, de hulpmiddelen en hoe je gaat rekenen."
+   ],
+   "uh": "Wat hoort in een onderzoeksplan?"
+  },
+  {
+   "v": "Waarom herhaal je een meting meerdere keren?",
+   "o": [
+    "\"omdat je dan zeker weet dat je de goede uitkomst hebt gevonden bij het meten\"",
+    "\"omdat één meting nooit mag worden gebruikt in een verslag of onderzoek\"",
+    "\"om toevallige fouten te verkleinen en een gemiddelde te nemen\"",
+    "\"om het onderzoek langer te laten duren en er serieuzer uit te laten zien\""
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 2,
+   "u": "Formuleer een onderzoeksvraag en hypothese, benoem de variabelen, plan de metingen, verwerk de gegevens met berekeningen en trek een conclusie die uit de gegevens volgt. Noem ook een beperking van het onderzoek. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"omdat je dan zeker weet dat je de goede uitkomst hebt gevonden bij het meten\"\"? Dan denk je dat herhalen zekerheid geeft. Het verkleint alleen toevallige fouten, dus om toevallige fouten te verkleinen en een gemiddelde te nemen.",
+    "Koos je \"\"omdat één meting nooit mag worden gebruikt in een verslag of onderzoek\"\"? Dan maak je er een regel van. Het gaat om de betrouwbaarheid, dus om toevallige fouten te verkleinen en een gemiddelde te nemen.",
+    "Klopt: het gemiddelde is betrouwbaarder dan één meting. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"om het onderzoek langer te laten duren en er serieuzer uit te laten zien\"\"? Dan denk je aan de duur. Herhalen maakt de uitkomst betrouwbaarder, dus om toevallige fouten te verkleinen en een gemiddelde te nemen."
+   ],
+   "uh": "Waarom herhaal je een meting meerdere keren?"
+  },
+  {
+   "v": "Wanneer mag je een conclusie trekken?",
+   "o": [
+    "\"als ze overeenkomt met wat je vooraf verwachtte\"",
+    "\"als ze volgt uit de gegevens en de berekening\"",
+    "\"als een klasgenoot het er mee eens is\"",
+    "\"zodra je de eerste meting hebt gedaan\""
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 3,
+   "u": "Formuleer een onderzoeksvraag en hypothese, benoem de variabelen, plan de metingen, verwerk de gegevens met berekeningen en trek een conclusie die uit de gegevens volgt. Noem ook een beperking van het onderzoek. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"als ze overeenkomt met wat je vooraf verwachtte\"\"? Dan kies je je verwachting. Een conclusie volgt uit de gegevens, dus als ze volgt uit de gegevens en de berekening.",
+    "Klopt: een conclusie moet onderbouwd zijn. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"als een klasgenoot het er mee eens is\"\"? Dan kies je een mening van een ander. Een conclusie volgt uit de gegevens, dus als ze volgt uit de gegevens en de berekening.",
+    "Koos je \"\"zodra je de eerste meting hebt gedaan\"\"? Dan trek je te vroeg een conclusie. Eerst alle gegevens verwerken, dus als ze volgt uit de gegevens en de berekening."
+   ],
+   "uh": "Wanneer mag je een conclusie trekken?"
+  },
+  {
+   "v": "Welke betekenis heeft het woord hypothese in een onderzoek?",
+   "o": [
+    "\"een uitkomst die al zeker waar is voordat je met het onderzoek begint\"",
+    "\"de eerste meting die je doet aan het begin van het onderzoek, vóór het plan\"",
+    "\"een andere naam voor de onderzoeksvraag zelf, zonder verschil in betekenis\"",
+    "\"een verwachting over het antwoord die je met het onderzoek toetst\""
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 3,
+   "u": "Formuleer een onderzoeksvraag en hypothese, benoem de variabelen, plan de metingen, verwerk de gegevens met berekeningen en trek een conclusie die uit de gegevens volgt. Noem ook een beperking van het onderzoek. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"een uitkomst die al zeker waar is voordat je met het onderzoek begint\"\"? Dan denk je dat een hypothese vaststaat. Ze wordt getoetst, dus een verwachting over het antwoord die je met het onderzoek toetst.",
+    "Koos je \"\"de eerste meting die je doet aan het begin van het onderzoek, vóór het plan\"\"? Dan verwar je een hypothese met een meting. Een hypothese is een verwachting, dus een verwachting over het antwoord die je met het onderzoek toetst.",
+    "Koos je \"\"een andere naam voor de onderzoeksvraag zelf, zonder verschil in betekenis\"\"? Dan verwar je hypothese en vraag. De vraag is de vraag, de hypothese het verwachte antwoord, dus een verwachting over het antwoord die je met het onderzoek toetst.",
+    "Klopt: je controleert of de gegevens haar bevestigen. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Welke betekenis heeft het woord hypothese in een onderzoek?"
+  },
+  {
+   "v": "Hoe herken je een beperking van een onderzoek?",
+   "o": [
+    "\"iets dat de uitkomst minder zeker maakt, zoals weinig metingen\"",
+    "\"een regel die zegt dat je op sommige dagen niet mag meten of rekenen\"",
+    "\"een fout die je gerust kunt weglaten uit je verslag van het onderzoek\"",
+    "\"een aanwijzing dat de conclusie zeker en voor altijd klopt in elk onderzoek\""
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 4,
+   "u": "Formuleer een onderzoeksvraag en hypothese, benoem de variabelen, plan de metingen, verwerk de gegevens met berekeningen en trek een conclusie die uit de gegevens volgt. Noem ook een beperking van het onderzoek. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: je noemt het zodat de lezer de conclusie goed kan wegen.",
+    "Koos je \"\"een regel die zegt dat je op sommige dagen niet mag meten of rekenen\"\"? Dan denk je aan een verbod. Een beperking is een zwakte in het onderzoek, dus iets dat de uitkomst minder zeker maakt, zoals weinig metingen.",
+    "Koos je \"\"een fout die je gerust kunt weglaten uit je verslag van het onderzoek\"\"? Dan denk je dat je het kunt verzwijgen. Je noemt beperkingen juist, dus iets dat de uitkomst minder zeker maakt, zoals weinig metingen.",
+    "Koos je \"\"een aanwijzing dat de conclusie zeker en voor altijd klopt in elk onderzoek\"\"? Dan draai je het om. Een beperking maakt de uitkomst minder zeker, dus iets dat de uitkomst minder zeker maakt, zoals weinig metingen."
+   ],
+   "uh": "Hoe herken je een beperking van een onderzoek?"
+  },
+  {
+   "v": "Welke onderzoeksvraag past bij deze metingen?",
+   "o": [
+    "\"Hoe zwaar is de bal die is gebruikt in het onderzoek?\"",
+    "\"Is vallen gevaarlijk voor een bal of een persoon?\"",
+    "\"Hoe hangt de valtijd van een bal af van de valhoogte?\"",
+    "\"Welke bal valt het mooist van de verschillende ballen?\""
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Formuleer een onderzoeksvraag en hypothese, benoem de variabelen, plan de metingen, verwerk de gegevens met berekeningen en trek een conclusie die uit de gegevens volgt. Noem ook een beperking van het onderzoek. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"Hoe zwaar is de bal die is gebruikt in het onderzoek?\"\"? Dan kies je een vraag over het gewicht. De metingen gaan over hoogte en tijd, dus Hoe hangt de valtijd van een bal af van de valhoogte?.",
+    "Koos je \"\"Is vallen gevaarlijk voor een bal of een persoon?\"\"? Dan kies je een vraag zonder meting. De vraag moet met gegevens te beantwoorden zijn, dus Hoe hangt de valtijd van een bal af van de valhoogte?.",
+    "Klopt: de vraag noemt beide variabelen. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"Welke bal valt het mooist van de verschillende ballen?\"\"? Dan kies je een meningsvraag. De vraag moet meetbaar zijn, dus Hoe hangt de valtijd van een bal af van de valhoogte?."
+   ],
+   "uh": "Welke onderzoeksvraag past bij deze metingen?",
+   "ctx": "Een leerling onderzoekt hoe de valtijd t van een bal afhangt van de valhoogte h. Hij meet h = 1,0 m met t = 0,45 s, h = 1,5 m met t = 0,55 s, h = 2,0 m met t = 0,64 s en h = 2,5 m met t = 0,71 s. Hij vermoedt dat t² evenredig is met h."
+  },
+  {
+   "v": "Welke variabelen horen in het onderzoeksplan?",
+   "o": [
+    "\"de kleur van de bal en het tijdstip van de dag waarop gemeten wordt\"",
+    "\"de hoogte (onafhankelijk) en de valtijd (afhankelijk)\"",
+    "\"alleen het gewicht van de bal die je laat vallen vanaf elke hoogte\"",
+    "\"de hoogte en de tijd allebei vastleggen op een vaste waarde\""
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Formuleer een onderzoeksvraag en hypothese, benoem de variabelen, plan de metingen, verwerk de gegevens met berekeningen en trek een conclusie die uit de gegevens volgt. Noem ook een beperking van het onderzoek. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"de kleur van de bal en het tijdstip van de dag waarop gemeten wordt\"\"? Dan kies je variabelen die er niet toe doen. De vraag gaat over hoogte en tijd, dus de hoogte (onafhankelijk) en de valtijd (afhankelijk).",
+    "Klopt: je verandert de hoogte en meet de tijd. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"alleen het gewicht van de bal die je laat vallen vanaf elke hoogte\"\"? Dan kies je één variabele die niet in de vraag staat. Je hebt hoogte en tijd nodig, dus de hoogte (onafhankelijk) en de valtijd (afhankelijk).",
+    "Koos je \"\"de hoogte en de tijd allebei vastleggen op een vaste waarde\"\"? Dan leg je beide vast. Eén variabele moet veranderen, dus de hoogte (onafhankelijk) en de valtijd (afhankelijk)."
+   ],
+   "uh": "Welke variabelen horen in het onderzoeksplan?",
+   "ctx": "Een leerling onderzoekt hoe de valtijd t van een bal afhangt van de valhoogte h. Hij meet h = 1,0 m met t = 0,45 s, h = 1,5 m met t = 0,55 s, h = 2,0 m met t = 0,64 s en h = 2,5 m met t = 0,71 s. Hij vermoedt dat t² evenredig is met h."
+  },
+  {
+   "v": "Bereken t²/h voor h = 2,0 m en t = 0,64 s, afgerond op drie decimalen.",
+   "o": [
+    "\"0,320 (t : 2)\"",
+    "\"1,280 (t · 2)\"",
+    "\"3,125 (2 : 0,64)\"",
+    "\"0,205\""
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 2,
+   "u": "Formuleer een onderzoeksvraag en hypothese, benoem de variabelen, plan de metingen, verwerk de gegevens met berekeningen en trek een conclusie die uit de gegevens volgt. Noem ook een beperking van het onderzoek. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"0,320 (t : 2)\"\"? Dan deel je alleen t door 2. Kwadrateer eerst t, dus 0,205. Het goede antwoord is 0,205.",
+    "Koos je \"\"1,280 (t · 2)\"\"? Dan vermenigvuldig je t met 2. Bereken t² gedeeld door h, dus 0,205. Door de stappen goed na te lopen kom je uit op 0,205.",
+    "Koos je \"\"3,125 (2 : 0,64)\"\"? Dan draai je de deling om. Bereken t² gedeeld door h, dus 0,205. Controleer je stap: de juiste uitkomst is 0,205.",
+    "Klopt: 0,64² : 2,0 = 0,4096 : 2,0 ≈ 0,205. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Bereken t²/h voor h = 2,0 m en t = 0,64 s, afgerond op drie decimalen.",
+   "ctx": "Een leerling onderzoekt hoe de valtijd t van een bal afhangt van de valhoogte h. Hij meet h = 1,0 m met t = 0,45 s, h = 1,5 m met t = 0,55 s, h = 2,0 m met t = 0,64 s en h = 2,5 m met t = 0,71 s. Hij vermoedt dat t² evenredig is met h."
+  },
+  {
+   "v": "Wat concludeer je uit de vrijwel constante waarden van t²/h: 0,203; 0,202; 0,205 en 0,202?",
+   "o": [
+    "\"t² is evenredig met h, dus t is evenredig met √h\"",
+    "\"t is evenredig met h zelf en niet met de wortel van h\"",
+    "\"t en h hebben geen enkel verband met elkaar volgens de metingen\"",
+    "\"t is gelijk aan h voor alle metingen die in de tabel staan\""
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 3,
+   "u": "Formuleer een onderzoeksvraag en hypothese, benoem de variabelen, plan de metingen, verwerk de gegevens met berekeningen en trek een conclusie die uit de gegevens volgt. Noem ook een beperking van het onderzoek. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: t² = 0,204 · h. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"t is evenredig met h zelf en niet met de wortel van h\"\"? Dan verwar je t met t². De constante waarde hoort bij t²/h, dus t² is evenredig met h, dus t is evenredig met √h.",
+    "Koos je \"\"t en h hebben geen enkel verband met elkaar volgens de metingen\"\"? Dan zie je geen verband. De waarden zijn vrijwel constant, dus t² is evenredig met h, dus t is evenredig met √h.",
+    "Koos je \"\"t is gelijk aan h voor alle metingen die in de tabel staan\"\"? Dan denk je dat de waarden gelijk zijn. Ze verschillen en zijn niet 1, dus t² is evenredig met h, dus t is evenredig met √h."
+   ],
+   "uh": "Wat concludeer je uit de vrijwel constante waarden van t²/h: 0,203; 0,202; 0,205 en 0,202?",
+   "ctx": "Een leerling onderzoekt hoe de valtijd t van een bal afhangt van de valhoogte h. Hij meet h = 1,0 m met t = 0,45 s, h = 1,5 m met t = 0,55 s, h = 2,0 m met t = 0,64 s en h = 2,5 m met t = 0,71 s. Hij vermoedt dat t² evenredig is met h."
+  },
+  {
+   "v": "Bereken T²/L voor L = 1,0 m en T = 2,0 s.",
+   "o": [
+    "\"2,0 (T : L)\"",
+    "\"1,0 (L)\"",
+    "\"4,0\"",
+    "\"0,5 (L : T)\""
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Formuleer een onderzoeksvraag en hypothese, benoem de variabelen, plan de metingen, verwerk de gegevens met berekeningen en trek een conclusie die uit de gegevens volgt. Noem ook een beperking van het onderzoek. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"2,0 (T : L)\"\"? Dan deel je T door L. Kwadrateer T eerst, dus 4,0. Het goede antwoord is 4,0.",
+    "Koos je \"\"1,0 (L)\"\"? Dan neem je alleen L. Bereken T² gedeeld door L, dus 4,0. Door de stappen goed na te lopen kom je uit op 4,0.",
+    "Klopt: 2,0² : 1,0 = 4,0. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"0,5 (L : T)\"\"? Dan draai je de deling om. Bereken T² gedeeld door L, dus 4,0. Controleer je stap: de juiste uitkomst is 4,0."
+   ],
+   "uh": "Bereken T²/L voor L = 1,0 m en T = 2,0 s.",
+   "ctx": "Een leerling onderzoekt de slingertijd T van een slinger bij verschillende lengtes L: bij L = 0,25 m is T = 1,0 s, bij L = 1,0 m is T = 2,0 s en bij L = 4,0 m is T = 4,0 s. Hij zoekt een verband tussen T en L en gebruikt dat om een voorspelling te doen."
+  },
+  {
+   "v": "Welk verband volgt uit T²/L ≈ 4 voor alle drie de metingen?",
+   "o": [
+    "\"T = 4L (het kwadraat vergeten)\"",
+    "\"T = 2√L, dus T² = 4L\"",
+    "\"T = L : 4 (omgekeerd)\"",
+    "\"T = L + 4 (opgeteld)\""
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Formuleer een onderzoeksvraag en hypothese, benoem de variabelen, plan de metingen, verwerk de gegevens met berekeningen en trek een conclusie die uit de gegevens volgt. Noem ook een beperking van het onderzoek. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"T = 4L (het kwadraat vergeten)\"\"? Dan laat je het kwadraat weg. T²/L is constant, niet T/L, dus T = 2√L, dus T² = 4L.",
+    "Klopt: T²/L is constant. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"T = L : 4 (omgekeerd)\"\"? Dan draai je de verhouding om. T² is 4 keer L, dus T = 2√L, dus T² = 4L. Door de stappen goed na te lopen kom je uit op T = 2√L, dus T² = 4L.",
+    "Koos je \"\"T = L + 4 (opgeteld)\"\"? Dan tel je op. De verhouding is constant, dus T = 2√L, dus T² = 4L. Controleer je stap: de juiste uitkomst is T = 2√L, dus T² = 4L."
+   ],
+   "uh": "Welk verband volgt uit T²/L ≈ 4 voor alle drie de metingen?",
+   "ctx": "Een leerling onderzoekt de slingertijd T van een slinger bij verschillende lengtes L: bij L = 0,25 m is T = 1,0 s, bij L = 1,0 m is T = 2,0 s en bij L = 4,0 m is T = 4,0 s. Hij zoekt een verband tussen T en L en gebruikt dat om een voorspelling te doen."
+  },
+  {
+   "v": "Welke slingertijd verwacht je bij een lengte van 9,0 m?",
+   "o": [
+    "\"36,0 s\"",
+    "\"18,0 s\"",
+    "\"3,0 s\"",
+    "\"6,0 s\""
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Formuleer een onderzoeksvraag en hypothese, benoem de variabelen, plan de metingen, verwerk de gegevens met berekeningen en trek een conclusie die uit de gegevens volgt. Noem ook een beperking van het onderzoek. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"36,0 s\"\"? Dan gebruik je T = 4L. Het verband is T = 2√L, dus 6,0 s. Het goede antwoord is 6,0 s.",
+    "Koos je \"\"18,0 s\"\"? Dan vermenigvuldig je 9 met 2. Neem eerst de wortel, dus 6,0 s. Door de stappen goed na te lopen kom je uit op 6,0 s.",
+    "Koos je \"\"3,0 s\"\"? Dan neem je de wortel zonder te verdubbelen. T = 2√L, dus 6,0 s. Controleer je stap: de juiste uitkomst is 6,0 s.",
+    "Klopt: T = 2√9 = 6. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Welke slingertijd verwacht je bij een lengte van 9,0 m?",
+   "ctx": "Een leerling onderzoekt de slingertijd T van een slinger bij verschillende lengtes L: bij L = 0,25 m is T = 1,0 s, bij L = 1,0 m is T = 2,0 s en bij L = 4,0 m is T = 4,0 s. Hij zoekt een verband tussen T en L en gebruikt dat om een voorspelling te doen."
+  },
+  {
+   "v": "Bereken het gemiddeld aantal fietsers per uur op droge dagen.",
+   "o": [
+    "\"225\"",
+    "\"220\"",
+    "\"900 (de som)\"",
+    "\"100 (het verschil)\""
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Formuleer een onderzoeksvraag en hypothese, benoem de variabelen, plan de metingen, verwerk de gegevens met berekeningen en trek een conclusie die uit de gegevens volgt. Noem ook een beperking van het onderzoek. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: (220 + 240 + 210 + 230) : 4 = 225. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"220\"\"? Dan neem je de eerste meting. Neem het gemiddelde van alle vier, dus 225. Het goede antwoord is 225.",
+    "Koos je \"\"900 (de som)\"\"? Dan vergeet je te delen door 4. Het gemiddelde is de som gedeeld door het aantal, dus 225. Door de stappen goed na te lopen kom je uit op 225.",
+    "Koos je \"\"100 (het verschil)\"\"? Dan neem je het verschil met de regendagen. Je zoekt het gemiddelde bij droog weer, dus 225."
+   ],
+   "uh": "Bereken het gemiddeld aantal fietsers per uur op droge dagen.",
+   "ctx": "Een leerling onderzoekt of het weer invloed heeft op het aantal fietsers per uur op een fietsroute. Op vier droge dagen telt hij 220, 240, 210 en 230 fietsers per uur en op vier regendagen 120, 140, 130 en 110 fietsers per uur."
+  },
+  {
+   "v": "Hoeveel procent minder fietsers zijn er bij regen dan bij droog weer?",
+   "o": [
+    "\"100%\"",
+    "\"56% (125 : 225)\"",
+    "\"ongeveer 44%\"",
+    "\"50%\""
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 3,
+   "u": "Formuleer een onderzoeksvraag en hypothese, benoem de variabelen, plan de metingen, verwerk de gegevens met berekeningen en trek een conclusie die uit de gegevens volgt. Noem ook een beperking van het onderzoek. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"100%\"\"? Dan neem je het verschil in aantal. Deel door het gemiddelde bij droog weer, dus ongeveer 44%. Het goede antwoord is ongeveer 44%.",
+    "Koos je \"\"56% (125 : 225)\"\"? Dan neem je het deel dat overblijft. Je zoekt hoeveel minder het is, dus ongeveer 44%. Door de stappen goed na te lopen kom je uit op ongeveer 44%.",
+    "Klopt: (225 − 125) : 225 ≈ 0,44. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"50%\"\"? Dan denk je dat het precies de helft is. Het is 44%, dus ongeveer 44%. Controleer je stap: de juiste uitkomst is ongeveer 44%."
+   ],
+   "uh": "Hoeveel procent minder fietsers zijn er bij regen dan bij droog weer?",
+   "ctx": "Een leerling onderzoekt of het weer invloed heeft op het aantal fietsers per uur op een fietsroute. Op vier droge dagen telt hij 220, 240, 210 en 230 fietsers per uur en op vier regendagen 120, 140, 130 en 110 fietsers per uur."
+  },
+  {
+   "v": "Welke beperking heeft een onderzoek met slechts vier metingen?",
+   "o": [
+    "\"de uitkomst is zeker omdat vier metingen altijd genoeg zijn voor een conclusie\"",
+    "\"de uitkomst is minder zeker omdat toeval meer invloed heeft\"",
+    "\"het onderzoek mag dan niet in een verslag worden opgenomen door de school\"",
+    "\"de metingen hoeven niet te kloppen met het model dat je gebruikt\""
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 4,
+   "u": "Formuleer een onderzoeksvraag en hypothese, benoem de variabelen, plan de metingen, verwerk de gegevens met berekeningen en trek een conclusie die uit de gegevens volgt. Noem ook een beperking van het onderzoek. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"de uitkomst is zeker omdat vier metingen altijd genoeg zijn voor een conclusie\"\"? Dan denk je dat vier altijd genoeg is. Weinig metingen geven een onzekere uitkomst, dus de uitkomst is minder zeker omdat toeval meer invloed heeft.",
+    "Klopt: met meer metingen is de conclusie betrouwbaarder.",
+    "Koos je \"\"het onderzoek mag dan niet in een verslag worden opgenomen door de school\"\"? Dan maak je er een regel van. Je noemt de beperking juist, dus de uitkomst is minder zeker omdat toeval meer invloed heeft.",
+    "Koos je \"\"de metingen hoeven niet te kloppen met het model dat je gebruikt\"\"? Dan denk je dat het niet uitmaakt. Het model moet bij de metingen passen, dus de uitkomst is minder zeker omdat toeval meer invloed heeft."
+   ],
+   "uh": "Welke beperking heeft een onderzoek met slechts vier metingen?",
+   "ctx": "Een leerling voert een onderzoek uit met slechts vier metingen. De meetfout is ongeveer 0,05 seconde en hij bedient zelf de stopwatch. Hij beoordeelt wat dat betekent voor de betrouwbaarheid van zijn conclusie en noemt beperkingen."
+  },
+  {
+   "v": "Welke onderzoeksvraag past bij het verdubbelen van het spaarbedrag?",
+   "o": [
+    "\"hoeveel rente is er nodig om op den duur heel rijk te worden van sparen\"",
+    "\"is sparen verstandiger dan geld uitgeven in het algemeen voor jonge mensen\"",
+    "\"wat is het mooiste bedrag om te sparen voor iemand die veel rente wil krijgen\"",
+    "\"na hoeveel jaar is een bedrag bij 3% rente per jaar verdubbeld?\""
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 0,
+   "u": "Formuleer een onderzoeksvraag en hypothese, benoem de variabelen, plan de metingen, verwerk de gegevens met berekeningen en trek een conclusie die uit de gegevens volgt. Noem ook een beperking van het onderzoek. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"hoeveel rente is er nodig om op den duur heel rijk te worden van sparen\"\"? Dan vraag je naar rijk worden in het algemeen. De vraag moet over deze situatie gaan, dus na hoeveel jaar is een bedrag bij 3% rente per jaar verdubbeld?.",
+    "Koos je \"\"is sparen verstandiger dan geld uitgeven in het algemeen voor jonge mensen\"\"? Dan vraag je om een mening over sparen. Een onderzoeksvraag is meetbaar, dus na hoeveel jaar is een bedrag bij 3% rente per jaar verdubbeld?.",
+    "Koos je \"\"wat is het mooiste bedrag om te sparen voor iemand die veel rente wil krijgen\"\"? Dan kies je een kwestie van smaak. Er moet iets te berekenen zijn, dus na hoeveel jaar is een bedrag bij 3% rente per jaar verdubbeld?.",
+    "Klopt: de vraag noemt het percentage en de verdubbeling."
+   ],
+   "uh": "Welke onderzoeksvraag past bij het verdubbelen van het spaarbedrag?",
+   "ctx": "Een leerling onderzoekt na hoeveel jaar een spaarbedrag bij 3% rente per jaar is verdubbeld. Hij gebruikt het model B(t) = B0 · 1,03^t en maakt een tabel met 1,03^t voor t = 20 tot en met 25 om de verdubbeling te vinden."
+  },
+  {
+   "v": "Welke aanpak past bij het onderzoek naar de verdubbeling?",
+   "o": [
+    "\"met 1,03^t een tabel maken en kijken waar de waarde 2 wordt bereikt\"",
+    "\"een willekeurig bedrag kiezen en dat in de formule zetten zonder iets te zoeken\"",
+    "\"alleen de rente van één jaar uitrekenen en daarna met het onderzoek stoppen\"",
+    "\"de formule weglaten en het antwoord schatten zonder een tabel te maken\""
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 1,
+   "u": "Formuleer een onderzoeksvraag en hypothese, benoem de variabelen, plan de metingen, verwerk de gegevens met berekeningen en trek een conclusie die uit de gegevens volgt. Noem ook een beperking van het onderzoek. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: de factor 2 is het doel. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"een willekeurig bedrag kiezen en dat in de formule zetten zonder iets te zoeken\"\"? Dan kies je een bedrag zonder doel. Je zoekt de t waarbij 1,03^t gelijk is aan 2, dus met 1,03^t een tabel maken en kijken waar de waarde 2 wordt bereikt.",
+    "Koos je \"\"alleen de rente van één jaar uitrekenen en daarna met het onderzoek stoppen\"\"? Dan kijk je maar naar één jaar. De verdubbeling vraagt veel jaren, dus met 1,03^t een tabel maken en kijken waar de waarde 2 wordt bereikt.",
+    "Koos je \"\"de formule weglaten en het antwoord schatten zonder een tabel te maken\"\"? Dan laat je het model weg. Het onderzoek gebruikt het model, dus met 1,03^t een tabel maken en kijken waar de waarde 2 wordt bereikt."
+   ],
+   "uh": "Welke aanpak past bij het onderzoek naar de verdubbeling?",
+   "ctx": "Een leerling onderzoekt na hoeveel jaar een spaarbedrag bij 3% rente per jaar is verdubbeld. Hij gebruikt het model B(t) = B0 · 1,03^t en maakt een tabel met 1,03^t voor t = 20 tot en met 25 om de verdubbeling te vinden."
+  },
+  {
+   "v": "Wat zijn 1,03^23 en 1,03^24 afgerond op drie decimalen?",
+   "o": [
+    "\"2,000 en 2,030 (rond getal)\"",
+    "\"1,690 en 1,720 (te lage macht)\"",
+    "\"1,974 en 2,033\"",
+    "\"1,030 en 1,060 (jaar 1 en 2)\""
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 2,
+   "u": "Formuleer een onderzoeksvraag en hypothese, benoem de variabelen, plan de metingen, verwerk de gegevens met berekeningen en trek een conclusie die uit de gegevens volgt. Noem ook een beperking van het onderzoek. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"2,000 en 2,030 (rond getal)\"\"? Dan verzin je ronde waarden. Reken 1,03^23 en 1,03^24 uit, dus 1,974 en 2,033. Het goede antwoord is 1,974 en 2,033.",
+    "Koos je \"\"1,690 en 1,720 (te lage macht)\"\"? Dan reken je met een te lage macht. Gebruik de exponenten 23 en 24, dus 1,974 en 2,033.",
+    "Klopt: tussen 23 en 24 jaar wordt 2 bereikt. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"1,030 en 1,060 (jaar 1 en 2)\"\"? Dan neem je één en twee jaar. Gebruik de exponenten 23 en 24, dus 1,974 en 2,033."
+   ],
+   "uh": "Wat zijn 1,03^23 en 1,03^24 afgerond op drie decimalen?",
+   "ctx": "Een leerling onderzoekt na hoeveel jaar een spaarbedrag bij 3% rente per jaar is verdubbeld. Hij gebruikt het model B(t) = B0 · 1,03^t en maakt een tabel met 1,03^t voor t = 20 tot en met 25 om de verdubbeling te vinden."
+  },
+  {
+   "v": "Welke conclusie volgt uit 1,03^23 ≈ 1,974 en 1,03^24 ≈ 2,033?",
+   "o": [
+    "\"het bedrag is na 23 jaar al verdubbeld, want 1,974 is bijna 2\"",
+    "\"het bedrag is in het 24e jaar voor het eerst verdubbeld\"",
+    "\"het bedrag is pas na 30 jaar verdubbeld, want 3% is maar weinig\"",
+    "\"het bedrag wordt nooit verdubbeld, want 3% rente is te laag voor verdubbeling\""
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Formuleer een onderzoeksvraag en hypothese, benoem de variabelen, plan de metingen, verwerk de gegevens met berekeningen en trek een conclusie die uit de gegevens volgt. Noem ook een beperking van het onderzoek. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"het bedrag is na 23 jaar al verdubbeld, want 1,974 is bijna 2\"\"? Dan lees je 1,974 als 2. Het is nog net minder dan 2, dus het bedrag is in het 24e jaar voor het eerst verdubbeld.",
+    "Klopt: na 23 jaar is het nog net geen 2 en na 24 jaar meer dan 2.",
+    "Koos je \"\"het bedrag is pas na 30 jaar verdubbeld, want 3% is maar weinig\"\"? Dan kies je een te groot aantal. De tabel toont al meer dan 2 bij 24, dus het bedrag is in het 24e jaar voor het eerst verdubbeld.",
+    "Koos je \"\"het bedrag wordt nooit verdubbeld, want 3% rente is te laag voor verdubbeling\"\"? Dan denk je dat 2 niet bereikt wordt. Bij 24 jaar is 2 al gepasseerd, dus het bedrag is in het 24e jaar voor het eerst verdubbeld."
+   ],
+   "uh": "Welke conclusie volgt uit 1,03^23 ≈ 1,974 en 1,03^24 ≈ 2,033?",
+   "ctx": "Een leerling onderzoekt na hoeveel jaar een spaarbedrag bij 3% rente per jaar is verdubbeld. Hij gebruikt het model B(t) = B0 · 1,03^t en maakt een tabel met 1,03^t voor t = 20 tot en met 25 om de verdubbeling te vinden."
+  },
+  {
+   "v": "Welke hypothese past bij de prijsmetingen?",
+   "o": [
+    "\"de prijs is niet afhankelijk van het gewicht\"",
+    "\"de prijs daalt als het gewicht groter wordt\"",
+    "\"de prijs is gelijk aan het gewicht in gram\"",
+    "\"de prijs is evenredig met het gewicht\""
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 0,
+   "u": "Formuleer een onderzoeksvraag en hypothese, benoem de variabelen, plan de metingen, verwerk de gegevens met berekeningen en trek een conclusie die uit de gegevens volgt. Noem ook een beperking van het onderzoek. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"de prijs is niet afhankelijk van het gewicht\"\"? Dan verwacht je geen verband. De metingen stijgen met het gewicht, dus de prijs is evenredig met het gewicht.",
+    "Koos je \"\"de prijs daalt als het gewicht groter wordt\"\"? Dan verwacht je een dalende prijs. De metingen stijgen, dus de prijs is evenredig met het gewicht.",
+    "Koos je \"\"de prijs is gelijk aan het gewicht in gram\"\"? Dan verwacht je een prijs van 1 euro per gram. De prijs per gram is veel kleiner, dus de prijs is evenredig met het gewicht.",
+    "Klopt: je toetst of de prijs per gram constant is. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Welke hypothese past bij de prijsmetingen?",
+   "ctx": "Een leerling onderzoekt hoe de prijs van een product afhangt van het gewicht. Hij vindt €1,10 voor 100 g, €2,05 voor 200 g, €3,10 voor 300 g en €4,15 voor 400 g. Hij berekent de prijs per gram en beoordeelt of de prijs evenredig is met het gewicht."
+  },
+  {
+   "v": "Bereken de prijs per gram bij 300 g en €3,10, afgerond op vier decimalen.",
+   "o": [
+    "\"€0,0103\"",
+    "\"€0,0100\"",
+    "\"€96,77 (300 : 3,10)\"",
+    "\"€0,0310\""
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Formuleer een onderzoeksvraag en hypothese, benoem de variabelen, plan de metingen, verwerk de gegevens met berekeningen en trek een conclusie die uit de gegevens volgt. Noem ook een beperking van het onderzoek. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: 3,10 : 300 ≈ 0,0103. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"€0,0100\"\"? Dan rond je af op een rond getal. Bereken 3,10 : 300, dus €0,0103. Het goede antwoord is €0,0103.",
+    "Koos je \"\"€96,77 (300 : 3,10)\"\"? Dan draai je de deling om. Deel de prijs door het gewicht, dus €0,0103. Door de stappen goed na te lopen kom je uit op €0,0103.",
+    "Koos je \"\"€0,0310\"\"? Dan deel je door 100 in plaats van 300. Deel door 300, dus €0,0103. Controleer je stap: de juiste uitkomst is €0,0103."
+   ],
+   "uh": "Bereken de prijs per gram bij 300 g en €3,10, afgerond op vier decimalen.",
+   "ctx": "Een leerling onderzoekt hoe de prijs van een product afhangt van het gewicht. Hij vindt €1,10 voor 100 g, €2,05 voor 200 g, €3,10 voor 300 g en €4,15 voor 400 g. Hij berekent de prijs per gram en beoordeelt of de prijs evenredig is met het gewicht."
+  },
+  {
+   "v": "Welke conclusie past bij de prijzen per gram 0,0110; 0,0103; 0,0103 en 0,0104?",
+   "o": [
+    "\"de prijs is niet afhankelijk van het gewicht, want de getallen zijn verschillend\"",
+    "\"de prijs stijgt steeds sneller bij een groter gewicht, zoals bij een kromme\"",
+    "\"de prijs is bij benadering evenredig met het gewicht (€1,04 per 100 g)\"",
+    "\"de prijs per gram daalt sterk bij een groter gewicht, zoals bij een korting\""
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Formuleer een onderzoeksvraag en hypothese, benoem de variabelen, plan de metingen, verwerk de gegevens met berekeningen en trek een conclusie die uit de gegevens volgt. Noem ook een beperking van het onderzoek. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"de prijs is niet afhankelijk van het gewicht, want de getallen zijn verschillend\"\"? Dan zie je geen verband. De prijs per gram is vrijwel constant, dus de prijs is bij benadering evenredig met het gewicht (€1,04 per 100 g).",
+    "Koos je \"\"de prijs stijgt steeds sneller bij een groter gewicht, zoals bij een kromme\"\"? Dan denk je aan een kromme. De prijs per gram is vrijwel constant, dus de prijs is bij benadering evenredig met het gewicht (€1,04 per 100 g).",
+    "Klopt: de waarden zijn vrijwel constant. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"de prijs per gram daalt sterk bij een groter gewicht, zoals bij een korting\"\"? Dan denk je dat de prijs per gram sterk daalt. De waarden zijn vrijwel gelijk, dus de prijs is bij benadering evenredig met het gewicht (€1,04 per 100 g)."
+   ],
+   "uh": "Welke conclusie past bij de prijzen per gram 0,0110; 0,0103; 0,0103 en 0,0104?",
+   "ctx": "Een leerling onderzoekt hoe de prijs van een product afhangt van het gewicht. Hij vindt €1,10 voor 100 g, €2,05 voor 200 g, €3,10 voor 300 g en €4,15 voor 400 g. Hij berekent de prijs per gram en beoordeelt of de prijs evenredig is met het gewicht."
+  },
+  {
+   "v": "Hoe kun je de onzekerheid van de meting het best verkleinen?",
+   "o": [
+    "\"de meting één keer doen en heel goed kijken\"",
+    "\"vaker meten en het gemiddelde nemen\"",
+    "\"het laagste resultaat als de uitkomst nemen\"",
+    "\"de metingen weglaten die niet kloppen\""
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Formuleer een onderzoeksvraag en hypothese, benoem de variabelen, plan de metingen, verwerk de gegevens met berekeningen en trek een conclusie die uit de gegevens volgt. Noem ook een beperking van het onderzoek. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"de meting één keer doen en heel goed kijken\"\"? Dan vertrouw je op één meting. Herhalen is betrouwbaarder, dus vaker meten en het gemiddelde nemen.",
+    "Klopt: toevallige fouten middelen zo uit. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"het laagste resultaat als de uitkomst nemen\"\"? Dan kies je het laagste. Het gemiddelde is eerlijker, dus vaker meten en het gemiddelde nemen.",
+    "Koos je \"\"de metingen weglaten die niet kloppen\"\"? Dan laat je gegevens weg. Dat maakt het onderzoek niet beter, dus vaker meten en het gemiddelde nemen."
+   ],
+   "uh": "Hoe kun je de onzekerheid van de meting het best verkleinen?",
+   "ctx": "Een leerling voert een onderzoek uit met slechts vier metingen. De meetfout is ongeveer 0,05 seconde en hij bedient zelf de stopwatch. Hij beoordeelt wat dat betekent voor de betrouwbaarheid van zijn conclusie en noemt beperkingen."
+  },
+  {
+   "v": "Welke bron van meetfout speelt bij het meten van de valtijd met een stopwatch?",
+   "o": [
+    "\"de kleur van de bal die valt, want die beïnvloedt de snelheid\"",
+    "\"het merk van de stopwatch zelf, want sommige merken lopen te snel\"",
+    "\"de naam van de leerling die de meting uitvoert in het lokaal\"",
+    "\"de reactietijd van de persoon die de stopwatch bedient\""
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Formuleer een onderzoeksvraag en hypothese, benoem de variabelen, plan de metingen, verwerk de gegevens met berekeningen en trek een conclusie die uit de gegevens volgt. Noem ook een beperking van het onderzoek. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"de kleur van de bal die valt, want die beïnvloedt de snelheid\"\"? Dan denk je aan het uiterlijk van de bal. De bal beïnvloedt de meting niet, de persoon wel, dus de reactietijd van de persoon die de stopwatch bedient.",
+    "Koos je \"\"het merk van de stopwatch zelf, want sommige merken lopen te snel\"\"? Dan denk je aan het meetinstrument. De stopwatch meet nauwkeurig genoeg, de bediener niet, dus de reactietijd van de persoon die de stopwatch bedient.",
+    "Koos je \"\"de naam van de leerling die de meting uitvoert in het lokaal\"\"? Dan denk je aan de naam van de leerling. Een naam beïnvloedt de meting niet, wel zijn reactie, dus de reactietijd van de persoon die de stopwatch bedient.",
+    "Klopt: de reactietijd is vergelijkbaar met de valtijd. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Welke bron van meetfout speelt bij het meten van de valtijd met een stopwatch?",
+   "ctx": "Een leerling onderzoekt hoe de valtijd t van een bal afhangt van de valhoogte h. Hij meet h = 1,0 m met t = 0,45 s, h = 1,5 m met t = 0,55 s, h = 2,0 m met t = 0,64 s en h = 2,5 m met t = 0,71 s. Hij vermoedt dat t² evenredig is met h."
+  },
+  {
+   "v": "Welke maatregel maakt de vergelijking tussen droge dagen en regendagen eerlijker?",
+   "o": [
+    "\"op vergelijkbare dagen meten, bijvoorbeeld op dezelfde weekdag\"",
+    "\"alleen op regendagen meten en de droge dagen weglaten uit het onderzoek\"",
+    "\"alleen in het weekend meten en niet op doordeweekse dagen van de week\"",
+    "\"de fietsers tellen in verschillende steden en op verschillende routes\""
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 1,
+   "u": "Formuleer een onderzoeksvraag en hypothese, benoem de variabelen, plan de metingen, verwerk de gegevens met berekeningen en trek een conclusie die uit de gegevens volgt. Noem ook een beperking van het onderzoek. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: dan verschilt alleen het weer. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"alleen op regendagen meten en de droge dagen weglaten uit het onderzoek\"\"? Dan laat je de vergelijkingsgroep weg. Je hebt droge en natte dagen nodig, dus op vergelijkbare dagen meten, bijvoorbeeld op dezelfde weekdag.",
+    "Koos je \"\"alleen in het weekend meten en niet op doordeweekse dagen van de week\"\"? Dan kies je één soort dag. Beide soorten weer moeten vergelijkbaar zijn, dus op vergelijkbare dagen meten, bijvoorbeeld op dezelfde weekdag.",
+    "Koos je \"\"de fietsers tellen in verschillende steden en op verschillende routes\"\"? Dan verander je de plaats. De vergelijking moet op dezelfde route gebeuren, dus op vergelijkbare dagen meten, bijvoorbeeld op dezelfde weekdag."
+   ],
+   "uh": "Welke maatregel maakt de vergelijking tussen droge dagen en regendagen eerlijker?",
+   "ctx": "Een leerling onderzoekt of het weer invloed heeft op het aantal fietsers per uur op een fietsroute. Op vier droge dagen telt hij 220, 240, 210 en 230 fietsers per uur en op vier regendagen 120, 140, 130 en 110 fietsers per uur."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling onderzoekt hoe de remweg R afhangt van de snelheid v. Hij meet 6 m bij 30 km/h, 24 m bij 60 km/h en 54 m bij 90 km/h. Hij berekent R/v² voor alle drie de metingen, trekt een conclusie en voorspelt de remweg bij 120 km/h.",
+   "v": "Bereken R/v², trek een conclusie en voorspel de remweg bij 120 km/h.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "R/v² = 1/150 ≈ 0,00667 bij alle drie (1p). R is evenredig met v² (1p). R = v²/150, dus bij 120 km/h is R = 96 m (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling onderzoekt de slingertijd T bij de lengtes L = 0,36 m, 0,64 m en 1,0 m. Hij meet T = 1,2 s, 1,6 s en 2,0 s. Hij berekent T²/L, stelt een formule op en gebruikt die voor een slinger van 2,25 m.",
+   "v": "Bereken T²/L, stel een formule op en bereken T bij L = 2,25 m.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "T²/L = 4 bij alle drie (1p). T = 2√L (1p). Bij L = 2,25 m is T = 2 · 1,5 = 3,0 s (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling onderzoekt na hoeveel jaar een bedrag van €2000 bij 2% rente per jaar meer dan €2500 is. Hij berekent 1,02^11 ≈ 1,243 en 1,02^12 ≈ 1,268. Hij schrijft de onderzoeksvraag, de aanpak en de conclusie op.",
+   "v": "Stel de aanpak op en trek een conclusie over het aantal jaren.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Je zoekt t met 2000 · 1,02^t = 2500, dus 1,02^t = 1,25 (1p). 1,02^11 ≈ 1,243 en 1,02^12 ≈ 1,268 (1p). Het bedrag is na 12 jaar voor het eerst meer dan €2500 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling telt op vier droge dagen gemiddeld 225 fietsers per uur en op vier regendagen gemiddeld 125. Hij beweert dat regen het aantal fietsers halveert. Hij beoordeelt zijn bewering met een berekening en noemt een beperking van het onderzoek.",
+   "v": "Beoordeel de bewering en noem een beperking.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Het verschil is 100 fietsers per uur, dat is (225 − 125) : 225 ≈ 44% minder (1p). Dat is bijna maar niet precies een halvering (1p). Beperking: weinig meetdagen, dus de conclusie is voorzichtig (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling wil onderzoeken of de hartslag afhangt van het aantal traptreden dat iemand oploopt. Hij schrijft een onderzoeksvraag, benoemt de variabelen en maakt een meetplan. Hij legt uit hoe hij toevallige fouten verkleint.",
+   "v": "Schrijf een onderzoeksvraag, de variabelen en een meetplan.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Vraag: hoe verandert de hartslag met het aantal traptreden dat iemand oploopt (1p). Variabelen: het aantal treden is onafhankelijk en de hartslag is afhankelijk (1p). Plan: meet bij vaste aantallen treden, herhaal en neem het gemiddelde (1p)."
+  }
+ ]
+}
