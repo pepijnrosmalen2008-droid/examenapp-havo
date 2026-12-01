@@ -1508,3 +1508,28 @@ function kingdomOpen(){
   s.onerror=()=>{window._kdLoading=false;try{vonkLoadingHide();}catch(e){}try{showToast('Kingdom kon niet laden. Controleer je verbinding.');}catch(e){}};
   document.head.appendChild(s);
 }
+
+// ═══════ INLOGGEN EN REGISTREREN ═══════
+// Kop met Vonk en een titel per tabblad; oogje om je wachtwoord te tonen.
+function auKop(tab){
+  const t=document.getElementById('au-titel'),s=document.getElementById('au-sub');
+  const reg=tab==='register';
+  if(t)t.textContent=reg?'Maak je account':'Welkom terug';
+  if(s)s.textContent=reg?'Gratis. Al je voortgang gaat mee naar elk apparaat.':'Log in en ga verder waar je was.';
+  const k=document.querySelector('#sc-auth .au');if(k)k.classList.toggle('au-reg',reg);
+  const v=document.getElementById('au-vonk');
+  if(v&&typeof mascotSVG==='function'){v.innerHTML=mascotSVG(reg?'blij':'knipoog',112);
+    setTimeout(()=>{try{if(typeof vonkAct==='function'&&document.getElementById('sc-auth').classList.contains('on'))vonkAct(v,reg?'hoera':'hallo',{});}catch(e){}},350);}
+}
+function auOog(btn){
+  const i=btn.parentNode.querySelector('input');if(!i)return;
+  const zie=i.type==='password';i.type=zie?'text':'password';
+  btn.classList.toggle('aan',zie);btn.setAttribute('aria-label',zie?'Wachtwoord verbergen':'Wachtwoord tonen');
+}
+(function(){
+  const oud=window.show;if(typeof oud!=='function'||oud._au)return;
+  window.show=function(id){const r=oud.apply(this,arguments);
+    if(id==='sc-auth'){try{const reg=document.getElementById('auth-tab-register');auKop(reg&&reg.classList.contains('active')?'register':'login');}catch(e){}}
+    return r;};
+  window.show._au=1;
+})();

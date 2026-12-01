@@ -1851,54 +1851,62 @@
 <!-- AUTH -->
 <div id="sc-auth" class="sc">
 <nav class="nav"><div class="nav-inner"><div class="logo" onclick="show('sc-home')"><img src="/icon-192.png" alt="Slagio" style="width:26px;height:26px;border-radius:7px;object-fit:cover;flex-shrink:0">Slagio</div><button class="bk" onclick="terug()">Terug</button><button class="theme-btn" onclick="toggleDark()" title="Nachtmodus" style="margin-left:auto"><svg viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button></div></nav>
-<div class="auth-wrap">
-  <div class="auth-logo"><span class="logo-dot"></span><h1>Slagio</h1></div>
-  <p class="auth-value-prop">Bewaar je streak, voortgang en cijfers - ook op andere apparaten.</p>
-  <div class="auth-card">
-    <div class="auth-tabs">
-      <button class="auth-tab active" id="auth-tab-login" onclick="switchAuthTab('login')">Inloggen</button>
-      <button class="auth-tab" id="auth-tab-register" onclick="switchAuthTab('register')">Registreren</button>
+<div class="au">
+  <div class="au-kop">
+    <div class="au-vonk" id="au-vonk" aria-hidden="true"></div>
+    <div class="au-kop-tx">
+      <h1 class="au-titel" id="au-titel">Welkom terug</h1>
+      <p class="au-sub" id="au-sub">Log in en ga verder waar je was.</p>
     </div>
-    <!-- Login panel -->
+    <ul class="au-voordelen" aria-label="Wat je met een account krijgt">
+      <li><i class="au-v1"></i>Je streak en voortgang</li>
+      <li><i class="au-v2"></i>Op al je apparaten</li>
+      <li><i class="au-v3"></i>Je plan en kleding voor Vonk</li>
+    </ul>
+  </div>
+  <div class="au-kaart">
+    <div class="au-tabs auth-tabs" role="tablist">
+      <button class="auth-tab active" id="auth-tab-login" role="tab" onclick="switchAuthTab('login')">Inloggen</button>
+      <button class="auth-tab" id="auth-tab-register" role="tab" onclick="switchAuthTab('register')">Account maken</button>
+      <span class="au-tab-blok" aria-hidden="true"></span>
+    </div>
+    <!-- Inloggen -->
     <div class="auth-panel active" id="auth-panel-login">
       <div class="auth-err" id="auth-err-login"></div>
       <div class="auth-ok" id="auth-ok-login"></div>
-      <div class="auth-field"><label>E-mailadres</label><input class="auth-input" id="login-email" type="email" placeholder="jouw@email.nl" autocomplete="email"></div>
-      <div class="auth-field"><label>Wachtwoord</label><input class="auth-input" id="login-pass" type="password" placeholder="••••••••" autocomplete="current-password" onkeydown="if(event.key==='Enter')doLogin()"></div>
-      <button class="auth-btn" id="login-btn" onclick="doLogin()">Inloggen</button>
-      <div class="auth-link"><button onclick="doForgotPassword()">Wachtwoord vergeten?</button></div>
+      <label class="au-veld"><span>E-mailadres</span><input class="auth-input" id="login-email" type="email" placeholder="jij@voorbeeld.nl" autocomplete="email" inputmode="email"></label>
+      <label class="au-veld"><span>Wachtwoord</span><span class="au-ww"><input class="auth-input" id="login-pass" type="password" placeholder="Je wachtwoord" autocomplete="current-password" onkeydown="if(event.key==='Enter')doLogin()"><button type="button" class="au-oog" onclick="auOog(this)" aria-label="Wachtwoord tonen"><svg viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></button></span></label>
+      <button class="auth-btn au-knop" id="login-btn" onclick="doLogin()">Inloggen</button>
+      <div class="auth-link au-link"><button onclick="doForgotPassword()">Wachtwoord vergeten?</button></div>
     </div>
-    <!-- Register panel -->
+    <!-- Account maken -->
     <div class="auth-panel" id="auth-panel-register">
       <div class="auth-err" id="auth-err-register"></div>
-      <div class="auth-field"><label>Jouw naam</label><input class="auth-input" id="reg-naam" type="text" placeholder="Voornaam" autocomplete="name" maxlength="30"></div>
-      <div class="auth-field"><label>E-mailadres</label><input class="auth-input" id="reg-email" type="email" placeholder="jouw@email.nl" autocomplete="email"></div>
-      <div class="auth-field"><label>Wachtwoord <span style="font-weight:400;text-transform:none;letter-spacing:0">(minimaal 8 tekens)</span></label><input class="auth-input" id="reg-pass" type="password" placeholder="••••••••" autocomplete="new-password" oninput="checkPasswordStrength(this.value)" onkeydown="if(event.key==='Enter')doRegister()"></div>
-      <div style="margin:-10px 0 10px"><div style="height:4px;border-radius:2px;background:var(--bo2);overflow:hidden"><div id="reg-pass-strength-fill" style="height:100%;width:0;transition:width .3s,background .3s"></div></div><div id="reg-pass-strength-label" style="font-size:11px;color:var(--mu);margin-top:4px;min-height:16px"></div></div>
-      <div class="auth-field"><label>Bevestig wachtwoord</label><input class="auth-input" id="reg-pass-confirm" type="password" placeholder="••••••••" autocomplete="new-password" onkeydown="if(event.key==='Enter')doRegister()"></div>
-      <div class="auth-field">
-        <label>Kies je startdier <span style="font-weight:400;text-transform:none;letter-spacing:0">- evolueert met je XP!</span></label>
-        <div class="anim-pick-grid" id="reg-animal-grid"></div>
-        <div class="anim-warn"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 4 2 18a2 2 0 0 0 1.7 3h16.6A2 2 0 0 0 22 18L13.7 4a2 2 0 0 0-3.4 0z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg> <strong>Let op:</strong> je kunt later niet meer van dier wisselen. Kies dus goed!</div>
-      </div>
-      <button class="auth-btn" id="register-btn" onclick="doRegister()">Account aanmaken</button>
+      <label class="au-veld"><span>Je voornaam</span><input class="auth-input" id="reg-naam" type="text" placeholder="Voornaam" autocomplete="given-name" maxlength="30"></label>
+      <label class="au-veld"><span>E-mailadres</span><input class="auth-input" id="reg-email" type="email" placeholder="jij@voorbeeld.nl" autocomplete="email" inputmode="email"></label>
+      <label class="au-veld"><span>Wachtwoord</span><span class="au-ww"><input class="auth-input" id="reg-pass" type="password" placeholder="Minstens 8 tekens" autocomplete="new-password" oninput="checkPasswordStrength(this.value)" onkeydown="if(event.key==='Enter')doRegister()"><button type="button" class="au-oog" onclick="auOog(this)" aria-label="Wachtwoord tonen"><svg viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></button></span></label>
+      <div class="au-sterk"><div class="au-sterk-balk"><div id="reg-pass-strength-fill"></div></div><div id="reg-pass-strength-label"></div></div>
+      <button class="auth-btn au-knop" id="register-btn" onclick="doRegister()">Account maken</button>
+      <p class="au-klein">Je oefenwerk tot nu toe neem je mee. Gratis, zonder reclame.</p>
     </div>
   </div>
+  <button class="au-zonder" onclick="terug(()=>show('sc-home'))">Verder zonder account</button>
 </div>
 </div>
 
 <!-- WACHTWOORD RESET -->
 <div id="sc-reset-pass" class="sc">
 <nav class="nav"><div class="nav-inner"><div class="logo"><img src="/icon-192.png" alt="Slagio" style="width:26px;height:26px;border-radius:7px;object-fit:cover;flex-shrink:0">Slagio</div></div></nav>
-<div class="auth-wrap">
-  <div class="auth-logo"><span class="logo-dot"></span><h1>Nieuw wachtwoord</h1></div>
-  <div class="auth-card">
-    <p style="font-size:14px;color:var(--mu);margin-bottom:18px;text-align:center">Kies een nieuw wachtwoord voor je account.</p>
+<div class="au">
+  <div class="au-kop au-kop-klein">
+    <div class="au-kop-tx"><h1 class="au-titel">Nieuw wachtwoord</h1><p class="au-sub">Kies een nieuw wachtwoord voor je account.</p></div>
+  </div>
+  <div class="au-kaart">
     <div class="auth-err" id="reset-err" style="display:none"></div>
     <div class="auth-ok" id="reset-ok" style="display:none"></div>
-    <div class="auth-field"><label>Nieuw wachtwoord <span style="font-weight:400;text-transform:none">(minimaal 8 tekens)</span></label><input class="auth-input" id="reset-pass-input" type="password" placeholder="••••••••" autocomplete="new-password"></div>
-    <div class="auth-field"><label>Herhaal wachtwoord</label><input class="auth-input" id="reset-pass-confirm" type="password" placeholder="••••••••" autocomplete="new-password" onkeydown="if(event.key==='Enter')doResetPassword()"></div>
-    <button class="auth-btn" id="reset-pass-btn" onclick="doResetPassword()">Wachtwoord opslaan</button>
+    <label class="au-veld"><span>Nieuw wachtwoord</span><span class="au-ww"><input class="auth-input" id="reset-pass-input" type="password" placeholder="Minstens 8 tekens" autocomplete="new-password"><button type="button" class="au-oog" onclick="auOog(this)" aria-label="Wachtwoord tonen"><svg viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></button></span></label>
+    <label class="au-veld"><span>Herhaal wachtwoord</span><input class="auth-input" id="reset-pass-confirm" type="password" placeholder="Nog een keer" autocomplete="new-password" onkeydown="if(event.key==='Enter')doResetPassword()"></label>
+    <button class="auth-btn au-knop" id="reset-pass-btn" onclick="doResetPassword()">Wachtwoord opslaan</button>
   </div>
 </div>
 </div>

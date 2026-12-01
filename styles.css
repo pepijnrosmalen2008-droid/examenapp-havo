@@ -12946,3 +12946,51 @@ body:has(#sc-voortgang.on) #vonk-corner{display:none}
 .hws-volg.hws-zacht{background:var(--s);color:var(--dk);border:2px solid var(--bo);box-shadow:0 4px 0 var(--bo2)}
 .hws-terug:active,.hws-volg:active{transform:translateY(3px)}
 @media(prefers-reduced-motion:reduce){.hws-in,.hws-tegel,.hws-zweef .hws-z{animation:none}}
+
+/* ═══════ INLOGGEN EN REGISTREREN (.au) ═══════
+   Eigen karakter: nachtblauwe kop met Vonk en wat je krijgt, daaronder één dikke kaart. */
+#sc-auth .au,#sc-reset-pass .au{max-width:460px;margin:0 auto;padding:14px 16px 110px;display:flex;flex-direction:column;gap:14px}
+.au-kop{position:relative;overflow:hidden;border-radius:28px;padding:22px 20px 20px;color:#fff;min-height:186px;
+  background:radial-gradient(110% 120% at 90% -20%,rgba(var(--or-rgb),.8),transparent 58%),radial-gradient(80% 90% at 0% 120%,rgba(var(--or-rgb),.3),transparent 60%),linear-gradient(160deg,#0c0d1a 0%,#0f1022 55%,#080912 100%);
+  box-shadow:0 14px 34px -16px rgba(var(--or-rgb),.7),inset 0 1px 0 rgba(255,255,255,.08)}
+.au-kop::before{content:'';position:absolute;inset:0;pointer-events:none;opacity:.5;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:22px 22px;-webkit-mask:radial-gradient(90% 100% at 85% 0%,#000,transparent 75%);mask:radial-gradient(90% 100% at 85% 0%,#000,transparent 75%)}
+.au-kop-klein{min-height:0}
+.au-vonk{position:absolute;right:6px;bottom:-4px;width:112px;height:112px;filter:drop-shadow(0 10px 14px rgba(0,0,0,.4));pointer-events:none}
+.au-vonk svg{width:100%;height:100%;overflow:visible}
+.au-kop-tx{position:relative;padding-right:104px}
+.au-kop-klein .au-kop-tx{padding-right:0}
+.au-titel{margin:0;font:900 28px/1.08 var(--font-head);letter-spacing:-.025em;color:#fff;text-wrap:balance}
+.au-sub{margin:6px 0 0;font-size:14.5px;line-height:1.45;color:rgba(255,255,255,.7)}
+.au-voordelen{position:relative;list-style:none;margin:16px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px;padding-right:96px}
+.au-voordelen li{display:inline-flex;align-items:center;gap:7px;height:28px;padding:0 11px;border-radius:99px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);font:700 12.5px var(--font-head);color:#fff}
+.au-voordelen i{width:9px;height:9px;border-radius:50%}
+.au-v1{background:#ff7a1a;box-shadow:0 0 10px #ff7a1a}.au-v2{background:#5aa9ff;box-shadow:0 0 10px #5aa9ff}.au-v3{background:#a78bfa;box-shadow:0 0 10px #a78bfa}
+.au-kaart{background:var(--s);border:2px solid var(--bo);border-radius:24px;box-shadow:0 5px 0 var(--bo2);padding:16px 16px 18px}
+.au-tabs{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:5px;border-radius:16px;background:var(--bg2);border:2px solid var(--bo);margin:0 0 16px}
+.au-tabs .auth-tab{position:relative;z-index:1;height:40px;border-radius:11px;border:0;background:none;font:800 14.5px var(--font-head);color:var(--mu);cursor:pointer;transition:color .2s;box-shadow:none}
+.au-tabs .auth-tab.active{color:var(--dk);background:none;box-shadow:none}
+.au-tab-blok{position:absolute;top:5px;bottom:5px;left:5px;width:calc(50% - 7px);border-radius:11px;background:var(--s);border:2px solid color-mix(in srgb,var(--or) 35%,var(--bo));box-shadow:0 3px 0 color-mix(in srgb,var(--or) 28%,var(--bo2));transition:transform .4s cubic-bezier(.34,1.3,.5,1)}
+.au-reg .au-tab-blok{transform:translateX(calc(100% + 4px))}
+.au-veld{display:flex;flex-direction:column;gap:6px;margin-bottom:12px}
+.au-veld>span:first-child{font:800 12px var(--font-head);letter-spacing:.06em;text-transform:uppercase;color:var(--mu)}
+.au .auth-input{height:52px;padding:0 16px;border:2px solid var(--bo);border-radius:14px;background:var(--bg);font:600 16px var(--font);color:var(--dk);box-shadow:none;transition:border-color .15s,box-shadow .15s}
+.au .auth-input:focus{border-color:var(--or);box-shadow:0 0 0 4px rgba(var(--or-rgb),.14)}
+.au-ww{position:relative;display:block}
+.au-ww .auth-input{padding-right:52px}
+.au-oog{position:absolute;right:6px;top:50%;transform:translateY(-50%);width:40px;height:40px;border:0;border-radius:11px;background:none;color:var(--mu);display:grid;place-items:center;cursor:pointer}
+.au-oog svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.au-oog.aan{color:var(--or)}
+.au-oog.aan svg path{stroke-dasharray:3 2}
+.au-sterk{margin:-4px 0 12px;display:flex;align-items:center;gap:10px}
+.au-sterk-balk{flex:1;height:6px;border-radius:3px;background:var(--bo2);overflow:hidden}
+.au-sterk-balk>div{height:100%;width:0;border-radius:3px;transition:width .3s,background .3s}
+#reg-pass-strength-label{font:800 12px var(--font-head);min-width:44px;text-align:right}
+.au .au-knop{width:100%;height:56px;margin-top:4px;border:0;border-radius:16px;background:var(--or);color:#fff;font:800 17px var(--font-head);box-shadow:0 5px 0 color-mix(in srgb,var(--or) 60%,#000);cursor:pointer;transition:transform .1s,box-shadow .1s}
+.au .au-knop:active{transform:translateY(3px);box-shadow:0 2px 0 color-mix(in srgb,var(--or) 60%,#000)}
+.au .au-knop:disabled{opacity:.7}
+.au-link{text-align:center;margin-top:12px}
+.au-link button{background:none;border:0;color:var(--or);font:800 14px var(--font-head);cursor:pointer;padding:6px}
+.au-klein{margin:12px 0 0;text-align:center;font-size:13px;color:var(--mu)}
+.au-zonder{align-self:center;background:none;border:0;color:var(--mu);font:700 14px var(--font-head);padding:8px 12px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.au .auth-err,.au .auth-ok{border-radius:14px;padding:11px 14px;font-size:14px;font-weight:600;margin-bottom:12px}
+@media(max-width:640px){.au-titel{font-size:25px}.au-vonk{width:96px;height:96px}.au-kop-tx{padding-right:86px}.au-voordelen{padding-right:84px}}

@@ -1094,6 +1094,19 @@ function renderVandaagHub(){
   const morgenTxt=(vg.geoefend||n)?`<div class="vh2-morgen"><span>${morgen?`Morgen ${morgen===1?'staat':'staan'} er <b>${morgen}</b> ${morgen===1?'onderdeel':'onderdelen'} klaar om te herhalen.`:'Kom morgen terug om vast te houden wat je vandaag leerde.'}</span>
     <button class="vh2-agenda" onclick="agendaKies()">${agenda?`Herinnering om ${_esc(agenda)}`:'Zet een herinnering in je agenda'}</button></div>`:'';
 
+  // Staat er een toets of examen gepland? Dan is dat genoeg: groet, de toetskaart en de
+  // volgende stap van je plan. Geen extra rijen met percentages eronder.
+  const _dKaart=(typeof doelHubKaart==='function')?doelHubKaart():'';
+  if(_dKaart){
+    let stap=[];try{stap=(typeof doelHubItems==='function')?doelHubItems().slice(0,1):[];}catch(e){}
+    try{_vhHero(stap[0]||null,null);}catch(e){}
+    box.innerHTML=`<div class="vandaag-hub vh2 vh2-kort">
+      <div class="vh2-head"><div class="vh2-head-tx"><div class="vh2-greet">${groet}${naam?', '+_esc(naam):''}</div><div class="vh2-subtitle">${sub}</div></div>${streakChip}</div>
+      ${_dKaart}
+      ${stap.length?`<div class="vh2-list">${_row(stap[0]).replace('class="vh2-row"','class="vh2-row vh2-eerst"').replace('<span class="vh2-tx">','<span class="vh2-tx"><em class="vh2-eyebrow">Je volgende stap</em>')}</div>`:''}
+    </div>`;
+    return;
+  }
   box.innerHTML=`<div class="vandaag-hub vh2">
     <div class="vh2-head">
       <div class="vh2-head-tx"><div class="vh2-greet">${groet}${naam?', '+_esc(naam):''}</div><div class="vh2-subtitle">${sub}</div></div>

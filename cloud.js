@@ -882,6 +882,7 @@ function switchAuthTab(tab){
   document.getElementById('auth-panel-register').classList.toggle('active',tab==='register');
   document.getElementById('auth-err-login').style.display='none';
   document.getElementById('auth-err-register').style.display='none';
+  try{auKop(tab);}catch(e){}
 }
 
 async function doLogin(){
@@ -910,7 +911,7 @@ async function doRegister(){
   const naam=document.getElementById('reg-naam').value.trim();
   const email=document.getElementById('reg-email').value.trim();
   const pass=document.getElementById('reg-pass').value;
-  const passConfirm=document.getElementById('reg-pass-confirm').value;
+  const _pc=document.getElementById('reg-pass-confirm');const passConfirm=_pc?_pc.value:pass;
   const errEl=document.getElementById('auth-err-register');
   const btn=document.getElementById('register-btn');
   errEl.style.display='none';
@@ -922,7 +923,8 @@ async function doRegister(){
   if(pass.length<8){errEl.textContent='Wachtwoord moet minimaal 8 tekens zijn.';errEl.style.display='block';return;}
   if(passwordScore(pass)<2){errEl.textContent='Wachtwoord is te zwak. Voeg een hoofdletter, cijfer of speciaal teken toe.';errEl.style.display='block';return;}
   if(pass!==passConfirm){errEl.textContent='Wachtwoorden komen niet overeen.';errEl.style.display='block';return;}
-  if(!selectedAnimalId){errEl.textContent='Kies eerst je startdier!';errEl.style.display='block';return;}
+  // Het maatje kies je na je eerste quiz (onb.js); neem het huidige maatje mee, anders de vos.
+  if(!selectedAnimalId){try{selectedAnimalId=(JSON.parse(localStorage.getItem(PROF_KEY)||'{}').animalId)||(typeof MAATJE_STD!=='undefined'?MAATJE_STD:'vos');}catch(e){selectedAnimalId='vos';}}
   btn.disabled=true;btn.textContent='Bezig...';btn.classList.add('loading');
   try{
     const {data,error}=await SB.auth.signUp({email,password:pass,options:{emailRedirectTo:'https://slagio.nl'}});
@@ -940,7 +942,7 @@ async function doRegister(){
     if(needsConfirm){
       const okEl=document.getElementById('auth-ok-login');
       switchAuthTab('login');
-      document.getElementById('auth-ok-login').textContent='✓ Account aangemaakt! Controleer je inbox om je e-mail te bevestigen.';
+      document.getElementById('auth-ok-login').textContent='Je account is gemaakt. Bevestig je e-mailadres via de link in je inbox en log daarna hier in.';
       document.getElementById('auth-ok-login').style.display='block';
     }else{
       show('sc-home');updateProfileNav();
@@ -949,7 +951,7 @@ async function doRegister(){
     try{ if(typeof pushSyncBundle==='function') setTimeout(()=>{try{pushSyncBundle();}catch(e){}},1500); }catch(e){}
   }catch(e){
     errEl.textContent=authErrMsg(e.message);errEl.style.display='block';
-  }finally{btn.disabled=false;btn.textContent='Account aanmaken';btn.classList.remove('loading');}
+  }finally{btn.disabled=false;btn.textContent='Account maken';btn.classList.remove('loading');}
 }
 
 async function doForgotPassword(){
@@ -961,7 +963,7 @@ async function doForgotPassword(){
   try{
     const {error}=await SB.auth.resetPasswordForEmail(email,{redirectTo:'https://slagio.nl'});
     if(error)throw error;
-    okEl.textContent='✓ Herstelmail verstuurd! Klik op de link in je inbox.';okEl.style.display='block';
+    okEl.textContent='We hebben je een mail gestuurd. Klik op de link om een nieuw wachtwoord te kiezen.';okEl.style.display='block';
   }catch(e){errEl.textContent=authErrMsg(e.message);errEl.style.display='block';}
 }
 
