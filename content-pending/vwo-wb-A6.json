@@ -1,0 +1,682 @@
+{
+ "id": "A6",
+ "lo": "wb.A.6",
+ "gs": 2,
+ "naam": "Schatten, een oplossingsstrategie kiezen, afronden en ICT gebruiken",
+ "beschrijving": "Je schat uitkomsten, kiest een oplossingsstrategie, rondt pas aan het eind af op het gevraagde aantal decimalen of cijfers, gebruikt de GR voor tabel en snijpunt en controleert je antwoord.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Schatten",
+  "Afronden",
+  "Strategie en vergelijking",
+  "GR: venster en snijpunt",
+  "Controleren"
+ ],
+ "sam": "Schat eerst met afgeronde getallen en kies daarna een oplossingsstrategie, zoals een vergelijking opstellen of een tabel maken. Rond een tussenresultaat niet af en rond pas aan het eind af op het gevraagde aantal decimalen of significante cijfers. Gebruik de GR met een geschikt venster voor een snijpunt of tabel en controleer je antwoord door te schatten en in te vullen.",
+ "begrippen": [
+  {
+   "t": "Schatten",
+   "d": "Met afgeronde getallen snel een idee krijgen van de grootte van een uitkomst."
+  },
+  {
+   "t": "Afronden",
+   "d": "Een getal vervangen door een eenvoudiger getal dat er dichtbij ligt."
+  },
+  {
+   "t": "Decimalen",
+   "d": "De cijfers achter de komma; je rondt af op een gevraagd aantal."
+  },
+  {
+   "t": "Significante cijfers",
+   "d": "De cijfers vanaf het eerste cijfer dat niet nul is, die je meetelt bij afronden."
+  },
+  {
+   "t": "Tussenresultaat",
+   "d": "Een uitkomst halverwege een berekening, die je niet afrondt."
+  },
+  {
+   "t": "Afrondingsfout",
+   "d": "Het verschil tussen de exacte waarde en de afgeronde waarde."
+  },
+  {
+   "t": "Oplossingsstrategie",
+   "d": "Een plan voor het aanpakken van een probleem, zoals schetsen of terugrekenen."
+  },
+  {
+   "t": "Vergelijking opstellen",
+   "d": "Een situatie in een formule met een onbekende zetten."
+  },
+  {
+   "t": "Tabel",
+   "d": "Een lijst met invoer en uitvoer, die je op de GR kunt maken."
+  },
+  {
+   "t": "Venster",
+   "d": "De instelling van de GR die bepaalt welk deel van de grafiek je ziet."
+  },
+  {
+   "t": "Snijpunt",
+   "d": "Het punt waar twee grafieken elkaar raken of kruisen en dat een oplossing geeft."
+  },
+  {
+   "t": "Controleren",
+   "d": "Een antwoord invullen of schatten om te zien of het klopt."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Schat 48 × 52 door af te ronden op tientallen.",
+   "o": [
+    "\"2000 (40 · 50)\"",
+    "\"2500\"",
+    "\"250 (een nul vergeten)\"",
+    "\"5000 (50 · 100)\""
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Schat eerst wat redelijk is, kies een strategie en rond pas aan het eind af. Gebruik de GR voor tabel of snijpunt en controleer je antwoord door het in de opgave in te vullen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"2000 (40 · 50)\"\"? Dan rond je 48 naar beneden af op 40. Rond 48 af op 50, dus 2500. Het goede antwoord is 2500.",
+    "Klopt: 50 · 50 = 2500. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"250 (een nul vergeten)\"\"? Dan vergeet je een nul bij het vermenigvuldigen. 50 · 50 is 2500, dus 2500. Door de stappen goed na te lopen kom je uit op 2500.",
+    "Koos je \"\"5000 (50 · 100)\"\"? Dan gebruik je 100 als tweede factor. 52 rond je af op 50, dus 2500. Controleer je stap: de juiste uitkomst is 2500."
+   ],
+   "uh": "Schat 48 × 52 door af te ronden op tientallen."
+  },
+  {
+   "v": "Rond 3,14159 af op twee decimalen.",
+   "o": [
+    "\"3,15\"",
+    "\"3,1\"",
+    "\"3,141\"",
+    "\"3,14\""
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Schat eerst wat redelijk is, kies een strategie en rond pas aan het eind af. Gebruik de GR voor tabel of snijpunt en controleer je antwoord door het in de opgave in te vullen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"3,15\"\"? Dan rond je naar boven af. Het volgende cijfer is 1 en dus blijft 4, dus 3,14. Het goede antwoord is 3,14.",
+    "Koos je \"\"3,1\"\"? Dan geeft dit je slechts één decimaal. Er worden er twee gevraagd, dus 3,14. Door de stappen goed na te lopen kom je uit op 3,14.",
+    "Koos je \"\"3,141\"\"? Dan geef je drie decimalen. Er worden er twee gevraagd, dus 3,14. Controleer je stap: de juiste uitkomst is 3,14.",
+    "Klopt: de derde decimaal is 1, dus de tweede decimaal blijft 4."
+   ],
+   "uh": "Rond 3,14159 af op twee decimalen."
+  },
+  {
+   "v": "Rond 0,004568 af op twee significante cijfers.",
+   "o": [
+    "\"0,0046\"",
+    "\"0,00\"",
+    "\"0,0045\"",
+    "\"0,005\""
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Schat eerst wat redelijk is, kies een strategie en rond pas aan het eind af. Gebruik de GR voor tabel of snijpunt en controleer je antwoord door het in de opgave in te vullen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: de significante cijfers zijn 4 en 5 en de 6 rondt het af naar 0,0046.",
+    "Koos je \"\"0,00\"\"? Dan rond je af op twee decimalen. Het gaat om significante cijfers, dus 0,0046. Het goede antwoord is 0,0046.",
+    "Koos je \"\"0,0045\"\"? Dan kap je af. Het volgende cijfer is 6 en rondt omhoog, dus 0,0046. Door de stappen goed na te lopen kom je uit op 0,0046.",
+    "Koos je \"\"0,005\"\"? Dan houd je één significant cijfer over. Er worden er twee gevraagd, dus 0,0046. Controleer je stap: de juiste uitkomst is 0,0046."
+   ],
+   "uh": "Rond 0,004568 af op twee significante cijfers."
+  },
+  {
+   "v": "Welke schatting past bij √50?",
+   "o": [
+    "\"ongeveer 25 (50 : 2)\"",
+    "\"ongeveer 5 (√25)\"",
+    "\"ongeveer 7\"",
+    "\"ongeveer 10 (50 : 5)\""
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 0,
+   "u": "Schat eerst wat redelijk is, kies een strategie en rond pas aan het eind af. Gebruik de GR voor tabel of snijpunt en controleer je antwoord door het in de opgave in te vullen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"ongeveer 25 (50 : 2)\"\"? Dan deel je door 2. Een wortel is geen halvering, dus ongeveer 7. Het goede antwoord is ongeveer 7.",
+    "Koos je \"\"ongeveer 5 (√25)\"\"? Dan neem je de wortel van een te klein getal. 5² = 25, dus ongeveer 7. Door de stappen goed na te lopen kom je uit op ongeveer 7.",
+    "Klopt: 7² = 49 ligt dicht bij 50. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"ongeveer 10 (50 : 5)\"\"? Dan deel je door 5. Controleer met 10² = 100, dus ongeveer 7. Controleer je stap: de juiste uitkomst is ongeveer 7."
+   ],
+   "uh": "Welke schatting past bij √50?"
+  },
+  {
+   "v": "Los 2x + 3 = 11 op.",
+   "o": [
+    "\"x = 7 (14 : 2)\"",
+    "\"x = 4\"",
+    "\"x = 5,5 (11 : 2)\"",
+    "\"x = 8 (11 − 3)\""
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 2,
+   "u": "Schat eerst wat redelijk is, kies een strategie en rond pas aan het eind af. Gebruik de GR voor tabel of snijpunt en controleer je antwoord door het in de opgave in te vullen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"x = 7 (14 : 2)\"\"? Dan tel je 3 erbij op. Trek 3 af, dus x = 4. Het goede antwoord is x = 4.",
+    "Klopt: 2x = 8 en dus x = 4. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"x = 5,5 (11 : 2)\"\"? Dan vergeet je de 3 af te trekken. Eerst 2x = 8, dus x = 4. Door de stappen goed na te lopen kom je uit op x = 4.",
+    "Koos je \"\"x = 8 (11 − 3)\"\"? Dan deel je niet door 2. Na 2x = 8 volgt x = 4, dus x = 4. Controleer je stap: de juiste uitkomst is x = 4."
+   ],
+   "uh": "Los 2x + 3 = 11 op."
+  },
+  {
+   "v": "Waarmee vind je met de GR het snijpunt van y = x² en y = 2?",
+   "o": [
+    "\"met de optie minimum\" (andere rekenregel)",
+    "\"met de optie nulpunt van y = x²\" (andere stap)",
+    "\"met de afgeleide van y = x²\" (ander teken)",
+    "\"met de optie snijpunt van twee grafieken\""
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 3,
+   "u": "Schat eerst wat redelijk is, kies een strategie en rond pas aan het eind af. Gebruik de GR voor tabel of snijpunt en controleer je antwoord door het in de opgave in te vullen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"met de optie minimum\" (andere rekenregel)\"? Dan vind je alleen het laagste punt. Dat is niet het snijpunt met y = 2, dus met de optie snijpunt van twee grafieken.",
+    "Koos je \"\"met de optie nulpunt van y = x²\" (andere stap)\"? Dan vind je de plek waar y = 0 is. Dat is x = 0, dus met de optie snijpunt van twee grafieken.",
+    "Koos je \"\"met de afgeleide van y = x²\" (ander teken)\"? Dan bepaal je een helling. Voor x² = 2 zoek je een snijpunt, dus met de optie snijpunt van twee grafieken.",
+    "Klopt: het snijpunt geeft de oplossing van x² = 2. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Waarmee vind je met de GR het snijpunt van y = x² en y = 2?"
+  },
+  {
+   "v": "Waarom rond je een tussenresultaat niet af?",
+   "o": [
+    "\"omdat afrondingsfouten zich anders opstapelen\"",
+    "\"omdat een afgerond getal altijd groter is\"",
+    "\"omdat de GR anders niet meer werkt\"",
+    "\"omdat het eindantwoord anders een geheel getal wordt\""
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 4,
+   "u": "Schat eerst wat redelijk is, kies een strategie en rond pas aan het eind af. Gebruik de GR voor tabel of snijpunt en controleer je antwoord door het in de opgave in te vullen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: afronden aan het eind houdt de fout klein. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"omdat een afgerond getal altijd groter is\"\"? Dan denk je dat afronden altijd omhoog gaat. Dat hangt van het cijfer af, dus omdat afrondingsfouten zich anders opstapelen.",
+    "Koos je \"\"omdat de GR anders niet meer werkt\"\"? Dan is dit de GR niet het probleem. Het gaat om de nauwkeurigheid, dus omdat afrondingsfouten zich anders opstapelen.",
+    "Koos je \"\"omdat het eindantwoord anders een geheel getal wordt\"\"? Dan denk je dat afronden alles geheel maakt. Je kiest zelf het aantal decimalen, dus omdat afrondingsfouten zich anders opstapelen."
+   ],
+   "uh": "Waarom rond je een tussenresultaat niet af?"
+  },
+  {
+   "v": "Schat 19,8 × 5,1 met afgeronde factoren.",
+   "o": [
+    "\"10 (komma verkeerd)\"",
+    "\"1000 (20 · 50)\"",
+    "\"100\"",
+    "\"200 (20 · 10)\""
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Schat eerst wat redelijk is, kies een strategie en rond pas aan het eind af. Gebruik de GR voor tabel of snijpunt en controleer je antwoord door het in de opgave in te vullen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"10 (komma verkeerd)\"\"? Dan verschuif je de komma. 20 · 5 is 100, dus 100. Het goede antwoord is 100.",
+    "Koos je \"\"1000 (20 · 50)\"\"? Dan gebruik je 50 voor de tweede factor. 5,1 rond je af op 5, dus 100. Door de stappen goed na te lopen kom je uit op 100.",
+    "Klopt: 20 · 5 = 100. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"200 (20 · 10)\"\"? Dan gebruik je 10 voor de tweede factor. 5,1 rond je af op 5, dus 100. Controleer je stap: de juiste uitkomst is 100."
+   ],
+   "uh": "Schat 19,8 × 5,1 met afgeronde factoren.",
+   "ctx": "Een leerling schat uitkomsten voordat hij de GR gebruikt: 19,8 × 5,1, 61 × 29 : 6 en 4,8 × 5,2. Hij rondt eerst af op getallen waarmee hij makkelijk rekent en vergelijkt zijn schatting daarna met het antwoord van de GR."
+  },
+  {
+   "v": "Welke schatting geeft 61 × 29 : 6 met afgeronde getallen?",
+   "o": [
+    "\"3000 (60 · 30 : 0,6)\"",
+    "\"300\"",
+    "\"30 (1800 : 60)\"",
+    "\"180 (60 · 30 : 10)\""
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Schat eerst wat redelijk is, kies een strategie en rond pas aan het eind af. Gebruik de GR voor tabel of snijpunt en controleer je antwoord door het in de opgave in te vullen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"3000 (60 · 30 : 0,6)\"\"? Dan maak je een fout bij het delen. 1800 : 6 is 300, dus 300. Het goede antwoord is 300.",
+    "Klopt: 60 · 30 = 1800 en 1800 : 6 = 300. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"30 (1800 : 60)\"\"? Dan deel je door 60. Je deelt door 6, dus 300. Door de stappen goed na te lopen kom je uit op 300.",
+    "Koos je \"\"180 (60 · 30 : 10)\"\"? Dan deel je door 10. Je deelt door 6, dus 300. Controleer je stap: de juiste uitkomst is 300."
+   ],
+   "uh": "Welke schatting geeft 61 × 29 : 6 met afgeronde getallen?",
+   "ctx": "Een leerling schat uitkomsten voordat hij de GR gebruikt: 19,8 × 5,1, 61 × 29 : 6 en 4,8 × 5,2. Hij rondt eerst af op getallen waarmee hij makkelijk rekent en vergelijkt zijn schatting daarna met het antwoord van de GR."
+  },
+  {
+   "v": "De GR geeft voor 4,8 × 5,2 het antwoord 249,6. Waarom klopt dat niet?",
+   "o": [
+    "\"een product van decimale getallen is altijd kleiner dan 1\"",
+    "\"de uitkomst is geen geheel getal\"",
+    "\"de GR rekent altijd verkeerd bij komma's\"",
+    "\"een schatting 5 · 5 = 25 wijkt sterk af\""
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 0,
+   "u": "Schat eerst wat redelijk is, kies een strategie en rond pas aan het eind af. Gebruik de GR voor tabel of snijpunt en controleer je antwoord door het in de opgave in te vullen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"een product van decimale getallen is altijd kleiner dan 1\"\"? Dan denk je dat decimale factoren een kleine uitkomst geven. 5 · 5 is al 25, dus een schatting 5 · 5 = 25 wijkt sterk af.",
+    "Koos je \"\"de uitkomst is geen geheel getal\"\"? Dan vind je een decimale uitkomst fout. Decimale uitkomsten zijn gewoon mogelijk, dus een schatting 5 · 5 = 25 wijkt sterk af.",
+    "Koos je \"\"de GR rekent altijd verkeerd bij komma's\"\"? Dan vertrouw je de GR niet. De ingevoerde komma was verschoven, dus een schatting 5 · 5 = 25 wijkt sterk af.",
+    "Klopt: de uitkomst is ongeveer 25 en dus 24,96. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "De GR geeft voor 4,8 × 5,2 het antwoord 249,6. Waarom klopt dat niet?",
+   "ctx": "Een leerling schat uitkomsten voordat hij de GR gebruikt: 19,8 × 5,1, 61 × 29 : 6 en 4,8 × 5,2. Hij rondt eerst af op getallen waarmee hij makkelijk rekent en vergelijkt zijn schatting daarna met het antwoord van de GR."
+  },
+  {
+   "v": "Rond 2,675 af op twee decimalen.",
+   "o": [
+    "\"2,68\"",
+    "\"2,67\"",
+    "\"2,7\"",
+    "\"2,6\""
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 1,
+   "u": "Schat eerst wat redelijk is, kies een strategie en rond pas aan het eind af. Gebruik de GR voor tabel of snijpunt en controleer je antwoord door het in de opgave in te vullen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: het volgende cijfer is 5 en rondt omhoog. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"2,67\"\"? Dan kap je af. Bij 5 rond je omhoog, dus 2,68. Het goede antwoord is 2,68.",
+    "Koos je \"\"2,7\"\"? Dan geef je één decimaal. Er worden er twee gevraagd, dus 2,68. Door de stappen goed na te lopen kom je uit op 2,68.",
+    "Koos je \"\"2,6\"\"? Dan geef je één decimaal en kap je af. Rond af op twee decimalen, dus 2,68. Controleer je stap: de juiste uitkomst is 2,68."
+   ],
+   "uh": "Rond 2,675 af op twee decimalen.",
+   "ctx": "Een leerling rondt af bij 2,675 op twee decimalen, bij 12 345 op twee significante cijfers en bij tussenresultaten in een lange berekening. Hij rondt pas aan het einde af en volgt de eis uit de opgave."
+  },
+  {
+   "v": "Welke waarde krijg je als je 12 345 afrondt op twee significante cijfers?",
+   "o": [
+    "\"12 300\"",
+    "\"12\"",
+    "\"12 000\"",
+    "\"13 000\""
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 1,
+   "u": "Schat eerst wat redelijk is, kies een strategie en rond pas aan het eind af. Gebruik de GR voor tabel of snijpunt en controleer je antwoord door het in de opgave in te vullen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"12 300\"\"? Dan houd je drie significante cijfers. Er worden er twee gevraagd, dus 12 000. Het goede antwoord is 12 000.",
+    "Koos je \"\"12\"\"? Dan laat je de nullen weg. De grootte van het getal blijft 12 000, dus 12 000. Door de stappen goed na te lopen kom je uit op 12 000.",
+    "Klopt: 1 en 2 zijn de twee cijfers en de 3 rondt naar beneden.",
+    "Koos je \"\"13 000\"\"? Dan rond je omhoog. Het volgende cijfer is 3, dus 12 000. Controleer je stap: de juiste uitkomst is 12 000."
+   ],
+   "uh": "Welke waarde krijg je als je 12 345 afrondt op twee significante cijfers?",
+   "ctx": "Een leerling rondt af bij 2,675 op twee decimalen, bij 12 345 op twee significante cijfers en bij tussenresultaten in een lange berekening. Hij rondt pas aan het einde af en volgt de eis uit de opgave."
+  },
+  {
+   "v": "Waarom rondt hij pas bij het eindantwoord af?",
+   "o": [
+    "\"zo wordt het getal altijd precies\"",
+    "\"zo blijft de afrondingsfout klein\"",
+    "\"omdat afronden bij tussenstappen verboden is\"",
+    "\"omdat de GR het anders niet ziet\""
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 4,
+   "u": "Schat eerst wat redelijk is, kies een strategie en rond pas aan het eind af. Gebruik de GR voor tabel of snijpunt en controleer je antwoord door het in de opgave in te vullen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"zo wordt het getal altijd precies\"\"? Dan wordt het getal niet exact. Afronden geeft altijd een benadering, dus zo blijft de afrondingsfout klein.",
+    "Klopt: tussenresultaten blijven op de GR staan. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"omdat afronden bij tussenstappen verboden is\"\"? Dan is dit er geen verbod. Het gaat om de nauwkeurigheid, dus zo blijft de afrondingsfout klein.",
+    "Koos je \"\"omdat de GR het anders niet ziet\"\"? Dan heeft de GR geen probleem met afronden. Het draait om de fout, dus zo blijft de afrondingsfout klein."
+   ],
+   "uh": "Waarom rondt hij pas bij het eindantwoord af?",
+   "ctx": "Een leerling rondt af bij 2,675 op twee decimalen, bij 12 345 op twee significante cijfers en bij tussenresultaten in een lange berekening. Hij rondt pas aan het einde af en volgt de eis uit de opgave."
+  },
+  {
+   "v": "Welke vergelijking hoort bij de taxirit van precies € 12,00?",
+   "o": [
+    "\"3x + 1,8 = 12\"",
+    "\"3 · 1,8x = 12\"",
+    "\"1,8 + 3x = 12\"",
+    "\"3 + 1,8x = 12\""
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 2,
+   "u": "Schat eerst wat redelijk is, kies een strategie en rond pas aan het eind af. Gebruik de GR voor tabel of snijpunt en controleer je antwoord door het in de opgave in te vullen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"3x + 1,8 = 12\"\"? Dan wissel je vaste kosten en kosten per km om. De 3 is vast, dus 3 + 1,8x = 12. Het goede antwoord is 3 + 1,8x = 12.",
+    "Koos je \"\"3 · 1,8x = 12\"\"? Dan vermenigvuldig je de bedragen. De 3 komt erbij, dus 3 + 1,8x = 12. Door de stappen goed na te lopen kom je uit op 3 + 1,8x = 12.",
+    "Koos je \"\"1,8 + 3x = 12\"\"? Dan koppel je de 3 aan de km. De 3 is een vast bedrag, dus 3 + 1,8x = 12. Controleer je stap: de juiste uitkomst is 3 + 1,8x = 12.",
+    "Klopt: vaste prijs plus 1,80 per km is 12. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Welke vergelijking hoort bij de taxirit van precies € 12,00?",
+   "ctx": "Een leerling kiest een strategie bij een taxiprobleem: een rit kost € 3,00 plus € 1,80 per km en mag niet meer dan € 12,00 kosten. Hij stelt een vergelijking op, schetst een tabel en rekent het antwoord terug."
+  },
+  {
+   "v": "Hoeveel km mag de rit lang zijn bij een prijs van precies € 12,00?",
+   "o": [
+    "\"5 km\"",
+    "\"6,7 km (12 : 1,8)\"",
+    "\"9 km (12 − 3)\"",
+    "\"21,6 km (12 · 1,8)\""
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Schat eerst wat redelijk is, kies een strategie en rond pas aan het eind af. Gebruik de GR voor tabel of snijpunt en controleer je antwoord door het in de opgave in te vullen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: 1,8x = 9 en x = 5. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"6,7 km (12 : 1,8)\"\"? Dan vergeet je de vaste kosten. Trek eerst 3 af, dus 5 km. Het goede antwoord is 5 km.",
+    "Koos je \"\"9 km (12 − 3)\"\"? Dan deel je niet door 1,8. Na 1,8x = 9 volgt x = 5, dus 5 km. Door de stappen goed na te lopen kom je uit op 5 km.",
+    "Koos je \"\"21,6 km (12 · 1,8)\"\"? Dan vermenigvuldig je. Je deelt door 1,8, dus 5 km. Controleer je stap: de juiste uitkomst is 5 km."
+   ],
+   "uh": "Hoeveel km mag de rit lang zijn bij een prijs van precies € 12,00?",
+   "ctx": "Een leerling kiest een strategie bij een taxiprobleem: een rit kost € 3,00 plus € 1,80 per km en mag niet meer dan € 12,00 kosten. Hij stelt een vergelijking op, schetst een tabel en rekent het antwoord terug."
+  },
+  {
+   "v": "Hoe vind je met de GR de oplossingen van x² = 2?",
+   "o": [
+    "\"teken alleen y₁ = x² en lees het minimum af\" (andere rekenregel)",
+    "\"teken alleen y₂ = 2 en lees x af\" (andere stap)",
+    "\"teken y₁ = x² en y₂ = 2 en bepaal de snijpunten\"",
+    "\"maak een tabel en stop bij x = 1\" (ander teken)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 3,
+   "u": "Schat eerst wat redelijk is, kies een strategie en rond pas aan het eind af. Gebruik de GR voor tabel of snijpunt en controleer je antwoord door het in de opgave in te vullen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"teken alleen y₁ = x² en lees het minimum af\" (andere rekenregel)\"? Dan vind je het laagste punt. Voor x² = 2 zoek je snijpunten, dus teken y₁ = x² en y₂ = 2 en bepaal de snijpunten.",
+    "Koos je \"\"teken alleen y₂ = 2 en lees x af\" (andere stap)\"? Dan is dit y₂ een horizontale lijn. Je hebt ook y₁ nodig, dus teken y₁ = x² en y₂ = 2 en bepaal de snijpunten.",
+    "Klopt: de x-waarden van de snijpunten zijn de oplossingen.",
+    "Koos je \"\"maak een tabel en stop bij x = 1\" (ander teken)\"? Dan stop je te vroeg. De oplossingen zijn x ≈ ±1,414, dus teken y₁ = x² en y₂ = 2 en bepaal de snijpunten."
+   ],
+   "uh": "Hoe vind je met de GR de oplossingen van x² = 2?",
+   "ctx": "Een leerling gebruikt de GR bij x² = 2: hij tekent y₁ = x² en y₂ = 2, stelt een venster in en zoekt de snijpunten. Hij leest x ≈ 1,414 af en controleert dat er ook een negatieve oplossing is."
+  },
+  {
+   "v": "Hoeveel oplossingen heeft x² = 2?",
+   "o": [
+    "\"één: x ≈ 1,414\" (andere rekenregel)",
+    "\"twee: x ≈ 1,414 en x ≈ −1,414\"",
+    "\"geen\" (andere stap)",
+    "\"vier\" (ander teken)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Schat eerst wat redelijk is, kies een strategie en rond pas aan het eind af. Gebruik de GR voor tabel of snijpunt en controleer je antwoord door het in de opgave in te vullen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"één: x ≈ 1,414\" (andere rekenregel)\"? Dan vergeet je de negatieve oplossing. (−1,414)² = 2, dus twee: x ≈ 1,414 en x ≈ −1,414.",
+    "Klopt: de grafieken snijden elkaar twee keer. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"geen\" (andere stap)\"? Dan vind je geen snijpunt. De lijn y = 2 snijdt de parabool, dus twee: x ≈ 1,414 en x ≈ −1,414.",
+    "Koos je \"\"vier\" (ander teken)\"? Dan tel je dubbel. Een parabool en een horizontale lijn snijden hier twee keer, dus twee: x ≈ 1,414 en x ≈ −1,414."
+   ],
+   "uh": "Hoeveel oplossingen heeft x² = 2?",
+   "ctx": "Een leerling gebruikt de GR bij x² = 2: hij tekent y₁ = x² en y₂ = 2, stelt een venster in en zoekt de snijpunten. Hij leest x ≈ 1,414 af en controleert dat er ook een negatieve oplossing is."
+  },
+  {
+   "v": "Wat levert invullen van x = 5 in 3 + 1,8x op?",
+   "o": [
+    "\"24 (5 · (3 + 1,8))\"",
+    "\"9 (alleen 1,8 · 5)\"",
+    "\"15 (3 · 5)\"",
+    "\"12\""
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Schat eerst wat redelijk is, kies een strategie en rond pas aan het eind af. Gebruik de GR voor tabel of snijpunt en controleer je antwoord door het in de opgave in te vullen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"24 (5 · (3 + 1,8))\"\"? Dan zet dit je haakjes om 3 + 1,8. De 5 hoort alleen bij 1,8, dus 12. Het goede antwoord is 12.",
+    "Koos je \"\"9 (alleen 1,8 · 5)\"\"? Dan laat je de 3 weg. De vaste kosten tellen mee, dus 12. Door de stappen goed na te lopen kom je uit op 12.",
+    "Koos je \"\"15 (3 · 5)\"\"? Dan vermenigvuldig je de 3. De 5 hoort bij 1,8, dus 12. Controleer je stap: de juiste uitkomst is 12.",
+    "Klopt: 3 + 1,8 · 5 = 3 + 9 = 12. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Wat levert invullen van x = 5 in 3 + 1,8x op?",
+   "ctx": "Een leerling controleert zijn antwoord x = 5 bij 3 + 1,8x = 12 door het in te vullen en kijkt of de uitkomst past bij de situatie. Een negatief aantal kilometers wijst hij af."
+  },
+  {
+   "v": "Een berekening geeft x = −2 km. Wat betekent dat?",
+   "o": [
+    "\"er is een fout gemaakt\"",
+    "\"de taxi rijdt achteruit\"",
+    "\"de prijs is lager dan 3\"",
+    "\"het antwoord is goed\""
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Schat eerst wat redelijk is, kies een strategie en rond pas aan het eind af. Gebruik de GR voor tabel of snijpunt en controleer je antwoord door het in de opgave in te vullen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: een afstand kan niet negatief zijn. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"de taxi rijdt achteruit\"\"? Dan geef je de uitkomst een betekenis. Een afstand is niet negatief, dus er is een fout gemaakt.",
+    "Koos je \"\"de prijs is lager dan 3\"\"? Dan redeneer je met de verkeerde grootheid. De uitkomst is de afstand, dus er is een fout gemaakt.",
+    "Koos je \"\"het antwoord is goed\"\"? Dan controleer je niet met de context. Een negatieve afstand kan niet, dus er is een fout gemaakt."
+   ],
+   "uh": "Een berekening geeft x = −2 km. Wat betekent dat?",
+   "ctx": "Een leerling controleert zijn antwoord x = 5 bij 3 + 1,8x = 12 door het in te vullen en kijkt of de uitkomst past bij de situatie. Een negatief aantal kilometers wijst hij af."
+  },
+  {
+   "v": "Rond √50 ≈ 7,0710… af op twee decimalen.",
+   "o": [
+    "\"7,08\"",
+    "\"7,1\"",
+    "\"7,07\"",
+    "\"7,0\""
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 1,
+   "u": "Schat eerst wat redelijk is, kies een strategie en rond pas aan het eind af. Gebruik de GR voor tabel of snijpunt en controleer je antwoord door het in de opgave in te vullen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"7,08\"\"? Dan rond je omhoog. Het volgende cijfer is 1, dus 7,07. Het goede antwoord is 7,07.",
+    "Koos je \"\"7,1\"\"? Dan geef je één decimaal. Er worden er twee gevraagd, dus 7,07. Door de stappen goed na te lopen kom je uit op 7,07.",
+    "Klopt: de derde decimaal is 1, dus blijft 7 staan. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"7,0\"\"? Dan kap je af op één decimaal. Er worden er twee gevraagd, dus 7,07. Controleer je stap: de juiste uitkomst is 7,07."
+   ],
+   "uh": "Rond √50 ≈ 7,0710… af op twee decimalen.",
+   "ctx": "Een leerling rekent √50 uit op de GR (7,0710…) en rondt af op twee decimalen. Hij controleert het antwoord met een schatting en rondt altijd in één keer af vanaf de volle waarde."
+  },
+  {
+   "v": "Hoe controleer je 7,07 voor √50 zonder GR?",
+   "o": [
+    "\"7,07 · 2 = 14,14\" (andere rekenregel)",
+    "\"7² = 49 ligt dicht bij 50\"",
+    "\"50 − 7,07 = 42,93\" (andere stap)",
+    "\"7,07 : 50 = 0,14\" (ander teken)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Schat eerst wat redelijk is, kies een strategie en rond pas aan het eind af. Gebruik de GR voor tabel of snijpunt en controleer je antwoord door het in de opgave in te vullen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"7,07 · 2 = 14,14\" (andere rekenregel)\"? Dan verdubbel je de uitkomst. Een wortel kwadrateer je, dus 7² = 49 ligt dicht bij 50.",
+    "Klopt: de schatting bevestigt de GR-uitkomst. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"50 − 7,07 = 42,93\" (andere stap)\"? Dan trek je af. Een wortel controleer je door te kwadrateren, dus 7² = 49 ligt dicht bij 50.",
+    "Koos je \"\"7,07 : 50 = 0,14\" (ander teken)\"? Dan deel je door 50. Kwadrateer 7,07, dus 7² = 49 ligt dicht bij 50. Controleer je stap: de juiste uitkomst is 7² = 49 ligt dicht bij 50."
+   ],
+   "uh": "Hoe controleer je 7,07 voor √50 zonder GR?",
+   "ctx": "Een leerling rekent √50 uit op de GR (7,0710…) en rondt af op twee decimalen. Hij controleert het antwoord met een schatting en rondt altijd in één keer af vanaf de volle waarde."
+  },
+  {
+   "v": "Schat 3,9 × 4,1 × 2,0.",
+   "o": [
+    "\"3,2 (komma verkeerd)\"",
+    "\"320 (een nul te veel)\"",
+    "\"24 (3 · 4 · 2)\"",
+    "\"32\""
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 0,
+   "u": "Schat eerst wat redelijk is, kies een strategie en rond pas aan het eind af. Gebruik de GR voor tabel of snijpunt en controleer je antwoord door het in de opgave in te vullen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"3,2 (komma verkeerd)\"\"? Dan verschuif je de komma. 4 · 4 · 2 is 32, dus 32. Het goede antwoord is 32.",
+    "Koos je \"\"320 (een nul te veel)\"\"? Dan zet dit je een nul te veel. 4 · 4 · 2 is 32, dus 32. Door de stappen goed na te lopen kom je uit op 32.",
+    "Koos je \"\"24 (3 · 4 · 2)\"\"? Dan rond je 4,1 af op 3. Rond af op 4, dus 32. Controleer je stap: de juiste uitkomst is 32.",
+    "Klopt: 4 · 4 · 2 = 32. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Schat 3,9 × 4,1 × 2,0.",
+   "ctx": "Een leerling schat uitkomsten voordat hij de GR gebruikt: 19,8 × 5,1, 61 × 29 : 6 en 4,8 × 5,2. Hij rondt eerst af op getallen waarmee hij makkelijk rekent en vergelijkt zijn schatting daarna met het antwoord van de GR."
+  },
+  {
+   "v": "Hoe luidt 0,0456 na afronden op twee significante cijfers?",
+   "o": [
+    "\"0,046\"",
+    "\"0,05\"",
+    "\"0,045\"",
+    "\"0,04\""
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 1,
+   "u": "Schat eerst wat redelijk is, kies een strategie en rond pas aan het eind af. Gebruik de GR voor tabel of snijpunt en controleer je antwoord door het in de opgave in te vullen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: 4 en 5 zijn de cijfers en de 6 rondt omhoog. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"0,05\"\"? Dan rond je af op twee decimalen. Het gaat om significante cijfers, dus 0,046. Het goede antwoord is 0,046.",
+    "Koos je \"\"0,045\"\"? Dan kap je af. Het volgende cijfer is 6, dus 0,046. Door de stappen goed na te lopen kom je uit op 0,046.",
+    "Koos je \"\"0,04\"\"? Dan houd je één cijfer over. Er worden er twee gevraagd, dus 0,046. Controleer je stap: de juiste uitkomst is 0,046."
+   ],
+   "uh": "Hoe luidt 0,0456 na afronden op twee significante cijfers?",
+   "ctx": "Een leerling rondt af bij 2,675 op twee decimalen, bij 12 345 op twee significante cijfers en bij tussenresultaten in een lange berekening. Hij rondt pas aan het einde af en volgt de eis uit de opgave."
+  },
+  {
+   "v": "Welk venster laat de snijpunten van y = x² en y = 2 zien?",
+   "o": [
+    "\"Xmin 0, Xmax 1, Ymin 0, Ymax 1\"",
+    "\"Xmin 5, Xmax 10, Ymin 0, Ymax 100\"",
+    "\"Xmin −3, Xmax 3, Ymin −1, Ymax 5\"",
+    "\"Xmin −3, Xmax 3, Ymin −1, Ymax 1\""
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Schat eerst wat redelijk is, kies een strategie en rond pas aan het eind af. Gebruik de GR voor tabel of snijpunt en controleer je antwoord door het in de opgave in te vullen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"Xmin 0, Xmax 1, Ymin 0, Ymax 1\"\"? Dan mis je beide snijpunten. De x-waarden zijn ±1,414, dus Xmin −3, Xmax 3, Ymin −1, Ymax 5.",
+    "Koos je \"\"Xmin 5, Xmax 10, Ymin 0, Ymax 100\"\"? Dan zit je ver naast de snijpunten. De oplossingen liggen rond 0, dus Xmin −3, Xmax 3, Ymin −1, Ymax 5.",
+    "Klopt: het venster toont x = ±1,414 en y = 2. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"Xmin −3, Xmax 3, Ymin −1, Ymax 1\"\"? Dan kap je y = 2 af. Zet Ymax boven 2, dus Xmin −3, Xmax 3, Ymin −1, Ymax 5."
+   ],
+   "uh": "Welk venster laat de snijpunten van y = x² en y = 2 zien?",
+   "ctx": "Een leerling gebruikt de GR bij x² = 2: hij tekent y₁ = x² en y₂ = 2, stelt een venster in en zoekt de snijpunten. Hij leest x ≈ 1,414 af en controleert dat er ook een negatieve oplossing is."
+  },
+  {
+   "v": "Rond 12,949 af op één decimaal.",
+   "o": [
+    "\"13,0 (12,949 → 12,95 → 13,0)\"",
+    "\"12,9\"",
+    "\"12,8\"",
+    "\"13\""
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "Schat eerst wat redelijk is, kies een strategie en rond pas aan het eind af. Gebruik de GR voor tabel of snijpunt en controleer je antwoord door het in de opgave in te vullen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"13,0 (12,949 → 12,95 → 13,0)\"\"? Dan rond je twee keer af. Rond in één keer af vanaf de volle waarde, dus 12,9.",
+    "Klopt: het tweede cijfer 4 rondt naar beneden. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"12,8\"\"? Dan geef je een te lage waarde. Het cijfer na 9 is 4, dus 12,9. Door de stappen goed na te lopen kom je uit op 12,9.",
+    "Koos je \"\"13\"\"? Dan geef je een geheel getal. Er wordt één decimaal gevraagd, dus 12,9. Controleer je stap: de juiste uitkomst is 12,9."
+   ],
+   "uh": "Rond 12,949 af op één decimaal.",
+   "ctx": "Een leerling rekent √50 uit op de GR (7,0710…) en rondt af op twee decimalen. Hij controleert het antwoord met een schatting en rondt altijd in één keer af vanaf de volle waarde."
+  },
+  {
+   "v": "Wanneer is een tabel op de GR handig als strategie?",
+   "o": [
+    "\"bij 2x + 3 = 11, dat je niet kunt oplossen\" (andere rekenregel)",
+    "\"alleen als je de formule niet kent\" (andere stap)",
+    "\"nooit, want een tabel is niet nauwkeurig\" (ander teken)",
+    "\"bij 2^x = 50, dat je niet algebraïsch kunt oplossen\""
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Schat eerst wat redelijk is, kies een strategie en rond pas aan het eind af. Gebruik de GR voor tabel of snijpunt en controleer je antwoord door het in de opgave in te vullen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"bij 2x + 3 = 11, dat je niet kunt oplossen\" (andere rekenregel)\"? Dan kan je dit eenvoudig algebraïsch. Het geeft x = 4, dus bij 2^x = 50, dat je niet algebraïsch kunt oplossen.",
+    "Koos je \"\"alleen als je de formule niet kent\" (andere stap)\"? Dan hoort dit een tabel bij een bekende formule. Je gebruikt de formule juist, dus bij 2^x = 50, dat je niet algebraïsch kunt oplossen.",
+    "Koos je \"\"nooit, want een tabel is niet nauwkeurig\" (ander teken)\"? Dan verwerp je de tabel. Hij helpt bij schatten en controleren, dus bij 2^x = 50, dat je niet algebraïsch kunt oplossen.",
+    "Klopt: je zoekt de x waarbij het functiewaarde 50 wordt."
+   ],
+   "uh": "Wanneer is een tabel op de GR handig als strategie?",
+   "ctx": "Een leerling kiest een strategie bij een taxiprobleem: een rit kost € 3,00 plus € 1,80 per km en mag niet meer dan € 12,00 kosten. Hij stelt een vergelijking op, schetst een tabel en rekent het antwoord terug."
+  },
+  {
+   "v": "Waarom controleer je een antwoord in de oorspronkelijke opgave?",
+   "o": [
+    "\"zo vind je fouten bij het omvormen\"",
+    "\"zo hoef je de rest niet meer te doen\"",
+    "\"omdat het antwoord anders niet telt\"",
+    "\"omdat de GR anders raar doet\""
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Schat eerst wat redelijk is, kies een strategie en rond pas aan het eind af. Gebruik de GR voor tabel of snijpunt en controleer je antwoord door het in de opgave in te vullen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: invullen toont of de oplossing echt past. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"zo hoef je de rest niet meer te doen\"\"? Dan sla je werk over. Controle komt na de berekening, dus zo vind je fouten bij het omvormen.",
+    "Koos je \"\"omdat het antwoord anders niet telt\"\"? Dan telt het antwoord ook zonder controle. Controle voorkomt fouten, dus zo vind je fouten bij het omvormen.",
+    "Koos je \"\"omdat de GR anders raar doet\"\"? Dan heeft de GR hier geen last van. Controle gaat om je eigen werk, dus zo vind je fouten bij het omvormen."
+   ],
+   "uh": "Waarom controleer je een antwoord in de oorspronkelijke opgave?",
+   "ctx": "Een leerling controleert zijn antwoord x = 5 bij 3 + 1,8x = 12 door het in te vullen en kijkt of de uitkomst past bij de situatie. Een negatief aantal kilometers wijst hij af."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling bepaalt de uitkomst van 4,8 × 5,2 : 0,52. Hij schat eerst met afgeronde getallen en rekent daarna met de GR. Hij controleert of de GR-uitkomst past bij de schatting en rondt pas aan het eind af op één decimaal.",
+   "v": "Schat de uitkomst en geef de exacte uitkomst op één decimaal.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Schatting 5 · 5 : 0,5 = 50 (1p). GR: 24,96 : 0,52 = 48 (1p). Het antwoord is 48,0 en past bij de schatting (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een taxirit kost € 3,50 vast plus € 1,60 per km. Een leerling stelt een vergelijking op voor een rit van € 13,10 en lost die op. Hij controleert zijn antwoord door in te vullen en schrijft de oplossing op in hele kilometers.",
+   "v": "Stel de vergelijking op en bereken de afstand.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "3,50 + 1,60x = 13,10 (1p). 1,60x = 9,60 en x = 6 (1p). Controle: 3,50 + 9,60 = 13,10 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling gebruikt de GR om x² = 3 op te lossen. Hij tekent y₁ = x² en y₂ = 3, kiest een venster en leest de snijpunten af. Hij geeft de oplossingen op twee decimalen en let op beide oplossingen.",
+   "v": "Los x² = 3 op twee decimalen op.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Venster Xmin −3, Xmax 3, Ymin −1, Ymax 5 (1p). Snijpunten x ≈ 1,73 en x ≈ −1,73 (1p). Beide oplossingen genoemd en afgerond op twee decimalen (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling rond een uitkomst af in twee stappen: 12,449 → 12,45 → 12,5. Hij legt uit waarom dit niet goed is en geeft de goede afronding op één decimaal. Hij noemt ook wat hij in het vervolg doet bij tussenresultaten.",
+   "v": "Leg uit wat er mis is bij het afronden en geef de goede waarde.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Afronden in twee stappen (1p). De goede afronding in één keer is 12,4 (1p). Bij tussenresultaten blijft hij de volle waarden gebruiken en rondt hij pas aan het eind af (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling krijgt bij een opgave x = −3 als aantal personen. Hij controleert zijn antwoord, vindt de fout en legt uit welke stappen hij opnieuw doet. Hij legt ook uit waarom een controle in de context belangrijk is.",
+   "v": "Leg uit waarom het antwoord niet kan en wat hij doet.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Een aantal personen kan niet negatief zijn (1p). Hij zoekt de fout in de vergelijking of omvorming en rekent opnieuw (1p). Controleren in de context voorkomt een onzinantwoord (1p)."
+  }
+ ]
+}
