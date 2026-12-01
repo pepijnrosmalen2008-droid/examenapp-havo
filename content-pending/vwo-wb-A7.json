@@ -1,0 +1,682 @@
+{
+ "id": "A7",
+ "lo": "wb.A.7",
+ "gs": 2,
+ "naam": "Wiskundige redeneringen opbouwen, verifiëren en onder woorden brengen",
+ "beschrijving": "Je toetst beweringen met een tegenvoorbeeld, bewijst met een variabele, controleert oplossingen in de oorspronkelijke opgave en schrijft een redenering met conclusie in woorden op.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Tegenvoorbeeld",
+  "Bewijs met een variabele",
+  "Omgekeerde bewering",
+  "Verifiëren",
+  "Onder woorden brengen"
+ ],
+ "sam": "Een bewering weerleg je met een tegenvoorbeeld en bewijs je met een variabele, bijvoorbeeld 2n en 2n + 1 voor even en oneven getallen. Toets de omgekeerde bewering apart. Verifieer elke oplossing in de oorspronkelijke opgave, want kwadrateren kan een valse oplossing geven. Schrijf je redenering onder woorden met gegeven, stappen en een conclusie met dus, en sluit af met een antwoord in een hele zin met eenheid.",
+ "begrippen": [
+  {
+   "t": "Bewering",
+   "d": "Een uitspraak waarvan je kunt beslissen of ze waar of onwaar is."
+  },
+  {
+   "t": "Tegenvoorbeeld",
+   "d": "Een geval waarin een bewering niet klopt en dus onwaar is."
+  },
+  {
+   "t": "Bewijs",
+   "d": "Een sluitende redenering die laat zien dat een bewering voor alle gevallen geldt."
+  },
+  {
+   "t": "Variabele",
+   "d": "Een letter, zoals n, die voor elk getal kan staan."
+  },
+  {
+   "t": "Even en oneven getal",
+   "d": "Een even getal is 2n en een oneven getal is 2n + 1."
+  },
+  {
+   "t": "Opeenvolgende getallen",
+   "d": "Getallen die elkaar met stappen van 1 opvolgen, zoals n en n + 1."
+  },
+  {
+   "t": "Omgekeerde bewering",
+   "d": "De bewering waarin de gegeven en de conclusie zijn omgewisseld."
+  },
+  {
+   "t": "Conclusie",
+   "d": "Wat uit de redenering volgt, vaak ingeleid met dus."
+  },
+  {
+   "t": "Verifiëren",
+   "d": "Een gevonden oplossing in de oorspronkelijke opgave invullen."
+  },
+  {
+   "t": "Valse oplossing",
+   "d": "Een uitkomst die na kwadrateren ontstaat maar niet bij de oorspronkelijke vergelijking past."
+  },
+  {
+   "t": "Algebraïsch redeneren",
+   "d": "Met letters en regels stap voor stap een uitspraak afleiden."
+  },
+  {
+   "t": "Onder woorden brengen",
+   "d": "Een redenering opschrijven met gegeven, stappen en conclusie in een hele zin."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Waarvoor gebruik je een tegenvoorbeeld?",
+   "o": [
+    "\"om een bewering voor alle getallen te bewijzen\" (andere rekenregel)",
+    "\"om te laten zien dat een bewering niet altijd geldt\"",
+    "\"om een som uit te rekenen\" (andere stap)",
+    "\"om een grafiek te tekenen\" (ander teken)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Redeneer stap voor stap vanuit wat gegeven is, gebruik een variabele voor een bewijs en een tegenvoorbeeld om iets te weerleggen. Sluit af met een conclusie en controleer de gevonden oplossingen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"om een bewering voor alle getallen te bewijzen\" (andere rekenregel)\"? Dan gebruik je één getal als bewijs. Eén voorbeeld bewijst niets voor alle getallen, dus om te laten zien dat een bewering niet altijd geldt.",
+    "Klopt: één geval waarin het niet klopt, weerlegt de bewering.",
+    "Koos je \"\"om een som uit te rekenen\" (andere stap)\"? Dan heeft het niets met rekenen te maken. Het gaat om redeneren, dus om te laten zien dat een bewering niet altijd geldt.",
+    "Koos je \"\"om een grafiek te tekenen\" (ander teken)\"? Dan is dit het geen tekenopdracht. Je zoekt één geval dat tegenspreekt, dus om te laten zien dat een bewering niet altijd geldt."
+   ],
+   "uh": "Waarvoor gebruik je een tegenvoorbeeld?"
+  },
+  {
+   "v": "Welk getal is een tegenvoorbeeld voor de bewering x² > x voor elke x?",
+   "o": [
+    "\"x = 2\"",
+    "\"x = 3\"",
+    "\"x = 10\"",
+    "\"x = 1\""
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Redeneer stap voor stap vanuit wat gegeven is, gebruik een variabele voor een bewijs en een tegenvoorbeeld om iets te weerleggen. Sluit af met een conclusie en controleer de gevonden oplossingen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"x = 2\"\"? Dan vind je 4 > 2. Dat klopt juist en weerlegt niets, dus x = 1. Het goede antwoord is x = 1.",
+    "Koos je \"\"x = 3\"\"? Dan vind je 9 > 3. Dat klopt juist en weerlegt niets, dus x = 1. Door de stappen goed na te lopen kom je uit op x = 1.",
+    "Koos je \"\"x = 10\"\"? Dan vind je 100 > 10. Dat klopt juist en weerlegt niets, dus x = 1. Controleer je stap: de juiste uitkomst is x = 1.",
+    "Klopt: 1² = 1 en dat is niet groter dan 1. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Welk getal is een tegenvoorbeeld voor de bewering x² > x voor elke x?"
+  },
+  {
+   "v": "Hoe schrijf je een oneven getal algemeen?",
+   "o": [
+    "\"2n + 1\"",
+    "\"2n\" (andere rekenregel)",
+    "\"n + 1\" (andere stap)",
+    "\"3n\" (ander teken)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Redeneer stap voor stap vanuit wat gegeven is, gebruik een variabele voor een bewijs en een tegenvoorbeeld om iets te weerleggen. Sluit af met een conclusie en controleer de gevonden oplossingen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: 2n is even en dus is 2n + 1 oneven. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"2n\" (andere rekenregel)\"? Dan beschrijft dit dit een even getal. Een oneven getal is 2n + 1, dus 2n + 1. Het goede antwoord is 2n + 1.",
+    "Koos je \"\"n + 1\" (andere stap)\"? Dan kan dit even of oneven zijn. Het hangt van n af, dus 2n + 1. Door de stappen goed na te lopen kom je uit op 2n + 1.",
+    "Koos je \"\"3n\" (ander teken)\"? Dan hoort dit dit niet bij oneven. 3 · 2 = 6 is even, dus 2n + 1. Controleer je stap: de juiste uitkomst is 2n + 1."
+   ],
+   "uh": "Hoe schrijf je een oneven getal algemeen?"
+  },
+  {
+   "v": "Welke uitdrukking beschrijft twee opeenvolgende gehele getallen?",
+   "o": [
+    "\"n en n + 2\"",
+    "\"n en 2n\"",
+    "\"n en n + 1\"",
+    "\"n² en n\""
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 2,
+   "u": "Redeneer stap voor stap vanuit wat gegeven is, gebruik een variabele voor een bewijs en een tegenvoorbeeld om iets te weerleggen. Sluit af met een conclusie en controleer de gevonden oplossingen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"n en n + 2\"\"? Dan zit er een getal tussen. Dat zijn gehele getallen met een verschil van 2, dus n en n + 1. Het goede antwoord is n en n + 1.",
+    "Koos je \"\"n en 2n\"\"? Dan verdubbel je het getal. Opeenvolgend betekent plus 1, dus n en n + 1. Door de stappen goed na te lopen kom je uit op n en n + 1.",
+    "Klopt: het volgende gehele getal is n + 1. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"n² en n\"\"? Dan kwadrateer je het getal. Opeenvolgend betekent plus 1, dus n en n + 1. Controleer je stap: de juiste uitkomst is n en n + 1."
+   ],
+   "uh": "Welke uitdrukking beschrijft twee opeenvolgende gehele getallen?"
+  },
+  {
+   "v": "Geldt de omgekeerde van: als n deelbaar is door 6, dan door 3?",
+   "o": [
+    "\"ja, omdat 6 deelbaar is door 3\"",
+    "\"nee, want n = 3 is een tegenvoorbeeld\"",
+    "\"ja, omdat het voor n = 6 klopt\"",
+    "\"ja, omdat alle getallen deelbaar zijn door 3\""
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 3,
+   "u": "Redeneer stap voor stap vanuit wat gegeven is, gebruik een variabele voor een bewijs en een tegenvoorbeeld om iets te weerleggen. Sluit af met een conclusie en controleer de gevonden oplossingen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"ja, omdat 6 deelbaar is door 3\"\"? Dan draai je de redenering niet om. De omgekeerde bewering is een andere bewering, dus nee, want n = 3 is een tegenvoorbeeld.",
+    "Klopt: 3 is deelbaar door 3 maar niet door 6. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"ja, omdat het voor n = 6 klopt\"\"? Dan controleer je met één geval. Eén geval bewijst niets, dus nee, want n = 3 is een tegenvoorbeeld.",
+    "Koos je \"\"ja, omdat alle getallen deelbaar zijn door 3\"\"? Dan klopt dat niet. Bijvoorbeeld 4 is niet deelbaar door 3, dus nee, want n = 3 is een tegenvoorbeeld."
+   ],
+   "uh": "Geldt de omgekeerde van: als n deelbaar is door 6, dan door 3?"
+  },
+  {
+   "v": "Hoe toon je aan dat een bewering voor alle x geldt?",
+   "o": [
+    "\"met één getal controleren\" (andere rekenregel)",
+    "\"meerdere getallen proberen\" (andere stap)",
+    "\"de GR gebruiken en afronden\" (ander teken)",
+    "\"algebraïsch redeneren met een variabele\""
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 4,
+   "u": "Redeneer stap voor stap vanuit wat gegeven is, gebruik een variabele voor een bewijs en een tegenvoorbeeld om iets te weerleggen. Sluit af met een conclusie en controleer de gevonden oplossingen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"met één getal controleren\" (andere rekenregel)\"? Dan controleer je maar één geval. Dat bewijst niets voor alle x, dus algebraïsch redeneren met een variabele.",
+    "Koos je \"\"meerdere getallen proberen\" (andere stap)\"? Dan probeer je alleen enkele getallen. Dat is geen bewijs, dus algebraïsch redeneren met een variabele.",
+    "Koos je \"\"de GR gebruiken en afronden\" (ander teken)\"? Dan benader je alleen. Een bewijs moet exact zijn, dus algebraïsch redeneren met een variabele.",
+    "Klopt: een variabele staat voor elk getal. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Hoe toon je aan dat een bewering voor alle x geldt?"
+  },
+  {
+   "v": "Wat hoort in de slotzin van een contextopgave?",
+   "o": [
+    "\"een antwoord in woorden met eenheid\"",
+    "\"alleen het getal 5\" (andere rekenregel)",
+    "\"de vergelijking 3 + 1,8x = 12\" (andere stap)",
+    "\"de instellingen van de GR\" (ander teken)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 0,
+   "u": "Redeneer stap voor stap vanuit wat gegeven is, gebruik een variabele voor een bewijs en een tegenvoorbeeld om iets te weerleggen. Sluit af met een conclusie en controleer de gevonden oplossingen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: bijvoorbeeld de rit is 5 km lang. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"alleen het getal 5\" (andere rekenregel)\"? Dan laat je de eenheid en de context weg. Schrijf een hele zin, dus een antwoord in woorden met eenheid.",
+    "Koos je \"\"de vergelijking 3 + 1,8x = 12\" (andere stap)\"? Dan herhaal je alleen de berekening. De slotzin geeft het antwoord, dus een antwoord in woorden met eenheid.",
+    "Koos je \"\"de instellingen van de GR\" (ander teken)\"? Dan hoort dit dat niet bij het antwoord. De vraag moet beantwoord worden, dus een antwoord in woorden met eenheid."
+   ],
+   "uh": "Wat hoort in de slotzin van een contextopgave?"
+  },
+  {
+   "v": "Welke uitdrukking krijg je voor de som van n en n + 1?",
+   "o": [
+    "\"2n\"",
+    "\"n² + 1\"",
+    "\"2n + 1\"",
+    "\"2n + 2\""
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Redeneer stap voor stap vanuit wat gegeven is, gebruik een variabele voor een bewijs en een tegenvoorbeeld om iets te weerleggen. Sluit af met een conclusie en controleer de gevonden oplossingen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"2n\"\"? Dan vergeet je de + 1. De tweede term is n + 1, dus 2n + 1. Het goede antwoord is 2n + 1.",
+    "Koos je \"\"n² + 1\"\"? Dan kwadrateer je n. Je telt n twee keer op, dus 2n + 1. Door de stappen goed na te lopen kom je uit op 2n + 1.",
+    "Klopt: n + n + 1 = 2n + 1. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"2n + 2\"\"? Dan tel je 2 op. Het is n + (n + 1) = 2n + 1, dus 2n + 1. Controleer je stap: de juiste uitkomst is 2n + 1."
+   ],
+   "uh": "Welke uitdrukking krijg je voor de som van n en n + 1?",
+   "ctx": "Een leerling bewijst met een variabele: de som van twee opeenvolgende gehele getallen n en n + 1 is 2n + 1, dus oneven. Hij schrijft een oneven getal als 2n + 1 en gebruikt dat om het product van twee oneven getallen uit te werken."
+  },
+  {
+   "v": "Waarom is 2n + 1 altijd een oneven getal?",
+   "o": [
+    "\"omdat n altijd oneven is\"",
+    "\"omdat 2n even is en daar 1 bij komt\"",
+    "\"omdat 2n + 1 altijd een priemgetal is\"",
+    "\"omdat 1 groter is dan 0\""
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Redeneer stap voor stap vanuit wat gegeven is, gebruik een variabele voor een bewijs en een tegenvoorbeeld om iets te weerleggen. Sluit af met een conclusie en controleer de gevonden oplossingen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"omdat n altijd oneven is\"\"? Dan kijk je naar n in plaats van naar 2n. Dat deel is altijd even, dus omdat 2n even is en daar 1 bij komt.",
+    "Klopt: even plus 1 is oneven. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"omdat 2n + 1 altijd een priemgetal is\"\"? Dan verwar je oneven met priem. 9 is oneven maar niet priem, dus omdat 2n even is en daar 1 bij komt.",
+    "Koos je \"\"omdat 1 groter is dan 0\"\"? Dan noem je een vergelijking van groottes. Het bewijs gaat over even plus 1, dus omdat 2n even is en daar 1 bij komt."
+   ],
+   "uh": "Waarom is 2n + 1 altijd een oneven getal?",
+   "ctx": "Een leerling bewijst met een variabele: de som van twee opeenvolgende gehele getallen n en n + 1 is 2n + 1, dus oneven. Hij schrijft een oneven getal als 2n + 1 en gebruikt dat om het product van twee oneven getallen uit te werken."
+  },
+  {
+   "v": "Werk (2a + 1)(2b + 1) uit.",
+   "o": [
+    "\"4ab + 1\"",
+    "\"2ab + 2a + 2b + 1\"",
+    "\"4ab + 2a + 2b\"",
+    "\"4ab + 2a + 2b + 1\""
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 2,
+   "u": "Redeneer stap voor stap vanuit wat gegeven is, gebruik een variabele voor een bewijs en een tegenvoorbeeld om iets te weerleggen. Sluit af met een conclusie en controleer de gevonden oplossingen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"4ab + 1\"\"? Dan laat je de gemengde termen weg. Er hoort 2a + 2b bij, dus 4ab + 2a + 2b + 1. Het goede antwoord is 4ab + 2a + 2b + 1.",
+    "Koos je \"\"2ab + 2a + 2b + 1\"\"? Dan gebruik je 2ab. Het is 2a · 2b = 4ab, dus 4ab + 2a + 2b + 1. Door de stappen goed na te lopen kom je uit op 4ab + 2a + 2b + 1.",
+    "Koos je \"\"4ab + 2a + 2b\"\"? Dan vergeet je de laatste term. 1 · 1 = 1, dus 4ab + 2a + 2b + 1. Controleer je stap: de juiste uitkomst is 4ab + 2a + 2b + 1.",
+    "Klopt: elke term maal elke term. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Werk (2a + 1)(2b + 1) uit.",
+   "ctx": "Een leerling bewijst met een variabele: de som van twee opeenvolgende gehele getallen n en n + 1 is 2n + 1, dus oneven. Hij schrijft een oneven getal als 2n + 1 en gebruikt dat om het product van twee oneven getallen uit te werken."
+  },
+  {
+   "v": "Met welke a en b toon je dat √(a² + b²) = a + b niet altijd klopt?",
+   "o": [
+    "\"a = 3 en b = 4\"",
+    "\"a = 0 en b = 0\"",
+    "\"a = 0 en b = 5\"",
+    "\"a = 1 en b = 0\""
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 0,
+   "u": "Redeneer stap voor stap vanuit wat gegeven is, gebruik een variabele voor een bewijs en een tegenvoorbeeld om iets te weerleggen. Sluit af met een conclusie en controleer de gevonden oplossingen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: √25 = 5, terwijl 3 + 4 = 7. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"a = 0 en b = 0\"\"? Dan klopt hier beide kanten. 0 = 0 weerlegt niets, dus a = 3 en b = 4. Het goede antwoord is a = 3 en b = 4.",
+    "Koos je \"\"a = 0 en b = 5\"\"? Dan klopt hier beide kanten. 5 = 5 weerlegt niets, dus a = 3 en b = 4. Door de stappen goed na te lopen kom je uit op a = 3 en b = 4.",
+    "Koos je \"\"a = 1 en b = 0\"\"? Dan klopt hier beide kanten. 1 = 1 weerlegt niets, dus a = 3 en b = 4. Controleer je stap: de juiste uitkomst is a = 3 en b = 4."
+   ],
+   "uh": "Met welke a en b toon je dat √(a² + b²) = a + b niet altijd klopt?",
+   "ctx": "Een leerling toetst beweringen met getallen: \"x² > x voor elke x\", \"√(a² + b²) = a + b\" en \"(a + b)² = a² + b²\". Hij zoekt een tegenvoorbeeld en schrijft op waarom één getal een bewering kan weerleggen maar niet bewijzen."
+  },
+  {
+   "v": "Geldt (a + b)² = a² + b² voor a = 2 en b = 3?",
+   "o": [
+    "\"ja, want beide zijn 25\"",
+    "\"ja, want beide zijn 13\"",
+    "\"nee, want 25 is niet gelijk aan 13\"",
+    "\"ja, want het geldt voor alle getallen\""
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Redeneer stap voor stap vanuit wat gegeven is, gebruik een variabele voor een bewijs en een tegenvoorbeeld om iets te weerleggen. Sluit af met een conclusie en controleer de gevonden oplossingen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"ja, want beide zijn 25\"\"? Dan zet dit je de uitkomst van de som op beide plaatsen. De rechterkant is 4 + 9 = 13, dus nee, want 25 is niet gelijk aan 13.",
+    "Koos je \"\"ja, want beide zijn 13\"\"? Dan kwadrateer je de som niet. Eerst 2 + 3 = 5 en dan 5² = 25, dus nee, want 25 is niet gelijk aan 13.",
+    "Klopt: (2 + 3)² = 25 en 2² + 3² = 13. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"ja, want het geldt voor alle getallen\"\"? Dan neem je de regel zonder toetsing aan. Hier is het een tegenvoorbeeld, dus nee, want 25 is niet gelijk aan 13."
+   ],
+   "uh": "Geldt (a + b)² = a² + b² voor a = 2 en b = 3?",
+   "ctx": "Een leerling toetst beweringen met getallen: \"x² > x voor elke x\", \"√(a² + b²) = a + b\" en \"(a + b)² = a² + b²\". Hij zoekt een tegenvoorbeeld en schrijft op waarom één getal een bewering kan weerleggen maar niet bewijzen."
+  },
+  {
+   "v": "Hoe luidt (a + b)² − (a − b)² na uitwerken?",
+   "o": [
+    "\"2ab\"",
+    "\"4ab\"",
+    "\"2b²\"",
+    "\"0\""
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Redeneer stap voor stap vanuit wat gegeven is, gebruik een variabele voor een bewijs en een tegenvoorbeeld om iets te weerleggen. Sluit af met een conclusie en controleer de gevonden oplossingen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"2ab\"\"? Dan vergeet je het minteken bij de tweede haak. Het wordt 2ab + 2ab, dus 4ab. Het goede antwoord is 4ab.",
+    "Klopt: de kwadraten vallen weg en 2ab − (−2ab) = 4ab. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"2b²\"\"? Dan laat je de gemengde termen weg. De a² valt weg en 2ab − (−2ab) blijft, dus 4ab. Door de stappen goed na te lopen kom je uit op 4ab.",
+    "Koos je \"\"0\"\"? Dan denk je dat alles wegvalt. De 2ab blijft over, dus 4ab. Controleer je stap: de juiste uitkomst is 4ab."
+   ],
+   "uh": "Hoe luidt (a + b)² − (a − b)² na uitwerken?",
+   "ctx": "Een leerling bewijst (a + b)² − (a − b)² = 4ab door beide kwadraten uit te werken en af te trekken. Hij controleert het resultaat met a = 3 en b = 2 en schrijft elke stap met een reden op."
+  },
+  {
+   "v": "Welke waarde krijg je voor (a + b)² − (a − b)² bij a = 3 en b = 2?",
+   "o": [
+    "\"26\"",
+    "\"12\"",
+    "\"4\"",
+    "\"24\""
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 2,
+   "u": "Redeneer stap voor stap vanuit wat gegeven is, gebruik een variabele voor een bewijs en een tegenvoorbeeld om iets te weerleggen. Sluit af met een conclusie en controleer de gevonden oplossingen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"26\"\"? Dan tel je de kwadraten op. Je trekt ze af, dus 24. Het goede antwoord is 24.",
+    "Koos je \"\"12\"\"? Dan gebruik je 2ab. Het is 4ab, dus 24. Door de stappen goed na te lopen kom je uit op 24.",
+    "Koos je \"\"4\"\"? Dan reken je (a − b)² − 1. Controleer met 25 − 1, dus 24. Controleer je stap: de juiste uitkomst is 24.",
+    "Klopt: 25 − 1 = 24 en 4 · 3 · 2 = 24. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Welke waarde krijg je voor (a + b)² − (a − b)² bij a = 3 en b = 2?",
+   "ctx": "Een leerling bewijst (a + b)² − (a − b)² = 4ab door beide kwadraten uit te werken en af te trekken. Hij controleert het resultaat met a = 3 en b = 2 en schrijft elke stap met een reden op."
+  },
+  {
+   "v": "Is de omgekeerde bewering van deze redenering waar?",
+   "o": [
+    "\"nee, want n = 3 is deelbaar door 3 maar niet door 6\"",
+    "\"ja, want 6 is deelbaar door 3\" (andere rekenregel)",
+    "\"ja, want elk getal is deelbaar door 3\" (andere stap)",
+    "\"ja, want het klopt voor n = 6\" (ander teken)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 3,
+   "u": "Redeneer stap voor stap vanuit wat gegeven is, gebruik een variabele voor een bewijs en een tegenvoorbeeld om iets te weerleggen. Sluit af met een conclusie en controleer de gevonden oplossingen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: één tegenvoorbeeld is genoeg. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"ja, want 6 is deelbaar door 3\" (andere rekenregel)\"? Dan draai je alleen de woorden om. De omgekeerde bewering moet apart getoetst, dus nee, want n = 3 is deelbaar door 3 maar niet door 6.",
+    "Koos je \"\"ja, want elk getal is deelbaar door 3\" (andere stap)\"? Dan klopt dat niet. 4 is niet deelbaar door 3, dus nee, want n = 3 is deelbaar door 3 maar niet door 6.",
+    "Koos je \"\"ja, want het klopt voor n = 6\" (ander teken)\"? Dan gebruik je één geval als bewijs. Eén geval weerlegt of bewijst niet alles, dus nee, want n = 3 is deelbaar door 3 maar niet door 6."
+   ],
+   "uh": "Is de omgekeerde bewering van deze redenering waar?",
+   "ctx": "Een leerling onderzoekt de bewering \"als n deelbaar is door 6, dan is n deelbaar door 3\" en de omgekeerde bewering. Hij toetst met voorbeelden, zoekt een tegenvoorbeeld voor de omgekeerde en noemt wat hij daaruit concludeert."
+  },
+  {
+   "v": "Welk getal is een tegenvoorbeeld voor: als n deelbaar is door 3, dan door 6?",
+   "o": [
+    "\"n = 6\"",
+    "\"n = 12\"",
+    "\"n = 9\"",
+    "\"n = 18\""
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 3,
+   "u": "Redeneer stap voor stap vanuit wat gegeven is, gebruik een variabele voor een bewijs en een tegenvoorbeeld om iets te weerleggen. Sluit af met een conclusie en controleer de gevonden oplossingen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"n = 6\"\"? Dan is dit 6 deelbaar door 3 en door 6. Dat klopt juist, dus n = 9. Het goede antwoord is n = 9.",
+    "Koos je \"\"n = 12\"\"? Dan is dit 12 deelbaar door 3 en door 6. Dat klopt juist, dus n = 9. Door de stappen goed na te lopen kom je uit op n = 9.",
+    "Klopt: 9 is deelbaar door 3 maar niet door 6. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"n = 18\"\"? Dan is dit 18 deelbaar door 3 en door 6. Dat klopt juist, dus n = 9. Controleer je stap: de juiste uitkomst is n = 9."
+   ],
+   "uh": "Welk getal is een tegenvoorbeeld voor: als n deelbaar is door 3, dan door 6?",
+   "ctx": "Een leerling onderzoekt de bewering \"als n deelbaar is door 6, dan is n deelbaar door 3\" en de omgekeerde bewering. Hij toetst met voorbeelden, zoekt een tegenvoorbeeld voor de omgekeerde en noemt wat hij daaruit concludeert."
+  },
+  {
+   "v": "Welke waarde voldoet echt aan √(x + 2) = x?",
+   "o": [
+    "\"x = −1\"",
+    "\"x = 2\"",
+    "\"x = 0\"",
+    "\"x = 1\""
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 4,
+   "u": "Redeneer stap voor stap vanuit wat gegeven is, gebruik een variabele voor een bewijs en een tegenvoorbeeld om iets te weerleggen. Sluit af met een conclusie en controleer de gevonden oplossingen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"x = −1\"\"? Dan geeft dit √1 = 1 en dat is niet −1. Dit is een valse oplossing, dus x = 2. Het goede antwoord is x = 2.",
+    "Klopt: √4 = 2. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"x = 0\"\"? Dan geeft dit √2 en dat is niet 0. Controleer in de oorspronkelijke vergelijking, dus x = 2. Door de stappen goed na te lopen kom je uit op x = 2.",
+    "Koos je \"\"x = 1\"\"? Dan geeft dit √3 en dat is niet 1. Controleer in de oorspronkelijke vergelijking, dus x = 2. Controleer je stap: de juiste uitkomst is x = 2."
+   ],
+   "uh": "Welke waarde voldoet echt aan √(x + 2) = x?",
+   "ctx": "Een leerling lost √(x + 2) = x op door te kwadrateren: x + 2 = x² geeft (x − 2)(x + 1) = 0. Hij controleert x = 2 en x = −1 in de oorspronkelijke vergelijking en ziet dat één van beide niet voldoet."
+  },
+  {
+   "v": "Waarom controleer je na kwadrateren de gevonden oplossingen?",
+   "o": [
+    "\"omdat kwadrateren altijd een fout geeft\" (andere rekenregel)",
+    "\"omdat de GR dan de wortel niet snapt\" (andere stap)",
+    "\"omdat een wortel nooit gelijk kan zijn aan x\" (ander teken)",
+    "\"kwadrateren kan een valse oplossing opleveren\""
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Redeneer stap voor stap vanuit wat gegeven is, gebruik een variabele voor een bewijs en een tegenvoorbeeld om iets te weerleggen. Sluit af met een conclusie en controleer de gevonden oplossingen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"omdat kwadrateren altijd een fout geeft\" (andere rekenregel)\"? Dan is dit kwadrateren niet fout. Het kan alleen extra oplossingen geven, dus kwadrateren kan een valse oplossing opleveren.",
+    "Koos je \"\"omdat de GR dan de wortel niet snapt\" (andere stap)\"? Dan gaat dit het niet om de GR. Het gaat om de redenering, dus kwadrateren kan een valse oplossing opleveren.",
+    "Koos je \"\"omdat een wortel nooit gelijk kan zijn aan x\" (ander teken)\"? Dan kan dat wel. Bij x = 2 is √4 = 2, dus kwadrateren kan een valse oplossing opleveren.",
+    "Klopt: x = −1 voldoet niet aan √(x + 2) = x. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Waarom controleer je na kwadrateren de gevonden oplossingen?",
+   "ctx": "Een leerling lost √(x + 2) = x op door te kwadrateren: x + 2 = x² geeft (x − 2)(x + 1) = 0. Hij controleert x = 2 en x = −1 in de oorspronkelijke vergelijking en ziet dat één van beide niet voldoet."
+  },
+  {
+   "v": "Welke vergelijking krijg je na kwadrateren van √(x + 2) = x?",
+   "o": [
+    "\"x + 2 = x²\"",
+    "\"x + 2 = x\"",
+    "\"x + 4 = x²\"",
+    "\"√x + 2 = x²\""
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Redeneer stap voor stap vanuit wat gegeven is, gebruik een variabele voor een bewijs en een tegenvoorbeeld om iets te weerleggen. Sluit af met een conclusie en controleer de gevonden oplossingen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: beide kanten kwadrateren geeft x + 2 = x². Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"x + 2 = x\"\"? Dan vergeet je het kwadraat rechts. Beide kanten moeten gekwadrateerd, dus x + 2 = x². Het goede antwoord is x + 2 = x².",
+    "Koos je \"\"x + 4 = x²\"\"? Dan kwadrateer je de 2. Alleen de wortel valt weg, dus x + 2 = x². Door de stappen goed na te lopen kom je uit op x + 2 = x².",
+    "Koos je \"\"√x + 2 = x²\"\"? Dan laat je de wortel staan. Door te kwadrateren verdwijnt hij, dus x + 2 = x². Controleer je stap: de juiste uitkomst is x + 2 = x²."
+   ],
+   "uh": "Welke vergelijking krijg je na kwadrateren van √(x + 2) = x?",
+   "ctx": "Een leerling lost √(x + 2) = x op door te kwadrateren: x + 2 = x² geeft (x − 2)(x + 1) = 0. Hij controleert x = 2 en x = −1 in de oorspronkelijke vergelijking en ziet dat één van beide niet voldoet."
+  },
+  {
+   "v": "Wat laat n + (n + 1) = 2n + 1 zien over opeenvolgende getallen?",
+   "o": [
+    "\"dat hun som altijd even is\" (andere rekenregel)",
+    "\"dat hun product oneven is\" (andere stap)",
+    "\"dat hun som altijd oneven is\"",
+    "\"dat hun verschil 2 is\" (ander teken)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 2,
+   "u": "Redeneer stap voor stap vanuit wat gegeven is, gebruik een variabele voor een bewijs en een tegenvoorbeeld om iets te weerleggen. Sluit af met een conclusie en controleer de gevonden oplossingen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"dat hun som altijd even is\" (andere rekenregel)\"? Dan denk je aan 2n. De uitkomst is 2n + 1, dus dat hun som altijd oneven is.",
+    "Koos je \"\"dat hun product oneven is\" (andere stap)\"? Dan gaat dit het over de som. Het product is een andere vraag, dus dat hun som altijd oneven is.",
+    "Klopt: 2n + 1 is voor elke n oneven. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"dat hun verschil 2 is\" (ander teken)\"? Dan is dit het verschil 1. Ze volgen elkaar op, dus dat hun som altijd oneven is."
+   ],
+   "uh": "Wat laat n + (n + 1) = 2n + 1 zien over opeenvolgende getallen?",
+   "ctx": "Een leerling bewijst met een variabele: de som van twee opeenvolgende gehele getallen n en n + 1 is 2n + 1, dus oneven. Hij schrijft een oneven getal als 2n + 1 en gebruikt dat om het product van twee oneven getallen uit te werken."
+  },
+  {
+   "v": "Waarom is een voorbeeld met n = 3 geen bewijs?",
+   "o": [
+    "\"omdat 3 een te klein getal is\" (andere rekenregel)",
+    "\"omdat één getal niet laat zien dat het voor alle n klopt\"",
+    "\"omdat 3 een oneven getal is\" (andere stap)",
+    "\"omdat een voorbeeld nooit juist is\" (ander teken)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Redeneer stap voor stap vanuit wat gegeven is, gebruik een variabele voor een bewijs en een tegenvoorbeeld om iets te weerleggen. Sluit af met een conclusie en controleer de gevonden oplossingen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"omdat 3 een te klein getal is\" (andere rekenregel)\"? Dan doet de grootte er niet toe. Eén getal is nooit algemeen, dus omdat één getal niet laat zien dat het voor alle n klopt.",
+    "Klopt: een bewijs moet algemeen zijn. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"omdat 3 een oneven getal is\" (andere stap)\"? Dan gaat dit het niet om oneven. Het gaat om algemeenheid, dus omdat één getal niet laat zien dat het voor alle n klopt.",
+    "Koos je \"\"omdat een voorbeeld nooit juist is\" (ander teken)\"? Dan kan een voorbeeld wel juist zijn. Het bewijst alleen niets, dus omdat één getal niet laat zien dat het voor alle n klopt."
+   ],
+   "uh": "Waarom is een voorbeeld met n = 3 geen bewijs?",
+   "ctx": "Een leerling bewijst met een variabele: de som van twee opeenvolgende gehele getallen n en n + 1 is 2n + 1, dus oneven. Hij schrijft een oneven getal als 2n + 1 en gebruikt dat om het product van twee oneven getallen uit te werken."
+  },
+  {
+   "v": "Wat volgt uit 4ab voor (a + b)² − (a − b)² als a = 0?",
+   "o": [
+    "\"het verschil is 4b\"",
+    "\"het verschil is b²\"",
+    "\"het verschil is niet te bepalen\"",
+    "\"het verschil is 0\""
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Redeneer stap voor stap vanuit wat gegeven is, gebruik een variabele voor een bewijs en een tegenvoorbeeld om iets te weerleggen. Sluit af met een conclusie en controleer de gevonden oplossingen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"het verschil is 4b\"\"? Dan laat je de 0 weg. a = 0 maakt het product 0, dus het verschil is 0. Het goede antwoord is het verschil is 0.",
+    "Koos je \"\"het verschil is b²\"\"? Dan gebruik je alleen b². Alles wordt 4ab, dus het verschil is 0. Door de stappen goed na te lopen kom je uit op het verschil is 0.",
+    "Koos je \"\"het verschil is niet te bepalen\"\"? Dan denk je dat 0 niet mag. 4 · 0 · b = 0, dus het verschil is 0. Controleer je stap: de juiste uitkomst is het verschil is 0.",
+    "Klopt: 4 · 0 · b = 0. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Wat volgt uit 4ab voor (a + b)² − (a − b)² als a = 0?",
+   "ctx": "Een leerling bewijst (a + b)² − (a − b)² = 4ab door beide kwadraten uit te werken en af te trekken. Hij controleert het resultaat met a = 3 en b = 2 en schrijft elke stap met een reden op."
+  },
+  {
+   "v": "Hoe luidt de bewering: als P dan Q omgekeerd?",
+   "o": [
+    "\"als Q dan P\"",
+    "\"als niet P dan niet Q\"",
+    "\"als P dan niet Q\"",
+    "\"P en Q zijn gelijk\""
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "Redeneer stap voor stap vanuit wat gegeven is, gebruik een variabele voor een bewijs en een tegenvoorbeeld om iets te weerleggen. Sluit af met een conclusie en controleer de gevonden oplossingen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: je wisselt P en Q om. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"als niet P dan niet Q\"\"? Dan bedoel je het ontkende verband. Dat is een andere bewering, dus als Q dan P. Het goede antwoord is als Q dan P.",
+    "Koos je \"\"als P dan niet Q\"\"? Dan ontken je alleen Q. Dat is niet de omgekeerde, dus als Q dan P. Door de stappen goed na te lopen kom je uit op als Q dan P.",
+    "Koos je \"\"P en Q zijn gelijk\"\"? Dan maak je er een gelijkheid van. Het blijft een als-dan-bewering, dus als Q dan P. Controleer je stap: de juiste uitkomst is als Q dan P."
+   ],
+   "uh": "Hoe luidt de bewering: als P dan Q omgekeerd?",
+   "ctx": "Een leerling onderzoekt de bewering \"als n deelbaar is door 6, dan is n deelbaar door 3\" en de omgekeerde bewering. Hij toetst met voorbeelden, zoekt een tegenvoorbeeld voor de omgekeerde en noemt wat hij daaruit concludeert."
+  },
+  {
+   "v": "Wat hoort in de slotzin bij de taxirit van € 12,00?",
+   "o": [
+    "\"5\" (andere rekenregel)",
+    "\"3 + 1,8x = 12\" (andere stap)",
+    "\"de rit is 5 km lang\"",
+    "\"x = 5 op de GR\" (ander teken)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 0,
+   "u": "Redeneer stap voor stap vanuit wat gegeven is, gebruik een variabele voor een bewijs en een tegenvoorbeeld om iets te weerleggen. Sluit af met een conclusie en controleer de gevonden oplossingen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"5\" (andere rekenregel)\"? Dan laat je de eenheid en de context weg. Schrijf een hele zin, dus de rit is 5 km lang.",
+    "Koos je \"\"3 + 1,8x = 12\" (andere stap)\"? Dan herhaal je alleen de vergelijking. De vraag moet beantwoord worden, dus de rit is 5 km lang.",
+    "Klopt: een antwoord in woorden met eenheid. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"x = 5 op de GR\" (ander teken)\"? Dan geef je alleen een instelling. Een antwoord is een zin met eenheid, dus de rit is 5 km lang."
+   ],
+   "uh": "Wat hoort in de slotzin bij de taxirit van € 12,00?",
+   "ctx": "Een leerling schrijft zijn redenering uit in woorden: wat is gegeven, wat doet hij, wat volgt daaruit en wat is de conclusie. Bij een taxirit van € 3,00 plus € 1,80 per km en een prijs van € 12,00 sluit hij af met een zin met eenheid."
+  },
+  {
+   "v": "Welk woord leidt een conclusie in?",
+   "o": [
+    "\"bijvoorbeeld\"",
+    "\"dus\"",
+    "\"stel dat\"",
+    "\"namelijk\""
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "Redeneer stap voor stap vanuit wat gegeven is, gebruik een variabele voor een bewijs en een tegenvoorbeeld om iets te weerleggen. Sluit af met een conclusie en controleer de gevonden oplossingen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"bijvoorbeeld\"\"? Dan geeft dit een voorbeeld. Het leidt geen conclusie in, dus dus. Het goede antwoord is dus.",
+    "Klopt: dus geeft aan wat volgt uit het voorgaande. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"stel dat\"\"? Dan begint een aanname. Het is geen conclusie, dus dus. Door de stappen goed na te lopen kom je uit op dus.",
+    "Koos je \"\"namelijk\"\"? Dan geeft dit een reden. Het is geen conclusie, dus dus. Controleer je stap: de juiste uitkomst is dus."
+   ],
+   "uh": "Welk woord leidt een conclusie in?",
+   "ctx": "Een leerling schrijft zijn redenering uit in woorden: wat is gegeven, wat doet hij, wat volgt daaruit en wat is de conclusie. Bij een taxirit van € 3,00 plus € 1,80 per km en een prijs van € 12,00 sluit hij af met een zin met eenheid."
+  },
+  {
+   "v": "Welke bewering is onwaar?",
+   "o": [
+    "\"(2a)² = 4a²\"",
+    "\"(a − b)² = a² − 2ab + b²\"",
+    "\"(a + b)(a − b) = a² − b²\"",
+    "\"√(a² + b²) = a + b voor alle a en b\""
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 0,
+   "u": "Redeneer stap voor stap vanuit wat gegeven is, gebruik een variabele voor een bewijs en een tegenvoorbeeld om iets te weerleggen. Sluit af met een conclusie en controleer de gevonden oplossingen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"(2a)² = 4a²\"\"? Dan kies je een regel die klopt. Het kwadraat geldt voor beide factoren, dus √(a² + b²) = a + b voor alle a en b.",
+    "Koos je \"\"(a − b)² = a² − 2ab + b²\"\"? Dan wijs je een juist merkwaardig product aan. Het klopt voor alle a en b, dus √(a² + b²) = a + b voor alle a en b.",
+    "Koos je \"\"(a + b)(a − b) = a² − b²\"\"? Dan noem je een verschil van kwadraten. Ook dat is een geldige regel, dus √(a² + b²) = a + b voor alle a en b.",
+    "Klopt: a = 3 en b = 4 is een tegenvoorbeeld. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Welke bewering is onwaar?",
+   "ctx": "Een leerling toetst beweringen met getallen: \"x² > x voor elke x\", \"√(a² + b²) = a + b\" en \"(a + b)² = a² + b²\". Hij zoekt een tegenvoorbeeld en schrijft op waarom één getal een bewering kan weerleggen maar niet bewijzen."
+  },
+  {
+   "v": "Welke bewering is juist?",
+   "o": [
+    "\"als n deelbaar is door 6, dan ook door 2\"",
+    "\"als n deelbaar is door 2, dan ook door 6\"",
+    "\"als n deelbaar is door 3, dan ook door 6\"",
+    "\"als n deelbaar is door 6, dan ook door 12\""
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "Redeneer stap voor stap vanuit wat gegeven is, gebruik een variabele voor een bewijs en een tegenvoorbeeld om iets te weerleggen. Sluit af met een conclusie en controleer de gevonden oplossingen. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: 6 = 2 · 3, dus elk veelvoud van 6 is even. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"als n deelbaar is door 2, dan ook door 6\"\"? Dan kies je 2 en 6 omgekeerd. n = 2 is een tegenvoorbeeld, dus als n deelbaar is door 6, dan ook door 2.",
+    "Koos je \"\"als n deelbaar is door 3, dan ook door 6\"\"? Dan neem je de omgekeerde van de goede bewering. n = 3 is een tegenvoorbeeld, dus als n deelbaar is door 6, dan ook door 2.",
+    "Koos je \"\"als n deelbaar is door 6, dan ook door 12\"\"? Dan let je niet op een klein geval. Voor n = 6 klopt de conclusie niet, dus als n deelbaar is door 6, dan ook door 2."
+   ],
+   "uh": "Welke bewering is juist?",
+   "ctx": "Een leerling onderzoekt de bewering \"als n deelbaar is door 6, dan is n deelbaar door 3\" en de omgekeerde bewering. Hij toetst met voorbeelden, zoekt een tegenvoorbeeld voor de omgekeerde en noemt wat hij daaruit concludeert."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling bewijst dat de som van drie opeenvolgende gehele getallen altijd deelbaar is door 3. Hij noemt de getallen n, n + 1 en n + 2, telt ze op en laat zien dat de uitkomst een veelvoud van 3 is. Hij sluit af met een conclusie.",
+   "v": "Bewijs dat de som van drie opeenvolgende gehele getallen deelbaar is door 3.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "n + (n + 1) + (n + 2) (1p). = 3n + 3 = 3(n + 1) (1p). Dit is een veelvoud van 3 en dus is de som altijd deelbaar door 3 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling onderzoekt de bewering dat voor alle x geldt dat x² ≥ 2x. Hij probeert enkele waarden, zoekt een tegenvoorbeeld en legt uit waarom één tegenvoorbeeld genoeg is om de bewering te weerleggen.",
+   "v": "Toon aan dat x² ≥ 2x niet voor alle x geldt.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Kies x = 1: x² = 1 en 2x = 2 (1p). 1 ≥ 2 is onwaar, dus is x = 1 een tegenvoorbeeld (1p). Eén tegenvoorbeeld weerlegt de bewering (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling lost √(2x + 3) = x op door te kwadrateren. Hij werkt de vergelijking uit, vindt twee waarden en controleert beide in de oorspronkelijke vergelijking. Hij noemt welke waarde een valse oplossing is.",
+   "v": "Los √(2x + 3) = x op en controleer de oplossingen.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "2x + 3 = x² geeft x² − 2x − 3 = 0 en (x − 3)(x + 1) = 0 (1p). x = 3 geeft √9 = 3 en klopt (1p). x = −1 geeft √1 = 1, dat is niet −1, dus is dit een valse oplossing (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling bewijst dat het product van twee oneven getallen oneven is. Hij schrijft de getallen als 2a + 1 en 2b + 1, werkt het product uit en haalt een factor 2 buiten haakjes. Hij sluit af met een conclusie.",
+   "v": "Bewijs dat het product van twee oneven getallen oneven is.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "(2a + 1)(2b + 1) = 4ab + 2a + 2b + 1 (1p). = 2(2ab + a + b) + 1 (1p). Dat is twee keer een geheel getal plus 1 en dus oneven (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling formuleert de omgekeerde van de bewering: als n deelbaar is door 6, dan is n deelbaar door 2. Hij onderzoekt of die omgekeerde bewering waar is, geeft een tegenvoorbeeld en schrijft zijn conclusie in een hele zin.",
+   "v": "Is de omgekeerde bewering waar? Licht toe.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "De omgekeerde luidt: als n deelbaar is door 2, dan is n deelbaar door 6 (1p). n = 2 is deelbaar door 2 maar niet door 6 (1p). De omgekeerde bewering is dus onwaar (1p)."
+  }
+ ]
+}
