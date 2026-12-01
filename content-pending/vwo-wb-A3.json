@@ -1,0 +1,682 @@
+{
+ "id": "A3",
+ "lo": "wb.A.3",
+ "gs": 2,
+ "naam": "Modeluitkomsten genereren, interpreteren en het model toetsen",
+ "beschrijving": "Je genereert uitkomsten met een tabel, grafiek of vergelijking, interpreteert ze in de situatie met een eenheid, toetst een model met meetgegevens en verbetert het model met aangepaste parameters.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Uitkomsten genereren",
+  "Uitkomsten interpreteren",
+  "Het model toetsen",
+  "Parameters en gevoeligheid",
+  "Het model verbeteren"
+ ],
+ "sam": "Genereer modeluitkomsten met een tabel, een grafiek of door een vergelijking op te lossen en schrijf de uitkomst op met eenheid en betekenis. Toets het model met meetgegevens door het verschil tussen model en meting te berekenen: kleine verschillen betekenen een goed model. Parameters zoals een groeifactor bepaal je uit metingen en controleer je met een tweede meting. Past het model niet, verbeter dan de parameters of de vorm van de formule en toets opnieuw.",
+ "begrippen": [
+  {
+   "t": "Modeluitkomst",
+   "d": "Het getal dat je met het model uitrekent voor een gegeven waarde."
+  },
+  {
+   "t": "Tabel",
+   "d": "Een overzicht van modelwaarden voor verschillende waarden van x."
+  },
+  {
+   "t": "Grafiek",
+   "d": "Een tekening van het model waarin je uitkomsten en snijpunten afleest."
+  },
+  {
+   "t": "Vergelijking oplossen",
+   "d": "De x zoeken waarbij het model een gegeven waarde geeft."
+  },
+  {
+   "t": "Eenheid",
+   "d": "De maat bij een getal, zoals graden Celsius of meter."
+  },
+  {
+   "t": "Parameter",
+   "d": "Een vast getal in de formule, zoals een beginwaarde of groeifactor."
+  },
+  {
+   "t": "Meetgegevens",
+   "d": "Waarnemingen uit de werkelijkheid waarmee je het model vergelijkt."
+  },
+  {
+   "t": "Verschil tussen model en meting",
+   "d": "De modelwaarde min de meting; kleine verschillen betekenen een goed model."
+  },
+  {
+   "t": "Model toetsen",
+   "d": "Controleren of de modeluitkomsten bij de metingen passen."
+  },
+  {
+   "t": "Gevoeligheid",
+   "d": "Hoe sterk de uitkomst verandert als een parameter verandert."
+  },
+  {
+   "t": "Groeifactor",
+   "d": "Het getal waarmee een grootheid per stap wordt vermenigvuldigd."
+  },
+  {
+   "t": "Model verbeteren",
+   "d": "De parameters of de vorm van de formule aanpassen aan de metingen."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Waarmee kun je modeluitkomsten voor verschillende waarden van x genereren?",
+   "o": [
+    "\"met alleen een schatting uit je hoofd zonder te rekenen\"",
+    "\"met een tabel of grafiek op een grafische rekenmachine\"",
+    "\"door het antwoord uit een boek over te schrijven\"",
+    "\"met een willekeurige gok bij elke waarde van x\""
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Genereer uitkomsten met een tabel, grafiek of vergelijking. Zet de uitkomst terug in de situatie met eenheid, vergelijk het model met meetgegevens en pas zo nodig de parameters of de vorm van het model aan. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"met alleen een schatting uit je hoofd zonder te rekenen\"\"? Dan laat je het model buiten beschouwing. De uitkomsten volgen uit de formule, dus met een tabel of grafiek op een grafische rekenmachine.",
+    "Klopt: zo zie je veel uitkomsten tegelijk. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"door het antwoord uit een boek over te schrijven\"\"? Dan neem je een antwoord van een ander. Je genereert zelf uitkomsten met het model, dus met een tabel of grafiek op een grafische rekenmachine.",
+    "Koos je \"\"met een willekeurige gok bij elke waarde van x\"\"? Dan gok je zonder het model. Een uitkomst volgt uit het invullen van x, dus met een tabel of grafiek op een grafische rekenmachine."
+   ],
+   "uh": "Waarmee kun je modeluitkomsten voor verschillende waarden van x genereren?"
+  },
+  {
+   "v": "Hoe vind je met een model wanneer een waarde een gegeven grens bereikt?",
+   "o": [
+    "\"kijk alleen naar de eerste waarde in de tabel en neem aan dat dat klopt\"",
+    "\"neem de grens zelf als antwoord voor x zonder iets uit te rekenen\"",
+    "\"tel alle waarden in de tabel bij elkaar op en deel dan door het aantal\"",
+    "\"los de vergelijking op of lees het snijpunt af in de grafiek\""
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Genereer uitkomsten met een tabel, grafiek of vergelijking. Zet de uitkomst terug in de situatie met eenheid, vergelijk het model met meetgegevens en pas zo nodig de parameters of de vorm van het model aan. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"kijk alleen naar de eerste waarde in de tabel en neem aan dat dat klopt\"\"? Dan kijk je maar naar één waarde. De grens kan bij een andere x liggen, dus los de vergelijking op of lees het snijpunt af in de grafiek.",
+    "Koos je \"\"neem de grens zelf als antwoord voor x zonder iets uit te rekenen\"\"? Dan verwar je de uitkomst met de invoer. Je zoekt de x die bij de grens hoort, dus los de vergelijking op of lees het snijpunt af in de grafiek.",
+    "Koos je \"\"tel alle waarden in de tabel bij elkaar op en deel dan door het aantal\"\"? Dan tel je alles op. Dat geeft geen antwoord op de vraag naar de grens, dus los de vergelijking op of lees het snijpunt af in de grafiek.",
+    "Klopt: je zoekt de x waarbij het model de grens geeft. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Hoe vind je met een model wanneer een waarde een gegeven grens bereikt?"
+  },
+  {
+   "v": "Waarom schrijf je bij een modeluitkomst de eenheid op?",
+   "o": [
+    "\"zodat duidelijk is wat het getal in de situatie betekent\"",
+    "\"omdat het getal anders te groot wordt voor de tabel in de rekenmachine\"",
+    "\"omdat de eenheid de uitkomst automatisch juist maakt bij elke berekening\"",
+    "\"omdat het verplicht is bij elk getal in de uitwerking van een opgave\""
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Genereer uitkomsten met een tabel, grafiek of vergelijking. Zet de uitkomst terug in de situatie met eenheid, vergelijk het model met meetgegevens en pas zo nodig de parameters of de vorm van het model aan. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: zonder eenheid is een getal niet te begrijpen. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"omdat het getal anders te groot wordt voor de tabel in de rekenmachine\"\"? Dan denk je dat de eenheid de grootte beïnvloedt. De eenheid geeft betekenis, dus zodat duidelijk is wat het getal in de situatie betekent.",
+    "Koos je \"\"omdat de eenheid de uitkomst automatisch juist maakt bij elke berekening\"\"? Dan denk je dat een eenheid bewijst dat het klopt. Ze maakt alleen duidelijk wat het getal is, dus zodat duidelijk is wat het getal in de situatie betekent.",
+    "Koos je \"\"omdat het verplicht is bij elk getal in de uitwerking van een opgave\"\"? Dan denk je aan een regel zonder reden. De eenheid helpt de lezer, dus zodat duidelijk is wat het getal in de situatie betekent."
+   ],
+   "uh": "Waarom schrijf je bij een modeluitkomst de eenheid op?"
+  },
+  {
+   "v": "Welke conclusie trek je als een model een negatief aantal personen oplevert?",
+   "o": [
+    "\"het aantal personen is echt negatief geworden door de uitkomst van het model\"",
+    "\"het model is dan juist extra nauwkeurig, omdat de uitkomst zo extreem is\"",
+    "\"de uitkomst past niet bij de situatie en het model geldt daar niet\"",
+    "\"je moet het minteken weglaten en gewoon doorrekenen met het positieve getal\""
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 1,
+   "u": "Genereer uitkomsten met een tabel, grafiek of vergelijking. Zet de uitkomst terug in de situatie met eenheid, vergelijk het model met meetgegevens en pas zo nodig de parameters of de vorm van het model aan. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"het aantal personen is echt negatief geworden door de uitkomst van het model\"\"? Dan neem je de uitkomst letterlijk. Een negatief aantal bestaat niet, dus de uitkomst past niet bij de situatie en het model geldt daar niet.",
+    "Koos je \"\"het model is dan juist extra nauwkeurig, omdat de uitkomst zo extreem is\"\"? Dan denk je dat een extreme uitkomst goed is. Het wijst op een grens van het model, dus de uitkomst past niet bij de situatie en het model geldt daar niet.",
+    "Klopt: een aantal personen kan niet negatief zijn. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"je moet het minteken weglaten en gewoon doorrekenen met het positieve getal\"\"? Dan laat je het teken weg. De uitkomst zegt dat het model hier niet klopt, dus de uitkomst past niet bij de situatie en het model geldt daar niet."
+   ],
+   "uh": "Welke conclusie trek je als een model een negatief aantal personen oplevert?"
+  },
+  {
+   "v": "Hoe toets je een model met meetgegevens?",
+   "o": [
+    "\"kijk of de formule er netjes en mooi uitziet voor de lezer van het verslag\"",
+    "\"bereken per punt het verschil tussen de modelwaarde en de meting\"",
+    "\"bereken alleen de eerste uitkomst van het model en vergelijk die met niets\"",
+    "\"tel alle metingen bij elkaar op en deel de som door het aantal metingen\""
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 2,
+   "u": "Genereer uitkomsten met een tabel, grafiek of vergelijking. Zet de uitkomst terug in de situatie met eenheid, vergelijk het model met meetgegevens en pas zo nodig de parameters of de vorm van het model aan. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"kijk of de formule er netjes en mooi uitziet voor de lezer van het verslag\"\"? Dan let je op het uiterlijk van de formule. Je moet vergelijken met metingen, dus bereken per punt het verschil tussen de modelwaarde en de meting.",
+    "Klopt: kleine verschillen betekenen een goed model. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"bereken alleen de eerste uitkomst van het model en vergelijk die met niets\"\"? Dan neem je maar één punt. Een model moet bij meer punten passen, dus bereken per punt het verschil tussen de modelwaarde en de meting.",
+    "Koos je \"\"tel alle metingen bij elkaar op en deel de som door het aantal metingen\"\"? Dan tel je op. Je zoekt het verschil met het model, dus bereken per punt het verschil tussen de modelwaarde en de meting."
+   ],
+   "uh": "Hoe toets je een model met meetgegevens?"
+  },
+  {
+   "v": "Wat is een parameter in een model?",
+   "o": [
+    "\"de variabele waarvoor je de uitkomst van het model wilt berekenen\"",
+    "\"de uitkomst van het model voor een gegeven waarde van de variabele\"",
+    "\"het aantal metingen dat je hebt gedaan om het model te toetsen\"",
+    "\"een vast getal in de formule, zoals een beginwaarde of factor\""
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 3,
+   "u": "Genereer uitkomsten met een tabel, grafiek of vergelijking. Zet de uitkomst terug in de situatie met eenheid, vergelijk het model met meetgegevens en pas zo nodig de parameters of de vorm van het model aan. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"de variabele waarvoor je de uitkomst van het model wilt berekenen\"\"? Dan verwar je de parameter met de variabele. De parameter ligt vast, de variabele wisselt, dus een vast getal in de formule, zoals een beginwaarde of factor.",
+    "Koos je \"\"de uitkomst van het model voor een gegeven waarde van de variabele\"\"? Dan verwar je de parameter met de uitkomst. Die volgt uit het invullen, dus een vast getal in de formule, zoals een beginwaarde of factor.",
+    "Koos je \"\"het aantal metingen dat je hebt gedaan om het model te toetsen\"\"? Dan denk je aan het aantal punten. Een parameter staat in de formule, dus een vast getal in de formule, zoals een beginwaarde of factor.",
+    "Klopt: je kunt de parameter aanpassen aan de metingen. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Wat is een parameter in een model?"
+  },
+  {
+   "v": "Wat doe je als een model niet goed past bij de metingen?",
+   "o": [
+    "\"het model aanpassen, bijvoorbeeld de parameters of de vorm\"",
+    "\"de metingen veranderen zodat ze mooi bij het model passen en kloppen\"",
+    "\"het model toch gebruiken omdat het al is opgesteld en veel werk was\"",
+    "\"de metingen weglaten die niet bij het model passen en dan doorgaan\""
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 4,
+   "u": "Genereer uitkomsten met een tabel, grafiek of vergelijking. Zet de uitkomst terug in de situatie met eenheid, vergelijk het model met meetgegevens en pas zo nodig de parameters of de vorm van het model aan. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: een model kan verbeterd worden. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"de metingen veranderen zodat ze mooi bij het model passen en kloppen\"\"? Dan verander je de gegevens. De werkelijkheid bepaalt wat klopt, dus het model aanpassen, bijvoorbeeld de parameters of de vorm.",
+    "Koos je \"\"het model toch gebruiken omdat het al is opgesteld en veel werk was\"\"? Dan houd je vast aan het model. Een slecht passend model geeft slechte uitkomsten, dus het model aanpassen, bijvoorbeeld de parameters of de vorm.",
+    "Koos je \"\"de metingen weglaten die niet bij het model passen en dan doorgaan\"\"? Dan laat je lastige gegevens weg. Dat maakt het model niet beter, dus het model aanpassen, bijvoorbeeld de parameters of de vorm."
+   ],
+   "uh": "Wat doe je als een model niet goed past bij de metingen?"
+  },
+  {
+   "v": "Bereken T(10) afgerond op één decimaal.",
+   "o": [
+    "\"74,0 (t = 1 ingevuld)\"",
+    "\"20,9 (zonder de 20)\"",
+    "\"40,9\"",
+    "\"540 (60 · 9)\""
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Genereer uitkomsten met een tabel, grafiek of vergelijking. Zet de uitkomst terug in de situatie met eenheid, vergelijk het model met meetgegevens en pas zo nodig de parameters of de vorm van het model aan. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"74,0 (t = 1 ingevuld)\"\"? Dan vul je t = 1 in. Vul t = 10 in, dus 40,9. Het goede antwoord is 40,9.",
+    "Koos je \"\"20,9 (zonder de 20)\"\"? Dan laat je de evenwichtstemperatuur 20 weg. Tel die erbij op, dus 40,9. Door de stappen goed na te lopen kom je uit op 40,9.",
+    "Klopt: 20 + 60 · 0,9^10 ≈ 40,9. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"540 (60 · 9)\"\"? Dan vermenigvuldig je 60 met 9. De formule bevat 0,9^10, dus 40,9. Controleer je stap: de juiste uitkomst is 40,9."
+   ],
+   "uh": "Bereken T(10) afgerond op één decimaal.",
+   "ctx": "Een kop koffie koelt af volgens het model T(t) = 20 + 60 · 0,9^t, met T in graden Celsius en t in minuten. Een leerling genereert uitkomsten met een tabel, grafiek en vergelijking en interpreteert wat de getallen in het model betekenen."
+  },
+  {
+   "v": "Na ongeveer hoeveel minuten is de koffie 40 °C?",
+   "o": [
+    "\"20 minuten (het getal 20)\"",
+    "\"10,4 minuten\"",
+    "\"5,2 minuten (gehalveerd)\"",
+    "\"40 minuten (de temperatuur)\""
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Genereer uitkomsten met een tabel, grafiek of vergelijking. Zet de uitkomst terug in de situatie met eenheid, vergelijk het model met meetgegevens en pas zo nodig de parameters of de vorm van het model aan. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"20 minuten (het getal 20)\"\"? Dan neem je het getal 20 uit de formule. Los 20 + 60 · 0,9^t = 40 op, dus 10,4 minuten.",
+    "Klopt: 60 · 0,9^t = 20 geeft t ≈ 10,4. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"5,2 minuten (gehalveerd)\"\"? Dan deel je door twee. Los de vergelijking op, dus 10,4 minuten. Door de stappen goed na te lopen kom je uit op 10,4 minuten.",
+    "Koos je \"\"40 minuten (de temperatuur)\"\"? Dan neem je de temperatuur als tijd. Los 20 + 60 · 0,9^t = 40 op, dus 10,4 minuten."
+   ],
+   "uh": "Na ongeveer hoeveel minuten is de koffie 40 °C?",
+   "ctx": "Een kop koffie koelt af volgens het model T(t) = 20 + 60 · 0,9^t, met T in graden Celsius en t in minuten. Een leerling genereert uitkomsten met een tabel, grafiek en vergelijking en interpreteert wat de getallen in het model betekenen."
+  },
+  {
+   "v": "Welke betekenis heeft de 20 in T(t) = 20 + 60 · 0,9^t?",
+   "o": [
+    "\"de temperatuur van de koffie na precies 20 minuten van het afkoelen\"",
+    "\"de beginwaarde van het afkoelen op het moment dat de koffie wordt ingeschonken\"",
+    "\"het aantal graden dat de koffie per minuut precies verliest\"",
+    "\"de kamertemperatuur waar de koffie naartoe afkoelt\""
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Genereer uitkomsten met een tabel, grafiek of vergelijking. Zet de uitkomst terug in de situatie met eenheid, vergelijk het model met meetgegevens en pas zo nodig de parameters of de vorm van het model aan. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"de temperatuur van de koffie na precies 20 minuten van het afkoelen\"\"? Dan neem je de 20 als tijd. Het is een temperatuur in graden, dus de kamertemperatuur waar de koffie naartoe afkoelt.",
+    "Koos je \"\"de beginwaarde van het afkoelen op het moment dat de koffie wordt ingeschonken\"\"? Dan verwar je de 20 met de starttemperatuur 80. Het is de eindwaarde, dus de kamertemperatuur waar de koffie naartoe afkoelt.",
+    "Koos je \"\"het aantal graden dat de koffie per minuut precies verliest\"\"? Dan denk je dat de 20 een afname is. Het is een vaste waarde, dus de kamertemperatuur waar de koffie naartoe afkoelt.",
+    "Klopt: voor grote t gaat T naar 20. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Welke betekenis heeft de 20 in T(t) = 20 + 60 · 0,9^t?",
+   "ctx": "Een kop koffie koelt af volgens het model T(t) = 20 + 60 · 0,9^t, met T in graden Celsius en t in minuten. Een leerling genereert uitkomsten met een tabel, grafiek en vergelijking en interpreteert wat de getallen in het model betekenen."
+  },
+  {
+   "v": "Hoe lees je T(20) ≈ 27,3 in de situatie?",
+   "o": [
+    "\"na 20 minuten is de koffie ongeveer 27,3 °C\"",
+    "\"na 27 minuten is de koffie precies 20 °C geworden\"",
+    "\"de koffie verliest in die tijd in totaal 27,3 graden\"",
+    "\"de koffie is dan helemaal koud en heeft nul graden\""
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 1,
+   "u": "Genereer uitkomsten met een tabel, grafiek of vergelijking. Zet de uitkomst terug in de situatie met eenheid, vergelijk het model met meetgegevens en pas zo nodig de parameters of de vorm van het model aan. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: het is de temperatuur op dat moment. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"na 27 minuten is de koffie precies 20 °C geworden\"\"? Dan wissel je de getallen om. T(20) hoort bij t = 20, dus na 20 minuten is de koffie ongeveer 27,3 °C.",
+    "Koos je \"\"de koffie verliest in die tijd in totaal 27,3 graden\"\"? Dan maak je er een afname van. Het is de temperatuur zelf, dus na 20 minuten is de koffie ongeveer 27,3 °C.",
+    "Koos je \"\"de koffie is dan helemaal koud en heeft nul graden\"\"? Dan denk je dat het model naar 0 gaat. De evenwichtswaarde is 20, dus na 20 minuten is de koffie ongeveer 27,3 °C."
+   ],
+   "uh": "Hoe lees je T(20) ≈ 27,3 in de situatie?",
+   "ctx": "Een kop koffie koelt af volgens het model T(t) = 20 + 60 · 0,9^t, met T in graden Celsius en t in minuten. Een leerling genereert uitkomsten met een tabel, grafiek en vergelijking en interpreteert wat de getallen in het model betekenen."
+  },
+  {
+   "v": "Bereken het verschil tussen meting en model bij t = 10.",
+   "o": [
+    "\"42 (de meting)\"",
+    "\"40,9 (het model)\"",
+    "\"1,1\"",
+    "\"0,9\""
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Genereer uitkomsten met een tabel, grafiek of vergelijking. Zet de uitkomst terug in de situatie met eenheid, vergelijk het model met meetgegevens en pas zo nodig de parameters of de vorm van het model aan. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"42 (de meting)\"\"? Dan neem je de meting zelf. Trek de modelwaarde af, dus 1,1. Het goede antwoord is 1,1.",
+    "Koos je \"\"40,9 (het model)\"\"? Dan neem je de modelwaarde zelf. Bereken het verschil, dus 1,1. Door de stappen goed na te lopen kom je uit op 1,1.",
+    "Klopt: 42 − 40,9 = 1,1. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"0,9\"\"? Dan reken je een andere afrondingswaarde. Het verschil is 42 − 40,9, dus 1,1. Controleer je stap: de juiste uitkomst is 1,1."
+   ],
+   "uh": "Bereken het verschil tussen meting en model bij t = 10.",
+   "ctx": "Een leerling meet de temperatuur van koffie: 80 °C bij t = 0, 56 °C bij t = 5, 42 °C bij t = 10 en 28 °C bij t = 20. Het model T(t) = 20 + 60 · 0,9^t geeft 80; 55,4; 40,9 en 27,3. Hij toetst het model met de metingen."
+  },
+  {
+   "v": "Wat laten de kleine verschillen van 0,6; 1,1 en 0,7 zien?",
+   "o": [
+    "\"het model is fout omdat de verschillen niet nul zijn\"",
+    "\"het model past goed bij de metingen\"",
+    "\"de metingen zijn onbetrouwbaar\"",
+    "\"het model past alleen bij t = 0\""
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Genereer uitkomsten met een tabel, grafiek of vergelijking. Zet de uitkomst terug in de situatie met eenheid, vergelijk het model met meetgegevens en pas zo nodig de parameters of de vorm van het model aan. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"het model is fout omdat de verschillen niet nul zijn\"\"? Dan denk je dat elk verschil een fout is. Kleine verschillen horen bij metingen, dus het model past goed bij de metingen.",
+    "Klopt: de modelwaarden liggen dicht bij de metingen. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"de metingen zijn onbetrouwbaar\"\"? Dan geef je de metingen de schuld. Het model volgt de metingen goed, dus het model past goed bij de metingen.",
+    "Koos je \"\"het model past alleen bij t = 0\"\"? Dan denk je dat het model maar bij één punt past. Alle punten komen dichtbij, dus het model past goed bij de metingen."
+   ],
+   "uh": "Wat laten de kleine verschillen van 0,6; 1,1 en 0,7 zien?",
+   "ctx": "Een leerling meet de temperatuur van koffie: 80 °C bij t = 0, 56 °C bij t = 5, 42 °C bij t = 10 en 28 °C bij t = 20. Het model T(t) = 20 + 60 · 0,9^t geeft 80; 55,4; 40,9 en 27,3. Hij toetst het model met de metingen."
+  },
+  {
+   "v": "Bereken M(4), afgerond op één decimaal.",
+   "o": [
+    "\"200 mg (M(0))\"",
+    "\"170,0 mg (200 · 0,85)\"",
+    "\"34,0 mg (200 · 0,85 · 0,2)\"",
+    "\"104,4 mg\""
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Genereer uitkomsten met een tabel, grafiek of vergelijking. Zet de uitkomst terug in de situatie met eenheid, vergelijk het model met meetgegevens en pas zo nodig de parameters of de vorm van het model aan. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"200 mg (M(0))\"\"? Dan neem je de beginwaarde. Vul t = 4 in, dus 104,4 mg. Het goede antwoord is 104,4 mg.",
+    "Koos je \"\"170,0 mg (200 · 0,85)\"\"? Dan reken je maar één uur. Vul t = 4 in, dus 104,4 mg. Door de stappen goed na te lopen kom je uit op 104,4 mg.",
+    "Koos je \"\"34,0 mg (200 · 0,85 · 0,2)\"\"? Dan verzin je een berekening. Gebruik 200 · 0,85⁴, dus 104,4 mg. Controleer je stap: de juiste uitkomst is 104,4 mg.",
+    "Klopt: 200 · 0,85⁴ ≈ 104,4. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Bereken M(4), afgerond op één decimaal.",
+   "ctx": "De hoeveelheid medicijn in het bloed volgt M(t) = 200 · 0,85^t in milligram, met t in uren. Een leerling berekent uitkomsten, bepaalt de halfwaardetijd en onderzoekt wat er gebeurt als de factor 0,85 verandert."
+  },
+  {
+   "v": "Wat gebeurt er met de halfwaardetijd als de factor 0,85 verandert in 0,80?",
+   "o": [
+    "\"de halfwaardetijd wordt korter\"",
+    "\"de halfwaardetijd wordt langer\"",
+    "\"de halfwaardetijd blijft gelijk\"",
+    "\"de halfwaardetijd wordt oneindig\""
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 3,
+   "u": "Genereer uitkomsten met een tabel, grafiek of vergelijking. Zet de uitkomst terug in de situatie met eenheid, vergelijk het model met meetgegevens en pas zo nodig de parameters of de vorm van het model aan. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: bij een kleinere factor daalt de hoeveelheid sneller.",
+    "Koos je \"\"de halfwaardetijd wordt langer\"\"? Dan draai je het om. Een kleinere factor betekent snellere afname, dus de halfwaardetijd wordt korter.",
+    "Koos je \"\"de halfwaardetijd blijft gelijk\"\"? Dan denk je dat de factor er niet toe doet. De afname verandert, dus de halfwaardetijd wordt korter.",
+    "Koos je \"\"de halfwaardetijd wordt oneindig\"\"? Dan verwar je het met factor 1. Dan verandert er niets, bij 0,80 niet, dus de halfwaardetijd wordt korter."
+   ],
+   "uh": "Wat gebeurt er met de halfwaardetijd als de factor 0,85 verandert in 0,80?",
+   "ctx": "De hoeveelheid medicijn in het bloed volgt M(t) = 200 · 0,85^t in milligram, met t in uren. Een leerling berekent uitkomsten, bepaalt de halfwaardetijd en onderzoekt wat er gebeurt als de factor 0,85 verandert."
+  },
+  {
+   "v": "Na ongeveer hoeveel jaar is het inwonertal volgens het model verdubbeld?",
+   "o": [
+    "\"33,3 jaar (100 : 3)\"",
+    "\"12 jaar (23,5 : 2)\"",
+    "\"23,5 jaar\"",
+    "\"50 jaar\""
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Genereer uitkomsten met een tabel, grafiek of vergelijking. Zet de uitkomst terug in de situatie met eenheid, vergelijk het model met meetgegevens en pas zo nodig de parameters of de vorm van het model aan. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"33,3 jaar (100 : 3)\"\"? Dan deel je 100 door 3. Los 1,03^t = 2 op, dus 23,5 jaar. Het goede antwoord is 23,5 jaar.",
+    "Koos je \"\"12 jaar (23,5 : 2)\"\"? Dan deel je het antwoord door twee. Los 1,03^t = 2 op, dus 23,5 jaar. Door de stappen goed na te lopen kom je uit op 23,5 jaar.",
+    "Klopt: 1,03^t = 2 geeft t ≈ 23,5. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"50 jaar\"\"? Dan verzin je een rond getal. Los 1,03^t = 2 op, dus 23,5 jaar. Controleer je stap: de juiste uitkomst is 23,5 jaar."
+   ],
+   "uh": "Na ongeveer hoeveel jaar is het inwonertal volgens het model verdubbeld?",
+   "ctx": "Het inwonertal van een gemeente wordt beschreven door P(t) = 12000 · 1,03^t, met t in jaren vanaf 2020. Een leerling berekent uitkomsten, bepaalt wanneer het aantal verdubbeld is en beoordeelt welke aanname in het model zit."
+  },
+  {
+   "v": "Welke aanname zit in P(t) = 12000 · 1,03^t?",
+   "o": [
+    "\"het inwonertal blijft constant\"",
+    "\"de groei blijft elk jaar 3%\"",
+    "\"er komen elk jaar 360 inwoners bij\"",
+    "\"de groei neemt elk jaar af\""
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 4,
+   "u": "Genereer uitkomsten met een tabel, grafiek of vergelijking. Zet de uitkomst terug in de situatie met eenheid, vergelijk het model met meetgegevens en pas zo nodig de parameters of de vorm van het model aan. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"het inwonertal blijft constant\"\"? Dan denk je dat er geen groei is. De factor is 1,03, dus de groei blijft elk jaar 3%.",
+    "Klopt: het model heeft een vaste groeifactor. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"er komen elk jaar 360 inwoners bij\"\"? Dan denk je aan een vast aantal. Het is een percentage, dus de groei blijft elk jaar 3%.",
+    "Koos je \"\"de groei neemt elk jaar af\"\"? Dan denk je dat de groei kleiner wordt. In het model blijft het 3%, dus de groei blijft elk jaar 3%."
+   ],
+   "uh": "Welke aanname zit in P(t) = 12000 · 1,03^t?",
+   "ctx": "Het inwonertal van een gemeente wordt beschreven door P(t) = 12000 · 1,03^t, met t in jaren vanaf 2020. Een leerling berekent uitkomsten, bepaalt wanneer het aantal verdubbeld is en beoordeelt welke aanname in het model zit."
+  },
+  {
+   "v": "Tussen welke gehele waarden van x ligt het nulpunt van f(x) = 2^x − 100?",
+   "o": [
+    "\"tussen 5 en 6 (alleen negatieve waarden)\"",
+    "\"tussen 7 en 8 (alleen positieve waarden)\"",
+    "\"tussen 0 en 1 (begin van de tabel)\"",
+    "\"tussen 6 en 7\""
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 0,
+   "u": "Genereer uitkomsten met een tabel, grafiek of vergelijking. Zet de uitkomst terug in de situatie met eenheid, vergelijk het model met meetgegevens en pas zo nodig de parameters of de vorm van het model aan. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"tussen 5 en 6 (alleen negatieve waarden)\"\"? Dan zoek je vóór het nulpunt. Daar is f nog negatief, dus tussen 6 en 7.",
+    "Koos je \"\"tussen 7 en 8 (alleen positieve waarden)\"\"? Dan zoek je voorbij het nulpunt. Daar is f al positief en gaat niet meer door nul, dus tussen 6 en 7.",
+    "Koos je \"\"tussen 0 en 1 (begin van de tabel)\"\"? Dan begin je bij het begin van de tabel. Daar is f ver onder nul, dus tussen 6 en 7.",
+    "Klopt: f(6) = −36 en f(7) = 28. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Tussen welke gehele waarden van x ligt het nulpunt van f(x) = 2^x − 100?",
+   "ctx": "Een leerling gebruikt een grafische rekenmachine om met een tabel en een grafiek het nulpunt van f(x) = 2^x − 100 te zoeken. Hij wil eerst het interval bepalen waarin het nulpunt ligt en daarna de waarde op twee decimalen."
+  },
+  {
+   "v": "Welke waarde geeft de rekenmachine voor het nulpunt, afgerond op twee decimalen?",
+   "o": [
+    "\"6,64\"",
+    "\"6,50 (het midden)\"",
+    "\"6,32 (geraden)\"",
+    "\"7,00 (geheel getal)\""
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 0,
+   "u": "Genereer uitkomsten met een tabel, grafiek of vergelijking. Zet de uitkomst terug in de situatie met eenheid, vergelijk het model met meetgegevens en pas zo nodig de parameters of de vorm van het model aan. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: 2^x = 100 geeft x ≈ 6,64. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"6,50 (het midden)\"\"? Dan neem je het midden van 6 en 7. Gebruik het snijpunt, dus 6,64. Het goede antwoord is 6,64.",
+    "Koos je \"\"6,32 (geraden)\"\"? Dan verzin je een waarde. Los 2^x = 100 op, dus 6,64. Door de stappen goed na te lopen kom je uit op 6,64.",
+    "Koos je \"\"7,00 (geheel getal)\"\"? Dan rond je af op een geheel getal. Rond af op twee decimalen, dus 6,64. Controleer je stap: de juiste uitkomst is 6,64."
+   ],
+   "uh": "Welke waarde geeft de rekenmachine voor het nulpunt, afgerond op twee decimalen?",
+   "ctx": "Een leerling gebruikt een grafische rekenmachine om met een tabel en een grafiek het nulpunt van f(x) = 2^x − 100 te zoeken. Hij wil eerst het interval bepalen waarin het nulpunt ligt en daarna de waarde op twee decimalen."
+  },
+  {
+   "v": "Bereken R(100) volgens R = 0,0067 · v².",
+   "o": [
+    "\"0,67 m (v niet gekwadrateerd)\"",
+    "\"6,7 m (0,0067 · 1000)\"",
+    "\"67 m\"",
+    "\"670 m (0,0067 · 100 000)\""
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 2,
+   "u": "Genereer uitkomsten met een tabel, grafiek of vergelijking. Zet de uitkomst terug in de situatie met eenheid, vergelijk het model met meetgegevens en pas zo nodig de parameters of de vorm van het model aan. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"0,67 m (v niet gekwadrateerd)\"\"? Dan vergeet je het kwadraat. Gebruik 100² = 10 000, dus 67 m. Het goede antwoord is 67 m.",
+    "Koos je \"\"6,7 m (0,0067 · 1000)\"\"? Dan gebruik je v² = 1000. Het is 10 000, dus 67 m. Door de stappen goed na te lopen kom je uit op 67 m.",
+    "Klopt: 0,0067 · 100² = 67. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"670 m (0,0067 · 100 000)\"\"? Dan gebruik je v² = 100 000. Het is 10 000, dus 67 m. Controleer je stap: de juiste uitkomst is 67 m."
+   ],
+   "uh": "Bereken R(100) volgens R = 0,0067 · v².",
+   "ctx": "De remweg R in meter bij snelheid v in km/h wordt benaderd met R = 0,0067 · v². Een leerling berekent R(50) en R(100), vergelijkt met een meting van 70 m bij 100 km/h en onderzoekt wat er bij een hogere snelheid gebeurt."
+  },
+  {
+   "v": "Hoe groot is het verschil tussen het model en de meting van 70 m?",
+   "o": [
+    "\"137 m (70 + 67)\"",
+    "\"3 m\"",
+    "\"0,03 m\"",
+    "\"4,5 m (3 · 1,5)\""
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 2,
+   "u": "Genereer uitkomsten met een tabel, grafiek of vergelijking. Zet de uitkomst terug in de situatie met eenheid, vergelijk het model met meetgegevens en pas zo nodig de parameters of de vorm van het model aan. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"137 m (70 + 67)\"\"? Dan tel je op. Trek af, dus 3 m. Het goede antwoord is 3 m.",
+    "Klopt: 70 − 67 = 3. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"0,03 m\"\"? Dan maak je een kommafout. Het verschil is 3 meter, dus 3 m. Door de stappen goed na te lopen kom je uit op 3 m.",
+    "Koos je \"\"4,5 m (3 · 1,5)\"\"? Dan vermenigvuldig je het verschil. Het verschil is al 3 meter, dus 3 m. Controleer je stap: de juiste uitkomst is 3 m."
+   ],
+   "uh": "Hoe groot is het verschil tussen het model en de meting van 70 m?",
+   "ctx": "De remweg R in meter bij snelheid v in km/h wordt benaderd met R = 0,0067 · v². Een leerling berekent R(50) en R(100), vergelijkt met een meting van 70 m bij 100 km/h en onderzoekt wat er bij een hogere snelheid gebeurt."
+  },
+  {
+   "v": "Wat gebeurt er met de remweg als de snelheid verdubbelt?",
+   "o": [
+    "\"de remweg wordt twee keer zo groot als eerst\"",
+    "\"de remweg blijft gelijk bij een hogere snelheid\"",
+    "\"de remweg wordt acht keer zo groot als eerst\"",
+    "\"de remweg wordt vier keer zo groot\""
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "Genereer uitkomsten met een tabel, grafiek of vergelijking. Zet de uitkomst terug in de situatie met eenheid, vergelijk het model met meetgegevens en pas zo nodig de parameters of de vorm van het model aan. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"de remweg wordt twee keer zo groot als eerst\"\"? Dan denk je aan een lineair verband. De formule bevat v², dus de remweg wordt vier keer zo groot.",
+    "Koos je \"\"de remweg blijft gelijk bij een hogere snelheid\"\"? Dan denk je dat de snelheid er niet toe doet. De remweg hangt van v² af, dus de remweg wordt vier keer zo groot.",
+    "Koos je \"\"de remweg wordt acht keer zo groot als eerst\"\"? Dan gebruik je 2³. De formule bevat v², dus de remweg wordt vier keer zo groot.",
+    "Klopt: v² wordt 2² = 4 keer zo groot. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Wat gebeurt er met de remweg als de snelheid verdubbelt?",
+   "ctx": "De remweg R in meter bij snelheid v in km/h wordt benaderd met R = 0,0067 · v². Een leerling berekent R(50) en R(100), vergelijkt met een meting van 70 m bij 100 km/h en onderzoekt wat er bij een hogere snelheid gebeurt."
+  },
+  {
+   "v": "Hoe lees je R(50) ≈ 16,75 in de situatie?",
+   "o": [
+    "\"bij 50 km/h is de remweg ongeveer 16,75 meter\"",
+    "\"bij 16,75 km/h is de remweg precies 50 meter lang\"",
+    "\"de auto rijdt dan met een snelheid van 16,75 meter per uur\"",
+    "\"de remtijd is dan ongeveer 16,75 seconden lang bij die snelheid\""
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 1,
+   "u": "Genereer uitkomsten met een tabel, grafiek of vergelijking. Zet de uitkomst terug in de situatie met eenheid, vergelijk het model met meetgegevens en pas zo nodig de parameters of de vorm van het model aan. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: de uitkomst hoort bij v = 50. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"bij 16,75 km/h is de remweg precies 50 meter lang\"\"? Dan wissel je de getallen om. R(50) hoort bij v = 50, dus bij 50 km/h is de remweg ongeveer 16,75 meter.",
+    "Koos je \"\"de auto rijdt dan met een snelheid van 16,75 meter per uur\"\"? Dan verwar je de remweg met een snelheid. R is een afstand, dus bij 50 km/h is de remweg ongeveer 16,75 meter.",
+    "Koos je \"\"de remtijd is dan ongeveer 16,75 seconden lang bij die snelheid\"\"? Dan verwar je de remweg met een tijd. R is een afstand in meter, dus bij 50 km/h is de remweg ongeveer 16,75 meter."
+   ],
+   "uh": "Hoe lees je R(50) ≈ 16,75 in de situatie?",
+   "ctx": "De remweg R in meter bij snelheid v in km/h wordt benaderd met R = 0,0067 · v². Een leerling berekent R(50) en R(100), vergelijkt met een meting van 70 m bij 100 km/h en onderzoekt wat er bij een hogere snelheid gebeurt."
+  },
+  {
+   "v": "Welke verbetering is zinvol als het model bij grote t afwijkt van de metingen?",
+   "o": [
+    "\"de metingen bij grote t weglaten zodat het model weer netjes past\"",
+    "\"de formule vervangen door een willekeurig getal dat er mooi uitziet\"",
+    "\"de parameters, zoals de factor 0,9, aanpassen aan de metingen\"",
+    "\"niets doen omdat een model nooit meer veranderd mag worden na het opstellen\""
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Genereer uitkomsten met een tabel, grafiek of vergelijking. Zet de uitkomst terug in de situatie met eenheid, vergelijk het model met meetgegevens en pas zo nodig de parameters of de vorm van het model aan. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"de metingen bij grote t weglaten zodat het model weer netjes past\"\"? Dan laat je de afwijkende gegevens weg. Dat is geen verbetering van het model, dus de parameters, zoals de factor 0,9, aanpassen aan de metingen.",
+    "Koos je \"\"de formule vervangen door een willekeurig getal dat er mooi uitziet\"\"? Dan verzin je iets. Een model hoort bij de situatie, dus de parameters, zoals de factor 0,9, aanpassen aan de metingen.",
+    "Klopt: zo past het model beter bij de gegevens. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"niets doen omdat een model nooit meer veranderd mag worden na het opstellen\"\"? Dan denk je dat een model vast ligt. Een model kan worden verbeterd, dus de parameters, zoals de factor 0,9, aanpassen aan de metingen."
+   ],
+   "uh": "Welke verbetering is zinvol als het model bij grote t afwijkt van de metingen?",
+   "ctx": "Een leerling meet de temperatuur van koffie: 80 °C bij t = 0, 56 °C bij t = 5, 42 °C bij t = 10 en 28 °C bij t = 20. Het model T(t) = 20 + 60 · 0,9^t geeft 80; 55,4; 40,9 en 27,3. Hij toetst het model met de metingen."
+  },
+  {
+   "v": "Bereken P(10), afgerond op een geheel aantal inwoners.",
+   "o": [
+    "\"15 600 (12000 + 10 · 360)\"",
+    "\"16 127\"",
+    "\"12 360 (12000 · 1,03)\"",
+    "\"36 000 (12000 · 3)\""
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "Genereer uitkomsten met een tabel, grafiek of vergelijking. Zet de uitkomst terug in de situatie met eenheid, vergelijk het model met meetgegevens en pas zo nodig de parameters of de vorm van het model aan. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"15 600 (12000 + 10 · 360)\"\"? Dan reken je lineair. Het model is exponentieel, dus 16 127. Het goede antwoord is 16 127.",
+    "Klopt: 12000 · 1,03^10 ≈ 16 127. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"12 360 (12000 · 1,03)\"\"? Dan reken je maar één jaar. Vul t = 10 in, dus 16 127. Door de stappen goed na te lopen kom je uit op 16 127.",
+    "Koos je \"\"36 000 (12000 · 3)\"\"? Dan vermenigvuldig je met 3. De factor is 1,03, dus 16 127. Controleer je stap: de juiste uitkomst is 16 127."
+   ],
+   "uh": "Bereken P(10), afgerond op een geheel aantal inwoners.",
+   "ctx": "Het inwonertal van een gemeente wordt beschreven door P(t) = 12000 · 1,03^t, met t in jaren vanaf 2020. Een leerling berekent uitkomsten, bepaalt wanneer het aantal verdubbeld is en beoordeelt welke aanname in het model zit."
+  },
+  {
+   "v": "Bereken de halfwaardetijd van M(t) = 200 · 0,85^t in uren, afgerond op één decimaal.",
+   "o": [
+    "\"0,6 uur (0,5 : 0,85)\"",
+    "\"3,3 uur (0,5 : 0,15)\"",
+    "\"10 uur\"",
+    "\"4,3 uur\""
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "Genereer uitkomsten met een tabel, grafiek of vergelijking. Zet de uitkomst terug in de situatie met eenheid, vergelijk het model met meetgegevens en pas zo nodig de parameters of de vorm van het model aan. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"0,6 uur (0,5 : 0,85)\"\"? Dan deel je 0,5 door 0,85. Los 0,85^t = 0,5 op, dus 4,3 uur. Het goede antwoord is 4,3 uur.",
+    "Koos je \"\"3,3 uur (0,5 : 0,15)\"\"? Dan deel je 0,5 door de afname per uur. Los 0,85^t = 0,5 op, dus 4,3 uur. Door de stappen goed na te lopen kom je uit op 4,3 uur.",
+    "Koos je \"\"10 uur\"\"? Dan schat je een rond getal. Los de vergelijking op, dus 4,3 uur. Controleer je stap: de juiste uitkomst is 4,3 uur.",
+    "Klopt: 0,85^t = 0,5 geeft t ≈ 4,3. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Bereken de halfwaardetijd van M(t) = 200 · 0,85^t in uren, afgerond op één decimaal.",
+   "ctx": "De hoeveelheid medicijn in het bloed volgt M(t) = 200 · 0,85^t in milligram, met t in uren. Een leerling berekent uitkomsten, bepaalt de halfwaardetijd en onderzoekt wat er gebeurt als de factor 0,85 verandert."
+  },
+  {
+   "v": "Waarom is het model T(t) = 20 + 60 · 0,9^t realistisch voor afkoelen?",
+   "o": [
+    "\"omdat het verschil met de kamertemperatuur steeds kleiner wordt\"",
+    "\"omdat de temperatuur elke minuut precies evenveel graden blijft dalen\"",
+    "\"omdat de temperatuur uiteindelijk ook onder de 20 graden van de kamer kan komen\"",
+    "\"omdat de koffie nooit afkoelt en altijd even heet blijft in de kop\""
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Genereer uitkomsten met een tabel, grafiek of vergelijking. Zet de uitkomst terug in de situatie met eenheid, vergelijk het model met meetgegevens en pas zo nodig de parameters of de vorm van het model aan. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: hoe kouder de koffie, hoe langzamer het afkoelen.",
+    "Koos je \"\"omdat de temperatuur elke minuut precies evenveel graden blijft dalen\"\"? Dan denk je aan een lineair model. Het afkoelen vertraagt, dus omdat het verschil met de kamertemperatuur steeds kleiner wordt.",
+    "Koos je \"\"omdat de temperatuur uiteindelijk ook onder de 20 graden van de kamer kan komen\"\"? Dan denk je dat de koffie kouder wordt dan de kamer. Het model nadert 20, dus omdat het verschil met de kamertemperatuur steeds kleiner wordt.",
+    "Koos je \"\"omdat de koffie nooit afkoelt en altijd even heet blijft in de kop\"\"? Dan denk je dat het model stopt. De koffie koelt af tot 20, dus omdat het verschil met de kamertemperatuur steeds kleiner wordt."
+   ],
+   "uh": "Waarom is het model T(t) = 20 + 60 · 0,9^t realistisch voor afkoelen?",
+   "ctx": "Een kop koffie koelt af volgens het model T(t) = 20 + 60 · 0,9^t, met T in graden Celsius en t in minuten. Een leerling genereert uitkomsten met een tabel, grafiek en vergelijking en interpreteert wat de getallen in het model betekenen."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling gebruikt het model T(t) = 18 + 62 · 0,92^t voor de temperatuur van thee in graden Celsius, met t in minuten. Hij berekent T(10) en bepaalt na hoeveel minuten de thee 30 graden is. Hij schrijft de uitkomsten op met eenheid.",
+   "v": "Bereken T(10) en bepaal wanneer T = 30.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "T(10) = 18 + 62 · 0,92^10 ≈ 44,9 °C (1p). 62 · 0,92^t = 12 geeft 0,92^t ≈ 0,1935 (1p). t ≈ 19,7 minuten (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling vergelijkt het model B(t) = 500 · 1,1^t voor het aantal bacteriën met drie metingen: 610 bij t = 2, 740 bij t = 4 en 880 bij t = 6. Hij berekent de modelwaarden en de verschillen en beoordeelt of het model goed past.",
+   "v": "Bereken de modelwaarden en de verschillen en beoordeel het model.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Modelwaarden 605, 732 en 886 (1p). Verschillen met de metingen 5, 8 en −6 (1p). De verschillen zijn ongeveer 1% of minder, dus het model past goed (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling gebruikt het model N(t) = 1000 · g^t voor een populatie en meet N(3) = 1331. Hij bepaalt de parameter g, controleert die met de meting en schrijft op wat g betekent voor de groei per tijdseenheid.",
+   "v": "Bepaal de parameter g en leg uit wat die betekent.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "g³ = 1331 : 1000 = 1,331 (1p). g = 1,331^(1/3) = 1,1 (1p). De populatie groeit met 10% per tijdseenheid (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Voor de remweg geldt het model R = c · v². Bij 60 km/h is de gemeten remweg 24 m. Een leerling bepaalt de parameter c en berekent met het model de remweg bij 90 km/h. Hij schrijft het antwoord met eenheid op.",
+   "v": "Bepaal c en bereken R(90).",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "c = 24 : 60² = 1/150 ≈ 0,00667 (1p). R(90) = c · 90² = c · 8100 (1p). R(90) = 54 meter (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling gebruikt het model L(t) = 50 + 6t voor de lengte in cm van een kind van t jaar. Hij berekent L(15) en vergelijkt met een werkelijke lengte van ongeveer 170 cm. Hij beoordeelt het model en stelt een verbetering voor.",
+   "v": "Bereken L(15), beoordeel het model en stel een verbetering voor.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "L(15) = 50 + 90 = 140 cm (1p). Werkelijk ongeveer 170 cm, dus het model onderschat de lengte met 30 cm (1p). Een model met afnemende groei past beter bij een kind van 15 jaar (1p)."
+  }
+ ]
+}
