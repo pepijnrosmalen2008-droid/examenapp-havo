@@ -1,0 +1,682 @@
+{
+ "id": "B5",
+ "lo": "wb.B.5",
+ "gs": 2,
+ "naam": "Vergelijkingen en ongelijkheden oplossen en de uitkomst interpreteren",
+ "beschrijving": "Je lost lineaire, kwadratische, exponentiële en logaritmische vergelijkingen op, lost ongelijkheden en stelsels op, onderzoekt vergelijkingen met een parameter en leest de uitkomst terug in de situatie.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Vergelijkingen oplossen",
+  "Kwadratisch en abc-formule",
+  "Exponentieel en logaritmisch",
+  "Ongelijkheden en stelsels",
+  "Problemen en parameters"
+ ],
+ "sam": "Herken het type vergelijking en kies de methode: herleiden, ontbinden, de abc-formule met de discriminant, een macht of een logaritme. Controleer elke oplossing in de oorspronkelijke vergelijking, want kwadrateren kan een valse oplossing geven. Bij een ongelijkheid gebruik je de grafiek en draai je het teken om bij delen door een negatief getal. Een stelsel los je op door op te tellen of te substitueren. Bij een probleem interpreteer je de uitkomst in de situatie. Schrijf elke stap op, vergelijk je antwoord met een schatting en noteer bij een parameter ook de waarden waarvoor de vergelijking geen oplossing heeft.",
+ "begrippen": [
+  {
+   "t": "Vergelijking",
+   "d": "Een gelijkheid met een onbekende waarvan je de oplossing zoekt."
+  },
+  {
+   "t": "Ongelijkheid",
+   "d": "Een uitspraak met <, >, ≤ of ≥ waarvan je alle oplossingen zoekt."
+  },
+  {
+   "t": "Lineaire vergelijking",
+   "d": "Een vergelijking die je tot ax + b = c kunt herleiden."
+  },
+  {
+   "t": "Kwadratische vergelijking",
+   "d": "Een vergelijking van de vorm ax² + bx + c = 0."
+  },
+  {
+   "t": "abc-formule",
+   "d": "x = (−b ± √D)/(2a) met D = b² − 4ac."
+  },
+  {
+   "t": "Discriminant",
+   "d": "D = b² − 4ac, die het aantal oplossingen bepaalt."
+  },
+  {
+   "t": "Stelsel",
+   "d": "Twee vergelijkingen met twee onbekenden die tegelijk moeten gelden."
+  },
+  {
+   "t": "Exponentiële vergelijking",
+   "d": "Een vergelijking met de onbekende in de exponent, zoals 2^x = 16."
+  },
+  {
+   "t": "Logaritme",
+   "d": "De exponent waarmee je het grondtal moet verheffen."
+  },
+  {
+   "t": "Valse oplossing",
+   "d": "Een uitkomst die niet voldoet aan de oorspronkelijke vergelijking."
+  },
+  {
+   "t": "Parameter",
+   "d": "Een letter in een vergelijking die per geval een vaste waarde heeft."
+  },
+  {
+   "t": "Interpreteren",
+   "d": "De oplossing in de situatie lezen."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Welke waarde van x voldoet aan 3x − 7 = 11?",
+   "o": [
+    "\"x = 4/3\"",
+    "\"x = 6\"",
+    "\"x = 18\"",
+    "\"x = −4/3\""
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Herken het type vergelijking, los op, controleer de oplossing in de oorspronkelijke vergelijking en lees de uitkomst in de situatie. Bij een ongelijkheid let je op het omdraaien van het teken bij delen door een negatief getal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"x = 4/3\"\"? Dan deel je 11 − 7 door 3. Tel 7 erbij op, dus x = 6. Het goede antwoord is x = 6.",
+    "Klopt: 3x = 18 en x = 6. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"x = 18\"\"? Dan stop je na 3x = 18. Deel nog door 3, dus x = 6. Door de stappen goed na te lopen kom je uit op x = 6.",
+    "Koos je \"\"x = −4/3\"\"? Dan trek je 11 van 7 af. Tel 7 bij 11 op, dus x = 6. Controleer je stap: de juiste uitkomst is x = 6."
+   ],
+   "uh": "Welke waarde van x voldoet aan 3x − 7 = 11?"
+  },
+  {
+   "v": "Voor welke x geldt 2^x = 16?",
+   "o": [
+    "\"x = 8\"",
+    "\"x = 32\"",
+    "\"x = 14\"",
+    "\"x = 4\""
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Herken het type vergelijking, los op, controleer de oplossing in de oorspronkelijke vergelijking en lees de uitkomst in de situatie. Bij een ongelijkheid let je op het omdraaien van het teken bij delen door een negatief getal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"x = 8\"\"? Dan deel je 16 door 2. Zoek de exponent van 2, dus x = 4. Het goede antwoord is x = 4.",
+    "Koos je \"\"x = 32\"\"? Dan vermenigvuldig je 16 met 2. Zoek de exponent van 2, dus x = 4. Door de stappen goed na te lopen kom je uit op x = 4.",
+    "Koos je \"\"x = 14\"\"? Dan trek je 2 van 16 af. Zoek de exponent van 2, dus x = 4. Controleer je stap: de juiste uitkomst is x = 4.",
+    "Klopt: 2⁴ = 16. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Voor welke x geldt 2^x = 16?"
+  },
+  {
+   "v": "Hoeveel oplossingen kan een kwadratische vergelijking hebben?",
+   "o": [
+    "\"0, 1 of 2\"",
+    "\"altijd 2\" (andere rekenregel)",
+    "\"altijd 1\" (andere stap)",
+    "\"3\" (ander teken)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 2,
+   "u": "Herken het type vergelijking, los op, controleer de oplossing in de oorspronkelijke vergelijking en lees de uitkomst in de situatie. Bij een ongelijkheid let je op het omdraaien van het teken bij delen door een negatief getal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: het hangt van de discriminant af. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"altijd 2\" (andere rekenregel)\"? Dan denk je dat er altijd twee zijn. Bij D < 0 zijn er geen, dus 0, 1 of 2. Het goede antwoord is 0, 1 of 2.",
+    "Koos je \"\"altijd 1\" (andere stap)\"? Dan denk je dat er altijd één is. Er kunnen er ook twee zijn, dus 0, 1 of 2. Door de stappen goed na te lopen kom je uit op 0, 1 of 2.",
+    "Koos je \"\"3\" (ander teken)\"? Dan tel je te veel op. Een parabool snijdt de x-as hoogstens twee keer, dus 0, 1 of 2. Controleer je stap: de juiste uitkomst is 0, 1 of 2."
+   ],
+   "uh": "Hoeveel oplossingen kan een kwadratische vergelijking hebben?"
+  },
+  {
+   "v": "Wat zijn de nulpunten van y = x² − 9?",
+   "o": [
+    "\"x = 3\"",
+    "\"x = 9 of x = −9\"",
+    "\"x = 3 of x = −3\"",
+    "\"x = 81\""
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 3,
+   "u": "Herken het type vergelijking, los op, controleer de oplossing in de oorspronkelijke vergelijking en lees de uitkomst in de situatie. Bij een ongelijkheid let je op het omdraaien van het teken bij delen door een negatief getal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"x = 3\"\"? Dan vergeet je de negatieve oplossing. (−3)² = 9, dus x = 3 of x = −3. Het goede antwoord is x = 3 of x = −3.",
+    "Koos je \"\"x = 9 of x = −9\"\"? Dan vergeet je de wortel. De oplossingen zijn ±3, dus x = 3 of x = −3. Door de stappen goed na te lopen kom je uit op x = 3 of x = −3.",
+    "Klopt: x² = 9 geeft twee oplossingen. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"x = 81\"\"? Dan kwadrateer je 9. Neem de wortel, dus x = 3 of x = −3. Controleer je stap: de juiste uitkomst is x = 3 of x = −3."
+   ],
+   "uh": "Wat zijn de nulpunten van y = x² − 9?"
+  },
+  {
+   "v": "Vanaf welke x is 2x + 1 minstens 7?",
+   "o": [
+    "\"x ≤ 3\"",
+    "\"x ≥ 3\"",
+    "\"x ≥ 4\"",
+    "\"x ≥ 6\""
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 4,
+   "u": "Herken het type vergelijking, los op, controleer de oplossing in de oorspronkelijke vergelijking en lees de uitkomst in de situatie. Bij een ongelijkheid let je op het omdraaien van het teken bij delen door een negatief getal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"x ≤ 3\"\"? Dan draai je het teken om. Delen door 2 laat het teken staan, dus x ≥ 3. Het goede antwoord is x ≥ 3.",
+    "Klopt: 2x ≥ 6 en x ≥ 3. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"x ≥ 4\"\"? Dan reken je 7 − 1 = 6 en deel je fout. 6 : 2 = 3, dus x ≥ 3. Door de stappen goed na te lopen kom je uit op x ≥ 3.",
+    "Koos je \"\"x ≥ 6\"\"? Dan deel je niet door 2. Na 2x ≥ 6 volgt x ≥ 3, dus x ≥ 3. Controleer je stap: de juiste uitkomst is x ≥ 3."
+   ],
+   "uh": "Vanaf welke x is 2x + 1 minstens 7?"
+  },
+  {
+   "v": "Welke regel geldt bij het oplossen van −2x > 6?",
+   "o": [
+    "\"delen door −2 zonder het teken te veranderen: x > −3\"",
+    "\"x > 3\"",
+    "\"x < 3\"",
+    "\"delen door −2 en het teken omdraaien: x < −3\""
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Herken het type vergelijking, los op, controleer de oplossing in de oorspronkelijke vergelijking en lees de uitkomst in de situatie. Bij een ongelijkheid let je op het omdraaien van het teken bij delen door een negatief getal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"delen door −2 zonder het teken te veranderen: x > −3\"\"? Dan laat je het teken staan. Bij delen door een negatief getal draait het om, dus delen door −2 en het teken omdraaien: x < −3.",
+    "Koos je \"\"x > 3\"\"? Dan vergeet je het minteken. 6 : (−2) = −3, dus delen door −2 en het teken omdraaien: x < −3. Door de stappen goed na te lopen kom je uit op delen door −2 en het teken omdraaien: x < −3.",
+    "Koos je \"\"x < 3\"\"? Dan laat je het minteken weg. 6 : (−2) = −3, dus delen door −2 en het teken omdraaien: x < −3. Controleer je stap: de juiste uitkomst is delen door −2 en het teken omdraaien: x < −3.",
+    "Klopt: bij een negatieve factor draait de ongelijkheid om."
+   ],
+   "uh": "Welke regel geldt bij het oplossen van −2x > 6?"
+  },
+  {
+   "v": "Welke x hoort bij log₂ x = 5?",
+   "o": [
+    "\"x = 32\"",
+    "\"x = 10\"",
+    "\"x = 25\"",
+    "\"x = 7\""
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Herken het type vergelijking, los op, controleer de oplossing in de oorspronkelijke vergelijking en lees de uitkomst in de situatie. Bij een ongelijkheid let je op het omdraaien van het teken bij delen door een negatief getal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: 2⁵ = 32. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"x = 10\"\"? Dan vermenigvuldig je 2 en 5. De logaritme geeft de exponent, dus x = 32. Het goede antwoord is x = 32.",
+    "Koos je \"\"x = 25\"\"? Dan neem je 5². Het grondtal is 2, dus x = 32. Door de stappen goed na te lopen kom je uit op x = 32.",
+    "Koos je \"\"x = 7\"\"? Dan tel je 2 en 5 op. De oplossing is 2 tot de macht 5, dus x = 32. Controleer je stap: de juiste uitkomst is x = 32."
+   ],
+   "uh": "Welke x hoort bij log₂ x = 5?"
+  },
+  {
+   "v": "Welke oplossingen heeft x² − 5x + 6 = 0?",
+   "o": [
+    "\"x = 1 of x = 6\"",
+    "\"x = −2 of x = −3\"",
+    "\"x = 2 of x = 3\"",
+    "\"x = 5 of x = 6\""
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Herken het type vergelijking, los op, controleer de oplossing in de oorspronkelijke vergelijking en lees de uitkomst in de situatie. Bij een ongelijkheid let je op het omdraaien van het teken bij delen door een negatief getal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"x = 1 of x = 6\"\"? Dan kies je factoren met product 6 maar som 7. De som moet 5 zijn, dus x = 2 of x = 3. Het goede antwoord is x = 2 of x = 3.",
+    "Koos je \"\"x = −2 of x = −3\"\"? Dan kies je negatieve getallen. De som is +5, dus x = 2 of x = 3. Door de stappen goed na te lopen kom je uit op x = 2 of x = 3.",
+    "Klopt: (x − 2)(x − 3) = 0. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"x = 5 of x = 6\"\"? Dan neem je de coëfficiënten over. Ontbind in factoren, dus x = 2 of x = 3. Controleer je stap: de juiste uitkomst is x = 2 of x = 3."
+   ],
+   "uh": "Welke oplossingen heeft x² − 5x + 6 = 0?",
+   "ctx": "Een leerling lost vergelijkingen op: 3x − 7 = 11 (lineair), x² − 5x + 6 = 0 (ontbinden) en x² − 2x − 1 = 0 (abc-formule met D = b² − 4ac). Hij controleert elke oplossing door in te vullen."
+  },
+  {
+   "v": "Welke oplossingen geeft de abc-formule bij x² − 2x − 1 = 0?",
+   "o": [
+    "\"x = −1 ± √2\" (andere rekenregel)",
+    "\"x = 1 + √2 of x = 1 − √2\"",
+    "\"x = 2 ± √2\" (andere stap)",
+    "\"x = 1 ± 2\" (ander teken)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Herken het type vergelijking, los op, controleer de oplossing in de oorspronkelijke vergelijking en lees de uitkomst in de situatie. Bij een ongelijkheid let je op het omdraaien van het teken bij delen door een negatief getal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"x = −1 ± √2\" (andere rekenregel)\"? Dan maak je een tekenfout bij −b. Het is 2/2 = 1, dus x = 1 + √2 of x = 1 − √2.",
+    "Klopt: D = 8 en x = (2 ± √8)/2. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"x = 2 ± √2\" (andere stap)\"? Dan vergeet je door 2a te delen. De noemer is 2, dus x = 1 + √2 of x = 1 − √2. Door de stappen goed na te lopen kom je uit op x = 1 + √2 of x = 1 − √2.",
+    "Koos je \"\"x = 1 ± 2\" (ander teken)\"? Dan neem je de wortel van 4. D is 4 + 4 = 8, dus x = 1 + √2 of x = 1 − √2. Controleer je stap: de juiste uitkomst is x = 1 + √2 of x = 1 − √2."
+   ],
+   "uh": "Welke oplossingen geeft de abc-formule bij x² − 2x − 1 = 0?",
+   "ctx": "Een leerling lost vergelijkingen op: 3x − 7 = 11 (lineair), x² − 5x + 6 = 0 (ontbinden) en x² − 2x − 1 = 0 (abc-formule met D = b² − 4ac). Hij controleert elke oplossing door in te vullen."
+  },
+  {
+   "v": "Hoeveel oplossingen heeft x² − 2x + 5 = 0?",
+   "o": [
+    "\"één\"",
+    "\"twee\"",
+    "\"drie\"",
+    "\"geen\""
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 2,
+   "u": "Herken het type vergelijking, los op, controleer de oplossing in de oorspronkelijke vergelijking en lees de uitkomst in de situatie. Bij een ongelijkheid let je op het omdraaien van het teken bij delen door een negatief getal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"één\"\"? Dan denk je aan D = 0. Hier is D negatief, dus geen. Het goede antwoord is geen.",
+    "Koos je \"\"twee\"\"? Dan denk je aan D > 0. Hier is D = −16, dus geen. Door de stappen goed na te lopen kom je uit op geen.",
+    "Koos je \"\"drie\"\"? Dan tel je te veel. Een kwadratische vergelijking heeft er hoogstens twee, dus geen. Controleer je stap: de juiste uitkomst is geen.",
+    "Klopt: D = 4 − 20 = −16 < 0. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Hoeveel oplossingen heeft x² − 2x + 5 = 0?",
+   "ctx": "Een leerling lost vergelijkingen op: 3x − 7 = 11 (lineair), x² − 5x + 6 = 0 (ontbinden) en x² − 2x − 1 = 0 (abc-formule met D = b² − 4ac). Hij controleert elke oplossing door in te vullen."
+  },
+  {
+   "v": "Welke exponent hoort bij 3 · 2^x = 24?",
+   "o": [
+    "\"x = 3\"",
+    "\"x = 8\"",
+    "\"x = 12\"",
+    "\"x = 4\""
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 1,
+   "u": "Herken het type vergelijking, los op, controleer de oplossing in de oorspronkelijke vergelijking en lees de uitkomst in de situatie. Bij een ongelijkheid let je op het omdraaien van het teken bij delen door een negatief getal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: 2^x = 8. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"x = 8\"\"? Dan deel je niet door 3. Na 2^x = 8 volgt x = 3, dus x = 3. Het goede antwoord is x = 3.",
+    "Koos je \"\"x = 12\"\"? Dan deel je 24 door 2. Deel door 3 en zoek de exponent, dus x = 3. Door de stappen goed na te lopen kom je uit op x = 3.",
+    "Koos je \"\"x = 4\"\"? Dan neem je 2⁴ = 16. Reken 24 : 3 = 8, dus x = 3. Controleer je stap: de juiste uitkomst is x = 3."
+   ],
+   "uh": "Welke exponent hoort bij 3 · 2^x = 24?",
+   "ctx": "Een leerling lost exponentiële en logaritmische vergelijkingen op: 2^x = 16, 3 · 2^x = 24, 2^x = 1/8 en 2^x = −4. Hij schrijft het rechterlid als macht van het grondtal en let op positieve uitkomsten."
+  },
+  {
+   "v": "Bij welke x is 2^x gelijk aan 1/8?",
+   "o": [
+    "\"x = 3\"",
+    "\"x = −4\"",
+    "\"x = −3\"",
+    "\"x = 1/4\""
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 1,
+   "u": "Herken het type vergelijking, los op, controleer de oplossing in de oorspronkelijke vergelijking en lees de uitkomst in de situatie. Bij een ongelijkheid let je op het omdraaien van het teken bij delen door een negatief getal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"x = 3\"\"? Dan vergeet je het minteken. 2³ = 8, dus x = −3. Het goede antwoord is x = −3.",
+    "Koos je \"\"x = −4\"\"? Dan neem je een te negatieve exponent. 2⁻⁴ = 1/16, dus x = −3. Door de stappen goed na te lopen kom je uit op x = −3.",
+    "Klopt: 2⁻³ = 1/8. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"x = 1/4\"\"? Dan neem je het omgekeerde van 4. Zoek de exponent van 2, dus x = −3. Controleer je stap: de juiste uitkomst is x = −3."
+   ],
+   "uh": "Bij welke x is 2^x gelijk aan 1/8?",
+   "ctx": "Een leerling lost exponentiële en logaritmische vergelijkingen op: 2^x = 16, 3 · 2^x = 24, 2^x = 1/8 en 2^x = −4. Hij schrijft het rechterlid als macht van het grondtal en let op positieve uitkomsten."
+  },
+  {
+   "v": "Welke oplossing heeft √(x + 2) = x?",
+   "o": [
+    "\"x = −1\"",
+    "\"x = 2\"",
+    "\"x = 2 en x = −1\"",
+    "\"x = 0\""
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Herken het type vergelijking, los op, controleer de oplossing in de oorspronkelijke vergelijking en lees de uitkomst in de situatie. Bij een ongelijkheid let je op het omdraaien van het teken bij delen door een negatief getal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"x = −1\"\"? Dan vergeet je te controleren. √1 = 1 is niet −1, dus x = 2. Het goede antwoord is x = 2.",
+    "Klopt: √4 = 2 en x = −1 voldoet niet. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"x = 2 en x = −1\"\"? Dan neem je beide uitkomsten van het kwadrateren. x = −1 is vals, dus x = 2. Door de stappen goed na te lopen kom je uit op x = 2.",
+    "Koos je \"\"x = 0\"\"? Dan vul je 0 in. √2 is niet 0, dus x = 2. Controleer je stap: de juiste uitkomst is x = 2."
+   ],
+   "uh": "Welke oplossing heeft √(x + 2) = x?",
+   "ctx": "Een leerling lost √(x + 2) = x op door te kwadrateren en controleert de uitkomsten. Daarna lost hij de ongelijkheid x² − 4 > 0 op met de grafiek van y = x² − 4 en de nulpunten x = −2 en x = 2."
+  },
+  {
+   "v": "Voor welke x geldt x² − 4 > 0?",
+   "o": [
+    "\"−2 < x < 2\" (andere rekenregel)",
+    "\"x > 2\" (andere stap)",
+    "\"x < 2\" (ander teken)",
+    "\"x < −2 of x > 2\""
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Herken het type vergelijking, los op, controleer de oplossing in de oorspronkelijke vergelijking en lees de uitkomst in de situatie. Bij een ongelijkheid let je op het omdraaien van het teken bij delen door een negatief getal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"−2 < x < 2\" (andere rekenregel)\"? Dan neem je het stuk onder de x-as. Daar is x² − 4 negatief, dus x < −2 of x > 2.",
+    "Koos je \"\"x > 2\" (andere stap)\"? Dan vergeet je het linkerdeel. Ook x < −2 geeft een positief resultaat, dus x < −2 of x > 2.",
+    "Koos je \"\"x < 2\" (ander teken)\"? Dan neem je alles links van 2. Tussen −2 en 2 is het negatief, dus x < −2 of x > 2. Controleer je stap: de juiste uitkomst is x < −2 of x > 2.",
+    "Klopt: de parabool ligt boven de x-as buiten de nulpunten."
+   ],
+   "uh": "Voor welke x geldt x² − 4 > 0?",
+   "ctx": "Een leerling lost √(x + 2) = x op door te kwadrateren en controleert de uitkomsten. Daarna lost hij de ongelijkheid x² − 4 > 0 op met de grafiek van y = x² − 4 en de nulpunten x = −2 en x = 2."
+  },
+  {
+   "v": "Bepaal x en y als x + y = 10 en x − y = 4.",
+   "o": [
+    "\"x = 7 en y = 3\"",
+    "\"x = 4 en y = 6\"",
+    "\"x = 3 en y = 7\"",
+    "\"x = 10 en y = 0\""
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "Herken het type vergelijking, los op, controleer de oplossing in de oorspronkelijke vergelijking en lees de uitkomst in de situatie. Bij een ongelijkheid let je op het omdraaien van het teken bij delen door een negatief getal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: optellen geeft 2x = 14. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"x = 4 en y = 6\"\"? Dan gebruik je x − y = 4 als x = 4. Tel de vergelijkingen op, dus x = 7 en y = 3. Het goede antwoord is x = 7 en y = 3.",
+    "Koos je \"\"x = 3 en y = 7\"\"? Dan wissel je x en y om. 7 − 3 = 4 hoort bij x = 7, dus x = 7 en y = 3. Door de stappen goed na te lopen kom je uit op x = 7 en y = 3.",
+    "Koos je \"\"x = 10 en y = 0\"\"? Dan neem je x + y = 10 met y = 0. Controleer ook x − y = 4, dus x = 7 en y = 3. Controleer je stap: de juiste uitkomst is x = 7 en y = 3."
+   ],
+   "uh": "Bepaal x en y als x + y = 10 en x − y = 4.",
+   "ctx": "Een leerling lost stelsels op: x + y = 10 en x − y = 4 door op te tellen, en 2x + y = 7 en x − y = 2 door te substitueren. Hij controleert de oplossing in beide vergelijkingen."
+  },
+  {
+   "v": "Welk getallenpaar voldoet aan 2x + y = 7 en aan x − y = 2?",
+   "o": [
+    "\"x = 2 en y = 3\"",
+    "\"x = 3 en y = −1\"",
+    "\"x = 3 en y = 1\"",
+    "\"x = 5 en y = −3\""
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Herken het type vergelijking, los op, controleer de oplossing in de oorspronkelijke vergelijking en lees de uitkomst in de situatie. Bij een ongelijkheid let je op het omdraaien van het teken bij delen door een negatief getal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"x = 2 en y = 3\"\"? Dan gebruik je 2 + 3 = 5. Controleer in beide vergelijkingen, dus x = 3 en y = 1. Het goede antwoord is x = 3 en y = 1.",
+    "Koos je \"\"x = 3 en y = −1\"\"? Dan maak je een tekenfout bij y. 3 − 1 = 2, dus x = 3 en y = 1. Door de stappen goed na te lopen kom je uit op x = 3 en y = 1.",
+    "Klopt: optellen geeft 3x = 9. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"x = 5 en y = −3\"\"? Dan vergeet je beide vergelijkingen te controleren. 10 − 3 = 7 maar 5 + 3 = 8, dus x = 3 en y = 1."
+   ],
+   "uh": "Welk getallenpaar voldoet aan 2x + y = 7 en aan x − y = 2?",
+   "ctx": "Een leerling lost stelsels op: x + y = 10 en x − y = 4 door op te tellen, en 2x + y = 7 en x − y = 2 door te substitueren. Hij controleert de oplossing in beide vergelijkingen."
+  },
+  {
+   "v": "Welke ongelijkheid hoort bij een taxirit 3 + 1,8x die niet meer dan 12 euro mag kosten?",
+   "o": [
+    "\"3 + 1,8x ≥ 12, dus x ≥ 5\"",
+    "\"3 + 1,8x ≤ 12, dus x ≤ 5\"",
+    "\"3 + 1,8x ≤ 12, dus x ≤ 6,7\"",
+    "\"1,8x ≤ 12, dus x ≤ 6,7\""
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Herken het type vergelijking, los op, controleer de oplossing in de oorspronkelijke vergelijking en lees de uitkomst in de situatie. Bij een ongelijkheid let je op het omdraaien van het teken bij delen door een negatief getal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"3 + 1,8x ≥ 12, dus x ≥ 5\"\"? Dan draai je het teken om. De prijs mag niet meer zijn dan 12, dus 3 + 1,8x ≤ 12, dus x ≤ 5.",
+    "Klopt: 1,8x ≤ 9. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"3 + 1,8x ≤ 12, dus x ≤ 6,7\"\"? Dan vergeet je 3 af te trekken. Eerst 1,8x ≤ 9, dus 3 + 1,8x ≤ 12, dus x ≤ 5. Door de stappen goed na te lopen kom je uit op 3 + 1,8x ≤ 12, dus x ≤ 5.",
+    "Koos je \"\"1,8x ≤ 12, dus x ≤ 6,7\"\"? Dan laat je de 3 weg. De vaste kosten tellen mee, dus 3 + 1,8x ≤ 12, dus x ≤ 5. Controleer je stap: de juiste uitkomst is 3 + 1,8x ≤ 12, dus x ≤ 5."
+   ],
+   "uh": "Welke ongelijkheid hoort bij een taxirit 3 + 1,8x die niet meer dan 12 euro mag kosten?",
+   "ctx": "Twee abonnementen kosten per maand K₁ = 20 + 0,5k en K₂ = 5 + k euro bij k km. Een leerling stelt een vergelijking op voor gelijke kosten en een ongelijkheid voor wanneer abonnement 2 goedkoper is."
+  },
+  {
+   "v": "Bij hoeveel km zijn K₁ = 20 + 0,5k en K₂ = 5 + k gelijk?",
+   "o": [
+    "\"k = 15\"",
+    "\"k = 50\"",
+    "\"k = 10\"",
+    "\"k = 30\""
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "Herken het type vergelijking, los op, controleer de oplossing in de oorspronkelijke vergelijking en lees de uitkomst in de situatie. Bij een ongelijkheid let je op het omdraaien van het teken bij delen door een negatief getal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"k = 15\"\"? Dan trek je 20 en 5 af en stop. Deel nog door 0,5, dus k = 30. Het goede antwoord is k = 30.",
+    "Koos je \"\"k = 50\"\"? Dan tel je 20 en 5 op. Los 20 + 0,5k = 5 + k op, dus k = 30. Door de stappen goed na te lopen kom je uit op k = 30.",
+    "Koos je \"\"k = 10\"\"? Dan deel je 20 door 2. Los de vergelijking op, dus k = 30. Controleer je stap: de juiste uitkomst is k = 30.",
+    "Klopt: 20 + 0,5k = 5 + k geeft 15 = 0,5k. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Bij hoeveel km zijn K₁ = 20 + 0,5k en K₂ = 5 + k gelijk?",
+   "ctx": "Twee abonnementen kosten per maand K₁ = 20 + 0,5k en K₂ = 5 + k euro bij k km. Een leerling stelt een vergelijking op voor gelijke kosten en een ongelijkheid voor wanneer abonnement 2 goedkoper is."
+  },
+  {
+   "v": "Voor welke k is abonnement 2 (5 + k) goedkoper dan abonnement 1 (20 + 0,5k)?",
+   "o": [
+    "\"k < 30\"",
+    "\"k > 30\"",
+    "\"k < 15\"",
+    "\"k < 5\""
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "Herken het type vergelijking, los op, controleer de oplossing in de oorspronkelijke vergelijking en lees de uitkomst in de situatie. Bij een ongelijkheid let je op het omdraaien van het teken bij delen door een negatief getal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: 5 + k < 20 + 0,5k geeft k < 30. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"k > 30\"\"? Dan draai je het teken om. Bij weinig km is abonnement 2 goedkoper, dus k < 30. Het goede antwoord is k < 30.",
+    "Koos je \"\"k < 15\"\"? Dan stop je na 0,5k < 15. Deel nog door 0,5, dus k < 30. Door de stappen goed na te lopen kom je uit op k < 30.",
+    "Koos je \"\"k < 5\"\"? Dan neem je het vaste bedrag. Los de ongelijkheid op, dus k < 30. Controleer je stap: de juiste uitkomst is k < 30."
+   ],
+   "uh": "Voor welke k is abonnement 2 (5 + k) goedkoper dan abonnement 1 (20 + 0,5k)?",
+   "ctx": "Twee abonnementen kosten per maand K₁ = 20 + 0,5k en K₂ = 5 + k euro bij k km. Een leerling stelt een vergelijking op voor gelijke kosten en een ongelijkheid voor wanneer abonnement 2 goedkoper is."
+  },
+  {
+   "v": "Los ax + 3 = 11 op voor x in de parameter a.",
+   "o": [
+    "\"x = 8a\"",
+    "\"x = 14/a\"",
+    "\"x = 8/a\"",
+    "\"x = 11/a\""
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Herken het type vergelijking, los op, controleer de oplossing in de oorspronkelijke vergelijking en lees de uitkomst in de situatie. Bij een ongelijkheid let je op het omdraaien van het teken bij delen door een negatief getal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"x = 8a\"\"? Dan vermenigvuldig je met a. Deel door a, dus x = 8/a. Het goede antwoord is x = 8/a.",
+    "Koos je \"\"x = 14/a\"\"? Dan tel je 3 erbij op. Trek 3 af, dus x = 8/a. Door de stappen goed na te lopen kom je uit op x = 8/a.",
+    "Klopt: ax = 8 en x = 8/a voor a ≠ 0. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"x = 11/a\"\"? Dan laat je de 3 weg. Eerst ax = 8, dus x = 8/a. Controleer je stap: de juiste uitkomst is x = 8/a."
+   ],
+   "uh": "Los ax + 3 = 11 op voor x in de parameter a.",
+   "ctx": "Een leerling bekijkt vergelijkingen met een parameter: ax + 3 = 11 geeft x = 8/a en x² − 4x + a = 0 heeft oplossingen als D = 16 − 4a ≥ 0. Hij onderzoekt voor welke a er geen oplossing is."
+  },
+  {
+   "v": "Voor welke a heeft ax + 3 = 11 geen oplossing?",
+   "o": [
+    "\"a = 8\"",
+    "\"a = 0\"",
+    "\"a = 11\"",
+    "\"voor elke a\""
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Herken het type vergelijking, los op, controleer de oplossing in de oorspronkelijke vergelijking en lees de uitkomst in de situatie. Bij een ongelijkheid let je op het omdraaien van het teken bij delen door een negatief getal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"a = 8\"\"? Dan vul je 8 in. Dat geeft x = 1, dus a = 0. Het goede antwoord is a = 0.",
+    "Klopt: 0 + 3 = 11 is onwaar. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"a = 11\"\"? Dan neem je het rechterlid. Dat geeft x = 8/11, dus a = 0. Door de stappen goed na te lopen kom je uit op a = 0.",
+    "Koos je \"\"voor elke a\"\"? Dan denk je dat er nooit een oplossing is. Voor a ≠ 0 is er één, dus a = 0. Controleer je stap: de juiste uitkomst is a = 0."
+   ],
+   "uh": "Voor welke a heeft ax + 3 = 11 geen oplossing?",
+   "ctx": "Een leerling bekijkt vergelijkingen met een parameter: ax + 3 = 11 geeft x = 8/a en x² − 4x + a = 0 heeft oplossingen als D = 16 − 4a ≥ 0. Hij onderzoekt voor welke a er geen oplossing is."
+  },
+  {
+   "v": "Voor welke a heeft x² − 4x + a = 0 oplossingen?",
+   "o": [
+    "\"a ≥ 4\"",
+    "\"a ≤ 16\"",
+    "\"a < 4\"",
+    "\"a ≤ 4\""
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Herken het type vergelijking, los op, controleer de oplossing in de oorspronkelijke vergelijking en lees de uitkomst in de situatie. Bij een ongelijkheid let je op het omdraaien van het teken bij delen door een negatief getal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"a ≥ 4\"\"? Dan draai je het teken om. Voor grote a is D negatief, dus a ≤ 4. Het goede antwoord is a ≤ 4.",
+    "Koos je \"\"a ≤ 16\"\"? Dan laat je de factor 4 weg. D = 16 − 4a, dus a ≤ 4. Door de stappen goed na te lopen kom je uit op a ≤ 4.",
+    "Koos je \"\"a < 4\"\"? Dan sluit je a = 4 uit. Bij a = 4 is D = 0 en is er één oplossing, dus a ≤ 4. Controleer je stap: de juiste uitkomst is a ≤ 4.",
+    "Klopt: D = 16 − 4a ≥ 0. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Voor welke a heeft x² − 4x + a = 0 oplossingen?",
+   "ctx": "Een leerling bekijkt vergelijkingen met een parameter: ax + 3 = 11 geeft x = 8/a en x² − 4x + a = 0 heeft oplossingen als D = 16 − 4a ≥ 0. Hij onderzoekt voor welke a er geen oplossing is."
+  },
+  {
+   "v": "Waarom controleer je de uitkomsten na kwadrateren van √(x + 2) = x?",
+   "o": [
+    "\"kwadrateren kan een valse oplossing opleveren\"",
+    "\"omdat kwadrateren altijd een fout maakt\" (andere rekenregel)",
+    "\"omdat de wortel nooit positief is\" (andere stap)",
+    "\"omdat x altijd 2 moet zijn\" (ander teken)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Herken het type vergelijking, los op, controleer de oplossing in de oorspronkelijke vergelijking en lees de uitkomst in de situatie. Bij een ongelijkheid let je op het omdraaien van het teken bij delen door een negatief getal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: x = −1 voldoet niet. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"omdat kwadrateren altijd een fout maakt\" (andere rekenregel)\"? Dan maakt dit kwadrateren geen fout. Het kan extra oplossingen geven, dus kwadrateren kan een valse oplossing opleveren.",
+    "Koos je \"\"omdat de wortel nooit positief is\" (andere stap)\"? Dan is dit de wortel nooit negatief. De fout zit in extra oplossingen, dus kwadrateren kan een valse oplossing opleveren.",
+    "Koos je \"\"omdat x altijd 2 moet zijn\" (ander teken)\"? Dan neem je het antwoord als regel. De controle beslist, dus kwadrateren kan een valse oplossing opleveren."
+   ],
+   "uh": "Waarom controleer je de uitkomsten na kwadrateren van √(x + 2) = x?",
+   "ctx": "Een leerling lost √(x + 2) = x op door te kwadrateren en controleert de uitkomsten. Daarna lost hij de ongelijkheid x² − 4 > 0 op met de grafiek van y = x² − 4 en de nulpunten x = −2 en x = 2."
+  },
+  {
+   "v": "Wat betekent het als x + y = 3 en x + y = 5 samen geen oplossing hebben?",
+   "o": [
+    "\"de lijnen vallen samen\" (andere rekenregel)",
+    "\"er zijn precies twee oplossingen\" (andere stap)",
+    "\"de lijnen zijn evenwijdig en snijden niet\"",
+    "\"x en y moeten 0 zijn\" (ander teken)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Herken het type vergelijking, los op, controleer de oplossing in de oorspronkelijke vergelijking en lees de uitkomst in de situatie. Bij een ongelijkheid let je op het omdraaien van het teken bij delen door een negatief getal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"de lijnen vallen samen\" (andere rekenregel)\"? Dan denk je dat ze gelijk zijn. De sommen verschillen, dus de lijnen zijn evenwijdig en snijden niet.",
+    "Koos je \"\"er zijn precies twee oplossingen\" (andere stap)\"? Dan tel je er twee. Er is geen enkele, dus de lijnen zijn evenwijdig en snijden niet.",
+    "Klopt: dezelfde som kan niet 3 en 5 zijn. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"x en y moeten 0 zijn\" (ander teken)\"? Dan vul je 0 in. 0 + 0 is niet 3, dus de lijnen zijn evenwijdig en snijden niet."
+   ],
+   "uh": "Wat betekent het als x + y = 3 en x + y = 5 samen geen oplossing hebben?",
+   "ctx": "Een leerling lost stelsels op: x + y = 10 en x − y = 4 door op te tellen, en 2x + y = 7 en x − y = 2 door te substitueren. Hij controleert de oplossing in beide vergelijkingen."
+  },
+  {
+   "v": "Welke discriminant hoort bij x² − 2x − 1 = 0?",
+   "o": [
+    "\"D = 4\"",
+    "\"D = 8\"",
+    "\"D = 0\"",
+    "\"D = −8\""
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 2,
+   "u": "Herken het type vergelijking, los op, controleer de oplossing in de oorspronkelijke vergelijking en lees de uitkomst in de situatie. Bij een ongelijkheid let je op het omdraaien van het teken bij delen door een negatief getal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"D = 4\"\"? Dan neem je alleen b². Trek 4ac af: 4 · 1 · (−1) = −4, dus D = 8. Het goede antwoord is D = 8.",
+    "Klopt: (−2)² − 4 · 1 · (−1) = 4 + 4. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"D = 0\"\"? Dan denk je dat de termen wegvallen. Het wordt 4 + 4, dus D = 8. Door de stappen goed na te lopen kom je uit op D = 8.",
+    "Koos je \"\"D = −8\"\"? Dan maak je een tekenfout bij 4ac. −4ac is +4, dus D = 8. Controleer je stap: de juiste uitkomst is D = 8."
+   ],
+   "uh": "Welke discriminant hoort bij x² − 2x − 1 = 0?",
+   "ctx": "Een leerling lost vergelijkingen op: 3x − 7 = 11 (lineair), x² − 5x + 6 = 0 (ontbinden) en x² − 2x − 1 = 0 (abc-formule met D = b² − 4ac). Hij controleert elke oplossing door in te vullen."
+  },
+  {
+   "v": "Welke uitspraak over 2^x = −4 is juist?",
+   "o": [
+    "\"x = −2\" (andere rekenregel)",
+    "\"x = 2\" (andere stap)",
+    "\"twee oplossingen\" (ander teken)",
+    "\"geen oplossing, want 2^x is altijd positief\""
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Herken het type vergelijking, los op, controleer de oplossing in de oorspronkelijke vergelijking en lees de uitkomst in de situatie. Bij een ongelijkheid let je op het omdraaien van het teken bij delen door een negatief getal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"x = −2\" (andere rekenregel)\"? Dan vul je −2 in. 2⁻² = 1/4, dus geen oplossing, want 2^x is altijd positief. Het goede antwoord is geen oplossing, want 2^x is altijd positief.",
+    "Koos je \"\"x = 2\" (andere stap)\"? Dan vul je 2 in. 2² = 4 en niet −4, dus geen oplossing, want 2^x is altijd positief. Door de stappen goed na te lopen kom je uit op geen oplossing, want 2^x is altijd positief.",
+    "Koos je \"\"twee oplossingen\" (ander teken)\"? Dan tel je twee. Er is er geen, dus geen oplossing, want 2^x is altijd positief.",
+    "Klopt: een macht met grondtal 2 is positief. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Welke uitspraak over 2^x = −4 is juist?",
+   "ctx": "Een leerling lost exponentiële en logaritmische vergelijkingen op: 2^x = 16, 3 · 2^x = 24, 2^x = 1/8 en 2^x = −4. Hij schrijft het rechterlid als macht van het grondtal en let op positieve uitkomsten."
+  },
+  {
+   "v": "Hoe groot is de grootste oplossing van x² − 5x + 6 = 0?",
+   "o": [
+    "\"3\"",
+    "\"2\"",
+    "\"6\"",
+    "\"5\""
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 0,
+   "u": "Herken het type vergelijking, los op, controleer de oplossing in de oorspronkelijke vergelijking en lees de uitkomst in de situatie. Bij een ongelijkheid let je op het omdraaien van het teken bij delen door een negatief getal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: de oplossingen zijn 2 en 3. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"2\"\"? Dan neem je de kleinere oplossing. De grotere is 3, dus 3. Het goede antwoord is 3.",
+    "Koos je \"\"6\"\"? Dan neem je de constante term. De oplossingen zijn 2 en 3, dus 3. Door de stappen goed na te lopen kom je uit op 3.",
+    "Koos je \"\"5\"\"? Dan neem je de som. De oplossingen zijn 2 en 3, dus 3. Controleer je stap: de juiste uitkomst is 3."
+   ],
+   "uh": "Hoe groot is de grootste oplossing van x² − 5x + 6 = 0?",
+   "ctx": "Een leerling lost vergelijkingen op: 3x − 7 = 11 (lineair), x² − 5x + 6 = 0 (ontbinden) en x² − 2x − 1 = 0 (abc-formule met D = b² − 4ac). Hij controleert elke oplossing door in te vullen."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling lost x² − 6x + 5 = 0 op door te ontbinden en met de abc-formule. Hij laat zien dat beide methoden dezelfde oplossingen geven en controleert door in te vullen.",
+   "v": "Los x² − 6x + 5 = 0 op met beide methoden.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "(x − 1)(x − 5) = 0 geeft x = 1 of x = 5 (1p). abc: D = 36 − 20 = 16 en x = (6 ± 4)/2 (1p). Beide geven x = 1 of x = 5, controle 1 − 6 + 5 = 0 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling lost het stelsel 3x + 2y = 12 en x − y = 1 op. Hij gebruikt substitutie, controleert in beide vergelijkingen en schrijft het antwoord in een hele zin. Hij vergelijkt zijn uitkomst ook met een schatting om te zien of die klopt.",
+   "v": "Los het stelsel 3x + 2y = 12 en x − y = 1 op.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "x = y + 1 invullen: 3y + 3 + 2y = 12 (1p). 5y = 9 geeft y = 1,8 en x = 2,8 (1p). Controle: 8,4 + 3,6 = 12 en 2,8 − 1,8 = 1 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling lost 5 · 2^x = 40 op en onderzoekt 2^x = −3. Hij legt uit waarom de tweede vergelijking geen oplossing heeft en schrijft zijn redenering in woorden op, met het gegeven, de stappen en de conclusie.",
+   "v": "Los 5 · 2^x = 40 op en onderzoek 2^x = −3.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "2^x = 8 dus x = 3 (1p). 2^x is altijd positief (1p). Dus 2^x = −3 heeft geen oplossing (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling lost √(2x + 3) = x op. Hij kwadrateert, ontbindt, vindt twee uitkomsten en controleert beide. Hij noemt welke een valse oplossing is en legt uit waarom kwadrateren een extra uitkomst kan opleveren.",
+   "v": "Los √(2x + 3) = x op en controleer.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "2x + 3 = x² geeft x² − 2x − 3 = 0 en (x − 3)(x + 1) = 0 (1p). x = 3 klopt: √9 = 3 (1p). x = −1 geeft √1 = 1, dus valse oplossing (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling vergelijkt twee abonnementen K₁ = 15 + 0,4k en K₂ = 3 + k. Hij stelt een vergelijking op voor gelijke kosten, lost die op en bepaalt voor welke k abonnement 2 goedkoper is. Hij schrijft een conclusie in een hele zin.",
+   "v": "Bereken wanneer de kosten gelijk zijn en wanneer abonnement 2 goedkoper is.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "15 + 0,4k = 3 + k geeft 12 = 0,6k en k = 20 (1p). 3 + k < 15 + 0,4k geeft k < 20 (1p). Abonnement 2 is goedkoper bij minder dan 20 km (1p)."
+  }
+ ]
+}
