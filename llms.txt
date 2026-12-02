@@ -5,7 +5,7 @@
 Volledige beschrijving (functies, inhoud per niveau, prijs, wat Slagio niet is): https://slagio.nl/llms-full.txt
 
 ## In het kort
-- 12 vakken havo, 16 vakken vwo, 12 vakken vmbo; 29.839 oefenvragen en 4.346 begrippen.
+- 12 vakken havo, 16 vakken vwo, 12 vakken vmbo; 29.866 oefenvragen en 4.346 begrippen.
 - Adaptief oefenen: na een fout een vraag over hetzelfde onderwerp, een niveau makkelijker; uitleg bij elk fout antwoord.
 - Foutenboek en herhalen met gespreide herhaling, beheersing per leerdoel, studieplan tot het examen.
 - Examens met klok, proefexamens in examenstijl met modelantwoord en puntenverdeling, archief met officiële oude examens.
@@ -325,6 +325,7 @@ Volledige beschrijving (functies, inhoud per niveau, prijs, wat Slagio niet is):
 - [Rekenregels, algebraïsche vaardigheden en notaties beheersen (Wiskunde B VWO)](https://slagio.nl/leren/vwo/wiskunde-b/rekenregels-algebraische-vaardigheden-en-notaties-beheersen.html): Je herleidt uitdrukkingen met machten, wortels, haakjes en breuken, ontbindt, gebruikt functienotatie en haakjes bij invullen en redeneert zonder rekenen over…
 - [Schatten, een oplossingsstrategie kiezen, afronden en ICT gebruiken (Wiskunde B VWO)](https://slagio.nl/leren/vwo/wiskunde-b/schatten-een-oplossingsstrategie-kiezen-afronden-en-ict-gebruiken.html): Je schat uitkomsten, kiest een oplossingsstrategie, rondt pas aan het eind af op het gevraagde aantal decimalen of cijfers, gebruikt de GR voor tabel en…
 - [Wiskundige redeneringen opbouwen, verifiëren en onder woorden brengen (Wiskunde B VWO)](https://slagio.nl/leren/vwo/wiskunde-b/wiskundige-redeneringen-opbouwen-verifieren-en-onder-woorden-brengen.html): Je toetst beweringen met een tegenvoorbeeld, bewijst met een variabele, controleert oplossingen in de oorspronkelijke opgave en schrijft een redenering met…
+- [Formules en functies herschrijven, combineren en interpreteren (Wiskunde B VWO)](https://slagio.nl/leren/vwo/wiskunde-b/formules-en-functies-herschrijven-combineren-en-interpreteren.html): Je schrijft formules om, herleidt ze tot een functievoorschrift, tekent grafieken bij een verband, combineert formules tot één formule en legt uit wat de…
 - [Feit en mening onderscheiden (Nederlands VMBO)](https://slagio.nl/leren/vmbo/nederlands/feit-en-mening-onderscheiden.html): Je hoort of ziet een tekst en weet of een uitspraak een feit of een mening is. Je let op woorden die een oordeel geven en je controleert wat te controleren is.
 - [De hoofdzaak en de kernboodschap vinden (Nederlands VMBO)](https://slagio.nl/leren/vmbo/nederlands/de-hoofdzaak-en-de-kernboodschap-vinden.html): Je luistert naar een gesproken tekst en vindt de hoofdzaak, de bijzaken en de kernboodschap, zodat je die kort en volledig kunt samenvatten.
 - [Het doel van de spreker herkennen (Nederlands VMBO)](https://slagio.nl/leren/vmbo/nederlands/het-doel-van-de-spreker-herkennen.html): Je hoort of ziet een tekst en herkent wat de spreker wil: informeren, overtuigen of amuseren. Je let op signalen zoals oproepen, meningen en grapjes.
