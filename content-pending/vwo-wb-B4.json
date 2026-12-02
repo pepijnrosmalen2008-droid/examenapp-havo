@@ -1,0 +1,682 @@
+{
+ "id": "B4",
+ "lo": "wb.B.4",
+ "gs": 2,
+ "naam": "Inverse functies opstellen, tekenen en gebruiken",
+ "beschrijving": "Je beoordeelt of een functie een inverse heeft, stelt de inverse op, tekent hem door te spiegelen in de lijn y = x en gebruikt hem om in een situatie uit een uitkomst de invoer te berekenen.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Wanneer bestaat een inverse",
+  "Inverse opstellen",
+  "Grafiek spiegelen",
+  "Samengestelde functies",
+  "Interpreteren"
+ ],
+ "sam": "Een inverse bestaat als bij elke y precies één x hoort. Je stelt hem op door x vrij te maken en x en y te wisselen, en je tekent hem door de grafiek te spiegelen in y = x. Het domein van de inverse is het bereik van f. Bij wortel, macht, exponentiële en logaritmische functies kun je de inverse direct geven. Bij een samengestelde functie keer je de stappen om. Controleer met een punt en lees de uitkomst in de situatie. Let erop dat het domein van f en dat van de inverse van plaats wisselen met het bereik, en teken bij twijfel een kleine tabel met een paar punten en hun gespiegelde punten.",
+ "begrippen": [
+  {
+   "t": "Inverse functie",
+   "d": "De functie die f ongedaan maakt: f⁻¹(f(x)) = x."
+  },
+  {
+   "t": "Eén-op-één",
+   "d": "Elke y komt bij precies één x voor, zodat de functie een inverse heeft."
+  },
+  {
+   "t": "Horizontale lijntest",
+   "d": "Een horizontale lijn mag de grafiek hoogstens één keer snijden."
+  },
+  {
+   "t": "Spiegelen in y = x",
+   "d": "De grafiek van de inverse ontstaat door de grafiek van f in y = x te spiegelen."
+  },
+  {
+   "t": "Domein",
+   "d": "De verzameling van alle toegestane invoerwaarden x."
+  },
+  {
+   "t": "Bereik",
+   "d": "De verzameling van alle uitvoerwaarden y."
+  },
+  {
+   "t": "Beperking van het domein",
+   "d": "Het domein kleiner maken, zoals x ≥ 0 bij x², zodat er een inverse bestaat."
+  },
+  {
+   "t": "Wortelfunctie",
+   "d": "De inverse van x² op x ≥ 0 is y = √x."
+  },
+  {
+   "t": "Logaritme",
+   "d": "De inverse van een exponentiële functie, zoals log₂ x bij 2^x."
+  },
+  {
+   "t": "Samengestelde functie",
+   "d": "Een functie van de vorm k(x) = 2√x + 1 waarvan je de stappen omkeert."
+  },
+  {
+   "t": "Beeldpunt",
+   "d": "Het punt (b, a) op de inverse dat bij (a, b) van f hoort."
+  },
+  {
+   "t": "Interpreteren",
+   "d": "De uitkomst van de inverse in de situatie lezen, zoals de afstand bij een prijs."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Wanneer heeft een functie een inverse?",
+   "o": [
+    "\"als de grafiek een rechte lijn is\"",
+    "\"als bij elke y precies één x hoort\"",
+    "\"als de functie alleen positieve waarden heeft\"",
+    "\"als de formule een x² bevat\""
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Controleer eerst of de functie een inverse heeft, maak x vrij, wissel x en y en let op het domein. Controleer met een punt: een punt (a, b) van f wordt (b, a) op de inverse. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"als de grafiek een rechte lijn is\"\"? Dan denk je dat alleen lijnen een inverse hebben. Ook de wortelfunctie heeft er een, dus als bij elke y precies één x hoort.",
+    "Klopt: dan kun je van y terug naar x. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"als de functie alleen positieve waarden heeft\"\"? Dan let je op het teken. Het gaat om één x bij elke y, dus als bij elke y precies één x hoort.",
+    "Koos je \"\"als de formule een x² bevat\"\"? Dan sluit je kwadraten altijd uit. Met een beperkt domein bestaat de inverse wel, dus als bij elke y precies één x hoort."
+   ],
+   "uh": "Wanneer heeft een functie een inverse?"
+  },
+  {
+   "v": "Welke inverse heeft f(x) = 2x + 3?",
+   "o": [
+    "\"f⁻¹(x) = (x + 3)/2\"",
+    "\"f⁻¹(x) = 2x − 3\"",
+    "\"f⁻¹(x) = 1/(2x + 3)\"",
+    "\"f⁻¹(x) = (x − 3)/2\""
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Controleer eerst of de functie een inverse heeft, maak x vrij, wissel x en y en let op het domein. Controleer met een punt: een punt (a, b) van f wordt (b, a) op de inverse. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"f⁻¹(x) = (x + 3)/2\"\"? Dan tel je 3 erbij op. Je moet de bewerking ongedaan maken, dus f⁻¹(x) = (x − 3)/2. Het goede antwoord is f⁻¹(x) = (x − 3)/2.",
+    "Koos je \"\"f⁻¹(x) = 2x − 3\"\"? Dan vermenigvuldig je met 2. De inverse deelt door 2, dus f⁻¹(x) = (x − 3)/2. Door de stappen goed na te lopen kom je uit op f⁻¹(x) = (x − 3)/2.",
+    "Koos je \"\"f⁻¹(x) = 1/(2x + 3)\"\"? Dan neem je het omgekeerde getal. De inverse is geen 1 gedeeld door f, dus f⁻¹(x) = (x − 3)/2.",
+    "Klopt: eerst 3 aftrekken en dan door 2 delen. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Welke inverse heeft f(x) = 2x + 3?"
+  },
+  {
+   "v": "Welke functie maakt een macht met grondtal 2 ongedaan?",
+   "o": [
+    "\"log₂ x\"",
+    "\"x²\" (andere rekenregel)",
+    "\"1/2^x\" (andere stap)",
+    "\"x/2\" (ander teken)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 2,
+   "u": "Controleer eerst of de functie een inverse heeft, maak x vrij, wissel x en y en let op het domein. Controleer met een punt: een punt (a, b) van f wordt (b, a) op de inverse. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: de logaritme maakt de macht ongedaan. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"x²\" (andere rekenregel)\"? Dan neem je de verkeerde bewerking. 2^x en x² zijn geen inverse, dus log₂ x. Het goede antwoord is log₂ x.",
+    "Koos je \"\"1/2^x\" (andere stap)\"? Dan neem je het omgekeerde. Dat is een spiegeling in de y-as, dus log₂ x. Door de stappen goed na te lopen kom je uit op log₂ x.",
+    "Koos je \"\"x/2\" (ander teken)\"? Dan deel je door 2. Dat maakt een macht niet ongedaan, dus log₂ x. Controleer je stap: de juiste uitkomst is log₂ x."
+   ],
+   "uh": "Welke functie maakt een macht met grondtal 2 ongedaan?"
+  },
+  {
+   "v": "In welke lijn spiegel je de grafiek van f voor de inverse?",
+   "o": [
+    "\"in de x-as\"",
+    "\"in de y-as\"",
+    "\"in de lijn y = x\"",
+    "\"in de lijn y = −x\""
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 3,
+   "u": "Controleer eerst of de functie een inverse heeft, maak x vrij, wissel x en y en let op het domein. Controleer met een punt: een punt (a, b) van f wordt (b, a) op de inverse. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"in de x-as\"\"? Dan spiegel je alleen het teken van y. Voor de inverse wissel je x en y, dus in de lijn y = x. Het goede antwoord is in de lijn y = x.",
+    "Koos je \"\"in de y-as\"\"? Dan spiegel je alleen het teken van x. Voor de inverse wissel je x en y, dus in de lijn y = x. Door de stappen goed na te lopen kom je uit op in de lijn y = x.",
+    "Klopt: x en y wisselen van plaats. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"in de lijn y = −x\"\"? Dan draai je het teken ook om. De lijn is y = x, dus in de lijn y = x. Controleer je stap: de juiste uitkomst is in de lijn y = x."
+   ],
+   "uh": "In welke lijn spiegel je de grafiek van f voor de inverse?"
+  },
+  {
+   "v": "Hoe heet de inverse van de derdemacht f(x) = x³?",
+   "o": [
+    "\"x/3\" (andere rekenregel)",
+    "\"x^(1/3), de derdemachtswortel\"",
+    "\"1/x³\" (andere stap)",
+    "\"−x³\" (ander teken)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 4,
+   "u": "Controleer eerst of de functie een inverse heeft, maak x vrij, wissel x en y en let op het domein. Controleer met een punt: een punt (a, b) van f wordt (b, a) op de inverse. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"x/3\" (andere rekenregel)\"? Dan deel je door 3. Dat maakt een macht niet ongedaan, dus x^(1/3), de derdemachtswortel.",
+    "Klopt: de wortel maakt de derdemacht ongedaan. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"1/x³\" (andere stap)\"? Dan neem je het omgekeerde. Dat is geen inverse, dus x^(1/3), de derdemachtswortel. Door de stappen goed na te lopen kom je uit op x^(1/3), de derdemachtswortel.",
+    "Koos je \"\"−x³\" (ander teken)\"? Dan verander je het teken. Dat is een spiegeling, dus x^(1/3), de derdemachtswortel. Controleer je stap: de juiste uitkomst is x^(1/3), de derdemachtswortel."
+   ],
+   "uh": "Hoe heet de inverse van de derdemacht f(x) = x³?"
+  },
+  {
+   "v": "Wat levert f⁻¹(f(x)) op?",
+   "o": [
+    "\"f(x)\"",
+    "\"1/x\"",
+    "\"0\"",
+    "\"x\""
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Controleer eerst of de functie een inverse heeft, maak x vrij, wissel x en y en let op het domein. Controleer met een punt: een punt (a, b) van f wordt (b, a) op de inverse. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"f(x)\"\"? Dan laat je de inverse niets doen. Die keert f om, dus x. Het goede antwoord is x.",
+    "Koos je \"\"1/x\"\"? Dan neem je het omgekeerde. De samenstelling geeft x, dus x. Door de stappen goed na te lopen kom je uit op x.",
+    "Koos je \"\"0\"\"? Dan denk je dat alles wegvalt. Je krijgt x terug, dus x. Controleer je stap: de juiste uitkomst is x.",
+    "Klopt: de inverse maakt de bewerking van f ongedaan. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Wat levert f⁻¹(f(x)) op?"
+  },
+  {
+   "v": "Hoe luidt de inverse van de natuurlijke logaritme?",
+   "o": [
+    "\"e^x\"",
+    "\"1/ln x\"",
+    "\"ln(1/x)\"",
+    "\"x^e\""
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 3,
+   "u": "Controleer eerst of de functie een inverse heeft, maak x vrij, wissel x en y en let op het domein. Controleer met een punt: een punt (a, b) van f wordt (b, a) op de inverse. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: e^x maakt ln ongedaan. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"1/ln x\"\"? Dan neem je het omgekeerde. Dat is geen inverse, dus e^x. Het goede antwoord is e^x.",
+    "Koos je \"\"ln(1/x)\"\"? Dan neem je een andere functie. Dat is −ln x, dus e^x. Door de stappen goed na te lopen kom je uit op e^x.",
+    "Koos je \"\"x^e\"\"? Dan wissel je grondtal en exponent. De inverse van ln is e^x, dus e^x. Controleer je stap: de juiste uitkomst is e^x."
+   ],
+   "uh": "Hoe luidt de inverse van de natuurlijke logaritme?"
+  },
+  {
+   "v": "Waarom heeft f(x) = x² op alle reële getallen geen inverse?",
+   "o": [
+    "\"omdat x² nooit negatief is\" (andere rekenregel)",
+    "\"omdat x² een parabool is\" (andere stap)",
+    "\"omdat bij y = 4 zowel x = 2 als x = −2 hoort\"",
+    "\"omdat x² bij x = 0 niet bestaat\" (ander teken)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Controleer eerst of de functie een inverse heeft, maak x vrij, wissel x en y en let op het domein. Controleer met een punt: een punt (a, b) van f wordt (b, a) op de inverse. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"omdat x² nooit negatief is\" (andere rekenregel)\"? Dan verwar je het bereik met de voorwaarde. Het gaat om twee x-waarden bij één y, dus omdat bij y = 4 zowel x = 2 als x = −2 hoort.",
+    "Koos je \"\"omdat x² een parabool is\" (andere stap)\"? Dan noem je de vorm. Een beperkt domein geeft wel een inverse, dus omdat bij y = 4 zowel x = 2 als x = −2 hoort.",
+    "Klopt: één y met twee x-waarden. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"omdat x² bij x = 0 niet bestaat\" (ander teken)\"? Dan bestaat x² wel bij 0. Het probleem is de dubbele x, dus omdat bij y = 4 zowel x = 2 als x = −2 hoort."
+   ],
+   "uh": "Waarom heeft f(x) = x² op alle reële getallen geen inverse?",
+   "ctx": "Een leerling onderzoekt wanneer een functie een inverse heeft. Bij f(x) = x² horen bij y = 4 twee waarden x = 2 en x = −2. Daarom beperkt hij het domein tot x ≥ 0, waarna f(x) = x² de inverse √x krijgt."
+  },
+  {
+   "v": "Welke beperking maakt van x² een functie met inverse √x?",
+   "o": [
+    "\"x ≤ 0\"",
+    "\"x ≥ 0\"",
+    "\"alle x\"",
+    "\"x ≠ 0\""
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Controleer eerst of de functie een inverse heeft, maak x vrij, wissel x en y en let op het domein. Controleer met een punt: een punt (a, b) van f wordt (b, a) op de inverse. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"x ≤ 0\"\"? Dan kies je het andere stuk. Dat geeft de inverse −√x, dus x ≥ 0. Het goede antwoord is x ≥ 0.",
+    "Klopt: dan hoort bij elke y precies één x. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"alle x\"\"? Dan beperk je niet. Dan blijven er twee x-waarden, dus x ≥ 0. Door de stappen goed na te lopen kom je uit op x ≥ 0.",
+    "Koos je \"\"x ≠ 0\"\"? Dan laat je alleen 0 weg. Er blijven twee x-waarden bij elke y, dus x ≥ 0. Controleer je stap: de juiste uitkomst is x ≥ 0."
+   ],
+   "uh": "Welke beperking maakt van x² een functie met inverse √x?",
+   "ctx": "Een leerling onderzoekt wanneer een functie een inverse heeft. Bij f(x) = x² horen bij y = 4 twee waarden x = 2 en x = −2. Daarom beperkt hij het domein tot x ≥ 0, waarna f(x) = x² de inverse √x krijgt."
+  },
+  {
+   "v": "Bereken f⁻¹(11) voor f(x) = 2x + 3.",
+   "o": [
+    "\"25\"",
+    "\"8\"",
+    "\"14\"",
+    "\"4\""
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Controleer eerst of de functie een inverse heeft, maak x vrij, wissel x en y en let op het domein. Controleer met een punt: een punt (a, b) van f wordt (b, a) op de inverse. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"25\"\"? Dan vul je 11 in f in. Je moet de inverse gebruiken, dus 4. Het goede antwoord is 4.",
+    "Koos je \"\"8\"\"? Dan trek je alleen 3 af. Deel ook door 2, dus 4. Door de stappen goed na te lopen kom je uit op 4.",
+    "Koos je \"\"14\"\"? Dan tel je 3 erbij op. Trek 3 af en deel door 2, dus 4. Controleer je stap: de juiste uitkomst is 4.",
+    "Klopt: (11 − 3)/2 = 4. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Bereken f⁻¹(11) voor f(x) = 2x + 3.",
+   "ctx": "Een leerling bekijkt f(x) = 2x + 3. De inverse is f⁻¹(x) = (x − 3)/2. Hij controleert met f(4) = 11 en f⁻¹(11) = 4 en bedenkt dat het punt (4, 11) van f op de inverse het punt (11, 4) wordt."
+  },
+  {
+   "v": "Welk punt van de inverse hoort bij (4, 11) van f?",
+   "o": [
+    "\"(11, 4)\"",
+    "\"(−4, −11)\"",
+    "\"(4, −11)\"",
+    "\"(−11, 4)\""
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 1,
+   "u": "Controleer eerst of de functie een inverse heeft, maak x vrij, wissel x en y en let op het domein. Controleer met een punt: een punt (a, b) van f wordt (b, a) op de inverse. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: x en y wisselen. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"(−4, −11)\"\"? Dan verander je beide tekens. Je wisselt de coördinaten, dus (11, 4). Het goede antwoord is (11, 4).",
+    "Koos je \"\"(4, −11)\"\"? Dan verander je alleen het teken van y. Je wisselt de coördinaten, dus (11, 4). Door de stappen goed na te lopen kom je uit op (11, 4).",
+    "Koos je \"\"(−11, 4)\"\"? Dan verander je het teken van x. Je wisselt de coördinaten, dus (11, 4). Controleer je stap: de juiste uitkomst is (11, 4)."
+   ],
+   "uh": "Welk punt van de inverse hoort bij (4, 11) van f?",
+   "ctx": "Een leerling bekijkt f(x) = 2x + 3. De inverse is f⁻¹(x) = (x − 3)/2. Hij controleert met f(4) = 11 en f⁻¹(11) = 4 en bedenkt dat het punt (4, 11) van f op de inverse het punt (11, 4) wordt."
+  },
+  {
+   "v": "Welke exponent van 2 geeft 8?",
+   "o": [
+    "\"4\"",
+    "\"16\"",
+    "\"3\"",
+    "\"6\""
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Controleer eerst of de functie een inverse heeft, maak x vrij, wissel x en y en let op het domein. Controleer met een punt: een punt (a, b) van f wordt (b, a) op de inverse. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"4\"\"? Dan deel je 8 door 2. Zoek de exponent van 2, dus 3. Het goede antwoord is 3.",
+    "Koos je \"\"16\"\"? Dan vermenigvuldig je 8 met 2. Zoek de exponent van 2, dus 3. Door de stappen goed na te lopen kom je uit op 3.",
+    "Klopt: 2³ = 8. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"6\"\"? Dan trek je 2 van 8 af. Zoek de exponent van 2, dus 3. Controleer je stap: de juiste uitkomst is 3."
+   ],
+   "uh": "Welke exponent van 2 geeft 8?",
+   "ctx": "Een leerling stelt inverse functies op: bij f(x) = 2^x is dat log₂ x, bij f(x) = x³ is dat de derdemachtswortel en bij f(x) = ln x is dat e^x. Hij controleert met f(3) = 8 en f⁻¹(8) = 3."
+  },
+  {
+   "v": "Hoeveel is de derdemachtswortel van 27?",
+   "o": [
+    "\"9\"",
+    "\"3\"",
+    "\"81\"",
+    "\"24\""
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Controleer eerst of de functie een inverse heeft, maak x vrij, wissel x en y en let op het domein. Controleer met een punt: een punt (a, b) van f wordt (b, a) op de inverse. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"9\"\"? Dan deel je 27 door 3. Neem de derdemachtswortel, dus 3. Het goede antwoord is 3.",
+    "Klopt: 3³ = 27. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"81\"\"? Dan vermenigvuldig je 27 met 3. Neem de derdemachtswortel, dus 3. Door de stappen goed na te lopen kom je uit op 3.",
+    "Koos je \"\"24\"\"? Dan trek je 3 van 27 af. Neem de derdemachtswortel, dus 3. Controleer je stap: de juiste uitkomst is 3."
+   ],
+   "uh": "Hoeveel is de derdemachtswortel van 27?",
+   "ctx": "Een leerling stelt inverse functies op: bij f(x) = 2^x is dat log₂ x, bij f(x) = x³ is dat de derdemachtswortel en bij f(x) = ln x is dat e^x. Hij controleert met f(3) = 8 en f⁻¹(8) = 3."
+  },
+  {
+   "v": "Welke formule heeft h⁻¹ bij h(x) = 3 · 2^x?",
+   "o": [
+    "\"3 · log₂ x\"",
+    "\"log₂ x − 3\"",
+    "\"log₂(x)/3\"",
+    "\"log₂(x/3)\""
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Controleer eerst of de functie een inverse heeft, maak x vrij, wissel x en y en let op het domein. Controleer met een punt: een punt (a, b) van f wordt (b, a) op de inverse. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"3 · log₂ x\"\"? Dan vermenigvuldig je de logaritme met 3. Eerst door 3 delen, dus log₂(x/3). Het goede antwoord is log₂(x/3).",
+    "Koos je \"\"log₂ x − 3\"\"? Dan trek je 3 af. Het vermenigvuldigen met 3 maak je ongedaan door te delen, dus log₂(x/3). Door de stappen goed na te lopen kom je uit op log₂(x/3).",
+    "Koos je \"\"log₂(x)/3\"\"? Dan deel je de logaritme door 3. Deel x door 3 in de logaritme, dus log₂(x/3). Controleer je stap: de juiste uitkomst is log₂(x/3).",
+    "Klopt: eerst door 3 delen en dan de logaritme. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Welke formule heeft h⁻¹ bij h(x) = 3 · 2^x?",
+   "ctx": "Een leerling stelt de inverse op van samengestelde functies: h(x) = 3 · 2^x geeft h⁻¹(x) = log₂(x/3) en k(x) = 2√x + 1 (x ≥ 0) geeft k⁻¹(x) = ((x − 1)/2)² met x ≥ 1. Hij controleert met een punt."
+  },
+  {
+   "v": "Voor welke x is h(x) = 3 · 2^x gelijk aan 12?",
+   "o": [
+    "\"x = 2\"",
+    "\"x = 4\"",
+    "\"x = 36\"",
+    "\"x = 3\""
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 3,
+   "u": "Controleer eerst of de functie een inverse heeft, maak x vrij, wissel x en y en let op het domein. Controleer met een punt: een punt (a, b) van f wordt (b, a) op de inverse. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: 2^x = 4. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"x = 4\"\"? Dan deel je 12 door 3 en neem het als x. Het is 2^x = 4, dus x = 2. Het goede antwoord is x = 2.",
+    "Koos je \"\"x = 36\"\"? Dan vermenigvuldig je 12 met 3. Deel door 3, dus x = 2. Door de stappen goed na te lopen kom je uit op x = 2.",
+    "Koos je \"\"x = 3\"\"? Dan kies je een verkeerde exponent. 2³ = 8, dus x = 2. Controleer je stap: de juiste uitkomst is x = 2."
+   ],
+   "uh": "Voor welke x is h(x) = 3 · 2^x gelijk aan 12?",
+   "ctx": "Een leerling stelt de inverse op van samengestelde functies: h(x) = 3 · 2^x geeft h⁻¹(x) = log₂(x/3) en k(x) = 2√x + 1 (x ≥ 0) geeft k⁻¹(x) = ((x − 1)/2)² met x ≥ 1. Hij controleert met een punt."
+  },
+  {
+   "v": "Welke afstand hoort bij K = 12 in x = (K − 3)/1,8?",
+   "o": [
+    "\"6,7 km\"",
+    "\"9 km\"",
+    "\"5 km\"",
+    "\"21,6 km\""
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Controleer eerst of de functie een inverse heeft, maak x vrij, wissel x en y en let op het domein. Controleer met een punt: een punt (a, b) van f wordt (b, a) op de inverse. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"6,7 km\"\"? Dan deel je 12 door 1,8. Trek eerst 3 af, dus 5 km. Het goede antwoord is 5 km.",
+    "Koos je \"\"9 km\"\"? Dan trek je alleen 3 af. Deel ook door 1,8, dus 5 km. Door de stappen goed na te lopen kom je uit op 5 km.",
+    "Klopt: 9/1,8 = 5. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"21,6 km\"\"? Dan vermenigvuldig je 12 met 1,8. Deel door 1,8, dus 5 km. Controleer je stap: de juiste uitkomst is 5 km."
+   ],
+   "uh": "Welke afstand hoort bij K = 12 in x = (K − 3)/1,8?",
+   "ctx": "Een taxirit kost K = 3 + 1,8x euro voor x km. Een leerling drukt x uit in K: x = (K − 3)/1,8. Hij gebruikt dit om uit een gegeven prijs de afstand te bepalen en interpreteert de uitkomst."
+  },
+  {
+   "v": "Hoe druk je x uit in K bij K = 3 + 1,8x?",
+   "o": [
+    "\"x = K − 3 · 1,8\"",
+    "\"x = (K − 3)/1,8\"",
+    "\"x = (K + 3)/1,8\"",
+    "\"x = 1,8(K − 3)\""
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 4,
+   "u": "Controleer eerst of de functie een inverse heeft, maak x vrij, wissel x en y en let op het domein. Controleer met een punt: een punt (a, b) van f wordt (b, a) op de inverse. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"x = K − 3 · 1,8\"\"? Dan vergeet je haakjes. De hele kant K − 3 moet gedeeld, dus x = (K − 3)/1,8. Het goede antwoord is x = (K − 3)/1,8.",
+    "Klopt: eerst 3 aftrekken en dan door 1,8 delen. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"x = (K + 3)/1,8\"\"? Dan tel je 3 erbij op. Trek 3 af, dus x = (K − 3)/1,8. Door de stappen goed na te lopen kom je uit op x = (K − 3)/1,8.",
+    "Koos je \"\"x = 1,8(K − 3)\"\"? Dan vermenigvuldig je. Deel door 1,8, dus x = (K − 3)/1,8. Controleer je stap: de juiste uitkomst is x = (K − 3)/1,8."
+   ],
+   "uh": "Hoe druk je x uit in K bij K = 3 + 1,8x?",
+   "ctx": "Een taxirit kost K = 3 + 1,8x euro voor x km. Een leerling drukt x uit in K: x = (K − 3)/1,8. Hij gebruikt dit om uit een gegeven prijs de afstand te bepalen en interpreteert de uitkomst."
+  },
+  {
+   "v": "Welk domein heeft de inverse van f(x) = √x?",
+   "o": [
+    "\"alle reële x\"",
+    "\"x ≤ 0\"",
+    "\"x ≥ 4\"",
+    "\"x ≥ 0\""
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 0,
+   "u": "Controleer eerst of de functie een inverse heeft, maak x vrij, wissel x en y en let op het domein. Controleer met een punt: een punt (a, b) van f wordt (b, a) op de inverse. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"alle reële x\"\"? Dan denk je dat elke x mag. Het bereik van f is y ≥ 0, dus x ≥ 0. Het goede antwoord is x ≥ 0.",
+    "Koos je \"\"x ≤ 0\"\"? Dan draai je het teken om. Het bereik van √x is positief, dus x ≥ 0. Door de stappen goed na te lopen kom je uit op x ≥ 0.",
+    "Koos je \"\"x ≥ 4\"\"? Dan kies je een willekeurig getal. Het bereik begint bij 0, dus x ≥ 0. Controleer je stap: de juiste uitkomst is x ≥ 0.",
+    "Klopt: het domein van de inverse is het bereik van f. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Welk domein heeft de inverse van f(x) = √x?",
+   "ctx": "Een leerling tekent de grafiek van f(x) = √x met domein x ≥ 0 en bereik y ≥ 0 en spiegelt hem in de lijn y = x. Zo krijgt hij de grafiek van de inverse y = x² voor x ≥ 0 en het punt (4, 2) wordt (2, 4)."
+  },
+  {
+   "v": "Welk punt van de inverse hoort bij (4, 2) van f(x) = √x?",
+   "o": [
+    "\"(2, 4)\"",
+    "\"(4, 2)\"",
+    "\"(−2, −4)\"",
+    "\"(2, −4)\""
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 0,
+   "u": "Controleer eerst of de functie een inverse heeft, maak x vrij, wissel x en y en let op het domein. Controleer met een punt: een punt (a, b) van f wordt (b, a) op de inverse. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: x en y wisselen. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"(4, 2)\"\"? Dan verander je niets. Je wisselt de coördinaten, dus (2, 4). Het goede antwoord is (2, 4).",
+    "Koos je \"\"(−2, −4)\"\"? Dan verander je beide tekens. Je wisselt de coördinaten, dus (2, 4). Door de stappen goed na te lopen kom je uit op (2, 4).",
+    "Koos je \"\"(2, −4)\"\"? Dan verander je het teken van y. Je wisselt de coördinaten, dus (2, 4). Controleer je stap: de juiste uitkomst is (2, 4)."
+   ],
+   "uh": "Welk punt van de inverse hoort bij (4, 2) van f(x) = √x?",
+   "ctx": "Een leerling tekent de grafiek van f(x) = √x met domein x ≥ 0 en bereik y ≥ 0 en spiegelt hem in de lijn y = x. Zo krijgt hij de grafiek van de inverse y = x² voor x ≥ 0 en het punt (4, 2) wordt (2, 4)."
+  },
+  {
+   "v": "Welke formule heeft de inverse van f(x) = √x?",
+   "o": [
+    "\"y = √x\" (andere rekenregel)",
+    "\"y = −√x\" (andere stap)",
+    "\"y = x² met x ≥ 0\"",
+    "\"y = 1/√x\" (ander teken)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 0,
+   "u": "Controleer eerst of de functie een inverse heeft, maak x vrij, wissel x en y en let op het domein. Controleer met een punt: een punt (a, b) van f wordt (b, a) op de inverse. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"y = √x\" (andere rekenregel)\"? Dan neem je f zelf. De inverse is een andere functie, dus y = x² met x ≥ 0. Het goede antwoord is y = x² met x ≥ 0.",
+    "Koos je \"\"y = −√x\" (andere stap)\"? Dan spiegel je in de x-as. Dat is geen inverse, dus y = x² met x ≥ 0. Door de stappen goed na te lopen kom je uit op y = x² met x ≥ 0.",
+    "Klopt: kwadrateren maakt de wortel ongedaan. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"y = 1/√x\" (ander teken)\"? Dan neem je het omgekeerde. Dat is geen inverse, dus y = x² met x ≥ 0. Controleer je stap: de juiste uitkomst is y = x² met x ≥ 0."
+   ],
+   "uh": "Welke formule heeft de inverse van f(x) = √x?",
+   "ctx": "Een leerling tekent de grafiek van f(x) = √x met domein x ≥ 0 en bereik y ≥ 0 en spiegelt hem in de lijn y = x. Zo krijgt hij de grafiek van de inverse y = x² voor x ≥ 0 en het punt (4, 2) wordt (2, 4)."
+  },
+  {
+   "v": "Hoe herken je aan de grafiek dat een inverse bestaat?",
+   "o": [
+    "\"de grafiek gaat door de oorsprong\" (andere rekenregel)",
+    "\"geen horizontale lijn snijdt de grafiek meer dan één keer\"",
+    "\"de grafiek is een rechte lijn\" (andere stap)",
+    "\"de grafiek heeft een top\" (ander teken)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 0,
+   "u": "Controleer eerst of de functie een inverse heeft, maak x vrij, wissel x en y en let op het domein. Controleer met een punt: een punt (a, b) van f wordt (b, a) op de inverse. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"de grafiek gaat door de oorsprong\" (andere rekenregel)\"? Dan kijk je naar een punt. Het gaat om de snijpunten met horizontale lijnen, dus geen horizontale lijn snijdt de grafiek meer dan één keer.",
+    "Klopt: dan hoort bij elke y precies één x. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"de grafiek is een rechte lijn\" (andere stap)\"? Dan denk je dat alleen lijnen werken. Ook de wortelgrafiek werkt, dus geen horizontale lijn snijdt de grafiek meer dan één keer.",
+    "Koos je \"\"de grafiek heeft een top\" (ander teken)\"? Dan sluit je het uit zonder reden. Met een beperkt domein kan het wel, dus geen horizontale lijn snijdt de grafiek meer dan één keer."
+   ],
+   "uh": "Hoe herken je aan de grafiek dat een inverse bestaat?",
+   "ctx": "Een leerling onderzoekt wanneer een functie een inverse heeft. Bij f(x) = x² horen bij y = 4 twee waarden x = 2 en x = −2. Daarom beperkt hij het domein tot x ≥ 0, waarna f(x) = x² de inverse √x krijgt."
+  },
+  {
+   "v": "Waarom is f⁻¹(f(x)) = x?",
+   "o": [
+    "\"omdat f en f⁻¹ dezelfde functie zijn\" (andere rekenregel)",
+    "\"omdat f⁻¹ altijd gelijk is aan 1/f\" (andere stap)",
+    "\"omdat x niet verandert bij elke functie\" (ander teken)",
+    "\"omdat de inverse de bewerking van f ongedaan maakt\""
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Controleer eerst of de functie een inverse heeft, maak x vrij, wissel x en y en let op het domein. Controleer met een punt: een punt (a, b) van f wordt (b, a) op de inverse. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"omdat f en f⁻¹ dezelfde functie zijn\" (andere rekenregel)\"? Dan zijn ze niet gelijk. Ze keren elkaar om, dus omdat de inverse de bewerking van f ongedaan maakt.",
+    "Koos je \"\"omdat f⁻¹ altijd gelijk is aan 1/f\" (andere stap)\"? Dan neem je het omgekeerde. Dat is geen inverse, dus omdat de inverse de bewerking van f ongedaan maakt.",
+    "Koos je \"\"omdat x niet verandert bij elke functie\" (ander teken)\"? Dan verandert x bij de meeste functies. Alleen bij f en f⁻¹ samen niet, dus omdat de inverse de bewerking van f ongedaan maakt.",
+    "Klopt: je komt terug bij het beginpunt. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Waarom is f⁻¹(f(x)) = x?",
+   "ctx": "Een leerling bekijkt f(x) = 2x + 3. De inverse is f⁻¹(x) = (x − 3)/2. Hij controleert met f(4) = 11 en f⁻¹(11) = 4 en bedenkt dat het punt (4, 11) van f op de inverse het punt (11, 4) wordt."
+  },
+  {
+   "v": "Hoe luidt de omgekeerde functie van k(x) = 2√x + 1 voor x ≥ 0?",
+   "o": [
+    "\"k⁻¹(x) = ((x − 1)/2)² met x ≥ 1\"",
+    "\"k⁻¹(x) = (x − 1)/2\" (andere rekenregel)",
+    "\"k⁻¹(x) = 2x² + 1\" (andere stap)",
+    "\"k⁻¹(x) = ((x + 1)/2)²\" (ander teken)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "Controleer eerst of de functie een inverse heeft, maak x vrij, wissel x en y en let op het domein. Controleer met een punt: een punt (a, b) van f wordt (b, a) op de inverse. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: x − 1, delen door 2 en kwadrateren. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"k⁻¹(x) = (x − 1)/2\" (andere rekenregel)\"? Dan vergeet je te kwadrateren. De wortel moet ongedaan, dus k⁻¹(x) = ((x − 1)/2)² met x ≥ 1.",
+    "Koos je \"\"k⁻¹(x) = 2x² + 1\" (andere stap)\"? Dan kwadrateer je alleen x. De volgorde moet omgekeerd, dus k⁻¹(x) = ((x − 1)/2)² met x ≥ 1.",
+    "Koos je \"\"k⁻¹(x) = ((x + 1)/2)²\" (ander teken)\"? Dan tel je 1 erbij op. Trek 1 af, dus k⁻¹(x) = ((x − 1)/2)² met x ≥ 1. Controleer je stap: de juiste uitkomst is k⁻¹(x) = ((x − 1)/2)² met x ≥ 1."
+   ],
+   "uh": "Hoe luidt de omgekeerde functie van k(x) = 2√x + 1 voor x ≥ 0?",
+   "ctx": "Een leerling stelt de inverse op van samengestelde functies: h(x) = 3 · 2^x geeft h⁻¹(x) = log₂(x/3) en k(x) = 2√x + 1 (x ≥ 0) geeft k⁻¹(x) = ((x − 1)/2)² met x ≥ 1. Hij controleert met een punt."
+  },
+  {
+   "v": "Welk domein heeft de inverse van k(x) = 2√x + 1?",
+   "o": [
+    "\"x ≥ 0\"",
+    "\"x ≤ 1\"",
+    "\"x ≥ 1\"",
+    "\"alle reële x\""
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Controleer eerst of de functie een inverse heeft, maak x vrij, wissel x en y en let op het domein. Controleer met een punt: een punt (a, b) van f wordt (b, a) op de inverse. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"x ≥ 0\"\"? Dan neem je het domein van k. Je hebt het bereik nodig, dus x ≥ 1. Het goede antwoord is x ≥ 1.",
+    "Koos je \"\"x ≤ 1\"\"? Dan draai je het teken om. Het bereik loopt van 1 omhoog, dus x ≥ 1. Door de stappen goed na te lopen kom je uit op x ≥ 1.",
+    "Klopt: het bereik van k begint bij 1. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"alle reële x\"\"? Dan denk je dat elke x mag. Het bereik van k is y ≥ 1, dus x ≥ 1. Controleer je stap: de juiste uitkomst is x ≥ 1."
+   ],
+   "uh": "Welk domein heeft de inverse van k(x) = 2√x + 1?",
+   "ctx": "Een leerling stelt de inverse op van samengestelde functies: h(x) = 3 · 2^x geeft h⁻¹(x) = log₂(x/3) en k(x) = 2√x + 1 (x ≥ 0) geeft k⁻¹(x) = ((x − 1)/2)² met x ≥ 1. Hij controleert met een punt."
+  },
+  {
+   "v": "Wat zegt K = 3 in x = (K − 3)/1,8 over de rit?",
+   "o": [
+    "\"de rit is 3 km lang\"",
+    "\"de rit is 0 km lang\"",
+    "\"de rit is 1,8 km lang\"",
+    "\"de rit is 3/1,8 km lang\""
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Controleer eerst of de functie een inverse heeft, maak x vrij, wissel x en y en let op het domein. Controleer met een punt: een punt (a, b) van f wordt (b, a) op de inverse. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"de rit is 3 km lang\"\"? Dan verwar je K met x. K is de prijs, dus de rit is 0 km lang. Het goede antwoord is de rit is 0 km lang.",
+    "Klopt: (3 − 3)/1,8 = 0. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"de rit is 1,8 km lang\"\"? Dan neem je de prijs per km als afstand. Reken x uit, dus de rit is 0 km lang. Door de stappen goed na te lopen kom je uit op de rit is 0 km lang.",
+    "Koos je \"\"de rit is 3/1,8 km lang\"\"? Dan vergeet je 3 af te trekken. Eerst K − 3 = 0, dus de rit is 0 km lang. Controleer je stap: de juiste uitkomst is de rit is 0 km lang."
+   ],
+   "uh": "Wat zegt K = 3 in x = (K − 3)/1,8 over de rit?",
+   "ctx": "Een taxirit kost K = 3 + 1,8x euro voor x km. Een leerling drukt x uit in K: x = (K − 3)/1,8. Hij gebruikt dit om uit een gegeven prijs de afstand te bepalen en interpreteert de uitkomst."
+  },
+  {
+   "v": "Vereenvoudig e^(ln 5) tot één getal.",
+   "o": [
+    "\"ln 5\"",
+    "\"e⁵\"",
+    "\"5e\"",
+    "\"5\""
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Controleer eerst of de functie een inverse heeft, maak x vrij, wissel x en y en let op het domein. Controleer met een punt: een punt (a, b) van f wordt (b, a) op de inverse. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"ln 5\"\"? Dan neem je alleen de logaritme. Die wordt door e^ ongedaan, dus 5. Het goede antwoord is 5.",
+    "Koos je \"\"e⁵\"\"? Dan wissel je de rollen om. Het is e^(ln 5) = 5, dus 5. Door de stappen goed na te lopen kom je uit op 5.",
+    "Koos je \"\"5e\"\"? Dan vermenigvuldig je. Er staat een macht, dus 5. Controleer je stap: de juiste uitkomst is 5.",
+    "Klopt: e^x en ln x maken elkaar ongedaan. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Vereenvoudig e^(ln 5) tot één getal.",
+   "ctx": "Een leerling stelt inverse functies op: bij f(x) = 2^x is dat log₂ x, bij f(x) = x³ is dat de derdemachtswortel en bij f(x) = ln x is dat e^x. Hij controleert met f(3) = 8 en f⁻¹(8) = 3."
+  },
+  {
+   "v": "Welke exponent haal je terug uit log₂(2^5)?",
+   "o": [
+    "\"5\"",
+    "\"32\"",
+    "\"10\"",
+    "\"2\""
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Controleer eerst of de functie een inverse heeft, maak x vrij, wissel x en y en let op het domein. Controleer met een punt: een punt (a, b) van f wordt (b, a) op de inverse. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: de logaritme maakt de macht ongedaan. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"32\"\"? Dan reken je de macht uit en stop. De logaritme geeft de exponent, dus 5. Het goede antwoord is 5.",
+    "Koos je \"\"10\"\"? Dan vermenigvuldig je 2 en 5. Het is de exponent, dus 5. Door de stappen goed na te lopen kom je uit op 5.",
+    "Koos je \"\"2\"\"? Dan neem je het grondtal. De logaritme geeft 5, dus 5. Controleer je stap: de juiste uitkomst is 5."
+   ],
+   "uh": "Welke exponent haal je terug uit log₂(2^5)?",
+   "ctx": "Een leerling stelt inverse functies op: bij f(x) = 2^x is dat log₂ x, bij f(x) = x³ is dat de derdemachtswortel en bij f(x) = ln x is dat e^x. Hij controleert met f(3) = 8 en f⁻¹(8) = 3."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling bekijkt f(x) = 3x − 5. Hij stelt de inverse op, berekent f⁻¹(10) en controleert zijn antwoord door in f in te vullen. Hij schrijft het resultaat in een hele zin.",
+   "v": "Stel f⁻¹ op en bereken f⁻¹(10).",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "y = 3x − 5 geeft x = (y + 5)/3, dus f⁻¹(x) = (x + 5)/3 (1p). f⁻¹(10) = 5 (1p). Controle: f(5) = 15 − 5 = 10 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling onderzoekt f(x) = x² − 4 met domein x ≥ 0. Hij legt uit dat er een inverse bestaat, stelt die op en geeft het domein van de inverse.",
+   "v": "Stel de inverse van f(x) = x² − 4 voor x ≥ 0 op en geef het domein.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Bij x ≥ 0 hoort bij elke y precies één x (1p). x = √(y + 4), dus f⁻¹(x) = √(x + 4) (1p). Het domein is x ≥ −4, het bereik van f (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling heeft h(x) = 5 · 2^x. Hij stelt de inverse op, berekent h⁻¹(40) en controleert het antwoord. Hij legt uit welke bewerkingen de inverse ongedaan maakt.",
+   "v": "Stel h⁻¹ op en bereken h⁻¹(40).",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "y = 5 · 2^x geeft 2^x = y/5 en x = log₂(y/5) (1p). h⁻¹(40) = log₂ 8 = 3 (1p). Controle: h(3) = 5 · 8 = 40 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling spiegelt de grafiek van f(x) = √x in de lijn y = x. Hij geeft de punten (1, 1), (4, 2) en (9, 3) van f en de bijbehorende punten van de inverse en geeft de formule van de inverse met domein.",
+   "v": "Geef de beeldpunten en de formule van de inverse.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "De punten worden (1, 1), (2, 4) en (3, 9) (1p). De inverse is y = x² (1p). Het domein is x ≥ 0 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling gebruikt K = 3 + 1,8x voor een taxirit. Hij drukt x uit in K, berekent de afstand bij een prijs van 15 euro en legt uit wat K = 3 betekent. Hij schrijft zijn conclusie in een hele zin.",
+   "v": "Druk x uit in K en bereken x bij K = 15.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "x = (K − 3)/1,8 (1p). Bij K = 15 is x = 12/1,8 ≈ 6,7 km (1p). K = 3 geeft x = 0, de rit is 0 km lang (1p)."
+  }
+ ]
+}
