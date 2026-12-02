@@ -1,0 +1,682 @@
+{
+ "id": "B2",
+ "lo": "wb.B.2",
+ "gs": 2,
+ "naam": "Basisfuncties tekenen, herkennen en gebruiken",
+ "beschrijving": "Je herkent machtsfuncties, exponentiële en logaritmische functies, goniometrische functies, kwadratische functies en de absolute waarde, gebruikt hun kenmerken zoals top, nulpunten, groeifactor, periode en amplitude en lost er problemen mee op.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Soorten basisfuncties",
+  "Exponentieel en logaritmisch",
+  "Goniometrisch",
+  "Kwadratisch",
+  "Absolute waarde"
+ ],
+ "sam": "Herken de basisfuncties aan formule en grafiek en gebruik hun kenmerken. Bij exponentiële groei lees je beginwaarde en groeifactor af en bepaal je de verdubbelingstijd. Een logaritme is de exponent. Bij goniometrische functies bepaal je evenwichtsstand, amplitude en periode. Bij een kwadratische functie schrijf je met de top en bepaal je de nulpunten. Bij de absolute waarde zijn er vaak twee oplossingen of geen. Controleer altijd met een getal. Teken bij twijfel een kleine tabel met x en y en kijk of de punten bij het type grafiek passen dat je verwacht.",
+ "begrippen": [
+  {
+   "t": "Machtsfunctie",
+   "d": "Een functie van de vorm y = x^p, zoals de wortelfunctie y = √x."
+  },
+  {
+   "t": "Exponentiële functie",
+   "d": "Een functie waarbij de variabele in de exponent staat, zoals y = 500 · 1,03^t."
+  },
+  {
+   "t": "Beginwaarde",
+   "d": "De waarde van de functie bij t = 0."
+  },
+  {
+   "t": "Groeifactor",
+   "d": "De factor waarmee de waarde per stap vermenigvuldigd wordt."
+  },
+  {
+   "t": "Verdubbelingstijd",
+   "d": "De tijd waarin een waarde twee keer zo groot wordt."
+  },
+  {
+   "t": "Logaritme",
+   "d": "De exponent waarmee je het grondtal moet verheffen, zoals log₂ 8 = 3."
+  },
+  {
+   "t": "Periode",
+   "d": "De afstand waarna een goniometrische grafiek zich herhaalt."
+  },
+  {
+   "t": "Amplitude",
+   "d": "De afstand van het midden van de grafiek tot het maximum."
+  },
+  {
+   "t": "Evenwichtsstand",
+   "d": "De middenlijn waaromheen een goniometrische grafiek schommelt."
+  },
+  {
+   "t": "Top",
+   "d": "Het hoogste of laagste punt van een parabool, zoals (2, −1)."
+  },
+  {
+   "t": "Nulpunt",
+   "d": "Een waarde van x waarvoor y = 0 geldt."
+  },
+  {
+   "t": "Absolute waarde",
+   "d": "De afstand tot nul, zoals |−5| = 5."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Welk domein heeft de functie y = √x?",
+   "o": [
+    "\"alle reële x\"",
+    "\"x ≥ 0\"",
+    "\"x ≤ 0\"",
+    "\"x ≥ 1\""
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Herken het type functie aan de formule en de vorm van de grafiek en gebruik de kenmerken: domein, bereik, top, nulpunten, asymptoot, periode en amplitude. Controleer met een getal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"alle reële x\"\"? Dan denk je dat elke x mag. √(−4) bestaat niet, dus x ≥ 0. Het goede antwoord is x ≥ 0.",
+    "Klopt: onder het wortelteken staat nooit een negatief getal.",
+    "Koos je \"\"x ≤ 0\"\"? Dan draai je het teken om. Positieve x geven wel een wortel, dus x ≥ 0. Door de stappen goed na te lopen kom je uit op x ≥ 0.",
+    "Koos je \"\"x ≥ 1\"\"? Dan sluit je 0 uit. √0 = 0 bestaat, dus x ≥ 0. Controleer je stap: de juiste uitkomst is x ≥ 0."
+   ],
+   "uh": "Welk domein heeft de functie y = √x?"
+  },
+  {
+   "v": "Welke asymptoot heeft de grafiek van y = 2^x?",
+   "o": [
+    "\"de verticale lijn x = 0\" (andere rekenregel)",
+    "\"de lijn y = x\" (andere stap)",
+    "\"geen enkele asymptoot\" (ander teken)",
+    "\"de horizontale lijn y = 0\""
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Herken het type functie aan de formule en de vorm van de grafiek en gebruik de kenmerken: domein, bereik, top, nulpunten, asymptoot, periode en amplitude. Controleer met een getal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"de verticale lijn x = 0\" (andere rekenregel)\"? Dan noem je een verticale asymptoot. De grafiek is overal gedefinieerd, dus de horizontale lijn y = 0.",
+    "Koos je \"\"de lijn y = x\" (andere stap)\"? Dan noem je een scheve asymptoot. Dat hoort niet bij 2^x, dus de horizontale lijn y = 0.",
+    "Koos je \"\"geen enkele asymptoot\" (ander teken)\"? Dan denk je dat de grafiek nergens naartoe nadert. Links nadert hij y = 0, dus de horizontale lijn y = 0.",
+    "Klopt: de grafiek nadert de x-as maar raakt hem niet. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Welke asymptoot heeft de grafiek van y = 2^x?"
+  },
+  {
+   "v": "Welke periode heeft y = sin x in radialen?",
+   "o": [
+    "\"2π\"",
+    "\"π\"",
+    "\"π/2\"",
+    "\"4π\""
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 2,
+   "u": "Herken het type functie aan de formule en de vorm van de grafiek en gebruik de kenmerken: domein, bereik, top, nulpunten, asymptoot, periode en amplitude. Controleer met een getal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: na 2π herhaalt de grafiek zich. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"π\"\"? Dan neem je de halve periode. Pas na 2π is de curve terug, dus 2π. Het goede antwoord is 2π.",
+    "Koos je \"\"π/2\"\"? Dan neem je een kwart periode. De grafiek herhaalt na 2π, dus 2π. Door de stappen goed na te lopen kom je uit op 2π.",
+    "Koos je \"\"4π\"\"? Dan neem je twee periodes. De periode is 2π, dus 2π. Controleer je stap: de juiste uitkomst is 2π."
+   ],
+   "uh": "Welke periode heeft y = sin x in radialen?"
+  },
+  {
+   "v": "Hoeveel is log₂ 8?",
+   "o": [
+    "\"4\"",
+    "\"16\"",
+    "\"3\"",
+    "\"6\""
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 3,
+   "u": "Herken het type functie aan de formule en de vorm van de grafiek en gebruik de kenmerken: domein, bereik, top, nulpunten, asymptoot, periode en amplitude. Controleer met een getal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"4\"\"? Dan deel je 8 door 2. Zoek de macht: 2³ = 8, dus 3. Het goede antwoord is 3.",
+    "Koos je \"\"16\"\"? Dan vermenigvuldig je 8 met 2. De logaritme is een exponent, dus 3. Door de stappen goed na te lopen kom je uit op 3.",
+    "Klopt: 2³ = 8. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"6\"\"? Dan trek je 2 van 8 af. Zoek de exponent van 2 die 8 geeft, dus 3. Controleer je stap: de juiste uitkomst is 3."
+   ],
+   "uh": "Hoeveel is log₂ 8?"
+  },
+  {
+   "v": "Hoeveel is |−5|?",
+   "o": [
+    "\"−5\"",
+    "\"5\"",
+    "\"0\"",
+    "\"25\""
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Herken het type functie aan de formule en de vorm van de grafiek en gebruik de kenmerken: domein, bereik, top, nulpunten, asymptoot, periode en amplitude. Controleer met een getal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"−5\"\"? Dan laat je het minteken staan. Een afstand is niet negatief, dus 5. Het goede antwoord is 5.",
+    "Klopt: de absolute waarde is de afstand tot 0. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"0\"\"? Dan maak je er nul van. |−5| = 5, dus 5. Door de stappen goed na te lopen kom je uit op 5.",
+    "Koos je \"\"25\"\"? Dan kwadrateer je het getal. De absolute waarde is geen kwadraat, dus 5. Controleer je stap: de juiste uitkomst is 5."
+   ],
+   "uh": "Hoeveel is |−5|?"
+  },
+  {
+   "v": "Welke functie heeft een V-vormige grafiek met top (0, 0)?",
+   "o": [
+    "\"y = x²\"",
+    "\"y = √x\"",
+    "\"y = 2^x\"",
+    "\"y = |x|\""
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 4,
+   "u": "Herken het type functie aan de formule en de vorm van de grafiek en gebruik de kenmerken: domein, bereik, top, nulpunten, asymptoot, periode en amplitude. Controleer met een getal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"y = x²\"\"? Dan neem je een parabool. Die heeft een gebogen top, dus y = |x|. Het goede antwoord is y = |x|.",
+    "Koos je \"\"y = √x\"\"? Dan neem je een wortel. Die begint in de oorsprong maar loopt door, dus y = |x|. Door de stappen goed na te lopen kom je uit op y = |x|.",
+    "Koos je \"\"y = 2^x\"\"? Dan neem je een exponentiële functie. Die heeft geen top, dus y = |x|. Controleer je stap: de juiste uitkomst is y = |x|.",
+    "Klopt: de absolute-waardefunctie knikt in de top. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Welke functie heeft een V-vormige grafiek met top (0, 0)?"
+  },
+  {
+   "v": "Wat is de evenwichtsstand van y = 3 sin x + 1?",
+   "o": [
+    "\"1\"",
+    "\"3\"",
+    "\"4\"",
+    "\"−2\""
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 4,
+   "u": "Herken het type functie aan de formule en de vorm van de grafiek en gebruik de kenmerken: domein, bereik, top, nulpunten, asymptoot, periode en amplitude. Controleer met een getal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: het getal na de sinus is de evenwichtsstand. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"3\"\"? Dan neem je de amplitude. De evenwichtsstand is de verschuiving +1, dus 1. Het goede antwoord is 1.",
+    "Koos je \"\"4\"\"? Dan neem je het maximum. De evenwichtsstand is het midden, dus 1. Door de stappen goed na te lopen kom je uit op 1.",
+    "Koos je \"\"−2\"\"? Dan neem je het minimum. De evenwichtsstand is het midden, dus 1. Controleer je stap: de juiste uitkomst is 1."
+   ],
+   "uh": "Wat is de evenwichtsstand van y = 3 sin x + 1?"
+  },
+  {
+   "v": "Welke groeifactor hoort bij 3% rente per jaar?",
+   "o": [
+    "\"0,03\"",
+    "\"3\"",
+    "\"1,03\"",
+    "\"0,97\""
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Herken het type functie aan de formule en de vorm van de grafiek en gebruik de kenmerken: domein, bereik, top, nulpunten, asymptoot, periode en amplitude. Controleer met een getal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"0,03\"\"? Dan neem je alleen de rente. De groeifactor bevat ook het bedrag zelf, dus 1,03. Het goede antwoord is 1,03.",
+    "Koos je \"\"3\"\"? Dan neem je het percentage als factor. 3 zou verdrievoudigen, dus 1,03. Door de stappen goed na te lopen kom je uit op 1,03.",
+    "Klopt: 100% + 3% = 103%. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"0,97\"\"? Dan trek je de rente af. Dat past bij afname, dus 1,03. Controleer je stap: de juiste uitkomst is 1,03."
+   ],
+   "uh": "Welke groeifactor hoort bij 3% rente per jaar?",
+   "ctx": "Een leerling onderzoekt een spaarrekening met een beginbedrag van 500 euro en 3% rente per jaar: B = 500 · 1,03^t, met t in jaren. Hij bepaalt de groeifactor, het bedrag na 2 jaar en de verdubbelingstijd."
+  },
+  {
+   "v": "Hoeveel is B = 500 · 1,03^t na 2 jaar?",
+   "o": [
+    "\"€ 530,00\"",
+    "\"€ 530,45\"",
+    "\"€ 515,00\"",
+    "\"€ 1 030,00\""
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Herken het type functie aan de formule en de vorm van de grafiek en gebruik de kenmerken: domein, bereik, top, nulpunten, asymptoot, periode en amplitude. Controleer met een getal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"€ 530,00\"\"? Dan reken je met 15 euro per jaar. De rente komt over de rente, dus € 530,45. Het goede antwoord is € 530,45.",
+    "Klopt: 500 · 1,0609 = 530,45. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"€ 515,00\"\"? Dan reken je maar één jaar. Je moet t = 2 invullen, dus € 530,45. Door de stappen goed na te lopen kom je uit op € 530,45.",
+    "Koos je \"\"€ 1 030,00\"\"? Dan vermenigvuldig je met 2 en 1,03. Het is 1,03 tot de macht 2, dus € 530,45. Controleer je stap: de juiste uitkomst is € 530,45."
+   ],
+   "uh": "Hoeveel is B = 500 · 1,03^t na 2 jaar?",
+   "ctx": "Een leerling onderzoekt een spaarrekening met een beginbedrag van 500 euro en 3% rente per jaar: B = 500 · 1,03^t, met t in jaren. Hij bepaalt de groeifactor, het bedrag na 2 jaar en de verdubbelingstijd."
+  },
+  {
+   "v": "Hoe lang duurt het ongeveer voor B = 500 · 1,03^t verdubbelt?",
+   "o": [
+    "\"ongeveer 33 jaar\" (andere rekenregel)",
+    "\"ongeveer 50 jaar\" (andere stap)",
+    "\"ongeveer 17 jaar\" (ander teken)",
+    "\"tussen 23 en 24 jaar\""
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 0,
+   "u": "Herken het type functie aan de formule en de vorm van de grafiek en gebruik de kenmerken: domein, bereik, top, nulpunten, asymptoot, periode en amplitude. Controleer met een getal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"ongeveer 33 jaar\" (andere rekenregel)\"? Dan deel je 100 door 3. Exponentiële groei gaat sneller dan lineair, dus tussen 23 en 24 jaar.",
+    "Koos je \"\"ongeveer 50 jaar\" (andere stap)\"? Dan neem je een te grote waarde. De rente over rente werkt mee, dus tussen 23 en 24 jaar.",
+    "Koos je \"\"ongeveer 17 jaar\" (ander teken)\"? Dan deel je 50 door 3. Dat is te kort, dus tussen 23 en 24 jaar. Controleer je stap: de juiste uitkomst is tussen 23 en 24 jaar.",
+    "Klopt: 1,03^23,4 is ongeveer 2. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Hoe lang duurt het ongeveer voor B = 500 · 1,03^t verdubbelt?",
+   "ctx": "Een leerling onderzoekt een spaarrekening met een beginbedrag van 500 euro en 3% rente per jaar: B = 500 · 1,03^t, met t in jaren. Hij bepaalt de groeifactor, het bedrag na 2 jaar en de verdubbelingstijd."
+  },
+  {
+   "v": "Wat is de amplitude van y = 3 sin x + 1?",
+   "o": [
+    "\"3\"",
+    "\"1\"",
+    "\"4\"",
+    "\"6\""
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "Herken het type functie aan de formule en de vorm van de grafiek en gebruik de kenmerken: domein, bereik, top, nulpunten, asymptoot, periode en amplitude. Controleer met een getal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: de factor voor de sinus geeft de uitwijking. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"1\"\"? Dan neem je de evenwichtsstand. De amplitude is de factor 3, dus 3. Het goede antwoord is 3.",
+    "Koos je \"\"4\"\"? Dan neem je het maximum. De amplitude is de afstand tot het midden, dus 3. Door de stappen goed na te lopen kom je uit op 3.",
+    "Koos je \"\"6\"\"? Dan neem je het verschil tussen maximum en minimum. De amplitude is de helft, dus 3. Controleer je stap: de juiste uitkomst is 3."
+   ],
+   "uh": "Wat is de amplitude van y = 3 sin x + 1?",
+   "ctx": "Een leerling bekijkt y = 3 sin x + 1 voor x van 0 tot 2π (x in radialen). Hij bepaalt de evenwichtsstand, de amplitude, de periode, het maximum en het minimum en leest ze af in de grafiek."
+  },
+  {
+   "v": "Tussen welke waarden ligt y = 3 sin x + 1?",
+   "o": [
+    "\"tussen 0 en 4\"",
+    "\"tussen −3 en 3\"",
+    "\"tussen −2 en 4\"",
+    "\"tussen 1 en 3\""
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Herken het type functie aan de formule en de vorm van de grafiek en gebruik de kenmerken: domein, bereik, top, nulpunten, asymptoot, periode en amplitude. Controleer met een getal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"tussen 0 en 4\"\"? Dan neem je 0 als laagste waarde. Het minimum is 1 − 3, dus tussen −2 en 4. Het goede antwoord is tussen −2 en 4.",
+    "Koos je \"\"tussen −3 en 3\"\"? Dan vergeet je de verschuiving +1. Het midden is 1, dus tussen −2 en 4. Door de stappen goed na te lopen kom je uit op tussen −2 en 4.",
+    "Klopt: 1 − 3 = −2 en 1 + 3 = 4. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"tussen 1 en 3\"\"? Dan gebruik je een verkeerd bereik. De uitwijking is 3, dus tussen −2 en 4. Controleer je stap: de juiste uitkomst is tussen −2 en 4."
+   ],
+   "uh": "Tussen welke waarden ligt y = 3 sin x + 1?",
+   "ctx": "Een leerling bekijkt y = 3 sin x + 1 voor x van 0 tot 2π (x in radialen). Hij bepaalt de evenwichtsstand, de amplitude, de periode, het maximum en het minimum en leest ze af in de grafiek."
+  },
+  {
+   "v": "Hoe schrijf je y = x² − 4x + 3 met de top zichtbaar?",
+   "o": [
+    "\"y = (x − 2)² + 3\"",
+    "\"y = (x − 2)² − 1\"",
+    "\"y = (x + 2)² − 1\"",
+    "\"y = (x − 4)² + 3\""
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Herken het type functie aan de formule en de vorm van de grafiek en gebruik de kenmerken: domein, bereik, top, nulpunten, asymptoot, periode en amplitude. Controleer met een getal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"y = (x − 2)² + 3\"\"? Dan laat je de aftrek van 4 weg. Het wordt −4 + 3 = −1, dus y = (x − 2)² − 1. Het goede antwoord is y = (x − 2)² − 1.",
+    "Klopt: (x − 2)² − 1 = x² − 4x + 3. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"y = (x + 2)² − 1\"\"? Dan maak je een tekenfout. De top ligt bij x = 2, dus y = (x − 2)² − 1. Door de stappen goed na te lopen kom je uit op y = (x − 2)² − 1.",
+    "Koos je \"\"y = (x − 4)² + 3\"\"? Dan gebruik je 4 als verschuiving. Dat is het dubbele, dus y = (x − 2)² − 1. Controleer je stap: de juiste uitkomst is y = (x − 2)² − 1."
+   ],
+   "uh": "Hoe schrijf je y = x² − 4x + 3 met de top zichtbaar?",
+   "ctx": "Een leerling schrijft y = x² − 4x + 3 als y = (x − 2)² − 1. Hij leest de top (2, −1) af, bepaalt de nulpunten x = 1 en x = 3 en het snijpunt met de y-as."
+  },
+  {
+   "v": "Welke nulpunten heeft y = (x − 2)² − 1?",
+   "o": [
+    "\"x = 2\"",
+    "\"x = −1 en x = 1\"",
+    "\"x = 0 en x = 4\"",
+    "\"x = 1 en x = 3\""
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 2,
+   "u": "Herken het type functie aan de formule en de vorm van de grafiek en gebruik de kenmerken: domein, bereik, top, nulpunten, asymptoot, periode en amplitude. Controleer met een getal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"x = 2\"\"? Dan neem je alleen de top. De top is (2, −1), dus x = 1 en x = 3. Het goede antwoord is x = 1 en x = 3.",
+    "Koos je \"\"x = −1 en x = 1\"\"? Dan vergeet je de verschuiving over 2. Er geldt x − 2 = ±1, dus x = 1 en x = 3. Door de stappen goed na te lopen kom je uit op x = 1 en x = 3.",
+    "Koos je \"\"x = 0 en x = 4\"\"? Dan neem je de afstand 2. De wortel van 1 is 1, dus x = 1 en x = 3. Controleer je stap: de juiste uitkomst is x = 1 en x = 3.",
+    "Klopt: (x − 2)² = 1 geeft x − 2 = ±1. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Welke nulpunten heeft y = (x − 2)² − 1?",
+   "ctx": "Een leerling schrijft y = x² − 4x + 3 als y = (x − 2)² − 1. Hij leest de top (2, −1) af, bepaalt de nulpunten x = 1 en x = 3 en het snijpunt met de y-as."
+  },
+  {
+   "v": "Welk snijpunt heeft y = x² − 4x + 3 met de y-as?",
+   "o": [
+    "\"(0, 3)\"",
+    "\"(0, −1)\"",
+    "\"(0, 0)\"",
+    "\"(3, 0)\""
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Herken het type functie aan de formule en de vorm van de grafiek en gebruik de kenmerken: domein, bereik, top, nulpunten, asymptoot, periode en amplitude. Controleer met een getal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: bij x = 0 is y = 3. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"(0, −1)\"\"? Dan neem je de top. Vul x = 0 in, dus (0, 3). Het goede antwoord is (0, 3).",
+    "Koos je \"\"(0, 0)\"\"? Dan denk je dat de grafiek door de oorsprong gaat. Bij x = 0 is y = 3, dus (0, 3). Door de stappen goed na te lopen kom je uit op (0, 3).",
+    "Koos je \"\"(3, 0)\"\"? Dan neem je een nulpunt. Dat ligt op de x-as, dus (0, 3). Controleer je stap: de juiste uitkomst is (0, 3)."
+   ],
+   "uh": "Welk snijpunt heeft y = x² − 4x + 3 met de y-as?",
+   "ctx": "Een leerling schrijft y = x² − 4x + 3 als y = (x − 2)² − 1. Hij leest de top (2, −1) af, bepaalt de nulpunten x = 1 en x = 3 en het snijpunt met de y-as."
+  },
+  {
+   "v": "Waar ligt de top van y = |x − 2|?",
+   "o": [
+    "\"(−2, 0)\"",
+    "\"(0, 2)\"",
+    "\"(2, 0)\"",
+    "\"(2, 2)\""
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 3,
+   "u": "Herken het type functie aan de formule en de vorm van de grafiek en gebruik de kenmerken: domein, bereik, top, nulpunten, asymptoot, periode en amplitude. Controleer met een getal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"(−2, 0)\"\"? Dan maak je een tekenfout. De verschuiving is naar rechts, dus (2, 0). Het goede antwoord is (2, 0).",
+    "Koos je \"\"(0, 2)\"\"? Dan wissel je x en y. De top is het nulpunt van de absolute waarde, dus (2, 0). Door de stappen goed na te lopen kom je uit op (2, 0).",
+    "Klopt: |x − 2| is 0 bij x = 2. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"(2, 2)\"\"? Dan neem je een verkeerde y. De top heeft y = 0, dus (2, 0). Controleer je stap: de juiste uitkomst is (2, 0)."
+   ],
+   "uh": "Waar ligt de top van y = |x − 2|?",
+   "ctx": "Een leerling onderzoekt y = |x − 2|, een V-vormige grafiek met top (2, 0). Hij lost |x − 2| = 3 op en onderzoekt of |x − 2| = −1 een oplossing heeft."
+  },
+  {
+   "v": "Welke oplossingen heeft |x − 2| = 3?",
+   "o": [
+    "\"x = 5\"",
+    "\"x = 5 en x = −1\"",
+    "\"x = 1 en x = −1\"",
+    "\"x = 3 en x = −3\""
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Herken het type functie aan de formule en de vorm van de grafiek en gebruik de kenmerken: domein, bereik, top, nulpunten, asymptoot, periode en amplitude. Controleer met een getal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"x = 5\"\"? Dan vergeet je het tweede geval. x − 2 kan ook −3 zijn, dus x = 5 en x = −1. Het goede antwoord is x = 5 en x = −1.",
+    "Klopt: x − 2 = 3 of x − 2 = −3. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"x = 1 en x = −1\"\"? Dan neem je ±1. Het gaat om ±3 en dan 2 erbij, dus x = 5 en x = −1. Door de stappen goed na te lopen kom je uit op x = 5 en x = −1.",
+    "Koos je \"\"x = 3 en x = −3\"\"? Dan vergeet je de verschuiving 2. Tel 2 erbij op, dus x = 5 en x = −1. Controleer je stap: de juiste uitkomst is x = 5 en x = −1."
+   ],
+   "uh": "Welke oplossingen heeft |x − 2| = 3?",
+   "ctx": "Een leerling onderzoekt y = |x − 2|, een V-vormige grafiek met top (2, 0). Hij lost |x − 2| = 3 op en onderzoekt of |x − 2| = −1 een oplossing heeft."
+  },
+  {
+   "v": "Welke redenering verklaart de factor 1,03 in B = 500 · 1,03^t?",
+   "o": [
+    "\"omdat 3% gelijk is aan 1,03\" (andere rekenregel)",
+    "\"omdat het bedrag elk jaar met 1,03 euro groeit\" (andere stap)",
+    "\"omdat de rente altijd 1,03 is\" (ander teken)",
+    "\"omdat je elk jaar 100% en nog 3% van het bedrag hebt\""
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 0,
+   "u": "Herken het type functie aan de formule en de vorm van de grafiek en gebruik de kenmerken: domein, bereik, top, nulpunten, asymptoot, periode en amplitude. Controleer met een getal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"omdat 3% gelijk is aan 1,03\" (andere rekenregel)\"? Dan verwar je het percentage met de factor. 3% is 0,03, dus omdat je elk jaar 100% en nog 3% van het bedrag hebt.",
+    "Koos je \"\"omdat het bedrag elk jaar met 1,03 euro groeit\" (andere stap)\"? Dan noem je een vast bedrag. De groei is procentueel, dus omdat je elk jaar 100% en nog 3% van het bedrag hebt.",
+    "Koos je \"\"omdat de rente altijd 1,03 is\" (ander teken)\"? Dan noem je een vast getal zonder reden. 1,03 volgt uit 100% + 3%, dus omdat je elk jaar 100% en nog 3% van het bedrag hebt.",
+    "Klopt: 1 + 0,03 = 1,03. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Welke redenering verklaart de factor 1,03 in B = 500 · 1,03^t?",
+   "ctx": "Een leerling onderzoekt een spaarrekening met een beginbedrag van 500 euro en 3% rente per jaar: B = 500 · 1,03^t, met t in jaren. Hij bepaalt de groeifactor, het bedrag na 2 jaar en de verdubbelingstijd."
+  },
+  {
+   "v": "Wat gebeurt met B = 500 · g^t als g kleiner is dan 1?",
+   "o": [
+    "\"B neemt af\"",
+    "\"B neemt toe\"",
+    "\"B blijft gelijk\"",
+    "\"B wordt negatief\""
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 1,
+   "u": "Herken het type functie aan de formule en de vorm van de grafiek en gebruik de kenmerken: domein, bereik, top, nulpunten, asymptoot, periode en amplitude. Controleer met een getal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: de factor g < 1 laat B elk jaar krimpen. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"B neemt toe\"\"? Dan denk je aan g > 1. Hier wordt het kleiner, dus B neemt af. Het goede antwoord is B neemt af.",
+    "Koos je \"\"B blijft gelijk\"\"? Dan denk je aan g = 1. Daar blijft het constant, dus B neemt af. Door de stappen goed na te lopen kom je uit op B neemt af.",
+    "Koos je \"\"B wordt negatief\"\"? Dan wordt B nooit negatief. Het nadert 0, dus B neemt af. Controleer je stap: de juiste uitkomst is B neemt af."
+   ],
+   "uh": "Wat gebeurt met B = 500 · g^t als g kleiner is dan 1?",
+   "ctx": "Een leerling onderzoekt een spaarrekening met een beginbedrag van 500 euro en 3% rente per jaar: B = 500 · 1,03^t, met t in jaren. Hij bepaalt de groeifactor, het bedrag na 2 jaar en de verdubbelingstijd."
+  },
+  {
+   "v": "Bij welke x ≥ 0 heeft y = 3 sin x + 1 het eerste maximum?",
+   "o": [
+    "\"x = π\" (andere rekenregel)",
+    "\"x = 0\" (andere stap)",
+    "\"x = π/2\"",
+    "\"x = 2π\" (ander teken)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Herken het type functie aan de formule en de vorm van de grafiek en gebruik de kenmerken: domein, bereik, top, nulpunten, asymptoot, periode en amplitude. Controleer met een getal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"x = π\" (andere rekenregel)\"? Dan neem je het nulpunt van de sinus. Daar is y = 1, dus x = π/2. Het goede antwoord is x = π/2.",
+    "Koos je \"\"x = 0\" (andere stap)\"? Dan neem je de start. Daar is y = 1, dus x = π/2. Door de stappen goed na te lopen kom je uit op x = π/2.",
+    "Klopt: sin x is 1 bij x = π/2 en dan is y = 4. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"x = 2π\" (ander teken)\"? Dan neem je het einde van de periode. Daar is y = 1, dus x = π/2. Controleer je stap: de juiste uitkomst is x = π/2."
+   ],
+   "uh": "Bij welke x ≥ 0 heeft y = 3 sin x + 1 het eerste maximum?",
+   "ctx": "Een leerling bekijkt y = 3 sin x + 1 voor x van 0 tot 2π (x in radialen). Hij bepaalt de evenwichtsstand, de amplitude, de periode, het maximum en het minimum en leest ze af in de grafiek."
+  },
+  {
+   "v": "Welke periode heeft y = sin(2x) in radialen?",
+   "o": [
+    "\"2π\"",
+    "\"π\"",
+    "\"4π\"",
+    "\"1\""
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Herken het type functie aan de formule en de vorm van de grafiek en gebruik de kenmerken: domein, bereik, top, nulpunten, asymptoot, periode en amplitude. Controleer met een getal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"2π\"\"? Dan neem je de periode van sin x. Door de factor 2 wordt dat de helft, dus π. Het goede antwoord is π.",
+    "Klopt: de grafiek herhaalt twee keer zo snel. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"4π\"\"? Dan vermenigvuldig je met 2. Je moet delen, dus π. Door de stappen goed na te lopen kom je uit op π.",
+    "Koos je \"\"1\"\"? Dan neem je de factor 1. De periode is π, dus π. Controleer je stap: de juiste uitkomst is π."
+   ],
+   "uh": "Welke periode heeft y = sin(2x) in radialen?",
+   "ctx": "Een leerling bekijkt y = 3 sin x + 1 voor x van 0 tot 2π (x in radialen). Hij bepaalt de evenwichtsstand, de amplitude, de periode, het maximum en het minimum en leest ze af in de grafiek."
+  },
+  {
+   "v": "Wat is de symmetrie-as van y = (x − 2)² − 1?",
+   "o": [
+    "\"x = −2\"",
+    "\"x = −1\"",
+    "\"y = 2\"",
+    "\"x = 2\""
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Herken het type functie aan de formule en de vorm van de grafiek en gebruik de kenmerken: domein, bereik, top, nulpunten, asymptoot, periode en amplitude. Controleer met een getal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"x = −2\"\"? Dan maak je een tekenfout. De top staat bij +2, dus x = 2. Het goede antwoord is x = 2.",
+    "Koos je \"\"x = −1\"\"? Dan neem je de y-waarde van de top. Symmetrie-as is een x-waarde, dus x = 2. Door de stappen goed na te lopen kom je uit op x = 2.",
+    "Koos je \"\"y = 2\"\"? Dan noem je een horizontale lijn. De as is verticaal, dus x = 2. Controleer je stap: de juiste uitkomst is x = 2.",
+    "Klopt: de top ligt bij x = 2. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Wat is de symmetrie-as van y = (x − 2)² − 1?",
+   "ctx": "Een leerling schrijft y = x² − 4x + 3 als y = (x − 2)² − 1. Hij leest de top (2, −1) af, bepaalt de nulpunten x = 1 en x = 3 en het snijpunt met de y-as."
+  },
+  {
+   "v": "Waarom is y = x² − 4x + 3 een dalparabool?",
+   "o": [
+    "\"omdat de coëfficiënt van x² positief is\"",
+    "\"omdat het nulpunt positief is\" (andere rekenregel)",
+    "\"omdat de constante term 3 is\" (andere stap)",
+    "\"omdat de top negatief is\" (ander teken)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Herken het type functie aan de formule en de vorm van de grafiek en gebruik de kenmerken: domein, bereik, top, nulpunten, asymptoot, periode en amplitude. Controleer met een getal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: een positieve x²-coëfficiënt opent naar boven. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"omdat het nulpunt positief is\" (andere rekenregel)\"? Dan kijk je naar de nulpunten. De opening hangt van de x²-coëfficiënt af, dus omdat de coëfficiënt van x² positief is.",
+    "Koos je \"\"omdat de constante term 3 is\" (andere stap)\"? Dan kijk je naar de term 3. Die verschuift alleen, dus omdat de coëfficiënt van x² positief is.",
+    "Koos je \"\"omdat de top negatief is\" (ander teken)\"? Dan kijk je naar de top. Die vertelt niets over de opening, dus omdat de coëfficiënt van x² positief is."
+   ],
+   "uh": "Waarom is y = x² − 4x + 3 een dalparabool?",
+   "ctx": "Een leerling schrijft y = x² − 4x + 3 als y = (x − 2)² − 1. Hij leest de top (2, −1) af, bepaalt de nulpunten x = 1 en x = 3 en het snijpunt met de y-as."
+  },
+  {
+   "v": "Hoeveel oplossingen heeft |x − 2| = −1?",
+   "o": [
+    "\"één\"",
+    "\"twee\"",
+    "\"geen\"",
+    "\"oneindig veel\""
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Herken het type functie aan de formule en de vorm van de grafiek en gebruik de kenmerken: domein, bereik, top, nulpunten, asymptoot, periode en amplitude. Controleer met een getal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"één\"\"? Dan denk je dat er één oplossing is. Een afstand kan niet −1 zijn, dus geen. Het goede antwoord is geen.",
+    "Koos je \"\"twee\"\"? Dan neem je beide gevallen. Maar −1 is onmogelijk, dus geen. Door de stappen goed na te lopen kom je uit op geen.",
+    "Klopt: een absolute waarde is nooit negatief. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"oneindig veel\"\"? Dan denk je dat het voor alle x geldt. De linkerkant is altijd ≥ 0, dus geen. Controleer je stap: de juiste uitkomst is geen."
+   ],
+   "uh": "Hoeveel oplossingen heeft |x − 2| = −1?",
+   "ctx": "Een leerling onderzoekt y = |x − 2|, een V-vormige grafiek met top (2, 0). Hij lost |x − 2| = 3 op en onderzoekt of |x − 2| = −1 een oplossing heeft."
+  },
+  {
+   "v": "Hoeveel is log 1000 met grondtal 10?",
+   "o": [
+    "\"10\"",
+    "\"3\"",
+    "\"100\"",
+    "\"30\""
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Herken het type functie aan de formule en de vorm van de grafiek en gebruik de kenmerken: domein, bereik, top, nulpunten, asymptoot, periode en amplitude. Controleer met een getal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"10\"\"? Dan neem je het grondtal. De logaritme is een exponent, dus 3. Het goede antwoord is 3.",
+    "Klopt: 10³ = 1000. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"100\"\"? Dan deel je 1000 door 10. Zoek de exponent van 10, dus 3. Door de stappen goed na te lopen kom je uit op 3.",
+    "Koos je \"\"30\"\"? Dan vermenigvuldig je 10 met 3. Het is 10³ = 1000, dus 3. Controleer je stap: de juiste uitkomst is 3."
+   ],
+   "uh": "Hoeveel is log 1000 met grondtal 10?",
+   "ctx": "Een leerling berekent logaritmen: log₂ 8 = 3 want 2³ = 8, log 1000 met grondtal 10 en ln e met grondtal e. Hij gebruikt dat een logaritme de omgekeerde bewerking van machtsverheffen is."
+  },
+  {
+   "v": "Hoeveel is ln e?",
+   "o": [
+    "\"e\"",
+    "\"0\"",
+    "\"2,718\"",
+    "\"1\""
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "Herken het type functie aan de formule en de vorm van de grafiek en gebruik de kenmerken: domein, bereik, top, nulpunten, asymptoot, periode en amplitude. Controleer met een getal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"e\"\"? Dan neem je het getal zelf. ln e is de exponent, dus 1. Het goede antwoord is 1.",
+    "Koos je \"\"0\"\"? Dan neem je ln 1. Dat is 0, dus 1. Door de stappen goed na te lopen kom je uit op 1.",
+    "Koos je \"\"2,718\"\"? Dan neem je de waarde van e. ln e is 1, dus 1. Controleer je stap: de juiste uitkomst is 1.",
+    "Klopt: e¹ = e. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Hoeveel is ln e?",
+   "ctx": "Een leerling berekent logaritmen: log₂ 8 = 3 want 2³ = 8, log 1000 met grondtal 10 en ln e met grondtal e. Hij gebruikt dat een logaritme de omgekeerde bewerking van machtsverheffen is."
+  },
+  {
+   "v": "Waarom is log₂ 8 gelijk aan 3?",
+   "o": [
+    "\"omdat 2³ = 8\"",
+    "\"omdat 8 : 2 = 4\"",
+    "\"omdat 2 + 8 = 10\"",
+    "\"omdat 8 − 2 = 6\""
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 1,
+   "u": "Herken het type functie aan de formule en de vorm van de grafiek en gebruik de kenmerken: domein, bereik, top, nulpunten, asymptoot, periode en amplitude. Controleer met een getal. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: de logaritme is de exponent. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"omdat 8 : 2 = 4\"\"? Dan deel je de getallen. Het gaat om machten, dus omdat 2³ = 8. Het goede antwoord is omdat 2³ = 8.",
+    "Koos je \"\"omdat 2 + 8 = 10\"\"? Dan tel je op. De logaritme is een exponent, dus omdat 2³ = 8. Door de stappen goed na te lopen kom je uit op omdat 2³ = 8.",
+    "Koos je \"\"omdat 8 − 2 = 6\"\"? Dan trek je af. De logaritme is een exponent, dus omdat 2³ = 8. Controleer je stap: de juiste uitkomst is omdat 2³ = 8."
+   ],
+   "uh": "Waarom is log₂ 8 gelijk aan 3?",
+   "ctx": "Een leerling berekent logaritmen: log₂ 8 = 3 want 2³ = 8, log 1000 met grondtal 10 en ln e met grondtal e. Hij gebruikt dat een logaritme de omgekeerde bewerking van machtsverheffen is."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling onderzoekt de functie f(x) = x² − 6x + 5. Hij herschrijft haar met de top zichtbaar, bepaalt de top en de nulpunten en geeft het snijpunt met de y-as. Hij controleert een nulpunt door in te vullen.",
+   "v": "Herschrijf f(x) met de top zichtbaar en bepaal top en nulpunten.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "f(x) = (x − 3)² − 4 (1p). Top (3, −4) (1p). (x − 3)² = 4 geeft x = 1 en x = 5 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling gebruikt N = 200 · 1,05^t voor een groeiend aantal bacteriën. Hij bepaalt de beginwaarde en de groeifactor en berekent N na 2 perioden. Hij legt uit waarom N niet lineair groeit.",
+   "v": "Bepaal beginwaarde en groeifactor en bereken N bij t = 2.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Beginwaarde 200 en groeifactor 1,05 (1p). N = 200 · 1,05² = 220,5 (1p). Het groeit exponentieel, omdat elke keer met een factor wordt vermenigvuldigd (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling onderzoekt y = 2 sin x − 1. Hij bepaalt evenwichtsstand, amplitude, periode, maximum en minimum. Hij schrijft zijn resultaten in een hele zin op.",
+   "v": "Bepaal de kenmerken van y = 2 sin x − 1.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Evenwichtsstand −1 en amplitude 2 (1p). Periode 2π (1p). Maximum 1 en minimum −3 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling lost |x + 1| = 4 op en onderzoekt de grafiek van y = |x + 1|. Hij bepaalt de top, de nulpunten en de oplossingen en controleert beide oplossingen.",
+   "v": "Los |x + 1| = 4 op en bepaal de top van y = |x + 1|.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Top (−1, 0) (1p). x + 1 = 4 of x + 1 = −4 (1p). x = 3 of x = −5, controle met invullen (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling berekent log₃ 81 en 2^x = 32 en legt uit hoe machten en logaritmen met elkaar samenhangen. Hij schrijft een conclusie in een hele zin.",
+   "v": "Bereken log₃ 81 en los 2^x = 32 op en licht toe.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "3⁴ = 81 dus log₃ 81 = 4 (1p). 2⁵ = 32 dus x = 5 (1p). Een logaritme is de exponent waarmee je het grondtal moet verheffen (1p)."
+  }
+ ]
+}
