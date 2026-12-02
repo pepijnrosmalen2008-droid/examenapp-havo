@@ -1,0 +1,682 @@
+{
+ "id": "B6",
+ "lo": "wb.B.6",
+ "gs": 2,
+ "naam": "Asymptoten en limietgedrag van functies bepalen",
+ "beschrijving": "Je bepaalt verticale, horizontale en scheve asymptoten van grafieken, onderzoekt het gedrag voor grote x en dicht bij een punt met limieten van links en van rechts en herkent een perforatie.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Soorten asymptoten",
+  "Gebroken functies",
+  "Linker- en rechterlimiet",
+  "Gedrag voor grote x",
+  "Perforaties"
+ ],
+ "sam": "Een verticale asymptoot ontstaat waar de noemer 0 wordt en de teller niet. Een horizontale of scheve asymptoot vind je door voor grote x te delen door de hoogste macht. Met limieten onderzoek je het gedrag, en links en rechts apart met x → a⁻ en x → a⁺. Bij een gemeenschappelijke factor in teller en noemer vereenvoudig je eerst: dan is er een perforatie. Controleer met een tabel met waarden dicht bij het punt en ver weg. Noteer de gevonden asymptoten als vergelijkingen en teken ze als stippellijnen in de grafiek en controleer of de takken van de grafiek ze volgen. Bij een examenvraag staat vaak bij welk punt of in welke richting je moet onderzoeken, dus lees de vraag goed.",
+ "begrippen": [
+  {
+   "t": "Asymptoot",
+   "d": "Een lijn die de grafiek steeds dichter benadert zonder hem te bereiken."
+  },
+  {
+   "t": "Verticale asymptoot",
+   "d": "Een lijn x = a waarbij de functiewaarde onbegrensd groeit of daalt."
+  },
+  {
+   "t": "Horizontale asymptoot",
+   "d": "Een lijn y = b waar de grafiek naartoe gaat voor grote of zeer negatieve x."
+  },
+  {
+   "t": "Scheve asymptoot",
+   "d": "Een schuine lijn y = ax + b die de grafiek voor grote x benadert."
+  },
+  {
+   "t": "Limiet",
+   "d": "De waarde waar f(x) naartoe gaat als x een bepaalde waarde nadert."
+  },
+  {
+   "t": "Linkerlimiet",
+   "d": "De limiet als x van links naar een punt gaat, genoteerd als x → a⁻."
+  },
+  {
+   "t": "Rechterlimiet",
+   "d": "De limiet als x van rechts naar een punt gaat, genoteerd als x → a⁺."
+  },
+  {
+   "t": "Perforatie",
+   "d": "Een ontbrekend punt in de grafiek terwijl de limiet wel bestaat."
+  },
+  {
+   "t": "Noemer",
+   "d": "Het deel onder de streep; als die 0 wordt is de breuk niet gedefinieerd."
+  },
+  {
+   "t": "Onbegrensd",
+   "d": "Groter of kleiner dan elk getal, genoteerd met ∞ of −∞."
+  },
+  {
+   "t": "Vereenvoudigen",
+   "d": "Een gemeenschappelijke factor van teller en noemer schrappen."
+  },
+  {
+   "t": "Tabel",
+   "d": "Een lijst met waarden dicht bij en ver van een punt om het gedrag te onderzoeken."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Wat is een verticale asymptoot?",
+   "o": [
+    "\"een horizontale lijn y = b waar de grafiek naartoe gaat\" (bij een andere aanpak)",
+    "\"een lijn x = a waar de functiewaarde onbegrensd groeit of daalt\"",
+    "\"een raaklijn aan de grafiek\" (bij een andere aanpak) (na een tekenfout)",
+    "\"het snijpunt met de y-as\" (bij een andere aanpak) (na een tekenfout)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Kijk eerst waar de noemer nul wordt en wat er gebeurt voor grote x, vereenvoudig waar dat kan en onderzoek links en rechts van een punt apart. Controleer met een tabel met waarden dichtbij en ver weg. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"een horizontale lijn y = b waar de grafiek naartoe gaat\" (bij een andere aanpak)\"? Dan bedoel je een horizontale asymptoot. Een verticale heeft de vorm x = a, dus een lijn x = a waar de functiewaarde onbegrensd groeit of daalt.",
+    "Klopt: de grafiek nadert de lijn zonder hem te raken. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"een raaklijn aan de grafiek\" (bij een andere aanpak) (na een tekenfout)\"? Dan denk je aan een raaklijn. Een asymptoot is een lijn die de grafiek benadert, dus een lijn x = a waar de functiewaarde onbegrensd groeit of daalt.",
+    "Koos je \"\"het snijpunt met de y-as\" (bij een andere aanpak) (na een tekenfout)\"? Dan noem je een punt. Een asymptoot is een lijn, dus een lijn x = a waar de functiewaarde onbegrensd groeit of daalt."
+   ],
+   "uh": "Wat is een verticale asymptoot?"
+  },
+  {
+   "v": "Welke verticale asymptoot heeft y = 1/x?",
+   "o": [
+    "\"y = 0\"",
+    "\"x = 1\"",
+    "\"geen enkele\"",
+    "\"x = 0\""
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Kijk eerst waar de noemer nul wordt en wat er gebeurt voor grote x, vereenvoudig waar dat kan en onderzoek links en rechts van een punt apart. Controleer met een tabel met waarden dichtbij en ver weg. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"y = 0\"\"? Dan noem je de horizontale asymptoot. Die is een andere lijn, dus x = 0. Het goede antwoord is x = 0.",
+    "Koos je \"\"x = 1\"\"? Dan vul je 1 in. Dan is 1/x gewoon 1, dus x = 0. Door de stappen goed na te lopen kom je uit op x = 0.",
+    "Koos je \"\"geen enkele\"\"? Dan denk je dat er geen asymptoot is. Bij x = 0 is de functie niet gedefinieerd, dus x = 0. Controleer je stap: de juiste uitkomst is x = 0.",
+    "Klopt: bij x = 0 is de noemer 0. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Welke verticale asymptoot heeft y = 1/x?"
+  },
+  {
+   "v": "Hoeveel is de limiet van 1/x voor x → ∞?",
+   "o": [
+    "\"0\"",
+    "\"∞\"",
+    "\"1\"",
+    "\"−1\""
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 2,
+   "u": "Kijk eerst waar de noemer nul wordt en wat er gebeurt voor grote x, vereenvoudig waar dat kan en onderzoek links en rechts van een punt apart. Controleer met een tabel met waarden dichtbij en ver weg. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: voor grote x wordt 1/x steeds kleiner. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"∞\"\"? Dan denk je dat 1/x groeit. De noemer groeit juist, dus 0. Het goede antwoord is 0.",
+    "Koos je \"\"1\"\"? Dan kies je 1 bij x = 1. Voor grote x wordt het kleiner, dus 0. Door de stappen goed na te lopen kom je uit op 0.",
+    "Koos je \"\"−1\"\"? Dan maak je een tekenfout. 1/x blijft positief, dus 0. Controleer je stap: de juiste uitkomst is 0."
+   ],
+   "uh": "Hoeveel is de limiet van 1/x voor x → ∞?"
+  },
+  {
+   "v": "Welke horizontale asymptoot heeft y = 2^x voor x → −∞?",
+   "o": [
+    "\"y = 1\" (bij een andere aanpak)",
+    "\"y = 2\" (bij een andere aanpak)",
+    "\"y = 0\"",
+    "\"x = 0\" (bij een andere aanpak)"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 3,
+   "u": "Kijk eerst waar de noemer nul wordt en wat er gebeurt voor grote x, vereenvoudig waar dat kan en onderzoek links en rechts van een punt apart. Controleer met een tabel met waarden dichtbij en ver weg. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"y = 1\" (bij een andere aanpak)\"? Dan kies je de waarde bij x = 0. Voor x → −∞ wordt het kleiner, dus y = 0. Het goede antwoord is y = 0.",
+    "Koos je \"\"y = 2\" (bij een andere aanpak)\"? Dan kies je het grondtal. De grafiek nadert 0, dus y = 0. Door de stappen goed na te lopen kom je uit op y = 0.",
+    "Klopt: 2^x nadert 0 maar wordt nooit 0. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"x = 0\" (bij een andere aanpak)\"? Dan noem je een verticale lijn. Het gaat om een horizontale asymptoot, dus y = 0."
+   ],
+   "uh": "Welke horizontale asymptoot heeft y = 2^x voor x → −∞?"
+  },
+  {
+   "v": "Naar welke lijn x = a gaat de logaritmische grafiek ln x voor kleine x?",
+   "o": [
+    "\"y = 0\" (bij een andere aanpak)",
+    "\"x = 0\"",
+    "\"x = 1\" (bij een andere aanpak)",
+    "\"y = x\" (bij een andere aanpak)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 4,
+   "u": "Kijk eerst waar de noemer nul wordt en wat er gebeurt voor grote x, vereenvoudig waar dat kan en onderzoek links en rechts van een punt apart. Controleer met een tabel met waarden dichtbij en ver weg. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"y = 0\" (bij een andere aanpak)\"? Dan noem je een horizontale lijn. De logaritme heeft een verticale asymptoot, dus x = 0.",
+    "Klopt: voor x ↓ 0 daalt ln x onbegrensd. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"x = 1\" (bij een andere aanpak)\"? Dan kies je het nulpunt van ln x. Dat is geen asymptoot, dus x = 0. Door de stappen goed na te lopen kom je uit op x = 0.",
+    "Koos je \"\"y = x\" (bij een andere aanpak)\"? Dan noem je een scheve lijn. Die hoort bij andere functies, dus x = 0. Controleer je stap: de juiste uitkomst is x = 0."
+   ],
+   "uh": "Naar welke lijn x = a gaat de logaritmische grafiek ln x voor kleine x?"
+  },
+  {
+   "v": "Wat betekent de notatie x → a⁺?",
+   "o": [
+    "\"x nadert a van links\" (bij een andere aanpak) (na een tekenfout)",
+    "\"x is gelijk aan a\" (bij een andere aanpak) (na een tekenfout)",
+    "\"x nadert a van beide kanten\" (bij een andere aanpak)",
+    "\"x nadert a van rechts, met waarden groter dan a\""
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Kijk eerst waar de noemer nul wordt en wat er gebeurt voor grote x, vereenvoudig waar dat kan en onderzoek links en rechts van een punt apart. Controleer met een tabel met waarden dichtbij en ver weg. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"x nadert a van links\" (bij een andere aanpak) (na een tekenfout)\"? Dan draai je de kanten om. Het plusteken is rechts, dus x nadert a van rechts, met waarden groter dan a.",
+    "Koos je \"\"x is gelijk aan a\" (bij een andere aanpak) (na een tekenfout)\"? Dan denk je dat x = a. Je laat x naderen zonder a te bereiken, dus x nadert a van rechts, met waarden groter dan a.",
+    "Koos je \"\"x nadert a van beide kanten\" (bij een andere aanpak)\"? Dan vergeet je het teken. De plus betekent één kant, dus x nadert a van rechts, met waarden groter dan a.",
+    "Klopt: het plusteken wijst naar de rechterkant. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Wat betekent de notatie x → a⁺?"
+  },
+  {
+   "v": "Welke scheve asymptoot heeft y = x + 1/x voor grote x?",
+   "o": [
+    "\"y = x\"",
+    "\"y = 1\"",
+    "\"y = 2x\"",
+    "\"y = 0\""
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 3,
+   "u": "Kijk eerst waar de noemer nul wordt en wat er gebeurt voor grote x, vereenvoudig waar dat kan en onderzoek links en rechts van een punt apart. Controleer met een tabel met waarden dichtbij en ver weg. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: 1/x wordt voor grote x verwaarloosbaar. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"y = 1\"\"? Dan kies je de term 1/x. Die gaat naar 0, dus y = x. Het goede antwoord is y = x.",
+    "Koos je \"\"y = 2x\"\"? Dan verdubbel je de helling. De coëfficiënt van x is 1, dus y = x. Door de stappen goed na te lopen kom je uit op y = x.",
+    "Koos je \"\"y = 0\"\"? Dan neem je de x-as. De grafiek volgt voor grote x de lijn y = x, dus y = x. Controleer je stap: de juiste uitkomst is y = x."
+   ],
+   "uh": "Welke scheve asymptoot heeft y = x + 1/x voor grote x?"
+  },
+  {
+   "v": "Hoeveel is de limiet van 1/x voor x ↓ 0 van rechts?",
+   "o": [
+    "\"0\"",
+    "\"1\"",
+    "\"∞\"",
+    "\"−∞\""
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Kijk eerst waar de noemer nul wordt en wat er gebeurt voor grote x, vereenvoudig waar dat kan en onderzoek links en rechts van een punt apart. Controleer met een tabel met waarden dichtbij en ver weg. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"0\"\"? Dan vul je grote x in. Hier nadert x de 0, dus ∞. Het goede antwoord is ∞.",
+    "Koos je \"\"1\"\"? Dan kies je x = 1. Hier nadert x de 0, dus ∞. Door de stappen goed na te lopen kom je uit op ∞.",
+    "Klopt: bij x = 0,01 is 1/x = 100 en het groeit onbegrensd.",
+    "Koos je \"\"−∞\"\"? Dan kies je de andere kant. Rechts van 0 is 1/x positief, dus ∞. Controleer je stap: de juiste uitkomst is ∞."
+   ],
+   "uh": "Hoeveel is de limiet van 1/x voor x ↓ 0 van rechts?",
+   "ctx": "Een leerling onderzoekt f(x) = 1/x. Hij vult grote waarden in (x = 100, 1000) en waarden dicht bij 0 (x = 0,01 en x = −0,01) en leest af dat de grafiek de x-as en de y-as benadert."
+  },
+  {
+   "v": "Hoeveel is de limiet van 1/x als x van links naar 0 gaat?",
+   "o": [
+    "\"∞\" (bij een andere aanpak)",
+    "\"−∞\"",
+    "\"0\" (bij een andere aanpak)",
+    "\"−1\" (bij een andere aanpak)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Kijk eerst waar de noemer nul wordt en wat er gebeurt voor grote x, vereenvoudig waar dat kan en onderzoek links en rechts van een punt apart. Controleer met een tabel met waarden dichtbij en ver weg. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"∞\" (bij een andere aanpak)\"? Dan kies je de andere kant. Links van 0 is 1/x negatief, dus −∞. Het goede antwoord is −∞.",
+    "Klopt: bij x = −0,01 is 1/x = −100. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"0\" (bij een andere aanpak)\"? Dan vul je grote x in. Hier nadert x de 0, dus −∞. Door de stappen goed na te lopen kom je uit op −∞.",
+    "Koos je \"\"−1\" (bij een andere aanpak)\"? Dan neem je een vast getal. De waarde groeit onbegrensd, dus −∞. Controleer je stap: de juiste uitkomst is −∞."
+   ],
+   "uh": "Hoeveel is de limiet van 1/x als x van links naar 0 gaat?",
+   "ctx": "Een leerling onderzoekt f(x) = 1/x. Hij vult grote waarden in (x = 100, 1000) en waarden dicht bij 0 (x = 0,01 en x = −0,01) en leest af dat de grafiek de x-as en de y-as benadert."
+  },
+  {
+   "v": "Welke verticale asymptoot heeft g(x) = (2x + 1)/(x − 1)?",
+   "o": [
+    "\"x = 0\"",
+    "\"x = −1/2\"",
+    "\"x = 2\"",
+    "\"x = 1\""
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Kijk eerst waar de noemer nul wordt en wat er gebeurt voor grote x, vereenvoudig waar dat kan en onderzoek links en rechts van een punt apart. Controleer met een tabel met waarden dichtbij en ver weg. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"x = 0\"\"? Dan vul je 0 in. Dan is g(0) = −1, dus x = 1. Het goede antwoord is x = 1.",
+    "Koos je \"\"x = −1/2\"\"? Dan kies je het nulpunt van de teller. Dat is een snijpunt met de x-as, dus x = 1. Door de stappen goed na te lopen kom je uit op x = 1.",
+    "Koos je \"\"x = 2\"\"? Dan neem je de coëfficiënt van x. Los x − 1 = 0 op, dus x = 1. Controleer je stap: de juiste uitkomst is x = 1.",
+    "Klopt: de noemer is 0 en de teller is 3. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Welke verticale asymptoot heeft g(x) = (2x + 1)/(x − 1)?",
+   "ctx": "Een leerling onderzoekt g(x) = (2x + 1)/(x − 1). Bij x = 1 wordt de noemer 0 terwijl de teller 3 is, en voor grote x deelt hij teller en noemer door x, zodat de waarde naar 2 gaat."
+  },
+  {
+   "v": "Welke horizontale asymptoot heeft g(x) = (2x + 1)/(x − 1)?",
+   "o": [
+    "\"y = 2\"",
+    "\"y = 1\"",
+    "\"y = 0\"",
+    "\"y = −1\""
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 1,
+   "u": "Kijk eerst waar de noemer nul wordt en wat er gebeurt voor grote x, vereenvoudig waar dat kan en onderzoek links en rechts van een punt apart. Controleer met een tabel met waarden dichtbij en ver weg. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: voor grote x is g(x) ≈ 2x/x. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"y = 1\"\"? Dan kies je de 1 uit de noemer. Deel teller en noemer door x, dus y = 2. Het goede antwoord is y = 2.",
+    "Koos je \"\"y = 0\"\"? Dan denk je dat de breuk naar 0 gaat. Teller en noemer groeien even snel, dus y = 2. Door de stappen goed na te lopen kom je uit op y = 2.",
+    "Koos je \"\"y = −1\"\"? Dan neem je een constante term. De verhouding van de x-coëfficiënten telt, dus y = 2. Controleer je stap: de juiste uitkomst is y = 2."
+   ],
+   "uh": "Welke horizontale asymptoot heeft g(x) = (2x + 1)/(x − 1)?",
+   "ctx": "Een leerling onderzoekt g(x) = (2x + 1)/(x − 1). Bij x = 1 wordt de noemer 0 terwijl de teller 3 is, en voor grote x deelt hij teller en noemer door x, zodat de waarde naar 2 gaat."
+  },
+  {
+   "v": "Welke waarde nadert g(x) als x van rechts naar 1 gaat?",
+   "o": [
+    "\"−∞\"",
+    "\"2\"",
+    "\"∞\"",
+    "\"3\""
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Kijk eerst waar de noemer nul wordt en wat er gebeurt voor grote x, vereenvoudig waar dat kan en onderzoek links en rechts van een punt apart. Controleer met een tabel met waarden dichtbij en ver weg. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"−∞\"\"? Dan neem je de linkerkant. Rechts van 1 is x − 1 positief, dus ∞. Het goede antwoord is ∞.",
+    "Koos je \"\"2\"\"? Dan neem je de horizontale asymptoot. Hier gaat x naar 1, dus ∞. Door de stappen goed na te lopen kom je uit op ∞.",
+    "Klopt: de teller is 3 en de noemer is klein en positief.",
+    "Koos je \"\"3\"\"? Dan neem je alleen de teller. De noemer nadert 0, dus ∞. Controleer je stap: de juiste uitkomst is ∞."
+   ],
+   "uh": "Welke waarde nadert g(x) als x van rechts naar 1 gaat?",
+   "ctx": "Een leerling onderzoekt g(x) = (2x + 1)/(x − 1). Bij x = 1 wordt de noemer 0 terwijl de teller 3 is, en voor grote x deelt hij teller en noemer door x, zodat de waarde naar 2 gaat."
+  },
+  {
+   "v": "Hoe schrijf je h(x) = (x² + 1)/x anders op?",
+   "o": [
+    "\"h(x) = x + 1\" (bij een andere aanpak)",
+    "\"h(x) = x + 1/x\"",
+    "\"h(x) = x² + 1\" (bij een andere aanpak)",
+    "\"h(x) = 1/x + 1\" (bij een andere aanpak)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Kijk eerst waar de noemer nul wordt en wat er gebeurt voor grote x, vereenvoudig waar dat kan en onderzoek links en rechts van een punt apart. Controleer met een tabel met waarden dichtbij en ver weg. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"h(x) = x + 1\" (bij een andere aanpak)\"? Dan laat je de deling bij 1 weg. Het is 1/x, dus h(x) = x + 1/x. Het goede antwoord is h(x) = x + 1/x.",
+    "Klopt: deel beide termen van de teller door x. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"h(x) = x² + 1\" (bij een andere aanpak)\"? Dan deel je niet door x. De noemer blijft, dus h(x) = x + 1/x. Door de stappen goed na te lopen kom je uit op h(x) = x + 1/x.",
+    "Koos je \"\"h(x) = 1/x + 1\" (bij een andere aanpak)\"? Dan maak je de termen kwijt. De x² wordt x, dus h(x) = x + 1/x. Controleer je stap: de juiste uitkomst is h(x) = x + 1/x."
+   ],
+   "uh": "Hoe schrijf je h(x) = (x² + 1)/x anders op?",
+   "ctx": "Een leerling schrijft h(x) = (x² + 1)/x als x + 1/x. Voor grote x wordt 1/x klein en nadert de grafiek de lijn y = x. Hij onderzoekt wat er bij x = 0 gebeurt."
+  },
+  {
+   "v": "Welke scheve asymptoot heeft h(x) = (x² + 1)/x?",
+   "o": [
+    "\"y = 0\"",
+    "\"y = x + 1\"",
+    "\"y = 1/x\"",
+    "\"y = x\""
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Kijk eerst waar de noemer nul wordt en wat er gebeurt voor grote x, vereenvoudig waar dat kan en onderzoek links en rechts van een punt apart. Controleer met een tabel met waarden dichtbij en ver weg. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"y = 0\"\"? Dan neem je de x-as. De grafiek volgt voor grote x de lijn y = x, dus y = x. Het goede antwoord is y = x.",
+    "Koos je \"\"y = x + 1\"\"? Dan tel je 1 erbij op. De term 1/x gaat naar 0, dus y = x. Door de stappen goed na te lopen kom je uit op y = x.",
+    "Koos je \"\"y = 1/x\"\"? Dan neem je de rest. Die gaat naar 0, dus y = x. Controleer je stap: de juiste uitkomst is y = x.",
+    "Klopt: h(x) = x + 1/x en 1/x gaat naar 0. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Welke scheve asymptoot heeft h(x) = (x² + 1)/x?",
+   "ctx": "Een leerling schrijft h(x) = (x² + 1)/x als x + 1/x. Voor grote x wordt 1/x klein en nadert de grafiek de lijn y = x. Hij onderzoekt wat er bij x = 0 gebeurt."
+  },
+  {
+   "v": "Voor welke x is k(x) = (x² − 1)/(x − 1) niet gedefinieerd?",
+   "o": [
+    "\"x = 1\"",
+    "\"x = −1\"",
+    "\"x = 0\"",
+    "\"voor geen enkele x\""
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "Kijk eerst waar de noemer nul wordt en wat er gebeurt voor grote x, vereenvoudig waar dat kan en onderzoek links en rechts van een punt apart. Controleer met een tabel met waarden dichtbij en ver weg. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: dan is de noemer 0. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"x = −1\"\"? Dan vul je −1 in. Dan is de noemer −2, dus x = 1. Het goede antwoord is x = 1.",
+    "Koos je \"\"x = 0\"\"? Dan vul je 0 in. Dan is de noemer −1, dus x = 1. Door de stappen goed na te lopen kom je uit op x = 1.",
+    "Koos je \"\"voor geen enkele x\"\"? Dan denk je dat de breuk overal bestaat. Bij x = 1 is de noemer 0, dus x = 1. Controleer je stap: de juiste uitkomst is x = 1."
+   ],
+   "uh": "Voor welke x is k(x) = (x² − 1)/(x − 1) niet gedefinieerd?",
+   "ctx": "Een leerling onderzoekt k(x) = (x² − 1)/(x − 1). Hij ontbindt de teller tot (x − 1)(x + 1), schrijft k(x) = x + 1 voor x ≠ 1 en bepaalt wat er bij x = 1 gebeurt."
+  },
+  {
+   "v": "Hoeveel is de limiet van k(x) voor x → 1?",
+   "o": [
+    "\"0\" (bij een andere aanpak)",
+    "\"1\" (bij een andere aanpak)",
+    "\"2\"",
+    "\"∞\" (bij een andere aanpak)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Kijk eerst waar de noemer nul wordt en wat er gebeurt voor grote x, vereenvoudig waar dat kan en onderzoek links en rechts van een punt apart. Controleer met een tabel met waarden dichtbij en ver weg. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"0\" (bij een andere aanpak)\"? Dan vul je de teller in. De breuk vereenvoudigt eerst, dus 2. Het goede antwoord is 2.",
+    "Koos je \"\"1\" (bij een andere aanpak)\"? Dan kies je de x-waarde. De functiewaarde nadert 2, dus 2. Door de stappen goed na te lopen kom je uit op 2.",
+    "Klopt: k(x) = x + 1 en dat nadert 2. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"∞\" (bij een andere aanpak)\"? Dan denk je aan een asymptoot. De factor x − 1 valt weg, dus 2. Controleer je stap: de juiste uitkomst is 2."
+   ],
+   "uh": "Hoeveel is de limiet van k(x) voor x → 1?",
+   "ctx": "Een leerling onderzoekt k(x) = (x² − 1)/(x − 1). Hij ontbindt de teller tot (x − 1)(x + 1), schrijft k(x) = x + 1 voor x ≠ 1 en bepaalt wat er bij x = 1 gebeurt."
+  },
+  {
+   "v": "Hoeveel is de limiet van 1/(x − 2) als x van links naar 2 gaat?",
+   "o": [
+    "\"∞\" (bij een andere aanpak)",
+    "\"−∞\"",
+    "\"0\" (bij een andere aanpak)",
+    "\"−2\" (bij een andere aanpak)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Kijk eerst waar de noemer nul wordt en wat er gebeurt voor grote x, vereenvoudig waar dat kan en onderzoek links en rechts van een punt apart. Controleer met een tabel met waarden dichtbij en ver weg. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"∞\" (bij een andere aanpak)\"? Dan neem je de rechterkant. Links van 2 is x − 2 negatief, dus −∞. Het goede antwoord is −∞.",
+    "Klopt: links van 2 is de noemer klein en negatief. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"0\" (bij een andere aanpak)\"? Dan vul je grote x in. Hier nadert x het getal 2, dus −∞. Door de stappen goed na te lopen kom je uit op −∞.",
+    "Koos je \"\"−2\" (bij een andere aanpak)\"? Dan neem je een vast getal. De waarde daalt onbegrensd, dus −∞. Controleer je stap: de juiste uitkomst is −∞."
+   ],
+   "uh": "Hoeveel is de limiet van 1/(x − 2) als x van links naar 2 gaat?",
+   "ctx": "Een leerling onderzoekt asymptoten van standaardfuncties: y = 2^x voor x → −∞, y = ln x voor x ↓ 0 en y = 1/(x − 2) links en rechts van x = 2, met een tabel van waarden."
+  },
+  {
+   "v": "Waarom heeft k(x) = (x² − 1)/(x − 1) bij x = 1 geen verticale asymptoot?",
+   "o": [
+    "\"omdat de noemer daar 0 is\" (bij een andere aanpak) (na een tekenfout)",
+    "\"omdat de grafiek daar kromt\" (bij een andere aanpak) (na een tekenfout)",
+    "\"omdat k(1) = 2\" (bij een andere aanpak) (na een tekenfout) (volgens een andere regel)",
+    "\"omdat de factor x − 1 wegvalt en k(x) = x + 1 naar 2 gaat\""
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Kijk eerst waar de noemer nul wordt en wat er gebeurt voor grote x, vereenvoudig waar dat kan en onderzoek links en rechts van een punt apart. Controleer met een tabel met waarden dichtbij en ver weg. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"omdat de noemer daar 0 is\" (bij een andere aanpak) (na een tekenfout)\"? Dan noem je het probleem. Dat geeft alleen een asymptoot als de teller niet 0 is, dus omdat de factor x − 1 wegvalt en k(x) = x + 1 naar 2 gaat.",
+    "Koos je \"\"omdat de grafiek daar kromt\" (bij een andere aanpak) (na een tekenfout)\"? Dan kijk je naar de vorm. De grafiek is een rechte lijn met een gat, dus omdat de factor x − 1 wegvalt en k(x) = x + 1 naar 2 gaat.",
+    "Koos je \"\"omdat k(1) = 2\" (bij een andere aanpak) (na een tekenfout) (volgens een andere regel)\"? Dan is dit k(1) niet gedefinieerd. Het gat heeft de limiet 2, dus omdat de factor x − 1 wegvalt en k(x) = x + 1 naar 2 gaat.",
+    "Klopt: er is één punt dat ontbreekt, een perforatie. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Waarom heeft k(x) = (x² − 1)/(x − 1) bij x = 1 geen verticale asymptoot?",
+   "ctx": "Een leerling onderzoekt k(x) = (x² − 1)/(x − 1). Hij ontbindt de teller tot (x − 1)(x + 1), schrijft k(x) = x + 1 voor x ≠ 1 en bepaalt wat er bij x = 1 gebeurt."
+  },
+  {
+   "v": "Welke coördinaten heeft de perforatie van k(x) = (x² − 1)/(x − 1)?",
+   "o": [
+    "\"(1, 2)\"",
+    "\"(1, 0)\" (bij een andere aanpak)",
+    "\"(2, 1)\" (bij een andere aanpak)",
+    "\"(1, 1)\" (bij een andere aanpak)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Kijk eerst waar de noemer nul wordt en wat er gebeurt voor grote x, vereenvoudig waar dat kan en onderzoek links en rechts van een punt apart. Controleer met een tabel met waarden dichtbij en ver weg. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: x = 1 en de limiet is 2. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"(1, 0)\" (bij een andere aanpak)\"? Dan neem je een nulpunt. De limiet is 2, dus (1, 2). Het goede antwoord is (1, 2).",
+    "Koos je \"\"(2, 1)\" (bij een andere aanpak)\"? Dan wissel je de coördinaten om. x = 1 en y = 2, dus (1, 2). Door de stappen goed na te lopen kom je uit op (1, 2).",
+    "Koos je \"\"(1, 1)\" (bij een andere aanpak)\"? Dan neem je x als y. De limiet is 2, dus (1, 2). Controleer je stap: de juiste uitkomst is (1, 2)."
+   ],
+   "uh": "Welke coördinaten heeft de perforatie van k(x) = (x² − 1)/(x − 1)?",
+   "ctx": "Een leerling onderzoekt k(x) = (x² − 1)/(x − 1). Hij ontbindt de teller tot (x − 1)(x + 1), schrijft k(x) = x + 1 voor x ≠ 1 en bepaalt wat er bij x = 1 gebeurt."
+  },
+  {
+   "v": "Hoeveel is de limiet van (3x² + 1)/(x² + 5) voor x → ∞?",
+   "o": [
+    "\"0\"",
+    "\"∞\"",
+    "\"3\"",
+    "\"1/5\""
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 2,
+   "u": "Kijk eerst waar de noemer nul wordt en wat er gebeurt voor grote x, vereenvoudig waar dat kan en onderzoek links en rechts van een punt apart. Controleer met een tabel met waarden dichtbij en ver weg. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"0\"\"? Dan denk je dat de breuk naar 0 gaat. De hoogste machten zijn gelijk, dus 3. Het goede antwoord is 3.",
+    "Koos je \"\"∞\"\"? Dan denk je dat de breuk groeit. De hoogste machten zijn gelijk, dus 3. Door de stappen goed na te lopen kom je uit op 3.",
+    "Klopt: (3 + 1/x²)/(1 + 5/x²) gaat naar 3. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"1/5\"\"? Dan neem je de constante termen. De hoogste machten bepalen het resultaat, dus 3. Controleer je stap: de juiste uitkomst is 3."
+   ],
+   "uh": "Hoeveel is de limiet van (3x² + 1)/(x² + 5) voor x → ∞?",
+   "ctx": "Een leerling bepaalt de limiet voor x → ∞ van (3x² + 1)/(x² + 5) door teller en noemer door x² te delen en gebruikt dat 1/x² en 5/x² naar 0 gaan."
+  },
+  {
+   "v": "Waarom deel je teller en noemer door x² bij (3x² + 1)/(x² + 5)?",
+   "o": [
+    "\"omdat de breuk dan korter wordt\"",
+    "\"omdat 1/x² en 5/x² dan naar 0 gaan en 3/1 overblijft\"",
+    "\"omdat x² altijd 0 is\"",
+    "\"omdat de noemer dan 1 wordt\""
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 2,
+   "u": "Kijk eerst waar de noemer nul wordt en wat er gebeurt voor grote x, vereenvoudig waar dat kan en onderzoek links en rechts van een punt apart. Controleer met een tabel met waarden dichtbij en ver weg. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"omdat de breuk dan korter wordt\"\"? Dan let je alleen op de lengte. Het doel is de termen met een kleine invloed weg te laten, dus omdat 1/x² en 5/x² dan naar 0 gaan en 3/1 overblijft.",
+    "Klopt: de hoogste macht bepaalt de limiet. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"omdat x² altijd 0 is\"\"? Dan is dit x² niet 0. Voor grote x wordt 1/x² klein, dus omdat 1/x² en 5/x² dan naar 0 gaan en 3/1 overblijft.",
+    "Koos je \"\"omdat de noemer dan 1 wordt\"\"? Dan wordt de noemer 1 + 5/x². Het doel is de limiet, dus omdat 1/x² en 5/x² dan naar 0 gaan en 3/1 overblijft."
+   ],
+   "uh": "Waarom deel je teller en noemer door x² bij (3x² + 1)/(x² + 5)?",
+   "ctx": "Een leerling bepaalt de limiet voor x → ∞ van (3x² + 1)/(x² + 5) door teller en noemer door x² te delen en gebruikt dat 1/x² en 5/x² naar 0 gaan."
+  },
+  {
+   "v": "Waarom is x = 1 een verticale asymptoot van g(x) = (2x + 1)/(x − 1)?",
+   "o": [
+    "\"omdat de teller 0 is\"",
+    "\"omdat g(1) = 0\"",
+    "\"omdat 2x + 1 groter is dan x − 1\"",
+    "\"omdat de noemer 0 is terwijl de teller 3 is\""
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Kijk eerst waar de noemer nul wordt en wat er gebeurt voor grote x, vereenvoudig waar dat kan en onderzoek links en rechts van een punt apart. Controleer met een tabel met waarden dichtbij en ver weg. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"omdat de teller 0 is\"\"? Dan neem je het nulpunt. Dat is x = −1/2, dus omdat de noemer 0 is terwijl de teller 3 is.",
+    "Koos je \"\"omdat g(1) = 0\"\"? Dan is dit g(1) niet gedefinieerd. De noemer is 0, dus omdat de noemer 0 is terwijl de teller 3 is.",
+    "Koos je \"\"omdat 2x + 1 groter is dan x − 1\"\"? Dan vergelijk je teller en noemer. Het gaat om een noemer die 0 wordt, dus omdat de noemer 0 is terwijl de teller 3 is.",
+    "Klopt: de breuk groeit dan onbegrensd. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Waarom is x = 1 een verticale asymptoot van g(x) = (2x + 1)/(x − 1)?",
+   "ctx": "Een leerling onderzoekt g(x) = (2x + 1)/(x − 1). Bij x = 1 wordt de noemer 0 terwijl de teller 3 is, en voor grote x deelt hij teller en noemer door x, zodat de waarde naar 2 gaat."
+  },
+  {
+   "v": "Wat gebeurt er met g(x) als x vanaf kleinere waarden 1 nadert?",
+   "o": [
+    "\"−∞\"",
+    "\"∞\"",
+    "\"2\"",
+    "\"−3\""
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 1,
+   "u": "Kijk eerst waar de noemer nul wordt en wat er gebeurt voor grote x, vereenvoudig waar dat kan en onderzoek links en rechts van een punt apart. Controleer met een tabel met waarden dichtbij en ver weg. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: de teller is 3 en de noemer is klein en negatief.",
+    "Koos je \"\"∞\"\"? Dan neem je de rechterkant. Links van 1 is x − 1 negatief, dus −∞. Het goede antwoord is −∞.",
+    "Koos je \"\"2\"\"? Dan neem je de horizontale asymptoot. Hier gaat x naar 1, dus −∞. Door de stappen goed na te lopen kom je uit op −∞.",
+    "Koos je \"\"−3\"\"? Dan neem je de teller met een min. De waarde daalt onbegrensd, dus −∞. Controleer je stap: de juiste uitkomst is −∞."
+   ],
+   "uh": "Wat gebeurt er met g(x) als x vanaf kleinere waarden 1 nadert?",
+   "ctx": "Een leerling onderzoekt g(x) = (2x + 1)/(x − 1). Bij x = 1 wordt de noemer 0 terwijl de teller 3 is, en voor grote x deelt hij teller en noemer door x, zodat de waarde naar 2 gaat."
+  },
+  {
+   "v": "Waarom is y = 0 een horizontale asymptoot van 1/x?",
+   "o": [
+    "\"omdat 1/x altijd 0 is\"",
+    "\"omdat 1/x nooit bestaat\"",
+    "\"omdat 1/x voor grote |x| naar 0 gaat\"",
+    "\"omdat 1/x altijd negatief is\""
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 0,
+   "u": "Kijk eerst waar de noemer nul wordt en wat er gebeurt voor grote x, vereenvoudig waar dat kan en onderzoek links en rechts van een punt apart. Controleer met een tabel met waarden dichtbij en ver weg. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"omdat 1/x altijd 0 is\"\"? Dan verwar je naderen met gelijk zijn. De waarde komt 0 alleen steeds dichterbij, dus omdat 1/x voor grote |x| naar 0 gaat.",
+    "Koos je \"\"omdat 1/x nooit bestaat\"\"? Dan zie je over het hoofd dat alleen x = 0 verboden is. Voor elke andere x bestaat de waarde, dus omdat 1/x voor grote |x| naar 0 gaat.",
+    "Klopt: de grafiek nadert de x-as. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"omdat 1/x altijd negatief is\"\"? Dan koppel je het teken aan de asymptoot. Het teken hangt van x af en zegt niets over naderen, dus omdat 1/x voor grote |x| naar 0 gaat."
+   ],
+   "uh": "Waarom is y = 0 een horizontale asymptoot van 1/x?",
+   "ctx": "Een leerling onderzoekt f(x) = 1/x. Hij vult grote waarden in (x = 100, 1000) en waarden dicht bij 0 (x = 0,01 en x = −0,01) en leest af dat de grafiek de x-as en de y-as benadert."
+  },
+  {
+   "v": "Hoe vind je de scheve asymptoot van h(x) = (x² + 1)/x?",
+   "o": [
+    "\"door x = 0 in te vullen\"",
+    "\"door te schrijven als x + 1/x en de term 1/x te laten vallen\"",
+    "\"door x² + 1 = 0 op te lossen\"",
+    "\"door alleen naar de noemer te kijken\""
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Kijk eerst waar de noemer nul wordt en wat er gebeurt voor grote x, vereenvoudig waar dat kan en onderzoek links en rechts van een punt apart. Controleer met een tabel met waarden dichtbij en ver weg. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"door x = 0 in te vullen\"\"? Dan vul je 0 in. Dat geeft een verticale asymptoot, dus door te schrijven als x + 1/x en de term 1/x te laten vallen.",
+    "Klopt: de rest gaat voor grote x naar 0. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"door x² + 1 = 0 op te lossen\"\"? Dan los je een andere vergelijking op. Die heeft geen oplossing, dus door te schrijven als x + 1/x en de term 1/x te laten vallen.",
+    "Koos je \"\"door alleen naar de noemer te kijken\"\"? Dan let je niet op de teller. Voor een scheve asymptoot deel je uit, dus door te schrijven als x + 1/x en de term 1/x te laten vallen."
+   ],
+   "uh": "Hoe vind je de scheve asymptoot van h(x) = (x² + 1)/x?",
+   "ctx": "Een leerling schrijft h(x) = (x² + 1)/x als x + 1/x. Voor grote x wordt 1/x klein en nadert de grafiek de lijn y = x. Hij onderzoekt wat er bij x = 0 gebeurt."
+  },
+  {
+   "v": "Welke verticale asymptoot heeft y = tan x tussen 0 en π?",
+   "o": [
+    "\"x = 0\"",
+    "\"x = π\"",
+    "\"y = 0\"",
+    "\"x = π/2\""
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Kijk eerst waar de noemer nul wordt en wat er gebeurt voor grote x, vereenvoudig waar dat kan en onderzoek links en rechts van een punt apart. Controleer met een tabel met waarden dichtbij en ver weg. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"x = 0\"\"? Dan kies je het beginpunt van het interval. Daar is tan 0 = 0 en de grafiek loopt gewoon door, dus x = π/2.",
+    "Koos je \"\"x = π\"\"? Dan let je niet op de periode. Ook daar is sin x = 0 en dus tan x = 0, zonder asymptoot, dus x = π/2.",
+    "Koos je \"\"y = 0\"\"? Dan noem je een horizontale lijn. tan x heeft verticale asymptoten, dus x = π/2. Controleer je stap: de juiste uitkomst is x = π/2.",
+    "Klopt: dan is cos x = 0. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Welke verticale asymptoot heeft y = tan x tussen 0 en π?",
+   "ctx": "Een leerling onderzoekt asymptoten van standaardfuncties: y = 2^x voor x → −∞, y = ln x voor x ↓ 0 en y = 1/(x − 2) links en rechts van x = 2, met een tabel van waarden."
+  },
+  {
+   "v": "Waarom bestaat de limiet van 1/(x − 2) voor x → 2 niet?",
+   "o": [
+    "\"omdat linker- en rechterlimiet −∞ en ∞ zijn\"",
+    "\"omdat de noemer positief is\"",
+    "\"omdat de teller 0 is\"",
+    "\"omdat x gelijk is aan 2\""
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Kijk eerst waar de noemer nul wordt en wat er gebeurt voor grote x, vereenvoudig waar dat kan en onderzoek links en rechts van een punt apart. Controleer met een tabel met waarden dichtbij en ver weg. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: de twee kanten komen niet overeen. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"omdat de noemer positief is\"\"? Dan neem je het teken. Links is de noemer negatief, dus omdat linker- en rechterlimiet −∞ en ∞ zijn.",
+    "Koos je \"\"omdat de teller 0 is\"\"? Dan is dit de teller 1. De noemer wordt 0, dus omdat linker- en rechterlimiet −∞ en ∞ zijn.",
+    "Koos je \"\"omdat x gelijk is aan 2\"\"? Dan neem je x = 2. Een limiet gaat over naderen, dus omdat linker- en rechterlimiet −∞ en ∞ zijn."
+   ],
+   "uh": "Waarom bestaat de limiet van 1/(x − 2) voor x → 2 niet?",
+   "ctx": "Een leerling onderzoekt asymptoten van standaardfuncties: y = 2^x voor x → −∞, y = ln x voor x ↓ 0 en y = 1/(x − 2) links en rechts van x = 2, met een tabel van waarden."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling onderzoekt f(x) = (3x − 2)/(x + 1). Hij bepaalt de verticale en de horizontale asymptoot en de limiet voor x → ∞. Hij onderzoekt ook de linker- en rechterlimiet bij de verticale asymptoot en schrijft de uitkomsten met de juiste notatie op.",
+   "v": "Bepaal de asymptoten en de limieten van f bij x = −1.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Verticaal x = −1 omdat de noemer 0 is (1p). Horizontaal y = 3 omdat 3x/x = 3 (1p). Bij x → −1⁻ is f → ∞ en bij x → −1⁺ is f → −∞ (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling bekijkt g(x) = (x² − 4)/(x − 2). Hij ontbindt de teller, vereenvoudigt de functie en bepaalt wat er bij x = 2 gebeurt. Hij geeft de coördinaten van de perforatie en schrijft zijn conclusie op.",
+   "v": "Bepaal wat er bij x = 2 gebeurt en geef de perforatie.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "x² − 4 = (x − 2)(x + 2), dus g(x) = x + 2 voor x ≠ 2 (1p). De limiet voor x → 2 is 4 (1p). De perforatie ligt in (2, 4) en er is geen verticale asymptoot (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling onderzoekt h(x) = (x² + 3)/x. Hij schrijft h(x) = x + 3/x, bepaalt de scheve asymptoot en de verticale asymptoot en legt uit waarom de grafiek de scheve asymptoot voor grote x benadert.",
+   "v": "Bepaal de asymptoten van h en licht toe.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "h(x) = x + 3/x (1p). Verticale asymptoot x = 0 en scheve asymptoot y = x (1p). 3/x gaat voor grote x naar 0, dus nadert h de lijn y = x (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling bepaalt de limiet van (5x² − x)/(2x² + 7) voor x → ∞ door teller en noemer door x² te delen. Hij noemt de horizontale asymptoot en controleert de uitkomst met een tabel voor grote x.",
+   "v": "Bepaal de limiet voor x → ∞ en de horizontale asymptoot.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Delen door x² geeft (5 − 1/x)/(2 + 7/x²) (1p). Dit gaat naar 5/2 (1p). De horizontale asymptoot is y = 2,5 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling onderzoekt p(x) = 1/(x − 3). Hij onderzoekt de limiet voor x → 3 van links en van rechts, en voor x → ∞. Hij schrijft zijn conclusie in een hele zin op en noemt de asymptoten.",
+   "v": "Onderzoek de limieten en noem de asymptoten van p.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Links van 3 gaat p naar −∞ en rechts van 3 naar ∞ (1p). Voor x → ∞ gaat p naar 0 (1p). Dus x = 3 is verticale en y = 0 is horizontale asymptoot (1p)."
+  }
+ ]
+}

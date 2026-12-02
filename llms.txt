@@ -5,7 +5,7 @@
 Volledige beschrijving (functies, inhoud per niveau, prijs, wat Slagio niet is): https://slagio.nl/llms-full.txt
 
 ## In het kort
-- 12 vakken havo, 16 vakken vwo, 12 vakken vmbo; 29.974 oefenvragen en 4.346 begrippen.
+- 12 vakken havo, 16 vakken vwo, 12 vakken vmbo; 30.001 oefenvragen en 4.346 begrippen.
 - Adaptief oefenen: na een fout een vraag over hetzelfde onderwerp, een niveau makkelijker; uitleg bij elk fout antwoord.
 - Foutenboek en herhalen met gespreide herhaling, beheersing per leerdoel, studieplan tot het examen.
 - Examens met klok, proefexamens in examenstijl met modelantwoord en puntenverdeling, archief met officiële oude examens.
@@ -330,6 +330,7 @@ Volledige beschrijving (functies, inhoud per niveau, prijs, wat Slagio niet is):
 - [Grafieken verschuiven en vermenigvuldigen, functies combineren en samenstellen (Wiskunde B VWO)](https://slagio.nl/leren/vwo/wiskunde-b/grafieken-verschuiven-en-vermenigvuldigen-functies-combineren-en-samen.html): Je past grafieken aan met verschuiven, vermenigvuldigen en spiegelen en stelt het nieuwe functievoorschrift op, combineert functies, stelt functies samen in…
 - [Inverse functies opstellen, tekenen en gebruiken (Wiskunde B VWO)](https://slagio.nl/leren/vwo/wiskunde-b/inverse-functies-opstellen-tekenen-en-gebruiken.html): Je beoordeelt of een functie een inverse heeft, stelt de inverse op, tekent hem door te spiegelen in de lijn y = x en gebruikt hem om in een situatie uit een…
 - [Vergelijkingen en ongelijkheden oplossen en de uitkomst interpreteren (Wiskunde B VWO)](https://slagio.nl/leren/vwo/wiskunde-b/vergelijkingen-en-ongelijkheden-oplossen-en-de-uitkomst-interpreteren.html): Je lost lineaire, kwadratische, exponentiële en logaritmische vergelijkingen op, lost ongelijkheden en stelsels op, onderzoekt vergelijkingen met een…
+- [Asymptoten en limietgedrag van functies bepalen (Wiskunde B VWO)](https://slagio.nl/leren/vwo/wiskunde-b/asymptoten-en-limietgedrag-van-functies-bepalen.html): Je bepaalt verticale, horizontale en scheve asymptoten van grafieken, onderzoekt het gedrag voor grote x en dicht bij een punt met limieten van links en van…
 - [Feit en mening onderscheiden (Nederlands VMBO)](https://slagio.nl/leren/vmbo/nederlands/feit-en-mening-onderscheiden.html): Je hoort of ziet een tekst en weet of een uitspraak een feit of een mening is. Je let op woorden die een oordeel geven en je controleert wat te controleren is.
 - [De hoofdzaak en de kernboodschap vinden (Nederlands VMBO)](https://slagio.nl/leren/vmbo/nederlands/de-hoofdzaak-en-de-kernboodschap-vinden.html): Je luistert naar een gesproken tekst en vindt de hoofdzaak, de bijzaken en de kernboodschap, zodat je die kort en volledig kunt samenvatten.
 - [Het doel van de spreker herkennen (Nederlands VMBO)](https://slagio.nl/leren/vmbo/nederlands/het-doel-van-de-spreker-herkennen.html): Je hoort of ziet een tekst en herkent wat de spreker wil: informeren, overtuigen of amuseren. Je let op signalen zoals oproepen, meningen en grapjes.
