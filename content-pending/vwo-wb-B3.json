@@ -1,0 +1,682 @@
+{
+ "id": "B3",
+ "lo": "wb.B.3",
+ "gs": 2,
+ "naam": "Grafieken verschuiven en vermenigvuldigen, functies combineren en samenstellen",
+ "beschrijving": "Je past grafieken aan met verschuiven, vermenigvuldigen en spiegelen en stelt het nieuwe functievoorschrift op, combineert functies, stelt functies samen in de juiste volgorde, werkt met machtsverbanden en met een parameter.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Verschuiven",
+  "Vermenigvuldigen en spiegelen",
+  "Functies combineren",
+  "Samenstellen",
+  "Parameters"
+ ],
+ "sam": "Een grafiek verschuif je met f(x − a) + b, vermenigvuldig je ten opzichte van de x-as met c · f(x) en ten opzichte van de y-as met f(x/c) en spiegel je in de x-as met −f(x). Neem een punt mee om de formule te controleren. Combineer functies door functiewaarden op te tellen of te vermenigvuldigen en let bij een samenstelling op de volgorde. Bij een machtsverband y = c · x^n bepaal je c met een punt. Bij een parameter onderzoek je de top en het aantal nulpunten.",
+ "begrippen": [
+  {
+   "t": "Translatie",
+   "d": "Een verschuiving van de grafiek in de x- of y-richting."
+  },
+  {
+   "t": "Vermenigvuldiging ten opzichte van de x-as",
+   "d": "Alle y-waarden worden met dezelfde factor vermenigvuldigd."
+  },
+  {
+   "t": "Vermenigvuldiging ten opzichte van de y-as",
+   "d": "Alle x-waarden worden met dezelfde factor vermenigvuldigd, de grafiek wordt breder of smaller."
+  },
+  {
+   "t": "Spiegelen",
+   "d": "De grafiek omklappen in een as: in de x-as wordt het −f(x)."
+  },
+  {
+   "t": "Functies combineren",
+   "d": "Functies optellen, aftrekken, vermenigvuldigen of delen."
+  },
+  {
+   "t": "Samengestelde functie",
+   "d": "Een functie in een functie, zoals f(g(x))."
+  },
+  {
+   "t": "Volgorde",
+   "d": "Bij een samenstelling komt de binnenste functie eerst."
+  },
+  {
+   "t": "Machtsverband",
+   "d": "Een verband van de vorm y = c · x^n."
+  },
+  {
+   "t": "Parameter",
+   "d": "Een letter in een formule die per geval een vaste waarde heeft."
+  },
+  {
+   "t": "Top",
+   "d": "Het hoogste of laagste punt van een parabool."
+  },
+  {
+   "t": "Beeldpunt",
+   "d": "Het punt waarin een punt van de grafiek terechtkomt na een bewerking."
+  },
+  {
+   "t": "Functievoorschrift",
+   "d": "De formule die bij de functie hoort."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Welke formule hoort bij f(x) verschoven 3 naar rechts?",
+   "o": [
+    "\"f(x + 3)\"",
+    "\"f(x − 3)\"",
+    "\"f(x) + 3\"",
+    "\"f(x) − 3\""
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Bepaal eerst welke bewerking op de grafiek wordt gedaan, pas de formule aan en controleer met een punt van de grafiek. Let op de volgorde bij een samenstelling en op het verschil tussen x en de functiewaarde. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"f(x + 3)\"\"? Dan kies je het teken van de verschuiving verkeerd. Naar rechts is x − 3, dus f(x − 3). Het goede antwoord is f(x − 3).",
+    "Klopt: de invoer moet 3 groter zijn voor dezelfde uitvoer.",
+    "Koos je \"\"f(x) + 3\"\"? Dan verschuif je omhoog. De verschuiving naar rechts zit in de invoer, dus f(x − 3). Door de stappen goed na te lopen kom je uit op f(x − 3).",
+    "Koos je \"\"f(x) − 3\"\"? Dan verschuif je omlaag. De verschuiving naar rechts zit in de invoer, dus f(x − 3). Controleer je stap: de juiste uitkomst is f(x − 3)."
+   ],
+   "uh": "Welke formule hoort bij f(x) verschoven 3 naar rechts?"
+  },
+  {
+   "v": "Welke formule hoort bij f(x) verschoven 2 omhoog?",
+   "o": [
+    "\"f(x + 2)\"",
+    "\"f(x) − 2\"",
+    "\"2f(x)\"",
+    "\"f(x) + 2\""
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Bepaal eerst welke bewerking op de grafiek wordt gedaan, pas de formule aan en controleer met een punt van de grafiek. Let op de volgorde bij een samenstelling en op het verschil tussen x en de functiewaarde. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"f(x + 2)\"\"? Dan verschuif je naar links. Omhoog is f(x) + 2, dus f(x) + 2. Het goede antwoord is f(x) + 2.",
+    "Koos je \"\"f(x) − 2\"\"? Dan verschuif je omlaag. Omhoog is plus 2, dus f(x) + 2. Door de stappen goed na te lopen kom je uit op f(x) + 2.",
+    "Koos je \"\"2f(x)\"\"? Dan vermenigvuldig je met 2. Dat is een rek, dus f(x) + 2. Controleer je stap: de juiste uitkomst is f(x) + 2.",
+    "Klopt: alle y-waarden worden 2 groter. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Welke formule hoort bij f(x) verschoven 2 omhoog?"
+  },
+  {
+   "v": "Welke formule hoort bij vermenigvuldigen met 2 ten opzichte van de x-as?",
+   "o": [
+    "\"2 · f(x)\"",
+    "\"f(2x)\"",
+    "\"f(x/2)\"",
+    "\"f(x) + 2\""
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Bepaal eerst welke bewerking op de grafiek wordt gedaan, pas de formule aan en controleer met een punt van de grafiek. Let op de volgorde bij een samenstelling en op het verschil tussen x en de functiewaarde. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: alle y-waarden worden 2 keer zo groot. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"f(2x)\"\"? Dan vermenigvuldig je ten opzichte van de y-as. Dat verandert de x-waarden, dus 2 · f(x). Het goede antwoord is 2 · f(x).",
+    "Koos je \"\"f(x/2)\"\"? Dan vermenigvuldig je de breedte. Voor de hoogte gebruik je 2f(x), dus 2 · f(x). Door de stappen goed na te lopen kom je uit op 2 · f(x).",
+    "Koos je \"\"f(x) + 2\"\"? Dan verschuif je omhoog. Dat is geen vermenigvuldiging, dus 2 · f(x). Controleer je stap: de juiste uitkomst is 2 · f(x)."
+   ],
+   "uh": "Welke formule hoort bij vermenigvuldigen met 2 ten opzichte van de x-as?"
+  },
+  {
+   "v": "Welke formule geeft de grafiek van f gespiegeld in de x-as?",
+   "o": [
+    "\"f(−x)\"",
+    "\"1/f(x)\"",
+    "\"−f(x)\"",
+    "\"f(x) − 1\""
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 2,
+   "u": "Bepaal eerst welke bewerking op de grafiek wordt gedaan, pas de formule aan en controleer met een punt van de grafiek. Let op de volgorde bij een samenstelling en op het verschil tussen x en de functiewaarde. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"f(−x)\"\"? Dan spiegel je in de y-as. Voor de x-as verander je het teken van y, dus −f(x). Het goede antwoord is −f(x).",
+    "Koos je \"\"1/f(x)\"\"? Dan neem je het omgekeerde. Een spiegeling verandert alleen het teken, dus −f(x). Door de stappen goed na te lopen kom je uit op −f(x).",
+    "Klopt: elke y-waarde krijgt het tegengestelde teken. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"f(x) − 1\"\"? Dan verschuif je omlaag. Dat is geen spiegeling, dus −f(x). Controleer je stap: de juiste uitkomst is −f(x)."
+   ],
+   "uh": "Welke formule geeft de grafiek van f gespiegeld in de x-as?"
+  },
+  {
+   "v": "Hoe luidt (f · g)(x)?",
+   "o": [
+    "\"f(x) + g(x)\"",
+    "\"f(x) · g(x)\"",
+    "\"f(g(x))\"",
+    "\"f(x)/g(x)\""
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 3,
+   "u": "Bepaal eerst welke bewerking op de grafiek wordt gedaan, pas de formule aan en controleer met een punt van de grafiek. Let op de volgorde bij een samenstelling en op het verschil tussen x en de functiewaarde. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"f(x) + g(x)\"\"? Dan tel je de functiewaarden op. Dat is f + g, dus f(x) · g(x). Het goede antwoord is f(x) · g(x).",
+    "Klopt: je vermenigvuldigt de functiewaarden. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"f(g(x))\"\"? Dan vul je g in f in. Dat is samenstellen, dus f(x) · g(x). Door de stappen goed na te lopen kom je uit op f(x) · g(x).",
+    "Koos je \"\"f(x)/g(x)\"\"? Dan deel je de functiewaarden. Dat is f/g, dus f(x) · g(x). Controleer je stap: de juiste uitkomst is f(x) · g(x)."
+   ],
+   "uh": "Hoe luidt (f · g)(x)?"
+  },
+  {
+   "v": "Welke volgorde geldt bij f(g(x))?",
+   "o": [
+    "\"eerst f, daarna g\"",
+    "\"f en g worden opgeteld\"",
+    "\"f en g worden vermenigvuldigd\"",
+    "\"eerst g, daarna f\""
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 4,
+   "u": "Bepaal eerst welke bewerking op de grafiek wordt gedaan, pas de formule aan en controleer met een punt van de grafiek. Let op de volgorde bij een samenstelling en op het verschil tussen x en de functiewaarde. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"eerst f, daarna g\"\"? Dan draai je de volgorde om. De binnenste functie komt eerst, dus eerst g, daarna f. Het goede antwoord is eerst g, daarna f.",
+    "Koos je \"\"f en g worden opgeteld\"\"? Dan tel je de functies op. Dat is f + g, dus eerst g, daarna f. Door de stappen goed na te lopen kom je uit op eerst g, daarna f.",
+    "Koos je \"\"f en g worden vermenigvuldigd\"\"? Dan vermenigvuldig je de functies. Dat is f · g, dus eerst g, daarna f. Controleer je stap: de juiste uitkomst is eerst g, daarna f.",
+    "Klopt: g(x) wordt de invoer van f. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Welke volgorde geldt bij f(g(x))?"
+  },
+  {
+   "v": "Wat gebeurt met y = 2x³ als x twee keer zo groot wordt?",
+   "o": [
+    "\"y wordt 8 keer zo groot\"",
+    "\"y wordt 2 keer zo groot\"",
+    "\"y wordt 6 keer zo groot\"",
+    "\"y wordt 4 keer zo groot\""
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 2,
+   "u": "Bepaal eerst welke bewerking op de grafiek wordt gedaan, pas de formule aan en controleer met een punt van de grafiek. Let op de volgorde bij een samenstelling en op het verschil tussen x en de functiewaarde. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: 2³ = 8. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"y wordt 2 keer zo groot\"\"? Dan denk je dat y lineair groeit. De exponent is 3, dus y wordt 8 keer zo groot. Het goede antwoord is y wordt 8 keer zo groot.",
+    "Koos je \"\"y wordt 6 keer zo groot\"\"? Dan vermenigvuldig je 2 met 3. De exponent hoort bij de macht, dus y wordt 8 keer zo groot.",
+    "Koos je \"\"y wordt 4 keer zo groot\"\"? Dan gebruik je de exponent 2. Hier is het 3, dus y wordt 8 keer zo groot. Controleer je stap: de juiste uitkomst is y wordt 8 keer zo groot."
+   ],
+   "uh": "Wat gebeurt met y = 2x³ als x twee keer zo groot wordt?"
+  },
+  {
+   "v": "Wat is de top van y = (x − 3)² + 2?",
+   "o": [
+    "\"(−3, 2)\"",
+    "\"(3, −2)\"",
+    "\"(3, 2)\"",
+    "\"(2, 3)\""
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Bepaal eerst welke bewerking op de grafiek wordt gedaan, pas de formule aan en controleer met een punt van de grafiek. Let op de volgorde bij een samenstelling en op het verschil tussen x en de functiewaarde. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"(−3, 2)\"\"? Dan maak je een tekenfout bij x. De top ligt rechts van de oorsprong, dus (3, 2). Het goede antwoord is (3, 2).",
+    "Koos je \"\"(3, −2)\"\"? Dan maak je een tekenfout bij y. Plus 2 verschuift omhoog, dus (3, 2). Door de stappen goed na te lopen kom je uit op (3, 2).",
+    "Klopt: 3 naar rechts en 2 omhoog. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"(2, 3)\"\"? Dan wissel je de coördinaten om. x is 3 en y is 2, dus (3, 2). Controleer je stap: de juiste uitkomst is (3, 2)."
+   ],
+   "uh": "Wat is de top van y = (x − 3)² + 2?",
+   "ctx": "Een leerling verschuift de parabool y = x²: eerst naar g(x) = (x − 3)² + 2 en daarna een andere kopie 4 naar links. Hij leest de top af en controleert met een punt van de grafiek."
+  },
+  {
+   "v": "Welke formule hoort bij y = x² na 4 naar links verschuiven?",
+   "o": [
+    "\"y = (x − 4)²\"",
+    "\"y = (x + 4)²\"",
+    "\"y = x² + 4\"",
+    "\"y = x² − 4\""
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Bepaal eerst welke bewerking op de grafiek wordt gedaan, pas de formule aan en controleer met een punt van de grafiek. Let op de volgorde bij een samenstelling en op het verschil tussen x en de functiewaarde. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"y = (x − 4)²\"\"? Dan verschuif je naar rechts. Naar links is plus 4, dus y = (x + 4)². Het goede antwoord is y = (x + 4)².",
+    "Klopt: naar links is x + 4. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"y = x² + 4\"\"? Dan verschuif je omhoog. De verschuiving zit in de invoer, dus y = (x + 4)². Door de stappen goed na te lopen kom je uit op y = (x + 4)².",
+    "Koos je \"\"y = x² − 4\"\"? Dan verschuif je omlaag. De verschuiving zit in de invoer, dus y = (x + 4)². Controleer je stap: de juiste uitkomst is y = (x + 4)²."
+   ],
+   "uh": "Welke formule hoort bij y = x² na 4 naar links verschuiven?",
+   "ctx": "Een leerling verschuift de parabool y = x²: eerst naar g(x) = (x − 3)² + 2 en daarna een andere kopie 4 naar links. Hij leest de top af en controleert met een punt van de grafiek."
+  },
+  {
+   "v": "Hoe verandert (4, 2) als alle y-waarden van √x verdubbelen?",
+   "o": [
+    "\"(8, 2)\"",
+    "\"(4, 1)\"",
+    "\"(2, 2)\"",
+    "\"(4, 4)\""
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Bepaal eerst welke bewerking op de grafiek wordt gedaan, pas de formule aan en controleer met een punt van de grafiek. Let op de volgorde bij een samenstelling en op het verschil tussen x en de functiewaarde. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"(8, 2)\"\"? Dan verdubbel je de x-waarde. De factor 2 staat voor de wortel, dus (4, 4). Het goede antwoord is (4, 4).",
+    "Koos je \"\"(4, 1)\"\"? Dan halveer je de y-waarde. Je vermenigvuldigt met 2, dus (4, 4). Door de stappen goed na te lopen kom je uit op (4, 4).",
+    "Koos je \"\"(2, 2)\"\"? Dan halveer je de x-waarde. Alleen y verandert, dus (4, 4). Controleer je stap: de juiste uitkomst is (4, 4).",
+    "Klopt: 2√4 = 4. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Hoe verandert (4, 2) als alle y-waarden van √x verdubbelen?",
+   "ctx": "Een leerling bekijkt f(x) = √x met het punt (4, 2). Hij vermenigvuldigt de grafiek ten opzichte van de x-as met factor 2 (2√x), ten opzichte van de y-as met factor 2 (√(x/2)) en spiegelt in de x-as (−√x)."
+  },
+  {
+   "v": "Waar komt (4, 2) terecht na vermenigvuldigen met 2 ten opzichte van de y-as?",
+   "o": [
+    "\"(8, 2)\"",
+    "\"(2, 2)\"",
+    "\"(4, 4)\"",
+    "\"(4, 1)\""
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 1,
+   "u": "Bepaal eerst welke bewerking op de grafiek wordt gedaan, pas de formule aan en controleer met een punt van de grafiek. Let op de volgorde bij een samenstelling en op het verschil tussen x en de functiewaarde. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: √(8/2) = √4 = 2. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"(2, 2)\"\"? Dan halveer je de x-waarde. Delen door 2 in de wortel maakt de grafiek breder, dus (8, 2). Het goede antwoord is (8, 2).",
+    "Koos je \"\"(4, 4)\"\"? Dan verdubbel je de y-waarde. Hier verandert x, dus (8, 2). Door de stappen goed na te lopen kom je uit op (8, 2).",
+    "Koos je \"\"(4, 1)\"\"? Dan halveer je de y-waarde. Hier verandert x, dus (8, 2). Controleer je stap: de juiste uitkomst is (8, 2)."
+   ],
+   "uh": "Waar komt (4, 2) terecht na vermenigvuldigen met 2 ten opzichte van de y-as?",
+   "ctx": "Een leerling bekijkt f(x) = √x met het punt (4, 2). Hij vermenigvuldigt de grafiek ten opzichte van de x-as met factor 2 (2√x), ten opzichte van de y-as met factor 2 (√(x/2)) en spiegelt in de x-as (−√x)."
+  },
+  {
+   "v": "Welke formule geeft de wortelfunctie gespiegeld in de x-as?",
+   "o": [
+    "\"y = √(−x)\"",
+    "\"y = 1/√x\"",
+    "\"y = −√x\"",
+    "\"y = −1/√x\""
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Bepaal eerst welke bewerking op de grafiek wordt gedaan, pas de formule aan en controleer met een punt van de grafiek. Let op de volgorde bij een samenstelling en op het verschil tussen x en de functiewaarde. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"y = √(−x)\"\"? Dan spiegel je in de y-as. Dat verandert x, dus y = −√x. Het goede antwoord is y = −√x.",
+    "Koos je \"\"y = 1/√x\"\"? Dan neem je het omgekeerde. Een spiegeling verandert het teken, dus y = −√x. Door de stappen goed na te lopen kom je uit op y = −√x.",
+    "Klopt: elke y-waarde wordt tegengesteld. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"y = −1/√x\"\"? Dan combineer je omkeren en spiegelen. Alleen het teken verandert, dus y = −√x. Controleer je stap: de juiste uitkomst is y = −√x."
+   ],
+   "uh": "Welke formule geeft de wortelfunctie gespiegeld in de x-as?",
+   "ctx": "Een leerling bekijkt f(x) = √x met het punt (4, 2). Hij vermenigvuldigt de grafiek ten opzichte van de x-as met factor 2 (2√x), ten opzichte van de y-as met factor 2 (√(x/2)) en spiegelt in de x-as (−√x)."
+  },
+  {
+   "v": "Bereken f(2) + g(2) voor f(x) = x² en g(x) = x + 1.",
+   "o": [
+    "\"5\"",
+    "\"7\"",
+    "\"12\"",
+    "\"9\""
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Bepaal eerst welke bewerking op de grafiek wordt gedaan, pas de formule aan en controleer met een punt van de grafiek. Let op de volgorde bij een samenstelling en op het verschil tussen x en de functiewaarde. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"5\"\"? Dan tel je f(2) = 4 en 1 op. g(2) = 3, dus 7. Het goede antwoord is 7.",
+    "Klopt: 4 + 3 = 7. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"12\"\"? Dan vermenigvuldig je de waarden. Hier is het een som, dus 7. Door de stappen goed na te lopen kom je uit op 7.",
+    "Koos je \"\"9\"\"? Dan gebruik je 2² + 2 + 3. Controleer g(2) = 3, dus 7. Controleer je stap: de juiste uitkomst is 7."
+   ],
+   "uh": "Bereken f(2) + g(2) voor f(x) = x² en g(x) = x + 1.",
+   "ctx": "Een leerling combineert f(x) = x² en g(x) = x + 1 tot (f + g)(x) = x² + x + 1, (f · g)(x) = x²(x + 1) en (f/g)(x) = x²/(x + 1). Hij berekent de waarden bij x = 2."
+  },
+  {
+   "v": "Welk product geeft f(2) · g(2) voor f(x) = x² en g(x) = x + 1?",
+   "o": [
+    "\"7\" (andere rekenregel)",
+    "\"8\" (andere stap)",
+    "\"6\" (ander teken)",
+    "\"12\""
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Bepaal eerst welke bewerking op de grafiek wordt gedaan, pas de formule aan en controleer met een punt van de grafiek. Let op de volgorde bij een samenstelling en op het verschil tussen x en de functiewaarde. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"7\" (andere rekenregel)\"? Dan tel je de waarden op. Hier is het een product, dus 12. Het goede antwoord is 12.",
+    "Koos je \"\"8\" (andere stap)\"? Dan gebruik je 4 · 2. Controleer g(2) = 3, dus 12. Door de stappen goed na te lopen kom je uit op 12.",
+    "Koos je \"\"6\" (ander teken)\"? Dan gebruik je 2 · 3. f(2) is 4, dus 12. Controleer je stap: de juiste uitkomst is 12.",
+    "Klopt: 4 · 3 = 12. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Welk product geeft f(2) · g(2) voor f(x) = x² en g(x) = x + 1?",
+   "ctx": "Een leerling combineert f(x) = x² en g(x) = x + 1 tot (f + g)(x) = x² + x + 1, (f · g)(x) = x²(x + 1) en (f/g)(x) = x²/(x + 1). Hij berekent de waarden bij x = 2."
+  },
+  {
+   "v": "Welke formule hoort bij: eerst 3 erbij, dan kwadrateren?",
+   "o": [
+    "\"(x + 3)²\"",
+    "\"x² + 3\"",
+    "\"x² + x + 3\"",
+    "\"x² · (x + 3)\""
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "Bepaal eerst welke bewerking op de grafiek wordt gedaan, pas de formule aan en controleer met een punt van de grafiek. Let op de volgorde bij een samenstelling en op het verschil tussen x en de functiewaarde. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: g(x) komt in f terecht. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"x² + 3\"\"? Dan gebruik je g(f(x)). De volgorde is omgedraaid, dus (x + 3)². Het goede antwoord is (x + 3)².",
+    "Koos je \"\"x² + x + 3\"\"? Dan tel je de functies op. Dat is f + g, dus (x + 3)². Door de stappen goed na te lopen kom je uit op (x + 3)².",
+    "Koos je \"\"x² · (x + 3)\"\"? Dan vermenigvuldig je de functies. Dat is f · g, dus (x + 3)². Controleer je stap: de juiste uitkomst is (x + 3)²."
+   ],
+   "uh": "Welke formule hoort bij: eerst 3 erbij, dan kwadrateren?",
+   "ctx": "Een leerling stelt functies samen met f(x) = x² en g(x) = x + 3: f(g(x)) = (x + 3)² en g(f(x)) = x² + 3. Hij berekent beide bij x = 1 en vergelijkt de uitkomsten."
+  },
+  {
+   "v": "Hoe luidt de formule van eerst kwadrateren en dan 3 optellen?",
+   "o": [
+    "\"(x + 3)²\"",
+    "\"x² + x + 3\"",
+    "\"x² + 3\"",
+    "\"x² · (x + 3)\""
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Bepaal eerst welke bewerking op de grafiek wordt gedaan, pas de formule aan en controleer met een punt van de grafiek. Let op de volgorde bij een samenstelling en op het verschil tussen x en de functiewaarde. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"(x + 3)²\"\"? Dan gebruik je f(g(x)). De volgorde is omgedraaid, dus x² + 3. Het goede antwoord is x² + 3.",
+    "Koos je \"\"x² + x + 3\"\"? Dan tel je de functies op. Dat is f + g, dus x² + 3. Door de stappen goed na te lopen kom je uit op x² + 3.",
+    "Klopt: f(x) komt in g terecht. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"x² · (x + 3)\"\"? Dan vermenigvuldig je de functies. Dat is f · g, dus x² + 3. Controleer je stap: de juiste uitkomst is x² + 3."
+   ],
+   "uh": "Hoe luidt de formule van eerst kwadrateren en dan 3 optellen?",
+   "ctx": "Een leerling stelt functies samen met f(x) = x² en g(x) = x + 3: f(g(x)) = (x + 3)² en g(f(x)) = x² + 3. Hij berekent beide bij x = 1 en vergelijkt de uitkomsten."
+  },
+  {
+   "v": "Welke c hoort bij y = c · x² door het punt (2, 12)?",
+   "o": [
+    "\"6\"",
+    "\"3\"",
+    "\"24\"",
+    "\"48\""
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Bepaal eerst welke bewerking op de grafiek wordt gedaan, pas de formule aan en controleer met een punt van de grafiek. Let op de volgorde bij een samenstelling en op het verschil tussen x en de functiewaarde. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"6\"\"? Dan deel je 12 door 2. x moet gekwadrateerd, dus 3. Het goede antwoord is 3.",
+    "Klopt: 12 = c · 4. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"24\"\"? Dan vermenigvuldig je 12 met 2. Deel door 2² = 4, dus 3. Door de stappen goed na te lopen kom je uit op 3.",
+    "Koos je \"\"48\"\"? Dan vermenigvuldig je 12 met 4. Deel door 4, dus 3. Controleer je stap: de juiste uitkomst is 3."
+   ],
+   "uh": "Welke c hoort bij y = c · x² door het punt (2, 12)?",
+   "ctx": "Een leerling onderzoekt een machtsverband y = c · x². Door het punt (2, 12) vindt hij c = 3. Hij redeneert wat er met y gebeurt als x verdubbelt of verdrievoudigt."
+  },
+  {
+   "v": "Hoeveel is f(g(1)) bij f(x) = x² en g(x) = x + 3?",
+   "o": [
+    "\"4\"",
+    "\"10\"",
+    "\"1\"",
+    "\"16\""
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Bepaal eerst welke bewerking op de grafiek wordt gedaan, pas de formule aan en controleer met een punt van de grafiek. Let op de volgorde bij een samenstelling en op het verschil tussen x en de functiewaarde. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"4\"\"? Dan stop je na g(1). Daarna moet f worden toegepast, dus 16. Het goede antwoord is 16.",
+    "Koos je \"\"10\"\"? Dan bereken je g(f(1)) + 6. Eerst g(1) = 4, dus 16. Door de stappen goed na te lopen kom je uit op 16.",
+    "Koos je \"\"1\"\"? Dan vul je 1 in f. Eerst g(1) = 4, dus 16. Controleer je stap: de juiste uitkomst is 16.",
+    "Klopt: g(1) = 4 en f(4) = 16. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Hoeveel is f(g(1)) bij f(x) = x² en g(x) = x + 3?",
+   "ctx": "Een leerling stelt functies samen met f(x) = x² en g(x) = x + 3: f(g(x)) = (x + 3)² en g(f(x)) = x² + 3. Hij berekent beide bij x = 1 en vergelijkt de uitkomsten."
+  },
+  {
+   "v": "Waarom is f(g(x)) niet gelijk aan g(f(x)) bij f(x) = x² en g(x) = x + 3?",
+   "o": [
+    "\"omdat (x + 3)² = x² + 6x + 9 en x² + 3 verschillen\"",
+    "\"omdat de functies hetzelfde zijn\" (andere rekenregel)",
+    "\"omdat g altijd groter is dan f\" (andere stap)",
+    "\"omdat samenstellen altijd hetzelfde geeft\" (ander teken)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Bepaal eerst welke bewerking op de grafiek wordt gedaan, pas de formule aan en controleer met een punt van de grafiek. Let op de volgorde bij een samenstelling en op het verschil tussen x en de functiewaarde. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: de volgorde maakt uit. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"omdat de functies hetzelfde zijn\" (andere rekenregel)\"? Dan zijn de functies niet gelijk. Ze verschillen, dus omdat (x + 3)² = x² + 6x + 9 en x² + 3 verschillen.",
+    "Koos je \"\"omdat g altijd groter is dan f\" (andere stap)\"? Dan vergelijk je de grootte. Het gaat om de volgorde, dus omdat (x + 3)² = x² + 6x + 9 en x² + 3 verschillen.",
+    "Koos je \"\"omdat samenstellen altijd hetzelfde geeft\" (ander teken)\"? Dan denk je dat de volgorde niet uitmaakt. Hier wel, dus omdat (x + 3)² = x² + 6x + 9 en x² + 3 verschillen."
+   ],
+   "uh": "Waarom is f(g(x)) niet gelijk aan g(f(x)) bij f(x) = x² en g(x) = x + 3?",
+   "ctx": "Een leerling stelt functies samen met f(x) = x² en g(x) = x + 3: f(g(x)) = (x + 3)² en g(f(x)) = x² + 3. Hij berekent beide bij x = 1 en vergelijkt de uitkomsten."
+  },
+  {
+   "v": "Waarom verschuift f(x − 3) de grafiek naar rechts?",
+   "o": [
+    "\"omdat een min altijd naar rechts wijst\" (andere rekenregel)",
+    "\"omdat de y-waarden 3 groter worden\" (andere stap)",
+    "\"omdat de invoer 3 groter moet zijn voor dezelfde uitvoer\"",
+    "\"omdat de grafiek 3 keer zo breed wordt\" (ander teken)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 0,
+   "u": "Bepaal eerst welke bewerking op de grafiek wordt gedaan, pas de formule aan en controleer met een punt van de grafiek. Let op de volgorde bij een samenstelling en op het verschil tussen x en de functiewaarde. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"omdat een min altijd naar rechts wijst\" (andere rekenregel)\"? Dan noem je een regel zonder reden. Het gaat om de invoer, dus omdat de invoer 3 groter moet zijn voor dezelfde uitvoer.",
+    "Koos je \"\"omdat de y-waarden 3 groter worden\" (andere stap)\"? Dan verwar je de invoer met de uitvoer. y verandert niet, dus omdat de invoer 3 groter moet zijn voor dezelfde uitvoer.",
+    "Klopt: een punt van f bij x = a komt nu bij x = a + 3. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"omdat de grafiek 3 keer zo breed wordt\" (ander teken)\"? Dan verwar je verschuiven met rekken. De vorm blijft gelijk, dus omdat de invoer 3 groter moet zijn voor dezelfde uitvoer."
+   ],
+   "uh": "Waarom verschuift f(x − 3) de grafiek naar rechts?",
+   "ctx": "Een leerling verschuift de parabool y = x²: eerst naar g(x) = (x − 3)² + 2 en daarna een andere kopie 4 naar links. Hij leest de top af en controleert met een punt van de grafiek."
+  },
+  {
+   "v": "Welke vermenigvuldiging hoort bij y = √(x/2)?",
+   "o": [
+    "\"met factor 2 ten opzichte van de x-as\"",
+    "\"met factor 2 ten opzichte van de y-as\"",
+    "\"met factor 1/2 ten opzichte van de y-as\"",
+    "\"een verschuiving van 2 naar rechts\""
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "Bepaal eerst welke bewerking op de grafiek wordt gedaan, pas de formule aan en controleer met een punt van de grafiek. Let op de volgorde bij een samenstelling en op het verschil tussen x en de functiewaarde. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"met factor 2 ten opzichte van de x-as\"\"? Dan verwar je de assen. Hier wordt x gedeeld door 2, dus met factor 2 ten opzichte van de y-as.",
+    "Klopt: de grafiek wordt twee keer zo breed. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"met factor 1/2 ten opzichte van de y-as\"\"? Dan draai je de factor om. De grafiek wordt breder, dus met factor 2 ten opzichte van de y-as.",
+    "Koos je \"\"een verschuiving van 2 naar rechts\"\"? Dan verwar je rekken met verschuiven. Er staat een deling, dus met factor 2 ten opzichte van de y-as."
+   ],
+   "uh": "Welke vermenigvuldiging hoort bij y = √(x/2)?",
+   "ctx": "Een leerling bekijkt f(x) = √x met het punt (4, 2). Hij vermenigvuldigt de grafiek ten opzichte van de x-as met factor 2 (2√x), ten opzichte van de y-as met factor 2 (√(x/2)) en spiegelt in de x-as (−√x)."
+  },
+  {
+   "v": "Hoeveel keer zo groot wordt y = 3x² bij een verdubbeling van x?",
+   "o": [
+    "\"y wordt 2 keer zo groot\"",
+    "\"y wordt 6 keer zo groot\"",
+    "\"y wordt 8 keer zo groot\"",
+    "\"y wordt 4 keer zo groot\""
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Bepaal eerst welke bewerking op de grafiek wordt gedaan, pas de formule aan en controleer met een punt van de grafiek. Let op de volgorde bij een samenstelling en op het verschil tussen x en de functiewaarde. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"y wordt 2 keer zo groot\"\"? Dan denk je dat y lineair groeit. De exponent is 2, dus y wordt 4 keer zo groot. Het goede antwoord is y wordt 4 keer zo groot.",
+    "Koos je \"\"y wordt 6 keer zo groot\"\"? Dan vermenigvuldig je 2 met 3. De exponent is 2, dus y wordt 4 keer zo groot. Door de stappen goed na te lopen kom je uit op y wordt 4 keer zo groot.",
+    "Koos je \"\"y wordt 8 keer zo groot\"\"? Dan gebruik je de exponent 3. Hier is het 2, dus y wordt 4 keer zo groot. Controleer je stap: de juiste uitkomst is y wordt 4 keer zo groot.",
+    "Klopt: 2² = 4. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Hoeveel keer zo groot wordt y = 3x² bij een verdubbeling van x?",
+   "ctx": "Een leerling onderzoekt een machtsverband y = c · x². Door het punt (2, 12) vindt hij c = 3. Hij redeneert wat er met y gebeurt als x verdubbelt of verdrievoudigt."
+  },
+  {
+   "v": "Met welke factor verandert y = c · x³ bij verdrievoudigen van x?",
+   "o": [
+    "\"y wordt 27 keer zo groot\"",
+    "\"y wordt 9 keer zo groot\" (andere rekenregel)",
+    "\"y wordt 3 keer zo groot\" (andere stap)",
+    "\"y wordt 6 keer zo groot\" (ander teken)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Bepaal eerst welke bewerking op de grafiek wordt gedaan, pas de formule aan en controleer met een punt van de grafiek. Let op de volgorde bij een samenstelling en op het verschil tussen x en de functiewaarde. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: 3³ = 27. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"y wordt 9 keer zo groot\" (andere rekenregel)\"? Dan gebruik je de exponent 2. Hier is het 3, dus y wordt 27 keer zo groot.",
+    "Koos je \"\"y wordt 3 keer zo groot\" (andere stap)\"? Dan denk je dat y lineair groeit. De exponent is 3, dus y wordt 27 keer zo groot.",
+    "Koos je \"\"y wordt 6 keer zo groot\" (ander teken)\"? Dan vermenigvuldig je 3 met 2. De exponent is 3, dus y wordt 27 keer zo groot."
+   ],
+   "uh": "Met welke factor verandert y = c · x³ bij verdrievoudigen van x?",
+   "ctx": "Een leerling onderzoekt een machtsverband y = c · x². Door het punt (2, 12) vindt hij c = 3. Hij redeneert wat er met y gebeurt als x verdubbelt of verdrievoudigt."
+  },
+  {
+   "v": "Wat is de top van f_a(x) = x² + a?",
+   "o": [
+    "\"(a, 0)\"",
+    "\"(0, 0)\"",
+    "\"(0, a)\"",
+    "\"(−a, 0)\""
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Bepaal eerst welke bewerking op de grafiek wordt gedaan, pas de formule aan en controleer met een punt van de grafiek. Let op de volgorde bij een samenstelling en op het verschil tussen x en de functiewaarde. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"(a, 0)\"\"? Dan wissel je de coördinaten om. De parameter staat bij de y-waarde, dus (0, a). Het goede antwoord is (0, a).",
+    "Koos je \"\"(0, 0)\"\"? Dan laat je de parameter weg. a verschuift de top omhoog of omlaag, dus (0, a). Door de stappen goed na te lopen kom je uit op (0, a).",
+    "Klopt: x² is minimaal 0, dus het minimum is a. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"(−a, 0)\"\"? Dan verschuif je naar links. a verschuift in de y-richting, dus (0, a). Controleer je stap: de juiste uitkomst is (0, a)."
+   ],
+   "uh": "Wat is de top van f_a(x) = x² + a?",
+   "ctx": "Een leerling bekijkt de familie f_a(x) = x² + a met parameter a. Voor elke a is het een parabool met top (0, a). Hij onderzoekt voor welke a er nulpunten zijn."
+  },
+  {
+   "v": "Voor welke a heeft x² + a = 0 twee oplossingen?",
+   "o": [
+    "\"voor a > 0\"",
+    "\"voor a < 0\"",
+    "\"voor a = 0\"",
+    "\"voor elke a\""
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Bepaal eerst welke bewerking op de grafiek wordt gedaan, pas de formule aan en controleer met een punt van de grafiek. Let op de volgorde bij een samenstelling en op het verschil tussen x en de functiewaarde. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"voor a > 0\"\"? Dan vergeet je het teken. Dan staat de top boven de x-as, dus voor a < 0. Het goede antwoord is voor a < 0.",
+    "Klopt: x² = −a heeft twee oplossingen als −a > 0. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"voor a = 0\"\"? Dan heeft a = 0 maar één oplossing. De top raakt de x-as, dus voor a < 0. Door de stappen goed na te lopen kom je uit op voor a < 0.",
+    "Koos je \"\"voor elke a\"\"? Dan denk je dat het altijd geldt. Bij a > 0 zijn er geen oplossingen, dus voor a < 0. Controleer je stap: de juiste uitkomst is voor a < 0."
+   ],
+   "uh": "Voor welke a heeft x² + a = 0 twee oplossingen?",
+   "ctx": "Een leerling bekijkt de familie f_a(x) = x² + a met parameter a. Voor elke a is het een parabool met top (0, a). Hij onderzoekt voor welke a er nulpunten zijn."
+  },
+  {
+   "v": "Hoeveel nulpunten heeft f_a(x) = x² + a voor a = 0?",
+   "o": [
+    "\"twee\"",
+    "\"geen\"",
+    "\"drie\"",
+    "\"één\""
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "Bepaal eerst welke bewerking op de grafiek wordt gedaan, pas de formule aan en controleer met een punt van de grafiek. Let op de volgorde bij een samenstelling en op het verschil tussen x en de functiewaarde. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Koos je \"\"twee\"\"? Dan tel je ± op. Bij 0 vallen beide samen, dus één. Het goede antwoord is één.",
+    "Koos je \"\"geen\"\"? Dan denk je dat de top boven de x-as ligt. De top ligt op de x-as, dus één. Door de stappen goed na te lopen kom je uit op één.",
+    "Koos je \"\"drie\"\"? Dan tel je te veel. Het is één punt, dus één. Controleer je stap: de juiste uitkomst is één.",
+    "Klopt: x² = 0 geeft alleen x = 0. Reken dit na met de gegeven gegevens."
+   ],
+   "uh": "Hoeveel nulpunten heeft f_a(x) = x² + a voor a = 0?",
+   "ctx": "Een leerling bekijkt de familie f_a(x) = x² + a met parameter a. Voor elke a is het een parabool met top (0, a). Hij onderzoekt voor welke a er nulpunten zijn."
+  },
+  {
+   "v": "Voor welke x is (f/g)(x) = x²/(x + 1) niet gedefinieerd?",
+   "o": [
+    "\"x = −1\"",
+    "\"x = 0\"",
+    "\"x = 1\"",
+    "\"voor geen enkele x\""
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 0,
+   "u": "Bepaal eerst welke bewerking op de grafiek wordt gedaan, pas de formule aan en controleer met een punt van de grafiek. Let op de volgorde bij een samenstelling en op het verschil tussen x en de functiewaarde. Denk aan de regel die hierbij hoort.",
+   "uo": [
+    "Klopt: dan is de noemer 0. Reken dit na met de gegeven gegevens.",
+    "Koos je \"\"x = 0\"\"? Dan vul je 0 in. Dan is de noemer 1, dus x = −1. Het goede antwoord is x = −1.",
+    "Koos je \"\"x = 1\"\"? Dan vul je 1 in. Dan is de noemer 2, dus x = −1. Door de stappen goed na te lopen kom je uit op x = −1.",
+    "Koos je \"\"voor geen enkele x\"\"? Dan denk je dat de breuk overal bestaat. Bij x = −1 is de noemer 0, dus x = −1. Controleer je stap: de juiste uitkomst is x = −1."
+   ],
+   "uh": "Voor welke x is (f/g)(x) = x²/(x + 1) niet gedefinieerd?",
+   "ctx": "Een leerling combineert f(x) = x² en g(x) = x + 1 tot (f + g)(x) = x² + x + 1, (f · g)(x) = x²(x + 1) en (f/g)(x) = x²/(x + 1). Hij berekent de waarden bij x = 2."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling krijgt de grafiek van f(x) = x² en verschuift hem 2 naar rechts en 3 omlaag. Hij stelt het functievoorschrift van de nieuwe grafiek op, geeft de top en berekent het snijpunt met de y-as.",
+   "v": "Geef het voorschrift van de verschoven grafiek, de top en het snijpunt met de y-as.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "g(x) = (x − 2)² − 3 (1p). Top (2, −3) (1p). g(0) = 4 − 3 = 1, snijpunt (0, 1) (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling bekijkt f(x) = √x en maakt hieruit g(x) = 3√x en h(x) = √(x/3). Hij bepaalt welk punt (9, 3) van f op beide grafieken wordt en legt uit welke vermenigvuldiging bij welke grafiek hoort.",
+   "v": "Bepaal de beeldpunten van (9, 3) en geef de vermenigvuldigingen.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "g: (9, 9), vermenigvuldiging met 3 ten opzichte van de x-as (1p). h: (27, 3), vermenigvuldiging met 3 ten opzichte van de y-as (1p). Controle: √(27/3) = 3 en 3√9 = 9 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling heeft f(x) = x² − 1 en g(x) = 2x + 3. Hij bepaalt f(g(x)) en g(f(x)), werkt ze uit en laat zien dat de uitkomsten verschillen. Hij berekent beide bij x = 1.",
+   "v": "Bepaal f(g(x)) en g(f(x)) en vergelijk bij x = 1.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "f(g(x)) = (2x + 3)² − 1 = 4x² + 12x + 8 (1p). g(f(x)) = 2(x² − 1) + 3 = 2x² + 1 (1p). Bij x = 1 is dit 24 en 3, dus verschillend (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling onderzoekt het machtsverband y = c · x³ door het punt (2, 40). Hij bepaalt c, berekent y bij x = 4 en legt uit wat er met y gebeurt als x twee keer zo groot wordt.",
+   "v": "Bepaal c, bereken y bij x = 4 en licht toe.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "40 = c · 8 geeft c = 5 (1p). y = 5 · 64 = 320 (1p). Bij x twee keer zo groot wordt y 2³ = 8 keer zo groot (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling bekijkt de familie f_a(x) = x² − 2a x. Hij schrijft met de top, geeft de top in a en bepaalt voor welke a de top op de x-as ligt. Hij schrijft een conclusie in een hele zin.",
+   "v": "Geef de top van f_a in a en bepaal wanneer de top op de x-as ligt.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "f_a(x) = (x − a)² − a² (1p). Top (a, −a²) (1p). De top ligt op de x-as als −a² = 0, dus voor a = 0 (1p)."
+  }
+ ]
+}
