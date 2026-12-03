@@ -1,0 +1,682 @@
+{
+ "id": "C2",
+ "lo": "wb.C.2",
+ "gs": 2,
+ "naam": "Stijgen, dalen en extremen onderzoeken met de afgeleide",
+ "beschrijving": "Je gebruikt het teken van de afgeleide om te zien waar een functie stijgt of daalt, vindt stationaire punten, bepaalt maxima en minima met een tekenschema, houdt rekening met randpunten en legt de uitkomst uit in een situatie.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Stijgen en dalen",
+  "Stationaire punten",
+  "Tekenschema en extremen",
+  "Randpunten en domein",
+  "Interpreteren in een situatie"
+ ],
+ "sam": "Met de afgeleide onderzoek je een functie: waar f'(x) positief is stijgt f en waar f'(x) negatief is daalt f. Los f'(x) = 0 op voor de stationaire punten en maak een tekenschema van f'. Een tekenwisseling van plus naar min geeft een lokaal maximum en van min naar plus een lokaal minimum. Bij een gesloten interval vergelijk je ook de randpunten voor het absolute maximum. Lees de uitkomst terug in de situatie.",
+ "begrippen": [
+  {
+   "t": "Stationair punt",
+   "d": "Een punt waar f'(x) = 0 en de raaklijn dus horizontaal is."
+  },
+  {
+   "t": "Tekenschema",
+   "d": "Een schema van het teken van f' tussen de nulpunten, waaruit je stijgen en dalen afleest."
+  },
+  {
+   "t": "Lokaal maximum",
+   "d": "Een punt dat hoger is dan de punten er vlak naast; f' wisselt van plus naar min."
+  },
+  {
+   "t": "Lokaal minimum",
+   "d": "Een punt dat lager is dan de punten er vlak naast; f' wisselt van min naar plus."
+  },
+  {
+   "t": "Extreem",
+   "d": "Een gezamenlijke naam voor een maximum of minimum."
+  },
+  {
+   "t": "Stijgend",
+   "d": "Een functie is stijgend op een interval als f'(x) > 0 daar."
+  },
+  {
+   "t": "Dalend",
+   "d": "Een functie is dalend op een interval als f'(x) < 0 daar."
+  },
+  {
+   "t": "Absoluut maximum",
+   "d": "De grootste functiewaarde op het hele domein of interval."
+  },
+  {
+   "t": "Randpunt",
+   "d": "Een uiteinde van een gesloten interval waar je ook de functiewaarde bekijkt."
+  },
+  {
+   "t": "Afgeleide",
+   "d": "De functie die de helling geeft; haar teken zegt of f stijgt of daalt."
+  },
+  {
+   "t": "Tekenwisseling",
+   "d": "Het overgaan van plus naar min of van min naar plus van f'."
+  },
+  {
+   "t": "Interpreteren",
+   "d": "De uitkomst in de situatie lezen, bijvoorbeeld de maximale winst."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Wat gebeurt er met de functiewaarden als f'(x) > 0 op een interval?",
+   "o": [
+    "ze nemen af, dus f daalt",
+    "ze nemen toe, dus f stijgt",
+    "ze blijven gelijk, dus f is constant",
+    "ze zijn positief, dus f ligt boven de x-as"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Bepaal de afgeleide, los f'(x) = 0 op en maak een tekenschema door een getal tussen de nulpunten in te vullen. Bereken de y-waarde met de functie zelf en kijk bij een interval ook naar de randpunten.",
+   "uo": [
+    "Koos je ze nemen af, dus f daalt? Dan draai je de betekenis van het teken om. Een negatieve afgeleide hoort bij dalen en een positieve bij stijgen.",
+    "Klopt: een positieve helling betekent dat de grafiek omhoog loopt, dus f is stijgend op dat interval.",
+    "Koos je ze blijven gelijk, dus f is constant? Dan verwar je een positieve afgeleide met een afgeleide van nul. Alleen als f'(x) = 0 over een heel interval is de functie constant.",
+    "Koos je ze zijn positief, dus f ligt boven de x-as? Dan koppel je het teken van f' aan het teken van f. De afgeleide zegt hoe f verandert en niet of de functiewaarden positief zijn."
+   ],
+   "uh": "Wat gebeurt er met de functiewaarden als f'(x) > 0 op een interval?"
+  },
+  {
+   "v": "Hoe vind je de x-waarden van stationaire punten?",
+   "o": [
+    "door f(x) = 0 op te lossen",
+    "door f'(x) = 1 op te lossen",
+    "door x = 0 in f in te vullen",
+    "door f'(x) = 0 op te lossen"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Bepaal de afgeleide, los f'(x) = 0 op en maak een tekenschema door een getal tussen de nulpunten in te vullen. Bereken de y-waarde met de functie zelf en kijk bij een interval ook naar de randpunten.",
+   "uo": [
+    "Koos je door f(x) = 0 op te lossen? Dan bepaal je de nulpunten van f in plaats van de plekken met helling nul. Nulpunten liggen op de x-as, stationaire punten hebben een horizontale raaklijn.",
+    "Koos je door f'(x) = 1 op te lossen? Dan kies je een helling van 1. Een stationair punt heeft helling 0 en dus f'(x) = 0.",
+    "Koos je door x = 0 in f in te vullen? Dan bekijk je alleen het snijpunt met de y-as. Stationaire punten kunnen overal liggen en vind je met f'(x) = 0.",
+    "Klopt: in een stationair punt is de raaklijn horizontaal, dus de helling f'(x) is 0."
+   ],
+   "uh": "Hoe vind je de x-waarden van stationaire punten?"
+  },
+  {
+   "v": "Welke tekenwisseling van f' hoort bij een minimum?",
+   "o": [
+    "van min naar plus",
+    "van plus naar min",
+    "f' blijft positief",
+    "f' wordt nul en daarna weer nul"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 2,
+   "u": "Bepaal de afgeleide, los f'(x) = 0 op en maak een tekenschema door een getal tussen de nulpunten in te vullen. Bereken de y-waarde met de functie zelf en kijk bij een interval ook naar de randpunten.",
+   "uo": [
+    "Klopt: eerst dalen en dan stijgen: f' gaat van negatief naar positief en het punt ertussen is een minimum.",
+    "Koos je van plus naar min? Dan draai je de tekenwisseling om. Van plus naar min betekent eerst stijgen en dan dalen en dat is een maximum.",
+    "Koos je f' blijft positief? Dan zie je geen verandering. Zonder tekenwisseling is er geen extreem, de functie blijft dan stijgen.",
+    "Koos je f' wordt nul en daarna weer nul? Dan denk je dat nul voldoende is. Alleen een tekenwisseling van f' laat zien dat het een extreem is."
+   ],
+   "uh": "Welke tekenwisseling van f' hoort bij een minimum?"
+  },
+  {
+   "v": "Welke afgeleide heeft f(x) = x² − 4x + 3?",
+   "o": [
+    "f'(x) = 2x + 4",
+    "f'(x) = x − 4",
+    "f'(x) = 2x − 4",
+    "f'(x) = 2x² − 4"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 1,
+   "u": "Bepaal de afgeleide, los f'(x) = 0 op en maak een tekenschema door een getal tussen de nulpunten in te vullen. Bereken de y-waarde met de functie zelf en kijk bij een interval ook naar de randpunten.",
+   "uo": [
+    "Koos je f'(x) = 2x + 4? Dan maak je een tekenfout bij de term −4x. De afgeleide van −4x is −4 en niet +4, dus 2x − 4.",
+    "Koos je f'(x) = x − 4? Dan verlaag je de exponent van x² zonder de factor 2 mee te nemen. De afgeleide van x² is 2x en dus 2x − 4.",
+    "Klopt: de afgeleide van x² is 2x, van −4x is −4 en van 3 is 0.",
+    "Koos je f'(x) = 2x² − 4? Dan laat je de exponent staan. Bij differentiëren gaat x² over in 2x en niet in 2x², dus 2x − 4."
+   ],
+   "uh": "Welke afgeleide heeft f(x) = x² − 4x + 3?"
+  },
+  {
+   "v": "Bij welke x is f'(x) = 2x − 4 gelijk aan 0?",
+   "o": [
+    "x = −2",
+    "x = 2",
+    "x = 4",
+    "x = 0"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 1,
+   "u": "Bepaal de afgeleide, los f'(x) = 0 op en maak een tekenschema door een getal tussen de nulpunten in te vullen. Bereken de y-waarde met de functie zelf en kijk bij een interval ook naar de randpunten.",
+   "uo": [
+    "Koos je x = −2? Dan maak je een tekenfout bij het oplossen. Uit 2x = 4 volgt x = 2 en niet x = −2.",
+    "Klopt: 2x − 4 = 0 geeft 2x = 4 en dus x = 2: daar heeft de grafiek een horizontale raaklijn.",
+    "Koos je x = 4? Dan laat je de deling door 2 weg. Uit 2x − 4 = 0 volgt eerst 2x = 4 en dan x = 2.",
+    "Koos je x = 0? Dan vul je 0 in de afgeleide in. Daar is f'(0) = −4 en dat is niet 0, dus x = 0 is geen stationair punt."
+   ],
+   "uh": "Bij welke x is f'(x) = 2x − 4 gelijk aan 0?"
+  },
+  {
+   "v": "Hoe bepaal je het teken van f' tussen twee nulpunten?",
+   "o": [
+    "door het gemiddelde van f te nemen",
+    "door naar het teken van f te kijken",
+    "door de nulpunten te tellen",
+    "door een testwaarde in f' te nemen"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 2,
+   "u": "Bepaal de afgeleide, los f'(x) = 0 op en maak een tekenschema door een getal tussen de nulpunten in te vullen. Bereken de y-waarde met de functie zelf en kijk bij een interval ook naar de randpunten.",
+   "uo": [
+    "Koos je door het gemiddelde van f te nemen? Dan bereken je een gemiddelde van de functie. Het teken van f' volgt uit een testwaarde in de afgeleide zelf.",
+    "Koos je door naar het teken van f te kijken? Dan verwar je f met f'. De functiewaarde zegt niets over het teken van de afgeleide.",
+    "Koos je door de nulpunten te tellen? Dan tel je alleen nulpunten. Het aantal nulpunten zegt niet welk teken f' ertussen heeft.",
+    "Klopt: het teken van f' verandert niet tussen twee opeenvolgende nulpunten, dus één testwaarde is voldoende."
+   ],
+   "uh": "Hoe bepaal je het teken van f' tussen twee nulpunten?"
+  },
+  {
+   "v": "Wat is het verschil tussen een lokaal en een absoluut maximum?",
+   "o": [
+    "lokaal is het hoogste in de buurt, absoluut het hoogste overal",
+    "lokaal ligt in de oorsprong en absoluut ligt er altijd ver van daan",
+    "lokaal is altijd groter dan absoluut omdat het dichtbij ligt",
+    "er is geen verschil"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 3,
+   "u": "Bepaal de afgeleide, los f'(x) = 0 op en maak een tekenschema door een getal tussen de nulpunten in te vullen. Bereken de y-waarde met de functie zelf en kijk bij een interval ook naar de randpunten.",
+   "uo": [
+    "Klopt: een lokaal maximum is hoger dan de punten er vlak naast, een absoluut maximum is de grootste waarde van de hele functie.",
+    "Koos je lokaal ligt in de oorsprong en absoluut ligt er altijd ver van daan? Dan koppel je het woord lokaal aan een plek. Het gaat om de reikwijdte waarin je vergelijkt.",
+    "Koos je lokaal is altijd groter dan absoluut omdat het dichtbij ligt? Dan draai je de volgorde om. Het absolute maximum is minstens zo groot als elk lokaal maximum.",
+    "Koos je er is geen verschil? Dan denk je dat beide gelijk zijn. Een lokaal maximum hoeft niet het hoogste punt van de grafiek te zijn."
+   ],
+   "uh": "Wat is het verschil tussen een lokaal en een absoluut maximum?"
+  },
+  {
+   "v": "Waar daalt de grafiek van f(x) = x³ − 3x?",
+   "o": [
+    "voor x < −1 tot en met x = 0",
+    "voor x > 1",
+    "tussen x = −1 en x = 1",
+    "voor x < 0"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Bepaal de afgeleide, los f'(x) = 0 op en maak een tekenschema door een getal tussen de nulpunten in te vullen. Bereken de y-waarde met de functie zelf en kijk bij een interval ook naar de randpunten.",
+   "uo": [
+    "Koos je voor x < −1 tot en met x = 0? Dan kijk je naar het stuk links van −1. Daar is f' positief, dus de grafiek stijgt daar.",
+    "Koos je voor x > 1? Dan let je op het stuk rechts van het nulpunt 1. Daar is de afgeleide ook positief, dus daar loopt de grafiek omhoog en niet omlaag.",
+    "Klopt: f'(x) = 3(x − 1)(x + 1) is negatief voor −1 < x < 1.",
+    "Koos je voor x < 0? Dan neem je alles links van 0 als dalend. Tot x = −1 stijgt de grafiek nog; daling is er alleen tussen −1 en 1."
+   ],
+   "uh": "Waar daalt de grafiek van f(x) = x³ − 3x?",
+   "ctx": "Een leerling onderzoekt f(x) = x³ − 3x met f'(x) = 3x² − 3 = 3(x − 1)(x + 1). De nulpunten van f' zijn x = −1 en x = 1. Hij maakt een tekenschema van f' en leest af waar f stijgt en daalt."
+  },
+  {
+   "v": "Welk punt is een lokaal maximum van f(x) = x³ − 3x?",
+   "o": [
+    "(1, −2)",
+    "(−1, 2)",
+    "(0, 0)",
+    "(−1, −2)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Bepaal de afgeleide, los f'(x) = 0 op en maak een tekenschema door een getal tussen de nulpunten in te vullen. Bereken de y-waarde met de functie zelf en kijk bij een interval ook naar de randpunten.",
+   "uo": [
+    "Koos je (1, −2)? Dan neem je het minimum. Bij x = 1 wisselt f' van min naar plus, dus dat is een lokaal minimum.",
+    "Klopt: bij x = −1 wisselt f' van plus naar min en f(−1) = −1 + 3 = 2.",
+    "Koos je (0, 0)? Dan neem je het snijpunt met de assen. In x = 0 is f'(0) = −3 en dus geen stationair punt.",
+    "Koos je (−1, −2)? Dan gebruik je de juiste x maar een verkeerde y. Vul x = −1 in f in: f(−1) = −1 + 3 = 2."
+   ],
+   "uh": "Welk punt is een lokaal maximum van f(x) = x³ − 3x?",
+   "ctx": "Een leerling onderzoekt f(x) = x³ − 3x met f'(x) = 3x² − 3 = 3(x − 1)(x + 1). De nulpunten van f' zijn x = −1 en x = 1. Hij maakt een tekenschema van f' en leest af waar f stijgt en daalt."
+  },
+  {
+   "v": "Waar stijgt de grafiek van f(x) = x³ − 3x?",
+   "o": [
+    "alleen voor x ≥ 1",
+    "alleen tussen −1 en 1",
+    "overal",
+    "voor x ≤ −1 of x ≥ 1"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 0,
+   "u": "Bepaal de afgeleide, los f'(x) = 0 op en maak een tekenschema door een getal tussen de nulpunten in te vullen. Bereken de y-waarde met de functie zelf en kijk bij een interval ook naar de randpunten.",
+   "uo": [
+    "Koos je alleen voor x ≥ 1? Dan vergeet je het stuk links van −1. Daar is f' ook positief en stijgt de grafiek eveneens.",
+    "Koos je alleen tussen −1 en 1? Dan neem je het dalende stuk als stijgend. Tussen −1 en 1 is f' negatief.",
+    "Koos je overal? Dan denk je dat een derdegraadsfunctie altijd stijgt. Deze grafiek daalt tussen −1 en 1.",
+    "Klopt: f'(x) = 3(x − 1)(x + 1) is positief buiten het interval tussen −1 en 1."
+   ],
+   "uh": "Waar stijgt de grafiek van f(x) = x³ − 3x?",
+   "ctx": "Een leerling onderzoekt f(x) = x³ − 3x met f'(x) = 3x² − 3 = 3(x − 1)(x + 1). De nulpunten van f' zijn x = −1 en x = 1. Hij maakt een tekenschema van f' en leest af waar f stijgt en daalt."
+  },
+  {
+   "v": "Welk extreem heeft f(x) = x² − 4x + 3?",
+   "o": [
+    "een minimum van −1 bij x = 2",
+    "een maximum van −1 bij x = 2",
+    "een minimum van 2 bij x = −1",
+    "een minimum van 3, gevonden bij x = 0"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Bepaal de afgeleide, los f'(x) = 0 op en maak een tekenschema door een getal tussen de nulpunten in te vullen. Bereken de y-waarde met de functie zelf en kijk bij een interval ook naar de randpunten.",
+   "uo": [
+    "Klopt: f'(2) = 0, f' gaat van min naar plus en f(2) = 4 − 8 + 3 = −1.",
+    "Koos je een maximum van −1 bij x = 2? Dan draai je het soort extreem om. Links van x = 2 is f' negatief en rechts positief, dus het is een minimum.",
+    "Koos je een minimum van 2 bij x = −1? Dan wissel je x en y om. Het stationaire punt ligt bij x = 2 en de functiewaarde daar is −1.",
+    "Koos je een minimum van 3, gevonden bij x = 0? Dan neem je het snijpunt met de y-as. Dat is f(0) = 3 en geen stationair punt."
+   ],
+   "uh": "Welk extreem heeft f(x) = x² − 4x + 3?",
+   "ctx": "Een leerling onderzoekt f(x) = x² − 4x + 3 met f'(x) = 2x − 4. Hij lost f'(x) = 0 op, onderzoekt het teken van f' links en rechts van het nulpunt en bepaalt de y-waarde met f."
+  },
+  {
+   "v": "Waarom is het stationaire punt van f(x) = x² − 4x + 3 een minimum?",
+   "o": [
+    "omdat f'(2) = 0",
+    "omdat f(2) negatief is",
+    "omdat f' van − naar + wisselt",
+    "omdat de grafiek de x-as snijdt"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Bepaal de afgeleide, los f'(x) = 0 op en maak een tekenschema door een getal tussen de nulpunten in te vullen. Bereken de y-waarde met de functie zelf en kijk bij een interval ook naar de randpunten.",
+   "uo": [
+    "Koos je omdat f'(2) = 0? Dan is f'(2) = 0 alleen de voorwaarde voor een stationair punt. Of het een minimum of maximum is, volgt uit de tekenwisseling.",
+    "Koos je omdat f(2) negatief is? Dan kijk je naar het teken van de functiewaarde. Dat bepaalt niet of het een minimum is.",
+    "Klopt: links van 2 is f'(x) < 0 en rechts is f'(x) > 0, dus f daalt eerst en stijgt daarna.",
+    "Koos je omdat de grafiek de x-as snijdt? Dan koppel je extremen aan nulpunten. De nulpunten x = 1 en x = 3 liggen aan weerszijden van het minimum maar bepalen het type niet."
+   ],
+   "uh": "Waarom is het stationaire punt van f(x) = x² − 4x + 3 een minimum?",
+   "ctx": "Een leerling onderzoekt f(x) = x² − 4x + 3 met f'(x) = 2x − 4. Hij lost f'(x) = 0 op, onderzoekt het teken van f' links en rechts van het nulpunt en bepaalt de y-waarde met f."
+  },
+  {
+   "v": "Heeft f(x) = x³ een extreem in x = 0?",
+   "o": [
+    "ja, want f'(0) = 0",
+    "nee, want f' wisselt daar niet van teken",
+    "ja, want f(0) = 0",
+    "nee, want f'(0) bestaat niet en f is niet differentieerbaar"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Bepaal de afgeleide, los f'(x) = 0 op en maak een tekenschema door een getal tussen de nulpunten in te vullen. Bereken de y-waarde met de functie zelf en kijk bij een interval ook naar de randpunten.",
+   "uo": [
+    "Koos je ja, want f'(0) = 0? Dan denk je dat f'(0) = 0 voldoende is. Zonder tekenwisseling van f' is het geen extreem maar een stationair punt.",
+    "Klopt: f'(x) = 3x² is overal positief of nul, dus f stijgt en x = 0 is geen extreem.",
+    "Koos je ja, want f(0) = 0? Dan neem je aan dat functiewaarde nul een extreem geeft. De functie is links van 0 negatief en rechts positief.",
+    "Koos je nee, want f'(0) bestaat niet en f is niet differentieerbaar? Dan is f'(0) = 0 wel gedefinieerd. Het probleem is het ontbreken van een tekenwisseling."
+   ],
+   "uh": "Heeft f(x) = x³ een extreem in x = 0?",
+   "ctx": "Een leerling bekijkt f(x) = x³ met f'(x) = 3x². Bij x = 0 is f'(0) = 0, maar links en rechts van 0 is f'(x) positief. Hij onderzoekt of er in x = 0 een extreem is."
+  },
+  {
+   "v": "Voor welke q is de winst W(q) = −2q² + 40q − 50 maximaal?",
+   "o": [
+    "q = 40",
+    "q = 12,5",
+    "q = 0",
+    "q = 10"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 4,
+   "u": "Bepaal de afgeleide, los f'(x) = 0 op en maak een tekenschema door een getal tussen de nulpunten in te vullen. Bereken de y-waarde met de functie zelf en kijk bij een interval ook naar de randpunten.",
+   "uo": [
+    "Koos je q = 40? Dan neem je het getal 40 uit de formule. Los −4q + 40 = 0 op en dat geeft q = 10.",
+    "Koos je q = 12,5? Dan deel je de constante term 50 door 4. Die term speelt geen rol bij W'(q) = −4q + 40 = 0 en dat geeft q = 10.",
+    "Koos je q = 0? Dan neem je de beginwaarde. Bij q = 0 is de winst −50 en nog stijgend, dus niet maximaal.",
+    "Klopt: W'(q) = −4q + 40 = 0 geeft q = 10 en W' wisselt van plus naar min."
+   ],
+   "uh": "Voor welke q is de winst W(q) = −2q² + 40q − 50 maximaal?",
+   "ctx": "Een bedrijf heeft winst W(q) = −2q² + 40q − 50 euro bij q verkochte eenheden. De afgeleide is W'(q) = −4q + 40. Een leerling bepaalt voor welke q de winst maximaal is en hoeveel dat is."
+  },
+  {
+   "v": "Hoeveel euro is de maximale winst?",
+   "o": [
+    "150 euro",
+    "100 euro",
+    "1 350 euro",
+    "10 euro"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "Bepaal de afgeleide, los f'(x) = 0 op en maak een tekenschema door een getal tussen de nulpunten in te vullen. Bereken de y-waarde met de functie zelf en kijk bij een interval ook naar de randpunten.",
+   "uo": [
+    "Klopt: W(10) = −200 + 400 − 50 = 150: de winst in het maximum.",
+    "Koos je 100 euro? Dan vul je q = 10 verkeerd in. Reken −2 · 100 + 400 − 50 = 150 en niet 100.",
+    "Koos je 1 350 euro? Dan vergeet je de term −2q² af te trekken en ook de −50. De maximale winst is W(10) = 150.",
+    "Koos je 10 euro? Dan neem je de waarde van q als winst. De winst is W(10) = 150 euro."
+   ],
+   "uh": "Hoeveel euro is de maximale winst?",
+   "ctx": "Een bedrijf heeft winst W(q) = −2q² + 40q − 50 euro bij q verkochte eenheden. De afgeleide is W'(q) = −4q + 40. Een leerling bepaalt voor welke q de winst maximaal is en hoeveel dat is."
+  },
+  {
+   "v": "Welke grootste waarde neemt f(x) = x² − 4x + 3 aan op het interval [0, 5]?",
+   "o": [
+    "3 bij x = 0",
+    "−1 bij x = 2",
+    "8 bij x = 5",
+    "0 bij x = 3"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 3,
+   "u": "Bepaal de afgeleide, los f'(x) = 0 op en maak een tekenschema door een getal tussen de nulpunten in te vullen. Bereken de y-waarde met de functie zelf en kijk bij een interval ook naar de randpunten.",
+   "uo": [
+    "Koos je 3 bij x = 0? Dan neem je het randpunt x = 0 en vergelijk je niet met x = 5. Op x = 5 is de functiewaarde 8 en dat is groter.",
+    "Koos je −1 bij x = 2? Dan neem je het stationaire punt als maximum. Dat is het minimum; het maximum ligt aan de rand bij x = 5.",
+    "Klopt: f(0) = 3, f(2) = −1 en f(5) = 25 − 20 + 3 = 8: het grootste is 8.",
+    "Koos je 0 bij x = 3? Dan neem je een nulpunt. De functiewaarde is daar 0 en niet het grootste op het interval."
+   ],
+   "uh": "Welke grootste waarde neemt f(x) = x² − 4x + 3 aan op het interval [0, 5]?",
+   "ctx": "Een leerling onderzoekt f(x) = x² − 4x + 3 op het interval [0, 5]. Hij vergelijkt de functiewaarde in het stationaire punt met de waarden in de randpunten x = 0 en x = 5."
+  },
+  {
+   "v": "Hoeveel lokale minima heeft f(x) = x⁴ − 2x²?",
+   "o": [
+    "één, bij x = 0",
+    "twee: x = ±1",
+    "drie, bij x = −1, 0 en 1",
+    "geen"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Bepaal de afgeleide, los f'(x) = 0 op en maak een tekenschema door een getal tussen de nulpunten in te vullen. Bereken de y-waarde met de functie zelf en kijk bij een interval ook naar de randpunten.",
+   "uo": [
+    "Koos je één, bij x = 0? Dan neem je het stationaire punt bij 0. Daar wisselt f' van plus naar min en dat is een maximum.",
+    "Klopt: f' wisselt bij x = −1 en bij x = 1 van min naar plus.",
+    "Koos je drie, bij x = −1, 0 en 1? Dan tel je alle stationaire punten als minima. Bij x = 0 is het een maximum, dus er zijn twee minima.",
+    "Koos je geen? Dan denk je dat een vierdegraadsfunctie geen minimum heeft. De grafiek heeft een W-vorm met twee minima."
+   ],
+   "uh": "Hoeveel lokale minima heeft f(x) = x⁴ − 2x²?",
+   "ctx": "Een leerling onderzoekt f(x) = x⁴ − 2x² met f'(x) = 4x³ − 4x = 4x(x − 1)(x + 1). Het tekenschema van f' heeft nulpunten bij x = −1, x = 0 en x = 1 en hij leest de extremen af."
+  },
+  {
+   "v": "Welk punt is het lokale maximum van f(x) = x⁴ − 2x²?",
+   "o": [
+    "(1, −1)",
+    "(−1, 1)",
+    "(0, 2)",
+    "(0, 0)"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Bepaal de afgeleide, los f'(x) = 0 op en maak een tekenschema door een getal tussen de nulpunten in te vullen. Bereken de y-waarde met de functie zelf en kijk bij een interval ook naar de randpunten.",
+   "uo": [
+    "Koos je (1, −1)? Dan neem je een minimum. Bij x = 1 wisselt f' van min naar plus en f(1) = 1 − 2 = −1.",
+    "Koos je (−1, 1)? Dan vul je x = −1 verkeerd in. f(−1) = 1 − 2 = −1 en bovendien is dit een minimum.",
+    "Koos je (0, 2)? Dan gebruik je een verkeerde functiewaarde. Vul x = 0 in f in: f(0) = 0.",
+    "Klopt: bij x = 0 wisselt f' van plus naar min en f(0) = 0."
+   ],
+   "uh": "Welk punt is het lokale maximum van f(x) = x⁴ − 2x²?",
+   "ctx": "Een leerling onderzoekt f(x) = x⁴ − 2x² met f'(x) = 4x³ − 4x = 4x(x − 1)(x + 1). Het tekenschema van f' heeft nulpunten bij x = −1, x = 0 en x = 1 en hij leest de extremen af."
+  },
+  {
+   "v": "Waarom is het lokale maximum van f(x) = x⁴ − 2x² geen absoluut maximum?",
+   "o": [
+    "omdat f(2) = 8 groter is dan 0",
+    "omdat het lokale maximum negatief is",
+    "omdat er maar één extreem is",
+    "omdat f'(0) niet 0 is"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Bepaal de afgeleide, los f'(x) = 0 op en maak een tekenschema door een getal tussen de nulpunten in te vullen. Bereken de y-waarde met de functie zelf en kijk bij een interval ook naar de randpunten.",
+   "uo": [
+    "Klopt: het lokale maximum is 0, maar f(2) = 16 − 8 = 8 is groter.",
+    "Koos je omdat het lokale maximum negatief is? Dan is het lokale maximum f(0) = 0 en niet negatief. De reden is dat f verderop groter wordt.",
+    "Koos je omdat er maar één extreem is? Dan zijn er drie stationaire punten. Het gaat erom dat f buiten het interval nog hoger komt.",
+    "Koos je omdat f'(0) niet 0 is? Dan is f'(0) = 0 wel waar. Het lokale maximum is alleen niet het hoogste punt van de hele grafiek."
+   ],
+   "uh": "Waarom is het lokale maximum van f(x) = x⁴ − 2x² geen absoluut maximum?",
+   "ctx": "Een leerling onderzoekt f(x) = x⁴ − 2x² met f'(x) = 4x³ − 4x = 4x(x − 1)(x + 1). Het tekenschema van f' heeft nulpunten bij x = −1, x = 0 en x = 1 en hij leest de extremen af."
+  },
+  {
+   "v": "Hoe lees je uit het tekenschema van f'(x) = 3(x − 1)(x + 1) af dat x = 1 een minimum geeft?",
+   "o": [
+    "f' is links van 1 positief en rechts negatief",
+    "f'(1) = 0",
+    "f' is links negatief, rechts positief",
+    "f(1) is negatief"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 2,
+   "u": "Bepaal de afgeleide, los f'(x) = 0 op en maak een tekenschema door een getal tussen de nulpunten in te vullen. Bereken de y-waarde met de functie zelf en kijk bij een interval ook naar de randpunten.",
+   "uo": [
+    "Koos je f' is links van 1 positief en rechts negatief? Dan draai je de tekens om. Positief links en negatief rechts hoort bij een maximum.",
+    "Koos je f'(1) = 0? Dan is dat alleen de voorwaarde voor een stationair punt. Je moet ook de tekenwisseling kennen.",
+    "Klopt: links van 1 (tussen −1 en 1) daalt f en rechts stijgt f.",
+    "Koos je f(1) is negatief? Dan kijk je naar de functiewaarde in plaats van naar de afgeleide. Het type extreem volgt uit het teken van f'."
+   ],
+   "uh": "Hoe lees je uit het tekenschema van f'(x) = 3(x − 1)(x + 1) af dat x = 1 een minimum geeft?",
+   "ctx": "Een leerling onderzoekt f(x) = x³ − 3x met f'(x) = 3x² − 3 = 3(x − 1)(x + 1). De nulpunten van f' zijn x = −1 en x = 1. Hij maakt een tekenschema van f' en leest af waar f stijgt en daalt."
+  },
+  {
+   "v": "Waarom is x = 0 voor f(x) = x³ wel stationair maar geen extreem?",
+   "o": [
+    "omdat f(0) = 0",
+    "omdat f'(0) = 0 maar f' niet van teken wisselt",
+    "omdat x³ een oneven functie is zonder extremen",
+    "omdat f'(0) niet bestaat"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 2,
+   "u": "Bepaal de afgeleide, los f'(x) = 0 op en maak een tekenschema door een getal tussen de nulpunten in te vullen. Bereken de y-waarde met de functie zelf en kijk bij een interval ook naar de randpunten.",
+   "uo": [
+    "Koos je omdat f(0) = 0? Dan is de functiewaarde nul niet bepalend. Een extreem vraagt een tekenwisseling van de afgeleide.",
+    "Klopt: f'(x) = 3x² is links en rechts van 0 positief, dus f blijft stijgen.",
+    "Koos je omdat x³ een oneven functie is zonder extremen? Dan noem je een eigenschap die niet de reden is. De reden is dat de afgeleide in 0 nul is zonder tekenwisseling.",
+    "Koos je omdat f'(0) niet bestaat? Dan bestaat f'(0) wel en is dat 0. Het probleem is de ontbrekende tekenwisseling."
+   ],
+   "uh": "Waarom is x = 0 voor f(x) = x³ wel stationair maar geen extreem?",
+   "ctx": "Een leerling bekijkt f(x) = x³ met f'(x) = 3x². Bij x = 0 is f'(0) = 0, maar links en rechts van 0 is f'(x) positief. Hij onderzoekt of er in x = 0 een extreem is."
+  },
+  {
+   "v": "Wat zegt W'(q) > 0 voor q < 10 over de winst?",
+   "o": [
+    "de winst is negatief",
+    "de winst is maximaal",
+    "de winst blijft constant, ongeacht q",
+    "de winst neemt toe bij meer productie"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Bepaal de afgeleide, los f'(x) = 0 op en maak een tekenschema door een getal tussen de nulpunten in te vullen. Bereken de y-waarde met de functie zelf en kijk bij een interval ook naar de randpunten.",
+   "uo": [
+    "Koos je de winst is negatief? Dan verwar je het teken van de afgeleide met het teken van de winst. W' > 0 betekent stijgen, niet dat W negatief is.",
+    "Koos je de winst is maximaal? Dan is de winst pas maximaal bij W'(q) = 0, dus bij q = 10. Daarvoor stijgt ze nog.",
+    "Koos je de winst blijft constant, ongeacht q? Dan neem je een afgeleide van nul. Een positieve afgeleide betekent juist dat de winst verandert.",
+    "Klopt: W'(q) is de verandering van de winst per extra eenheid en die is positief tot q = 10."
+   ],
+   "uh": "Wat zegt W'(q) > 0 voor q < 10 over de winst?",
+   "ctx": "Een bedrijf heeft winst W(q) = −2q² + 40q − 50 euro bij q verkochte eenheden. De afgeleide is W'(q) = −4q + 40. Een leerling bepaalt voor welke q de winst maximaal is en hoeveel dat is."
+  },
+  {
+   "v": "Hoeveel is de winst bij q = 12 en hoe verhoudt die zich tot de maximale winst?",
+   "o": [
+    "142 euro, dus lager dan 150",
+    "150 euro, dus precies gelijk aan het maximum",
+    "158 euro, dus hoger",
+    "142 euro, dus hoger"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Bepaal de afgeleide, los f'(x) = 0 op en maak een tekenschema door een getal tussen de nulpunten in te vullen. Bereken de y-waarde met de functie zelf en kijk bij een interval ook naar de randpunten.",
+   "uo": [
+    "Klopt: W(12) = −288 + 480 − 50 = 142 en dat is minder dan het maximum 150.",
+    "Koos je 150 euro, dus precies gelijk aan het maximum? Dan neem je het maximum voor q = 12. Het maximum ligt bij q = 10; bij q = 12 is de winst al weer gedaald.",
+    "Koos je 158 euro, dus hoger? Dan maak je een rekenfout met het teken van −2q². Bij q = 12 is W(12) = 142 en dus lager dan 150.",
+    "Koos je 142 euro, dus hoger? Dan reken je goed maar vergelijkt verkeerd. 142 is kleiner dan 150, dus de winst is lager."
+   ],
+   "uh": "Hoeveel is de winst bij q = 12 en hoe verhoudt die zich tot de maximale winst?",
+   "ctx": "Een bedrijf heeft winst W(q) = −2q² + 40q − 50 euro bij q verkochte eenheden. De afgeleide is W'(q) = −4q + 40. Een leerling bepaalt voor welke q de winst maximaal is en hoeveel dat is."
+  },
+  {
+   "v": "Waarom vergelijk je bij een extreem op een gesloten interval ook de randpunten?",
+   "o": [
+    "omdat de randpunten altijd stationair zijn",
+    "omdat de afgeleide daar niet bestaat",
+    "omdat het extreem aan de rand kan liggen",
+    "omdat extremen alleen aan de rand liggen"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Bepaal de afgeleide, los f'(x) = 0 op en maak een tekenschema door een getal tussen de nulpunten in te vullen. Bereken de y-waarde met de functie zelf en kijk bij een interval ook naar de randpunten.",
+   "uo": [
+    "Koos je omdat de randpunten altijd stationair zijn? Dan is in een randpunt de afgeleide niet per se 0. Het gaat om het vergelijken van functiewaarden.",
+    "Koos je omdat de afgeleide daar niet bestaat? Dan bestaat de afgeleide gewoon. Het punt is dat het maximum of minimum aan de rand kan liggen.",
+    "Klopt: de afgeleide vindt alleen stationaire punten binnen het interval; de grootste waarde kan op x = 5 liggen.",
+    "Koos je omdat extremen alleen aan de rand liggen? Dan liggen extremen niet alleen aan de rand. Je vergelijkt randpunten en stationaire punten."
+   ],
+   "uh": "Waarom vergelijk je bij een extreem op een gesloten interval ook de randpunten?",
+   "ctx": "Een leerling onderzoekt f(x) = x² − 4x + 3 op het interval [0, 5]. Hij vergelijkt de functiewaarde in het stationaire punt met de waarden in de randpunten x = 0 en x = 5."
+  },
+  {
+   "v": "Welke kleinste functiewaarde heeft f(x) = x² − 4x + 3 op het interval [0, 5]?",
+   "o": [
+    "3 bij x = 0",
+    "−1 bij x = 2",
+    "8, gevonden bij x = 5",
+    "0 bij x = 1"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Bepaal de afgeleide, los f'(x) = 0 op en maak een tekenschema door een getal tussen de nulpunten in te vullen. Bereken de y-waarde met de functie zelf en kijk bij een interval ook naar de randpunten.",
+   "uo": [
+    "Koos je 3 bij x = 0? Dan neem je een randpunt als minimum. Het stationaire punt x = 2 geeft een lagere waarde, −1.",
+    "Klopt: de waarden zijn f(0) = 3, f(2) = −1 en f(5) = 8; het kleinste is −1.",
+    "Koos je 8, gevonden bij x = 5? Dan neem je het maximum als minimum. De functiewaarde 8 is de grootste en niet de kleinste.",
+    "Koos je 0 bij x = 1? Dan neem je een nulpunt. De kleinste waarde is −1 bij x = 2."
+   ],
+   "uh": "Welke kleinste functiewaarde heeft f(x) = x² − 4x + 3 op het interval [0, 5]?",
+   "ctx": "Een leerling onderzoekt f(x) = x² − 4x + 3 op het interval [0, 5]. Hij vergelijkt de functiewaarde in het stationaire punt met de waarden in de randpunten x = 0 en x = 5."
+  },
+  {
+   "v": "Hoeveel is f'(1) voor f(x) = x² − 4x + 3 en wat betekent dat?",
+   "o": [
+    "2, dus de grafiek stijgt dan bij x = 1",
+    "0, dus er is een extreem bij x = 1",
+    "0, want f(1) = 0",
+    "−2, dus de grafiek daalt bij x = 1"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Bepaal de afgeleide, los f'(x) = 0 op en maak een tekenschema door een getal tussen de nulpunten in te vullen. Bereken de y-waarde met de functie zelf en kijk bij een interval ook naar de randpunten.",
+   "uo": [
+    "Koos je 2, dus de grafiek stijgt dan bij x = 1? Dan maak je een tekenfout en laat de −4 weg. f'(1) = 2 · 1 − 4 = −2.",
+    "Koos je 0, dus er is een extreem bij x = 1? Dan neem je aan dat x = 1 stationair is. Het stationaire punt ligt bij x = 2.",
+    "Koos je 0, want f(1) = 0? Dan verwar je het nulpunt van f met f'(1). De helling is f'(1) = −2.",
+    "Klopt: f'(1) = 2 − 4 = −2: de helling is negatief, dus f daalt in dat punt."
+   ],
+   "uh": "Hoeveel is f'(1) voor f(x) = x² − 4x + 3 en wat betekent dat?",
+   "ctx": "Een leerling onderzoekt f(x) = x² − 4x + 3 met f'(x) = 2x − 4. Hij lost f'(x) = 0 op, onderzoekt het teken van f' links en rechts van het nulpunt en bepaalt de y-waarde met f."
+  },
+  {
+   "v": "Hoeveel is f'(0) voor f(x) = x³ − 3x en wat betekent dat?",
+   "o": [
+    "−3, dus de grafiek daalt bij x = 0",
+    "3, dus de grafiek stijgt daar bij x = 0",
+    "0, dus er is een extreem bij x = 0",
+    "−3, dus het punt is een minimum"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 0,
+   "u": "Bepaal de afgeleide, los f'(x) = 0 op en maak een tekenschema door een getal tussen de nulpunten in te vullen. Bereken de y-waarde met de functie zelf en kijk bij een interval ook naar de randpunten.",
+   "uo": [
+    "Klopt: f'(0) = 3 · 0 − 3 = −3 en dat ligt in het interval tussen −1 en 1 waar f daalt.",
+    "Koos je 3, dus de grafiek stijgt daar bij x = 0? Dan laat je het minteken weg. f'(0) = −3 en dus daalt de grafiek.",
+    "Koos je 0, dus er is een extreem bij x = 0? Dan neem je aan dat f'(0) = 0. Vul x = 0 in 3x² − 3 in en je krijgt −3.",
+    "Koos je −3, dus het punt is een minimum? Dan leid je uit een negatieve afgeleide een minimum af. Een negatieve afgeleide betekent alleen dalen."
+   ],
+   "uh": "Hoeveel is f'(0) voor f(x) = x³ − 3x en wat betekent dat?",
+   "ctx": "Een leerling onderzoekt f(x) = x³ − 3x met f'(x) = 3x² − 3 = 3(x − 1)(x + 1). De nulpunten van f' zijn x = −1 en x = 1. Hij maakt een tekenschema van f' en leest af waar f stijgt en daalt."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling onderzoekt f(x) = x³ − 12x. Hij bepaalt f'(x), lost f'(x) = 0 op, maakt een tekenschema van f' en geeft de coördinaten van het lokale maximum en het lokale minimum. Hij schrijft op hoe hij uit het tekenschema het soort extreem afleest en controleert zijn antwoord met een tabel.",
+   "v": "Bereken de coördinaten van het lokale maximum en het lokale minimum van f.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "f'(x) = 3x² − 12 = 0 geeft x = −2 of x = 2 (1p). f' wisselt bij x = −2 van plus naar min en bij x = 2 van min naar plus (1p). Maximum (−2, 16) en minimum (2, −16) (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling bekijkt f(x) = −x² + 6x. Hij bepaalt waar f stijgt en waar f daalt met behulp van de afgeleide en geeft het extreem met coördinaten. Hij schrijft zijn redenering in woorden op, met het gegeven, de stappen en de conclusie, en let op het teken van f'.",
+   "v": "Bepaal waar f stijgt en daalt en geef het extreem.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "f'(x) = −2x + 6 = 0 geeft x = 3 (1p). Voor x < 3 is f' > 0 dus f stijgt en voor x > 3 daalt f (1p). Het maximum is f(3) = 9, dus (3, 9) (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een bedrijf heeft een winst W(q) = −q² + 30q − 80 euro bij q verkochte eenheden. Een leerling bepaalt met de afgeleide bij welke q de winst maximaal is en hoeveel dat is. Hij controleert zijn antwoord door een waarde links en rechts van q in te vullen en schrijft zijn conclusie in een hele zin.",
+   "v": "Bereken de q met maximale winst en de maximale winst.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "W'(q) = −2q + 30 = 0 geeft q = 15 (1p). W(15) = −225 + 450 − 80 = 145 (1p). De winst is maximaal bij 15 eenheden en bedraagt dan 145 euro (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling onderzoekt f(x) = x² − 6x + 5 op het interval [0, 7]. Hij bepaalt het stationaire punt en de functiewaarden in de randpunten en vergelijkt ze. Hij geeft het absolute maximum en het absolute minimum op dit interval en legt uit waarom hij de randpunten bekijkt.",
+   "v": "Bepaal het absolute maximum en minimum van f op [0, 7].",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "f'(x) = 2x − 6 = 0 geeft x = 3 en f(3) = −4 (1p). f(0) = 5 en f(7) = 12 (1p). Het absolute maximum is 12 bij x = 7 en het minimum −4 bij x = 3; het maximum ligt aan de rand (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling bekijkt f(x) = x³ + 3x². Hij berekent f'(x), vindt de stationaire punten en onderzoekt met een tekenschema of het extremen zijn. Hij geeft de coördinaten en schrijft op welk soort extreem het is. Hij controleert met een getal links en rechts van elk stationair punt.",
+   "v": "Bepaal de stationaire punten van f en het soort extreem.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "f'(x) = 3x² + 6x = 3x(x + 2) = 0 geeft x = −2 of x = 0 (1p). f' wisselt bij x = −2 van plus naar min (maximum, f(−2) = 4) (1p). Bij x = 0 wisselt f' van min naar plus (minimum, f(0) = 0) (1p)."
+  }
+ ]
+}
