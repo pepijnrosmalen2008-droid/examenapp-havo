@@ -95,6 +95,17 @@
    "verwacht": 125,
    "laag": 85,
    "hoog": 175,
+   "uitkomst": 135,
+   "raak": true,
+   "afwijking": 10
+  },
+  {
+   "gedaan": "2026-12-03",
+   "voor": "2026-12-10",
+   "metriek": "betrokken dagbezoeken per week",
+   "verwacht": 130,
+   "laag": 90,
+   "hoog": 185,
    "uitkomst": null,
    "raak": null
   }
@@ -154,13 +165,23 @@
   },
   {
    "gestart": "2026-11-26",
-   "status": "loopt",
-   "resultaat": "",
+   "status": "gestopt",
+   "resultaat": "Niet uitgevoerd: via_deellink 0 en 1 keer gedeeld (voortgangskaart) in 26 nov tot 2 dec.",
    "titel": "Eén quiz-uitslag delen in een klasgroep",
    "hypothese": "Een deelkaart in een klas- of vriendengroep brengt andere leerlingen binnen die echt iets doen, meer dan het zoekverkeer nu doet.",
    "actie": "Maak zelf één snelle quiz af en deel de uitslag via de deelknop (kaart plus link) in een WhatsApp-groep met klasgenoten of examenleerlingen. Meld mij de datum en de groep.",
    "meting": "Events via_deellink (init.js leest ref uit het adres) en het aantal apparaten met een bewuste actie per dag; mijn eigen telling, niet het weekoverzicht.",
    "doel": "Minstens 5 apparaten via een deellink binnen 7 dagen, waarvan minstens 2 met een bewuste actie."
+  },
+  {
+   "gestart": "2026-12-03",
+   "status": "loopt",
+   "resultaat": "",
+   "titel": "Meet wat Instagram oplevert met een eigen koppeling",
+   "hypothese": "Instagram stuurt nu al bezoekers, maar dat is niet te zien omdat de koppeling in de bio geen bron meegeeft.",
+   "actie": "Zet in de Instagram-bio de koppeling https://slagio.nl/havo?ref=insta (en eventueel .../vwo?ref=insta) en plaats één quizvraag. Meld mij de datum van het bericht.",
+   "meting": "Events via_deellink met ref=insta (init.js regel 1417), per dag, en het aantal van die apparaten met een bewuste actie.",
+   "doel": "Minstens 3 apparaten via ref=insta binnen 7 dagen, waarvan minstens 1 met een bewuste actie."
   }
  ],
  "backlog": [
@@ -359,6 +380,18 @@
    "waarom": "De dagelijkse routine maakt dit probleem elke dag groter: 43 nieuwe wiskundemodules deze week met dezelfde fouten als vorige week.",
    "bewijs": "havo wa 864/864 sjabloonuitleg en 347/864 vragen met stopwoord in een fout antwoord; havo wb 297/297 en 143/297. Totaal in vwo en, havo wa, havo wb en vmbo en: ruim 1270 vragen met stopwoord, nooit in het goede antwoord. Geen enkele commit met [B-11] of [B-13].",
    "voorstel": "Zet de regel in docs/ROUTINE-CONTENT-PROMPT.md en laat check-leerdoel.mjs de stopwoorden (', I suppose', ', I think', ', you know', ', zeg maar', ', volgens mij', ', eigenlijk', ', really'), aanhalingstekens om hele opties en de zin 'Denk aan de regel die hierbij hoort' hard afkeuren. Pauzeer de routine voor wa, wb en en tot de poort er staat en gebruik dan de opruimtaak van B-13 en B-11."
+  },
+  {
+   "id": "B-17",
+   "gemaakt": "2026-12-03",
+   "status": "open",
+   "prioriteit": 1,
+   "grootte": "klein",
+   "soort": "bug",
+   "titel": "Leerdoelpagina's van havo aardrijkskunde laten werken: `binas` als tekst of lijst accepteren",
+   "waarom": "Bezoekers die zo'n leerdoel openen krijgen geen pagina; twee meldingen deze week.",
+   "bewijs": "31 leerdoelen havo sk met `binas` als string (sk.C.C4='48', sk.C.C5='57, 58', sk.D.D3='66D'); vak.js:916 `d.binas&&d.binas.length?...d.binas.map(...)`; duFind (state.js:384) geeft het leerdoel terug aan openDomein; js_error 'd.binas.map is not a function' op 26 nov (sc-leerdoelen) en 1 dec (sc-detail).",
+   "voorstel": "In vak.js:916 `const b=Array.isArray(d.binas)?d.binas:(d.binas?String(d.binas).split(/\\s*,\\s*/):[])` gebruiken en daarover mappen; ook leerdoel-ID's met een letter ('66D') netjes tonen. Controleer met `ldRender`-pagina's van sk C4 en D3 in een browser en bump de SW-cache."
   }
  ]
 }
