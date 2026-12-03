@@ -1,0 +1,682 @@
+{
+ "id": "C3",
+ "lo": "wb.C.3",
+ "gs": 2,
+ "naam": "Hellinggrafieken schetsen en bij een grafiek de afgeleide herkennen",
+ "beschrijving": "Je schetst de grafiek van de afgeleide bij een gegeven grafiek, leest uit de hellinggrafiek af waar de functie stijgt, daalt of een extreem heeft, schetst de grafiek van de functie bij een gegeven hellinggrafiek en legt de samenhang uit in een situatie.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Wat een hellinggrafiek is",
+  "Van f naar f'",
+  "Van f' naar f",
+  "Tekens en nulpunten van f'",
+  "Interpreteren in een situatie"
+ ],
+ "sam": "De hellinggrafiek is de grafiek van de afgeleide f'(x): op de verticale as staat de helling van f. Boven de x-as stijgt f, onder de x-as daalt f en bij een nulpunt van f' met tekenwisseling heeft f een extreem. Je schetst f' door bij elke x de helling van f af te lezen, en omgekeerd schets je f uit het teken en de nulpunten van f'. Het steilste punt van f ligt bij een extreem van f'. Lees de uitkomst terug in de situatie.",
+ "begrippen": [
+  {
+   "t": "Hellinggrafiek",
+   "d": "De grafiek van de afgeleide f'(x): op de verticale as staat de helling van f."
+  },
+  {
+   "t": "Afgeleide",
+   "d": "De functie f'(x) die de helling van f in elk punt geeft."
+  },
+  {
+   "t": "Stijgend",
+   "d": "f stijgt waar f' boven de x-as ligt."
+  },
+  {
+   "t": "Dalend",
+   "d": "f daalt waar f' onder de x-as ligt."
+  },
+  {
+   "t": "Nulpunt van f'",
+   "d": "Een plek met helling nul, dus een horizontale raaklijn van f."
+  },
+  {
+   "t": "Extreem",
+   "d": "Een lokaal maximum of minimum van f, bij een nulpunt van f' met tekenwisseling."
+  },
+  {
+   "t": "Tekenwisseling",
+   "d": "Het overgaan van positief naar negatief of omgekeerd."
+  },
+  {
+   "t": "Steilste punt",
+   "d": "Het punt waar de helling van f het grootst of het meest negatief is: een extreem van f'."
+  },
+  {
+   "t": "Debiet",
+   "d": "De verandering van een volume per tijd, de afgeleide van het volume."
+  },
+  {
+   "t": "Raaklijn",
+   "d": "De lijn die de grafiek in een punt raakt en de helling van de grafiek geeft."
+  },
+  {
+   "t": "Schetsen",
+   "d": "Een grafiek tekenen die de belangrijke kenmerken laat zien zonder alle waarden uit te rekenen."
+  },
+  {
+   "t": "Interpreteren",
+   "d": "De uitkomst in de situatie lezen en een conclusie in een hele zin schrijven."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Wat staat er op de verticale as van de hellinggrafiek van f?",
+   "o": [
+    "de functiewaarde f(x)",
+    "de helling f'(x)",
+    "de waarde van x",
+    "de oppervlakte onder f"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Lees bij de grafiek van f' alleen het teken en de nulpunten af: boven de x-as stijgt f, onder de x-as daalt f en bij een nulpunt met tekenwisseling heeft f een extreem. Controleer met een getal.",
+   "uo": [
+    "Koos je de functiewaarde f(x)? Dan zet je de functie zelf uit. Bij een hellinggrafiek staat op de verticale as niet f(x) maar de helling f'(x).",
+    "Klopt: de hellinggrafiek is de grafiek van de afgeleide: bij elke x zet je de helling van f uit.",
+    "Koos je de waarde van x? Dan verwar je de verticale met de horizontale as. Op de horizontale as staat x en op de verticale as de helling.",
+    "Koos je de oppervlakte onder f? Dan denk je aan een integraal. De hellinggrafiek laat de steilheid van f zien en geen oppervlakte."
+   ],
+   "uh": "Wat staat er op de verticale as van de hellinggrafiek van f?"
+  },
+  {
+   "v": "Waar ligt de hellinggrafiek van f boven de x-as?",
+   "o": [
+    "waar f positief is",
+    "waar f daalt",
+    "waar f gelijk is aan nul",
+    "waar f stijgt"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 3,
+   "u": "Lees bij de grafiek van f' alleen het teken en de nulpunten af: boven de x-as stijgt f, onder de x-as daalt f en bij een nulpunt met tekenwisseling heeft f een extreem. Controleer met een getal.",
+   "uo": [
+    "Koos je waar f positief is? Dan verwar je het teken van f met het teken van f'. De hellinggrafiek zegt hoe f loopt en niet of f positief is.",
+    "Koos je waar f daalt? Dan draai je de betekenis om. Waar f daalt is f' negatief en ligt de hellinggrafiek onder de x-as.",
+    "Koos je waar f gelijk is aan nul? Dan kijk je naar de nulpunten van f. De hellinggrafiek ligt boven de x-as waar de helling positief is.",
+    "Klopt: boven de x-as is f'(x) positief en een positieve helling betekent dat f stijgt."
+   ],
+   "uh": "Waar ligt de hellinggrafiek van f boven de x-as?"
+  },
+  {
+   "v": "Wat betekent een nulpunt van f' met tekenwisseling voor de grafiek van f?",
+   "o": [
+    "f heeft daar een extreem",
+    "f snijdt daar de x-as",
+    "f is daar gelijk aan nul",
+    "f is daar niet gedefinieerd"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 3,
+   "u": "Lees bij de grafiek van f' alleen het teken en de nulpunten af: boven de x-as stijgt f, onder de x-as daalt f en bij een nulpunt met tekenwisseling heeft f een extreem. Controleer met een getal.",
+   "uo": [
+    "Klopt: f' = 0 geeft een horizontale raaklijn en bij een tekenwisseling gaat f van stijgen naar dalen of omgekeerd.",
+    "Koos je f snijdt daar de x-as? Dan verwar je een nulpunt van f' met een nulpunt van f. Een nulpunt van f' is een plek met helling nul, niet een snijpunt van f.",
+    "Koos je f is daar gelijk aan nul? Dan neem je aan dat f'(a) = 0 betekent f(a) = 0. De functiewaarde kan op die plek elke waarde hebben.",
+    "Koos je f is daar niet gedefinieerd? Dan koppel je een nulpunt aan een ongedefinieerd punt. Bij f'(a) = 0 bestaat f gewoon en heeft ze een horizontale raaklijn."
+   ],
+   "uh": "Wat betekent een nulpunt van f' met tekenwisseling voor de grafiek van f?"
+  },
+  {
+   "v": "Welke hellinggrafiek hoort bij f(x) = x²?",
+   "o": [
+    "een parabool",
+    "een horizontale lijn",
+    "de lijn f'(x) = 2x",
+    "de lijn f'(x) = 2"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 1,
+   "u": "Lees bij de grafiek van f' alleen het teken en de nulpunten af: boven de x-as stijgt f, onder de x-as daalt f en bij een nulpunt met tekenwisseling heeft f een extreem. Controleer met een getal.",
+   "uo": [
+    "Koos je een parabool? Dan neem je de grafiek van f zelf. De hellinggrafiek is de grafiek van f'(x) = 2x en dat is een lijn.",
+    "Koos je een horizontale lijn? Dan denk je aan een constante helling. Bij x² verandert de helling van punt tot punt, dus de hellinggrafiek loopt schuin.",
+    "Klopt: de afgeleide van x² is 2x en de grafiek daarvan is een rechte lijn door de oorsprong.",
+    "Koos je de lijn f'(x) = 2? Dan vergeet je de x. De helling is niet overal 2 maar 2x en dat hangt van x af."
+   ],
+   "uh": "Welke hellinggrafiek hoort bij f(x) = x²?"
+  },
+  {
+   "v": "Welke vorm heeft de hellinggrafiek van een rechte lijn f(x) = 3x + 1?",
+   "o": [
+    "een schuine lijn door de oorsprong",
+    "een horizontale lijn op hoogte 3",
+    "een parabool",
+    "een horizontale lijn op hoogte 1"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 1,
+   "u": "Lees bij de grafiek van f' alleen het teken en de nulpunten af: boven de x-as stijgt f, onder de x-as daalt f en bij een nulpunt met tekenwisseling heeft f een extreem. Controleer met een getal.",
+   "uo": [
+    "Koos je een schuine lijn door de oorsprong? Dan neem je f'(x) = 3x. De afgeleide van 3x + 1 is het getal 3 en geen functie van x.",
+    "Klopt: de helling van een rechte lijn is overal gelijk, dus f'(x) = 3 is een horizontale lijn.",
+    "Koos je een parabool? Dan denk je aan een kromme. Een rechte lijn heeft een constante helling en dus een horizontale hellinggrafiek.",
+    "Koos je een horizontale lijn op hoogte 1? Dan neem je de constante term als helling. De helling is de coëfficiënt van x en dat is 3."
+   ],
+   "uh": "Welke vorm heeft de hellinggrafiek van een rechte lijn f(x) = 3x + 1?"
+  },
+  {
+   "v": "Hoe schets je de hellinggrafiek van een gegeven grafiek van f?",
+   "o": [
+    "de grafiek van f omhoog schuiven",
+    "f in de lijn y = x spiegelen",
+    "de oppervlakte onder f bepalen",
+    "de helling van f per x aflezen"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Lees bij de grafiek van f' alleen het teken en de nulpunten af: boven de x-as stijgt f, onder de x-as daalt f en bij een nulpunt met tekenwisseling heeft f een extreem. Controleer met een getal.",
+   "uo": [
+    "Koos je de grafiek van f omhoog schuiven? Dan verschuif je f. Een verschoven grafiek is nog steeds de grafiek van een functie en niet haar helling.",
+    "Koos je f in de lijn y = x spiegelen? Dan spiegel je f in y = x. Dat geeft de inverse functie en niet de afgeleide.",
+    "Koos je de oppervlakte onder f bepalen? Dan bepaal je een oppervlakte. Voor de hellinggrafiek heb je de steilheid van f nodig.",
+    "Klopt: de hellinggrafiek ontstaat door voor veel x-waarden de helling van de raaklijn te bepalen en die op de verticale as uit te zetten."
+   ],
+   "uh": "Hoe schets je de hellinggrafiek van een gegeven grafiek van f?"
+  },
+  {
+   "v": "Wat weet je van f als f'(x) < 0 voor alle x?",
+   "o": [
+    "f is overal dalend",
+    "f is overal stijgend",
+    "f is overal negatief",
+    "f heeft overal een extreem"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 3,
+   "u": "Lees bij de grafiek van f' alleen het teken en de nulpunten af: boven de x-as stijgt f, onder de x-as daalt f en bij een nulpunt met tekenwisseling heeft f een extreem. Controleer met een getal.",
+   "uo": [
+    "Klopt: een negatieve afgeleide betekent overal een dalende grafiek.",
+    "Koos je f is overal stijgend? Dan verwar je het teken van de helling met stijgen. Een negatieve helling hoort bij dalen.",
+    "Koos je f is overal negatief? Dan verwar je het teken van f' met dat van f. De functiewaarden kunnen positief zijn terwijl f daalt.",
+    "Koos je f heeft overal een extreem? Dan denk je dat een negatief teken extremen geeft. Extremen horen bij nulpunten van f' met tekenwisseling."
+   ],
+   "uh": "Wat weet je van f als f'(x) < 0 voor alle x?"
+  },
+  {
+   "v": "Welke waarde van f' hoort bij x = −2 voor f(x) = x²?",
+   "o": [
+    "4",
+    "−2",
+    "−4",
+    "−8"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Lees bij de grafiek van f' alleen het teken en de nulpunten af: boven de x-as stijgt f, onder de x-as daalt f en bij een nulpunt met tekenwisseling heeft f een extreem. Controleer met een getal.",
+   "uo": [
+    "Koos je 4? Dan laat je het minteken weg. f'(x) = 2x geeft bij x = −2 de waarde −4 en links van de top daalt de parabool.",
+    "Koos je −2? Dan neem je alleen de x-waarde. De helling volgt uit f'(x) = 2x en dus uit 2 · (−2) = −4.",
+    "Klopt: de afgeleide is 2x en 2 · (−2) = −4: de parabool daalt links van de top met helling −4.",
+    "Koos je −8? Dan verdubbel je de helling nog eens. De afgeleide is 2x en niet 4x, dus −4."
+   ],
+   "uh": "Welke waarde van f' hoort bij x = −2 voor f(x) = x²?",
+   "ctx": "Een leerling bekijkt f(x) = x² met f'(x) = 2x. Hij berekent f'(−2) = −4, f'(0) = 0 en f'(2) = 4 en zet die waarden uit in een assenstelsel. Zo krijgt hij de hellinggrafiek van f."
+  },
+  {
+   "v": "Hoe loopt de hellinggrafiek van f(x) = x² door de punten (−2, −4), (0, 0) en (2, 4)?",
+   "o": [
+    "als een parabool",
+    "als een rechte lijn door de oorsprong",
+    "als een horizontale lijn",
+    "als een rechte lijn die de x-as niet snijdt"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Lees bij de grafiek van f' alleen het teken en de nulpunten af: boven de x-as stijgt f, onder de x-as daalt f en bij een nulpunt met tekenwisseling heeft f een extreem. Controleer met een getal.",
+   "uo": [
+    "Koos je als een parabool? Dan neem je de vorm van f zelf. De hellinggrafiek is de lijn f'(x) = 2x en geen kromme.",
+    "Klopt: de punten liggen op f'(x) = 2x en dat is een rechte lijn door de oorsprong.",
+    "Koos je als een horizontale lijn? Dan denk je dat de helling overal gelijk is. De waarden −4, 0 en 4 verschillen, dus de lijn loopt schuin.",
+    "Koos je als een rechte lijn die de x-as niet snijdt? Dan zie je het punt (0, 0) over het hoofd. Bij x = 0 is f'(0) = 0, dus de lijn snijdt daar de x-as."
+   ],
+   "uh": "Hoe loopt de hellinggrafiek van f(x) = x² door de punten (−2, −4), (0, 0) en (2, 4)?",
+   "ctx": "Een leerling bekijkt f(x) = x² met f'(x) = 2x. Hij berekent f'(−2) = −4, f'(0) = 0 en f'(2) = 4 en zet die waarden uit in een assenstelsel. Zo krijgt hij de hellinggrafiek van f."
+  },
+  {
+   "v": "Hoeveel is f'(0) voor f(x) = x³ − 3x?",
+   "o": [
+    "0",
+    "3",
+    "−1",
+    "−3"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Lees bij de grafiek van f' alleen het teken en de nulpunten af: boven de x-as stijgt f, onder de x-as daalt f en bij een nulpunt met tekenwisseling heeft f een extreem. Controleer met een getal.",
+   "uo": [
+    "Koos je 0? Dan denk je dat een stationair punt bij x = 0 ligt. De nulpunten van f' zijn −1 en 1; in x = 0 is f' gelijk aan 3 · 0 − 3 = −3.",
+    "Koos je 3? Dan laat je het minteken weg. f'(0) = −3, dus de grafiek daalt daar.",
+    "Koos je −1? Dan neem je een nulpunt van f' als waarde. Het nulpunt is een x-waarde en niet de waarde van de helling.",
+    "Klopt: vul x = 0 in de afgeleide 3x² − 3 in: 3 · 0 − 3 = −3, dus f daalt daar met helling −3."
+   ],
+   "uh": "Hoeveel is f'(0) voor f(x) = x³ − 3x?",
+   "ctx": "Een leerling bekijkt f(x) = x³ − 3x met f'(x) = 3x² − 3. De nulpunten van f' zijn x = −1 en x = 1 en de laagste waarde van f' is −3 bij x = 0. Hij vergelijkt de grafiek van f met de hellinggrafiek van f."
+  },
+  {
+   "v": "Waar ligt de hellinggrafiek van f(x) = x³ − 3x onder de x-as?",
+   "o": [
+    "tussen x = −1 en x = 1",
+    "voor alle x kleiner dan −1",
+    "voor alle x groter dan 1",
+    "voor alle x kleiner dan 0"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 3,
+   "u": "Lees bij de grafiek van f' alleen het teken en de nulpunten af: boven de x-as stijgt f, onder de x-as daalt f en bij een nulpunt met tekenwisseling heeft f een extreem. Controleer met een getal.",
+   "uo": [
+    "Klopt: f'(x) = 3x² − 3 < 0 voor −1 < x < 1; daar daalt f.",
+    "Koos je voor alle x kleiner dan −1? Dan let je op het stuk links van het eerste nulpunt. Daar geeft 3x² − 3 een positief getal, dus de hellinggrafiek loopt daar boven de x-as.",
+    "Koos je voor alle x groter dan 1? Dan denk je dat alles rechts van het tweede nulpunt negatief is. Voor grote x wint de term 3x² en is f' positief, dus boven de x-as.",
+    "Koos je voor alle x kleiner dan 0? Dan neem je de hele linkerhelft van de grafiek. Tot x = −1 is f' nog positief; pas tussen de twee nulpunten ligt de hellinggrafiek onder de as."
+   ],
+   "uh": "Waar ligt de hellinggrafiek van f(x) = x³ − 3x onder de x-as?",
+   "ctx": "Een leerling bekijkt f(x) = x³ − 3x met f'(x) = 3x² − 3. De nulpunten van f' zijn x = −1 en x = 1 en de laagste waarde van f' is −3 bij x = 0. Hij vergelijkt de grafiek van f met de hellinggrafiek van f."
+  },
+  {
+   "v": "In welk punt daalt de grafiek van f(x) = x³ − 3x het steilst?",
+   "o": [
+    "bij x = −1",
+    "bij x = 1",
+    "bij x = 0",
+    "bij x = 3"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Lees bij de grafiek van f' alleen het teken en de nulpunten af: boven de x-as stijgt f, onder de x-as daalt f en bij een nulpunt met tekenwisseling heeft f een extreem. Controleer met een getal.",
+   "uo": [
+    "Koos je bij x = −1? Dan neem je het lokale maximum. In dat punt keert de grafiek om van stijgen naar dalen en de helling is nul.",
+    "Koos je bij x = 1? Dan kies je het lokale minimum. Daar loopt de raaklijn horizontaal, dus het steilste dalen ligt juist ergens anders.",
+    "Klopt: f' is daar minimaal, namelijk −3: de helling is daar het meest negatief.",
+    "Koos je bij x = 3? Dan kijk je naar een willekeurige waarde. Het steilste dalen hoort bij de laagste waarde van f', en dat is bij x = 0."
+   ],
+   "uh": "In welk punt daalt de grafiek van f(x) = x³ − 3x het steilst?",
+   "ctx": "Een leerling bekijkt f(x) = x³ − 3x met f'(x) = 3x² − 3. De nulpunten van f' zijn x = −1 en x = 1 en de laagste waarde van f' is −3 bij x = 0. Hij vergelijkt de grafiek van f met de hellinggrafiek van f."
+  },
+  {
+   "v": "Welk extreem heeft f als f'(x) = 2x − 4?",
+   "o": [
+    "een maximum bij x = 2",
+    "een minimum bij x = 2",
+    "een minimum bij x = −4",
+    "geen extreem"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Lees bij de grafiek van f' alleen het teken en de nulpunten af: boven de x-as stijgt f, onder de x-as daalt f en bij een nulpunt met tekenwisseling heeft f een extreem. Controleer met een getal.",
+   "uo": [
+    "Koos je een maximum bij x = 2? Dan draai je de tekenwisseling om. Van min naar plus is een minimum en niet een maximum.",
+    "Klopt: f' wisselt bij x = 2 van negatief naar positief: f daalt eerst en stijgt daarna.",
+    "Koos je een minimum bij x = −4? Dan neem je de constante term van f'. Het nulpunt van f' is x = 2, want 2x − 4 = 0.",
+    "Koos je geen extreem? Dan denk je dat een rechte lijn als f' geen extreem geeft. De lijn wisselt van teken en f heeft dus een minimum."
+   ],
+   "uh": "Welk extreem heeft f als f'(x) = 2x − 4?",
+   "ctx": "Van een functie f is alleen de hellinggrafiek gegeven: de rechte lijn f'(x) = 2x − 4. Een leerling schetst daaruit de grafiek van f door te kijken waar f' negatief, nul en positief is."
+  },
+  {
+   "v": "Waarom daalt f links van het nulpunt van deze lijn?",
+   "o": [
+    "omdat f' daar groter wordt",
+    "omdat f' daar positief is",
+    "omdat f' daar gelijk is aan nul",
+    "omdat f' daar negatief is"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Lees bij de grafiek van f' alleen het teken en de nulpunten af: boven de x-as stijgt f, onder de x-as daalt f en bij een nulpunt met tekenwisseling heeft f een extreem. Controleer met een getal.",
+   "uo": [
+    "Koos je omdat f' daar groter wordt? Dan kijk je naar het toenemen van f' in plaats van naar het teken. Het teken van f' bepaalt of f stijgt of daalt.",
+    "Koos je omdat f' daar positief is? Dan draai je het teken om. Links van x = 2 geeft 2x − 4 een negatief getal.",
+    "Koos je omdat f' daar gelijk is aan nul? Dan neem je aan dat f' links van 2 nul is. Alleen in x = 2 zelf is f' gelijk aan nul.",
+    "Klopt: 2x − 4 < 0 voor x < 2, dus de helling van f is daar negatief."
+   ],
+   "uh": "Waarom daalt f links van het nulpunt van deze lijn?",
+   "ctx": "Van een functie f is alleen de hellinggrafiek gegeven: de rechte lijn f'(x) = 2x − 4. Een leerling schetst daaruit de grafiek van f door te kijken waar f' negatief, nul en positief is."
+  },
+  {
+   "v": "Welk soort punt heeft f bij x = −1 als f' van positief naar negatief wisselt?",
+   "o": [
+    "een lokaal maximum",
+    "een lokaal minimum",
+    "een buigpunt",
+    "geen bijzonder punt"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Lees bij de grafiek van f' alleen het teken en de nulpunten af: boven de x-as stijgt f, onder de x-as daalt f en bij een nulpunt met tekenwisseling heeft f een extreem. Controleer met een getal.",
+   "uo": [
+    "Klopt: f stijgt eerst en daalt daarna, dus x = −1 is een maximum.",
+    "Koos je een lokaal minimum? Dan draai je de tekenwisseling om. Van plus naar min is een maximum.",
+    "Koos je een buigpunt? Dan verwar je een extreem met een buigpunt. Een buigpunt hoort bij een extreem van f' en niet bij een nulpunt van f'.",
+    "Koos je geen bijzonder punt? Dan denk je dat een tekenwisseling niets betekent. Daar heeft f een extreem."
+   ],
+   "uh": "Welk soort punt heeft f bij x = −1 als f' van positief naar negatief wisselt?",
+   "ctx": "Van een functie f is de hellinggrafiek een dalparabool met nulpunten bij x = −1 en x = 1: f' is positief voor x < −1, negatief tussen −1 en 1 en positief voor x > 1. Een leerling schetst daarmee de grafiek van f."
+  },
+  {
+   "v": "Wat zie je in de grafiek van f rond x = 1, gegeven dat f' er van min naar plus gaat?",
+   "o": [
+    "een lokaal maximum",
+    "een snijpunt met de x-as",
+    "een lokaal minimum",
+    "een punt waar f niet bestaat"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Lees bij de grafiek van f' alleen het teken en de nulpunten af: boven de x-as stijgt f, onder de x-as daalt f en bij een nulpunt met tekenwisseling heeft f een extreem. Controleer met een getal.",
+   "uo": [
+    "Koos je een lokaal maximum? Dan draai je de tekenwisseling om. Van min naar plus is een minimum.",
+    "Koos je een snijpunt met de x-as? Dan verwar je het nulpunt van f' met een nulpunt van f. De functiewaarde in x = 1 kan elke waarde hebben.",
+    "Klopt: f daalt eerst en stijgt daarna, dus x = 1 is een minimum.",
+    "Koos je een punt waar f niet bestaat? Dan denk je dat een nulpunt van f' een gat is. De functie bestaat daar gewoon."
+   ],
+   "uh": "Wat zie je in de grafiek van f rond x = 1, gegeven dat f' er van min naar plus gaat?",
+   "ctx": "Van een functie f is de hellinggrafiek een dalparabool met nulpunten bij x = −1 en x = 1: f' is positief voor x < −1, negatief tussen −1 en 1 en positief voor x > 1. Een leerling schetst daarmee de grafiek van f."
+  },
+  {
+   "v": "Wat zegt f'(x) > 0 en afnemend voor x > 0 over de grafiek van f(x) = √x?",
+   "o": [
+    "f daalt, steeds sneller",
+    "f stijgt, steeds minder steil",
+    "f stijgt steeds steiler",
+    "f is constant"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Lees bij de grafiek van f' alleen het teken en de nulpunten af: boven de x-as stijgt f, onder de x-as daalt f en bij een nulpunt met tekenwisseling heeft f een extreem. Controleer met een getal.",
+   "uo": [
+    "Koos je f daalt, steeds sneller? Dan draai je de tekens om. Een positieve afgeleide betekent stijgen.",
+    "Klopt: f' > 0 betekent stijgen en een afnemende f' betekent dat de helling kleiner wordt.",
+    "Koos je f stijgt steeds steiler? Dan neem je aan dat een positieve f' ook toenemend moet zijn. Hier neemt f' af, dus de grafiek wordt vlakker.",
+    "Koos je f is constant? Dan denk je aan f' = 0. Hier is f' positief, dus f verandert wel."
+   ],
+   "uh": "Wat zegt f'(x) > 0 en afnemend voor x > 0 over de grafiek van f(x) = √x?",
+   "ctx": "Een leerling bekijkt f(x) = √x met f'(x) = 1/(2√x). Voor x > 0 is f' positief en neemt af als x groter wordt. Hij bepaalt wat dat zegt over de grafiek van f."
+  },
+  {
+   "v": "Wat betekent V'(t) = 6 − t voor het vullen van de tank?",
+   "o": [
+    "het volume neemt af van 6 naar 0 liter",
+    "het debiet blijft constant 6 liter per minuut",
+    "het debiet neemt toe tot 6 liter per minuut",
+    "het debiet daalt van 6 naar 0 l/min"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Lees bij de grafiek van f' alleen het teken en de nulpunten af: boven de x-as stijgt f, onder de x-as daalt f en bij een nulpunt met tekenwisseling heeft f een extreem. Controleer met een getal.",
+   "uo": [
+    "Koos je het volume neemt af van 6 naar 0 liter? Dan verwar je V' met V. V' is de snelheid van vullen en niet het volume zelf.",
+    "Koos je het debiet blijft constant 6 liter per minuut? Dan neem je alleen de beginwaarde 6. Met t groter wordt het debiet kleiner.",
+    "Koos je het debiet neemt toe tot 6 liter per minuut? Dan draai je het verloop om. Bij t = 0 is het debiet 6 en dan neemt het af.",
+    "Klopt: V'(t) is de verandering van het volume per minuut en neemt lineair af."
+   ],
+   "uh": "Wat betekent V'(t) = 6 − t voor het vullen van de tank?",
+   "ctx": "Een tank wordt gevuld en het volume in liter is V(t) = 6t − 0,5t² met t in minuten (0 ≤ t ≤ 6). De afgeleide V'(t) = 6 − t is het debiet in liter per minuut. Een leerling interpreteert V en V'."
+  },
+  {
+   "v": "Wanneer is het volume V(t) = 6t − 0,5t² in de tank maximaal?",
+   "o": [
+    "op t = 6, omdat V' dan 0 wordt",
+    "op t = 0, omdat V dan het grootst is",
+    "op t = 3, omdat dit het midden is",
+    "op t = 12, omdat dan 6t = 0,5t²"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Lees bij de grafiek van f' alleen het teken en de nulpunten af: boven de x-as stijgt f, onder de x-as daalt f en bij een nulpunt met tekenwisseling heeft f een extreem. Controleer met een getal.",
+   "uo": [
+    "Klopt: 6 − t = 0 geeft t = 6: het debiet is nul en V stopt met stijgen.",
+    "Koos je op t = 0, omdat V dan het grootst is? Dan neem je het beginmoment. Bij t = 0 is V = 0 en V stijgt nog.",
+    "Koos je op t = 3, omdat dit het midden is? Dan kies je het midden van het interval. Het maximum ligt waar V'(t) = 0, dus bij t = 6.",
+    "Koos je op t = 12, omdat dan 6t = 0,5t²? Dan los je V(t) = 0 op in plaats van V'(t) = 0. Dat geeft het moment waarop de tank weer leeg zou zijn."
+   ],
+   "uh": "Wanneer is het volume V(t) = 6t − 0,5t² in de tank maximaal?",
+   "ctx": "Een tank wordt gevuld en het volume in liter is V(t) = 6t − 0,5t² met t in minuten (0 ≤ t ≤ 6). De afgeleide V'(t) = 6 − t is het debiet in liter per minuut. Een leerling interpreteert V en V'."
+  },
+  {
+   "v": "Hoeveel liter zit er maximaal in de tank?",
+   "o": [
+    "36 liter",
+    "6 liter",
+    "18 liter",
+    "0 liter"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Lees bij de grafiek van f' alleen het teken en de nulpunten af: boven de x-as stijgt f, onder de x-as daalt f en bij een nulpunt met tekenwisseling heeft f een extreem. Controleer met een getal.",
+   "uo": [
+    "Koos je 36 liter? Dan vergeet je het tweede deel −0,5t². Alleen 6 · 6 = 36 is te veel; V(6) = 36 − 18 = 18.",
+    "Koos je 6 liter? Dan neem je het debiet bij t = 0 als volume. Het volume is V(6) = 18.",
+    "Klopt: vul t = 6 in het volume in: V(6) = 6 · 6 − 0,5 · 36 = 36 − 18 = 18 liter.",
+    "Koos je 0 liter? Dan vul je t = 0 in. Het maximum is bij t = 6 en dan is V(6) = 18."
+   ],
+   "uh": "Hoeveel liter zit er maximaal in de tank?",
+   "ctx": "Een tank wordt gevuld en het volume in liter is V(t) = 6t − 0,5t² met t in minuten (0 ≤ t ≤ 6). De afgeleide V'(t) = 6 − t is het debiet in liter per minuut. Een leerling interpreteert V en V'."
+  },
+  {
+   "v": "Waarom is f(x) = √x stijgend op x > 0?",
+   "o": [
+    "omdat f(x) positief is",
+    "omdat f'(x) > 0 is",
+    "omdat f'(x) afneemt",
+    "omdat √x altijd groter is dan x"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 0,
+   "u": "Lees bij de grafiek van f' alleen het teken en de nulpunten af: boven de x-as stijgt f, onder de x-as daalt f en bij een nulpunt met tekenwisseling heeft f een extreem. Controleer met een getal.",
+   "uo": [
+    "Koos je omdat f(x) positief is? Dan verwar je het teken van f met dat van f'. Stijgen volgt uit f' > 0.",
+    "Klopt: de noemer 2√x is positief, dus f'(x) > 0 en f stijgt.",
+    "Koos je omdat f'(x) afneemt? Dan kijk je naar het afnemen van f'. Voor stijgen gaat het om het teken en niet om het afnemen.",
+    "Koos je omdat √x altijd groter is dan x? Dan noem je een vergelijking van waarden. Stijgen hoort bij een positieve afgeleide."
+   ],
+   "uh": "Waarom is f(x) = √x stijgend op x > 0?",
+   "ctx": "Een leerling bekijkt f(x) = √x met f'(x) = 1/(2√x). Voor x > 0 is f' positief en neemt af als x groter wordt. Hij bepaalt wat dat zegt over de grafiek van f."
+  },
+  {
+   "v": "Welke vorm heeft de grafiek van f als f'(x) = 2x − 4?",
+   "o": [
+    "een bergparabool met top in x = 2",
+    "een rechte lijn",
+    "een dalparabool met top in x = −4",
+    "een dalparabool met top in x = 2"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Lees bij de grafiek van f' alleen het teken en de nulpunten af: boven de x-as stijgt f, onder de x-as daalt f en bij een nulpunt met tekenwisseling heeft f een extreem. Controleer met een getal.",
+   "uo": [
+    "Koos je een bergparabool met top in x = 2? Dan draai je de tekenwisseling om. Van min naar plus geeft een dalparabool.",
+    "Koos je een rechte lijn? Dan neem je de vorm van f'. De hellinggrafiek is een lijn, maar f zelf is een kromme.",
+    "Koos je een dalparabool met top in x = −4? Dan neem je de constante term als plek van de top. De top ligt bij het nulpunt van f', dus bij x = 2.",
+    "Klopt: f' is lineair met nulpunt 2 en wisselt van min naar plus: f is een parabool met een minimum bij x = 2."
+   ],
+   "uh": "Welke vorm heeft de grafiek van f als f'(x) = 2x − 4?",
+   "ctx": "Van een functie f is alleen de hellinggrafiek gegeven: de rechte lijn f'(x) = 2x − 4. Een leerling schetst daaruit de grafiek van f door te kijken waar f' negatief, nul en positief is."
+  },
+  {
+   "v": "Hoeveel lokale extremen heeft f als f' twee nulpunten met tekenwisseling heeft?",
+   "o": [
+    "twee",
+    "één, het eerste nulpunt",
+    "drie, want er zijn drie intervallen",
+    "geen"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Lees bij de grafiek van f' alleen het teken en de nulpunten af: boven de x-as stijgt f, onder de x-as daalt f en bij een nulpunt met tekenwisseling heeft f een extreem. Controleer met een getal.",
+   "uo": [
+    "Klopt: elk nulpunt met tekenwisseling geeft één lokaal extreem.",
+    "Koos je één, het eerste nulpunt? Dan tel je alleen het eerste nulpunt. Bij elk nulpunt met tekenwisseling hoort een extreem.",
+    "Koos je drie, want er zijn drie intervallen? Dan tel je de intervallen mee. Alleen de nulpunten van f' met tekenwisseling geven extremen.",
+    "Koos je geen? Dan denk je dat een parabool als f' geen extremen geeft. Twee nulpunten met tekenwisseling geven twee extremen van f."
+   ],
+   "uh": "Hoeveel lokale extremen heeft f als f' twee nulpunten met tekenwisseling heeft?",
+   "ctx": "Van een functie f is de hellinggrafiek een dalparabool met nulpunten bij x = −1 en x = 1: f' is positief voor x < −1, negatief tussen −1 en 1 en positief voor x > 1. Een leerling schetst daarmee de grafiek van f."
+  },
+  {
+   "v": "Waar stijgt f als f' positief is voor x < −1 en voor x > 1?",
+   "o": [
+    "alleen tussen −1 en 1",
+    "overal",
+    "voor x < −1 en voor x > 1",
+    "alleen voor x > 1"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Lees bij de grafiek van f' alleen het teken en de nulpunten af: boven de x-as stijgt f, onder de x-as daalt f en bij een nulpunt met tekenwisseling heeft f een extreem. Controleer met een getal.",
+   "uo": [
+    "Koos je alleen tussen −1 en 1? Dan neem je het dalende stuk als stijgend. Tussen −1 en 1 is f' negatief.",
+    "Koos je overal? Dan denk je dat f overal stijgt. Tussen −1 en 1 is f' negatief, dus daar daalt f.",
+    "Klopt: op die twee stukken ligt de hellinggrafiek boven de x-as, dus is f' positief en stijgt f.",
+    "Koos je alleen voor x > 1? Dan vergeet je het stuk links van −1. Daar is f' ook positief."
+   ],
+   "uh": "Waar stijgt f als f' positief is voor x < −1 en voor x > 1?",
+   "ctx": "Van een functie f is de hellinggrafiek een dalparabool met nulpunten bij x = −1 en x = 1: f' is positief voor x < −1, negatief tussen −1 en 1 en positief voor x > 1. Een leerling schetst daarmee de grafiek van f."
+  },
+  {
+   "v": "Bij welke x geldt f'(x) = 0 voor f(x) = x³ − 3x?",
+   "o": [
+    "alleen x = 1",
+    "x = −1 en x = 1",
+    "x = 0",
+    "x = √3 en x = −√3"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Lees bij de grafiek van f' alleen het teken en de nulpunten af: boven de x-as stijgt f, onder de x-as daalt f en bij een nulpunt met tekenwisseling heeft f een extreem. Controleer met een getal.",
+   "uo": [
+    "Koos je alleen x = 1? Dan vergeet je de negatieve oplossing. Uit x² = 1 volgen twee waarden.",
+    "Klopt: 3x² − 3 = 0 geeft x² = 1 en dus x = −1 of x = 1.",
+    "Koos je x = 0? Dan kies je het minimum van f'. Daar is f'(0) = −3 en niet 0.",
+    "Koos je x = √3 en x = −√3? Dan los je f(x) = 0 op in plaats van f'(x) = 0. Dat zijn de nulpunten van f."
+   ],
+   "uh": "Bij welke x geldt f'(x) = 0 voor f(x) = x³ − 3x?",
+   "ctx": "Een leerling bekijkt f(x) = x³ − 3x met f'(x) = 3x² − 3. De nulpunten van f' zijn x = −1 en x = 1 en de laagste waarde van f' is −3 bij x = 0. Hij vergelijkt de grafiek van f met de hellinggrafiek van f."
+  },
+  {
+   "v": "Hoe verandert f'(x) = 2x als x toeneemt en wat zegt dat over f(x) = x²?",
+   "o": [
+    "f' neemt af, dus f wordt vlakker",
+    "f' blijft gelijk, dus f is een rechte lijn",
+    "f' neemt toe, dus f wordt negatief",
+    "f' neemt toe, dus f wordt steeds steiler"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Lees bij de grafiek van f' alleen het teken en de nulpunten af: boven de x-as stijgt f, onder de x-as daalt f en bij een nulpunt met tekenwisseling heeft f een extreem. Controleer met een getal.",
+   "uo": [
+    "Koos je f' neemt af, dus f wordt vlakker? Dan draai je het verloop om. 2x neemt toe als x toeneemt.",
+    "Koos je f' blijft gelijk, dus f is een rechte lijn? Dan denk je dat de helling constant is. De parabool buigt omhoog en de helling verandert.",
+    "Koos je f' neemt toe, dus f wordt negatief? Dan verwar je de helling met de functiewaarde. f(x) = x² blijft positief of nul.",
+    "Klopt: 2x wordt groter als x groter wordt: de helling van de parabool neemt toe."
+   ],
+   "uh": "Hoe verandert f'(x) = 2x als x toeneemt en wat zegt dat over f(x) = x²?",
+   "ctx": "Een leerling bekijkt f(x) = x² met f'(x) = 2x. Hij berekent f'(−2) = −4, f'(0) = 0 en f'(2) = 4 en zet die waarden uit in een assenstelsel. Zo krijgt hij de hellinggrafiek van f."
+  },
+  {
+   "v": "Waarom ligt de laagste waarde van f'(x) = 3x² − 3 bij x = 0?",
+   "o": [
+    "omdat 3x² daar 0 is",
+    "omdat f daar een extreem heeft",
+    "omdat f'(0) = 0",
+    "omdat x = 0 het nulpunt van f is"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "Lees bij de grafiek van f' alleen het teken en de nulpunten af: boven de x-as stijgt f, onder de x-as daalt f en bij een nulpunt met tekenwisseling heeft f een extreem. Controleer met een getal.",
+   "uo": [
+    "Klopt: 3x² is minimaal 0 bij x = 0, dus f' is daar minimaal −3.",
+    "Koos je omdat f daar een extreem heeft? Dan verwar je het minimum van f' met een extreem van f. Een extreem van f ligt bij een nulpunt van f'; het minimum van f' geeft het steilste dalen van f.",
+    "Koos je omdat f'(0) = 0? Dan neem je aan dat f' daar nul is. f'(0) = −3 en dat is de laagste waarde.",
+    "Koos je omdat x = 0 het nulpunt van f is? Dan noem je een nulpunt van f. Het gaat om de laagste waarde van f' en die ligt bij x = 0."
+   ],
+   "uh": "Waarom ligt de laagste waarde van f'(x) = 3x² − 3 bij x = 0?",
+   "ctx": "Een leerling bekijkt f(x) = x³ − 3x met f'(x) = 3x² − 3. De nulpunten van f' zijn x = −1 en x = 1 en de laagste waarde van f' is −3 bij x = 0. Hij vergelijkt de grafiek van f met de hellinggrafiek van f."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Gegeven is f(x) = x² − 2x. Een leerling bepaalt f'(x), tekent de hellinggrafiek van f en geeft het nulpunt van f'. Hij legt uit wat dit nulpunt betekent voor de grafiek van f en geeft de coördinaten van het bijbehorende punt van f. Hij controleert zijn antwoord met een tabel.",
+   "v": "Bepaal f' en geef het nulpunt van f' met de betekenis voor f.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "f'(x) = 2x − 2, een rechte lijn (1p). f'(x) = 0 geeft x = 1 (1p). f wisselt daar van dalen naar stijgen, dus minimum (1, −1) (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "De hellinggrafiek van een functie f is de lijn f'(x) = −x + 3. Een leerling schetst de grafiek van f door te kijken waar f' positief en negatief is en benoemt het extreem. Hij schrijft zijn redenering in woorden op, met het gegeven, de stappen en de conclusie, en let op de tekenwisseling.",
+   "v": "Bepaal waar f stijgt en daalt en benoem het extreem.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "−x + 3 = 0 geeft x = 3 (1p). Voor x < 3 is f' > 0 dus f stijgt en voor x > 3 daalt f (1p). Bij x = 3 heeft f een maximum (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling bekijkt f(x) = x³ − 12x met f'(x) = 3x² − 12. Hij bepaalt de nulpunten van f', het teken van f' tussen de nulpunten en de laagste waarde van f'. Hij legt uit waar f het steilst daalt en berekent daar de helling.",
+   "v": "Bepaal waar f het steilst daalt en hoe steil dat is.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "f'(x) = 3x² − 12 heeft een minimum voor x = 0 (1p). f'(0) = −12 (1p). Bij x = 0 daalt f het steilst, met helling −12 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een tank wordt gevuld en het volume in liter is V(t) = 10t − t² met t in minuten (0 ≤ t ≤ 10). Een leerling bepaalt V'(t), het moment waarop het vullen stopt en het volume dan. Hij geeft elke uitkomst met eenheid en schrijft zijn conclusie in een hele zin.",
+   "v": "Bereken wanneer het vullen stopt en hoeveel liter er dan in zit.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "V'(t) = 10 − 2t (1p). V'(t) = 0 geeft t = 5 (1p). V(5) = 50 − 25 = 25: na 5 minuten stopt het vullen met 25 liter in de tank (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "De hellinggrafiek van f is een dalparabool met nulpunten bij x = −2 en x = 2. Een leerling bepaalt het teken van f' in elk interval, noemt de extremen van f en schetst de grafiek van f. Hij schrijft op hoe hij uit de tekenwisseling het soort extreem afleidt en controleert het schema met een testwaarde.",
+   "v": "Bepaal de extremen van f en het soort extreem.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "f' > 0 voor x < −2, f' < 0 tussen −2 en 2 en f' > 0 voor x > 2 (1p). Bij x = −2 wisselt f' van plus naar min: lokaal maximum (1p). Bij x = 2 wisselt f' van min naar plus: lokaal minimum (1p)."
+  }
+ ]
+}
