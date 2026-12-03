@@ -1,0 +1,682 @@
+{
+ "id": "C5",
+ "lo": "wb.C.5",
+ "gs": 2,
+ "naam": "Optimaliseringsproblemen opstellen en oplossen met de afgeleide",
+ "beschrijving": "Je vertaalt een optimaliseringsprobleem naar een formule met één variabele, bepaalt het domein, vindt het maximum of minimum met de afgeleide, controleert randpunten en legt de uitkomst uit in de situatie.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Formule opstellen",
+  "Domein en randpunten",
+  "Afgeleide en extreem",
+  "Controleren of het een maximum of minimum is",
+  "Antwoord interpreteren"
+ ],
+ "sam": "Bij optimaliseren stel je eerst een formule op met één variabele en bepaal je het domein. Los de afgeleide gelijk aan nul op voor het stationaire punt en controleer met een tekenwisseling of het een maximum of minimum is. Bereken de gevraagde waarde met de formule zelf en vergelijk op een gesloten interval ook de randpunten. Schrijf de conclusie als een hele zin met eenheid.",
+ "begrippen": [
+  {
+   "t": "Optimaliseren",
+   "d": "Zoeken naar de waarde van een variabele waarbij een grootheid maximaal of minimaal is."
+  },
+  {
+   "t": "Formule opstellen",
+   "d": "Een formule met één variabele maken voor de te optimaliseren grootheid."
+  },
+  {
+   "t": "Domein",
+   "d": "De toegestane waarden van x in de situatie, zoals x > 0 voor een lengte."
+  },
+  {
+   "t": "Afgeleide",
+   "d": "De functie A'(x) waarmee je stationaire punten vindt."
+  },
+  {
+   "t": "Stationair punt",
+   "d": "Een punt met A'(x) = 0, kandidaat voor een maximum of minimum."
+  },
+  {
+   "t": "Maximum",
+   "d": "De grootste waarde van de formule in het domein."
+  },
+  {
+   "t": "Minimum",
+   "d": "De kleinste waarde van de formule in het domein."
+  },
+  {
+   "t": "Randpunt",
+   "d": "Een uiteinde van het domein waar je ook de waarde berekent."
+  },
+  {
+   "t": "Tekenwisseling",
+   "d": "Van plus naar min geeft een maximum en van min naar plus een minimum."
+  },
+  {
+   "t": "Oppervlakte",
+   "d": "Lengte maal breedte bij een rechthoek, zoals A(x) = x(20 − x)."
+  },
+  {
+   "t": "Volume",
+   "d": "De inhoud van een doos, zoals V(x) = x(12 − 2x)²."
+  },
+  {
+   "t": "Interpreteren",
+   "d": "De uitkomst in de situatie lezen met eenheid."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Wat doe je als eerste bij een optimaliseringsprobleem?",
+   "o": [
+    "meteen de afgeleide nul stellen",
+    "een formule opstellen met één variabele",
+    "een grafiek tekenen op de GR zonder formule",
+    "het antwoord schatten en afronden"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Stel eerst één formule op met één variabele, bepaal het domein, los A'(x) = 0 op, controleer het soort extreem en bereken daarna de gevraagde waarde met de formule zelf. Schrijf de conclusie als een hele zin met eenheid.",
+   "uo": [
+    "Koos je meteen de afgeleide nul stellen? Dan sla je de formule over. Zonder formule weet je niet waarvan je de afgeleide moet nemen, en dus ook niet wat er maximaal wordt.",
+    "Klopt: pas met een formule met één variabele kun je de afgeleide gebruiken om het extreem te vinden.",
+    "Koos je een grafiek tekenen op de GR zonder formule? Dan probeer je het zonder model. De GR heeft een formule nodig; eerst stel je het verband tussen de grootheden op.",
+    "Koos je het antwoord schatten en afronden? Dan begin je aan het einde. Schatten kan helpen bij controle, maar eerst moet het probleem in een formule worden vertaald."
+   ],
+   "uh": "Wat doe je als eerste bij een optimaliseringsprobleem?"
+  },
+  {
+   "v": "Hoe vind je met de afgeleide waar A(x) maximaal kan zijn?",
+   "o": [
+    "door A(x) = 0 op te lossen",
+    "door x = 0 in te vullen",
+    "door A''(x) = 0 op te lossen",
+    "door A'(x) = 0 op te lossen"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 2,
+   "u": "Stel eerst één formule op met één variabele, bepaal het domein, los A'(x) = 0 op, controleer het soort extreem en bereken daarna de gevraagde waarde met de formule zelf. Schrijf de conclusie als een hele zin met eenheid.",
+   "uo": [
+    "Koos je door A(x) = 0 op te lossen? Dan bepaal je de nulpunten van A in plaats van de stationaire punten. De nulpunten liggen op de x-as, het maximum ligt bij A'(x) = 0.",
+    "Koos je door x = 0 in te vullen? Dan kijk je alleen naar één punt. Het maximum kan overal in het domein liggen en volgt uit A'(x) = 0.",
+    "Koos je door A''(x) = 0 op te lossen? Dan bepaal je het buigpunt. Een maximum ligt bij A'(x) = 0 en niet bij de tweede afgeleide gelijk aan nul.",
+    "Klopt: in een maximum heeft de grafiek een horizontale raaklijn, dus de afgeleide is nul."
+   ],
+   "uh": "Hoe vind je met de afgeleide waar A(x) maximaal kan zijn?"
+  },
+  {
+   "v": "Waarom bepaal je bij een lengte x ook het domein?",
+   "o": [
+    "omdat een lengte niet negatief kan zijn",
+    "omdat de afgeleide anders niet bestaat",
+    "omdat het domein het antwoord is",
+    "omdat elk probleem een domein x > 10 heeft"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Stel eerst één formule op met één variabele, bepaal het domein, los A'(x) = 0 op, controleer het soort extreem en bereken daarna de gevraagde waarde met de formule zelf. Schrijf de conclusie als een hele zin met eenheid.",
+   "uo": [
+    "Klopt: de formule kan wiskundig meer waarden toelaten dan in de situatie mogelijk zijn, dus je beperkt x.",
+    "Koos je omdat de afgeleide anders niet bestaat? Dan denk je dat de afgeleide alleen bestaat op een beperkt domein. De afgeleide bestaat ook zonder beperking, maar de situatie legt grenzen op.",
+    "Koos je omdat het domein het antwoord is? Dan verwar je het domein met de oplossing. Het domein is de verzameling van mogelijke x en het antwoord is een x daarin.",
+    "Koos je omdat elk probleem een domein x > 10 heeft? Dan neem je een vaste grens aan. Het domein volgt uit de situatie en niet uit een algemene regel."
+   ],
+   "uh": "Waarom bepaal je bij een lengte x ook het domein?"
+  },
+  {
+   "v": "Hoe controleer je dat A'(x) = 0 een maximum geeft?",
+   "o": [
+    "A' wisselt van min naar plus",
+    "A'(x) is positief",
+    "A' wisselt van plus naar min",
+    "A(x) is positief op het hele domein"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 2,
+   "u": "Stel eerst één formule op met één variabele, bepaal het domein, los A'(x) = 0 op, controleer het soort extreem en bereken daarna de gevraagde waarde met de formule zelf. Schrijf de conclusie als een hele zin met eenheid.",
+   "uo": [
+    "Koos je A' wisselt van min naar plus? Dan draai je de tekenwisseling om. Van min naar plus is eerst dalen en dan stijgen en dat is een minimum.",
+    "Koos je A'(x) is positief? Dan mist je de tekenwisseling. Een positieve afgeleide zegt alleen dat de grafiek stijgt, niet dat er een maximum is.",
+    "Klopt: eerst stijgen en dan dalen betekent een maximum.",
+    "Koos je A(x) is positief op het hele domein? Dan kijk je naar het teken van de functiewaarde. Dat bepaalt niet of een stationair punt een maximum of minimum is."
+   ],
+   "uh": "Hoe controleer je dat A'(x) = 0 een maximum geeft?"
+  },
+  {
+   "v": "Hoe druk je de breedte uit als de omtrek 40 m is en de lengte x?",
+   "o": [
+    "40 − x",
+    "20 − x",
+    "40 − 2x",
+    "20x"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Stel eerst één formule op met één variabele, bepaal het domein, los A'(x) = 0 op, controleer het soort extreem en bereken daarna de gevraagde waarde met de formule zelf. Schrijf de conclusie als een hele zin met eenheid.",
+   "uo": [
+    "Koos je 40 − x? Dan vergeet je dat de omtrek twee lengtes en twee breedtes bevat. Lengte plus breedte is de helft van 40, dus 20.",
+    "Klopt: omtrek 40 = 2 · lengte + 2 · breedte, dus lengte plus breedte is 20 en de breedte is 20 − x.",
+    "Koos je 40 − 2x? Dan neem je de hele omtrek als som van lengte en breedte. De helft van 40 is 20 en dan is de breedte 20 − x.",
+    "Koos je 20x? Dan vermenigvuldig je in plaats van af te trekken. De breedte is wat overblijft van 20 na aftrek van de lengte x."
+   ],
+   "uh": "Hoe druk je de breedte uit als de omtrek 40 m is en de lengte x?"
+  },
+  {
+   "v": "Welke afgeleide heeft A(x) = 20x − x²?",
+   "o": [
+    "A'(x) = 20 − x",
+    "A'(x) = 20x − 2x",
+    "A'(x) = 20",
+    "A'(x) = 20 − 2x"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 2,
+   "u": "Stel eerst één formule op met één variabele, bepaal het domein, los A'(x) = 0 op, controleer het soort extreem en bereken daarna de gevraagde waarde met de formule zelf. Schrijf de conclusie als een hele zin met eenheid.",
+   "uo": [
+    "Koos je A'(x) = 20 − x? Dan verlaag je de exponent van x² zonder de factor 2 mee te nemen. De afgeleide van x² is 2x en dus 20 − 2x.",
+    "Koos je A'(x) = 20x − 2x? Dan differentieer je alleen de tweede term. Ook 20x moet nog naar 20, dus 20 − 2x.",
+    "Koos je A'(x) = 20? Dan differentieer je alleen de eerste term. De term −x² geeft −2x en blijft dus meedoen.",
+    "Klopt: de afgeleide van 20x is 20 en van x² is 2x."
+   ],
+   "uh": "Welke afgeleide heeft A(x) = 20x − x²?"
+  },
+  {
+   "v": "Wanneer ligt het extreem niet bij A'(x) = 0?",
+   "o": [
+    "als het in een randpunt ligt",
+    "als A'(x) negatief is",
+    "als de formule een wortel bevat",
+    "nooit, want elk extreem heeft A'(x) = 0"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 3,
+   "u": "Stel eerst één formule op met één variabele, bepaal het domein, los A'(x) = 0 op, controleer het soort extreem en bereken daarna de gevraagde waarde met de formule zelf. Schrijf de conclusie als een hele zin met eenheid.",
+   "uo": [
+    "Klopt: op een gesloten interval kan de grootste of kleinste waarde in een randpunt liggen.",
+    "Koos je als A'(x) negatief is? Dan mist je het randpunt. Een negatieve afgeleide betekent dalen, maar het extreem kan alsnog aan de rand liggen.",
+    "Koos je als de formule een wortel bevat? Dan verwar je dit met een domeinbeperking. Voor het zoeken van extremen maakt de vorm van de formule niet uit.",
+    "Koos je nooit, want elk extreem heeft A'(x) = 0? Dan denk je dat elk extreem een horizontale raaklijn heeft. Aan de rand van een interval hoeft dat niet."
+   ],
+   "uh": "Wanneer ligt het extreem niet bij A'(x) = 0?"
+  },
+  {
+   "v": "Welke formule geeft de oppervlakte van de weide?",
+   "o": [
+    "A(x) = 40x − x²",
+    "A(x) = 20 − x",
+    "A(x) = 20x − x²",
+    "A(x) = 2x + 2(20 − x)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Stel eerst één formule op met één variabele, bepaal het domein, los A'(x) = 0 op, controleer het soort extreem en bereken daarna de gevraagde waarde met de formule zelf. Schrijf de conclusie als een hele zin met eenheid.",
+   "uo": [
+    "Koos je A(x) = 40x − x²? Dan neem je de omtrek als som van lengte en breedte. De som van lengte en breedte is 20 en niet 40.",
+    "Koos je A(x) = 20 − x? Dan vergeet je de lengte x te vermenigvuldigen. De oppervlakte is lengte maal breedte.",
+    "Klopt: de oppervlakte is lengte maal breedte, dus x · (20 − x) = 20x − x².",
+    "Koos je A(x) = 2x + 2(20 − x)? Dan geeft de omtrek in plaats van de oppervlakte. De omtrek is constant 40 en de oppervlakte is lengte maal breedte."
+   ],
+   "uh": "Welke formule geeft de oppervlakte van de weide?",
+   "ctx": "Een boer heeft 40 meter hekwerk en wil een rechthoekige weide afrasteren met lengte x en breedte 20 − x meter. De oppervlakte is A(x) = x(20 − x) = 20x − x² voor 0 < x < 20."
+  },
+  {
+   "v": "Bij welke x is de oppervlakte maximaal?",
+   "o": [
+    "x = 20, het uiteinde",
+    "x = 10",
+    "x = 5",
+    "x = 0"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Stel eerst één formule op met één variabele, bepaal het domein, los A'(x) = 0 op, controleer het soort extreem en bereken daarna de gevraagde waarde met de formule zelf. Schrijf de conclusie als een hele zin met eenheid.",
+   "uo": [
+    "Koos je x = 20, het uiteinde? Dan neem je het einde van het domein. Bij x = 20 is de breedte 0 en de oppervlakte ook 0.",
+    "Klopt: A'(x) = 20 − 2x = 0 geeft x = 10 en A' wisselt van plus naar min.",
+    "Koos je x = 5? Dan deel je 20 door 4 in plaats van door 2. Uit 20 − 2x = 0 volgt x = 10.",
+    "Koos je x = 0? Dan neem je het begin van het domein. Bij x = 0 is de oppervlakte 0 en dus niet maximaal."
+   ],
+   "uh": "Bij welke x is de oppervlakte maximaal?",
+   "ctx": "Een boer heeft 40 meter hekwerk en wil een rechthoekige weide afrasteren met lengte x en breedte 20 − x meter. De oppervlakte is A(x) = x(20 − x) = 20x − x² voor 0 < x < 20."
+  },
+  {
+   "v": "Hoeveel vierkante meter is de maximale oppervlakte?",
+   "o": [
+    "200 m²",
+    "10 m²",
+    "100 meter",
+    "100 m²"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 4,
+   "u": "Stel eerst één formule op met één variabele, bepaal het domein, los A'(x) = 0 op, controleer het soort extreem en bereken daarna de gevraagde waarde met de formule zelf. Schrijf de conclusie als een hele zin met eenheid.",
+   "uo": [
+    "Koos je 200 m²? Dan vergeet je de term −x² af te trekken. Alleen 20 · 10 = 200 is te groot; A(10) = 200 − 100 = 100.",
+    "Koos je 10 m²? Dan neem je de waarde van x als oppervlakte. De oppervlakte is A(10) = 100 en de eenheid is vierkante meter.",
+    "Koos je 100 meter? Dan geef je de goede waarde met de verkeerde eenheid. Een oppervlakte heeft eenheid vierkante meter.",
+    "Klopt: vul x = 10 in de formule in: A(10) = 20 · 10 − 10² = 200 − 100 = 100 vierkante meter."
+   ],
+   "uh": "Hoeveel vierkante meter is de maximale oppervlakte?",
+   "ctx": "Een boer heeft 40 meter hekwerk en wil een rechthoekige weide afrasteren met lengte x en breedte 20 − x meter. De oppervlakte is A(x) = x(20 − x) = 20x − x² voor 0 < x < 20."
+  },
+  {
+   "v": "Welk volume heeft de doos als x = 2 cm?",
+   "o": [
+    "128 cm³",
+    "64 cm³",
+    "96 cm³",
+    "256 kubieke centimeter"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 0,
+   "u": "Stel eerst één formule op met één variabele, bepaal het domein, los A'(x) = 0 op, controleer het soort extreem en bereken daarna de gevraagde waarde met de formule zelf. Schrijf de conclusie als een hele zin met eenheid.",
+   "uo": [
+    "Klopt: de bodem is 12 − 2 · 2 = 8 cm breed, dus V(2) = 2 · 8² = 2 · 64 = 128 kubieke centimeter.",
+    "Koos je 64 cm³? Dan vergeet je de factor x = 2. Het volume is x · (12 − 2x)² = 2 · 64.",
+    "Koos je 96 cm³? Dan kwadrateer je de zijde verkeerd. De zijde van de bodem is 12 − 2 · 2 = 8 en 8² = 64.",
+    "Koos je 256 kubieke centimeter? Dan verdubbel je het goede antwoord. Het volume is x maal bodemoppervlak = 2 · 64."
+   ],
+   "uh": "Welk volume heeft de doos als x = 2 cm?",
+   "ctx": "Uit een vierkant stuk karton van 12 cm bij 12 cm wordt in elke hoek een vierkantje met zijde x weggesneden en de rand omgevouwen tot een open doos. Het volume is V(x) = x(12 − 2x)² voor 0 < x < 6 en V'(x) = (12 − 2x)(12 − 6x)."
+  },
+  {
+   "v": "Welke x met 0 < x < 6 geeft het grootste volume van de doos?",
+   "o": [
+    "x = 6",
+    "x = 3",
+    "x = 2",
+    "x = 12"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Stel eerst één formule op met één variabele, bepaal het domein, los A'(x) = 0 op, controleer het soort extreem en bereken daarna de gevraagde waarde met de formule zelf. Schrijf de conclusie als een hele zin met eenheid.",
+   "uo": [
+    "Koos je x = 6? Dan neem je de andere nulpunt van V'. Bij x = 6 is de bodemzijde 0 en het volume ook 0.",
+    "Koos je x = 3? Dan kies je het midden van het domein. Het maximum volgt uit V'(x) = 0 en niet uit het midden.",
+    "Klopt: V'(x) = (12 − 2x)(12 − 6x) = 0 geeft x = 2 in het domein en V is daar maximaal.",
+    "Koos je x = 12? Dan neem je de zijde van het karton. Bij x = 12 kan er geen doos gevouwen worden."
+   ],
+   "uh": "Welke x met 0 < x < 6 geeft het grootste volume van de doos?",
+   "ctx": "Uit een vierkant stuk karton van 12 cm bij 12 cm wordt in elke hoek een vierkantje met zijde x weggesneden en de rand omgevouwen tot een open doos. Het volume is V(x) = x(12 − 2x)² voor 0 < x < 6 en V'(x) = (12 − 2x)(12 − 6x)."
+  },
+  {
+   "v": "Hoeveel is het maximale volume van de doos?",
+   "o": [
+    "144 kubieke centimeter",
+    "128 cm³",
+    "8 cm³",
+    "2 cm³"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 4,
+   "u": "Stel eerst één formule op met één variabele, bepaal het domein, los A'(x) = 0 op, controleer het soort extreem en bereken daarna de gevraagde waarde met de formule zelf. Schrijf de conclusie als een hele zin met eenheid.",
+   "uo": [
+    "Koos je 144 kubieke centimeter? Dan neem je 12² = 144 als volume. Dat is het oppervlak van het karton; het volume is V(2) = 128.",
+    "Klopt: vul x = 2 in: V(2) = 2 · (12 − 4)² = 2 · 64 = 128, het grootste volume.",
+    "Koos je 8 cm³? Dan neem je de zijde van de bodem als volume. Het volume is bodemoppervlak maal hoogte, dus 128.",
+    "Koos je 2 cm³? Dan neem je de waarde van x als volume. Het volume is V(2) = 128 en niet 2."
+   ],
+   "uh": "Hoeveel is het maximale volume van de doos?",
+   "ctx": "Uit een vierkant stuk karton van 12 cm bij 12 cm wordt in elke hoek een vierkantje met zijde x weggesneden en de rand omgevouwen tot een open doos. Het volume is V(x) = x(12 − 2x)² voor 0 < x < 6 en V'(x) = (12 − 2x)(12 − 6x)."
+  },
+  {
+   "v": "Bij welke q zijn de gemiddelde kosten K(q) = q + 100/q minimaal?",
+   "o": [
+    "q = 100",
+    "q = 50",
+    "q = 1",
+    "q = 10"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 2,
+   "u": "Stel eerst één formule op met één variabele, bepaal het domein, los A'(x) = 0 op, controleer het soort extreem en bereken daarna de gevraagde waarde met de formule zelf. Schrijf de conclusie als een hele zin met eenheid.",
+   "uo": [
+    "Koos je q = 100? Dan neem je het getal 100 uit de formule. Uit 1 − 100/q² = 0 volgt q² = 100 en q = 10.",
+    "Koos je q = 50? Dan deel je 100 door 2. Het gaat om q² = 100 en dus q = 10.",
+    "Koos je q = 1? Dan neem je het kleinste aantal. Bij q = 1 zijn de gemiddelde kosten 101, veel hoger.",
+    "Klopt: K'(q) = 1 − 100/q² = 0 geeft q² = 100, dus q = 10."
+   ],
+   "uh": "Bij welke q zijn de gemiddelde kosten K(q) = q + 100/q minimaal?",
+   "ctx": "Een fabriek heeft gemiddelde kosten K(q) = q + 100/q euro per stuk bij q stuks (q > 0). Een leerling zoekt de productie waarbij de gemiddelde kosten minimaal zijn."
+  },
+  {
+   "v": "Hoeveel euro per stuk zijn de minimale gemiddelde kosten?",
+   "o": [
+    "20 euro",
+    "110 euro",
+    "10 euro",
+    "200 euro"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "Stel eerst één formule op met één variabele, bepaal het domein, los A'(x) = 0 op, controleer het soort extreem en bereken daarna de gevraagde waarde met de formule zelf. Schrijf de conclusie als een hele zin met eenheid.",
+   "uo": [
+    "Klopt: vul q = 10 in: K(10) = 10 + 100/10 = 10 + 10 = 20 euro per stuk.",
+    "Koos je 110 euro? Dan vul je q = 1 in. Bij q = 1 is K = 101; de minimale kosten bij q = 10 zijn 20.",
+    "Koos je 10 euro? Dan neem je alleen de term q. Ook 100/q = 10 telt mee, dus K(10) = 20.",
+    "Koos je 200 euro? Dan vermenigvuldig je 10 met 20. De kosten zijn q + 100/q = 10 + 10 = 20."
+   ],
+   "uh": "Hoeveel euro per stuk zijn de minimale gemiddelde kosten?",
+   "ctx": "Een fabriek heeft gemiddelde kosten K(q) = q + 100/q euro per stuk bij q stuks (q > 0). Een leerling zoekt de productie waarbij de gemiddelde kosten minimaal zijn."
+  },
+  {
+   "v": "Bij welke prijs is de opbrengst R(p) = 100p − 2p² maximaal?",
+   "o": [
+    "p = 50",
+    "p = 100",
+    "p = 25",
+    "p = 12,5"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Stel eerst één formule op met één variabele, bepaal het domein, los A'(x) = 0 op, controleer het soort extreem en bereken daarna de gevraagde waarde met de formule zelf. Schrijf de conclusie als een hele zin met eenheid.",
+   "uo": [
+    "Koos je p = 50? Dan neem je het einde van het domein. Bij p = 50 is de opbrengst 0.",
+    "Koos je p = 100? Dan neem je het getal 100 uit de formule. Uit 100 − 4p = 0 volgt p = 25.",
+    "Klopt: R'(p) = 100 − 4p = 0 geeft 4p = 100, dus p = 25, en R' wisselt daar van plus naar min.",
+    "Koos je p = 12,5? Dan deel je 50 door 4 in plaats van 100 door 4. Uit R'(p) = 100 − 4p = 0 volgt 4p = 100 en dus p = 25."
+   ],
+   "uh": "Bij welke prijs is de opbrengst R(p) = 100p − 2p² maximaal?",
+   "ctx": "Een winkel verkoopt een artikel tegen prijs p euro. De opbrengst is R(p) = 100p − 2p² euro voor 0 ≤ p ≤ 50. Een leerling zoekt de prijs met de grootste opbrengst."
+  },
+  {
+   "v": "Hoeveel euro is de maximale opbrengst?",
+   "o": [
+    "2 500 euro",
+    "1 250 euro",
+    "625 euro",
+    "25 euro per verkocht stuk"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Stel eerst één formule op met één variabele, bepaal het domein, los A'(x) = 0 op, controleer het soort extreem en bereken daarna de gevraagde waarde met de formule zelf. Schrijf de conclusie als een hele zin met eenheid.",
+   "uo": [
+    "Koos je 2 500 euro? Dan vergeet je de term −2p² af te trekken. R(25) = 2500 − 1250 = 1250.",
+    "Klopt: vul p = 25 in: R(25) = 100 · 25 − 2 · 625 = 2500 − 1250 = 1250 euro.",
+    "Koos je 625 euro? Dan kwadrateer je 25 maar vergeet de factor 2 in −2p². Het is 2 · 625 = 1250.",
+    "Koos je 25 euro per verkocht stuk? Dan neem je de prijs als opbrengst. De opbrengst is R(25) = 1250."
+   ],
+   "uh": "Hoeveel euro is de maximale opbrengst?",
+   "ctx": "Een winkel verkoopt een artikel tegen prijs p euro. De opbrengst is R(p) = 100p − 2p² euro voor 0 ≤ p ≤ 50. Een leerling zoekt de prijs met de grootste opbrengst."
+  },
+  {
+   "v": "Welke formule geeft de oppervlakte langs de muur?",
+   "o": [
+    "A(x) = 60x − x²",
+    "A(x) = 30x − x²",
+    "A(x) = 60 − 2x",
+    "A(x) = 60x − 2x²"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 0,
+   "u": "Stel eerst één formule op met één variabele, bepaal het domein, los A'(x) = 0 op, controleer het soort extreem en bereken daarna de gevraagde waarde met de formule zelf. Schrijf de conclusie als een hele zin met eenheid.",
+   "uo": [
+    "Koos je A(x) = 60x − x²? Dan vergeet je dat de lengte 60 − 2x is. Er zijn twee breedtes nodig, dus de lengte is 60 − 2x.",
+    "Koos je A(x) = 30x − x²? Dan neem je de omtrek 60 als twee keer lengte plus twee keer breedte. Langs de muur zijn er maar drie zijden.",
+    "Koos je A(x) = 60 − 2x? Dan vergeet je de breedte x te vermenigvuldigen. De oppervlakte is breedte maal lengte.",
+    "Klopt: de lengte is 60 − 2x en de breedte x, dus A(x) = x · (60 − 2x) = 60x − 2x²."
+   ],
+   "uh": "Welke formule geeft de oppervlakte langs de muur?",
+   "ctx": "Een boer zet een rechthoekige wei af langs een muur met 60 meter hekwerk. Aan de muurkant is geen hek nodig. De breedte is x en de lengte is 60 − 2x meter. De oppervlakte is A(x) = x(60 − 2x) = 60x − 2x²."
+  },
+  {
+   "v": "Welke afmetingen geven de grootste oppervlakte langs de muur?",
+   "o": [
+    "breedte 15 m en lengte 30 m",
+    "breedte 30 m en lengte 15 m",
+    "breedte 20 m en lengte 20 m, een vierkant",
+    "breedte 15 m en lengte 15 m"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Stel eerst één formule op met één variabele, bepaal het domein, los A'(x) = 0 op, controleer het soort extreem en bereken daarna de gevraagde waarde met de formule zelf. Schrijf de conclusie als een hele zin met eenheid.",
+   "uo": [
+    "Klopt: A'(x) = 60 − 4x = 0 geeft x = 15 en de lengte is 60 − 30 = 30.",
+    "Koos je breedte 30 m en lengte 15 m? Dan wissel je breedte en lengte om. De breedte is x = 15 en de lengte 60 − 2x = 30.",
+    "Koos je breedte 20 m en lengte 20 m, een vierkant? Dan denk je dat een vierkant het beste is. Door de muur is er één zijde minder, dus de lengte is dubbel zo groot als de breedte.",
+    "Koos je breedte 15 m en lengte 15 m? Dan vergeet je dat de lengte 60 − 2x is. Met x = 15 is de lengte 60 − 30 = 30."
+   ],
+   "uh": "Welke afmetingen geven de grootste oppervlakte langs de muur?",
+   "ctx": "Een boer zet een rechthoekige wei af langs een muur met 60 meter hekwerk. Aan de muurkant is geen hek nodig. De breedte is x en de lengte is 60 − 2x meter. De oppervlakte is A(x) = x(60 − 2x) = 60x − 2x²."
+  },
+  {
+   "v": "Hoeveel vierkante meter is de maximale oppervlakte langs de muur?",
+   "o": [
+    "900 m²",
+    "225 m²",
+    "450 m²",
+    "60 vierkante meter"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Stel eerst één formule op met één variabele, bepaal het domein, los A'(x) = 0 op, controleer het soort extreem en bereken daarna de gevraagde waarde met de formule zelf. Schrijf de conclusie als een hele zin met eenheid.",
+   "uo": [
+    "Koos je 900 m²? Dan vermenigvuldig je 30 met 30. De breedte is 15 en de lengte is 30.",
+    "Koos je 225 m²? Dan vermenigvuldig je 15 met 15. De lengte is 30 en niet 15.",
+    "Klopt: de oppervlakte is breedte maal lengte: A(15) = 15 · 30 = 450 vierkante meter.",
+    "Koos je 60 vierkante meter? Dan neem je het aantal meter hekwerk als oppervlakte. De oppervlakte is breedte maal lengte, dus 450."
+   ],
+   "uh": "Hoeveel vierkante meter is de maximale oppervlakte langs de muur?",
+   "ctx": "Een boer zet een rechthoekige wei af langs een muur met 60 meter hekwerk. Aan de muurkant is geen hek nodig. De breedte is x en de lengte is 60 − 2x meter. De oppervlakte is A(x) = x(60 − 2x) = 60x − 2x²."
+  },
+  {
+   "v": "Waarom is het maximum van A(x) = 20x − x² op [0, 20] niet in een randpunt?",
+   "o": [
+    "omdat randpunten nooit extremen zijn",
+    "omdat A(0) = A(20) = 0 < 100",
+    "omdat A(0) en A(20) groter zijn dan 100",
+    "omdat A'(0) = 0"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Stel eerst één formule op met één variabele, bepaal het domein, los A'(x) = 0 op, controleer het soort extreem en bereken daarna de gevraagde waarde met de formule zelf. Schrijf de conclusie als een hele zin met eenheid.",
+   "uo": [
+    "Koos je omdat randpunten nooit extremen zijn? Dan is dat niet algemeen waar. Op een gesloten interval kan een extreem in een randpunt liggen; hier is het alleen niet zo.",
+    "Klopt: de randwaarden zijn 0 en de waarde in het stationaire punt is 100.",
+    "Koos je omdat A(0) en A(20) groter zijn dan 100? Dan vergeet je de waarden uit te rekenen. A(0) en A(20) zijn beide 0.",
+    "Koos je omdat A'(0) = 0? Dan verwar je de afgeleide in het randpunt met een extreem. A'(0) = 20 is niet nul."
+   ],
+   "uh": "Waarom is het maximum van A(x) = 20x − x² op [0, 20] niet in een randpunt?",
+   "ctx": "Een leerling onderzoekt A(x) = 20x − x² op het gesloten interval [0, 20]. Hij vergelijkt de waarde in het stationaire punt met de waarden in de randpunten."
+  },
+  {
+   "v": "Waarom is x = 6 geen oplossing voor de doos, ook al is V'(6) = 0?",
+   "o": [
+    "omdat x = 6 buiten het karton valt",
+    "omdat V'(6) niet bestaat",
+    "omdat x = 6 het maximum is",
+    "omdat V(6) = 0 is"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Stel eerst één formule op met één variabele, bepaal het domein, los A'(x) = 0 op, controleer het soort extreem en bereken daarna de gevraagde waarde met de formule zelf. Schrijf de conclusie als een hele zin met eenheid.",
+   "uo": [
+    "Koos je omdat x = 6 buiten het karton valt? Dan bedoel je iets anders. Het karton is 12 breed, dus x = 6 is mogelijk als afmeting maar levert geen doos op.",
+    "Koos je omdat V'(6) niet bestaat? Dan bestaat V'(6) wel en is gelijk aan 0. Het volume is daar 0 en dus is het geen maximum.",
+    "Koos je omdat x = 6 het maximum is? Dan verwar je een nulpunt van V' met het maximum. De waarde V(6) = 0 is juist het kleinste volume.",
+    "Klopt: bij x = 6 is 12 − 2x = 0: er is geen doos meer en het volume is nul, dus een minimum."
+   ],
+   "uh": "Waarom is x = 6 geen oplossing voor de doos, ook al is V'(6) = 0?",
+   "ctx": "Uit een vierkant stuk karton van 12 cm bij 12 cm wordt in elke hoek een vierkantje met zijde x weggesneden en de rand omgevouwen tot een open doos. Het volume is V(x) = x(12 − 2x)² voor 0 < x < 6 en V'(x) = (12 − 2x)(12 − 6x)."
+  },
+  {
+   "v": "Welke afgeleide heeft K(q) = q + 100/q?",
+   "o": [
+    "K'(q) = 1 − 100/q²",
+    "K'(q) = 1 + 100/q²",
+    "K'(q) = 1 − 100/q",
+    "K'(q) = 1"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Stel eerst één formule op met één variabele, bepaal het domein, los A'(x) = 0 op, controleer het soort extreem en bereken daarna de gevraagde waarde met de formule zelf. Schrijf de conclusie als een hele zin met eenheid.",
+   "uo": [
+    "Klopt: de afgeleide van q is 1 en van 100/q = 100 · q⁻¹ is −100 · q⁻² = −100/q².",
+    "Koos je K'(q) = 1 + 100/q²? Dan maak je een tekenfout. De afgeleide van q⁻¹ is −q⁻² en dus −100/q².",
+    "Koos je K'(q) = 1 − 100/q? Dan laat je de macht in de noemer weg. De exponent −1 gaat naar −2, dus q².",
+    "Koos je K'(q) = 1? Dan differentieer je alleen de term q. Ook 100/q levert een term op: −100/q²."
+   ],
+   "uh": "Welke afgeleide heeft K(q) = q + 100/q?",
+   "ctx": "Een fabriek heeft gemiddelde kosten K(q) = q + 100/q euro per stuk bij q stuks (q > 0). Een leerling zoekt de productie waarbij de gemiddelde kosten minimaal zijn."
+  },
+  {
+   "v": "Waarom is q = 10 voor K(q) = q + 100/q een minimum?",
+   "o": [
+    "omdat K'(10) = 0",
+    "omdat K(10) positief is",
+    "omdat K' van − naar + wisselt",
+    "omdat q = 10 een mooi getal is"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 2,
+   "u": "Stel eerst één formule op met één variabele, bepaal het domein, los A'(x) = 0 op, controleer het soort extreem en bereken daarna de gevraagde waarde met de formule zelf. Schrijf de conclusie als een hele zin met eenheid.",
+   "uo": [
+    "Koos je omdat K'(10) = 0? Dan is K'(10) = 0 alleen de voorwaarde voor een stationair punt. Het soort volgt uit de tekenwisseling.",
+    "Koos je omdat K(10) positief is? Dan kijk je naar het teken van K. Dat zegt niets over minimum of maximum.",
+    "Klopt: links van 10 is K'(q) < 0 en rechts K'(q) > 0: eerst dalen en dan stijgen.",
+    "Koos je omdat q = 10 een mooi getal is? Dan is dat geen reden. De tekenwisseling van K' bepaalt dat het een minimum is."
+   ],
+   "uh": "Waarom is q = 10 voor K(q) = q + 100/q een minimum?",
+   "ctx": "Een fabriek heeft gemiddelde kosten K(q) = q + 100/q euro per stuk bij q stuks (q > 0). Een leerling zoekt de productie waarbij de gemiddelde kosten minimaal zijn."
+  },
+  {
+   "v": "Waarom is het domein van R(p) = 100p − 2p² gelijk aan 0 ≤ p ≤ 50?",
+   "o": [
+    "omdat de prijs altijd kleiner dan 50 euro blijft",
+    "omdat R(p) = 2p(50 − p) ≥ 0 moet zijn",
+    "omdat R'(p) = 0 bij p = 50",
+    "omdat p = 50 het maximum is"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Stel eerst één formule op met één variabele, bepaal het domein, los A'(x) = 0 op, controleer het soort extreem en bereken daarna de gevraagde waarde met de formule zelf. Schrijf de conclusie als een hele zin met eenheid.",
+   "uo": [
+    "Koos je omdat de prijs altijd kleiner dan 50 euro blijft? Dan neem je aan dat prijzen altijd lager dan 50 zijn. De grens volgt uit de formule en uit de opbrengst.",
+    "Klopt: voor 0 ≤ p ≤ 50 is 2p(50 − p) ≥ 0: de opbrengst is niet negatief.",
+    "Koos je omdat R'(p) = 0 bij p = 50? Dan verwar je het domein met het maximum. R'(p) = 100 − 4p is nul bij p = 25.",
+    "Koos je omdat p = 50 het maximum is? Dan neem je het randpunt als maximum. Bij p = 50 is R = 0."
+   ],
+   "uh": "Waarom is het domein van R(p) = 100p − 2p² gelijk aan 0 ≤ p ≤ 50?",
+   "ctx": "Een winkel verkoopt een artikel tegen prijs p euro. De opbrengst is R(p) = 100p − 2p² euro voor 0 ≤ p ≤ 50. Een leerling zoekt de prijs met de grootste opbrengst."
+  },
+  {
+   "v": "Welke vorm heeft de weide bij de maximale oppervlakte?",
+   "o": [
+    "een rechthoek van 5 m bij 15 m",
+    "een rechthoek van 20 m bij 0 m breed",
+    "een rechthoek van 8 m bij 12 m",
+    "een vierkant van 10 m bij 10 m"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Stel eerst één formule op met één variabele, bepaal het domein, los A'(x) = 0 op, controleer het soort extreem en bereken daarna de gevraagde waarde met de formule zelf. Schrijf de conclusie als een hele zin met eenheid.",
+   "uo": [
+    "Koos je een rechthoek van 5 m bij 15 m? Dan kies je een willekeurige verdeling. A(5) = 75 is kleiner dan A(10) = 100.",
+    "Koos je een rechthoek van 20 m bij 0 m breed? Dan neem je een randpunt. Daar is de oppervlakte 0.",
+    "Koos je een rechthoek van 8 m bij 12 m? Dan kies je een afmeting die dicht bij het maximum ligt maar niet exact. A(8) = 96 is kleiner dan 100.",
+    "Klopt: x = 10 en 20 − x = 10: lengte en breedte zijn gelijk."
+   ],
+   "uh": "Welke vorm heeft de weide bij de maximale oppervlakte?",
+   "ctx": "Een boer heeft 40 meter hekwerk en wil een rechthoekige weide afrasteren met lengte x en breedte 20 − x meter. De oppervlakte is A(x) = x(20 − x) = 20x − x² voor 0 < x < 20."
+  },
+  {
+   "v": "Hoeveel euro is de opbrengst bij prijs p = 30 en hoe verhoudt die zich tot het maximum?",
+   "o": [
+    "1 200 euro, dus lager dan 1 250",
+    "1 250 euro, dus gelijk aan het maximum",
+    "1 300 euro, dus hoger",
+    "1 200 euro, dus hoger"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Stel eerst één formule op met één variabele, bepaal het domein, los A'(x) = 0 op, controleer het soort extreem en bereken daarna de gevraagde waarde met de formule zelf. Schrijf de conclusie als een hele zin met eenheid.",
+   "uo": [
+    "Klopt: R(30) = 3000 − 1800 = 1200 en dat is minder dan R(25) = 1250.",
+    "Koos je 1 250 euro, dus gelijk aan het maximum? Dan neem je het maximum voor p = 30. Het maximum ligt bij p = 25; bij p = 30 is R al gedaald.",
+    "Koos je 1 300 euro, dus hoger? Dan maak je een rekenfout met de term −2p². Het is 3000 − 1800 = 1200.",
+    "Koos je 1 200 euro, dus hoger? Dan reken je goed maar vergelijkt verkeerd. 1200 is kleiner dan 1250."
+   ],
+   "uh": "Hoeveel euro is de opbrengst bij prijs p = 30 en hoe verhoudt die zich tot het maximum?",
+   "ctx": "Een winkel verkoopt een artikel tegen prijs p euro. De opbrengst is R(p) = 100p − 2p² euro voor 0 ≤ p ≤ 50. Een leerling zoekt de prijs met de grootste opbrengst."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een boer heeft 80 meter hekwerk voor een rechthoekige weide met lengte x en breedte 40 − x. Een leerling stelt de formule voor de oppervlakte op, bepaalt het domein, berekent met de afgeleide de afmetingen met de grootste oppervlakte en geeft die oppervlakte. Hij schrijft zijn conclusie in een hele zin met eenheid.",
+   "v": "Bereken de afmetingen en de maximale oppervlakte van de weide.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "A(x) = x(40 − x) = 40x − x² met 0 < x < 40 (1p). A'(x) = 40 − 2x = 0 geeft x = 20 (1p). A(20) = 400: een vierkant van 20 m bij 20 m met een oppervlakte van 400 m² (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een boer zet langs een muur een rechthoekige wei af met 100 meter hekwerk. Aan de muurkant is geen hek. De breedte is x en de lengte is 100 − 2x. Een leerling stelt de formule voor de oppervlakte op, vindt de afmetingen met maximale oppervlakte en berekent de oppervlakte. Hij controleert met een tabel.",
+   "v": "Bereken de afmetingen en de maximale oppervlakte langs de muur.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "A(x) = x(100 − 2x) = 100x − 2x² (1p). A'(x) = 100 − 4x = 0 geeft x = 25 en de lengte is 50 (1p). A(25) = 25 · 50 = 1250 m² (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een fabriek heeft gemiddelde kosten K(q) = 2q + 50/q euro per stuk bij q stuks (q > 0). Een leerling bepaalt met de afgeleide bij welke productie de gemiddelde kosten minimaal zijn en hoeveel dat is. Hij legt uit hoe hij weet dat het een minimum is en schrijft een conclusie met eenheid.",
+   "v": "Bereken de productie met minimale gemiddelde kosten en die kosten.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "K'(q) = 2 − 50/q² = 0 geeft q² = 25 en q = 5 (1p). K' wisselt van min naar plus, dus minimum (1p). K(5) = 10 + 10 = 20: de minimale gemiddelde kosten zijn 20 euro per stuk (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Uit een vierkant karton van 18 cm bij 18 cm wordt in elke hoek een vierkantje met zijde x weggesneden en de rand omgevouwen tot een open doos. Het volume is V(x) = x(18 − 2x)² voor 0 < x < 9. Een leerling bepaalt met V'(x) = (18 − 2x)(18 − 6x) de x met het grootste volume en berekent dat volume. Hij legt uit waarom x = 9 geen oplossing is.",
+   "v": "Bereken x voor het grootste volume en dat volume.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "V'(x) = 0 geeft x = 3 of x = 9 (1p). x = 9 geeft V = 0, dus x = 3 (1p). V(3) = 3 · 12² = 432 cm³ (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een winkel verkoopt een artikel voor p euro. De opbrengst is R(p) = 60p − 2p² voor 0 ≤ p ≤ 30. Een leerling bepaalt de prijs met de grootste opbrengst en berekent die opbrengst. Hij vergelijkt met de opbrengst bij p = 20 en schrijft een conclusie in een hele zin met eenheid.",
+   "v": "Bereken de prijs met maximale opbrengst en die opbrengst.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "R'(p) = 60 − 4p = 0 geeft p = 15 (1p). R(15) = 900 − 450 = 450 (1p). Bij p = 20 is R = 400, dus lager; de opbrengst is maximaal bij 15 euro en bedraagt dan 450 euro (1p)."
+  }
+ ]
+}
