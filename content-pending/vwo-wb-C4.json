@@ -1,0 +1,682 @@
+{
+ "id": "C4",
+ "lo": "wb.C.4",
+ "gs": 2,
+ "naam": "De tweede afgeleide gebruiken voor buigpunten en het soort stijgen of dalen",
+ "beschrijving": "Je bepaalt de tweede afgeleide, gebruikt haar teken om toenemend en afnemend stijgen of dalen te onderscheiden, berekent buigpunten met een tekenwisseling van de tweede afgeleide en legt in een situatie uit wanneer iets het snelst toeneemt.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Tweede afgeleide bepalen",
+  "Toenemend en afnemend stijgen of dalen",
+  "Buigpunten berekenen",
+  "Nul zonder tekenwisseling",
+  "Interpreteren in een situatie"
+ ],
+ "sam": "De tweede afgeleide f'' is de afgeleide van f'. Een positieve f'' betekent dat de helling toeneemt en een negatieve dat ze afneemt. Combineer het teken van f' en f'' voor toenemend of afnemend stijgen of dalen. Een buigpunt vind je waar f'' = 0 is en van teken wisselt. Nul zonder tekenwisseling geeft geen buigpunt. Bij een groeiproces is het buigpunt het moment van de snelste groei.",
+ "begrippen": [
+  {
+   "t": "Tweede afgeleide",
+   "d": "De afgeleide van de afgeleide: f''(x)."
+  },
+  {
+   "t": "Buigpunt",
+   "d": "Een punt van de grafiek waar f'' = 0 en van teken wisselt; de buigrichting verandert."
+  },
+  {
+   "t": "Toenemend stijgen",
+   "d": "De grafiek stijgt en wordt steeds steiler: f' > 0 en f'' > 0."
+  },
+  {
+   "t": "Afnemend stijgen",
+   "d": "De grafiek stijgt maar steeds minder steil: f' > 0 en f'' < 0."
+  },
+  {
+   "t": "Toenemend dalen",
+   "d": "De grafiek daalt en wordt steeds steiler: f' < 0 en f'' < 0."
+  },
+  {
+   "t": "Afnemend dalen",
+   "d": "De grafiek daalt maar steeds minder steil: f' < 0 en f'' > 0."
+  },
+  {
+   "t": "Tekenwisseling",
+   "d": "Het overgaan van positief naar negatief of omgekeerd, nodig voor een buigpunt."
+  },
+  {
+   "t": "Buigrichting",
+   "d": "Of de grafiek omhoog of omlaag kromt; bepaald door het teken van f''."
+  },
+  {
+   "t": "Helling",
+   "d": "De waarde f'(x), de steilheid van de grafiek."
+  },
+  {
+   "t": "Groeisnelheid",
+   "d": "De afgeleide G'(t); ze is maximaal in het buigpunt van G."
+  },
+  {
+   "t": "Stationair punt",
+   "d": "Een punt met f' = 0; verschilt van een buigpunt."
+  },
+  {
+   "t": "Interpreteren",
+   "d": "De uitkomst in de situatie lezen met eenheid."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Hoe bepaal je de tweede afgeleide van een functie f?",
+   "o": [
+    "door f' te kwadrateren",
+    "door f' weer te differentiëren",
+    "door f twee keer te integreren",
+    "door f' door f te delen"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Bepaal f' en f'', los f''(x) = 0 op en controleer of f'' van teken wisselt. Combineer het teken van f' (stijgen of dalen) met dat van f'' (toenemend of afnemend) en bereken de y-waarde met f.",
+   "uo": [
+    "Koos je door f' te kwadrateren? Dan kwadrateer je de afgeleide in plaats van haar te differentiëren. De tweede afgeleide is de afgeleide van f' en niet (f')².",
+    "Klopt: f'' is de afgeleide van f', dus je differentieert twee keer na elkaar.",
+    "Koos je door f twee keer te integreren? Dan werk je in de verkeerde richting. Integreren is het omgekeerde van differentiëren en geeft geen afgeleide.",
+    "Koos je door f' door f te delen? Dan neem je een quotiënt. De tweede afgeleide ontstaat door f' te differentiëren en niet door een deling."
+   ],
+   "uh": "Hoe bepaal je de tweede afgeleide van een functie f?"
+  },
+  {
+   "v": "Welke betekenis heeft f''(x) > 0 voor het verloop van f'?",
+   "o": [
+    "de functie f stijgt",
+    "de functiewaarde f is positief",
+    "f heeft een buigpunt",
+    "de helling f' neemt toe"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Bepaal f' en f'', los f''(x) = 0 op en controleer of f'' van teken wisselt. Combineer het teken van f' (stijgen of dalen) met dat van f'' (toenemend of afnemend) en bereken de y-waarde met f.",
+   "uo": [
+    "Koos je de functie f stijgt? Dan verwar je de tweede afgeleide met de eerste. Dat f stijgt volgt uit f' > 0 en niet uit f'' > 0.",
+    "Koos je de functiewaarde f is positief? Dan koppel je het teken van f'' aan het teken van f. f'' zegt hoe de helling verandert.",
+    "Koos je f heeft een buigpunt? Dan neem je aan dat f'' > 0 een buigpunt geeft. Een buigpunt vraagt f'' = 0 met tekenwisseling.",
+    "Klopt: f'' is de afgeleide van f' en een positieve afgeleide betekent dat f' stijgt."
+   ],
+   "uh": "Welke betekenis heeft f''(x) > 0 voor het verloop van f'?"
+  },
+  {
+   "v": "Welke eigenschap heeft f'' in een buigpunt?",
+   "o": [
+    "f'' is 0 en wisselt van teken",
+    "f' is gelijk aan 0",
+    "f zelf is gelijk aan 0 in dat punt",
+    "f'' is positief"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 2,
+   "u": "Bepaal f' en f'', los f''(x) = 0 op en controleer of f'' van teken wisselt. Combineer het teken van f' (stijgen of dalen) met dat van f'' (toenemend of afnemend) en bereken de y-waarde met f.",
+   "uo": [
+    "Klopt: in een buigpunt verandert de buigrichting, dus f'' wordt nul en gaat van positief naar negatief of omgekeerd.",
+    "Koos je f' is gelijk aan 0? Dan verwar je een buigpunt met een stationair punt. f' = 0 geeft een horizontale raaklijn en geen verandering van buigrichting.",
+    "Koos je f zelf is gelijk aan 0 in dat punt? Dan neem je een nulpunt van f. Een buigpunt vindt je met f'' en niet met f.",
+    "Koos je f'' is positief? Dan mist je de tekenwisseling. Positief f'' geeft alleen een bocht omhoog, zonder verandering."
+   ],
+   "uh": "Welke eigenschap heeft f'' in een buigpunt?"
+  },
+  {
+   "v": "Welke combinatie hoort bij toenemend stijgen?",
+   "o": [
+    "f' > 0 terwijl f'' < 0",
+    "f' < 0 en f'' < 0",
+    "f' > 0 en f'' > 0",
+    "f' < 0 en f'' > 0"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 1,
+   "u": "Bepaal f' en f'', los f''(x) = 0 op en controleer of f'' van teken wisselt. Combineer het teken van f' (stijgen of dalen) met dat van f'' (toenemend of afnemend) en bereken de y-waarde met f.",
+   "uo": [
+    "Koos je f' > 0 terwijl f'' < 0? Dan beschrijft afnemend stijgen. De grafiek stijgt dan maar steeds minder steil.",
+    "Koos je f' < 0 en f'' < 0? Dan beschrijft toenemend dalen: de grafiek daalt en de helling wordt steeds negatiever. Toenemend stijgen heeft juist een positieve f', dus de grafiek moet omhoog lopen.",
+    "Klopt: stijgen vraagt f' > 0 en toenemend betekent dat f' groter wordt, dus f'' > 0.",
+    "Koos je f' < 0 en f'' > 0? Dan beschrijft afnemend dalen: de grafiek daalt maar steeds minder steil. Bij stijgen hoort een positieve f', dus een negatieve f' sluit toenemend stijgen uit."
+   ],
+   "uh": "Welke combinatie hoort bij toenemend stijgen?"
+  },
+  {
+   "v": "Welke combinatie hoort bij afnemend dalen?",
+   "o": [
+    "f' < 0 en f'' < 0",
+    "f' < 0 en f'' > 0",
+    "f' > 0 terwijl f'' > 0",
+    "f' > 0 en f'' < 0"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 1,
+   "u": "Bepaal f' en f'', los f''(x) = 0 op en controleer of f'' van teken wisselt. Combineer het teken van f' (stijgen of dalen) met dat van f'' (toenemend of afnemend) en bereken de y-waarde met f.",
+   "uo": [
+    "Koos je f' < 0 en f'' < 0? Dan beschrijft toenemend dalen: f' is negatief en wordt steeds negatiever. Bij afnemend dalen wordt de helling juist minder negatief, dus f'' moet positief zijn.",
+    "Klopt: dalen vraagt f' < 0 en afnemend betekent dat de helling minder negatief wordt, dus f'' > 0.",
+    "Koos je f' > 0 terwijl f'' > 0? Dan beschrijft toenemend stijgen: f' is positief en de grafiek stijgt, dus er is geen sprake van dalen. Bij afnemend dalen is f' juist negatief.",
+    "Koos je f' > 0 en f'' < 0? Dan beschrijft afnemend stijgen. Hier stijgt de grafiek en dat is geen dalen."
+   ],
+   "uh": "Welke combinatie hoort bij afnemend dalen?"
+  },
+  {
+   "v": "Welke tweede afgeleide heeft f(x) = x³?",
+   "o": [
+    "f''(x) = 3x²",
+    "f''(x) = 6",
+    "f''(x) = x⁴/4",
+    "f''(x) = 6x"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Bepaal f' en f'', los f''(x) = 0 op en controleer of f'' van teken wisselt. Combineer het teken van f' (stijgen of dalen) met dat van f'' (toenemend of afnemend) en bereken de y-waarde met f.",
+   "uo": [
+    "Koos je f''(x) = 3x²? Dan geeft de eerste afgeleide. De tweede afgeleide is de afgeleide van f'(x) = 3x², dus je moet nog een keer differentiëren en dan krijg je 6x.",
+    "Koos je f''(x) = 6? Dan differentieer je een keer te veel. Van 3x² naar 6x is één stap en de x blijft staan.",
+    "Koos je f''(x) = x⁴/4? Dan integreer je in plaats van te differentiëren. De tweede afgeleide ontstaat door twee keer te differentiëren.",
+    "Klopt: f'(x) = 3x² en daarvan is de afgeleide 6x."
+   ],
+   "uh": "Welke tweede afgeleide heeft f(x) = x³?"
+  },
+  {
+   "v": "Wat blijft er over na twee keer differentiëren van f(x) = x²?",
+   "o": [
+    "f''(x) = 2",
+    "f''(x) = 2x",
+    "f''(x) = x",
+    "f''(x) = 0"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 0,
+   "u": "Bepaal f' en f'', los f''(x) = 0 op en controleer of f'' van teken wisselt. Combineer het teken van f' (stijgen of dalen) met dat van f'' (toenemend of afnemend) en bereken de y-waarde met f.",
+   "uo": [
+    "Klopt: f'(x) = 2x en daarvan is de afgeleide 2.",
+    "Koos je f''(x) = 2x? Dan geeft de eerste afgeleide. Nog een keer differentiëren geeft de constante 2.",
+    "Koos je f''(x) = x? Dan laat je de factor 2 weg. De eerste afgeleide is 2x, en bij het differentiëren van 2x blijft de coëfficiënt 2 over, dus f''(x) = 2 en niet x.",
+    "Koos je f''(x) = 0? Dan differentieer je drie keer. Na twee keer differentiëren van x² blijft de constante 2 over."
+   ],
+   "uh": "Welke tweede afgeleide heeft f(x) = x²?"
+  },
+  {
+   "v": "Hoe luidt f''(x) voor f(x) = x³ − 3x?",
+   "o": [
+    "f''(x) = 6x − 3",
+    "f''(x) = 3x² − 3",
+    "f''(x) = 6x",
+    "f''(x) = 6x²"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Bepaal f' en f'', los f''(x) = 0 op en controleer of f'' van teken wisselt. Combineer het teken van f' (stijgen of dalen) met dat van f'' (toenemend of afnemend) en bereken de y-waarde met f.",
+   "uo": [
+    "Koos je f''(x) = 6x − 3? Dan laat je de constante term −3 van f' niet vervallen. De afgeleide van een constante is 0, dus 6x.",
+    "Koos je f''(x) = 3x² − 3? Dan geeft de eerste afgeleide. De tweede afgeleide is daar de afgeleide van.",
+    "Klopt: f'(x) = 3x² − 3 en de afgeleide daarvan is 6x.",
+    "Koos je f''(x) = 6x²? Dan verhoog je de exponent in plaats van die te verlagen. De afgeleide van 3x² is 6x."
+   ],
+   "uh": "Hoe luidt f''(x) voor f(x) = x³ − 3x?",
+   "ctx": "Een leerling onderzoekt f(x) = x³ − 3x met f'(x) = 3x² − 3 en f''(x) = 6x. Hij maakt een tekenschema van f'' en combineert dat met het teken van f' om het verloop van de grafiek te beschrijven."
+  },
+  {
+   "v": "Waar ligt het buigpunt van f(x) = x³ − 3x?",
+   "o": [
+    "in (−1, 2)",
+    "in (0, 0)",
+    "in (1, −2)",
+    "in (0, 3)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Bepaal f' en f'', los f''(x) = 0 op en controleer of f'' van teken wisselt. Combineer het teken van f' (stijgen of dalen) met dat van f'' (toenemend of afnemend) en bereken de y-waarde met f.",
+   "uo": [
+    "Koos je in (−1, 2)? Dan neem je het lokale maximum. Dat punt ligt bij f'(x) = 0, een horizontale raaklijn; een buigpunt vind je met f''(x) = 0 en is een ander punt van de grafiek.",
+    "Klopt: f''(x) = 6x wisselt bij x = 0 van teken en f(0) = 0.",
+    "Koos je in (1, −2)? Dan kies je het lokale minimum. Ook dat ligt bij f'(x) = 0; het buigpunt ligt halverwege tussen de extremen en volgt uit f''(x) = 0, dus bij x = 0.",
+    "Koos je in (0, 3)? Dan neem je de afgeleide in x = 0 als y-waarde. De y-waarde van het buigpunt is f(0) = 0."
+   ],
+   "uh": "Waar ligt het buigpunt van f(x) = x³ − 3x?",
+   "ctx": "Een leerling onderzoekt f(x) = x³ − 3x met f'(x) = 3x² − 3 en f''(x) = 6x. Hij maakt een tekenschema van f'' en combineert dat met het teken van f' om het verloop van de grafiek te beschrijven."
+  },
+  {
+   "v": "Hoe loopt de grafiek van f(x) = x³ − 3x voor 0 < x < 1?",
+   "o": [
+    "toenemend dalend",
+    "afnemend stijgend",
+    "toenemend stijgend",
+    "afnemend dalend"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Bepaal f' en f'', los f''(x) = 0 op en controleer of f'' van teken wisselt. Combineer het teken van f' (stijgen of dalen) met dat van f'' (toenemend of afnemend) en bereken de y-waarde met f.",
+   "uo": [
+    "Koos je toenemend dalend? Dan neem je f'' negatief. Voor x > 0 is f''(x) = 6x positief, dus de daling wordt minder steil.",
+    "Koos je afnemend stijgend? Dan neem je f' positief. Voor 0 < x < 1 is f'(x) = 3x² − 3 negatief, dus de grafiek daalt in plaats van stijgt, en het woord stijgend past hier niet.",
+    "Koos je toenemend stijgend? Dan neem je f' en f'' beide positief. Hier is f' negatief en dus is de grafiek dalend.",
+    "Klopt: f'(x) < 0 en f''(x) = 6x > 0: de grafiek daalt, steeds minder steil."
+   ],
+   "uh": "Hoe loopt de grafiek van f(x) = x³ − 3x voor 0 < x < 1?",
+   "ctx": "Een leerling onderzoekt f(x) = x³ − 3x met f'(x) = 3x² − 3 en f''(x) = 6x. Hij maakt een tekenschema van f'' en combineert dat met het teken van f' om het verloop van de grafiek te beschrijven."
+  },
+  {
+   "v": "Welke tweede afgeleide heeft f(x) = x⁴?",
+   "o": [
+    "f''(x) = 12x²",
+    "f''(x) = 4x³",
+    "f''(x) = 12x",
+    "f''(x) = 16 · x²"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 0,
+   "u": "Bepaal f' en f'', los f''(x) = 0 op en controleer of f'' van teken wisselt. Combineer het teken van f' (stijgen of dalen) met dat van f'' (toenemend of afnemend) en bereken de y-waarde met f.",
+   "uo": [
+    "Klopt: f'(x) = 4x³ en daarvan is de afgeleide 12x².",
+    "Koos je f''(x) = 4x³? Dan geeft de eerste afgeleide van x⁴. De tweede afgeleide is daar nog een keer de afgeleide van: 3 · 4x² = 12x², dus niet 4x³.",
+    "Koos je f''(x) = 12x? Dan verlaag je de exponent twee keer terwijl je maar één keer differentieert. Van 4x³ naar 12x² is één stap: de exponent 3 wordt 2 en de coëfficiënt 4 · 3 = 12.",
+    "Koos je f''(x) = 16 · x²? Dan vermenigvuldig je 4 met 4 in plaats van met de exponent 3. De coëfficiënt van de tweede afgeleide is 4 · 3 = 12, en de exponent wordt 2."
+   ],
+   "uh": "Welke tweede afgeleide heeft f(x) = x⁴?",
+   "ctx": "Een leerling onderzoekt f(x) = x⁴ met f'(x) = 4x³ en f''(x) = 12x². In x = 0 is f''(0) = 0 en hij onderzoekt of de grafiek daar van buigrichting verandert."
+  },
+  {
+   "v": "Is f''(x) = 12x² ergens negatief?",
+   "o": [
+    "ja, voor alle negatieve x",
+    "ja, voor alle positieve x",
+    "nee, f'' is nooit negatief",
+    "ja, precies in het punt x = 0"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 3,
+   "u": "Bepaal f' en f'', los f''(x) = 0 op en controleer of f'' van teken wisselt. Combineer het teken van f' (stijgen of dalen) met dat van f'' (toenemend of afnemend) en bereken de y-waarde met f.",
+   "uo": [
+    "Koos je ja, voor alle negatieve x? Dan neem je aan dat f'' het teken van x volgt. Het kwadraat x² is ook voor negatieve x positief.",
+    "Koos je ja, voor alle positieve x? Dan neem je aan dat f'' negatief wordt voor positieve x. Maar 12x² is een product van 12 en een kwadraat, en een kwadraat is nooit negatief, ook niet voor x > 0.",
+    "Klopt: 12x² is een product van 12 en een kwadraat en dus altijd groter dan of gelijk aan 0.",
+    "Koos je ja, precies in het punt x = 0? Dan neem je aan dat f''(0) = 0 een negatieve waarde is. Nul is niet negatief, dus f'' wordt nergens negatief en blijft overal groter dan of gelijk aan 0."
+   ],
+   "uh": "Is f''(x) = 12x² ergens negatief?",
+   "ctx": "Een leerling onderzoekt f(x) = x⁴ met f'(x) = 4x³ en f''(x) = 12x². In x = 0 is f''(0) = 0 en hij onderzoekt of de grafiek daar van buigrichting verandert."
+  },
+  {
+   "v": "Hoe luidt f''(x) voor f(x) = x³ − 6x²?",
+   "o": [
+    "f''(x) = 6x + 12",
+    "f''(x) = 6x − 12",
+    "f''(x) = 3x² − 12",
+    "f''(x) = 6x² − 12x"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Bepaal f' en f'', los f''(x) = 0 op en controleer of f'' van teken wisselt. Combineer het teken van f' (stijgen of dalen) met dat van f'' (toenemend of afnemend) en bereken de y-waarde met f.",
+   "uo": [
+    "Koos je f''(x) = 6x + 12? Dan maak je een tekenfout bij de laatste term. De afgeleide van −12x is −12 en niet +12, dus de tweede afgeleide van x³ − 6x² is 6x − 12.",
+    "Klopt: f'(x) = 3x² − 12x en de afgeleide daarvan is 6x − 12.",
+    "Koos je f''(x) = 3x² − 12? Dan differentieer je maar één term van f'(x) = 3x² − 12x. Ook 3x² moet nog naar 6x, en dan blijft 6x − 12 over.",
+    "Koos je f''(x) = 6x² − 12x? Dan laat je de exponenten staan. Differentiëren verlaagt de exponenten met 1, dus van 3x² − 12x wordt het 6x − 12 en geen kwadraat."
+   ],
+   "uh": "Hoe luidt f''(x) voor f(x) = x³ − 6x²?",
+   "ctx": "Een leerling onderzoekt f(x) = x³ − 6x² met f'(x) = 3x² − 12x en f''(x) = 6x − 12. Hij zoekt het buigpunt en controleert dat f'' er van teken wisselt."
+  },
+  {
+   "v": "Wat zijn de coördinaten van het buigpunt van f(x) = x³ − 6x²?",
+   "o": [
+    "(2, 0)",
+    "(0, 0) in de oorsprong",
+    "(−16, 2)",
+    "(2, −16)"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 2,
+   "u": "Bepaal f' en f'', los f''(x) = 0 op en controleer of f'' van teken wisselt. Combineer het teken van f' (stijgen of dalen) met dat van f'' (toenemend of afnemend) en bereken de y-waarde met f.",
+   "uo": [
+    "Koos je (2, 0)? Dan neem je een verkeerde y-waarde. De x-coördinaat 2 klopt, maar de y-coördinaat volgt uit f(2) = 8 − 24 = −16 en niet uit 0.",
+    "Koos je (0, 0) in de oorsprong? Dan neem je het snijpunt met de assen. Het buigpunt volgt uit f''(x) = 0 en dat is x = 2.",
+    "Koos je (−16, 2)? Dan wissel je x en y om. De x-coördinaat is de plek waar f'' van teken wisselt en dat is x = 2; de y-coördinaat is f(2) = −16.",
+    "Klopt: 6x − 12 = 0 geeft x = 2 en f(2) = 8 − 24 = −16."
+   ],
+   "uh": "Wat zijn de coördinaten van het buigpunt van f(x) = x³ − 6x²?",
+   "ctx": "Een leerling onderzoekt f(x) = x³ − 6x² met f'(x) = 3x² − 12x en f''(x) = 6x − 12. Hij zoekt het buigpunt en controleert dat f'' er van teken wisselt."
+  },
+  {
+   "v": "Op welk moment is G'(t) = −3t² + 18t maximaal?",
+   "o": [
+    "op t = 3",
+    "op t = 6",
+    "op t = 0",
+    "op t = 9, het getal in de formule"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "Bepaal f' en f'', los f''(x) = 0 op en controleer of f'' van teken wisselt. Combineer het teken van f' (stijgen of dalen) met dat van f'' (toenemend of afnemend) en bereken de y-waarde met f.",
+   "uo": [
+    "Klopt: G''(t) = −6t + 18 = 0 geeft t = 3 en G'' wisselt daar van plus naar min.",
+    "Koos je op t = 6? Dan neem je het einde van het interval. Op t = 6 is G'(6) = 0, dus de groei is daar nul.",
+    "Koos je op t = 0? Dan neem je het begin van het interval. Op t = 0 is G'(0) = 0, dus de plant groeit nog niet, en de snelheid is daar juist niet maximaal.",
+    "Koos je op t = 9, het getal in de formule? Dan neem je het getal 9 uit de formule over. De groeisnelheid is maximaal waar G''(t) = −6t + 18 gelijk is aan 0 en dat geeft t = 3."
+   ],
+   "uh": "Op welk moment is G'(t) = −3t² + 18t maximaal?",
+   "ctx": "Een groeiproces wordt beschreven door G(t) = −t³ + 9t² met t in dagen en G in cm (0 ≤ t ≤ 6). Er geldt G'(t) = −3t² + 18t en G''(t) = −6t + 18. Een leerling onderzoekt wanneer de groei het snelst is."
+  },
+  {
+   "v": "Hoeveel cm per dag is de grootste groeisnelheid?",
+   "o": [
+    "54 cm per dag",
+    "18 centimeter per dag",
+    "27 cm per dag",
+    "27 cm"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Bepaal f' en f'', los f''(x) = 0 op en controleer of f'' van teken wisselt. Combineer het teken van f' (stijgen of dalen) met dat van f'' (toenemend of afnemend) en bereken de y-waarde met f.",
+   "uo": [
+    "Koos je 54 cm per dag? Dan neem je G(3) = −27 + 81 = 54 als snelheid. Dat is de hoogte van de plant op dag 3; de snelheid is de afgeleide G'(3) = 27.",
+    "Koos je 18 centimeter per dag? Dan neem je G''(0) = 18 als snelheid. Dat is de verandering van de groeisnelheid per dag; de maximale snelheid zelf is G'(3) = 27.",
+    "Klopt: G'(3) = −3 · 9 + 18 · 3 = −27 + 54 = 27 cm per dag, de grootste snelheid van de groei.",
+    "Koos je 27 cm? Dan geef je de goede waarde met de verkeerde eenheid. Een groeisnelheid is een verandering per dag en heeft de eenheid centimeter per dag."
+   ],
+   "uh": "Hoeveel cm per dag is de grootste groeisnelheid?",
+   "ctx": "Een groeiproces wordt beschreven door G(t) = −t³ + 9t² met t in dagen en G in cm (0 ≤ t ≤ 6). Er geldt G'(t) = −3t² + 18t en G''(t) = −6t + 18. Een leerling onderzoekt wanneer de groei het snelst is."
+  },
+  {
+   "v": "Wat zegt f''(x) < 0 voor x > 0 over f(x) = √x?",
+   "o": [
+    "toenemend stijgend",
+    "afnemend stijgend",
+    "afnemend dalend",
+    "toenemend dalend"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Bepaal f' en f'', los f''(x) = 0 op en controleer of f'' van teken wisselt. Combineer het teken van f' (stijgen of dalen) met dat van f'' (toenemend of afnemend) en bereken de y-waarde met f.",
+   "uo": [
+    "Koos je toenemend stijgend? Dan neem je f'' positief. Hier is f'' negatief, dus de helling neemt af.",
+    "Klopt: f' > 0 en f'' < 0: de grafiek stijgt, maar de helling wordt kleiner.",
+    "Koos je afnemend dalend? Dan neem je f' negatief. De grafiek van √x stijgt juist, omdat f'(x) = 1/(2√x) positief is, dus alleen een stijgend verloop past.",
+    "Koos je toenemend dalend? Dan neem je f' en f'' beide negatief. Hier is f' positief en dus stijgt de grafiek."
+   ],
+   "uh": "Wat zegt f''(x) < 0 voor x > 0 over f(x) = √x?",
+   "ctx": "Een leerling onderzoekt f(x) = √x met f'(x) = 1/(2√x) en f''(x) = −1/(4x√x). Voor x > 0 is f''(x) negatief en hij bepaalt wat dat zegt over de grafiek."
+  },
+  {
+   "v": "Waarom heeft f(x) = x⁴ geen buigpunt in x = 0, terwijl f''(0) = 0?",
+   "o": [
+    "omdat f''(0) niet bestaat in dat punt",
+    "omdat f(0) = 0 en dus op de x-as ligt",
+    "omdat f'(0) = 0",
+    "omdat f'' niet van teken wisselt"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "Bepaal f' en f'', los f''(x) = 0 op en controleer of f'' van teken wisselt. Combineer het teken van f' (stijgen of dalen) met dat van f'' (toenemend of afnemend) en bereken de y-waarde met f.",
+   "uo": [
+    "Koos je omdat f''(0) niet bestaat in dat punt? Dan bestaat f''(0) wel en is gelijk aan 0. Het probleem is de ontbrekende tekenwisseling.",
+    "Koos je omdat f(0) = 0 en dus op de x-as ligt? Dan kijk je naar de functiewaarde. Of er een buigpunt is volgt uit het teken van f''.",
+    "Koos je omdat f'(0) = 0? Dan verwar je een stationair punt met een buigpunt. Het ontbreken van een tekenwisseling in f'' is de reden.",
+    "Klopt: f'' is links en rechts van 0 positief, dus de buigrichting verandert niet."
+   ],
+   "uh": "Waarom heeft f(x) = x⁴ geen buigpunt in x = 0, terwijl f''(0) = 0?",
+   "ctx": "Een leerling onderzoekt f(x) = x⁴ met f'(x) = 4x³ en f''(x) = 12x². In x = 0 is f''(0) = 0 en hij onderzoekt of de grafiek daar van buigrichting verandert."
+  },
+  {
+   "v": "Hoe verandert de helling van f(x) = x⁴ als x toeneemt?",
+   "o": [
+    "de helling neemt overal toe",
+    "de helling neemt af voor x < 0",
+    "de helling blijft constant",
+    "de helling neemt af voor x > 0"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "Bepaal f' en f'', los f''(x) = 0 op en controleer of f'' van teken wisselt. Combineer het teken van f' (stijgen of dalen) met dat van f'' (toenemend of afnemend) en bereken de y-waarde met f.",
+   "uo": [
+    "Klopt: f'' = 12x² ≥ 0, dus f' neemt toe, ook al is f''(0) = 0.",
+    "Koos je de helling neemt af voor x < 0? Dan neem je aan dat f'' links van 0 negatief is. Maar 12x² is overal positief, dus ook voor negatieve x neemt de helling 4x³ toe, van sterk negatief richting 0.",
+    "Koos je de helling blijft constant? Dan denk je dat f' constant is. De helling f'(x) = 4x³ verandert met x, en omdat f'' = 12x² niet negatief is neemt ze overal toe.",
+    "Koos je de helling neemt af voor x > 0? Dan denk je dat de kromme rechts van de oorsprong afvlakt. Voor positieve x wordt 4x³ juist steeds groter, want de tweede afgeleide 12x² blijft positief en de grafiek wordt steiler."
+   ],
+   "uh": "Hoe verandert de helling van f(x) = x⁴ als x toeneemt?",
+   "ctx": "Een leerling onderzoekt f(x) = x⁴ met f'(x) = 4x³ en f''(x) = 12x². In x = 0 is f''(0) = 0 en hij onderzoekt of de grafiek daar van buigrichting verandert."
+  },
+  {
+   "v": "Hoe loopt de grafiek van G(t) = −t³ + 9t² voor 0 < t < 3?",
+   "o": [
+    "afnemend stijgend",
+    "toenemend dalend",
+    "toenemend stijgend",
+    "afnemend dalend"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Bepaal f' en f'', los f''(x) = 0 op en controleer of f'' van teken wisselt. Combineer het teken van f' (stijgen of dalen) met dat van f'' (toenemend of afnemend) en bereken de y-waarde met f.",
+   "uo": [
+    "Koos je afnemend stijgend? Dan neem je G'' negatief. Voor t < 3 is −6t + 18 juist positief, dus de groei neemt eerst toe en pas na t = 3 neemt ze af.",
+    "Koos je toenemend dalend? Dan neem je G' negatief. Voor 0 < t < 3 is G'(t) = −3t² + 18t positief, dus de plant groeit en de grafiek stijgt.",
+    "Klopt: G'(t) > 0 en G''(t) = −6t + 18 > 0: de groei neemt toe.",
+    "Koos je afnemend dalend? Dan neem je G' negatief. G stijgt hier omdat G' positief is, en bovendien is G'' voor t < 3 positief en niet bij dalen horend."
+   ],
+   "uh": "Hoe loopt de grafiek van G(t) = −t³ + 9t² voor 0 < t < 3?",
+   "ctx": "Een groeiproces wordt beschreven door G(t) = −t³ + 9t² met t in dagen en G in cm (0 ≤ t ≤ 6). Er geldt G'(t) = −3t² + 18t en G''(t) = −6t + 18. Een leerling onderzoekt wanneer de groei het snelst is."
+  },
+  {
+   "v": "Welk verloop heeft G in de periode tussen het buigpunt en t = 6?",
+   "o": [
+    "toenemend stijgend",
+    "afnemend stijgend",
+    "toenemend dalend",
+    "afnemend dalend"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Bepaal f' en f'', los f''(x) = 0 op en controleer of f'' van teken wisselt. Combineer het teken van f' (stijgen of dalen) met dat van f'' (toenemend of afnemend) en bereken de y-waarde met f.",
+   "uo": [
+    "Koos je toenemend stijgend? Dan neem je G'' positief. Na t = 3 is −6t + 18 negatief, dus de groeisnelheid neemt af en de groei is afnemend in plaats van toenemend.",
+    "Klopt: G'(t) > 0 en G''(t) < 0: de plant groeit nog, maar steeds langzamer.",
+    "Koos je toenemend dalend? Dan neem je G' negatief. Tot t = 6 is G'(t) = −3t² + 18t positief, dus de plant groeit nog steeds en daalt niet.",
+    "Koos je afnemend dalend? Dan neem je G' negatief. Zolang t kleiner is dan 6 is G'(t) positief, dus G stijgt en dalen is dan niet mogelijk."
+   ],
+   "uh": "Hoe loopt de grafiek van G(t) = −t³ + 9t² voor 3 < t < 6?",
+   "ctx": "Een groeiproces wordt beschreven door G(t) = −t³ + 9t² met t in dagen en G in cm (0 ≤ t ≤ 6). Er geldt G'(t) = −3t² + 18t en G''(t) = −6t + 18. Een leerling onderzoekt wanneer de groei het snelst is."
+  },
+  {
+   "v": "Wat betekent het buigpunt van G voor het groeiproces?",
+   "o": [
+    "het moment waarop de groei stopt",
+    "het moment waarop de plant het grootst is",
+    "het moment waarop de groei begint",
+    "het moment waarop de groei het snelst is"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Bepaal f' en f'', los f''(x) = 0 op en controleer of f'' van teken wisselt. Combineer het teken van f' (stijgen of dalen) met dat van f'' (toenemend of afnemend) en bereken de y-waarde met f.",
+   "uo": [
+    "Koos je het moment waarop de groei stopt? Dan verwar je het buigpunt met een maximum van G. De groei stopt pas bij G'(t) = 0.",
+    "Koos je het moment waarop de plant het grootst is? Dan neem je het maximum van G. Het buigpunt is niet het hoogste punt van de grafiek.",
+    "Koos je het moment waarop de groei begint? Dan neem je t = 0. Het buigpunt ligt halverwege het groeiproces.",
+    "Klopt: in het buigpunt is G' maximaal: daarna groeit de plant nog maar neemt de snelheid af."
+   ],
+   "uh": "Wat betekent het buigpunt van G voor het groeiproces?",
+   "ctx": "Een groeiproces wordt beschreven door G(t) = −t³ + 9t² met t in dagen en G in cm (0 ≤ t ≤ 6). Er geldt G'(t) = −3t² + 18t en G''(t) = −6t + 18. Een leerling onderzoekt wanneer de groei het snelst is."
+  },
+  {
+   "v": "Welk soort verloop heeft de grafiek van x³ − 3x rechts van x = 1?",
+   "o": [
+    "toenemend stijgend",
+    "afnemend stijgend",
+    "toenemend dalend",
+    "afnemend dalend"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 1,
+   "u": "Bepaal f' en f'', los f''(x) = 0 op en controleer of f'' van teken wisselt. Combineer het teken van f' (stijgen of dalen) met dat van f'' (toenemend of afnemend) en bereken de y-waarde met f.",
+   "uo": [
+    "Klopt: f'(x) = 3x² − 3 is positief voor x > 1 en f''(x) = 6x is positief, dus toenemend stijgend.",
+    "Koos je afnemend stijgend? Dan neem je f'' negatief. Voor x > 0 is f''(x) = 6x positief, dus de helling neemt toe en afnemend past niet bij dit stuk.",
+    "Koos je toenemend dalend? Dan neem je f' negatief. Voor x > 1 is f'(x) = 3x² − 3 positief, dus de grafiek stijgt en daalt niet.",
+    "Koos je afnemend dalend? Dan neem je f' negatief. Voor x > 1 stijgt de grafiek, want f' is positief, en f'' is ook positief."
+   ],
+   "uh": "Hoe loopt de grafiek van f(x) = x³ − 3x voor x > 1?",
+   "ctx": "Een leerling onderzoekt f(x) = x³ − 3x met f'(x) = 3x² − 3 en f''(x) = 6x. Hij maakt een tekenschema van f'' en combineert dat met het teken van f' om het verloop van de grafiek te beschrijven."
+  },
+  {
+   "v": "Welk soort verloop heeft f(x) = x³ − 6x² bij x = 1 met f'(1) = −9 en f''(1) = −6?",
+   "o": [
+    "afnemend dalend",
+    "toenemend stijgend",
+    "toenemend dalend",
+    "afnemend stijgend"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 1,
+   "u": "Bepaal f' en f'', los f''(x) = 0 op en controleer of f'' van teken wisselt. Combineer het teken van f' (stijgen of dalen) met dat van f'' (toenemend of afnemend) en bereken de y-waarde met f.",
+   "uo": [
+    "Koos je afnemend dalend? Dan neem je f'' positief. Hier is f''(1) = −6 en dus wordt de daling steiler.",
+    "Koos je toenemend stijgend? Dan neem je f' positief. Bij x = 1 is f'(1) = 3 − 12 = −9, een negatief getal, dus de grafiek daalt daar in plaats van stijgt.",
+    "Klopt: f' < 0 en f'' < 0: de grafiek daalt en de helling wordt steeds negatiever.",
+    "Koos je afnemend stijgend? Dan neem je f' positief en f'' negatief. De waarde f'(1) = −9 is negatief, dus de grafiek daalt bij x = 1 en stijgt niet."
+   ],
+   "uh": "Welk soort verloop heeft f(x) = x³ − 6x² bij x = 1 met f'(1) = −9 en f''(1) = −6?",
+   "ctx": "Een leerling onderzoekt f(x) = x³ − 6x² met f'(x) = 3x² − 12x en f''(x) = 6x − 12. Hij zoekt het buigpunt en controleert dat f'' er van teken wisselt."
+  },
+  {
+   "v": "Waarom heeft f(x) = x² geen buigpunt?",
+   "o": [
+    "omdat f'(0) = 0",
+    "omdat f''(x) = 2 nooit nul is",
+    "omdat x² een even functie is",
+    "omdat f''(x) = 2x"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 2,
+   "u": "Bepaal f' en f'', los f''(x) = 0 op en controleer of f'' van teken wisselt. Combineer het teken van f' (stijgen of dalen) met dat van f'' (toenemend of afnemend) en bereken de y-waarde met f.",
+   "uo": [
+    "Koos je omdat f'(0) = 0? Dan verwar je het stationaire punt in x = 0 met een buigpunt. Dat is de top van de parabool.",
+    "Klopt: f'' is overal positief, dus de grafiek buigt overal omhoog.",
+    "Koos je omdat x² een even functie is? Dan noem je een eigenschap die niet de reden is. De reden is dat f'' constant is.",
+    "Koos je omdat f''(x) = 2x? Dan gebruik je de verkeerde tweede afgeleide. f''(x) is 2 en dat is constant."
+   ],
+   "uh": "Waarom heeft f(x) = x² geen buigpunt?",
+   "ctx": "Een leerling onderzoekt f(x) = x² met f'(x) = 2x en f''(x) = 2. De tweede afgeleide is constant en positief en hij onderzoekt of de grafiek een buigpunt heeft."
+  },
+  {
+   "v": "Hoeveel is f''(4) voor f(x) = √x met f''(x) = −1/(4x√x)?",
+   "o": [
+    "−1/16",
+    "1/32",
+    "−1/4",
+    "−1/32"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 0,
+   "u": "Bepaal f' en f'', los f''(x) = 0 op en controleer of f'' van teken wisselt. Combineer het teken van f' (stijgen of dalen) met dat van f'' (toenemend of afnemend) en bereken de y-waarde met f.",
+   "uo": [
+    "Koos je −1/16? Dan reken je de noemer 4x√x verkeerd uit. Voor x = 4 is dat 4 · 4 · √4 = 4 · 4 · 2 = 32 en niet 16, dus f''(4) = −1/32.",
+    "Koos je 1/32? Dan laat je het minteken weg. De tweede afgeleide van √x is voor x > 0 negatief, dus ook f''(4) is negatief en gelijk aan −1/32.",
+    "Koos je −1/4? Dan vul je alleen x in een deel van de noemer in. Ook √x telt mee: de noemer is 4 · 4 · √4 = 32, dus de waarde is −1/32.",
+    "Klopt: 4 · 4 · √4 = 32, dus f''(4) = −1/32: een negatieve waarde, passend bij afnemend stijgen."
+   ],
+   "uh": "Hoeveel is f''(4) voor f(x) = √x met f''(x) = −1/(4x√x)?",
+   "ctx": "Een leerling onderzoekt f(x) = √x met f'(x) = 1/(2√x) en f''(x) = −1/(4x√x). Voor x > 0 is f''(x) negatief en hij bepaalt wat dat zegt over de grafiek."
+  },
+  {
+   "v": "Wat gebeurt er met het teken van f''(x) = 6x − 12 in het punt x = 2?",
+   "o": [
+    "het wisselt van − naar +",
+    "het blijft negatief",
+    "het blijft positief",
+    "het wisselt van positief naar negatief"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Bepaal f' en f'', los f''(x) = 0 op en controleer of f'' van teken wisselt. Combineer het teken van f' (stijgen of dalen) met dat van f'' (toenemend of afnemend) en bereken de y-waarde met f.",
+   "uo": [
+    "Klopt: links van 2 is 6x − 12 negatief en rechts positief: de buigrichting verandert van omlaag naar omhoog.",
+    "Koos je het blijft negatief? Dan denk je dat f'' links en rechts van 2 hetzelfde teken heeft. Voor x = 3 is 6 · 3 − 12 = 6 positief, dus het teken wisselt wel.",
+    "Koos je het blijft positief? Dan vergeet je het stuk links van x = 2. Voor x = 0 is 6 · 0 − 12 = −12 negatief, dus er is een tekenwisseling.",
+    "Koos je het wisselt van positief naar negatief? Dan draai je de volgorde om. De lijn 6x − 12 stijgt, dus links van het nulpunt is ze negatief en rechts positief."
+   ],
+   "uh": "Wat gebeurt er met het teken van f''(x) = 6x − 12 in het punt x = 2?",
+   "ctx": "Een leerling onderzoekt f(x) = x³ − 6x² met f'(x) = 3x² − 12x en f''(x) = 6x − 12. Hij zoekt het buigpunt en controleert dat f'' er van teken wisselt."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling bekijkt f(x) = x³ − 9x² + 6x. Hij bepaalt f'(x) en f''(x), lost f''(x) = 0 op en controleert met een tekenschema dat f'' van teken wisselt. Hij geeft de coördinaten van het buigpunt en schrijft elke stap met een reden op.",
+   "v": "Bereken de coördinaten van het buigpunt van f.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "f''(x) = 6x − 18 = 0 geeft x = 3 en f'' wisselt van min naar plus (1p). f(3) = 27 − 81 + 18 = −36 (1p). Het buigpunt is (3, −36) (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling onderzoekt f(x) = x⁴ − 4x³. Hij bepaalt f''(x), lost f''(x) = 0 op en onderzoekt per oplossing of er een tekenwisseling is. Hij geeft de x-waarden van de buigpunten en legt uit waarom een nulpunt van f'' niet automatisch een buigpunt geeft.",
+   "v": "Bepaal de x-waarden van de buigpunten van f.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "f''(x) = 12x² − 24x = 12x(x − 2) = 0 geeft x = 0 of x = 2 (1p). f'' wisselt bij beide nulpunten van teken (1p). Beide x-waarden geven een buigpunt, omdat een tekenwisseling nodig is (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling bekijkt f(x) = x³ − 3x. Hij bepaalt voor x = 2 het teken van f' en f'' en beschrijft het verloop van de grafiek met de woorden toenemend of afnemend en stijgend of dalend. Hij schrijft zijn conclusie in een hele zin.",
+   "v": "Beschrijf het verloop van f bij x = 2.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "f'(2) = 9 > 0 (1p). f''(2) = 12 > 0 (1p). De grafiek is bij x = 2 toenemend stijgend, dus steeds steiler omhoog (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een plant groeit volgens H(t) = −t³ + 12t² met t in weken en H in cm. Een leerling bepaalt H'(t) en H''(t), berekent wanneer de groei het snelst is en hoe snel dat is. Hij geeft de eenheid en een conclusie in een hele zin.",
+   "v": "Bereken wanneer de plant het snelst groeit en hoe snel.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "H'(t) = −3t² + 24t en H''(t) = −6t + 24 = 0 geeft t = 4 (1p). H'(4) = −48 + 96 = 48 (1p). Na 4 weken groeit de plant het snelst, met 48 cm per week (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling onderzoekt f(x) = x³ + 3x². Hij bepaalt f'(x) en f''(x), vindt het buigpunt en beschrijft het verloop links en rechts van het buigpunt met de termen toenemend en afnemend. Hij controleert met getallen links en rechts.",
+   "v": "Bepaal het buigpunt en beschrijf het verloop bij x = −2 en x = 0.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "f''(x) = 6x + 6 = 0 geeft x = −1 en f(−1) = 2, dus buigpunt (−1, 2) (1p). Bij x = −2 is f' = 0 en f'' < 0, een maximum (1p). Bij x = 0 is f' = 0 en f'' > 0, een minimum; links van het buigpunt buigt de grafiek omlaag en rechts omhoog (1p)."
+  }
+ ]
+}

@@ -5,7 +5,7 @@
 Volledige beschrijving (functies, inhoud per niveau, prijs, wat Slagio niet is): https://slagio.nl/llms-full.txt
 
 ## In het kort
-- 12 vakken havo, 16 vakken vwo, 12 vakken vmbo; 30.082 oefenvragen en 4.346 begrippen.
+- 12 vakken havo, 16 vakken vwo, 12 vakken vmbo; 30.109 oefenvragen en 4.346 begrippen.
 - Adaptief oefenen: na een fout een vraag over hetzelfde onderwerp, een niveau makkelijker; uitleg bij elk fout antwoord.
 - Foutenboek en herhalen met gespreide herhaling, beheersing per leerdoel, studieplan tot het examen.
 - Examens met klok, proefexamens in examenstijl met modelantwoord en puntenverdeling, archief met officiële oude examens.
@@ -334,6 +334,7 @@ Volledige beschrijving (functies, inhoud per niveau, prijs, wat Slagio niet is):
 - [De afgeleide als helling gebruiken en een raaklijn opstellen (Wiskunde B VWO)](https://slagio.nl/leren/vwo/wiskunde-b/de-afgeleide-als-helling-gebruiken-en-een-raaklijn-opstellen.html): Je gebruikt de afgeleide als helling van de grafiek in een punt, bepaalt waar de raaklijn horizontaal of evenwijdig aan een gegeven lijn is, stelt de…
 - [Stijgen, dalen en extremen onderzoeken met de afgeleide (Wiskunde B VWO)](https://slagio.nl/leren/vwo/wiskunde-b/stijgen-dalen-en-extremen-onderzoeken-met-de-afgeleide.html): Je gebruikt het teken van de afgeleide om te zien waar een functie stijgt of daalt, vindt stationaire punten, bepaalt maxima en minima met een tekenschema,…
 - [Hellinggrafieken schetsen en bij een grafiek de afgeleide herkennen (Wiskunde B VWO)](https://slagio.nl/leren/vwo/wiskunde-b/hellinggrafieken-schetsen-en-bij-een-grafiek-de-afgeleide-herkennen.html): Je schetst de grafiek van de afgeleide bij een gegeven grafiek, leest uit de hellinggrafiek af waar de functie stijgt, daalt of een extreem heeft, schetst de…
+- [De tweede afgeleide gebruiken voor buigpunten en het soort stijgen of dalen (Wiskunde B VWO)](https://slagio.nl/leren/vwo/wiskunde-b/de-tweede-afgeleide-gebruiken-voor-buigpunten-en-het-soort-stijgen-of-.html): Je bepaalt de tweede afgeleide, gebruikt haar teken om toenemend en afnemend stijgen of dalen te onderscheiden, berekent buigpunten met een tekenwisseling van…
 - [Feit en mening onderscheiden (Nederlands VMBO)](https://slagio.nl/leren/vmbo/nederlands/feit-en-mening-onderscheiden.html): Je hoort of ziet een tekst en weet of een uitspraak een feit of een mening is. Je let op woorden die een oordeel geven en je controleert wat te controleren is.
 - [De hoofdzaak en de kernboodschap vinden (Nederlands VMBO)](https://slagio.nl/leren/vmbo/nederlands/de-hoofdzaak-en-de-kernboodschap-vinden.html): Je luistert naar een gesproken tekst en vindt de hoofdzaak, de bijzaken en de kernboodschap, zodat je die kort en volledig kunt samenvatten.
 - [Het doel van de spreker herkennen (Nederlands VMBO)](https://slagio.nl/leren/vmbo/nederlands/het-doel-van-de-spreker-herkennen.html): Je hoort of ziet een tekst en herkent wat de spreker wil: informeren, overtuigen of amuseren. Je let op signalen zoals oproepen, meningen en grapjes.
