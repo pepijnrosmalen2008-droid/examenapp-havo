@@ -1,0 +1,682 @@
+{
+ "id": "C1",
+ "lo": "wb.C.1",
+ "gs": 2,
+ "naam": "De afgeleide als helling gebruiken en een raaklijn opstellen",
+ "beschrijving": "Je gebruikt de afgeleide als helling van de grafiek in een punt, bepaalt waar de raaklijn horizontaal of evenwijdig aan een gegeven lijn is, stelt de vergelijking van een raaklijn op en legt uit wat de afgeleide in een situatie betekent.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Afgeleide en helling",
+  "Gemiddelde en momentane verandering",
+  "Raaklijn opstellen",
+  "Bijzondere raaklijnen",
+  "Interpreteren in een situatie"
+ ],
+ "sam": "De afgeleide f'(a) geeft de helling van de grafiek in het punt (a, f(a)) en is de richtingscoëfficiënt van de raaklijn. Differentiëren van x^n geeft n · x^(n−1). Een raaklijn stel je op met y = f'(a)(x − a) + f(a). Bij f'(a) = 0 is de raaklijn horizontaal en evenwijdige lijnen hebben dezelfde helling. Bij een snelheid interpreteer je de afgeleide met de eenheid van y per x.",
+ "begrippen": [
+  {
+   "t": "Afgeleide",
+   "d": "De functie f'(x) die de helling van de grafiek van f in elk punt geeft."
+  },
+  {
+   "t": "Helling",
+   "d": "De steilheid van de grafiek of van een lijn: de verandering van y per stap van 1 in x."
+  },
+  {
+   "t": "Raaklijn",
+   "d": "De rechte lijn die de grafiek in een punt raakt en daar dezelfde helling heeft."
+  },
+  {
+   "t": "Differentiëren",
+   "d": "Het bepalen van de afgeleide van een functie."
+  },
+  {
+   "t": "Functiewaarde",
+   "d": "De hoogte f(a) van de grafiek bij x = a; niet hetzelfde als de helling f'(a)."
+  },
+  {
+   "t": "Momentane verandering",
+   "d": "De verandering op één moment, gegeven door de afgeleide."
+  },
+  {
+   "t": "Gemiddelde verandering",
+   "d": "Het verschil van de functiewaarden gedeeld door het verschil van x over een interval."
+  },
+  {
+   "t": "Horizontale raaklijn",
+   "d": "Een raaklijn met helling 0, bij f'(a) = 0."
+  },
+  {
+   "t": "Evenwijdig",
+   "d": "Twee lijnen zijn evenwijdig als ze dezelfde richtingscoëfficiënt hebben."
+  },
+  {
+   "t": "Snelheid",
+   "d": "De afgeleide van de afgelegde weg of de hoogte naar de tijd."
+  },
+  {
+   "t": "Eenheid",
+   "d": "Bij een afgeleide deel je de eenheid van y door de eenheid van x, zoals m/s."
+  },
+  {
+   "t": "Interpreteren",
+   "d": "Uitleggen wat een uitkomst in de situatie betekent, met eenheid."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Welke betekenis heeft f'(a) voor de grafiek van f in het punt met x = a?",
+   "o": [
+    "de functiewaarde f(a)",
+    "de helling van de raaklijn",
+    "het gemiddelde van f over een interval",
+    "de afstand van het punt tot de x-as"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Schrijf eerst op welk punt je bekijkt, bepaal f(a) en f'(a) apart en vul ze in de raaklijnformule in. Controleer met het punt: de raaklijn moet er doorheen gaan.",
+   "uo": [
+    "Koos je de functiewaarde f(a)? Dan verwar je de afgeleide met de hoogte van de grafiek. f(a) zegt hoe hoog het punt ligt, terwijl f'(a) zegt hoe steil de grafiek daar loopt.",
+    "Klopt: de afgeleide in a is per definitie de richtingscoëfficiënt van de raaklijn in (a, f(a)).",
+    "Koos je het gemiddelde van f over een interval? Dan neem je een gemiddelde over een stuk van de grafiek. De afgeleide hoort bij één punt en geeft de momentane verandering daar, niet een gemiddelde.",
+    "Koos je de afstand van het punt tot de x-as? Dan kijk je naar de hoogte van het punt in plaats van naar de steilheid. De afgeleide is een helling en heeft niets met een afstand te maken."
+   ],
+   "uh": "Welke betekenis heeft f'(a) voor de grafiek van f in het punt met x = a?"
+  },
+  {
+   "v": "Hoe luidt de afgeleide van f(x) = x²?",
+   "o": [
+    "f'(x) = x",
+    "f'(x) = 2",
+    "f'(x) = x²/2",
+    "f'(x) = 2x"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Schrijf eerst op welk punt je bekijkt, bepaal f(a) en f'(a) apart en vul ze in de raaklijnformule in. Controleer met het punt: de raaklijn moet er doorheen gaan.",
+   "uo": [
+    "Koos je f'(x) = x? Dan neem je de exponent te veel af zonder de factor 2 mee te nemen. Bij x² schrijf je de exponent 2 vooraan en verlaag je hem met 1, dus 2x.",
+    "Koos je f'(x) = 2? Dan laat je de x weg. De exponent wordt wel met 1 verlaagd maar x¹ blijft staan, dus de afgeleide is 2x en geen constante.",
+    "Koos je f'(x) = x²/2? Dan gebruikt een regel van integreren in plaats van differentiëren. Differentiëren van x² geeft de factor 2 voor de x en niet een deling door 2.",
+    "Klopt: bij een macht x^n hoort de afgeleide n · x^(n−1), dus 2 · x¹ = 2x."
+   ],
+   "uh": "Hoe luidt de afgeleide van f(x) = x²?"
+  },
+  {
+   "v": "Hoe loopt de grafiek van f in x = a als f'(a) negatief is?",
+   "o": [
+    "dalend",
+    "stijgend",
+    "horizontaal",
+    "door de oorsprong"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 0,
+   "u": "Schrijf eerst op welk punt je bekijkt, bepaal f(a) en f'(a) apart en vul ze in de raaklijnformule in. Controleer met het punt: de raaklijn moet er doorheen gaan.",
+   "uo": [
+    "Klopt: een negatieve helling betekent dat de raaklijn naar beneden loopt, dus de functiewaarden worden kleiner als x groter wordt.",
+    "Koos je stijgend? Dan draai je de betekenis van het teken om. Een positieve helling hoort bij stijgen en een negatieve bij dalen.",
+    "Koos je horizontaal? Dan verwar je een negatieve helling met een helling van nul. Alleen als f'(a) = 0 is de raaklijn horizontaal; negatief betekent schuin naar beneden.",
+    "Koos je door de oorsprong? Dan koppel je het teken van de helling aan een plek van de grafiek. De afgeleide zegt alleen iets over de richting in dat punt, niet over de oorsprong."
+   ],
+   "uh": "Hoe loopt de grafiek van f in x = a als f'(a) negatief is?"
+  },
+  {
+   "v": "Welke formule geeft de raaklijn aan de grafiek van f in het punt (a, f(a))?",
+   "o": [
+    "y = f(a)(x − a) + f'(a)",
+    "y = f'(a) · x",
+    "y = f'(a)(x − a) + f(a)",
+    "y = f'(x)(x − a) + f(a) + a"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 2,
+   "u": "Schrijf eerst op welk punt je bekijkt, bepaal f(a) en f'(a) apart en vul ze in de raaklijnformule in. Controleer met het punt: de raaklijn moet er doorheen gaan.",
+   "uo": [
+    "Koos je y = f(a)(x − a) + f'(a)? Dan wissel je de rol van f(a) en f'(a) om. De helling is f'(a) en het punt is (a, f(a)); anders lopen helling en hoogte door elkaar.",
+    "Koos je y = f'(a) · x? Dan vergeet je dat de raaklijn door het punt (a, f(a)) moet gaan. Zonder constante term gaat de lijn altijd door de oorsprong, wat meestal niet klopt.",
+    "Klopt: de raaklijn gaat door (a, f(a)) en heeft richtingscoëfficiënt f'(a), dus y − f(a) = f'(a)(x − a).",
+    "Koos je y = f'(x)(x − a) + f(a) + a? Dan gebruik je de afgeleide functie in plaats van de waarde in het punt. De helling van de raaklijn is een getal, namelijk f'(a)."
+   ],
+   "uh": "Welke formule geeft de raaklijn aan de grafiek van f in het punt (a, f(a))?"
+  },
+  {
+   "v": "Bepaal f'(x) voor f(x) = x³.",
+   "o": [
+    "f'(x) = x²",
+    "f'(x) = 3x²",
+    "f'(x) = 3x",
+    "f'(x) = x⁴/4"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Schrijf eerst op welk punt je bekijkt, bepaal f(a) en f'(a) apart en vul ze in de raaklijnformule in. Controleer met het punt: de raaklijn moet er doorheen gaan.",
+   "uo": [
+    "Koos je f'(x) = x²? Dan laat je de factor 3 van de exponent weg. De exponent komt als factor voor de macht te staan, dus 3x² en niet x².",
+    "Klopt: bij x³ vermenigvuldig je met de exponent 3 en verlaag je die met 1, dus 3 · x² = 3x².",
+    "Koos je f'(x) = 3x? Dan verlaag je de exponent te veel. Van 3 naar 2 is één stap, dus x² blijft staan en de afgeleide is 3x² en niet 3x.",
+    "Koos je f'(x) = x⁴/4? Dan integreer je in plaats van differentieer je. Bij differentiëren vermenigvuldig je met de exponent en verlaag je die met 1."
+   ],
+   "uh": "Bepaal f'(x) voor f(x) = x³."
+  },
+  {
+   "v": "Welke raaklijn hoort bij een afgeleide die in het punt gelijk is aan 0?",
+   "o": [
+    "een verticale raaklijn",
+    "een raaklijn door de oorsprong",
+    "een raaklijn evenwijdig aan y = x",
+    "een horizontale raaklijn"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 3,
+   "u": "Schrijf eerst op welk punt je bekijkt, bepaal f(a) en f'(a) apart en vul ze in de raaklijnformule in. Controleer met het punt: de raaklijn moet er doorheen gaan.",
+   "uo": [
+    "Koos je een verticale raaklijn? Dan verwar je helling nul met een oneindige helling. Een verticale lijn heeft geen eindige richtingscoëfficiënt, een horizontale lijn heeft er nul.",
+    "Koos je een raaklijn door de oorsprong? Dan koppel je helling nul aan een ligging. De richtingscoëfficiënt zegt niets over het snijden van de oorsprong.",
+    "Koos je een raaklijn evenwijdig aan y = x? Dan denk je aan helling 1. De lijn y = x heeft richtingscoëfficiënt 1 en niet 0.",
+    "Klopt: helling nul betekent een lijn met richtingscoëfficiënt 0, dus evenwijdig aan de x-as."
+   ],
+   "uh": "Welke raaklijn hoort bij een afgeleide die in het punt gelijk is aan 0?"
+  },
+  {
+   "v": "Welke eenheid heeft de afgeleide van de hoogte h (in meter) naar de tijd t (in seconden)?",
+   "o": [
+    "meter per seconde",
+    "meter",
+    "seconde",
+    "meter keer seconde"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 4,
+   "u": "Schrijf eerst op welk punt je bekijkt, bepaal f(a) en f'(a) apart en vul ze in de raaklijnformule in. Controleer met het punt: de raaklijn moet er doorheen gaan.",
+   "uo": [
+    "Klopt: de afgeleide is de verandering van h per seconde, dus de eenheid is meter gedeeld door seconde.",
+    "Koos je meter? Dan neem je de eenheid van de hoogte over. De afgeleide meet hoeveel de hoogte per tijdseenheid verandert en heeft dus een gedeelde eenheid.",
+    "Koos je seconde? Dan neem je de eenheid van de variabele over. De afgeleide deelt de verandering van h door de verandering van t en is daarom meter per seconde.",
+    "Koos je meter keer seconde? Dan vermenigvuldig je de eenheden in plaats van te delen. Een afgeleide is een verhouding van twee veranderingen, dus meter gedeeld door seconde."
+   ],
+   "uh": "Welke eenheid heeft de afgeleide van de hoogte h (in meter) naar de tijd t (in seconden)?"
+  },
+  {
+   "v": "Hoeveel is de helling van de grafiek van f(x) = x² in het punt met x = 3?",
+   "o": [
+    "9",
+    "3",
+    "6",
+    "12"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Schrijf eerst op welk punt je bekijkt, bepaal f(a) en f'(a) apart en vul ze in de raaklijnformule in. Controleer met het punt: de raaklijn moet er doorheen gaan.",
+   "uo": [
+    "Koos je 9? Dan neem je de functiewaarde f(3) als helling. De helling is f'(3) en niet f(3): f(3) = 9 is de hoogte, 2 · 3 = 6 is de steilheid.",
+    "Koos je 3? Dan laat je de factor 2 weg. De afgeleide is 2x en dus 2 · 3 = 6, en niet gewoon de x-waarde zelf.",
+    "Klopt: de afgeleide van x² is 2x en bij x = 3 geeft dat 2 · 3 = 6, dus de grafiek stijgt daar met helling 6.",
+    "Koos je 12? Dan gebruik je f'(x) = 4x of kwadrateer je de 2. De afgeleide van x² is 2x en bij x = 3 geeft dat 6."
+   ],
+   "uh": "Hoeveel is de helling van de grafiek van f(x) = x² in het punt met x = 3?",
+   "ctx": "Een leerling bekijkt f(x) = x². De afgeleide is f'(x) = 2x. Hij gebruikt die om de helling van de grafiek in verschillende punten te bepalen en vergelijkt met de gemiddelde helling tussen twee punten."
+  },
+  {
+   "v": "Welke helling heeft de grafiek van f(x) = x² in het punt (−2, 4)?",
+   "o": [
+    "4",
+    "−4",
+    "−2",
+    "−8"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Schrijf eerst op welk punt je bekijkt, bepaal f(a) en f'(a) apart en vul ze in de raaklijnformule in. Controleer met het punt: de raaklijn moet er doorheen gaan.",
+   "uo": [
+    "Koos je 4? Dan laat je het minteken van x = −2 weg. De afgeleide 2x geeft bij x = −2 de waarde −4 en links van de top daalt de parabool.",
+    "Klopt: f'(−2) = 2 · (−2) = −4: de grafiek daalt daar.",
+    "Koos je −2? Dan gebruik je alleen de x-waarde. De helling is de afgeleide 2x en dus 2 · (−2) = −4 en niet −2.",
+    "Koos je −8? Dan verdubbel je de helling nog eens. De afgeleide is 2x en niet 4x, dus −4."
+   ],
+   "uh": "Welke helling heeft de grafiek van f(x) = x² in het punt (−2, 4)?",
+   "ctx": "Een leerling bekijkt f(x) = x². De afgeleide is f'(x) = 2x. Hij gebruikt die om de helling van de grafiek in verschillende punten te bepalen en vergelijkt met de gemiddelde helling tussen twee punten."
+  },
+  {
+   "v": "Vergelijk de gemiddelde helling tussen x = 1 en x = 3 met f'(1) bij f(x) = x². Wat klopt?",
+   "o": [
+    "gemiddeld 2, net als f'(1)",
+    "gemiddeld 8 over het hele interval, terwijl f'(1) = 2",
+    "gemiddeld 4, net als f'(1)",
+    "gemiddeld 4, terwijl f'(1) = 2"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Schrijf eerst op welk punt je bekijkt, bepaal f(a) en f'(a) apart en vul ze in de raaklijnformule in. Controleer met het punt: de raaklijn moet er doorheen gaan.",
+   "uo": [
+    "Koos je gemiddeld 2, net als f'(1)? Dan denk je dat de gemiddelde helling over een interval gelijk is aan de helling in het beginpunt. Hier is (9 − 1)/2 = 4, en f'(1) = 2.",
+    "Koos je gemiddeld 8 over het hele interval, terwijl f'(1) = 2? Dan vergeet je door de lengte van het interval te delen. Het verschil 9 − 1 = 8 moet door 3 − 1 = 2 gedeeld worden, dus 4.",
+    "Koos je gemiddeld 4, net als f'(1)? Dan neem je aan dat de afgeleide in het beginpunt hetzelfde is als de gemiddelde helling. Voor een kromme verschillen beide, want f'(1) = 2.",
+    "Klopt: (9 − 1)/(3 − 1) = 4 en f'(1) = 2: de gemiddelde helling over een interval is niet de helling in één punt."
+   ],
+   "uh": "Vergelijk de gemiddelde helling tussen x = 1 en x = 3 met f'(1) bij f(x) = x². Wat klopt?",
+   "ctx": "Een leerling bekijkt f(x) = x². De afgeleide is f'(x) = 2x. Hij gebruikt die om de helling van de grafiek in verschillende punten te bepalen en vergelijkt met de gemiddelde helling tussen twee punten."
+  },
+  {
+   "v": "Hoeveel is de snelheid van de bal op t = 1?",
+   "o": [
+    "10 m/s omhoog",
+    "15 m omhoog",
+    "10 m omhoog",
+    "20 m/s omhoog"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "Schrijf eerst op welk punt je bekijkt, bepaal f(a) en f'(a) apart en vul ze in de raaklijnformule in. Controleer met het punt: de raaklijn moet er doorheen gaan.",
+   "uo": [
+    "Klopt: h'(1) = 20 − 10 = 10, positief, dus de bal stijgt met 10 m/s.",
+    "Koos je 15 m omhoog? Dan neem je de hoogte h(1) = 15 als snelheid. De hoogte is in meter en de snelheid in meter per seconde; de snelheid is h'(1) = 10.",
+    "Koos je 10 m omhoog? Dan geeft je een goede waarde maar de verkeerde eenheid. Een snelheid is de afgeleide van de hoogte naar de tijd en heeft eenheid meter per seconde.",
+    "Koos je 20 m/s omhoog? Dan neem je h'(0) als snelheid. Op t = 0 is de snelheid 20 m/s, maar op t = 1 is die al 20 − 10 · 1 = 10 m/s."
+   ],
+   "uh": "Hoeveel is de snelheid van de bal op t = 1?",
+   "ctx": "Een bal wordt omhoog gegooid. De hoogte in meter is h(t) = 20t − 5t² met t in seconden. De afgeleide h'(t) = 20 − 10t geeft de snelheid in meter per seconde. Een leerling onderzoekt wat de bal op verschillende momenten doet."
+  },
+  {
+   "v": "Op welk moment is h'(t) = 0 en wat betekent dat voor de bal?",
+   "o": [
+    "t = 4, de bal valt op de grond",
+    "t = 20, de bal staat stil aan het begin",
+    "t = 2, het hoogste punt",
+    "t = 0, de bal heeft geen snelheid"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 1,
+   "u": "Schrijf eerst op welk punt je bekijkt, bepaal f(a) en f'(a) apart en vul ze in de raaklijnformule in. Controleer met het punt: de raaklijn moet er doorheen gaan.",
+   "uo": [
+    "Koos je t = 4, de bal valt op de grond? Dan verwar je h'(t) = 0 met h(t) = 0. De bal valt bij t = 4 op de grond omdat h(4) = 0, maar de snelheid is dan −20.",
+    "Koos je t = 20, de bal staat stil aan het begin? Dan los je 20 − 10t = 0 verkeerd op door 20 als tijd te nemen. Het gaat om 10t = 20, dus t = 2.",
+    "Klopt: 20 − 10t = 0 geeft t = 2: de snelheid is nul en de bal draait om van stijgen naar dalen.",
+    "Koos je t = 0, de bal heeft geen snelheid? Dan neem je de beginwaarde. Op t = 0 is de snelheid juist maximaal, namelijk 20 m/s en niet nul."
+   ],
+   "uh": "Op welk moment is h'(t) = 0 en wat betekent dat voor de bal?",
+   "ctx": "Een bal wordt omhoog gegooid. De hoogte in meter is h(t) = 20t − 5t² met t in seconden. De afgeleide h'(t) = 20 − 10t geeft de snelheid in meter per seconde. Een leerling onderzoekt wat de bal op verschillende momenten doet."
+  },
+  {
+   "v": "Welke hoogte heeft de bal op het moment dat zijn snelheid 0 is?",
+   "o": [
+    "10 m",
+    "20 m",
+    "40 m",
+    "2 m"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Schrijf eerst op welk punt je bekijkt, bepaal f(a) en f'(a) apart en vul ze in de raaklijnformule in. Controleer met het punt: de raaklijn moet er doorheen gaan.",
+   "uo": [
+    "Koos je 10 m? Dan gebruik je de snelheid op t = 1 als hoogte. Hier moet je t = 2 in h(t) = 20t − 5t² invullen, dat geeft 40 − 20 = 20.",
+    "Klopt: op t = 2 is h(2) = 40 − 20 = 20 meter.",
+    "Koos je 40 m? Dan vergeet je de term −5t² af te trekken. Alleen 20 · 2 = 40 is te hoog; met de aftrek van 5 · 4 = 20 volgt 20.",
+    "Koos je 2 m? Dan neem je het tijdstip t = 2 als hoogte. De hoogte vind je door t in h(t) in te vullen en dat geeft 20 meter."
+   ],
+   "uh": "Welke hoogte heeft de bal op het moment dat zijn snelheid 0 is?",
+   "ctx": "Een bal wordt omhoog gegooid. De hoogte in meter is h(t) = 20t − 5t² met t in seconden. De afgeleide h'(t) = 20 − 10t geeft de snelheid in meter per seconde. Een leerling onderzoekt wat de bal op verschillende momenten doet."
+  },
+  {
+   "v": "Welke vergelijking heeft de raaklijn aan f(x) = x² in het punt (3, 9)?",
+   "o": [
+    "y = 6x + 9",
+    "y = 9x − 18",
+    "y = 3x",
+    "y = 6x − 9"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 2,
+   "u": "Schrijf eerst op welk punt je bekijkt, bepaal f(a) en f'(a) apart en vul ze in de raaklijnformule in. Controleer met het punt: de raaklijn moet er doorheen gaan.",
+   "uo": [
+    "Koos je y = 6x + 9? Dan maak je een tekenfout bij het uitwerken. 6(x − 3) + 9 = 6x − 18 + 9 = 6x − 9; controleer met (3, 9): 6 · 3 − 9 = 9.",
+    "Koos je y = 9x − 18? Dan gebruik je de functiewaarde 9 als helling. De helling is f'(3) = 6; bij y = 9x − 18 klopt het punt wel maar de steilheid niet.",
+    "Koos je y = 3x? Dan neem je de x-waarde als helling en laat het punt weg. De raaklijn moet door (3, 9) gaan, en 3 · 3 = 9 klopt toevallig maar de helling is 6.",
+    "Klopt: de helling is f'(3) = 6, dus y = 6(x − 3) + 9 = 6x − 9."
+   ],
+   "uh": "Welke vergelijking heeft de raaklijn aan f(x) = x² in het punt (3, 9)?",
+   "ctx": "Een leerling stelt de raaklijn op aan de grafiek van f(x) = x² in het punt (3, 9). Hij bepaalt eerst de helling f'(3) en gebruikt daarna de formule y = f'(a)(x − a) + f(a)."
+  },
+  {
+   "v": "In welk punt snijdt de raaklijn y = 6x − 9 de y-as?",
+   "o": [
+    "(0, −9)",
+    "(0, 9)",
+    "(1,5; 0)",
+    "(0, 6)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Schrijf eerst op welk punt je bekijkt, bepaal f(a) en f'(a) apart en vul ze in de raaklijnformule in. Controleer met het punt: de raaklijn moet er doorheen gaan.",
+   "uo": [
+    "Klopt: op de y-as is x = 0 en dan geeft 6 · 0 − 9 de waarde y = −9, dus het punt is (0, −9).",
+    "Koos je (0, 9)? Dan vergeet je het minteken. Bij x = 0 geeft 6 · 0 − 9 de waarde −9 en niet 9; 9 is de y-coördinaat van het raakpunt.",
+    "Koos je (1,5; 0)? Dan geef je het snijpunt met de x-as. Dat is correct voor y = 0, maar de vraag gaat over de y-as, waar x = 0.",
+    "Koos je (0, 6)? Dan neem je de helling als snijpunt met de y-as. De helling is 6 maar het snijpunt met de y-as is de constante term −9."
+   ],
+   "uh": "In welk punt snijdt de raaklijn y = 6x − 9 de y-as?",
+   "ctx": "Een leerling stelt de raaklijn op aan de grafiek van f(x) = x² in het punt (3, 9). Hij bepaalt eerst de helling f'(3) en gebruikt daarna de formule y = f'(a)(x − a) + f(a)."
+  },
+  {
+   "v": "Bij welke x heeft de grafiek van f(x) = x³ − 3x een horizontale raaklijn?",
+   "o": [
+    "alleen x = 1",
+    "x = 0 en x = 3",
+    "x = 1 en x = −1",
+    "x = 3 en x = −3"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 3,
+   "u": "Schrijf eerst op welk punt je bekijkt, bepaal f(a) en f'(a) apart en vul ze in de raaklijnformule in. Controleer met het punt: de raaklijn moet er doorheen gaan.",
+   "uo": [
+    "Koos je alleen x = 1? Dan vergeet je de negatieve oplossing. Uit x² = 1 volgen twee waarden, x = 1 en x = −1, en beide geven een horizontale raaklijn.",
+    "Koos je x = 0 en x = 3? Dan los je f(x) = 0 op in plaats van f'(x) = 0. De nulpunten van f zijn 0 en ±√3, maar horizontale raaklijnen horen bij f'(x) = 0.",
+    "Klopt: f'(x) = 3x² − 3 = 0 geeft x² = 1, dus x = 1 of x = −1.",
+    "Koos je x = 3 en x = −3? Dan neem je 3 als oplossing van 3x² − 3 = 0. Eerst 3x² = 3, dus x² = 1 en x = ±1 en geen ±3."
+   ],
+   "uh": "Bij welke x heeft de grafiek van f(x) = x³ − 3x een horizontale raaklijn?",
+   "ctx": "Een leerling onderzoekt f(x) = x³ − 3x met f'(x) = 3x² − 3. Hij zoekt de punten met een horizontale raaklijn en bepaalt de raaklijn in het punt met x = 2."
+  },
+  {
+   "v": "Hoeveel is f'(4) voor f(x) = √x met f'(x) = 1/(2√x)?",
+   "o": [
+    "1/2",
+    "1/4",
+    "2",
+    "1/8"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Schrijf eerst op welk punt je bekijkt, bepaal f(a) en f'(a) apart en vul ze in de raaklijnformule in. Controleer met het punt: de raaklijn moet er doorheen gaan.",
+   "uo": [
+    "Koos je 1/2? Dan neem je √4 = 2 los van de factor 2 in de noemer. De noemer is 2 · √4 = 4, dus de afgeleide is 1/4.",
+    "Klopt: vul x = 4 in de afgeleide in: 1/(2 · √4) = 1/(2 · 2) = 1/4, de helling in dat punt.",
+    "Koos je 2? Dan neem je de functiewaarde f(4) = 2 als helling. De helling is f'(4) = 1/4 en f(4) = 2 is de hoogte.",
+    "Koos je 1/8? Dan vermenigvuldig je de noemer te veel. 2 · √4 = 4 en niet 8, dus de helling is 1/4."
+   ],
+   "uh": "Hoeveel is f'(4) voor f(x) = √x met f'(x) = 1/(2√x)?",
+   "ctx": "Een leerling bekijkt f(x) = √x met f'(x) = 1/(2√x). Hij stelt de raaklijn op in x = 4 en onderzoekt wat er in x = 0 gebeurt."
+  },
+  {
+   "v": "Welke raaklijn hoort bij het punt van f(x) = x³ − 3x met x = 2?",
+   "o": [
+    "y = 9x + 2",
+    "y = 2x − 16",
+    "y = 3x − 4",
+    "y = 9x − 16"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "Schrijf eerst op welk punt je bekijkt, bepaal f(a) en f'(a) apart en vul ze in de raaklijnformule in. Controleer met het punt: de raaklijn moet er doorheen gaan.",
+   "uo": [
+    "Koos je y = 9x + 2? Dan laat je de term −9 · 2 weg. De raaklijn is y = 9(x − 2) + 2 en dat is 9x − 16; controleer met (2, 2): 9 · 2 − 16 = 2.",
+    "Koos je y = 2x − 16? Dan verwissel je f(2) en f'(2). De helling is f'(2) = 9 en de hoogte is f(2) = 2; bij y = 2x − 16 gaat de lijn niet door het punt.",
+    "Koos je y = 3x − 4? Dan gebruik je f'(x) = 3x² − 3 verkeerd door x = 2 in 3x te vullen. Vul x = 2 in 3x² − 3: dat is 12 − 3 = 9.",
+    "Klopt: f(2) = 2 en f'(2) = 9, dus y = 9(x − 2) + 2 = 9x − 16."
+   ],
+   "uh": "Welke raaklijn hoort bij het punt van f(x) = x³ − 3x met x = 2?",
+   "ctx": "Een leerling onderzoekt f(x) = x³ − 3x met f'(x) = 3x² − 3. Hij zoekt de punten met een horizontale raaklijn en bepaalt de raaklijn in het punt met x = 2."
+  },
+  {
+   "v": "Welke y-coördinaten hebben de punten waar f(x) = x³ − 3x een horizontale raaklijn heeft?",
+   "o": [
+    "y = −2 en y = 2",
+    "y = 1 en y = −1",
+    "y = 0",
+    "y = −2 en y = −2"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "Schrijf eerst op welk punt je bekijkt, bepaal f(a) en f'(a) apart en vul ze in de raaklijnformule in. Controleer met het punt: de raaklijn moet er doorheen gaan.",
+   "uo": [
+    "Klopt: f(1) = 1 − 3 = −2 en f(−1) = −1 + 3 = 2.",
+    "Koos je y = 1 en y = −1? Dan geef je de x-waarden van de punten in plaats van de y-waarden. De vraag gaat om f(1) = −2 en f(−1) = 2.",
+    "Koos je y = 0? Dan neem je aan dat horizontale raaklijnen op de x-as liggen. De raaklijnen zijn horizontaal maar liggen op hoogte −2 en 2.",
+    "Koos je y = −2 en y = −2? Dan vul je beide keren x = 1 in. Voor x = −1 krijg je (−1)³ − 3 · (−1) = 2, dus de twee hoogten zijn −2 en 2."
+   ],
+   "uh": "Welke y-coördinaten hebben de punten waar f(x) = x³ − 3x een horizontale raaklijn heeft?",
+   "ctx": "Een leerling onderzoekt f(x) = x³ − 3x met f'(x) = 3x² − 3. Hij zoekt de punten met een horizontale raaklijn en bepaalt de raaklijn in het punt met x = 2."
+  },
+  {
+   "v": "Bij welke x is de raaklijn aan f(x) = x² evenwijdig aan y = 2x + 1?",
+   "o": [
+    "x = 2",
+    "x = 1/2",
+    "x = 1",
+    "x = 0"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Schrijf eerst op welk punt je bekijkt, bepaal f(a) en f'(a) apart en vul ze in de raaklijnformule in. Controleer met het punt: de raaklijn moet er doorheen gaan.",
+   "uo": [
+    "Koos je x = 2? Dan neem je de helling van de lijn als x-waarde. De helling van y = 2x + 1 is 2, en f'(x) = 2x = 2 geeft x = 1.",
+    "Koos je x = 1/2? Dan deel je 1 door 2. De vergelijking is 2x = 2, dus x = 1 en niet 1/2.",
+    "Klopt: evenwijdig betekent gelijke helling: 2x = 2, dus x = 1.",
+    "Koos je x = 0? Dan kies je de top van de parabool. In de top is de helling 0, maar we zoeken de plek waar de helling 2 is."
+   ],
+   "uh": "Bij welke x is de raaklijn aan f(x) = x² evenwijdig aan y = 2x + 1?",
+   "ctx": "Een leerling zoekt op de grafiek van f(x) = x² een punt waar de raaklijn evenwijdig is aan de lijn y = 2x + 1. Evenwijdige lijnen hebben dezelfde helling."
+  },
+  {
+   "v": "Welke vergelijking heeft die raaklijn in het punt met x = 1?",
+   "o": [
+    "y = 2x + 1",
+    "y = 2x − 1",
+    "y = x",
+    "y = 2x − 2"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Schrijf eerst op welk punt je bekijkt, bepaal f(a) en f'(a) apart en vul ze in de raaklijnformule in. Controleer met het punt: de raaklijn moet er doorheen gaan.",
+   "uo": [
+    "Koos je y = 2x + 1? Dan geeft je de lijn waar we evenwijdig aan zijn. De raaklijn heeft dezelfde helling maar gaat door (1, 1), en 2 · 1 + 1 = 3 klopt daar niet.",
+    "Klopt: f(1) = 1 en f'(1) = 2, dus y = 2(x − 1) + 1 = 2x − 1.",
+    "Koos je y = x? Dan neem je de raaklijn in de oorsprong of f(1) = 1 als lijn. De raaklijn heeft helling 2 en niet 1.",
+    "Koos je y = 2x − 2? Dan reken je 2(x − 1) zonder het raakpunt op te tellen. Je moet nog f(1) = 1 toevoegen: 2x − 2 + 1 = 2x − 1."
+   ],
+   "uh": "Welke vergelijking heeft die raaklijn in het punt met x = 1?",
+   "ctx": "Een leerling zoekt op de grafiek van f(x) = x² een punt waar de raaklijn evenwijdig is aan de lijn y = 2x + 1. Evenwijdige lijnen hebben dezelfde helling."
+  },
+  {
+   "v": "Waarom is f'(x) = 2 de voorwaarde voor een raaklijn evenwijdig aan y = 2x + 1?",
+   "o": [
+    "omdat de raaklijn door de oorsprong moet gaan",
+    "omdat f(x) = 2 moet gelden",
+    "omdat de raaklijn de lijn moet snijden",
+    "omdat de richtingscoëfficiënt gelijk is"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "Schrijf eerst op welk punt je bekijkt, bepaal f(a) en f'(a) apart en vul ze in de raaklijnformule in. Controleer met het punt: de raaklijn moet er doorheen gaan.",
+   "uo": [
+    "Koos je omdat de raaklijn door de oorsprong moet gaan? Dan verwar je evenwijdig met door de oorsprong. Evenwijdig gaat over gelijke steilheid en niet over een ligging.",
+    "Koos je omdat f(x) = 2 moet gelden? Dan gebruik je de functiewaarde in plaats van de afgeleide. De helling van de raaklijn is f'(x), niet f(x).",
+    "Koos je omdat de raaklijn de lijn moet snijden? Dan denk je dat evenwijdig betekent dat de lijnen elkaar snijden. Evenwijdige lijnen snijden elkaar juist niet.",
+    "Klopt: de raaklijn heeft helling f'(x) en de lijn y = 2x + 1 heeft helling 2."
+   ],
+   "uh": "Waarom is f'(x) = 2 de voorwaarde voor een raaklijn evenwijdig aan y = 2x + 1?",
+   "ctx": "Een leerling zoekt op de grafiek van f(x) = x² een punt waar de raaklijn evenwijdig is aan de lijn y = 2x + 1. Evenwijdige lijnen hebben dezelfde helling."
+  },
+  {
+   "v": "Welke raaklijn heeft f(x) = √x in het punt met x = 4?",
+   "o": [
+    "y = x/4 + 1",
+    "y = x/4 + 2",
+    "y = 2x − 6",
+    "y = x/4"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 0,
+   "u": "Schrijf eerst op welk punt je bekijkt, bepaal f(a) en f'(a) apart en vul ze in de raaklijnformule in. Controleer met het punt: de raaklijn moet er doorheen gaan.",
+   "uo": [
+    "Klopt: f(4) = 2 en f'(4) = 1/4, dus y = (1/4)(x − 4) + 2 = x/4 + 1.",
+    "Koos je y = x/4 + 2? Dan laat je de term −(1/4) · 4 weg. De raaklijn is (1/4)(x − 4) + 2 en dat is x/4 + 1; controleer met (4, 2): 1 + 1 = 2.",
+    "Koos je y = 2x − 6? Dan gebruik je 2 als helling door f(4) te nemen. De helling is f'(4) = 1/4 en f(4) = 2 is de hoogte van het raakpunt.",
+    "Koos je y = x/4? Dan vergeet je dat de lijn door (4, 2) moet gaan. y = x/4 geeft bij x = 4 de waarde 1 en dat is niet f(4) = 2."
+   ],
+   "uh": "Welke raaklijn heeft f(x) = √x in het punt met x = 4?",
+   "ctx": "Een leerling bekijkt f(x) = √x met f'(x) = 1/(2√x). Hij stelt de raaklijn op in x = 4 en onderzoekt wat er in x = 0 gebeurt."
+  },
+  {
+   "v": "Waarom bestaat f'(0) niet voor f(x) = √x met f'(x) = 1/(2√x)?",
+   "o": [
+    "omdat f(0) niet bestaat",
+    "omdat de helling daar precies 0 is",
+    "omdat de noemer dan 0 wordt",
+    "omdat een wortel nooit een afgeleide heeft"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Schrijf eerst op welk punt je bekijkt, bepaal f(a) en f'(a) apart en vul ze in de raaklijnformule in. Controleer met het punt: de raaklijn moet er doorheen gaan.",
+   "uo": [
+    "Koos je omdat f(0) niet bestaat? Dan is f(0) = √0 = 0 wel gedefinieerd. Het probleem zit in de afgeleide, niet in de functiewaarde.",
+    "Koos je omdat de helling daar precies 0 is? Dan denk je dat een raaklijn met helling 0 geen afgeleide heeft. Een horizontale raaklijn heeft juist afgeleide 0, maar hier is de noemer 0.",
+    "Klopt: in x = 0 loopt de grafiek van √x verticaal omhoog: de helling wordt onbegrensd groot.",
+    "Koos je omdat een wortel nooit een afgeleide heeft? Dan neem je aan dat wortelfuncties niet te differentiëren zijn. Voor x > 0 bestaat f'(x) gewoon; alleen in 0 gaat het mis."
+   ],
+   "uh": "Waarom bestaat f'(0) niet voor f(x) = √x met f'(x) = 1/(2√x)?",
+   "ctx": "Een leerling bekijkt f(x) = √x met f'(x) = 1/(2√x). Hij stelt de raaklijn op in x = 4 en onderzoekt wat er in x = 0 gebeurt."
+  },
+  {
+   "v": "Tot welk moment stijgt de bal en hoe herken je dat aan h'(t) = 20 − 10t?",
+   "o": [
+    "tot t = 4, want h(t) is positief tot t = 4",
+    "tot t = 2, want h'(t) > 0 voor t < 2",
+    "tot t = 20, want h'(t) begint bij 20",
+    "tot t = 1, want de snelheid is dan 10"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Schrijf eerst op welk punt je bekijkt, bepaal f(a) en f'(a) apart en vul ze in de raaklijnformule in. Controleer met het punt: de raaklijn moet er doorheen gaan.",
+   "uo": [
+    "Koos je tot t = 4, want h(t) is positief tot t = 4? Dan kijk je naar het teken van de hoogte en niet naar de afgeleide. De bal is tot t = 4 in de lucht, maar stijgt alleen tot t = 2.",
+    "Klopt: stijgen betekent h'(t) > 0 en 20 − 10t > 0 geldt voor t < 2.",
+    "Koos je tot t = 20, want h'(t) begint bij 20? Dan verwar je de beginsnelheid met een tijdstip. De snelheid 20 m/s is de startwaarde, het keerpunt is bij t = 2.",
+    "Koos je tot t = 1, want de snelheid is dan 10? Dan kijk je naar één tijdstip. De bal stijgt zolang de snelheid positief is, en dat geldt tot t = 2."
+   ],
+   "uh": "Tot welk moment stijgt de bal en hoe herken je dat aan h'(t) = 20 − 10t?",
+   "ctx": "Een bal wordt omhoog gegooid. De hoogte in meter is h(t) = 20t − 5t² met t in seconden. De afgeleide h'(t) = 20 − 10t geeft de snelheid in meter per seconde. Een leerling onderzoekt wat de bal op verschillende momenten doet."
+  },
+  {
+   "v": "Op welk moment is de snelheid van de bal −10 m/s?",
+   "o": [
+    "t = 1",
+    "t = −1",
+    "t = 2",
+    "t = 3"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Schrijf eerst op welk punt je bekijkt, bepaal f(a) en f'(a) apart en vul ze in de raaklijnformule in. Controleer met het punt: de raaklijn moet er doorheen gaan.",
+   "uo": [
+    "Koos je t = 1? Dan los je 20 − 10t = 10 op in plaats van −10. Bij t = 1 is de snelheid +10 m/s omhoog, niet −10 m/s omlaag.",
+    "Koos je t = −1? Dan trek je 10 van 20 af en deel je door −10 zonder op te letten. Uit 20 − 10t = −10 volgt −10t = −30 en dus t = 3.",
+    "Koos je t = 2? Dan neem je het hoogste punt. Op t = 2 is de snelheid 0 en pas daarna wordt ze negatief; −10 m/s hoort bij t = 3.",
+    "Klopt: 20 − 10t = −10 geeft 10t = 30, dus t = 3."
+   ],
+   "uh": "Op welk moment is de snelheid van de bal −10 m/s?",
+   "ctx": "Een bal wordt omhoog gegooid. De hoogte in meter is h(t) = 20t − 5t² met t in seconden. De afgeleide h'(t) = 20 − 10t geeft de snelheid in meter per seconde. Een leerling onderzoekt wat de bal op verschillende momenten doet."
+  },
+  {
+   "v": "Welke waarde geeft de raaklijn y = 6x − 9 bij x = 3,1?",
+   "o": [
+    "9,6",
+    "9,61",
+    "18,6",
+    "9,0"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Schrijf eerst op welk punt je bekijkt, bepaal f(a) en f'(a) apart en vul ze in de raaklijnformule in. Controleer met het punt: de raaklijn moet er doorheen gaan.",
+   "uo": [
+    "Klopt: 6 · 3,1 − 9 = 18,6 − 9 = 9,6; dicht bij f(3,1) = 9,61.",
+    "Koos je 9,61? Dan neem je de exacte functiewaarde f(3,1) = 3,1² als waarde van de raaklijn. De raaklijn geeft de benadering 9,6.",
+    "Koos je 18,6? Dan vergeet je −9 af te trekken. 6 · 3,1 = 18,6 is alleen het eerste deel van de formule.",
+    "Koos je 9,0? Dan gebruik je de raaklijn voor x = 3 en niet voor x = 3,1. Bij x = 3,1 wordt de waarde 6 · 3,1 − 9 = 9,6."
+   ],
+   "uh": "Welke waarde geeft de raaklijn y = 6x − 9 bij x = 3,1?",
+   "ctx": "Een leerling stelt de raaklijn op aan de grafiek van f(x) = x² in het punt (3, 9). Hij bepaalt eerst de helling f'(3) en gebruikt daarna de formule y = f'(a)(x − a) + f(a)."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling bekijkt de functie f(x) = x² − 4x. Hij bepaalt de afgeleide, de helling in het punt met x = 3 en stelt de vergelijking op van de raaklijn in dat punt. Hij controleert zijn antwoord door te kijken of het punt op de lijn ligt en schrijft elke stap met een reden op.",
+   "v": "Stel de vergelijking op van de raaklijn aan f in het punt met x = 3.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "f'(x) = 2x − 4, dus f'(3) = 2 (1p). f(3) = 9 − 12 = −3 (1p). y = 2(x − 3) − 3 = 2x − 9, controle: 2 · 3 − 9 = −3 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling onderzoekt f(x) = x³ − 12x. Hij zoekt de punten waar de grafiek een horizontale raaklijn heeft en geeft de coördinaten van die punten. Hij schrijft op hoe hij uit de afgeleide de x-waarden haalt en berekent daarna de y-waarden met de functie zelf.",
+   "v": "Bereken de coördinaten van de punten met een horizontale raaklijn.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "f'(x) = 3x² − 12 = 0 geeft x² = 4 en x = 2 of x = −2 (1p). f(2) = 8 − 24 = −16 (1p). f(−2) = −8 + 24 = 16, dus de punten zijn (2, −16) en (−2, 16) (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling bekijkt de grafiek van f(x) = x² en de lijn y = 4x − 1. Hij onderzoekt in welk punt van de parabool de raaklijn evenwijdig is aan die lijn en stelt de vergelijking van die raaklijn op. Hij schrijft zijn redenering in woorden op, met het gegeven, de stappen en de conclusie.",
+   "v": "Bereken het punt waar de raaklijn evenwijdig is aan y = 4x − 1 en geef de raaklijn.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Gelijke helling: 2x = 4, dus x = 2 (1p). f(2) = 4, dus het punt is (2, 4) (1p). y = 4(x − 2) + 4 = 4x − 4 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een bal wordt omhoog gegooid en de hoogte in meter is h(t) = 30t − 5t² met t in seconden. Een leerling bepaalt h'(t), berekent de snelheid op t = 2 en het moment waarop de bal het hoogste punt bereikt. Hij geeft elke uitkomst met de juiste eenheid en schrijft zijn conclusie in een hele zin.",
+   "v": "Bereken de snelheid op t = 2 en het moment van het hoogste punt.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "h'(t) = 30 − 10t (1p). h'(2) = 10, dus 10 m/s omhoog (1p). 30 − 10t = 0 geeft t = 3: na 3 seconden is de bal op zijn hoogste punt (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling bekijkt f(x) = √x en stelt de raaklijn op in het punt met x = 9. Hij gebruikt f'(x) = 1/(2√x), berekent de helling en het raakpunt en gebruikt de raaklijn om √9,3 te benaderen. Hij vergelijkt dat met de waarde van de GR en schrijft op hoe goed de benadering is.",
+   "v": "Stel de raaklijn op in x = 9 en benader √9,3.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "f(9) = 3 en f'(9) = 1/6 (1p). y = (1/6)(x − 9) + 3 (1p). Bij x = 9,3 geeft dit 3 + 0,05 = 3,05, de GR geeft 3,0496: een goede benadering (1p)."
+  }
+ ]
+}
