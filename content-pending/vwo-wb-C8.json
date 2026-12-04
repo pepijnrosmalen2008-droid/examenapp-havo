@@ -1,0 +1,682 @@
+{
+ "id": "C8",
+ "lo": "wb.C.8",
+ "gs": 2,
+ "naam": "Een bepaalde integraal opstellen en exact berekenen",
+ "beschrijving": "Je bepaalt primitieve functies, berekent een bepaalde integraal exact met de hoofdstelling, stelt integralen op voor een oppervlakte en voor de inhoud van een omwentelingslichaam en legt uit wat een uitkomst in een situatie betekent.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Primitieve functie en hoofdstelling",
+  "Bepaalde integraal berekenen",
+  "Oppervlakte",
+  "Inhoud van een omwentelingslichaam",
+  "Interpreteren en ICT"
+ ],
+ "sam": "Een primitieve functie F van f heeft F' = f. De hoofdstelling zegt dat de bepaalde integraal van a tot b gelijk is aan F(b) − F(a). Voor de oppervlakte tussen twee grafieken integreer je de bovenste minus de onderste functie. Voor de inhoud van een omwentelingslichaam om de x-as gebruik je V = π · ∫ van (f(x))² dx. De GR kan een integraal benaderen. Bij een debiet is de integraal de totale hoeveelheid; schrijf de uitkomst met eenheid.",
+ "begrippen": [
+  {
+   "t": "Primitieve functie",
+   "d": "Een functie F waarvan de afgeleide F' gelijk is aan f."
+  },
+  {
+   "t": "Bepaalde integraal",
+   "d": "∫ van a tot b van f(x) dx = F(b) − F(a)."
+  },
+  {
+   "t": "Hoofdstelling",
+   "d": "De integraal volgt uit de primitieve in de bovengrens min die in de ondergrens."
+  },
+  {
+   "t": "Integrand",
+   "d": "De functie f(x) die je integreert."
+  },
+  {
+   "t": "Ondergrens en bovengrens",
+   "d": "De waarden a en b waartussen je integreert."
+  },
+  {
+   "t": "Oppervlakte",
+   "d": "De bepaalde integraal van de bovenste minus de onderste functie."
+  },
+  {
+   "t": "Omwentelingslichaam",
+   "d": "Een lichaam dat ontstaat door een vlakdeel om de x-as te wentelen."
+  },
+  {
+   "t": "Inhoud",
+   "d": "V = π · ∫ van a tot b van (f(x))² dx."
+  },
+  {
+   "t": "Debiet",
+   "d": "De hoeveelheid die per tijdseenheid stroomt; de integraal geeft de totale hoeveelheid."
+  },
+  {
+   "t": "Exact berekenen",
+   "d": "Met e en π en breuken werken en niet afronden."
+  },
+  {
+   "t": "ICT",
+   "d": "De GR gebruiken om een integraal te benaderen."
+  },
+  {
+   "t": "Interpreteren",
+   "d": "Uitleggen wat de uitkomst in de situatie betekent."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Welke betekenis heeft een primitieve functie F van f?",
+   "o": [
+    "F(x) = f'(x)",
+    "F'(x) = f(x)",
+    "F(x) = f(x)²",
+    "F(x) = 1/f(x)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Bepaal eerst een primitieve F, vul daarna de bovengrens en de ondergrens in en trek af: F(b) − F(a). Schrijf de integraal eerst op met de goede grenzen en controleer met de GR of met een schatting.",
+   "uo": [
+    "Koos je F(x) = f'(x)? Dan draai je de rollen om. Een primitieve is geen afgeleide van f maar een functie waarvan f de afgeleide is.",
+    "Klopt: de afgeleide van de primitieve functie is de oorspronkelijke functie.",
+    "Koos je F(x) = f(x)²? Dan kwadrateer je f. Een primitieve ontstaat door terug te rekenen van afgeleide naar functie, niet door te kwadrateren.",
+    "Koos je F(x) = 1/f(x)? Dan neem je het omgekeerde van f. Een primitieve maakt differentiëren ongedaan en dat is geen omgekeerde breuk."
+   ],
+   "uh": "Welke betekenis heeft een primitieve functie F van f?"
+  },
+  {
+   "v": "Bepaal een primitieve van x².",
+   "o": [
+    "F(x) = 2x",
+    "F(x) = x³",
+    "F(x) = x³/2",
+    "F(x) = x³/3"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Bepaal eerst een primitieve F, vul daarna de bovengrens en de ondergrens in en trek af: F(b) − F(a). Schrijf de integraal eerst op met de goede grenzen en controleer met de GR of met een schatting.",
+   "uo": [
+    "Koos je F(x) = 2x? Dan differentieer je in plaats van te integreren. 2x is de afgeleide van x² en geen primitieve ervan.",
+    "Koos je F(x) = x³? Dan vergeet je de deling door 3. De afgeleide van x³ is 3x² en niet x²; pas x³/3 heeft x² als afgeleide.",
+    "Koos je F(x) = x³/2? Dan deel je door de oude exponent in plaats van de nieuwe. Bij x^n deel je door n + 1 en dat is hier 3.",
+    "Klopt: de afgeleide van x³/3 is 3x²/3 = x², dus x³/3 is een primitieve van x²."
+   ],
+   "uh": "Bepaal een primitieve van x²."
+  },
+  {
+   "v": "Hoe luidt de hoofdstelling van de integraalrekening?",
+   "o": [
+    "F(b) − F(a), dus de bovengrens min de ondergrens",
+    "F(a) − F(b), dus de ondergrens min de bovengrens",
+    "F(b) + F(a), dus de twee waarden bij elkaar opgeteld",
+    "f(b) − f(a), dus de functiewaarden in plaats van de primitieve"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Bepaal eerst een primitieve F, vul daarna de bovengrens en de ondergrens in en trek af: F(b) − F(a). Schrijf de integraal eerst op met de goede grenzen en controleer met de GR of met een schatting.",
+   "uo": [
+    "Klopt: de integraal is de waarde van de primitieve bij de bovengrens min die bij de ondergrens.",
+    "Koos je F(a) − F(b), dus de ondergrens min de bovengrens? Dan verwissel je de grenzen. De bovengrens komt eerst; anders krijg je het tegengestelde teken.",
+    "Koos je F(b) + F(a), dus de twee waarden bij elkaar opgeteld? Dan tel je de waarden op. Bij de hoofdstelling trek je ze af.",
+    "Koos je f(b) − f(a), dus de functiewaarden in plaats van de primitieve? Dan vul je de grenzen in f in en niet in de primitieve F. De primitieve heeft de waarden nodig."
+   ],
+   "uh": "Hoe luidt de hoofdstelling van de integraalrekening?"
+  },
+  {
+   "v": "Wat is een primitieve van eˣ?",
+   "o": [
+    "F(x) = eˣ/x",
+    "F(x) = x · eˣ",
+    "F(x) = eˣ",
+    "F(x) = ln x"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 0,
+   "u": "Bepaal eerst een primitieve F, vul daarna de bovengrens en de ondergrens in en trek af: F(b) − F(a). Schrijf de integraal eerst op met de goede grenzen en controleer met de GR of met een schatting.",
+   "uo": [
+    "Koos je F(x) = eˣ/x? Dan deel je door x. De primitieve van eˣ is eˣ zelf, omdat de afgeleide van eˣ weer eˣ is.",
+    "Koos je F(x) = x · eˣ? Dan vermenigvuldig je met x. De afgeleide van x · eˣ is (x + 1)eˣ en dat is niet eˣ.",
+    "Klopt: eˣ is de enige functie die gelijk is aan haar eigen afgeleide.",
+    "Koos je F(x) = ln x? Dan neem je de inverse functie. De afgeleide van ln x is 1/x en dus is ln x geen primitieve van eˣ."
+   ],
+   "uh": "Wat is een primitieve van eˣ?"
+  },
+  {
+   "v": "Geef een primitieve functie van de sinus.",
+   "o": [
+    "F(x) = cos x",
+    "F(x) = −cos x",
+    "F(x) = sin x",
+    "F(x) = −sin x"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Bepaal eerst een primitieve F, vul daarna de bovengrens en de ondergrens in en trek af: F(b) − F(a). Schrijf de integraal eerst op met de goede grenzen en controleer met de GR of met een schatting.",
+   "uo": [
+    "Koos je F(x) = cos x? Dan laat je het minteken weg. De afgeleide van cos x is −sin x; pas −cos x geeft sin x.",
+    "Klopt: de afgeleide van −cos x is −(−sin x) = sin x, dus −cos x is een primitieve van sin x.",
+    "Koos je F(x) = sin x? Dan denk je dat de primitieve gelijk is aan de functie. De afgeleide van sin x is cos x.",
+    "Koos je F(x) = −sin x? Dan neem je de verkeerde functie. De afgeleide van −sin x is −cos x."
+   ],
+   "uh": "Geef een primitieve functie van de sinus."
+  },
+  {
+   "v": "Welke formule geeft de inhoud bij wenteling om de x-as van het vlakdeel onder y = f(x) tussen a en b?",
+   "o": [
+    "V = ∫ van a tot b van f(x) dx",
+    "V = π · ∫ van a tot b van f(x) dx",
+    "V = 2π · ∫ van a tot b van f(x) dx",
+    "V = π · ∫ van a tot b van (f(x))² dx"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 3,
+   "u": "Bepaal eerst een primitieve F, vul daarna de bovengrens en de ondergrens in en trek af: F(b) − F(a). Schrijf de integraal eerst op met de goede grenzen en controleer met de GR of met een schatting.",
+   "uo": [
+    "Koos je V = ∫ van a tot b van f(x) dx? Dan geeft de oppervlakte onder de grafiek. Voor een inhoud heb je cirkelschijven nodig met oppervlakte π · f(x)².",
+    "Koos je V = π · ∫ van a tot b van f(x) dx? Dan vergeet je het kwadraat. De straal van de schijf is f(x), dus de oppervlakte is π · f(x)².",
+    "Koos je V = 2π · ∫ van a tot b van f(x) dx? Dan neem je de omtrek in plaats van de oppervlakte van de cirkel. Hier heb je πr², niet 2πr.",
+    "Klopt: de doorsnede is een cirkel met straal f(x) en oppervlakte π · (f(x))², die je integreert."
+   ],
+   "uh": "Welke formule geeft de inhoud bij wenteling om de x-as van het vlakdeel onder y = f(x) tussen a en b?"
+  },
+  {
+   "v": "Hoe benader je een bepaalde integraal met ICT?",
+   "o": [
+    "met de integraal-optie van de GR",
+    "door de functie te differentiëren",
+    "door het maximum van f af te lezen",
+    "door de nulpunten van f te zoeken"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 4,
+   "u": "Bepaal eerst een primitieve F, vul daarna de bovengrens en de ondergrens in en trek af: F(b) − F(a). Schrijf de integraal eerst op met de goede grenzen en controleer met de GR of met een schatting.",
+   "uo": [
+    "Klopt: de GR berekent een numerieke benadering van ∫ f(x) dx tussen de grenzen.",
+    "Koos je door de functie te differentiëren? Dan bepaal je de afgeleide. Voor een integraal heb je de optie nodig die het oppervlak onder de grafiek berekent.",
+    "Koos je door het maximum van f af te lezen? Dan lees je alleen een extreem af. Een integraal is een oppervlak en niet een hoogste punt.",
+    "Koos je door de nulpunten van f te zoeken? Dan zoek je een ander kenmerk. Het nulpunt zegt niets over de waarde van de integraal."
+   ],
+   "uh": "Hoe benader je een bepaalde integraal met ICT?"
+  },
+  {
+   "v": "Bereken ∫ van 0 tot 3 van x² dx.",
+   "o": [
+    "27",
+    "18",
+    "9",
+    "3"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 1,
+   "u": "Bepaal eerst een primitieve F, vul daarna de bovengrens en de ondergrens in en trek af: F(b) − F(a). Schrijf de integraal eerst op met de goede grenzen en controleer met de GR of met een schatting.",
+   "uo": [
+    "Koos je 27? Dan vergeet je de deling door 3. De primitieve is x³/3 en dus is F(3) = 9 en niet 27.",
+    "Koos je 18? Dan deel je door 1,5. De primitieve is x³/3, dus 27/3 = 9.",
+    "Klopt: de primitieve is x³/3, dus F(3) − F(0) = 27/3 − 0 = 9, de oppervlakte onder x² op [0, 3].",
+    "Koos je 3? Dan neem je de bovengrens als antwoord. De uitkomst is F(3) − F(0) = 9."
+   ],
+   "uh": "Bereken ∫ van 0 tot 3 van x² dx.",
+   "ctx": "Een leerling berekent bepaalde integralen van de functie f(x) = x². Een primitieve is F(x) = x³/3 en hij gebruikt de hoofdstelling ∫ van a tot b van f(x) dx = F(b) − F(a)."
+  },
+  {
+   "v": "Wat levert de integraal van x² op tussen x = 1 en x = 3?",
+   "o": [
+    "9",
+    "26/3",
+    "8",
+    "2/3"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Bepaal eerst een primitieve F, vul daarna de bovengrens en de ondergrens in en trek af: F(b) − F(a). Schrijf de integraal eerst op met de goede grenzen en controleer met de GR of met een schatting.",
+   "uo": [
+    "Koos je 9? Dan vergeet je de ondergrens af te trekken. Het gaat om F(3) − F(1) en niet alleen F(3).",
+    "Klopt: met de primitieve x³/3 is F(3) − F(1) = 27/3 − 1/3 = 26/3, de oppervlakte onder x² op [1, 3].",
+    "Koos je 8? Dan trek je 1 af van 9. De ondergrens geeft F(1) = 1/3 en niet 1.",
+    "Koos je 2/3? Dan neem je F(3) − F(1) met een verkeerde primitieve. 27/3 − 1/3 = 26/3."
+   ],
+   "uh": "Wat levert de integraal van x² op tussen x = 1 en x = 3?",
+   "ctx": "Een leerling berekent bepaalde integralen van de functie f(x) = x². Een primitieve is F(x) = x³/3 en hij gebruikt de hoofdstelling ∫ van a tot b van f(x) dx = F(b) − F(a)."
+  },
+  {
+   "v": "Bepaal exact de integraal van eˣ over [0, 1].",
+   "o": [
+    "e − 0",
+    "1",
+    "e + 1",
+    "e − 1"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Bepaal eerst een primitieve F, vul daarna de bovengrens en de ondergrens in en trek af: F(b) − F(a). Schrijf de integraal eerst op met de goede grenzen en controleer met de GR of met een schatting.",
+   "uo": [
+    "Koos je e − 0? Dan vergeet je de ondergrens af te trekken. Het gaat om e¹ − e⁰ en e⁰ is 1.",
+    "Koos je 1? Dan neem je alleen e⁰ = 1 als antwoord. De bovengrens geeft e¹ = e en die waarde telt mee; je trekt de waarde bij de ondergrens ervan af: e − 1.",
+    "Koos je e + 1? Dan tel je de grenswaarden op. Bij de hoofdstelling trek je ze af.",
+    "Klopt: de primitieve van eˣ is eˣ, dus e¹ − e⁰ = e − 1 ≈ 1,72, de oppervlakte onder eˣ op [0, 1]."
+   ],
+   "uh": "Bepaal exact de integraal van eˣ over [0, 1].",
+   "ctx": "Een leerling berekent exacte integralen van eˣ en sin x: een primitieve van eˣ is eˣ en een primitieve van sin x is −cos x. Hij werkt met de exacte waarden e en π en rondt niet af."
+  },
+  {
+   "v": "Bereken ∫ van 0 tot π van sin x dx.",
+   "o": [
+    "2",
+    "0",
+    "−2",
+    "1"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 1,
+   "u": "Bepaal eerst een primitieve F, vul daarna de bovengrens en de ondergrens in en trek af: F(b) − F(a). Schrijf de integraal eerst op met de goede grenzen en controleer met de GR of met een schatting.",
+   "uo": [
+    "Klopt: [−cos x] van 0 tot π = −cos π − (−cos 0) = 1 + 1 = 2.",
+    "Koos je 0? Dan neem je aan dat positieve en negatieve delen elkaar opheffen. Tussen 0 en π is sin x positief, dus de integraal is positief.",
+    "Koos je −2? Dan maak je een tekenfout. Met de primitieve −cos x geeft de hoofdstelling −cos π + cos 0 = 2.",
+    "Koos je 1? Dan neem je maar één van beide grenzen. Het gaat om −cos π − (−cos 0) = 1 + 1 = 2."
+   ],
+   "uh": "Bereken ∫ van 0 tot π van sin x dx.",
+   "ctx": "Een leerling berekent exacte integralen van eˣ en sin x: een primitieve van eˣ is eˣ en een primitieve van sin x is −cos x. Hij werkt met de exacte waarden e en π en rondt niet af."
+  },
+  {
+   "v": "Welke integraal geeft de oppervlakte tussen y = x en y = x² op [0, 1]?",
+   "o": [
+    "∫ van 0 tot 1 van (x² − x) dx",
+    "∫ van 0 tot 1 van (x + x²) dx",
+    "∫ van 0 tot 1 van (x − x²)",
+    "∫ van 0 tot 1 van x · x² dx"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Bepaal eerst een primitieve F, vul daarna de bovengrens en de ondergrens in en trek af: F(b) − F(a). Schrijf de integraal eerst op met de goede grenzen en controleer met de GR of met een schatting.",
+   "uo": [
+    "Koos je ∫ van 0 tot 1 van (x² − x) dx? Dan verwissel je boven en onder. Op [0, 1] ligt y = x boven y = x², dus x − x² is positief.",
+    "Koos je ∫ van 0 tot 1 van (x + x²) dx? Dan tel je de functies op. Voor het vlakdeel tussen twee grafieken trek je af.",
+    "Klopt: de bovenste functie min de onderste, geïntegreerd over het interval.",
+    "Koos je ∫ van 0 tot 1 van x · x² dx? Dan vermenigvuldig je de functies. Voor de oppervlakte tussen twee grafieken heb je het verschil nodig."
+   ],
+   "uh": "Welke integraal geeft de oppervlakte tussen y = x en y = x² op [0, 1]?",
+   "ctx": "Een leerling bepaalt de oppervlakte van het vlakdeel tussen de grafieken van y = x en y = x² op het interval [0, 1]. Op dit interval ligt y = x boven y = x²."
+  },
+  {
+   "v": "Hoeveel is die oppervlakte?",
+   "o": [
+    "1/2",
+    "1/6",
+    "1/3",
+    "5/6"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Bepaal eerst een primitieve F, vul daarna de bovengrens en de ondergrens in en trek af: F(b) − F(a). Schrijf de integraal eerst op met de goede grenzen en controleer met de GR of met een schatting.",
+   "uo": [
+    "Koos je 1/2? Dan neem je alleen de integraal van x. Het vlakdeel ligt tussen x en x² en dus trek je 1/3 af.",
+    "Klopt: [x²/2 − x³/3] van 0 tot 1 = 1/2 − 1/3 = 1/6.",
+    "Koos je 1/3? Dan neem je alleen de integraal van x². Het vlakdeel is het verschil van de twee integralen.",
+    "Koos je 5/6? Dan tel je 1/2 en 1/3 op. Voor de oppervlakte tussen twee grafieken trek je af."
+   ],
+   "uh": "Hoeveel is die oppervlakte?",
+   "ctx": "Een leerling bepaalt de oppervlakte van het vlakdeel tussen de grafieken van y = x en y = x² op het interval [0, 1]. Op dit interval ligt y = x boven y = x²."
+  },
+  {
+   "v": "Welke integraal geeft de inhoud bij wenteling van het vlakdeel onder y = √x op [0, 4] om de x-as?",
+   "o": [
+    "π · ∫ van 0 tot 4 van √x dx",
+    "∫ van 0 tot 4 van x dx",
+    "π · ∫ van 0 tot 4 van x² dx",
+    "π · ∫ van 0 tot 4 van x dx"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Bepaal eerst een primitieve F, vul daarna de bovengrens en de ondergrens in en trek af: F(b) − F(a). Schrijf de integraal eerst op met de goede grenzen en controleer met de GR of met een schatting.",
+   "uo": [
+    "Koos je π · ∫ van 0 tot 4 van √x dx? Dan vergeet je het kwadraat. De straal is √x en dus is de oppervlakte π · (√x)² = π · x.",
+    "Koos je ∫ van 0 tot 4 van x dx? Dan vergeet je de factor π. Een cirkelschijf heeft oppervlakte π · r².",
+    "Koos je π · ∫ van 0 tot 4 van x² dx? Dan kwadrateer je x. Het kwadraat van √x is x en niet x².",
+    "Klopt: (√x)² = x, dus V = π · ∫ van 0 tot 4 van x dx."
+   ],
+   "uh": "Welke integraal geeft de inhoud bij wenteling van het vlakdeel onder y = √x op [0, 4] om de x-as?",
+   "ctx": "Een leerling bepaalt de inhoud van omwentelingslichamen die ontstaan als het vlakdeel onder een grafiek om de x-as wentelt. Hij gebruikt V = π · ∫ van a tot b van (f(x))² dx."
+  },
+  {
+   "v": "Wat is de inhoud na wenteling van y = √x over [0, 4] om de x-as?",
+   "o": [
+    "8π",
+    "16π",
+    "4π",
+    "8"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 3,
+   "u": "Bepaal eerst een primitieve F, vul daarna de bovengrens en de ondergrens in en trek af: F(b) − F(a). Schrijf de integraal eerst op met de goede grenzen en controleer met de GR of met een schatting.",
+   "uo": [
+    "Klopt: π · [x²/2] van 0 tot 4 = π · (16/2 − 0) = 8π, want (√x)² = x en de primitieve van x is x²/2.",
+    "Koos je 16π? Dan vergeet je de deling door 2. De primitieve van x is x²/2 en F(4) = 8.",
+    "Koos je 4π? Dan neem je de bovengrens als uitkomst. De integraal is π · (16/2) = 8π.",
+    "Koos je 8? Dan laat je de factor π weg. De inhoud is π maal de integraal, dus 8π."
+   ],
+   "uh": "Wat is de inhoud na wenteling van y = √x over [0, 4] om de x-as?",
+   "ctx": "Een leerling bepaalt de inhoud van omwentelingslichamen die ontstaan als het vlakdeel onder een grafiek om de x-as wentelt. Hij gebruikt V = π · ∫ van a tot b van (f(x))² dx."
+  },
+  {
+   "v": "Hoeveel water komt er in totaal in de bak in de eerste 4 minuten?",
+   "o": [
+    "8 liter",
+    "32 liter",
+    "16 liter",
+    "4 liter"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Bepaal eerst een primitieve F, vul daarna de bovengrens en de ondergrens in en trek af: F(b) − F(a). Schrijf de integraal eerst op met de goede grenzen en controleer met de GR of met een schatting.",
+   "uo": [
+    "Koos je 8 liter? Dan neem je q(4) = 8 als totaal. Het debiet is een snelheid; de hoeveelheid is de integraal, en die is 16.",
+    "Koos je 32 liter? Dan vergeet je dat de primitieve van 2t gelijk is aan t² en niet 2t². De integraal is 4² − 0 = 16.",
+    "Klopt: ∫ van 0 tot 4 van 2t dt = [t²] van 0 tot 4 = 16.",
+    "Koos je 4 liter? Dan neem je het interval als antwoord. De hoeveelheid volgt uit de integraal van het debiet."
+   ],
+   "uh": "Hoeveel water komt er in totaal in de bak in de eerste 4 minuten?",
+   "ctx": "Water stroomt een bak in met debiet q(t) = 2t liter per minuut op tijdstip t minuten (0 ≤ t ≤ 4). Een leerling gebruikt de integraal van het debiet om te berekenen hoeveel water er in de bak komt."
+  },
+  {
+   "v": "Wat betekent de integraal van q van 0 tot 4 in deze situatie?",
+   "o": [
+    "het debiet na 4 minuten",
+    "de totale hoeveelheid water",
+    "de gemiddelde snelheid in liter per minuut",
+    "de tijd waarin de bak volloopt"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 4,
+   "u": "Bepaal eerst een primitieve F, vul daarna de bovengrens en de ondergrens in en trek af: F(b) − F(a). Schrijf de integraal eerst op met de goede grenzen en controleer met de GR of met een schatting.",
+   "uo": [
+    "Koos je het debiet na 4 minuten? Dan neem je q(4). Het debiet op één moment is geen integraal.",
+    "Klopt: de integraal van een debiet over een tijdsinterval is het totale volume.",
+    "Koos je de gemiddelde snelheid in liter per minuut? Dan deel je niet door de tijd. De integraal geeft een totaal, geen gemiddelde.",
+    "Koos je de tijd waarin de bak volloopt? Dan neem je aan dat de integraal een tijd is. Het is een hoeveelheid in liter."
+   ],
+   "uh": "Wat betekent de integraal van q van 0 tot 4 in deze situatie?",
+   "ctx": "Water stroomt een bak in met debiet q(t) = 2t liter per minuut op tijdstip t minuten (0 ≤ t ≤ 4). Een leerling gebruikt de integraal van het debiet om te berekenen hoeveel water er in de bak komt."
+  },
+  {
+   "v": "Is F(x) = x³/3 + 5 een primitieve functie van f(x) = x²?",
+   "o": [
+    "nee, want er staat een +5",
+    "nee, want F(x) = x³/3 alleen",
+    "ja, want F(x) = f(x)",
+    "ja, want F'(x) = x²"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 0,
+   "u": "Bepaal eerst een primitieve F, vul daarna de bovengrens en de ondergrens in en trek af: F(b) − F(a). Schrijf de integraal eerst op met de goede grenzen en controleer met de GR of met een schatting.",
+   "uo": [
+    "Koos je nee, want er staat een +5? Dan denk je dat een constante een primitieve verstoort. De afgeleide van een constante is 0, dus F'(x) = x² blijft kloppen.",
+    "Koos je nee, want F(x) = x³/3 alleen? Dan meent dat alleen x³/3 een primitieve is. Elke F(x) = x³/3 + c voldoet.",
+    "Koos je ja, want F(x) = f(x)? Dan verwar je F met f. F is een primitieve omdat F' gelijk is aan f.",
+    "Klopt: de afgeleide van x³/3 is x² en de afgeleide van de constante 5 is 0."
+   ],
+   "uh": "Is F(x) = x³/3 + 5 een primitieve functie van f(x) = x²?",
+   "ctx": "Een leerling controleert of een gegeven functie een primitieve is van x². Hij differentieert F en kijkt of F'(x) = x² uitkomt. Hij onderzoekt F(x) = x³/3 + 5 en G(x) = x³."
+  },
+  {
+   "v": "Waarom is G(x) = x³ geen primitieve functie van x²?",
+   "o": [
+    "omdat G'(x) = 3x² en niet x²",
+    "omdat x³ groter is dan x²",
+    "omdat G(x) geen afgeleide heeft",
+    "omdat G(0) = 0"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 0,
+   "u": "Bepaal eerst een primitieve F, vul daarna de bovengrens en de ondergrens in en trek af: F(b) − F(a). Schrijf de integraal eerst op met de goede grenzen en controleer met de GR of met een schatting.",
+   "uo": [
+    "Klopt: de afgeleide van x³ is 3x², dus een extra factor 1/3 is nodig.",
+    "Koos je omdat x³ groter is dan x²? Dan kijk je naar de grootte. Of G een primitieve is volgt uit G'.",
+    "Koos je omdat G(x) geen afgeleide heeft? Dan heeft G wel een afgeleide, namelijk 3x².",
+    "Koos je omdat G(0) = 0? Dan kijk je naar de waarde in 0. Het gaat om de afgeleide van G."
+   ],
+   "uh": "Waarom is G(x) = x³ geen primitieve functie van x²?",
+   "ctx": "Een leerling controleert of een gegeven functie een primitieve is van x². Hij differentieert F en kijkt of F'(x) = x² uitkomt. Hij onderzoekt F(x) = x³/3 + 5 en G(x) = x³."
+  },
+  {
+   "v": "Waarom heeft de constante 5 in F(x) = x³/3 + 5 geen invloed op een bepaalde integraal?",
+   "o": [
+    "omdat 5 kleiner is dan x³/3",
+    "omdat een integraal altijd nul is",
+    "omdat de constante wegvalt",
+    "omdat de grenzen gelijk zijn"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 1,
+   "u": "Bepaal eerst een primitieve F, vul daarna de bovengrens en de ondergrens in en trek af: F(b) − F(a). Schrijf de integraal eerst op met de goede grenzen en controleer met de GR of met een schatting.",
+   "uo": [
+    "Koos je omdat 5 kleiner is dan x³/3? Dan kijk je naar de grootte. De constante valt weg door aftrekken.",
+    "Koos je omdat een integraal altijd nul is? Dan denk je dat een integraal nul is. De waarde hangt van F(b) − F(a) af.",
+    "Klopt: (x³/3 + 5)(b) − (x³/3 + 5)(a): de 5 komt in beide termen voor en valt weg.",
+    "Koos je omdat de grenzen gelijk zijn? Dan neem je gelijke grenzen. Hier zijn a en b verschillend."
+   ],
+   "uh": "Waarom heeft de constante 5 in F(x) = x³/3 + 5 geen invloed op een bepaalde integraal?",
+   "ctx": "Een leerling controleert of een gegeven functie een primitieve is van x². Hij differentieert F en kijkt of F'(x) = x² uitkomt. Hij onderzoekt F(x) = x³/3 + 5 en G(x) = x³."
+  },
+  {
+   "v": "Welke inhoud heeft de kegel die ontstaat als y = x op [0, 3] om de x-as wentelt?",
+   "o": [
+    "27π",
+    "9π",
+    "3π",
+    "9"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Bepaal eerst een primitieve F, vul daarna de bovengrens en de ondergrens in en trek af: F(b) − F(a). Schrijf de integraal eerst op met de goede grenzen en controleer met de GR of met een schatting.",
+   "uo": [
+    "Koos je 27π? Dan vergeet je de deling door 3. De primitieve van x² is x³/3 en F(3) = 9.",
+    "Klopt: π · [x³/3] van 0 tot 3 = π · (27/3 − 0) = 9π, want (x)² = x² en de primitieve is x³/3.",
+    "Koos je 3π? Dan neem je de bovengrens als uitkomst. De integraal is π · 27/3 = 9π.",
+    "Koos je 9? Dan laat je de factor π weg. De inhoud is π maal de integraal."
+   ],
+   "uh": "Welke inhoud heeft de kegel die ontstaat als y = x op [0, 3] om de x-as wentelt?",
+   "ctx": "Een leerling bepaalt de inhoud van omwentelingslichamen die ontstaan als het vlakdeel onder een grafiek om de x-as wentelt. Hij gebruikt V = π · ∫ van a tot b van (f(x))² dx."
+  },
+  {
+   "v": "Hoe controleer je de uitkomst 9π met een formule uit de meetkunde?",
+   "o": [
+    "met een cilinder: π · 3² · 3 = 27π",
+    "met een bol: (4/3)π · 3³ = 36π",
+    "met een cirkel: π · 3² = 9π",
+    "met de kegel: (1/3)π · 9 · 3"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "Bepaal eerst een primitieve F, vul daarna de bovengrens en de ondergrens in en trek af: F(b) − F(a). Schrijf de integraal eerst op met de goede grenzen en controleer met de GR of met een schatting.",
+   "uo": [
+    "Koos je met een cilinder: π · 3² · 3 = 27π? Dan neem je een cilinder. De wenteling van een schuine lijn geeft een kegel en die heeft een derde van het volume.",
+    "Koos je met een bol: (4/3)π · 3³ = 36π? Dan neem je een bol. Een bol ontstaat bij wenteling van een halve cirkel.",
+    "Koos je met een cirkel: π · 3² = 9π? Dan neem je de oppervlakte van de cirkel. Een inhoud heeft een derde dimensie.",
+    "Klopt: wentelen van y = x om de x-as geeft een kegel met straal 3 en hoogte 3."
+   ],
+   "uh": "Hoe controleer je de uitkomst 9π met een formule uit de meetkunde?",
+   "ctx": "Een leerling bepaalt de inhoud van omwentelingslichamen die ontstaan als het vlakdeel onder een grafiek om de x-as wentelt. Hij gebruikt V = π · ∫ van a tot b van (f(x))² dx."
+  },
+  {
+   "v": "Waarom integreer je x − x² en niet x² − x over [0, 1]?",
+   "o": [
+    "omdat y = x erboven ligt",
+    "omdat x² kleiner is dan 1",
+    "omdat x · x² groot is",
+    "omdat het minteken weg moet"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Bepaal eerst een primitieve F, vul daarna de bovengrens en de ondergrens in en trek af: F(b) − F(a). Schrijf de integraal eerst op met de goede grenzen en controleer met de GR of met een schatting.",
+   "uo": [
+    "Klopt: boven min onder geeft een positieve oppervlakte.",
+    "Koos je omdat x² kleiner is dan 1? Dan kijk je naar de waarde van x². Het gaat om welke grafiek boven ligt.",
+    "Koos je omdat x · x² groot is? Dan verzin je een reden. De volgorde volgt uit de ligging van de grafieken.",
+    "Koos je omdat het minteken weg moet? Dan denk je dat een minteken verboden is. Het teken volgt uit boven min onder."
+   ],
+   "uh": "Waarom integreer je x − x² en niet x² − x over [0, 1]?",
+   "ctx": "Een leerling bepaalt de oppervlakte van het vlakdeel tussen de grafieken van y = x en y = x² op het interval [0, 1]. Op dit interval ligt y = x boven y = x²."
+  },
+  {
+   "v": "Bereken het volume dat in de eerste 2 minuten instroomt.",
+   "o": [
+    "8 liter",
+    "2 liter",
+    "4 liter",
+    "16 liter"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Bepaal eerst een primitieve F, vul daarna de bovengrens en de ondergrens in en trek af: F(b) − F(a). Schrijf de integraal eerst op met de goede grenzen en controleer met de GR of met een schatting.",
+   "uo": [
+    "Koos je 8 liter? Dan neem je 2 · 4. De primitieve van 2t is t² en dus F(2) = 4.",
+    "Koos je 2 liter? Dan neem je het debiet q(1). De hoeveelheid is F(2) − F(0) = 4.",
+    "Klopt: ∫ van 0 tot 2 van 2t dt = [t²] van 0 tot 2 = 4.",
+    "Koos je 16 liter? Dan neem je de hoeveelheid van 0 tot 4. De vraag gaat over de eerste 2 minuten."
+   ],
+   "uh": "Bereken het volume dat in de eerste 2 minuten instroomt.",
+   "ctx": "Water stroomt een bak in met debiet q(t) = 2t liter per minuut op tijdstip t minuten (0 ≤ t ≤ 4). Een leerling gebruikt de integraal van het debiet om te berekenen hoeveel water er in de bak komt."
+  },
+  {
+   "v": "Hoeveel liter stroomt er in tussen t = 2 en t = 4?",
+   "o": [
+    "16 liter",
+    "12 liter",
+    "4 liter",
+    "8 liter"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Bepaal eerst een primitieve F, vul daarna de bovengrens en de ondergrens in en trek af: F(b) − F(a). Schrijf de integraal eerst op met de goede grenzen en controleer met de GR of met een schatting.",
+   "uo": [
+    "Koos je 16 liter? Dan neem je de hoeveelheid van 0 tot 4. De eerste 2 minuten tellen niet mee.",
+    "Klopt: het interval 2 tot 4 geeft F(4) − F(2) = 16 − 4 = 12 liter, de hoeveelheid in die twee minuten.",
+    "Koos je 4 liter? Dan neem je alleen de eerste 2 minuten. De vraag gaat over het interval van 2 tot 4.",
+    "Koos je 8 liter? Dan neem je q(4). Het debiet is een snelheid; de hoeveelheid is een integraal."
+   ],
+   "uh": "Hoeveel liter stroomt er in tussen t = 2 en t = 4?",
+   "ctx": "Water stroomt een bak in met debiet q(t) = 2t liter per minuut op tijdstip t minuten (0 ≤ t ≤ 4). Een leerling gebruikt de integraal van het debiet om te berekenen hoeveel water er in de bak komt."
+  },
+  {
+   "v": "Waarom is de integraal van sin x van 0 tot 2π gelijk aan 0?",
+   "o": [
+    "omdat sin x altijd gelijk aan nul is",
+    "omdat de grenzen gelijk zijn",
+    "omdat cos 2π nul is",
+    "omdat boven en onder gelijk zijn"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Bepaal eerst een primitieve F, vul daarna de bovengrens en de ondergrens in en trek af: F(b) − F(a). Schrijf de integraal eerst op met de goede grenzen en controleer met de GR of met een schatting.",
+   "uo": [
+    "Koos je omdat sin x altijd gelijk aan nul is? Dan is sin x niet altijd nul. De integraal is nul doordat boven en onder de x-as gelijk zijn.",
+    "Koos je omdat de grenzen gelijk zijn? Dan zijn de grenzen niet gelijk. Het verschil F(2π) − F(0) is nul.",
+    "Koos je omdat cos 2π nul is? Dan is cos 2π = 1. De integraal is nul doordat −cos 2π gelijk is aan −cos 0.",
+    "Klopt: [−cos x] van 0 tot 2π = −1 − (−1) = 0: de oppervlakten boven en onder de x-as heffen elkaar op."
+   ],
+   "uh": "Waarom is de integraal van sin x van 0 tot 2π gelijk aan 0?",
+   "ctx": "Een leerling berekent exacte integralen van eˣ en sin x: een primitieve van eˣ is eˣ en een primitieve van sin x is −cos x. Hij werkt met de exacte waarden e en π en rondt niet af."
+  },
+  {
+   "v": "Waarom komt er bij de primitieve van x² een factor 1/3?",
+   "o": [
+    "omdat (x³)' = 3x²",
+    "omdat de exponent 2 is",
+    "omdat een integraal altijd 1/3 is",
+    "omdat x² een kwadraat is"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 0,
+   "u": "Bepaal eerst een primitieve F, vul daarna de bovengrens en de ondergrens in en trek af: F(b) − F(a). Schrijf de integraal eerst op met de goede grenzen en controleer met de GR of met een schatting.",
+   "uo": [
+    "Klopt: de factor 1/3 maakt van 3x² weer x² bij het differentiëren.",
+    "Koos je omdat de exponent 2 is? Dan kijk je naar de oude exponent. Bij x^n deel je door n + 1 en dat is hier 3.",
+    "Koos je omdat een integraal altijd 1/3 is? Dan verzin je een vaste factor. De factor hangt van de exponent af.",
+    "Koos je omdat x² een kwadraat is? Dan noem je de naam van de functie. De factor volgt uit het terugrekenen van 3x²."
+   ],
+   "uh": "Waarom komt er bij de primitieve van x² een factor 1/3?",
+   "ctx": "Een leerling berekent bepaalde integralen van de functie f(x) = x². Een primitieve is F(x) = x³/3 en hij gebruikt de hoofdstelling ∫ van a tot b van f(x) dx = F(b) − F(a)."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling berekent de bepaalde integraal van f(x) = 3x² + 2 van 1 tot 2 exact. Hij bepaalt een primitieve, vult de grenzen in en schrijft elke stap op. Hij controleert zijn antwoord met de GR en schrijft het resultaat als een geheel getal.",
+   "v": "Bereken ∫ van 1 tot 2 van (3x² + 2) dx exact.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "F(x) = x³ + 2x (1p). F(2) − F(1) = (8 + 4) − (1 + 2) (1p). De integraal is 9 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling bepaalt de oppervlakte van het vlakdeel tussen y = x² en y = 2x. Hij berekent eerst de snijpunten, stelt de integraal op met de bovenste functie min de onderste en berekent die exact. Hij schrijft de conclusie in een hele zin.",
+   "v": "Bereken de oppervlakte van het vlakdeel tussen y = x² en y = 2x.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "x² = 2x geeft x = 0 of x = 2 (1p). Oppervlakte = ∫ van 0 tot 2 van (2x − x²) dx (1p). [x² − x³/3] van 0 tot 2 = 4 − 8/3 = 4/3 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Het vlakdeel onder de grafiek van f(x) = 2x op het interval [0, 2] wentelt om de x-as. Een leerling stelt de integraal voor de inhoud op, berekent die exact en controleert met de formule voor een kegel. Hij geeft het antwoord in eenheden.",
+   "v": "Bereken de inhoud van het omwentelingslichaam exact.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "V = π · ∫ van 0 tot 2 van (2x)² dx = π · ∫ van 0 tot 2 van 4x² dx (1p). π · [4x³/3] van 0 tot 2 = π · 32/3 (1p). Dus V = 32π/3; controle met kegel: (1/3)π · 4² · 2 = 32π/3 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een tank wordt gevuld met debiet q(t) = 6t − t² liter per minuut op tijdstip t minuten, voor 0 ≤ t ≤ 6. Een leerling berekent hoeveel liter er in de eerste 6 minuten in de tank komt en legt uit wat de uitkomst betekent. Hij schrijft een conclusie in een hele zin met eenheid.",
+   "v": "Bereken de totale hoeveelheid water in de eerste 6 minuten.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "∫ van 0 tot 6 van (6t − t²) dt (1p). [3t² − t³/3] van 0 tot 6 = 108 − 72 = 36 (1p). In de eerste 6 minuten komt er 36 liter water in de tank (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling controleert of F(x) = x⁴/4 − 3x een primitieve functie is van f(x) = x³ − 3. Hij differentieert F en berekent daarna ∫ van 0 tot 2 van f(x) dx exact met behulp van F. Hij schrijft op wat hij daarmee heeft aangetoond.",
+   "v": "Toon aan dat F een primitieve is en bereken ∫ van 0 tot 2 van f(x) dx.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "F'(x) = x³ − 3 = f(x) (1p). F(2) − F(0) = (4 − 6) − 0 (1p). De integraal is −2, een negatief getal doordat f(x) voor kleine x negatief is (1p)."
+  }
+ ]
+}
