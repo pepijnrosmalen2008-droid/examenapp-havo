@@ -1,0 +1,682 @@
+{
+ "id": "D1",
+ "lo": "wb.D.1",
+ "gs": 2,
+ "naam": "Graden en radialen omrekenen en exacte waarden van sinus en cosinus gebruiken",
+ "beschrijving": "Je rekent graden om in radialen en omgekeerd, gebruikt de eenheidscirkel, kent de exacte waarden van sinus, cosinus en tangens bij hoeken als π/6, π/4 en π/3 en let op de instelling van de GR.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Graden en radialen",
+  "Eenheidscirkel",
+  "Exacte waarden van sinus en cosinus",
+  "Tangens",
+  "GR-instelling en controle"
+ ],
+ "sam": "Een halve cirkel is 180° en π radialen. Reken om met π/180 en 180/π. Bij de eenheidscirkel hoort bij hoek x het punt (cos x, sin x). De exacte waarden bij π/6, π/4 en π/3 gebruik je zonder GR en tan x = sin x / cos x bestaat niet als cos x = 0. Let bij de GR op de stand graden of radialen en controleer met een bekende waarde zoals sin 30° = 0,5.",
+ "begrippen": [
+  {
+   "t": "Graden",
+   "d": "Een hoekmaat waarbij een volle cirkel 360° is."
+  },
+  {
+   "t": "Radiaal",
+   "d": "Een hoekmaat waarbij een halve cirkel π is; 1 radiaal ≈ 57,3°."
+  },
+  {
+   "t": "Omrekenen",
+   "d": "Van graden naar radialen met π/180 en terug met 180/π."
+  },
+  {
+   "t": "Eenheidscirkel",
+   "d": "De cirkel met straal 1; bij hoek x hoort het punt (cos x, sin x)."
+  },
+  {
+   "t": "Sinus",
+   "d": "De y-coördinaat van het punt op de eenheidscirkel."
+  },
+  {
+   "t": "Cosinus",
+   "d": "De x-coördinaat van het punt op de eenheidscirkel."
+  },
+  {
+   "t": "Tangens",
+   "d": "tan x = sin x / cos x."
+  },
+  {
+   "t": "Exacte waarde",
+   "d": "Een waarde met wortels en breuken, zoals ½√3, zonder af te ronden."
+  },
+  {
+   "t": "Hoek π/6",
+   "d": "30°, met sin = ½ en cos = ½√3."
+  },
+  {
+   "t": "Hoek π/4",
+   "d": "45°, met sin = cos = ½√2."
+  },
+  {
+   "t": "GR-instelling",
+   "d": "De stand graden of radialen van de rekenmachine."
+  },
+  {
+   "t": "Controleren",
+   "d": "Een uitkomst vergelijken met de eenheidscirkel of de GR in de goede stand."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Hoeveel graden is π radialen?",
+   "o": [
+    "90°",
+    "180°",
+    "360°",
+    "57,3°"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Reken om met de factor π/180 van graden naar radialen en 180/π van radialen naar graden. Gebruik voor exacte waarden de eenheidscirkel of de bekende waarden en controleer met de GR in de goede stand.",
+   "uo": [
+    "Koos je 90°? Dan neem je π/2 radialen. Dat is een kwart cirkel; π radialen is een halve cirkel, en een halve cirkel is 180° en niet 90°.",
+    "Klopt: een halve cirkel is 180° en ook π radialen.",
+    "Koos je 360°? Dan neem je 2π radialen. Dat is een volle cirkel van 360°; bij π radialen hoort juist de helft daarvan, dus 180°.",
+    "Koos je 57,3°? Dan neem je de grootte van één radiaal. π radialen is ongeveer 3,14 keer zo groot als één radiaal, dus 180° en niet 57,3°."
+   ],
+   "uh": "Hoeveel graden is π radialen?"
+  },
+  {
+   "v": "Hoeveel radialen is 90°?",
+   "o": [
+    "π",
+    "π/4",
+    "2π",
+    "½π"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Reken om met de factor π/180 van graden naar radialen en 180/π van radialen naar graden. Gebruik voor exacte waarden de eenheidscirkel of de bekende waarden en controleer met de GR in de goede stand.",
+   "uo": [
+    "Koos je π? Dan neem je de hoek van 180°. De rechte hoek van 90° is de helft daarvan, dus π/2 radialen en niet π radialen.",
+    "Koos je π/4? Dan neem je 45°. De hoek 90° is twee keer zo groot als 45°, dus π/2 radialen en niet π/4.",
+    "Koos je 2π? Dan neem je een volle cirkel van 360°. De hoek van 90° is slechts een kwart cirkel, dus een kwart van 2π en dat is π/2.",
+    "Klopt: 90° is een kwart van 360°, dus een kwart van 2π."
+   ],
+   "uh": "Hoeveel radialen is 90°?"
+  },
+  {
+   "v": "Wat geeft sin(π/6) exact?",
+   "o": [
+    "½",
+    "½√2",
+    "½√3",
+    "1"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 2,
+   "u": "Reken om met de factor π/180 van graden naar radialen en 180/π van radialen naar graden. Gebruik voor exacte waarden de eenheidscirkel of de bekende waarden en controleer met de GR in de goede stand.",
+   "uo": [
+    "Klopt: sin 30° = ½ en π/6 radialen is 30°, dus het antwoord is ½.",
+    "Koos je ½√2? Dan neem je de sinus van π/4 in plaats van π/6. De hoek π/6 is 30° met sinus ½, terwijl ½√2 hoort bij 45° of π/4.",
+    "Koos je ½√3? Dan neem je de sinus van π/3. Bij 60° is de sinus ½√3, maar bij de kleinere hoek 30° of π/6 is de sinus maar ½.",
+    "Koos je 1? Dan neem je de sinus van π/2, het maximum van de sinus. De hoek π/6 is veel kleiner dan een rechte hoek, dus de sinus is ½."
+   ],
+   "uh": "Wat geeft sin(π/6) exact?"
+  },
+  {
+   "v": "Bepaal exact cos(π/3).",
+   "o": [
+    "½√3",
+    "½√2",
+    "½",
+    "0"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 2,
+   "u": "Reken om met de factor π/180 van graden naar radialen en 180/π van radialen naar graden. Gebruik voor exacte waarden de eenheidscirkel of de bekende waarden en controleer met de GR in de goede stand.",
+   "uo": [
+    "Koos je ½√3? Dan neem je de cosinus van π/6. Bij 30° is de cosinus ½√3, maar bij 60° of π/3 is de cosinus ½.",
+    "Koos je ½√2? Dan kiest de cosinus van de middelste standaardhoek 45°. Bij π/3 ligt het punt nog hoger op de cirkel en is de x-coördinaat precies de helft van de straal, dus ½.",
+    "Klopt: cos 60° = ½ en π/3 radialen is 60°, dus het antwoord is ½.",
+    "Koos je 0? Dan neem je de cosinus van π/2. Bij 90° is de cosinus nul, maar π/3 is kleiner en heeft een positieve cosinus ½."
+   ],
+   "uh": "Bepaal exact cos(π/3)."
+  },
+  {
+   "v": "Welk punt op de eenheidscirkel hoort bij hoek x?",
+   "o": [
+    "(sin x, cos x) in omgekeerde volgorde",
+    "(cos x, sin x)",
+    "(x, sin x)",
+    "(cos x, x)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 1,
+   "u": "Reken om met de factor π/180 van graden naar radialen en 180/π van radialen naar graden. Gebruik voor exacte waarden de eenheidscirkel of de bekende waarden en controleer met de GR in de goede stand.",
+   "uo": [
+    "Koos je (sin x, cos x) in omgekeerde volgorde? Dan wisselt de coördinaten om. De x-coördinaat van het punt op de eenheidscirkel is de cosinus en de y-coördinaat de sinus.",
+    "Klopt: de x-coördinaat is de cosinus en de y-coördinaat de sinus van de hoek.",
+    "Koos je (x, sin x)? Dan neem je de hoek zelf als x-coördinaat. Op de eenheidscirkel is de x-coördinaat de cosinus van de hoek en geen vrije variabele.",
+    "Koos je (cos x, x)? Dan neem je de hoek zelf als y-coördinaat. De y-coördinaat van het punt is de sinus van de hoek en niet de hoek zelf."
+   ],
+   "uh": "Welk punt op de eenheidscirkel hoort bij hoek x?"
+  },
+  {
+   "v": "Hoeveel is tan(π/4)?",
+   "o": [
+    "0",
+    "½√2",
+    "√3",
+    "1"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 3,
+   "u": "Reken om met de factor π/180 van graden naar radialen en 180/π van radialen naar graden. Gebruik voor exacte waarden de eenheidscirkel of de bekende waarden en controleer met de GR in de goede stand.",
+   "uo": [
+    "Koos je 0? Dan neem je tan 0. Bij π/4 zijn sinus en cosinus gelijk en niet nul, dus hun quotiënt is 1.",
+    "Koos je ½√2? Dan neem je sin(π/4) of cos(π/4) zelf. De tangens is het quotiënt van die twee gelijke waarden en dus 1.",
+    "Koos je √3? Dan neem je tan(π/3). Bij π/3 is de sinus groter dan de cosinus, maar bij π/4 zijn ze gelijk en is de tangens 1.",
+    "Klopt: sin(π/4) = cos(π/4) = ½√2, dus de breuk is 1."
+   ],
+   "uh": "Hoeveel is tan(π/4)?"
+  },
+  {
+   "v": "Hoeveel is cos π?",
+   "o": [
+    "−1",
+    "1",
+    "0",
+    "−π"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 2,
+   "u": "Reken om met de factor π/180 van graden naar radialen en 180/π van radialen naar graden. Gebruik voor exacte waarden de eenheidscirkel of de bekende waarden en controleer met de GR in de goede stand.",
+   "uo": [
+    "Klopt: het punt op de eenheidscirkel bij hoek π is (−1, 0).",
+    "Koos je 1? Dan neem je cos 0. Bij hoek π ligt het punt links op de cirkel, dus de x-coördinaat is −1 en niet 1.",
+    "Koos je 0? Dan neem je sin π. De sinus van π is 0, maar de cosinus is de x-coördinaat van het punt (−1, 0), dus −1.",
+    "Koos je −π? Dan neem je de hoek zelf als waarde. De cosinus van π is een getal tussen −1 en 1, namelijk −1."
+   ],
+   "uh": "Hoeveel is cos π?"
+  },
+  {
+   "v": "Hoeveel radialen is 45°?",
+   "o": [
+    "π/2",
+    "π/8",
+    "¼π",
+    "45π"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Reken om met de factor π/180 van graden naar radialen en 180/π van radialen naar graden. Gebruik voor exacte waarden de eenheidscirkel of de bekende waarden en controleer met de GR in de goede stand.",
+   "uo": [
+    "Koos je π/2? Dan neem je 90°. De hoek 45° is de helft daarvan, dus π/4 radialen en niet π/2.",
+    "Koos je π/8? Dan deel je nog een keer door 2. Het aantal radialen is 45 · π/180 = π/4 en niet de helft daarvan.",
+    "Klopt: 45° is de helft van 90° = π/2, dus π/4, dus het antwoord is ¼π.",
+    "Koos je 45π? Dan vermenigvuldig je met π zonder door 180 te delen. De omrekenfactor van graden naar radialen is π/180, dus π/4."
+   ],
+   "uh": "Hoeveel radialen is 45°?",
+   "ctx": "Een leerling rekent hoeken in graden om naar radialen met de factor π/180: 30° = π/6, 45° = π/4, 90° = π/2 en 180° = π. Hij gebruikt dat een volle cirkel 360° is, en dus 2π radialen."
+  },
+  {
+   "v": "Reken 270° om naar radialen.",
+   "o": [
+    "π",
+    "3π/2",
+    "2π",
+    "3π radialen"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Reken om met de factor π/180 van graden naar radialen en 180/π van radialen naar graden. Gebruik voor exacte waarden de eenheidscirkel of de bekende waarden en controleer met de GR in de goede stand.",
+   "uo": [
+    "Koos je π? Dan neem je 180°. De hoek 270° is anderhalf keer zo groot, dus 3π/2 radialen en niet π.",
+    "Klopt: 270° = 270 · π/180 = 3π/2, dus het antwoord is 3π/2.",
+    "Koos je 2π? Dan neem je een volle cirkel van 360°. De hoek 270° is een kwart cirkel minder, dus 3π/2 en niet 2π.",
+    "Koos je 3π radialen? Dan vermenigvuldig je π met 3. Het aantal radialen is 270 · π/180 = 1,5π en dat is 3π/2."
+   ],
+   "uh": "Reken 270° om naar radialen.",
+   "ctx": "Een leerling rekent hoeken in graden om naar radialen met de factor π/180: 30° = π/6, 45° = π/4, 90° = π/2 en 180° = π. Hij gebruikt dat een volle cirkel 360° is, en dus 2π radialen."
+  },
+  {
+   "v": "Hoeveel graden is 2π/3 radialen?",
+   "o": [
+    "60°",
+    "240 graden",
+    "90°",
+    "120°"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 0,
+   "u": "Reken om met de factor π/180 van graden naar radialen en 180/π van radialen naar graden. Gebruik voor exacte waarden de eenheidscirkel of de bekende waarden en controleer met de GR in de goede stand.",
+   "uo": [
+    "Koos je 60°? Dan neem je π/3. De hoek 2π/3 is twee keer zo groot en dus 2 · 60° = 120° en niet 60°.",
+    "Koos je 240 graden? Dan neem je 4π/3. Hier staat 2π/3 en dat is 2/3 van 180°, dus 120° en niet 240°.",
+    "Koos je 90°? Dan neem je π/2. De hoek 2π/3 is groter dan een rechte hoek en is gelijk aan 120°.",
+    "Klopt: 2π/3 · 180/π = 120, dus het antwoord is 120°."
+   ],
+   "uh": "Hoeveel graden is 2π/3 radialen?",
+   "ctx": "Een leerling rekent hoeken in radialen om naar graden met de factor 180/π. Hij bepaalt 2π/3 en 3π/4 in graden en schat dat 1 radiaal ongeveer 57,3° is."
+  },
+  {
+   "v": "Reken 3π/4 radialen om naar graden.",
+   "o": [
+    "135°",
+    "45°",
+    "270 graden",
+    "150°"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 0,
+   "u": "Reken om met de factor π/180 van graden naar radialen en 180/π van radialen naar graden. Gebruik voor exacte waarden de eenheidscirkel of de bekende waarden en controleer met de GR in de goede stand.",
+   "uo": [
+    "Klopt: 3π/4 · 180/π = 135, dus het antwoord is 135°.",
+    "Koos je 45°? Dan neem je π/4. De hoek 3π/4 is drie keer zo groot, dus 3 · 45° = 135° en niet 45°.",
+    "Koos je 270 graden? Dan verwart 3π/4 met 3π/2: de noemer is 4 en niet 2. Met noemer 4 hoort 3/4 van de halve cirkel van 180° en dat is 135°.",
+    "Koos je 150°? Dan verwart 3π/4 met 5π/6: dat zijn naburige hoeken maar niet gelijk. Bereken 3/4 · 180° = 135° en niet 5/6 · 180° = 150°."
+   ],
+   "uh": "Reken 3π/4 radialen om naar graden.",
+   "ctx": "Een leerling rekent hoeken in radialen om naar graden met de factor 180/π. Hij bepaalt 2π/3 en 3π/4 in graden en schat dat 1 radiaal ongeveer 57,3° is."
+  },
+  {
+   "v": "Hoeveel graden is 1 radiaal ongeveer?",
+   "o": [
+    "180°",
+    "1°",
+    "57,3°",
+    "3,14 graden"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Reken om met de factor π/180 van graden naar radialen en 180/π van radialen naar graden. Gebruik voor exacte waarden de eenheidscirkel of de bekende waarden en controleer met de GR in de goede stand.",
+   "uo": [
+    "Koos je 180°? Dan neem je π radialen. Eén radiaal is ongeveer 3,14 keer kleiner en dus 180/π ≈ 57,3° en niet 180°.",
+    "Koos je 1°? Dan neem je het getal als graden. De eenheden verschillen: 1 radiaal is 180/π graden en niet 1°.",
+    "Klopt: 180/π ≈ 57,3, dus het antwoord is 57,3°.",
+    "Koos je 3,14 graden? Dan neem je π als aantal graden. Voor 1 radiaal geldt 180/π ≈ 57,3°; π zelf hoort bij 180°."
+   ],
+   "uh": "Hoeveel graden is 1 radiaal ongeveer?",
+   "ctx": "Een leerling rekent hoeken in radialen om naar graden met de factor 180/π. Hij bepaalt 2π/3 en 3π/4 in graden en schat dat 1 radiaal ongeveer 57,3° is."
+  },
+  {
+   "v": "Bepaal exact sin(π/3).",
+   "o": [
+    "½",
+    "½√3",
+    "½√2 ≈ 0,71",
+    "√3"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Reken om met de factor π/180 van graden naar radialen en 180/π van radialen naar graden. Gebruik voor exacte waarden de eenheidscirkel of de bekende waarden en controleer met de GR in de goede stand.",
+   "uo": [
+    "Koos je ½? Dan neem je sin(π/6). Bij 30° is de sinus ½, bij 60° of π/3 is de sinus groter, namelijk ½√3.",
+    "Klopt: sin 60° = ½√3, dus het antwoord is ½√3.",
+    "Koos je ½√2 ≈ 0,71? Dan kiest de waarde van de hoek 45°, de middelste van de drie standaardhoeken. Voor 60° of π/3 is de sinus hoger dan ½√2 ≈ 0,71, namelijk ½√3 ≈ 0,87.",
+    "Koos je √3? Dan vergeet je de factor ½. De sinus is nooit groter dan 1 en √3 ≈ 1,73, dus de waarde is ½√3 ≈ 0,87."
+   ],
+   "uh": "Bepaal exact sin(π/3).",
+   "ctx": "Een leerling gebruikt de exacte waarden sin(π/6) = ½, sin(π/4) = ½√2, sin(π/3) = ½√3 en cos(π/6) = ½√3, cos(π/4) = ½√2, cos(π/3) = ½. Hij rekent er exact mee zonder GR."
+  },
+  {
+   "v": "Welke exacte waarde heeft cos(π/4)?",
+   "o": [
+    "½",
+    "½√3 ≈ 0,87",
+    "1",
+    "½√2"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 2,
+   "u": "Reken om met de factor π/180 van graden naar radialen en 180/π van radialen naar graden. Gebruik voor exacte waarden de eenheidscirkel of de bekende waarden en controleer met de GR in de goede stand.",
+   "uo": [
+    "Koos je ½? Dan neem je cos(π/3). Bij 60° is de cosinus ½, maar bij 45° of π/4 is de cosinus ½√2.",
+    "Koos je ½√3 ≈ 0,87? Dan kiest de cosinus van 30° in plaats van 45°. Die ½√3 ≈ 0,87 is groter dan de cosinus van π/4, die ½√2 ≈ 0,71 is.",
+    "Koos je 1? Dan neem je cos 0. Bij π/4 is de cosinus kleiner dan 1; het punt op de cirkel ligt al omhoog gedraaid.",
+    "Klopt: cos 45° = ½√2 = √2/2, dus het antwoord is ½√2."
+   ],
+   "uh": "Welke exacte waarde heeft cos(π/4)?",
+   "ctx": "Een leerling gebruikt de exacte waarden sin(π/6) = ½, sin(π/4) = ½√2, sin(π/3) = ½√3 en cos(π/6) = ½√3, cos(π/4) = ½√2, cos(π/3) = ½. Hij rekent er exact mee zonder GR."
+  },
+  {
+   "v": "Bereken exact sin(π/6) + cos(π/3).",
+   "o": [
+    "1",
+    "½",
+    "½√3",
+    "2"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Reken om met de factor π/180 van graden naar radialen en 180/π van radialen naar graden. Gebruik voor exacte waarden de eenheidscirkel of de bekende waarden en controleer met de GR in de goede stand.",
+   "uo": [
+    "Klopt: sin(π/6) = ½ en cos(π/3) = ½, en ½ + ½ = 1.",
+    "Koos je ½? Dan neem je maar één van beide termen. Beide waarden zijn ½, dus de som is ½ + ½ = 1.",
+    "Koos je ½√3? Dan neem je sin(π/3) of cos(π/6). Hier zijn de waarden sin(π/6) = ½ en cos(π/3) = ½.",
+    "Koos je 2? Dan tel je 1 en 1 op. Beide termen zijn ½ en niet 1, dus de som is 1."
+   ],
+   "uh": "Bereken exact sin(π/6) + cos(π/3).",
+   "ctx": "Een leerling gebruikt de exacte waarden sin(π/6) = ½, sin(π/4) = ½√2, sin(π/3) = ½√3 en cos(π/6) = ½√3, cos(π/4) = ½√2, cos(π/3) = ½. Hij rekent er exact mee zonder GR."
+  },
+  {
+   "v": "Hoeveel is tan(π/3) exact?",
+   "o": [
+    "½√3",
+    "1",
+    "√3",
+    "1/√3"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 3,
+   "u": "Reken om met de factor π/180 van graden naar radialen en 180/π van radialen naar graden. Gebruik voor exacte waarden de eenheidscirkel of de bekende waarden en controleer met de GR in de goede stand.",
+   "uo": [
+    "Koos je ½√3? Dan neem je sin(π/3). De tangens is sinus gedeeld door cosinus: (½√3)/(½) = √3.",
+    "Koos je 1? Dan neem je tan(π/4). Bij π/3 is de sinus groter dan de cosinus, dus de tangens is groter dan 1: √3.",
+    "Klopt: sin(π/3) / cos(π/3) = (½√3)/(½) = √3, dus het antwoord is √3.",
+    "Koos je 1/√3? Dan neem je tan(π/6). Bij 30° is de tangens 1/√3 ≈ 0,58, bij 60° of π/3 is hij √3 ≈ 1,73."
+   ],
+   "uh": "Hoeveel is tan(π/3) exact?",
+   "ctx": "Een leerling gebruikt tan x = sin x / cos x. Hij bepaalt tan(π/4) = 1 en tan(π/3) = √3 en onderzoekt waarom tan(π/2) niet bestaat."
+  },
+  {
+   "v": "Waarom bestaat tan(π/2) niet?",
+   "o": [
+    "omdat sin(π/2) = 0",
+    "omdat cos(π/2) = 0 is",
+    "omdat π/2 groter is dan 1",
+    "omdat tan alleen voor graden geldt"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Reken om met de factor π/180 van graden naar radialen en 180/π van radialen naar graden. Gebruik voor exacte waarden de eenheidscirkel of de bekende waarden en controleer met de GR in de goede stand.",
+   "uo": [
+    "Koos je omdat sin(π/2) = 0? Dan neem je de sinus. Die is 1 bij π/2; de noemer cos(π/2) is nul en daardoor bestaat de tangens niet.",
+    "Klopt: tan x = sin x / cos x en bij π/2 is de noemer 0.",
+    "Koos je omdat π/2 groter is dan 1? Dan kijk je naar de grootte van de hoek. Het probleem is niet de grootte maar de noemer cos(π/2) = 0 in de breuk.",
+    "Koos je omdat tan alleen voor graden geldt? Dan denk je dat tan niet voor radialen bestaat. De tangens bestaat voor radialen, behalve waar de cosinus nul is."
+   ],
+   "uh": "Waarom bestaat tan(π/2) niet?",
+   "ctx": "Een leerling gebruikt tan x = sin x / cos x. Hij bepaalt tan(π/4) = 1 en tan(π/3) = √3 en onderzoekt waarom tan(π/2) niet bestaat."
+  },
+  {
+   "v": "Welk punt hoort bij hoek π/3 op de eenheidscirkel?",
+   "o": [
+    "(½√3, ½)",
+    "(½√2, ½√2)",
+    "(1, 0)",
+    "(½, ½√3)"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Reken om met de factor π/180 van graden naar radialen en 180/π van radialen naar graden. Gebruik voor exacte waarden de eenheidscirkel of de bekende waarden en controleer met de GR in de goede stand.",
+   "uo": [
+    "Koos je (½√3, ½)? Dan wissel je de coördinaten om. De x-coördinaat is cos(π/3) = ½ en de y-coördinaat is sin(π/3) = ½√3.",
+    "Koos je (½√2, ½√2)? Dan neem je het punt bij π/4. Voor π/3 zijn de coördinaten (½, ½√3) en niet twee gelijke waarden.",
+    "Koos je (1, 0)? Dan neem je het punt bij hoek 0. Bij π/3 is het punt al 60° omhoog gedraaid, dus (½, ½√3).",
+    "Klopt: (cos(π/3), sin(π/3)) = (½, ½√3), dus het antwoord is (½, ½√3)."
+   ],
+   "uh": "Welk punt hoort bij hoek π/3 op de eenheidscirkel?",
+   "ctx": "Een leerling gebruikt de eenheidscirkel: bij hoek x hoort het punt (cos x, sin x). Hij bepaalt de punten bij x = π/3, x = π en x = 3π/2 en leest sinus en cosinus af."
+  },
+  {
+   "v": "Waar ligt het punt voor hoek π op de eenheidscirkel?",
+   "o": [
+    "(−1, 0)",
+    "(1, 0)",
+    "(0, 1) bovenaan",
+    "(0, −1) onderaan"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 1,
+   "u": "Reken om met de factor π/180 van graden naar radialen en 180/π van radialen naar graden. Gebruik voor exacte waarden de eenheidscirkel of de bekende waarden en controleer met de GR in de goede stand.",
+   "uo": [
+    "Klopt: cos π = −1 en sin π = 0, dus het antwoord is (−1, 0).",
+    "Koos je (1, 0)? Dan neem je hoek 0. Bij π ligt het punt links van het middelpunt, dus (−1, 0).",
+    "Koos je (0, 1) bovenaan? Dan kiest het punt bovenaan de cirkel dat bij een kwartslag hoort. Bij een halve draai, π, ben je al over de top heen en ligt het punt links.",
+    "Koos je (0, −1) onderaan? Dan kiest het punt onderaan dat bij driekwart draai hoort. Bij π is pas de helft van de cirkel doorlopen en ligt het punt links."
+   ],
+   "uh": "Waar ligt het punt voor hoek π op de eenheidscirkel?",
+   "ctx": "Een leerling gebruikt de eenheidscirkel: bij hoek x hoort het punt (cos x, sin x). Hij bepaalt de punten bij x = π/3, x = π en x = 3π/2 en leest sinus en cosinus af."
+  },
+  {
+   "v": "Hoeveel is sin(3π/2)?",
+   "o": [
+    "1",
+    "0",
+    "−1",
+    "3π/2"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 2,
+   "u": "Reken om met de factor π/180 van graden naar radialen en 180/π van radialen naar graden. Gebruik voor exacte waarden de eenheidscirkel of de bekende waarden en controleer met de GR in de goede stand.",
+   "uo": [
+    "Koos je 1? Dan neem je sin(π/2). Bij 3π/2 ligt het punt onder het middelpunt en de y-coördinaat is dan −1.",
+    "Koos je 0? Dan neem je cos(3π/2). De sinus is de y-coördinaat van het punt (0, −1) en dus −1.",
+    "Klopt: het punt bij hoek 3π/2 is (0, −1), dus het antwoord is −1.",
+    "Koos je 3π/2? Dan neem je de hoek zelf als waarde. De sinus van 3π/2 is een getal tussen −1 en 1, namelijk −1."
+   ],
+   "uh": "Hoeveel is sin(3π/2)?",
+   "ctx": "Een leerling gebruikt de eenheidscirkel: bij hoek x hoort het punt (cos x, sin x). Hij bepaalt de punten bij x = π/3, x = π en x = 3π/2 en leest sinus en cosinus af."
+  },
+  {
+   "v": "Geef de uitkomst van sin 30 met de GR in graden.",
+   "o": [
+    "−0,988",
+    "0,5",
+    "0,866",
+    "1"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Reken om met de factor π/180 van graden naar radialen en 180/π van radialen naar graden. Gebruik voor exacte waarden de eenheidscirkel of de bekende waarden en controleer met de GR in de goede stand.",
+   "uo": [
+    "Koos je −0,988? Dan neem je de uitkomst voor radialen. In de stand graden wordt 30 gelezen als 30° en niet als 30 radialen.",
+    "Klopt: 30° is gelijk aan π/6 en sin(π/6) = 0,5, dus het antwoord is 0,5.",
+    "Koos je 0,866? Dan neem je sin 60°. Voor 30° is de waarde 0,5; 0,866 hoort bij 60°.",
+    "Koos je 1? Dan neem je sin 90°. Voor 30° is de waarde 0,5 en dat is de helft van het maximum."
+   ],
+   "uh": "Geef de uitkomst van sin 30 met de GR in graden.",
+   "ctx": "Een leerling berekent sin 30 op de GR. In de stand graden geeft de GR 0,5, in de stand radialen ongeveer −0,988. Hij onderzoekt waarom die twee uitkomsten verschillen."
+  },
+  {
+   "v": "Hoe luidt de uitkomst als dezelfde GR op radialen staat?",
+   "o": [
+    "0,5",
+    "ongeveer 0,988 (positief)",
+    "ongeveer 30",
+    "ongeveer −0,988"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Reken om met de factor π/180 van graden naar radialen en 180/π van radialen naar graden. Gebruik voor exacte waarden de eenheidscirkel of de bekende waarden en controleer met de GR in de goede stand.",
+   "uo": [
+    "Koos je 0,5? Dan neem je de uitkomst voor de stand graden. In de stand radialen wordt 30 gelezen als 30 radialen.",
+    "Koos je ongeveer 0,988 (positief)? Dan maak je een tekenfout. De hoek van 30 radialen komt overeen met ongeveer 4,87 radialen en daar is de sinus negatief.",
+    "Koos je ongeveer 30? Dan neem je het argument als uitkomst. De sinus ligt altijd tussen −1 en 1, dus kan niet 30 zijn.",
+    "Klopt: 30 radialen is bijna 4,8 volle cirkels: het punt ligt bijna recht onder het middelpunt."
+   ],
+   "uh": "Hoe luidt de uitkomst als dezelfde GR op radialen staat?",
+   "ctx": "Een leerling berekent sin 30 op de GR. In de stand graden geeft de GR 0,5, in de stand radialen ongeveer −0,988. Hij onderzoekt waarom die twee uitkomsten verschillen."
+  },
+  {
+   "v": "Waarom verschillen de twee GR-uitkomsten van sin 30?",
+   "o": [
+    "omdat de eenheid verschilt",
+    "omdat de GR een fout maakt",
+    "omdat sin 30 geen vaste waarde heeft",
+    "omdat 30 radialen gelijk is aan 30°"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Reken om met de factor π/180 van graden naar radialen en 180/π van radialen naar graden. Gebruik voor exacte waarden de eenheidscirkel of de bekende waarden en controleer met de GR in de goede stand.",
+   "uo": [
+    "Klopt: de GR leest het getal als hoek in graden of in radialen, afhankelijk van de instelling.",
+    "Koos je omdat de GR een fout maakt? Dan denk je dat de GR niet klopt. Beide uitkomsten kloppen voor hun eigen eenheid; de GR leest het getal in graden of in radialen.",
+    "Koos je omdat sin 30 geen vaste waarde heeft? Dan denk je dat sin 30 onbepaald is. Zodra je weet of 30 graden of radialen betekent, heeft de sinus een vaste waarde.",
+    "Koos je omdat 30 radialen gelijk is aan 30°? Dan neem je aan dat beide hoeken gelijk zijn. Eén radiaal is ongeveer 57,3°, dus 30 radialen is veel groter dan 30°."
+   ],
+   "uh": "Waarom verschillen de twee GR-uitkomsten van sin 30?",
+   "ctx": "Een leerling berekent sin 30 op de GR. In de stand graden geeft de GR 0,5, in de stand radialen ongeveer −0,988. Hij onderzoekt waarom die twee uitkomsten verschillen."
+  },
+  {
+   "v": "Wat levert sin²(π/4) + cos²(π/4) op?",
+   "o": [
+    "½",
+    "√2",
+    "1",
+    "0"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 2,
+   "u": "Reken om met de factor π/180 van graden naar radialen en 180/π van radialen naar graden. Gebruik voor exacte waarden de eenheidscirkel of de bekende waarden en controleer met de GR in de goede stand.",
+   "uo": [
+    "Koos je ½? Dan neem je maar één van beide termen. Beide kwadraten zijn ½, dus de som is ½ + ½ = 1.",
+    "Koos je √2? Dan neem je ½√2 + ½√2 zonder te kwadrateren. Hier worden eerst de waarden gekwadrateerd: (½√2)² = ½.",
+    "Klopt: (½√2)² + (½√2)² = ½ + ½ = 1, dus het antwoord is 1.",
+    "Koos je 0? Dan denk je dat een kwadraat verdwijnt. Beide termen zijn ½ en de som is 1, zoals altijd op de eenheidscirkel."
+   ],
+   "uh": "Wat levert sin²(π/4) + cos²(π/4) op?",
+   "ctx": "Een leerling gebruikt de exacte waarden sin(π/6) = ½, sin(π/4) = ½√2, sin(π/3) = ½√3 en cos(π/6) = ½√3, cos(π/4) = ½√2, cos(π/3) = ½. Hij rekent er exact mee zonder GR."
+  },
+  {
+   "v": "Bereken exact het product cos(π/6) · cos(π/3).",
+   "o": [
+    "½√3 ≈ 0,87",
+    "¼√3",
+    "¼",
+    "√3"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 2,
+   "u": "Reken om met de factor π/180 van graden naar radialen en 180/π van radialen naar graden. Gebruik voor exacte waarden de eenheidscirkel of de bekende waarden en controleer met de GR in de goede stand.",
+   "uo": [
+    "Koos je ½√3 ≈ 0,87? Dan neem je cos(π/6) alleen. De opgave vraagt het product met cos(π/3) = ½, dus ½√3 · ½ = ¼√3.",
+    "Klopt: ½√3 · ½ = ¼√3, dus het antwoord is ¼√3.",
+    "Koos je ¼? Dan vergeet je de factor √3. De eerste factor is ½√3 en het product is ¼√3.",
+    "Koos je √3? Dan vergeet je beide factoren ½. Het product is ½ · ½ · √3 = ¼√3."
+   ],
+   "uh": "Bereken exact het product cos(π/6) · cos(π/3).",
+   "ctx": "Een leerling gebruikt de exacte waarden sin(π/6) = ½, sin(π/4) = ½√2, sin(π/3) = ½√3 en cos(π/6) = ½√3, cos(π/4) = ½√2, cos(π/3) = ½. Hij rekent er exact mee zonder GR."
+  },
+  {
+   "v": "Waarom is de omrekenfactor van radialen naar graden gelijk aan 180/π?",
+   "o": [
+    "omdat 360 gedeeld door 2 gelijk is aan π",
+    "omdat π gelijk is aan 180",
+    "omdat radialen kleiner zijn dan graden",
+    "omdat π radialen gelijk is aan 180°"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 0,
+   "u": "Reken om met de factor π/180 van graden naar radialen en 180/π van radialen naar graden. Gebruik voor exacte waarden de eenheidscirkel of de bekende waarden en controleer met de GR in de goede stand.",
+   "uo": [
+    "Koos je omdat 360 gedeeld door 2 gelijk is aan π? Dan verwar je graden met radialen. De factor volgt uit π radialen = 180° en niet uit een deling van 360.",
+    "Koos je omdat π gelijk is aan 180? Dan denk je dat het getal π gelijk is aan 180. Het getal π is ongeveer 3,14; het gaat om π radialen als hoekmaat.",
+    "Koos je omdat radialen kleiner zijn dan graden? Dan denk je dat één radiaal kleiner is dan één graad. Eén radiaal is ongeveer 57,3° en dus veel groter.",
+    "Klopt: een halve cirkel is π radialen en 180°, dus 1 radiaal is 180/π graden."
+   ],
+   "uh": "Waarom is de omrekenfactor van radialen naar graden gelijk aan 180/π?",
+   "ctx": "Een leerling rekent hoeken in radialen om naar graden met de factor 180/π. Hij bepaalt 2π/3 en 3π/4 in graden en schat dat 1 radiaal ongeveer 57,3° is."
+  },
+  {
+   "v": "Hoeveel radialen is een volle cirkel?",
+   "o": [
+    "2π",
+    "π",
+    "360",
+    "π/2"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 0,
+   "u": "Reken om met de factor π/180 van graden naar radialen en 180/π van radialen naar graden. Gebruik voor exacte waarden de eenheidscirkel of de bekende waarden en controleer met de GR in de goede stand.",
+   "uo": [
+    "Klopt: 360° = 2 · 180° = 2π radialen, dus het antwoord is 2π.",
+    "Koos je π? Dan neem je een halve cirkel. Een volle cirkel is twee keer π radialen, dus 2π.",
+    "Koos je 360? Dan neem je het aantal graden. In radialen is een volle cirkel 2π ≈ 6,28.",
+    "Koos je π/2? Dan neem je een kwart cirkel. Een volle cirkel is vier keer zo groot, dus 2π."
+   ],
+   "uh": "Hoeveel radialen is een volle cirkel?",
+   "ctx": "Een leerling rekent hoeken in graden om naar radialen met de factor π/180: 30° = π/6, 45° = π/4, 90° = π/2 en 180° = π. Hij gebruikt dat een volle cirkel 360° is, en dus 2π radialen."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling rekent de hoeken 40°, 150° en 2,4 radialen om. Hij rekent de eerste twee exact om naar radialen en de derde naar graden op één decimaal. Hij controleert met de GR in de goede stand en schrijft elke stap op.",
+   "v": "Reken 40° en 150° exact om naar radialen en 2,4 radialen naar graden.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "40° = 40 · π/180 = 2π/9 (1p). 150° = 5π/6 (1p). 2,4 rad = 2,4 · 180/π ≈ 137,5° (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling bepaalt zonder GR de exacte waarde van sin(2π/3) en cos(2π/3). Hij tekent het punt op de eenheidscirkel en gebruikt de waarden bij π/3. Hij schrijft op welk teken sinus en cosinus hebben en waarom.",
+   "v": "Bepaal exact sin(2π/3) en cos(2π/3).",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "2π/3 = 120° ligt in het tweede kwadrant (1p). sin(2π/3) = ½√3 (1p). cos(2π/3) = −½, want de x-coördinaat is negatief (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling berekent exact sin(π/4) · cos(π/4) + tan(π/3). Hij vult de exacte waarden in, werkt het product uit en telt op. Hij geeft het eindantwoord zonder af te ronden.",
+   "v": "Bereken exact sin(π/4) · cos(π/4) + tan(π/3).",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "sin(π/4) · cos(π/4) = ½√2 · ½√2 = ½ (1p). tan(π/3) = √3 (1p). De som is ½ + √3 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling berekent sin 50 op zijn GR en krijgt 0,766. Zijn klasgenoot krijgt −0,262. Hij legt uit hoe dat kan, welke instelling bij welke uitkomst hoort en hoe hij zijn eigen GR controleert met een bekende waarde.",
+   "v": "Verklaar het verschil tussen 0,766 en −0,262.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "sin 50° ≈ 0,766 hoort bij de stand graden (1p). sin 50 rad ≈ −0,262 hoort bij de stand radialen (1p). Controle met sin 30 = 0,5 in graden en sin(π/6) = 0,5 in radialen (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling onderzoekt de punten op de eenheidscirkel bij de hoeken π/6, 5π/6 en 7π/6. Hij bepaalt van elk punt de exacte coördinaten met symmetrie. Hij legt uit wat het verband is tussen de punten.",
+   "v": "Bepaal de exacte coördinaten van de drie punten.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "π/6 geeft (½√3, ½) (1p). 5π/6 geeft (−½√3, ½) en 7π/6 geeft (−½√3, −½) (1p). De punten zijn gespiegeld in de y-as en daarna in de x-as ten opzichte van elkaar (1p)."
+  }
+ ]
+}
