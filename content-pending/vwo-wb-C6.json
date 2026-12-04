@@ -1,0 +1,682 @@
+{
+ "id": "C6",
+ "lo": "wb.C.6",
+ "gs": 2,
+ "naam": "Afgeleiden van basisfuncties bepalen, ook met e en ln",
+ "beschrijving": "Je kent de afgeleiden van machten, wortels, e^x, ln x, sinus en cosinus, past ze toe bij factoren en verschuivingen zoals 3e^x, e^(2x) en (x + 3)², en gebruikt de afgeleide in een punt om een raaklijn of een groeisnelheid te bepalen.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Machten en wortels",
+  "e^x en ln x",
+  "Sinus en cosinus",
+  "Factor en verschuiving",
+  "Afgeleide in een punt"
+ ],
+ "sam": "De afgeleide van xⁿ is n · xⁿ⁻¹, ook voor wortels en 1/x. De afgeleide van eˣ is eˣ, van aˣ is aˣ · ln a en van ln x is 1/x. De afgeleide van sin x is cos x en van cos x is −sin x. Een factor buiten de functie blijft staan en een factor binnen de functie komt er als extra factor bij. Met de afgeleide in een punt stel je een raaklijn op of bepaal je een groeisnelheid.",
+ "begrippen": [
+  {
+   "t": "Afgeleide",
+   "d": "De functie f'(x) die de helling van de grafiek van f geeft."
+  },
+  {
+   "t": "Machtsregel",
+   "d": "De afgeleide van xⁿ is n · xⁿ⁻¹."
+  },
+  {
+   "t": "Wortel",
+   "d": "√x = x^(1/2) met afgeleide 1/(2√x)."
+  },
+  {
+   "t": "Natuurlijke logaritme",
+   "d": "ln x, met afgeleide 1/x."
+  },
+  {
+   "t": "Exponentiële functie",
+   "d": "Functie als eˣ of aˣ, met afgeleide aˣ · ln a."
+  },
+  {
+   "t": "Sinus",
+   "d": "sin x, met afgeleide cos x."
+  },
+  {
+   "t": "Cosinus",
+   "d": "cos x, met afgeleide −sin x."
+  },
+  {
+   "t": "Constante factor",
+   "d": "Een factor buiten de functie blijft bij differentiëren staan."
+  },
+  {
+   "t": "Inwendige afgeleide",
+   "d": "De factor die ontstaat bij een factor binnen de functie, zoals de 2 bij sin(2x)."
+  },
+  {
+   "t": "Raaklijn",
+   "d": "De lijn met de helling f'(a) door het punt (a, f(a))."
+  },
+  {
+   "t": "Groeisnelheid",
+   "d": "De afgeleide van een aantal of hoeveelheid naar de tijd."
+  },
+  {
+   "t": "Eenheid",
+   "d": "Bij een afgeleide: eenheid van y per eenheid van x."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Hoe luidt de afgeleide van f(x) = x⁵?",
+   "o": [
+    "f'(x) = x⁴",
+    "f'(x) = 5x⁴",
+    "f'(x) = 5x⁵",
+    "f'(x) = x⁶/6"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Herken eerst het type functie en pas de bijbehorende regel toe. Bij een factor of verschuiving binnen de functie vermenigvuldig je met de inwendige afgeleide. Controleer met een waarde of met de helling in de grafiek.",
+   "uo": [
+    "Koos je f'(x) = x⁴? Dan laat je de factor 5 weg. Bij een macht schrijf je de exponent eerst als factor voor de x en verlaag je daarna de exponent met 1, dus 5x⁴ en niet x⁴.",
+    "Klopt: de exponent 5 komt als factor voor x te staan en de exponent wordt 4.",
+    "Koos je f'(x) = 5x⁵? Dan verlaag je de exponent niet. Na het vooraan zetten van de factor 5 moet de exponent met 1 omlaag, dus 5x⁴ in plaats van 5x⁵.",
+    "Koos je f'(x) = x⁶/6? Dan integreer je in plaats van differentieer je. Bij differentiëren vermenigvuldig je met de exponent en verlaag je die met 1; delen door de nieuwe exponent hoort bij integreren."
+   ],
+   "uh": "Hoe luidt de afgeleide van f(x) = x⁵?"
+  },
+  {
+   "v": "Welke afgeleide heeft de wortelfunctie f(x) = √x?",
+   "o": [
+    "f'(x) = 1/√x",
+    "f'(x) = 2√x",
+    "f'(x) = √x/2",
+    "f'(x) = 1/(2√x)"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Herken eerst het type functie en pas de bijbehorende regel toe. Bij een factor of verschuiving binnen de functie vermenigvuldig je met de inwendige afgeleide. Controleer met een waarde of met de helling in de grafiek.",
+   "uo": [
+    "Koos je f'(x) = 1/√x? Dan laat je de factor 1/2 van de exponent weg. De exponent 1/2 komt als factor voor de macht, dus (1/2) · x^(−1/2) en dat is 1/(2√x).",
+    "Koos je f'(x) = 2√x? Dan vermenigvuldig je met 2 in plaats van met de exponent 1/2. De afgeleide van een wortel is een kleine, positieve breuk en wordt kleiner als x groeit.",
+    "Koos je f'(x) = √x/2? Dan verlaag je de exponent niet naar −1/2. Bij differentiëren gaat x^(1/2) over in x^(−1/2), dus de wortel komt in de noemer te staan.",
+    "Klopt: √x = x^(1/2), dus f'(x) = (1/2) · x^(−1/2) = 1/(2√x)."
+   ],
+   "uh": "Welke afgeleide heeft de wortelfunctie f(x) = √x?"
+  },
+  {
+   "v": "Hoe luidt f'(x) voor f(x) = eˣ?",
+   "o": [
+    "f'(x) = eˣ",
+    "f'(x) = x · eˣ⁻¹",
+    "f'(x) = 1",
+    "f'(x) = ln x"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Herken eerst het type functie en pas de bijbehorende regel toe. Bij een factor of verschuiving binnen de functie vermenigvuldig je met de inwendige afgeleide. Controleer met een waarde of met de helling in de grafiek.",
+   "uo": [
+    "Klopt: eˣ is de enige functie waarvan de afgeleide gelijk is aan de functie zelf.",
+    "Koos je f'(x) = x · eˣ⁻¹? Dan pas je de machtsregel toe op een exponentiële functie. Bij eˣ staat x in de exponent en niet in het grondtal, dus de regel voor xⁿ geldt hier niet.",
+    "Koos je f'(x) = 1? Dan verwar je eˣ met een lineaire functie. De afgeleide van eˣ is eˣ zelf en dat is niet constant.",
+    "Koos je f'(x) = ln x? Dan verwar je de afgeleide van eˣ met de inverse functie. ln x is de inverse van eˣ en geen afgeleide ervan."
+   ],
+   "uh": "Hoe luidt f'(x) voor f(x) = eˣ?"
+  },
+  {
+   "v": "Wat levert differentiëren van ln x op?",
+   "o": [
+    "f'(x) = eˣ",
+    "f'(x) = ln x",
+    "f'(x) = 1/x",
+    "f'(x) = x · ln x"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 1,
+   "u": "Herken eerst het type functie en pas de bijbehorende regel toe. Bij een factor of verschuiving binnen de functie vermenigvuldig je met de inwendige afgeleide. Controleer met een waarde of met de helling in de grafiek.",
+   "uo": [
+    "Koos je f'(x) = eˣ? Dan verwar je de afgeleide met de inverse functie. eˣ is de inverse van ln x en niet de afgeleide ervan.",
+    "Koos je f'(x) = ln x? Dan denk je dat de afgeleide gelijk is aan de functie. Dat geldt alleen voor eˣ; bij ln x is de afgeleide 1/x.",
+    "Klopt: de afgeleide van de natuurlijke logaritme is 1/x voor x > 0.",
+    "Koos je f'(x) = x · ln x? Dan vermenigvuldig je de functie met x. De afgeleide van ln x is een vaste standaardafgeleide: 1/x."
+   ],
+   "uh": "Wat levert differentiëren van ln x op?"
+  },
+  {
+   "v": "Welke afgeleide hoort bij sin x?",
+   "o": [
+    "f'(x) = −cos x",
+    "f'(x) = cos x",
+    "f'(x) = sin x",
+    "f'(x) = −sin x"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 2,
+   "u": "Herken eerst het type functie en pas de bijbehorende regel toe. Bij een factor of verschuiving binnen de functie vermenigvuldig je met de inwendige afgeleide. Controleer met een waarde of met de helling in de grafiek.",
+   "uo": [
+    "Koos je f'(x) = −cos x? Dan zet je een minteken voor de cosinus. Het minteken hoort bij de afgeleide van cosinus en niet bij die van sinus.",
+    "Klopt: de afgeleide van de sinus is de cosinus.",
+    "Koos je f'(x) = sin x? Dan denk je dat de afgeleide gelijk is aan de functie. Dat geldt alleen voor eˣ; de sinus geeft de cosinus.",
+    "Koos je f'(x) = −sin x? Dan verwar je het met de afgeleide van de cosinus. Die is −sin x en niet de afgeleide van sin x."
+   ],
+   "uh": "Welke afgeleide hoort bij sin x?"
+  },
+  {
+   "v": "Differentieer cos x.",
+   "o": [
+    "f'(x) = sin x",
+    "f'(x) = cos x",
+    "f'(x) = −cos x",
+    "f'(x) = −sin x"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 2,
+   "u": "Herken eerst het type functie en pas de bijbehorende regel toe. Bij een factor of verschuiving binnen de functie vermenigvuldig je met de inwendige afgeleide. Controleer met een waarde of met de helling in de grafiek.",
+   "uo": [
+    "Koos je f'(x) = sin x? Dan laat je het minteken weg. De cosinus daalt vanaf x = 0, dus de afgeleide is negatief bij kleine positieve x en dat past bij −sin x.",
+    "Koos je f'(x) = cos x? Dan denk je dat de afgeleide gelijk is aan de functie. Dat geldt alleen voor eˣ; de cosinus geeft min sinus.",
+    "Koos je f'(x) = −cos x? Dan neem je het minteken maar de verkeerde functie. De afgeleide van sin x is cos x en die van cos x is −sin x.",
+    "Klopt: de afgeleide van de cosinus is min de sinus."
+   ],
+   "uh": "Differentieer cos x."
+  },
+  {
+   "v": "Bepaal de afgeleide van 1/x.",
+   "o": [
+    "f'(x) = −1/x²",
+    "f'(x) = 1/x²",
+    "f'(x) = ln x",
+    "f'(x) = −1/x"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 0,
+   "u": "Herken eerst het type functie en pas de bijbehorende regel toe. Bij een factor of verschuiving binnen de functie vermenigvuldig je met de inwendige afgeleide. Controleer met een waarde of met de helling in de grafiek.",
+   "uo": [
+    "Klopt: 1/x = x⁻¹, dus f'(x) = −1 · x⁻² = −1/x².",
+    "Koos je f'(x) = 1/x²? Dan laat je het minteken weg. De exponent −1 komt als factor voor x te staan, dus de afgeleide is −x⁻² en negatief: de grafiek van 1/x daalt.",
+    "Koos je f'(x) = ln x? Dan verwar je 1/x met de afgeleide van ln x. Hier is 1/x de functie zelf en moet je x⁻¹ differentiëren met de machtsregel.",
+    "Koos je f'(x) = −1/x? Dan verlaag je de exponent niet. Na de factor −1 moet x⁻¹ overgaan in x⁻², dus in de noemer komt x² te staan."
+   ],
+   "uh": "Bepaal de afgeleide van 1/x."
+  },
+  {
+   "v": "Hoeveel is f'(4) voor f(x) = x^(3/2)?",
+   "o": [
+    "6",
+    "1,5",
+    "3",
+    "12"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Herken eerst het type functie en pas de bijbehorende regel toe. Bij een factor of verschuiving binnen de functie vermenigvuldig je met de inwendige afgeleide. Controleer met een waarde of met de helling in de grafiek.",
+   "uo": [
+    "Koos je 6? Dan vermenigvuldig je met 3 in plaats van met 3/2. De factor is de exponent 3/2 en dus f'(4) = 1,5 · 2 = 3.",
+    "Koos je 1,5? Dan laat je de wortel weg. De afgeleide is 1,5 · x^(1/2) en bij x = 4 is x^(1/2) = 2, dus 1,5 · 2 = 3.",
+    "Klopt: f'(x) = (3/2) · x^(1/2), dus f'(4) = 1,5 · 2 = 3.",
+    "Koos je 12? Dan neem je f(4) = 4^(3/2) = 8 en tel je iets op. De afgeleide geeft de helling en niet de functiewaarde, en is 3."
+   ],
+   "uh": "Hoeveel is f'(4) voor f(x) = x^(3/2)?",
+   "ctx": "Een leerling bepaalt afgeleiden van machtsfuncties en wortels met de regel (xⁿ)' = n · xⁿ⁻¹, ook voor n = 1/2, n = 3/2 en n = −1. Hij schrijft 1/x als x⁻¹ en √x als x^(1/2) en controleert met een waarde."
+  },
+  {
+   "v": "Bereken de helling van y = 1/x in het punt met x = 2.",
+   "o": [
+    "1/4",
+    "−1/4",
+    "−1/2",
+    "−1/8"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Herken eerst het type functie en pas de bijbehorende regel toe. Bij een factor of verschuiving binnen de functie vermenigvuldig je met de inwendige afgeleide. Controleer met een waarde of met de helling in de grafiek.",
+   "uo": [
+    "Koos je 1/4? Dan laat je het minteken weg. De grafiek van 1/x daalt overal, dus de helling is negatief.",
+    "Klopt: f'(x) = −1/x², dus f'(2) = −1/4: de grafiek van 1/x daalt in dat punt.",
+    "Koos je −1/2? Dan vul je x = 2 in −1/x in in plaats van in −1/x². De afgeleide heeft x² in de noemer, dus −1/4.",
+    "Koos je −1/8? Dan neem je x³ in de noemer. De afgeleide van x⁻¹ is −x⁻² en dus is de noemer 2² = 4."
+   ],
+   "uh": "Bereken de helling van y = 1/x in het punt met x = 2.",
+   "ctx": "Een leerling bepaalt afgeleiden van machtsfuncties en wortels met de regel (xⁿ)' = n · xⁿ⁻¹, ook voor n = 1/2, n = 3/2 en n = −1. Hij schrijft 1/x als x⁻¹ en √x als x^(1/2) en controleert met een waarde."
+  },
+  {
+   "v": "Wat levert differentiëren van 2ˣ op?",
+   "o": [
+    "f'(x) = x · 2ˣ⁻¹",
+    "f'(x) = 2ˣ",
+    "f'(x) = ln 2",
+    "f'(x) = 2ˣ · ln 2"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Herken eerst het type functie en pas de bijbehorende regel toe. Bij een factor of verschuiving binnen de functie vermenigvuldig je met de inwendige afgeleide. Controleer met een waarde of met de helling in de grafiek.",
+   "uo": [
+    "Koos je f'(x) = x · 2ˣ⁻¹? Dan pas je de machtsregel toe op een exponentiële functie. Hier staat x in de exponent en niet in het grondtal.",
+    "Koos je f'(x) = 2ˣ? Dan neem je de afgeleide van eˣ over. Alleen bij grondtal e is de afgeleide gelijk aan de functie; bij 2ˣ komt er een factor ln 2 bij.",
+    "Koos je f'(x) = ln 2? Dan laat je de macht 2ˣ weg. De afgeleide is een product van 2ˣ en de constante ln 2.",
+    "Klopt: bij een exponentiële functie aˣ is de afgeleide aˣ · ln a."
+   ],
+   "uh": "Wat levert differentiëren van 2ˣ op?",
+   "ctx": "Een leerling onderzoekt afgeleiden met het getal e: (eˣ)' = eˣ, (aˣ)' = aˣ · ln a en (ln x)' = 1/x. Hij vergelijkt eˣ met 2ˣ en berekent waarden met de GR."
+  },
+  {
+   "v": "Hoeveel is f'(e) voor f(x) = ln x?",
+   "o": [
+    "1/e",
+    "e",
+    "1",
+    "e²"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 1,
+   "u": "Herken eerst het type functie en pas de bijbehorende regel toe. Bij een factor of verschuiving binnen de functie vermenigvuldig je met de inwendige afgeleide. Controleer met een waarde of met de helling in de grafiek.",
+   "uo": [
+    "Klopt: (2ˣ)' = 2ˣ · ln 2: bij een grondtal a komt de factor ln a erbij.",
+    "Koos je e? Dan neem je de functiewaarde in plaats van de afgeleide. Voor ln x is f'(x) = 1/x en dus 1/e.",
+    "Koos je 1? Dan neem je ln e = 1 als helling. Dat is de functiewaarde in x = e; de helling is f'(e) = 1/e.",
+    "Koos je e²? Dan vermenigvuldig je e met zichzelf. De afgeleide is 1/x en bij x = e is dat 1/e, een getal kleiner dan 1."
+   ],
+   "uh": "Hoeveel is f'(e) voor f(x) = ln x?",
+   "ctx": "Een leerling onderzoekt afgeleiden met het getal e: (eˣ)' = eˣ, (aˣ)' = aˣ · ln a en (ln x)' = 1/x. Hij vergelijkt eˣ met 2ˣ en berekent waarden met de GR."
+  },
+  {
+   "v": "Differentieer f(x) = 3eˣ.",
+   "o": [
+    "f'(x) = eˣ",
+    "f'(x) = 3x · eˣ⁻¹",
+    "f'(x) = 3eˣ",
+    "f'(x) = 3eˣ · ln 3"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 1,
+   "u": "Herken eerst het type functie en pas de bijbehorende regel toe. Bij een factor of verschuiving binnen de functie vermenigvuldig je met de inwendige afgeleide. Controleer met een waarde of met de helling in de grafiek.",
+   "uo": [
+    "Koos je f'(x) = eˣ? Dan laat je de factor 3 weg. Een constante factor blijft bij differentiëren staan, dus 3eˣ.",
+    "Koos je f'(x) = 3x · eˣ⁻¹? Dan pas je de machtsregel toe. Bij eˣ staat x in de exponent en blijft de afgeleide gewoon eˣ.",
+    "Klopt: de factor 3 blijft staan en (eˣ)' = eˣ.",
+    "Koos je f'(x) = 3eˣ · ln 3? Dan neem je de regel voor een willekeurig grondtal. Hier is het grondtal e en de 3 is een factor, geen grondtal."
+   ],
+   "uh": "Differentieer f(x) = 3eˣ.",
+   "ctx": "Een leerling onderzoekt afgeleiden met het getal e: (eˣ)' = eˣ, (aˣ)' = aˣ · ln a en (ln x)' = 1/x. Hij vergelijkt eˣ met 2ˣ en berekent waarden met de GR."
+  },
+  {
+   "v": "Welke helling heeft de grafiek van y = sin x in x = 0?",
+   "o": [
+    "0",
+    "1",
+    "−1",
+    "π"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Herken eerst het type functie en pas de bijbehorende regel toe. Bij een factor of verschuiving binnen de functie vermenigvuldig je met de inwendige afgeleide. Controleer met een waarde of met de helling in de grafiek.",
+   "uo": [
+    "Koos je 0? Dan neem je sin 0 = 0 als helling. Dat is de functiewaarde; de helling is cos 0 = 1.",
+    "Klopt: de afgeleide van sin x is cos x en cos 0 = 1, dus de helling is 1.",
+    "Koos je −1? Dan neem je −sin 0 of cos π. Voor de sinus is de helling in 0 gelijk aan cos 0 = 1.",
+    "Koos je π? Dan neem je de periode. De helling volgt uit de afgeleide cos x bij x = 0 en dat is 1."
+   ],
+   "uh": "Welke helling heeft de grafiek van y = sin x in x = 0?",
+   "ctx": "Een leerling bepaalt de afgeleide van goniometrische functies: (sin x)' = cos x en (cos x)' = −sin x, met x in radialen. Hij controleert de helling met de grafiek van de sinus."
+  },
+  {
+   "v": "Hoe steil loopt de cosinusgrafiek in x = π/2?",
+   "o": [
+    "1",
+    "0",
+    "π/2",
+    "−1"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 2,
+   "u": "Herken eerst het type functie en pas de bijbehorende regel toe. Bij een factor of verschuiving binnen de functie vermenigvuldig je met de inwendige afgeleide. Controleer met een waarde of met de helling in de grafiek.",
+   "uo": [
+    "Koos je 1? Dan laat je het minteken weg. De afgeleide van de cosinus is −sin x en dat geeft −1 bij x = π/2.",
+    "Koos je 0? Dan neem je cos(π/2) = 0 als helling. Dat is de functiewaarde; de helling is −sin(π/2) = −1.",
+    "Koos je π/2? Dan neem je de x-waarde als helling. De helling is de afgeleide in dat punt: −1.",
+    "Klopt: (cos x)' = −sin x en −sin(π/2) = −1: de grafiek daalt daar met helling −1."
+   ],
+   "uh": "Hoe steil loopt de cosinusgrafiek in x = π/2?",
+   "ctx": "Een leerling bepaalt de afgeleide van goniometrische functies: (sin x)' = cos x en (cos x)' = −sin x, met x in radialen. Hij controleert de helling met de grafiek van de sinus."
+  },
+  {
+   "v": "Differentieer f(x) = e^(2x).",
+   "o": [
+    "f'(x) = 2e^(2x)",
+    "f'(x) = e^(2x)",
+    "f'(x) = 2x · e^(2x−1)",
+    "f'(x) = 2e^x"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 3,
+   "u": "Herken eerst het type functie en pas de bijbehorende regel toe. Bij een factor of verschuiving binnen de functie vermenigvuldig je met de inwendige afgeleide. Controleer met een waarde of met de helling in de grafiek.",
+   "uo": [
+    "Klopt: de factor 2 binnen de macht komt er als extra factor bij.",
+    "Koos je f'(x) = e^(2x)? Dan laat je de factor 2 uit de exponent weg. Door de 2 groeit de functie sneller en de afgeleide is tweemaal zo groot.",
+    "Koos je f'(x) = 2x · e^(2x−1)? Dan pas je de machtsregel toe. Bij e^(2x) staat de variabele in de exponent en blijft de macht van e staan.",
+    "Koos je f'(x) = 2e^x? Dan verwijder je de 2 uit de exponent. De exponent blijft 2x en alleen de factor 2 komt ervoor."
+   ],
+   "uh": "Differentieer f(x) = e^(2x).",
+   "ctx": "Een leerling bepaalt afgeleiden van functies met een factor of verschuiving, zoals 3eˣ, e^(2x), sin(2x) en (x + 3)². Hij gebruikt dat een factor buiten de functie blijft staan en een factor binnen de functie extra wordt vermenigvuldigd."
+  },
+  {
+   "v": "Bepaal de afgeleide van sin(2x).",
+   "o": [
+    "f'(x) = cos(2x)",
+    "f'(x) = 2cos x",
+    "f'(x) = 2cos(2x)",
+    "f'(x) = −2cos(2x)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 3,
+   "u": "Herken eerst het type functie en pas de bijbehorende regel toe. Bij een factor of verschuiving binnen de functie vermenigvuldig je met de inwendige afgeleide. Controleer met een waarde of met de helling in de grafiek.",
+   "uo": [
+    "Koos je f'(x) = cos(2x)? Dan laat je de factor 2 weg. De binnenfunctie 2x heeft afgeleide 2 en die komt als factor voor de cosinus.",
+    "Koos je f'(x) = 2cos x? Dan laat je de 2 binnen de cosinus weg. Het argument blijft 2x, dus cos(2x) en niet cos x.",
+    "Klopt: (sin u)' = cos u en de factor 2 uit de binnenfunctie komt ervoor.",
+    "Koos je f'(x) = −2cos(2x)? Dan zet je een minteken voor de afgeleide. Het minteken hoort bij de afgeleide van cosinus en niet bij die van sinus."
+   ],
+   "uh": "Bepaal de afgeleide van sin(2x).",
+   "ctx": "Een leerling bepaalt afgeleiden van functies met een factor of verschuiving, zoals 3eˣ, e^(2x), sin(2x) en (x + 3)². Hij gebruikt dat een factor buiten de functie blijft staan en een factor binnen de functie extra wordt vermenigvuldigd."
+  },
+  {
+   "v": "Welke raaklijn heeft f(x) = eˣ in het punt (0, 1)?",
+   "o": [
+    "y = x",
+    "y = x + 1",
+    "y = 2x + 1",
+    "y = eˣ"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 4,
+   "u": "Herken eerst het type functie en pas de bijbehorende regel toe. Bij een factor of verschuiving binnen de functie vermenigvuldig je met de inwendige afgeleide. Controleer met een waarde of met de helling in de grafiek.",
+   "uo": [
+    "Koos je y = x? Dan laat je het raakpunt weg. De lijn y = x gaat door de oorsprong, maar het raakpunt is (0, 1).",
+    "Klopt: f'(0) = e⁰ = 1, dus y = 1 · (x − 0) + 1 = x + 1.",
+    "Koos je y = 2x + 1? Dan neem je een verkeerde helling. De helling is f'(0) = e⁰ = 1 en niet 2.",
+    "Koos je y = eˣ? Dan geef je de functie zelf. De raaklijn is een rechte lijn met helling 1 door (0, 1)."
+   ],
+   "uh": "Welke raaklijn heeft f(x) = eˣ in het punt (0, 1)?",
+   "ctx": "Een leerling stelt raaklijnen op met de afgeleide: aan f(x) = eˣ in het punt (0, 1) en aan g(x) = ln x in het punt (1, 0). Hij gebruikt y = f'(a)(x − a) + f(a) en controleert dat het raakpunt op de lijn ligt."
+  },
+  {
+   "v": "Hoe differentieer je (x + 3)²?",
+   "o": [
+    "f'(x) = 2x",
+    "f'(x) = (x + 3)",
+    "f'(x) = 2(x + 3)²",
+    "f'(x) = 2(x + 3)"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "Herken eerst het type functie en pas de bijbehorende regel toe. Bij een factor of verschuiving binnen de functie vermenigvuldig je met de inwendige afgeleide. Controleer met een waarde of met de helling in de grafiek.",
+   "uo": [
+    "Koos je f'(x) = 2x? Dan laat je de verschuiving +3 weg. De afgeleide van (x + 3)² is 2(x + 3) en dat is 2x + 6.",
+    "Koos je f'(x) = (x + 3)? Dan laat je de factor 2 weg. De exponent 2 komt als factor voor de macht te staan.",
+    "Koos je f'(x) = 2(x + 3)²? Dan verlaag je de exponent niet. Na de factor 2 moet de exponent met 1 omlaag, dus 2(x + 3).",
+    "Klopt: de macht geeft de factor 2 en de binnenfunctie x + 3 heeft afgeleide 1."
+   ],
+   "uh": "Hoe differentieer je (x + 3)²?",
+   "ctx": "Een leerling bepaalt afgeleiden van functies met een factor of verschuiving, zoals 3eˣ, e^(2x), sin(2x) en (x + 3)². Hij gebruikt dat een factor buiten de functie blijft staan en een factor binnen de functie extra wordt vermenigvuldigd."
+  },
+  {
+   "v": "Waarom krijgt de afgeleide van sin(2x) een factor 2?",
+   "o": [
+    "omdat de grafiek twee keer zo snel schommelt",
+    "omdat sin 2 gelijk is aan 2",
+    "omdat de periode groter wordt",
+    "omdat cos x altijd 2 keer sin x is"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "Herken eerst het type functie en pas de bijbehorende regel toe. Bij een factor of verschuiving binnen de functie vermenigvuldig je met de inwendige afgeleide. Controleer met een waarde of met de helling in de grafiek.",
+   "uo": [
+    "Klopt: vermenigvuldigen binnen de functie versnelt de grafiek en maakt de helling twee keer zo groot.",
+    "Koos je omdat sin 2 gelijk is aan 2? Dan verwar je het argument met een getal. De 2 staat voor x en is een vermenigvuldiging van de variabele.",
+    "Koos je omdat de periode groter wordt? Dan draai je het effect om. De periode wordt juist twee keer zo klein, waardoor de grafiek steiler loopt.",
+    "Koos je omdat cos x altijd 2 keer sin x is? Dan verzin je een verband dat niet bestaat. De factor 2 komt uit de binnenfunctie 2x."
+   ],
+   "uh": "Waarom krijgt de afgeleide van sin(2x) een factor 2?",
+   "ctx": "Een leerling bepaalt afgeleiden van functies met een factor of verschuiving, zoals 3eˣ, e^(2x), sin(2x) en (x + 3)². Hij gebruikt dat een factor buiten de functie blijft staan en een factor binnen de functie extra wordt vermenigvuldigd."
+  },
+  {
+   "v": "Stel de raaklijn op aan de grafiek van ln x in het punt (1, 0).",
+   "o": [
+    "y = x",
+    "y = x + 1",
+    "y = x − 1",
+    "y = 1/x"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Herken eerst het type functie en pas de bijbehorende regel toe. Bij een factor of verschuiving binnen de functie vermenigvuldig je met de inwendige afgeleide. Controleer met een waarde of met de helling in de grafiek.",
+   "uo": [
+    "Koos je y = x? Dan laat je de verschuiving weg. De raaklijn gaat door (1, 0) en y = x gaat bij x = 1 door (1, 1).",
+    "Koos je y = x + 1? Dan maak je een tekenfout. Bij x = 1 geeft x + 1 de waarde 2 en niet het raakpunt 0.",
+    "Klopt: g'(1) = 1/1 = 1, dus y = 1 · (x − 1) + 0 = x − 1.",
+    "Koos je y = 1/x? Dan geef je de afgeleide in plaats van de raaklijn. De raaklijn is een rechte lijn."
+   ],
+   "uh": "Stel de raaklijn op aan de grafiek van ln x in het punt (1, 0).",
+   "ctx": "Een leerling stelt raaklijnen op met de afgeleide: aan f(x) = eˣ in het punt (0, 1) en aan g(x) = ln x in het punt (1, 0). Hij gebruikt y = f'(a)(x − a) + f(a) en controleert dat het raakpunt op de lijn ligt."
+  },
+  {
+   "v": "Waarom heeft de raaklijn aan f(x) = eˣ in (0, 1) helling 1?",
+   "o": [
+    "omdat f(0) = 1",
+    "omdat f'(0) = e⁰ = 1",
+    "omdat de grafiek door (0, 1) gaat",
+    "omdat eˣ een rechte lijn is"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Herken eerst het type functie en pas de bijbehorende regel toe. Bij een factor of verschuiving binnen de functie vermenigvuldig je met de inwendige afgeleide. Controleer met een waarde of met de helling in de grafiek.",
+   "uo": [
+    "Koos je omdat f(0) = 1? Dan verwar je de functiewaarde met de helling. Dat f(0) = 1 is toeval; de helling volgt uit f'(0).",
+    "Klopt: de helling in een punt is de afgeleide in dat punt en (eˣ)' = eˣ.",
+    "Koos je omdat de grafiek door (0, 1) gaat? Dan kijk je naar de ligging van het punt. De helling hangt van de afgeleide af.",
+    "Koos je omdat eˣ een rechte lijn is? Dan is eˣ geen rechte lijn. Alleen de raaklijn is een lijn."
+   ],
+   "uh": "Waarom heeft de raaklijn aan f(x) = eˣ in (0, 1) helling 1?",
+   "ctx": "Een leerling stelt raaklijnen op met de afgeleide: aan f(x) = eˣ in het punt (0, 1) en aan g(x) = ln x in het punt (1, 0). Hij gebruikt y = f'(a)(x − a) + f(a) en controleert dat het raakpunt op de lijn ligt."
+  },
+  {
+   "v": "Bepaal N'(t) voor N(t) = 50 · e^(0,2t).",
+   "o": [
+    "N'(t) = 50 · e^(0,2t)",
+    "N'(t) = 0,2 · e^(0,2t)",
+    "N'(t) = 10t · e^(0,2t)",
+    "N'(t) = 10 · e^(0,2t)"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Herken eerst het type functie en pas de bijbehorende regel toe. Bij een factor of verschuiving binnen de functie vermenigvuldig je met de inwendige afgeleide. Controleer met een waarde of met de helling in de grafiek.",
+   "uo": [
+    "Koos je N'(t) = 50 · e^(0,2t)? Dan laat je de factor 0,2 uit de exponent weg. De inwendige afgeleide 0,2 komt erbij.",
+    "Koos je N'(t) = 0,2 · e^(0,2t)? Dan laat je de factor 50 weg. Die blijft staan bij differentiëren.",
+    "Koos je N'(t) = 10t · e^(0,2t)? Dan voeg je een factor t toe. De afgeleide van e^(0,2t) is 0,2 · e^(0,2t).",
+    "Klopt: de factor 0,2 komt voor de macht: 50 · 0,2 = 10."
+   ],
+   "uh": "Bepaal N'(t) voor N(t) = 50 · e^(0,2t).",
+   "ctx": "Een kweek bacteriën groeit volgens N(t) = 50 · e^(0,2t) met t in uren. De afgeleide N'(t) is de groeisnelheid in bacteriën per uur. Een leerling bepaalt de groeisnelheid op verschillende momenten."
+  },
+  {
+   "v": "Hoeveel bacteriën per uur is de groeisnelheid op t = 0?",
+   "o": [
+    "10 bacteriën per uur",
+    "50 bacteriën per uur",
+    "0,2 bacteriën per uur",
+    "10 bacteriën"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Herken eerst het type functie en pas de bijbehorende regel toe. Bij een factor of verschuiving binnen de functie vermenigvuldig je met de inwendige afgeleide. Controleer met een waarde of met de helling in de grafiek.",
+   "uo": [
+    "Klopt: N'(0) = 10 · e⁰ = 10 en dat is de groeisnelheid per uur op het begin.",
+    "Koos je 50 bacteriën per uur? Dan neem je het beginaantal N(0) = 50 als snelheid. Dat is een aantal bacteriën en geen snelheid; de snelheid is N'(0) = 10 per uur.",
+    "Koos je 0,2 bacteriën per uur? Dan neem je de factor uit de exponent als snelheid. Die 0,2 is alleen een deel van de afgeleide; samen met de 50 en e⁰ geeft dat 10.",
+    "Koos je 10 bacteriën? Dan geef je de juiste waarde met de verkeerde eenheid. Een groeisnelheid wordt gemeten per tijdseenheid, dus bacteriën per uur en niet alleen bacteriën."
+   ],
+   "uh": "Hoeveel bacteriën per uur is de groeisnelheid op t = 0?",
+   "ctx": "Een kweek bacteriën groeit volgens N(t) = 50 · e^(0,2t) met t in uren. De afgeleide N'(t) is de groeisnelheid in bacteriën per uur. Een leerling bepaalt de groeisnelheid op verschillende momenten."
+  },
+  {
+   "v": "Waarom is N'(t) voor elke t positief?",
+   "o": [
+    "omdat N(t) altijd positief is",
+    "omdat t positief is",
+    "omdat e^(0,2t) altijd positief is",
+    "omdat 0,2 kleiner is dan 1"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Herken eerst het type functie en pas de bijbehorende regel toe. Bij een factor of verschuiving binnen de functie vermenigvuldig je met de inwendige afgeleide. Controleer met een waarde of met de helling in de grafiek.",
+   "uo": [
+    "Koos je omdat N(t) altijd positief is? Dan verwar je het teken van N met dat van N'. N' > 0 volgt uit de formule van de afgeleide.",
+    "Koos je omdat t positief is? Dan kijk je naar t. Ook voor negatieve t is e^(0,2t) positief.",
+    "Klopt: 10 · e^(0,2t) is een product van positieve getallen.",
+    "Koos je omdat 0,2 kleiner is dan 1? Dan noem je een eigenschap van de factor. Het teken komt uit e^(0,2t) en de factor 10."
+   ],
+   "uh": "Waarom is N'(t) voor elke t positief?",
+   "ctx": "Een kweek bacteriën groeit volgens N(t) = 50 · e^(0,2t) met t in uren. De afgeleide N'(t) is de groeisnelheid in bacteriën per uur. Een leerling bepaalt de groeisnelheid op verschillende momenten."
+  },
+  {
+   "v": "Waarom is (aˣ)' niet gelijk aan x · aˣ⁻¹?",
+   "o": [
+    "omdat a een getal is",
+    "omdat x in de exponent staat en niet in het grondtal",
+    "omdat aˣ geen afgeleide heeft",
+    "omdat de regel alleen voor e geldt"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "Herken eerst het type functie en pas de bijbehorende regel toe. Bij een factor of verschuiving binnen de functie vermenigvuldig je met de inwendige afgeleide. Controleer met een waarde of met de helling in de grafiek.",
+   "uo": [
+    "Koos je omdat a een getal is? Dan noem je het getal a als reden. Het gaat om de plek van x in de exponent.",
+    "Klopt: de machtsregel geldt voor xⁿ met een vast getal n als exponent.",
+    "Koos je omdat aˣ geen afgeleide heeft? Dan heeft aˣ wel een afgeleide: aˣ · ln a.",
+    "Koos je omdat de regel alleen voor e geldt? Dan neem je aan dat alleen eˣ een afgeleide heeft. De regel aˣ · ln a geldt voor elk grondtal."
+   ],
+   "uh": "Waarom is (aˣ)' niet gelijk aan x · aˣ⁻¹?",
+   "ctx": "Een leerling onderzoekt afgeleiden met het getal e: (eˣ)' = eˣ, (aˣ)' = aˣ · ln a en (ln x)' = 1/x. Hij vergelijkt eˣ met 2ˣ en berekent waarden met de GR."
+  },
+  {
+   "v": "Bepaal f'(x) voor f(x) = eˣ + ln x.",
+   "o": [
+    "f'(x) = eˣ · 1/x",
+    "f'(x) = eˣ + ln x",
+    "f'(x) = x · eˣ⁻¹ + 1/x",
+    "f'(x) = eˣ + 1/x"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Herken eerst het type functie en pas de bijbehorende regel toe. Bij een factor of verschuiving binnen de functie vermenigvuldig je met de inwendige afgeleide. Controleer met een waarde of met de helling in de grafiek.",
+   "uo": [
+    "Koos je f'(x) = eˣ · 1/x? Dan vermenigvuldig je de afgeleiden. Bij een som tel je ze op.",
+    "Koos je f'(x) = eˣ + ln x? Dan laat je de afgeleide van ln x onaangeroerd. Die is 1/x.",
+    "Koos je f'(x) = x · eˣ⁻¹ + 1/x? Dan pas je de machtsregel toe op eˣ. De afgeleide van eˣ is eˣ.",
+    "Klopt: de afgeleide van een som is de som van de afgeleiden."
+   ],
+   "uh": "Bepaal f'(x) voor f(x) = eˣ + ln x.",
+   "ctx": "Een leerling onderzoekt afgeleiden met het getal e: (eˣ)' = eˣ, (aˣ)' = aˣ · ln a en (ln x)' = 1/x. Hij vergelijkt eˣ met 2ˣ en berekent waarden met de GR."
+  },
+  {
+   "v": "Differentieer f(x) = sin x + cos x.",
+   "o": [
+    "f'(x) = cos x − sin x",
+    "f'(x) = cos x + sin x",
+    "f'(x) = −cos x − sin x",
+    "f'(x) = sin x − cos x"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Herken eerst het type functie en pas de bijbehorende regel toe. Bij een factor of verschuiving binnen de functie vermenigvuldig je met de inwendige afgeleide. Controleer met een waarde of met de helling in de grafiek.",
+   "uo": [
+    "Klopt: som van de afgeleiden: cos x en −sin x.",
+    "Koos je f'(x) = cos x + sin x? Dan laat je het minteken van de afgeleide van cos x weg. Die is −sin x.",
+    "Koos je f'(x) = −cos x − sin x? Dan zet je een minteken voor cos x. De afgeleide van sin x is +cos x.",
+    "Koos je f'(x) = sin x − cos x? Dan verwissel je de afgeleiden. Sin geeft cos en cos geeft −sin."
+   ],
+   "uh": "Differentieer f(x) = sin x + cos x.",
+   "ctx": "Een leerling bepaalt de afgeleide van goniometrische functies: (sin x)' = cos x en (cos x)' = −sin x, met x in radialen. Hij controleert de helling met de grafiek van de sinus."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling bekijkt f(x) = 4√x + 3eˣ. Hij bepaalt f'(x) met de standaardafgeleiden en berekent f'(1) met zijn GR. Hij schrijft op welke regel hij bij elke term gebruikt en rondt af op twee decimalen.",
+   "v": "Bepaal f'(x) en bereken f'(1) op twee decimalen.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "f'(x) = 4 · 1/(2√x) + 3eˣ = 2/√x + 3eˣ (1p). f'(1) = 2 + 3e (1p). Dat is ongeveer 10,15 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling bekijkt g(x) = ln x + sin x. Hij bepaalt g'(x) en stelt de raaklijn op in het punt met x = π/2. Hij gebruikt exacte waarden en rondt niet te vroeg af. Hij schrijft de raaklijn op als y = ax + b.",
+   "v": "Stel de raaklijn aan g op in x = π/2.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "g'(x) = 1/x + cos x en g'(π/2) = 2/π (1p). g(π/2) = ln(π/2) + 1 (1p). y = (2/π)(x − π/2) + ln(π/2) + 1 = (2/π)x + ln(π/2) (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een kweek bacteriën groeit volgens N(t) = 80 · e^(0,1t) met t in uren. Een leerling bepaalt N'(t), berekent N'(0) en N'(10) en legt uit wat dat betekent. Hij geeft de eenheid en schrijft een conclusie in een hele zin.",
+   "v": "Bepaal N'(t) en leg de waarden N'(0) en N'(10) uit.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "N'(t) = 8 · e^(0,1t) (1p). N'(0) = 8 en N'(10) = 8e ≈ 21,7 (1p). De groeisnelheid neemt toe van 8 naar ongeveer 21,7 bacteriën per uur (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling bekijkt h(x) = sin(3x) + (x − 2)³. Hij bepaalt h'(x) met de inwendige afgeleide en berekent h'(0). Hij controleert zijn antwoord door voor een klein getal de helling te schatten.",
+   "v": "Bepaal h'(x) en bereken h'(0).",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "h'(x) = 3cos(3x) + 3(x − 2)² (1p). h'(0) = 3 · 1 + 3 · 4 (1p). Dus h'(0) = 15 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling bekijkt f(x) = 2ˣ. Hij bepaalt f'(x) met de regel voor aˣ, berekent f'(0) en vergelijkt dat met de helling van eˣ in 0. Hij legt uit waarom de helling van 2ˣ in 0 kleiner is dan 1.",
+   "v": "Bepaal f'(0) voor f(x) = 2ˣ en vergelijk met eˣ.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "f'(x) = 2ˣ · ln 2 (1p). f'(0) = ln 2 ≈ 0,69 (1p). Voor eˣ is de helling in 0 gelijk aan 1; ln 2 < 1 omdat 2 < e (1p)."
+  }
+ ]
+}
