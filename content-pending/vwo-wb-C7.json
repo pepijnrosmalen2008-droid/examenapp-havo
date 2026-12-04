@@ -1,0 +1,682 @@
+{
+ "id": "C7",
+ "lo": "wb.C.7",
+ "gs": 2,
+ "naam": "Som-, product-, quotiënt- en kettingregel gebruiken",
+ "beschrijving": "Je differentieert sommen, producten, quotiënten en samengestelde functies met de juiste regel, combineert regels bij functies als x·e^(−x), herkent buiten- en binnenfunctie en gebruikt de afgeleide om extremen te vinden en uit te leggen.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Somregel",
+  "Productregel",
+  "Quotiëntregel",
+  "Kettingregel",
+  "Regels combineren en toepassen"
+ ],
+ "sam": "Bij een som differentieer je term voor term. Bij een product gebruik je de productregel (f · g)' = f'g + fg' en bij een quotiënt de quotiëntregel met het kwadraat van de noemer. Bij een functie in een functie gebruik je de kettingregel: de afgeleide van de buitenfunctie in de binnenfunctie, vermenigvuldigd met de afgeleide van de binnenfunctie. Combineer regels en vereenvoudig. Gebruik de afgeleide om extremen te vinden en leg de uitkomst uit.",
+ "begrippen": [
+  {
+   "t": "Somregel",
+   "d": "(f + g)' = f' + g'."
+  },
+  {
+   "t": "Productregel",
+   "d": "(f · g)' = f'g + fg'."
+  },
+  {
+   "t": "Quotiëntregel",
+   "d": "(f/g)' = (f'g − fg')/g²."
+  },
+  {
+   "t": "Kettingregel",
+   "d": "(f(g(x)))' = f'(g(x)) · g'(x)."
+  },
+  {
+   "t": "Buitenfunctie",
+   "d": "De functie die als laatste wordt toegepast, zoals de wortel bij √(x² + 1)."
+  },
+  {
+   "t": "Binnenfunctie",
+   "d": "De functie die eerst wordt toegepast, zoals x² + 1."
+  },
+  {
+   "t": "Inwendige afgeleide",
+   "d": "De afgeleide van de binnenfunctie, die erbij komt."
+  },
+  {
+   "t": "Vereenvoudigen",
+   "d": "Een resultaat herleiden, bijvoorbeeld met e^(−x) buiten haakjes."
+  },
+  {
+   "t": "Stationair punt",
+   "d": "Een punt met h'(x) = 0, kandidaat voor een extreem."
+  },
+  {
+   "t": "Extreem",
+   "d": "Een maximum of minimum van de functie."
+  },
+  {
+   "t": "Raaklijn",
+   "d": "De lijn met de helling f'(a) door het punt (a, f(a))."
+  },
+  {
+   "t": "Interpreteren",
+   "d": "De uitkomst in de situatie lezen met eenheid."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Hoe luidt de somregel voor de afgeleide?",
+   "o": [
+    "(f + g)' = f' · g'",
+    "(f + g)' = f' + g'",
+    "(f + g)' = f + g'",
+    "(f + g)' = (f' + g')/2"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Bepaal eerst welke regel past: som, product, quotiënt of ketting. Schrijf f, g en hun afgeleiden apart op en vul ze daarna in. Vereenvoudig het resultaat en controleer met een getal of met de grafiek.",
+   "uo": [
+    "Koos je (f + g)' = f' · g'? Dan vermenigvuldig je de afgeleiden. Bij een som tel je ze op; vermenigvuldigen hoort bij de afgeleide van een product, en dat heeft een eigen regel.",
+    "Klopt: de afgeleide van een som is de som van de afgeleiden van de termen.",
+    "Koos je (f + g)' = f + g'? Dan differentieer je maar één term. Beide termen moeten gedifferentieerd worden: f wordt f' en g wordt g'.",
+    "Koos je (f + g)' = (f' + g')/2? Dan neem je een gemiddelde van de afgeleiden. De som van de afgeleiden is al de afgeleide van de som, zonder delen."
+   ],
+   "uh": "Hoe luidt de somregel voor de afgeleide?"
+  },
+  {
+   "v": "Hoe luidt de productregel voor de afgeleide van f · g?",
+   "o": [
+    "(f · g)' = f' · g'",
+    "(f · g)' = f'g − fg'",
+    "(f · g)' = f' + g'",
+    "(fg)' = f'g + fg'"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Bepaal eerst welke regel past: som, product, quotiënt of ketting. Schrijf f, g en hun afgeleiden apart op en vul ze daarna in. Vereenvoudig het resultaat en controleer met een getal of met de grafiek.",
+   "uo": [
+    "Koos je (f · g)' = f' · g'? Dan vermenigvuldig je alleen de afgeleiden. Dat klopt niet: bij f = g = x geeft dat 1 terwijl de afgeleide van x² gelijk is aan 2x.",
+    "Koos je (f · g)' = f'g − fg'? Dan gebruik je een min. Het minteken hoort bij de quotiëntregel; bij een product tel je de twee delen op.",
+    "Koos je (f · g)' = f' + g'? Dan tel je de afgeleiden op. Dat is de somregel en geldt niet voor een product van twee functies.",
+    "Klopt: beide factoren worden om de beurt gedifferentieerd terwijl de ander blijft staan."
+   ],
+   "uh": "Hoe luidt de productregel voor de afgeleide van f · g?"
+  },
+  {
+   "v": "Hoe luidt de quotiëntregel voor de afgeleide van f/g?",
+   "o": [
+    "(f/g)' = (f'g − fg')/g²",
+    "(f/g)' = (f'g + fg')/g²",
+    "(f/g)' = f'/g'",
+    "(f/g)' = (f'g − fg')/g"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 2,
+   "u": "Bepaal eerst welke regel past: som, product, quotiënt of ketting. Schrijf f, g en hun afgeleiden apart op en vul ze daarna in. Vereenvoudig het resultaat en controleer met een getal of met de grafiek.",
+   "uo": [
+    "Klopt: de teller heeft een min en de noemer is het kwadraat van de noemerfunctie.",
+    "Koos je (f/g)' = (f'g + fg')/g²? Dan gebruik je een plus in de teller. Dat is de productregel; bij een quotiënt trek je fg' af.",
+    "Koos je (f/g)' = f'/g'? Dan deel je de afgeleiden. Dat klopt niet: voor f = x² en g = x geeft dat 2x/1 en de afgeleide van x is gelijk aan 1.",
+    "Koos je (f/g)' = (f'g − fg')/g? Dan laat je het kwadraat in de noemer weg. De noemer van het resultaat is g² en niet g."
+   ],
+   "uh": "Hoe luidt de quotiëntregel voor de afgeleide van f/g?"
+  },
+  {
+   "v": "Hoe luidt de kettingregel voor de afgeleide van f(g(x))?",
+   "o": [
+    "f'(x) · g'(x)",
+    "f'(g'(x))",
+    "f'(g) · g'",
+    "f(g'(x))"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 3,
+   "u": "Bepaal eerst welke regel past: som, product, quotiënt of ketting. Schrijf f, g en hun afgeleiden apart op en vul ze daarna in. Vereenvoudig het resultaat en controleer met een getal of met de grafiek.",
+   "uo": [
+    "Koos je f'(x) · g'(x)? Dan vul je g(x) niet in de afgeleide van f in. De afgeleide van de buitenfunctie moet berekend worden in g(x) en niet in x.",
+    "Koos je f'(g'(x))? Dan pas je f' toe op g'(x). De afgeleide van de binnenfunctie wordt er juist mee vermenigvuldigd en niet ingevuld.",
+    "Klopt: de afgeleide van de buitenfunctie op de plaats van g(x), vermenigvuldigd met de afgeleide van de binnenfunctie.",
+    "Koos je f(g'(x))? Dan differentieer je de buitenfunctie niet. Zonder f' mis je de helling van de buitenfunctie."
+   ],
+   "uh": "Hoe luidt de kettingregel voor de afgeleide van f(g(x))?"
+  },
+  {
+   "v": "Bepaal de afgeleide van (3x + 1)⁵.",
+   "o": [
+    "f'(x) = 5(3x + 1)⁴",
+    "f'(x) = 15(3x + 1)⁴",
+    "f'(x) = 15(3x + 1)⁵",
+    "f'(x) = 3(3x + 1)⁴"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 3,
+   "u": "Bepaal eerst welke regel past: som, product, quotiënt of ketting. Schrijf f, g en hun afgeleiden apart op en vul ze daarna in. Vereenvoudig het resultaat en controleer met een getal of met de grafiek.",
+   "uo": [
+    "Koos je f'(x) = 5(3x + 1)⁴? Dan laat je de factor 3 van de binnenfunctie weg. De afgeleide van 3x + 1 is 3 en die komt als factor bij 5(3x + 1)⁴.",
+    "Klopt: buitenfunctie u⁵ geeft 5u⁴ en de binnenfunctie 3x + 1 geeft de factor 3.",
+    "Koos je f'(x) = 15(3x + 1)⁵? Dan verlaag je de exponent niet. De buitenfunctie u⁵ heeft afgeleide 5u⁴, dus de exponent wordt 4.",
+    "Koos je f'(x) = 3(3x + 1)⁴? Dan neem je alleen de binnenafgeleide mee. De exponent 5 moet ook als factor voor de macht komen."
+   ],
+   "uh": "Welke afgeleide heeft f(x) = (3x + 1)⁵?"
+  },
+  {
+   "v": "Differentieer ln(2x + 1).",
+   "o": [
+    "f'(x) = 1/(2x + 1)",
+    "f'(x) = 2/x",
+    "f'(x) = ln 2",
+    "f'(x) = 2/(2x + 1)"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 3,
+   "u": "Bepaal eerst welke regel past: som, product, quotiënt of ketting. Schrijf f, g en hun afgeleiden apart op en vul ze daarna in. Vereenvoudig het resultaat en controleer met een getal of met de grafiek.",
+   "uo": [
+    "Koos je f'(x) = 1/(2x + 1)? Dan laat je de factor 2 van de binnenfunctie weg. De afgeleide van 2x + 1 is 2 en die komt in de teller.",
+    "Koos je f'(x) = 2/x? Dan vervang je 2x + 1 door x. De buitenfunctie wordt toegepast op de hele binnenfunctie 2x + 1.",
+    "Koos je f'(x) = ln 2? Dan differentieer je niet naar x. De afgeleide van ln u is 1/u, met u = 2x + 1.",
+    "Klopt: de buitenfunctie ln u geeft 1/u en de binnenfunctie 2x + 1 geeft de factor 2."
+   ],
+   "uh": "Welke afgeleide heeft f(x) = ln(2x + 1)?"
+  },
+  {
+   "v": "Welke regel gebruik je om x² · eˣ te differentiëren?",
+   "o": [
+    "de productregel",
+    "de somregel",
+    "de kettingregel",
+    "de quotiëntregel"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Bepaal eerst welke regel past: som, product, quotiënt of ketting. Schrijf f, g en hun afgeleiden apart op en vul ze daarna in. Vereenvoudig het resultaat en controleer met een getal of met de grafiek.",
+   "uo": [
+    "Klopt: x² en eˣ zijn twee factoren die allebei van x afhangen.",
+    "Koos je de somregel? Dan zie je een som. Er staat een product van twee functies en dan gebruik je de productregel.",
+    "Koos je de kettingregel? Dan zie je een functie in een functie. Hier staan twee losse factoren die beide van x afhangen, geen binnenfunctie.",
+    "Koos je de quotiëntregel? Dan zie je een deling. Er staat een product en dus is de productregel de juiste."
+   ],
+   "uh": "Welke regel gebruik je om x² · eˣ te differentiëren?"
+  },
+  {
+   "v": "Welke afgeleide heeft f(x) = x² · eˣ?",
+   "o": [
+    "f'(x) = 2x · eˣ",
+    "f'(x) = x² · eˣ",
+    "f'(x) = (x² + 2x)eˣ",
+    "f'(x) = 2x · x² · eˣ"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 1,
+   "u": "Bepaal eerst welke regel past: som, product, quotiënt of ketting. Schrijf f, g en hun afgeleiden apart op en vul ze daarna in. Vereenvoudig het resultaat en controleer met een getal of met de grafiek.",
+   "uo": [
+    "Koos je f'(x) = 2x · eˣ? Dan differentieer je alleen x². Bij een product moet ook eˣ gedifferentieerd worden en de twee delen worden opgeteld.",
+    "Koos je f'(x) = x² · eˣ? Dan differentieer je alleen eˣ. Ook de factor x² heeft een afgeleide, 2x, die in de productregel meetelt.",
+    "Klopt: de productregel geeft u'v + uv' = 2x · eˣ + x² · eˣ en daarna haal je eˣ buiten haakjes: (x² + 2x) · eˣ.",
+    "Koos je f'(x) = 2x · x² · eˣ? Dan vermenigvuldig je de twee afgeleiden zonder de productregel. Je moet u'v + uv' berekenen en dat is een som."
+   ],
+   "uh": "Welke afgeleide heeft f(x) = x² · eˣ?",
+   "ctx": "Een leerling differentieert f(x) = x² · eˣ met de productregel. Hij schrijft f(x) = u · v met u = x² en v = eˣ, bepaalt u' = 2x en v' = eˣ en vult in (u · v)' = u'v + uv'."
+  },
+  {
+   "v": "Hoeveel is f'(1) voor f(x) = x² · eˣ?",
+   "o": [
+    "e",
+    "3e",
+    "2e",
+    "3"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Bepaal eerst welke regel past: som, product, quotiënt of ketting. Schrijf f, g en hun afgeleiden apart op en vul ze daarna in. Vereenvoudig het resultaat en controleer met een getal of met de grafiek.",
+   "uo": [
+    "Koos je e? Dan neem je alleen het deel 2x · eˣ of x² · eˣ. Beide delen tellen mee: 2e + e = 3e.",
+    "Klopt: f'(1) = (1² + 2 · 1) · e¹ = 3 · e, dus de helling is 3e ≈ 8,15.",
+    "Koos je 2e? Dan tel je maar één term van de productregel. De tweede term x² · eˣ geeft bij x = 1 nog een e erbij.",
+    "Koos je 3? Dan laat je de factor eˣ weg. De afgeleide bevat eˣ, dus bij x = 1 staat er een e in het antwoord."
+   ],
+   "uh": "Hoeveel is f'(1) voor f(x) = x² · eˣ?",
+   "ctx": "Een leerling differentieert f(x) = x² · eˣ met de productregel. Hij schrijft f(x) = u · v met u = x² en v = eˣ, bepaalt u' = 2x en v' = eˣ en vult in (u · v)' = u'v + uv'."
+  },
+  {
+   "v": "Waarom is (x² · eˣ)' niet gelijk aan 2x · eˣ?",
+   "o": [
+    "omdat x² geen afgeleide heeft",
+    "omdat eˣ een constante is",
+    "omdat de productregel alleen voor sommen geldt",
+    "omdat ook eˣ een afgeleide heeft die meetelt"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Bepaal eerst welke regel past: som, product, quotiënt of ketting. Schrijf f, g en hun afgeleiden apart op en vul ze daarna in. Vereenvoudig het resultaat en controleer met een getal of met de grafiek.",
+   "uo": [
+    "Koos je omdat x² geen afgeleide heeft? Dan heeft x² wel een afgeleide, namelijk 2x. Het probleem is dat ook eˣ gedifferentieerd moet worden.",
+    "Koos je omdat eˣ een constante is? Dan is eˣ geen constante. Het is een functie van x die zelf ook verandert.",
+    "Koos je omdat de productregel alleen voor sommen geldt? Dan verwar je regels. De productregel hoort juist bij producten en de somregel bij sommen.",
+    "Klopt: bij een product moeten beide factoren gedifferentieerd worden."
+   ],
+   "uh": "Waarom is (x² · eˣ)' niet gelijk aan 2x · eˣ?",
+   "ctx": "Een leerling differentieert f(x) = x² · eˣ met de productregel. Hij schrijft f(x) = u · v met u = x² en v = eˣ, bepaalt u' = 2x en v' = eˣ en vult in (u · v)' = u'v + uv'."
+  },
+  {
+   "v": "Welke afgeleide heeft g(x) = x/(x + 1)?",
+   "o": [
+    "g'(x) = 1/(x + 1)²",
+    "g'(x) = 1/(x + 1)",
+    "g'(x) = (2x + 1)/(x + 1)²",
+    "g'(x) = 1/1"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Bepaal eerst welke regel past: som, product, quotiënt of ketting. Schrijf f, g en hun afgeleiden apart op en vul ze daarna in. Vereenvoudig het resultaat en controleer met een getal of met de grafiek.",
+   "uo": [
+    "Klopt: (1 · (x + 1) − x · 1)/(x + 1)² = 1/(x + 1)².",
+    "Koos je g'(x) = 1/(x + 1)? Dan laat je het kwadraat in de noemer weg. De noemer van de quotiëntregel is (x + 1)².",
+    "Koos je g'(x) = (2x + 1)/(x + 1)²? Dan tel je in de teller op in plaats van af te trekken. Het minteken hoort bij de quotiëntregel: (x + 1) − x = 1.",
+    "Koos je g'(x) = 1/1? Dan deel je de afgeleiden 1 en 1. Dat is niet de quotiëntregel en geeft een verkeerd resultaat."
+   ],
+   "uh": "Welke afgeleide heeft g(x) = x/(x + 1)?",
+   "ctx": "Een leerling differentieert g(x) = x/(x + 1) met de quotiëntregel (u/v)' = (u'v − uv')/v². Hij neemt u = x en v = x + 1 en vereenvoudigt de uitkomst."
+  },
+  {
+   "v": "Hoeveel is g'(0) voor g(x) = x/(x + 1)?",
+   "o": [
+    "0",
+    "−1",
+    "1",
+    "1/2"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Bepaal eerst welke regel past: som, product, quotiënt of ketting. Schrijf f, g en hun afgeleiden apart op en vul ze daarna in. Vereenvoudig het resultaat en controleer met een getal of met de grafiek.",
+   "uo": [
+    "Koos je 0? Dan neem je g(0) = 0 als helling. Dat is de functiewaarde en niet de afgeleide.",
+    "Koos je −1? Dan maak je een tekenfout. De afgeleide 1/(x + 1)² is voor elke x positief.",
+    "Klopt: g'(x) = 1/(x + 1)² en bij x = 0 is dat 1/1² = 1, dus de helling is 1.",
+    "Koos je 1/2? Dan vul je 0 verkeerd in. 0 + 1 = 1 en 1² = 1, dus 1/1 = 1."
+   ],
+   "uh": "Hoeveel is g'(0) voor g(x) = x/(x + 1)?",
+   "ctx": "Een leerling differentieert g(x) = x/(x + 1) met de quotiëntregel (u/v)' = (u'v − uv')/v². Hij neemt u = x en v = x + 1 en vereenvoudigt de uitkomst."
+  },
+  {
+   "v": "Differentieer √(x² + 1).",
+   "o": [
+    "f'(x) = 1/(2√(x² + 1))",
+    "f'(x) = x/√(x² + 1)",
+    "f'(x) = 2x/√(x² + 1)",
+    "f'(x) = x/√x²"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Bepaal eerst welke regel past: som, product, quotiënt of ketting. Schrijf f, g en hun afgeleiden apart op en vul ze daarna in. Vereenvoudig het resultaat en controleer met een getal of met de grafiek.",
+   "uo": [
+    "Koos je f'(x) = 1/(2√(x² + 1))? Dan laat je de afgeleide 2x van de binnenfunctie weg. Die komt als factor in de teller en ruilt tegen de 2.",
+    "Klopt: buiten √u geeft 1/(2√u) en binnen x² + 1 geeft 2x; samen x/√(x² + 1).",
+    "Koos je f'(x) = 2x/√(x² + 1)? Dan vergeet je de factor 1/2 van de wortel. De afgeleide van √u is 1/(2√u).",
+    "Koos je f'(x) = x/√x²? Dan vergeet je de +1 in de wortel. De binnenfunctie blijft x² + 1."
+   ],
+   "uh": "Differentieer √(x² + 1).",
+   "ctx": "Een leerling differentieert samengestelde functies met de kettingregel: √(x² + 1), e^(x²) en sin(x²). Hij bepaalt eerst de buitenfunctie en de binnenfunctie en vermenigvuldigt de afgeleiden."
+  },
+  {
+   "v": "Bepaal f'(x) als f(x) = e^(x²).",
+   "o": [
+    "f'(x) = e^(x²)",
+    "f'(x) = x² · e^(x²⁻¹)",
+    "f'(x) = 2x · eˣ",
+    "f'(x) = 2x · e^(x²)"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Bepaal eerst welke regel past: som, product, quotiënt of ketting. Schrijf f, g en hun afgeleiden apart op en vul ze daarna in. Vereenvoudig het resultaat en controleer met een getal of met de grafiek.",
+   "uo": [
+    "Koos je f'(x) = e^(x²)? Dan laat je de afgeleide 2x van de binnenfunctie weg. Die komt als factor voor de macht.",
+    "Koos je f'(x) = x² · e^(x²⁻¹)? Dan pas je de machtsregel toe. Hier staat x² in de exponent van e en dan gebruik je de kettingregel.",
+    "Koos je f'(x) = 2x · eˣ? Dan vervang je de exponent x² door x. De macht van e blijft x² omdat de buitenfunctie e^u de waarde u behoudt.",
+    "Klopt: buiten eᵘ geeft eᵘ en binnen x² geeft 2x."
+   ],
+   "uh": "Bepaal f'(x) als f(x) = e^(x²).",
+   "ctx": "Een leerling differentieert samengestelde functies met de kettingregel: √(x² + 1), e^(x²) en sin(x²). Hij bepaalt eerst de buitenfunctie en de binnenfunctie en vermenigvuldigt de afgeleiden."
+  },
+  {
+   "v": "Hoe luidt de afgeleide van sin(x²)?",
+   "o": [
+    "f'(x) = 2x cos(x²)",
+    "f'(x) = cos(x²)",
+    "f'(x) = 2x · sin(x²)",
+    "f'(x) = cos(2x)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 3,
+   "u": "Bepaal eerst welke regel past: som, product, quotiënt of ketting. Schrijf f, g en hun afgeleiden apart op en vul ze daarna in. Vereenvoudig het resultaat en controleer met een getal of met de grafiek.",
+   "uo": [
+    "Klopt: buiten sin u geeft cos u en binnen x² geeft 2x.",
+    "Koos je f'(x) = cos(x²)? Dan laat je de afgeleide 2x van de binnenfunctie weg. Die komt als factor voor de cosinus.",
+    "Koos je f'(x) = 2x · sin(x²)? Dan laat je de sinus staan. De afgeleide van de buitenfunctie sin u is cos u.",
+    "Koos je f'(x) = cos(2x)? Dan verwarm je x² met 2x binnen de cosinus. De binnenfunctie blijft x² en de factor 2x komt ervoor."
+   ],
+   "uh": "Hoe luidt de afgeleide van sin(x²)?",
+   "ctx": "Een leerling differentieert samengestelde functies met de kettingregel: √(x² + 1), e^(x²) en sin(x²). Hij bepaalt eerst de buitenfunctie en de binnenfunctie en vermenigvuldigt de afgeleiden."
+  },
+  {
+   "v": "Welke afgeleide heeft h(x) = x · e^(−x)?",
+   "o": [
+    "h'(x) = (1 + x) · e^(−x)",
+    "h'(x) = e^(−x)",
+    "h'(x) = (1 − x)e^(−x)",
+    "h'(x) = −x · e^(−x)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Bepaal eerst welke regel past: som, product, quotiënt of ketting. Schrijf f, g en hun afgeleiden apart op en vul ze daarna in. Vereenvoudig het resultaat en controleer met een getal of met de grafiek.",
+   "uo": [
+    "Koos je h'(x) = (1 + x) · e^(−x)? Dan vergeet je dat de afgeleide van e^(−x) gelijk is aan −e^(−x), vanwege de inwendige afgeleide −1. Daardoor krijgt het tweede deel een minteken en wordt het 1 − x.",
+    "Koos je h'(x) = e^(−x)? Dan houdt alleen de eerste term van de productregel over. De tweede term x · (−e^(−x)) hoort er ook bij, en door die term wordt het resultaat (1 − x) · e^(−x).",
+    "Klopt: de productregel geeft 1 · e^(−x) + x · (−e^(−x)) en daarna haal je e^(−x) buiten haakjes: (1 − x) · e^(−x).",
+    "Koos je h'(x) = −x · e^(−x)? Dan differentieer je alleen e^(−x). De factor x heeft ook een afgeleide, namelijk 1, en dat geeft de eerste term e^(−x) in de productregel."
+   ],
+   "uh": "Welke afgeleide heeft h(x) = x · e^(−x)?",
+   "ctx": "Een leerling onderzoekt h(x) = x · e^(−x) voor x ≥ 0. Hij gebruikt de productregel en de kettingregel en vindt h'(x) = (1 − x) · e^(−x). Daarmee zoekt hij het extreem."
+  },
+  {
+   "v": "Voor welke x is h'(x) = (1 − x) · e^(−x) gelijk aan 0?",
+   "o": [
+    "x = 0",
+    "x = 1",
+    "x = e",
+    "voor geen enkele x"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 4,
+   "u": "Bepaal eerst welke regel past: som, product, quotiënt of ketting. Schrijf f, g en hun afgeleiden apart op en vul ze daarna in. Vereenvoudig het resultaat en controleer met een getal of met de grafiek.",
+   "uo": [
+    "Koos je x = 0? Dan vul je x = 0 in. Dan is h'(0) = (1 − 0) · e⁰ = 1 en dat is niet nul; het stationaire punt ligt bij 1 − x = 0.",
+    "Klopt: e^(−x) is nooit nul, dus h'(x) = 0 vraagt alleen 1 − x = 0, en dat geeft x = 1.",
+    "Koos je x = e? Dan neem je het getal e als oplossing. Uit het nulstellen van de factor 1 − x volgt x = 1; e^(−x) is een andere factor en kan niet nul zijn.",
+    "Koos je voor geen enkele x? Dan denk je dat een product met e^(−x) nooit nul kan zijn. De factor 1 − x is wel nul bij x = 1."
+   ],
+   "uh": "Voor welke x is h'(x) = (1 − x) · e^(−x) gelijk aan 0?",
+   "ctx": "Een leerling onderzoekt h(x) = x · e^(−x) voor x ≥ 0. Hij gebruikt de productregel en de kettingregel en vindt h'(x) = (1 − x) · e^(−x). Daarmee zoekt hij het extreem."
+  },
+  {
+   "v": "Wat voor extreem heeft h(x) = x · e^(−x) bij x = 1?",
+   "o": [
+    "een minimum",
+    "een buigpunt",
+    "geen extreem",
+    "een maximum"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Bepaal eerst welke regel past: som, product, quotiënt of ketting. Schrijf f, g en hun afgeleiden apart op en vul ze daarna in. Vereenvoudig het resultaat en controleer met een getal of met de grafiek.",
+   "uo": [
+    "Koos je een minimum? Dan draai je de tekenwisseling om. Links van 1 is 1 − x positief en rechts negatief, dus eerst stijgen en dan dalen.",
+    "Koos je een buigpunt? Dan verwar je extremen met buigpunten. Een nulpunt van h' met tekenwisseling is een extreem.",
+    "Koos je geen extreem? Dan denk je dat er geen tekenwisseling is. De factor 1 − x wisselt van teken.",
+    "Klopt: h' wisselt bij x = 1 van positief naar negatief."
+   ],
+   "uh": "Wat voor extreem heeft h(x) = x · e^(−x) bij x = 1?",
+   "ctx": "Een leerling onderzoekt h(x) = x · e^(−x) voor x ≥ 0. Hij gebruikt de productregel en de kettingregel en vindt h'(x) = (1 − x) · e^(−x). Daarmee zoekt hij het extreem."
+  },
+  {
+   "v": "Hoeveel is h(1) voor h(x) = x · e^(−x)?",
+   "o": [
+    "1/e",
+    "e",
+    "1",
+    "0"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Bepaal eerst welke regel past: som, product, quotiënt of ketting. Schrijf f, g en hun afgeleiden apart op en vul ze daarna in. Vereenvoudig het resultaat en controleer met een getal of met de grafiek.",
+   "uo": [
+    "Klopt: vul x = 1 in: h(1) = 1 · e^(−1) = 1/e en dat is ongeveer 0,37.",
+    "Koos je e? Dan neem je e^(+1) in plaats van e^(−1). De exponent in de functie is −x en bij x = 1 geeft dat 1/e en niet e.",
+    "Koos je 1? Dan vergeet je de factor e^(−1). De functiewaarde is h(1) = 1 · e^(−1) en dat is kleiner dan 1, namelijk ongeveer 0,37.",
+    "Koos je 0? Dan neem je h(0) = 0. De waarde in het maximum bij x = 1 is 1/e."
+   ],
+   "uh": "Hoeveel is h(1) voor h(x) = x · e^(−x)?",
+   "ctx": "Een leerling onderzoekt h(x) = x · e^(−x) voor x ≥ 0. Hij gebruikt de productregel en de kettingregel en vindt h'(x) = (1 − x) · e^(−x). Daarmee zoekt hij het extreem."
+  },
+  {
+   "v": "Welke raaklijn heeft f(x) = x · ln x in het punt (1, 0)?",
+   "o": [
+    "y = x",
+    "y = 0",
+    "y = x − 1",
+    "y = x + 1"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Bepaal eerst welke regel past: som, product, quotiënt of ketting. Schrijf f, g en hun afgeleiden apart op en vul ze daarna in. Vereenvoudig het resultaat en controleer met een getal of met de grafiek.",
+   "uo": [
+    "Koos je y = x? Dan laat je de verschuiving weg. De raaklijn gaat door (1, 0), en y = x gaat bij x = 1 door (1, 1).",
+    "Koos je y = 0? Dan neem je een horizontale raaklijn. De helling is f'(1) = 1 en niet 0.",
+    "Klopt: f'(1) = ln 1 + 1 = 1, dus y = 1 · (x − 1).",
+    "Koos je y = x + 1? Dan maak je een tekenfout. Bij x = 1 geeft x + 1 de waarde 2 en niet het raakpunt 0."
+   ],
+   "uh": "Welke raaklijn heeft f(x) = x · ln x in het punt (1, 0)?",
+   "ctx": "Een leerling differentieert f(x) = x · ln x met de productregel en stelt de raaklijn op in het punt (1, 0). Hij gebruikt f'(x) = ln x + 1."
+  },
+  {
+   "v": "Waarom is (x · ln x)' gelijk aan ln x + 1?",
+   "o": [
+    "omdat de afgeleide van ln x gelijk is aan 1",
+    "omdat 1 · ln x + x · (1/x) = ln x + 1",
+    "omdat x · ln x = 1/x",
+    "omdat de afgeleide van x gelijk is aan 0"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "Bepaal eerst welke regel past: som, product, quotiënt of ketting. Schrijf f, g en hun afgeleiden apart op en vul ze daarna in. Vereenvoudig het resultaat en controleer met een getal of met de grafiek.",
+   "uo": [
+    "Koos je omdat de afgeleide van ln x gelijk is aan 1? Dan neem je aan dat (ln x)' = 1. De afgeleide van ln x is 1/x, en pas in de productregel levert x · (1/x) de term 1 op.",
+    "Klopt: de productregel geeft u'v + uv' met u = x en v = ln x.",
+    "Koos je omdat x · ln x = 1/x? Dan verwar je een product met een quotiënt. Het product x · ln x is geen breuk 1/x; de productregel is het hulpmiddel, en geeft ln x + 1.",
+    "Koos je omdat de afgeleide van x gelijk is aan 0? Dan behandelt x als een constante die bij differentiëren verdwijnt. Maar x is de variabele en heeft afgeleide 1; die factor levert juist de term ln x in de productregel."
+   ],
+   "uh": "Waarom is (x · ln x)' gelijk aan ln x + 1?",
+   "ctx": "Een leerling differentieert f(x) = x · ln x met de productregel en stelt de raaklijn op in het punt (1, 0). Hij gebruikt f'(x) = ln x + 1."
+  },
+  {
+   "v": "Welke afgeleide heeft C(t) = t · e^(−0,5t)?",
+   "o": [
+    "C'(t) = (1 + 0,5t) · e^(−0,5t)",
+    "C'(t) = (1 − t) · e^(−0,5t)",
+    "C'(t) = e^(−0,5t)",
+    "C'(t) = (1 − 0,5t)e^(−0,5t)"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Bepaal eerst welke regel past: som, product, quotiënt of ketting. Schrijf f, g en hun afgeleiden apart op en vul ze daarna in. Vereenvoudig het resultaat en controleer met een getal of met de grafiek.",
+   "uo": [
+    "Koos je C'(t) = (1 + 0,5t) · e^(−0,5t)? Dan vergeet je het minteken van de inwendige afgeleide −0,5. Dat minteken maakt het tweede deel van de productregel negatief, dus 1 − 0,5t en niet 1 + 0,5t.",
+    "Koos je C'(t) = (1 − t) · e^(−0,5t)? Dan vergeet je de factor 0,5 van de inwendige afgeleide. De afgeleide van e^(−0,5t) is −0,5 · e^(−0,5t), dus het tweede deel is −0,5t · e^(−0,5t).",
+    "Koos je C'(t) = e^(−0,5t)? Dan differentieer je alleen t. Ook e^(−0,5t) heeft een afgeleide en dat geeft de tweede term.",
+    "Klopt: e^(−0,5t) − 0,5t · e^(−0,5t) = (1 − 0,5t)e^(−0,5t)."
+   ],
+   "uh": "Welke afgeleide heeft C(t) = t · e^(−0,5t)?",
+   "ctx": "Het gehalte van een stof in het bloed volgt C(t) = t · e^(−0,5t) mg per liter, met t in uren na inname. Een leerling gebruikt de afgeleide om te bepalen wanneer het gehalte maximaal is."
+  },
+  {
+   "v": "Na hoeveel uur is het gehalte maximaal?",
+   "o": [
+    "na 2 uur",
+    "na 0,5 uur",
+    "na 1 uur",
+    "na 4 uur"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Bepaal eerst welke regel past: som, product, quotiënt of ketting. Schrijf f, g en hun afgeleiden apart op en vul ze daarna in. Vereenvoudig het resultaat en controleer met een getal of met de grafiek.",
+   "uo": [
+    "Klopt: 1 − 0,5t = 0 geeft t = 2 en C' wisselt van plus naar min.",
+    "Koos je na 0,5 uur? Dan neem je de factor 0,5 als tijd. Los 1 − 0,5t = 0 op en dat geeft t = 2.",
+    "Koos je na 1 uur? Dan neem je t = 1. Daar is C'(1) = 0,5 · e^(−0,5) > 0, dus het gehalte stijgt nog.",
+    "Koos je na 4 uur? Dan verdubbel je het goede antwoord. Het gehalte is al na 2 uur maximaal en daarna daalt het."
+   ],
+   "uh": "Na hoeveel uur is het gehalte maximaal?",
+   "ctx": "Het gehalte van een stof in het bloed volgt C(t) = t · e^(−0,5t) mg per liter, met t in uren na inname. Een leerling gebruikt de afgeleide om te bepalen wanneer het gehalte maximaal is."
+  },
+  {
+   "v": "Hoeveel mg per liter is het maximale gehalte?",
+   "o": [
+    "2 milligram per liter",
+    "1 milligram per liter",
+    "2/e mg per liter",
+    "2/e uur"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Bepaal eerst welke regel past: som, product, quotiënt of ketting. Schrijf f, g en hun afgeleiden apart op en vul ze daarna in. Vereenvoudig het resultaat en controleer met een getal of met de grafiek.",
+   "uo": [
+    "Koos je 2 milligram per liter? Dan vergeet je de factor e^(−1). C(2) = 2 · e^(−1) en dat is kleiner dan 2.",
+    "Koos je 1 milligram per liter? Dan neem je e^0 als factor. Bij t = 2 is de exponent −1.",
+    "Klopt: vul t = 2 in: C(2) = 2 · e^(−1) = 2/e ≈ 0,74 mg per liter, het maximale gehalte.",
+    "Koos je 2/e uur? Dan geef je de goede waarde met de verkeerde eenheid. Een gehalte is in mg per liter."
+   ],
+   "uh": "Hoeveel mg per liter is het maximale gehalte?",
+   "ctx": "Het gehalte van een stof in het bloed volgt C(t) = t · e^(−0,5t) mg per liter, met t in uren na inname. Een leerling gebruikt de afgeleide om te bepalen wanneer het gehalte maximaal is."
+  },
+  {
+   "v": "Waarom is g(x) = x/(x + 1) stijgend voor x > −1?",
+   "o": [
+    "omdat g(x) positief is",
+    "omdat g'(x) > 0 is",
+    "omdat x + 1 positief is",
+    "omdat de teller 0 is"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 2,
+   "u": "Bepaal eerst welke regel past: som, product, quotiënt of ketting. Schrijf f, g en hun afgeleiden apart op en vul ze daarna in. Vereenvoudig het resultaat en controleer met een getal of met de grafiek.",
+   "uo": [
+    "Koos je omdat g(x) positief is? Dan verwar je het teken van g met dat van g'. Dat g stijgt volgt uit g' > 0.",
+    "Klopt: een kwadraat in de noemer is positief en de teller is 1.",
+    "Koos je omdat x + 1 positief is? Dan kijk je naar de noemer van g. Het teken van g' hangt van (x + 1)² af.",
+    "Koos je omdat de teller 0 is? Dan neem je een nulpunt. De teller van g' is 1 en dus niet nul."
+   ],
+   "uh": "Waarom is g(x) = x/(x + 1) stijgend voor x > −1?",
+   "ctx": "Een leerling differentieert g(x) = x/(x + 1) met de quotiëntregel (u/v)' = (u'v − uv')/v². Hij neemt u = x en v = x + 1 en vereenvoudigt de uitkomst."
+  },
+  {
+   "v": "Hoe herken je de binnenfunctie bij f(x) = √(x² + 1)?",
+   "o": [
+    "als de wortel die als laatste komt",
+    "als x",
+    "als 1/2",
+    "als x² + 1 onder de wortel"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "Bepaal eerst welke regel past: som, product, quotiënt of ketting. Schrijf f, g en hun afgeleiden apart op en vul ze daarna in. Vereenvoudig het resultaat en controleer met een getal of met de grafiek.",
+   "uo": [
+    "Koos je als de wortel die als laatste komt? Dan neem je de buitenfunctie. De wortel wordt als laatste toegepast.",
+    "Koos je als x? Dan neem je alleen de variabele. De binnenfunctie is de hele uitdrukking onder de wortel.",
+    "Koos je als 1/2? Dan neem je de exponent van de wortel. De binnenfunctie is x² + 1.",
+    "Klopt: de binnenfunctie is het stuk dat je eerst uitrekent: x² + 1."
+   ],
+   "uh": "Hoe herken je de binnenfunctie bij f(x) = √(x² + 1)?",
+   "ctx": "Een leerling differentieert samengestelde functies met de kettingregel: √(x² + 1), e^(x²) en sin(x²). Hij bepaalt eerst de buitenfunctie en de binnenfunctie en vermenigvuldigt de afgeleiden."
+  },
+  {
+   "v": "Bepaal f'(x) voor f(x) = x³ + 4eˣ − ln x.",
+   "o": [
+    "f'(x) = 3x² + 4eˣ − 1/x",
+    "f'(x) = 3x² + 4eˣ − ln x",
+    "f'(x) = 3x² + 4eˣ + 1/x",
+    "f'(x) = 3x² + eˣ − 1/x"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 0,
+   "u": "Bepaal eerst welke regel past: som, product, quotiënt of ketting. Schrijf f, g en hun afgeleiden apart op en vul ze daarna in. Vereenvoudig het resultaat en controleer met een getal of met de grafiek.",
+   "uo": [
+    "Klopt: f'(x) = 3x² + 4eˣ − 1/x: elke term apart gedifferentieerd en het minteken blijft staan.",
+    "Koos je f'(x) = 3x² + 4eˣ − ln x? Dan laat je de laatste term ln x onaangeroerd. Elke term moet gedifferentieerd worden en de afgeleide van ln x is 1/x.",
+    "Koos je f'(x) = 3x² + 4eˣ + 1/x? Dan verliest het minteken van de laatste term. De somregel behoudt het teken voor elke term, dus −ln x geeft −1/x.",
+    "Koos je f'(x) = 3x² + eˣ − 1/x? Dan laat de factor 4 bij eˣ weg. Een constante factor blijft staan als je een term differentieert, dus 4eˣ geeft 4eˣ."
+   ],
+   "uh": "Bepaal f'(x) voor f(x) = x³ + 4eˣ − ln x.",
+   "ctx": "Een leerling differentieert een som van functies term voor term met de somregel: f(x) = x³ + 4eˣ − ln x. Hij past bij elke term de bijpassende standaardafgeleide toe en houdt rekening met constante factoren en minstekens."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling bekijkt f(x) = x · e^(2x). Hij bepaalt f'(x) met de product- en kettingregel, schrijft het resultaat als factor maal e^(2x) en berekent f'(0). Hij controleert zijn antwoord met de grafiek op de GR.",
+   "v": "Bepaal f'(x) en bereken f'(0).",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "f'(x) = 1 · e^(2x) + x · 2e^(2x) (1p). Dit is (1 + 2x)e^(2x) (1p). f'(0) = 1 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling bekijkt g(x) = (2x + 1)/(x² + 1). Hij bepaalt g'(x) met de quotiëntregel en vereenvoudigt de teller. Hij berekent daarna g'(0) en schrijft op welke betekenis dat heeft voor de grafiek.",
+   "v": "Bepaal g'(x) met de quotiëntregel en bereken g'(0).",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "g'(x) = (2(x² + 1) − (2x + 1) · 2x)/(x² + 1)² (1p). Teller: 2x² + 2 − 4x² − 2x = −2x² − 2x + 2 (1p). g'(0) = 2 > 0, dus de grafiek stijgt in x = 0 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling bekijkt f(x) = √(3x + 1). Hij bepaalt f'(x) met de kettingregel, stelt de raaklijn op in het punt met x = 5 en schrijft die als y = ax + b. Hij controleert met het raakpunt.",
+   "v": "Stel de raaklijn aan f op in x = 5.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "f'(x) = 3/(2√(3x + 1)) (1p). f(5) = 4 en f'(5) = 3/8 (1p). y = (3/8)(x − 5) + 4 = (3/8)x + 17/8 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Het gehalte van een medicijn is C(t) = 4t · e^(−t) mg per liter met t in uren. Een leerling bepaalt C'(t), het tijdstip van het maximale gehalte en dat maximum. Hij schrijft zijn conclusie in een hele zin met eenheid.",
+   "v": "Bereken wanneer het gehalte maximaal is en hoe groot het dan is.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "C'(t) = 4e^(−t) − 4t · e^(−t) = 4(1 − t)e^(−t) (1p). C'(t) = 0 geeft t = 1 (1p). C(1) = 4/e ≈ 1,47: na 1 uur is het gehalte maximaal, ongeveer 1,47 mg per liter (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling bekijkt f(x) = ln(x² + 1). Hij bepaalt f'(x) met de kettingregel, onderzoekt het teken van f' en bepaalt het extreem. Hij legt uit waarom f overal een kleinste waarde bereikt in één punt.",
+   "v": "Bepaal f'(x) en het extreem van f.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "f'(x) = 2x/(x² + 1) (1p). f' wisselt bij x = 0 van negatief naar positief (1p). Dus minimum in (0, 0), omdat x² + 1 altijd positief is (1p)."
+  }
+ ]
+}
