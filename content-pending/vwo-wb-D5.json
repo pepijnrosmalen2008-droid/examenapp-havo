@@ -1,0 +1,682 @@
+{
+ "id": "D5",
+ "lo": "wb.D.5",
+ "gs": 2,
+ "naam": "Vergelijkingen met een sinusmodel en het gelijkstellen van functies oplossen",
+ "beschrijving": "Je lost vergelijkingen op waarin een sinusfunctie f(x) = a + b · sin(c(x − d)) gelijk wordt gesteld aan een getal of aan een andere functie, bepaalt evenwichtslijn, amplitude, periode en fase, en geeft de oplossingen exact of met de GR binnen een gegeven interval.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Evenwichtslijn en amplitude",
+  "Sinusvergelijking isoleren",
+  "Periode en faseverschuiving",
+  "Functies gelijkstellen",
+  "Oplossingen binnen een interval"
+ ],
+ "sam": "Bij f(x) = a + b · sin(c(x − d)) is y = a de evenwichtslijn, |b| de amplitude, 2π/c de periode en d de verschuiving naar rechts. Om a + b · sin(c(x − d)) = k op te lossen isoleer je eerst de sinus: sin(c(x − d)) = (k − a)/b. Met u = c(x − d) los je op voor u, gebruik je de twee hoeken per periode en bereken je x. Twee functies stel je gelijk om de snijpunten te vinden. Kies de oplossingen in het interval en controleer met de GR in radialen.",
+ "begrippen": [
+  {
+   "t": "Evenwichtslijn",
+   "d": "De horizontale lijn halverwege maximum en minimum, bij f(x) = a + b sin x de lijn y = a."
+  },
+  {
+   "t": "Amplitude",
+   "d": "De uitwijking vanaf de evenwichtslijn tot het maximum, in f(x) = a + b sin x gelijk aan |b|."
+  },
+  {
+   "t": "Periode",
+   "d": "De lengte van één volledige golf: 2π gedeeld door c bij sin(cx)."
+  },
+  {
+   "t": "Faseverschuiving",
+   "d": "De horizontale verschuiving d naar rechts bij sin(c(x − d))."
+  },
+  {
+   "t": "Sinusfunctie",
+   "d": "Een functie van de vorm a + b · sin(c(x − d)), een golf rond een evenwichtslijn."
+  },
+  {
+   "t": "Isoleren",
+   "d": "De sinus vrijmaken door a af te trekken en door b te delen."
+  },
+  {
+   "t": "Snijpunt",
+   "d": "Het punt waar twee grafieken dezelfde y-waarde hebben; de x-waarde lost f(x) = g(x) op."
+  },
+  {
+   "t": "Gelijkstellen",
+   "d": "Twee functies gelijk maken om de x-waarden van de snijpunten te vinden."
+  },
+  {
+   "t": "Uitkomstenverzameling",
+   "d": "Alle waarden die de functie kan aannemen, hier van a − |b| tot a + |b|."
+  },
+  {
+   "t": "Interval",
+   "d": "Het bereik van x waarbinnen je de oplossingen opschrijft."
+  },
+  {
+   "t": "Argument",
+   "d": "De uitdrukking tussen de haakjes van de sinus, zoals c(x − d)."
+  },
+  {
+   "t": "GR in radialen",
+   "d": "De rekenmachine in de stand radialen, nodig voor hoeken in veelvouden van π."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Welke lijn is de evenwichtslijn van f(x) = 4 + 3 · sin x?",
+   "o": [
+    "y = 3",
+    "y = 4",
+    "y = 7 (het maximum)",
+    "y = 0"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Isoleer eerst de sinus: breng a naar de andere kant, deel door b en los op voor het argument c(x − d). Gebruik de eenheidscirkel voor de twee hoeken per periode, los daarna op voor x en kies de oplossingen in het interval. Controleer met de GR.",
+   "uo": [
+    "Koos je y = 3? Dan verwar je de evenwichtslijn met de amplitude. Het getal 3 staat voor de sinus en geeft de uitwijking, en niet de middelste hoogte.",
+    "Klopt: het getal dat bij de sinus wordt opgeteld is de hoogte van de middellijn.",
+    "Koos je y = 7 (het maximum)? Dan neem je het maximum van de functie. Het maximum is 4 + 3 = 7; de evenwichtslijn ligt precies in het midden tussen maximum en minimum.",
+    "Koos je y = 0? Dan denk je dat de evenwichtslijn altijd de x-as is. Dat geldt alleen voor y = sin x; hier is er 4 bij opgeteld, dus de middellijn ligt hoger."
+   ],
+   "uh": "Welke lijn is de evenwichtslijn van f(x) = 4 + 3 · sin x?"
+  },
+  {
+   "v": "Wat is de amplitude van f(x) = 4 + 3 · sin x?",
+   "o": [
+    "gelijk aan 4",
+    "gelijk aan 7",
+    "1",
+    "3"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Isoleer eerst de sinus: breng a naar de andere kant, deel door b en los op voor het argument c(x − d). Gebruik de eenheidscirkel voor de twee hoeken per periode, los daarna op voor x en kies de oplossingen in het interval. Controleer met de GR.",
+   "uo": [
+    "Koos je gelijk aan 4? Dan verwar je de amplitude met de evenwichtslijn. Het getal 4 verschuift de grafiek omhoog en bepaalt de middelste hoogte.",
+    "Koos je gelijk aan 7? Dan neem je het maximum. De amplitude is de uitwijking vanaf de evenwichtslijn en is dus 7 − 4 = 3.",
+    "Koos je 1? Dan reken je met de sinus zelf, waarvan de uitwijking 1 is. Door de factor 3 wordt de uitwijking drie keer zo groot.",
+    "Klopt: de amplitude is de afstand van de evenwichtslijn tot het maximum."
+   ],
+   "uh": "Wat is de amplitude van f(x) = 4 + 3 · sin x?"
+  },
+  {
+   "v": "Hoe groot is de periode van f(x) = sin(2x)?",
+   "o": [
+    "π",
+    "2π",
+    "4π",
+    "2"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 2,
+   "u": "Isoleer eerst de sinus: breng a naar de andere kant, deel door b en los op voor het argument c(x − d). Gebruik de eenheidscirkel voor de twee hoeken per periode, los daarna op voor x en kies de oplossingen in het interval. Controleer met de GR.",
+   "uo": [
+    "Klopt: de factor 2 maakt de golf twee keer zo snel, dus de periode is 2π/2.",
+    "Koos je 2π? Dan neem je de periode van y = sin x. De factor 2 in het argument maakt de golf twee keer zo snel en halveert de periode.",
+    "Koos je 4π? Dan vermenigvuldig je de periode in plaats van te delen. Een grotere factor in het argument geeft een kortere periode.",
+    "Koos je 2? Dan neem je de factor als periode. De periode is 2π gedeeld door de factor, en dus een hoek en geen getal."
+   ],
+   "uh": "Hoe groot is de periode van f(x) = sin(2x)?"
+  },
+  {
+   "v": "Welke vergelijking krijg je na isoleren uit 3 + 2 · sin x = 4?",
+   "o": [
+    "sin x = 2",
+    "sin x = 1, want 4 − 3 = 1",
+    "sin x = ½",
+    "sin x = ⅔"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 1,
+   "u": "Isoleer eerst de sinus: breng a naar de andere kant, deel door b en los op voor het argument c(x − d). Gebruik de eenheidscirkel voor de twee hoeken per periode, los daarna op voor x en kies de oplossingen in het interval. Controleer met de GR.",
+   "uo": [
+    "Koos je sin x = 2? Dan vergeet je te delen door 2 en rekent met 4 − 3 = 1 en 2 door elkaar. Na aftrekken van 3 blijft 2 · sin x = 1 over.",
+    "Koos je sin x = 1, want 4 − 3 = 1? Dan vergeet je na het aftrekken te delen door 2. De factor 2 staat voor de sinus en moet weg.",
+    "Klopt: eerst 3 aftrekken: 2 · sin x = 1, daarna delen door 2.",
+    "Koos je sin x = ⅔? Dan deel je door 3 in plaats van aftrekken. Het getal 3 staat los van de sinus en wordt dus afgetrokken."
+   ],
+   "uh": "Welke vergelijking krijg je na isoleren uit 3 + 2 · sin x = 4?"
+  },
+  {
+   "v": "Hoeveel eenheden verschuift de grafiek van sin(x − π/3) naar rechts?",
+   "o": [
+    "π/3 naar links",
+    "π/3",
+    "3π naar rechts",
+    "1/3 naar rechts"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 2,
+   "u": "Isoleer eerst de sinus: breng a naar de andere kant, deel door b en los op voor het argument c(x − d). Gebruik de eenheidscirkel voor de twee hoeken per periode, los daarna op voor x en kies de oplossingen in het interval. Controleer met de GR.",
+   "uo": [
+    "Koos je π/3 naar links? Dan denk je dat het minteken een verschuiving naar links geeft. Bij x − d verschuift de grafiek juist naar rechts.",
+    "Klopt: x − d betekent een verschuiving over d naar rechts.",
+    "Koos je 3π naar rechts? Dan verwar je de noemer met het getal. De verschuiving is π/3 en niet 3π.",
+    "Koos je 1/3 naar rechts? Dan laat je π weg. De grafiek verschuift over π/3, en dus niet over 1/3."
+   ],
+   "uh": "Hoeveel eenheden verschuift de grafiek van sin(x − π/3) naar rechts?"
+  },
+  {
+   "v": "Hoe vind je de x-waarden van de snijpunten van f en g?",
+   "o": [
+    "door f(x) = 0 op te lossen",
+    "door f(x) + g(x) = 0 op te lossen",
+    "door f(x) · g(x) = 1 op te lossen",
+    "door f(x) = g(x) op te lossen"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 3,
+   "u": "Isoleer eerst de sinus: breng a naar de andere kant, deel door b en los op voor het argument c(x − d). Gebruik de eenheidscirkel voor de twee hoeken per periode, los daarna op voor x en kies de oplossingen in het interval. Controleer met de GR.",
+   "uo": [
+    "Koos je door f(x) = 0 op te lossen? Dan verwar je een snijpunt met de x-as met een snijpunt van twee grafieken. Daar is f(x) = 0 en niet f(x) = g(x).",
+    "Koos je door f(x) + g(x) = 0 op te lossen? Dan tel je de functies op in plaats van ze gelijk te stellen. Een snijpunt vraagt om gelijke uitkomsten.",
+    "Koos je door f(x) · g(x) = 1 op te lossen? Dan vermenigvuldig je de functies. Gelijkstellen betekent dat de uitkomsten gelijk zijn, niet dat hun product 1 is.",
+    "Klopt: de grafieken snijden waar beide functies dezelfde waarde hebben."
+   ],
+   "uh": "Hoe vind je de x-waarden van de snijpunten van f en g?"
+  },
+  {
+   "v": "Hoeveel oplossingen heeft sin x = ½ op [0, 4π]?",
+   "o": [
+    "vier",
+    "precies twee",
+    "precies drie",
+    "precies acht"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 4,
+   "u": "Isoleer eerst de sinus: breng a naar de andere kant, deel door b en los op voor het argument c(x − d). Gebruik de eenheidscirkel voor de twee hoeken per periode, los daarna op voor x en kies de oplossingen in het interval. Controleer met de GR.",
+   "uo": [
+    "Klopt: twee per periode van 2π, en er passen twee perioden in het interval.",
+    "Koos je precies twee? Dan tel je alleen de oplossingen in één periode. Het interval [0, 4π] is twee volle perioden lang.",
+    "Koos je precies drie? Dan denk je dat een van de oplossingen niet meetelt. In elke periode zijn er twee, dus er zijn geen oneven aantallen.",
+    "Koos je precies acht? Dan tel je twee oplossingen per halve periode. Het zijn er twee per periode van 2π, dus vier in totaal."
+   ],
+   "uh": "Hoeveel oplossingen heeft sin x = ½ op [0, 4π]?"
+  },
+  {
+   "v": "Bereken de uitkomstenverzameling van f(x) = 3 + 2 · sin x.",
+   "o": [
+    "van 3 tot 5",
+    "van −1 tot 1",
+    "van 1 tot 5",
+    "van 2 tot 6"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Isoleer eerst de sinus: breng a naar de andere kant, deel door b en los op voor het argument c(x − d). Gebruik de eenheidscirkel voor de twee hoeken per periode, los daarna op voor x en kies de oplossingen in het interval. Controleer met de GR.",
+   "uo": [
+    "Koos je van 3 tot 5? Dan reken je alleen met het stuk boven de evenwichtslijn. De golf gaat ook onder y = 3 en komt tot 3 − 2 = 1.",
+    "Koos je van −1 tot 1? Dan neem je het bereik van y = sin x. Door de 3 en de factor 2 verandert het bereik naar 1 tot 5.",
+    "Klopt: het minimum is 3 − 2 = 1 en het maximum is 3 + 2 = 5.",
+    "Koos je van 2 tot 6? Dan tel je 3 op bij de factor 2 en 3 en maakt een optelfout. Het minimum is 3 − 2 en het maximum 3 + 2."
+   ],
+   "uh": "Bereken de uitkomstenverzameling van f(x) = 3 + 2 · sin x.",
+   "ctx": "Een leerling bekijkt de functie f(x) = 3 + 2 · sin x. De evenwichtslijn is y = 3, de amplitude is 2 en de periode is 2π. Het minimum is 3 − 2 = 1 en het maximum is 3 + 2 = 5, dus de uitkomsten liggen tussen 1 en 5."
+  },
+  {
+   "v": "Hoeveel eenheden ligt het laagste punt van de golf onder de evenwichtslijn?",
+   "o": [
+    "het minimum zelf, dus 1",
+    "twee eenheden",
+    "de evenwichtslijn zelf, dus 3",
+    "het maximum, dus 5"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Isoleer eerst de sinus: breng a naar de andere kant, deel door b en los op voor het argument c(x − d). Gebruik de eenheidscirkel voor de twee hoeken per periode, los daarna op voor x en kies de oplossingen in het interval. Controleer met de GR.",
+   "uo": [
+    "Koos je het minimum zelf, dus 1? Dan neem je de waarde van het laagste punt. De vraag gaat over de afstand tot de evenwichtslijn en die is gelijk aan de amplitude.",
+    "Klopt: de amplitude is 2, dus het laagste punt ligt 2 onder y = 3.",
+    "Koos je de evenwichtslijn zelf, dus 3? Dan neem je de hoogte van de evenwichtslijn. De afstand van het laagste punt tot die lijn is de amplitude, en niet 3.",
+    "Koos je het maximum, dus 5? Dan neem je de hoogte van het hoogste punt. Het laagste punt ligt precies zo ver onder de evenwichtslijn als het hoogste erboven."
+   ],
+   "uh": "Hoeveel eenheden ligt het laagste punt van de golf onder de evenwichtslijn?",
+   "ctx": "Een leerling bekijkt de functie f(x) = 3 + 2 · sin x. De evenwichtslijn is y = 3, de amplitude is 2 en de periode is 2π. Het minimum is 3 − 2 = 1 en het maximum is 3 + 2 = 5, dus de uitkomsten liggen tussen 1 en 5."
+  },
+  {
+   "v": "Bereken exact de oplossingen van 3 + 2 · sin x = 4 in het interval [0, 2π].",
+   "o": [
+    "π/3 en 2π/3",
+    "π/6 en 7π/6",
+    "π/12 en 5π/12",
+    "π/6 en 5π/6"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Isoleer eerst de sinus: breng a naar de andere kant, deel door b en los op voor het argument c(x − d). Gebruik de eenheidscirkel voor de twee hoeken per periode, los daarna op voor x en kies de oplossingen in het interval. Controleer met de GR.",
+   "uo": [
+    "Koos je π/3 en 2π/3? Dan kies je sin x = ½√3 als vergelijking. Na aftrekken van 3 en delen door 2 staat er sin x = ½.",
+    "Koos je π/6 en 7π/6? Dan tel je π bij de basishoek in plaats van π − a. In het derde kwadrant is de sinus negatief.",
+    "Koos je π/12 en 5π/12? Dan deel je de hoeken door 2. De factor 2 staat voor de sinus en is al weggedeeld, dus de hoeken blijven π/6 en 5π/6.",
+    "Klopt: sin x = ½ geeft x = π/6 of x = π − π/6 = 5π/6."
+   ],
+   "uh": "Bereken exact de oplossingen van 3 + 2 · sin x = 4 in het interval [0, 2π].",
+   "ctx": "Een leerling lost vergelijkingen op van de vorm a + b · sin x = d. Hij brengt a naar de andere kant, deelt door b en krijgt een vergelijking van de vorm sin x = c. Daarna gebruikt hij de eenheidscirkel voor de twee hoeken per periode."
+  },
+  {
+   "v": "Welke x in [0, 2π] voldoen aan 2 · sin x − √2 = 0?",
+   "o": [
+    "π/4 en 3π/4",
+    "5π/4 en 7π/4",
+    "π/6 en 5π/6 (de basishoek ½)",
+    "alleen x = π/4"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 1,
+   "u": "Isoleer eerst de sinus: breng a naar de andere kant, deel door b en los op voor het argument c(x − d). Gebruik de eenheidscirkel voor de twee hoeken per periode, los daarna op voor x en kies de oplossingen in het interval. Controleer met de GR.",
+   "uo": [
+    "Klopt: 2 · sin x = √2 geeft sin x = ½√2 met de hoeken π/4 en π − π/4.",
+    "Koos je 5π/4 en 7π/4? Dan vergeet je dat √2 aan de andere kant positief wordt. Uit 2 · sin x − √2 = 0 volgt een positieve sinus, dus geen hoeken onder de x-as.",
+    "Koos je π/6 en 5π/6 (de basishoek ½)? Dan reken je met sin x = ½. Na isoleren staat er sin x = ½√2 en de basishoek is π/4.",
+    "Koos je alleen x = π/4? Dan vind je alleen de oplossing in het eerste kwadrant. De sinus is ook in het tweede kwadrant positief."
+   ],
+   "uh": "Welke x in [0, 2π] voldoen aan 2 · sin x − √2 = 0?",
+   "ctx": "Een leerling lost vergelijkingen op van de vorm a + b · sin x = d. Hij brengt a naar de andere kant, deelt door b en krijgt een vergelijking van de vorm sin x = c. Daarna gebruikt hij de eenheidscirkel voor de twee hoeken per periode."
+  },
+  {
+   "v": "Bepaal de periode van f(x) = 5 + 2 · sin(3x).",
+   "o": [
+    "6π (2π · 3)",
+    "2π",
+    "2π/3",
+    "π/3 (π gedeeld door 3)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Isoleer eerst de sinus: breng a naar de andere kant, deel door b en los op voor het argument c(x − d). Gebruik de eenheidscirkel voor de twee hoeken per periode, los daarna op voor x en kies de oplossingen in het interval. Controleer met de GR.",
+   "uo": [
+    "Koos je 6π (2π · 3)? Dan vermenigvuldig je 2π met 3. De factor staat voor x en versnelt de golf, dus de periode wordt korter.",
+    "Koos je 2π? Dan neem je de periode van y = sin x. Door de factor 3 in het argument verandert de periode.",
+    "Klopt: de periode is 2π gedeeld door de factor 3 voor x.",
+    "Koos je π/3 (π gedeeld door 3)? Dan deel je π door 3 in plaats van 2π. De periode van de sinus is 2π, en die deel je door 3."
+   ],
+   "uh": "Bepaal de periode van f(x) = 5 + 2 · sin(3x).",
+   "ctx": "Een leerling bekijkt functies van de vorm f(x) = a + b · sin(c(x − d)). Het getal c bepaalt de periode 2π/c en het getal d de horizontale verschuiving naar rechts. Voor het oplossen noemt hij het argument u = c(x − d) en lost eerst voor u op."
+  },
+  {
+   "v": "Hoe groot is de faseverschuiving van f(x) = sin(x − π/4)?",
+   "o": [
+    "π/4 naar links",
+    "π/4 naar rechts",
+    "π/2 naar rechts (dubbel)",
+    "−π/4"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Isoleer eerst de sinus: breng a naar de andere kant, deel door b en los op voor het argument c(x − d). Gebruik de eenheidscirkel voor de twee hoeken per periode, los daarna op voor x en kies de oplossingen in het interval. Controleer met de GR.",
+   "uo": [
+    "Koos je π/4 naar links? Dan denk je dat een minteken naar links verschuift. Bij x − d verschuift de grafiek naar rechts.",
+    "Klopt: x − d geeft een verschuiving over d naar rechts, hier d = π/4.",
+    "Koos je π/2 naar rechts (dubbel)? Dan verdubbel je de verschuiving. De verschuiving is precies de waarde d = π/4.",
+    "Koos je −π/4? Dan geef je alleen het teken van d. De verschuiving heeft een richting en een grootte en is π/4 naar rechts."
+   ],
+   "uh": "Hoe groot is de faseverschuiving van f(x) = sin(x − π/4)?",
+   "ctx": "Een leerling bekijkt functies van de vorm f(x) = a + b · sin(c(x − d)). Het getal c bepaalt de periode 2π/c en het getal d de horizontale verschuiving naar rechts. Voor het oplossen noemt hij het argument u = c(x − d) en lost eerst voor u op."
+  },
+  {
+   "v": "Los exact op: 2 sin x = 1 op [0, 2π]. Dit zijn de snijpunten met y = 1.",
+   "o": [
+    "π/2",
+    "π/3 en 2π/3",
+    "π/6, 5π/6 en 7π/6",
+    "π/6 en 5π/6"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Isoleer eerst de sinus: breng a naar de andere kant, deel door b en los op voor het argument c(x − d). Gebruik de eenheidscirkel voor de twee hoeken per periode, los daarna op voor x en kies de oplossingen in het interval. Controleer met de GR.",
+   "uo": [
+    "Koos je π/2? Dan neem je de top van de sinus. De waarde sin(π/2) = 1 hoort bij 2 sin x = 2.",
+    "Koos je π/3 en 2π/3? Dan kies je sin x = ½√3 in plaats van ½. Delen door 2 geeft ½.",
+    "Koos je π/6, 5π/6 en 7π/6? Dan tel je een extra hoek uit het derde kwadrant mee. Daar is de sinus negatief, dus alleen π/6 en π − π/6 voldoen.",
+    "Klopt: delen door 2 geeft sin x = ½ en dat heeft twee oplossingen op [0, 2π]."
+   ],
+   "uh": "Los exact op: 2 sin x = 1 op [0, 2π]. Dit zijn de snijpunten met y = 1.",
+   "ctx": "Een leerling stelt twee functies aan elkaar gelijk, zoals f(x) = 2 sin x en g(x) = 1. De x-waarden van de snijpunten zijn de oplossingen van f(x) = g(x). Hij herleidt de vergelijking eerst naar de vorm sin x = c voordat hij de eenheidscirkel gebruikt."
+  },
+  {
+   "v": "Hoeveel snijpunten hebben y = 2 sin x en y = −2 op het interval [0, 2π]?",
+   "o": [
+    "één",
+    "precies twee",
+    "precies vier",
+    "geen enkel"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 3,
+   "u": "Isoleer eerst de sinus: breng a naar de andere kant, deel door b en los op voor het argument c(x − d). Gebruik de eenheidscirkel voor de twee hoeken per periode, los daarna op voor x en kies de oplossingen in het interval. Controleer met de GR.",
+   "uo": [
+    "Klopt: 2 sin x = −2 geeft sin x = −1, en dat gebeurt alleen bij x = 3π/2.",
+    "Koos je precies twee? Dan denk je dat een sinusgolf een lijn altijd twee keer snijdt. Bij de laagste waarde van de golf raakt de lijn y = −2 de golf maar één keer.",
+    "Koos je precies vier? Dan tel je de snijpunten van twee perioden mee. Het interval [0, 2π] bevat één periode, en in het laagste punt is er één raakpunt.",
+    "Koos je geen enkel? Dan denk je dat y = −2 buiten het bereik valt. De golf y = 2 sin x loopt van −2 tot 2, dus de waarde −2 wordt precies bereikt."
+   ],
+   "uh": "Hoeveel snijpunten hebben y = 2 sin x en y = −2 op het interval [0, 2π]?",
+   "ctx": "Een leerling stelt twee functies aan elkaar gelijk, zoals f(x) = 2 sin x en g(x) = 1. De x-waarden van de snijpunten zijn de oplossingen van f(x) = g(x). Hij herleidt de vergelijking eerst naar de vorm sin x = c voordat hij de eenheidscirkel gebruikt."
+  },
+  {
+   "v": "Los op op [0, 2π]: sin x = −1.",
+   "o": [
+    "π/2 (de top)",
+    "π (halve cirkel)",
+    "3π/2",
+    "2π (volle cirkel)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Isoleer eerst de sinus: breng a naar de andere kant, deel door b en los op voor het argument c(x − d). Gebruik de eenheidscirkel voor de twee hoeken per periode, los daarna op voor x en kies de oplossingen in het interval. Controleer met de GR.",
+   "uo": [
+    "Koos je π/2 (de top)? Dan verwar je minimum en maximum. De sinus is 1 bij π/2; de waarde −1 hoort bij 3π/2.",
+    "Koos je π (halve cirkel)? Dan neem je de hoek waar de sinus 0 is. Bij π ligt het punt op de negatieve x-as met sinus 0.",
+    "Klopt: de sinus is −1 in het onderste punt van de eenheidscirkel.",
+    "Koos je 2π (volle cirkel)? Dan neem je een volle slag. Na 2π ligt het punt weer op (1, 0), waar de sinus 0 is."
+   ],
+   "uh": "Los op op [0, 2π]: sin x = −1.",
+   "ctx": "Een leerling lost een vergelijking op binnen een gegeven interval, zoals [0, 2π] of [0, 4]. Hij berekent alle oplossingen met de algemene vorm en telt daarna k · de periode op totdat de oplossing buiten het interval valt. Hij controleert elk antwoord met de GR."
+  },
+  {
+   "v": "Voor welke x in [0, 2π] geldt 2 sin(x − π/3) = 1?",
+   "o": [
+    "π/6 en 5π/6",
+    "π/2 en 7π/6",
+    "π/6 en 7π/6",
+    "−π/6 en π/6 (afgetrokken)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 2,
+   "u": "Isoleer eerst de sinus: breng a naar de andere kant, deel door b en los op voor het argument c(x − d). Gebruik de eenheidscirkel voor de twee hoeken per periode, los daarna op voor x en kies de oplossingen in het interval. Controleer met de GR.",
+   "uo": [
+    "Koos je π/6 en 5π/6? Dan vergeet je de verschuiving over π/3 terug te zetten. Die waarden zijn de hoeken voor u en niet voor x.",
+    "Klopt: sin u = ½ geeft u = π/6 of 5π/6; met x = u + π/3 volgt π/2 en 7π/6.",
+    "Koos je π/6 en 7π/6? Dan tel je de verschuiving maar één keer op. Alleen u = π/6 geeft π/2; bij u = 5π/6 hoort x = 7π/6.",
+    "Koos je −π/6 en π/6 (afgetrokken)? Dan trek je de verschuiving af in plaats van op te tellen. Uit u = x − π/3 volgt x = u + π/3."
+   ],
+   "uh": "Voor welke x in [0, 2π] geldt 2 sin(x − π/3) = 1?",
+   "ctx": "Een leerling bekijkt functies van de vorm f(x) = a + b · sin(c(x − d)). Het getal c bepaalt de periode 2π/c en het getal d de horizontale verschuiving naar rechts. Voor het oplossen noemt hij het argument u = c(x − d) en lost eerst voor u op."
+  },
+  {
+   "v": "Bepaal alle x in [0, 2π] met sin(2x) = ½√3.",
+   "o": [
+    "π/3 en 2π/3",
+    "π/6 en π/3",
+    "π/6, π/3, 7π/6 en 11π/6",
+    "π/6, π/3, 7π/6 en 4π/3"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Isoleer eerst de sinus: breng a naar de andere kant, deel door b en los op voor het argument c(x − d). Gebruik de eenheidscirkel voor de twee hoeken per periode, los daarna op voor x en kies de oplossingen in het interval. Controleer met de GR.",
+   "uo": [
+    "Koos je π/3 en 2π/3? Dan blijf je bij de waarden voor u steken. Je moet door 2 delen en rekening houden met de tweede periode van u.",
+    "Koos je π/6 en π/3? Dan mis je de oplossingen in de tweede periode van 2x. Per periode van π zijn er twee hoeken, dus in [0, 2π] zijn het er vier.",
+    "Koos je π/6, π/3, 7π/6 en 11π/6? Dan deel je de tweede periode verkeerd door 2. Uit u = 2π + 2π/3 = 8π/3 volgt x = 4π/3.",
+    "Klopt: u = 2x loopt van 0 tot 4π; u = π/3 of 2π/3 plus 2π; delen door 2."
+   ],
+   "uh": "Bepaal alle x in [0, 2π] met sin(2x) = ½√3.",
+   "ctx": "Een leerling bekijkt functies van de vorm f(x) = a + b · sin(c(x − d)). Het getal c bepaalt de periode 2π/c en het getal d de horizontale verschuiving naar rechts. Voor het oplossen noemt hij het argument u = c(x − d) en lost eerst voor u op."
+  },
+  {
+   "v": "Los op [0, 2π] op: 3 sin x = 1,5 · √3 (snijpunten met een horizontale lijn).",
+   "o": [
+    "π/3 en 2π/3",
+    "π/6 en 5π/6",
+    "π/3 en 4π/3",
+    "alleen x = π/3"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "Isoleer eerst de sinus: breng a naar de andere kant, deel door b en los op voor het argument c(x − d). Gebruik de eenheidscirkel voor de twee hoeken per periode, los daarna op voor x en kies de oplossingen in het interval. Controleer met de GR.",
+   "uo": [
+    "Klopt: sin x = ½√3 geeft x = π/3 of 2π/3 op [0, 2π].",
+    "Koos je π/6 en 5π/6? Dan verwar je sin x = ½√3 met sin x = ½. Voor ½√3 hoort de basishoek π/3.",
+    "Koos je π/3 en 4π/3? Dan tel je π in plaats van π − a bij de basishoek. Dat geeft een hoek met negatieve sinus.",
+    "Koos je alleen x = π/3? Dan vind je alleen de oplossing in het eerste kwadrant en mist de tweede oplossing in het tweede kwadrant."
+   ],
+   "uh": "Los op [0, 2π] op: 3 sin x = 1,5 · √3 (snijpunten met een horizontale lijn).",
+   "ctx": "Een leerling stelt twee functies aan elkaar gelijk, zoals f(x) = 2 sin x en g(x) = 1. De x-waarden van de snijpunten zijn de oplossingen van f(x) = g(x). Hij herleidt de vergelijking eerst naar de vorm sin x = c voordat hij de eenheidscirkel gebruikt."
+  },
+  {
+   "v": "Voor welke k heeft 3 + 2 · sin x = k geen oplossing?",
+   "o": [
+    "k > 3",
+    "k > 2 of k < −2 (de amplitude)",
+    "k > 5 of k < 1",
+    "alleen k > 5"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 0,
+   "u": "Isoleer eerst de sinus: breng a naar de andere kant, deel door b en los op voor het argument c(x − d). Gebruik de eenheidscirkel voor de twee hoeken per periode, los daarna op voor x en kies de oplossingen in het interval. Controleer met de GR.",
+   "uo": [
+    "Koos je k > 3? Dan neem je de evenwichtslijn als grens. De waarden onder 3 komen ook voor, zolang ze groter dan of gelijk aan 1 zijn.",
+    "Koos je k > 2 of k < −2 (de amplitude)? Dan neem je de amplitude als grens in plaats van het bereik. De grenzen zijn 3 − 2 = 1 en 3 + 2 = 5.",
+    "Klopt: de uitkomsten liggen tussen 1 en 5, dus het antwoord is k > 5 of k < 1.",
+    "Koos je alleen k > 5? Dan vergeet je de ondergrens. De waarde k = 0 kan niet, omdat het minimum van de functie 1 is."
+   ],
+   "uh": "Voor welke k heeft 3 + 2 · sin x = k geen oplossing?",
+   "ctx": "Een leerling bekijkt de functie f(x) = 3 + 2 · sin x. De evenwichtslijn is y = 3, de amplitude is 2 en de periode is 2π. Het minimum is 3 − 2 = 1 en het maximum is 3 + 2 = 5, dus de uitkomsten liggen tussen 1 en 5."
+  },
+  {
+   "v": "Hoeveel oplossingen heeft 2 sin x = 1 op het interval [0, 4π]?",
+   "o": [
+    "alleen twee",
+    "vier",
+    "precies één",
+    "precies drie"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Isoleer eerst de sinus: breng a naar de andere kant, deel door b en los op voor het argument c(x − d). Gebruik de eenheidscirkel voor de twee hoeken per periode, los daarna op voor x en kies de oplossingen in het interval. Controleer met de GR.",
+   "uo": [
+    "Koos je alleen twee? Dan tel je alleen de oplossingen van één periode mee. [0, 4π] bevat twee periodes.",
+    "Klopt: sin x = ½ heeft twee oplossingen per periode, en er passen twee perioden in.",
+    "Koos je precies één? Dan tel je de oplossingen van de lijn y = ½ die in de eerste periode liggen niet mee. Per periode zijn er twee.",
+    "Koos je precies drie? Dan denk je dat de laatste oplossing buiten het interval valt. De vierde oplossing is 17π/6 en ligt in [0, 4π]."
+   ],
+   "uh": "Hoeveel oplossingen heeft 2 sin x = 1 op het interval [0, 4π]?",
+   "ctx": "Een leerling lost een vergelijking op binnen een gegeven interval, zoals [0, 2π] of [0, 4]. Hij berekent alle oplossingen met de algemene vorm en telt daarna k · de periode op totdat de oplossing buiten het interval valt. Hij controleert elk antwoord met de GR."
+  },
+  {
+   "v": "Welke x in [0, 4] voldoet aan 5 + 3 · sin(πx) = 8? (x in een tijdvak)",
+   "o": [
+    "1",
+    "π/2",
+    "2",
+    "½"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Isoleer eerst de sinus: breng a naar de andere kant, deel door b en los op voor het argument c(x − d). Gebruik de eenheidscirkel voor de twee hoeken per periode, los daarna op voor x en kies de oplossingen in het interval. Controleer met de GR.",
+   "uo": [
+    "Koos je 1? Dan neem je πx = π. Bij π is de sinus 0 en dus 5 + 3 · 0 = 5.",
+    "Koos je π/2? Dan vergeet je te delen door π. Uit πx = π/2 volgt x = ½.",
+    "Koos je 2? Dan neem je aan dat de periode 2 is en kiest de volgende top. De eerste top ligt bij x = ½ en de volgende bij 2,5.",
+    "Klopt: sin(πx) = 1 geeft πx = π/2, dus x = ½; de volgende oplossing is 2,5."
+   ],
+   "uh": "Welke x in [0, 4] voldoet aan 5 + 3 · sin(πx) = 8? (x in een tijdvak)",
+   "ctx": "Een leerling lost een vergelijking op binnen een gegeven interval, zoals [0, 2π] of [0, 4]. Hij berekent alle oplossingen met de algemene vorm en telt daarna k · de periode op totdat de oplossing buiten het interval valt. Hij controleert elk antwoord met de GR."
+  },
+  {
+   "v": "Gebruik de GR om x te vinden uit 4 + 3 · sin(2x) = 6 binnen [0, π], afgerond op twee decimalen.",
+   "o": [
+    "0,36 en 1,21",
+    "0,73 en 2,41",
+    "0,36, 1,21 en 1,57",
+    "0,36, 1,21 en 2,78"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Isoleer eerst de sinus: breng a naar de andere kant, deel door b en los op voor het argument c(x − d). Gebruik de eenheidscirkel voor de twee hoeken per periode, los daarna op voor x en kies de oplossingen in het interval. Controleer met de GR.",
+   "uo": [
+    "Klopt: de GR geeft 0,36 en 1,21; sin(2x) = ⅔ geeft twee oplossingen per periode π.",
+    "Koos je 0,73 en 2,41? Dan geef je de hoeken voor 2x en niet voor x. Delen door 2 geeft 0,36 en 1,21.",
+    "Koos je 0,36, 1,21 en 1,57? Dan neem je als extra oplossing π/2. Dat is de top, en daar is sin(2x) = 0.",
+    "Koos je 0,36, 1,21 en 2,78? Dan tel je π − 0,36 op de hoek x in plaats van op 2x. Voor sin(2x) = ⅔ gebruik je π − 0,73 voor 2x."
+   ],
+   "uh": "Gebruik de GR om x te vinden uit 4 + 3 · sin(2x) = 6 binnen [0, π], afgerond op twee decimalen.",
+   "ctx": "Een leerling gebruikt de GR in radialen om vergelijkingen met een sinusmodel op te lossen, zoals 4 + 3 · sin(2x) = 6. De GR geeft de snijpunten van de grafiek met een horizontale lijn, en hij rondt de antwoorden af op twee decimalen."
+  },
+  {
+   "v": "Welke x in [0, 2π] voldoen aan 2 + sin x = 2,5? Gebruik de GR in radialen en rond af op twee decimalen.",
+   "o": [
+    "0,52, 2,62 en 3,67",
+    "0,52, 2,62 en 5,76",
+    "0,52 en 2,62",
+    "30 en 150"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Isoleer eerst de sinus: breng a naar de andere kant, deel door b en los op voor het argument c(x − d). Gebruik de eenheidscirkel voor de twee hoeken per periode, los daarna op voor x en kies de oplossingen in het interval. Controleer met de GR.",
+   "uo": [
+    "Koos je 0,52, 2,62 en 3,67? Dan tel je π op bij de eerste oplossing. In het derde kwadrant is de sinus negatief.",
+    "Koos je 0,52, 2,62 en 5,76? Dan gebruik je 2π − 0,52. Dat is de tweede oplossing van een cosinus.",
+    "Klopt: de GR geeft 0,52; de tweede oplossing is π − 0,52 ≈ 2,62.",
+    "Koos je 30 en 150? Dan werk je met graden. De GR staat in radialen en het interval [0, 2π] vraagt radialen."
+   ],
+   "uh": "Welke x in [0, 2π] voldoen aan 2 + sin x = 2,5? Gebruik de GR in radialen en rond af op twee decimalen.",
+   "ctx": "Een leerling gebruikt de GR in radialen om vergelijkingen met een sinusmodel op te lossen, zoals 4 + 3 · sin(2x) = 6. De GR geeft de snijpunten van de grafiek met een horizontale lijn, en hij rondt de antwoorden af op twee decimalen."
+  },
+  {
+   "v": "Welke algemene oplossing hoort bij 1 + 2 sin x = 0?",
+   "o": [
+    "x = π/6 + k · 2π of x = 5π/6 + k · 2π, zonder minteken",
+    "x = −π/6 + k · 2π of x = 7π/6 + k · 2π",
+    "x = π/6 + k · π",
+    "x = −π/6 + k · π"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "Isoleer eerst de sinus: breng a naar de andere kant, deel door b en los op voor het argument c(x − d). Gebruik de eenheidscirkel voor de twee hoeken per periode, los daarna op voor x en kies de oplossingen in het interval. Controleer met de GR.",
+   "uo": [
+    "Koos je x = π/6 + k · 2π of x = 5π/6 + k · 2π, zonder minteken? Dan laat je het minteken weg. Uit 1 + 2 sin x = 0 volgt sin x = −½, een negatieve waarde.",
+    "Klopt: sin x = −½ geeft x = −π/6 + k · 2π en x = π + π/6 + k · 2π.",
+    "Koos je x = π/6 + k · π? Dan tel je elke halve slag op. Na π verandert het teken van de sinus, dus de oplossingen herhalen zich elke 2π.",
+    "Koos je x = −π/6 + k · π? Dan neem je periode π. De sinus heeft periode 2π en het minteken geeft aparte hoeken in het derde en vierde kwadrant."
+   ],
+   "uh": "Welke algemene oplossing hoort bij 1 + 2 sin x = 0?",
+   "ctx": "Een leerling lost vergelijkingen op van de vorm a + b · sin x = d. Hij brengt a naar de andere kant, deelt door b en krijgt een vergelijking van de vorm sin x = c. Daarna gebruikt hij de eenheidscirkel voor de twee hoeken per periode."
+  },
+  {
+   "v": "Bereken exact de x-waarden met 2 − 4 · sin x = 4 binnen [0, 2π].",
+   "o": [
+    "π/6 en 5π/6",
+    "4π/3 en 5π/3",
+    "geen oplossing, want sin x moet −2 zijn",
+    "7π/6 en 11π/6"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Isoleer eerst de sinus: breng a naar de andere kant, deel door b en los op voor het argument c(x − d). Gebruik de eenheidscirkel voor de twee hoeken per periode, los daarna op voor x en kies de oplossingen in het interval. Controleer met de GR.",
+   "uo": [
+    "Koos je π/6 en 5π/6? Dan laat je bij het delen door −4 het minteken weg. Uit −4 · sin x = 2 volgt een negatieve sinus, dus de hoeken liggen onder de x-as.",
+    "Koos je 4π/3 en 5π/3? Dan kies je de basishoek π/3. Na delen door −4 staat er sin x = −½ en daarvoor is de basishoek π/6.",
+    "Koos je geen oplossing, want sin x moet −2 zijn? Dan reken je 4 − 2 = 2 en deelt niet door −4. Dan staat er sin x = −½, en dat past wel binnen het bereik van de sinus.",
+    "Klopt: −4 · sin x = 2 geeft sin x = −½, met de hoeken π + π/6 en 2π − π/6."
+   ],
+   "uh": "Bereken exact de x-waarden met 2 − 4 · sin x = 4 binnen [0, 2π].",
+   "ctx": "Een leerling lost vergelijkingen op van de vorm a + b · sin x = d. Hij brengt a naar de andere kant, deelt door b en krijgt een vergelijking van de vorm sin x = c. Daarna gebruikt hij de eenheidscirkel voor de twee hoeken per periode."
+  },
+  {
+   "v": "Lees periode en faseverschuiving af uit f(x) = 1 + 3 · sin(2(x − π/4)).",
+   "o": [
+    "periode π, π/4 naar rechts",
+    "periode 2π (de gewone sinus), π/4 naar rechts",
+    "periode π, π/2 naar rechts",
+    "periode π, π/8 naar links"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Isoleer eerst de sinus: breng a naar de andere kant, deel door b en los op voor het argument c(x − d). Gebruik de eenheidscirkel voor de twee hoeken per periode, los daarna op voor x en kies de oplossingen in het interval. Controleer met de GR.",
+   "uo": [
+    "Klopt: de periode is 2π/2 = π en de verschuiving is de d uit (x − d).",
+    "Koos je periode 2π (de gewone sinus), π/4 naar rechts? Dan neem je de periode van y = sin x. De factor 2 voor het haakje maakt de golf twee keer zo snel.",
+    "Koos je periode π, π/2 naar rechts? Dan vermenigvuldig je de verschuiving met de factor 2. De verschuiving staat in (x − d) en is dus gewoon π/4.",
+    "Koos je periode π, π/8 naar links? Dan deel je de verschuiving door 2 en draait de richting om. Bij x − d verschuift de grafiek naar rechts over d."
+   ],
+   "uh": "Lees periode en faseverschuiving af uit f(x) = 1 + 3 · sin(2(x − π/4)).",
+   "ctx": "Een leerling bekijkt functies van de vorm f(x) = a + b · sin(c(x − d)). Het getal c bepaalt de periode 2π/c en het getal d de horizontale verschuiving naar rechts. Voor het oplossen noemt hij het argument u = c(x − d) en lost eerst voor u op."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling bekijkt de functie f(x) = 3 + 2 · sin x op het interval [0, 2π]. Hij bepaalt de evenwichtslijn, amplitude en periode en onderzoekt voor welke waarden van k de vergelijking f(x) = k oplossingen heeft.",
+   "v": "Bepaal evenwichtslijn, amplitude en periode van f en geef de k waarvoor f(x) = k oplosbaar is.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Evenwichtslijn y = 3 en amplitude 2 (1p). Periode 2π (1p). Oplosbaar voor 1 ≤ k ≤ 5 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling lost de vergelijking 3 + 2 · sin x = 4 op het interval [0, 2π] exact op. Hij isoleert eerst de sinus en gebruikt daarna de symmetrie van de eenheidscirkel voor de tweede oplossing.",
+   "v": "Los exact op: 3 + 2 · sin x = 4 op [0, 2π].",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Isoleren geeft sin x = ½ (1p). Basishoek π/6 (1p). x = π/6 en x = 5π/6 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling lost de vergelijking 2 · sin(x − π/3) = 1 exact op op [0, 2π]. Hij noemt u = x − π/3, lost op voor u en telt daarna π/3 bij de oplossingen op. Hij controleert of ze in het interval liggen.",
+   "v": "Los exact op: 2 · sin(x − π/3) = 1 op [0, 2π].",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "sin u = ½ geeft u = π/6 of u = 5π/6 (1p). x = u + π/3 geeft x = π/2 en x = 7π/6 (1p). Beide liggen in [0, 2π] (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling lost met de GR de vergelijking 4 + 3 · sin(2x) = 6 op [0, π] op in radialen. Hij noemt u = 2x, lost op voor u, deelt door 2 en rondt af op twee decimalen.",
+   "v": "Los op met de GR: 4 + 3 · sin(2x) = 6 op [0, π].",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "sin(2x) = 2/3 (1p). 2x ≈ 0,73 of 2x ≈ π − 0,73 ≈ 2,41 (1p). x ≈ 0,36 en x ≈ 1,21 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling stelt f(x) = 2 sin x en g(x) = −1 aan elkaar gelijk op [0, 2π]. Hij schrijft op wat de snijpunten betekenen, lost de vergelijking exact op en controleert door in te vullen.",
+   "v": "Bepaal de snijpunten van f en g op [0, 2π].",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "2 sin x = −1 geeft sin x = −½ (1p). x = 7π/6 en x = 11π/6 (1p). Controle: 2 sin(7π/6) = −1 (1p)."
+  }
+ ]
+}
