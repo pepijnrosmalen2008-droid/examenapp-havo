@@ -1,0 +1,682 @@
+{
+ "id": "D6",
+ "lo": "wb.D.6",
+ "gs": 2,
+ "naam": "Periodieke verschijnselen beschrijven en interpreteren met een sinusmodel",
+ "beschrijving": "Je beschrijft periodieke verschijnselen zoals getij, een reuzenrad en de dagtemperatuur met een sinusmodel h(t) = a + b · sin(c(t − d)), stelt de formule op uit maximum, minimum en periode, en interpreteert evenwichtslijn, amplitude, periode en tijdstippen in de situatie.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Een sinusmodel aflezen",
+  "Een formule opstellen",
+  "Waarden en tijdstippen berekenen",
+  "Duur boven of onder een grens",
+  "Het model interpreteren"
+ ],
+ "sam": "Een periodiek verschijnsel zoals getij, een reuzenrad of de dagtemperatuur beschrijf je met h(t) = a + b · sin(c(t − d)). Hierin is y = a de evenwichtslijn, |b| de amplitude, 2π/c de periode en d de verschuiving naar rechts. Uit een meetreeks volgen a = (maximum + minimum)/2, b = (maximum − minimum)/2, de periode uit de tijd tussen twee maxima en d uit het stijgende evenwichtspunt. Voor tijdstippen isoleer je de sinus, los je op voor het argument en reken je terug naar t; een duur is het verschil van twee tijdstippen. Interpreteer altijd met de eenheid.",
+ "begrippen": [
+  {
+   "t": "Periodiek verschijnsel",
+   "d": "Een verschijnsel dat zich na vaste tijd herhaalt, zoals getij of een reuzenrad."
+  },
+  {
+   "t": "Sinusmodel",
+   "d": "Een formule h(t) = a + b · sin(c(t − d)) die een periodiek verschijnsel beschrijft."
+  },
+  {
+   "t": "Evenwichtslijn",
+   "d": "De middelste hoogte a van de golf."
+  },
+  {
+   "t": "Amplitude",
+   "d": "De uitwijking b vanaf de evenwichtslijn tot het maximum."
+  },
+  {
+   "t": "Periode",
+   "d": "De duur van één volledige golf: 2π gedeeld door c."
+  },
+  {
+   "t": "Frequentie",
+   "d": "Het aantal golven per tijdseenheid, 1 gedeeld door de periode."
+  },
+  {
+   "t": "Faseverschuiving",
+   "d": "De horizontale verschuiving d naar rechts."
+  },
+  {
+   "t": "Hoogwater",
+   "d": "Het tijdstip waarop het waterpeil maximaal is."
+  },
+  {
+   "t": "Argument",
+   "d": "De uitdrukking c(t − d) tussen de haakjes van de sinus."
+  },
+  {
+   "t": "Interpreteren",
+   "d": "Een getal of een uitkomst uit het model vertalen naar de situatie."
+  },
+  {
+   "t": "Meetreeks",
+   "d": "De gemeten waarden waaruit je maximum, minimum en periode afleest."
+  },
+  {
+   "t": "Modelleren",
+   "d": "Een situatie beschrijven met een formule en controleren of die klopt."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Een golf heeft periode 12 uur. Hoe vaak herhaalt die zich in 24 uur?",
+   "o": [
+    "één keer",
+    "twee keer",
+    "vier keer",
+    "twaalf keer"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Lees uit het model af: a is de evenwichtslijn, b de amplitude, 2π/c de periode en d de verschuiving. Bij een vraag naar tijdstippen isoleer je de sinus, los je op voor het argument en reken je terug naar t. Controleer door in te vullen en let op de eenheid.",
+   "uo": [
+    "Koos je één keer? Dan neem je aan dat de golf zich in een etmaal maar één keer herhaalt. Dat zou een periode van 24 uur betekenen.",
+    "Klopt: 24 gedeeld door 12 is 2 herhalingen, dus het antwoord is twee keer.",
+    "Koos je vier keer? Dan vermenigvuldig je de periode met 2 in plaats van te delen. Bij een periode van 12 uur passen er in 24 uur precies twee.",
+    "Koos je twaalf keer? Dan verwar je periode met aantal. De periode is 12 uur lang en dus passen er maar twee in een etmaal."
+   ],
+   "uh": "Een golf heeft periode 12 uur. Hoe vaak herhaalt die zich in 24 uur?"
+  },
+  {
+   "v": "Hoe bereken je de periode van sin(ct)?",
+   "o": [
+    "c gedeeld door 2π",
+    "2π maal c",
+    "π gedeeld door c",
+    "2π gedeeld door c"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Lees uit het model af: a is de evenwichtslijn, b de amplitude, 2π/c de periode en d de verschuiving. Bij een vraag naar tijdstippen isoleer je de sinus, los je op voor het argument en reken je terug naar t. Controleer door in te vullen en let op de eenheid.",
+   "uo": [
+    "Koos je c gedeeld door 2π? Dan draai je de breuk om. Voor c = 1 zou je dan een periode 1/(2π) krijgen, terwijl de sinus periode 2π heeft.",
+    "Koos je 2π maal c? Dan vermenigvuldig je in plaats van te delen. Een grotere c geeft juist een kortere periode.",
+    "Koos je π gedeeld door c? Dan neem je de halve periode van de sinus. De periode van de sinus is 2π, dus 2π/c.",
+    "Klopt: een grotere factor c maakt de golf sneller, dus korter."
+   ],
+   "uh": "Hoe bereken je de periode van sin(ct)?"
+  },
+  {
+   "v": "Een sinusmodel heeft evenwichtslijn 10 en amplitude 8. Hoe hoog wordt het maximum?",
+   "o": [
+    "18",
+    "8 (de amplitude)",
+    "10 (de evenwichtslijn)",
+    "2 (het minimum)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 2,
+   "u": "Lees uit het model af: a is de evenwichtslijn, b de amplitude, 2π/c de periode en d de verschuiving. Bij een vraag naar tijdstippen isoleer je de sinus, los je op voor het argument en reken je terug naar t. Controleer door in te vullen en let op de eenheid.",
+   "uo": [
+    "Klopt: het maximum ligt de amplitude boven de evenwichtslijn: 10 + 8.",
+    "Koos je 8 (de amplitude)? Dan neem je de amplitude als maximum. De amplitude is de uitwijking vanaf de evenwichtslijn, niet de hoogte zelf.",
+    "Koos je 10 (de evenwichtslijn)? Dan neem je de evenwichtslijn als maximum. Het maximum ligt nog 8 boven die lijn.",
+    "Koos je 2 (het minimum)? Dan bereken je 10 − 8 en krijgt het minimum. Het maximum ligt aan de bovenkant: 10 + 8."
+   ],
+   "uh": "Een sinusmodel heeft evenwichtslijn 10 en amplitude 8. Hoe hoog wordt het maximum?"
+  },
+  {
+   "v": "Hoe lang duurt het van een maximum tot het eerstvolgende minimum?",
+   "o": [
+    "een hele periode",
+    "een kwart periode",
+    "een halve periode",
+    "twee perioden"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 3,
+   "u": "Lees uit het model af: a is de evenwichtslijn, b de amplitude, 2π/c de periode en d de verschuiving. Bij een vraag naar tijdstippen isoleer je de sinus, los je op voor het argument en reken je terug naar t. Controleer door in te vullen en let op de eenheid.",
+   "uo": [
+    "Koos je een hele periode? Dan denk je dat een top na een periode weer een dal is. Na een hele periode is er weer een top.",
+    "Koos je een kwart periode? Dan verwar je de afstand tot de evenwichtslijn met de afstand tot het dal. Een kwart periode is alleen top naar evenwichtslijn.",
+    "Klopt: de golf heeft van top naar dal precies de helft van een volledige golf nodig.",
+    "Koos je twee perioden? Dan tel je te veel. Na twee perioden heeft de golf twee volledige slingers gemaakt en zit hij weer in een top."
+   ],
+   "uh": "Hoe lang duurt het van een maximum tot het eerstvolgende minimum?"
+  },
+  {
+   "v": "Hoe schrijf je een sinus die twee keer zo snel golft als sin t?",
+   "o": [
+    "sin(t/2)",
+    "sin(2t)",
+    "2 · sin t",
+    "sin t + 2"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 4,
+   "u": "Lees uit het model af: a is de evenwichtslijn, b de amplitude, 2π/c de periode en d de verschuiving. Bij een vraag naar tijdstippen isoleer je de sinus, los je op voor het argument en reken je terug naar t. Controleer door in te vullen en let op de eenheid.",
+   "uo": [
+    "Koos je sin(t/2)? Dan deel je het argument door 2. Dat maakt de golf twee keer zo traag, met een periode van 4π.",
+    "Klopt: een factor 2 in het argument halveert de periode.",
+    "Koos je 2 · sin t? Dan vermenigvuldig je de sinus. Dat maakt de golf hoger, maar niet sneller.",
+    "Koos je sin t + 2? Dan tel je 2 op. Dat verschuift de grafiek omhoog en verandert de snelheid niet."
+   ],
+   "uh": "Hoe schrijf je een sinus die twee keer zo snel golft als sin t?"
+  },
+  {
+   "v": "Waar staat b voor in f(t) = a + b · sin(c(t − d))?",
+   "o": [
+    "de periode",
+    "de evenwichtslijn",
+    "de faseverschuiving",
+    "de amplitude"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Lees uit het model af: a is de evenwichtslijn, b de amplitude, 2π/c de periode en d de verschuiving. Bij een vraag naar tijdstippen isoleer je de sinus, los je op voor het argument en reken je terug naar t. Controleer door in te vullen en let op de eenheid.",
+   "uo": [
+    "Koos je de periode? Dan verwar je b met c. De periode volgt uit c, namelijk 2π/c.",
+    "Koos je de evenwichtslijn? Dan verwar je b met a. Het getal a is de hoogte van de evenwichtslijn.",
+    "Koos je de faseverschuiving? Dan verwar je b met d. De verschuiving naar rechts volgt uit d in (t − d).",
+    "Klopt: b staat voor de sinus en bepaalt de hoogte van de uitwijking."
+   ],
+   "uh": "Waar staat b voor in f(t) = a + b · sin(c(t − d))?"
+  },
+  {
+   "v": "Wat betekent een positieve d in f(t) = a + b · sin(c(t − d))?",
+   "o": [
+    "de golf begint d later",
+    "de golf begint d eerder",
+    "de golf ligt d hoger",
+    "de golf gaat d keer zo snel"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Lees uit het model af: a is de evenwichtslijn, b de amplitude, 2π/c de periode en d de verschuiving. Bij een vraag naar tijdstippen isoleer je de sinus, los je op voor het argument en reken je terug naar t. Controleer door in te vullen en let op de eenheid.",
+   "uo": [
+    "Klopt: t − d betekent een verschuiving over d naar rechts.",
+    "Koos je de golf begint d eerder? Dan denk je dat het minteken naar links verschuift. Bij t − d verschuift de grafiek naar rechts.",
+    "Koos je de golf ligt d hoger? Dan verwar je de verschuiving in t met de verschuiving in y. De hoogte wordt bepaald door a.",
+    "Koos je de golf gaat d keer zo snel? Dan verwar je d met c. De snelheid van de golf volgt uit c."
+   ],
+   "uh": "Wat betekent een positieve d in f(t) = a + b · sin(c(t − d))?"
+  },
+  {
+   "v": "Hoeveel uur duurt één volledig getij h(t)?",
+   "o": [
+    "6 uur",
+    "2π uur",
+    "12 uur",
+    "24 uur (dag en nacht)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Lees uit het model af: a is de evenwichtslijn, b de amplitude, 2π/c de periode en d de verschuiving. Bij een vraag naar tijdstippen isoleer je de sinus, los je op voor het argument en reken je terug naar t. Controleer door in te vullen en let op de eenheid.",
+   "uo": [
+    "Koos je 6 uur? Dan deel je de periode door 2. Een volledig getij is hoogwater tot hoogwater en duurt de volle 12 uur.",
+    "Koos je 2π uur? Dan laat je de factor π/6 weg. De periode is 2π gedeeld door c = π/6, en dus 12 uur.",
+    "Klopt: 2π gedeeld door π/6 is 12, dus het antwoord is 12 uur.",
+    "Koos je 24 uur (dag en nacht)? Dan verwar je het getij met een etmaal. De periode volgt uit c = π/6, dus 12 uur."
+   ],
+   "uh": "Hoeveel uur duurt één volledig getij h(t)?",
+   "ctx": "Het waterpeil in een haven wordt beschreven door h(t) = 3 + 1,5 · sin((π/6) · (t − 2)), met h in meter en t in uur na middernacht. De evenwichtslijn is 3, de amplitude is 1,5 en de periode is 2π/(π/6) = 12 uur, zodat het peil tussen 1,5 en 4,5 meter golft."
+  },
+  {
+   "v": "Hoe hoog staat het water bij hoogwater?",
+   "o": [
+    "3 m (de evenwichtslijn)",
+    "4,5 m",
+    "1,5 m (de amplitude)",
+    "6 m (3 + 3)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Lees uit het model af: a is de evenwichtslijn, b de amplitude, 2π/c de periode en d de verschuiving. Bij een vraag naar tijdstippen isoleer je de sinus, los je op voor het argument en reken je terug naar t. Controleer door in te vullen en let op de eenheid.",
+   "uo": [
+    "Koos je 3 m (de evenwichtslijn)? Dan neem je de evenwichtslijn als hoogste peil. Het hoogste peil ligt nog 1,5 hoger.",
+    "Klopt: het maximum is 3 + 1,5 = 4,5, dus het antwoord is 4,5 m.",
+    "Koos je 1,5 m (de amplitude)? Dan neem je de amplitude als hoogte. De amplitude is alleen de uitwijking vanaf het evenwichtspeil.",
+    "Koos je 6 m (3 + 3)? Dan tel je de evenwichtslijn dubbel. Het maximum is 3 + 1,5 en niet 3 + 3."
+   ],
+   "uh": "Hoe hoog staat het water bij hoogwater?",
+   "ctx": "Het waterpeil in een haven wordt beschreven door h(t) = 3 + 1,5 · sin((π/6) · (t − 2)), met h in meter en t in uur na middernacht. De evenwichtslijn is 3, de amplitude is 1,5 en de periode is 2π/(π/6) = 12 uur, zodat het peil tussen 1,5 en 4,5 meter golft."
+  },
+  {
+   "v": "Op welk tijdstip na t = 0 is het voor het eerst hoogwater?",
+   "o": [
+    "op t = 2 (het begin van de stijging)",
+    "op t = 8 (het midden van de daling)",
+    "op t = 11 (het laagste punt)",
+    "op t = 5"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 2,
+   "u": "Lees uit het model af: a is de evenwichtslijn, b de amplitude, 2π/c de periode en d de verschuiving. Bij een vraag naar tijdstippen isoleer je de sinus, los je op voor het argument en reken je terug naar t. Controleer door in te vullen en let op de eenheid.",
+   "uo": [
+    "Koos je op t = 2 (het begin van de stijging)? Dan neem je het punt waar het argument 0 is. Daar zit het peil op de evenwichtslijn en stijgt het pas.",
+    "Koos je op t = 8 (het midden van de daling)? Dan neem je het punt waar het argument π is. Daar daalt het peil door de evenwichtslijn.",
+    "Koos je op t = 11 (het laagste punt)? Dan neem je het laagwater. Bij t = 11 is het argument 3π/2 en het peil 1,5 m.",
+    "Klopt: het argument is π/2 als (π/6)(t − 2) = π/2, dus t = 5."
+   ],
+   "uh": "Op welk tijdstip na t = 0 is het voor het eerst hoogwater?",
+   "ctx": "Het waterpeil in een haven wordt beschreven door h(t) = 3 + 1,5 · sin((π/6) · (t − 2)), met h in meter en t in uur na middernacht. De evenwichtslijn is 3, de amplitude is 1,5 en de periode is 2π/(π/6) = 12 uur, zodat het peil tussen 1,5 en 4,5 meter golft."
+  },
+  {
+   "v": "Hoe hoog zit een gondel na 5 seconden?",
+   "o": [
+    "10 m",
+    "18 m (het hoogste punt)",
+    "2 m (het laagste punt)",
+    "8 m (de straal)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 3,
+   "u": "Lees uit het model af: a is de evenwichtslijn, b de amplitude, 2π/c de periode en d de verschuiving. Bij een vraag naar tijdstippen isoleer je de sinus, los je op voor het argument en reken je terug naar t. Controleer door in te vullen en let op de eenheid.",
+   "uo": [
+    "Klopt: h(5) = 10 + 8 · sin(0) = 10, dus het antwoord is 10 m.",
+    "Koos je 18 m (het hoogste punt)? Dan neem je het maximum. Het hoogste punt bereikt de gondel pas bij t = 10.",
+    "Koos je 2 m (het laagste punt)? Dan neem je het begin. Het laagste punt zit op t = 0 en t = 20.",
+    "Koos je 8 m (de straal)? Dan neem je de straal als hoogte. De hoogte is middelpunt plus uitwijking, dus 10 + 0."
+   ],
+   "uh": "Hoe hoog zit een gondel na 5 seconden?",
+   "ctx": "Een reuzenrad heeft het middelpunt op 10 meter hoogte, een straal van 8 meter en een omlooptijd van 20 seconden. De hoogte van een gondel is h(t) = 10 + 8 · sin((π/10) · (t − 5)) met t in seconden, zodat de gondel op t = 0 op het laagste punt van 2 meter begint."
+  },
+  {
+   "v": "Hoe lang duurt één omwenteling van het reuzenrad?",
+   "o": [
+    "10 seconden (de helft)",
+    "5 seconden (de verschuiving)",
+    "20 seconden",
+    "40 seconden (het dubbele)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Lees uit het model af: a is de evenwichtslijn, b de amplitude, 2π/c de periode en d de verschuiving. Bij een vraag naar tijdstippen isoleer je de sinus, los je op voor het argument en reken je terug naar t. Controleer door in te vullen en let op de eenheid.",
+   "uo": [
+    "Koos je 10 seconden (de helft)? Dan deel je de periode door 2. Een halve omwenteling is 10 seconden, maar één omwenteling is 20.",
+    "Koos je 5 seconden (de verschuiving)? Dan neem je de verschuiving d = 5 voor de periode. De periode volgt uit de factor π/10.",
+    "Klopt: 2π gedeeld door π/10 is 20, dus het antwoord is 20 seconden.",
+    "Koos je 40 seconden (het dubbele)? Dan vermenigvuldig je met 2. De periode is 2π/c = 2π/(π/10) = 20."
+   ],
+   "uh": "Hoe lang duurt één omwenteling van het reuzenrad?",
+   "ctx": "Een reuzenrad heeft het middelpunt op 10 meter hoogte, een straal van 8 meter en een omlooptijd van 20 seconden. De hoogte van een gondel is h(t) = 10 + 8 · sin((π/10) · (t − 5)) met t in seconden, zodat de gondel op t = 0 op het laagste punt van 2 meter begint."
+  },
+  {
+   "v": "Wat is de laagste temperatuur volgens het model T?",
+   "o": [
+    "12 °C (het gemiddelde)",
+    "6 °C",
+    "18 °C (het maximum)",
+    "0 °C (de nulwaarde van de sinus)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Lees uit het model af: a is de evenwichtslijn, b de amplitude, 2π/c de periode en d de verschuiving. Bij een vraag naar tijdstippen isoleer je de sinus, los je op voor het argument en reken je terug naar t. Controleer door in te vullen en let op de eenheid.",
+   "uo": [
+    "Koos je 12 °C (het gemiddelde)? Dan neem je de evenwichtslijn. Het minimum ligt 6 graden onder die lijn.",
+    "Klopt: het minimum is 12 − 6 = 6, dus het antwoord is 6 °C.",
+    "Koos je 18 °C (het maximum)? Dan neem je de hoogste temperatuur. Het minimum is 12 − 6.",
+    "Koos je 0 °C (de nulwaarde van de sinus)? Dan verwar je het nulpunt van de sinus met een temperatuur van 0 graden. De sinus is −1 bij het minimum."
+   ],
+   "uh": "Wat is de laagste temperatuur volgens het model T?",
+   "ctx": "De temperatuur op een zomerdag wordt benaderd door T(t) = 12 + 6 · sin((π/12) · (t − 9)), met T in graden Celsius en t in uren na middernacht. De evenwichtslijn is 12, de amplitude is 6 en de periode is 24 uur, dus de temperatuur ligt tussen 6 en 18 graden."
+  },
+  {
+   "v": "Hoe laat is het volgens het model het warmst?",
+   "o": [
+    "om 9.00 uur (het begin van de stijging)",
+    "om 12.00 uur (middag)",
+    "om 3.00 uur (het koudst)",
+    "om 15.00 uur"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Lees uit het model af: a is de evenwichtslijn, b de amplitude, 2π/c de periode en d de verschuiving. Bij een vraag naar tijdstippen isoleer je de sinus, los je op voor het argument en reken je terug naar t. Controleer door in te vullen en let op de eenheid.",
+   "uo": [
+    "Koos je om 9.00 uur (het begin van de stijging)? Dan neem je de verschuiving d = 9 als tijdstip van het maximum. Op t = 9 is de temperatuur 12 graden en stijgend.",
+    "Koos je om 12.00 uur (middag)? Dan kies je het midden van de dag. Het maximum ligt 6 uur na het stijgende evenwichtspunt, dus om 15.00 uur.",
+    "Koos je om 3.00 uur (het koudst)? Dan neem je het minimum. Dat valt om 3.00 uur, 12 uur voor het maximum.",
+    "Klopt: sin((π/12)(t − 9)) = 1 geeft t − 9 = 6, dus t = 15."
+   ],
+   "uh": "Hoe laat is het volgens het model het warmst?",
+   "ctx": "De temperatuur op een zomerdag wordt benaderd door T(t) = 12 + 6 · sin((π/12) · (t − 9)), met T in graden Celsius en t in uren na middernacht. De evenwichtslijn is 12, de amplitude is 6 en de periode is 24 uur, dus de temperatuur ligt tussen 6 en 18 graden."
+  },
+  {
+   "v": "Welke evenwichtslijn en amplitude horen bij maximum 9 en minimum 3?",
+   "o": [
+    "evenwichtslijn 6, amplitude 3",
+    "evenwichtslijn 9 en amplitude 6 (maximum en verschil)",
+    "evenwichtslijn 6 en amplitude 6 (het volle verschil)",
+    "evenwichtslijn 3 en amplitude 3"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Lees uit het model af: a is de evenwichtslijn, b de amplitude, 2π/c de periode en d de verschuiving. Bij een vraag naar tijdstippen isoleer je de sinus, los je op voor het argument en reken je terug naar t. Controleer door in te vullen en let op de eenheid.",
+   "uo": [
+    "Klopt: a = (9 + 3)/2 = 6 en b = (9 − 3)/2 = 3, dus het antwoord is evenwichtslijn 6, amplitude 3.",
+    "Koos je evenwichtslijn 9 en amplitude 6 (maximum en verschil)? Dan neem je het maximum als evenwichtslijn en het hele verschil als amplitude. Beide moeten gehalveerd worden.",
+    "Koos je evenwichtslijn 6 en amplitude 6 (het volle verschil)? Dan vergeet je het verschil te halveren. De amplitude is de uitwijking vanaf de evenwichtslijn en dus (9 − 3)/2 = 3.",
+    "Koos je evenwichtslijn 3 en amplitude 3? Dan neem je het minimum als evenwichtslijn. De evenwichtslijn ligt precies halverwege maximum en minimum."
+   ],
+   "uh": "Welke evenwichtslijn en amplitude horen bij maximum 9 en minimum 3?",
+   "ctx": "Een leerling zoekt een sinusformule bij een meetreeks. Het maximum is 9 en komt voor bij t = 1; het eerstvolgende minimum is 3 en komt voor bij t = 7. Hij bepaalt de evenwichtslijn en amplitude uit maximum en minimum en de periode uit de tijd tussen twee maxima."
+  },
+  {
+   "v": "Welke periode volgt uit maximum bij t = 1 en minimum bij t = 7?",
+   "o": [
+    "periode 6 (alleen max tot min)",
+    "periode 8 (1 + 7)",
+    "periode 12",
+    "periode 14 (verdubbeld)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 3,
+   "u": "Lees uit het model af: a is de evenwichtslijn, b de amplitude, 2π/c de periode en d de verschuiving. Bij een vraag naar tijdstippen isoleer je de sinus, los je op voor het argument en reken je terug naar t. Controleer door in te vullen en let op de eenheid.",
+   "uo": [
+    "Koos je periode 6 (alleen max tot min)? Dan neem je de tijd tussen maximum en minimum als periode. Dat is slechts een halve periode.",
+    "Koos je periode 8 (1 + 7)? Dan tel je de tijdstippen op. De periode volgt uit het verschil 7 − 1 = 6 dat nog verdubbeld wordt.",
+    "Klopt: van maximum tot minimum is een halve periode: 2 · 6 = 12.",
+    "Koos je periode 14 (verdubbeld)? Dan verdubbel je de som van de tijdstippen in plaats van het verschil. Het verschil is 6, dus de periode 12."
+   ],
+   "uh": "Welke periode volgt uit maximum bij t = 1 en minimum bij t = 7?",
+   "ctx": "Een leerling zoekt een sinusformule bij een meetreeks. Het maximum is 9 en komt voor bij t = 1; het eerstvolgende minimum is 3 en komt voor bij t = 7. Hij bepaalt de evenwichtslijn en amplitude uit maximum en minimum en de periode uit de tijd tussen twee maxima."
+  },
+  {
+   "v": "Hoeveel keer is het hoogwater tijdens de eerste 24 uur?",
+   "o": [
+    "één keer",
+    "twee keer",
+    "vier keer",
+    "precies drie keer"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 4,
+   "u": "Lees uit het model af: a is de evenwichtslijn, b de amplitude, 2π/c de periode en d de verschuiving. Bij een vraag naar tijdstippen isoleer je de sinus, los je op voor het argument en reken je terug naar t. Controleer door in te vullen en let op de eenheid.",
+   "uo": [
+    "Koos je één keer? Dan tel je alleen het eerste hoogwater. Na 12 uur volgt er een tweede.",
+    "Klopt: hoogwater is op t = 5 en t = 17, beide binnen 24 uur.",
+    "Koos je vier keer? Dan tel je ook de laagwaters mee. Hoogwater komt één keer per periode van 12 uur voor.",
+    "Koos je precies drie keer? Dan tel je per halve periode. Hoogwater volgt pas na een volledige periode van 12 uur."
+   ],
+   "uh": "Hoeveel keer is het hoogwater tijdens de eerste 24 uur?",
+   "ctx": "Het waterpeil in een haven wordt beschreven door h(t) = 3 + 1,5 · sin((π/6) · (t − 2)), met h in meter en t in uur na middernacht. De evenwichtslijn is 3, de amplitude is 1,5 en de periode is 2π/(π/6) = 12 uur, zodat het peil tussen 1,5 en 4,5 meter golft."
+  },
+  {
+   "v": "Hoe lang staat het water in één periode hoger dan 3,75 m?",
+   "o": [
+    "zes uur (de helft)",
+    "twee uur",
+    "acht uur",
+    "vier uur"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 0,
+   "u": "Lees uit het model af: a is de evenwichtslijn, b de amplitude, 2π/c de periode en d de verschuiving. Bij een vraag naar tijdstippen isoleer je de sinus, los je op voor het argument en reken je terug naar t. Controleer door in te vullen en let op de eenheid.",
+   "uo": [
+    "Koos je zes uur (de helft)? Dan neem je aan dat het water de helft van de periode boven 3,75 m staat. Boven de evenwichtslijn 3 is dat zo, maar 3,75 ligt hoger.",
+    "Koos je twee uur? Dan tel je maar een deel van het interval. Tussen t = 3 en t = 7 is het peil hoger dan 3,75 m.",
+    "Koos je acht uur? Dan tel je de periode tweemaal. Eén periode is 12 uur en het deel boven 3,75 m is 4 uur.",
+    "Klopt: sin u = ½ geeft u = π/6 en 5π/6, dus t = 3 en t = 7."
+   ],
+   "uh": "Hoe lang staat het water in één periode hoger dan 3,75 m?",
+   "ctx": "Het waterpeil in een haven wordt beschreven door h(t) = 3 + 1,5 · sin((π/6) · (t − 2)), met h in meter en t in uur na middernacht. De evenwichtslijn is 3, de amplitude is 1,5 en de periode is 2π/(π/6) = 12 uur, zodat het peil tussen 1,5 en 4,5 meter golft."
+  },
+  {
+   "v": "Hoe hoog staat het water op t = 0, afgerond op twee decimalen?",
+   "o": [
+    "1,70 m",
+    "3,00 m",
+    "4,30 m",
+    "1,50 m (het minimum)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Lees uit het model af: a is de evenwichtslijn, b de amplitude, 2π/c de periode en d de verschuiving. Bij een vraag naar tijdstippen isoleer je de sinus, los je op voor het argument en reken je terug naar t. Controleer door in te vullen en let op de eenheid.",
+   "uo": [
+    "Klopt: h(0) = 3 + 1,5 · sin(−π/3) = 3 − 1,5 · ½√3 ≈ 1,70.",
+    "Koos je 3,00 m? Dan neem je de evenwichtslijn. Op t = 0 is het argument −π/3 en de sinus negatief.",
+    "Koos je 4,30 m? Dan negeer je het teken van sin(−π/3). Het argument is negatief, dus de sinus is −½√3.",
+    "Koos je 1,50 m (het minimum)? Dan neem je het laagste peil. Het minimum is pas bij t = 11 bereikt."
+   ],
+   "uh": "Hoe hoog staat het water op t = 0, afgerond op twee decimalen?",
+   "ctx": "Het waterpeil in een haven wordt beschreven door h(t) = 3 + 1,5 · sin((π/6) · (t − 2)), met h in meter en t in uur na middernacht. De evenwichtslijn is 3, de amplitude is 1,5 en de periode is 2π/(π/6) = 12 uur, zodat het peil tussen 1,5 en 4,5 meter golft."
+  },
+  {
+   "v": "Hoe lang is een gondel in één omwenteling hoger dan 14 meter?",
+   "o": [
+    "10 seconden (de helft)",
+    "5 seconden (de verschuiving)",
+    "ongeveer 6,67 seconden",
+    "13,33 seconden (het laatste tijdstip)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Lees uit het model af: a is de evenwichtslijn, b de amplitude, 2π/c de periode en d de verschuiving. Bij een vraag naar tijdstippen isoleer je de sinus, los je op voor het argument en reken je terug naar t. Controleer door in te vullen en let op de eenheid.",
+   "uo": [
+    "Koos je 10 seconden (de helft)? Dan neem je aan dat de gondel de helft van de omwenteling boven 14 m zit. Boven 10 m is dat zo, boven 14 m minder.",
+    "Koos je 5 seconden (de verschuiving)? Dan neem je de verschuiving d = 5 mee als duur. De duur volgt uit twee tijdstippen.",
+    "Klopt: sin u = ½ geeft t = 20/3 en t = 40/3; het verschil is 20/3 ≈ 6,67.",
+    "Koos je 13,33 seconden (het laatste tijdstip)? Dan neem je het laatste tijdstip in plaats van het verschil. De duur is 13,33 − 6,67."
+   ],
+   "uh": "Hoe lang is een gondel in één omwenteling hoger dan 14 meter?",
+   "ctx": "Een reuzenrad heeft het middelpunt op 10 meter hoogte, een straal van 8 meter en een omlooptijd van 20 seconden. De hoogte van een gondel is h(t) = 10 + 8 · sin((π/10) · (t − 5)) met t in seconden, zodat de gondel op t = 0 op het laagste punt van 2 meter begint."
+  },
+  {
+   "v": "Op welke twee tijdstippen in [0, 20] zit de gondel op 14 meter?",
+   "o": [
+    "5 s en 15 s (middelhoogte)",
+    "6,67 s en 13,33 s",
+    "1,67 s en 8,33 s (zonder verschuiving)",
+    "3,33 s en 16,67 s"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Lees uit het model af: a is de evenwichtslijn, b de amplitude, 2π/c de periode en d de verschuiving. Bij een vraag naar tijdstippen isoleer je de sinus, los je op voor het argument en reken je terug naar t. Controleer door in te vullen en let op de eenheid.",
+   "uo": [
+    "Koos je 5 s en 15 s (middelhoogte)? Dan neem je de tijdstippen waarop de gondel op 10 meter zit. Daar is de sinus 0, niet ½.",
+    "Klopt: sin u = ½ geeft u = π/6 en 5π/6; t = 5 + 10u/π.",
+    "Koos je 1,67 s en 8,33 s (zonder verschuiving)? Dan vergeet je de verschuiving over 5 seconden. Je vindt dan de tijden voor u zonder 5 op te tellen.",
+    "Koos je 3,33 s en 16,67 s? Dan kies je u = π/3 en 5π/3. Daarvoor is de sinus ±½√3 en niet ½."
+   ],
+   "uh": "Op welke twee tijdstippen in [0, 20] zit de gondel op 14 meter?",
+   "ctx": "Een reuzenrad heeft het middelpunt op 10 meter hoogte, een straal van 8 meter en een omlooptijd van 20 seconden. De hoogte van een gondel is h(t) = 10 + 8 · sin((π/10) · (t − 5)) met t in seconden, zodat de gondel op t = 0 op het laagste punt van 2 meter begint."
+  },
+  {
+   "v": "Hoeveel uur per etmaal is het warmer dan 15 °C?",
+   "o": [
+    "12 uur (de helft)",
+    "6 uur",
+    "4 uur",
+    "8 uur"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 0,
+   "u": "Lees uit het model af: a is de evenwichtslijn, b de amplitude, 2π/c de periode en d de verschuiving. Bij een vraag naar tijdstippen isoleer je de sinus, los je op voor het argument en reken je terug naar t. Controleer door in te vullen en let op de eenheid.",
+   "uo": [
+    "Koos je 12 uur (de helft)? Dan neem je aan dat het de helft van het etmaal boven 15 °C is. Dat geldt voor boven 12 °C, niet voor 15.",
+    "Koos je 6 uur? Dan reken je met de afstand tot het maximum. De duur volgt uit de twee tijdstippen 11 en 19.",
+    "Koos je 4 uur? Dan neem je de helft van de juiste duur. Beide tijdstippen liggen 4 uur van het maximum om 15.00 uur.",
+    "Klopt: sin u = ½ geeft t = 11 en t = 19, dus 19 − 11 = 8 uur."
+   ],
+   "uh": "Hoeveel uur per etmaal is het warmer dan 15 °C?",
+   "ctx": "De temperatuur op een zomerdag wordt benaderd door T(t) = 12 + 6 · sin((π/12) · (t − 9)), met T in graden Celsius en t in uren na middernacht. De evenwichtslijn is 12, de amplitude is 6 en de periode is 24 uur, dus de temperatuur ligt tussen 6 en 18 graden."
+  },
+  {
+   "v": "Op welk tijdstip in [0, 24] is de temperatuur voor het eerst 9 °C?",
+   "o": [
+    "om 7.00 uur",
+    "om 11.00 uur (15 °C)",
+    "om 3.00 uur (minimum)",
+    "om 23.00 uur (de laatste keer)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 1,
+   "u": "Lees uit het model af: a is de evenwichtslijn, b de amplitude, 2π/c de periode en d de verschuiving. Bij een vraag naar tijdstippen isoleer je de sinus, los je op voor het argument en reken je terug naar t. Controleer door in te vullen en let op de eenheid.",
+   "uo": [
+    "Klopt: sin u = −½ geeft u = −π/6, dus t = 7, dus het antwoord is om 7.00 uur.",
+    "Koos je om 11.00 uur (15 °C)? Dan neem je het stijgende evenwichtspunt van 15 graden. Op t = 11 is de temperatuur 15 °C.",
+    "Koos je om 3.00 uur (minimum)? Dan neem je het koudste moment. Op t = 3 is het 6 °C en nog geen 9 °C.",
+    "Koos je om 23.00 uur (de laatste keer)? Dan neem je de tweede oplossing. De eerste keer in [0, 24] is al om 7.00 uur."
+   ],
+   "uh": "Op welk tijdstip in [0, 24] is de temperatuur voor het eerst 9 °C?",
+   "ctx": "De temperatuur op een zomerdag wordt benaderd door T(t) = 12 + 6 · sin((π/12) · (t − 9)), met T in graden Celsius en t in uren na middernacht. De evenwichtslijn is 12, de amplitude is 6 en de periode is 24 uur, dus de temperatuur ligt tussen 6 en 18 graden."
+  },
+  {
+   "v": "Welke formule hoort bij maximum 9 bij t = 1 en minimum 3 bij t = 7?",
+   "o": [
+    "h(t) = 6 + 3 · sin(π/6 · (t − 1))",
+    "h(t) = 6 + 3 · sin(π/12 · (t + 2))",
+    "h(t) = 6 + 3 · sin(π/6 · (t + 2))",
+    "h(t) = 9 + 3 · sin(π/6 · (t + 2))"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 2,
+   "u": "Lees uit het model af: a is de evenwichtslijn, b de amplitude, 2π/c de periode en d de verschuiving. Bij een vraag naar tijdstippen isoleer je de sinus, los je op voor het argument en reken je terug naar t. Controleer door in te vullen en let op de eenheid.",
+   "uo": [
+    "Koos je h(t) = 6 + 3 · sin(π/6 · (t − 1))? Dan neem je het tijdstip van het maximum als verschuiving. Dan is het argument 0 bij t = 1, en dat is geen maximum.",
+    "Koos je h(t) = 6 + 3 · sin(π/12 · (t + 2))? Dan neem je de periode 24 in plaats van 12. Dan is c = π/12 en bij t = 7 geen minimum.",
+    "Klopt: a = 6, b = 3, periode 12 dus c = π/6, en het argument is π/2 bij t = 1.",
+    "Koos je h(t) = 9 + 3 · sin(π/6 · (t + 2))? Dan neem je het maximum als evenwichtslijn. De evenwichtslijn ligt halverwege 9 en 3, dus 6."
+   ],
+   "uh": "Welke formule hoort bij maximum 9 bij t = 1 en minimum 3 bij t = 7?",
+   "ctx": "Een leerling zoekt een sinusformule bij een meetreeks. Het maximum is 9 en komt voor bij t = 1; het eerstvolgende minimum is 3 en komt voor bij t = 7. Hij bepaalt de evenwichtslijn en amplitude uit maximum en minimum en de periode uit de tijd tussen twee maxima."
+  },
+  {
+   "v": "Bij welke t > 0 is h(t) = 4 voor het eerst? Rond af op twee decimalen.",
+   "o": [
+    "t ≈ 1,39 (zonder de 2)",
+    "t ≈ 3,39",
+    "t ≈ 2,73 (zonder te delen door π/6)",
+    "t ≈ 6,61 (de tweede keer)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Lees uit het model af: a is de evenwichtslijn, b de amplitude, 2π/c de periode en d de verschuiving. Bij een vraag naar tijdstippen isoleer je de sinus, los je op voor het argument en reken je terug naar t. Controleer door in te vullen en let op de eenheid.",
+   "uo": [
+    "Koos je t ≈ 1,39 (zonder de 2)? Dan vergeet je de verschuiving over 2 uur op te tellen. Dan krijg je alleen de tijd 0,73 · 6/π.",
+    "Klopt: sin u = ⅔ geeft u ≈ 0,73; dan t = 2 + 0,73 · 6/π ≈ 3,39.",
+    "Koos je t ≈ 2,73 (zonder te delen door π/6)? Dan tel je u rechtstreeks bij 2 op. De hoek u moet eerst door π/6 gedeeld worden.",
+    "Koos je t ≈ 6,61 (de tweede keer)? Dan neem je de tweede oplossing. Het eerste tijdstip volgt uit u ≈ 0,73, niet uit π − 0,73."
+   ],
+   "uh": "Bij welke t > 0 is h(t) = 4 voor het eerst? Rond af op twee decimalen.",
+   "ctx": "Een leerling lost met de GR in radialen vergelijkingen op in het getijmodel h(t) = 3 + 1,5 · sin((π/6) · (t − 2)). Hij stelt h(t) gelijk aan een waarde, lost eerst op voor het argument u = (π/6)(t − 2) en rekent dan terug naar t. Antwoorden rondt hij af op twee decimalen."
+  },
+  {
+   "v": "Hoeveel uur staat het water per periode hoger dan 4 m? Rond af op twee decimalen.",
+   "o": [
+    "1,68 uur (de hoek in plaats van de tijd)",
+    "6,61 uur (het tweede tijdstip)",
+    "4,00 uur (zoals bij 3,75 m)",
+    "ongeveer 3,21 uur"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Lees uit het model af: a is de evenwichtslijn, b de amplitude, 2π/c de periode en d de verschuiving. Bij een vraag naar tijdstippen isoleer je de sinus, los je op voor het argument en reken je terug naar t. Controleer door in te vullen en let op de eenheid.",
+   "uo": [
+    "Koos je 1,68 uur (de hoek in plaats van de tijd)? Dan neem je het verschil van de hoeken u. De tijd volgt pas na delen door π/6.",
+    "Koos je 6,61 uur (het tweede tijdstip)? Dan neem je het tweede tijdstip als duur. De duur is het verschil tussen de twee tijdstippen.",
+    "Koos je 4,00 uur (zoals bij 3,75 m)? Dan neem je de duur bij 3,75 m. Bij 4 m ligt het peil hoger, dus de duur is korter.",
+    "Klopt: de tijdstippen zijn 3,39 en 6,61; het verschil is 3,21."
+   ],
+   "uh": "Hoeveel uur staat het water per periode hoger dan 4 m? Rond af op twee decimalen.",
+   "ctx": "Een leerling lost met de GR in radialen vergelijkingen op in het getijmodel h(t) = 3 + 1,5 · sin((π/6) · (t − 2)). Hij stelt h(t) gelijk aan een waarde, lost eerst op voor het argument u = (π/6)(t − 2) en rekent dan terug naar t. Antwoorden rondt hij af op twee decimalen."
+  },
+  {
+   "v": "Wat verandert er in de grafiek als 2 vervangen wordt door 4 in het argument?",
+   "o": [
+    "h2 loopt 2 uur achter op h1",
+    "h2 loopt 2 uur voor op h1",
+    "h2 heeft een tweemaal zo grote amplitude",
+    "h2 heeft een periode die 2 uur langer is"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 0,
+   "u": "Lees uit het model af: a is de evenwichtslijn, b de amplitude, 2π/c de periode en d de verschuiving. Bij een vraag naar tijdstippen isoleer je de sinus, los je op voor het argument en reken je terug naar t. Controleer door in te vullen en let op de eenheid.",
+   "uo": [
+    "Klopt: t − 4 geeft een verschuiving over 4 naar rechts, dus 2 uur meer dan t − 2.",
+    "Koos je h2 loopt 2 uur voor op h1? Dan denk je dat een groter getal in het haakje naar links verschuift. Bij t − d verschuift de grafiek naar rechts.",
+    "Koos je h2 heeft een tweemaal zo grote amplitude? Dan verwar je d met b. De amplitude is 1,5 en verandert niet door d.",
+    "Koos je h2 heeft een periode die 2 uur langer is? Dan verwar je d met c. De periode blijft 2π/(π/6) = 12 uur."
+   ],
+   "uh": "Wat verandert er in de grafiek als 2 vervangen wordt door 4 in het argument?",
+   "ctx": "Een leerling vergelijkt twee getijmodellen: h1(t) = 3 + 1,5 · sin((π/6) · (t − 2)) en h2(t) = 3 + 1,5 · sin((π/6) · (t − 4)), met t in uren. Hij kijkt wat er met de grafiek verandert als hij in het argument het getal 2 door het getal 4 vervangt."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Het waterpeil in een haven wordt beschreven door h(t) = 3 + 1,5 · sin((π/6) · (t − 2)), met h in meter en t in uur na middernacht. Een leerling bepaalt de kenmerken van het model en geeft het hoogste en laagste peil.",
+   "v": "Bepaal evenwichtslijn, amplitude en periode, en het hoogste en laagste peil.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Evenwichtslijn 3 en amplitude 1,5 (1p). Periode 2π/(π/6) = 12 uur (1p). Hoogste peil 4,5 m en laagste peil 1,5 m (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Het waterpeil in een haven wordt beschreven door h(t) = 3 + 1,5 · sin((π/6) · (t − 2)), met t in uur na middernacht. Een leerling wil weten op welke tijdstippen in [0, 12] het peil 3,75 meter is. Hij isoleert de sinus en rekent terug naar t.",
+   "v": "Bereken exact de tijdstippen in [0, 12] waarop h(t) = 3,75.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "sin((π/6)(t − 2)) = ½ (1p). (π/6)(t − 2) = π/6 of 5π/6 (1p). t = 3 en t = 7 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een reuzenrad heeft een omlooptijd van 20 seconden en de hoogte van een gondel is h(t) = 10 + 8 · sin((π/10) · (t − 5)), met t in seconden. Een leerling berekent hoe lang een gondel in één omwenteling hoger dan 14 meter zit.",
+   "v": "Bereken hoeveel seconden de gondel in één omwenteling boven 14 meter zit.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "8 · sin u = 4 geeft sin u = ½ met u = π/6 of 5π/6 (1p). t = 5 + 5/3 en t = 5 + 25/3, dus 20/3 en 40/3 (1p). De duur is 40/3 − 20/3 = 20/3 ≈ 6,67 seconden (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "De temperatuur op een zomerdag wordt benaderd door T(t) = 12 + 6 · sin((π/12) · (t − 9)), met t in uren na middernacht. Een leerling berekent hoeveel uur het volgens het model warmer is dan 15 graden en rekent daarbij exact met de eenheidscirkel.",
+   "v": "Bereken hoeveel uur het per etmaal warmer is dan 15 °C.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "sin((π/12)(t − 9)) = ½ (1p). t − 9 = 2 of t − 9 = 10, dus t = 11 en t = 19 (1p). De duur is 19 − 11 = 8 uur (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling heeft een meetreeks met maximum 9 bij t = 1 en het eerstvolgende minimum 3 bij t = 7. Hij bepaalt een formule h(t) = a + b · sin(c(t − d)) en controleert die door de twee gegeven waarden in te vullen.",
+   "v": "Stel de formule op en controleer die voor t = 1 en t = 7.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "a = 6 en b = 3 (1p). De periode is 12, dus c = π/6, en d = −2 (1p). Controle: h(1) = 6 + 3 · sin(π/2) = 9 en h(7) = 6 + 3 · sin(3π/2) = 3 (1p)."
+  }
+ ]
+}

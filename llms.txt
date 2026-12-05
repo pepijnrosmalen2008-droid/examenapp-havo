@@ -5,7 +5,7 @@
 Volledige beschrijving (functies, inhoud per niveau, prijs, wat Slagio niet is): https://slagio.nl/llms-full.txt
 
 ## In het kort
-- 12 vakken havo, 16 vakken vwo, 12 vakken vmbo; 30.352 oefenvragen en 4.346 begrippen.
+- 12 vakken havo, 16 vakken vwo, 12 vakken vmbo; 30.379 oefenvragen en 4.346 begrippen.
 - Adaptief oefenen: na een fout een vraag over hetzelfde onderwerp, een niveau makkelijker; uitleg bij elk fout antwoord.
 - Foutenboek en herhalen met gespreide herhaling, beheersing per leerdoel, studieplan tot het examen.
 - Examens met klok, proefexamens in examenstijl met modelantwoord en puntenverdeling, archief met officiële oude examens.
@@ -344,6 +344,7 @@ Volledige beschrijving (functies, inhoud per niveau, prijs, wat Slagio niet is):
 - [Formules herleiden met symmetrie en translatie van sinus, cosinus en tangens (Wiskunde B VWO)](https://slagio.nl/leren/vwo/wiskunde-b/formules-herleiden-met-symmetrie-en-translatie-van-sinus-cosinus-en-ta.html): Je gebruikt de symmetrie van de eenheidscirkel en de verschuivingen over π/2 en π om uitdrukkingen als sin(π − x), cos(x + π) en sin(x + π/2) te herleiden,…
 - [Vergelijkingen van de vorm sin x = c, cos x = c en tan x = c oplossen (Wiskunde B VWO)](https://slagio.nl/leren/vwo/wiskunde-b/vergelijkingen-van-de-vorm-sin-x-c-cos-x-c-en-tan-x-c-oplossen.html): Je lost vergelijkingen van de vorm sin x = c, cos x = c en tan x = c exact op met de eenheidscirkel, schrijft alle oplossingen met k · 2π of k · π, kiest de…
 - [Vergelijkingen met een sinusmodel en het gelijkstellen van functies oplossen (Wiskunde B VWO)](https://slagio.nl/leren/vwo/wiskunde-b/vergelijkingen-met-een-sinusmodel-en-het-gelijkstellen-van-functies-op.html): Je lost vergelijkingen op waarin een sinusfunctie f(x) = a + b · sin(c(x − d)) gelijk wordt gesteld aan een getal of aan een andere functie, bepaalt…
+- [Periodieke verschijnselen beschrijven en interpreteren met een sinusmodel (Wiskunde B VWO)](https://slagio.nl/leren/vwo/wiskunde-b/periodieke-verschijnselen-beschrijven-en-interpreteren-met-een-sinusmo.html): Je beschrijft periodieke verschijnselen zoals getij, een reuzenrad en de dagtemperatuur met een sinusmodel h(t) = a + b · sin(c(t − d)), stelt de formule op…
 - [Feit en mening onderscheiden (Nederlands VMBO)](https://slagio.nl/leren/vmbo/nederlands/feit-en-mening-onderscheiden.html): Je hoort of ziet een tekst en weet of een uitspraak een feit of een mening is. Je let op woorden die een oordeel geven en je controleert wat te controleren is.
 - [De hoofdzaak en de kernboodschap vinden (Nederlands VMBO)](https://slagio.nl/leren/vmbo/nederlands/de-hoofdzaak-en-de-kernboodschap-vinden.html): Je luistert naar een gesproken tekst en vindt de hoofdzaak, de bijzaken en de kernboodschap, zodat je die kort en volledig kunt samenvatten.
 - [Het doel van de spreker herkennen (Nederlands VMBO)](https://slagio.nl/leren/vmbo/nederlands/het-doel-van-de-spreker-herkennen.html): Je hoort of ziet een tekst en herkent wat de spreker wil: informeren, overtuigen of amuseren. Je let op signalen zoals oproepen, meningen en grapjes.
