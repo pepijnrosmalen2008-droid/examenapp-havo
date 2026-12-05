@@ -1,0 +1,682 @@
+{
+ "id": "D3",
+ "lo": "wb.D.3",
+ "gs": 2,
+ "naam": "Formules herleiden met symmetrie en translatie van sinus, cosinus en tangens",
+ "beschrijving": "Je gebruikt de symmetrie van de eenheidscirkel en de verschuivingen over π/2 en π om uitdrukkingen als sin(π − x), cos(x + π) en sin(x + π/2) te herleiden, bepaalt exacte waarden bij hoeken buiten het eerste kwadrant en schrijft een cosinus als een verschoven sinus.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Spiegelen: x en −x",
+  "Spiegelen: π − x",
+  "Verschuiven over π",
+  "Verschuiven over π/2",
+  "Herleiden en exacte waarden"
+ ],
+ "sam": "Met de eenheidscirkel leid je af dat sin(−x) = −sin x, cos(−x) = cos x, sin(π − x) = sin x, cos(π − x) = −cos x, sin(x + π) = −sin x en cos(x + π) = −cos x. Verschuiving over π/2 verwisselt sinus en cosinus: sin(x + π/2) = cos x en cos(x − π/2) = sin x. Trek bij een grote hoek eerst veelvouden van 2π af en bepaal het teken per kwadrant. Controleer met een getal of de GR.",
+ "begrippen": [
+  {
+   "t": "Eenheidscirkel",
+   "d": "De cirkel met straal 1; bij hoek x hoort het punt (cos x, sin x)."
+  },
+  {
+   "t": "Symmetrie",
+   "d": "Een spiegeling van het punt op de eenheidscirkel in een as."
+  },
+  {
+   "t": "Even functie",
+   "d": "f(−x) = f(x), zoals de cosinus."
+  },
+  {
+   "t": "Oneven functie",
+   "d": "f(−x) = −f(x), zoals de sinus en de tangens."
+  },
+  {
+   "t": "Translatie",
+   "d": "Een verschuiving van de grafiek of van de hoek, zoals over π/2."
+  },
+  {
+   "t": "Kwadrant",
+   "d": "Een van de vier delen van het assenstelsel, bepalend voor het teken."
+  },
+  {
+   "t": "Periode",
+   "d": "De afstand waarna de waarde zich herhaalt: 2π voor sinus en cosinus, π voor tangens."
+  },
+  {
+   "t": "Herleiden",
+   "d": "Een uitdrukking omzetten naar een eenvoudiger of gelijkwaardige vorm."
+  },
+  {
+   "t": "Exacte waarde",
+   "d": "Een waarde met wortels en breuken, zoals ½√3."
+  },
+  {
+   "t": "Complement",
+   "d": "De hoek π/2 − x, waarvoor sin(π/2 − x) = cos x."
+  },
+  {
+   "t": "Argument",
+   "d": "De hoek binnen de functie, zoals 2x in sin(2x + π)."
+  },
+  {
+   "t": "Teken",
+   "d": "Positief of negatief, bepaald door het kwadrant."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Herleid sin(−x).",
+   "o": [
+    "sin x",
+    "−sin x",
+    "cos x",
+    "−cos x"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 1,
+   "u": "Teken of denk de eenheidscirkel: bij hoek x ligt het punt (cos x, sin x). Spiegel of draai het punt, lees het teken van de x- en y-coördinaat af en vergelijk met een hoek in het eerste kwadrant. Controleer met een getal of de GR.",
+   "uo": [
+    "Koos je sin x? Dan denk je dat sin(−x) hetzelfde is als sin x. Dat geldt voor de cosinus; bij de sinus verandert het teken van de y-coördinaat bij spiegelen in de x-as.",
+    "Klopt: de sinus is de y-coördinaat en die wisselt van teken bij spiegelen in de x-as.",
+    "Koos je cos x? Dan verwar je de sinus met de cosinus. Spiegelen in de x-as verandert alleen het teken van de sinus, en maakt er niet een cosinus van.",
+    "Koos je −cos x? Dan verwissel je sinus en cosinus en zet er een minteken voor. De spiegeling in de x-as laat de functie een sinus en verandert alleen het teken."
+   ],
+   "uh": "Herleid sin(−x)."
+  },
+  {
+   "v": "Welke waarde heeft cos(−x) in termen van x?",
+   "o": [
+    "−cos x",
+    "sin x",
+    "−sin x",
+    "cos x"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Teken of denk de eenheidscirkel: bij hoek x ligt het punt (cos x, sin x). Spiegel of draai het punt, lees het teken van de x- en y-coördinaat af en vergelijk met een hoek in het eerste kwadrant. Controleer met een getal of de GR.",
+   "uo": [
+    "Koos je −cos x? Dan neem je aan dat een minteken in het argument altijd een minteken voor de functie geeft. Dat geldt voor de sinus, maar de cosinus is een even functie en verandert niet.",
+    "Koos je sin x? Dan verwar je de cosinus met de sinus. Spiegelen in de x-as verandert de hoek in −x, maar de functie blijft een cosinus.",
+    "Koos je −sin x? Dan verwissel je de functie en zet er een minteken voor. De cosinus van −x is gewoon cos x, omdat de x-coördinaat gelijk blijft.",
+    "Klopt: de x-coördinaat verandert niet bij spiegelen in de x-as."
+   ],
+   "uh": "Welke waarde heeft cos(−x) in termen van x?"
+  },
+  {
+   "v": "Hoe luidt sin(π − x) na herleiden?",
+   "o": [
+    "sin x",
+    "−sin x",
+    "cos x",
+    "sin(−x)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 0,
+   "u": "Teken of denk de eenheidscirkel: bij hoek x ligt het punt (cos x, sin x). Spiegel of draai het punt, lees het teken van de x- en y-coördinaat af en vergelijk met een hoek in het eerste kwadrant. Controleer met een getal of de GR.",
+   "uo": [
+    "Klopt: het punt bij π − x ligt op dezelfde hoogte als het punt bij x, dus de sinus is gelijk.",
+    "Koos je −sin x? Dan denk je dat spiegelen in de y-as de hoogte van het punt omdraait. Bij π − x blijft de y-coördinaat gelijk, en verandert alleen de x-coördinaat van teken.",
+    "Koos je cos x? Dan verwar je de spiegeling met een kwartslag. Een verschuiving over π/2 maakt van de sinus een cosinus, maar bij π − x blijft het een sinus.",
+    "Koos je sin(−x)? Dan vermeng je twee spiegelingen. Bij sin(−x) wordt het teken omgedraaid, terwijl bij π − x de waarde gelijk blijft aan sin x."
+   ],
+   "uh": "Hoe luidt sin(π − x) na herleiden?"
+  },
+  {
+   "v": "Schrijf cos(π − x) anders op.",
+   "o": [
+    "cos x",
+    "sin x",
+    "−cos x",
+    "−sin x"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 0,
+   "u": "Teken of denk de eenheidscirkel: bij hoek x ligt het punt (cos x, sin x). Spiegel of draai het punt, lees het teken van de x- en y-coördinaat af en vergelijk met een hoek in het eerste kwadrant. Controleer met een getal of de GR.",
+   "uo": [
+    "Koos je cos x? Dan denk je dat de cosinus bij π − x gelijk blijft. Alleen de sinus blijft gelijk; de x-coördinaat van het gespiegelde punt is tegengesteld.",
+    "Koos je sin x? Dan verwar je de cosinus met de sinus. Bij π − x blijft de sinus gelijk, maar de cosinus krijgt een minteken.",
+    "Klopt: de x-coördinaat van het gespiegelde punt is tegengesteld aan die van het punt bij x.",
+    "Koos je −sin x? Dan verwissel je de twee functies. De uitkomst moet in cosinus en x blijven en is −cos x."
+   ],
+   "uh": "Schrijf cos(π − x) anders op."
+  },
+  {
+   "v": "Welke uitdrukking is gelijk aan sin(x + π/2)?",
+   "o": [
+    "−cos x",
+    "cos x",
+    "sin x",
+    "−sin x"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 3,
+   "u": "Teken of denk de eenheidscirkel: bij hoek x ligt het punt (cos x, sin x). Spiegel of draai het punt, lees het teken van de x- en y-coördinaat af en vergelijk met een hoek in het eerste kwadrant. Controleer met een getal of de GR.",
+   "uo": [
+    "Koos je −cos x? Dan zet je een minteken te veel. Bij x + π/2 wordt de sinus een cosinus zonder minteken; het minteken hoort bij cos(x + π/2) = −sin x.",
+    "Klopt: een kwartslag naar links verwisselt de rol van sinus en cosinus.",
+    "Koos je sin x? Dan denk je dat de verschuiving niets doet. Een verschuiving over π/2 is een kwartslag en maakt van een sinus een cosinus.",
+    "Koos je −sin x? Dan verwar je deze verschuiving met die van de cosinus. sin(x + π/2) is een cosinus en geen sinus met minteken."
+   ],
+   "uh": "Welke uitdrukking is gelijk aan sin(x + π/2)?"
+  },
+  {
+   "v": "Herleid tan(−x).",
+   "o": [
+    "tan x",
+    "1/tan x",
+    "−1/tan x",
+    "−tan x"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Teken of denk de eenheidscirkel: bij hoek x ligt het punt (cos x, sin x). Spiegel of draai het punt, lees het teken van de x- en y-coördinaat af en vergelijk met een hoek in het eerste kwadrant. Controleer met een getal of de GR.",
+   "uo": [
+    "Koos je tan x? Dan denk je dat de tangens even is. Omdat de sinus oneven is en de cosinus even, wordt het quotiënt oneven: tan(−x) = −tan x.",
+    "Koos je 1/tan x? Dan neem je het omgekeerde. Spiegelen in de x-as verandert het teken van de tangens en maakt er geen omgekeerde breuk van.",
+    "Koos je −1/tan x? Dan combineer je een minteken en een omgekeerde breuk. Alleen het teken verandert: tan(−x) = −tan x.",
+    "Klopt: tan(−x) = sin(−x)/cos(−x) = −sin x / cos x = −tan x."
+   ],
+   "uh": "Herleid tan(−x)."
+  },
+  {
+   "v": "Wat wordt sin(x + 2π) na terugrekenen?",
+   "o": [
+    "sin x",
+    "−sin x",
+    "cos x",
+    "sin(2x)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 2,
+   "u": "Teken of denk de eenheidscirkel: bij hoek x ligt het punt (cos x, sin x). Spiegel of draai het punt, lees het teken van de x- en y-coördinaat af en vergelijk met een hoek in het eerste kwadrant. Controleer met een getal of de GR.",
+   "uo": [
+    "Klopt: na een volle cirkel ligt het punt weer op dezelfde plek.",
+    "Koos je −sin x? Dan verwar je 2π met π. Een halve cirkel π geeft een minteken, maar een volle cirkel 2π brengt het punt terug op dezelfde plaats.",
+    "Koos je cos x? Dan verwar je een volle slag met een kwartslag. Alleen een verschuiving over π/2 maakt van de sinus een cosinus.",
+    "Koos je sin(2x)? Dan verwar je een optelling in het argument met een vermenigvuldiging. x + 2π is een hoek die 2π verder ligt, en geen dubbele hoek."
+   ],
+   "uh": "Wat wordt sin(x + 2π) na terugrekenen?"
+  },
+  {
+   "v": "Welke exacte waarde heeft sin(5π/6)?",
+   "o": [
+    "−½",
+    "½√3",
+    "½",
+    "½√2"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Teken of denk de eenheidscirkel: bij hoek x ligt het punt (cos x, sin x). Spiegel of draai het punt, lees het teken van de x- en y-coördinaat af en vergelijk met een hoek in het eerste kwadrant. Controleer met een getal of de GR.",
+   "uo": [
+    "Koos je −½? Dan denk je dat de hoek in het tweede kwadrant een negatieve sinus heeft. In het tweede kwadrant is de y-coördinaat positief, dus sin(5π/6) = ½.",
+    "Koos je ½√3? Dan reken je met 60° als referentiehoek. De hoek 150° hoort bij 30° (π/6) en daarvan is de sinus ½; de waarde ½√3 hoort bij 60°.",
+    "Klopt: 5π/6 = π − π/6, dus sin(5π/6) = sin(π/6) = ½.",
+    "Koos je ½√2? Dan kies je de hoek 45° als referentie. Maar 5π/6 = 150° ligt 30° vanaf de y-as en niet 45°; de sinus van 30° is ½."
+   ],
+   "uh": "Welke exacte waarde heeft sin(5π/6)?",
+   "ctx": "Een leerling gebruikt de spiegeling van de eenheidscirkel in de y-as: het punt bij hoek π − x heeft dezelfde hoogte als het punt bij hoek x, maar een tegengestelde x-coördinaat. Daaruit volgt sin(π − x) = sin x en cos(π − x) = −cos x."
+  },
+  {
+   "v": "Schrijf cos(5π/6) als exacte waarde.",
+   "o": [
+    "½√3",
+    "−½√3",
+    "−½",
+    "−½√2"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Teken of denk de eenheidscirkel: bij hoek x ligt het punt (cos x, sin x). Spiegel of draai het punt, lees het teken van de x- en y-coördinaat af en vergelijk met een hoek in het eerste kwadrant. Controleer met een getal of de GR.",
+   "uo": [
+    "Koos je ½√3? Dan laat je het minteken weg. In het tweede kwadrant ligt het punt links van het middelpunt, dus de cosinus is negatief.",
+    "Klopt: cos(5π/6) = −cos(π/6) = −½√3, dus het antwoord is −½√3.",
+    "Koos je −½? Dan neem je de cosinus van π/3. De hoek 5π/6 hoort bij π/6, waarvan de cosinus ½√3 is.",
+    "Koos je −½√2? Dan neem je de waarde bij π/4. De hoek 5π/6 is gespiegeld ten opzichte van π/6, en niet van π/4."
+   ],
+   "uh": "Schrijf cos(5π/6) als exacte waarde.",
+   "ctx": "Een leerling gebruikt de spiegeling van de eenheidscirkel in de y-as: het punt bij hoek π − x heeft dezelfde hoogte als het punt bij hoek x, maar een tegengestelde x-coördinaat. Daaruit volgt sin(π − x) = sin x en cos(π − x) = −cos x."
+  },
+  {
+   "v": "Wat levert sin(−π/4) exact op?",
+   "o": [
+    "½√2",
+    "−½",
+    "−½√3",
+    "−½√2"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Teken of denk de eenheidscirkel: bij hoek x ligt het punt (cos x, sin x). Spiegel of draai het punt, lees het teken van de x- en y-coördinaat af en vergelijk met een hoek in het eerste kwadrant. Controleer met een getal of de GR.",
+   "uo": [
+    "Koos je ½√2? Dan laat je het minteken weg. Een negatieve hoek ligt onder de x-as en daar is de y-coördinaat negatief.",
+    "Koos je −½? Dan neem je de sinus van π/6. Hier gaat het om π/4 en daarvoor is sin(π/4) = ½√2.",
+    "Koos je −½√3? Dan neem je de waarde bij π/3. Voor de hoek π/4 is de sinus ½√2 en dus ook de uitkomst met minteken.",
+    "Klopt: sin(−π/4) = −sin(π/4) = −½√2, dus het antwoord is −½√2."
+   ],
+   "uh": "Wat levert sin(−π/4) exact op?",
+   "ctx": "Een leerling gebruikt de spiegeling in de x-as: het punt bij hoek −x heeft dezelfde x-coördinaat en een tegengestelde y-coördinaat als het punt bij hoek x. Daaruit volgt cos(−x) = cos x, sin(−x) = −sin x en tan(−x) = −tan x."
+  },
+  {
+   "v": "Reken tan(−π/4) uit zonder GR.",
+   "o": [
+    "−1",
+    "1",
+    "0",
+    "−½√2"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 1,
+   "u": "Teken of denk de eenheidscirkel: bij hoek x ligt het punt (cos x, sin x). Spiegel of draai het punt, lees het teken van de x- en y-coördinaat af en vergelijk met een hoek in het eerste kwadrant. Controleer met een getal of de GR.",
+   "uo": [
+    "Klopt: tan(−π/4) = −tan(π/4) = −1, dus het antwoord is −1.",
+    "Koos je 1? Dan laat je het minteken weg. De tangens is oneven en dus negatief voor een negatieve hoek in het eerste kwadrant.",
+    "Koos je 0? Dan denk je dat de tangens bij een negatieve hoek nul is. De tangens is 0 alleen bij een veelvoud van π.",
+    "Koos je −½√2? Dan neem je de sinus in plaats van de tangens. Bij π/4 zijn sinus en cosinus gelijk, dus de tangens is −1."
+   ],
+   "uh": "Reken tan(−π/4) uit zonder GR.",
+   "ctx": "Een leerling gebruikt de spiegeling in de x-as: het punt bij hoek −x heeft dezelfde x-coördinaat en een tegengestelde y-coördinaat als het punt bij hoek x. Daaruit volgt cos(−x) = cos x, sin(−x) = −sin x en tan(−x) = −tan x."
+  },
+  {
+   "v": "Welke exacte waarde hoort bij sin(7π/6)?",
+   "o": [
+    "½",
+    "−½√3",
+    "−½",
+    "½√3"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Teken of denk de eenheidscirkel: bij hoek x ligt het punt (cos x, sin x). Spiegel of draai het punt, lees het teken van de x- en y-coördinaat af en vergelijk met een hoek in het eerste kwadrant. Controleer met een getal of de GR.",
+   "uo": [
+    "Koos je ½? Dan laat je het minteken weg. In het derde kwadrant ligt het punt onder de x-as en dus is de sinus negatief.",
+    "Koos je −½√3? Dan neem je de waarde bij π/3. De hoek 7π/6 is π/6 voorbij π, dus de sinus is −½.",
+    "Klopt: 7π/6 = π + π/6, dus sin(7π/6) = −sin(π/6) = −½.",
+    "Koos je ½√3? Dan neem je de waarde bij π/3 en vergeet het teken. De hoek 7π/6 geeft −½."
+   ],
+   "uh": "Welke exacte waarde hoort bij sin(7π/6)?",
+   "ctx": "Een leerling draait een punt op de eenheidscirkel over π (een halve slag). Beide coördinaten krijgen een tegengesteld teken: sin(x + π) = −sin x en cos(x + π) = −cos x, terwijl tan(x + π) = tan x omdat de tangens periode π heeft."
+  },
+  {
+   "v": "Herleid cos(x + π).",
+   "o": [
+    "cos x",
+    "−cos x",
+    "sin x",
+    "−sin x"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Teken of denk de eenheidscirkel: bij hoek x ligt het punt (cos x, sin x). Spiegel of draai het punt, lees het teken van de x- en y-coördinaat af en vergelijk met een hoek in het eerste kwadrant. Controleer met een getal of de GR.",
+   "uo": [
+    "Koos je cos x? Dan denk je dat een halve slag niets verandert. Het punt aan de overkant van de cirkel heeft de tegengestelde x-coördinaat.",
+    "Klopt: een halve slag keert zowel de x- als de y-coördinaat om.",
+    "Koos je sin x? Dan verwar je een halve slag met een kwartslag. Alleen verschuiving over π/2 verwisselt sinus en cosinus.",
+    "Koos je −sin x? Dan verwissel je de functie. Een halve slag laat de cosinus een cosinus en verandert alleen het teken."
+   ],
+   "uh": "Herleid cos(x + π).",
+   "ctx": "Een leerling draait een punt op de eenheidscirkel over π (een halve slag). Beide coördinaten krijgen een tegengesteld teken: sin(x + π) = −sin x en cos(x + π) = −cos x, terwijl tan(x + π) = tan x omdat de tangens periode π heeft."
+  },
+  {
+   "v": "Herleid cos(x − π/2).",
+   "o": [
+    "−sin x",
+    "cos x",
+    "−cos x",
+    "sin x"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Teken of denk de eenheidscirkel: bij hoek x ligt het punt (cos x, sin x). Spiegel of draai het punt, lees het teken van de x- en y-coördinaat af en vergelijk met een hoek in het eerste kwadrant. Controleer met een getal of de GR.",
+   "uo": [
+    "Koos je −sin x? Dan zet je een minteken te veel. De cosinus verschoven over π/2 naar rechts is de sinus, en cos(x + π/2) = −sin x is de andere richting.",
+    "Koos je cos x? Dan denk je dat de verschuiving niets doet. Een verschuiving over π/2 is een kwartslag en verwisselt cosinus en sinus.",
+    "Koos je −cos x? Dan verwar je de verschuiving met een halve slag. Over π/2 verandert de functie van cosinus naar sinus.",
+    "Klopt: de cosinus naar rechts over π/2 geschoven is de sinus."
+   ],
+   "uh": "Herleid cos(x − π/2).",
+   "ctx": "Een leerling verschuift de sinus en cosinus over π/2: sin(x + π/2) = cos x, cos(x − π/2) = sin x en cos(x + π/2) = −sin x. Zo schrijft hij een cosinus als een verschoven sinus en omgekeerd."
+  },
+  {
+   "v": "Schrijf cos(x + π/2) als een sinus met teken.",
+   "o": [
+    "−sin x",
+    "sin x",
+    "cos x",
+    "−cos x"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 3,
+   "u": "Teken of denk de eenheidscirkel: bij hoek x ligt het punt (cos x, sin x). Spiegel of draai het punt, lees het teken van de x- en y-coördinaat af en vergelijk met een hoek in het eerste kwadrant. Controleer met een getal of de GR.",
+   "uo": [
+    "Klopt: de cosinus naar links over π/2 geschoven is min de sinus.",
+    "Koos je sin x? Dan vergeet je het minteken. De richting maakt uit: cos(x − π/2) = sin x, maar cos(x + π/2) = −sin x.",
+    "Koos je cos x? Dan denk je dat de verschuiving niets doet. Een kwartslag verwisselt cosinus en sinus.",
+    "Koos je −cos x? Dan verwar je de kwartslag met een halve slag. Over π/2 wordt de cosinus een sinus."
+   ],
+   "uh": "Schrijf cos(x + π/2) als een sinus met teken.",
+   "ctx": "Een leerling verschuift de sinus en cosinus over π/2: sin(x + π/2) = cos x, cos(x − π/2) = sin x en cos(x + π/2) = −sin x. Zo schrijft hij een cosinus als een verschoven sinus en omgekeerd."
+  },
+  {
+   "v": "Herleid sin(2x + π).",
+   "o": [
+    "sin 2x",
+    "−sin x",
+    "−sin 2x",
+    "cos 2x"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Teken of denk de eenheidscirkel: bij hoek x ligt het punt (cos x, sin x). Spiegel of draai het punt, lees het teken van de x- en y-coördinaat af en vergelijk met een hoek in het eerste kwadrant. Controleer met een getal of de GR.",
+   "uo": [
+    "Koos je sin 2x? Dan laat je het minteken weg. Een verschuiving over π keert de sinus om, ook als het argument 2x is.",
+    "Koos je −sin x? Dan laat je de factor 2 weg. Het argument blijft 2x en de herleiding verandert alleen het teken.",
+    "Klopt: sin(u + π) = −sin u met u = 2x, dus het antwoord is −sin 2x.",
+    "Koos je cos 2x? Dan verwar je een halve slag met een kwartslag. Een verschuiving over π/2 geeft een cosinus; over π een minteken."
+   ],
+   "uh": "Herleid sin(2x + π).",
+   "ctx": "Een leerling herleidt uitdrukkingen met een samengesteld argument, zoals sin(2x + π), cos(π − 2x) en sin(π/2 − 3x). Hij ziet 2x of 3x als één hoek u en past de bekende herleidingen toe."
+  },
+  {
+   "v": "Bepaal exact cos(13π/6).",
+   "o": [
+    "½",
+    "½√3",
+    "−½√3",
+    "½√2"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 4,
+   "u": "Teken of denk de eenheidscirkel: bij hoek x ligt het punt (cos x, sin x). Spiegel of draai het punt, lees het teken van de x- en y-coördinaat af en vergelijk met een hoek in het eerste kwadrant. Controleer met een getal of de GR.",
+   "uo": [
+    "Koos je ½? Dan neem je de cosinus van π/3. Na aftrek van 2π blijft π/6 over en daarvan is de cosinus ½√3.",
+    "Klopt: 13π/6 = 2π + π/6, dus cos(13π/6) = cos(π/6) = ½√3.",
+    "Koos je −½√3? Dan denk je dat de hoek in het tweede kwadrant ligt. Na aftrek van 2π blijft π/6 over, in het eerste kwadrant.",
+    "Koos je ½√2? Dan neem je de waarde bij π/4. De hoek 13π/6 komt overeen met π/6 en niet met π/4."
+   ],
+   "uh": "Bepaal exact cos(13π/6).",
+   "ctx": "Een leerling bepaalt exacte waarden bij grote hoeken door eerst een veelvoud van 2π af te trekken: cos(13π/6) = cos(π/6) en sin(25π/6) = sin(π/6). Daarna gebruikt hij de bekende exacte waarden."
+  },
+  {
+   "v": "Waarom is sin(π − x) gelijk aan sin x?",
+   "o": [
+    "omdat de punten bij x en π − x dezelfde x-coördinaat hebben",
+    "omdat π − x gelijk is aan x",
+    "omdat de sinus altijd positief is",
+    "omdat de punten bij x en π − x op dezelfde hoogte liggen"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 0,
+   "u": "Teken of denk de eenheidscirkel: bij hoek x ligt het punt (cos x, sin x). Spiegel of draai het punt, lees het teken van de x- en y-coördinaat af en vergelijk met een hoek in het eerste kwadrant. Controleer met een getal of de GR.",
+   "uo": [
+    "Koos je omdat de punten bij x en π − x dezelfde x-coördinaat hebben? Dan verwar je de assen. Bij spiegelen in de y-as blijft de hoogte gelijk, en verandert de x-coördinaat van teken.",
+    "Koos je omdat π − x gelijk is aan x? Dan neem je aan dat de hoeken gelijk zijn. De hoeken verschillen, maar hun sinus is gelijk.",
+    "Koos je omdat de sinus altijd positief is? Dan denk je dat de sinus nooit negatief is. Dat is onjuist; de gelijkheid komt uit de symmetrie.",
+    "Klopt: spiegelen in de y-as laat de y-coördinaat gelijk."
+   ],
+   "uh": "Waarom is sin(π − x) gelijk aan sin x?",
+   "ctx": "Een leerling gebruikt de spiegeling van de eenheidscirkel in de y-as: het punt bij hoek π − x heeft dezelfde hoogte als het punt bij hoek x, maar een tegengestelde x-coördinaat. Daaruit volgt sin(π − x) = sin x en cos(π − x) = −cos x."
+  },
+  {
+   "v": "Waarom is tan(x + π) gelijk aan tan x?",
+   "o": [
+    "omdat de tangens periode π heeft",
+    "omdat de tangens periode 2π heeft",
+    "omdat tan x altijd 0 is",
+    "omdat x + π = x"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Teken of denk de eenheidscirkel: bij hoek x ligt het punt (cos x, sin x). Spiegel of draai het punt, lees het teken van de x- en y-coördinaat af en vergelijk met een hoek in het eerste kwadrant. Controleer met een getal of de GR.",
+   "uo": [
+    "Klopt: sinus en cosinus krijgen beide een minteken en dat valt weg in het quotiënt.",
+    "Koos je omdat de tangens periode 2π heeft? Dan neem je de periode van de sinus. De tangens herhaalt zich al na π, doordat beide coördinaten tegelijk van teken wisselen.",
+    "Koos je omdat tan x altijd 0 is? Dan denk je dat de tangens altijd nul is. De tangens is nul bij veelvouden van π en verder niet.",
+    "Koos je omdat x + π = x? Dan neem je aan dat de hoeken gelijk zijn. De hoeken zijn verschillend, maar de tangens is gelijk."
+   ],
+   "uh": "Waarom is tan(x + π) gelijk aan tan x?",
+   "ctx": "Een leerling draait een punt op de eenheidscirkel over π (een halve slag). Beide coördinaten krijgen een tegengesteld teken: sin(x + π) = −sin x en cos(x + π) = −cos x, terwijl tan(x + π) = tan x omdat de tangens periode π heeft."
+  },
+  {
+   "v": "Hoe schrijf je cos x als een verschoven sinus?",
+   "o": [
+    "cos x = sin(x − π/2)",
+    "cos x = −sin(x + π/2)",
+    "cos x = sin(x + π/2)",
+    "cos x = sin(x + π)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Teken of denk de eenheidscirkel: bij hoek x ligt het punt (cos x, sin x). Spiegel of draai het punt, lees het teken van de x- en y-coördinaat af en vergelijk met een hoek in het eerste kwadrant. Controleer met een getal of de GR.",
+   "uo": [
+    "Koos je cos x = sin(x − π/2)? Dan draai je de richting om. Dat geeft −cos x, want sin(x − π/2) = −cos x.",
+    "Koos je cos x = −sin(x + π/2)? Dan zet je een minteken te veel. sin(x + π/2) is al cos x, zonder minteken.",
+    "Klopt: de sinus naar links over π/2 verschoven is de cosinus.",
+    "Koos je cos x = sin(x + π)? Dan verschuif je over een halve slag in plaats van een kwartslag. sin(x + π) = −sin x."
+   ],
+   "uh": "Hoe schrijf je cos x als een verschoven sinus?",
+   "ctx": "Een leerling verschuift de sinus en cosinus over π/2: sin(x + π/2) = cos x, cos(x − π/2) = sin x en cos(x + π/2) = −sin x. Zo schrijft hij een cosinus als een verschoven sinus en omgekeerd."
+  },
+  {
+   "v": "Welke uitdrukking krijg je voor cos(π − 2x)?",
+   "o": [
+    "cos 2x",
+    "−cos 2x",
+    "−cos x",
+    "sin 2x"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Teken of denk de eenheidscirkel: bij hoek x ligt het punt (cos x, sin x). Spiegel of draai het punt, lees het teken van de x- en y-coördinaat af en vergelijk met een hoek in het eerste kwadrant. Controleer met een getal of de GR.",
+   "uo": [
+    "Koos je cos 2x? Dan laat je het minteken weg. Bij π − u keert de cosinus van teken.",
+    "Klopt: cos(π − u) = −cos u met u = 2x, dus het antwoord is −cos 2x.",
+    "Koos je −cos x? Dan laat je de factor 2 in het argument weg. Het argument blijft 2x, want de herleiding verandert alleen het teken en niet de hoek: het resultaat is −cos 2x.",
+    "Koos je sin 2x? Dan verwar je de symmetrie met een kwartslag. Een verschuiving over π/2 geeft een sinus; π − 2x niet."
+   ],
+   "uh": "Welke uitdrukking krijg je voor cos(π − 2x)?",
+   "ctx": "Een leerling herleidt uitdrukkingen met een samengesteld argument, zoals sin(2x + π), cos(π − 2x) en sin(π/2 − 3x). Hij ziet 2x of 3x als één hoek u en past de bekende herleidingen toe."
+  },
+  {
+   "v": "Schrijf sin(π/2 − 3x) als cosinus of sinus van een enkele hoek: wat past?",
+   "o": [
+    "−cos 3x",
+    "sin 3x",
+    "cos x",
+    "cos 3x"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Teken of denk de eenheidscirkel: bij hoek x ligt het punt (cos x, sin x). Spiegel of draai het punt, lees het teken van de x- en y-coördinaat af en vergelijk met een hoek in het eerste kwadrant. Controleer met een getal of de GR.",
+   "uo": [
+    "Koos je −cos 3x? Dan zet je een minteken te veel. De spiegeling π/2 − u maakt van de sinus een cosinus zonder minteken.",
+    "Koos je sin 3x? Dan denk je dat er niets verandert. De hoek π/2 − 3x is het complement en geeft een cosinus.",
+    "Koos je cos x? Dan laat je de factor 3 in het argument weg. Het argument blijft 3x; de herleiding met π/2 − u verandert alleen de functie van sinus naar cosinus, niet de hoek.",
+    "Klopt: sin(π/2 − u) = cos u met u = 3x, dus het antwoord is cos 3x."
+   ],
+   "uh": "Schrijf sin(π/2 − 3x) als cosinus of sinus van een enkele hoek: wat past?",
+   "ctx": "Een leerling herleidt uitdrukkingen met een samengesteld argument, zoals sin(2x + π), cos(π − 2x) en sin(π/2 − 3x). Hij ziet 2x of 3x als één hoek u en past de bekende herleidingen toe."
+  },
+  {
+   "v": "Bepaal exact sin(25π/6).",
+   "o": [
+    "½",
+    "−½",
+    "½√3",
+    "1"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Teken of denk de eenheidscirkel: bij hoek x ligt het punt (cos x, sin x). Spiegel of draai het punt, lees het teken van de x- en y-coördinaat af en vergelijk met een hoek in het eerste kwadrant. Controleer met een getal of de GR.",
+   "uo": [
+    "Klopt: 25π/6 = 4π + π/6, dus sin(25π/6) = sin(π/6) = ½.",
+    "Koos je −½? Dan denk je dat 25π/6 in het derde of vierde kwadrant ligt. Na aftrek van 4π blijft π/6 over, in het eerste kwadrant.",
+    "Koos je ½√3? Dan neem je de waarde bij π/3. Na aftrek van 4π blijft π/6 over, met sinus ½.",
+    "Koos je 1? Dan neem je aan dat een grote hoek de maximale sinus geeft. Na terugrekenen naar π/6 is de sinus ½."
+   ],
+   "uh": "Bepaal exact sin(25π/6).",
+   "ctx": "Een leerling bepaalt exacte waarden bij grote hoeken door eerst een veelvoud van 2π af te trekken: cos(13π/6) = cos(π/6) en sin(25π/6) = sin(π/6). Daarna gebruikt hij de bekende exacte waarden."
+  },
+  {
+   "v": "Waarom trek je bij een grote hoek eerst veelvouden van 2π af?",
+   "o": [
+    "omdat grote hoeken niet bestaan",
+    "omdat de GR geen grote hoeken kan",
+    "omdat ze zich elke 2π herhalen",
+    "omdat 2π gelijk is aan 0"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Teken of denk de eenheidscirkel: bij hoek x ligt het punt (cos x, sin x). Spiegel of draai het punt, lees het teken van de x- en y-coördinaat af en vergelijk met een hoek in het eerste kwadrant. Controleer met een getal of de GR.",
+   "uo": [
+    "Koos je omdat grote hoeken niet bestaan? Dan denk je dat grote hoeken ongeldig zijn. Ze bestaan wel, en zijn gelijk aan een kleinere hoek na een of meer volle cirkels.",
+    "Koos je omdat de GR geen grote hoeken kan? Dan verwar je rekenen met de GR met wiskundig herleiden. Je herleidt om een exacte waarde te vinden.",
+    "Klopt: de waarde blijft gelijk na een volle cirkel en je rekent met een kleinere hoek.",
+    "Koos je omdat 2π gelijk is aan 0? Dan neem je aan dat 2π nul is. Het is een volle cirkel, die de waarde gelijk laat."
+   ],
+   "uh": "Waarom trek je bij een grote hoek eerst veelvouden van 2π af?",
+   "ctx": "Een leerling bepaalt exacte waarden bij grote hoeken door eerst een veelvoud van 2π af te trekken: cos(13π/6) = cos(π/6) en sin(25π/6) = sin(π/6). Daarna gebruikt hij de bekende exacte waarden."
+  },
+  {
+   "v": "Wat is cos(−5π/6)? Gebruik eerst dat de cosinus even is.",
+   "o": [
+    "½√3",
+    "−½√3",
+    "−½",
+    "½"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "Teken of denk de eenheidscirkel: bij hoek x ligt het punt (cos x, sin x). Spiegel of draai het punt, lees het teken van de x- en y-coördinaat af en vergelijk met een hoek in het eerste kwadrant. Controleer met een getal of de GR.",
+   "uo": [
+    "Koos je ½√3? Dan laat je het minteken weg. cos(5π/6) is negatief, omdat de hoek in het tweede kwadrant ligt.",
+    "Klopt: cos(−5π/6) = cos(5π/6) = −cos(π/6) = −½√3.",
+    "Koos je −½? Dan neem je de waarde bij π/3. De hoek 5π/6 hoort bij π/6 met cosinus ½√3.",
+    "Koos je ½? Dan neem je de waarde bij π/3 zonder teken. De uitkomst is −½√3."
+   ],
+   "uh": "Wat is cos(−5π/6)? Gebruik eerst dat de cosinus even is.",
+   "ctx": "Een leerling gebruikt de spiegeling in de x-as: het punt bij hoek −x heeft dezelfde x-coördinaat en een tegengestelde y-coördinaat als het punt bij hoek x. Daaruit volgt cos(−x) = cos x, sin(−x) = −sin x en tan(−x) = −tan x."
+  },
+  {
+   "v": "Hoe groot is sin(4π/3) exact?",
+   "o": [
+    "½√3",
+    "−½",
+    "−½√2",
+    "−½√3"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Teken of denk de eenheidscirkel: bij hoek x ligt het punt (cos x, sin x). Spiegel of draai het punt, lees het teken van de x- en y-coördinaat af en vergelijk met een hoek in het eerste kwadrant. Controleer met een getal of de GR.",
+   "uo": [
+    "Koos je ½√3? Dan laat je het minteken weg. In het derde kwadrant is de sinus negatief.",
+    "Koos je −½? Dan neem je de waarde bij π/6. De hoek 4π/3 is π/3 voorbij π, met sinus ½√3 in absolute waarde.",
+    "Koos je −½√2? Dan neem je de waarde bij π/4. De hoek 4π/3 = π + π/3 hoort bij een basishoek van 60°, waarvan de sinus ½√3 is, en niet bij 45°.",
+    "Klopt: 4π/3 = π + π/3, dus sin(4π/3) = −sin(π/3) = −½√3."
+   ],
+   "uh": "Hoe groot is sin(4π/3) exact?",
+   "ctx": "Een leerling draait een punt op de eenheidscirkel over π (een halve slag). Beide coördinaten krijgen een tegengesteld teken: sin(x + π) = −sin x en cos(x + π) = −cos x, terwijl tan(x + π) = tan x omdat de tangens periode π heeft."
+  },
+  {
+   "v": "Bereken cos(2π/3) met behulp van π − π/3.",
+   "o": [
+    "−½",
+    "½",
+    "−½√3",
+    "½√3"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 0,
+   "u": "Teken of denk de eenheidscirkel: bij hoek x ligt het punt (cos x, sin x). Spiegel of draai het punt, lees het teken van de x- en y-coördinaat af en vergelijk met een hoek in het eerste kwadrant. Controleer met een getal of de GR.",
+   "uo": [
+    "Klopt: 2π/3 = π − π/3, dus cos(2π/3) = −cos(π/3) = −½.",
+    "Koos je ½? Dan laat je het minteken weg. In het tweede kwadrant ligt het punt links, dus de cosinus is negatief.",
+    "Koos je −½√3? Dan neem je de waarde bij π/6. De hoek 2π/3 hoort bij π/3 met cosinus ½.",
+    "Koos je ½√3? Dan neem je de sinus van 2π/3. Gevraagd is de cosinus en die is −½."
+   ],
+   "uh": "Bereken cos(2π/3) met behulp van π − π/3.",
+   "ctx": "Een leerling gebruikt de spiegeling van de eenheidscirkel in de y-as: het punt bij hoek π − x heeft dezelfde hoogte als het punt bij hoek x, maar een tegengestelde x-coördinaat. Daaruit volgt sin(π − x) = sin x en cos(π − x) = −cos x."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling bepaalt zonder GR de exacte waarde van sin(5π/3) en cos(5π/3). Hij schrijft de hoek als 2π − π/3, gebruikt de symmetrie van de eenheidscirkel en schrijft op welk teken sinus en cosinus in het vierde kwadrant hebben.",
+   "v": "Bepaal exact sin(5π/3) en cos(5π/3).",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "5π/3 = 2π − π/3 en ligt in het vierde kwadrant (1p). sin(5π/3) = −sin(π/3) = −½√3 (1p). cos(5π/3) = cos(π/3) = ½ (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling herleidt de uitdrukking sin(π − x) · cos(x − π/2) + cos(π + x) · sin(−x). Hij herleidt elke factor apart met symmetrie en verschuiving en vereenvoudigt het resultaat. Hij controleert zijn antwoord voor x = π/6.",
+   "v": "Herleid de uitdrukking tot één term.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "sin(π − x) = sin x en cos(x − π/2) = sin x (1p). cos(π + x) = −cos x en sin(−x) = −sin x (1p). De uitdrukking is sin²x + cos x · sin x; controle voor x = π/6 geeft 1/4 + (1/2)(√3/4)... en past bij de herleiding (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling schrijft de functie f(x) = 3 · cos(x) als een verschoven sinusfunctie in de vorm 3 · sin(x + d) en geeft de kleinste positieve d. Hij legt uit waarom d niet gelijk is aan π en controleert met x = 0.",
+   "v": "Schrijf 3 · cos x als 3 · sin(x + d).",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "cos x = sin(x + π/2) (1p). Dus d = π/2 (1p). Controle: 3 · sin(π/2) = 3 = 3 · cos 0, terwijl d = π het teken zou omkeren (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling bepaalt de exacte waarde van sin(−11π/6) en cos(19π/6). Hij herleidt eerst met veelvouden van 2π en daarna met symmetrie naar een hoek uit het eerste kwadrant. Hij schrijft zijn stappen op.",
+   "v": "Bepaal exact sin(−11π/6) en cos(19π/6).",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "sin(−11π/6) = sin(−11π/6 + 2π) = sin(π/6) = ½ (1p). 19π/6 = 2π + 7π/6, dus cos(19π/6) = cos(7π/6) (1p). cos(7π/6) = −cos(π/6) = −½√3 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling toont aan dat voor elke x geldt sin(x + π/2) = cos x. Hij gebruikt de eenheidscirkel en een kwartslag van het punt (cos x, sin x) en schrijft op hoe de coördinaten veranderen. Hij controleert met x = π/3.",
+   "v": "Leg uit waarom sin(x + π/2) = cos x en controleer voor x = π/3.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Een kwartslag draait (cos x, sin x) naar (−sin x, cos x) (1p). De y-coördinaat van het gedraaide punt is dus cos x (1p). Controle: sin(5π/6) = ½ = cos(π/3) (1p)."
+  }
+ ]
+}
