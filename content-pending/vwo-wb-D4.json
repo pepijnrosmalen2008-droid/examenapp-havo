@@ -1,0 +1,682 @@
+{
+ "id": "D4",
+ "lo": "wb.D.4",
+ "gs": 2,
+ "naam": "Vergelijkingen van de vorm sin x = c, cos x = c en tan x = c oplossen",
+ "beschrijving": "Je lost vergelijkingen van de vorm sin x = c, cos x = c en tan x = c exact op met de eenheidscirkel, schrijft alle oplossingen met k · 2π of k · π, kiest de oplossingen in een gegeven interval en gebruikt de GR in radialen bij waarden die niet exact zijn.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Sin x = c oplossen",
+  "Cos x = c oplossen",
+  "Tan x = c oplossen",
+  "Interval en aantal oplossingen",
+  "Samengesteld argument en GR"
+ ],
+ "sam": "Een goniometrische vergelijking los je op met een basishoek en de symmetrie van de eenheidscirkel; de algemene oplossing schrijf je met k · 2π of k · π. Bij sin x = c vind je met de basishoek a de oplossingen x = a + k · 2π en x = π − a + k · 2π. Bij cos x = c zijn de oplossingen x = a + k · 2π en x = −a + k · 2π. Bij tan x = c is er per periode π één oplossing: x = a + k · π. Binnen een interval kies je de passende waarden van k. Bij een samengesteld argument los je eerst op voor u en deel je daarna door de factor. Voor waarden die niet exact zijn gebruik je de GR in radialen en rond je af op twee decimalen; een exacte waarde schrijf je met π.",
+ "begrippen": [
+  {
+   "t": "Goniometrische vergelijking",
+   "d": "Een vergelijking met sin, cos of tan van een hoek, zoals sin x = ½."
+  },
+  {
+   "t": "Basishoek",
+   "d": "De hoek in het eerste kwadrant waarmee je de andere oplossingen vindt."
+  },
+  {
+   "t": "Algemene oplossing",
+   "d": "Alle oplossingen met k · 2π of k · π, zonder interval."
+  },
+  {
+   "t": "Periode",
+   "d": "De afstand waarna de waarden zich herhalen: 2π voor sinus en cosinus, π voor tangens."
+  },
+  {
+   "t": "Eenheidscirkel",
+   "d": "De cirkel met straal 1; bij hoek x hoort het punt (cos x, sin x)."
+  },
+  {
+   "t": "Symmetrie",
+   "d": "De spiegeling waarmee je een tweede oplossing vindt, zoals π − a bij de sinus."
+  },
+  {
+   "t": "Interval",
+   "d": "Het gegeven bereik van x, bijvoorbeeld [0, 2π], waarbinnen je de oplossingen kiest."
+  },
+  {
+   "t": "Argument",
+   "d": "De uitdrukking tussen de haakjes, zoals 2x in sin 2x."
+  },
+  {
+   "t": "Exacte waarde",
+   "d": "Een antwoord in wortels en breuken van π, zoals π/6 of ½√3."
+  },
+  {
+   "t": "Radialen",
+   "d": "De eenheid van hoeken waarin 2π een volle cirkel is; de GR moet hierop staan."
+  },
+  {
+   "t": "Snijpunt",
+   "d": "Het punt waar de grafiek van de functie een horizontale lijn y = c snijdt."
+  },
+  {
+   "t": "Afronden",
+   "d": "Een antwoord van de GR op twee decimalen noteren, bijvoorbeeld 1,11."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Hoeveel oplossingen heeft sin x = 0,5 op het interval [0, 2π]?",
+   "o": [
+    "alleen één",
+    "twee",
+    "vier",
+    "precies drie"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Los eerst de basisvergelijking op voor één hoek a in het eerste kwadrant, zoek met de eenheidscirkel de tweede hoek in dezelfde periode, tel k · de periode erbij op en kies dan de waarden die in het interval liggen. Controleer met de GR in radialen.",
+   "uo": [
+    "Koos je alleen één? Dan tel je alleen de oplossing in het eerste kwadrant. De sinus is in het tweede kwadrant ook positief, dus er is een tweede oplossing.",
+    "Klopt: de lijn y = 0,5 snijdt de sinusgolf één keer stijgend en één keer dalend.",
+    "Koos je vier? Dan tel je de oplossingen van twee perioden mee. Het interval [0, 2π] bevat precies één volle periode van de sinus en dus twee oplossingen.",
+    "Koos je precies drie? Dan denk je aan een extra snijpunt bij het begin van het interval. De sinus is 0 bij x = 0, niet 0,5, dus daar ligt geen oplossing."
+   ],
+   "uh": "Hoeveel oplossingen heeft sin x = 0,5 op het interval [0, 2π]?"
+  },
+  {
+   "v": "Welke waarde van x in [0, 2π] voldoet aan sin x = 1?",
+   "o": [
+    "π",
+    "0",
+    "3π/2",
+    "π/2"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Los eerst de basisvergelijking op voor één hoek a in het eerste kwadrant, zoek met de eenheidscirkel de tweede hoek in dezelfde periode, tel k · de periode erbij op en kies dan de waarden die in het interval liggen. Controleer met de GR in radialen.",
+   "uo": [
+    "Koos je π? Dan verwar je het maximum van de sinus met de nulpunten. Bij x = π ligt het punt op de negatieve x-as, en daar is de sinus 0.",
+    "Koos je 0? Dan neem je aan dat de sinus bij het begin 1 is. Bij x = 0 ligt het punt (1, 0), dus sin 0 = 0 en cos 0 = 1.",
+    "Koos je 3π/2? Dan kies je de onderste stand. Bij x = 3π/2 ligt het punt onder het middelpunt en is de sinus gelijk aan −1.",
+    "Klopt: alleen bij de top van de golf, in het punt (0, 1) van de eenheidscirkel gedraaid over een kwartslag."
+   ],
+   "uh": "Welke waarde van x in [0, 2π] voldoet aan sin x = 1?"
+  },
+  {
+   "v": "Welke oplossing van cos x = ½ ligt in het eerste kwadrant?",
+   "o": [
+    "π/3",
+    "π/6",
+    "π/4 (45°)",
+    "π/2"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Los eerst de basisvergelijking op voor één hoek a in het eerste kwadrant, zoek met de eenheidscirkel de tweede hoek in dezelfde periode, tel k · de periode erbij op en kies dan de waarden die in het interval liggen. Controleer met de GR in radialen.",
+   "uo": [
+    "Klopt: cos(π/3) = ½; de cosinus is de x-coördinaat van het punt op de eenheidscirkel.",
+    "Koos je π/6? Dan verwar je de waarde ½ met ½√3. Bij π/6 is de cosinus ½√3 en de sinus ½, dus de rollen zijn omgewisseld.",
+    "Koos je π/4 (45°)? Dan kies je de hoek waarbij sinus en cosinus gelijk zijn. Daar is de cosinus ½√2, en dat is niet ½.",
+    "Koos je π/2? Dan neem je de hoek waarbij de cosinus nul is. De cosinus van een kwartslag is 0, dus daar past ½ niet."
+   ],
+   "uh": "Welke oplossing van cos x = ½ ligt in het eerste kwadrant?"
+  },
+  {
+   "v": "Welke formule geeft alle oplossingen van tan x = 1?",
+   "o": [
+    "x = π/4 + k · 2π",
+    "x = π/4 of x = 3π/4 + k · 2π",
+    "x = π/4 + k · π",
+    "x = ±π/4 + k · 2π"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 2,
+   "u": "Los eerst de basisvergelijking op voor één hoek a in het eerste kwadrant, zoek met de eenheidscirkel de tweede hoek in dezelfde periode, tel k · de periode erbij op en kies dan de waarden die in het interval liggen. Controleer met de GR in radialen.",
+   "uo": [
+    "Koos je x = π/4 + k · 2π? Dan reken je met de periode van sinus en cosinus. De tangens herhaalt zich al na π, dus je mist de oplossingen 5π/4, 9π/4 en verder.",
+    "Koos je x = π/4 of x = 3π/4 + k · 2π? Dan zoek je een tweede oplossing met een symmetrie. Maar tan(3π/4) = −1, dus die hoek hoort niet bij tan x = 1.",
+    "Klopt: de tangens heeft periode π, dus na elke halve slag herhaalt de oplossing zich.",
+    "Koos je x = ±π/4 + k · 2π? Dan pas je de regel van de cosinus toe. Voor de tangens geldt tan(−π/4) = −1, dus het minteken geeft een andere vergelijking."
+   ],
+   "uh": "Welke formule geeft alle oplossingen van tan x = 1?"
+  },
+  {
+   "v": "Heeft de vergelijking sin x = 2 een oplossing?",
+   "o": [
+    "ja, bij x = π/2, want daar is de sinus maximaal",
+    "nee, de sinus is nooit groter dan 1",
+    "ja, er zijn twee oplossingen in elke periode",
+    "ja, maar alleen met de GR"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 3,
+   "u": "Los eerst de basisvergelijking op voor één hoek a in het eerste kwadrant, zoek met de eenheidscirkel de tweede hoek in dezelfde periode, tel k · de periode erbij op en kies dan de waarden die in het interval liggen. Controleer met de GR in radialen.",
+   "uo": [
+    "Koos je ja, bij x = π/2, want daar is de sinus maximaal? Dan verwar je het maximum met de waarde 2. De grootste waarde die de sinus kan aannemen is 1, en niet 2.",
+    "Klopt: de y-coördinaat van een punt op de eenheidscirkel ligt altijd tussen −1 en 1.",
+    "Koos je ja, er zijn twee oplossingen in elke periode? Dan pas je de regel van twee oplossingen toe zonder de waarde te controleren. Die regel geldt alleen voor waarden tussen −1 en 1.",
+    "Koos je ja, maar alleen met de GR? Dan denk je dat de GR een oplossing vindt. De GR meldt hier een fout, omdat de waarde 2 buiten het bereik van de sinus ligt."
+   ],
+   "uh": "Heeft de vergelijking sin x = 2 een oplossing?"
+  },
+  {
+   "v": "Welke hoek in het eerste kwadrant hoort bij sin x = ½√3?",
+   "o": [
+    "π/6 (30°)",
+    "π/4",
+    "π/2",
+    "π/3"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Los eerst de basisvergelijking op voor één hoek a in het eerste kwadrant, zoek met de eenheidscirkel de tweede hoek in dezelfde periode, tel k · de periode erbij op en kies dan de waarden die in het interval liggen. Controleer met de GR in radialen.",
+   "uo": [
+    "Koos je π/6 (30°)? Dan verwar je de sinus en cosinus van π/6. Daar is de sinus ½ en de cosinus ½√3, en dus niet andersom.",
+    "Koos je π/4? Dan neem je de hoek met gelijke sinus en cosinus. Bij π/4 is de sinus ½√2, een kleinere waarde dan ½√3.",
+    "Koos je π/2? Dan kies je de hoek met de grootste sinus. Bij π/2 is de sinus 1, en niet ½√3.",
+    "Klopt: sin(π/3) = ½√3, dus de basishoek is π/3 en de tweede hoek 2π/3."
+   ],
+   "uh": "Welke hoek in het eerste kwadrant hoort bij sin x = ½√3?"
+  },
+  {
+   "v": "Welke oplossing heeft cos x = −1 op het interval [0, 2π]?",
+   "o": [
+    "π",
+    "0",
+    "π/2",
+    "2π"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Los eerst de basisvergelijking op voor één hoek a in het eerste kwadrant, zoek met de eenheidscirkel de tweede hoek in dezelfde periode, tel k · de periode erbij op en kies dan de waarden die in het interval liggen. Controleer met de GR in radialen.",
+   "uo": [
+    "Klopt: alleen bij een halve slag ligt het punt op de negatieve x-as.",
+    "Koos je 0? Dan neem je aan dat het punt bij het begin op de negatieve x-as ligt. Bij x = 0 ligt het in (1, 0), dus daar is de cosinus 1.",
+    "Koos je π/2? Dan verwar je cosinus met sinus. Bij π/2 is de cosinus 0 en de sinus 1, dus de waarde −1 hoort daar niet bij.",
+    "Koos je 2π? Dan tel je een hele cirkel. Na een volle slag ligt het punt weer op (1, 0), en is de cosinus gelijk aan 1."
+   ],
+   "uh": "Welke oplossing heeft cos x = −1 op het interval [0, 2π]?"
+  },
+  {
+   "v": "Los exact op op [0, 2π]: sin x = ½√2.",
+   "o": [
+    "π/4 en 5π/4",
+    "π/4 en 7π/4",
+    "π/4 en 3π/4",
+    "alleen x = π/4"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Los eerst de basisvergelijking op voor één hoek a in het eerste kwadrant, zoek met de eenheidscirkel de tweede hoek in dezelfde periode, tel k · de periode erbij op en kies dan de waarden die in het interval liggen. Controleer met de GR in radialen.",
+   "uo": [
+    "Koos je π/4 en 5π/4? Dan tel je π bij de basishoek op. Dat geeft een hoek in het derde kwadrant, waar de sinus negatief is. De tweede hoek is π − π/4.",
+    "Koos je π/4 en 7π/4? Dan spiegel je in de x-as en neemt 2π − π/4. Die hoek heeft een negatieve sinus, dus hij hoort bij sin x = −½√2.",
+    "Klopt: sin(π/4) = ½√2 en de tweede hoek is π − π/4 = 3π/4.",
+    "Koos je alleen x = π/4? Dan vergeet je de tweede oplossing van de sinus in het tweede kwadrant. Per volle periode zijn er twee hoeken met dezelfde sinus."
+   ],
+   "uh": "Los exact op op [0, 2π]: sin x = ½√2.",
+   "ctx": "Een leerling lost vergelijkingen van de vorm sin x = c op. Hij zoekt eerst een hoek a in het eerste kwadrant met die sinus en gebruikt de symmetrie van de eenheidscirkel: naast x = a hoort ook x = π − a. Daarna telt hij k · 2π erbij op."
+  },
+  {
+   "v": "Welke oplossingen heeft sin x = −½ op [0, 2π]?",
+   "o": [
+    "5π/6 en 7π/6",
+    "7π/6 en 11π/6",
+    "π/6, 5π/6 en 7π/6",
+    "4π/3 en 5π/3"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Los eerst de basisvergelijking op voor één hoek a in het eerste kwadrant, zoek met de eenheidscirkel de tweede hoek in dezelfde periode, tel k · de periode erbij op en kies dan de waarden die in het interval liggen. Controleer met de GR in radialen.",
+   "uo": [
+    "Koos je 5π/6 en 7π/6? Dan neem je één hoek uit het tweede kwadrant mee. In het tweede kwadrant is de sinus positief, dus 5π/6 hoort bij sin x = ½.",
+    "Klopt: de sinus is negatief in het derde en vierde kwadrant: π + π/6 en 2π − π/6.",
+    "Koos je π/6, 5π/6 en 7π/6? Dan neem je de oplossingen van sin x = ½ mee en voegt er één bij. Bij een negatieve waarde liggen alle hoeken onder de x-as, in het derde en vierde kwadrant.",
+    "Koos je 4π/3 en 5π/3? Dan neem je de hoeken bij sin x = −½√3. De basishoek voor −½ is π/6, en niet π/3."
+   ],
+   "uh": "Welke oplossingen heeft sin x = −½ op [0, 2π]?",
+   "ctx": "Een leerling lost vergelijkingen van de vorm sin x = c op. Hij zoekt eerst een hoek a in het eerste kwadrant met die sinus en gebruikt de symmetrie van de eenheidscirkel: naast x = a hoort ook x = π − a. Daarna telt hij k · 2π erbij op."
+  },
+  {
+   "v": "Los exact op op [0, 2π]: cos x = ½√3.",
+   "o": [
+    "π/6 en 5π/6",
+    "π/3 en 5π/3",
+    "π/6, 5π/6 en 7π/6",
+    "π/6 en 11π/6"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Los eerst de basisvergelijking op voor één hoek a in het eerste kwadrant, zoek met de eenheidscirkel de tweede hoek in dezelfde periode, tel k · de periode erbij op en kies dan de waarden die in het interval liggen. Controleer met de GR in radialen.",
+   "uo": [
+    "Koos je π/6 en 5π/6? Dan gebruik je de symmetrie van de sinus. Bij π − π/6 is de cosinus negatief, dus 5π/6 hoort bij cos x = −½√3.",
+    "Koos je π/3 en 5π/3? Dan kies je de basishoek bij cos x = ½. Voor ½√3 hoort de hoek π/6, omdat de cosinus daar groter is dan bij π/3.",
+    "Koos je π/6, 5π/6 en 7π/6? Dan neem je hoeken uit het tweede en derde kwadrant mee. In die kwadranten is de cosinus negatief, dus ze passen niet bij een positieve waarde.",
+    "Klopt: cos(π/6) = ½√3 en de cosinus is even, dus ook 2π − π/6 = 11π/6."
+   ],
+   "uh": "Los exact op op [0, 2π]: cos x = ½√3.",
+   "ctx": "Een leerling lost vergelijkingen van de vorm cos x = c op. Hij zoekt eerst een hoek a met die cosinus en gebruikt dat de cosinus even is: naast x = a hoort ook x = −a. Daarna telt hij k · 2π erbij op en kiest de oplossingen binnen het interval."
+  },
+  {
+   "v": "Welke oplossingen heeft cos x = −½ op [0, 2π]?",
+   "o": [
+    "2π/3 en 4π/3",
+    "2π/3, 4π/3 en 8π/3",
+    "π/3 en 2π/3",
+    "5π/6 en 7π/6"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 1,
+   "u": "Los eerst de basisvergelijking op voor één hoek a in het eerste kwadrant, zoek met de eenheidscirkel de tweede hoek in dezelfde periode, tel k · de periode erbij op en kies dan de waarden die in het interval liggen. Controleer met de GR in radialen.",
+   "uo": [
+    "Klopt: de cosinus is −½ voor π − π/3 en π + π/3, links van het middelpunt.",
+    "Koos je 2π/3, 4π/3 en 8π/3? Dan neem je ook 8π/3 mee. Die hoek ligt buiten [0, 2π], want 8π/3 is groter dan 2π; binnen het interval zijn er twee oplossingen.",
+    "Koos je π/3 en 2π/3? Dan neem je een hoek uit het eerste kwadrant mee. In het eerste kwadrant is de cosinus positief, dus π/3 hoort niet bij −½.",
+    "Koos je 5π/6 en 7π/6? Dan kies je de oplossingen van cos x = −½√3. De basishoek voor de waarde ½ is π/3, niet π/6."
+   ],
+   "uh": "Welke oplossingen heeft cos x = −½ op [0, 2π]?",
+   "ctx": "Een leerling lost vergelijkingen van de vorm cos x = c op. Hij zoekt eerst een hoek a met die cosinus en gebruikt dat de cosinus even is: naast x = a hoort ook x = −a. Daarna telt hij k · 2π erbij op en kiest de oplossingen binnen het interval."
+  },
+  {
+   "v": "Los exact op op [0, 2π]: tan x = √3.",
+   "o": [
+    "π/3 en 2π/3",
+    "π/6 en 7π/6",
+    "π/3 en 4π/3",
+    "π/3, 4π/3 en 7π/3"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Los eerst de basisvergelijking op voor één hoek a in het eerste kwadrant, zoek met de eenheidscirkel de tweede hoek in dezelfde periode, tel k · de periode erbij op en kies dan de waarden die in het interval liggen. Controleer met de GR in radialen.",
+   "uo": [
+    "Koos je π/3 en 2π/3? Dan gebruik je de symmetrie van de sinus. De tangens van 2π/3 is −√3, dus die hoek geeft een andere vergelijking.",
+    "Koos je π/6 en 7π/6? Dan kies je de basishoek bij tan x = 1/√3. Voor √3 hoort de hoek π/3, omdat sinus en cosinus daar ½√3 en ½ zijn.",
+    "Klopt: tan(π/3) = √3 en een halve slag verder is de tangens weer gelijk.",
+    "Koos je π/3, 4π/3 en 7π/3? Dan neem je ook 7π/3 mee. Die hoek ligt buiten [0, 2π], dus binnen het interval zijn er maar twee oplossingen."
+   ],
+   "uh": "Los exact op op [0, 2π]: tan x = √3.",
+   "ctx": "Een leerling lost vergelijkingen van de vorm tan x = c op. De tangens heeft periode π, dus hij zoekt één hoek a met die tangens en telt k · π erbij op. Hij controleert met de eenheidscirkel in welk kwadrant de oplossingen liggen."
+  },
+  {
+   "v": "Welke oplossingen heeft tan x = −1 op [0, 2π]?",
+   "o": [
+    "π/4 en 5π/4",
+    "3π/4 en 7π/4",
+    "3π/4 en 5π/4",
+    "3π/4, 7π/4 en 11π/4"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Los eerst de basisvergelijking op voor één hoek a in het eerste kwadrant, zoek met de eenheidscirkel de tweede hoek in dezelfde periode, tel k · de periode erbij op en kies dan de waarden die in het interval liggen. Controleer met de GR in radialen.",
+   "uo": [
+    "Koos je π/4 en 5π/4? Dan kies je de oplossingen van tan x = 1. Bij een negatieve waarde liggen de hoeken in het tweede en vierde kwadrant.",
+    "Klopt: tan(3π/4) = −1 en een halve slag verder, bij 7π/4, is de tangens weer −1.",
+    "Koos je 3π/4 en 5π/4? Dan neem je één hoek uit het derde kwadrant mee. De tangens van 5π/4 is 1, dus die hoek hoort niet bij −1.",
+    "Koos je 3π/4, 7π/4 en 11π/4? Dan neem je ook 11π/4 mee. Die hoek ligt buiten [0, 2π], dus binnen het interval zijn er maar twee oplossingen."
+   ],
+   "uh": "Welke oplossingen heeft tan x = −1 op [0, 2π]?",
+   "ctx": "Een leerling lost vergelijkingen van de vorm tan x = c op. De tangens heeft periode π, dus hij zoekt één hoek a met die tangens en telt k · π erbij op. Hij controleert met de eenheidscirkel in welk kwadrant de oplossingen liggen."
+  },
+  {
+   "v": "Los op op [0, 2π]: 2 sin x = 1.",
+   "o": [
+    "π/12 en 5π/12",
+    "π/3 en 2π/3",
+    "π/6 en 7π/6",
+    "π/6 en 5π/6"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Los eerst de basisvergelijking op voor één hoek a in het eerste kwadrant, zoek met de eenheidscirkel de tweede hoek in dezelfde periode, tel k · de periode erbij op en kies dan de waarden die in het interval liggen. Controleer met de GR in radialen.",
+   "uo": [
+    "Koos je π/12 en 5π/12? Dan deel je de hoeken nog eens door 2. De factor 2 staat voor de sinus, niet in het argument, dus de hoeken blijven π/6 en 5π/6.",
+    "Koos je π/3 en 2π/3? Dan gebruik je sin x = ½√3. Delen door 2 geeft ½, en de bijbehorende basishoek is π/6.",
+    "Koos je π/6 en 7π/6? Dan tel je π op voor de tweede hoek. In het derde kwadrant is de sinus negatief, dus de tweede oplossing is π − π/6.",
+    "Klopt: 2 sin x = 1 geeft sin x = ½, met oplossingen π/6 en π − π/6."
+   ],
+   "uh": "Los op op [0, 2π]: 2 sin x = 1.",
+   "ctx": "Een leerling lost vergelijkingen op in het interval [0, 2π] en telt de oplossingen. Hij schrijft de vergelijking eerst in de vorm sin x = c of cos x = c, bepaalt de hoeken met de eenheidscirkel en laat alleen de hoeken staan die in het interval liggen."
+  },
+  {
+   "v": "Los op op [0, 2π]: 2 cos x + √3 = 0.",
+   "o": [
+    "5π/6 en 7π/6",
+    "π/6 en 11π/6",
+    "2π/3 en 4π/3",
+    "5π/6 en 11π/6"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 3,
+   "u": "Los eerst de basisvergelijking op voor één hoek a in het eerste kwadrant, zoek met de eenheidscirkel de tweede hoek in dezelfde periode, tel k · de periode erbij op en kies dan de waarden die in het interval liggen. Controleer met de GR in radialen.",
+   "uo": [
+    "Klopt: 2 cos x = −√3 geeft cos x = −½√3, met de hoeken π ∓ π/6.",
+    "Koos je π/6 en 11π/6? Dan vergeet je het minteken bij het isoleren. Uit 2 cos x = −√3 volgt een negatieve cosinus, dus de hoeken liggen links van de y-as.",
+    "Koos je 2π/3 en 4π/3? Dan kies je de basishoek bij cos x = −½. Delen door 2 geeft hier −½√3, en daarvoor is de basishoek π/6.",
+    "Koos je 5π/6 en 11π/6? Dan neem je de tweede hoek in het vierde kwadrant. Daar is de cosinus positief, dus alleen 7π/6 hoort bij het derde kwadrant."
+   ],
+   "uh": "Los op op [0, 2π]: 2 cos x + √3 = 0.",
+   "ctx": "Een leerling lost vergelijkingen op in het interval [0, 2π] en telt de oplossingen. Hij schrijft de vergelijking eerst in de vorm sin x = c of cos x = c, bepaalt de hoeken met de eenheidscirkel en laat alleen de hoeken staan die in het interval liggen."
+  },
+  {
+   "v": "Geef alle oplossingen van sin x = ½.",
+   "o": [
+    "x = π/6 + k · π",
+    "x = ±π/6 + k · 2π",
+    "x = π/6 + k · 2π of x = 5π/6 + k · 2π",
+    "x = π/6 + k · 2π of x = −5π/6 + k · 2π"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Los eerst de basisvergelijking op voor één hoek a in het eerste kwadrant, zoek met de eenheidscirkel de tweede hoek in dezelfde periode, tel k · de periode erbij op en kies dan de waarden die in het interval liggen. Controleer met de GR in radialen.",
+   "uo": [
+    "Koos je x = π/6 + k · π? Dan tel je de oplossingen elke halve slag op. Na π is de sinus tegengesteld en dus −½, zodat de periode 2π blijft.",
+    "Koos je x = ±π/6 + k · 2π? Dan pas je de regel van de cosinus toe. Voor de sinus geldt sin(−π/6) = −½, dus het minteken geeft een andere vergelijking.",
+    "Klopt: sin x = sin a geeft x = a + k · 2π of x = π − a + k · 2π, met a = π/6.",
+    "Koos je x = π/6 + k · 2π of x = −5π/6 + k · 2π? Dan kies je als tweede hoek −5π/6, het spiegelbeeld van 5π/6 in de x-as. Dat is dezelfde hoek als 7π/6, waar de sinus −½ is."
+   ],
+   "uh": "Geef alle oplossingen van sin x = ½.",
+   "ctx": "Een leerling lost vergelijkingen van de vorm sin x = c op. Hij zoekt eerst een hoek a in het eerste kwadrant met die sinus en gebruikt de symmetrie van de eenheidscirkel: naast x = a hoort ook x = π − a. Daarna telt hij k · 2π erbij op."
+  },
+  {
+   "v": "Geef alle oplossingen van cos x = ½.",
+   "o": [
+    "x = π/3 + k · 2π of x = 2π/3 + k · 2π",
+    "x = π/3 + k · 2π of x = −π/3 + k · 2π",
+    "x = π/3 + k · π",
+    "x = π/6 + k · 2π of x = 11π/6 + k · 2π"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Los eerst de basisvergelijking op voor één hoek a in het eerste kwadrant, zoek met de eenheidscirkel de tweede hoek in dezelfde periode, tel k · de periode erbij op en kies dan de waarden die in het interval liggen. Controleer met de GR in radialen.",
+   "uo": [
+    "Koos je x = π/3 + k · 2π of x = 2π/3 + k · 2π? Dan gebruik je de regel van de sinus. Voor de cosinus is de tweede hoek −a, omdat cos(π − a) = −cos a.",
+    "Klopt: cos x = cos a geeft x = a + k · 2π of x = −a + k · 2π, met a = π/3.",
+    "Koos je x = π/3 + k · π? Dan tel je elke halve slag op. Na π is de cosinus tegengesteld, dus de periode van de oplossingen is 2π.",
+    "Koos je x = π/6 + k · 2π of x = 11π/6 + k · 2π? Dan kies je de basishoek bij ½√3. Voor cos x = ½ is de hoek π/3."
+   ],
+   "uh": "Geef alle oplossingen van cos x = ½.",
+   "ctx": "Een leerling lost vergelijkingen van de vorm cos x = c op. Hij zoekt eerst een hoek a met die cosinus en gebruikt dat de cosinus even is: naast x = a hoort ook x = −a. Daarna telt hij k · 2π erbij op en kiest de oplossingen binnen het interval."
+  },
+  {
+   "v": "Los op op [0, 2π]: sin 2x = ½.",
+   "o": [
+    "π/12 en 5π/12",
+    "π/6 en 5π/6",
+    "π/12, 5π/12, 7π/12, 11π/12 en 13π/12",
+    "π/12, 5π/12, 13π/12 en 17π/12"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Los eerst de basisvergelijking op voor één hoek a in het eerste kwadrant, zoek met de eenheidscirkel de tweede hoek in dezelfde periode, tel k · de periode erbij op en kies dan de waarden die in het interval liggen. Controleer met de GR in radialen.",
+   "uo": [
+    "Koos je π/12 en 5π/12? Dan blijf je bij u in [0, 2π] steken. Omdat u = 2x loopt van 0 tot 4π, komt elke oplossing twee keer voor.",
+    "Koos je π/6 en 5π/6? Dan vergeet je de factor 2 in het argument. De hoeken π/6 en 5π/6 zijn de waarden voor u = 2x en niet voor x.",
+    "Koos je π/12, 5π/12, 7π/12, 11π/12 en 13π/12? Dan tel je de oplossingen elke π/2 op en komt op te veel waarden. De periode van sin 2x is π, dus je krijgt alleen π/12 + π = 13π/12 en 5π/12 + π = 17π/12.",
+    "Klopt: met u = 2x geldt u = π/6 of 5π/6 plus k · 2π; delen door 2 geeft x = π/12 + kπ en 5π/12 + kπ."
+   ],
+   "uh": "Los op op [0, 2π]: sin 2x = ½.",
+   "ctx": "Een leerling lost vergelijkingen op waarin het argument een samengestelde uitdrukking is, zoals sin 2x of cos 3x. Hij noemt het argument u, lost eerst voor u op, houdt rekening met het grotere interval voor u en deelt daarna pas door de factor."
+  },
+  {
+   "v": "Hoeveel oplossingen heeft cos 3x = ½ op [0, 2π]?",
+   "o": [
+    "zes",
+    "twee",
+    "drie",
+    "vier"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Los eerst de basisvergelijking op voor één hoek a in het eerste kwadrant, zoek met de eenheidscirkel de tweede hoek in dezelfde periode, tel k · de periode erbij op en kies dan de waarden die in het interval liggen. Controleer met de GR in radialen.",
+   "uo": [
+    "Klopt: voor u = 3x in [0, 6π] zijn er drie perioden met elk twee oplossingen.",
+    "Koos je twee? Dan tel je alleen de oplossingen van cos x = ½. Door de factor 3 loopt u = 3x over drie volle perioden.",
+    "Koos je drie? Dan deel je het aantal door de factor, maar mist de tweede oplossing per periode. Per periode zijn er twee waarden van u.",
+    "Koos je vier? Dan reken je met twee perioden in plaats van drie. 3x loopt van 0 tot 6π, dat zijn drie volle perioden."
+   ],
+   "uh": "Hoeveel oplossingen heeft cos 3x = ½ op [0, 2π]?",
+   "ctx": "Een leerling lost vergelijkingen op waarin het argument een samengestelde uitdrukking is, zoals sin 2x of cos 3x. Hij noemt het argument u, lost eerst voor u op, houdt rekening met het grotere interval voor u en deelt daarna pas door de factor."
+  },
+  {
+   "v": "Welke oplossingen heeft cos 2x = ½ op [0, π]?",
+   "o": [
+    "π/3 en 5π/3",
+    "π/6 en 7π/6",
+    "π/6 en 5π/6",
+    "alleen π/6"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Los eerst de basisvergelijking op voor één hoek a in het eerste kwadrant, zoek met de eenheidscirkel de tweede hoek in dezelfde periode, tel k · de periode erbij op en kies dan de waarden die in het interval liggen. Controleer met de GR in radialen.",
+   "uo": [
+    "Koos je π/3 en 5π/3? Dan vergeet je na het oplossen voor u te delen door 2. De waarden π/3 en 5π/3 zijn de hoeken voor u en niet voor x.",
+    "Koos je π/6 en 7π/6? Dan kies je een hoek buiten het interval. De hoek 7π/6 ligt boven π, dus hij valt buiten [0, π].",
+    "Klopt: u = 2x ligt in [0, 2π], dus u = π/3 of 5π/3; delen door 2 geeft π/6 en 5π/6.",
+    "Koos je alleen π/6? Dan blijf je bij één oplossing steken. Omdat u van 0 tot 2π loopt, bevat het interval voor u ook de tweede oplossing 5π/3."
+   ],
+   "uh": "Welke oplossingen heeft cos 2x = ½ op [0, π]?",
+   "ctx": "Een leerling lost vergelijkingen op waarin het argument een samengestelde uitdrukking is, zoals sin 2x of cos 3x. Hij noemt het argument u, lost eerst voor u op, houdt rekening met het grotere interval voor u en deelt daarna pas door de factor."
+  },
+  {
+   "v": "Geef alle oplossingen van sin 2x = ½.",
+   "o": [
+    "x = π/12 + k · 2π of x = 5π/12 + k · 2π",
+    "x = π/12 + k · π of x = 5π/12 + k · π",
+    "x = π/6 + k · π of x = 5π/6 + k · π",
+    "x = π/12 + k · π of x = 11π/12 + k · π"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Los eerst de basisvergelijking op voor één hoek a in het eerste kwadrant, zoek met de eenheidscirkel de tweede hoek in dezelfde periode, tel k · de periode erbij op en kies dan de waarden die in het interval liggen. Controleer met de GR in radialen.",
+   "uo": [
+    "Koos je x = π/12 + k · 2π of x = 5π/12 + k · 2π? Dan deel je de hoek door 2 maar niet de periode. Omdat 2x een volle periode 2π maakt, herhaalt x zich al na π.",
+    "Klopt: 2x = π/6 + k · 2π of 5π/6 + k · 2π; delen door 2 geeft een periode van π voor x.",
+    "Koos je x = π/6 + k · π of x = 5π/6 + k · π? Dan deel je de hoek niet door 2. De waarden π/6 en 5π/6 gelden voor 2x, en dus niet rechtstreeks voor x.",
+    "Koos je x = π/12 + k · π of x = 11π/12 + k · π? Dan neem je als tweede hoek π − π/12 in plaats van de helft van 5π/6. De tweede oplossing voor 2x is 5π/6, dus x = 5π/12."
+   ],
+   "uh": "Geef alle oplossingen van sin 2x = ½.",
+   "ctx": "Een leerling lost vergelijkingen op waarin het argument een samengestelde uitdrukking is, zoals sin 2x of cos 3x. Hij noemt het argument u, lost eerst voor u op, houdt rekening met het grotere interval voor u en deelt daarna pas door de factor."
+  },
+  {
+   "v": "Bereken beide oplossingen van sin x = 0,3 in [0, 2π] met de GR in radialen, op twee decimalen.",
+   "o": [
+    "0,30 en 3,45",
+    "0,30 en 5,98",
+    "17,46 en 162,54",
+    "0,30 en 2,84"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Los eerst de basisvergelijking op voor één hoek a in het eerste kwadrant, zoek met de eenheidscirkel de tweede hoek in dezelfde periode, tel k · de periode erbij op en kies dan de waarden die in het interval liggen. Controleer met de GR in radialen.",
+   "uo": [
+    "Koos je 0,30 en 3,45? Dan tel je π op bij de eerste oplossing. Dat geeft een hoek in het derde kwadrant, waar de sinus negatief is.",
+    "Koos je 0,30 en 5,98? Dan gebruik je 2π − 0,30. Dat is de tweede oplossing van een cosinus, en niet van de sinus.",
+    "Koos je 17,46 en 162,54? Dan werk je met graden. In dit hoofdstuk staat de GR in radialen, dus de antwoorden liggen tussen 0 en 2π.",
+    "Klopt: de GR geeft 0,30; de tweede oplossing is π − 0,30 ≈ 2,84."
+   ],
+   "uh": "Bereken beide oplossingen van sin x = 0,3 in [0, 2π] met de GR in radialen, op twee decimalen.",
+   "ctx": "Een leerling gebruikt de GR in radialen om vergelijkingen op te lossen waarvan de waarde niet exact is, zoals sin x = 0,3. De GR geeft de hoek in het eerste kwadrant. Met de symmetrie van de eenheidscirkel zoekt hij de tweede oplossing in [0, 2π]."
+  },
+  {
+   "v": "Wat zijn, op twee decimalen, de oplossingen van cos x = 0,4 in het interval [0, 2π]?",
+   "o": [
+    "1,16 en 5,12",
+    "1,16 en 1,98",
+    "1,16 en 4,30",
+    "66,42 en 293,58"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 1,
+   "u": "Los eerst de basisvergelijking op voor één hoek a in het eerste kwadrant, zoek met de eenheidscirkel de tweede hoek in dezelfde periode, tel k · de periode erbij op en kies dan de waarden die in het interval liggen. Controleer met de GR in radialen.",
+   "uo": [
+    "Klopt: de GR geeft 1,16; de tweede oplossing is 2π − 1,16 ≈ 5,12.",
+    "Koos je 1,16 en 1,98? Dan gebruik je π − 1,16. Dat is de tweede oplossing van een sinus; bij een cosinus gebruik je 2π − 1,16.",
+    "Koos je 1,16 en 4,30? Dan tel je π op bij de eerste oplossing. In het derde kwadrant is de cosinus negatief, dus dat past niet bij 0,4.",
+    "Koos je 66,42 en 293,58? Dan werk je met graden. De GR staat dan niet in radialen, terwijl het interval [0, 2π] radialen vraagt."
+   ],
+   "uh": "Wat zijn, op twee decimalen, de oplossingen van cos x = 0,4 in het interval [0, 2π]?",
+   "ctx": "Een leerling gebruikt de GR in radialen om vergelijkingen op te lossen waarvan de waarde niet exact is, zoals sin x = 0,3. De GR geeft de hoek in het eerste kwadrant. Met de symmetrie van de eenheidscirkel zoekt hij de tweede oplossing in [0, 2π]."
+  },
+  {
+   "v": "Bepaal op [0, 2π] de oplossingen van tan x = 2, op twee decimalen.",
+   "o": [
+    "1,11 en 2,03",
+    "1,11 en 5,18",
+    "1,11 en 4,25",
+    "alleen x = 1,11"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 2,
+   "u": "Los eerst de basisvergelijking op voor één hoek a in het eerste kwadrant, zoek met de eenheidscirkel de tweede hoek in dezelfde periode, tel k · de periode erbij op en kies dan de waarden die in het interval liggen. Controleer met de GR in radialen.",
+   "uo": [
+    "Koos je 1,11 en 2,03? Dan gebruik je π − 1,11. Bij de tangens geeft dat een negatieve waarde, namelijk −2.",
+    "Koos je 1,11 en 5,18? Dan gebruik je 2π − 1,11. De tangens van die hoek is −2 en dus niet 2.",
+    "Klopt: de GR geeft 1,11; de tangens herhaalt zich na π, dus de tweede oplossing is 1,11 + π ≈ 4,25.",
+    "Koos je alleen x = 1,11? Dan vergeet je de oplossing in het derde kwadrant. De tangens heeft periode π, dus binnen [0, 2π] zijn er twee oplossingen."
+   ],
+   "uh": "Bepaal op [0, 2π] de oplossingen van tan x = 2, op twee decimalen.",
+   "ctx": "Een leerling gebruikt de GR in radialen om vergelijkingen op te lossen waarvan de waarde niet exact is, zoals sin x = 0,3. De GR geeft de hoek in het eerste kwadrant. Met de symmetrie van de eenheidscirkel zoekt hij de tweede oplossing in [0, 2π]."
+  },
+  {
+   "v": "Op [0, 2π] geldt sin x = cos x. Welke x voldoen?",
+   "o": [
+    "π/4 en 3π/4",
+    "π/4 en 5π/4",
+    "alleen x = π/4",
+    "π/4 en 7π/4"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Los eerst de basisvergelijking op voor één hoek a in het eerste kwadrant, zoek met de eenheidscirkel de tweede hoek in dezelfde periode, tel k · de periode erbij op en kies dan de waarden die in het interval liggen. Controleer met de GR in radialen.",
+   "uo": [
+    "Koos je π/4 en 3π/4? Dan neem je aan dat sin x = sin(π − x) hier genoeg is. Bij 3π/4 is de sinus ½√2 maar de cosinus −½√2, dus ze zijn niet gelijk.",
+    "Klopt: delen door cos x geeft tan x = 1, met oplossingen π/4 en π/4 + π.",
+    "Koos je alleen x = π/4? Dan vind je alleen de oplossing in het eerste kwadrant. In het derde kwadrant zijn sinus en cosinus beide −½√2 en dus gelijk.",
+    "Koos je π/4 en 7π/4? Dan kies je een hoek in het vierde kwadrant. Daar is de sinus negatief en de cosinus positief, dus ze zijn niet gelijk."
+   ],
+   "uh": "Op [0, 2π] geldt sin x = cos x. Welke x voldoen?",
+   "ctx": "Een leerling lost vergelijkingen op in het interval [0, 2π] en telt de oplossingen. Hij schrijft de vergelijking eerst in de vorm sin x = c of cos x = c, bepaalt de hoeken met de eenheidscirkel en laat alleen de hoeken staan die in het interval liggen."
+  },
+  {
+   "v": "Waarom heeft sin x = 0,3 op [0, 2π] precies twee oplossingen?",
+   "o": [
+    "omdat de sinus een even functie is, zodat x en −x dezelfde waarde geven",
+    "omdat de sinus periode π heeft, waardoor de oplossingen elke π terugkomen",
+    "omdat de GR bij elke vergelijking altijd twee antwoorden teruggeeft",
+    "de lijn y = 0,3 snijdt één stijgend en één dalend stuk"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "Los eerst de basisvergelijking op voor één hoek a in het eerste kwadrant, zoek met de eenheidscirkel de tweede hoek in dezelfde periode, tel k · de periode erbij op en kies dan de waarden die in het interval liggen. Controleer met de GR in radialen.",
+   "uo": [
+    "Koos je omdat de sinus een even functie is, zodat x en −x dezelfde waarde geven? Dan verwar je de sinus met de cosinus. De sinus is oneven, dus sin(−x) = −sin x en geeft een andere vergelijking.",
+    "Koos je omdat de sinus periode π heeft, waardoor de oplossingen elke π terugkomen? Dan neem je de verkeerde periode. De sinus heeft periode 2π; bij periode π zouden er in [0, 2π] vier oplossingen zijn.",
+    "Koos je omdat de GR bij elke vergelijking altijd twee antwoorden teruggeeft? Dan verwar je de uitkomst van de GR met de theorie. De GR geeft één hoek; de tweede volgt uit de symmetrie van de sinus.",
+    "Klopt: de golf stijgt door 0,3 en daalt er één keer doorheen."
+   ],
+   "uh": "Waarom heeft sin x = 0,3 op [0, 2π] precies twee oplossingen?",
+   "ctx": "Een leerling lost vergelijkingen op in het interval [0, 2π] en telt de oplossingen. Hij schrijft de vergelijking eerst in de vorm sin x = c of cos x = c, bepaalt de hoeken met de eenheidscirkel en laat alleen de hoeken staan die in het interval liggen."
+  },
+  {
+   "v": "Bij welke x in [0, 2π] bereikt sin(x + π/4) zijn maximum 1?",
+   "o": [
+    "π/4",
+    "π/2",
+    "3π/4",
+    "5π/4"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Los eerst de basisvergelijking op voor één hoek a in het eerste kwadrant, zoek met de eenheidscirkel de tweede hoek in dezelfde periode, tel k · de periode erbij op en kies dan de waarden die in het interval liggen. Controleer met de GR in radialen.",
+   "uo": [
+    "Klopt: x + π/4 = π/2, dus x = π/4; de volgende oplossing ligt buiten het interval.",
+    "Koos je π/2? Dan vergeet je de verschuiving af te trekken. De hoek π/2 geldt voor x + π/4 en niet voor x zelf.",
+    "Koos je 3π/4? Dan tel je π/4 op in plaats van af te trekken. Uit x + π/4 = π/2 volgt x = π/2 − π/4.",
+    "Koos je 5π/4? Dan kies je sin(x + π/4) = −1. Bij x = 5π/4 is x + π/4 = 3π/2 en de sinus −1, en dus niet 1."
+   ],
+   "uh": "Bij welke x in [0, 2π] bereikt sin(x + π/4) zijn maximum 1?",
+   "ctx": "Een leerling lost vergelijkingen op waarin het argument een samengestelde uitdrukking is, zoals sin 2x of cos 3x. Hij noemt het argument u, lost eerst voor u op, houdt rekening met het grotere interval voor u en deelt daarna pas door de factor."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling lost de vergelijking 2 sin x = √3 op het interval [0, 2π] exact op. Hij isoleert eerst de sinus, zoekt de basishoek in het eerste kwadrant en gebruikt de symmetrie van de eenheidscirkel voor de tweede oplossing.",
+   "v": "Los exact op: 2 sin x = √3 op [0, 2π].",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "sin x = ½√3 (1p). De basishoek is π/3 (1p). De oplossingen zijn x = π/3 en x = π − π/3 = 2π/3 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling lost de vergelijking cos 2x = −½ op het interval [0, 2π] op. Hij noemt u = 2x, bepaalt het interval voor u en lost daarna de vergelijking voor u op. Hij deelt de oplossingen voor u door 2 en schrijft alle vier de waarden van x op.",
+   "v": "Los exact op: cos 2x = −½ op [0, 2π].",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "u = 2x ligt in [0, 4π] (1p). cos u = −½ geeft u = 2π/3, 4π/3, 8π/3 en 10π/3 (1p). Delen door 2 geeft x = π/3, 2π/3, 4π/3 en 5π/3 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling lost de vergelijking tan x = −√3 op het interval [0, 2π] op. Hij zoekt een hoek in het tweede kwadrant, gebruikt de periode van de tangens en schrijft ook de algemene oplossing op.",
+   "v": "Los exact op: tan x = −√3 op [0, 2π].",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "tan(2π/3) = −√3 (1p). De periode is π, dus de tweede oplossing is 2π/3 + π = 5π/3 (1p). De algemene oplossing is x = 2π/3 + k · π (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling lost met de GR in radialen de vergelijking sin x = 0,7 op het interval [0, 2π] op. Hij rondt af op twee decimalen en controleert zijn antwoord door de sinus van beide waarden te berekenen.",
+   "v": "Los op met de GR: sin x = 0,7 op [0, 2π], op twee decimalen.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "De GR geeft x ≈ 0,78 (1p). De tweede oplossing is π − 0,78 ≈ 2,37 (1p). Controle: sin 0,78 ≈ 0,70 en sin 2,37 ≈ 0,70 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling lost de vergelijking sin(x − π/3) = ½ op het interval [0, 2π] op. Hij noemt u = x − π/3, lost op voor u en telt daarna π/3 bij de oplossingen op. Hij controleert of de waarden binnen het interval liggen.",
+   "v": "Los exact op: sin(x − π/3) = ½ op [0, 2π].",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "u = π/6 of u = 5π/6 (1p). x = π/6 + π/3 = π/2 en x = 5π/6 + π/3 = 7π/6 (1p). Beide waarden liggen in [0, 2π] (1p)."
+  }
+ ]
+}
