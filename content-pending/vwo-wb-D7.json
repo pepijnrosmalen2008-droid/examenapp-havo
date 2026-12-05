@@ -1,0 +1,682 @@
+{
+ "id": "D7",
+ "lo": "wb.D.7",
+ "gs": 2,
+ "naam": "Som-, verschil- en verdubbelingsformules gebruiken bij herleiden en oplossen",
+ "beschrijving": "Je gebruikt de somformules, verschilformules en verdubbelingsformules van sinus en cosinus om exacte waarden zoals sin(π/12) te bepalen, uitdrukkingen te herleiden tot één term en vergelijkingen met sin 2x of cos 2x exact op te lossen binnen een gegeven interval.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Somformules gebruiken",
+  "Verschilformules en exacte waarden",
+  "Verdubbelingsformules",
+  "Uitdrukkingen herleiden",
+  "Vergelijkingen oplossen met herleiden"
+ ],
+ "sam": "De somformules zijn sin(a + b) = sin a cos b + cos a sin b en cos(a + b) = cos a cos b − sin a sin b; bij een verschil wisselen de tekens. De verdubbelingsformules zijn sin 2x = 2 sin x cos x en cos 2x = cos²x − sin²x = 2cos²x − 1 = 1 − 2 sin²x. Met deze formules bepaal je exacte waarden, zoals sin(π/12) = (√6 − √2)/4, herleid je uitdrukkingen tot één term en los je vergelijkingen met sin 2x of cos 2x op: schrijf ze als een product dat nul is of als een kwadratische vergelijking in sin x of cos x. Deel nooit door een factor die nul kan zijn.",
+ "begrippen": [
+  {
+   "t": "Somformule",
+   "d": "De formule voor de sinus of cosinus van een som van twee hoeken, zoals sin(a + b)."
+  },
+  {
+   "t": "Verschilformule",
+   "d": "De formule voor de sinus of cosinus van een verschil van twee hoeken."
+  },
+  {
+   "t": "Verdubbelingsformule",
+   "d": "De formule voor sin 2x en cos 2x, zoals sin 2x = 2 sin x cos x."
+  },
+  {
+   "t": "Herleiden",
+   "d": "Een uitdrukking omwerken tot een eenvoudiger vorm."
+  },
+  {
+   "t": "Exacte waarde",
+   "d": "Een antwoord met wortels, zoals (√6 − √2)/4, zonder afronden."
+  },
+  {
+   "t": "Eenheidscirkel",
+   "d": "De cirkel met straal 1 waarop (cos x, sin x) ligt."
+  },
+  {
+   "t": "Kwadrant",
+   "d": "Een van de vier delen van het assenstelsel, bepalend voor het teken."
+  },
+  {
+   "t": "Argument",
+   "d": "De hoek tussen de haakjes van sin of cos, zoals 2x."
+  },
+  {
+   "t": "Kwadratische vergelijking",
+   "d": "Een vergelijking in sin x of cos x met een kwadraat, zoals 2 sin²x + sin x − 1 = 0."
+  },
+  {
+   "t": "Product",
+   "d": "Het resultaat van een vermenigvuldiging; een product is nul als een factor nul is."
+  },
+  {
+   "t": "Hoek",
+   "d": "Een grootte in radialen, bijvoorbeeld π/12 of 5π/12."
+  },
+  {
+   "t": "Formuleblad",
+   "d": "Het blad met de somformules en verdubbelingsformules bij het examen."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Welke formule hoort bij sin(a + b)?",
+   "o": [
+    "sin a cos b − cos a sin b (verschil)",
+    "sin a cos b + cos a sin b",
+    "sin a + sin b",
+    "cos a cos b − sin a sin b"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Kies de formule die past: een som of verschil van hoeken voor een exacte waarde, een verdubbelingsformule voor 2x. Herleid een vergelijking eerst tot een product dat nul is of tot een kwadratische vergelijking in sin x of cos x, los op en kies de oplossingen in het interval.",
+   "uo": [
+    "Koos je sin a cos b − cos a sin b (verschil)? Dan verwar je de somformule met de verschilformule. Bij de som van hoeken staat er een plus tussen de producten.",
+    "Klopt: de somformule voor de sinus bevat producten van sinus en cosinus, met een plusteken.",
+    "Koos je sin a + sin b? Dan neem je aan dat de sinus optelbaar is. Bij een som van hoeken krijg je producten van sinus en cosinus, geen som van twee sinussen.",
+    "Koos je cos a cos b − sin a sin b? Dan neem je de formule van cos(a + b). Bij sin(a + b) staan een sinus en een cosinus in elk product."
+   ],
+   "uh": "Welke formule hoort bij sin(a + b)?"
+  },
+  {
+   "v": "Hoe schrijf je cos 2x met alleen sin x?",
+   "o": [
+    "2 sin²x − 1",
+    "cos²x + sin²x",
+    "2 sin x cos x",
+    "1 − 2 sin²x"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Kies de formule die past: een som of verschil van hoeken voor een exacte waarde, een verdubbelingsformule voor 2x. Herleid een vergelijking eerst tot een product dat nul is of tot een kwadratische vergelijking in sin x of cos x, los op en kies de oplossingen in het interval.",
+   "uo": [
+    "Koos je 2 sin²x − 1? Dan verwissel je de termen. Voor x = 0 geeft 2 sin²x − 1 de waarde −1, terwijl cos 0 = 1.",
+    "Koos je cos²x + sin²x? Dan neem je de gelijkheid sin²x + cos²x = 1. Dat is altijd 1 en daar komt geen x in voor.",
+    "Koos je 2 sin x cos x? Dan neem je de formule van sin 2x. De verdubbelingsformule van de cosinus bevat geen factor 2 sin x cos x.",
+    "Klopt: uit cos 2x = cos²x − sin²x en cos²x = 1 − sin²x."
+   ],
+   "uh": "Hoe schrijf je cos 2x met alleen sin x?"
+  },
+  {
+   "v": "Welk product is gelijk aan sin 2x?",
+   "o": [
+    "2 sin x cos x",
+    "2 sin x",
+    "sin x + cos x",
+    "2 sin x + 2 cos x"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 2,
+   "u": "Kies de formule die past: een som of verschil van hoeken voor een exacte waarde, een verdubbelingsformule voor 2x. Herleid een vergelijking eerst tot een product dat nul is of tot een kwadratische vergelijking in sin x of cos x, los op en kies de oplossingen in het interval.",
+   "uo": [
+    "Klopt: de verdubbelingsformule van de sinus is een product van sinus en cosinus.",
+    "Koos je 2 sin x? Dan laat je de cosinus weg. Voor x = π/2 geeft 2 sin x de waarde 2, terwijl sin π = 0.",
+    "Koos je sin x + cos x? Dan neem je aan dat sin 2x uit een som bestaat. De verdubbelingsformule is een product.",
+    "Koos je 2 sin x + 2 cos x? Dan vermenigvuldig je alleen de losse termen met 2. De verdubbelingsformule is een product, geen som."
+   ],
+   "uh": "Welk product is gelijk aan sin 2x?"
+  },
+  {
+   "v": "Welke waarde heeft sin²x + cos²x voor elke x?",
+   "o": [
+    "sin 2x",
+    "cos 2x",
+    "1",
+    "altijd 0"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 3,
+   "u": "Kies de formule die past: een som of verschil van hoeken voor een exacte waarde, een verdubbelingsformule voor 2x. Herleid een vergelijking eerst tot een product dat nul is of tot een kwadratische vergelijking in sin x of cos x, los op en kies de oplossingen in het interval.",
+   "uo": [
+    "Koos je sin 2x? Dan verwar je een kwadraat met een verdubbeling. De som sin²x + cos²x is altijd 1.",
+    "Koos je cos 2x? Dan verwar je de som met het verschil. cos²x − sin²x is cos 2x; de som is 1.",
+    "Klopt: dit volgt uit de eenheidscirkel: x² + y² = 1.",
+    "Koos je altijd 0? Dan denk je dat de termen elkaar opheffen. Beide kwadraten zijn niet-negatief, dus de som is nooit 0."
+   ],
+   "uh": "Welke waarde heeft sin²x + cos²x voor elke x?"
+  },
+  {
+   "v": "Hoe schrijf je sin x cos x met een verdubbelingsformule?",
+   "o": [
+    "sin 2x",
+    "½ · sin 2x",
+    "2 · sin 2x · cos 2x",
+    "½ · cos 2x"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 4,
+   "u": "Kies de formule die past: een som of verschil van hoeken voor een exacte waarde, een verdubbelingsformule voor 2x. Herleid een vergelijking eerst tot een product dat nul is of tot een kwadratische vergelijking in sin x of cos x, los op en kies de oplossingen in het interval.",
+   "uo": [
+    "Koos je sin 2x? Dan vergeet je de factor ½. Het product sin x cos x is de helft van sin 2x.",
+    "Klopt: uit sin 2x = 2 sin x cos x volgt sin x cos x = ½ sin 2x.",
+    "Koos je 2 · sin 2x · cos 2x? Dan pas je de formule op de verkeerde hoek toe. Het gaat om x en niet om 2x.",
+    "Koos je ½ · cos 2x? Dan neem je de cosinus in plaats van de sinus. De formule voor sin 2x geeft sin x cos x = ½ sin 2x."
+   ],
+   "uh": "Hoe schrijf je sin x cos x met een verdubbelingsformule?"
+  },
+  {
+   "v": "Hoe groot is cos 2x als sin x = 0?",
+   "o": [
+    "cos 2x = 0 (want sin x = 0)",
+    "cos 2x = −1 (de minimale waarde)",
+    "cos 2x = 2 (het dubbele van 1)",
+    "cos 2x = 1"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Kies de formule die past: een som of verschil van hoeken voor een exacte waarde, een verdubbelingsformule voor 2x. Herleid een vergelijking eerst tot een product dat nul is of tot een kwadratische vergelijking in sin x of cos x, los op en kies de oplossingen in het interval.",
+   "uo": [
+    "Koos je cos 2x = 0 (want sin x = 0)? Dan verwar je de waarde van sin x met die van cos 2x. De verdubbelingsformule geeft 1 − 2 · 0 = 1.",
+    "Koos je cos 2x = −1 (de minimale waarde)? Dan neem je het minimum van de cosinus. Bij sin x = 0 is x een veelvoud van π, dus 2x een veelvoud van 2π.",
+    "Koos je cos 2x = 2 (het dubbele van 1)? Dan verdubbel je de uitkomst. De cosinus is nooit groter dan 1.",
+    "Klopt: cos 2x = 1 − 2 sin²x = 1 − 0 = 1, dus het antwoord is cos 2x = 1."
+   ],
+   "uh": "Hoe groot is cos 2x als sin x = 0?"
+  },
+  {
+   "v": "Is cos(a + b) gelijk aan cos a + cos b?",
+   "o": [
+    "nee, het is cos a cos b − sin a sin b",
+    "ja, want de cosinus is optelbaar bij elke a en b",
+    "ja, maar alleen als a gelijk is aan b",
+    "nee, het is cos a cos b + sin a sin b (het verschil)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 2,
+   "u": "Kies de formule die past: een som of verschil van hoeken voor een exacte waarde, een verdubbelingsformule voor 2x. Herleid een vergelijking eerst tot een product dat nul is of tot een kwadratische vergelijking in sin x of cos x, los op en kies de oplossingen in het interval.",
+   "uo": [
+    "Klopt: de cosinus van een som is een verschil van twee producten.",
+    "Koos je ja, want de cosinus is optelbaar bij elke a en b? Dan denk je dat een functie altijd optelbaar is. Voor a = b = π/2 geeft cos a + cos b de waarde 0, terwijl cos π = −1.",
+    "Koos je ja, maar alleen als a gelijk is aan b? Dan kies je een speciaal geval. Ook voor a = b = π/4 klopt de gelijkheid niet: cos(π/2) = 0 en cos a + cos b = √2.",
+    "Koos je nee, het is cos a cos b + sin a sin b (het verschil)? Dan verwar je de somformule met de verschilformule. Bij cos(a + b) staat er een minteken tussen de producten."
+   ],
+   "uh": "Is cos(a + b) gelijk aan cos a + cos b?"
+  },
+  {
+   "v": "Bereken exact sin(5π/12) met 5π/12 = π/4 + π/6.",
+   "o": [
+    "(√6 − √2)/4",
+    "½√2 + ½ (de som van twee sinuswaarden)",
+    "(√6 + √2)/4",
+    "¼√2 (het product van twee sinuswaarden)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Kies de formule die past: een som of verschil van hoeken voor een exacte waarde, een verdubbelingsformule voor 2x. Herleid een vergelijking eerst tot een product dat nul is of tot een kwadratische vergelijking in sin x of cos x, los op en kies de oplossingen in het interval.",
+   "uo": [
+    "Koos je (√6 − √2)/4? Dan gebruik je de verschilformule. Bij een som van hoeken staat er een plus tussen de twee producten.",
+    "Koos je ½√2 + ½ (de som van twee sinuswaarden)? Dan tel je sin(π/4) en sin(π/6) op. De sinus van een som is geen som van sinussen, en deze uitkomst is groter dan 1.",
+    "Klopt: sin(π/4) cos(π/6) + cos(π/4) sin(π/6) = ¼√6 + ¼√2.",
+    "Koos je ¼√2 (het product van twee sinuswaarden)? Dan neem je alleen het product sin(π/4) · sin(π/6). Daarmee mist de formule de term met de cosinussen."
+   ],
+   "uh": "Bereken exact sin(5π/12) met 5π/12 = π/4 + π/6.",
+   "ctx": "Een leerling gebruikt de somformules sin(a + b) = sin a cos b + cos a sin b en cos(a + b) = cos a cos b − sin a sin b. Met a = π/4 en b = π/6 schrijft hij een hoek als som van twee hoeken met bekende exacte waarden en werkt de haakjes uit."
+  },
+  {
+   "v": "Welke exacte waarde heeft cos(5π/12)?",
+   "o": [
+    "(√6 + √2)/4",
+    "(√6 − √2)/4",
+    "(√2 − √6)/4",
+    "¼√6 (alleen het eerste product)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Kies de formule die past: een som of verschil van hoeken voor een exacte waarde, een verdubbelingsformule voor 2x. Herleid een vergelijking eerst tot een product dat nul is of tot een kwadratische vergelijking in sin x of cos x, los op en kies de oplossingen in het interval.",
+   "uo": [
+    "Koos je (√6 + √2)/4? Dan gebruik je een plusteken tussen de producten. Bij cos(a + b) staat er een min.",
+    "Klopt: cos(π/4) cos(π/6) − sin(π/4) sin(π/6) = ¼√6 − ¼√2.",
+    "Koos je (√2 − √6)/4? Dan draai je de volgorde om. Dat geeft een negatieve uitkomst, terwijl cos(5π/12) positief is.",
+    "Koos je ¼√6 (alleen het eerste product)? Dan laat je het tweede product weg. De cosinus van een som bestaat uit twee producten met een minteken."
+   ],
+   "uh": "Welke exacte waarde heeft cos(5π/12)?",
+   "ctx": "Een leerling gebruikt de somformules sin(a + b) = sin a cos b + cos a sin b en cos(a + b) = cos a cos b − sin a sin b. Met a = π/4 en b = π/6 schrijft hij een hoek als som van twee hoeken met bekende exacte waarden en werkt de haakjes uit."
+  },
+  {
+   "v": "Bepaal exact sin(π/12) met π/12 = π/4 − π/6.",
+   "o": [
+    "(√6 + √2)/4",
+    "(√2 − √6)/4",
+    "½√2 − ½ (het verschil van twee sinuswaarden)",
+    "(√6 − √2)/4"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Kies de formule die past: een som of verschil van hoeken voor een exacte waarde, een verdubbelingsformule voor 2x. Herleid een vergelijking eerst tot een product dat nul is of tot een kwadratische vergelijking in sin x of cos x, los op en kies de oplossingen in het interval.",
+   "uo": [
+    "Koos je (√6 + √2)/4? Dan gebruik je de somformule. Bij een verschil van hoeken staat er een min tussen de producten.",
+    "Koos je (√2 − √6)/4? Dan draai je de volgorde om. Dat geeft een negatieve uitkomst, terwijl sin(π/12) positief is.",
+    "Koos je ½√2 − ½ (het verschil van twee sinuswaarden)? Dan trek je sin(π/6) van sin(π/4) af. De sinus van een verschil is geen verschil van sinussen.",
+    "Klopt: sin(π/4) cos(π/6) − cos(π/4) sin(π/6) = ¼√6 − ¼√2."
+   ],
+   "uh": "Bepaal exact sin(π/12) met π/12 = π/4 − π/6.",
+   "ctx": "Een leerling gebruikt de verschilformules sin(a − b) = sin a cos b − cos a sin b en cos(a − b) = cos a cos b + sin a sin b. Hij schrijft π/12 als π/4 − π/6 en rekent met de exacte waarden van sinus en cosinus bij π/4 en π/6."
+  },
+  {
+   "v": "Hoeveel is cos(π/12) exact?",
+   "o": [
+    "(√6 + √2)/4",
+    "(√6 − √2)/4",
+    "½√2 + ½ (de som van twee waarden)",
+    "¼√6 − ¼√2 (met een minteken)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 1,
+   "u": "Kies de formule die past: een som of verschil van hoeken voor een exacte waarde, een verdubbelingsformule voor 2x. Herleid een vergelijking eerst tot een product dat nul is of tot een kwadratische vergelijking in sin x of cos x, los op en kies de oplossingen in het interval.",
+   "uo": [
+    "Klopt: cos(π/4) cos(π/6) + sin(π/4) sin(π/6) = ¼√6 + ¼√2.",
+    "Koos je (√6 − √2)/4? Dan gebruik je een min tussen de producten. Bij cos(a − b) staat er een plus.",
+    "Koos je ½√2 + ½ (de som van twee waarden)? Dan tel je de waarden bij π/4 en π/6 op. Deze uitkomst is groter dan 1 en dus onmogelijk voor een cosinus.",
+    "Koos je ¼√6 − ¼√2 (met een minteken)? Dan neem je de formule van het cosinusverschil met een verkeerd teken. Bij cos(a − b) wordt het tweede product opgeteld."
+   ],
+   "uh": "Hoeveel is cos(π/12) exact?",
+   "ctx": "Een leerling gebruikt de verschilformules sin(a − b) = sin a cos b − cos a sin b en cos(a − b) = cos a cos b + sin a sin b. Hij schrijft π/12 als π/4 − π/6 en rekent met de exacte waarden van sinus en cosinus bij π/4 en π/6."
+  },
+  {
+   "v": "Welke vorm van cos 2x gebruik je als alleen sin x bekend is?",
+   "o": [
+    "2cos²x − 1",
+    "cos²x − sin x",
+    "1 − 2 sin²x",
+    "2 sin x cos x"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Kies de formule die past: een som of verschil van hoeken voor een exacte waarde, een verdubbelingsformule voor 2x. Herleid een vergelijking eerst tot een product dat nul is of tot een kwadratische vergelijking in sin x of cos x, los op en kies de oplossingen in het interval.",
+   "uo": [
+    "Koos je 2cos²x − 1? Dan kies je de vorm met alleen cosinussen. Die gebruik je als cos x bekend is.",
+    "Koos je cos²x − sin x? Dan vergeet je het kwadraat bij de sinus. In de verdubbelingsformule staat sin²x.",
+    "Klopt: dan hoeft er geen cosinus meer in de uitdrukking voor te komen.",
+    "Koos je 2 sin x cos x? Dan neem je de formule van sin 2x. Voor cos 2x bestaan geen producten van sinus en cosinus."
+   ],
+   "uh": "Welke vorm van cos 2x gebruik je als alleen sin x bekend is?",
+   "ctx": "Een leerling gebruikt de verdubbelingsformules sin 2x = 2 sin x cos x en cos 2x = cos²x − sin²x = 2cos²x − 1 = 1 − 2sin²x. Hij kiest de vorm van cos 2x die past bij de gegeven waarde van sin x of cos x."
+  },
+  {
+   "v": "Schrijf 2 sin 3x cos 3x als één sinus.",
+   "o": [
+    "sin 3x",
+    "sin 6x",
+    "2 sin 6x",
+    "sin 9x"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Kies de formule die past: een som of verschil van hoeken voor een exacte waarde, een verdubbelingsformule voor 2x. Herleid een vergelijking eerst tot een product dat nul is of tot een kwadratische vergelijking in sin x of cos x, los op en kies de oplossingen in het interval.",
+   "uo": [
+    "Koos je sin 3x? Dan deel je de hoek in plaats van te verdubbelen. De verdubbelingsformule maakt van 3x de hoek 6x.",
+    "Klopt: met a = 3x geldt 2 sin a cos a = sin 2a = sin 6x.",
+    "Koos je 2 sin 6x? Dan laat je de factor 2 staan. De factor 2 hoort bij de formule en verdwijnt dus.",
+    "Koos je sin 9x? Dan tel je de hoeken op. Het gaat om een verdubbeling van 3x en niet om 3x + 3x + 3x."
+   ],
+   "uh": "Schrijf 2 sin 3x cos 3x als één sinus.",
+   "ctx": "Een leerling gebruikt de verdubbelingsformules sin 2x = 2 sin x cos x en cos 2x = cos²x − sin²x = 2cos²x − 1 = 1 − 2sin²x. Hij kiest de vorm van cos 2x die past bij de gegeven waarde van sin x of cos x."
+  },
+  {
+   "v": "Bereken sin 2x als sin x = 3/5 en x in het eerste kwadrant.",
+   "o": [
+    "6/5 (2 · sin x)",
+    "12/25 (zonder de factor 2)",
+    "7/25 (de cosinus van 2x)",
+    "24/25"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Kies de formule die past: een som of verschil van hoeken voor een exacte waarde, een verdubbelingsformule voor 2x. Herleid een vergelijking eerst tot een product dat nul is of tot een kwadratische vergelijking in sin x of cos x, los op en kies de oplossingen in het interval.",
+   "uo": [
+    "Koos je 6/5 (2 · sin x)? Dan vergeet je de cosinus. De verdubbelingsformule is 2 sin x cos x met cos x = 4/5.",
+    "Koos je 12/25 (zonder de factor 2)? Dan laat je de factor 2 weg. Het product 3/5 · 4/5 is 12/25 en dat moet nog verdubbeld worden.",
+    "Koos je 7/25 (de cosinus van 2x)? Dan bereken je cos 2x in plaats van sin 2x. Het gaat om de sinus.",
+    "Klopt: sin 2x = 2 · 3/5 · 4/5 = 24/25, dus het antwoord is 24/25."
+   ],
+   "uh": "Bereken sin 2x als sin x = 3/5 en x in het eerste kwadrant.",
+   "ctx": "Een leerling kent sin x = 3/5 met x in het eerste kwadrant. Met de eenheidscirkel berekent hij cos x = 4/5, want sin²x + cos²x = 1. Daarna gebruikt hij de verdubbelingsformules om sin 2x en cos 2x exact te bepalen."
+  },
+  {
+   "v": "Welke exacte waarde heeft cos 2x als sin x = 3/5?",
+   "o": [
+    "7/25",
+    "1 − 2 · 3/5 = −1/5",
+    "16/25 (alleen cos²x)",
+    "24/25 (sin 2x)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 3,
+   "u": "Kies de formule die past: een som of verschil van hoeken voor een exacte waarde, een verdubbelingsformule voor 2x. Herleid een vergelijking eerst tot een product dat nul is of tot een kwadratische vergelijking in sin x of cos x, los op en kies de oplossingen in het interval.",
+   "uo": [
+    "Klopt: cos 2x = 1 − 2 · (3/5)² = 1 − 18/25 = 7/25.",
+    "Koos je 1 − 2 · 3/5 = −1/5? Dan vergeet je het kwadraat van sin x. In de formule staat sin²x = 9/25.",
+    "Koos je 16/25 (alleen cos²x)? Dan neem je alleen cos²x. De verdubbelingsformule is cos²x − sin²x = 16/25 − 9/25.",
+    "Koos je 24/25 (sin 2x)? Dan bereken je sin 2x. Hier vraagt men naar de cosinus."
+   ],
+   "uh": "Welke exacte waarde heeft cos 2x als sin x = 3/5?",
+   "ctx": "Een leerling kent sin x = 3/5 met x in het eerste kwadrant. Met de eenheidscirkel berekent hij cos x = 4/5, want sin²x + cos²x = 1. Daarna gebruikt hij de verdubbelingsformules om sin 2x en cos 2x exact te bepalen."
+  },
+  {
+   "v": "Herleid sin(x + π/3) + sin(x − π/3).",
+   "o": [
+    "2 sin x",
+    "cos x",
+    "sin x",
+    "√3 · cos x"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Kies de formule die past: een som of verschil van hoeken voor een exacte waarde, een verdubbelingsformule voor 2x. Herleid een vergelijking eerst tot een product dat nul is of tot een kwadratische vergelijking in sin x of cos x, los op en kies de oplossingen in het interval.",
+   "uo": [
+    "Koos je 2 sin x? Dan vergeet je dat cos(π/3) gelijk is aan ½. Twee keer sin x · ½ geeft sin x.",
+    "Koos je cos x? Dan laat je de sinus-termen weg. De cosinus-termen heffen elkaar juist op.",
+    "Klopt: de termen met cos x vallen weg en sin x · 2 · ½ blijft over.",
+    "Koos je √3 · cos x? Dan houd je de termen met cos x over. Die hebben tegengestelde tekens en vallen weg."
+   ],
+   "uh": "Herleid sin(x + π/3) + sin(x − π/3).",
+   "ctx": "Een leerling herleidt uitdrukkingen met sinus en cosinus tot één term. Hij schrijft de hoeken met de somformules uit, laat termen tegen elkaar wegvallen en herkent een verdubbelingsformule om de uitdrukking te vereenvoudigen."
+  },
+  {
+   "v": "Welke uitdrukking krijg je als je cos(x + π/3) en cos(x − π/3) optelt?",
+   "o": [
+    "2 cos x",
+    "cos x",
+    "sin x",
+    "√3 · sin x"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 4,
+   "u": "Kies de formule die past: een som of verschil van hoeken voor een exacte waarde, een verdubbelingsformule voor 2x. Herleid een vergelijking eerst tot een product dat nul is of tot een kwadratische vergelijking in sin x of cos x, los op en kies de oplossingen in het interval.",
+   "uo": [
+    "Koos je 2 cos x? Dan vergeet je dat sin(π/3) en cos(π/3) bijzondere waarden hebben. Twee keer cos x · ½ geeft cos x.",
+    "Klopt: de termen met sin x vallen weg en 2 · cos x · ½ blijft over.",
+    "Koos je sin x? Dan laat je de cosinus-termen weg. Bij een som blijven die juist over en vallen de sinus-termen weg.",
+    "Koos je √3 · sin x? Dan houd je de termen met sin x over. Die hebben tegengestelde tekens en vallen weg."
+   ],
+   "uh": "Welke uitdrukking krijg je als je cos(x + π/3) en cos(x − π/3) optelt?",
+   "ctx": "Een leerling herleidt uitdrukkingen met sinus en cosinus tot één term. Hij schrijft de hoeken met de somformules uit, laat termen tegen elkaar wegvallen en herkent een verdubbelingsformule om de uitdrukking te vereenvoudigen."
+  },
+  {
+   "v": "Voor welke x in [0, 2π] is sin 2x gelijk aan sin x?",
+   "o": [
+    "0, π en 2π",
+    "π/3 en 5π/3",
+    "0, π/6, 5π/6 en 2π",
+    "0, π/3, π, 5π/3 en 2π"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 0,
+   "u": "Kies de formule die past: een som of verschil van hoeken voor een exacte waarde, een verdubbelingsformule voor 2x. Herleid een vergelijking eerst tot een product dat nul is of tot een kwadratische vergelijking in sin x of cos x, los op en kies de oplossingen in het interval.",
+   "uo": [
+    "Koos je 0, π en 2π? Dan deel je alleen door sin x en vergeet cos x = ½. Je raakt dan de oplossingen π/3 en 5π/3 kwijt.",
+    "Koos je π/3 en 5π/3? Dan deel je beide kanten door sin x. Daarmee verlies je de oplossingen waarbij sin x = 0.",
+    "Koos je 0, π/6, 5π/6 en 2π? Dan neem je sin x = ½ in plaats van cos x = ½. De factor 2 cos x − 1 geeft cos x = ½.",
+    "Klopt: 2 sin x cos x = sin x geeft sin x (2 cos x − 1) = 0, dus sin x = 0 of cos x = ½."
+   ],
+   "uh": "Voor welke x in [0, 2π] is sin 2x gelijk aan sin x?",
+   "ctx": "Een leerling lost vergelijkingen op die sin 2x of cos 2x bevatten. Hij herleidt met een verdubbelingsformule tot een product dat nul is of tot een kwadratische vergelijking in sin x of cos x, en kiest de oplossingen binnen het interval [0, 2π]."
+  },
+  {
+   "v": "Bepaal alle oplossingen van sin 2x = cos x in [0, 2π].",
+   "o": [
+    "π/6, π/2, 5π/6 en 3π/2",
+    "π/6 en 5π/6",
+    "π/2 en 3π/2",
+    "0, π/6, π/2 en 5π/6"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 1,
+   "u": "Kies de formule die past: een som of verschil van hoeken voor een exacte waarde, een verdubbelingsformule voor 2x. Herleid een vergelijking eerst tot een product dat nul is of tot een kwadratische vergelijking in sin x of cos x, los op en kies de oplossingen in het interval.",
+   "uo": [
+    "Klopt: 2 sin x cos x = cos x geeft cos x (2 sin x − 1) = 0, dus cos x = 0 of sin x = ½.",
+    "Koos je π/6 en 5π/6? Dan deel je door cos x en verliest de oplossingen waarbij cos x = 0. Je mist π/2 en 3π/2.",
+    "Koos je π/2 en 3π/2? Dan houd je alleen cos x = 0 over. De factor 2 sin x − 1 geeft ook sin x = ½.",
+    "Koos je 0, π/6, π/2 en 5π/6? Dan neem je de hoek 0 mee. Bij x = 0 is sin 2x = 0, maar cos 0 = 1, dus 0 voldoet niet."
+   ],
+   "uh": "Bepaal alle oplossingen van sin 2x = cos x in [0, 2π].",
+   "ctx": "Een leerling lost vergelijkingen op die sin 2x of cos 2x bevatten. Hij herleidt met een verdubbelingsformule tot een product dat nul is of tot een kwadratische vergelijking in sin x of cos x, en kiest de oplossingen binnen het interval [0, 2π]."
+  },
+  {
+   "v": "Welke x in [0, 2π] voldoen aan cos 2x = cos x?",
+   "o": [
+    "2π/3 en 4π/3",
+    "0, π/3, 5π/3 en 2π",
+    "0, 2π/3, 4π/3 en 2π",
+    "0 en 2π"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 2,
+   "u": "Kies de formule die past: een som of verschil van hoeken voor een exacte waarde, een verdubbelingsformule voor 2x. Herleid een vergelijking eerst tot een product dat nul is of tot een kwadratische vergelijking in sin x of cos x, los op en kies de oplossingen in het interval.",
+   "uo": [
+    "Koos je 2π/3 en 4π/3? Dan vergeet je cos x = 1. Daarbij hoort x = 0 en x = 2π, die allebei in het interval liggen.",
+    "Koos je 0, π/3, 5π/3 en 2π? Dan neem je cos x = ½ in plaats van cos x = −½. De factor 2 cos x + 1 geeft cos x = −½.",
+    "Klopt: 2cos²x − 1 = cos x geeft (2 cos x + 1)(cos x − 1) = 0, dus cos x = −½ of cos x = 1.",
+    "Koos je 0 en 2π? Dan houd je alleen cos x = 1 over. De tweede factor geeft cos x = −½ met twee oplossingen."
+   ],
+   "uh": "Welke x in [0, 2π] voldoen aan cos 2x = cos x?",
+   "ctx": "Een leerling lost vergelijkingen op die sin 2x of cos 2x bevatten. Hij herleidt met een verdubbelingsformule tot een product dat nul is of tot een kwadratische vergelijking in sin x of cos x, en kiest de oplossingen binnen het interval [0, 2π]."
+  },
+  {
+   "v": "Los exact op in [0, 2π]: cos 2x − sin x = 0.",
+   "o": [
+    "π/6 en 5π/6",
+    "π/6, 5π/6 en 3π/2",
+    "3π/2",
+    "π/3, 2π/3 en 3π/2"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Kies de formule die past: een som of verschil van hoeken voor een exacte waarde, een verdubbelingsformule voor 2x. Herleid een vergelijking eerst tot een product dat nul is of tot een kwadratische vergelijking in sin x of cos x, los op en kies de oplossingen in het interval.",
+   "uo": [
+    "Koos je π/6 en 5π/6? Dan vergeet je sin x = −1. Daarbij hoort x = 3π/2, dat in het interval ligt.",
+    "Klopt: 1 − 2 sin²x = sin x geeft (2 sin x − 1)(sin x + 1) = 0, dus sin x = ½ of sin x = −1.",
+    "Koos je 3π/2? Dan houd je alleen sin x = −1 over. De andere factor geeft sin x = ½ met twee oplossingen.",
+    "Koos je π/3, 2π/3 en 3π/2? Dan neem je sin x = ½√3 in plaats van ½. De factor 2 sin x − 1 geeft sin x = ½."
+   ],
+   "uh": "Los exact op in [0, 2π]: cos 2x − sin x = 0.",
+   "ctx": "Een leerling lost vergelijkingen op die sin 2x of cos 2x bevatten. Hij herleidt met een verdubbelingsformule tot een product dat nul is of tot een kwadratische vergelijking in sin x of cos x, en kiest de oplossingen binnen het interval [0, 2π]."
+  },
+  {
+   "v": "Hoe groot is sin 4x voor deze hoek x?",
+   "o": [
+    "48/25 (2 · sin 2x)",
+    "168/625 (zonder de factor 2)",
+    "576/625 (sin² 2x)",
+    "336/625"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 0,
+   "u": "Kies de formule die past: een som of verschil van hoeken voor een exacte waarde, een verdubbelingsformule voor 2x. Herleid een vergelijking eerst tot een product dat nul is of tot een kwadratische vergelijking in sin x of cos x, los op en kies de oplossingen in het interval.",
+   "uo": [
+    "Koos je 48/25 (2 · sin 2x)? Dan vergeet je cos 2x. De verdubbelingsformule voor 4x is 2 sin 2x cos 2x.",
+    "Koos je 168/625 (zonder de factor 2)? Dan laat je de factor 2 weg. Het product 24/25 · 7/25 is 168/625 en moet nog verdubbeld worden.",
+    "Koos je 576/625 (sin² 2x)? Dan kwadrateer je sin 2x. De formule is een product van sin 2x en cos 2x.",
+    "Klopt: sin 4x = 2 sin 2x cos 2x = 2 · 24/25 · 7/25 = 336/625."
+   ],
+   "uh": "Hoe groot is sin 4x voor deze hoek x?",
+   "ctx": "Een leerling kent sin x = 3/5 met x in het eerste kwadrant. Met de eenheidscirkel berekent hij cos x = 4/5, want sin²x + cos²x = 1. Daarna gebruikt hij de verdubbelingsformules om sin 2x en cos 2x exact te bepalen."
+  },
+  {
+   "v": "Hoe groot is exact sin(7π/12) als je 7π/12 = π/3 + π/4 gebruikt?",
+   "o": [
+    "(√6 + √2)/4",
+    "(√6 − √2)/4",
+    "(√2 − √6)/4",
+    "¼√2 (het product van twee sinuswaarden)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 1,
+   "u": "Kies de formule die past: een som of verschil van hoeken voor een exacte waarde, een verdubbelingsformule voor 2x. Herleid een vergelijking eerst tot een product dat nul is of tot een kwadratische vergelijking in sin x of cos x, los op en kies de oplossingen in het interval.",
+   "uo": [
+    "Klopt: sin(π/3) cos(π/4) + cos(π/3) sin(π/4) = ¼√6 + ¼√2.",
+    "Koos je (√6 − √2)/4? Dan gebruik je een min tussen de producten. Voor een som van hoeken staat er een plus.",
+    "Koos je (√2 − √6)/4? Dan geef je een negatieve waarde. Maar 7π/12 ligt in het tweede kwadrant en daar is de sinus positief.",
+    "Koos je ¼√2 (het product van twee sinuswaarden)? Dan neem je alleen het product van twee sinussen. De som van twee producten mist dan de term met de cosinussen."
+   ],
+   "uh": "Hoe groot is exact sin(7π/12) als je 7π/12 = π/3 + π/4 gebruikt?",
+   "ctx": "Een leerling gebruikt de somformules sin(a + b) = sin a cos b + cos a sin b en cos(a + b) = cos a cos b − sin a sin b. Met a = π/4 en b = π/6 schrijft hij een hoek als som van twee hoeken met bekende exacte waarden en werkt de haakjes uit."
+  },
+  {
+   "v": "Herleid sin x cos x (cos²x − sin²x) tot één term.",
+   "o": [
+    "½ sin 4x",
+    "¼ sin 2x",
+    "¼ sin 4x",
+    "sin 4x"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 2,
+   "u": "Kies de formule die past: een som of verschil van hoeken voor een exacte waarde, een verdubbelingsformule voor 2x. Herleid een vergelijking eerst tot een product dat nul is of tot een kwadratische vergelijking in sin x of cos x, los op en kies de oplossingen in het interval.",
+   "uo": [
+    "Koos je ½ sin 4x? Dan vergeet je bij de tweede verdubbeling de factor ½. Uit ½ · sin 2x cos 2x volgt ½ · ½ sin 4x.",
+    "Koos je ¼ sin 2x? Dan laat je de tweede verdubbeling weg. De uitdrukking bevat nog sin 2x cos 2x en dat is ½ sin 4x.",
+    "Klopt: sin x cos x = ½ sin 2x en cos²x − sin²x = cos 2x, dus ½ sin 2x cos 2x = ¼ sin 4x.",
+    "Koos je sin 4x? Dan vergeet je beide factoren ½. Elke verdubbelingsformule voegt een factor ½ toe."
+   ],
+   "uh": "Herleid sin x cos x (cos²x − sin²x) tot één term.",
+   "ctx": "Een leerling herleidt uitdrukkingen met sinus en cosinus tot één term. Hij schrijft de hoeken met de somformules uit, laat termen tegen elkaar wegvallen en herkent een verdubbelingsformule om de uitdrukking te vereenvoudigen."
+  },
+  {
+   "v": "Schrijf 1 − 2 sin²(x/2) als één term.",
+   "o": [
+    "cos(x/2)",
+    "cos x",
+    "cos 2x",
+    "sin x"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Kies de formule die past: een som of verschil van hoeken voor een exacte waarde, een verdubbelingsformule voor 2x. Herleid een vergelijking eerst tot een product dat nul is of tot een kwadratische vergelijking in sin x of cos x, los op en kies de oplossingen in het interval.",
+   "uo": [
+    "Koos je cos(x/2)? Dan laat je de verdubbeling weg. De formule 1 − 2 sin²a is cos 2a, met 2a = x.",
+    "Klopt: met a = x/2 geldt 1 − 2 sin²a = cos 2a = cos x.",
+    "Koos je cos 2x? Dan verdubbel je de verkeerde hoek. Met a = x/2 wordt 2a gelijk aan x.",
+    "Koos je sin x? Dan kies je de sinus in plaats van de cosinus. De uitdrukking 1 − 2 sin²a is de cosinus van 2a."
+   ],
+   "uh": "Schrijf 1 − 2 sin²(x/2) als één term.",
+   "ctx": "Een leerling herleidt uitdrukkingen met sinus en cosinus tot één term. Hij schrijft de hoeken met de somformules uit, laat termen tegen elkaar wegvallen en herkent een verdubbelingsformule om de uitdrukking te vereenvoudigen."
+  },
+  {
+   "v": "Hoeveel oplossingen heeft sin 2x = sin x op [0, 2π]?",
+   "o": [
+    "3 (de nulpunten)",
+    "2 (alleen cos x = ½)",
+    "4 (zonder 2π)",
+    "5"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Kies de formule die past: een som of verschil van hoeken voor een exacte waarde, een verdubbelingsformule voor 2x. Herleid een vergelijking eerst tot een product dat nul is of tot een kwadratische vergelijking in sin x of cos x, los op en kies de oplossingen in het interval.",
+   "uo": [
+    "Koos je 3 (de nulpunten)? Dan tel je alleen de oplossingen van sin x = 0. De tweede factor geeft nog twee oplossingen.",
+    "Koos je 2 (alleen cos x = ½)? Dan tel je alleen de oplossingen van cos x = ½. De eerste factor geeft drie oplossingen.",
+    "Koos je 4 (zonder 2π)? Dan laat je 2π weg. Het interval [0, 2π] is gesloten, dus ook 2π hoort erbij.",
+    "Klopt: sin x = 0 geeft 0, π en 2π; cos x = ½ geeft π/3 en 5π/3."
+   ],
+   "uh": "Hoeveel oplossingen heeft sin 2x = sin x op [0, 2π]?",
+   "ctx": "Een leerling lost vergelijkingen op die sin 2x of cos 2x bevatten. Hij herleidt met een verdubbelingsformule tot een product dat nul is of tot een kwadratische vergelijking in sin x of cos x, en kiest de oplossingen binnen het interval [0, 2π]."
+  },
+  {
+   "v": "Wat is cos 2x · cos x − sin 2x · sin x als één cosinus?",
+   "o": [
+    "cos 3x",
+    "cos x",
+    "cos 2x",
+    "sin 3x"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 0,
+   "u": "Kies de formule die past: een som of verschil van hoeken voor een exacte waarde, een verdubbelingsformule voor 2x. Herleid een vergelijking eerst tot een product dat nul is of tot een kwadratische vergelijking in sin x of cos x, los op en kies de oplossingen in het interval.",
+   "uo": [
+    "Klopt: cos(a + b) met a = 2x en b = x geeft cos 3x.",
+    "Koos je cos x? Dan trek je de hoeken af. Het minteken bij de twee producten hoort bij een som van hoeken: cos(2x + x).",
+    "Koos je cos 2x? Dan vergeet je dat de tweede hoek meetelt. De formule telt de hoeken 2x en x op.",
+    "Koos je sin 3x? Dan kies je de sinus in plaats van de cosinus. De uitdrukking heeft de vorm van cos(a + b)."
+   ],
+   "uh": "Wat is cos 2x · cos x − sin 2x · sin x als één cosinus?",
+   "ctx": "Een leerling herleidt uitdrukkingen met sinus en cosinus tot één term. Hij schrijft de hoeken met de somformules uit, laat termen tegen elkaar wegvallen en herkent een verdubbelingsformule om de uitdrukking te vereenvoudigen."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling schrijft π/12 als π/4 − π/6 en bepaalt met een verschilformule de exacte waarde van sin(π/12). Hij controleert zijn antwoord met de GR in radialen.",
+   "v": "Bepaal exact sin(π/12) en controleer met de GR.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "sin(π/4 − π/6) = sin(π/4) cos(π/6) − cos(π/4) sin(π/6) (1p). = ½√2 · ½√3 − ½√2 · ½ = (√6 − √2)/4 (1p). De GR geeft 0,2588 en dat past (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling lost de vergelijking sin 2x = sin x exact op in het interval [0, 2π]. Hij gebruikt de verdubbelingsformule en deelt niet door sin x, omdat dan oplossingen verloren gaan.",
+   "v": "Los exact op: sin 2x = sin x op [0, 2π].",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "2 sin x cos x = sin x geeft sin x (2 cos x − 1) = 0 (1p). sin x = 0 geeft x = 0, π en 2π (1p). cos x = ½ geeft x = π/3 en x = 5π/3 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling lost de vergelijking cos 2x = sin x exact op in het interval [0, 2π]. Hij schrijft cos 2x als 1 − 2 sin²x en lost de kwadratische vergelijking in sin x op.",
+   "v": "Los exact op: cos 2x = sin x op [0, 2π].",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "1 − 2 sin²x = sin x geeft 2 sin²x + sin x − 1 = 0, dus (2 sin x − 1)(sin x + 1) = 0 (1p). sin x = ½ geeft π/6 en 5π/6 (1p). sin x = −1 geeft 3π/2 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling kent sin x = 3/5 met x in het eerste kwadrant. Hij berekent cos x met de eenheidscirkel en bepaalt daarna sin 2x en cos 2x exact met de verdubbelingsformules.",
+   "v": "Bereken exact sin 2x en cos 2x.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "cos x = 4/5 want sin²x + cos²x = 1 (1p). sin 2x = 2 · 3/5 · 4/5 = 24/25 (1p). cos 2x = 16/25 − 9/25 = 7/25 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling herleidt sin(x + π/3) + sin(x − π/3) met de somformule en de verschilformule. Hij schrijft beide termen uit en controleert zijn antwoord voor x = π/2.",
+   "v": "Herleid sin(x + π/3) + sin(x − π/3) tot één term en controleer voor x = π/2.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "sin(x + π/3) = ½ sin x + ½√3 cos x en sin(x − π/3) = ½ sin x − ½√3 cos x (1p). De som is sin x (1p). Controle: sin(5π/6) + sin(π/6) = ½ + ½ = 1 = sin(π/2) (1p)."
+  }
+ ]
+}
