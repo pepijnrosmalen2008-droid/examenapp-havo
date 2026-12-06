@@ -1,0 +1,682 @@
+{
+ "id": "E1",
+ "lo": "wb.E.1",
+ "gs": 2,
+ "naam": "Afstanden berekenen en meetkundige stellingen over cirkels, middelloodlijn en bissectrice gebruiken",
+ "beschrijving": "Je berekent afstanden tussen punten, lijnen en cirkels, gebruikt de stellingen over raaklijnen, de middellijn van de omgeschreven cirkel, de middelloodlijn en de bissectrice, en lost driehoeken op met de cosinusregel en de sinusregel.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Afstand tussen punten, lijnen en cirkels",
+  "Raaklijnen en raaklijnstukken",
+  "Thales en de omgeschreven cirkel",
+  "Middelloodlijn en bissectrice",
+  "Driehoeken met sinus- en cosinusregel"
+ ],
+ "sam": "De afstand tussen twee punten volgt uit Pythagoras en de afstand van een punt tot een lijn is de lengte van het loodrechte lijnstuk. Een raaklijn staat loodrecht op de straal naar het raakpunt en twee raaklijnstukken vanuit een punt zijn even lang. Een driehoek met een middellijn als zijde is rechthoekig (Thales) en het midden van de schuine zijde is het middelpunt van de omgeschreven cirkel. Punten op de middelloodlijn liggen even ver van A en B, punten op de bissectrice even ver van twee lijnen. In een willekeurige driehoek gebruik je de cosinusregel en de sinusregel.",
+ "begrippen": [
+  {
+   "t": "Afstand",
+   "d": "De lengte van het kortste verbindingslijnstuk tussen twee figuren."
+  },
+  {
+   "t": "Middelloodlijn",
+   "d": "De lijn loodrecht op AB door het midden van AB; alle punten liggen even ver van A en B."
+  },
+  {
+   "t": "Bissectrice",
+   "d": "De deellijn van de hoek tussen twee lijnen; alle punten liggen even ver van beide lijnen."
+  },
+  {
+   "t": "Raaklijn",
+   "d": "Een lijn die de cirkel in precies één punt raakt."
+  },
+  {
+   "t": "Raakpunt",
+   "d": "Het punt waar de raaklijn de cirkel raakt."
+  },
+  {
+   "t": "Middellijn",
+   "d": "Een koorde door het middelpunt van de cirkel, met lengte twee keer de straal."
+  },
+  {
+   "t": "Omgeschreven cirkel",
+   "d": "De cirkel door de drie hoekpunten van een driehoek."
+  },
+  {
+   "t": "Loodrecht",
+   "d": "Onder een hoek van 90° op elkaar staand."
+  },
+  {
+   "t": "Stelling van Pythagoras",
+   "d": "In een rechthoekige driehoek geldt a² + b² = c² met c de schuine zijde."
+  },
+  {
+   "t": "Cosinusregel",
+   "d": "c² = a² + b² − 2ab · cos γ, voor elke driehoek."
+  },
+  {
+   "t": "Sinusregel",
+   "d": "a/sin α = b/sin β = c/sin γ, voor elke driehoek."
+  },
+  {
+   "t": "Straal",
+   "d": "De afstand van het middelpunt tot een punt op de cirkel."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Hoe bereken je de afstand tussen A(x₁, y₁) en B(x₂, y₂)?",
+   "o": [
+    "(x₂ − x₁)² + (y₂ − y₁)² (zonder wortel)",
+    "√((x₂ − x₁)² + (y₂ − y₁)²)",
+    "(x₂ − x₁) + (y₂ − y₁) (de verschillen opgeteld)",
+    "√(x₂² + y₂²) (alleen de coördinaten van B)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Maak eerst een schets met alle gegevens. Kies dan de stelling die past: Pythagoras voor een afstand, loodrecht voor een raaklijn of de kortste afstand, Thales voor een middellijn, gelijke afstanden voor middelloodlijn en bissectrice, en de cosinus- of sinusregel in een gewone driehoek. Controleer je antwoord met de schets.",
+   "uo": [
+    "Koos je (x₂ − x₁)² + (y₂ − y₁)² (zonder wortel)? Dan laat je de wortel weg. Dat levert het kwadraat van de afstand en niet de afstand zelf.",
+    "Klopt: de stelling van Pythagoras met de verschillen in x en in y.",
+    "Koos je (x₂ − x₁) + (y₂ − y₁) (de verschillen opgeteld)? Dan tel je de verschillen op in plaats van Pythagoras te gebruiken. De afstand is een schuine zijde en geen som van twee zijden.",
+    "Koos je √(x₂² + y₂²) (alleen de coördinaten van B)? Dan mee je de afstand van B tot de oorsprong. Voor de afstand tussen A en B heb je de verschillen van de coördinaten nodig."
+   ],
+   "uh": "Hoe bereken je de afstand tussen A(x₁, y₁) en B(x₂, y₂)?"
+  },
+  {
+   "v": "Hoe staat een raaklijn aan een cirkel ten opzichte van de straal naar het raakpunt?",
+   "o": [
+    "evenwijdig",
+    "onder een hoek van 45°",
+    "langs de straal",
+    "loodrecht"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Maak eerst een schets met alle gegevens. Kies dan de stelling die past: Pythagoras voor een afstand, loodrecht voor een raaklijn of de kortste afstand, Thales voor een middellijn, gelijke afstanden voor middelloodlijn en bissectrice, en de cosinus- of sinusregel in een gewone driehoek. Controleer je antwoord met de schets.",
+   "uo": [
+    "Koos je evenwijdig? Dan denk je dat de raaklijn parallel loopt aan de straal. Dan zou de lijn door het middelpunt gaan en de cirkel in twee punten snijden.",
+    "Koos je onder een hoek van 45°? Dan neem je een willekeurige hoek. Voor elke cirkel is de hoek tussen raaklijn en straal precies 90°.",
+    "Koos je langs de straal? Dan verwar je een raaklijn met een middellijn. Een lijn langs de straal snijdt de cirkel en raakt hem niet.",
+    "Klopt: een raaklijn raakt de cirkel in één punt en maakt daar een rechte hoek met de straal."
+   ],
+   "uh": "Hoe staat een raaklijn aan een cirkel ten opzichte van de straal naar het raakpunt?"
+  },
+  {
+   "v": "Welk lijnstuk bepaalt de afstand van een punt tot een lijn?",
+   "o": [
+    "het loodrechte lijnstuk naar de lijn",
+    "het lijnstuk naar het beginpunt van de lijn",
+    "het lijnstuk naar het snijpunt met de x-as",
+    "het lijnstuk naar een willekeurig punt van de lijn"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 0,
+   "u": "Maak eerst een schets met alle gegevens. Kies dan de stelling die past: Pythagoras voor een afstand, loodrecht voor een raaklijn of de kortste afstand, Thales voor een middellijn, gelijke afstanden voor middelloodlijn en bissectrice, en de cosinus- of sinusregel in een gewone driehoek. Controleer je antwoord met de schets.",
+   "uo": [
+    "Klopt: de afstand is de lengte van het kortste verbindingslijnstuk en dat staat loodrecht op de lijn.",
+    "Koos je het lijnstuk naar het beginpunt van de lijn? Dan kies je een vast punt op de lijn. Een lijn heeft geen beginpunt en de kortste afstand ligt elders.",
+    "Koos je het lijnstuk naar het snijpunt met de x-as? Dan kies je het snijpunt met de x-as. Dat punt is meestal niet het dichtstbijzijnde punt van de lijn.",
+    "Koos je het lijnstuk naar een willekeurig punt van de lijn? Dan kies je elk punt. De afstand is de kleinste van alle mogelijke lengtes en die hoort bij één bepaald punt."
+   ],
+   "uh": "Welk lijnstuk bepaalt de afstand van een punt tot een lijn?"
+  },
+  {
+   "v": "Welke eigenschap heeft elk punt op de middelloodlijn van AB?",
+   "o": [
+    "het punt ligt op lijn AB",
+    "de afstand tot A is twee keer zo groot als die tot B",
+    "de afstand tot A is gelijk aan de afstand tot B",
+    "het punt ligt op de bissectrice van A en B"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 3,
+   "u": "Maak eerst een schets met alle gegevens. Kies dan de stelling die past: Pythagoras voor een afstand, loodrecht voor een raaklijn of de kortste afstand, Thales voor een middellijn, gelijke afstanden voor middelloodlijn en bissectrice, en de cosinus- of sinusregel in een gewone driehoek. Controleer je antwoord met de schets.",
+   "uo": [
+    "Koos je het punt ligt op lijn AB? Dan verwar je de middelloodlijn met de lijn AB zelf. De middelloodlijn staat loodrecht op AB.",
+    "Koos je de afstand tot A is twee keer zo groot als die tot B? Dan neem je een verhouding in plaats van gelijkheid. Alleen bij gelijke afstanden ligt het punt op de middelloodlijn.",
+    "Klopt: de middelloodlijn is de verzameling van alle punten die even ver van A en B liggen.",
+    "Koos je het punt ligt op de bissectrice van A en B? Dan verwar je middelloodlijn en bissectrice. De bissectrice hoort bij twee lijnen en niet bij twee punten."
+   ],
+   "uh": "Welke eigenschap heeft elk punt op de middelloodlijn van AB?"
+  },
+  {
+   "v": "Welke eigenschap heeft elk punt op de bissectrice van twee lijnen?",
+   "o": [
+    "het ligt even ver van twee punten",
+    "het ligt even ver van beide lijnen",
+    "het ligt op de lijn door de snijpunten met de assen",
+    "het ligt loodrecht boven het snijpunt"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 3,
+   "u": "Maak eerst een schets met alle gegevens. Kies dan de stelling die past: Pythagoras voor een afstand, loodrecht voor een raaklijn of de kortste afstand, Thales voor een middellijn, gelijke afstanden voor middelloodlijn en bissectrice, en de cosinus- of sinusregel in een gewone driehoek. Controleer je antwoord met de schets.",
+   "uo": [
+    "Koos je het ligt even ver van twee punten? Dan verwar je de bissectrice met de middelloodlijn. Die hoort bij twee punten en niet bij twee lijnen.",
+    "Klopt: de bissectrice is de deellijn van de hoek en alle punten erop hebben gelijke afstanden tot de twee benen.",
+    "Koos je het ligt op de lijn door de snijpunten met de assen? Dan kies je een andere lijn. De bissectrice halveert de hoek tussen de twee lijnen.",
+    "Koos je het ligt loodrecht boven het snijpunt? Dan kies je een richting zonder reden. De bissectrice loopt door het snijpunt van de twee lijnen onder de halve hoek."
+   ],
+   "uh": "Welke eigenschap heeft elk punt op de bissectrice van twee lijnen?"
+  },
+  {
+   "v": "Welke soort driehoek ontstaat als een zijde de middellijn van de omgeschreven cirkel is?",
+   "o": [
+    "een gelijkzijdige driehoek",
+    "een stomphoekige driehoek",
+    "een willekeurige driehoek",
+    "een rechthoekige driehoek"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 2,
+   "u": "Maak eerst een schets met alle gegevens. Kies dan de stelling die past: Pythagoras voor een afstand, loodrecht voor een raaklijn of de kortste afstand, Thales voor een middellijn, gelijke afstanden voor middelloodlijn en bissectrice, en de cosinus- of sinusregel in een gewone driehoek. Controleer je antwoord met de schets.",
+   "uo": [
+    "Koos je een gelijkzijdige driehoek? Dan denk je dat alle zijden gelijk moeten zijn. De stelling van Thales zegt alleen iets over een rechte hoek.",
+    "Koos je een stomphoekige driehoek? Dan denk je dat de hoek tegenover de middellijn groter dan 90° is. De hoek is precies 90°.",
+    "Koos je een willekeurige driehoek? Dan denk je dat er geen vaste eigenschap is. De middellijn legt de hoek op 90° vast.",
+    "Klopt: dit is de stelling van Thales: de hoek tegenover de middellijn is 90°."
+   ],
+   "uh": "Welke soort driehoek ontstaat als een zijde de middellijn van de omgeschreven cirkel is?"
+  },
+  {
+   "v": "Hoe lang zijn de twee raaklijnstukken vanuit een punt buiten de cirkel?",
+   "o": [
+    "even lang",
+    "het ene is twee keer zo lang",
+    "ze verschillen precies de straal",
+    "ze staan evenwijdig"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Maak eerst een schets met alle gegevens. Kies dan de stelling die past: Pythagoras voor een afstand, loodrecht voor een raaklijn of de kortste afstand, Thales voor een middellijn, gelijke afstanden voor middelloodlijn en bissectrice, en de cosinus- of sinusregel in een gewone driehoek. Controleer je antwoord met de schets.",
+   "uo": [
+    "Klopt: de twee driehoeken met het middelpunt zijn congruent: dezelfde straal en dezelfde afstand tot P.",
+    "Koos je het ene is twee keer zo lang? Dan neem je een verhouding aan. De figuur is symmetrisch in de lijn door P en het middelpunt, dus de stukken zijn gelijk.",
+    "Koos je ze verschillen precies de straal? Dan verwar je de lengte van de raaklijnstukken met de straal. Beide stukken hebben dezelfde lengte.",
+    "Koos je ze staan evenwijdig? Dan verwar je lengte met richting. De raaklijnen snijden elkaar in P en zijn dus niet evenwijdig."
+   ],
+   "uh": "Hoe lang zijn de twee raaklijnstukken vanuit een punt buiten de cirkel?"
+  },
+  {
+   "v": "Bereken de afstand tussen A(1, 2) en B(7, 10).",
+   "o": [
+    "14 (6 + 8)",
+    "100 (zonder wortel)",
+    "10",
+    "2 (de verschillen afgetrokken)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Maak eerst een schets met alle gegevens. Kies dan de stelling die past: Pythagoras voor een afstand, loodrecht voor een raaklijn of de kortste afstand, Thales voor een middellijn, gelijke afstanden voor middelloodlijn en bissectrice, en de cosinus- of sinusregel in een gewone driehoek. Controleer je antwoord met de schets.",
+   "uo": [
+    "Koos je 14 (6 + 8)? Dan tel je de verschillen in x en y op. Pythagoras vraagt om kwadrateren, optellen en de wortel nemen.",
+    "Koos je 100 (zonder wortel)? Dan laat je de wortel weg. Je rekent het kwadraat van de afstand uit en niet de afstand.",
+    "Klopt: AB = √((7 − 1)² + (10 − 2)²) = √(36 + 64) = 10.",
+    "Koos je 2 (de verschillen afgetrokken)? Dan trek je de verschillen af in plaats van te kwadrateren. Dat geeft 8 − 6 en niet de lengte van de schuine zijde."
+   ],
+   "uh": "Bereken de afstand tussen A(1, 2) en B(7, 10).",
+   "ctx": "Een leerling werkt in een coördinatenstelsel. Hij berekent de afstand tussen twee punten met de stelling van Pythagoras en de afstand van een punt tot een lijn als de lengte van het kortste verbindingslijnstuk, dat loodrecht op de lijn staat. De lijn schrijft hij als ax + by + c = 0."
+  },
+  {
+   "v": "Bereken de afstand van O(0, 0) tot de lijn 3x + 4y − 20 = 0.",
+   "o": [
+    "20 (de constante)",
+    "4",
+    "5 (de noemer)",
+    "20/7 (gedeeld door 3 + 4)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Maak eerst een schets met alle gegevens. Kies dan de stelling die past: Pythagoras voor een afstand, loodrecht voor een raaklijn of de kortste afstand, Thales voor een middellijn, gelijke afstanden voor middelloodlijn en bissectrice, en de cosinus- of sinusregel in een gewone driehoek. Controleer je antwoord met de schets.",
+   "uo": [
+    "Koos je 20 (de constante)? Dan neem je de constante van de lijn als afstand. Je moet nog delen door √(3² + 4²) = 5.",
+    "Klopt: |3·0 + 4·0 − 20| gedeeld door √(3² + 4²) = 20/5 = 4.",
+    "Koos je 5 (de noemer)? Dan neem je alleen de wortel uit de noemer. De afstand is de teller 20 gedeeld door die 5.",
+    "Koos je 20/7 (gedeeld door 3 + 4)? Dan tel je de coëfficiënten op. In de noemer staat de wortel uit de som van de kwadraten."
+   ],
+   "uh": "Bereken de afstand van O(0, 0) tot de lijn 3x + 4y − 20 = 0.",
+   "ctx": "Een leerling werkt in een coördinatenstelsel. Hij berekent de afstand tussen twee punten met de stelling van Pythagoras en de afstand van een punt tot een lijn als de lengte van het kortste verbindingslijnstuk, dat loodrecht op de lijn staat. De lijn schrijft hij als ax + by + c = 0."
+  },
+  {
+   "v": "Hoe groot is de afstand van P(5, 5) tot de lijn 3x + 4y − 20 = 0?",
+   "o": [
+    "15 (alleen de teller)",
+    "7 (de constante opgeteld)",
+    "0 (het punt ligt op de lijn)",
+    "3"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 0,
+   "u": "Maak eerst een schets met alle gegevens. Kies dan de stelling die past: Pythagoras voor een afstand, loodrecht voor een raaklijn of de kortste afstand, Thales voor een middellijn, gelijke afstanden voor middelloodlijn en bissectrice, en de cosinus- of sinusregel in een gewone driehoek. Controleer je antwoord met de schets.",
+   "uo": [
+    "Koos je 15 (alleen de teller)? Dan vergeet je te delen door √(3² + 4²) = 5. De teller alleen is nog geen afstand.",
+    "Koos je 7 (de constante opgeteld)? Dan tel je 20 erbij in plaats van af te trekken. In de teller staat 3·5 + 4·5 − 20.",
+    "Koos je 0 (het punt ligt op de lijn)? Dan denk je dat P op de lijn ligt. Invullen geeft 3·5 + 4·5 − 20 = 15 en dat is niet 0.",
+    "Klopt: |3·5 + 4·5 − 20| = 15 en 15/5 = 3, dus het antwoord is 3."
+   ],
+   "uh": "Hoe groot is de afstand van P(5, 5) tot de lijn 3x + 4y − 20 = 0?",
+   "ctx": "Een leerling werkt in een coördinatenstelsel. Hij berekent de afstand tussen twee punten met de stelling van Pythagoras en de afstand van een punt tot een lijn als de lengte van het kortste verbindingslijnstuk, dat loodrecht op de lijn staat. De lijn schrijft hij als ax + by + c = 0."
+  },
+  {
+   "v": "De cirkel heeft middelpunt O(0, 0) en straal 5. Bereken het raaklijnstuk vanuit P(5, 12).",
+   "o": [
+    "12",
+    "13 (afstand OP)",
+    "8 (13 − 5)",
+    "17 (13 + 5)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 1,
+   "u": "Maak eerst een schets met alle gegevens. Kies dan de stelling die past: Pythagoras voor een afstand, loodrecht voor een raaklijn of de kortste afstand, Thales voor een middellijn, gelijke afstanden voor middelloodlijn en bissectrice, en de cosinus- of sinusregel in een gewone driehoek. Controleer je antwoord met de schets.",
+   "uo": [
+    "Klopt: OP = 13 en de raaklijn staat loodrecht op de straal: raaklijnstuk = √(13² − 5²) = 12.",
+    "Koos je 13 (afstand OP)? Dan neem je de afstand tot het middelpunt. Het raaklijnstuk is een rechthoekszijde van driehoek OAP.",
+    "Koos je 8 (13 − 5)? Dan trek je de straal af van OP. Dat werkt voor de afstand tot de cirkel, niet voor het raaklijnstuk.",
+    "Koos je 17 (13 + 5)? Dan tel je de straal bij OP op. Het raaklijnstuk is korter dan OP."
+   ],
+   "uh": "De cirkel heeft middelpunt O(0, 0) en straal 5. Bereken het raaklijnstuk vanuit P(5, 12).",
+   "ctx": "Een leerling bekijkt een cirkel met middelpunt M en straal r en een punt P buiten de cirkel. Hij gebruikt dat een raaklijn loodrecht staat op de straal naar het raakpunt en dat de twee raaklijnstukken vanuit P even lang zijn. Zo ontstaat een rechthoekige driehoek MAP."
+  },
+  {
+   "v": "De raaklijn in A (met AM = 6) bevat het punt P met AP = 8. Bereken MP.",
+   "o": [
+    "14 (6 + 8)",
+    "2 (8 − 6)",
+    "10",
+    "√28 (8² − 6²)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 1,
+   "u": "Maak eerst een schets met alle gegevens. Kies dan de stelling die past: Pythagoras voor een afstand, loodrecht voor een raaklijn of de kortste afstand, Thales voor een middellijn, gelijke afstanden voor middelloodlijn en bissectrice, en de cosinus- of sinusregel in een gewone driehoek. Controleer je antwoord met de schets.",
+   "uo": [
+    "Koos je 14 (6 + 8)? Dan tel je de zijden op. In de rechthoekige driehoek MAP is MP de schuine zijde.",
+    "Koos je 2 (8 − 6)? Dan trek je de zijden af. De schuine zijde is langer dan beide rechthoekszijden.",
+    "Klopt: de hoek bij A is 90°, dus MP = √(6² + 8²) = 10.",
+    "Koos je √28 (8² − 6²)? Dan trek je de kwadraten af in plaats van op te tellen. MP is de schuine zijde, dus je telt de kwadraten op."
+   ],
+   "uh": "De raaklijn in A (met AM = 6) bevat het punt P met AP = 8. Bereken MP.",
+   "ctx": "Een leerling bekijkt een cirkel met middelpunt M en straal r en een punt P buiten de cirkel. Hij gebruikt dat een raaklijn loodrecht staat op de straal naar het raakpunt en dat de twee raaklijnstukken vanuit P even lang zijn. Zo ontstaat een rechthoekige driehoek MAP."
+  },
+  {
+   "v": "A(−5, 0) en B(5, 0) zijn de eindpunten van een middellijn en C(3, 4) ligt op de cirkel. Hoe groot is hoek ACB?",
+   "o": [
+    "60°",
+    "90°",
+    "45°",
+    "120°"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Maak eerst een schets met alle gegevens. Kies dan de stelling die past: Pythagoras voor een afstand, loodrecht voor een raaklijn of de kortste afstand, Thales voor een middellijn, gelijke afstanden voor middelloodlijn en bissectrice, en de cosinus- of sinusregel in een gewone driehoek. Controleer je antwoord met de schets.",
+   "uo": [
+    "Koos je 60°? Dan neem je een hoek van een gelijkzijdige driehoek. C ligt niet zo dat alle zijden gelijk zijn.",
+    "Klopt: C ligt op de cirkel met middellijn AB: stelling van Thales.",
+    "Koos je 45°? Dan neem je aan dat de hoek de helft van 90° is. Voor elk punt op de cirkel is de hoek tegenover de middellijn 90°.",
+    "Koos je 120°? Dan neem je een stompe hoek. De hoek tegenover de middellijn kan nooit stomp zijn."
+   ],
+   "uh": "A(−5, 0) en B(5, 0) zijn de eindpunten van een middellijn en C(3, 4) ligt op de cirkel. Hoe groot is hoek ACB?",
+   "ctx": "Een leerling onderzoekt driehoeken in een cirkel. Hij gebruikt dat een driehoek waarvan een zijde de middellijn van de omgeschreven cirkel is rechthoekig is, en omgekeerd dat het midden van de schuine zijde van een rechthoekige driehoek het middelpunt van de omgeschreven cirkel is."
+  },
+  {
+   "v": "Rechte hoek in A(0, 0), met B(6, 0) en C(0, 8). Waar ligt het middelpunt van de omgeschreven cirkel?",
+   "o": [
+    "(3, 0)",
+    "(0, 4)",
+    "(6, 8)",
+    "(3, 4)"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 2,
+   "u": "Maak eerst een schets met alle gegevens. Kies dan de stelling die past: Pythagoras voor een afstand, loodrecht voor een raaklijn of de kortste afstand, Thales voor een middellijn, gelijke afstanden voor middelloodlijn en bissectrice, en de cosinus- of sinusregel in een gewone driehoek. Controleer je antwoord met de schets.",
+   "uo": [
+    "Koos je (3, 0)? Dan neem je het midden van AB, een rechthoekszijde. Dat punt ligt niet even ver van C als van A en B.",
+    "Koos je (0, 4)? Dan neem je het midden van AC. Alleen het midden van de schuine zijde BC heeft gelijke afstanden tot alle drie de hoekpunten.",
+    "Koos je (6, 8)? Dan neem je een hoekpunt van een rechthoek. Het middelpunt moet even ver van A, B en C liggen en dat is (3, 4).",
+    "Klopt: het middelpunt ligt in het midden van de schuine zijde BC: ((6 + 0)/2, (0 + 8)/2)."
+   ],
+   "uh": "Rechte hoek in A(0, 0), met B(6, 0) en C(0, 8). Waar ligt het middelpunt van de omgeschreven cirkel?",
+   "ctx": "Een leerling onderzoekt driehoeken in een cirkel. Hij gebruikt dat een driehoek waarvan een zijde de middellijn van de omgeschreven cirkel is rechthoekig is, en omgekeerd dat het midden van de schuine zijde van een rechthoekige driehoek het middelpunt van de omgeschreven cirkel is."
+  },
+  {
+   "v": "A is (0, 0) en B is (8, 0). Wat is de vergelijking van de middelloodlijn van AB?",
+   "o": [
+    "x = 4",
+    "y = 4",
+    "x = 8",
+    "y = 0"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 3,
+   "u": "Maak eerst een schets met alle gegevens. Kies dan de stelling die past: Pythagoras voor een afstand, loodrecht voor een raaklijn of de kortste afstand, Thales voor een middellijn, gelijke afstanden voor middelloodlijn en bissectrice, en de cosinus- of sinusregel in een gewone driehoek. Controleer je antwoord met de schets.",
+   "uo": [
+    "Klopt: de middelloodlijn gaat door het midden (4, 0) en staat loodrecht op AB, dus is verticaal.",
+    "Koos je y = 4? Dan kies je een horizontale lijn. AB ligt zelf horizontaal en de middelloodlijn staat er loodrecht op.",
+    "Koos je x = 8? Dan kies je de lijn door B. De middelloodlijn gaat door het midden van AB.",
+    "Koos je y = 0? Dan kies je de lijn AB zelf. De middelloodlijn is een andere lijn."
+   ],
+   "uh": "A is (0, 0) en B is (8, 0). Wat is de vergelijking van de middelloodlijn van AB?",
+   "ctx": "Een leerling bepaalt punten die even ver van twee punten of twee lijnen liggen. Op de middelloodlijn van AB is de afstand tot A gelijk aan de afstand tot B, en op de bissectrice van twee lijnen is de afstand tot beide lijnen gelijk. Hij werkt de afstanden uit met Pythagoras."
+  },
+  {
+   "v": "Het punt (4, y) ligt op de middelloodlijn van A(0, 0) en B(8, 0) en heeft afstand 5 tot A. Bereken y.",
+   "o": [
+    "alleen y = 3",
+    "y = 1 (5 − 4)",
+    "y = 3 of y = −3",
+    "y = 9 (25 − 16)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 3,
+   "u": "Maak eerst een schets met alle gegevens. Kies dan de stelling die past: Pythagoras voor een afstand, loodrecht voor een raaklijn of de kortste afstand, Thales voor een middellijn, gelijke afstanden voor middelloodlijn en bissectrice, en de cosinus- of sinusregel in een gewone driehoek. Controleer je antwoord met de schets.",
+   "uo": [
+    "Koos je alleen y = 3? Dan vergeet je de negatieve oplossing. Een punt onder de x-as heeft dezelfde afstand tot A.",
+    "Koos je y = 1 (5 − 4)? Dan trek je de getallen af. Pythagoras geeft y² = 25 − 16.",
+    "Klopt: 4² + y² = 25 geeft y² = 9 en dus y = 3 of y = −3.",
+    "Koos je y = 9 (25 − 16)? Dan vergeet je de wortel te nemen. Uit y² = 9 volgt y = 3 of y = −3."
+   ],
+   "uh": "Het punt (4, y) ligt op de middelloodlijn van A(0, 0) en B(8, 0) en heeft afstand 5 tot A. Bereken y.",
+   "ctx": "Een leerling bepaalt punten die even ver van twee punten of twee lijnen liggen. Op de middelloodlijn van AB is de afstand tot A gelijk aan de afstand tot B, en op de bissectrice van twee lijnen is de afstand tot beide lijnen gelijk. Hij werkt de afstanden uit met Pythagoras."
+  },
+  {
+   "v": "Welk punt ligt op de bissectrice van de positieve x-as en de positieve y-as?",
+   "o": [
+    "(3, 0)",
+    "(3, 3)",
+    "(0, 3)",
+    "(3, 4)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Maak eerst een schets met alle gegevens. Kies dan de stelling die past: Pythagoras voor een afstand, loodrecht voor een raaklijn of de kortste afstand, Thales voor een middellijn, gelijke afstanden voor middelloodlijn en bissectrice, en de cosinus- of sinusregel in een gewone driehoek. Controleer je antwoord met de schets.",
+   "uo": [
+    "Koos je (3, 0)? Dan kies je een punt op de x-as, dat zelf op een van de lijnen ligt. De afstand tot die as is 0 en tot de andere as 3.",
+    "Klopt: op de lijn y = x is de afstand tot beide assen gelijk.",
+    "Koos je (0, 3)? Dan kies je het spiegelbeeld van (3, 0) in de lijn y = x. Het punt ligt op de y-as en dus niet op gelijke afstand van beide assen.",
+    "Koos je (3, 4)? Dan kies je een punt met verschillende coördinaten. De afstanden tot de assen zijn dan 4 en 3."
+   ],
+   "uh": "Welk punt ligt op de bissectrice van de positieve x-as en de positieve y-as?",
+   "ctx": "Een leerling bepaalt punten die even ver van twee punten of twee lijnen liggen. Op de middelloodlijn van AB is de afstand tot A gelijk aan de afstand tot B, en op de bissectrice van twee lijnen is de afstand tot beide lijnen gelijk. Hij werkt de afstanden uit met Pythagoras."
+  },
+  {
+   "v": "In driehoek ABC is AB = 7, AC = 5 en hoek A = 60°. Bereken BC.",
+   "o": [
+    "√109 ≈ 10,44 (plus in plaats van min)",
+    "√74 ≈ 8,60 (zonder de cosinus-term)",
+    "2 (7 − 5)",
+    "√39 ≈ 6,24"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Maak eerst een schets met alle gegevens. Kies dan de stelling die past: Pythagoras voor een afstand, loodrecht voor een raaklijn of de kortste afstand, Thales voor een middellijn, gelijke afstanden voor middelloodlijn en bissectrice, en de cosinus- of sinusregel in een gewone driehoek. Controleer je antwoord met de schets.",
+   "uo": [
+    "Koos je √109 ≈ 10,44 (plus in plaats van min)? Dan tel je de term met cos 60° op. In de cosinusregel staat een min.",
+    "Koos je √74 ≈ 8,60 (zonder de cosinus-term)? Dan gebruik je de stelling van Pythagoras, terwijl de hoek bij A geen 90° is. De term −2ab cos γ hoort erbij.",
+    "Koos je 2 (7 − 5)? Dan trek je de zijden af. De cosinusregel gebruikt kwadraten en de hoek tussen de zijden.",
+    "Klopt: BC² = 7² + 5² − 2 · 7 · 5 · cos 60° = 74 − 35 = 39."
+   ],
+   "uh": "In driehoek ABC is AB = 7, AC = 5 en hoek A = 60°. Bereken BC.",
+   "ctx": "Een leerling berekent zijden en hoeken in een driehoek die niet rechthoekig is. Hij tekent eerst een schets met de gegevens en gebruikt de cosinusregel c² = a² + b² − 2ab · cos γ of de sinusregel a/sin α = b/sin β, afhankelijk van wat gegeven is."
+  },
+  {
+   "v": "In driehoek ABC is hoek A = 40°, hoek B = 70° en BC = 8. Bereken AC, afgerond op één decimaal.",
+   "o": [
+    "11,7",
+    "5,5 (de sinussen omgewisseld)",
+    "3,6 (met de cosinussen)",
+    "8,0 (even lang)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Maak eerst een schets met alle gegevens. Kies dan de stelling die past: Pythagoras voor een afstand, loodrecht voor een raaklijn of de kortste afstand, Thales voor een middellijn, gelijke afstanden voor middelloodlijn en bissectrice, en de cosinus- of sinusregel in een gewone driehoek. Controleer je antwoord met de schets.",
+   "uo": [
+    "Klopt: sinusregel: AC/sin 70° = 8/sin 40°, dus AC = 8 · sin 70°/sin 40° ≈ 11,7.",
+    "Koos je 5,5 (de sinussen omgewisseld)? Dan verwissel je de hoeken. De zijde AC ligt tegenover hoek B = 70° en BC tegenover hoek A = 40°.",
+    "Koos je 3,6 (met de cosinussen)? Dan gebruik je cosinussen. De sinusregel bevat de sinussen van de hoeken tegenover de zijden.",
+    "Koos je 8,0 (even lang)? Dan neem je aan dat AC even lang is als BC. De hoeken A en B zijn niet gelijk, dus de zijden zijn dat ook niet."
+   ],
+   "uh": "In driehoek ABC is hoek A = 40°, hoek B = 70° en BC = 8. Bereken AC, afgerond op één decimaal.",
+   "ctx": "Een leerling berekent zijden en hoeken in een driehoek die niet rechthoekig is. Hij tekent eerst een schets met de gegevens en gebruikt de cosinusregel c² = a² + b² − 2ab · cos γ of de sinusregel a/sin α = b/sin β, afhankelijk van wat gegeven is."
+  },
+  {
+   "v": "Een cirkel heeft middelpunt M(0, 0) en straal 3. Wat is de kortste afstand van P(6, 8) tot de cirkel?",
+   "o": [
+    "10 (de afstand tot het middelpunt)",
+    "13 (10 + 3)",
+    "7",
+    "3 (de straal)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 2,
+   "u": "Maak eerst een schets met alle gegevens. Kies dan de stelling die past: Pythagoras voor een afstand, loodrecht voor een raaklijn of de kortste afstand, Thales voor een middellijn, gelijke afstanden voor middelloodlijn en bissectrice, en de cosinus- of sinusregel in een gewone driehoek. Controleer je antwoord met de schets.",
+   "uo": [
+    "Koos je 10 (de afstand tot het middelpunt)? Dan vergeet je de straal af te trekken. Het middelpunt ligt binnen de cirkel.",
+    "Koos je 13 (10 + 3)? Dan tel je de straal bij MP op. Dat geeft de grootste afstand tot de cirkel.",
+    "Klopt: MP = 10 en de kortste afstand is MP − 3 = 7.",
+    "Koos je 3 (de straal)? Dan neem je de straal als afstand. De afstand van P tot de cirkel is MP − 3."
+   ],
+   "uh": "Een cirkel heeft middelpunt M(0, 0) en straal 3. Wat is de kortste afstand van P(6, 8) tot de cirkel?",
+   "ctx": "Een leerling berekent afstanden tussen een punt en een cirkel en tussen twee cirkels. De kortste afstand ligt op de lijn door het middelpunt of de middelpunten, dus hij trekt de straal of de stralen af van de afstand tussen de middelpunten."
+  },
+  {
+   "v": "Cirkel 1: middelpunt (0, 0), straal 2. Cirkel 2: middelpunt (10, 0), straal 3. Kortste afstand?",
+   "o": [
+    "10 (de afstand van de middelpunten)",
+    "5",
+    "7 (10 − 3)",
+    "15 (10 + 2 + 3)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 2,
+   "u": "Maak eerst een schets met alle gegevens. Kies dan de stelling die past: Pythagoras voor een afstand, loodrecht voor een raaklijn of de kortste afstand, Thales voor een middellijn, gelijke afstanden voor middelloodlijn en bissectrice, en de cosinus- of sinusregel in een gewone driehoek. Controleer je antwoord met de schets.",
+   "uo": [
+    "Koos je 10 (de afstand van de middelpunten)? Dan neem je de afstand tussen de middelpunten. Beide stralen moeten er nog af.",
+    "Klopt: 10 − 2 − 3 = 5, omdat beide stralen op de verbindingslijn liggen.",
+    "Koos je 7 (10 − 3)? Dan trek je maar één straal af. Beide cirkels hebben een straal die in de afstand zit.",
+    "Koos je 15 (10 + 2 + 3)? Dan tel je de stralen op. Dat geeft de grootste afstand tussen punten van de twee cirkels."
+   ],
+   "uh": "Cirkel 1: middelpunt (0, 0), straal 2. Cirkel 2: middelpunt (10, 0), straal 3. Kortste afstand?",
+   "ctx": "Een leerling berekent afstanden tussen een punt en een cirkel en tussen twee cirkels. De kortste afstand ligt op de lijn door het middelpunt of de middelpunten, dus hij trekt de straal of de stralen af van de afstand tussen de middelpunten."
+  },
+  {
+   "v": "Vanuit P(13, 0) raken twee raaklijnen de cirkel O(0, 0), r = 5 in A en B. Bereken PA + PB.",
+   "o": [
+    "12 (maar één raaklijnstuk)",
+    "26 (2 · 13)",
+    "10 (2 · 5)",
+    "24"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Maak eerst een schets met alle gegevens. Kies dan de stelling die past: Pythagoras voor een afstand, loodrecht voor een raaklijn of de kortste afstand, Thales voor een middellijn, gelijke afstanden voor middelloodlijn en bissectrice, en de cosinus- of sinusregel in een gewone driehoek. Controleer je antwoord met de schets.",
+   "uo": [
+    "Koos je 12 (maar één raaklijnstuk)? Dan neem je maar één stuk. Er zijn twee raaklijnstukken en die zijn even lang.",
+    "Koos je 26 (2 · 13)? Dan neem je twee keer de afstand tot het middelpunt. De raaklijnstukken zijn korter dan OP.",
+    "Koos je 10 (2 · 5)? Dan neem je twee keer de straal. De raaklijnstukken zijn rechthoekszijden met lengte 12.",
+    "Klopt: PA = √(13² − 5²) = 12 en PB = PA, dus PA + PB = 24."
+   ],
+   "uh": "Vanuit P(13, 0) raken twee raaklijnen de cirkel O(0, 0), r = 5 in A en B. Bereken PA + PB.",
+   "ctx": "Een leerling bekijkt een cirkel met middelpunt M en straal r en een punt P buiten de cirkel. Hij gebruikt dat een raaklijn loodrecht staat op de straal naar het raakpunt en dat de twee raaklijnstukken vanuit P even lang zijn. Zo ontstaat een rechthoekige driehoek MAP."
+  },
+  {
+   "v": "A(−5, 0) en B(5, 0) zijn de eindpunten van een middellijn. Bereken y als C(4, y) met y > 0 op de cirkel ligt.",
+   "o": [
+    "y = 3",
+    "y = 9 (25 − 16)",
+    "y = 1 (5 − 4)",
+    "y = 4,5 (het midden van 4 en 5)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Maak eerst een schets met alle gegevens. Kies dan de stelling die past: Pythagoras voor een afstand, loodrecht voor een raaklijn of de kortste afstand, Thales voor een middellijn, gelijke afstanden voor middelloodlijn en bissectrice, en de cosinus- of sinusregel in een gewone driehoek. Controleer je antwoord met de schets.",
+   "uo": [
+    "Klopt: OC = 5 geeft 4² + y² = 25 en dus y = 3, dus het antwoord is y = 3.",
+    "Koos je y = 9 (25 − 16)? Dan vergeet je de wortel te nemen. Uit y² = 9 volgt y = 3.",
+    "Koos je y = 1 (5 − 4)? Dan trek je de getallen af. De afstand tot het middelpunt is 5, dus 4² + y² = 25.",
+    "Koos je y = 4,5 (het midden van 4 en 5)? Dan neem je een gemiddelde. Pythagoras geeft y² = 25 − 16 = 9."
+   ],
+   "uh": "A(−5, 0) en B(5, 0) zijn de eindpunten van een middellijn. Bereken y als C(4, y) met y > 0 op de cirkel ligt.",
+   "ctx": "Een leerling onderzoekt driehoeken in een cirkel. Hij gebruikt dat een driehoek waarvan een zijde de middellijn van de omgeschreven cirkel is rechthoekig is, en omgekeerd dat het midden van de schuine zijde van een rechthoekige driehoek het middelpunt van de omgeschreven cirkel is."
+  },
+  {
+   "v": "Hoe ver ligt (2, 3) van de lijn y = 2x + 1?",
+   "o": [
+    "2 (alleen de teller)",
+    "√5 ≈ 2,24 (alleen de noemer)",
+    "2/√5 ≈ 0,89",
+    "4/√5 ≈ 1,79 (verkeerde teller)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 0,
+   "u": "Maak eerst een schets met alle gegevens. Kies dan de stelling die past: Pythagoras voor een afstand, loodrecht voor een raaklijn of de kortste afstand, Thales voor een middellijn, gelijke afstanden voor middelloodlijn en bissectrice, en de cosinus- of sinusregel in een gewone driehoek. Controleer je antwoord met de schets.",
+   "uo": [
+    "Koos je 2 (alleen de teller)? Dan vergeet je te delen door √(2² + 1²) = √5. De teller alleen is nog geen afstand.",
+    "Koos je √5 ≈ 2,24 (alleen de noemer)? Dan neem je alleen de wortel. De afstand is de teller gedeeld door √5.",
+    "Klopt: de lijn is 2x − y + 1 = 0; |2·2 − 3 + 1|/√(2² + 1²) = 2/√5.",
+    "Koos je 4/√5 ≈ 1,79 (verkeerde teller)? Dan reken je met 2·2 + 3 − 3. Schrijf eerst y = 2x + 1 als 2x − y + 1 = 0 en vul het punt in: 4 − 3 + 1 = 2."
+   ],
+   "uh": "Hoe ver ligt (2, 3) van de lijn y = 2x + 1?",
+   "ctx": "Een leerling werkt in een coördinatenstelsel. Hij berekent de afstand tussen twee punten met de stelling van Pythagoras en de afstand van een punt tot een lijn als de lengte van het kortste verbindingslijnstuk, dat loodrecht op de lijn staat. De lijn schrijft hij als ax + by + c = 0."
+  },
+  {
+   "v": "Welk punt op de x-as ligt even ver van A(0, 2) en B(4, 0)?",
+   "o": [
+    "(2, 0)",
+    "(1,5; 0)",
+    "(4, 0)",
+    "(1, 0)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Maak eerst een schets met alle gegevens. Kies dan de stelling die past: Pythagoras voor een afstand, loodrecht voor een raaklijn of de kortste afstand, Thales voor een middellijn, gelijke afstanden voor middelloodlijn en bissectrice, en de cosinus- of sinusregel in een gewone driehoek. Controleer je antwoord met de schets.",
+   "uo": [
+    "Koos je (2, 0)? Dan neem je de x-coördinaat van het midden van AB. Dat midden ligt niet op de x-as, en het punt op de x-as ligt elders.",
+    "Klopt: x² + 4 = (x − 4)² geeft x = 1,5; beide afstanden zijn 2,5.",
+    "Koos je (4, 0)? Dan kies je punt B zelf. De afstand tot B is dan 0 en tot A is 2,5·…, dus de afstanden zijn niet gelijk.",
+    "Koos je (1, 0)? Dan scha je een waarde. Invullen geeft afstanden √5 en 5, en die zijn niet gelijk."
+   ],
+   "uh": "Welk punt op de x-as ligt even ver van A(0, 2) en B(4, 0)?",
+   "ctx": "Een leerling bepaalt punten die even ver van twee punten of twee lijnen liggen. Op de middelloodlijn van AB is de afstand tot A gelijk aan de afstand tot B, en op de bissectrice van twee lijnen is de afstand tot beide lijnen gelijk. Hij werkt de afstanden uit met Pythagoras."
+  },
+  {
+   "v": "Driehoek ABC met A(0, 0), B(12, 0), C(0, 5). Bereken de straal van de omgeschreven cirkel.",
+   "o": [
+    "13 (BC zelf)",
+    "6 (de helft van AB)",
+    "2,5 (de helft van AC)",
+    "6,5"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Maak eerst een schets met alle gegevens. Kies dan de stelling die past: Pythagoras voor een afstand, loodrecht voor een raaklijn of de kortste afstand, Thales voor een middellijn, gelijke afstanden voor middelloodlijn en bissectrice, en de cosinus- of sinusregel in een gewone driehoek. Controleer je antwoord met de schets.",
+   "uo": [
+    "Koos je 13 (BC zelf)? Dan neem je de schuine zijde als straal. BC is de middellijn van de omgeschreven cirkel.",
+    "Koos je 6 (de helft van AB)? Dan deel je de lange rechthoekszijde AB door 2. De omgeschreven cirkel heeft BC als middellijn en niet AB.",
+    "Koos je 2,5 (de helft van AC)? Dan deel je de korte zijde AC door 2. Eerst moet je BC = √(12² + 5²) = 13 uitrekenen, en daarvan de helft nemen.",
+    "Klopt: BC = 13 en de straal is de helft van de schuine zijde."
+   ],
+   "uh": "Driehoek ABC met A(0, 0), B(12, 0), C(0, 5). Bereken de straal van de omgeschreven cirkel.",
+   "ctx": "Een leerling onderzoekt driehoeken in een cirkel. Hij gebruikt dat een driehoek waarvan een zijde de middellijn van de omgeschreven cirkel is rechthoekig is, en omgekeerd dat het midden van de schuine zijde van een rechthoekige driehoek het middelpunt van de omgeschreven cirkel is."
+  },
+  {
+   "v": "In driehoek ABC is AB = 6, BC = 7 en AC = 8. Bereken cos A.",
+   "o": [
+    "17/32 ≈ 0,53",
+    "7/32 ≈ 0,22 (verkeerde zijde vooraan)",
+    "11/16 ≈ 0,69 (de hoek C)",
+    "149/96 (alles opgeteld)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Maak eerst een schets met alle gegevens. Kies dan de stelling die past: Pythagoras voor een afstand, loodrecht voor een raaklijn of de kortste afstand, Thales voor een middellijn, gelijke afstanden voor middelloodlijn en bissectrice, en de cosinus- of sinusregel in een gewone driehoek. Controleer je antwoord met de schets.",
+   "uo": [
+    "Klopt: cos A = (6² + 8² − 7²)/(2 · 6 · 8) = 51/96 = 17/32.",
+    "Koos je 7/32 ≈ 0,22 (verkeerde zijde vooraan)? Dan zet je de verkeerde zijde achter het minteken. BC = 7 ligt tegenover hoek A en komt als laatste.",
+    "Koos je 11/16 ≈ 0,69 (de hoek C)? Dan bereken je cos C in plaats van cos A. De zijden die hoek A insluiten zijn 6 en 8.",
+    "Koos je 149/96 (alles opgeteld)? Dan tel je alle kwadraten op. Dat geeft een cosinus groter dan 1 en dat kan niet."
+   ],
+   "uh": "In driehoek ABC is AB = 6, BC = 7 en AC = 8. Bereken cos A.",
+   "ctx": "Een leerling berekent zijden en hoeken in een driehoek die niet rechthoekig is. Hij tekent eerst een schets met de gegevens en gebruikt de cosinusregel c² = a² + b² − 2ab · cos γ of de sinusregel a/sin α = b/sin β, afhankelijk van wat gegeven is."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling berekent de afstand van het punt P(5, 5) tot de lijn 3x + 4y − 20 = 0. Hij gebruikt dat de kortste afstand het loodrechte verbindingslijnstuk is en controleert zijn antwoord met een schets.",
+   "v": "Bereken de afstand van P(5, 5) tot de lijn 3x + 4y − 20 = 0.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Invullen geeft |3·5 + 4·5 − 20| = 15 (1p). De noemer is √(3² + 4²) = 5 (1p). De afstand is 15/5 = 3 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Vanuit het punt P(13, 0) worden twee raaklijnen getrokken aan de cirkel met middelpunt O(0, 0) en straal 5, met raakpunten A en B. Een leerling berekent de lengte van PA en de omtrek van vierhoek OAPB.",
+   "v": "Bereken PA en de omtrek van vierhoek OAPB.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "De hoek bij A is 90°, dus PA = √(13² − 5²) = 12 (1p). PB = PA = 12 (1p). Omtrek = 5 + 12 + 12 + 5 = 34 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Gegeven zijn A(−5, 0), B(5, 0) en C(4, 3). Een leerling onderzoekt of C op de cirkel met middellijn AB ligt en berekent de hoek ACB. Hij gebruikt de stelling van Pythagoras en de stelling van Thales.",
+   "v": "Toon aan dat hoek ACB gelijk is aan 90°.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "AC² = 9² + 3² = 90 en BC² = 1² + 3² = 10 (1p). AB² = 100 = 90 + 10 (1p). Dus is driehoek ABC rechthoekig in C, dus hoek ACB = 90° (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling zoekt het punt (x, 0) op de x-as dat even ver ligt van A(0, 2) en B(4, 0). Hij gebruikt de eigenschap van de middelloodlijn en stelt de twee afstanden aan elkaar gelijk.",
+   "v": "Bereken de x-coördinaat van het punt op de x-as dat even ver van A en B ligt.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "De afstanden zijn √(x² + 4) en |x − 4| (1p). x² + 4 = (x − 4)² geeft 4 = −8x + 16 (1p). x = 1,5 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "In driehoek ABC is AB = 7, AC = 5 en hoek A = 60°. Een leerling berekent zijde BC met de cosinusregel en daarna de hoek B met de sinusregel. Hij rondt af op één decimaal.",
+   "v": "Bereken BC en hoek B.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "BC² = 7² + 5² − 2·7·5·cos 60° = 39, dus BC ≈ 6,2 (1p). sin B/5 = sin 60°/6,24 (1p). sin B ≈ 0,694, dus hoek B ≈ 44,0° (1p)."
+  }
+ ]
+}
