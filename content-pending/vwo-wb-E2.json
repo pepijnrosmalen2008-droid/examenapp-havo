@@ -1,0 +1,682 @@
+{
+ "id": "E2",
+ "lo": "wb.E.2",
+ "gs": 2,
+ "naam": "De vergelijking en parametervoorstelling van een lijn opstellen en de hoek tussen lijnen berekenen",
+ "beschrijving": "Je stelt de vergelijking en de parametervoorstelling van een lijn op, rekent de ene vorm om in de andere, gebruikt de richtingscoëfficiënt bij evenwijdige en loodrechte lijnen en berekent de hoek tussen twee lijnen.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Vergelijking van een lijn opstellen",
+  "Evenwijdig en loodrecht",
+  "Parametervoorstelling van een lijn",
+  "Omrekenen tussen de vormen",
+  "Hoek tussen twee lijnen"
+ ],
+ "sam": "Een lijn schrijf je als y = mx + n met richtingscoëfficiënt m, of als parametervoorstelling x = x₀ + p·t, y = y₀ + q·t met steunpunt en richtingsvector. Evenwijdige lijnen hebben dezelfde m, loodrechte lijnen m₁ · m₂ = −1. Omrekenen gaat door de parameter te elimineren of door x = t te nemen. De hoek tussen twee lijnen is het verschil van de richtingshoeken arctan m, of volgt uit de richtingsvectoren. Controleer door een punt in te vullen.",
+ "begrippen": [
+  {
+   "t": "Richtingscoëfficiënt",
+   "d": "Het getal m in y = mx + n; de helling van de lijn."
+  },
+  {
+   "t": "Vergelijking van een lijn",
+   "d": "Een formule zoals y = mx + n of ax + by = c waarvan de oplossingen de punten van de lijn zijn."
+  },
+  {
+   "t": "Parametervoorstelling",
+   "d": "x = x₀ + p·t en y = y₀ + q·t; elk punt van de lijn hoort bij één waarde van t."
+  },
+  {
+   "t": "Parameter",
+   "d": "De variabele t waarmee je de punten van de lijn doorloopt."
+  },
+  {
+   "t": "Richtingsvector",
+   "d": "De vector (p, q) die de richting van de lijn aangeeft."
+  },
+  {
+   "t": "Steunpunt",
+   "d": "Het punt (x₀, y₀) waar de lijn doorheen gaat voor t = 0."
+  },
+  {
+   "t": "Loodrecht",
+   "d": "Twee lijnen staan loodrecht als het product van de richtingscoëfficiënten −1 is."
+  },
+  {
+   "t": "Evenwijdig",
+   "d": "Twee lijnen zijn evenwijdig als hun richtingscoëfficiënten gelijk zijn."
+  },
+  {
+   "t": "Hoek tussen lijnen",
+   "d": "Het verschil van de richtingshoeken, of via de richtingsvectoren."
+  },
+  {
+   "t": "Snijpunt",
+   "d": "Het punt waar twee lijnen elkaar of een as snijden."
+  },
+  {
+   "t": "Elimineren",
+   "d": "De parameter weghalen om een vergelijking in x en y te krijgen."
+  },
+  {
+   "t": "Coördinatenstelsel",
+   "d": "Het assenstelsel waarin je punten en lijnen met getallen beschrijft."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Welke richtingscoëfficiënt heeft de lijn y = 3x − 5?",
+   "o": [
+    "−5 (het constante getal)",
+    "3",
+    "5 (de constante zonder teken)",
+    "−3 (het teken omgekeerd)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Kies de vorm die past bij de vraag: y = mx + n voor een richtingscoëfficiënt, een parametervoorstelling voor punten en richtingen. Rekenen tussen de vormen gaat door de parameter te elimineren of x = t te nemen. Voor een hoek gebruik je de richtingshoeken, arctan van de richtingscoëfficiënt, of de richtingsvectoren.",
+   "uo": [
+    "Koos je −5 (het constante getal)? Dan verwar je de richtingscoëfficiënt met het getal n. Het getal n bepaalt het snijpunt met de y-as.",
+    "Klopt: in y = mx + n is m de richtingscoëfficiënt.",
+    "Koos je 5 (de constante zonder teken)? Dan neem je de constante zonder teken. Ook dan is het n en niet m. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je −3 (het teken omgekeerd)? Dan draai je het teken van m om. Voor y = 3x − 5 is de richtingscoëfficiënt positief."
+   ],
+   "uh": "Welke richtingscoëfficiënt heeft de lijn y = 3x − 5?"
+  },
+  {
+   "v": "Welke richtingscoëfficiënt heeft een lijn loodrecht op y = 2x + 1?",
+   "o": [
+    "2 (dezelfde)",
+    "−2 (alleen het teken)",
+    "½ (alleen omgekeerd)",
+    "−½"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Kies de vorm die past bij de vraag: y = mx + n voor een richtingscoëfficiënt, een parametervoorstelling voor punten en richtingen. Rekenen tussen de vormen gaat door de parameter te elimineren of x = t te nemen. Voor een hoek gebruik je de richtingshoeken, arctan van de richtingscoëfficiënt, of de richtingsvectoren.",
+   "uo": [
+    "Koos je 2 (dezelfde)? Dan neem je dezelfde richtingscoëfficiënt. Dat geeft een evenwijdige lijn en geen loodrechte. Zo hoort het: het product van de richtingscoëfficiënten van loodrechte lijnen is −1, dus m = −1/2.",
+    "Koos je −2 (alleen het teken)? Dan draai je alleen het teken om. Het product 2 · (−2) is −4 en niet −1. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ½ (alleen omgekeerd)? Dan neem je alleen het omgekeerde. Het product 2 · ½ is 1 en niet −1; er hoort ook een minteken bij.",
+    "Klopt: het product van de richtingscoëfficiënten van loodrechte lijnen is −1, dus m = −1/2."
+   ],
+   "uh": "Welke richtingscoëfficiënt heeft een lijn loodrecht op y = 2x + 1?"
+  },
+  {
+   "v": "Wat geldt voor de richtingscoëfficiënten van twee evenwijdige lijnen?",
+   "o": [
+    "ze zijn gelijk",
+    "hun product is −1",
+    "hun som is 0",
+    "ze zijn elkaars omgekeerde"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Kies de vorm die past bij de vraag: y = mx + n voor een richtingscoëfficiënt, een parametervoorstelling voor punten en richtingen. Rekenen tussen de vormen gaat door de parameter te elimineren of x = t te nemen. Voor een hoek gebruik je de richtingshoeken, arctan van de richtingscoëfficiënt, of de richtingsvectoren.",
+   "uo": [
+    "Klopt: evenwijdige lijnen hebben dezelfde helling.",
+    "Koos je hun product is −1? Dan verwar je evenwijdig met loodrecht. Het product −1 hoort bij loodrechte lijnen. Zo hoort het: evenwijdige lijnen hebben dezelfde helling.",
+    "Koos je hun som is 0? Dan neem je aan dat de hellingen elkaars tegengestelde zijn. Dat geldt voor spiegelbeelden in de x-as.",
+    "Koos je ze zijn elkaars omgekeerde? Dan denk je dat omgekeerde hellingen evenwijdig zijn. Dan hebben de lijnen verschillende hellingen en snijden ze elkaar."
+   ],
+   "uh": "Wat geldt voor de richtingscoëfficiënten van twee evenwijdige lijnen?"
+  },
+  {
+   "v": "Welke vorm heeft een parametervoorstelling van een lijn?",
+   "o": [
+    "y = mx + n",
+    "x² + y² = r²",
+    "x = x₀ + p·t en y = y₀ + q·t",
+    "ax + by = c"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 2,
+   "u": "Kies de vorm die past bij de vraag: y = mx + n voor een richtingscoëfficiënt, een parametervoorstelling voor punten en richtingen. Rekenen tussen de vormen gaat door de parameter te elimineren of x = t te nemen. Voor een hoek gebruik je de richtingshoeken, arctan van de richtingscoëfficiënt, of de richtingsvectoren.",
+   "uo": [
+    "Koos je y = mx + n? Dan neem je de vergelijking van een lijn. Een parametervoorstelling schrijft x en y apart uit in een parameter.",
+    "Koos je x² + y² = r²? Dan verwar je de lijn met een cirkel. Een cirkel heeft kwadraten van x en y, een lijn alleen eerste machten.",
+    "Klopt: een steunpunt plus de parameter maal de richtingsvector.",
+    "Koos je ax + by = c? Dan geef je een correcte vorm van een lijn, maar zonder een parameter. Bij een parametervoorstelling staat er een t in."
+   ],
+   "uh": "Welke vorm heeft een parametervoorstelling van een lijn?"
+  },
+  {
+   "v": "Wat is de richtingsvector van de lijn met x = 2 + 3t en y = 1 + 5t?",
+   "o": [
+    "(2, 1)",
+    "(3, 5)",
+    "(5, 3)",
+    "(2, 3)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 2,
+   "u": "Kies de vorm die past bij de vraag: y = mx + n voor een richtingscoëfficiënt, een parametervoorstelling voor punten en richtingen. Rekenen tussen de vormen gaat door de parameter te elimineren of x = t te nemen. Voor een hoek gebruik je de richtingshoeken, arctan van de richtingscoëfficiënt, of de richtingsvectoren.",
+   "uo": [
+    "Koos je (2, 1)? Dan neem je het steunpunt. Dat zijn de getallen zonder t. Zo hoort het: de richtingsvector bestaat uit de getallen bij t.",
+    "Klopt: de richtingsvector bestaat uit de getallen bij t.",
+    "Koos je (5, 3)? Dan verwissel je de volgorde. De eerste coördinaat hoort bij x, dus 3. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je (2, 3)? Dan neem je de eerste getallen van beide regels. De richtingsvector bestaat uit de getallen bij t. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat is de richtingsvector van de lijn met x = 2 + 3t en y = 1 + 5t?"
+  },
+  {
+   "v": "Welke vorm kun je niet gebruiken voor de verticale lijn x = 4?",
+   "o": [
+    "x = 4 + 0·t en y = t",
+    "ax + by = c met b = 0",
+    "x = 4",
+    "y = mx + n"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Kies de vorm die past bij de vraag: y = mx + n voor een richtingscoëfficiënt, een parametervoorstelling voor punten en richtingen. Rekenen tussen de vormen gaat door de parameter te elimineren of x = t te nemen. Voor een hoek gebruik je de richtingshoeken, arctan van de richtingscoëfficiënt, of de richtingsvectoren.",
+   "uo": [
+    "Koos je x = 4 + 0·t en y = t? Dan kies je een parametervoorstelling. Die kan wel, met richtingsvector (0, 1). Zo hoort het: een verticale lijn heeft geen richtingscoëfficiënt.",
+    "Koos je ax + by = c met b = 0? Dan kies je de algemene vorm. Daarmee schrijf je ook een verticale lijn. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je x = 4? Dan kies je de eenvoudigste vorm. Dat is al de vergelijking van de verticale lijn zelf. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: een verticale lijn heeft geen richtingscoëfficiënt."
+   ],
+   "uh": "Welke vorm kun je niet gebruiken voor de verticale lijn x = 4?"
+  },
+  {
+   "v": "Hoeveel punten heb je minimaal nodig om een lijn vast te leggen?",
+   "o": [
+    "twee punten",
+    "één punt",
+    "ten minste drie punten",
+    "vier punten"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 0,
+   "u": "Kies de vorm die past bij de vraag: y = mx + n voor een richtingscoëfficiënt, een parametervoorstelling voor punten en richtingen. Rekenen tussen de vormen gaat door de parameter te elimineren of x = t te nemen. Voor een hoek gebruik je de richtingshoeken, arctan van de richtingscoëfficiënt, of de richtingsvectoren.",
+   "uo": [
+    "Klopt: door twee verschillende punten gaat precies één lijn.",
+    "Koos je één punt? Dan denk je dat één punt volstaat. Door één punt gaan oneindig veel lijnen. Zo hoort het: door twee verschillende punten gaat precies één lijn.",
+    "Koos je ten minste drie punten? Dan denk je dat er meer nodig zijn. Twee punten leggen de lijn al vast. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je vier punten? Dan neem je een te groot aantal. Een lijn heeft maar een richting en een punt nodig. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel punten heb je minimaal nodig om een lijn vast te leggen?"
+  },
+  {
+   "v": "Stel de vergelijking op van de lijn door A(1, 3) en B(5, 11).",
+   "o": [
+    "y = 8x − 5",
+    "y = ½x + 2,5",
+    "y = 2x + 1",
+    "y = 2x + 3"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Kies de vorm die past bij de vraag: y = mx + n voor een richtingscoëfficiënt, een parametervoorstelling voor punten en richtingen. Rekenen tussen de vormen gaat door de parameter te elimineren of x = t te nemen. Voor een hoek gebruik je de richtingshoeken, arctan van de richtingscoëfficiënt, of de richtingsvectoren.",
+   "uo": [
+    "Koos je y = 8x − 5? Dan neem je Δy als richtingscoëfficiënt. Die moet je delen door Δx = 4. Zo hoort het: m = 8/4 = 2 en 3 = 2 · 1 + n geeft n = 1.",
+    "Koos je y = ½x + 2,5? Dan draai je de breuk om. De richtingscoëfficiënt is Δy/Δx = 8/4. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: m = 8/4 = 2 en 3 = 2 · 1 + n geeft n = 1.",
+    "Koos je y = 2x + 3? Dan neem je de y-coördinaat van A als n. Vul het punt in: 3 = 2 · 1 + n. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Stel de vergelijking op van de lijn door A(1, 3) en B(5, 11).",
+   "ctx": "Een leerling stelt de vergelijking van een lijn op in het coördinatenstelsel. Hij berekent de richtingscoëfficiënt m = Δy/Δx uit twee punten, vult een van de punten in y = mx + n in om n te vinden en controleert met het tweede punt."
+  },
+  {
+   "v": "De lijn y = −3x + 7 gaat door het punt (a, 1). Bereken a.",
+   "o": [
+    "a = −2",
+    "a = 2",
+    "a = 6",
+    "a = 8/3"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Kies de vorm die past bij de vraag: y = mx + n voor een richtingscoëfficiënt, een parametervoorstelling voor punten en richtingen. Rekenen tussen de vormen gaat door de parameter te elimineren of x = t te nemen. Voor een hoek gebruik je de richtingshoeken, arctan van de richtingscoëfficiënt, of de richtingsvectoren.",
+   "uo": [
+    "Koos je a = −2? Dan vergeet je dat −3a naar de andere kant gaat met het teken om. Uit −3a = −6 volgt a = 2. Zo hoort het: 1 = −3a + 7 geeft a = 2.",
+    "Klopt: 1 = −3a + 7 geeft a = 2, dus het antwoord is a = 2.",
+    "Koos je a = 6? Dan trek je 7 − 1 af en vergeet te delen door −3. Uit −3a = −6 volgt a = 2. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je a = 8/3? Dan tel je 7 en 1 op. De vergelijking is 1 = −3a + 7, dus −3a = −6. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "De lijn y = −3x + 7 gaat door het punt (a, 1). Bereken a.",
+   "ctx": "Een leerling stelt de vergelijking van een lijn op in het coördinatenstelsel. Hij berekent de richtingscoëfficiënt m = Δy/Δx uit twee punten, vult een van de punten in y = mx + n in om n te vinden en controleert met het tweede punt."
+  },
+  {
+   "v": "Stel de vergelijking op van de lijn door (4, 3) loodrecht op y = 2x + 1.",
+   "o": [
+    "y = 2x − 5",
+    "y = −2x + 11",
+    "y = ½x + 1",
+    "y = −½x + 5"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Kies de vorm die past bij de vraag: y = mx + n voor een richtingscoëfficiënt, een parametervoorstelling voor punten en richtingen. Rekenen tussen de vormen gaat door de parameter te elimineren of x = t te nemen. Voor een hoek gebruik je de richtingshoeken, arctan van de richtingscoëfficiënt, of de richtingsvectoren.",
+   "uo": [
+    "Koos je y = 2x − 5? Dan neem je dezelfde richtingscoëfficiënt. Dat is een evenwijdige lijn door (4, 3). Zo hoort het: m = −½ en 3 = −½ · 4 + n geeft n = 5.",
+    "Koos je y = −2x + 11? Dan neem je alleen het tegengestelde van m. Het product 2 · (−2) is −4 en niet −1. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je y = ½x + 1? Dan neem je alleen het omgekeerde. Voor een loodlijn heb je ook het tegengestelde nodig. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: m = −½ en 3 = −½ · 4 + n geeft n = 5, dus het antwoord is y = −½x + 5."
+   ],
+   "uh": "Stel de vergelijking op van de lijn door (4, 3) loodrecht op y = 2x + 1.",
+   "ctx": "Een leerling onderzoekt evenwijdige en loodrechte lijnen. Twee lijnen zijn evenwijdig als hun richtingscoëfficiënten gelijk zijn, en loodrecht als het product van de richtingscoëfficiënten gelijk is aan −1. Een loodlijn door een punt stelt hij op met de omgekeerde, tegengestelde richtingscoëfficiënt."
+  },
+  {
+   "v": "Wat is het product van de richtingscoëfficiënten van y = 3x en y = −x/3?",
+   "o": [
+    "−1",
+    "1",
+    "0",
+    "−3"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 1,
+   "u": "Kies de vorm die past bij de vraag: y = mx + n voor een richtingscoëfficiënt, een parametervoorstelling voor punten en richtingen. Rekenen tussen de vormen gaat door de parameter te elimineren of x = t te nemen. Voor een hoek gebruik je de richtingshoeken, arctan van de richtingscoëfficiënt, of de richtingsvectoren.",
+   "uo": [
+    "Klopt: 3 · (−1/3) = −1, dus de lijnen staan loodrecht op elkaar.",
+    "Koos je 1? Dan vergeet je het minteken. De tweede richtingscoëfficiënt is negatief. Zo hoort het: 3 · (−1/3) = −1, dus de lijnen staan loodrecht op elkaar.",
+    "Koos je 0? Dan denk je dat tegengestelde getallen product 0 geven. Het product van 3 en −1/3 is −1. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je −3? Dan vermenigvuldig je maar met één getal. Het product is 3 · (−1/3). Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat is het product van de richtingscoëfficiënten van y = 3x en y = −x/3?",
+   "ctx": "Een leerling onderzoekt evenwijdige en loodrechte lijnen. Twee lijnen zijn evenwijdig als hun richtingscoëfficiënten gelijk zijn, en loodrecht als het product van de richtingscoëfficiënten gelijk is aan −1. Een loodlijn door een punt stelt hij op met de omgekeerde, tegengestelde richtingscoëfficiënt."
+  },
+  {
+   "v": "Geef een parametervoorstelling van de lijn door A(1, 3) en B(5, 11).",
+   "o": [
+    "x = 1 + 5t, y = 3 + 11t",
+    "x = 4 + t, y = 8 + 3t",
+    "x = 1 + 4t, y = 3 + 8t",
+    "x = 1 + 8t, y = 3 + 4t"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Kies de vorm die past bij de vraag: y = mx + n voor een richtingscoëfficiënt, een parametervoorstelling voor punten en richtingen. Rekenen tussen de vormen gaat door de parameter te elimineren of x = t te nemen. Voor een hoek gebruik je de richtingshoeken, arctan van de richtingscoëfficiënt, of de richtingsvectoren.",
+   "uo": [
+    "Koos je x = 1 + 5t, y = 3 + 11t? Dan neem je de coördinaten van B als richtingsvector. De richtingsvector is B − A. Zo hoort het: steunpunt A en richtingsvector B − A = (4, 8).",
+    "Koos je x = 4 + t, y = 8 + 3t? Dan neem je het verschil als steunpunt. Het steunpunt is A en het verschil is de richting.",
+    "Klopt: steunpunt A en richtingsvector B − A = (4, 8).",
+    "Koos je x = 1 + 8t, y = 3 + 4t? Dan verwissel je de componenten. Bij x hoort het verschil in x, dus 4. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Geef een parametervoorstelling van de lijn door A(1, 3) en B(5, 11).",
+   "ctx": "Een leerling schrijft een lijn als parametervoorstelling x = x₀ + p·t, y = y₀ + q·t. Het punt (x₀, y₀) is het steunpunt en (p, q) is de richtingsvector. Elke waarde van de parameter t geeft één punt van de lijn en t = 0 geeft het steunpunt."
+  },
+  {
+   "v": "Welk punt hoort bij t = 2 op de lijn x = 2 + 3t, y = 1 + 5t?",
+   "o": [
+    "(5, 6)",
+    "(8, 11)",
+    "(6, 10)",
+    "(8, 7)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Kies de vorm die past bij de vraag: y = mx + n voor een richtingscoëfficiënt, een parametervoorstelling voor punten en richtingen. Rekenen tussen de vormen gaat door de parameter te elimineren of x = t te nemen. Voor een hoek gebruik je de richtingshoeken, arctan van de richtingscoëfficiënt, of de richtingsvectoren.",
+   "uo": [
+    "Koos je (5, 6)? Dan vul je t = 1 in. Voor t = 2 telt de richtingsvector twee keer. Zo hoort het: x = 2 + 6 = 8 en y = 1 + 10 = 11.",
+    "Klopt: x = 2 + 6 = 8 en y = 1 + 10 = 11, dus het antwoord is (8, 11).",
+    "Koos je (6, 10)? Dan vermenigvuldig je het steunpunt met t. Je moet de richtingsvector met t vermenigvuldigen en bij het steunpunt optellen.",
+    "Koos je (8, 7)? Dan reken je y verkeerd uit. Bij t = 2 geldt 1 + 5 · 2 = 11. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk punt hoort bij t = 2 op de lijn x = 2 + 3t, y = 1 + 5t?",
+   "ctx": "Een leerling schrijft een lijn als parametervoorstelling x = x₀ + p·t, y = y₀ + q·t. Het punt (x₀, y₀) is het steunpunt en (p, q) is de richtingsvector. Elke waarde van de parameter t geeft één punt van de lijn en t = 0 geeft het steunpunt."
+  },
+  {
+   "v": "Schrijf x = 1 + 4t, y = 3 + 8t als vergelijking in de vorm y = mx + n.",
+   "o": [
+    "y = 2x + 3",
+    "y = ½x + 2,5",
+    "y = 4x + 8",
+    "y = 2x + 1"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Kies de vorm die past bij de vraag: y = mx + n voor een richtingscoëfficiënt, een parametervoorstelling voor punten en richtingen. Rekenen tussen de vormen gaat door de parameter te elimineren of x = t te nemen. Voor een hoek gebruik je de richtingshoeken, arctan van de richtingscoëfficiënt, of de richtingsvectoren.",
+   "uo": [
+    "Koos je y = 2x + 3? Dan vergeet je x − 1 uit te werken. Dan mis je de −2 die van 3 een 1 maakt. Zo hoort het: t = (x − 1)/4 geeft y = 3 + 2(x − 1) = 2x + 1.",
+    "Koos je y = ½x + 2,5? Dan draai je de richtingscoëfficiënt om. Hier is m = 8/4. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je y = 4x + 8? Dan neem je de getallen zonder te elimineren. Bij het elimineren van t verdwijnen ze. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: t = (x − 1)/4 geeft y = 3 + 2(x − 1) = 2x + 1."
+   ],
+   "uh": "Schrijf x = 1 + 4t, y = 3 + 8t als vergelijking in de vorm y = mx + n.",
+   "ctx": "Een leerling rekent een parametervoorstelling om naar een vergelijking door de parameter t te elimineren. Hij schrijft t uit de eerste vergelijking en vult die in de tweede in. Omgekeerd neemt hij bij y = mx + n gewoon x = t en schrijft y in t."
+  },
+  {
+   "v": "Schrijf y = 3x − 2 als parametervoorstelling met x = t.",
+   "o": [
+    "x = t, y = 3t − 2",
+    "x = t, y = 3 − 2t",
+    "x = 3t, y = t − 2",
+    "x = t, y = −2t + 3"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 3,
+   "u": "Kies de vorm die past bij de vraag: y = mx + n voor een richtingscoëfficiënt, een parametervoorstelling voor punten en richtingen. Rekenen tussen de vormen gaat door de parameter te elimineren of x = t te nemen. Voor een hoek gebruik je de richtingshoeken, arctan van de richtingscoëfficiënt, of de richtingsvectoren.",
+   "uo": [
+    "Klopt: x = t invullen in y = 3x − 2, dus het antwoord is x = t, y = 3t − 2.",
+    "Koos je x = t, y = 3 − 2t? Dan verwissel je de termen. Bij y = 3x − 2 hoort 3t − 2. Zo hoort het: x = t invullen in y = 3x − 2.",
+    "Koos je x = 3t, y = t − 2? Dan verwissel je de rollen van x en y. Je neemt x = t en schrijft y in t. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je x = t, y = −2t + 3? Dan verwissel je de coëfficiënten. De richtingscoëfficiënt 3 blijft bij t staan. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Schrijf y = 3x − 2 als parametervoorstelling met x = t.",
+   "ctx": "Een leerling rekent een parametervoorstelling om naar een vergelijking door de parameter t te elimineren. Hij schrijft t uit de eerste vergelijking en vult die in de tweede in. Omgekeerd neemt hij bij y = mx + n gewoon x = t en schrijft y in t."
+  },
+  {
+   "v": "Bereken de hoek tussen de lijnen y = x en y = √3·x.",
+   "o": [
+    "105° (45° + 60°)",
+    "45° (alleen de eerste lijn)",
+    "15°",
+    "60° (alleen de tweede lijn)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Kies de vorm die past bij de vraag: y = mx + n voor een richtingscoëfficiënt, een parametervoorstelling voor punten en richtingen. Rekenen tussen de vormen gaat door de parameter te elimineren of x = t te nemen. Voor een hoek gebruik je de richtingshoeken, arctan van de richtingscoëfficiënt, of de richtingsvectoren.",
+   "uo": [
+    "Koos je 105° (45° + 60°)? Dan tel je de twee richtingshoeken op en krijgt een stompe hoek. De hoek tussen de lijnen is hun verschil.",
+    "Koos je 45° (alleen de eerste lijn)? Dan blijf je bij de ene lijn steken en meet de hoek van y = x met de x-as in plaats van tussen de twee lijnen.",
+    "Klopt: richtingshoeken 45° en 60°; het verschil is 15°.",
+    "Koos je 60° (alleen de tweede lijn)? Dan neem je arctan √3 en vergeet dat ook de eerste lijn een helling heeft; je moet de twee richtingshoeken aftrekken."
+   ],
+   "uh": "Bereken de hoek tussen de lijnen y = x en y = √3·x.",
+   "ctx": "Een leerling berekent de hoek tussen twee lijnen. Bij vergelijkingen y = mx + n gebruikt hij de richtingshoek arctan m van elke lijn en neemt het verschil; bij parametervoorstellingen gebruikt hij de richtingsvectoren, waarvan het inproduct 0 is bij loodrechte lijnen."
+  },
+  {
+   "v": "Hoe groot is de hoek tussen y = 2x en de x-as, op één decimaal?",
+   "o": [
+    "26,6° (arctan ½)",
+    "63,4°",
+    "2,0° (m als hoek)",
+    "90,0° (loodrecht)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 4,
+   "u": "Kies de vorm die past bij de vraag: y = mx + n voor een richtingscoëfficiënt, een parametervoorstelling voor punten en richtingen. Rekenen tussen de vormen gaat door de parameter te elimineren of x = t te nemen. Voor een hoek gebruik je de richtingshoeken, arctan van de richtingscoëfficiënt, of de richtingsvectoren.",
+   "uo": [
+    "Koos je 26,6° (arctan ½)? Dan gebruik je de omgekeerde richtingscoëfficiënt. De hoek met de x-as volgt uit tan α = 2. Zo hoort het: tan α = 2 geeft α = arctan 2 ≈ 63,4°.",
+    "Klopt: tan α = 2 geeft α = arctan 2 ≈ 63,4°, dus het antwoord is 63,4°.",
+    "Koos je 2,0° (m als hoek)? Dan neem je de richtingscoëfficiënt als hoek. Je moet arctan van m nemen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 90,0° (loodrecht)? Dan denk je dat de lijn loodrecht op de x-as staat. Dat is alleen bij een verticale lijn. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe groot is de hoek tussen y = 2x en de x-as, op één decimaal?",
+   "ctx": "Een leerling berekent de hoek tussen twee lijnen. Bij vergelijkingen y = mx + n gebruikt hij de richtingshoek arctan m van elke lijn en neemt het verschil; bij parametervoorstellingen gebruikt hij de richtingsvectoren, waarvan het inproduct 0 is bij loodrechte lijnen."
+  },
+  {
+   "v": "Bereken de hoek tussen y = 2x en y = −3x + 4, op één decimaal.",
+   "o": [
+    "171,9° (de hoeken opgeteld)",
+    "5,0° (het verschil van de m’s)",
+    "90,0° (omdat de lijnen elkaar snijden)",
+    "45,0°"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Kies de vorm die past bij de vraag: y = mx + n voor een richtingscoëfficiënt, een parametervoorstelling voor punten en richtingen. Rekenen tussen de vormen gaat door de parameter te elimineren of x = t te nemen. Voor een hoek gebruik je de richtingshoeken, arctan van de richtingscoëfficiënt, of de richtingsvectoren.",
+   "uo": [
+    "Koos je 171,9° (de hoeken opgeteld)? Dan tel je de richtingshoeken op. De hoek tussen de lijnen is het verschil. Zo hoort het: richtingshoeken 63,4° en 108,4°; het verschil is 45,0°.",
+    "Koos je 5,0° (het verschil van de m’s)? Dan neem je het verschil van de richtingscoëfficiënten als hoek. Eerst moet je arctan nemen.",
+    "Koos je 90,0° (omdat de lijnen elkaar snijden)? Dan neem je aan dat snijdende lijnen loodrecht staan. Het product 2 · (−3) is −6 en niet −1.",
+    "Klopt: richtingshoeken 63,4° en 108,4°; het verschil is 45,0°."
+   ],
+   "uh": "Bereken de hoek tussen y = 2x en y = −3x + 4, op één decimaal.",
+   "ctx": "Een leerling berekent de hoek tussen twee lijnen. Bij vergelijkingen y = mx + n gebruikt hij de richtingshoek arctan m van elke lijn en neemt het verschil; bij parametervoorstellingen gebruikt hij de richtingsvectoren, waarvan het inproduct 0 is bij loodrechte lijnen."
+  },
+  {
+   "v": "Stel de vergelijking op van pad 1 door A(0, 2) en B(6, 5).",
+   "o": [
+    "y = ½x + 2",
+    "y = 2x + 2",
+    "y = ½x + 5",
+    "y = 3x + 2"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 0,
+   "u": "Kies de vorm die past bij de vraag: y = mx + n voor een richtingscoëfficiënt, een parametervoorstelling voor punten en richtingen. Rekenen tussen de vormen gaat door de parameter te elimineren of x = t te nemen. Voor een hoek gebruik je de richtingshoeken, arctan van de richtingscoëfficiënt, of de richtingsvectoren.",
+   "uo": [
+    "Klopt: m = 3/6 = ½ en het snijpunt met de y-as is 2.",
+    "Koos je y = 2x + 2? Dan draai je de breuk om. m is Δy/Δx = 3/6. Zo hoort het: m = 3/6 = ½ en het snijpunt met de y-as is 2.",
+    "Koos je y = ½x + 5? Dan neem je de y-coördinaat van B als n. Het snijpunt met de y-as is de y-coördinaat van A. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je y = 3x + 2? Dan neem je Δy als richtingscoëfficiënt. Je moet delen door Δx = 6. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Stel de vergelijking op van pad 1 door A(0, 2) en B(6, 5).",
+   "ctx": "Een tuinarchitect tekent twee rechte paden in een coördinatenstelsel (in meter). Pad 1 gaat door A(0, 2) en B(6, 5). Pad 2 loopt loodrecht op pad 1 en gaat door B. Hij schrijft de paden als y = mx + n en berekent waar ze de assen snijden."
+  },
+  {
+   "v": "Welke vergelijking heeft pad 2, loodrecht op pad 1 en door B(6, 5)?",
+   "o": [
+    "y = −½x + 8",
+    "y = 2x − 7",
+    "y = −2x + 17",
+    "y = −2x + 5"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 1,
+   "u": "Kies de vorm die past bij de vraag: y = mx + n voor een richtingscoëfficiënt, een parametervoorstelling voor punten en richtingen. Rekenen tussen de vormen gaat door de parameter te elimineren of x = t te nemen. Voor een hoek gebruik je de richtingshoeken, arctan van de richtingscoëfficiënt, of de richtingsvectoren.",
+   "uo": [
+    "Koos je y = −½x + 8? Dan neem je het tegengestelde van m. Het product ½ · (−½) is −¼. Zo hoort het: m = −2 en 5 = −2 · 6 + n geeft n = 17.",
+    "Koos je y = 2x − 7? Dan neem je alleen het omgekeerde zonder minteken. Dat is niet loodrecht. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: m = −2 en 5 = −2 · 6 + n geeft n = 17, dus het antwoord is y = −2x + 17.",
+    "Koos je y = −2x + 5? Dan vergeet je n uit te rekenen. De y-coördinaat van B is niet n. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke vergelijking heeft pad 2, loodrecht op pad 1 en door B(6, 5)?",
+   "ctx": "Een tuinarchitect tekent twee rechte paden in een coördinatenstelsel (in meter). Pad 1 gaat door A(0, 2) en B(6, 5). Pad 2 loopt loodrecht op pad 1 en gaat door B. Hij schrijft de paden als y = mx + n en berekent waar ze de assen snijden."
+  },
+  {
+   "v": "In welk punt snijdt pad 2, y = −2x + 17, de x-as?",
+   "o": [
+    "(17; 0)",
+    "(8,5; 0)",
+    "(0; 17)",
+    "(−8,5; 0)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "Kies de vorm die past bij de vraag: y = mx + n voor een richtingscoëfficiënt, een parametervoorstelling voor punten en richtingen. Rekenen tussen de vormen gaat door de parameter te elimineren of x = t te nemen. Voor een hoek gebruik je de richtingshoeken, arctan van de richtingscoëfficiënt, of de richtingsvectoren.",
+   "uo": [
+    "Koos je (17; 0)? Dan neem je n als x-coördinaat. Het getal n hoort bij het snijpunt met de y-as. Zo hoort het: y = 0 geeft −2x + 17 = 0, dus x = 8,5.",
+    "Klopt: y = 0 geeft −2x + 17 = 0, dus x = 8,5, dus het antwoord is (8,5; 0).",
+    "Koos je (0; 17)? Dan neem je het snijpunt met de y-as. Voor de x-as stel je y = 0. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je (−8,5; 0)? Dan vergeet je het teken. Uit −2x = −17 volgt x = +8,5. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "In welk punt snijdt pad 2, y = −2x + 17, de x-as?",
+   "ctx": "Een tuinarchitect tekent twee rechte paden in een coördinatenstelsel (in meter). Pad 1 gaat door A(0, 2) en B(6, 5). Pad 2 loopt loodrecht op pad 1 en gaat door B. Hij schrijft de paden als y = mx + n en berekent waar ze de assen snijden."
+  },
+  {
+   "v": "Een lijn heeft x = 2 + 3t, y = 1 + 5t. Ligt het punt (11, 16) op die lijn?",
+   "o": [
+    "nee, want 11 is niet gelijk aan 16",
+    "ja, bij t = 5",
+    "nee, want de x-coördinaat past niet",
+    "ja, bij t = 3"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Kies de vorm die past bij de vraag: y = mx + n voor een richtingscoëfficiënt, een parametervoorstelling voor punten en richtingen. Rekenen tussen de vormen gaat door de parameter te elimineren of x = t te nemen. Voor een hoek gebruik je de richtingshoeken, arctan van de richtingscoëfficiënt, of de richtingsvectoren.",
+   "uo": [
+    "Koos je nee, want 11 is niet gelijk aan 16? Dan vergelijk je de coördinaten met elkaar. Je moet met dezelfde t beide uitkomsten controleren.",
+    "Koos je ja, bij t = 5? Dan neem je t uit de y-regel. Dan is x = 17 en niet 11. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je nee, want de x-coördinaat past niet? Dan vergeet je 2 + 3t = 11 op te lossen. Dat geeft t = 3 en dat klopt in beide regels.",
+    "Klopt: x = 11 geeft t = 3 en dan y = 1 + 15 = 16."
+   ],
+   "uh": "Een lijn heeft x = 2 + 3t, y = 1 + 5t. Ligt het punt (11, 16) op die lijn?",
+   "ctx": "Een leerling schrijft een lijn als parametervoorstelling x = x₀ + p·t, y = y₀ + q·t. Het punt (x₀, y₀) is het steunpunt en (p, q) is de richtingsvector. Elke waarde van de parameter t geeft één punt van de lijn en t = 0 geeft het steunpunt."
+  },
+  {
+   "v": "Schrijf x = 2 + 3t, y = 1 + 5t als y = mx + n.",
+   "o": [
+    "y = (5/3)x − 7/3",
+    "y = 5x − 9",
+    "y = (5/3)x + 1",
+    "y = (3/5)x + 1"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "Kies de vorm die past bij de vraag: y = mx + n voor een richtingscoëfficiënt, een parametervoorstelling voor punten en richtingen. Rekenen tussen de vormen gaat door de parameter te elimineren of x = t te nemen. Voor een hoek gebruik je de richtingshoeken, arctan van de richtingscoëfficiënt, of de richtingsvectoren.",
+   "uo": [
+    "Klopt: t = (x − 2)/3 en y = 1 + 5(x − 2)/3, dus het antwoord is y = (5/3)x − 7/3.",
+    "Koos je y = 5x − 9? Dan deel je niet door 3. Uit x = 2 + 3t volgt t = (x − 2)/3. Zo hoort het: t = (x − 2)/3 en y = 1 + 5(x − 2)/3.",
+    "Koos je y = (5/3)x + 1? Dan laat je de −10/3 weg. Het uitwerken van 5(x − 2)/3 geeft een constante term. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je y = (3/5)x + 1? Dan draai je de richtingscoëfficiënt om. De richtingscoëfficiënt is q/p = 5/3. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Schrijf x = 2 + 3t, y = 1 + 5t als y = mx + n.",
+   "ctx": "Een leerling rekent een parametervoorstelling om naar een vergelijking door de parameter t te elimineren. Hij schrijft t uit de eerste vergelijking en vult die in de tweede in. Omgekeerd neemt hij bij y = mx + n gewoon x = t en schrijft y in t."
+  },
+  {
+   "v": "Onder welke hoek snijden x = 1 + t, y = 2 + t en x = 3 + t, y = 1 − t elkaar?",
+   "o": [
+    "45°",
+    "180°",
+    "90°",
+    "0° (evenwijdig)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Kies de vorm die past bij de vraag: y = mx + n voor een richtingscoëfficiënt, een parametervoorstelling voor punten en richtingen. Rekenen tussen de vormen gaat door de parameter te elimineren of x = t te nemen. Voor een hoek gebruik je de richtingshoeken, arctan van de richtingscoëfficiënt, of de richtingsvectoren.",
+   "uo": [
+    "Koos je 45°? Dan neem je de hoek van één lijn met de x-as. De hoek tussen de lijnen is het verschil van 45° en −45°. Zo hoort het: de richtingsvectoren (1, 1) en (1, −1) hebben inproduct 1 − 1 = 0.",
+    "Koos je 180°? Dan neem je een gestrekte hoek. De lijnen snijden elkaar onder een rechte hoek. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: de richtingsvectoren (1, 1) en (1, −1) hebben inproduct 1 − 1 = 0.",
+    "Koos je 0° (evenwijdig)? Dan denk je dat de lijnen evenwijdig zijn. De richtingsvectoren verschillen en snijden elkaar."
+   ],
+   "uh": "Onder welke hoek snijden x = 1 + t, y = 2 + t en x = 3 + t, y = 1 − t elkaar?",
+   "ctx": "Een leerling berekent de hoek tussen twee lijnen. Bij vergelijkingen y = mx + n gebruikt hij de richtingshoek arctan m van elke lijn en neemt het verschil; bij parametervoorstellingen gebruikt hij de richtingsvectoren, waarvan het inproduct 0 is bij loodrechte lijnen."
+  },
+  {
+   "v": "Voor welke p staat y = px + 1 loodrecht op y = 4x − 3?",
+   "o": [
+    "p = 4",
+    "p = −¼",
+    "p = −4",
+    "p = ¼"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "Kies de vorm die past bij de vraag: y = mx + n voor een richtingscoëfficiënt, een parametervoorstelling voor punten en richtingen. Rekenen tussen de vormen gaat door de parameter te elimineren of x = t te nemen. Voor een hoek gebruik je de richtingshoeken, arctan van de richtingscoëfficiënt, of de richtingsvectoren.",
+   "uo": [
+    "Koos je p = 4? Dan neem je dezelfde richtingscoëfficiënt. Dat geeft evenwijdige lijnen. Zo hoort het: 4 · p = −1 geeft p = −¼.",
+    "Klopt: 4 · p = −1 geeft p = −¼, dus het antwoord is p = −¼.",
+    "Koos je p = −4? Dan draai je alleen het teken om. Het product 4 · (−4) is −16. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je p = ¼? Dan neem je alleen het omgekeerde. Het product is dan +1. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Voor welke p staat y = px + 1 loodrecht op y = 4x − 3?",
+   "ctx": "Een leerling onderzoekt evenwijdige en loodrechte lijnen. Twee lijnen zijn evenwijdig als hun richtingscoëfficiënten gelijk zijn, en loodrecht als het product van de richtingscoëfficiënten gelijk is aan −1. Een loodlijn door een punt stelt hij op met de omgekeerde, tegengestelde richtingscoëfficiënt."
+  },
+  {
+   "v": "Voor welke a zijn de lijnen y = 2x + 1 en ax + 3y = 5 evenwijdig?",
+   "o": [
+    "a = 6",
+    "a = 2/3",
+    "a = −2/3",
+    "a = −6"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 0,
+   "u": "Kies de vorm die past bij de vraag: y = mx + n voor een richtingscoëfficiënt, een parametervoorstelling voor punten en richtingen. Rekenen tussen de vormen gaat door de parameter te elimineren of x = t te nemen. Voor een hoek gebruik je de richtingshoeken, arctan van de richtingscoëfficiënt, of de richtingsvectoren.",
+   "uo": [
+    "Koos je a = 6? Dan vergeet je het minteken. Bij het isoleren van y krijg je −a/3. Zo hoort het: ax + 3y = 5 geeft y = −(a/3)x + 5/3; −a/3 = 2 geeft a = −6.",
+    "Koos je a = 2/3? Dan neem je de richtingscoëfficiënten aan elkaar gelijk zonder te isoleren. Eerst moet je y vrijmaken.",
+    "Koos je a = −2/3? Dan deel je door a in plaats van door 3. Uit −a/3 = 2 volgt a = −6. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: ax + 3y = 5 geeft y = −(a/3)x + 5/3; −a/3 = 2 geeft a = −6."
+   ],
+   "uh": "Voor welke a zijn de lijnen y = 2x + 1 en ax + 3y = 5 evenwijdig?",
+   "ctx": "Een leerling stelt de vergelijking van een lijn op in het coördinatenstelsel. Hij berekent de richtingscoëfficiënt m = Δy/Δx uit twee punten, vult een van de punten in y = mx + n in om n te vinden en controleert met het tweede punt."
+  },
+  {
+   "v": "Geef een parametervoorstelling van y = 2x + 1 met steunpunt (0, 1).",
+   "o": [
+    "x = t, y = 1 + 2t",
+    "x = t, y = 2 + t",
+    "x = 2t, y = 1 + t",
+    "x = 1 + t, y = 2t"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Kies de vorm die past bij de vraag: y = mx + n voor een richtingscoëfficiënt, een parametervoorstelling voor punten en richtingen. Rekenen tussen de vormen gaat door de parameter te elimineren of x = t te nemen. Voor een hoek gebruik je de richtingshoeken, arctan van de richtingscoëfficiënt, of de richtingsvectoren.",
+   "uo": [
+    "Klopt: steunpunt (0, 1) en richtingsvector (1, 2).",
+    "Koos je x = t, y = 2 + t? Dan verwissel je de componenten. Bij x = t hoort y = 1 + 2t. Zo hoort het: steunpunt (0, 1) en richtingsvector (1, 2).",
+    "Koos je x = 2t, y = 1 + t? Dan verwissel je de rollen van x en y. De richtingsvector is (1, 2). Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je x = 1 + t, y = 2t? Dan neem je het steunpunt (1, 0). Het steunpunt is (0, 1). Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Geef een parametervoorstelling van y = 2x + 1 met steunpunt (0, 1).",
+   "ctx": "Een leerling schrijft een lijn als parametervoorstelling x = x₀ + p·t, y = y₀ + q·t. Het punt (x₀, y₀) is het steunpunt en (p, q) is de richtingsvector. Elke waarde van de parameter t geeft één punt van de lijn en t = 0 geeft het steunpunt."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling stelt in een coördinatenstelsel de vergelijking op van de lijn door A(1, 3) en B(5, 11). Hij berekent de richtingscoëfficiënt, bepaalt n met een van de punten en controleert zijn vergelijking met het andere punt.",
+   "v": "Stel de vergelijking op van de lijn AB.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "m = (11 − 3)/(5 − 1) = 2 (1p). 3 = 2 · 1 + n geeft n = 1 (1p). y = 2x + 1; controle met B: 2 · 5 + 1 = 11 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling stelt de vergelijking op van de lijn door (4, 3) die loodrecht staat op de lijn y = 2x + 1. Hij gebruikt dat het product van de richtingscoëfficiënten van loodrechte lijnen −1 is.",
+   "v": "Stel de vergelijking van de loodlijn door (4, 3) op.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "De richtingscoëfficiënt is −1/2 (1p). 3 = −½ · 4 + n (1p). n = 5, dus y = −½x + 5 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling schrijft de lijn door A(1, 3) en B(5, 11) als parametervoorstelling en rekent die daarna om naar een vergelijking door de parameter te elimineren.",
+   "v": "Geef een parametervoorstelling van AB en reken om naar y = mx + n.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Richtingsvector (4, 8), dus x = 1 + 4t en y = 3 + 8t (1p). t = (x − 1)/4 (1p). y = 3 + 2(x − 1) = 2x + 1 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling berekent de hoek tussen de lijnen y = 2x en y = −3x + 4. Hij bepaalt eerst de richtingshoek van beide lijnen en trekt die van elkaar af. Hij rondt af op één decimaal.",
+   "v": "Bereken de hoek tussen y = 2x en y = −3x + 4.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "arctan 2 ≈ 63,4° (1p). De tweede lijn heeft richtingshoek 180° − arctan 3 ≈ 108,4° (1p). Het verschil is 45,0° (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling onderzoekt of het punt (11, 16) op de lijn x = 2 + 3t, y = 1 + 5t ligt en bepaalt daarna de richtingscoëfficiënt van de lijn.",
+   "v": "Onderzoek of (11, 16) op de lijn ligt en bepaal de richtingscoëfficiënt.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "x = 11 geeft t = 3 (1p). Dan y = 1 + 15 = 16, dus het punt ligt op de lijn (1p). De richtingscoëfficiënt is 5/3 (1p)."
+  }
+ ]
+}
