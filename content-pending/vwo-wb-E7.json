@@ -1,0 +1,682 @@
+{
+ "id": "E7",
+ "lo": "wb.E.7",
+ "gs": 2,
+ "naam": "De baan van een bewegend punt onderzoeken met snelheid, versnelling en raaklijn",
+ "beschrijving": "Je onderzoekt de baan van een bewegend punt met een tijdsafhankelijke vectorvoorstelling: je berekent plaats, snelheidsvector en versnellingsvector met afgeleiden, bepaalt de baansnelheid, stelt een raaklijn aan de baan op en vindt horizontale en verticale raaklijnen en stilstaan.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Plaats op de baan",
+  "Snelheid en baansnelheid",
+  "Versnelling",
+  "Raaklijn aan de baan",
+  "Bijzondere punten en toepassingen"
+ ],
+ "sam": "Een bewegend punt heeft plaats (x(t), y(t)) op tijdstip t. De snelheidsvector is v(t) = (x′(t), y′(t)), de baansnelheid is |v| en de versnellingsvector is a(t) = (x″(t), y″(t)). De raaklijn aan de baan op tijdstip t heeft steunpunt P(t) en richtingsvector v(t). Een raaklijn is horizontaal als y′ = 0 en x′ ≠ 0, verticaal als x′ = 0 en y′ ≠ 0; het punt staat stil als v de nulvector is. Controleer de eenheden: meter, meter per seconde en meter per seconde kwadraat.",
+ "begrippen": [
+  {
+   "t": "Baan",
+   "d": "De verzameling van alle punten (x(t), y(t)) die het bewegende punt doorloopt."
+  },
+  {
+   "t": "Plaatsvector",
+   "d": "De vector (x(t), y(t)) van de oorsprong naar het punt op tijdstip t."
+  },
+  {
+   "t": "Snelheidsvector",
+   "d": "v(t) = (x′(t), y′(t))."
+  },
+  {
+   "t": "Baansnelheid",
+   "d": "De lengte |v| van de snelheidsvector."
+  },
+  {
+   "t": "Versnellingsvector",
+   "d": "a(t) = (x″(t), y″(t))."
+  },
+  {
+   "t": "Baanversnelling",
+   "d": "De lengte |a| van de versnellingsvector."
+  },
+  {
+   "t": "Raaklijn",
+   "d": "De lijn door P(t) met de snelheidsvector als richtingsvector."
+  },
+  {
+   "t": "Richtingsvector",
+   "d": "De vector die de richting van een lijn aangeeft."
+  },
+  {
+   "t": "Afgeleide",
+   "d": "De verandering van een functie per tijdseenheid."
+  },
+  {
+   "t": "Tijdstip",
+   "d": "Een waarde van de parameter t."
+  },
+  {
+   "t": "Horizontale raaklijn",
+   "d": "Een raaklijn met y′(t) = 0 en x′(t) ≠ 0."
+  },
+  {
+   "t": "Verticale raaklijn",
+   "d": "Een raaklijn met x′(t) = 0 en y′(t) ≠ 0."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Wat beschrijft een tijdsafhankelijke vectorvoorstelling (x(t), y(t))?",
+   "o": [
+    "de snelheid op tijdstip t",
+    "de plaats van een bewegend punt op tijdstip t",
+    "de versnelling op tijdstip t",
+    "de afgelegde afstand van het punt"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Schrijf de baan als (x(t), y(t)). De snelheidsvector is (x′(t), y′(t)), de versnellingsvector is (x″(t), y″(t)) en de baansnelheid is de lengte van de snelheidsvector. De raaklijn heeft de snelheidsvector als richting. Horizontaal: y′ = 0 en x′ ≠ 0; verticaal: x′ = 0 en y′ ≠ 0.",
+   "uo": [
+    "Koos je de snelheid op tijdstip t? Dan verwar je plaats met snelheid. De snelheid volgt pas na differentiëren. Zo hoort het: voor elke t hoort er één punt op de baan.",
+    "Klopt: voor elke t hoort er één punt op de baan.",
+    "Koos je de versnelling op tijdstip t? Dan verwar je plaats met versnelling. Die volgt uit de tweede afgeleide. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de afgelegde afstand van het punt? Dan denk je dat de formules de afstand geven. Ze geven de coördinaten van het punt."
+   ],
+   "uh": "Wat beschrijft een tijdsafhankelijke vectorvoorstelling (x(t), y(t))?"
+  },
+  {
+   "v": "Hoe vind je de snelheidsvector uit (x(t), y(t))?",
+   "o": [
+    "door x(t) en y(t) te integreren",
+    "door x(t) en y(t) bij elkaar op te tellen",
+    "door één waarde van t in te vullen",
+    "door x(t) en y(t) te differentiëren"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Schrijf de baan als (x(t), y(t)). De snelheidsvector is (x′(t), y′(t)), de versnellingsvector is (x″(t), y″(t)) en de baansnelheid is de lengte van de snelheidsvector. De raaklijn heeft de snelheidsvector als richting. Horizontaal: y′ = 0 en x′ ≠ 0; verticaal: x′ = 0 en y′ ≠ 0.",
+   "uo": [
+    "Koos je door x(t) en y(t) te integreren? Dan draai je de bewerking om. Integreren geeft de plaats uit de snelheid. Zo hoort het: de snelheid is de verandering van de plaats in de tijd.",
+    "Koos je door x(t) en y(t) bij elkaar op te tellen? Dan tel je de componenten op. Dat levert geen snelheid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je door één waarde van t in te vullen? Dan vul je t in. Dat geeft de plaats op dat tijdstip, niet de snelheid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: de snelheid is de verandering van de plaats in de tijd."
+   ],
+   "uh": "Hoe vind je de snelheidsvector uit (x(t), y(t))?"
+  },
+  {
+   "v": "Welke bewerking maakt van v(t) de versnelling a(t)?",
+   "o": [
+    "door de componenten nog een keer te differentiëren",
+    "door de lengte van de vector te nemen",
+    "door de componenten te integreren",
+    "door de vector met t te vermenigvuldigen"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 2,
+   "u": "Schrijf de baan als (x(t), y(t)). De snelheidsvector is (x′(t), y′(t)), de versnellingsvector is (x″(t), y″(t)) en de baansnelheid is de lengte van de snelheidsvector. De raaklijn heeft de snelheidsvector als richting. Horizontaal: y′ = 0 en x′ ≠ 0; verticaal: x′ = 0 en y′ ≠ 0.",
+   "uo": [
+    "Klopt: versnelling is de verandering van de snelheid in de tijd.",
+    "Koos je door de lengte van de vector te nemen? Dan neem je de baansnelheid. De versnelling is een vector met componenten.",
+    "Koos je door de componenten te integreren? Dan draai je de bewerking om. Integreren geeft de plaats uit de snelheid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je door de vector met t te vermenigvuldigen? Dan vermenigvuldig je met de tijd. Dat is geen afgeleide. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke bewerking maakt van v(t) de versnelling a(t)?"
+  },
+  {
+   "v": "Hoe bereken je de baansnelheid uit v = (v₁, v₂)?",
+   "o": [
+    "v₁ + v₂",
+    "v₁ · v₂",
+    "√(v₁² + v₂²)",
+    "(v₁, v₂)"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 1,
+   "u": "Schrijf de baan als (x(t), y(t)). De snelheidsvector is (x′(t), y′(t)), de versnellingsvector is (x″(t), y″(t)) en de baansnelheid is de lengte van de snelheidsvector. De raaklijn heeft de snelheidsvector als richting. Horizontaal: y′ = 0 en x′ ≠ 0; verticaal: x′ = 0 en y′ ≠ 0.",
+   "uo": [
+    "Koos je v₁ + v₂? Dan tel je de componenten op. De lengte volgt uit Pythagoras. Zo hoort het: de baansnelheid is de lengte van de snelheidsvector.",
+    "Koos je v₁ · v₂? Dan vermenigvuldig je de componenten. Dat is geen lengte. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: de baansnelheid is de lengte van de snelheidsvector.",
+    "Koos je (v₁, v₂)? Dan geef je de vector zelf. De baansnelheid is een getal, de lengte van de vector. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe bereken je de baansnelheid uit v = (v₁, v₂)?"
+  },
+  {
+   "v": "Welke richting heeft de raaklijn aan de baan op tijdstip t?",
+   "o": [
+    "de richting van de versnellingsvector",
+    "de richting van de snelheidsvector",
+    "de richting van de plaatsvector",
+    "de richting van de x-as"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 3,
+   "u": "Schrijf de baan als (x(t), y(t)). De snelheidsvector is (x′(t), y′(t)), de versnellingsvector is (x″(t), y″(t)) en de baansnelheid is de lengte van de snelheidsvector. De raaklijn heeft de snelheidsvector als richting. Horizontaal: y′ = 0 en x′ ≠ 0; verticaal: x′ = 0 en y′ ≠ 0.",
+   "uo": [
+    "Koos je de richting van de versnellingsvector? Dan verwar je snelheid met versnelling. De versnelling wijst naar de binnenkant van de bocht.",
+    "Klopt: de snelheidsvector wijst langs de baan in de bewegingsrichting.",
+    "Koos je de richting van de plaatsvector? Dan neem je de richting vanuit de oorsprong. Die heeft niets met de raaklijn te maken.",
+    "Koos je de richting van de x-as? Dan neem je een vaste richting. De raaklijn draait mee met de baan. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke richting heeft de raaklijn aan de baan op tijdstip t?"
+  },
+  {
+   "v": "Wat is v(t) op een moment dat het punt stilstaat?",
+   "o": [
+    "(1, 1)",
+    "de plaatsvector",
+    "(t, t)",
+    "de nulvector (0, 0)"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 4,
+   "u": "Schrijf de baan als (x(t), y(t)). De snelheidsvector is (x′(t), y′(t)), de versnellingsvector is (x″(t), y″(t)) en de baansnelheid is de lengte van de snelheidsvector. De raaklijn heeft de snelheidsvector als richting. Horizontaal: y′ = 0 en x′ ≠ 0; verticaal: x′ = 0 en y′ ≠ 0.",
+   "uo": [
+    "Koos je (1, 1)? Dan neem je een willekeurige vector. Bij stilstaan zijn beide componenten nul. Zo hoort het: stilstaan betekent geen verandering van x en y.",
+    "Koos je de plaatsvector? Dan verwar je plaats met snelheid. De plaats blijft wel bestaan. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je (t, t)? Dan neem je een vector met t. Bij stilstaan is de snelheid nul. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: stilstaan betekent geen verandering van x en y."
+   ],
+   "uh": "Wat is v(t) op een moment dat het punt stilstaat?"
+  },
+  {
+   "v": "Wat is de eenheid van de baansnelheid als x en y in meter en t in seconden zijn?",
+   "o": [
+    "meter per seconde",
+    "meter",
+    "meter per seconde kwadraat",
+    "seconde per meter"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Schrijf de baan als (x(t), y(t)). De snelheidsvector is (x′(t), y′(t)), de versnellingsvector is (x″(t), y″(t)) en de baansnelheid is de lengte van de snelheidsvector. De raaklijn heeft de snelheidsvector als richting. Horizontaal: y′ = 0 en x′ ≠ 0; verticaal: x′ = 0 en y′ ≠ 0.",
+   "uo": [
+    "Klopt: snelheid is afstand gedeeld door tijd, dus het antwoord is meter per seconde.",
+    "Koos je meter? Dan neem je de eenheid van de plaats. Snelheid is een verandering per seconde. Zo hoort het: snelheid is afstand gedeeld door tijd.",
+    "Koos je meter per seconde kwadraat? Dan neem je de eenheid van de versnelling. Snelheid is afstand per tijd. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je seconde per meter? Dan draai je de breuk om. Snelheid is meter gedeeld door seconde. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat is de eenheid van de baansnelheid als x en y in meter en t in seconden zijn?"
+  },
+  {
+   "v": "Welk punt hoort bij t = 3 op x(t) = 2t, y(t) = t²?",
+   "o": [
+    "(5, 6)",
+    "(6, 6)",
+    "(6, 9)",
+    "(9, 6)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Schrijf de baan als (x(t), y(t)). De snelheidsvector is (x′(t), y′(t)), de versnellingsvector is (x″(t), y″(t)) en de baansnelheid is de lengte van de snelheidsvector. De raaklijn heeft de snelheidsvector als richting. Horizontaal: y′ = 0 en x′ ≠ 0; verticaal: x′ = 0 en y′ ≠ 0.",
+   "uo": [
+    "Koos je (5, 6)? Dan tel je in plaats van te vermenigvuldigen. x(3) = 2 · 3. Zo hoort het: x(3) = 6 en y(3) = 9.",
+    "Koos je (6, 6)? Dan reken je y(3) verkeerd uit. y(3) = 3² = 9. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: x(3) = 6 en y(3) = 9, dus het antwoord is (6, 9).",
+    "Koos je (9, 6)? Dan verwissel je de coördinaten. x(3) = 6 en y(3) = 9. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk punt hoort bij t = 3 op x(t) = 2t, y(t) = t²?",
+   "ctx": "Een leerling beschrijft de baan van een bewegend punt met een vectorvoorstelling (x(t), y(t)), waarbij t de tijd is. Voor elke t krijgt hij een punt en de baan is de verzameling van al die punten. Hij elimineert t uit de twee formules om een vergelijking van de baan te vinden."
+  },
+  {
+   "v": "Welke vergelijking heeft de baan x(t) = 2t, y(t) = t²?",
+   "o": [
+    "y = x²",
+    "y = x²/4",
+    "y = 2x²",
+    "y = x/2"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Schrijf de baan als (x(t), y(t)). De snelheidsvector is (x′(t), y′(t)), de versnellingsvector is (x″(t), y″(t)) en de baansnelheid is de lengte van de snelheidsvector. De raaklijn heeft de snelheidsvector als richting. Horizontaal: y′ = 0 en x′ ≠ 0; verticaal: x′ = 0 en y′ ≠ 0.",
+   "uo": [
+    "Koos je y = x²? Dan vul je x = t in. De x-coördinaat is 2t, dus t = x/2. Zo hoort het: t = x/2, dus y = (x/2)² = x²/4.",
+    "Klopt: t = x/2, dus y = (x/2)² = x²/4, dus het antwoord is y = x²/4.",
+    "Koos je y = 2x²? Dan vermenigvuldig je met 2. Uit x = 2t volgt t = x/2 en dus y = x²/4. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je y = x/2? Dan neem je t = x/2 als y. Voor y moet je t kwadrateren. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke vergelijking heeft de baan x(t) = 2t, y(t) = t²?",
+   "ctx": "Een leerling beschrijft de baan van een bewegend punt met een vectorvoorstelling (x(t), y(t)), waarbij t de tijd is. Voor elke t krijgt hij een punt en de baan is de verzameling van al die punten. Hij elimineert t uit de twee formules om een vergelijking van de baan te vinden."
+  },
+  {
+   "v": "Differentieer (x(t), y(t)) = (2t, t²) tot de snelheidsvector.",
+   "o": [
+    "v(t) = (2t, t²)",
+    "v(t) = (0, 2)",
+    "v(t) = (2, t)",
+    "v(t) = (2, 2t)"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Schrijf de baan als (x(t), y(t)). De snelheidsvector is (x′(t), y′(t)), de versnellingsvector is (x″(t), y″(t)) en de baansnelheid is de lengte van de snelheidsvector. De raaklijn heeft de snelheidsvector als richting. Horizontaal: y′ = 0 en x′ ≠ 0; verticaal: x′ = 0 en y′ ≠ 0.",
+   "uo": [
+    "Koos je v(t) = (2t, t²)? Dan geef je de plaats terug. De snelheid volgt pas na differentiëren. Zo hoort het: x′(t) = 2 en y′(t) = 2t.",
+    "Koos je v(t) = (0, 2)? Dan bereken je de tweede afgeleide. Dat is de versnelling. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je v(t) = (2, t)? Dan differentieer je t² verkeerd. De afgeleide van t² is 2t. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: x′(t) = 2 en y′(t) = 2t, dus het antwoord is v(t) = (2, 2t)."
+   ],
+   "uh": "Differentieer (x(t), y(t)) = (2t, t²) tot de snelheidsvector.",
+   "ctx": "Een leerling berekent de snelheid van een bewegend punt met de afgeleiden van de componenten: de snelheidsvector is v(t) = (x′(t), y′(t)). De baansnelheid is de lengte van deze vector, |v| = √(x′(t)² + y′(t)²), en is altijd positief."
+  },
+  {
+   "v": "Hoe groot is de baansnelheid van (2t, t²) op t = 3?",
+   "o": [
+    "√40 ≈ 6,32",
+    "8 (2 + 6)",
+    "40 (zonder wortel)",
+    "2 (alleen x)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 1,
+   "u": "Schrijf de baan als (x(t), y(t)). De snelheidsvector is (x′(t), y′(t)), de versnellingsvector is (x″(t), y″(t)) en de baansnelheid is de lengte van de snelheidsvector. De raaklijn heeft de snelheidsvector als richting. Horizontaal: y′ = 0 en x′ ≠ 0; verticaal: x′ = 0 en y′ ≠ 0.",
+   "uo": [
+    "Klopt: v(3) = (2, 6) en |v| = √(4 + 36), dus het antwoord is √40 ≈ 6,32.",
+    "Koos je 8 (2 + 6)? Dan tel je de componenten op. De lengte volgt uit Pythagoras. Zo hoort het: v(3) = (2, 6) en |v| = √(4 + 36).",
+    "Koos je 40 (zonder wortel)? Dan laat je de wortel weg. Dat is het kwadraat van de baansnelheid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 2 (alleen x)? Dan kijk je maar naar één component. De y-component telt mee. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe groot is de baansnelheid van (2t, t²) op t = 3?",
+   "ctx": "Een leerling berekent de snelheid van een bewegend punt met de afgeleiden van de componenten: de snelheidsvector is v(t) = (x′(t), y′(t)). De baansnelheid is de lengte van deze vector, |v| = √(x′(t)² + y′(t)²), en is altijd positief."
+  },
+  {
+   "v": "Wat is de versnellingsvector van het punt (2t, t²)?",
+   "o": [
+    "a(t) = (2, 2t)",
+    "a(t) = (2, 0)",
+    "a(t) = (0, 2)",
+    "a(t) = (0, 2t)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Schrijf de baan als (x(t), y(t)). De snelheidsvector is (x′(t), y′(t)), de versnellingsvector is (x″(t), y″(t)) en de baansnelheid is de lengte van de snelheidsvector. De raaklijn heeft de snelheidsvector als richting. Horizontaal: y′ = 0 en x′ ≠ 0; verticaal: x′ = 0 en y′ ≠ 0.",
+   "uo": [
+    "Koos je a(t) = (2, 2t)? Dan geef je de snelheid. De versnelling is de afgeleide daarvan. Zo hoort het: v = (2, 2t) en a = (x″, y″) = (0, 2).",
+    "Koos je a(t) = (2, 0)? Dan verwissel je de componenten. x″ = 0 en y″ = 2. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: v = (2, 2t) en a = (x″, y″) = (0, 2), dus het antwoord is a(t) = (0, 2).",
+    "Koos je a(t) = (0, 2t)? Dan differentieer je 2t verkeerd. De afgeleide van 2t is 2. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat is de versnellingsvector van het punt (2t, t²)?",
+   "ctx": "Een leerling berekent de versnelling van een bewegend punt met de tweede afgeleiden: a(t) = (x″(t), y″(t)). De baanversnelling is de lengte |a| van deze vector. Bij een eenparige cirkelbeweging blijft de baansnelheid gelijk maar verandert de richting van v, en dus is er toch versnelling."
+  },
+  {
+   "v": "Bereken v(t) voor de cirkelbeweging x = 3 cos t, y = 3 sin t.",
+   "o": [
+    "(3 sin t, 3 cos t)",
+    "(−3 sin t, 3 cos t)",
+    "(−3 cos t, −3 sin t)",
+    "(−sin t, cos t)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Schrijf de baan als (x(t), y(t)). De snelheidsvector is (x′(t), y′(t)), de versnellingsvector is (x″(t), y″(t)) en de baansnelheid is de lengte van de snelheidsvector. De raaklijn heeft de snelheidsvector als richting. Horizontaal: y′ = 0 en x′ ≠ 0; verticaal: x′ = 0 en y′ ≠ 0.",
+   "uo": [
+    "Koos je (3 sin t, 3 cos t)? Dan vergeet je het minteken bij de afgeleide van de cosinus. Zo hoort het: x′ = −3 sin t en y′ = 3 cos t.",
+    "Klopt: x′ = −3 sin t en y′ = 3 cos t, dus het antwoord is (−3 sin t, 3 cos t).",
+    "Koos je (−3 cos t, −3 sin t)? Dan bereken je de versnelling. Dat is de afgeleide van v. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je (−sin t, cos t)? Dan vergeet je de factor 3. De afgeleide van 3 cos t is −3 sin t. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bereken v(t) voor de cirkelbeweging x = 3 cos t, y = 3 sin t.",
+   "ctx": "Een leerling berekent de versnelling van een bewegend punt met de tweede afgeleiden: a(t) = (x″(t), y″(t)). De baanversnelling is de lengte |a| van deze vector. Bij een eenparige cirkelbeweging blijft de baansnelheid gelijk maar verandert de richting van v, en dus is er toch versnelling."
+  },
+  {
+   "v": "Hoe groot is de baansnelheid bij x = 3 cos t, y = 3 sin t?",
+   "o": [
+    "1",
+    "9",
+    "hangt af van t",
+    "3, constant"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Schrijf de baan als (x(t), y(t)). De snelheidsvector is (x′(t), y′(t)), de versnellingsvector is (x″(t), y″(t)) en de baansnelheid is de lengte van de snelheidsvector. De raaklijn heeft de snelheidsvector als richting. Horizontaal: y′ = 0 en x′ ≠ 0; verticaal: x′ = 0 en y′ ≠ 0.",
+   "uo": [
+    "Koos je 1? Dan vergeet je de factor 3. De lengte is 3 · √(sin²t + cos²t) = 3. Zo hoort het: |v| = √(9 sin²t + 9 cos²t) = 3.",
+    "Koos je 9? Dan kwadrateer je de factor 3. Na de wortel blijft 3 over. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je hangt af van t? Dan denk je dat de snelheid verandert. sin²t + cos²t = 1 voor elke t. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: |v| = √(9 sin²t + 9 cos²t) = 3, dus het antwoord is 3, constant."
+   ],
+   "uh": "Hoe groot is de baansnelheid bij x = 3 cos t, y = 3 sin t?",
+   "ctx": "Een leerling berekent de versnelling van een bewegend punt met de tweede afgeleiden: a(t) = (x″(t), y″(t)). De baanversnelling is de lengte |a| van deze vector. Bij een eenparige cirkelbeweging blijft de baansnelheid gelijk maar verandert de richting van v, en dus is er toch versnelling."
+  },
+  {
+   "v": "Welk punt en welke richtingsvector hoort bij t = 1 op (2t, t²)?",
+   "o": [
+    "punt (2, 1), richting (2, 2)",
+    "punt (2, 1), richting (2, 1)",
+    "punt (2, 2), richting (2, 1)",
+    "punt (1, 2), richting (2, 2)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 3,
+   "u": "Schrijf de baan als (x(t), y(t)). De snelheidsvector is (x′(t), y′(t)), de versnellingsvector is (x″(t), y″(t)) en de baansnelheid is de lengte van de snelheidsvector. De raaklijn heeft de snelheidsvector als richting. Horizontaal: y′ = 0 en x′ ≠ 0; verticaal: x′ = 0 en y′ ≠ 0.",
+   "uo": [
+    "Klopt: P(1) = (2, 1) en v(1) = (2, 2), dus het antwoord is punt (2, 1), richting (2, 2).",
+    "Koos je punt (2, 1), richting (2, 1)? Dan neem je de plaats voor de richting. De richting is de snelheidsvector. Zo hoort het: P(1) = (2, 1) en v(1) = (2, 2).",
+    "Koos je punt (2, 2), richting (2, 1)? Dan verwissel je punt en richting. Het punt is de plaats en de richting de snelheid.",
+    "Koos je punt (1, 2), richting (2, 2)? Dan verwissel je de coördinaten van het punt. x(1) = 2 en y(1) = 1. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk punt en welke richtingsvector hoort bij t = 1 op (2t, t²)?",
+   "ctx": "Een leerling stelt de raaklijn op aan de baan van een bewegend punt op tijdstip t₀. De raaklijn gaat door het punt P(t₀) = (x(t₀), y(t₀)) en heeft de snelheidsvector v(t₀) als richtingsvector. Hij rekent de richtingsvector om naar een richtingscoëfficiënt als dat kan."
+  },
+  {
+   "v": "Stel de raaklijn op aan de baan (2t, t²) voor t = 1.",
+   "o": [
+    "y = 2x − 3",
+    "y = x + 1",
+    "y = x − 1",
+    "y = x/2"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 3,
+   "u": "Schrijf de baan als (x(t), y(t)). De snelheidsvector is (x′(t), y′(t)), de versnellingsvector is (x″(t), y″(t)) en de baansnelheid is de lengte van de snelheidsvector. De raaklijn heeft de snelheidsvector als richting. Horizontaal: y′ = 0 en x′ ≠ 0; verticaal: x′ = 0 en y′ ≠ 0.",
+   "uo": [
+    "Koos je y = 2x − 3? Dan neem je als richtingscoëfficiënt x′ = 2. De richtingscoëfficiënt is y′/x′ = 1. Zo hoort het: punt (2, 1) en richtingscoëfficiënt 2/2 = 1: y − 1 = x − 2.",
+    "Koos je y = x + 1? Dan vergeet je het punt in te vullen. Voor x = 2 is y = 3 en dat klopt niet met P. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: punt (2, 1) en richtingscoëfficiënt 2/2 = 1: y − 1 = x − 2.",
+    "Koos je y = x/2? Dan neem je de verkeerde richtingscoëfficiënt en vergeet het punt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Stel de raaklijn op aan de baan (2t, t²) voor t = 1.",
+   "ctx": "Een leerling stelt de raaklijn op aan de baan van een bewegend punt op tijdstip t₀. De raaklijn gaat door het punt P(t₀) = (x(t₀), y(t₀)) en heeft de snelheidsvector v(t₀) als richtingsvector. Hij rekent de richtingsvector om naar een richtingscoëfficiënt als dat kan."
+  },
+  {
+   "v": "Wanneer heeft (t², t³ − 3t) een horizontale raaklijn?",
+   "o": [
+    "t = 0",
+    "t = 1 of t = −1",
+    "alleen t = 1",
+    "t = 3"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 4,
+   "u": "Schrijf de baan als (x(t), y(t)). De snelheidsvector is (x′(t), y′(t)), de versnellingsvector is (x″(t), y″(t)) en de baansnelheid is de lengte van de snelheidsvector. De raaklijn heeft de snelheidsvector als richting. Horizontaal: y′ = 0 en x′ ≠ 0; verticaal: x′ = 0 en y′ ≠ 0.",
+   "uo": [
+    "Koos je t = 0? Dan neem je x′ = 0. Dan is de raaklijn verticaal. Zo hoort het: y′ = 3t² − 3 = 0 en x′ = 2t ≠ 0.",
+    "Klopt: y′ = 3t² − 3 = 0 en x′ = 2t ≠ 0, dus het antwoord is t = 1 of t = −1.",
+    "Koos je alleen t = 1? Dan vergeet je de tweede oplossing van 3t² − 3 = 0. Ook t = −1 voldoet. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je t = 3? Dan neem je de coëfficiënt van t. Uit 3t² = 3 volgt t = ±1. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wanneer heeft (t², t³ − 3t) een horizontale raaklijn?",
+   "ctx": "Een leerling zoekt bijzondere punten van een baan. Een horizontale raaklijn heeft een snelheidsvector (v₁, 0) met v₁ ≠ 0, dus y′(t) = 0 en x′(t) ≠ 0. Een verticale raaklijn heeft x′(t) = 0 en y′(t) ≠ 0. Staat het punt stil, dan zijn beide componenten van v nul."
+  },
+  {
+   "v": "Wanneer wijst v(t) van (t², t³ − 3t) recht omhoog of recht omlaag?",
+   "o": [
+    "t = ±1",
+    "t = 1",
+    "nooit",
+    "t = 0"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Schrijf de baan als (x(t), y(t)). De snelheidsvector is (x′(t), y′(t)), de versnellingsvector is (x″(t), y″(t)) en de baansnelheid is de lengte van de snelheidsvector. De raaklijn heeft de snelheidsvector als richting. Horizontaal: y′ = 0 en x′ ≠ 0; verticaal: x′ = 0 en y′ ≠ 0.",
+   "uo": [
+    "Koos je t = ±1? Dan neem je de tijdstippen van de horizontale raaklijn. Daar is y′ = 0. Zo hoort het: x′ = 2t = 0 geeft t = 0 en y′(0) = −3 ≠ 0.",
+    "Koos je t = 1? Dan neem je één horizontale raaklijn. Verticaal vraagt om x′ = 0. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je nooit? Dan denk je dat het niet kan. Bij t = 0 is x′ = 0 en y′ ≠ 0. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: x′ = 2t = 0 geeft t = 0 en y′(0) = −3 ≠ 0."
+   ],
+   "uh": "Wanneer wijst v(t) van (t², t³ − 3t) recht omhoog of recht omlaag?",
+   "ctx": "Een leerling zoekt bijzondere punten van een baan. Een horizontale raaklijn heeft een snelheidsvector (v₁, 0) met v₁ ≠ 0, dus y′(t) = 0 en x′(t) ≠ 0. Een verticale raaklijn heeft x′(t) = 0 en y′(t) ≠ 0. Staat het punt stil, dan zijn beide componenten van v nul."
+  },
+  {
+   "v": "Op welke tijdstippen staat het punt (t², t³) stil?",
+   "o": [
+    "alleen op t = 0",
+    "op t = 1",
+    "op t = 0 en t = 1",
+    "nooit"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Schrijf de baan als (x(t), y(t)). De snelheidsvector is (x′(t), y′(t)), de versnellingsvector is (x″(t), y″(t)) en de baansnelheid is de lengte van de snelheidsvector. De raaklijn heeft de snelheidsvector als richting. Horizontaal: y′ = 0 en x′ ≠ 0; verticaal: x′ = 0 en y′ ≠ 0.",
+   "uo": [
+    "Klopt: v = (2t, 3t²) is (0, 0) alleen voor t = 0.",
+    "Koos je op t = 1? Dan vul je een willekeurige t in. Bij t = 1 is v = (2, 3). Zo hoort het: v = (2t, 3t²) is (0, 0) alleen voor t = 0.",
+    "Koos je op t = 0 en t = 1? Dan neem je ook t = 1. Dan is v = (2, 3) en dus niet nul. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je nooit? Dan denk je dat het punt altijd beweegt. Bij t = 0 zijn beide componenten nul. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Op welke tijdstippen staat het punt (t², t³) stil?",
+   "ctx": "Een leerling zoekt bijzondere punten van een baan. Een horizontale raaklijn heeft een snelheidsvector (v₁, 0) met v₁ ≠ 0, dus y′(t) = 0 en x′(t) ≠ 0. Een verticale raaklijn heeft x′(t) = 0 en y′(t) ≠ 0. Staat het punt stil, dan zijn beide componenten van v nul."
+  },
+  {
+   "v": "Hoe groot is de beginsnelheid van de kogel, de baansnelheid op t = 0?",
+   "o": [
+    "35 m/s (20 + 15)",
+    "625 m/s (zonder wortel)",
+    "25 m/s",
+    "20 m/s (alleen horizontaal)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 1,
+   "u": "Schrijf de baan als (x(t), y(t)). De snelheidsvector is (x′(t), y′(t)), de versnellingsvector is (x″(t), y″(t)) en de baansnelheid is de lengte van de snelheidsvector. De raaklijn heeft de snelheidsvector als richting. Horizontaal: y′ = 0 en x′ ≠ 0; verticaal: x′ = 0 en y′ ≠ 0.",
+   "uo": [
+    "Koos je 35 m/s (20 + 15)? Dan tel je de componenten op. De baansnelheid is de lengte van v. Zo hoort het: v(0) = (20, 15) en |v| = √(400 + 225) = 25.",
+    "Koos je 625 m/s (zonder wortel)? Dan laat je de wortel weg. 625 is het kwadraat van de baansnelheid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: v(0) = (20, 15) en |v| = √(400 + 225) = 25.",
+    "Koos je 20 m/s (alleen horizontaal)? Dan neem je alleen de x-component. De y-component telt mee. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe groot is de beginsnelheid van de kogel, de baansnelheid op t = 0?",
+   "ctx": "Een kogel wordt weggeschoten en volgt de baan x(t) = 20t, y(t) = 15t − 5t² met t in seconden en x en y in meter. Een leerling berekent snelheid, versnelling, het hoogste punt en de plaats waar de kogel de grond raakt."
+  },
+  {
+   "v": "Op welk tijdstip is de kogel het hoogst?",
+   "o": [
+    "t = 3",
+    "t = 1,5",
+    "t = 0,75",
+    "t = 15"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Schrijf de baan als (x(t), y(t)). De snelheidsvector is (x′(t), y′(t)), de versnellingsvector is (x″(t), y″(t)) en de baansnelheid is de lengte van de snelheidsvector. De raaklijn heeft de snelheidsvector als richting. Horizontaal: y′ = 0 en x′ ≠ 0; verticaal: x′ = 0 en y′ ≠ 0.",
+   "uo": [
+    "Koos je t = 3? Dan neem je het tijdstip van het neerkomen. Dat is niet het hoogste punt. Zo hoort het: y′ = 15 − 10t = 0 geeft t = 1,5.",
+    "Klopt: y′ = 15 − 10t = 0 geeft t = 1,5, dus het antwoord is t = 1,5.",
+    "Koos je t = 0,75? Dan neem je de helft van de juiste tijd. Uit 15 − 10t = 0 volgt t = 1,5. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je t = 15? Dan neem je een coëfficiënt als tijd. Uit 15 − 10t = 0 volgt t = 1,5. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Op welk tijdstip is de kogel het hoogst?",
+   "ctx": "Een kogel wordt weggeschoten en volgt de baan x(t) = 20t, y(t) = 15t − 5t² met t in seconden en x en y in meter. Een leerling berekent snelheid, versnelling, het hoogste punt en de plaats waar de kogel de grond raakt."
+  },
+  {
+   "v": "Hoe hoog komt de kogel boven de grond?",
+   "o": [
+    "22,5 m (alleen 15t)",
+    "15 m",
+    "5,6 m (de helft)",
+    "11,25 m"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Schrijf de baan als (x(t), y(t)). De snelheidsvector is (x′(t), y′(t)), de versnellingsvector is (x″(t), y″(t)) en de baansnelheid is de lengte van de snelheidsvector. De raaklijn heeft de snelheidsvector als richting. Horizontaal: y′ = 0 en x′ ≠ 0; verticaal: x′ = 0 en y′ ≠ 0.",
+   "uo": [
+    "Koos je 22,5 m (alleen 15t)? Dan vergeet je de term −5t². y(1,5) = 15 · 1,5 − 5 · 1,5². Zo hoort het: y(1,5) = 22,5 − 11,25 = 11,25.",
+    "Koos je 15 m? Dan neem je de coëfficiënt van t. Rekening houden met −5t² geeft een lagere waarde. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 5,6 m (de helft)? Dan neem je de helft van de juiste hoogte. y(1,5) = 11,25. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: y(1,5) = 22,5 − 11,25 = 11,25, dus het antwoord is 11,25 m."
+   ],
+   "uh": "Hoe hoog komt de kogel boven de grond?",
+   "ctx": "Een kogel wordt weggeschoten en volgt de baan x(t) = 20t, y(t) = 15t − 5t² met t in seconden en x en y in meter. Een leerling berekent snelheid, versnelling, het hoogste punt en de plaats waar de kogel de grond raakt."
+  },
+  {
+   "v": "Waar komt de kogel op de grond (y = 0, t > 0)?",
+   "o": [
+    "(60, 0)",
+    "(30, 0) (halverwege)",
+    "(20, 0)",
+    "(60; 11,25)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Schrijf de baan als (x(t), y(t)). De snelheidsvector is (x′(t), y′(t)), de versnellingsvector is (x″(t), y″(t)) en de baansnelheid is de lengte van de snelheidsvector. De raaklijn heeft de snelheidsvector als richting. Horizontaal: y′ = 0 en x′ ≠ 0; verticaal: x′ = 0 en y′ ≠ 0.",
+   "uo": [
+    "Klopt: 15t − 5t² = 0 geeft t = 3 en x(3) = 60, dus het antwoord is (60, 0).",
+    "Koos je (30, 0) (halverwege)? Dan neem je het punt bij het hoogste punt. Het neerkomen is op t = 3. Zo hoort het: 15t − 5t² = 0 geeft t = 3 en x(3) = 60.",
+    "Koos je (20, 0)? Dan neem je x(1). Het neerkomen is op t = 3. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je (60; 11,25)? Dan neem je de hoogte van het hoogste punt. Op de grond is y = 0. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waar komt de kogel op de grond (y = 0, t > 0)?",
+   "ctx": "Een kogel wordt weggeschoten en volgt de baan x(t) = 20t, y(t) = 15t − 5t² met t in seconden en x en y in meter. Een leerling berekent snelheid, versnelling, het hoogste punt en de plaats waar de kogel de grond raakt."
+  },
+  {
+   "v": "Welke versnellingsvector heeft de kogel?",
+   "o": [
+    "(0, 10)",
+    "(20, −10)",
+    "(0, −10)",
+    "(0, −5)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 2,
+   "u": "Schrijf de baan als (x(t), y(t)). De snelheidsvector is (x′(t), y′(t)), de versnellingsvector is (x″(t), y″(t)) en de baansnelheid is de lengte van de snelheidsvector. De raaklijn heeft de snelheidsvector als richting. Horizontaal: y′ = 0 en x′ ≠ 0; verticaal: x′ = 0 en y′ ≠ 0.",
+   "uo": [
+    "Koos je (0, 10)? Dan vergeet je het minteken. De afgeleide van 15 − 10t is −10. Zo hoort het: v = (20, 15 − 10t) en a = (0, −10).",
+    "Koos je (20, −10)? Dan neem je de x-component van de snelheid. De x-component van a is 0. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: v = (20, 15 − 10t) en a = (0, −10), dus het antwoord is (0, −10).",
+    "Koos je (0, −5)? Dan neem je de coëfficiënt van t². De afgeleide van −5t² is −10t en dan nog eens −10. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke versnellingsvector heeft de kogel?",
+   "ctx": "Een kogel wordt weggeschoten en volgt de baan x(t) = 20t, y(t) = 15t − 5t² met t in seconden en x en y in meter. Een leerling berekent snelheid, versnelling, het hoogste punt en de plaats waar de kogel de grond raakt."
+  },
+  {
+   "v": "Welke vergelijking heeft de raaklijn aan de cirkelbaan (3 cos t, 3 sin t) op t = π/2?",
+   "o": [
+    "x = 0",
+    "y = 3",
+    "y = −3",
+    "y = x + 3"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Schrijf de baan als (x(t), y(t)). De snelheidsvector is (x′(t), y′(t)), de versnellingsvector is (x″(t), y″(t)) en de baansnelheid is de lengte van de snelheidsvector. De raaklijn heeft de snelheidsvector als richting. Horizontaal: y′ = 0 en x′ ≠ 0; verticaal: x′ = 0 en y′ ≠ 0.",
+   "uo": [
+    "Koos je x = 0? Dan neem je de verticale lijn door P. Dat is de straal en niet de raaklijn. Zo hoort het: P = (0, 3) en v = (−3, 0): een horizontale lijn.",
+    "Klopt: P = (0, 3) en v = (−3, 0): een horizontale lijn.",
+    "Koos je y = −3? Dan neem je de raaklijn onderaan. P ligt bovenaan, dus y = 3. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je y = x + 3? Dan neem je een schuine lijn. De richtingsvector (−3, 0) is horizontaal. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke vergelijking heeft de raaklijn aan de cirkelbaan (3 cos t, 3 sin t) op t = π/2?",
+   "ctx": "Een leerling stelt de raaklijn op aan de baan van een bewegend punt op tijdstip t₀. De raaklijn gaat door het punt P(t₀) = (x(t₀), y(t₀)) en heeft de snelheidsvector v(t₀) als richtingsvector. Hij rekent de richtingsvector om naar een richtingscoëfficiënt als dat kan."
+  },
+  {
+   "v": "Bij welke t is de raaklijn aan (t², t³ − 3t) evenwijdig aan y = x?",
+   "o": [
+    "t = ±1",
+    "t = 1 ± √10 (niet gedeeld door 3)",
+    "t = 3 of t = −1",
+    "t = (1 ± √10)/3"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "Schrijf de baan als (x(t), y(t)). De snelheidsvector is (x′(t), y′(t)), de versnellingsvector is (x″(t), y″(t)) en de baansnelheid is de lengte van de snelheidsvector. De raaklijn heeft de snelheidsvector als richting. Horizontaal: y′ = 0 en x′ ≠ 0; verticaal: x′ = 0 en y′ ≠ 0.",
+   "uo": [
+    "Koos je t = ±1? Dan neem je de tijdstippen van de horizontale raaklijn. Hier moet x′ = y′. Zo hoort het: v = (2t, 3t² − 3) moet gelijke componenten hebben: 3t² − 2t − 3 = 0.",
+    "Koos je t = 1 ± √10 (niet gedeeld door 3)? Dan vergeet je te delen door 2a = 6. De formule geeft t = (2 ± √40)/6 = (1 ± √10)/3.",
+    "Koos je t = 3 of t = −1? Dan kies je willekeurige getallen. Los 3t² − 2t − 3 = 0 op. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: v = (2t, 3t² − 3) moet gelijke componenten hebben: 3t² − 2t − 3 = 0."
+   ],
+   "uh": "Bij welke t is de raaklijn aan (t², t³ − 3t) evenwijdig aan y = x?",
+   "ctx": "Een leerling zoekt bijzondere punten van een baan. Een horizontale raaklijn heeft een snelheidsvector (v₁, 0) met v₁ ≠ 0, dus y′(t) = 0 en x′(t) ≠ 0. Een verticale raaklijn heeft x′(t) = 0 en y′(t) ≠ 0. Staat het punt stil, dan zijn beide componenten van v nul."
+  },
+  {
+   "v": "Een punt beweegt volgens (3 cos t, 3 sin t). Welke hoek maken v(t) en de plaatsvector?",
+   "o": [
+    "90°",
+    "0°",
+    "45°",
+    "180°"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Schrijf de baan als (x(t), y(t)). De snelheidsvector is (x′(t), y′(t)), de versnellingsvector is (x″(t), y″(t)) en de baansnelheid is de lengte van de snelheidsvector. De raaklijn heeft de snelheidsvector als richting. Horizontaal: y′ = 0 en x′ ≠ 0; verticaal: x′ = 0 en y′ ≠ 0.",
+   "uo": [
+    "Klopt: v · r = −9 sin t cos t + 9 sin t cos t = 0.",
+    "Koos je 0°? Dan denk je dat v langs de plaatsvector wijst. Bij een cirkelbeweging staat v loodrecht op de straal. Zo hoort het: v · r = −9 sin t cos t + 9 sin t cos t = 0.",
+    "Koos je 45°? Dan neem je een tussenhoek. Het inproduct is 0 voor elke t. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 180°? Dan neem je een tegengestelde richting. Het inproduct is 0 en niet −|v||r|. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een punt beweegt volgens (3 cos t, 3 sin t). Welke hoek maken v(t) en de plaatsvector?",
+   "ctx": "Een leerling berekent de snelheid van een bewegend punt met de afgeleiden van de componenten: de snelheidsvector is v(t) = (x′(t), y′(t)). De baansnelheid is de lengte van deze vector, |v| = √(x′(t)² + y′(t)²), en is altijd positief."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een punt beweegt volgens x(t) = 2t en y(t) = t². Een leerling berekent de snelheidsvector, de baansnelheid op t = 3 en de versnellingsvector. Hij rondt af op twee decimalen.",
+   "v": "Bereken v(t), |v(3)| en a(t).",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "v(t) = (2, 2t) (1p). v(3) = (2, 6) en |v(3)| = √40 ≈ 6,32 (1p). a(t) = (0, 2) (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een punt beweegt volgens x(t) = 2t en y(t) = t². Een leerling stelt de raaklijn aan de baan op voor t = 1 en schrijft die als y = mx + n.",
+   "v": "Stel de raaklijn aan de baan op voor t = 1.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Punt (2, 1) en v(1) = (2, 2) (1p). Richtingscoëfficiënt 2/2 = 1 (1p). 1 = 2 + n geeft n = −1, dus y = x − 1 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een punt beweegt volgens x(t) = t² en y(t) = t³ − 3t. Een leerling bepaalt voor welke t de raaklijn horizontaal of verticaal is en geeft de bijbehorende punten.",
+   "v": "Bepaal de t waarbij de raaklijn horizontaal of verticaal is.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "v(t) = (2t, 3t² − 3) (1p). Horizontaal: 3t² − 3 = 0, dus t = 1 en t = −1, met punten (1, −2) en (1, 2) (1p). Verticaal: 2t = 0 geeft t = 0, punt (0, 0) (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een kogel volgt de baan x(t) = 20t en y(t) = 15t − 5t² met t in seconden. Een leerling berekent het tijdstip en de hoogte van het hoogste punt en waar de kogel neerkomt.",
+   "v": "Bereken het hoogste punt en de plek waar de kogel de grond raakt.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "y′ = 15 − 10t = 0 geeft t = 1,5 (1p). y(1,5) = 11,25 meter (1p). y = 0 geeft t = 3 en x = 60 meter (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een punt beweegt volgens x(t) = 3 cos t en y(t) = 3 sin t. Een leerling berekent de snelheidsvector, de baansnelheid en de versnellingsvector en onderzoekt hun stand ten opzichte van elkaar.",
+   "v": "Bereken v, |v| en a en toon dat |v| constant is.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "v(t) = (−3 sin t, 3 cos t) (1p). |v| = √(9 sin²t + 9 cos²t) = 3 (1p). a(t) = (−3 cos t, −3 sin t) met lengte 3 (1p)."
+  }
+ ]
+}
