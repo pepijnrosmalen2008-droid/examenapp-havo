@@ -1,0 +1,682 @@
+{
+ "id": "E6",
+ "lo": "wb.E.6",
+ "gs": 2,
+ "naam": "Rekenen met vectoren en het inproduct gebruiken voor hoeken, afstanden en lijnen",
+ "beschrijving": "Je rekent met vectoren (optellen, aftrekken, vermenigvuldigen, lengte en richting), gebruikt het inproduct voor loodrechte stand en hoeken, stelt een vectorvoorstelling van een lijn op en bepaalt het zwaartepunt van punten.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Rekenen met vectoren",
+  "Lengte, richting en componenten",
+  "Het inproduct",
+  "Hoeken en afstanden met vectoren",
+  "Vectorvoorstelling en zwaartepunt"
+ ],
+ "sam": "Een vector schrijf je als getallenpaar. De vector AB is B − A en de lengte is √(a₁² + a₂²). Het inproduct a · b = a₁b₁ + a₂b₂ = |a|·|b|·cos φ is 0 bij loodrechte vectoren; de hoek volgt uit cos φ = (a · b)/(|a|·|b|). Een lijn heeft vectorvoorstelling (x, y) = steunvector + t · richtingsvector, waarbij je met x en y de vergelijking en parametervoorstelling kunt omrekenen. Het zwaartepunt is het gemiddelde van de plaatsvectoren, gewogen met de massa.",
+ "begrippen": [
+  {
+   "t": "Vector",
+   "d": "Een grootheid met lengte en richting, geschreven als getallenpaar (a₁, a₂)."
+  },
+  {
+   "t": "Lengte",
+   "d": "|a| = √(a₁² + a₂²)."
+  },
+  {
+   "t": "Inproduct",
+   "d": "a · b = a₁b₁ + a₂b₂ = |a|·|b|·cos φ."
+  },
+  {
+   "t": "Loodrecht",
+   "d": "Twee vectoren staan loodrecht op elkaar als hun inproduct 0 is."
+  },
+  {
+   "t": "Richtingsvector",
+   "d": "De vector (p, q) die de richting van een lijn aangeeft."
+  },
+  {
+   "t": "Steunvector",
+   "d": "De plaatsvector van een punt van de lijn."
+  },
+  {
+   "t": "Vectorvoorstelling",
+   "d": "(x, y) = steunvector + t · richtingsvector."
+  },
+  {
+   "t": "Component",
+   "d": "De x- of y-waarde van een vector."
+  },
+  {
+   "t": "Richtingshoek",
+   "d": "De hoek van de vector met de positieve x-as; let op het kwadrant."
+  },
+  {
+   "t": "Zwaartepunt",
+   "d": "Het gemiddelde van de plaatsvectoren, eventueel gewogen met massa."
+  },
+  {
+   "t": "Scalair",
+   "d": "Een getal waarmee je een vector vermenigvuldigt."
+  },
+  {
+   "t": "Plaatsvector",
+   "d": "De vector vanaf de oorsprong naar een punt."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Hoe bereken je de lengte van a = (a₁, a₂)?",
+   "o": [
+    "a₁ + a₂ (de som)",
+    "√(a₁² + a₂²)",
+    "a₁² + a₂² (zonder wortel)",
+    "√(a₁ + a₂) (wortel uit de som)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Schrijf elke vector als getallenpaar. Gebruik B − A voor de vector AB, a₁b₁ + a₂b₂ voor het inproduct en cos φ = (a · b)/(|a|·|b|) voor een hoek; inproduct 0 betekent loodrecht. Een lijn is steunvector + t · richtingsvector. Controleer met een schets of door in te vullen.",
+   "uo": [
+    "Koos je a₁ + a₂ (de som)? Dan tel je de componenten op. De lengte is een schuine zijde en volgt uit Pythagoras. Zo hoort het: de lengte volgt uit de stelling van Pythagoras.",
+    "Klopt: de lengte volgt uit de stelling van Pythagoras.",
+    "Koos je a₁² + a₂² (zonder wortel)? Dan laat je de wortel weg. Dat levert het kwadraat van de lengte. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je √(a₁ + a₂) (wortel uit de som)? Dan neem je de wortel uit de som. Eerst kwadrateren, dan optellen en dan de wortel nemen."
+   ],
+   "uh": "Hoe bereken je de lengte van a = (a₁, a₂)?"
+  },
+  {
+   "v": "Hoe bereken je de vector AB uit de punten A en B?",
+   "o": [
+    "A − B",
+    "A + B",
+    "(A + B)/2 (het midden)",
+    "B − A"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Schrijf elke vector als getallenpaar. Gebruik B − A voor de vector AB, a₁b₁ + a₂b₂ voor het inproduct en cos φ = (a · b)/(|a|·|b|) voor een hoek; inproduct 0 betekent loodrecht. Een lijn is steunvector + t · richtingsvector. Controleer met een schets of door in te vullen.",
+   "uo": [
+    "Koos je A − B? Dan draai je de volgorde om. Dat geeft de vector BA, de tegengestelde van AB. Zo hoort het: de vector van A naar B is eindpunt min beginpunt.",
+    "Koos je A + B? Dan tel je de punten op. De vector AB is het verschil van de plaatsvectoren. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je (A + B)/2 (het midden)? Dan neem je het midden van AB. Dat is een punt, geen vector. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: de vector van A naar B is eindpunt min beginpunt."
+   ],
+   "uh": "Hoe bereken je de vector AB uit de punten A en B?"
+  },
+  {
+   "v": "Wat is (2, 3) + (4, −1)?",
+   "o": [
+    "(6, 2)",
+    "(8, −3) (vermenigvuldigd)",
+    "(−2, 4) (afgetrokken)",
+    "(6, 4) (tweede component fout)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 0,
+   "u": "Schrijf elke vector als getallenpaar. Gebruik B − A voor de vector AB, a₁b₁ + a₂b₂ voor het inproduct en cos φ = (a · b)/(|a|·|b|) voor een hoek; inproduct 0 betekent loodrecht. Een lijn is steunvector + t · richtingsvector. Controleer met een schets of door in te vullen.",
+   "uo": [
+    "Klopt: tel de eerste en de tweede componenten bij elkaar op.",
+    "Koos je (8, −3) (vermenigvuldigd)? Dan vermenigvuldig je de componenten in plaats van ze op te tellen. Zo hoort het: tel de eerste en de tweede componenten bij elkaar op.",
+    "Koos je (−2, 4) (afgetrokken)? Dan trek je de vectoren af in plaats van ze op te tellen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je (6, 4) (tweede component fout)? Dan tel je 3 en −1 verkeerd op. Het antwoord is 3 + (−1) = 2. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat is (2, 3) + (4, −1)?"
+  },
+  {
+   "v": "Hoe bereken je het inproduct van a = (a₁, a₂) en b = (b₁, b₂)?",
+   "o": [
+    "a₁b₂ + a₂b₁ (kruiselings)",
+    "a₁ + b₁ + a₂ + b₂ (alles opgeteld)",
+    "a₁b₁ + a₂b₂",
+    "(a₁ + b₁)(a₂ + b₂) (product van sommen)"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 2,
+   "u": "Schrijf elke vector als getallenpaar. Gebruik B − A voor de vector AB, a₁b₁ + a₂b₂ voor het inproduct en cos φ = (a · b)/(|a|·|b|) voor een hoek; inproduct 0 betekent loodrecht. Een lijn is steunvector + t · richtingsvector. Controleer met een schets of door in te vullen.",
+   "uo": [
+    "Koos je a₁b₂ + a₂b₁ (kruiselings)? Dan vermenigvuldig je kruiselings. Het inproduct vermenigvuldigt x met x en y met y.",
+    "Koos je a₁ + b₁ + a₂ + b₂ (alles opgeteld)? Dan tel je alle componenten op. Het inproduct bestaat uit producten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: vermenigvuldig de componenten die bij elkaar horen en tel op.",
+    "Koos je (a₁ + b₁)(a₂ + b₂) (product van sommen)? Dan neem je het product van twee sommen. Het inproduct is a₁b₁ + a₂b₂."
+   ],
+   "uh": "Hoe bereken je het inproduct van a = (a₁, a₂) en b = (b₁, b₂)?"
+  },
+  {
+   "v": "Wat betekent een inproduct gelijk aan 0?",
+   "o": [
+    "de vectoren zijn evenwijdig",
+    "de vectoren staan loodrecht op elkaar",
+    "een van de vectoren is gelijk aan (1, 1)",
+    "de vectoren hebben dezelfde lengte"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 2,
+   "u": "Schrijf elke vector als getallenpaar. Gebruik B − A voor de vector AB, a₁b₁ + a₂b₂ voor het inproduct en cos φ = (a · b)/(|a|·|b|) voor een hoek; inproduct 0 betekent loodrecht. Een lijn is steunvector + t · richtingsvector. Controleer met een schets of door in te vullen.",
+   "uo": [
+    "Koos je de vectoren zijn evenwijdig? Dan verwar je loodrecht met evenwijdig. Bij evenwijdige vectoren is de cosinus ±1.",
+    "Klopt: a · b = |a|·|b|·cos φ en cos 90° = 0, dus het antwoord is de vectoren staan loodrecht op elkaar.",
+    "Koos je een van de vectoren is gelijk aan (1, 1)? Dan neem je een vector die er niets mee te maken heeft. Het gaat om de hoek tussen de vectoren.",
+    "Koos je de vectoren hebben dezelfde lengte? Dan verwar je een inproduct van 0 met gelijke lengtes. Lengtes zeggen niets over de hoek."
+   ],
+   "uh": "Wat betekent een inproduct gelijk aan 0?"
+  },
+  {
+   "v": "Hoe schrijf je een lijn als vectorvoorstelling?",
+   "o": [
+    "(x, y) = richtingsvector + t · steunvector",
+    "y = mx + n",
+    "(x, y) = t · steunvector · richtingsvector",
+    "(x, y) = steunvector + t · richtingsvector"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 4,
+   "u": "Schrijf elke vector als getallenpaar. Gebruik B − A voor de vector AB, a₁b₁ + a₂b₂ voor het inproduct en cos φ = (a · b)/(|a|·|b|) voor een hoek; inproduct 0 betekent loodrecht. Een lijn is steunvector + t · richtingsvector. Controleer met een schets of door in te vullen.",
+   "uo": [
+    "Koos je (x, y) = richtingsvector + t · steunvector? Dan verwissel je de rollen. Het steunpunt staat zonder t en de richting krijgt de parameter.",
+    "Koos je y = mx + n? Dan neem je de vergelijking. Een vectorvoorstelling heeft een parameter t. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je (x, y) = t · steunvector · richtingsvector? Dan vermenigvuldig je alles met t. Alleen de richtingsvector krijgt de parameter t.",
+    "Klopt: een punt van de lijn plus t keer de richting."
+   ],
+   "uh": "Hoe schrijf je een lijn als vectorvoorstelling?"
+  },
+  {
+   "v": "Welke vector is het midden van de punten met plaatsvectoren a en b?",
+   "o": [
+    "(a + b)/2",
+    "(a − b)/2",
+    "a + b",
+    "b − a"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 4,
+   "u": "Schrijf elke vector als getallenpaar. Gebruik B − A voor de vector AB, a₁b₁ + a₂b₂ voor het inproduct en cos φ = (a · b)/(|a|·|b|) voor een hoek; inproduct 0 betekent loodrecht. Een lijn is steunvector + t · richtingsvector. Controleer met een schets of door in te vullen.",
+   "uo": [
+    "Klopt: het gemiddelde van de plaatsvectoren, dus het antwoord is (a + b)/2.",
+    "Koos je (a − b)/2? Dan trek je de vectoren af. Dat geeft de helft van het verschil, een richting en geen midden. Zo hoort het: het gemiddelde van de plaatsvectoren.",
+    "Koos je a + b? Dan vergeet je te delen door 2. Dat geeft de som en niet het gemiddelde. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je b − a? Dan neem je de vector van a naar b. Dat is een verplaatsing en geen punt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke vector is het midden van de punten met plaatsvectoren a en b?"
+  },
+  {
+   "v": "Hoe lang is de vector a = (3, 4)?",
+   "o": [
+    "7 (3 + 4)",
+    "25 (zonder wortel)",
+    "5",
+    "12 (3 · 4)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 1,
+   "u": "Schrijf elke vector als getallenpaar. Gebruik B − A voor de vector AB, a₁b₁ + a₂b₂ voor het inproduct en cos φ = (a · b)/(|a|·|b|) voor een hoek; inproduct 0 betekent loodrecht. Een lijn is steunvector + t · richtingsvector. Controleer met een schets of door in te vullen.",
+   "uo": [
+    "Koos je 7 (3 + 4)? Dan tel je de componenten op. De lengte volgt uit Pythagoras. Zo hoort het: |a| = √(3² + 4²) = √25 = 5.",
+    "Koos je 25 (zonder wortel)? Dan laat je de wortel weg. 25 is het kwadraat van de lengte. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: |a| = √(3² + 4²) = √25 = 5, dus het antwoord is 5.",
+    "Koos je 12 (3 · 4)? Dan vermenigvuldig je de componenten. De lengte is √(3² + 4²). Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe lang is de vector a = (3, 4)?",
+   "ctx": "Een leerling rekent met vectoren als getallenparen. Hij telt vectoren component voor component op, vermenigvuldigt een vector met een getal door beide componenten te vermenigvuldigen en bepaalt de vector AB als B − A. De lengte van a = (a₁, a₂) is √(a₁² + a₂²)."
+  },
+  {
+   "v": "Welke vector loopt van A(1, 3) naar B(5, 11)?",
+   "o": [
+    "(−4, −8)",
+    "(4, 8)",
+    "(6, 14)",
+    "(5, 33)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Schrijf elke vector als getallenpaar. Gebruik B − A voor de vector AB, a₁b₁ + a₂b₂ voor het inproduct en cos φ = (a · b)/(|a|·|b|) voor een hoek; inproduct 0 betekent loodrecht. Een lijn is steunvector + t · richtingsvector. Controleer met een schets of door in te vullen.",
+   "uo": [
+    "Koos je (−4, −8)? Dan draai je de volgorde om en geeft de vector BA. Zo hoort het: B − A = (5 − 1, 11 − 3) = (4, 8).",
+    "Klopt: B − A = (5 − 1, 11 − 3) = (4, 8), dus het antwoord is (4, 8).",
+    "Koos je (6, 14)? Dan tel je de coördinaten op. De vector AB is het verschil. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je (5, 33)? Dan vermenigvuldig je de coördinaten. De vector AB is het verschil. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke vector loopt van A(1, 3) naar B(5, 11)?",
+   "ctx": "Een leerling rekent met vectoren als getallenparen. Hij telt vectoren component voor component op, vermenigvuldigt een vector met een getal door beide componenten te vermenigvuldigen en bepaalt de vector AB als B − A. De lengte van a = (a₁, a₂) is √(a₁² + a₂²)."
+  },
+  {
+   "v": "Welke vector is 2a − b voor a = (3, 1) en b = (1, 4)?",
+   "o": [
+    "(5, 6)",
+    "(7, −2)",
+    "(2, −3)",
+    "(5, −2)"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 0,
+   "u": "Schrijf elke vector als getallenpaar. Gebruik B − A voor de vector AB, a₁b₁ + a₂b₂ voor het inproduct en cos φ = (a · b)/(|a|·|b|) voor een hoek; inproduct 0 betekent loodrecht. Een lijn is steunvector + t · richtingsvector. Controleer met een schets of door in te vullen.",
+   "uo": [
+    "Koos je (5, 6)? Dan tel je b bij 2a op. Het minteken vraagt om aftrekken. Zo hoort het: 2a = (6, 2) en 2a − b = (5, −2).",
+    "Koos je (7, −2)? Dan tel je in de eerste component op. 6 − 1 is 5. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je (2, −3)? Dan vergeet je 2a te berekenen en rekent a − b. De factor 2 hoort bij a. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 2a = (6, 2) en 2a − b = (5, −2), dus het antwoord is (5, −2)."
+   ],
+   "uh": "Welke vector is 2a − b voor a = (3, 1) en b = (1, 4)?",
+   "ctx": "Een leerling rekent met vectoren als getallenparen. Hij telt vectoren component voor component op, vermenigvuldigt een vector met een getal door beide componenten te vermenigvuldigen en bepaalt de vector AB als B − A. De lengte van a = (a₁, a₂) is √(a₁² + a₂²)."
+  },
+  {
+   "v": "Bereken a · b voor a = (2, 3) en b = (3, −2).",
+   "o": [
+    "0",
+    "12 (zonder het minteken)",
+    "−12 (beide negatief)",
+    "5 (de som van de coördinaten)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Schrijf elke vector als getallenpaar. Gebruik B − A voor de vector AB, a₁b₁ + a₂b₂ voor het inproduct en cos φ = (a · b)/(|a|·|b|) voor een hoek; inproduct 0 betekent loodrecht. Een lijn is steunvector + t · richtingsvector. Controleer met een schets of door in te vullen.",
+   "uo": [
+    "Klopt: 2 · 3 + 3 · (−2) = 6 − 6 = 0, dus de vectoren staan loodrecht.",
+    "Koos je 12 (zonder het minteken)? Dan vergeet je het minteken van −2. Het tweede product is 3 · (−2) = −6. Zo hoort het: 2 · 3 + 3 · (−2) = 6 − 6 = 0, dus de vectoren staan loodrecht.",
+    "Koos je −12 (beide negatief)? Dan maak je beide producten negatief. Alleen het tweede product is negatief. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 5 (de som van de coördinaten)? Dan tel je de coördinaten op in plaats van producten te nemen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bereken a · b voor a = (2, 3) en b = (3, −2).",
+   "ctx": "Een leerling gebruikt het inproduct a · b = a₁b₁ + a₂b₂ = |a|·|b|·cos φ, met φ de hoek tussen de vectoren. Het inproduct is 0 als de vectoren loodrecht op elkaar staan, positief bij een scherpe hoek en negatief bij een stompe hoek."
+  },
+  {
+   "v": "Hoe groot is a · b als |a| = 4, |b| = 5 en de hoek 60° is?",
+   "o": [
+    "20 (zonder cosinus)",
+    "10√3 ≈ 17,3",
+    "10",
+    "5"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Schrijf elke vector als getallenpaar. Gebruik B − A voor de vector AB, a₁b₁ + a₂b₂ voor het inproduct en cos φ = (a · b)/(|a|·|b|) voor een hoek; inproduct 0 betekent loodrecht. Een lijn is steunvector + t · richtingsvector. Controleer met een schets of door in te vullen.",
+   "uo": [
+    "Koos je 20 (zonder cosinus)? Dan laat je de cosinus weg. De hoek tussen de vectoren telt mee. Zo hoort het: a · b = 4 · 5 · cos 60° = 20 · ½ = 10.",
+    "Koos je 10√3 ≈ 17,3? Dan gebruik je sin 60° in plaats van cos 60°. Het inproduct heeft de cosinus. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: a · b = 4 · 5 · cos 60° = 20 · ½ = 10, dus het antwoord is 10.",
+    "Koos je 5? Dan deel je door 4. Het inproduct is |a|·|b|·cos φ. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe groot is a · b als |a| = 4, |b| = 5 en de hoek 60° is?",
+   "ctx": "Een leerling gebruikt het inproduct a · b = a₁b₁ + a₂b₂ = |a|·|b|·cos φ, met φ de hoek tussen de vectoren. Het inproduct is 0 als de vectoren loodrecht op elkaar staan, positief bij een scherpe hoek en negatief bij een stompe hoek."
+  },
+  {
+   "v": "Bereken de hoek tussen a = (1, 2) en b = (3, 1).",
+   "o": [
+    "63,4° (arctan 2)",
+    "45°",
+    "71,6° (arctan 3)",
+    "5° (het inproduct als hoek)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Schrijf elke vector als getallenpaar. Gebruik B − A voor de vector AB, a₁b₁ + a₂b₂ voor het inproduct en cos φ = (a · b)/(|a|·|b|) voor een hoek; inproduct 0 betekent loodrecht. Een lijn is steunvector + t · richtingsvector. Controleer met een schets of door in te vullen.",
+   "uo": [
+    "Koos je 63,4° (arctan 2)? Dan neem je de richtingshoek van a. Dat is de hoek met de x-as en niet tussen de vectoren. Zo hoort het: a · b = 5, |a| = √5, |b| = √10; cos φ = 5/√50 = 0,707.",
+    "Klopt: a · b = 5, |a| = √5, |b| = √10; cos φ = 5/√50 = 0,707.",
+    "Koos je 71,6° (arctan 3)? Dan neem je een andere richtingshoek. Je moet het inproduct en de lengtes gebruiken. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 5° (het inproduct als hoek)? Dan neem je het inproduct als hoek. Het inproduct is een getal dat je in de formule gebruikt."
+   ],
+   "uh": "Bereken de hoek tussen a = (1, 2) en b = (3, 1).",
+   "ctx": "Een leerling berekent de hoek tussen vectoren, lijnen of zijden van een driehoek met cos φ = (a · b)/(|a|·|b|). Hij bepaalt eerst de twee vectoren die vanuit hetzelfde punt vertrekken, rekent inproduct en lengtes uit en gebruikt daarna de inverse cosinus op de GR in graden."
+  },
+  {
+   "v": "Bereken de hoek tussen a = (4, 3) en b = (1, 2), op één decimaal.",
+   "o": [
+    "63,4° (richtingshoek van b)",
+    "36,9° (richtingshoek van a)",
+    "53,1° (hoek van a met de y-as)",
+    "26,6°"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Schrijf elke vector als getallenpaar. Gebruik B − A voor de vector AB, a₁b₁ + a₂b₂ voor het inproduct en cos φ = (a · b)/(|a|·|b|) voor een hoek; inproduct 0 betekent loodrecht. Een lijn is steunvector + t · richtingsvector. Controleer met een schets of door in te vullen.",
+   "uo": [
+    "Koos je 63,4° (richtingshoek van b)? Dan neem je de richtingshoek van b. Dat is de hoek met de x-as. Zo hoort het: a · b = 10, |a| = 5, |b| = √5; cos φ = 10/(5√5) = 0,894.",
+    "Koos je 36,9° (richtingshoek van a)? Dan neem je de richtingshoek van a. De hoek tussen a en b is het verschil. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 53,1° (hoek van a met de y-as)? Dan neem je de hoek van a met de y-as. Je gebruikt het inproduct. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: a · b = 10, |a| = 5, |b| = √5; cos φ = 10/(5√5) = 0,894."
+   ],
+   "uh": "Bereken de hoek tussen a = (4, 3) en b = (1, 2), op één decimaal.",
+   "ctx": "Een leerling berekent de hoek tussen vectoren, lijnen of zijden van een driehoek met cos φ = (a · b)/(|a|·|b|). Hij bepaalt eerst de twee vectoren die vanuit hetzelfde punt vertrekken, rekent inproduct en lengtes uit en gebruikt daarna de inverse cosinus op de GR in graden."
+  },
+  {
+   "v": "Geef een vectorvoorstelling van de lijn door A(1, 3) en B(5, 11).",
+   "o": [
+    "(x, y) = (1, 3) + t(4, 8)",
+    "(x, y) = (4, 8) + t(1, 3)",
+    "(x, y) = (1, 3) + t(5, 11)",
+    "(x, y) = (1, 3) + t(−4, 8)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "Schrijf elke vector als getallenpaar. Gebruik B − A voor de vector AB, a₁b₁ + a₂b₂ voor het inproduct en cos φ = (a · b)/(|a|·|b|) voor een hoek; inproduct 0 betekent loodrecht. Een lijn is steunvector + t · richtingsvector. Controleer met een schets of door in te vullen.",
+   "uo": [
+    "Klopt: steunvector A en richtingsvector B − A = (4, 8).",
+    "Koos je (x, y) = (4, 8) + t(1, 3)? Dan verwissel je de steunvector en richtingsvector. Zo hoort het: steunvector A en richtingsvector B − A = (4, 8).",
+    "Koos je (x, y) = (1, 3) + t(5, 11)? Dan neem je B als richtingsvector. De richting is B − A. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je (x, y) = (1, 3) + t(−4, 8)? Dan zet je het teken van een component verkeerd. B − A = (4, 8). Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Geef een vectorvoorstelling van de lijn door A(1, 3) en B(5, 11).",
+   "ctx": "Een leerling schrijft een lijn als vectorvoorstelling (x, y) = (x₀, y₀) + t·(p, q), met steunvector (x₀, y₀) en richtingsvector (p, q). Een vector loodrecht op de lijn vindt hij met het inproduct: (q, −p) staat loodrecht op (p, q)."
+  },
+  {
+   "v": "Rond (x, y) = (2, 1) + t(3, 5) om naar een vergelijking ax + by = c.",
+   "o": [
+    "3x + 5y = 11",
+    "5x + 3y = 13",
+    "5x − 3y = 7",
+    "y = (5/3)x + 1"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Schrijf elke vector als getallenpaar. Gebruik B − A voor de vector AB, a₁b₁ + a₂b₂ voor het inproduct en cos φ = (a · b)/(|a|·|b|) voor een hoek; inproduct 0 betekent loodrecht. Een lijn is steunvector + t · richtingsvector. Controleer met een schets of door in te vullen.",
+   "uo": [
+    "Koos je 3x + 5y = 11? Dan gebruik je de richtingsvector als normaalvector. De normaalvector is (5, −3). Zo hoort het: een normaalvector is (5, −3); c = 5 · 2 − 3 · 1 = 7.",
+    "Koos je 5x + 3y = 13? Dan zet je het teken verkeerd. De normaalvector (q, −p) = (5, −3). Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: een normaalvector is (5, −3); c = 5 · 2 − 3 · 1 = 7.",
+    "Koos je y = (5/3)x + 1? Dan vergeet je de constante uit te rekenen. Invullen van (2, 1) klopt niet. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Rond (x, y) = (2, 1) + t(3, 5) om naar een vergelijking ax + by = c.",
+   "ctx": "Een leerling schrijft een lijn als vectorvoorstelling (x, y) = (x₀, y₀) + t·(p, q), met steunvector (x₀, y₀) en richtingsvector (p, q). Een vector loodrecht op de lijn vindt hij met het inproduct: (q, −p) staat loodrecht op (p, q)."
+  },
+  {
+   "v": "Een vector heeft lengte 10 en richtingshoek 30°. Wat zijn de componenten?",
+   "o": [
+    "(5; 8,66) (cos en sin verwisseld)",
+    "(8,66; 5)",
+    "(10; 30) (lengte en hoek)",
+    "(17,3; 10) (verdubbeld)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Schrijf elke vector als getallenpaar. Gebruik B − A voor de vector AB, a₁b₁ + a₂b₂ voor het inproduct en cos φ = (a · b)/(|a|·|b|) voor een hoek; inproduct 0 betekent loodrecht. Een lijn is steunvector + t · richtingsvector. Controleer met een schets of door in te vullen.",
+   "uo": [
+    "Koos je (5; 8,66) (cos en sin verwisseld)? Dan verwissel je cosinus en sinus. De x-component hoort bij cos α. Zo hoort het: (10 · cos 30°, 10 · sin 30°) = (8,66; 5).",
+    "Klopt: (10 · cos 30°, 10 · sin 30°) = (8,66; 5).",
+    "Koos je (10; 30) (lengte en hoek)? Dan neem je de lengte en de hoek als componenten. Reken met cos α en sin α. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je (17,3; 10) (verdubbeld)? Dan verdubbel je de waarden. De vector heeft lengte 10 en dus is de x-component 10 · cos 30°."
+   ],
+   "uh": "Een vector heeft lengte 10 en richtingshoek 30°. Wat zijn de componenten?",
+   "ctx": "Een leerling beschrijft een vector met lengte en richting. Voor lengte r en richtingshoek α zijn de componenten (r·cos α, r·sin α), en omgekeerd volgt de richtingshoek uit tan α = a₂/a₁, waarbij het kwadrant bepaalt welke hoek bij de vector hoort."
+  },
+  {
+   "v": "Voor welke p staan (p, 3) en (4, 2) loodrecht op elkaar?",
+   "o": [
+    "p = 1,5",
+    "p = −6",
+    "p = 6",
+    "p = −1,5"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Schrijf elke vector als getallenpaar. Gebruik B − A voor de vector AB, a₁b₁ + a₂b₂ voor het inproduct en cos φ = (a · b)/(|a|·|b|) voor een hoek; inproduct 0 betekent loodrecht. Een lijn is steunvector + t · richtingsvector. Controleer met een schets of door in te vullen.",
+   "uo": [
+    "Koos je p = 1,5? Dan vergeet je het teken. Uit 4p + 6 = 0 volgt p = −1,5. Zo hoort het: het inproduct 4p + 6 moet 0 zijn.",
+    "Koos je p = −6? Dan deel je niet door 4. Uit 4p = −6 volgt p = −1,5. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je p = 6? Dan vergeet je het minteken en het delen door 4. Uit 4p + 6 = 0 volgt p = −1,5. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: het inproduct 4p + 6 moet 0 zijn, dus het antwoord is p = −1,5."
+   ],
+   "uh": "Voor welke p staan (p, 3) en (4, 2) loodrecht op elkaar?",
+   "ctx": "Een leerling gebruikt het inproduct a · b = a₁b₁ + a₂b₂ = |a|·|b|·cos φ, met φ de hoek tussen de vectoren. Het inproduct is 0 als de vectoren loodrecht op elkaar staan, positief bij een scherpe hoek en negatief bij een stompe hoek."
+  },
+  {
+   "v": "Bereken hoek A in driehoek ABC met A(0, 0), B(4, 0) en C(1, 3), op één decimaal.",
+   "o": [
+    "71,6°",
+    "18,4° (de hoek met de y-as)",
+    "45°",
+    "108,4° (180° − 71,6°)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "Schrijf elke vector als getallenpaar. Gebruik B − A voor de vector AB, a₁b₁ + a₂b₂ voor het inproduct en cos φ = (a · b)/(|a|·|b|) voor een hoek; inproduct 0 betekent loodrecht. Een lijn is steunvector + t · richtingsvector. Controleer met een schets of door in te vullen.",
+   "uo": [
+    "Klopt: AB = (4, 0), AC = (1, 3): cos A = 4/(4√10) = 0,316.",
+    "Koos je 18,4° (de hoek met de y-as)? Dan neem je de hoek van AC met de y-as. Hoek A is de hoek met AB. Zo hoort het: AB = (4, 0), AC = (1, 3): cos A = 4/(4√10) = 0,316.",
+    "Koos je 45°? Dan neem je een hoek zonder rekenen. Gebruik cos A = (AB · AC)/(|AB| |AC|). Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 108,4° (180° − 71,6°)? Dan neem je het supplement. De hoek tussen AB en AC is 71,6°. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bereken hoek A in driehoek ABC met A(0, 0), B(4, 0) en C(1, 3), op één decimaal.",
+   "ctx": "Een leerling berekent de hoek tussen vectoren, lijnen of zijden van een driehoek met cos φ = (a · b)/(|a|·|b|). Hij bepaalt eerst de twee vectoren die vanuit hetzelfde punt vertrekken, rekent inproduct en lengtes uit en gebruikt daarna de inverse cosinus op de GR in graden."
+  },
+  {
+   "v": "Bereken het zwaartepunt van A(1, 2), B(5, 2) en C(3, 8).",
+   "o": [
+    "(3, 5)",
+    "(9, 12)",
+    "(3, 4)",
+    "(4, 4)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Schrijf elke vector als getallenpaar. Gebruik B − A voor de vector AB, a₁b₁ + a₂b₂ voor het inproduct en cos φ = (a · b)/(|a|·|b|) voor een hoek; inproduct 0 betekent loodrecht. Een lijn is steunvector + t · richtingsvector. Controleer met een schets of door in te vullen.",
+   "uo": [
+    "Koos je (3, 5)? Dan reken je y verkeerd. De som is 2 + 2 + 8 = 12, dus 12/3 = 4. Zo hoort het: het gemiddelde van de x- en y-coördinaten: (9/3, 12/3).",
+    "Koos je (9, 12)? Dan vergeet je te delen door 3. Het zwaartepunt is het gemiddelde. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: het gemiddelde van de x- en y-coördinaten: (9/3, 12/3).",
+    "Koos je (4, 4)? Dan neem je het gemiddelde van A en B. Alle drie de punten tellen mee. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bereken het zwaartepunt van A(1, 2), B(5, 2) en C(3, 8).",
+   "ctx": "Een leerling bepaalt het zwaartepunt van een aantal punten als het gemiddelde van de plaatsvectoren, of als gewogen gemiddelde wanneer de punten verschillende massa hebben: z = (m₁·a + m₂·b + …)/(m₁ + m₂ + …)."
+  },
+  {
+   "v": "A(0, 0) heeft massa 1 en B(8, 4) heeft massa 3. Waar ligt het zwaartepunt?",
+   "o": [
+    "(4, 2)",
+    "(6, 3)",
+    "(2, 1)",
+    "(8, 4)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Schrijf elke vector als getallenpaar. Gebruik B − A voor de vector AB, a₁b₁ + a₂b₂ voor het inproduct en cos φ = (a · b)/(|a|·|b|) voor een hoek; inproduct 0 betekent loodrecht. Een lijn is steunvector + t · richtingsvector. Controleer met een schets of door in te vullen.",
+   "uo": [
+    "Koos je (4, 2)? Dan neem je het midden van A en B. De massa van B is drie keer zo groot. Zo hoort het: z = (1 · A + 3 · B)/4 = (24/4, 12/4).",
+    "Klopt: z = (1 · A + 3 · B)/4 = (24/4, 12/4), dus het antwoord is (6, 3).",
+    "Koos je (2, 1)? Dan leg je het zwaartepunt dichter bij A. B is zwaarder en trekt het zwaartepunt naar zich toe. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je (8, 4)? Dan neem je punt B. Het zwaartepunt ligt tussen A en B. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "A(0, 0) heeft massa 1 en B(8, 4) heeft massa 3. Waar ligt het zwaartepunt?",
+   "ctx": "Een leerling bepaalt het zwaartepunt van een aantal punten als het gemiddelde van de plaatsvectoren, of als gewogen gemiddelde wanneer de punten verschillende massa hebben: z = (m₁·a + m₂·b + …)/(m₁ + m₂ + …)."
+  },
+  {
+   "v": "Welke vector staat loodrecht op de lijn (x, y) = (2, 1) + t(3, 5)?",
+   "o": [
+    "(3, 5)",
+    "(5, 3)",
+    "(−3, −5)",
+    "(5, −3)"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Schrijf elke vector als getallenpaar. Gebruik B − A voor de vector AB, a₁b₁ + a₂b₂ voor het inproduct en cos φ = (a · b)/(|a|·|b|) voor een hoek; inproduct 0 betekent loodrecht. Een lijn is steunvector + t · richtingsvector. Controleer met een schets of door in te vullen.",
+   "uo": [
+    "Koos je (3, 5)? Dan neem je de richtingsvector zelf. Die is evenwijdig aan de lijn. Zo hoort het: het inproduct 3 · 5 + 5 · (−3) = 0.",
+    "Koos je (5, 3)? Dan verwissel je de componenten zonder teken. Het inproduct 3 · 5 + 5 · 3 is 30. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je (−3, −5)? Dan neem je de tegengestelde richtingsvector. Dat is nog steeds evenwijdig aan de lijn. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: het inproduct 3 · 5 + 5 · (−3) = 0, dus het antwoord is (5, −3)."
+   ],
+   "uh": "Welke vector staat loodrecht op de lijn (x, y) = (2, 1) + t(3, 5)?",
+   "ctx": "Een leerling schrijft een lijn als vectorvoorstelling (x, y) = (x₀, y₀) + t·(p, q), met steunvector (x₀, y₀) en richtingsvector (p, q). Een vector loodrecht op de lijn vindt hij met het inproduct: (q, −p) staat loodrecht op (p, q)."
+  },
+  {
+   "v": "Waar snijdt de lijn (x, y) = (1, 3) + t(4, 8) de x-as?",
+   "o": [
+    "(−0,5; 0)",
+    "(1; 0)",
+    "(−3/8; 0)",
+    "(0,5; 0)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Schrijf elke vector als getallenpaar. Gebruik B − A voor de vector AB, a₁b₁ + a₂b₂ voor het inproduct en cos φ = (a · b)/(|a|·|b|) voor een hoek; inproduct 0 betekent loodrecht. Een lijn is steunvector + t · richtingsvector. Controleer met een schets of door in te vullen.",
+   "uo": [
+    "Klopt: y = 0 geeft 3 + 8t = 0, dus t = −3/8 en x = 1 − 1,5 = −0,5.",
+    "Koos je (1; 0)? Dan neem je de x-coördinaat van het steunpunt. Dat punt ligt niet op de x-as. Zo hoort het: y = 0 geeft 3 + 8t = 0, dus t = −3/8 en x = 1 − 1,5 = −0,5.",
+    "Koos je (−3/8; 0)? Dan neem je de waarde van t als x-coördinaat. Eerst moet je x uitrekenen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je (0,5; 0)? Dan vergeet je het teken. x = 1 + 4 · (−3/8) = −0,5. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waar snijdt de lijn (x, y) = (1, 3) + t(4, 8) de x-as?",
+   "ctx": "Een leerling schrijft een lijn als vectorvoorstelling (x, y) = (x₀, y₀) + t·(p, q), met steunvector (x₀, y₀) en richtingsvector (p, q). Een vector loodrecht op de lijn vindt hij met het inproduct: (q, −p) staat loodrecht op (p, q)."
+  },
+  {
+   "v": "Wat is de richtingshoek van de vector (−1, 1)?",
+   "o": [
+    "45°",
+    "−45°",
+    "135°",
+    "315°"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 1,
+   "u": "Schrijf elke vector als getallenpaar. Gebruik B − A voor de vector AB, a₁b₁ + a₂b₂ voor het inproduct en cos φ = (a · b)/(|a|·|b|) voor een hoek; inproduct 0 betekent loodrecht. Een lijn is steunvector + t · richtingsvector. Controleer met een schets of door in te vullen.",
+   "uo": [
+    "Koos je 45°? Dan vergeet je het kwadrant. Voor (1, 1) is de hoek 45°, maar (−1, 1) ligt in het tweede kwadrant. Zo hoort het: tan α = −1 en de vector ligt in het tweede kwadrant: 180° − 45°.",
+    "Koos je −45°? Dan neem je arctan(−1) van de GR. Dat is het vierde kwadrant, terwijl de vector in het tweede kwadrant ligt.",
+    "Klopt: tan α = −1 en de vector ligt in het tweede kwadrant: 180° − 45°.",
+    "Koos je 315°? Dan neem je het vierde kwadrant. De vector (−1, 1) wijst naar links omhoog. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat is de richtingshoek van de vector (−1, 1)?",
+   "ctx": "Een leerling beschrijft een vector met lengte en richting. Voor lengte r en richtingshoek α zijn de componenten (r·cos α, r·sin α), en omgekeerd volgt de richtingshoek uit tan α = a₂/a₁, waarbij het kwadrant bepaalt welke hoek bij de vector hoort."
+  },
+  {
+   "v": "Een parallellogram ABCD heeft A(0, 0), B(4, 1) en D(1, 3). Wat zijn de coördinaten van C?",
+   "o": [
+    "(3, −2)",
+    "(5, 4)",
+    "(4, 3)",
+    "(5, 3)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 0,
+   "u": "Schrijf elke vector als getallenpaar. Gebruik B − A voor de vector AB, a₁b₁ + a₂b₂ voor het inproduct en cos φ = (a · b)/(|a|·|b|) voor een hoek; inproduct 0 betekent loodrecht. Een lijn is steunvector + t · richtingsvector. Controleer met een schets of door in te vullen.",
+   "uo": [
+    "Koos je (3, −2)? Dan neem je B − D. Dat is een vector, geen punt C. Zo hoort het: C = B + D − A = (4 + 1 − 0, 1 + 3 − 0).",
+    "Klopt: C = B + D − A = (4 + 1 − 0, 1 + 3 − 0), dus het antwoord is (5, 4).",
+    "Koos je (4, 3)? Dan neem je de x van B en de y van D. Dat is geen vierde hoekpunt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je (5, 3)? Dan tel je de y-coördinaten verkeerd op. 1 + 3 = 4. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een parallellogram ABCD heeft A(0, 0), B(4, 1) en D(1, 3). Wat zijn de coördinaten van C?",
+   "ctx": "Een leerling rekent met vectoren als getallenparen. Hij telt vectoren component voor component op, vermenigvuldigt een vector met een getal door beide componenten te vermenigvuldigen en bepaalt de vector AB als B − A. De lengte van a = (a₁, a₂) is √(a₁² + a₂²)."
+  },
+  {
+   "v": "Bereken a · b als a = (3, 4) en b = −2a.",
+   "o": [
+    "50",
+    "−10",
+    "−25",
+    "−50"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Schrijf elke vector als getallenpaar. Gebruik B − A voor de vector AB, a₁b₁ + a₂b₂ voor het inproduct en cos φ = (a · b)/(|a|·|b|) voor een hoek; inproduct 0 betekent loodrecht. Een lijn is steunvector + t · richtingsvector. Controleer met een schets of door in te vullen.",
+   "uo": [
+    "Koos je 50? Dan vergeet je het minteken. De vectoren wijzen in tegengestelde richting. Zo hoort het: b = (−6, −8) en a · b = −18 − 32.",
+    "Koos je −10? Dan reken je met de lengte van a. Het inproduct is −2 · |a|² = −2 · 25. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je −25? Dan vergeet je de factor 2. a · b = −2 · |a|². Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: b = (−6, −8) en a · b = −18 − 32, dus het antwoord is −50."
+   ],
+   "uh": "Bereken a · b als a = (3, 4) en b = −2a.",
+   "ctx": "Een leerling gebruikt het inproduct a · b = a₁b₁ + a₂b₂ = |a|·|b|·cos φ, met φ de hoek tussen de vectoren. Het inproduct is 0 als de vectoren loodrecht op elkaar staan, positief bij een scherpe hoek en negatief bij een stompe hoek."
+  },
+  {
+   "v": "Onder welke hoek snijden twee lijnen met richtingsvectoren (1, 1) en (1, 7)?",
+   "o": [
+    "36,9°",
+    "53,1°",
+    "8,0°",
+    "81,9°"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "Schrijf elke vector als getallenpaar. Gebruik B − A voor de vector AB, a₁b₁ + a₂b₂ voor het inproduct en cos φ = (a · b)/(|a|·|b|) voor een hoek; inproduct 0 betekent loodrecht. Een lijn is steunvector + t · richtingsvector. Controleer met een schets of door in te vullen.",
+   "uo": [
+    "Klopt: cos φ = 8/(√2 · √50) = 0,8, dus φ ≈ 36,9°.",
+    "Koos je 53,1°? Dan neem je het complement. cos φ = 0,8 geeft 36,9°. Zo hoort het: cos φ = 8/(√2 · √50) = 0,8, dus φ ≈ 36,9°.",
+    "Koos je 8,0°? Dan neem je het inproduct als hoek. Het inproduct is een getal voor de formule. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 81,9°? Dan neem je de richtingshoek van de tweede vector. Dat is de hoek met de x-as. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Onder welke hoek snijden twee lijnen met richtingsvectoren (1, 1) en (1, 7)?",
+   "ctx": "Een leerling berekent de hoek tussen vectoren, lijnen of zijden van een driehoek met cos φ = (a · b)/(|a|·|b|). Hij bepaalt eerst de twee vectoren die vanuit hetzelfde punt vertrekken, rekent inproduct en lengtes uit en gebruikt daarna de inverse cosinus op de GR in graden."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling berekent de hoek tussen de vectoren a = (1, 2) en b = (3, 1). Hij bepaalt eerst het inproduct en de lengtes van beide vectoren en gebruikt daarna de formule voor de cosinus van de hoek.",
+   "v": "Bereken de hoek tussen a = (1, 2) en b = (3, 1).",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "a · b = 1 · 3 + 2 · 1 = 5 (1p). |a| = √5 en |b| = √10, dus cos φ = 5/√50 (1p). φ = 45° (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling onderzoekt voor welke waarde van p de vectoren (p, 3) en (4, 2) loodrecht op elkaar staan. Hij gebruikt het inproduct en lost de vergelijking op.",
+   "v": "Bereken p zodat (p, 3) en (4, 2) loodrecht staan.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Het inproduct is 4p + 3 · 2 (1p). Loodrecht betekent inproduct 0: 4p + 6 = 0 (1p). p = −1,5 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling stelt een vectorvoorstelling op van de lijn door A(1, 3) en B(5, 11) en rekent die daarna om naar een vergelijking door de parameter te elimineren.",
+   "v": "Geef een vectorvoorstelling van AB en reken om naar y = mx + n.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Steunvector (1, 3) en richtingsvector (4, 8), dus (x, y) = (1, 3) + t(4, 8) (1p). x = 1 + 4t en y = 3 + 8t (1p). t = (x − 1)/4 geeft y = 2x + 1 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling berekent de hoek bij A in driehoek ABC met A(0, 0), B(4, 0) en C(1, 3). Hij gebruikt de vectoren AB en AC en rondt af op één decimaal.",
+   "v": "Bereken hoek A in driehoek ABC.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "AB = (4, 0) en AC = (1, 3) (1p). cos A = 4/(4 · √10) = 0,316 (1p). A ≈ 71,6° (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling bepaalt het zwaartepunt van de punten A(1, 2), B(5, 2) en C(3, 8). Hij gebruikt het gemiddelde van de plaatsvectoren en controleert de y-coördinaat.",
+   "v": "Bereken het zwaartepunt van A, B en C.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "x = (1 + 5 + 3)/3 = 3 (1p). y = (2 + 2 + 8)/3 = 4 (1p). Het zwaartepunt is (3, 4) (1p)."
+  }
+ ]
+}
