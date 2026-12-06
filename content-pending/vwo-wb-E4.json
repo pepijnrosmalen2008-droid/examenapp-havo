@@ -1,0 +1,682 @@
+{
+ "id": "E4",
+ "lo": "wb.E.4",
+ "gs": 2,
+ "naam": "Snijpunten en onderlinge ligging van lijnen en cirkels berekenen",
+ "beschrijving": "Je berekent de snijpunten van twee lijnen, van een lijn en een cirkel en van twee cirkels met substitutie en eliminatie, beslist of een stelsel één, geen of oneindig veel oplossingen heeft en bepaalt hoeveel gemeenschappelijke punten een lijn en een cirkel hebben.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Snijpunt van twee lijnen",
+  "Strijdige en afhankelijke stelsels",
+  "Lijn en cirkel",
+  "Aantal gemeenschappelijke punten",
+  "Twee cirkels"
+ ],
+ "sam": "Het snijpunt van twee lijnen vind je door de y-waarden gelijk te stellen of met eliminatie. Een stelsel is strijdig als de lijnen evenwijdig zijn, afhankelijk als ze samenvallen en heeft anders één oplossing. Voor een lijn en een cirkel vul je y of de parametervoorstelling in de cirkelvergelijking in en los je de kwadratische vergelijking op; de discriminant of de afstand van het middelpunt tot de lijn geeft het aantal gemeenschappelijke punten. Bij twee cirkels trek je de vergelijkingen van elkaar af. Controleer elk snijpunt in beide vergelijkingen.",
+ "begrippen": [
+  {
+   "t": "Snijpunt",
+   "d": "Een punt dat op beide figuren ligt; de coördinaten voldoen aan beide vergelijkingen."
+  },
+  {
+   "t": "Stelsel",
+   "d": "Twee of meer vergelijkingen die tegelijk moeten gelden."
+  },
+  {
+   "t": "Strijdig stelsel",
+   "d": "Een stelsel zonder oplossing, zoals twee evenwijdige lijnen."
+  },
+  {
+   "t": "Afhankelijk stelsel",
+   "d": "Een stelsel met oneindig veel oplossingen, zoals twee samenvallende lijnen."
+  },
+  {
+   "t": "Substitutie",
+   "d": "Een uitdrukking voor y of t invullen in een andere vergelijking."
+  },
+  {
+   "t": "Eliminatie",
+   "d": "Vergelijkingen optellen of aftrekken zodat één onbekende wegvalt."
+  },
+  {
+   "t": "Gemeenschappelijk punt",
+   "d": "Een punt dat op beide figuren ligt, zoals een snijpunt of raakpunt."
+  },
+  {
+   "t": "Raaklijn",
+   "d": "Een lijn met precies één gemeenschappelijk punt met de cirkel."
+  },
+  {
+   "t": "Discriminant",
+   "d": "D = b² − 4ac; bepaalt of een kwadratische vergelijking 0, 1 of 2 oplossingen heeft."
+  },
+  {
+   "t": "Onderlinge ligging",
+   "d": "Hoe twee figuren ten opzichte van elkaar liggen: snijdend, rakend, binnen of buiten elkaar."
+  },
+  {
+   "t": "Parametervoorstelling",
+   "d": "x en y als functie van een parameter t, bijvoorbeeld x = 1 + 2t."
+  },
+  {
+   "t": "Cirkel",
+   "d": "Alle punten die een vaste afstand tot het middelpunt hebben."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Welke eigenschap heeft het snijpunt van twee lijnen?",
+   "o": [
+    "het ligt op de x-as",
+    "zijn coördinaten voldoen aan beide vergelijkingen",
+    "het ligt even ver van beide assen",
+    "het ligt precies tussen beide lijnen"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Schrijf de twee vergelijkingen op, vul de ene in de andere in (substitutie) of trek ze van elkaar af (eliminatie) en los op. Reken terug naar de tweede coördinaat en controleer in beide vergelijkingen. Bij een lijn en een cirkel geeft de discriminant of de afstand van het middelpunt tot de lijn het aantal punten.",
+   "uo": [
+    "Koos je het ligt op de x-as? Dan denk je dat een snijpunt altijd op een as ligt. Een snijpunt kan overal liggen. Zo hoort het: het punt ligt op beide lijnen.",
+    "Klopt: het punt ligt op beide lijnen, dus het antwoord is zijn coördinaten voldoen aan beide vergelijkingen.",
+    "Koos je het ligt even ver van beide assen? Dan verwar je een snijpunt met een punt op de lijn y = x. Het snijpunt ligt op beide lijnen.",
+    "Koos je het ligt precies tussen beide lijnen? Dan denk je dat het snijpunt tussen de lijnen in ligt. Het ligt op beide lijnen."
+   ],
+   "uh": "Welke eigenschap heeft het snijpunt van twee lijnen?"
+  },
+  {
+   "v": "Hoeveel snijpunten hebben twee evenwijdige lijnen die niet samenvallen?",
+   "o": [
+    "precies één",
+    "precies twee",
+    "oneindig veel",
+    "geen"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Schrijf de twee vergelijkingen op, vul de ene in de andere in (substitutie) of trek ze van elkaar af (eliminatie) en los op. Reken terug naar de tweede coördinaat en controleer in beide vergelijkingen. Bij een lijn en een cirkel geeft de discriminant of de afstand van het middelpunt tot de lijn het aantal punten.",
+   "uo": [
+    "Koos je precies één? Dan denk je dat twee lijnen elkaar altijd snijden. Dat geldt alleen als de hellingen verschillen.",
+    "Koos je precies twee? Dan neem je twee snijpunten, zoals bij een lijn en een cirkel. Twee verschillende lijnen snijden elkaar in hoogstens één punt.",
+    "Koos je oneindig veel? Dan verwar je dit met lijnen die samenvallen. Evenwijdige lijnen die niet samenvallen hebben geen gemeenschappelijk punt.",
+    "Klopt: evenwijdige lijnen hebben dezelfde helling en snijden elkaar niet."
+   ],
+   "uh": "Hoeveel snijpunten hebben twee evenwijdige lijnen die niet samenvallen?"
+  },
+  {
+   "v": "Welke soort stelsel hoort bij twee lijnen die samenvallen?",
+   "o": [
+    "een afhankelijk stelsel",
+    "een strijdig stelsel",
+    "een stelsel met één oplossing",
+    "een stelsel met twee oplossingen"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Schrijf de twee vergelijkingen op, vul de ene in de andere in (substitutie) of trek ze van elkaar af (eliminatie) en los op. Reken terug naar de tweede coördinaat en controleer in beide vergelijkingen. Bij een lijn en een cirkel geeft de discriminant of de afstand van het middelpunt tot de lijn het aantal punten.",
+   "uo": [
+    "Klopt: elk punt van de lijn voldoet, dus er zijn oneindig veel oplossingen.",
+    "Koos je een strijdig stelsel? Dan verwar je dit met evenwijdige lijnen. Bij samenvallende lijnen zijn er juist oplossingen, oneindig veel.",
+    "Koos je een stelsel met één oplossing? Dan denk je dat twee lijnen een snijpunt hebben. Samenvallende lijnen hebben alle punten gemeen.",
+    "Koos je een stelsel met twee oplossingen? Dan verwar je dit met een lijn en een cirkel. Voor lijnen zijn het er nul, één of oneindig veel."
+   ],
+   "uh": "Welke soort stelsel hoort bij twee lijnen die samenvallen?"
+  },
+  {
+   "v": "Hoe heet een stelsel van twee vergelijkingen zonder oplossing?",
+   "o": [
+    "een afhankelijk stelsel",
+    "een gelijkwaardig stelsel",
+    "een strijdig stelsel",
+    "een kwadratisch stelsel"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 1,
+   "u": "Schrijf de twee vergelijkingen op, vul de ene in de andere in (substitutie) of trek ze van elkaar af (eliminatie) en los op. Reken terug naar de tweede coördinaat en controleer in beide vergelijkingen. Bij een lijn en een cirkel geeft de discriminant of de afstand van het middelpunt tot de lijn het aantal punten.",
+   "uo": [
+    "Koos je een afhankelijk stelsel? Dan verwar je dit met een stelsel met oneindig veel oplossingen. Daar vallen de lijnen samen.",
+    "Koos je een gelijkwaardig stelsel? Dan neem je een term die hier niet bij hoort. Strijdig betekent dat er geen punt op beide lijnen ligt.",
+    "Klopt: de vergelijkingen spreken elkaar tegen, zoals x + y = 5 en x + y = 7.",
+    "Koos je een kwadratisch stelsel? Dan verwar je dit met stelsels met kwadraten. Het gaat om het aantal oplossingen, niet om de graad."
+   ],
+   "uh": "Hoe heet een stelsel van twee vergelijkingen zonder oplossing?"
+  },
+  {
+   "v": "Hoeveel snijpunten kan een lijn met een cirkel hebben?",
+   "o": [
+    "altijd twee",
+    "nul, één of twee",
+    "nul of één",
+    "één, twee of drie"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 2,
+   "u": "Schrijf de twee vergelijkingen op, vul de ene in de andere in (substitutie) of trek ze van elkaar af (eliminatie) en los op. Reken terug naar de tweede coördinaat en controleer in beide vergelijkingen. Bij een lijn en een cirkel geeft de discriminant of de afstand van het middelpunt tot de lijn het aantal punten.",
+   "uo": [
+    "Koos je altijd twee? Dan denk je dat elke lijn de cirkel snijdt. Een lijn kan de cirkel missen of raken. Zo hoort het: de lijn mist de cirkel, raakt hem of snijdt hem door.",
+    "Klopt: de lijn mist de cirkel, raakt hem of snijdt hem door.",
+    "Koos je nul of één? Dan vergeet je dat een lijn de cirkel ook kan doorsnijden. Dan zijn er twee punten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je één, twee of drie? Dan tel je een derde punt mee. Een lijn en een cirkel hebben maximaal twee gemeenschappelijke punten."
+   ],
+   "uh": "Hoeveel snijpunten kan een lijn met een cirkel hebben?"
+  },
+  {
+   "v": "Hoe vind je de x-coördinaat van het snijpunt van y = 2x + 1 en y = −x + 7?",
+   "o": [
+    "door 2x + 1 + (−x + 7) = 0 op te lossen",
+    "door 2x + 1 = 0 op te lossen",
+    "door 2x · (−x) = 1 · 7 op te lossen",
+    "door 2x + 1 = −x + 7 op te lossen"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Schrijf de twee vergelijkingen op, vul de ene in de andere in (substitutie) of trek ze van elkaar af (eliminatie) en los op. Reken terug naar de tweede coördinaat en controleer in beide vergelijkingen. Bij een lijn en een cirkel geeft de discriminant of de afstand van het middelpunt tot de lijn het aantal punten.",
+   "uo": [
+    "Koos je door 2x + 1 + (−x + 7) = 0 op te lossen? Dan tel je de formules op. Het gaat om gelijke y-waarden en niet om een som van nul.",
+    "Koos je door 2x + 1 = 0 op te lossen? Dan kijk je alleen naar de eerste lijn. Dan vind je het snijpunt met de x-as. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je door 2x · (−x) = 1 · 7 op te lossen? Dan vermenigvuldig je de termen. De y-waarden moeten gelijk worden gesteld.",
+    "Klopt: in het snijpunt zijn de y-waarden gelijk."
+   ],
+   "uh": "Hoe vind je de x-coördinaat van het snijpunt van y = 2x + 1 en y = −x + 7?"
+  },
+  {
+   "v": "Hoe vind je met een parametervoorstelling van een lijn de snijpunten met een cirkel?",
+   "o": [
+    "x en y invullen in de cirkelvergelijking en t oplossen",
+    "de cirkel in de parametervoorstelling invullen",
+    "t gelijk aan 0 stellen",
+    "alleen x invullen en y laten staan"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 2,
+   "u": "Schrijf de twee vergelijkingen op, vul de ene in de andere in (substitutie) of trek ze van elkaar af (eliminatie) en los op. Reken terug naar de tweede coördinaat en controleer in beide vergelijkingen. Bij een lijn en een cirkel geeft de discriminant of de afstand van het middelpunt tot de lijn het aantal punten.",
+   "uo": [
+    "Klopt: zo krijg je een vergelijking in t met nul, één of twee oplossingen.",
+    "Koos je de cirkel in de parametervoorstelling invullen? Dan draai je de volgorde om. De parametervoorstelling geeft x en y in t en die vul je in de cirkel in.",
+    "Koos je t gelijk aan 0 stellen? Dan neem je het steunpunt. Dat is één punt van de lijn en geen snijpunt met de cirkel.",
+    "Koos je alleen x invullen en y laten staan? Dan vul je maar een coördinaat in. Je moet x en y allebei in t schrijven. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe vind je met een parametervoorstelling van een lijn de snijpunten met een cirkel?"
+  },
+  {
+   "v": "Bereken het snijpunt van y = 2x + 1 en y = −x + 7.",
+   "o": [
+    "(5, 2) (verwisseld)",
+    "(6, 1) (x uit −x + 7 = 1)",
+    "(2, 5)",
+    "(2, 1)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Schrijf de twee vergelijkingen op, vul de ene in de andere in (substitutie) of trek ze van elkaar af (eliminatie) en los op. Reken terug naar de tweede coördinaat en controleer in beide vergelijkingen. Bij een lijn en een cirkel geeft de discriminant of de afstand van het middelpunt tot de lijn het aantal punten.",
+   "uo": [
+    "Koos je (5, 2) (verwisseld)? Dan verwissel je de coördinaten. De x-coördinaat is 2 en y = 5. Zo hoort het: 2x + 1 = −x + 7 geeft x = 2 en dan y = 5.",
+    "Koos je (6, 1) (x uit −x + 7 = 1)? Dan neem je een waarde waarvoor een van de vergelijkingen 1 is. Het snijpunt voldoet aan beide.",
+    "Klopt: 2x + 1 = −x + 7 geeft x = 2 en dan y = 5.",
+    "Koos je (2, 1)? Dan vul je x = 2 niet in. Voor y geldt 2 · 2 + 1 = 5. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bereken het snijpunt van y = 2x + 1 en y = −x + 7.",
+   "ctx": "Een leerling berekent het snijpunt van twee lijnen. Hij stelt de twee formules y = … aan elkaar gelijk, lost x op en vult x in een van de vergelijkingen in voor y. Bij een stelsel zonder y = … gebruikt hij eliminatie: hij telt de vergelijkingen op of trekt ze af zodat één onbekende wegvalt."
+  },
+  {
+   "v": "Los het stelsel x + y = 8 en x − y = 2 op.",
+   "o": [
+    "x = 3 en y = 5",
+    "x = 5 en y = 3",
+    "x = 10 en y = 6",
+    "x = 6 en y = 2"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Schrijf de twee vergelijkingen op, vul de ene in de andere in (substitutie) of trek ze van elkaar af (eliminatie) en los op. Reken terug naar de tweede coördinaat en controleer in beide vergelijkingen. Bij een lijn en een cirkel geeft de discriminant of de afstand van het middelpunt tot de lijn het aantal punten.",
+   "uo": [
+    "Koos je x = 3 en y = 5? Dan verwissel je de uitkomsten. Optellen geeft x = 5 en daarna y = 3. Zo hoort het: optellen geeft 2x = 10, dus x = 5 en y = 3.",
+    "Klopt: optellen geeft 2x = 10, dus x = 5 en y = 3.",
+    "Koos je x = 10 en y = 6? Dan vergeet je te delen door 2. Uit 2x = 10 volgt x = 5. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je x = 6 en y = 2? Dan neem je getallen uit de rechterleden. Pas eliminatie toe en reken door. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Los het stelsel x + y = 8 en x − y = 2 op.",
+   "ctx": "Een leerling berekent het snijpunt van twee lijnen. Hij stelt de twee formules y = … aan elkaar gelijk, lost x op en vult x in een van de vergelijkingen in voor y. Bij een stelsel zonder y = … gebruikt hij eliminatie: hij telt de vergelijkingen op of trekt ze af zodat één onbekende wegvalt."
+  },
+  {
+   "v": "Hoeveel oplossingen heeft x + y = 5 samen met 2x + 2y = 10?",
+   "o": [
+    "geen (strijdig)",
+    "precies één",
+    "precies twee",
+    "oneindig veel"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Schrijf de twee vergelijkingen op, vul de ene in de andere in (substitutie) of trek ze van elkaar af (eliminatie) en los op. Reken terug naar de tweede coördinaat en controleer in beide vergelijkingen. Bij een lijn en een cirkel geeft de discriminant of de afstand van het middelpunt tot de lijn het aantal punten.",
+   "uo": [
+    "Koos je geen (strijdig)? Dan denk je dat de lijnen evenwijdig zijn. Ze vallen samen, dus elk punt van de lijn voldoet.",
+    "Koos je precies één? Dan neem je een snijpunt aan. Bij samenvallende lijnen zijn er oneindig veel gemeenschappelijke punten.",
+    "Koos je precies twee? Dan neem je twee punten, zoals bij een lijn en een cirkel. Bij lijnen zijn het er nul, één of oneindig veel.",
+    "Klopt: de tweede vergelijking is twee keer de eerste: de lijnen vallen samen."
+   ],
+   "uh": "Hoeveel oplossingen heeft x + y = 5 samen met 2x + 2y = 10?",
+   "ctx": "Een leerling onderzoekt een stelsel van twee lineaire vergelijkingen. Bij een strijdig stelsel zijn de lijnen evenwijdig en is er geen oplossing, bij een afhankelijk stelsel vallen de lijnen samen en zijn er oneindig veel oplossingen, anders is er precies één snijpunt."
+  },
+  {
+   "v": "Hoeveel punten hebben de lijnen x + y = 5 en x + y = 7 gemeen?",
+   "o": [
+    "geen",
+    "precies één",
+    "oneindig veel",
+    "precies twee"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 1,
+   "u": "Schrijf de twee vergelijkingen op, vul de ene in de andere in (substitutie) of trek ze van elkaar af (eliminatie) en los op. Reken terug naar de tweede coördinaat en controleer in beide vergelijkingen. Bij een lijn en een cirkel geeft de discriminant of de afstand van het middelpunt tot de lijn het aantal punten.",
+   "uo": [
+    "Klopt: x + y kan niet tegelijk 5 en 7 zijn: de lijnen zijn evenwijdig.",
+    "Koos je precies één? Dan denk je dat twee lijnen elkaar altijd snijden. Deze lijnen hebben dezelfde helling. Zo hoort het: x + y kan niet tegelijk 5 en 7 zijn: de lijnen zijn evenwijdig.",
+    "Koos je oneindig veel? Dan verwar je dit met samenvallende lijnen. De rechterleden 5 en 7 verschillen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je precies twee? Dan neem je twee punten, zoals bij een lijn en een cirkel. Voor lijnen is dat niet mogelijk. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel punten hebben de lijnen x + y = 5 en x + y = 7 gemeen?",
+   "ctx": "Een leerling onderzoekt een stelsel van twee lineaire vergelijkingen. Bij een strijdig stelsel zijn de lijnen evenwijdig en is er geen oplossing, bij een afhankelijk stelsel vallen de lijnen samen en zijn er oneindig veel oplossingen, anders is er precies één snijpunt."
+  },
+  {
+   "v": "Bereken de snijpunten van x² + y² = 25 en y = x + 1.",
+   "o": [
+    "alleen (3, 4)",
+    "(4, 3) en (−3, −4)",
+    "(3, 4) en (−4, −3)",
+    "(3, −4) en (−4, 3)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Schrijf de twee vergelijkingen op, vul de ene in de andere in (substitutie) of trek ze van elkaar af (eliminatie) en los op. Reken terug naar de tweede coördinaat en controleer in beide vergelijkingen. Bij een lijn en een cirkel geeft de discriminant of de afstand van het middelpunt tot de lijn het aantal punten.",
+   "uo": [
+    "Koos je alleen (3, 4)? Dan vergeet je de tweede oplossing. De kwadratische vergelijking heeft twee wortels. Zo hoort het: x² + (x + 1)² = 25 geeft x² + x − 12 = 0, dus x = 3 of x = −4.",
+    "Koos je (4, 3) en (−3, −4)? Dan verwissel je de coördinaten. Controleer: voor (4, 3) geldt y = x + 1 niet. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: x² + (x + 1)² = 25 geeft x² + x − 12 = 0, dus x = 3 of x = −4.",
+    "Koos je (3, −4) en (−4, 3)? Dan zet je de tekens van y verkeerd. Voor x = 3 geeft y = x + 1 de waarde 4. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bereken de snijpunten van x² + y² = 25 en y = x + 1.",
+   "ctx": "Een leerling berekent de snijpunten van een lijn en een cirkel. Hij vult y uit de vergelijking van de lijn of x en y uit de parametervoorstelling in de vergelijking van de cirkel in, werkt uit tot een kwadratische vergelijking, lost die op en rekent terug naar de punten."
+  },
+  {
+   "v": "Welke vergelijking krijg je als je y = x + 1 invult in x² + y² = 25?",
+   "o": [
+    "x² + x² + 1 = 25",
+    "2x² + 2x − 24 = 0",
+    "x² + x + 1 = 25",
+    "2x² + 1 = 24"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Schrijf de twee vergelijkingen op, vul de ene in de andere in (substitutie) of trek ze van elkaar af (eliminatie) en los op. Reken terug naar de tweede coördinaat en controleer in beide vergelijkingen. Bij een lijn en een cirkel geeft de discriminant of de afstand van het middelpunt tot de lijn het aantal punten.",
+   "uo": [
+    "Koos je x² + x² + 1 = 25? Dan werk je het kwadraat (x + 1)² niet goed uit. Er hoort ook 2x bij. Zo hoort het: x² + (x + 1)² = 25 wordt 2x² + 2x + 1 = 25.",
+    "Klopt: x² + (x + 1)² = 25 wordt 2x² + 2x + 1 = 25.",
+    "Koos je x² + x + 1 = 25? Dan laat je een x² weg. Er staan twee kwadraten: x² en (x + 1)². Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 2x² + 1 = 24? Dan reken je het kwadraat verkeerd uit en trekt 25 verkeerd af. Er ontbreekt de term 2x. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke vergelijking krijg je als je y = x + 1 invult in x² + y² = 25?",
+   "ctx": "Een leerling berekent de snijpunten van een lijn en een cirkel. Hij vult y uit de vergelijking van de lijn of x en y uit de parametervoorstelling in de vergelijking van de cirkel in, werkt uit tot een kwadratische vergelijking, lost die op en rekent terug naar de punten."
+  },
+  {
+   "v": "Hoeveel gemeenschappelijke punten hebben x² + y² = 25 en y = 8?",
+   "o": [
+    "precies één",
+    "precies twee",
+    "oneindig veel",
+    "geen"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Schrijf de twee vergelijkingen op, vul de ene in de andere in (substitutie) of trek ze van elkaar af (eliminatie) en los op. Reken terug naar de tweede coördinaat en controleer in beide vergelijkingen. Bij een lijn en een cirkel geeft de discriminant of de afstand van het middelpunt tot de lijn het aantal punten.",
+   "uo": [
+    "Koos je precies één? Dan denk je dat de lijn de cirkel raakt. Dat gebeurt pas bij y = 5. Zo hoort het: de afstand van het middelpunt tot de lijn is 8 en dat is groter dan de straal 5.",
+    "Koos je precies twee? Dan denk je dat elke horizontale lijn de cirkel snijdt. Bij y = 8 ligt de lijn buiten de cirkel.",
+    "Koos je oneindig veel? Dan verwar je dit met samenvallende lijnen. Een lijn en een cirkel hebben maximaal twee punten gemeen.",
+    "Klopt: de afstand van het middelpunt tot de lijn is 8 en dat is groter dan de straal 5."
+   ],
+   "uh": "Hoeveel gemeenschappelijke punten hebben x² + y² = 25 en y = 8?",
+   "ctx": "Een leerling onderzoekt hoeveel gemeenschappelijke punten een lijn en een cirkel hebben. Na substitutie krijgt hij een kwadratische vergelijking: een positieve discriminant geeft twee punten, nul geeft een raakpunt en negatief geeft geen punt. Het kan ook met de afstand van het middelpunt tot de lijn."
+  },
+  {
+   "v": "Hoe vaak raakt of snijdt de lijn y = 5 de cirkel x² + y² = 25?",
+   "o": [
+    "één",
+    "geen",
+    "twee",
+    "drie"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 3,
+   "u": "Schrijf de twee vergelijkingen op, vul de ene in de andere in (substitutie) of trek ze van elkaar af (eliminatie) en los op. Reken terug naar de tweede coördinaat en controleer in beide vergelijkingen. Bij een lijn en een cirkel geeft de discriminant of de afstand van het middelpunt tot de lijn het aantal punten.",
+   "uo": [
+    "Klopt: x² + 25 = 25 geeft x = 0: het raakpunt (0, 5).",
+    "Koos je geen? Dan denk je dat de lijn buiten de cirkel ligt. De afstand tot het middelpunt is precies de straal. Zo hoort het: x² + 25 = 25 geeft x = 0: het raakpunt (0, 5).",
+    "Koos je twee? Dan denk je dat een lijn een cirkel altijd snijdt. Bij y = 5 raakt de lijn de cirkel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je drie? Dan tel je een derde punt mee. Een lijn en een cirkel hebben maximaal twee punten gemeen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe vaak raakt of snijdt de lijn y = 5 de cirkel x² + y² = 25?",
+   "ctx": "Een leerling onderzoekt hoeveel gemeenschappelijke punten een lijn en een cirkel hebben. Na substitutie krijgt hij een kwadratische vergelijking: een positieve discriminant geeft twee punten, nul geeft een raakpunt en negatief geeft geen punt. Het kan ook met de afstand van het middelpunt tot de lijn."
+  },
+  {
+   "v": "Voor welke c raakt de lijn y = c aan de cirkel x² + y² = 25?",
+   "o": [
+    "alleen c = 5",
+    "c = 25",
+    "c = 5 of c = −5",
+    "c = 0"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 3,
+   "u": "Schrijf de twee vergelijkingen op, vul de ene in de andere in (substitutie) of trek ze van elkaar af (eliminatie) en los op. Reken terug naar de tweede coördinaat en controleer in beide vergelijkingen. Bij een lijn en een cirkel geeft de discriminant of de afstand van het middelpunt tot de lijn het aantal punten.",
+   "uo": [
+    "Koos je alleen c = 5? Dan vergeet je de onderste raaklijn. De cirkel wordt ook onderaan geraakt, bij y = −5. Zo hoort het: de afstand van het middelpunt tot de lijn moet gelijk zijn aan de straal 5.",
+    "Koos je c = 25? Dan neem je r² als waarde van c. De afstand moet gelijk zijn aan de straal 5. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: de afstand van het middelpunt tot de lijn moet gelijk zijn aan de straal 5.",
+    "Koos je c = 0? Dan neem je een lijn door het middelpunt. Die snijdt de cirkel in twee punten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Voor welke c raakt de lijn y = c aan de cirkel x² + y² = 25?",
+   "ctx": "Een leerling onderzoekt hoeveel gemeenschappelijke punten een lijn en een cirkel hebben. Na substitutie krijgt hij een kwadratische vergelijking: een positieve discriminant geeft twee punten, nul geeft een raakpunt en negatief geeft geen punt. Het kan ook met de afstand van het middelpunt tot de lijn."
+  },
+  {
+   "v": "Bereken de snijpunten van x² + y² = 25 en (x − 6)² + y² = 25.",
+   "o": [
+    "alleen (3, 4)",
+    "(3, 4) en (3, −4)",
+    "(6, 0) en (0, 6)",
+    "(−3, 4) en (−3, −4)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 4,
+   "u": "Schrijf de twee vergelijkingen op, vul de ene in de andere in (substitutie) of trek ze van elkaar af (eliminatie) en los op. Reken terug naar de tweede coördinaat en controleer in beide vergelijkingen. Bij een lijn en een cirkel geeft de discriminant of de afstand van het middelpunt tot de lijn het aantal punten.",
+   "uo": [
+    "Koos je alleen (3, 4)? Dan vergeet je y = −4. Uit y² = 16 volgt y = 4 of y = −4. Zo hoort het: aftrekken geeft 12x − 36 = 0, dus x = 3; dan y² = 16.",
+    "Klopt: aftrekken geeft 12x − 36 = 0, dus x = 3; dan y² = 16.",
+    "Koos je (6, 0) en (0, 6)? Dan neem je punten uit de vergelijkingen. Deze punten liggen niet op beide cirkels. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je (−3, 4) en (−3, −4)? Dan zet je het teken van x verkeerd. Uit 12x − 36 = 0 volgt x = +3. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bereken de snijpunten van x² + y² = 25 en (x − 6)² + y² = 25.",
+   "ctx": "Een leerling onderzoekt twee cirkels met middelpunten M₁ en M₂ en stralen r₁ en r₂. Het aantal snijpunten hangt af van de afstand d tussen de middelpunten. Voor snijpunten trekt hij de twee vergelijkingen van elkaar af, zodat de kwadratische termen wegvallen."
+  },
+  {
+   "v": "Hoeveel snijpunten hebben de cirkels M₁(0, 0), r = 5 en M₂(10, 0), r = 5?",
+   "o": [
+    "twee",
+    "geen",
+    "vier",
+    "één"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Schrijf de twee vergelijkingen op, vul de ene in de andere in (substitutie) of trek ze van elkaar af (eliminatie) en los op. Reken terug naar de tweede coördinaat en controleer in beide vergelijkingen. Bij een lijn en een cirkel geeft de discriminant of de afstand van het middelpunt tot de lijn het aantal punten.",
+   "uo": [
+    "Koos je twee? Dan denk je dat twee cirkels elkaar altijd in twee punten snijden. Bij d = r₁ + r₂ raken ze. Zo hoort het: d = 10 = r₁ + r₂: de cirkels raken elkaar in (5, 0).",
+    "Koos je geen? Dan denk je dat de cirkels elkaar niet raken. De afstand tussen de middelpunten is precies de som van de stralen.",
+    "Koos je vier? Dan tel je een extra paar punten mee. Twee cirkels hebben hoogstens twee snijpunten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: d = 10 = r₁ + r₂: de cirkels raken elkaar in (5, 0)."
+   ],
+   "uh": "Hoeveel snijpunten hebben de cirkels M₁(0, 0), r = 5 en M₂(10, 0), r = 5?",
+   "ctx": "Een leerling onderzoekt twee cirkels met middelpunten M₁ en M₂ en stralen r₁ en r₂. Het aantal snijpunten hangt af van de afstand d tussen de middelpunten. Voor snijpunten trekt hij de twee vergelijkingen van elkaar af, zodat de kwadratische termen wegvallen."
+  },
+  {
+   "v": "De cirkel met M₂(1, 0) en r = 2 ligt bij de cirkel M₁(0, 0), r = 5. Hoeveel snijpunten zijn er?",
+   "o": [
+    "geen",
+    "één",
+    "twee",
+    "vier"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Schrijf de twee vergelijkingen op, vul de ene in de andere in (substitutie) of trek ze van elkaar af (eliminatie) en los op. Reken terug naar de tweede coördinaat en controleer in beide vergelijkingen. Bij een lijn en een cirkel geeft de discriminant of de afstand van het middelpunt tot de lijn het aantal punten.",
+   "uo": [
+    "Klopt: d = 1 is kleiner dan r₁ − r₂ = 3, dus de kleine cirkel ligt binnen de grote.",
+    "Koos je één? Dan denk je dat de cirkels raken. Dan zou d = r₁ − r₂ = 3 moeten zijn. Zo hoort het: d = 1 is kleiner dan r₁ − r₂ = 3, dus de kleine cirkel ligt binnen de grote.",
+    "Koos je twee? Dan neem je aan dat de cirkels elkaar snijden. De afstand is te klein: de kleine cirkel ligt helemaal binnen.",
+    "Koos je vier? Dan tel je een extra paar punten mee. Twee cirkels hebben hoogstens twee snijpunten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "De cirkel met M₂(1, 0) en r = 2 ligt bij de cirkel M₁(0, 0), r = 5. Hoeveel snijpunten zijn er?",
+   "ctx": "Een leerling onderzoekt twee cirkels met middelpunten M₁ en M₂ en stralen r₁ en r₂. Het aantal snijpunten hangt af van de afstand d tussen de middelpunten. Voor snijpunten trekt hij de twee vergelijkingen van elkaar af, zodat de kwadratische termen wegvallen."
+  },
+  {
+   "v": "Welke punten hebben de cirkel x² + y² = 25 en de lijn y = 2x + 5 gemeen?",
+   "o": [
+    "alleen (0, 5)",
+    "(5, 0) en (−3, −4)",
+    "(0, 5) en (−4, −3)",
+    "(0, −5) en (4, 3)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 2,
+   "u": "Schrijf de twee vergelijkingen op, vul de ene in de andere in (substitutie) of trek ze van elkaar af (eliminatie) en los op. Reken terug naar de tweede coördinaat en controleer in beide vergelijkingen. Bij een lijn en een cirkel geeft de discriminant of de afstand van het middelpunt tot de lijn het aantal punten.",
+   "uo": [
+    "Koos je alleen (0, 5)? Dan vergeet je de factor 5x(x + 4) = 0 volledig te benutten. Er is ook x = −4. Zo hoort het: x² + (2x + 5)² = 25 geeft 5x² + 20x = 0, dus x = 0 of x = −4.",
+    "Koos je (5, 0) en (−3, −4)? Dan verwissel je de coördinaten. Voor x = 0 hoort y = 5. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: x² + (2x + 5)² = 25 geeft 5x² + 20x = 0, dus x = 0 of x = −4.",
+    "Koos je (0, −5) en (4, 3)? Dan zet je de tekens verkeerd. Voor x = 0 geeft y = 2x + 5 de waarde 5. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke punten hebben de cirkel x² + y² = 25 en de lijn y = 2x + 5 gemeen?",
+   "ctx": "Een leerling berekent de snijpunten van een lijn en een cirkel. Hij vult y uit de vergelijking van de lijn of x en y uit de parametervoorstelling in de vergelijking van de cirkel in, werkt uit tot een kwadratische vergelijking, lost die op en rekent terug naar de punten."
+  },
+  {
+   "v": "Op welke plaatsen komt het vliegtuig het bereik van de radar binnen en verlaat het dat?",
+   "o": [
+    "(3, 4) en (−4, −3)",
+    "(−3, −4) en (4, 3)",
+    "alleen (−3, −4)",
+    "(5, 4) en (−5, −6)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 2,
+   "u": "Schrijf de twee vergelijkingen op, vul de ene in de andere in (substitutie) of trek ze van elkaar af (eliminatie) en los op. Reken terug naar de tweede coördinaat en controleer in beide vergelijkingen. Bij een lijn en een cirkel geeft de discriminant of de afstand van het middelpunt tot de lijn het aantal punten.",
+   "uo": [
+    "Koos je (3, 4) en (−4, −3)? Dan gebruik je de lijn y = x + 1 in plaats van y = x − 1. Controleer: voor (3, 4) is y ≠ x − 1.",
+    "Klopt: x² + (x − 1)² = 25 geeft x² − x − 12 = 0, dus x = 4 of x = −3.",
+    "Koos je alleen (−3, −4)? Dan vergeet je het tweede punt. Het vliegtuig komt binnen en verlaat het bereik ook weer. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je (5, 4) en (−5, −6)? Dan kies je punten op de lijn buiten het bereik. Ze liggen niet op afstand 5 van de radar."
+   ],
+   "uh": "Op welke plaatsen komt het vliegtuig het bereik van de radar binnen en verlaat het dat?",
+   "ctx": "Een radar staat in het punt (0, 0) en heeft een bereik van 5 km. Een vliegtuig vliegt langs de rechte lijn y = x − 1 (alles in km). Een leerling berekent waar het vliegtuig het bereik van de radar binnenkomt en verlaat en hoe lang het binnen bereik blijft."
+  },
+  {
+   "v": "Hoe lang is het stuk van de vliegroute binnen het bereik van de radar?",
+   "o": [
+    "7 km (alleen Δx)",
+    "10 km (de middellijn)",
+    "14 km (Δx + Δy)",
+    "7√2 ≈ 9,9 km"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Schrijf de twee vergelijkingen op, vul de ene in de andere in (substitutie) of trek ze van elkaar af (eliminatie) en los op. Reken terug naar de tweede coördinaat en controleer in beide vergelijkingen. Bij een lijn en een cirkel geeft de discriminant of de afstand van het middelpunt tot de lijn het aantal punten.",
+   "uo": [
+    "Koos je 7 km (alleen Δx)? Dan neem je alleen het verschil in x. De afstand volgt uit Pythagoras met Δx en Δy. Zo hoort het: de afstand tussen (−3, −4) en (4, 3) is √(7² + 7²).",
+    "Koos je 10 km (de middellijn)? Dan neem je de middellijn van het bereik. De route loopt niet door het middelpunt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 14 km (Δx + Δy)? Dan tel je de verschillen op. De afstand is de schuine zijde van een driehoek. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: de afstand tussen (−3, −4) en (4, 3) is √(7² + 7²)."
+   ],
+   "uh": "Hoe lang is het stuk van de vliegroute binnen het bereik van de radar?",
+   "ctx": "Een radar staat in het punt (0, 0) en heeft een bereik van 5 km. Een vliegtuig vliegt langs de rechte lijn y = x − 1 (alles in km). Een leerling berekent waar het vliegtuig het bereik van de radar binnenkomt en verlaat en hoe lang het binnen bereik blijft."
+  },
+  {
+   "v": "Voor welke c heeft y = x + c twee snijpunten met x² + y² = 25?",
+   "o": [
+    "−5√2 < c < 5√2",
+    "−5 < c < 5",
+    "c < 5√2",
+    "−50 < c < 50"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "Schrijf de twee vergelijkingen op, vul de ene in de andere in (substitutie) of trek ze van elkaar af (eliminatie) en los op. Reken terug naar de tweede coördinaat en controleer in beide vergelijkingen. Bij een lijn en een cirkel geeft de discriminant of de afstand van het middelpunt tot de lijn het aantal punten.",
+   "uo": [
+    "Klopt: 2x² + 2cx + c² − 25 = 0 heeft D = 200 − 4c² > 0, dus c² < 50.",
+    "Koos je −5 < c < 5? Dan neem je de straal als grens. De grens volgt uit de afstand c/√2 < 5. Zo hoort het: 2x² + 2cx + c² − 25 = 0 heeft D = 200 − 4c² > 0, dus c² < 50.",
+    "Koos je c < 5√2? Dan vergeet je de ondergrens. Ook voor een kleine negatieve c is er geen snijpunt als c < −5√2. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je −50 < c < 50? Dan vergeet je de wortel. De voorwaarde is c² < 50 en niet c < 50. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Voor welke c heeft y = x + c twee snijpunten met x² + y² = 25?",
+   "ctx": "Een leerling onderzoekt hoeveel gemeenschappelijke punten een lijn en een cirkel hebben. Na substitutie krijgt hij een kwadratische vergelijking: een positieve discriminant geeft twee punten, nul geeft een raakpunt en negatief geeft geen punt. Het kan ook met de afstand van het middelpunt tot de lijn."
+  },
+  {
+   "v": "Voor welke a heeft x + y = 5 samen met 2x + ay = 10 oneindig veel oplossingen?",
+   "o": [
+    "a = 1",
+    "a = 5",
+    "a = 2",
+    "alle waarden van a"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 1,
+   "u": "Schrijf de twee vergelijkingen op, vul de ene in de andere in (substitutie) of trek ze van elkaar af (eliminatie) en los op. Reken terug naar de tweede coördinaat en controleer in beide vergelijkingen. Bij een lijn en een cirkel geeft de discriminant of de afstand van het middelpunt tot de lijn het aantal punten.",
+   "uo": [
+    "Koos je a = 1? Dan neem je de coëfficiënt van y uit de eerste vergelijking. De tweede is tweemaal zo groot, dus a = 2.",
+    "Koos je a = 5? Dan neem je het rechterlid. De coëfficiënt van y moet 2 zijn. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: dan is de tweede vergelijking twee keer de eerste: 2x + 2y = 10.",
+    "Koos je alle waarden van a? Dan denk je dat het rechterlid voldoende is. Voor a ≠ 2 is er precies één snijpunt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Voor welke a heeft x + y = 5 samen met 2x + ay = 10 oneindig veel oplossingen?",
+   "ctx": "Een leerling onderzoekt een stelsel van twee lineaire vergelijkingen. Bij een strijdig stelsel zijn de lijnen evenwijdig en is er geen oplossing, bij een afhankelijk stelsel vallen de lijnen samen en zijn er oneindig veel oplossingen, anders is er precies één snijpunt."
+  },
+  {
+   "v": "Hoe lang is het lijnstuk tussen de snijpunten van x² + y² = 25 en (x − 6)² + y² = 25?",
+   "o": [
+    "4 (één y-waarde)",
+    "8",
+    "6 (de afstand van de middelpunten)",
+    "10 (de middellijn)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Schrijf de twee vergelijkingen op, vul de ene in de andere in (substitutie) of trek ze van elkaar af (eliminatie) en los op. Reken terug naar de tweede coördinaat en controleer in beide vergelijkingen. Bij een lijn en een cirkel geeft de discriminant of de afstand van het middelpunt tot de lijn het aantal punten.",
+   "uo": [
+    "Koos je 4 (één y-waarde)? Dan neem je alleen de hoogte van één snijpunt. De afstand tussen de snijpunten is 8. Zo hoort het: de snijpunten zijn (3, 4) en (3, −4), met afstand 4 − (−4) = 8.",
+    "Klopt: de snijpunten zijn (3, 4) en (3, −4), met afstand 4 − (−4) = 8.",
+    "Koos je 6 (de afstand van de middelpunten)? Dan neem je de afstand tussen de middelpunten. De snijpunten liggen onder en boven die lijn.",
+    "Koos je 10 (de middellijn)? Dan neem je de middellijn van een cirkel. Het lijnstuk is korter dan de middellijn. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe lang is het lijnstuk tussen de snijpunten van x² + y² = 25 en (x − 6)² + y² = 25?",
+   "ctx": "Een leerling onderzoekt twee cirkels met middelpunten M₁ en M₂ en stralen r₁ en r₂. Het aantal snijpunten hangt af van de afstand d tussen de middelpunten. Voor snijpunten trekt hij de twee vergelijkingen van elkaar af, zodat de kwadratische termen wegvallen."
+  },
+  {
+   "v": "Waar snijdt de lijn x = 1 + 2t, y = 3 − t de lijn y = 2x − 1?",
+   "o": [
+    "(1, 3) (t = 0)",
+    "(3, 2) (t = 1)",
+    "(0,2; 3,4) (t = −0,4)",
+    "(1,8; 2,6)"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 0,
+   "u": "Schrijf de twee vergelijkingen op, vul de ene in de andere in (substitutie) of trek ze van elkaar af (eliminatie) en los op. Reken terug naar de tweede coördinaat en controleer in beide vergelijkingen. Bij een lijn en een cirkel geeft de discriminant of de afstand van het middelpunt tot de lijn het aantal punten.",
+   "uo": [
+    "Koos je (1, 3) (t = 0)? Dan neem je het steunpunt. Dat is maar één punt van de lijn en niet het snijpunt. Zo hoort het: 3 − t = 2(1 + 2t) − 1 geeft t = 0,4 en dus (1,8; 2,6).",
+    "Koos je (3, 2) (t = 1)? Dan vul je t = 1 in. Het snijpunt hoort bij t = 0,4. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je (0,2; 3,4) (t = −0,4)? Dan zet je het teken van t verkeerd. Uit 5t = 2 volgt t = +0,4. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 3 − t = 2(1 + 2t) − 1 geeft t = 0,4 en dus (1,8; 2,6)."
+   ],
+   "uh": "Waar snijdt de lijn x = 1 + 2t, y = 3 − t de lijn y = 2x − 1?",
+   "ctx": "Een leerling berekent het snijpunt van twee lijnen. Hij stelt de twee formules y = … aan elkaar gelijk, lost x op en vult x in een van de vergelijkingen in voor y. Bij een stelsel zonder y = … gebruikt hij eliminatie: hij telt de vergelijkingen op of trekt ze af zodat één onbekende wegvalt."
+  },
+  {
+   "v": "Bereken de snijpunten van x = t, y = 7 − t met de cirkel x² + y² = 25.",
+   "o": [
+    "(3, 4) en (4, 3)",
+    "alleen (3, 4)",
+    "(−3, −4) en (−4, −3)",
+    "(7, 0) en (0, 7)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Schrijf de twee vergelijkingen op, vul de ene in de andere in (substitutie) of trek ze van elkaar af (eliminatie) en los op. Reken terug naar de tweede coördinaat en controleer in beide vergelijkingen. Bij een lijn en een cirkel geeft de discriminant of de afstand van het middelpunt tot de lijn het aantal punten.",
+   "uo": [
+    "Klopt: t² + (7 − t)² = 25 geeft t² − 7t + 12 = 0, dus t = 3 of t = 4.",
+    "Koos je alleen (3, 4)? Dan vergeet je de tweede oplossing van de kwadratische vergelijking. Zo hoort het: t² + (7 − t)² = 25 geeft t² − 7t + 12 = 0, dus t = 3 of t = 4.",
+    "Koos je (−3, −4) en (−4, −3)? Dan zet je de tekens verkeerd. Voor t = 3 geeft y = 7 − t de waarde 4. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je (7, 0) en (0, 7)? Dan neem je de snijpunten van de lijn met de assen. Dat zijn geen punten van de cirkel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bereken de snijpunten van x = t, y = 7 − t met de cirkel x² + y² = 25.",
+   "ctx": "Een leerling berekent de snijpunten van een lijn en een cirkel. Hij vult y uit de vergelijking van de lijn of x en y uit de parametervoorstelling in de vergelijking van de cirkel in, werkt uit tot een kwadratische vergelijking, lost die op en rekent terug naar de punten."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling berekent het snijpunt van de lijnen y = 2x + 1 en y = −x + 7. Hij stelt de twee y-waarden aan elkaar gelijk, lost x op en vult x in om y te berekenen. Hij controleert in beide vergelijkingen.",
+   "v": "Bereken het snijpunt van y = 2x + 1 en y = −x + 7.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "2x + 1 = −x + 7 geeft x = 2 (1p). y = 2 · 2 + 1 = 5 (1p). Controle: −2 + 7 = 5, dus het snijpunt is (2, 5) (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een radar in (0, 0) heeft een bereik van 5 km. Een vliegtuig vliegt langs de lijn y = x − 1. Een leerling berekent de punten waar het vliegtuig het bereik binnenkomt en verlaat. Hij vult y = x − 1 in de cirkelvergelijking in.",
+   "v": "Bereken de snijpunten van x² + y² = 25 en y = x − 1.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "x² + (x − 1)² = 25 geeft x² − x − 12 = 0 (1p). x = 4 of x = −3 (1p). De punten zijn (4, 3) en (−3, −4) (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling onderzoekt voor welke c de lijn y = x + c geen gemeenschappelijk punt heeft met de cirkel x² + y² = 25. Hij gebruikt de discriminant van de kwadratische vergelijking na substitutie.",
+   "v": "Voor welke c heeft y = x + c geen punt gemeen met x² + y² = 25?",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "x² + (x + c)² = 25 geeft 2x² + 2cx + c² − 25 = 0 (1p). D = 4c² − 8(c² − 25) = 200 − 4c² (1p). Geen punt als D < 0, dus c > 5√2 of c < −5√2 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling berekent de snijpunten van de cirkels x² + y² = 25 en (x − 6)² + y² = 25. Hij trekt de vergelijkingen van elkaar af, zodat de kwadratische termen wegvallen, en rekent y uit.",
+   "v": "Bereken de snijpunten van de twee cirkels.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Aftrekken geeft 12x − 36 = 0, dus x = 3 (1p). y² = 25 − 9 = 16 (1p). De snijpunten zijn (3, 4) en (3, −4) (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling onderzoekt het stelsel x + y = 5 en 2x + ay = 10 voor verschillende waarden van a. Hij schrijft de tweede vergelijking om en vergelijkt de richtingscoëfficiënten van beide lijnen.",
+   "v": "Voor welke a heeft het stelsel oneindig veel oplossingen en voor welke a precies één?",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Voor a = 2 is de tweede vergelijking 2 keer de eerste (1p). Dan vallen de lijnen samen: oneindig veel oplossingen (1p). Voor a ≠ 2 verschillen de richtingscoëfficiënten, dus precies één oplossing (1p)."
+  }
+ ]
+}
