@@ -1,0 +1,682 @@
+{
+ "id": "E5",
+ "lo": "wb.E.5",
+ "gs": 2,
+ "naam": "Raaklijnen aan een cirkel opstellen met een gegeven richting of door een gegeven punt",
+ "beschrijving": "Je stelt de vergelijking op van een raaklijn in een punt van een cirkel, van een raaklijn met een gegeven richting en van de raaklijnen vanuit een punt buiten de cirkel, en controleert of een lijn de cirkel raakt met de afstand tot het middelpunt of de discriminant.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Raaklijn in een punt van de cirkel",
+  "Raaklijn met een gegeven richting",
+  "Raaklijnen door een punt buiten de cirkel",
+  "Controleren of een lijn raakt",
+  "Raaklijnen in een situatie"
+ ],
+ "sam": "De raaklijn in een punt P van een cirkel staat loodrecht op de straal MP. Voor x² + y² = r² is de raaklijn in P(x₀, y₀) de lijn x₀·x + y₀·y = r²; bij een ander middelpunt gebruik je MP als normaalvector. Een raaklijn met een gegeven richtingscoëfficiënt vind je door de discriminant na substitutie gelijk aan 0 te stellen of door de afstand van M tot de lijn gelijk aan r te nemen. Vanuit een punt buiten de cirkel zijn er twee raaklijnen met raaklijnstuk √(d² − r²). Binnen de cirkel zijn er geen raaklijnen.",
+ "begrippen": [
+  {
+   "t": "Raaklijn",
+   "d": "Een lijn die de cirkel in precies één punt raakt."
+  },
+  {
+   "t": "Raakpunt",
+   "d": "Het punt waar de raaklijn de cirkel raakt."
+  },
+  {
+   "t": "Loodrecht",
+   "d": "Onder een hoek van 90°; de raaklijn staat loodrecht op de straal naar het raakpunt."
+  },
+  {
+   "t": "Straal",
+   "d": "De afstand van het middelpunt tot de cirkel."
+  },
+  {
+   "t": "Richtingscoëfficiënt",
+   "d": "De helling m van de lijn; bij loodrechte lijnen is het product −1."
+  },
+  {
+   "t": "Vergelijking van een lijn",
+   "d": "Bijvoorbeeld y = mx + n of ax + by = c."
+  },
+  {
+   "t": "Middelpunt",
+   "d": "Het punt waarvan alle punten van de cirkel dezelfde afstand r hebben."
+  },
+  {
+   "t": "Discriminant",
+   "d": "D = b² − 4ac; bij een raaklijn is D = 0."
+  },
+  {
+   "t": "Afstand",
+   "d": "De afstand van het middelpunt tot een raaklijn is gelijk aan de straal."
+  },
+  {
+   "t": "Substitutie",
+   "d": "De vergelijking van de lijn invullen in die van de cirkel."
+  },
+  {
+   "t": "Raaklijnstuk",
+   "d": "Het lijnstuk van een punt buiten de cirkel tot het raakpunt."
+  },
+  {
+   "t": "Cirkel",
+   "d": "Alle punten op een vaste afstand van het middelpunt."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Wat geldt voor de richtingscoëfficiënten van de straal MP en de raaklijn in P?",
+   "o": [
+    "ze zijn gelijk",
+    "hun product is −1",
+    "hun som is 0",
+    "hun verschil is 1"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Een raaklijn staat loodrecht op de straal naar het raakpunt en heeft afstand r tot het middelpunt. Bij een raakpunt gebruik je de loodrechte richting, bij een gegeven richting stel je de afstand gelijk aan r of de discriminant gelijk aan 0, en bij een punt buiten de cirkel zijn er twee raaklijnen. Controleer met invullen.",
+   "uo": [
+    "Koos je ze zijn gelijk? Dan verwar je loodrecht met evenwijdig. Gelijke richtingscoëfficiënten horen bij evenwijdige lijnen.",
+    "Klopt: de raaklijn staat loodrecht op de straal.",
+    "Koos je hun som is 0? Dan neem je aan dat ze elkaars tegengestelde zijn. Dat geldt voor spiegelbeelden, niet voor loodrechte lijnen.",
+    "Koos je hun verschil is 1? Dan verzin je een verschil. Bij loodrechte lijnen is het product −1. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat geldt voor de richtingscoëfficiënten van de straal MP en de raaklijn in P?"
+  },
+  {
+   "v": "Hoeveel raaklijnen zijn er in een punt van de cirkel?",
+   "o": [
+    "precies twee",
+    "geen enkele",
+    "oneindig veel",
+    "precies één"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Een raaklijn staat loodrecht op de straal naar het raakpunt en heeft afstand r tot het middelpunt. Bij een raakpunt gebruik je de loodrechte richting, bij een gegeven richting stel je de afstand gelijk aan r of de discriminant gelijk aan 0, en bij een punt buiten de cirkel zijn er twee raaklijnen. Controleer met invullen.",
+   "uo": [
+    "Koos je precies twee? Dan neem je twee raaklijnen, zoals vanuit een punt buiten de cirkel. In een punt van de cirkel is er maar één.",
+    "Koos je geen enkele? Dan denk je dat er geen raaklijn bestaat. Elk punt van de cirkel heeft er één. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je oneindig veel? Dan verwar je dit met alle lijnen door het punt. Alleen de lijn loodrecht op de straal raakt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: in elk punt van de cirkel is er één lijn loodrecht op de straal."
+   ],
+   "uh": "Hoeveel raaklijnen zijn er in een punt van de cirkel?"
+  },
+  {
+   "v": "Hoeveel raaklijnen zijn er vanuit een punt buiten de cirkel?",
+   "o": [
+    "precies twee",
+    "precies één",
+    "geen enkele",
+    "oneindig veel"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 3,
+   "u": "Een raaklijn staat loodrecht op de straal naar het raakpunt en heeft afstand r tot het middelpunt. Bij een raakpunt gebruik je de loodrechte richting, bij een gegeven richting stel je de afstand gelijk aan r of de discriminant gelijk aan 0, en bij een punt buiten de cirkel zijn er twee raaklijnen. Controleer met invullen.",
+   "uo": [
+    "Klopt: er zijn twee lijnen door het punt die de cirkel raken, één aan elke kant.",
+    "Koos je precies één? Dan neem je één raaklijn, zoals in een punt van de cirkel. Vanuit een punt buiten de cirkel zijn het er twee.",
+    "Koos je geen enkele? Dan denk je dat er geen raaklijn bestaat. Vanuit een punt buiten de cirkel zijn er twee. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je oneindig veel? Dan verwar je raaklijnen met alle lijnen door het punt. Alleen twee lijnen raken de cirkel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel raaklijnen zijn er vanuit een punt buiten de cirkel?"
+  },
+  {
+   "v": "Kun je door een punt binnen de cirkel een raaklijn trekken?",
+   "o": [
+    "ja, precies één raaklijn, zoals in een punt van de cirkel",
+    "ja, precies twee raaklijnen, zoals vanuit een punt buiten",
+    "nee, elke lijn snijdt de cirkel in twee punten",
+    "ja, oneindig veel lijnen door het punt raken"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 3,
+   "u": "Een raaklijn staat loodrecht op de straal naar het raakpunt en heeft afstand r tot het middelpunt. Bij een raakpunt gebruik je de loodrechte richting, bij een gegeven richting stel je de afstand gelijk aan r of de discriminant gelijk aan 0, en bij een punt buiten de cirkel zijn er twee raaklijnen. Controleer met invullen.",
+   "uo": [
+    "Koos je ja, precies één raaklijn, zoals in een punt van de cirkel? Dan verwar je een binnenpunt met een punt op de cirkel. Alleen daar is er precies één raaklijn.",
+    "Koos je ja, precies twee raaklijnen, zoals vanuit een punt buiten? Dan verwar je binnen met buiten. Vanuit een buitenpunt zijn er twee raaklijnen, vanuit een binnenpunt geen.",
+    "Klopt: een lijn door een binnenpunt gaat de cirkel in en weer uit.",
+    "Koos je ja, oneindig veel lijnen door het punt raken? Dan verwar je raken met snijden. Alle lijnen door een binnenpunt snijden de cirkel in twee punten."
+   ],
+   "uh": "Kun je door een punt binnen de cirkel een raaklijn trekken?"
+  },
+  {
+   "v": "Welke afstand heeft het middelpunt van een cirkel tot een raaklijn?",
+   "o": [
+    "nul",
+    "gelijk aan de straal",
+    "de helft van de straal",
+    "twee keer de straal"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 3,
+   "u": "Een raaklijn staat loodrecht op de straal naar het raakpunt en heeft afstand r tot het middelpunt. Bij een raakpunt gebruik je de loodrechte richting, bij een gegeven richting stel je de afstand gelijk aan r of de discriminant gelijk aan 0, en bij een punt buiten de cirkel zijn er twee raaklijnen. Controleer met invullen.",
+   "uo": [
+    "Koos je nul? Dan denk je dat de raaklijn door het middelpunt gaat. Dan zou de lijn de cirkel in twee punten snijden. Zo hoort het: de afstand van M tot de raaklijn is de lengte van de straal naar het raakpunt.",
+    "Klopt: de afstand van M tot de raaklijn is de lengte van de straal naar het raakpunt.",
+    "Koos je de helft van de straal? Dan neem je een kleinere afstand. Dan zou de lijn de cirkel snijden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je twee keer de straal? Dan neem je een grotere afstand. Dan zou de lijn buiten de cirkel liggen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke afstand heeft het middelpunt van een cirkel tot een raaklijn?"
+  },
+  {
+   "v": "Welke vorm heeft de raaklijn in P(x₀, y₀) aan de cirkel x² + y² = r²?",
+   "o": [
+    "x₀² + y₀² = r²",
+    "x₀·y + y₀·x = r²",
+    "x·x₀ − y·y₀ = r²",
+    "x₀·x + y₀·y = r²"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Een raaklijn staat loodrecht op de straal naar het raakpunt en heeft afstand r tot het middelpunt. Bij een raakpunt gebruik je de loodrechte richting, bij een gegeven richting stel je de afstand gelijk aan r of de discriminant gelijk aan 0, en bij een punt buiten de cirkel zijn er twee raaklijnen. Controleer met invullen.",
+   "uo": [
+    "Koos je x₀² + y₀² = r²? Dan neem je de vergelijking die zegt dat P op de cirkel ligt. Een raaklijn is een lijn in x en y.",
+    "Koos je x₀·y + y₀·x = r²? Dan verwissel je x en y. De coëfficiënt van x is x₀. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je x·x₀ − y·y₀ = r²? Dan zet je een minteken tussen de termen. De vergelijking heeft een plus. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: de vector (x₀, y₀) is de normaalvector van de raaklijn."
+   ],
+   "uh": "Welke vorm heeft de raaklijn in P(x₀, y₀) aan de cirkel x² + y² = r²?"
+  },
+  {
+   "v": "Hoe noem je het punt waar de raaklijn de cirkel raakt?",
+   "o": [
+    "het raakpunt",
+    "het middelpunt",
+    "het snijpunt",
+    "het steunpunt"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 0,
+   "u": "Een raaklijn staat loodrecht op de straal naar het raakpunt en heeft afstand r tot het middelpunt. Bij een raakpunt gebruik je de loodrechte richting, bij een gegeven richting stel je de afstand gelijk aan r of de discriminant gelijk aan 0, en bij een punt buiten de cirkel zijn er twee raaklijnen. Controleer met invullen.",
+   "uo": [
+    "Klopt: de raaklijn heeft precies één punt met de cirkel gemeen.",
+    "Koos je het middelpunt? Dan verwar je het raakpunt met het midden van de cirkel. Het raakpunt ligt op de cirkel. Zo hoort het: de raaklijn heeft precies één punt met de cirkel gemeen.",
+    "Koos je het snijpunt? Dan noem je het een snijpunt. Een raaklijn snijdt de cirkel niet door. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het steunpunt? Dan neem je een term uit parametervoorstellingen. Het raakpunt is het punt waar de lijn de cirkel raakt."
+   ],
+   "uh": "Hoe noem je het punt waar de raaklijn de cirkel raakt?"
+  },
+  {
+   "v": "Bereken de richtingscoëfficiënt van de raaklijn in P(3, 4) aan x² + y² = 25.",
+   "o": [
+    "4/3 (de straal)",
+    "¾",
+    "−¾",
+    "−4/3"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Een raaklijn staat loodrecht op de straal naar het raakpunt en heeft afstand r tot het middelpunt. Bij een raakpunt gebruik je de loodrechte richting, bij een gegeven richting stel je de afstand gelijk aan r of de discriminant gelijk aan 0, en bij een punt buiten de cirkel zijn er twee raaklijnen. Controleer met invullen.",
+   "uo": [
+    "Koos je 4/3 (de straal)? Dan neem je de richtingscoëfficiënt van de straal. De raaklijn staat daar loodrecht op. Zo hoort het: de straal MP heeft richtingscoëfficiënt 4/3, dus de raaklijn −3/4.",
+    "Koos je ¾? Dan draai je alleen het omgekeerde. Voor loodrecht heb je ook het tegengestelde teken nodig. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: de straal MP heeft richtingscoëfficiënt 4/3, dus de raaklijn −3/4.",
+    "Koos je −4/3? Dan draai je alleen het teken om. Het product 4/3 · (−4/3) is −16/9 en niet −1. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bereken de richtingscoëfficiënt van de raaklijn in P(3, 4) aan x² + y² = 25.",
+   "ctx": "Een leerling stelt de raaklijn op in een punt P van een cirkel. De raaklijn staat loodrecht op de straal MP, dus de richtingscoëfficiënt is het negatieve omgekeerde van die van MP. Hij vult P in om de constante te vinden en controleert dat de lijn de cirkel maar in één punt raakt."
+  },
+  {
+   "v": "Stel de vergelijking op van de raaklijn in P(3, 4) aan x² + y² = 25.",
+   "o": [
+    "4x + 3y = 25",
+    "3x + 4y = 25",
+    "3x − 4y = 25",
+    "y = 4/3·x"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Een raaklijn staat loodrecht op de straal naar het raakpunt en heeft afstand r tot het middelpunt. Bij een raakpunt gebruik je de loodrechte richting, bij een gegeven richting stel je de afstand gelijk aan r of de discriminant gelijk aan 0, en bij een punt buiten de cirkel zijn er twee raaklijnen. Controleer met invullen.",
+   "uo": [
+    "Koos je 4x + 3y = 25? Dan verwissel je de coëfficiënten. De coëfficiënt van x is x₀ = 3. Zo hoort het: x₀·x + y₀·y = r² met x₀ = 3, y₀ = 4 en r² = 25.",
+    "Klopt: x₀·x + y₀·y = r² met x₀ = 3, y₀ = 4 en r² = 25.",
+    "Koos je 3x − 4y = 25? Dan zet je een minteken. De vergelijking is x₀·x + y₀·y = r². Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je y = 4/3·x? Dan neem je de lijn door het middelpunt en P. Dat is de straal en niet de raaklijn. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Stel de vergelijking op van de raaklijn in P(3, 4) aan x² + y² = 25.",
+   "ctx": "Een leerling stelt de raaklijn op in een punt P van een cirkel. De raaklijn staat loodrecht op de straal MP, dus de richtingscoëfficiënt is het negatieve omgekeerde van die van MP. Hij vult P in om de constante te vinden en controleert dat de lijn de cirkel maar in één punt raakt."
+  },
+  {
+   "v": "Welke vergelijking heeft de raaklijn in P(0, 5) aan de cirkel x² + y² = 25?",
+   "o": [
+    "x = 0",
+    "y = −5",
+    "x = 5",
+    "y = 5"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Een raaklijn staat loodrecht op de straal naar het raakpunt en heeft afstand r tot het middelpunt. Bij een raakpunt gebruik je de loodrechte richting, bij een gegeven richting stel je de afstand gelijk aan r of de discriminant gelijk aan 0, en bij een punt buiten de cirkel zijn er twee raaklijnen. Controleer met invullen.",
+   "uo": [
+    "Koos je x = 0? Dan neem je de verticale lijn door P. Dat is de straal en niet de raaklijn. Zo hoort het: 0·x + 5y = 25 geeft y = 5, een horizontale lijn.",
+    "Koos je y = −5? Dan neem je de raaklijn onderaan. P ligt bovenaan, dus de raaklijn is y = 5. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je x = 5? Dan neem je een verticale lijn. In P(0, 5) is de raaklijn horizontaal. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 0·x + 5y = 25 geeft y = 5, een horizontale lijn."
+   ],
+   "uh": "Welke vergelijking heeft de raaklijn in P(0, 5) aan de cirkel x² + y² = 25?",
+   "ctx": "Een leerling gebruikt dat voor de cirkel x² + y² = r² de raaklijn in P(x₀, y₀) de vergelijking x₀·x + y₀·y = r² heeft. De vector (x₀, y₀) staat loodrecht op de raaklijn. Bij een middelpunt buiten de oorsprong gebruikt hij de vector MP als loodrechte richting."
+  },
+  {
+   "v": "Is 3x + 4y = 25 een raaklijn van de cirkel om de oorsprong met straal 5?",
+   "o": [
+    "ja, de afstand tot M is 5",
+    "nee, want 3x + 4y niet gelijk is aan x² + y²",
+    "nee, want de afstand is 25",
+    "ja, want de lijn gaat door de oorsprong"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 3,
+   "u": "Een raaklijn staat loodrecht op de straal naar het raakpunt en heeft afstand r tot het middelpunt. Bij een raakpunt gebruik je de loodrechte richting, bij een gegeven richting stel je de afstand gelijk aan r of de discriminant gelijk aan 0, en bij een punt buiten de cirkel zijn er twee raaklijnen. Controleer met invullen.",
+   "uo": [
+    "Klopt: de afstand van (0, 0) tot de lijn is 25/5 = 5, gelijk aan de straal.",
+    "Koos je nee, want 3x + 4y niet gelijk is aan x² + y²? Dan vergelijk je de linkerleden. Een lijn raakt als de afstand tot M gelijk is aan de straal.",
+    "Koos je nee, want de afstand is 25? Dan neem je het rechterlid als afstand. Je moet nog delen door √(3² + 4²) = 5. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ja, want de lijn gaat door de oorsprong? Dan denk je dat een lijn door de oorsprong raakt. Die lijn gaat door het middelpunt en snijdt."
+   ],
+   "uh": "Is 3x + 4y = 25 een raaklijn van de cirkel om de oorsprong met straal 5?",
+   "ctx": "Een leerling controleert of een lijn een cirkel raakt. Hij berekent de afstand van het middelpunt tot de lijn en vergelijkt die met de straal, of hij vult de lijn in de cirkel in en onderzoekt of de kwadratische vergelijking precies één oplossing heeft."
+  },
+  {
+   "v": "Voor welke c raakt y = 2x + c aan de cirkel x² + y² = 5?",
+   "o": [
+    "alleen c = 5",
+    "c = √5 of c = −√5",
+    "c = 5 of c = −5",
+    "c = 25"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 1,
+   "u": "Een raaklijn staat loodrecht op de straal naar het raakpunt en heeft afstand r tot het middelpunt. Bij een raakpunt gebruik je de loodrechte richting, bij een gegeven richting stel je de afstand gelijk aan r of de discriminant gelijk aan 0, en bij een punt buiten de cirkel zijn er twee raaklijnen. Controleer met invullen.",
+   "uo": [
+    "Koos je alleen c = 5? Dan vergeet je de onderste raaklijn. Er zijn twee raaklijnen met deze richting. Zo hoort het: 5x² + 4cx + c² − 5 = 0 heeft D = 100 − 4c² = 0, dus c = ±5.",
+    "Koos je c = √5 of c = −√5? Dan neem je de straal als waarde van c. De waarde volgt uit D = 0. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 5x² + 4cx + c² − 5 = 0 heeft D = 100 − 4c² = 0, dus c = ±5.",
+    "Koos je c = 25? Dan neem je r² keer iets. Uit 100 − 4c² = 0 volgt c² = 25. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Voor welke c raakt y = 2x + c aan de cirkel x² + y² = 5?",
+   "ctx": "Een leerling zoekt raaklijnen met een gegeven richtingscoëfficiënt m aan een cirkel. Hij schrijft y = mx + c, vult die in de cirkelvergelijking in en eist dat de discriminant 0 is, of hij stelt de afstand van het middelpunt tot de lijn gelijk aan de straal. Er zijn twee oplossingen voor c."
+  },
+  {
+   "v": "Welke lijnen y = x + c raken aan de cirkel x² + y² = 8?",
+   "o": [
+    "y = x + 8 en y = x − 8",
+    "y = x + 4 en y = x − 4",
+    "y = x + 2√2 en y = x − 2√2",
+    "alleen y = x + 4"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Een raaklijn staat loodrecht op de straal naar het raakpunt en heeft afstand r tot het middelpunt. Bij een raakpunt gebruik je de loodrechte richting, bij een gegeven richting stel je de afstand gelijk aan r of de discriminant gelijk aan 0, en bij een punt buiten de cirkel zijn er twee raaklijnen. Controleer met invullen.",
+   "uo": [
+    "Koos je y = x + 8 en y = x − 8? Dan neem je r² als waarde van c. De afstand c/√2 moet gelijk zijn aan √8. Zo hoort het: D = 64 − 4c² = 0 geeft c = ±4, de afstand c/√2 is 2√2.",
+    "Klopt: D = 64 − 4c² = 0 geeft c = ±4, de afstand c/√2 is 2√2.",
+    "Koos je y = x + 2√2 en y = x − 2√2? Dan neem je de straal als waarde van c. De afstand van M tot de lijn is c/√2. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je alleen y = x + 4? Dan vergeet je de tweede raaklijn. Er zijn twee raaklijnen met richtingscoëfficiënt 1. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke lijnen y = x + c raken aan de cirkel x² + y² = 8?",
+   "ctx": "Een leerling zoekt raaklijnen met een gegeven richtingscoëfficiënt m aan een cirkel. Hij schrijft y = mx + c, vult die in de cirkelvergelijking in en eist dat de discriminant 0 is, of hij stelt de afstand van het middelpunt tot de lijn gelijk aan de straal. Er zijn twee oplossingen voor c."
+  },
+  {
+   "v": "Hoe lang is het raaklijnstuk van P(5, 0) tot het raakpunt aan x² + y² = 9?",
+   "o": [
+    "5 (de afstand tot M)",
+    "√34 (5² + 3²)",
+    "2 (5 − 3)",
+    "4"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 2,
+   "u": "Een raaklijn staat loodrecht op de straal naar het raakpunt en heeft afstand r tot het middelpunt. Bij een raakpunt gebruik je de loodrechte richting, bij een gegeven richting stel je de afstand gelijk aan r of de discriminant gelijk aan 0, en bij een punt buiten de cirkel zijn er twee raaklijnen. Controleer met invullen.",
+   "uo": [
+    "Koos je 5 (de afstand tot M)? Dan neem je de afstand van P tot het middelpunt. Het raaklijnstuk is korter. Zo hoort het: de raaklijn staat loodrecht op de straal: √(5² − 3²) = 4.",
+    "Koos je √34 (5² + 3²)? Dan tel je de kwadraten op. De driehoek met het middelpunt heeft de afstand 5 als schuine zijde.",
+    "Koos je 2 (5 − 3)? Dan trek je de getallen af. Gebruik Pythagoras in driehoek MAP. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: de raaklijn staat loodrecht op de straal: √(5² − 3²) = 4."
+   ],
+   "uh": "Hoe lang is het raaklijnstuk van P(5, 0) tot het raakpunt aan x² + y² = 9?",
+   "ctx": "Een leerling trekt vanuit een punt P buiten de cirkel de twee raaklijnen. Hij bepaalt het raaklijnstuk met Pythagoras, de raakpunten met de eis dat het raakpunt op de cirkel ligt en de raaklijn loodrecht op de straal staat, en stelt daarna de twee raaklijnen op."
+  },
+  {
+   "v": "Welke raakpunten horen bij de raaklijnen vanuit P(5, 0) aan x² + y² = 9?",
+   "o": [
+    "(1,8; 2,4) en (1,8; −2,4)",
+    "(3, 0) en (−3, 0)",
+    "(5, 3) en (5, −3)",
+    "alleen (1,8; 2,4)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Een raaklijn staat loodrecht op de straal naar het raakpunt en heeft afstand r tot het middelpunt. Bij een raakpunt gebruik je de loodrechte richting, bij een gegeven richting stel je de afstand gelijk aan r of de discriminant gelijk aan 0, en bij een punt buiten de cirkel zijn er twee raaklijnen. Controleer met invullen.",
+   "uo": [
+    "Klopt: x = r²/d = 9/5 = 1,8 en y = ±√(9 − 3,24) = ±2,4.",
+    "Koos je (3, 0) en (−3, 0)? Dan neem je de snijpunten van de cirkel met de x-as. Dat zijn geen raakpunten. Zo hoort het: x = r²/d = 9/5 = 1,8 en y = ±√(9 − 3,24) = ±2,4.",
+    "Koos je (5, 3) en (5, −3)? Dan neem je punten recht boven en onder P. Die liggen niet op de cirkel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je alleen (1,8; 2,4)? Dan vergeet je het tweede raakpunt. Er zijn twee raaklijnen en dus twee raakpunten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke raakpunten horen bij de raaklijnen vanuit P(5, 0) aan x² + y² = 9?",
+   "ctx": "Een leerling trekt vanuit een punt P buiten de cirkel de twee raaklijnen. Hij bepaalt het raaklijnstuk met Pythagoras, de raakpunten met de eis dat het raakpunt op de cirkel ligt en de raaklijn loodrecht op de straal staat, en stelt daarna de twee raaklijnen op."
+  },
+  {
+   "v": "Bereken de afstand van het middelpunt (0, 0) tot de lijn 3x + 4y = 15.",
+   "o": [
+    "15 (de teller)",
+    "3,75 (15/4)",
+    "3",
+    "2,1 (15/7)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 3,
+   "u": "Een raaklijn staat loodrecht op de straal naar het raakpunt en heeft afstand r tot het middelpunt. Bij een raakpunt gebruik je de loodrechte richting, bij een gegeven richting stel je de afstand gelijk aan r of de discriminant gelijk aan 0, en bij een punt buiten de cirkel zijn er twee raaklijnen. Controleer met invullen.",
+   "uo": [
+    "Koos je 15 (de teller)? Dan vergeet je te delen door √(3² + 4²) = 5. De teller alleen is nog geen afstand. Zo hoort het: |−15|/√(3² + 4²) = 15/5 = 3.",
+    "Koos je 3,75 (15/4)? Dan deel je door 4 in plaats van door 5. De noemer is de wortel uit de som van de kwadraten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: |−15|/√(3² + 4²) = 15/5 = 3, dus het antwoord is 3.",
+    "Koos je 2,1 (15/7)? Dan deel je door 3 + 4. De noemer is √(3² + 4²). Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bereken de afstand van het middelpunt (0, 0) tot de lijn 3x + 4y = 15.",
+   "ctx": "Een leerling controleert of een lijn een cirkel raakt. Hij berekent de afstand van het middelpunt tot de lijn en vergelijkt die met de straal, of hij vult de lijn in de cirkel in en onderzoekt of de kwadratische vergelijking precies één oplossing heeft."
+  },
+  {
+   "v": "Voor welke k raakt de lijn y = kx + 4 aan de cirkel x² + y² = 16?",
+   "o": [
+    "k = 1",
+    "k = 0",
+    "k = 4",
+    "elke waarde van k"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Een raaklijn staat loodrecht op de straal naar het raakpunt en heeft afstand r tot het middelpunt. Bij een raakpunt gebruik je de loodrechte richting, bij een gegeven richting stel je de afstand gelijk aan r of de discriminant gelijk aan 0, en bij een punt buiten de cirkel zijn er twee raaklijnen. Controleer met invullen.",
+   "uo": [
+    "Koos je k = 1? Dan neem je een helling van 45°. Dan is de afstand 4/√2, kleiner dan de straal 4, dus de lijn snijdt. Zo hoort het: de afstand van M tot de lijn is 4/√(1 + k²) en die moet 4 zijn, dus k = 0.",
+    "Klopt: de afstand van M tot de lijn is 4/√(1 + k²) en die moet 4 zijn, dus k = 0.",
+    "Koos je k = 4? Dan neem je het getal 4 uit de lijn voor k. Dan is de afstand 4/√17 en dus kleiner dan 4. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je elke waarde van k? Dan denk je dat elke lijn door (0, 4) raakt. Alleen de horizontale lijn y = 4 raakt, alle andere snijden."
+   ],
+   "uh": "Voor welke k raakt de lijn y = kx + 4 aan de cirkel x² + y² = 16?",
+   "ctx": "Een leerling controleert of een lijn een cirkel raakt. Hij berekent de afstand van het middelpunt tot de lijn en vergelijkt die met de straal, of hij vult de lijn in de cirkel in en onderzoekt of de kwadratische vergelijking precies één oplossing heeft."
+  },
+  {
+   "v": "De cirkel heeft middelpunt (1, −2) en straal 5. Bepaal de raaklijn in P(4, 2).",
+   "o": [
+    "4x + 3y = 20",
+    "3x + 4y = 25",
+    "3x − 4y = 4",
+    "3x + 4y = 20"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 0,
+   "u": "Een raaklijn staat loodrecht op de straal naar het raakpunt en heeft afstand r tot het middelpunt. Bij een raakpunt gebruik je de loodrechte richting, bij een gegeven richting stel je de afstand gelijk aan r of de discriminant gelijk aan 0, en bij een punt buiten de cirkel zijn er twee raaklijnen. Controleer met invullen.",
+   "uo": [
+    "Koos je 4x + 3y = 20? Dan verwissel je de coëfficiënten. De normaalvector is MP = (3, 4). Zo hoort het: MP = (3, 4) is de normaalvector: 3(x − 4) + 4(y − 2) = 0.",
+    "Koos je 3x + 4y = 25? Dan neem je r² als rechterlid. Het rechterlid volgt uit invullen van P: 3·4 + 4·2 = 20. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 3x − 4y = 4? Dan zet je een minteken. De normaalvector is (3, 4) en niet (3, −4). Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: MP = (3, 4) is de normaalvector: 3(x − 4) + 4(y − 2) = 0."
+   ],
+   "uh": "De cirkel heeft middelpunt (1, −2) en straal 5. Bepaal de raaklijn in P(4, 2).",
+   "ctx": "Een leerling stelt de raaklijn op in een punt P van een cirkel. De raaklijn staat loodrecht op de straal MP, dus de richtingscoëfficiënt is het negatieve omgekeerde van die van MP. Hij vult P in om de constante te vinden en controleert dat de lijn de cirkel maar in één punt raakt."
+  },
+  {
+   "v": "Bepaal de raaklijn in P(−3, 4) aan x² + y² = 25 in de vorm y = mx + n.",
+   "o": [
+    "y = ¾x + 25/4",
+    "y = −¾x + 25/4",
+    "y = 4/3·x + 25/3",
+    "y = ¾x + 25"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 0,
+   "u": "Een raaklijn staat loodrecht op de straal naar het raakpunt en heeft afstand r tot het middelpunt. Bij een raakpunt gebruik je de loodrechte richting, bij een gegeven richting stel je de afstand gelijk aan r of de discriminant gelijk aan 0, en bij een punt buiten de cirkel zijn er twee raaklijnen. Controleer met invullen.",
+   "uo": [
+    "Klopt: −3x + 4y = 25 geeft y = ¾x + 25/4, dus het antwoord is y = ¾x + 25/4.",
+    "Koos je y = −¾x + 25/4? Dan vergeet je dat x₀ = −3. De coëfficiënt van x is −3 en dus is m = ¾. Zo hoort het: −3x + 4y = 25 geeft y = ¾x + 25/4.",
+    "Koos je y = 4/3·x + 25/3? Dan neem je de richtingscoëfficiënt van de straal. De raaklijn is daar loodrecht op. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je y = ¾x + 25? Dan vergeet je te delen door 4. Uit 4y = 3x + 25 volgt y = ¾x + 25/4. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bepaal de raaklijn in P(−3, 4) aan x² + y² = 25 in de vorm y = mx + n.",
+   "ctx": "Een leerling stelt de raaklijn op in een punt P van een cirkel. De raaklijn staat loodrecht op de straal MP, dus de richtingscoëfficiënt is het negatieve omgekeerde van die van MP. Hij vult P in om de constante te vinden en controleert dat de lijn de cirkel maar in één punt raakt."
+  },
+  {
+   "v": "Stel de raaklijnen op met richtingscoëfficiënt −¾ aan x² + y² = 25.",
+   "o": [
+    "y = −¾x + 5 en y = −¾x − 5",
+    "y = −¾x + 25 en y = −¾x − 25",
+    "y = −¾x + 25/4 en y = −¾x − 25/4",
+    "y = ¾x + 25/4 en y = ¾x − 25/4"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 1,
+   "u": "Een raaklijn staat loodrecht op de straal naar het raakpunt en heeft afstand r tot het middelpunt. Bij een raakpunt gebruik je de loodrechte richting, bij een gegeven richting stel je de afstand gelijk aan r of de discriminant gelijk aan 0, en bij een punt buiten de cirkel zijn er twee raaklijnen. Controleer met invullen.",
+   "uo": [
+    "Koos je y = −¾x + 5 en y = −¾x − 5? Dan neem je de straal als waarde van c. Je moet nog vermenigvuldigen met √(1 + m²) = 5/4.",
+    "Koos je y = −¾x + 25 en y = −¾x − 25? Dan neem je r² als waarde van c. De waarde volgt uit |c| = 5 · 5/4. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: de afstand van M tot y = mx + c is |c|/√(1 + m²) = 5, dus |c| = 25/4.",
+    "Koos je y = ¾x + 25/4 en y = ¾x − 25/4? Dan neem je de tegengestelde richtingscoëfficiënt. De gevraagde richting is −¾."
+   ],
+   "uh": "Stel de raaklijnen op met richtingscoëfficiënt −¾ aan x² + y² = 25.",
+   "ctx": "Een leerling zoekt raaklijnen met een gegeven richtingscoëfficiënt m aan een cirkel. Hij schrijft y = mx + c, vult die in de cirkelvergelijking in en eist dat de discriminant 0 is, of hij stelt de afstand van het middelpunt tot de lijn gelijk aan de straal. Er zijn twee oplossingen voor c."
+  },
+  {
+   "v": "Raakt de lijn y = x + 5 aan de cirkel x² + y² = 12,5?",
+   "o": [
+    "nee, want de discriminant is positief",
+    "ja, want de discriminant is 0",
+    "nee, want de lijn gaat niet door de oorsprong",
+    "ja, want 5 is de straal"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Een raaklijn staat loodrecht op de straal naar het raakpunt en heeft afstand r tot het middelpunt. Bij een raakpunt gebruik je de loodrechte richting, bij een gegeven richting stel je de afstand gelijk aan r of de discriminant gelijk aan 0, en bij een punt buiten de cirkel zijn er twee raaklijnen. Controleer met invullen.",
+   "uo": [
+    "Koos je nee, want de discriminant is positief? Dan denk je dat er twee oplossingen zijn. Uitwerken geeft een kwadraat en dus één oplossing.",
+    "Klopt: x² + (x + 5)² = 12,5 geeft x² + 5x + 6,25 = 0 en dat is (x + 2,5)² = 0.",
+    "Koos je nee, want de lijn gaat niet door de oorsprong? Dan denk je dat een raaklijn door de oorsprong moet gaan. Dat geldt niet voor een raaklijn.",
+    "Koos je ja, want 5 is de straal? Dan verwar je het getal 5 in de lijn met de straal. De straal is √12,5. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Raakt de lijn y = x + 5 aan de cirkel x² + y² = 12,5?",
+   "ctx": "Een leerling zoekt raaklijnen met een gegeven richtingscoëfficiënt m aan een cirkel. Hij schrijft y = mx + c, vult die in de cirkelvergelijking in en eist dat de discriminant 0 is, of hij stelt de afstand van het middelpunt tot de lijn gelijk aan de straal. Er zijn twee oplossingen voor c."
+  },
+  {
+   "v": "Vanuit P(10, 0) raken twee lijnen de cirkel x² + y² = 36. Wat zijn de raakpunten?",
+   "o": [
+    "(6, 0) en (−6, 0)",
+    "alleen (3,6; 4,8)",
+    "(4,8; 3,6) en (4,8; −3,6)",
+    "(3,6; 4,8) en (3,6; −4,8)"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Een raaklijn staat loodrecht op de straal naar het raakpunt en heeft afstand r tot het middelpunt. Bij een raakpunt gebruik je de loodrechte richting, bij een gegeven richting stel je de afstand gelijk aan r of de discriminant gelijk aan 0, en bij een punt buiten de cirkel zijn er twee raaklijnen. Controleer met invullen.",
+   "uo": [
+    "Koos je (6, 0) en (−6, 0)? Dan neem je de snijpunten van de cirkel met de x-as. Dat zijn geen raakpunten. Zo hoort het: x = r²/d = 36/10 = 3,6 en y = ±√(36 − 12,96) = ±4,8.",
+    "Koos je alleen (3,6; 4,8)? Dan vergeet je het spiegelbeeld in de x-as. Er zijn twee raaklijnen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je (4,8; 3,6) en (4,8; −3,6)? Dan verwissel je x en y. Het raakpunt ligt dichter bij de x-as. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: x = r²/d = 36/10 = 3,6 en y = ±√(36 − 12,96) = ±4,8."
+   ],
+   "uh": "Vanuit P(10, 0) raken twee lijnen de cirkel x² + y² = 36. Wat zijn de raakpunten?",
+   "ctx": "Een leerling trekt vanuit een punt P buiten de cirkel de twee raaklijnen. Hij bepaalt het raaklijnstuk met Pythagoras, de raakpunten met de eis dat het raakpunt op de cirkel ligt en de raaklijn loodrecht op de straal staat, en stelt daarna de twee raaklijnen op."
+  },
+  {
+   "v": "Welke raaklijnen gaan door P(10, 0) aan de cirkel x² + y² = 36?",
+   "o": [
+    "3x + 4y = 30 en 3x − 4y = 30",
+    "4x + 3y = 30 en 4x − 3y = 30",
+    "3x + 4y = 36 en 3x − 4y = 36",
+    "alleen 3x + 4y = 30"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Een raaklijn staat loodrecht op de straal naar het raakpunt en heeft afstand r tot het middelpunt. Bij een raakpunt gebruik je de loodrechte richting, bij een gegeven richting stel je de afstand gelijk aan r of de discriminant gelijk aan 0, en bij een punt buiten de cirkel zijn er twee raaklijnen. Controleer met invullen.",
+   "uo": [
+    "Klopt: raakpunt (3,6; ±4,8): 3,6x ± 4,8y = 36 en delen door 1,2.",
+    "Koos je 4x + 3y = 30 en 4x − 3y = 30? Dan verwissel je de coëfficiënten. Bij raakpunt (3,6; 4,8) hoort 3,6x + 4,8y = 36.",
+    "Koos je 3x + 4y = 36 en 3x − 4y = 36? Dan neem je r² als rechterlid. Door P(10, 0) moet 3 · 10 = het rechterlid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je alleen 3x + 4y = 30? Dan vergeet je de tweede raaklijn. Er zijn twee raaklijnen vanuit P. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke raaklijnen gaan door P(10, 0) aan de cirkel x² + y² = 36?",
+   "ctx": "Een leerling trekt vanuit een punt P buiten de cirkel de twee raaklijnen. Hij bepaalt het raaklijnstuk met Pythagoras, de raakpunten met de eis dat het raakpunt op de cirkel ligt en de raaklijn loodrecht op de straal staat, en stelt daarna de twee raaklijnen op."
+  },
+  {
+   "v": "Welke vergelijkingen hebben de twee paden die de vijver raken en door (0, 10) gaan?",
+   "o": [
+    "3x + 4y = 30 en −3x + 4y = 30",
+    "4x + 3y = 36 en −4x + 3y = 36",
+    "4x + 3y = 30 en −4x + 3y = 30",
+    "y = 10 en x = 0"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Een raaklijn staat loodrecht op de straal naar het raakpunt en heeft afstand r tot het middelpunt. Bij een raakpunt gebruik je de loodrechte richting, bij een gegeven richting stel je de afstand gelijk aan r of de discriminant gelijk aan 0, en bij een punt buiten de cirkel zijn er twee raaklijnen. Controleer met invullen.",
+   "uo": [
+    "Koos je 3x + 4y = 30 en −3x + 4y = 30? Dan verwissel je de coëfficiënten. Het raakpunt is (4,8; 3,6). Zo hoort het: raakpunt (±4,8; 3,6): ±4,8x + 3,6y = 36 en delen door 1,2.",
+    "Koos je 4x + 3y = 36 en −4x + 3y = 36? Dan neem je r² als rechterlid. Door (0, 10) moet 3 · 10 = het rechterlid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: raakpunt (±4,8; 3,6): ±4,8x + 3,6y = 36 en delen door 1,2.",
+    "Koos je y = 10 en x = 0? Dan neem je de lijnen door het punt langs de assen. Die raken de vijver niet. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke vergelijkingen hebben de twee paden die de vijver raken en door (0, 10) gaan?",
+   "ctx": "Een ronde vijver heeft middelpunt (0, 0) en straal 6 (in meter). Een tuinarchitect legt rechte paden die de vijver raken. Hij berekent de paden die door een gegeven punt buiten de vijver gaan en controleert of ze de vijver raken."
+  },
+  {
+   "v": "Hoe lang is het pad van (0, 10) tot het raakpunt met de vijver?",
+   "o": [
+    "10 (de afstand tot M)",
+    "8",
+    "6 (de straal)",
+    "√136 (10² + 6²)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Een raaklijn staat loodrecht op de straal naar het raakpunt en heeft afstand r tot het middelpunt. Bij een raakpunt gebruik je de loodrechte richting, bij een gegeven richting stel je de afstand gelijk aan r of de discriminant gelijk aan 0, en bij een punt buiten de cirkel zijn er twee raaklijnen. Controleer met invullen.",
+   "uo": [
+    "Koos je 10 (de afstand tot M)? Dan neem je de afstand tot het middelpunt. Het pad is korter. Zo hoort het: Pythagoras: √(10² − 6²) = √64 = 8.",
+    "Klopt: Pythagoras: √(10² − 6²) = √64 = 8, dus het antwoord is 8.",
+    "Koos je 6 (de straal)? Dan neem je de straal van de vijver. Het pad is de rechthoekszijde van driehoek MPA. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je √136 (10² + 6²)? Dan tel je de kwadraten op. De afstand van (0, 10) tot M is de schuine zijde. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe lang is het pad van (0, 10) tot het raakpunt met de vijver?",
+   "ctx": "Een ronde vijver heeft middelpunt (0, 0) en straal 6 (in meter). Een tuinarchitect legt rechte paden die de vijver raken. Hij berekent de paden die door een gegeven punt buiten de vijver gaan en controleert of ze de vijver raken."
+  },
+  {
+   "v": "De lijn x = p raakt aan de cirkel (x − 2)² + y² = 9. Welke waarden kan p hebben?",
+   "o": [
+    "p = 3",
+    "p = 9",
+    "alleen p = 5",
+    "p = 5 of p = −1"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "Een raaklijn staat loodrecht op de straal naar het raakpunt en heeft afstand r tot het middelpunt. Bij een raakpunt gebruik je de loodrechte richting, bij een gegeven richting stel je de afstand gelijk aan r of de discriminant gelijk aan 0, en bij een punt buiten de cirkel zijn er twee raaklijnen. Controleer met invullen.",
+   "uo": [
+    "Koos je p = 3? Dan neem je de straal als waarde van p. De lijn x = p moet 3 verwijderd zijn van x = 2. Zo hoort het: de afstand van het middelpunt (2, 0) tot de lijn is |p − 2| = 3.",
+    "Koos je p = 9? Dan neem je r² als waarde van p. De afstand tot x = 2 moet 3 zijn. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je alleen p = 5? Dan vergeet je de raaklijn links van de cirkel. Beide kanten raken, dus p = 5 of p = −1. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: de afstand van het middelpunt (2, 0) tot de lijn is |p − 2| = 3."
+   ],
+   "uh": "De lijn x = p raakt aan de cirkel (x − 2)² + y² = 9. Welke waarden kan p hebben?",
+   "ctx": "Een leerling controleert of een lijn een cirkel raakt. Hij berekent de afstand van het middelpunt tot de lijn en vergelijkt die met de straal, of hij vult de lijn in de cirkel in en onderzoekt of de kwadratische vergelijking precies één oplossing heeft."
+  },
+  {
+   "v": "Bepaal het raakpunt van de lijn 3x + 4y = 25 met de cirkel x² + y² = 25.",
+   "o": [
+    "(3, 4)",
+    "(4, 3)",
+    "(5, 0)",
+    "(25/3, 0)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Een raaklijn staat loodrecht op de straal naar het raakpunt en heeft afstand r tot het middelpunt. Bij een raakpunt gebruik je de loodrechte richting, bij een gegeven richting stel je de afstand gelijk aan r of de discriminant gelijk aan 0, en bij een punt buiten de cirkel zijn er twee raaklijnen. Controleer met invullen.",
+   "uo": [
+    "Klopt: x₀·x + y₀·y = 25 komt overeen met 3x + 4y = 25, dus (x₀, y₀) = (3, 4).",
+    "Koos je (4, 3)? Dan verwissel je de coördinaten. Controleer: 3 · 4 + 4 · 3 = 24 en niet 25. Zo hoort het: x₀·x + y₀·y = 25 komt overeen met 3x + 4y = 25, dus (x₀, y₀) = (3, 4).",
+    "Koos je (5, 0)? Dan neem je een punt van de cirkel op de x-as. Invullen geeft 15 en niet 25. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je (25/3, 0)? Dan neem je het snijpunt van de lijn met de x-as. Dat punt ligt niet op de cirkel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bepaal het raakpunt van de lijn 3x + 4y = 25 met de cirkel x² + y² = 25.",
+   "ctx": "Een leerling controleert of een lijn een cirkel raakt. Hij berekent de afstand van het middelpunt tot de lijn en vergelijkt die met de straal, of hij vult de lijn in de cirkel in en onderzoekt of de kwadratische vergelijking precies één oplossing heeft."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling stelt de vergelijking op van de raaklijn in het punt P(3, 4) aan de cirkel x² + y² = 25. Hij gebruikt dat de raaklijn loodrecht staat op de straal MP en controleert met P.",
+   "v": "Stel de vergelijking van de raaklijn in P(3, 4) op.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "De richtingscoëfficiënt van MP is 4/3, dus die van de raaklijn is −3/4 (1p). y − 4 = −3/4 (x − 3) (1p). Dat geeft 3x + 4y = 25; controle met P: 9 + 16 = 25 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een cirkel heeft middelpunt M(1, −2) en straal 5. Een leerling stelt de raaklijn op in het punt P(4, 2) van de cirkel. Hij gebruikt MP als normaalvector van de raaklijn.",
+   "v": "Stel de raaklijn in P(4, 2) aan de cirkel op.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "MP = (3, 4) (1p). 3(x − 4) + 4(y − 2) = 0 (1p). 3x + 4y = 20 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling bepaalt de raaklijnen met richtingscoëfficiënt 2 aan de cirkel x² + y² = 5. Hij schrijft y = 2x + c, vult die in de cirkelvergelijking in en eist dat de discriminant 0 is.",
+   "v": "Bepaal de raaklijnen met richtingscoëfficiënt 2 aan x² + y² = 5.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "x² + (2x + c)² = 5 geeft 5x² + 4cx + c² − 5 = 0 (1p). D = 16c² − 20(c² − 5) = 100 − 4c² = 0 (1p). c = 5 of c = −5, dus y = 2x + 5 en y = 2x − 5 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling stelt de raaklijnen op die vanuit het punt P(10, 0) aan de cirkel x² + y² = 36 getrokken worden. Hij bepaalt eerst de raakpunten en gebruikt dan x₀·x + y₀·y = 36.",
+   "v": "Stel de raaklijnen vanuit P(10, 0) aan x² + y² = 36 op.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Het raakpunt (x₀, y₀) voldoet aan x₀² + y₀² = 36 en 10x₀ = 36, dus x₀ = 3,6 en y₀ = ±4,8 (1p). De raaklijn is 3,6x ± 4,8y = 36 (1p). Dus 3x + 4y = 30 en 3x − 4y = 30 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling onderzoekt voor welke p de lijn x = p aan de cirkel (x − 2)² + y² = 9 raakt. Hij gebruikt dat de afstand van het middelpunt tot de lijn gelijk is aan de straal.",
+   "v": "Bereken p zodat x = p aan de cirkel raakt.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Middelpunt (2, 0) en straal 3 (1p). De afstand tot x = p is |p − 2| (1p). |p − 2| = 3 geeft p = 5 of p = −1 (1p)."
+  }
+ ]
+}
