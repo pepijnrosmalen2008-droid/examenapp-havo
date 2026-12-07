@@ -48512,6 +48512,688 @@ var VAKKEN_VMBO = [
         "u": "Tabel: (0, 6), (1, 4) en (2, 2) (1p). Rechte lijn door de punten (1p). De lijn snijdt de x-as bij x = 3 (1p)."
        }
       ]
+     },
+     {
+      "id": "A4",
+      "lo": "wi.A.4",
+      "gs": 2,
+      "naam": "Startgetal en richtingscoëfficiënt bepalen en een formule opstellen",
+      "beschrijving": "Je bepaalt het startgetal en de richtingscoëfficiënt van een lineair verband uit een formule, een tabel, een grafiek of twee punten en stelt daarmee de formule y = ax + b op, ook bij een dalende lijn en in een situatie.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Startgetal en richtingscoëfficiënt aflezen",
+       "Een formule uit twee punten",
+       "Een formule uit een tabel",
+       "Een formule uit een grafiek of situatie",
+       "Stijgend, dalend en evenwijdig"
+      ],
+      "sam": "In y = ax + b is a de richtingscoëfficiënt en b het startgetal. Uit twee punten bereken je a als het verschil in y gedeeld door het verschil in x en vind je b door een punt in te vullen. Uit een tabel lees je het startgetal bij x = 0 af en de stap uit de y-waarden. Uit een grafiek lees je het snijpunt met de y-as af en bepaal je a met een trapje. Een positieve a geeft een stijgende, een negatieve a een dalende lijn. Lijnen met gelijke a zijn evenwijdig.",
+      "begrippen": [
+       {
+        "t": "Richtingscoëfficiënt",
+        "d": "Het getal a in y = ax + b: de stap van y als x met 1 toeneemt."
+       },
+       {
+        "t": "Startgetal",
+        "d": "Het getal b in y = ax + b: de waarde van y bij x = 0."
+       },
+       {
+        "t": "Formule",
+        "d": "Een regel zoals y = 2x + 3 waarmee je y uitrekent."
+       },
+       {
+        "t": "Stap",
+        "d": "Het verschil tussen twee opeenvolgende y-waarden."
+       },
+       {
+        "t": "Verschil",
+        "d": "Het antwoord van een aftrekking, bijvoorbeeld 9 − 5 = 4."
+       },
+       {
+        "t": "Stijgend",
+        "d": "Een lijn met een positieve richtingscoëfficiënt."
+       },
+       {
+        "t": "Dalend",
+        "d": "Een lijn met een negatieve richtingscoëfficiënt."
+       },
+       {
+        "t": "Evenwijdig",
+        "d": "Lijnen met dezelfde richtingscoëfficiënt snijden elkaar niet."
+       },
+       {
+        "t": "Punt",
+        "d": "Een plek (x, y) op de lijn."
+       },
+       {
+        "t": "Grafiek",
+        "d": "De tekening van de lijn in een assenstelsel."
+       },
+       {
+        "t": "Snijpunt",
+        "d": "Het punt waar de lijn een as of een andere lijn snijdt."
+       },
+       {
+        "t": "Vast bedrag",
+        "d": "Een bedrag dat je altijd betaalt, het startgetal in een situatie."
+       }
+      ],
+      "sv": [
+       {
+        "v": "Wat is a in y = ax + b?",
+        "o": [
+         "het startgetal",
+         "de richtingscoëfficiënt: de stap per x",
+         "de waarde van y",
+         "de waarde van x"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 0,
+        "u": "In y = ax + b is a de richtingscoëfficiënt (de stap per x) en b het startgetal (y bij x = 0). Bereken a als het verschil in y gedeeld door het verschil in x, vul daarna een punt in om b te vinden en controleer met het andere punt.",
+        "uo": [
+         "Koos je het startgetal? Dan verwar je a met b. Het startgetal is b, de waarde van y bij x = 0. Zo hoort het: a staat bij x en geeft aan hoeveel y verandert als x met 1 toeneemt.",
+         "Klopt: a staat bij x en geeft aan hoeveel y verandert als x met 1 toeneemt.",
+         "Koos je de waarde van y? Dan denk je dat a de uitkomst is. De letter y is de uitkomst. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de waarde van x? Dan denk je dat a de invoer is. De letter x is de invoer. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat is a in y = ax + b?"
+       },
+       {
+        "v": "Welke letter is het startgetal in y = ax + b?",
+        "o": [
+         "a (de stap)",
+         "x",
+         "y",
+         "b"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 0,
+        "u": "In y = ax + b is a de richtingscoëfficiënt (de stap per x) en b het startgetal (y bij x = 0). Bereken a als het verschil in y gedeeld door het verschil in x, vul daarna een punt in om b te vinden en controleer met het andere punt.",
+        "uo": [
+         "Koos je a (de stap)? Dan verwar je het startgetal met de stap. De stap is a. Zo hoort het: b is het getal zonder x en geeft y bij x = 0.",
+         "Koos je x? Dan neem je de invoer. x is de variabele. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je y? Dan neem je de uitkomst. y hangt af van x. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: b is het getal zonder x en geeft y bij x = 0."
+        ],
+        "uh": "Welke letter is het startgetal in y = ax + b?"
+       },
+       {
+        "v": "Hoe groot is de richtingscoëfficiënt van y = 4x − 3?",
+        "o": [
+         "4",
+         "−3",
+         "3",
+         "1"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 0,
+        "u": "In y = ax + b is a de richtingscoëfficiënt (de stap per x) en b het startgetal (y bij x = 0). Bereken a als het verschil in y gedeeld door het verschil in x, vul daarna een punt in om b te vinden en controleer met het andere punt.",
+        "uo": [
+         "Klopt: het getal bij x is de richtingscoëfficiënt.",
+         "Koos je −3? Dan neem je het startgetal. Dat is het getal zonder x. Zo hoort het: het getal bij x is de richtingscoëfficiënt.",
+         "Koos je 3? Dan neem je het startgetal zonder het minteken. Het getal bij x is 4. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 1? Dan denk je dat er geen stap is. Het getal voor x is 4. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe groot is de richtingscoëfficiënt van y = 4x − 3?"
+       },
+       {
+        "v": "Welk getal is het startgetal in y = 4x − 3?",
+        "o": [
+         "4 (de stap)",
+         "3 (zonder minteken)",
+         "−3",
+         "1"
+        ],
+        "c": 2,
+        "d": 1,
+        "s": 0,
+        "u": "In y = ax + b is a de richtingscoëfficiënt (de stap per x) en b het startgetal (y bij x = 0). Bereken a als het verschil in y gedeeld door het verschil in x, vul daarna een punt in om b te vinden en controleer met het andere punt.",
+        "uo": [
+         "Koos je 4 (de stap)? Dan neem je de stap. Dat is de richtingscoëfficiënt. Zo hoort het: het getal zonder x is het startgetal, hier −3.",
+         "Koos je 3 (zonder minteken)? Dan laat je het minteken weg. Het startgetal is −3. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: het getal zonder x is het startgetal, hier −3.",
+         "Koos je 1? Dan denk je dat er geen startgetal is. Het getal zonder x is −3. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk getal is het startgetal in y = 4x − 3?"
+       },
+       {
+        "v": "Hoe bereken je de richtingscoëfficiënt uit twee punten?",
+        "o": [
+         "de y-waarden optellen",
+         "het verschil in y delen door het verschil in x",
+         "het verschil in x delen door het verschil in y",
+         "de x-waarden vermenigvuldigen"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 1,
+        "u": "In y = ax + b is a de richtingscoëfficiënt (de stap per x) en b het startgetal (y bij x = 0). Bereken a als het verschil in y gedeeld door het verschil in x, vul daarna een punt in om b te vinden en controleer met het andere punt.",
+        "uo": [
+         "Koos je de y-waarden optellen? Dan tel je de getallen op. Je bepaalt het verschil. Zo hoort het: de stap is hoeveel y verandert per stap in x.",
+         "Klopt: de stap is hoeveel y verandert per stap in x.",
+         "Koos je het verschil in x delen door het verschil in y? Dan draai je de breuk om. De y komt bovenaan. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de x-waarden vermenigvuldigen? Dan vermenigvuldig je de x-waarden. Dat geeft geen stap. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe bereken je de richtingscoëfficiënt uit twee punten?"
+       },
+       {
+        "v": "Wat zegt een negatieve richtingscoëfficiënt over de lijn?",
+        "o": [
+         "de lijn stijgt",
+         "de lijn is horizontaal",
+         "de lijn gaat niet door de y-as",
+         "de lijn daalt"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 4,
+        "u": "In y = ax + b is a de richtingscoëfficiënt (de stap per x) en b het startgetal (y bij x = 0). Bereken a als het verschil in y gedeeld door het verschil in x, vul daarna een punt in om b te vinden en controleer met het andere punt.",
+        "uo": [
+         "Koos je de lijn stijgt? Dan denk je dat een minteken een stijgende lijn geeft. Negatief betekent dalen. Zo hoort het: y wordt kleiner als x groter wordt.",
+         "Koos je de lijn is horizontaal? Dan denk je dat de lijn vlak is. Horizontaal hoort bij richtingscoëfficiënt 0. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de lijn gaat niet door de y-as? Dan denk je dat de lijn verdwijnt. Elke niet-verticale lijn snijdt de y-as. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: y wordt kleiner als x groter wordt, dus het antwoord is de lijn daalt."
+        ],
+        "uh": "Wat zegt een negatieve richtingscoëfficiënt over de lijn?"
+       },
+       {
+        "v": "Wat is het startgetal in een grafiek?",
+        "o": [
+         "de y-waarde waar de lijn de y-as snijdt",
+         "de y-waarde waar de lijn de x-as snijdt",
+         "de helling van de lijn",
+         "de grootste y-waarde"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 0,
+        "u": "In y = ax + b is a de richtingscoëfficiënt (de stap per x) en b het startgetal (y bij x = 0). Bereken a als het verschil in y gedeeld door het verschil in x, vul daarna een punt in om b te vinden en controleer met het andere punt.",
+        "uo": [
+         "Klopt: bij x = 0 ligt het punt op de y-as, dus het antwoord is de y-waarde waar de lijn de y-as snijdt.",
+         "Koos je de y-waarde waar de lijn de x-as snijdt? Dan verwar je de y-as met de x-as. Het startgetal hoort bij x = 0. Zo hoort het: bij x = 0 ligt het punt op de y-as.",
+         "Koos je de helling van de lijn? Dan verwar je het startgetal met de richtingscoëfficiënt. Die is de stap. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de grootste y-waarde? Dan denk je dat het startgetal de grootste y is. Het is y bij x = 0. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat is het startgetal in een grafiek?"
+       },
+       {
+        "v": "Bereken de richtingscoëfficiënt van de lijn door (1, 5) en (3, 9).",
+        "o": [
+         "4 (alleen het verschil in y)",
+         "0,5 (x gedeeld door y)",
+         "2",
+         "14 (5 + 9)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 1,
+        "u": "In y = ax + b is a de richtingscoëfficiënt (de stap per x) en b het startgetal (y bij x = 0). Bereken a als het verschil in y gedeeld door het verschil in x, vul daarna een punt in om b te vinden en controleer met het andere punt.",
+        "uo": [
+         "Koos je 4 (alleen het verschil in y)? Dan deel je niet door het verschil in x. Je moet 4 delen door 2. Zo hoort het: (9 − 5) : (3 − 1) = 4 : 2 = 2.",
+         "Koos je 0,5 (x gedeeld door y)? Dan draai je de breuk om. y staat boven. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: (9 − 5) : (3 − 1) = 4 : 2 = 2, dus het antwoord is 2.",
+         "Koos je 14 (5 + 9)? Dan tel je de y-waarden op. Je bepaalt het verschil. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bereken de richtingscoëfficiënt van de lijn door (1, 5) en (3, 9).",
+        "ctx": "Uit twee punten bepaal je de formule in twee stappen. Eerst bereken je de richtingscoëfficiënt a = (verschil in y) : (verschil in x). Daarna vul je een van de punten in y = ax + b in om b te vinden en controleer je met het andere punt."
+       },
+       {
+        "v": "Stel de formule op van de lijn door (1, 5) en (3, 9).",
+        "o": [
+         "y = 2x + 5 (y van het punt)",
+         "y = 2x + 3",
+         "y = 2x + 1",
+         "y = 4x + 1"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 1,
+        "u": "In y = ax + b is a de richtingscoëfficiënt (de stap per x) en b het startgetal (y bij x = 0). Bereken a als het verschil in y gedeeld door het verschil in x, vul daarna een punt in om b te vinden en controleer met het andere punt.",
+        "uo": [
+         "Koos je y = 2x + 5 (y van het punt)? Dan neem je de y van het punt als b. Reken b uit: 5 = 2 · 1 + b. Zo hoort het: a = 2 en 5 = 2 · 1 + b geeft b = 3.",
+         "Klopt: a = 2 en 5 = 2 · 1 + b geeft b = 3, dus het antwoord is y = 2x + 3.",
+         "Koos je y = 2x + 1? Dan reken je b verkeerd. 5 − 2 = 3. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je y = 4x + 1? Dan neem je het verschil in y als a. Deel dat door het verschil in x. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Stel de formule op van de lijn door (1, 5) en (3, 9).",
+        "ctx": "Uit twee punten bepaal je de formule in twee stappen. Eerst bereken je de richtingscoëfficiënt a = (verschil in y) : (verschil in x). Daarna vul je een van de punten in y = ax + b in om b te vinden en controleer je met het andere punt."
+       },
+       {
+        "v": "De lijn gaat door (0, 4) en (2, 10). Geef de formule.",
+        "o": [
+         "y = 6x + 4",
+         "y = 3x + 10",
+         "y = 4x + 3",
+         "y = 3x + 4"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 1,
+        "u": "In y = ax + b is a de richtingscoëfficiënt (de stap per x) en b het startgetal (y bij x = 0). Bereken a als het verschil in y gedeeld door het verschil in x, vul daarna een punt in om b te vinden en controleer met het andere punt.",
+        "uo": [
+         "Koos je y = 6x + 4? Dan neem je het verschil in y als a. Deel door het verschil in x. Zo hoort het: a = 6 : 2 = 3 en b = 4 want x = 0 geeft y = 4.",
+         "Koos je y = 3x + 10? Dan neem je de y van het tweede punt als b. Het startgetal is y bij x = 0. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je y = 4x + 3? Dan verwissel je a en b. Het startgetal is 4. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: a = 6 : 2 = 3 en b = 4 want x = 0 geeft y = 4."
+        ],
+        "uh": "De lijn gaat door (0, 4) en (2, 10). Geef de formule.",
+        "ctx": "Uit twee punten bepaal je de formule in twee stappen. Eerst bereken je de richtingscoëfficiënt a = (verschil in y) : (verschil in x). Daarna vul je een van de punten in y = ax + b in om b te vinden en controleer je met het andere punt."
+       },
+       {
+        "v": "Wat zijn startgetal en stap bij x: 0, 1, 2, 3 en y: 6, 9, 12, 15?",
+        "o": [
+         "startgetal 6, stap 3",
+         "startgetal 3, stap 6",
+         "startgetal 6, stap 9",
+         "startgetal 15, stap 3"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 2,
+        "u": "In y = ax + b is a de richtingscoëfficiënt (de stap per x) en b het startgetal (y bij x = 0). Bereken a als het verschil in y gedeeld door het verschil in x, vul daarna een punt in om b te vinden en controleer met het andere punt.",
+        "uo": [
+         "Klopt: y begint bij 6 en stijgt steeds met 3, dus het antwoord is startgetal 6, stap 3.",
+         "Koos je startgetal 3, stap 6? Dan verwissel je het startgetal en de stap. y begint bij 6. Zo hoort het: y begint bij 6 en stijgt steeds met 3.",
+         "Koos je startgetal 6, stap 9? Dan neem je de tweede y-waarde als stap. De stap is het verschil: 3. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je startgetal 15, stap 3? Dan neem je de laatste y-waarde als startgetal. Het startgetal hoort bij x = 0. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat zijn startgetal en stap bij x: 0, 1, 2, 3 en y: 6, 9, 12, 15?",
+        "ctx": "In een tabel met een vaste stap lees je het startgetal af bij x = 0. De richtingscoëfficiënt is het verschil tussen twee opeenvolgende y-waarden bij een x-stap van 1. Zo hoort bij x: 0, 1, 2, 3 en y: 6, 9, 12, 15 de formule y = 3x + 6."
+       },
+       {
+        "v": "Welke y hoort bij x = 10 bij de tabel x: 0, 1, 2, 3 en y: 6, 9, 12, 15?",
+        "o": [
+         "33 (30 + 3)",
+         "30 (zonder startgetal)",
+         "36",
+         "60 (6 · 10)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 2,
+        "u": "In y = ax + b is a de richtingscoëfficiënt (de stap per x) en b het startgetal (y bij x = 0). Bereken a als het verschil in y gedeeld door het verschil in x, vul daarna een punt in om b te vinden en controleer met het andere punt.",
+        "uo": [
+         "Koos je 33 (30 + 3)? Dan tel je 3 bij 30 op in plaats van 6. Het startgetal is 6. Zo hoort het: y = 3x + 6 geeft 3 · 10 + 6 = 36.",
+         "Koos je 30 (zonder startgetal)? Dan vergeet je het startgetal. 3 · 10 + 6. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: y = 3x + 6 geeft 3 · 10 + 6 = 36, dus het antwoord is 36.",
+         "Koos je 60 (6 · 10)? Dan vermenigvuldig je 6 met 10. Eerst de formule opstellen: y = 3x + 6. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke y hoort bij x = 10 bij de tabel x: 0, 1, 2, 3 en y: 6, 9, 12, 15?",
+        "ctx": "In een tabel met een vaste stap lees je het startgetal af bij x = 0. De richtingscoëfficiënt is het verschil tussen twee opeenvolgende y-waarden bij een x-stap van 1. Zo hoort bij x: 0, 1, 2, 3 en y: 6, 9, 12, 15 de formule y = 3x + 6."
+       },
+       {
+        "v": "Een lijn gaat per 1 naar rechts 2 omhoog en snijdt de y-as bij 1. Welke formule?",
+        "o": [
+         "y = x + 2 (a en b verwisseld)",
+         "y = 2x + 1",
+         "y = 2x − 1 (min bij het startgetal)",
+         "y = 3x"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 3,
+        "u": "In y = ax + b is a de richtingscoëfficiënt (de stap per x) en b het startgetal (y bij x = 0). Bereken a als het verschil in y gedeeld door het verschil in x, vul daarna een punt in om b te vinden en controleer met het andere punt.",
+        "uo": [
+         "Koos je y = x + 2 (a en b verwisseld)? Dan verwissel je a en b. De stap is 2 en het startgetal 1. Zo hoort het: a = 2 en b = 1.",
+         "Klopt: a = 2 en b = 1, dus het antwoord is y = 2x + 1.",
+         "Koos je y = 2x − 1 (min bij het startgetal)? Dan zet je een min bij het startgetal. De lijn snijdt de y-as bij +1. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je y = 3x? Dan tel je a en b op en laat het startgetal weg. Er geldt y = 2x + 1. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een lijn gaat per 1 naar rechts 2 omhoog en snijdt de y-as bij 1. Welke formule?",
+        "ctx": "Uit een grafiek lees je het startgetal af waar de lijn de y-as snijdt. De richtingscoëfficiënt bepaal je met een trapje: ga 1 naar rechts en kijk hoeveel de lijn omhoog of omlaag gaat. Gaat de lijn omlaag, dan is de richtingscoëfficiënt negatief."
+       },
+       {
+        "v": "Een lijn gaat van (0, 6) naar (3, 0). Wat is de richtingscoëfficiënt?",
+        "o": [
+         "2",
+         "−0,5",
+         "−3",
+         "−2"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 3,
+        "u": "In y = ax + b is a de richtingscoëfficiënt (de stap per x) en b het startgetal (y bij x = 0). Bereken a als het verschil in y gedeeld door het verschil in x, vul daarna een punt in om b te vinden en controleer met het andere punt.",
+        "uo": [
+         "Koos je 2? Dan laat je het minteken weg. De lijn daalt, dus de richtingscoëfficiënt is negatief. Zo hoort het: (0 − 6) : (3 − 0) = −6 : 3 = −2.",
+         "Koos je −0,5? Dan draai je de breuk om. y staat boven. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je −3? Dan neem je het verschil in x. Je moet −6 delen door 3. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: (0 − 6) : (3 − 0) = −6 : 3 = −2, dus het antwoord is −2."
+        ],
+        "uh": "Een lijn gaat van (0, 6) naar (3, 0). Wat is de richtingscoëfficiënt?",
+        "ctx": "Uit een grafiek lees je het startgetal af waar de lijn de y-as snijdt. De richtingscoëfficiënt bepaal je met een trapje: ga 1 naar rechts en kijk hoeveel de lijn omhoog of omlaag gaat. Gaat de lijn omlaag, dan is de richtingscoëfficiënt negatief."
+       },
+       {
+        "v": "Een kaars is 20 cm en wordt 2 cm per uur korter. Welke formule geeft de lengte L na t uur?",
+        "o": [
+         "L = 20 − 2t",
+         "L = 20 + 2t (plus in plaats van min)",
+         "L = 2t − 20",
+         "L = 20t − 2"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 3,
+        "u": "In y = ax + b is a de richtingscoëfficiënt (de stap per x) en b het startgetal (y bij x = 0). Bereken a als het verschil in y gedeeld door het verschil in x, vul daarna een punt in om b te vinden en controleer met het andere punt.",
+        "uo": [
+         "Klopt: startgetal 20 en per uur 2 cm eraf, dus het antwoord is L = 20 − 2t.",
+         "Koos je L = 20 + 2t (plus in plaats van min)? Dan zet je een plus. De kaars wordt korter. Zo hoort het: startgetal 20 en per uur 2 cm eraf.",
+         "Koos je L = 2t − 20? Dan draai je de volgorde om. De kaars begint bij 20 cm. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je L = 20t − 2? Dan verwissel je t en 2. Er gaat 2 cm per uur af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een kaars is 20 cm en wordt 2 cm per uur korter. Welke formule geeft de lengte L na t uur?",
+        "ctx": "In een situatie zoek je het vaste bedrag of de beginwaarde en het bedrag of de afname per eenheid. Een kaars van 20 cm die 2 cm per uur korter wordt, heeft startgetal 20 en richtingscoëfficiënt −2, dus L = 20 − 2t. Een taxi met 4 euro vast en 2 euro per km heeft K = 4 + 2k."
+       },
+       {
+        "v": "Een taxi kost 4 euro vast plus 2 euro per km. Wat is het startgetal?",
+        "o": [
+         "2 euro",
+         "6 euro",
+         "4 euro",
+         "22 euro"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 3,
+        "u": "In y = ax + b is a de richtingscoëfficiënt (de stap per x) en b het startgetal (y bij x = 0). Bereken a als het verschil in y gedeeld door het verschil in x, vul daarna een punt in om b te vinden en controleer met het andere punt.",
+        "uo": [
+         "Koos je 2 euro? Dan verwar je het startgetal met de stap. De 2 euro is per kilometer. Zo hoort het: het vaste bedrag betaal je al bij 0 km.",
+         "Koos je 6 euro? Dan tel je 4 en 2 op. Het startgetal is het vaste bedrag. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: het vaste bedrag betaal je al bij 0 km, dus het antwoord is 4 euro.",
+         "Koos je 22 euro? Dan neem je een voorbeeldbedrag. Het startgetal is het vaste bedrag. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een taxi kost 4 euro vast plus 2 euro per km. Wat is het startgetal?",
+        "ctx": "In een situatie zoek je het vaste bedrag of de beginwaarde en het bedrag of de afname per eenheid. Een kaars van 20 cm die 2 cm per uur korter wordt, heeft startgetal 20 en richtingscoëfficiënt −2, dus L = 20 − 2t. Een taxi met 4 euro vast en 2 euro per km heeft K = 4 + 2k."
+       },
+       {
+        "v": "Is de lijn y = −3x + 11 stijgend of dalend?",
+        "o": [
+         "stijgend",
+         "dalend",
+         "horizontaal",
+         "verticaal"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 4,
+        "u": "In y = ax + b is a de richtingscoëfficiënt (de stap per x) en b het startgetal (y bij x = 0). Bereken a als het verschil in y gedeeld door het verschil in x, vul daarna een punt in om b te vinden en controleer met het andere punt.",
+        "uo": [
+         "Koos je stijgend? Dan laat je het minteken weg. De richtingscoëfficiënt is negatief. Zo hoort het: a = −3 is negatief.",
+         "Klopt: a = −3 is negatief, dus het antwoord is dalend.",
+         "Koos je horizontaal? Dan denk je dat 11 de helling is. Horizontaal hoort bij a = 0. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je verticaal? Dan denk je dat de lijn recht omhoog gaat. Een verticale lijn heeft geen formule y = ax + b. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Is de lijn y = −3x + 11 stijgend of dalend?",
+        "ctx": "Een lijn kan stijgend of dalend zijn. Bij een positieve richtingscoëfficiënt stijgt de lijn, bij een negatieve daalt hij. Twee lijnen met dezelfde richtingscoëfficiënt zijn evenwijdig: ze lopen even steil en snijden elkaar nooit."
+       },
+       {
+        "v": "Geef de formule van de dalende lijn die (1, 8) en (3, 2) verbindt.",
+        "o": [
+         "y = 3x + 5",
+         "y = −3x + 8 (y van een punt)",
+         "y = −3x + 5",
+         "y = −3x + 11"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 1,
+        "u": "In y = ax + b is a de richtingscoëfficiënt (de stap per x) en b het startgetal (y bij x = 0). Bereken a als het verschil in y gedeeld door het verschil in x, vul daarna een punt in om b te vinden en controleer met het andere punt.",
+        "uo": [
+         "Koos je y = 3x + 5? Dan laat je het minteken van a weg. De lijn daalt. Zo hoort het: a = (2 − 8) : (3 − 1) = −3 en 8 = −3 · 1 + b geeft b = 11.",
+         "Koos je y = −3x + 8 (y van een punt)? Dan neem je de y van het eerste punt als b. Reken b uit: 8 = −3 + b. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je y = −3x + 5? Dan reken je b verkeerd uit. 8 + 3 = 11. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: a = (2 − 8) : (3 − 1) = −3 en 8 = −3 · 1 + b geeft b = 11."
+        ],
+        "uh": "Geef de formule van de dalende lijn die (1, 8) en (3, 2) verbindt.",
+        "ctx": "Uit twee punten bepaal je de formule in twee stappen. Eerst bereken je de richtingscoëfficiënt a = (verschil in y) : (verschil in x). Daarna vul je een van de punten in y = ax + b in om b te vinden en controleer je met het andere punt."
+       },
+       {
+        "v": "Een lijn loopt via (2, 7) en (5, 16). Welke formule past?",
+        "o": [
+         "y = 3x + 1",
+         "y = 3x + 7",
+         "y = 9x − 11",
+         "y = 3x − 1"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 1,
+        "u": "In y = ax + b is a de richtingscoëfficiënt (de stap per x) en b het startgetal (y bij x = 0). Bereken a als het verschil in y gedeeld door het verschil in x, vul daarna een punt in om b te vinden en controleer met het andere punt.",
+        "uo": [
+         "Klopt: a = 9 : 3 = 3 en 7 = 3 · 2 + b geeft b = 1.",
+         "Koos je y = 3x + 7? Dan neem je de y van het eerste punt als b. Reken b uit: 7 = 6 + b. Zo hoort het: a = 9 : 3 = 3 en 7 = 3 · 2 + b geeft b = 1.",
+         "Koos je y = 9x − 11? Dan neem je het verschil in y als a. Deel door het verschil in x. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je y = 3x − 1? Dan reken je b verkeerd uit. 7 − 6 = 1. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een lijn loopt via (2, 7) en (5, 16). Welke formule past?",
+        "ctx": "Uit twee punten bepaal je de formule in twee stappen. Eerst bereken je de richtingscoëfficiënt a = (verschil in y) : (verschil in x). Daarna vul je een van de punten in y = ax + b in om b te vinden en controleer je met het andere punt."
+       },
+       {
+        "v": "Welke formule hoort bij x: 2, 3, 4 en y: 9, 12, 15?",
+        "o": [
+         "y = 3x + 9 (de eerste y-waarde)",
+         "y = 3x",
+         "y = 3x + 3",
+         "y = 9x + 3"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 2,
+        "u": "In y = ax + b is a de richtingscoëfficiënt (de stap per x) en b het startgetal (y bij x = 0). Bereken a als het verschil in y gedeeld door het verschil in x, vul daarna een punt in om b te vinden en controleer met het andere punt.",
+        "uo": [
+         "Koos je y = 3x + 9 (de eerste y-waarde)? Dan neem je de eerste y-waarde als b. De tabel begint niet bij x = 0. Zo hoort het: a = 3 en 9 = 3 · 2 + b geeft b = 3.",
+         "Koos je y = 3x? Dan laat je het startgetal weg. Bij x = 2 geeft 3x maar 6. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: a = 3 en 9 = 3 · 2 + b geeft b = 3, dus het antwoord is y = 3x + 3.",
+         "Koos je y = 9x + 3? Dan verwissel je de stap en een y-waarde. De stap is 3. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke formule hoort bij x: 2, 3, 4 en y: 9, 12, 15?",
+        "ctx": "In een tabel met een vaste stap lees je het startgetal af bij x = 0. De richtingscoëfficiënt is het verschil tussen twee opeenvolgende y-waarden bij een x-stap van 1. Zo hoort bij x: 0, 1, 2, 3 en y: 6, 9, 12, 15 de formule y = 3x + 6."
+       },
+       {
+        "v": "Een sportschool kost 20 euro inschrijving plus 15 euro per maand. Welke formule geeft K?",
+        "o": [
+         "K = 15 + 20m",
+         "K = 20 + 15m",
+         "K = 35m",
+         "K = 20 · 15 · m"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 3,
+        "u": "In y = ax + b is a de richtingscoëfficiënt (de stap per x) en b het startgetal (y bij x = 0). Bereken a als het verschil in y gedeeld door het verschil in x, vul daarna een punt in om b te vinden en controleer met het andere punt.",
+        "uo": [
+         "Koos je K = 15 + 20m? Dan verwissel je het vaste bedrag en het bedrag per maand. Per maand betaal je 15. Zo hoort het: 20 euro vast plus 15 euro per maand.",
+         "Klopt: 20 euro vast plus 15 euro per maand, dus het antwoord is K = 20 + 15m.",
+         "Koos je K = 35m? Dan tel je 20 en 15 op en vermenigvuldig je met m. De inschrijving betaal je maar één keer. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je K = 20 · 15 · m? Dan vermenigvuldig je alles. Het vaste bedrag komt er één keer bij. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een sportschool kost 20 euro inschrijving plus 15 euro per maand. Welke formule geeft K?",
+        "ctx": "In een situatie zoek je het vaste bedrag of de beginwaarde en het bedrag of de afname per eenheid. Een kaars van 20 cm die 2 cm per uur korter wordt, heeft startgetal 20 en richtingscoëfficiënt −2, dus L = 20 − 2t. Een taxi met 4 euro vast en 2 euro per km heeft K = 4 + 2k."
+       },
+       {
+        "v": "Na hoeveel uur is de kaars L = 20 − 2t op?",
+        "o": [
+         "2 uur",
+         "18 uur (20 − 2)",
+         "40 uur",
+         "10 uur"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 3,
+        "u": "In y = ax + b is a de richtingscoëfficiënt (de stap per x) en b het startgetal (y bij x = 0). Bereken a als het verschil in y gedeeld door het verschil in x, vul daarna een punt in om b te vinden en controleer met het andere punt.",
+        "uo": [
+         "Koos je 2 uur? Dan neem je de afname per uur. Je moet 20 door 2 delen. Zo hoort het: 20 − 2t = 0 geeft 2t = 20 en t = 10.",
+         "Koos je 18 uur (20 − 2)? Dan trek je 2 van 20 af. Je moet delen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 40 uur? Dan vermenigvuldig je 20 met 2. De kaars is al op bij 10 uur. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 20 − 2t = 0 geeft 2t = 20 en t = 10, dus het antwoord is 10 uur."
+        ],
+        "uh": "Na hoeveel uur is de kaars L = 20 − 2t op?",
+        "ctx": "In een situatie zoek je het vaste bedrag of de beginwaarde en het bedrag of de afname per eenheid. Een kaars van 20 cm die 2 cm per uur korter wordt, heeft startgetal 20 en richtingscoëfficiënt −2, dus L = 20 − 2t. Een taxi met 4 euro vast en 2 euro per km heeft K = 4 + 2k."
+       },
+       {
+        "v": "Wat geldt voor de lijnen y = 2x + 1 en y = 2x + 5?",
+        "o": [
+         "ze zijn evenwijdig: dezelfde richtingscoëfficiënt",
+         "ze snijden elkaar op de y-as",
+         "ze snijden elkaar bij x = 2",
+         "ze staan loodrecht op elkaar"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 4,
+        "u": "In y = ax + b is a de richtingscoëfficiënt (de stap per x) en b het startgetal (y bij x = 0). Bereken a als het verschil in y gedeeld door het verschil in x, vul daarna een punt in om b te vinden en controleer met het andere punt.",
+        "uo": [
+         "Klopt: de lijnen lopen even steil en snijden elkaar nooit.",
+         "Koos je ze snijden elkaar op de y-as? Dan denk je dat het startgetal gelijk is. De startgetallen zijn 1 en 5. Zo hoort het: de lijnen lopen even steil en snijden elkaar nooit.",
+         "Koos je ze snijden elkaar bij x = 2? Dan neem je de richtingscoëfficiënt als x. Evenwijdige lijnen snijden niet. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je ze staan loodrecht op elkaar? Dan verwar je evenwijdig met loodrecht. Loodrecht heeft een andere eis. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat geldt voor de lijnen y = 2x + 1 en y = 2x + 5?",
+        "ctx": "Een lijn kan stijgend of dalend zijn. Bij een positieve richtingscoëfficiënt stijgt de lijn, bij een negatieve daalt hij. Twee lijnen met dezelfde richtingscoëfficiënt zijn evenwijdig: ze lopen even steil en snijden elkaar nooit."
+       },
+       {
+        "v": "Welke lijn gaat door (0, 5) en heeft richtingscoëfficiënt −1?",
+        "o": [
+         "y = x + 5",
+         "y = −x",
+         "y = −x + 5",
+         "y = 5x − 1 (a en b verwisseld)"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 0,
+        "u": "In y = ax + b is a de richtingscoëfficiënt (de stap per x) en b het startgetal (y bij x = 0). Bereken a als het verschil in y gedeeld door het verschil in x, vul daarna een punt in om b te vinden en controleer met het andere punt.",
+        "uo": [
+         "Koos je y = x + 5? Dan laat je het minteken van a weg. De lijn moet dalen. Zo hoort het: b = 5 want x = 0 geeft y = 5, en a = −1.",
+         "Koos je y = −x? Dan laat je het startgetal weg. De lijn gaat door (0, 5). Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: b = 5 want x = 0 geeft y = 5, en a = −1, dus het antwoord is y = −x + 5.",
+         "Koos je y = 5x − 1 (a en b verwisseld)? Dan verwissel je a en b. De stap is −1 en het startgetal 5. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke lijn gaat door (0, 5) en heeft richtingscoëfficiënt −1?",
+        "ctx": "Een lineair verband schrijf je als y = ax + b. Het getal a is de richtingscoëfficiënt: de stap die y maakt als x met 1 toeneemt. Het getal b is het startgetal: de waarde van y bij x = 0. In y = 4x − 3 is a = 4 en b = −3."
+       },
+       {
+        "v": "Bij welke x is y = 2 in y = −3x + 11?",
+        "o": [
+         "x = −3",
+         "x = 3",
+         "x = 4,33",
+         "x = 9"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 4,
+        "u": "In y = ax + b is a de richtingscoëfficiënt (de stap per x) en b het startgetal (y bij x = 0). Bereken a als het verschil in y gedeeld door het verschil in x, vul daarna een punt in om b te vinden en controleer met het andere punt.",
+        "uo": [
+         "Koos je x = −3? Dan vergeet je dat −9 : (−3) positief is. Delen door −3 geeft +3. Zo hoort het: −3x + 11 = 2 geeft −3x = −9 en x = 3.",
+         "Klopt: −3x + 11 = 2 geeft −3x = −9 en x = 3, dus het antwoord is x = 3.",
+         "Koos je x = 4,33? Dan trek je 2 af van 11 verkeerd. Bereken −3x = 2 − 11. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je x = 9? Dan neem je 11 − 2 zonder te delen door −3. Na −3x = −9 moet je delen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bij welke x is y = 2 in y = −3x + 11?",
+        "ctx": "Een lijn kan stijgend of dalend zijn. Bij een positieve richtingscoëfficiënt stijgt de lijn, bij een negatieve daalt hij. Twee lijnen met dezelfde richtingscoëfficiënt zijn evenwijdig: ze lopen even steil en snijden elkaar nooit."
+       },
+       {
+        "v": "Een lijn gaat door (0, 2) en (4, 10). Wat is y bij x = 7?",
+        "o": [
+         "14 (zonder startgetal)",
+         "30",
+         "18",
+         "16"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 3,
+        "u": "In y = ax + b is a de richtingscoëfficiënt (de stap per x) en b het startgetal (y bij x = 0). Bereken a als het verschil in y gedeeld door het verschil in x, vul daarna een punt in om b te vinden en controleer met het andere punt.",
+        "uo": [
+         "Koos je 14 (zonder startgetal)? Dan vergeet je het startgetal 2. y = 2x + 2. Zo hoort het: a = 2 en y = 2 · 7 + 2 = 16.",
+         "Koos je 30? Dan neem je a = 4. Reken a = (10 − 2) : 4 = 2. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 18? Dan tel je 2 te veel op. Er geldt y = 2 · 7 + 2. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: a = 2 en y = 2 · 7 + 2 = 16, dus het antwoord is 16."
+        ],
+        "uh": "Een lijn gaat door (0, 2) en (4, 10). Wat is y bij x = 7?",
+        "ctx": "Uit een grafiek lees je het startgetal af waar de lijn de y-as snijdt. De richtingscoëfficiënt bepaal je met een trapje: ga 1 naar rechts en kijk hoeveel de lijn omhoog of omlaag gaat. Gaat de lijn omlaag, dan is de richtingscoëfficiënt negatief."
+       },
+       {
+        "v": "Hoe zie je aan y = ax + b of de lijn stijgt?",
+        "o": [
+         "als a positief is",
+         "als b positief is",
+         "als a gelijk is aan b",
+         "als b negatief is"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 4,
+        "u": "In y = ax + b is a de richtingscoëfficiënt (de stap per x) en b het startgetal (y bij x = 0). Bereken a als het verschil in y gedeeld door het verschil in x, vul daarna een punt in om b te vinden en controleer met het andere punt.",
+        "uo": [
+         "Klopt: a is de stap en bij een positieve stap stijgt y.",
+         "Koos je als b positief is? Dan verwar je het startgetal met de stap. b bepaalt waar de lijn begint. Zo hoort het: a is de stap en bij een positieve stap stijgt y.",
+         "Koos je als a gelijk is aan b? Dan denk je dat a en b gelijk moeten zijn. Alleen het teken van a telt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je als b negatief is? Dan verwar je het teken van het startgetal met de helling. Alleen a bepaalt of de lijn stijgt."
+        ],
+        "uh": "Hoe zie je aan y = ax + b of de lijn stijgt?",
+        "ctx": "Een lijn kan stijgend of dalend zijn. Bij een positieve richtingscoëfficiënt stijgt de lijn, bij een negatieve daalt hij. Twee lijnen met dezelfde richtingscoëfficiënt zijn evenwijdig: ze lopen even steil en snijden elkaar nooit."
+       }
+      ],
+      "oe": [
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een lijn gaat door de punten (1, 5) en (3, 9). Een leerling bepaalt eerst de richtingscoëfficiënt, daarna het startgetal en schrijft de formule op. Hij controleert zijn formule met het tweede punt.",
+        "v": "Stel de formule van de lijn op.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "a = (9 − 5) : (3 − 1) = 2 (1p). 5 = 2 · 1 + b geeft b = 3 (1p). y = 2x + 3; controle: 2 · 3 + 3 = 9 (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een leerling bekijkt de tabel met x: 0, 1, 2, 3 en y: 6, 9, 12, 15. Hij leest het startgetal en de stap af, stelt de formule op en berekent daarmee y voor x = 10.",
+        "v": "Stel de formule op en bereken y bij x = 10.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Startgetal 6 en stap 3 (1p). y = 3x + 6 (1p). Bij x = 10 is y = 3 · 10 + 6 = 36 (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een kaars is 20 cm lang en wordt 2 cm per uur korter. Een leerling stelt een formule op voor de lengte L na t uur en berekent na hoeveel uur de kaars op is. Hij vermeldt de eenheid.",
+        "v": "Stel de formule voor L op en bereken wanneer de kaars op is.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "L = 20 − 2t (1p). L = 0 geeft 2t = 20 (1p). t = 10 uur (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een lijn gaat van (0, 6) naar (3, 0). Een leerling berekent de richtingscoëfficiënt met het verschil in y en het verschil in x en stelt de formule op. Hij let op het teken.",
+        "v": "Bereken de richtingscoëfficiënt en stel de formule op.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "a = (0 − 6) : (3 − 0) = −2 (1p). Het startgetal is 6 (1p). y = −2x + 6 (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een leerling vergelijkt de lijnen y = 2x + 1 en y = 2x + 5. Hij kijkt naar de richtingscoëfficiënten en de startgetallen en legt uit hoe de lijnen ten opzichte van elkaar liggen.",
+        "v": "Wat is de onderlinge ligging van de lijnen? Leg uit.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Beide lijnen hebben richtingscoëfficiënt 2 (1p). De startgetallen verschillen: 1 en 5 (1p). De lijnen zijn evenwijdig en snijden elkaar niet (1p)."
+       }
+      ]
      }
     ]
    },

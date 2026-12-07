@@ -1500,6 +1500,27 @@ var VAKKEN_VMBO = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "A4",
+      "lo": "wi.A.4",
+      "gs": 2,
+      "naam": "Startgetal en richtingscoëfficiënt bepalen en een formule opstellen",
+      "beschrijving": "Je bepaalt het startgetal en de richtingscoëfficiënt van een lineair verband uit een formule, een tabel, een grafiek of twee punten en stelt daarmee de formule y = ax + b op, ook bij een dalende lijn en in een situatie.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Startgetal en richtingscoëfficiënt aflezen",
+       "Een formule uit twee punten",
+       "Een formule uit een tabel",
+       "Een formule uit een grafiek of situatie",
+       "Stijgend, dalend en evenwijdig"
+      ],
+      "nSv": 27,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },
