@@ -49194,6 +49194,688 @@ var VAKKEN_VMBO = [
         "u": "Beide lijnen hebben richtingscoëfficiënt 2 (1p). De startgetallen verschillen: 1 en 5 (1p). De lijnen zijn evenwijdig en snijden elkaar niet (1p)."
        }
       ]
+     },
+     {
+      "id": "A5",
+      "lo": "wi.A.5",
+      "gs": 2,
+      "naam": "Twee lineaire formules vergelijken en het snijpunt bepalen",
+      "beschrijving": "Je vergelijkt twee abonnementen of spaarplannen met formules, tabellen en grafieken, vindt het snijpunt door de formules aan elkaar gelijk te stellen en beslist vanaf welk moment de ene optie goedkoper is dan de andere.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Twee formules in een tabel",
+       "Het snijpunt in een grafiek",
+       "Formules gelijk stellen",
+       "Het antwoord controleren",
+       "Welke is goedkoper?"
+      ],
+      "sam": "Bij twee lineaire formules is het snijpunt het moment waarop beide dezelfde uitkomst geven. Je vindt het in een tabel, in een grafiek of door de formules aan elkaar gelijk te stellen en de vergelijking op te lossen. Reken daarna de uitkomst uit met een van de formules en controleer in beide. Links van het snijpunt is de lijn die lager ligt goedkoper, rechts van het snijpunt de andere lijn. Evenwijdige lijnen hebben geen snijpunt.",
+      "begrippen": [
+       {
+        "t": "Snijpunt",
+        "d": "Het punt waar twee lijnen elkaar kruisen; de uitkomsten zijn daar gelijk."
+       },
+       {
+        "t": "Formule",
+        "d": "Een regel zoals K = 20 + 5t waarmee je de kosten uitrekent."
+       },
+       {
+        "t": "Gelijkstellen",
+        "d": "De twee formules aan elkaar gelijk maken om het snijpunt te vinden."
+       },
+       {
+        "t": "Tabel",
+        "d": "Een overzicht van t-waarden en kosten voor beide formules."
+       },
+       {
+        "t": "Grafiek",
+        "d": "De tekening van beide lijnen in een assenstelsel."
+       },
+       {
+        "t": "Kosten",
+        "d": "Het bedrag dat je betaalt voor een abonnement."
+       },
+       {
+        "t": "Vast bedrag",
+        "d": "Het bedrag dat je altijd betaalt, het startgetal."
+       },
+       {
+        "t": "Goedkoper",
+        "d": "De optie met de laagste kosten bij een gegeven aantal maanden."
+       },
+       {
+        "t": "Oplossen",
+        "d": "De waarde van t zoeken waarvoor de vergelijking klopt."
+       },
+       {
+        "t": "Controleren",
+        "d": "Het antwoord invullen in beide formules."
+       },
+       {
+        "t": "Abonnement",
+        "d": "Een regeling met een vast bedrag plus een bedrag per maand."
+       },
+       {
+        "t": "Lijn",
+        "d": "De grafiek van een lineaire formule."
+       }
+      ],
+      "sv": [
+       {
+        "v": "Wat betekent het snijpunt van twee lijnen in een situatie?",
+        "o": [
+         "het moment waarop alles stopt",
+         "het moment waarop beide gelijk zijn",
+         "het hoogste bedrag van de lijnen",
+         "het begin van de lijnen"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 1,
+        "u": "Het snijpunt is het moment waarop beide formules dezelfde uitkomst geven. Stel de twee formules aan elkaar gelijk, los de vergelijking op en reken de uitkomst uit met een van de formules. Controleer in beide formules en kijk in de grafiek welke lijn lager ligt.",
+        "uo": [
+         "Koos je het moment waarop alles stopt? Dan denk je dat de lijnen eindigen. Bij het snijpunt kruisen ze elkaar. Zo hoort het: de lijnen kruisen elkaar waar de uitkomsten gelijk zijn.",
+         "Klopt: de lijnen kruisen elkaar waar de uitkomsten gelijk zijn.",
+         "Koos je het hoogste bedrag van de lijnen? Dan denk je aan een maximum. Het snijpunt is een gemeenschappelijk punt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je het begin van de lijnen? Dan verwar je het snijpunt met het startgetal. Dat is bij t = 0. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat betekent het snijpunt van twee lijnen in een situatie?"
+       },
+       {
+        "v": "Hoe vind je het snijpunt met een tabel?",
+        "o": [
+         "de x-waarden optellen",
+         "de grootste y-waarde zoeken",
+         "alleen de eerste regel bekijken",
+         "zoeken waar de y-waarden van beide gelijk zijn"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 0,
+        "u": "Het snijpunt is het moment waarop beide formules dezelfde uitkomst geven. Stel de twee formules aan elkaar gelijk, los de vergelijking op en reken de uitkomst uit met een van de formules. Controleer in beide formules en kijk in de grafiek welke lijn lager ligt.",
+        "uo": [
+         "Koos je de x-waarden optellen? Dan tel je de x-waarden op. Je moet de uitkomsten van beide vergelijken. Zo hoort het: in het snijpunt geven beide formules dezelfde uitkomst.",
+         "Koos je de grootste y-waarde zoeken? Dan zoek je het maximum. Het snijpunt heeft gelijke y-waarden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je alleen de eerste regel bekijken? Dan kijk je maar één regel. Je vergelijkt alle regels. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: in het snijpunt geven beide formules dezelfde uitkomst."
+        ],
+        "uh": "Hoe vind je het snijpunt met een tabel?"
+       },
+       {
+        "v": "Hoe vind je het snijpunt met formules?",
+        "o": [
+         "de twee formules aan elkaar gelijk stellen",
+         "de twee formules optellen",
+         "de eerste formule weglaten",
+         "x = 0 invullen in beide formules"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 2,
+        "u": "Het snijpunt is het moment waarop beide formules dezelfde uitkomst geven. Stel de twee formules aan elkaar gelijk, los de vergelijking op en reken de uitkomst uit met een van de formules. Controleer in beide formules en kijk in de grafiek welke lijn lager ligt.",
+        "uo": [
+         "Klopt: in het snijpunt is de uitkomst bij beide gelijk.",
+         "Koos je de twee formules optellen? Dan tel je de formules op. Daarmee vind je geen snijpunt. Zo hoort het: in het snijpunt is de uitkomst bij beide gelijk.",
+         "Koos je de eerste formule weglaten? Dan gebruik je maar één formule. Je hebt beide nodig. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je x = 0 invullen in beide formules? Dan vul je de beginwaarde in. Dat geeft het startgetal. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe vind je het snijpunt met formules?"
+       },
+       {
+        "v": "Hoeveel snijpunten hebben twee lijnen met verschillende richtingscoëfficiënt?",
+        "o": [
+         "geen",
+         "twee",
+         "precies één",
+         "oneindig veel"
+        ],
+        "c": 2,
+        "d": 1,
+        "s": 1,
+        "u": "Het snijpunt is het moment waarop beide formules dezelfde uitkomst geven. Stel de twee formules aan elkaar gelijk, los de vergelijking op en reken de uitkomst uit met een van de formules. Controleer in beide formules en kijk in de grafiek welke lijn lager ligt.",
+        "uo": [
+         "Koos je geen? Dan denk je dat lijnen nooit kruisen. Dat geldt alleen voor evenwijdige lijnen. Zo hoort het: de lijnen lopen niet even steil, dus ze kruisen één keer.",
+         "Koos je twee? Dan denk je dat er twee zijn. Twee rechte lijnen kruisen hoogstens één keer. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: de lijnen lopen niet even steil, dus ze kruisen één keer.",
+         "Koos je oneindig veel? Dan verwar je dit met lijnen die samenvallen. Dan zijn er oneindig veel gemeenschappelijke punten."
+        ],
+        "uh": "Hoeveel snijpunten hebben twee lijnen met verschillende richtingscoëfficiënt?"
+       },
+       {
+        "v": "Hoeveel snijpunten hebben twee evenwijdige lijnen die niet samenvallen?",
+        "o": [
+         "precies één",
+         "geen",
+         "twee",
+         "oneindig veel"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 1,
+        "u": "Het snijpunt is het moment waarop beide formules dezelfde uitkomst geven. Stel de twee formules aan elkaar gelijk, los de vergelijking op en reken de uitkomst uit met een van de formules. Controleer in beide formules en kijk in de grafiek welke lijn lager ligt.",
+        "uo": [
+         "Koos je precies één? Dan denk je dat elke twee lijnen kruisen. Evenwijdige lijnen niet. Zo hoort het: evenwijdige lijnen hebben dezelfde stap en kruisen nooit.",
+         "Klopt: evenwijdige lijnen hebben dezelfde stap en kruisen nooit.",
+         "Koos je twee? Dan denk je dat er twee zijn. Evenwijdige lijnen kruisen niet. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je oneindig veel? Dan verwar je dit met samenvallende lijnen. Hier ligt de ene lijn boven de andere. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel snijpunten hebben twee evenwijdige lijnen die niet samenvallen?"
+       },
+       {
+        "v": "Wat is de x-waarde van het snijpunt (3, 35)?",
+        "o": [
+         "35",
+         "38",
+         "32",
+         "3"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 1,
+        "u": "Het snijpunt is het moment waarop beide formules dezelfde uitkomst geven. Stel de twee formules aan elkaar gelijk, los de vergelijking op en reken de uitkomst uit met een van de formules. Controleer in beide formules en kijk in de grafiek welke lijn lager ligt.",
+        "uo": [
+         "Koos je 35? Dan neem je de y-waarde. De x-waarde staat voor de komma. Zo hoort het: de x-waarde staat eerst: het moment van het snijpunt.",
+         "Koos je 38? Dan tel je 3 en 35 op. Je leest alleen het eerste getal af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 32? Dan trek je 3 van 35 af. Je leest alleen het eerste getal af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: de x-waarde staat eerst: het moment van het snijpunt."
+        ],
+        "uh": "Wat is de x-waarde van het snijpunt (3, 35)?"
+       },
+       {
+        "v": "Welke formule hoort bij 5 euro vast plus 10 euro per uur?",
+        "o": [
+         "K = 5 + 10t",
+         "K = 10 + 5t",
+         "K = 15t",
+         "K = 5 · 10 · t"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 0,
+        "u": "Het snijpunt is het moment waarop beide formules dezelfde uitkomst geven. Stel de twee formules aan elkaar gelijk, los de vergelijking op en reken de uitkomst uit met een van de formules. Controleer in beide formules en kijk in de grafiek welke lijn lager ligt.",
+        "uo": [
+         "Klopt: vast bedrag 5 plus 10 per uur, dus het antwoord is K = 5 + 10t.",
+         "Koos je K = 10 + 5t? Dan verwissel je het vaste bedrag en het bedrag per uur. Het vaste bedrag is 5. Zo hoort het: vast bedrag 5 plus 10 per uur.",
+         "Koos je K = 15t? Dan tel je 5 en 10 op. Het vaste bedrag betaal je één keer. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je K = 5 · 10 · t? Dan vermenigvuldig je alles. De formule is een vast bedrag plus een bedrag per uur. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke formule hoort bij 5 euro vast plus 10 euro per uur?"
+       },
+       {
+        "v": "Wat kost abonnement A (K = 20 + 5t) na 4 maanden?",
+        "o": [
+         "24 euro",
+         "100 euro",
+         "40 euro",
+         "9 euro"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 0,
+        "u": "Het snijpunt is het moment waarop beide formules dezelfde uitkomst geven. Stel de twee formules aan elkaar gelijk, los de vergelijking op en reken de uitkomst uit met een van de formules. Controleer in beide formules en kijk in de grafiek welke lijn lager ligt.",
+        "uo": [
+         "Koos je 24 euro? Dan tel je 20 en 4 op. Het aantal maanden moet met 5 vermenigvuldigd worden. Zo hoort het: 20 + 5 · 4 = 20 + 20 = 40.",
+         "Koos je 100 euro? Dan reken je (20 + 5) · 4. Eerst maal, dan plus. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 20 + 5 · 4 = 20 + 20 = 40, dus het antwoord is 40 euro.",
+         "Koos je 9 euro? Dan tel je 5 en 4 op. Het vaste bedrag is er ook. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat kost abonnement A (K = 20 + 5t) na 4 maanden?",
+        "ctx": "Een sportschool heeft twee abonnementen. Abonnement A kost K = 20 + 5t euro en abonnement B kost K = 5 + 10t euro, met t het aantal maanden. Met een tabel zie je per maand wat elk abonnement kost en wanneer de bedragen gelijk zijn."
+       },
+       {
+        "v": "Hoeveel kost abonnement B (K = 5 + 10t) na 4 maanden?",
+        "o": [
+         "14 euro",
+         "45 euro",
+         "60 euro",
+         "9 euro"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 0,
+        "u": "Het snijpunt is het moment waarop beide formules dezelfde uitkomst geven. Stel de twee formules aan elkaar gelijk, los de vergelijking op en reken de uitkomst uit met een van de formules. Controleer in beide formules en kijk in de grafiek welke lijn lager ligt.",
+        "uo": [
+         "Koos je 14 euro? Dan tel je 5, 4 en 10 verkeerd op. Het aantal maanden moet met 10 vermenigvuldigd. Zo hoort het: 5 + 10 · 4 = 5 + 40 = 45.",
+         "Klopt: 5 + 10 · 4 = 5 + 40 = 45, dus het antwoord is 45 euro.",
+         "Koos je 60 euro? Dan reken je (5 + 10) · 4. Eerst maal, dan plus. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 9 euro? Dan tel je 5 en 4 op. Je moet ook de 10 euro per maand meenemen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel kost abonnement B (K = 5 + 10t) na 4 maanden?",
+        "ctx": "Een sportschool heeft twee abonnementen. Abonnement A kost K = 20 + 5t euro en abonnement B kost K = 5 + 10t euro, met t het aantal maanden. Met een tabel zie je per maand wat elk abonnement kost en wanneer de bedragen gelijk zijn."
+       },
+       {
+        "v": "Wie is goedkoper na 2 maanden: A of B?",
+        "o": [
+         "A",
+         "allebei even duur",
+         "dat kun je niet weten",
+         "B"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 0,
+        "u": "Het snijpunt is het moment waarop beide formules dezelfde uitkomst geven. Stel de twee formules aan elkaar gelijk, los de vergelijking op en reken de uitkomst uit met een van de formules. Controleer in beide formules en kijk in de grafiek welke lijn lager ligt.",
+        "uo": [
+         "Koos je A? Dan denk je dat het vaste bedrag beslist. Na 2 maanden is B goedkoper: 25 tegen 30. Zo hoort het: A kost 30 euro en B kost 25 euro.",
+         "Koos je allebei even duur? Dan denk je dat het snijpunt al bereikt is. Dat is pas na 3 maanden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je dat kun je niet weten? Dan denk je dat het niet te berekenen is. Reken beide kosten uit en vergelijk. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: A kost 30 euro en B kost 25 euro, dus het antwoord is B."
+        ],
+        "uh": "Wie is goedkoper na 2 maanden: A of B?",
+        "ctx": "Een sportschool heeft twee abonnementen. Abonnement A kost K = 20 + 5t euro en abonnement B kost K = 5 + 10t euro, met t het aantal maanden. Met een tabel zie je per maand wat elk abonnement kost en wanneer de bedragen gelijk zijn."
+       },
+       {
+        "v": "De lijnen van A en B snijden in (3, 35). Wat betekent dat?",
+        "o": [
+         "na 3 maanden kosten beide 35 euro",
+         "na 35 maanden kosten beide 3 euro",
+         "A kost 3 euro en B kost 35 euro",
+         "A en B zijn evenwijdig"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 1,
+        "u": "Het snijpunt is het moment waarop beide formules dezelfde uitkomst geven. Stel de twee formules aan elkaar gelijk, los de vergelijking op en reken de uitkomst uit met een van de formules. Controleer in beide formules en kijk in de grafiek welke lijn lager ligt.",
+        "uo": [
+         "Klopt: de x-waarde is het aantal maanden en de y-waarde het bedrag.",
+         "Koos je na 35 maanden kosten beide 3 euro? Dan verwissel je x en y. De eerste waarde is het aantal maanden. Zo hoort het: de x-waarde is het aantal maanden en de y-waarde het bedrag.",
+         "Koos je A kost 3 euro en B kost 35 euro? Dan denk je dat het twee bedragen zijn. Het is één bedrag, voor beide gelijk.",
+         "Koos je A en B zijn evenwijdig? Dan denk je dat een snijpunt evenwijdig betekent. Evenwijdige lijnen snijden niet. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "De lijnen van A en B snijden in (3, 35). Wat betekent dat?",
+        "ctx": "In een grafiek met twee lijnen is het snijpunt het punt waar de lijnen elkaar kruisen. De x-waarde is het moment waarop beide gelijk zijn en de y-waarde is het bedrag dat dan bij beide hoort. Voor de abonnementen A en B ligt het snijpunt bij (3, 35)."
+       },
+       {
+        "v": "Welk abonnement is goedkoper na 6 maanden: A of B?",
+        "o": [
+         "B",
+         "even duur",
+         "A",
+         "dat is niet te zeggen"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 4,
+        "u": "Het snijpunt is het moment waarop beide formules dezelfde uitkomst geven. Stel de twee formules aan elkaar gelijk, los de vergelijking op en reken de uitkomst uit met een van de formules. Controleer in beide formules en kijk in de grafiek welke lijn lager ligt.",
+        "uo": [
+         "Koos je B? Dan denk je dat B altijd goedkoper is. Na het snijpunt is A goedkoper: 50 tegen 65. Zo hoort het: A kost 20 + 30 = 50 en B kost 5 + 60 = 65.",
+         "Koos je even duur? Dan denk je dat het snijpunt nog niet voorbij is. Dat was na 3 maanden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: A kost 20 + 30 = 50 en B kost 5 + 60 = 65.",
+         "Koos je dat is niet te zeggen? Dan denk je dat het niet te berekenen is. Reken de kosten uit. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk abonnement is goedkoper na 6 maanden: A of B?",
+        "ctx": "Welke optie goedkoper is, hangt af van het aantal maanden. Links van het snijpunt is de lijn die lager ligt goedkoper en rechts van het snijpunt is de andere lijn goedkoper. Met de grafiek of de tabel kun je dat afleiden."
+       },
+       {
+        "v": "Bereken wanneer 20 + 5t = 5 + 10t.",
+        "o": [
+         "t = 5",
+         "t = 3",
+         "t = 15",
+         "t = 1,67"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 2,
+        "u": "Het snijpunt is het moment waarop beide formules dezelfde uitkomst geven. Stel de twee formules aan elkaar gelijk, los de vergelijking op en reken de uitkomst uit met een van de formules. Controleer in beide formules en kijk in de grafiek welke lijn lager ligt.",
+        "uo": [
+         "Koos je t = 5? Dan deel je 25 door 5. Eerst haal je 5 weg: 20 − 5 = 15. Zo hoort het: 15 = 5t en t = 3.",
+         "Klopt: 15 = 5t en t = 3, dus het antwoord is t = 3.",
+         "Koos je t = 15? Dan trek je 5 af van 20 en deel je niet door 5. Na 15 = 5t moet je delen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je t = 1,67? Dan deel je 5 door 3. Je moet 15 door 5 delen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bereken wanneer 20 + 5t = 5 + 10t.",
+        "ctx": "Om het snijpunt zonder grafiek te vinden stel je de twee formules aan elkaar gelijk. Bij 20 + 5t = 5 + 10t haal je de t aan één kant bij elkaar: 15 = 5t en dus t = 3. Daarna reken je de kosten uit met een van de formules."
+       },
+       {
+        "v": "Stel gelijk en los op: 2x + 1 = x + 4.",
+        "o": [
+         "x = 5",
+         "x = −3",
+         "x = 1",
+         "x = 3"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 2,
+        "u": "Het snijpunt is het moment waarop beide formules dezelfde uitkomst geven. Stel de twee formules aan elkaar gelijk, los de vergelijking op en reken de uitkomst uit met een van de formules. Controleer in beide formules en kijk in de grafiek welke lijn lager ligt.",
+        "uo": [
+         "Koos je x = 5? Dan tel je 1 en 4 op. Je moet aftrekken: 4 − 1. Zo hoort het: 2x − x = 4 − 1 geeft x = 3.",
+         "Koos je x = −3? Dan verwissel je links en rechts en krijg je een min. 2x − x = 4 − 1. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je x = 1? Dan trek je 4 van 1 af in de verkeerde richting. 2x − x = 3. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 2x − x = 4 − 1 geeft x = 3, dus het antwoord is x = 3."
+        ],
+        "uh": "Stel gelijk en los op: 2x + 1 = x + 4.",
+        "ctx": "Om het snijpunt zonder grafiek te vinden stel je de twee formules aan elkaar gelijk. Bij 20 + 5t = 5 + 10t haal je de t aan één kant bij elkaar: 15 = 5t en dus t = 3. Daarna reken je de kosten uit met een van de formules."
+       },
+       {
+        "v": "Bij x = 3 horen y = 2x + 1 en y = x + 4. Welke y is het?",
+        "o": [
+         "7",
+         "3",
+         "10",
+         "5"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 3,
+        "u": "Het snijpunt is het moment waarop beide formules dezelfde uitkomst geven. Stel de twee formules aan elkaar gelijk, los de vergelijking op en reken de uitkomst uit met een van de formules. Controleer in beide formules en kijk in de grafiek welke lijn lager ligt.",
+        "uo": [
+         "Klopt: 2 · 3 + 1 = 7 en 3 + 4 = 7, dus het antwoord is 7.",
+         "Koos je 3? Dan neem je de x-waarde. De y-waarde reken je uit met de formule. Zo hoort het: 2 · 3 + 1 = 7 en 3 + 4 = 7.",
+         "Koos je 10? Dan tel je 3 en 7 op. Beide formules geven 7. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 5? Dan reken je 2 · 3 − 1. Er staat + 1. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bij x = 3 horen y = 2x + 1 en y = x + 4. Welke y is het?",
+        "ctx": "Je controleert een gevonden snijpunt door het in beide formules in te vullen. Komt er bij allebei hetzelfde uit, dan klopt het. Voor t = 3 geeft A 20 + 15 = 35 en B 5 + 30 = 35. Een fout in de oplossing zie je zo meteen."
+       },
+       {
+        "v": "Klopt het punt (4, 10) bij y = 3x − 2 en y = x + 6?",
+        "o": [
+         "nee, de eerste geeft 12",
+         "nee, de tweede geeft 4",
+         "ja, beide formules geven 10",
+         "ja, maar alleen bij de eerste"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 3,
+        "u": "Het snijpunt is het moment waarop beide formules dezelfde uitkomst geven. Stel de twee formules aan elkaar gelijk, los de vergelijking op en reken de uitkomst uit met een van de formules. Controleer in beide formules en kijk in de grafiek welke lijn lager ligt.",
+        "uo": [
+         "Koos je nee, de eerste geeft 12? Dan reken je 3 · 4 = 12 zonder − 2. Er staat − 2. Zo hoort het: 3 · 4 − 2 = 10 en 4 + 6 = 10.",
+         "Koos je nee, de tweede geeft 4? Dan reken je alleen x. Er staat x + 6. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 3 · 4 − 2 = 10 en 4 + 6 = 10, dus het antwoord is ja, beide formules geven 10.",
+         "Koos je ja, maar alleen bij de eerste? Dan controleer je maar één formule. Het punt moet bij beide kloppen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Klopt het punt (4, 10) bij y = 3x − 2 en y = x + 6?",
+        "ctx": "Je controleert een gevonden snijpunt door het in beide formules in te vullen. Komt er bij allebei hetzelfde uit, dan klopt het. Voor t = 3 geeft A 20 + 15 = 35 en B 5 + 30 = 35. Een fout in de oplossing zie je zo meteen."
+       },
+       {
+        "v": "Vanaf hoeveel maanden is A (K = 20 + 5t) goedkoper dan B (K = 5 + 10t)?",
+        "o": [
+         "bij minder dan 3 maanden",
+         "bij meer dan 3 maanden",
+         "alleen bij precies 3 maanden",
+         "altijd"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 4,
+        "u": "Het snijpunt is het moment waarop beide formules dezelfde uitkomst geven. Stel de twee formules aan elkaar gelijk, los de vergelijking op en reken de uitkomst uit met een van de formules. Controleer in beide formules en kijk in de grafiek welke lijn lager ligt.",
+        "uo": [
+         "Koos je bij minder dan 3 maanden? Dan draai je het om. Daar is B goedkoper. Zo hoort het: na het snijpunt (3, 35) ligt de lijn van A onder die van B.",
+         "Klopt: na het snijpunt (3, 35) ligt de lijn van A onder die van B.",
+         "Koos je alleen bij precies 3 maanden? Dan denk je dat A alleen bij het snijpunt goedkoper is. Daar zijn ze gelijk. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je altijd? Dan denk je dat A altijd goedkoper is. Voor 3 maanden is B goedkoper. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Vanaf hoeveel maanden is A (K = 20 + 5t) goedkoper dan B (K = 5 + 10t)?",
+        "ctx": "Welke optie goedkoper is, hangt af van het aantal maanden. Links van het snijpunt is de lijn die lager ligt goedkoper en rechts van het snijpunt is de andere lijn goedkoper. Met de grafiek of de tabel kun je dat afleiden."
+       },
+       {
+        "v": "Welke vergelijking geeft de week waarin Sam en Lisa evenveel hebben?",
+        "o": [
+         "50 + 8w = 14w",
+         "50 · 8 = 20 · 14",
+         "50 − 8w = 20 − 14w",
+         "50 + 8w = 20 + 14w"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 2,
+        "u": "Het snijpunt is het moment waarop beide formules dezelfde uitkomst geven. Stel de twee formules aan elkaar gelijk, los de vergelijking op en reken de uitkomst uit met een van de formules. Controleer in beide formules en kijk in de grafiek welke lijn lager ligt.",
+        "uo": [
+         "Koos je 50 + 8w = 14w? Dan laat je de 20 euro van Lisa weg. Haar formule is 20 + 14w. Zo hoort het: de bedragen S en L zijn gelijk.",
+         "Koos je 50 · 8 = 20 · 14? Dan vermenigvuldig je de getallen. Je stelt de twee formules gelijk. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 50 − 8w = 20 − 14w? Dan zet je een min bij de spaarbedragen. Ze sparen er elke week bij. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: de bedragen S en L zijn gelijk, dus het antwoord is 50 + 8w = 20 + 14w."
+        ],
+        "uh": "Welke vergelijking geeft de week waarin Sam en Lisa evenveel hebben?",
+        "ctx": "Sam heeft 50 euro en spaart 8 euro per week. Lisa heeft 20 euro en spaart 14 euro per week. De formules zijn S = 50 + 8w en L = 20 + 14w. Je zoekt het moment waarop ze evenveel gespaard hebben en hoeveel dat dan is."
+       },
+       {
+        "v": "Na hoeveel weken hebben Sam en Lisa evenveel gespaard?",
+        "o": [
+         "5 weken",
+         "30 weken",
+         "3,75 weken",
+         "10 weken"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 2,
+        "u": "Het snijpunt is het moment waarop beide formules dezelfde uitkomst geven. Stel de twee formules aan elkaar gelijk, los de vergelijking op en reken de uitkomst uit met een van de formules. Controleer in beide formules en kijk in de grafiek welke lijn lager ligt.",
+        "uo": [
+         "Klopt: 50 + 8w = 20 + 14w geeft 30 = 6w en w = 5.",
+         "Koos je 30 weken? Dan trek je 20 van 50 af en deel je niet door 6. Na 30 = 6w moet je delen. Zo hoort het: 50 + 8w = 20 + 14w geeft 30 = 6w en w = 5.",
+         "Koos je 3,75 weken? Dan deel je 30 door 8. Je moet 30 door 6 delen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 10 weken? Dan verdubbel je het juiste antwoord. 30 : 6 = 5. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Na hoeveel weken hebben Sam en Lisa evenveel gespaard?",
+        "ctx": "Sam heeft 50 euro en spaart 8 euro per week. Lisa heeft 20 euro en spaart 14 euro per week. De formules zijn S = 50 + 8w en L = 20 + 14w. Je zoekt het moment waarop ze evenveel gespaard hebben en hoeveel dat dan is."
+       },
+       {
+        "v": "Hoeveel euro hebben Sam en Lisa dan allebei?",
+        "o": [
+         "30 euro",
+         "110 euro",
+         "90 euro",
+         "40 euro"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 3,
+        "u": "Het snijpunt is het moment waarop beide formules dezelfde uitkomst geven. Stel de twee formules aan elkaar gelijk, los de vergelijking op en reken de uitkomst uit met een van de formules. Controleer in beide formules en kijk in de grafiek welke lijn lager ligt.",
+        "uo": [
+         "Koos je 30 euro? Dan neem je het verschil van de startbedragen. Je moet w = 5 invullen. Zo hoort het: 50 + 8 · 5 = 90 en 20 + 14 · 5 = 90.",
+         "Koos je 110 euro? Dan tel je 20 erbij op. Je vult w = 5 in één formule in. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 50 + 8 · 5 = 90 en 20 + 14 · 5 = 90, dus het antwoord is 90 euro.",
+         "Koos je 40 euro? Dan neem je 8 · 5. Je vergeet het startbedrag van 50. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel euro hebben Sam en Lisa dan allebei?",
+        "ctx": "Sam heeft 50 euro en spaart 8 euro per week. Lisa heeft 20 euro en spaart 14 euro per week. De formules zijn S = 50 + 8w en L = 20 + 14w. Je zoekt het moment waarop ze evenveel gespaard hebben en hoeveel dat dan is."
+       },
+       {
+        "v": "Bereken x in 3x − 2 = x + 6.",
+        "o": [
+         "x = 2",
+         "x = 4",
+         "x = 8",
+         "x = 1,33"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 2,
+        "u": "Het snijpunt is het moment waarop beide formules dezelfde uitkomst geven. Stel de twee formules aan elkaar gelijk, los de vergelijking op en reken de uitkomst uit met een van de formules. Controleer in beide formules en kijk in de grafiek welke lijn lager ligt.",
+        "uo": [
+         "Koos je x = 2? Dan deel je 4 door 2. Je telt 6 + 2 = 8 en deelt door 2. Zo hoort het: 3x − x = 6 + 2 geeft 2x = 8 en x = 4.",
+         "Klopt: 3x − x = 6 + 2 geeft 2x = 8 en x = 4, dus het antwoord is x = 4.",
+         "Koos je x = 8? Dan deel je niet door 2. Na 2x = 8 moet je delen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je x = 1,33? Dan deel je 4 door 3. Je moet 8 door 2 delen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bereken x in 3x − 2 = x + 6.",
+        "ctx": "Om het snijpunt zonder grafiek te vinden stel je de twee formules aan elkaar gelijk. Bij 20 + 5t = 5 + 10t haal je de t aan één kant bij elkaar: 15 = 5t en dus t = 3. Daarna reken je de kosten uit met een van de formules."
+       },
+       {
+        "v": "Twee lijnen snijden in (2, 6). Een lijn is y = 3x. Welke formule kan de andere zijn?",
+        "o": [
+         "y = 2x + 4",
+         "y = x + 6",
+         "y = 3x + 6",
+         "y = x + 4"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 1,
+        "u": "Het snijpunt is het moment waarop beide formules dezelfde uitkomst geven. Stel de twee formules aan elkaar gelijk, los de vergelijking op en reken de uitkomst uit met een van de formules. Controleer in beide formules en kijk in de grafiek welke lijn lager ligt.",
+        "uo": [
+         "Koos je y = 2x + 4? Dan geef je bij x = 2 de waarde 8. Het punt (2, 6) klopt niet. Zo hoort het: bij x = 2 geeft x + 4 de waarde 6.",
+         "Koos je y = x + 6? Dan geef je bij x = 2 de waarde 8. De y-waarde van het snijpunt is geen startgetal. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je y = 3x + 6? Dan geef je bij x = 2 de waarde 12. Dat is niet 6. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: bij x = 2 geeft x + 4 de waarde 6, dus het antwoord is y = x + 4."
+        ],
+        "uh": "Twee lijnen snijden in (2, 6). Een lijn is y = 3x. Welke formule kan de andere zijn?",
+        "ctx": "In een grafiek met twee lijnen is het snijpunt het punt waar de lijnen elkaar kruisen. De x-waarde is het moment waarop beide gelijk zijn en de y-waarde is het bedrag dat dan bij beide hoort. Voor de abonnementen A en B ligt het snijpunt bij (3, 35)."
+       },
+       {
+        "v": "Hoeveel euro scheelt het na 8 maanden tussen A en B?",
+        "o": [
+         "25 euro",
+         "15 euro",
+         "60 euro",
+         "85 euro"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 4,
+        "u": "Het snijpunt is het moment waarop beide formules dezelfde uitkomst geven. Stel de twee formules aan elkaar gelijk, los de vergelijking op en reken de uitkomst uit met een van de formules. Controleer in beide formules en kijk in de grafiek welke lijn lager ligt.",
+        "uo": [
+         "Klopt: A kost 60 en B kost 85; 85 − 60 = 25, dus het antwoord is 25 euro.",
+         "Koos je 15 euro? Dan neem je een ander verschil. Reken beide kosten uit en trek ze af. Zo hoort het: A kost 60 en B kost 85; 85 − 60 = 25.",
+         "Koos je 60 euro? Dan neem je de kosten van A. Het gaat om het verschil. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 85 euro? Dan neem je de kosten van B. Het gaat om het verschil. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel euro scheelt het na 8 maanden tussen A en B?",
+        "ctx": "Welke optie goedkoper is, hangt af van het aantal maanden. Links van het snijpunt is de lijn die lager ligt goedkoper en rechts van het snijpunt is de andere lijn goedkoper. Met de grafiek of de tabel kun je dat afleiden."
+       },
+       {
+        "v": "Tabel A (20, 25, 30, 35) en B (5, 15, 25, 35) voor t = 0, 1, 2, 3. Bij welke t zijn ze gelijk?",
+        "o": [
+         "t = 0",
+         "t = 2",
+         "t = 3",
+         "t = 35"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 0,
+        "u": "Het snijpunt is het moment waarop beide formules dezelfde uitkomst geven. Stel de twee formules aan elkaar gelijk, los de vergelijking op en reken de uitkomst uit met een van de formules. Controleer in beide formules en kijk in de grafiek welke lijn lager ligt.",
+        "uo": [
+         "Koos je t = 0? Dan neem je de eerste kolom. Daar is A 20 en B 5. Zo hoort het: bij t = 3 staat bij beide 35.",
+         "Koos je t = 2? Dan neem je een kolom waar de bedragen verschillen. A is 30 en B is 25. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: bij t = 3 staat bij beide 35, dus het antwoord is t = 3.",
+         "Koos je t = 35? Dan neem je het bedrag als t. Het bedrag is 35 bij t = 3. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Tabel A (20, 25, 30, 35) en B (5, 15, 25, 35) voor t = 0, 1, 2, 3. Bij welke t zijn ze gelijk?",
+        "ctx": "Een sportschool heeft twee abonnementen. Abonnement A kost K = 20 + 5t euro en abonnement B kost K = 5 + 10t euro, met t het aantal maanden. Met een tabel zie je per maand wat elk abonnement kost en wanneer de bedragen gelijk zijn."
+       },
+       {
+        "v": "De lijn van A begint hoger bij 20 en de lijn van B stijgt sneller. Wat weet je daaruit?",
+        "o": [
+         "de lijnen zijn evenwijdig",
+         "de lijnen snijden elkaar op een later moment",
+         "de lijnen snijden nooit",
+         "B is altijd goedkoper"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 1,
+        "u": "Het snijpunt is het moment waarop beide formules dezelfde uitkomst geven. Stel de twee formules aan elkaar gelijk, los de vergelijking op en reken de uitkomst uit met een van de formules. Controleer in beide formules en kijk in de grafiek welke lijn lager ligt.",
+        "uo": [
+         "Koos je de lijnen zijn evenwijdig? Dan denk je dat verschillende stappen evenwijdig betekent. Evenwijdig heeft gelijke stappen.",
+         "Klopt: B begint lager maar haalt A in, dus het antwoord is de lijnen snijden elkaar op een later moment.",
+         "Koos je de lijnen snijden nooit? Dan denk je dat lijnen niet kruisen. B stijgt sneller en haalt A in. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je B is altijd goedkoper? Dan denk je dat B altijd lager ligt. Later is B duurder. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "De lijn van A begint hoger bij 20 en de lijn van B stijgt sneller. Wat weet je daaruit?",
+        "ctx": "In een grafiek met twee lijnen is het snijpunt het punt waar de lijnen elkaar kruisen. De x-waarde is het moment waarop beide gelijk zijn en de y-waarde is het bedrag dat dan bij beide hoort. Voor de abonnementen A en B ligt het snijpunt bij (3, 35)."
+       },
+       {
+        "v": "Klopt t = 3 in 20 + 5t = 5 + 10t?",
+        "o": [
+         "nee: 35 ≠ 40",
+         "nee: 20 ≠ 5",
+         "ja: 3 = 35",
+         "ja: links 35 en rechts 35"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 3,
+        "u": "Het snijpunt is het moment waarop beide formules dezelfde uitkomst geven. Stel de twee formules aan elkaar gelijk, los de vergelijking op en reken de uitkomst uit met een van de formules. Controleer in beide formules en kijk in de grafiek welke lijn lager ligt.",
+        "uo": [
+         "Koos je nee: 35 ≠ 40? Dan reken je verkeerd. 5 + 30 = 35. Zo hoort het: 20 + 15 = 35 en 5 + 30 = 35.",
+         "Koos je nee: 20 ≠ 5? Dan vergelijk je de vaste bedragen. Je vult t = 3 in en kijkt of beide kanten gelijk zijn. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je ja: 3 = 35? Dan vergelijk je t met 35. Je controleert de uitkomsten aan beide kanten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 20 + 15 = 35 en 5 + 30 = 35, dus het antwoord is ja: links 35 en rechts 35."
+        ],
+        "uh": "Klopt t = 3 in 20 + 5t = 5 + 10t?",
+        "ctx": "Je controleert een gevonden snijpunt door het in beide formules in te vullen. Komt er bij allebei hetzelfde uit, dan klopt het. Voor t = 3 geeft A 20 + 15 = 35 en B 5 + 30 = 35. Een fout in de oplossing zie je zo meteen."
+       },
+       {
+        "v": "Los op: 4x + 1 = 2x + 9.",
+        "o": [
+         "x = 4",
+         "x = 2,5",
+         "x = 8",
+         "x = 5"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 2,
+        "u": "Het snijpunt is het moment waarop beide formules dezelfde uitkomst geven. Stel de twee formules aan elkaar gelijk, los de vergelijking op en reken de uitkomst uit met een van de formules. Controleer in beide formules en kijk in de grafiek welke lijn lager ligt.",
+        "uo": [
+         "Klopt: 4x − 2x = 9 − 1 geeft 2x = 8 en x = 4, dus het antwoord is x = 4.",
+         "Koos je x = 2,5? Dan deel je 10 door 4. Je moet 8 door 2 delen. Zo hoort het: 4x − 2x = 9 − 1 geeft 2x = 8 en x = 4.",
+         "Koos je x = 8? Dan deel je niet door 2. Na 2x = 8 moet je delen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je x = 5? Dan tel je 1 en 9 op. Je moet aftrekken. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Los op: 4x + 1 = 2x + 9.",
+        "ctx": "Om het snijpunt zonder grafiek te vinden stel je de twee formules aan elkaar gelijk. Bij 20 + 5t = 5 + 10t haal je de t aan één kant bij elkaar: 15 = 5t en dus t = 3. Daarna reken je de kosten uit met een van de formules."
+       }
+      ],
+      "oe": [
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een sportschool heeft twee abonnementen: A kost K = 20 + 5t euro en B kost K = 5 + 10t euro, met t het aantal maanden. Een leerling berekent de kosten van beide abonnementen voor 4 maanden en vergelijkt ze met elkaar.",
+        "v": "Bereken de kosten van A en B na 4 maanden.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "A: 20 + 5 · 4 = 40 euro (1p). B: 5 + 10 · 4 = 45 euro (1p). A is dus 5 euro goedkoper (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een leerling wil weten na hoeveel maanden abonnement A (K = 20 + 5t) en abonnement B (K = 5 + 10t) evenveel kosten. Hij stelt de twee formules aan elkaar gelijk, lost op en rekent uit wat het bedrag is.",
+        "v": "Bereken na hoeveel maanden de kosten gelijk zijn en hoe hoog ze dan zijn.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "20 + 5t = 5 + 10t (1p). 15 = 5t, dus t = 3 (1p). K = 20 + 5 · 3 = 35 euro (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Sam heeft 50 euro en spaart 8 euro per week. Lisa heeft 20 euro en spaart 14 euro per week. Een leerling stelt de formules op en berekent wanneer ze evenveel hebben.",
+        "v": "Stel de formules op en bereken na hoeveel weken ze evenveel hebben.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "S = 50 + 8w en L = 20 + 14w (1p). 50 + 8w = 20 + 14w geeft 30 = 6w (1p). w = 5 weken, en dan hebben ze 90 euro (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een leerling heeft gevonden dat abonnement A en abonnement B na 3 maanden evenveel kosten. Hij controleert zijn antwoord en beslist daarna vanaf hoeveel maanden A goedkoper is dan B.",
+        "v": "Controleer het snijpunt en geef aan wanneer A goedkoper is.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Controle: A = 20 + 15 = 35 en B = 5 + 30 = 35 (1p). Na 3 maanden stijgt B sneller (1p). Dus A is goedkoper bij meer dan 3 maanden (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een leerling lost de vergelijking 3x − 2 = x + 6 op met de weegschaalmethode. Hij haalt de x aan één kant bij elkaar en controleert zijn antwoord in beide kanten.",
+        "v": "Los op: 3x − 2 = x + 6.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "3x − x = 6 + 2 (1p). 2x = 8, dus x = 4 (1p). Controle: 3 · 4 − 2 = 10 en 4 + 6 = 10 (1p)."
+       }
+      ]
      }
     ]
    },

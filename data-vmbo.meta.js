@@ -1521,6 +1521,27 @@ var VAKKEN_VMBO = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "A5",
+      "lo": "wi.A.5",
+      "gs": 2,
+      "naam": "Twee lineaire formules vergelijken en het snijpunt bepalen",
+      "beschrijving": "Je vergelijkt twee abonnementen of spaarplannen met formules, tabellen en grafieken, vindt het snijpunt door de formules aan elkaar gelijk te stellen en beslist vanaf welk moment de ene optie goedkoper is dan de andere.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Twee formules in een tabel",
+       "Het snijpunt in een grafiek",
+       "Formules gelijk stellen",
+       "Het antwoord controleren",
+       "Welke is goedkoper?"
+      ],
+      "nSv": 27,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },
