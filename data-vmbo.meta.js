@@ -1479,6 +1479,27 @@ var VAKKEN_VMBO = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "A3",
+      "lo": "wi.A.3",
+      "gs": 2,
+      "naam": "Een tabel, formule en grafiek bij een lineair verband gebruiken",
+      "beschrijving": "Je herkent een lineair verband aan een vaste stap in een tabel, maakt een tabel bij een formule, tekent de rechte lijn in een assenstelsel en leest waarden af in de grafiek, ook bij een dalende lijn en in een situatie.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Een tabel bij een verband",
+       "Een formule bij een tabel",
+       "Een grafiek tekenen",
+       "Een grafiek aflezen",
+       "Stijgend en dalend"
+      ],
+      "nSv": 27,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },

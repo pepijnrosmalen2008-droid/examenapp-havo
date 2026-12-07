@@ -47830,6 +47830,688 @@ var VAKKEN_VMBO = [
         "u": "3x + 4 = 19 (1p). 3x = 15, dus x = 5 (1p). Controle: 3 · 5 + 4 = 19 (1p)."
        }
       ]
+     },
+     {
+      "id": "A3",
+      "lo": "wi.A.3",
+      "gs": 2,
+      "naam": "Een tabel, formule en grafiek bij een lineair verband gebruiken",
+      "beschrijving": "Je herkent een lineair verband aan een vaste stap in een tabel, maakt een tabel bij een formule, tekent de rechte lijn in een assenstelsel en leest waarden af in de grafiek, ook bij een dalende lijn en in een situatie.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Een tabel bij een verband",
+       "Een formule bij een tabel",
+       "Een grafiek tekenen",
+       "Een grafiek aflezen",
+       "Stijgend en dalend"
+      ],
+      "sam": "Een verband is lineair als de y-waarden bij gelijke stappen van x steeds evenveel veranderen. De grafiek is dan een rechte lijn. Uit een tabel lees je de beginwaarde (y bij x = 0) en de stap af en stel je de formule op, bijvoorbeeld y = 3x + 2. Je tekent de lijn door minstens twee punten in een assenstelsel. Een positieve stap geeft een stijgende lijn, een negatieve stap een dalende lijn. In een grafiek lees je waarden af langs de rasterlijnen.",
+      "begrippen": [
+       {
+        "t": "Lineair verband",
+        "d": "Een verband waarbij y bij elke stap van x steeds evenveel toeneemt of afneemt."
+       },
+       {
+        "t": "Tabel",
+        "d": "Een overzicht van x-waarden en bijbehorende y-waarden."
+       },
+       {
+        "t": "Formule",
+        "d": "Een regel zoals y = 3x + 2 waarmee je y uitrekent."
+       },
+       {
+        "t": "Grafiek",
+        "d": "De tekening van de punten (x, y) in een assenstelsel."
+       },
+       {
+        "t": "Stap",
+        "d": "Het verschil tussen twee opeenvolgende y-waarden."
+       },
+       {
+        "t": "Beginwaarde",
+        "d": "De waarde van y bij x = 0."
+       },
+       {
+        "t": "Stijgend",
+        "d": "Een lijn die omhoog loopt; de stap is positief."
+       },
+       {
+        "t": "Dalend",
+        "d": "Een lijn die omlaag loopt; de stap is negatief."
+       },
+       {
+        "t": "Rechte lijn",
+        "d": "De grafiek van een lineair verband."
+       },
+       {
+        "t": "Punt",
+        "d": "Een plek (x, y) in het assenstelsel."
+       },
+       {
+        "t": "Assenstelsel",
+        "d": "Een horizontale x-as en een verticale y-as waarin je punten tekent."
+       },
+       {
+        "t": "Aflezen",
+        "d": "Een waarde bepalen aan de hand van de lijn."
+       }
+      ],
+      "sv": [
+       {
+        "v": "Wat is kenmerkend voor een lineair verband?",
+        "o": [
+         "y wordt steeds twee keer zo groot",
+         "y verandert steeds evenveel als x met 1 toeneemt",
+         "de grafiek is een kromme lijn",
+         "x en y zijn altijd gelijk"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 0,
+        "u": "Bij een lineair verband verandert y steeds evenveel als x met 1 toeneemt. Maak een tabel, teken de punten in een assenstelsel en trek een rechte lijn. Lees af door van de x-waarde recht omhoog naar de lijn te gaan en dan naar de y-as. Controleer altijd met de formule.",
+        "uo": [
+         "Koos je y wordt steeds twee keer zo groot? Dan verwar je lineair met verdubbelen. Bij lineair komt er steeds evenveel bij, niet steeds dubbel zoveel.",
+         "Klopt: er is een vaste stap tussen de y-waarden.",
+         "Koos je de grafiek is een kromme lijn? Dan denk je aan een bocht. Een lineaire grafiek is een rechte lijn. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je x en y zijn altijd gelijk? Dan denk je dat y = x moet zijn. Een lineair verband heeft een formule als y = 3x + 2."
+        ],
+        "uh": "Wat is kenmerkend voor een lineair verband?"
+       },
+       {
+        "v": "Welke vorm heeft de grafiek van een lineair verband?",
+        "o": [
+         "een kromme lijn",
+         "een cirkel",
+         "losse punten zonder lijn",
+         "een rechte lijn"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 2,
+        "u": "Bij een lineair verband verandert y steeds evenveel als x met 1 toeneemt. Maak een tabel, teken de punten in een assenstelsel en trek een rechte lijn. Lees af door van de x-waarde recht omhoog naar de lijn te gaan en dan naar de y-as. Controleer altijd met de formule.",
+        "uo": [
+         "Koos je een kromme lijn? Dan denk je aan een parabool. Dat hoort bij verbanden met een kwadraat. Zo hoort het: bij een vaste stap liggen alle punten op één rechte lijn.",
+         "Koos je een cirkel? Dan denk je aan een rond verband. Een lineair verband geeft een rechte lijn. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je losse punten zonder lijn? Dan verbind je de punten niet. Bij een lineair verband trek je een rechte lijn door de punten.",
+         "Klopt: bij een vaste stap liggen alle punten op één rechte lijn."
+        ],
+        "uh": "Welke vorm heeft de grafiek van een lineair verband?"
+       },
+       {
+        "v": "Wat gebeurt er met y als de stap negatief is?",
+        "o": [
+         "y wordt steeds kleiner en de lijn daalt",
+         "y wordt steeds groter",
+         "y blijft gelijk",
+         "de lijn gaat niet door de y-as"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 4,
+        "u": "Bij een lineair verband verandert y steeds evenveel als x met 1 toeneemt. Maak een tabel, teken de punten in een assenstelsel en trek een rechte lijn. Lees af door van de x-waarde recht omhoog naar de lijn te gaan en dan naar de y-as. Controleer altijd met de formule.",
+        "uo": [
+         "Klopt: een negatieve stap betekent dat y afneemt.",
+         "Koos je y wordt steeds groter? Dan denk je dat een negatieve stap y groter maakt. Negatief betekent dat er iets af gaat.",
+         "Koos je y blijft gelijk? Dan denk je dat y niet verandert. Alleen bij stap 0 blijft y gelijk. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de lijn gaat niet door de y-as? Dan denk je dat de lijn verdwijnt. De lijn bestaat nog steeds, maar loopt naar beneden."
+        ],
+        "uh": "Wat gebeurt er met y als de stap negatief is?"
+       },
+       {
+        "v": "Welk getal in y = 3x + 2 is de waarde van y bij x = 0?",
+        "o": [
+         "3 (de stap)",
+         "5 (3 + 2)",
+         "2",
+         "0 (x = 0)"
+        ],
+        "c": 2,
+        "d": 1,
+        "s": 1,
+        "u": "Bij een lineair verband verandert y steeds evenveel als x met 1 toeneemt. Maak een tabel, teken de punten in een assenstelsel en trek een rechte lijn. Lees af door van de x-waarde recht omhoog naar de lijn te gaan en dan naar de y-as. Controleer altijd met de formule.",
+        "uo": [
+         "Koos je 3 (de stap)? Dan neem je het getal bij x. Dat is de stap en niet de beginwaarde. Zo hoort het: bij x = 0 blijft alleen het getal zonder x over: 3 · 0 + 2 = 2.",
+         "Koos je 5 (3 + 2)? Dan tel je 3 en 2 op. Bij x = 0 is 3x gelijk aan 0. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: bij x = 0 blijft alleen het getal zonder x over: 3 · 0 + 2 = 2.",
+         "Koos je 0 (x = 0)? Dan denk je dat y ook 0 is. Invullen geeft 3 · 0 + 2 = 2. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk getal in y = 3x + 2 is de waarde van y bij x = 0?"
+       },
+       {
+        "v": "Hoe teken je de grafiek van een lineaire formule?",
+        "o": [
+         "de punten los laten staan",
+         "punten uit de tabel tekenen en er een rechte lijn doorheen trekken",
+         "alleen het punt bij x = 0 tekenen",
+         "de punten verbinden met een kromme lijn"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 2,
+        "u": "Bij een lineair verband verandert y steeds evenveel als x met 1 toeneemt. Maak een tabel, teken de punten in een assenstelsel en trek een rechte lijn. Lees af door van de x-waarde recht omhoog naar de lijn te gaan en dan naar de y-as. Controleer altijd met de formule.",
+        "uo": [
+         "Koos je de punten los laten staan? Dan trek je geen lijn. Je trekt een rechte lijn door de punten. Zo hoort het: de punten liggen op één lijn.",
+         "Klopt: de punten liggen op één lijn, dus het antwoord is punten uit de tabel tekenen en er een rechte lijn doorheen trekken.",
+         "Koos je alleen het punt bij x = 0 tekenen? Dan teken je maar één punt. Voor een lijn heb je er minstens twee nodig. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de punten verbinden met een kromme lijn? Dan verbind je met een bocht. Bij een lineair verband is de lijn recht."
+        ],
+        "uh": "Hoe teken je de grafiek van een lineaire formule?"
+       },
+       {
+        "v": "Hoe lees je in een grafiek y af bij x = 4?",
+        "o": [
+         "van y = 4 naar rechts en dan omlaag",
+         "van de oorsprong schuin naar de lijn",
+         "de lijn laten lopen tot de x-as",
+         "van x = 4 recht omhoog naar de lijn en dan naar links"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 3,
+        "u": "Bij een lineair verband verandert y steeds evenveel als x met 1 toeneemt. Maak een tabel, teken de punten in een assenstelsel en trek een rechte lijn. Lees af door van de x-waarde recht omhoog naar de lijn te gaan en dan naar de y-as. Controleer altijd met de formule.",
+        "uo": [
+         "Koos je van y = 4 naar rechts en dan omlaag? Dan lees je x af in plaats van y. Je begint bij de x-waarde. Zo hoort het: de y-waarde is de hoogte van de lijn boven x = 4.",
+         "Koos je van de oorsprong schuin naar de lijn? Dan ga je niet langs de assen. Lees af langs de rasterlijnen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de lijn laten lopen tot de x-as? Dan kijk je naar het snijpunt met de x-as. Je wilt y bij x = 4. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: de y-waarde is de hoogte van de lijn boven x = 4."
+        ],
+        "uh": "Hoe lees je in een grafiek y af bij x = 4?"
+       },
+       {
+        "v": "Wat is de stap in de tabel x: 0, 1, 2, 3 en y: 5, 8, 11, 14?",
+        "o": [
+         "3",
+         "5",
+         "8",
+         "14"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 0,
+        "u": "Bij een lineair verband verandert y steeds evenveel als x met 1 toeneemt. Maak een tabel, teken de punten in een assenstelsel en trek een rechte lijn. Lees af door van de x-waarde recht omhoog naar de lijn te gaan en dan naar de y-as. Controleer altijd met de formule.",
+        "uo": [
+         "Klopt: y stijgt steeds met 3, dus het antwoord is 3.",
+         "Koos je 5? Dan neem je de beginwaarde. De stap is het verschil tussen twee y-waarden. Zo hoort het: y stijgt steeds met 3.",
+         "Koos je 8? Dan neem je de tweede y-waarde. De stap is een verschil. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 14? Dan neem je de laatste y-waarde. De stap is het verschil tussen twee opeenvolgende y-waarden. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat is de stap in de tabel x: 0, 1, 2, 3 en y: 5, 8, 11, 14?"
+       },
+       {
+        "v": "Welke tabel hoort bij y = 3x + 2 voor x = 0, 1, 2, 3?",
+        "o": [
+         "3, 6, 9, 12",
+         "2, 3, 4, 5",
+         "2, 5, 8, 11",
+         "5, 8, 11, 14"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 0,
+        "u": "Bij een lineair verband verandert y steeds evenveel als x met 1 toeneemt. Maak een tabel, teken de punten in een assenstelsel en trek een rechte lijn. Lees af door van de x-waarde recht omhoog naar de lijn te gaan en dan naar de y-as. Controleer altijd met de formule.",
+        "uo": [
+         "Koos je 3, 6, 9, 12? Dan laat je de + 2 weg. Elke y is 2 groter dan 3x. Zo hoort het: 3 · 0 + 2 = 2, 3 · 1 + 2 = 5, 3 · 2 + 2 = 8 en 3 · 3 + 2 = 11.",
+         "Koos je 2, 3, 4, 5? Dan neem je de stap 1. De stap hoort 3 te zijn. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 3 · 0 + 2 = 2, 3 · 1 + 2 = 5, 3 · 2 + 2 = 8 en 3 · 3 + 2 = 11.",
+         "Koos je 5, 8, 11, 14? Dan begin je een stap te laat. Bij x = 0 hoort y = 2. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke tabel hoort bij y = 3x + 2 voor x = 0, 1, 2, 3?",
+        "ctx": "Een verband is lineair als de y-waarde bij elke stap van x steeds evenveel toeneemt of afneemt. In een tabel zie je dat aan een vaste stap tussen de y-waarden. Bij een verband waarbij de stappen steeds anders zijn, zoals 1, 3 en 5, is het niet lineair."
+       },
+       {
+        "v": "Hoort bij x: 0, 1, 2, 3 en y: 0, 1, 4, 9 een rechte lijn?",
+        "o": [
+         "ja, y wordt steeds groter",
+         "nee, de stappen zijn 1, 3 en 5",
+         "ja, want x gaat steeds met 1 omhoog",
+         "nee, want y begint bij 0"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 0,
+        "u": "Bij een lineair verband verandert y steeds evenveel als x met 1 toeneemt. Maak een tabel, teken de punten in een assenstelsel en trek een rechte lijn. Lees af door van de x-waarde recht omhoog naar de lijn te gaan en dan naar de y-as. Controleer altijd met de formule.",
+        "uo": [
+         "Koos je ja, y wordt steeds groter? Dan denk je dat stijgen genoeg is. Bij lineair stijgt y steeds met hetzelfde getal.",
+         "Klopt: de stappen zijn niet gelijk, dus de lijn is krom.",
+         "Koos je ja, want x gaat steeds met 1 omhoog? Dan kijk je alleen naar x. Ook de stappen in y moeten gelijk zijn. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je nee, want y begint bij 0? Dan denk je dat 0 niet mag. Beginnen bij 0 mag wel; het gaat om de stappen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoort bij x: 0, 1, 2, 3 en y: 0, 1, 4, 9 een rechte lijn?",
+        "ctx": "Een verband is lineair als de y-waarde bij elke stap van x steeds evenveel toeneemt of afneemt. In een tabel zie je dat aan een vaste stap tussen de y-waarden. Bij een verband waarbij de stappen steeds anders zijn, zoals 1, 3 en 5, is het niet lineair."
+       },
+       {
+        "v": "Geeft de tabel met x: 0, 2, 4, 6 en y: 1, 5, 9, 13 een lineair verband?",
+        "o": [
+         "nee, want de x-stappen zijn 2",
+         "nee, want y verdubbelt niet bij elke stap van x",
+         "nee, want y begint bij 1",
+         "ja, y stijgt steeds met 4 als x met 2 stijgt"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 0,
+        "u": "Bij een lineair verband verandert y steeds evenveel als x met 1 toeneemt. Maak een tabel, teken de punten in een assenstelsel en trek een rechte lijn. Lees af door van de x-waarde recht omhoog naar de lijn te gaan en dan naar de y-as. Controleer altijd met de formule.",
+        "uo": [
+         "Koos je nee, want de x-stappen zijn 2? Dan denk je dat x steeds met 1 moet toenemen. Een vaste stap van 2 is ook goed.",
+         "Koos je nee, want y verdubbelt niet bij elke stap van x? Dan verwar je lineair met verdubbelen. Bij lineair komt er steeds evenveel bij. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je nee, want y begint bij 1? Dan denk je dat het startgetal 0 moet zijn. Elk startgetal kan. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: de stappen in y zijn steeds 4 bij gelijke stappen in x."
+        ],
+        "uh": "Geeft de tabel met x: 0, 2, 4, 6 en y: 1, 5, 9, 13 een lineair verband?",
+        "ctx": "Een verband is lineair als de y-waarde bij elke stap van x steeds evenveel toeneemt of afneemt. In een tabel zie je dat aan een vaste stap tussen de y-waarden. Bij een verband waarbij de stappen steeds anders zijn, zoals 1, 3 en 5, is het niet lineair."
+       },
+       {
+        "v": "Welke formule hoort bij x: 0, 1, 2, 3 en y: 4, 7, 10, 13?",
+        "o": [
+         "y = 3x + 4",
+         "y = 4x + 3 (stap en begin verwisseld)",
+         "y = 3x",
+         "y = x + 4"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 1,
+        "u": "Bij een lineair verband verandert y steeds evenveel als x met 1 toeneemt. Maak een tabel, teken de punten in een assenstelsel en trek een rechte lijn. Lees af door van de x-waarde recht omhoog naar de lijn te gaan en dan naar de y-as. Controleer altijd met de formule.",
+        "uo": [
+         "Klopt: begin 4 en stap 3, dus het antwoord is y = 3x + 4.",
+         "Koos je y = 4x + 3 (stap en begin verwisseld)? Dan verwissel je het startgetal en de stap. Bij x = 0 is y = 4. Zo hoort het: begin 4 en stap 3.",
+         "Koos je y = 3x? Dan laat je het startgetal weg. Bij x = 0 hoort y = 4. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je y = x + 4? Dan neem je een stap van 1. De y-waarden gaan met 3 omhoog. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke formule hoort bij x: 0, 1, 2, 3 en y: 4, 7, 10, 13?",
+        "ctx": "Uit een tabel met een vaste stap kun je de formule opstellen: de y-waarde bij x = 0 is het startgetal en de stap is het getal dat bij elke x hoort. Zo hoort bij y = 3x + 4 de tabel met y = 4, 7, 10, 13 voor x = 0, 1, 2, 3."
+       },
+       {
+        "v": "Welk punt ligt op de grafiek van y = 3x + 2?",
+        "o": [
+         "(4, 12) (zonder + 2)",
+         "(2, 10)",
+         "(4, 14)",
+         "(3, 12)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 2,
+        "u": "Bij een lineair verband verandert y steeds evenveel als x met 1 toeneemt. Maak een tabel, teken de punten in een assenstelsel en trek een rechte lijn. Lees af door van de x-waarde recht omhoog naar de lijn te gaan en dan naar de y-as. Controleer altijd met de formule.",
+        "uo": [
+         "Koos je (4, 12) (zonder + 2)? Dan vergeet je de + 2. 3 · 4 = 12 en daar komt 2 bij. Zo hoort het: 3 · 4 + 2 = 14.",
+         "Koos je (2, 10)? Dan reken je 3 · 2 + 2 = 8, niet 10. Controleer door in te vullen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 3 · 4 + 2 = 14, dus het antwoord is (4, 14).",
+         "Koos je (3, 12)? Dan reken je 3 · 3 + 3 = 12. In de formule staat + 2. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk punt ligt op de grafiek van y = 3x + 2?",
+        "ctx": "Een lijn teken je in een assenstelsel door een paar punten uit de tabel te zetten en er een rechte lijn doorheen te trekken. Voor een lineaire formule heb je twee punten nodig, maar een derde punt is handig om te controleren. Zet de x-waarde horizontaal en de y-waarde verticaal."
+       },
+       {
+        "v": "Hoeveel punten heb je minstens nodig om de lijn y = 2x + 1 te tekenen?",
+        "o": [
+         "één punt, bijvoorbeeld (0, 1)",
+         "twee punten, bijvoorbeeld (0, 1) en (2, 5)",
+         "altijd vijf punten",
+         "alleen de oorsprong (0, 0)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 2,
+        "u": "Bij een lineair verband verandert y steeds evenveel als x met 1 toeneemt. Maak een tabel, teken de punten in een assenstelsel en trek een rechte lijn. Lees af door van de x-waarde recht omhoog naar de lijn te gaan en dan naar de y-as. Controleer altijd met de formule.",
+        "uo": [
+         "Koos je één punt, bijvoorbeeld (0, 1)? Dan denk je dat één punt de lijn vastlegt. Door één punt gaan veel lijnen. Zo hoort het: door twee punten gaat precies één rechte lijn.",
+         "Klopt: door twee punten gaat precies één rechte lijn.",
+         "Koos je altijd vijf punten? Dan denk je dat je er veel nodig hebt. Twee punten volstaan, een derde is een controle. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je alleen de oorsprong (0, 0)? Dan teken je de oorsprong. Bij y = 2x + 1 gaat de lijn niet door (0, 0). Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel punten heb je minstens nodig om de lijn y = 2x + 1 te tekenen?",
+        "ctx": "Een lijn teken je in een assenstelsel door een paar punten uit de tabel te zetten en er een rechte lijn doorheen te trekken. Voor een lineaire formule heb je twee punten nodig, maar een derde punt is handig om te controleren. Zet de x-waarde horizontaal en de y-waarde verticaal."
+       },
+       {
+        "v": "Een rechte lijn gaat door (0, 3) en (4, 11). Wat is y bij x = 2?",
+        "o": [
+         "6 (geschat)",
+         "8 (te veel erbij)",
+         "5 (één stap)",
+         "7"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 3,
+        "u": "Bij een lineair verband verandert y steeds evenveel als x met 1 toeneemt. Maak een tabel, teken de punten in een assenstelsel en trek een rechte lijn. Lees af door van de x-waarde recht omhoog naar de lijn te gaan en dan naar de y-as. Controleer altijd met de formule.",
+        "uo": [
+         "Koos je 6 (geschat)? Dan neem je een getal zonder te rekenen. De stap is (11 − 3) : 4 = 2, dus y = 3 + 2 · 2 = 7. Zo hoort het: x = 2 ligt midden tussen 0 en 4, dus y ligt midden tussen 3 en 11.",
+         "Koos je 8 (te veel erbij)? Dan tel je te veel bij 3 op. Per stap van 1 in x komt er 2 bij. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 5 (één stap)? Dan tel je maar één stap bij 3 op. Bij x = 2 zijn dat twee stappen: 3 + 4 = 7. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: x = 2 ligt midden tussen 0 en 4, dus y ligt midden tussen 3 en 11."
+        ],
+        "uh": "Een rechte lijn gaat door (0, 3) en (4, 11). Wat is y bij x = 2?",
+        "ctx": "Een grafiek lees je af door vanaf de x-waarde recht omhoog naar de lijn te gaan en dan horizontaal naar de y-as. Omgekeerd ga je bij een gegeven y-waarde naar rechts naar de lijn en daarna naar beneden naar de x-as. Bij een rechte lijn kun je ook tussenwaarden bepalen met de vaste stap."
+       },
+       {
+        "v": "Dezelfde lijn gaat door (0, 3) en (4, 11). Bij welke x is y = 9?",
+        "o": [
+         "x = 3",
+         "x = 2,5",
+         "x = 4,5",
+         "x = 6"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 3,
+        "u": "Bij een lineair verband verandert y steeds evenveel als x met 1 toeneemt. Maak een tabel, teken de punten in een assenstelsel en trek een rechte lijn. Lees af door van de x-waarde recht omhoog naar de lijn te gaan en dan naar de y-as. Controleer altijd met de formule.",
+        "uo": [
+         "Klopt: de stap is 2: 3 + 2 · 3 = 9, dus het antwoord is x = 3.",
+         "Koos je x = 2,5? Dan neem je een getal ongeveer midden. De stap is 2 en 3 + 2x = 9 geeft x = 3. Zo hoort het: de stap is 2: 3 + 2 · 3 = 9.",
+         "Koos je x = 4,5? Dan neem je een waarde voorbij het punt (4, 11). Bij y = 9 hoort een kleinere x. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je x = 6? Dan deel je 9 door 1,5. Los 3 + 2x = 9 op. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Dezelfde lijn gaat door (0, 3) en (4, 11). Bij welke x is y = 9?",
+        "ctx": "Een grafiek lees je af door vanaf de x-waarde recht omhoog naar de lijn te gaan en dan horizontaal naar de y-as. Omgekeerd ga je bij een gegeven y-waarde naar rechts naar de lijn en daarna naar beneden naar de x-as. Bij een rechte lijn kun je ook tussenwaarden bepalen met de vaste stap."
+       },
+       {
+        "v": "Bij x: 0, 1, 2, 3 hoort y: 20, 16, 12, 8. Wat voor verband is dit?",
+        "o": [
+         "lineair stijgend",
+         "niet lineair",
+         "lineair dalend, y wordt elke stap 4 kleiner",
+         "lineair met stap 20"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 4,
+        "u": "Bij een lineair verband verandert y steeds evenveel als x met 1 toeneemt. Maak een tabel, teken de punten in een assenstelsel en trek een rechte lijn. Lees af door van de x-waarde recht omhoog naar de lijn te gaan en dan naar de y-as. Controleer altijd met de formule.",
+        "uo": [
+         "Koos je lineair stijgend? Dan denk je dat de lijn omhoog loopt. De y-waarden worden kleiner. Zo hoort het: de stap is −4, een vaste negatieve stap.",
+         "Koos je niet lineair? Dan denk je dat dalen niet lineair is. De stappen zijn gelijk: steeds −4. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: de stap is −4, een vaste negatieve stap, dus het antwoord is lineair dalend, y wordt elke stap 4 kleiner.",
+         "Koos je lineair met stap 20? Dan neem je het startgetal als stap. De stap is het verschil tussen twee y-waarden. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bij x: 0, 1, 2, 3 hoort y: 20, 16, 12, 8. Wat voor verband is dit?",
+        "ctx": "Een lineair verband is stijgend als de stap positief is: y wordt groter bij een grotere x. Het is dalend als de stap negatief is: y wordt kleiner. Bij een dalende lijn, zoals y = 20 − 4x, begint y hoog en neemt steeds met 4 af."
+       },
+       {
+        "v": "Welke formule hoort bij x: 0, 1, 2, 3 en y: 20, 16, 12, 8?",
+        "o": [
+         "y = 20 + 4x (plus in plaats van min)",
+         "y = 20 − 4x",
+         "y = 4x − 20",
+         "y = 20x − 4"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 4,
+        "u": "Bij een lineair verband verandert y steeds evenveel als x met 1 toeneemt. Maak een tabel, teken de punten in een assenstelsel en trek een rechte lijn. Lees af door van de x-waarde recht omhoog naar de lijn te gaan en dan naar de y-as. Controleer altijd met de formule.",
+        "uo": [
+         "Koos je y = 20 + 4x (plus in plaats van min)? Dan zet je een plus in plaats van een min. De y-waarden worden kleiner. Zo hoort het: begin 20 en per stap 4 minder.",
+         "Klopt: begin 20 en per stap 4 minder, dus het antwoord is y = 20 − 4x.",
+         "Koos je y = 4x − 20? Dan verwissel je de volgorde. Bij x = 0 hoort y = 20 en niet −20. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je y = 20x − 4? Dan verwissel je het startgetal en de stap. Het startgetal is 20 en de stap −4. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke formule hoort bij x: 0, 1, 2, 3 en y: 20, 16, 12, 8?",
+        "ctx": "Een lineair verband is stijgend als de stap positief is: y wordt groter bij een grotere x. Het is dalend als de stap negatief is: y wordt kleiner. Bij een dalende lijn, zoals y = 20 − 4x, begint y hoog en neemt steeds met 4 af."
+       },
+       {
+        "v": "Welke formule geeft het aantal liter V na t minuten?",
+        "o": [
+         "V = 100 + 4t (plus in plaats van min)",
+         "V = 4t − 100",
+         "V = 100t − 4",
+         "V = 100 − 4t"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 1,
+        "u": "Bij een lineair verband verandert y steeds evenveel als x met 1 toeneemt. Maak een tabel, teken de punten in een assenstelsel en trek een rechte lijn. Lees af door van de x-waarde recht omhoog naar de lijn te gaan en dan naar de y-as. Controleer altijd met de formule.",
+        "uo": [
+         "Koos je V = 100 + 4t (plus in plaats van min)? Dan zet je een plus voor 4t. Er gaat water uit de tank. Zo hoort het: begin 100 liter en elke minuut 4 liter eraf.",
+         "Koos je V = 4t − 100? Dan draai je de volgorde om. De tank begint met 100 liter. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je V = 100t − 4? Dan verwissel je t en 4. Er gaat 4 liter per minuut uit. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: begin 100 liter en elke minuut 4 liter eraf."
+        ],
+        "uh": "Welke formule geeft het aantal liter V na t minuten?",
+        "ctx": "Een watertank bevat 100 liter water en loopt leeg met 4 liter per minuut. Het aantal liter V na t minuten volgt uit een formule. Met de formule maak je een tabel, teken je de grafiek en bepaal je na hoeveel minuten de tank leeg is."
+       },
+       {
+        "v": "Hoeveel liter zit er na 10 minuten in de tank?",
+        "o": [
+         "60 liter",
+         "140 liter",
+         "40 liter",
+         "96 liter"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 3,
+        "u": "Bij een lineair verband verandert y steeds evenveel als x met 1 toeneemt. Maak een tabel, teken de punten in een assenstelsel en trek een rechte lijn. Lees af door van de x-waarde recht omhoog naar de lijn te gaan en dan naar de y-as. Controleer altijd met de formule.",
+        "uo": [
+         "Klopt: V = 100 − 4 · 10 = 100 − 40 = 60, dus het antwoord is 60 liter.",
+         "Koos je 140 liter? Dan tel je 40 op bij 100. Er gaat water uit. Zo hoort het: V = 100 − 4 · 10 = 100 − 40 = 60.",
+         "Koos je 40 liter? Dan neem je de hoeveelheid die eruit is gegaan. Er zit nog 100 − 40 in. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 96 liter? Dan trek je maar 4 af. Per minuut gaat er 4 liter uit, dus 10 minuten is 40 liter. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel liter zit er na 10 minuten in de tank?",
+        "ctx": "Een watertank bevat 100 liter water en loopt leeg met 4 liter per minuut. Het aantal liter V na t minuten volgt uit een formule. Met de formule maak je een tabel, teken je de grafiek en bepaal je na hoeveel minuten de tank leeg is."
+       },
+       {
+        "v": "Na hoeveel minuten is de tank leeg?",
+        "o": [
+         "4 minuten",
+         "96 minuten",
+         "25 minuten",
+         "400 minuten"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 3,
+        "u": "Bij een lineair verband verandert y steeds evenveel als x met 1 toeneemt. Maak een tabel, teken de punten in een assenstelsel en trek een rechte lijn. Lees af door van de x-waarde recht omhoog naar de lijn te gaan en dan naar de y-as. Controleer altijd met de formule.",
+        "uo": [
+         "Koos je 4 minuten? Dan neem je de hoeveelheid per minuut. Je moet 100 door 4 delen. Zo hoort het: 100 − 4t = 0 geeft 4t = 100 en t = 25.",
+         "Koos je 96 minuten? Dan trek je 4 van 100 af. Je moet delen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 100 − 4t = 0 geeft 4t = 100 en t = 25, dus het antwoord is 25 minuten.",
+         "Koos je 400 minuten? Dan vermenigvuldig je 100 met 4. De tank is al leeg bij 25 minuten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Na hoeveel minuten is de tank leeg?",
+        "ctx": "Een watertank bevat 100 liter water en loopt leeg met 4 liter per minuut. Het aantal liter V na t minuten volgt uit een formule. Met de formule maak je een tabel, teken je de grafiek en bepaal je na hoeveel minuten de tank leeg is."
+       },
+       {
+        "v": "Hoe ziet de grafiek van V = 100 − 4t eruit?",
+        "o": [
+         "een stijgende rechte lijn die bij 100 begint",
+         "een dalende rechte lijn die bij 100 begint",
+         "een dalende kromme lijn",
+         "een horizontale lijn bij 100"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 4,
+        "u": "Bij een lineair verband verandert y steeds evenveel als x met 1 toeneemt. Maak een tabel, teken de punten in een assenstelsel en trek een rechte lijn. Lees af door van de x-waarde recht omhoog naar de lijn te gaan en dan naar de y-as. Controleer altijd met de formule.",
+        "uo": [
+         "Koos je een stijgende rechte lijn die bij 100 begint? Dan denk je dat de tank vol raakt. De hoeveelheid wordt steeds kleiner.",
+         "Klopt: de stap is −4 en het startgetal 100, dus het antwoord is een dalende rechte lijn die bij 100 begint.",
+         "Koos je een dalende kromme lijn? Dan denk je dat het niet recht is. De afname is steeds 4 liter, dus recht. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je een horizontale lijn bij 100? Dan denk je dat het water niet verandert. Er gaat steeds 4 liter per minuut uit."
+        ],
+        "uh": "Hoe ziet de grafiek van V = 100 − 4t eruit?",
+        "ctx": "Een watertank bevat 100 liter water en loopt leeg met 4 liter per minuut. Het aantal liter V na t minuten volgt uit een formule. Met de formule maak je een tabel, teken je de grafiek en bepaal je na hoeveel minuten de tank leeg is."
+       },
+       {
+        "v": "Reken y uit: x = 4 in de formule y = 5x − 3.",
+        "o": [
+         "23 (5 · 4 + 3)",
+         "1 (5 − 4)",
+         "15 (5 · 4 − 5)",
+         "17"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 1,
+        "u": "Bij een lineair verband verandert y steeds evenveel als x met 1 toeneemt. Maak een tabel, teken de punten in een assenstelsel en trek een rechte lijn. Lees af door van de x-waarde recht omhoog naar de lijn te gaan en dan naar de y-as. Controleer altijd met de formule.",
+        "uo": [
+         "Koos je 23 (5 · 4 + 3)? Dan tel je 3 op in plaats van af te trekken. Er staat min 3. Zo hoort het: 5 · 4 − 3 = 20 − 3 = 17.",
+         "Koos je 1 (5 − 4)? Dan reken je 5 − 4 en trek je 3 af. Het gaat om 5 keer x. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 15 (5 · 4 − 5)? Dan trek je 5 af in plaats van 3. Er staat − 3. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 5 · 4 − 3 = 20 − 3 = 17, dus het antwoord is 17."
+        ],
+        "uh": "Reken y uit: x = 4 in de formule y = 5x − 3.",
+        "ctx": "Uit een tabel met een vaste stap kun je de formule opstellen: de y-waarde bij x = 0 is het startgetal en de stap is het getal dat bij elke x hoort. Zo hoort bij y = 3x + 4 de tabel met y = 4, 7, 10, 13 voor x = 0, 1, 2, 3."
+       },
+       {
+        "v": "Welke punten horen bij y = −2x + 6 voor x = 0, 1, 2?",
+        "o": [
+         "(0, 6), (1, 4), (2, 2)",
+         "(0, 6), (1, 8), (2, 10)",
+         "(0, 6), (1, 5), (2, 4)",
+         "(0, −2), (1, −4), (2, −6)"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 2,
+        "u": "Bij een lineair verband verandert y steeds evenveel als x met 1 toeneemt. Maak een tabel, teken de punten in een assenstelsel en trek een rechte lijn. Lees af door van de x-waarde recht omhoog naar de lijn te gaan en dan naar de y-as. Controleer altijd met de formule.",
+        "uo": [
+         "Klopt: −2 · 0 + 6 = 6, −2 · 1 + 6 = 4 en −2 · 2 + 6 = 2.",
+         "Koos je (0, 6), (1, 8), (2, 10)? Dan neem je een stijgende stap. De stap is −2. Zo hoort het: −2 · 0 + 6 = 6, −2 · 1 + 6 = 4 en −2 · 2 + 6 = 2.",
+         "Koos je (0, 6), (1, 5), (2, 4)? Dan neem je stap −1. De stap is −2. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je (0, −2), (1, −4), (2, −6)? Dan neem je −2x zonder de + 6. Het startgetal is 6. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke punten horen bij y = −2x + 6 voor x = 0, 1, 2?",
+        "ctx": "Een lijn teken je in een assenstelsel door een paar punten uit de tabel te zetten en er een rechte lijn doorheen te trekken. Voor een lineaire formule heb je twee punten nodig, maar een derde punt is handig om te controleren. Zet de x-waarde horizontaal en de y-waarde verticaal."
+       },
+       {
+        "v": "Door de punten (1, 5) en (3, 9) loopt een rechte lijn. Waar snijdt die de y-as?",
+        "o": [
+         "(0, 1)",
+         "(0, 2)",
+         "(0, 3)",
+         "(0, 4)"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 3,
+        "u": "Bij een lineair verband verandert y steeds evenveel als x met 1 toeneemt. Maak een tabel, teken de punten in een assenstelsel en trek een rechte lijn. Lees af door van de x-waarde recht omhoog naar de lijn te gaan en dan naar de y-as. Controleer altijd met de formule.",
+        "uo": [
+         "Koos je (0, 1)? Dan trek je 4 af. Er is maar één stap van 1 naar 0. Zo hoort het: de stap is (9 − 5) : 2 = 2, dus y bij x = 0 is 5 − 2 = 3.",
+         "Koos je (0, 2)? Dan neem je de stap als startgetal. Het startgetal volgt uit 5 − 2. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: de stap is (9 − 5) : 2 = 2, dus y bij x = 0 is 5 − 2 = 3.",
+         "Koos je (0, 4)? Dan neem je een getal midden tussen 3 en 5. De stap is 2 per stap van 1 in x. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Door de punten (1, 5) en (3, 9) loopt een rechte lijn. Waar snijdt die de y-as?",
+        "ctx": "Een grafiek lees je af door vanaf de x-waarde recht omhoog naar de lijn te gaan en dan horizontaal naar de y-as. Omgekeerd ga je bij een gegeven y-waarde naar rechts naar de lijn en daarna naar beneden naar de x-as. Bij een rechte lijn kun je ook tussenwaarden bepalen met de vaste stap."
+       },
+       {
+        "v": "Wat klopt voor y = 2x + 8 en y = 8 − 2x?",
+        "o": [
+         "beide stijgen",
+         "de eerste stijgt, de tweede daalt en beide beginnen bij 8",
+         "beide dalen",
+         "ze beginnen bij verschillende getallen"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 4,
+        "u": "Bij een lineair verband verandert y steeds evenveel als x met 1 toeneemt. Maak een tabel, teken de punten in een assenstelsel en trek een rechte lijn. Lees af door van de x-waarde recht omhoog naar de lijn te gaan en dan naar de y-as. Controleer altijd met de formule.",
+        "uo": [
+         "Koos je beide stijgen? Dan denk je dat een min bij 2x niets uitmaakt. Bij 8 − 2x daalt y. Zo hoort het: bij x = 0 is y = 8; de stap is +2 en −2.",
+         "Klopt: bij x = 0 is y = 8; de stap is +2 en −2, dus het antwoord is de eerste stijgt, de tweede daalt en beide beginnen bij 8.",
+         "Koos je beide dalen? Dan denk je dat een plus bij 2x ook daalt. Bij 2x + 8 stijgt y. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je ze beginnen bij verschillende getallen? Dan denk je dat de 8 en −2x verschillend beginnen. Bij x = 0 geven beide 8."
+        ],
+        "uh": "Wat klopt voor y = 2x + 8 en y = 8 − 2x?",
+        "ctx": "Een lineair verband is stijgend als de stap positief is: y wordt groter bij een grotere x. Het is dalend als de stap negatief is: y wordt kleiner. Bij een dalende lijn, zoals y = 20 − 4x, begint y hoog en neemt steeds met 4 af."
+       },
+       {
+        "v": "Een lineair verband heeft x: 1, 2, 3 en y: 7, 9, 11. Wat is y bij x = 5?",
+        "o": [
+         "13 (y bij x = 4)",
+         "14 (11 + 3)",
+         "17 (drie stappen)",
+         "15"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 0,
+        "u": "Bij een lineair verband verandert y steeds evenveel als x met 1 toeneemt. Maak een tabel, teken de punten in een assenstelsel en trek een rechte lijn. Lees af door van de x-waarde recht omhoog naar de lijn te gaan en dan naar de y-as. Controleer altijd met de formule.",
+        "uo": [
+         "Koos je 13 (y bij x = 4)? Dan neem je y bij x = 4. De vraag gaat over x = 5. Zo hoort het: de stap is 2, dus bij x = 4 is y 13 en bij x = 5 is y 15.",
+         "Koos je 14 (11 + 3)? Dan tel je 3 bij 11 op. De stap is 2 en je moet twee stappen doen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 17 (drie stappen)? Dan tel je drie stappen op. Van x = 3 naar x = 5 zijn het twee stappen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: de stap is 2, dus bij x = 4 is y 13 en bij x = 5 is y 15."
+        ],
+        "uh": "Een lineair verband heeft x: 1, 2, 3 en y: 7, 9, 11. Wat is y bij x = 5?",
+        "ctx": "Een verband is lineair als de y-waarde bij elke stap van x steeds evenveel toeneemt of afneemt. In een tabel zie je dat aan een vaste stap tussen de y-waarden. Bij een verband waarbij de stappen steeds anders zijn, zoals 1, 3 en 5, is het niet lineair."
+       },
+       {
+        "v": "Een abonnement kost K = 12 + 3t. Wat betekent de 3 in de grafiek?",
+        "o": [
+         "de stap: K stijgt per maand met 3 euro",
+         "het vaste bedrag",
+         "het aantal maanden",
+         "het totaal na 12 maanden"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 4,
+        "u": "Bij een lineair verband verandert y steeds evenveel als x met 1 toeneemt. Maak een tabel, teken de punten in een assenstelsel en trek een rechte lijn. Lees af door van de x-waarde recht omhoog naar de lijn te gaan en dan naar de y-as. Controleer altijd met de formule.",
+        "uo": [
+         "Klopt: 3 staat bij t en is dus het bedrag dat er elke maand bijkomt.",
+         "Koos je het vaste bedrag? Dan verwar je de stap met het vaste bedrag. Het vaste bedrag is 12. Zo hoort het: 3 staat bij t en is dus het bedrag dat er elke maand bijkomt.",
+         "Koos je het aantal maanden? Dan verwar je 3 met t. De letter t is het aantal maanden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je het totaal na 12 maanden? Dan neem je 12 als maanden. Het getal 12 is het vaste bedrag. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een abonnement kost K = 12 + 3t. Wat betekent de 3 in de grafiek?",
+        "ctx": "Een watertank bevat 100 liter water en loopt leeg met 4 liter per minuut. Het aantal liter V na t minuten volgt uit een formule. Met de formule maak je een tabel, teken je de grafiek en bepaal je na hoeveel minuten de tank leeg is."
+       }
+      ],
+      "oe": [
+       {
+        "bron": "Examenstijl",
+        "ctx": "Bij de formule y = 3x + 2 maakt een leerling een tabel voor x = 0, 1, 2 en 3. Hij vult voor elke x de formule in, controleert of de stap steeds gelijk is en schrijft de uitkomsten onder elkaar in de tabel.",
+        "v": "Maak de tabel bij y = 3x + 2 voor x = 0 t/m 3.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "x = 0 geeft y = 2 en x = 1 geeft y = 5 (1p). x = 2 geeft y = 8 en x = 3 geeft y = 11 (1p). De stap is steeds 3, dus het verband is lineair (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een leerling onderzoekt een tabel met x: 0, 1, 2, 3 en y: 0, 1, 4, 9. Hij berekent het verschil tussen opeenvolgende y-waarden en beslist of het verband lineair is. Hij legt zijn antwoord uit met de stappen.",
+        "v": "Is het verband lineair? Leg uit.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "De stappen in y zijn 1, 3 en 5 (1p). Die stappen zijn niet gelijk (1p). Dus het verband is niet lineair (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een leerling kijkt naar de tabel x: 0, 1, 2, 3 en y: 4, 7, 10, 13. Hij bepaalt eerst de beginwaarde en de stap en schrijft daarna de formule op. Tot slot controleert hij de formule met x = 3.",
+        "v": "Stel de formule op en controleer.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Beginwaarde 4 en stap 3 (1p). y = 3x + 4 (1p). Controle: 3 · 3 + 4 = 13 (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een watertank bevat 100 liter water en loopt leeg met 4 liter per minuut. Een leerling schrijft eerst een formule op voor de hoeveelheid water na t minuten. Daarna berekent hij na hoeveel minuten de tank leeg is.",
+        "v": "Stel de formule voor V op en bereken wanneer de tank leeg is.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "V = 100 − 4t (1p). Leeg: 100 − 4t = 0, dus 4t = 100 (1p). t = 25 minuten (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een leerling tekent de grafiek van y = −2x + 6. Hij maakt eerst een tabel voor x = 0, 1 en 2 en zet de punten in een assenstelsel. Hij trekt een rechte lijn door de punten en leest af waar de lijn de x-as snijdt.",
+        "v": "Teken de grafiek van y = −2x + 6 en lees het snijpunt met de x-as af.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Tabel: (0, 6), (1, 4) en (2, 2) (1p). Rechte lijn door de punten (1p). De lijn snijdt de x-as bij x = 3 (1p)."
+       }
+      ]
      }
     ]
    },
