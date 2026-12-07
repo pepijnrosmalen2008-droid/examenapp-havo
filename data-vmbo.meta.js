@@ -1436,7 +1436,30 @@ var VAKKEN_VMBO = [
     "nSv": 33,
     "nOe": 0,
     "nBeg": 8,
-    "hasSam": true
+    "hasSam": true,
+    "leerdoelen": [
+     {
+      "id": "A1",
+      "lo": "wi.A.1",
+      "gs": 2,
+      "naam": "Formules invullen en uitrekenen",
+      "beschrijving": "Je vult een getal in op de plaats van een letter in een formule en rekent de uitkomst uit in de goede volgorde: eerst haakjes, dan maal en delen, dan plus en min, ook met negatieve getallen en met formules uit een situatie.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Letters en formules",
+       "Getallen invullen",
+       "Volgorde van bewerkingen",
+       "Negatieve getallen invullen",
+       "Formules in situaties"
+      ],
+      "nSv": 27,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
+     }
+    ]
    },
    {
     "id": "B",
