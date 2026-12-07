@@ -1542,6 +1542,27 @@ var VAKKEN_VMBO = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "A6",
+      "lo": "wi.A.6",
+      "gs": 2,
+      "naam": "Vergelijkingen met haakjes en x aan beide kanten oplossen",
+      "beschrijving": "Je werkt haakjes weg, ook met een minteken ervoor, en lost vergelijkingen op met x aan beide kanten of met haakjes met de weegschaalmethode. Je controleert je antwoord en gebruikt dit bij omtrek en andere situaties.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Haakjes wegwerken",
+       "Een minteken voor de haakjes",
+       "x aan beide kanten",
+       "Haakjes en x aan beide kanten",
+       "Situaties en controleren"
+      ],
+      "nSv": 27,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },

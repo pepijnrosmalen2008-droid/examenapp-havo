@@ -49876,6 +49876,688 @@ var VAKKEN_VMBO = [
         "u": "3x − x = 6 + 2 (1p). 2x = 8, dus x = 4 (1p). Controle: 3 · 4 − 2 = 10 en 4 + 6 = 10 (1p)."
        }
       ]
+     },
+     {
+      "id": "A6",
+      "lo": "wi.A.6",
+      "gs": 2,
+      "naam": "Vergelijkingen met haakjes en x aan beide kanten oplossen",
+      "beschrijving": "Je werkt haakjes weg, ook met een minteken ervoor, en lost vergelijkingen op met x aan beide kanten of met haakjes met de weegschaalmethode. Je controleert je antwoord en gebruikt dit bij omtrek en andere situaties.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Haakjes wegwerken",
+       "Een minteken voor de haakjes",
+       "x aan beide kanten",
+       "Haakjes en x aan beide kanten",
+       "Situaties en controleren"
+      ],
+      "sam": "Bij haakjes vermenigvuldig je het getal ervoor met alles tussen de haakjes: 2(x + 3) = 2x + 6. Staat er een min voor de haakjes, dan draaien de tekens binnen de haakjes om. Bij een vergelijking werk je eerst de haakjes weg, dan haal je de x-termen aan één kant en de getallen aan de andere kant en deel je door het getal bij x. Controleer door x in te vullen. Bij situaties zoals de omtrek van een rechthoek stel je eerst een vergelijking op.",
+      "begrippen": [
+       {
+        "t": "Haakjes",
+        "d": "Wat tussen haakjes staat, krijgt een getal ervoor mee: 2(x + 3)."
+       },
+       {
+        "t": "Wegwerken",
+        "d": "De haakjes weghalen door te vermenigvuldigen: 2(x + 3) = 2x + 6."
+       },
+       {
+        "t": "Vergelijking",
+        "d": "Een som met een gelijkteken en een onbekende, zoals 2(x + 3) = 14."
+       },
+       {
+        "t": "Oplossen",
+        "d": "De waarde van x zoeken waarvoor de vergelijking klopt."
+       },
+       {
+        "t": "Aan beide kanten",
+        "d": "Links en rechts van het gelijkteken; wat je links doet, doe je rechts ook."
+       },
+       {
+        "t": "Termen",
+        "d": "De delen van een som, zoals 2x en 6 in 2x + 6."
+       },
+       {
+        "t": "Weegschaalmethode",
+        "d": "Alles wat je links doet, doe je rechts ook."
+       },
+       {
+        "t": "Controleren",
+        "d": "x invullen in de oorspronkelijke vergelijking."
+       },
+       {
+        "t": "Minteken",
+        "d": "Een min voor de haakjes draait alle tekens binnen de haakjes om."
+       },
+       {
+        "t": "Onbekende",
+        "d": "De letter x waarvan je de waarde zoekt."
+       },
+       {
+        "t": "Omtrek",
+        "d": "De som van alle zijden, bij een rechthoek 2(l + b)."
+       },
+       {
+        "t": "Uitwerken",
+        "d": "Stap voor stap oplossen en elke stap opschrijven."
+       }
+      ],
+      "sv": [
+       {
+        "v": "Werk de haakjes weg: 2(x + 3).",
+        "o": [
+         "2x + 3",
+         "2x + 6",
+         "x + 6",
+         "2x + 5"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 0,
+        "u": "Werk eerst de haakjes weg: vermenigvuldig elk getal binnen de haakjes met het getal ervoor. Breng daarna de x-termen naar één kant en de getallen naar de andere kant, deel door het getal bij x en controleer je antwoord door in te vullen.",
+        "uo": [
+         "Koos je 2x + 3? Dan vergeet je 3 met 2 te vermenigvuldigen. Het getal ervoor geldt voor alles in de haakjes. Zo hoort het: 2 · x = 2x en 2 · 3 = 6.",
+         "Klopt: 2 · x = 2x en 2 · 3 = 6, dus het antwoord is 2x + 6.",
+         "Koos je x + 6? Dan vermenigvuldig je alleen 3 met 2. Ook x moet met 2 worden vermenigvuldigd. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 2x + 5? Dan tel je 2 en 3 op. Er staat een keerteken voor de haakjes. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Werk de haakjes weg: 2(x + 3)."
+       },
+       {
+        "v": "Hoe luidt 3(x − 2) zonder haakjes?",
+        "o": [
+         "3x − 2",
+         "3x + 6",
+         "x − 6",
+         "3x − 6"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 0,
+        "u": "Werk eerst de haakjes weg: vermenigvuldig elk getal binnen de haakjes met het getal ervoor. Breng daarna de x-termen naar één kant en de getallen naar de andere kant, deel door het getal bij x en controleer je antwoord door in te vullen.",
+        "uo": [
+         "Koos je 3x − 2? Dan vergeet je −2 met 3 te vermenigvuldigen. Beide termen krijgen het getal ervoor. Zo hoort het: 3 · x = 3x en 3 · (−2) = −6.",
+         "Koos je 3x + 6? Dan verandert je het teken van 2. Het min blijft staan: 3 · (−2) = −6. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je x − 6? Dan vermenigvuldig je alleen 2 met 3. Ook x moet met 3 worden vermenigvuldigd. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 3 · x = 3x en 3 · (−2) = −6, dus het antwoord is 3x − 6."
+        ],
+        "uh": "Hoe luidt 3(x − 2) zonder haakjes?"
+       },
+       {
+        "v": "Wat staat er als je −(x − 4) zonder haakjes schrijft?",
+        "o": [
+         "−x + 4",
+         "−x − 4",
+         "x − 4",
+         "x + 4"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 1,
+        "u": "Werk eerst de haakjes weg: vermenigvuldig elk getal binnen de haakjes met het getal ervoor. Breng daarna de x-termen naar één kant en de getallen naar de andere kant, deel door het getal bij x en controleer je antwoord door in te vullen.",
+        "uo": [
+         "Klopt: het minteken draait alle tekens binnen de haakjes om.",
+         "Koos je −x − 4? Dan draai je alleen het eerste teken om. Ook het teken voor 4 draait om. Zo hoort het: het minteken draait alle tekens binnen de haakjes om.",
+         "Koos je x − 4? Dan laat je het minteken voor de haakjes weg. Het hoort bij beide termen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je x + 4? Dan draai je het teken van x niet om. Het minteken geldt voor alle termen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat staat er als je −(x − 4) zonder haakjes schrijft?"
+       },
+       {
+        "v": "Wat doe je met 5x = 2x + 9 om x aan één kant te krijgen?",
+        "o": [
+         "aan beide kanten 2x optellen",
+         "alleen links 2x aftrekken",
+         "aan beide kanten 2x aftrekken",
+         "beide kanten door x delen"
+        ],
+        "c": 2,
+        "d": 1,
+        "s": 2,
+        "u": "Werk eerst de haakjes weg: vermenigvuldig elk getal binnen de haakjes met het getal ervoor. Breng daarna de x-termen naar één kant en de getallen naar de andere kant, deel door het getal bij x en controleer je antwoord door in te vullen.",
+        "uo": [
+         "Koos je aan beide kanten 2x optellen? Dan tel je 2x op. Dat maakt de x-term nog groter. Zo hoort het: je haalt 2x weg aan beide kanten: 3x = 9.",
+         "Koos je alleen links 2x aftrekken? Dan doe je het maar aan één kant. De weegschaal komt dan uit evenwicht. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: je haalt 2x weg aan beide kanten: 3x = 9.",
+         "Koos je beide kanten door x delen? Dan deel je door x. Dat is geen stap van de weegschaalmethode. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat doe je met 5x = 2x + 9 om x aan één kant te krijgen?"
+       },
+       {
+        "v": "Hoe haal je de haakjes weg bij 4(x + 1)?",
+        "o": [
+         "alleen x met 4 vermenigvuldigen",
+         "elk getal in de haakjes met 4 vermenigvuldigen",
+         "4 bij x en 1 optellen",
+         "de haakjes gewoon weglaten"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 0,
+        "u": "Werk eerst de haakjes weg: vermenigvuldig elk getal binnen de haakjes met het getal ervoor. Breng daarna de x-termen naar één kant en de getallen naar de andere kant, deel door het getal bij x en controleer je antwoord door in te vullen.",
+        "uo": [
+         "Koos je alleen x met 4 vermenigvuldigen? Dan vermenigvuldig je alleen de eerste term. Alles binnen de haakjes krijgt de 4.",
+         "Klopt: 4 · x en 4 · 1 geeft 4x + 4, dus het antwoord is elk getal in de haakjes met 4 vermenigvuldigen.",
+         "Koos je 4 bij x en 1 optellen? Dan tel je op in plaats van te vermenigvuldigen. Er staat een keerteken. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de haakjes gewoon weglaten? Dan laat je de haakjes weg zonder te rekenen. Dan klopt de uitkomst niet. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe haal je de haakjes weg bij 4(x + 1)?"
+       },
+       {
+        "v": "Hoeveel is 5x − 2x?",
+        "o": [
+         "7x",
+         "3",
+         "10x",
+         "3x"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 2,
+        "u": "Werk eerst de haakjes weg: vermenigvuldig elk getal binnen de haakjes met het getal ervoor. Breng daarna de x-termen naar één kant en de getallen naar de andere kant, deel door het getal bij x en controleer je antwoord door in te vullen.",
+        "uo": [
+         "Koos je 7x? Dan tel je op in plaats van af te trekken. Er staat een min. Zo hoort het: 5 min 2 is 3, dus 3x.",
+         "Koos je 3? Dan laat je de x weg. De x blijft staan: 3x. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 10x? Dan vermenigvuldig je 5 en 2. Het gaat om aftrekken. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 5 min 2 is 3, dus 3x, dus het antwoord is 3x."
+        ],
+        "uh": "Hoeveel is 5x − 2x?"
+       },
+       {
+        "v": "Hoe controleer je je antwoord bij een vergelijking met haakjes?",
+        "o": [
+         "x invullen in de oorspronkelijke vergelijking",
+         "de haakjes weglaten en kijken",
+         "alleen links uitrekenen",
+         "de vergelijking opnieuw oplossen"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 4,
+        "u": "Werk eerst de haakjes weg: vermenigvuldig elk getal binnen de haakjes met het getal ervoor. Breng daarna de x-termen naar één kant en de getallen naar de andere kant, deel door het getal bij x en controleer je antwoord door in te vullen.",
+        "uo": [
+         "Klopt: links en rechts moeten dezelfde uitkomst hebben.",
+         "Koos je de haakjes weglaten en kijken? Dan werk je de haakjes weg en kijk je niet naar x. Je moet x invullen. Zo hoort het: links en rechts moeten dezelfde uitkomst hebben.",
+         "Koos je alleen links uitrekenen? Dan reken je maar één kant uit. Je vergelijkt links met rechts. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de vergelijking opnieuw oplossen? Dan los je het nog een keer op. Controleren doe je door in te vullen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe controleer je je antwoord bij een vergelijking met haakjes?"
+       },
+       {
+        "v": "Werk de haakjes weg: 5(2x + 4).",
+        "o": [
+         "10x + 4",
+         "7x + 9",
+         "10x + 20",
+         "10x + 9"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 0,
+        "u": "Werk eerst de haakjes weg: vermenigvuldig elk getal binnen de haakjes met het getal ervoor. Breng daarna de x-termen naar één kant en de getallen naar de andere kant, deel door het getal bij x en controleer je antwoord door in te vullen.",
+        "uo": [
+         "Koos je 10x + 4? Dan vergeet je 4 met 5 te vermenigvuldigen. Beide termen krijgen de 5. Zo hoort het: 5 · 2x = 10x en 5 · 4 = 20.",
+         "Koos je 7x + 9? Dan tel je 5 bij de termen op. Er staat een keerteken. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 5 · 2x = 10x en 5 · 4 = 20, dus het antwoord is 10x + 20.",
+         "Koos je 10x + 9? Dan tel je 5 bij 4 op. Je moet 5 · 4 doen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Werk de haakjes weg: 5(2x + 4).",
+        "ctx": "Bij haakjes vermenigvuldig je het getal ervoor met alles wat tussen de haakjes staat: 2(x + 3) = 2x + 6 en 3(x − 2) = 3x − 6. Je vergeet dus niet het tweede getal mee te vermenigvuldigen. Pas daarna los je de vergelijking op."
+       },
+       {
+        "v": "Schrijf 3(2x − 5) zonder haakjes.",
+        "o": [
+         "6x − 5",
+         "6x − 15",
+         "5x − 8",
+         "6x + 15"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 0,
+        "u": "Werk eerst de haakjes weg: vermenigvuldig elk getal binnen de haakjes met het getal ervoor. Breng daarna de x-termen naar één kant en de getallen naar de andere kant, deel door het getal bij x en controleer je antwoord door in te vullen.",
+        "uo": [
+         "Koos je 6x − 5? Dan vergeet je 5 met 3 te vermenigvuldigen. Beide termen krijgen de 3. Zo hoort het: 3 · 2x = 6x en 3 · (−5) = −15.",
+         "Klopt: 3 · 2x = 6x en 3 · (−5) = −15, dus het antwoord is 6x − 15.",
+         "Koos je 5x − 8? Dan tel je 3 bij de termen op. Er staat een keerteken. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 6x + 15? Dan verander je het teken van 5. Het min blijft staan. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Schrijf 3(2x − 5) zonder haakjes.",
+        "ctx": "Bij haakjes vermenigvuldig je het getal ervoor met alles wat tussen de haakjes staat: 2(x + 3) = 2x + 6 en 3(x − 2) = 3x − 6. Je vergeet dus niet het tweede getal mee te vermenigvuldigen. Pas daarna los je de vergelijking op."
+       },
+       {
+        "v": "Werk de haakjes weg: −2(x + 3).",
+        "o": [
+         "−2x + 6",
+         "2x − 6",
+         "−2x + 3",
+         "−2x − 6"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 1,
+        "u": "Werk eerst de haakjes weg: vermenigvuldig elk getal binnen de haakjes met het getal ervoor. Breng daarna de x-termen naar één kant en de getallen naar de andere kant, deel door het getal bij x en controleer je antwoord door in te vullen.",
+        "uo": [
+         "Koos je −2x + 6? Dan vergeet je het teken bij 3 te veranderen. −2 · 3 = −6. Zo hoort het: −2 · x = −2x en −2 · 3 = −6.",
+         "Koos je 2x − 6? Dan zet je een plus voor 2x. Het minteken geldt voor beide termen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je −2x + 3? Dan vergeet je 3 met −2 te vermenigvuldigen. Beide termen krijgen −2. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: −2 · x = −2x en −2 · 3 = −6, dus het antwoord is −2x − 6."
+        ],
+        "uh": "Werk de haakjes weg: −2(x + 3).",
+        "ctx": "Staat er een minteken voor de haakjes, dan draai je alle tekens binnen de haakjes om: −(x − 4) = −x + 4. Bij −2(x + 3) vermenigvuldig je met −2: −2x − 6. Let goed op de tekens, want daar gaat het vaak mis."
+       },
+       {
+        "v": "Welke x past bij 2(x + 3) = 14?",
+        "o": [
+         "x = 4",
+         "x = 5,5",
+         "x = 11",
+         "x = 8"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 3,
+        "u": "Werk eerst de haakjes weg: vermenigvuldig elk getal binnen de haakjes met het getal ervoor. Breng daarna de x-termen naar één kant en de getallen naar de andere kant, deel door het getal bij x en controleer je antwoord door in te vullen.",
+        "uo": [
+         "Klopt: 2x + 6 = 14, dus 2x = 8 en x = 4, dus het antwoord is x = 4.",
+         "Koos je x = 5,5? Dan werk je 2(x + 3) uit als 2x + 3. Ook de 3 moet met 2 vermenigvuldigd worden. Zo hoort het: 2x + 6 = 14, dus 2x = 8 en x = 4.",
+         "Koos je x = 11? Dan trek je 3 af van 14 en deel je niet door 2. Eerst de haakjes wegwerken. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je x = 8? Dan trek je 6 af van 14 en deel je niet door 2. Na 2x = 8 moet je delen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke x past bij 2(x + 3) = 14?",
+        "ctx": "Bij een vergelijking met haakjes en x aan beide kanten werk je eerst de haakjes weg, dan haal je de x-termen bij elkaar en de getallen aan de andere kant. Bij 3(x + 2) = 2x + 10 krijg je 3x + 6 = 2x + 10 en dus x = 4."
+       },
+       {
+        "v": "Bereken x als 3(x − 1) gelijk is aan 12.",
+        "o": [
+         "x = 4,33",
+         "x = 3",
+         "x = 5",
+         "x = 13"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 3,
+        "u": "Werk eerst de haakjes weg: vermenigvuldig elk getal binnen de haakjes met het getal ervoor. Breng daarna de x-termen naar één kant en de getallen naar de andere kant, deel door het getal bij x en controleer je antwoord door in te vullen.",
+        "uo": [
+         "Koos je x = 4,33? Dan werk je 3(x − 1) uit als 3x − 1. Ook de 1 moet met 3 vermenigvuldigd worden. Zo hoort het: 3x − 3 = 12, dus 3x = 15 en x = 5.",
+         "Koos je x = 3? Dan deel je 12 door 3 en trek je 1 af. Na delen moet je 1 optellen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 3x − 3 = 12, dus 3x = 15 en x = 5, dus het antwoord is x = 5.",
+         "Koos je x = 13? Dan tel je 1 bij 12 op en deel je niet door 3. Eerst de haakjes wegwerken. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bereken x als 3(x − 1) gelijk is aan 12.",
+        "ctx": "Bij een vergelijking met haakjes en x aan beide kanten werk je eerst de haakjes weg, dan haal je de x-termen bij elkaar en de getallen aan de andere kant. Bij 3(x + 2) = 2x + 10 krijg je 3x + 6 = 2x + 10 en dus x = 4."
+       },
+       {
+        "v": "Wat is x in de vergelijking 5x = 2x + 9?",
+        "o": [
+         "x = 9",
+         "x = 3",
+         "x = 1,29",
+         "x = 4,5"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 2,
+        "u": "Werk eerst de haakjes weg: vermenigvuldig elk getal binnen de haakjes met het getal ervoor. Breng daarna de x-termen naar één kant en de getallen naar de andere kant, deel door het getal bij x en controleer je antwoord door in te vullen.",
+        "uo": [
+         "Koos je x = 9? Dan deel je niet door 3. Na 3x = 9 moet je delen. Zo hoort het: 5x − 2x = 9, dus 3x = 9 en x = 3.",
+         "Klopt: 5x − 2x = 9, dus 3x = 9 en x = 3, dus het antwoord is x = 3.",
+         "Koos je x = 1,29? Dan deel je 9 door 7. Je moet 2x aftrekken in plaats van optellen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je x = 4,5? Dan deel je 9 door 2. Eerst haal je 2x weg aan beide kanten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat is x in de vergelijking 5x = 2x + 9?",
+        "ctx": "Staat x aan beide kanten, zoals in 5x = 2x + 9, dan haal je de x aan één kant weg door aan beide kanten hetzelfde af te trekken: 3x = 9. Daarna deel je door het getal bij x. Zo houd je x = … over."
+       },
+       {
+        "v": "Welk getal moet x zijn als 4x − 3 hetzelfde is als x + 9?",
+        "o": [
+         "x = 12",
+         "x = 2",
+         "x = 6",
+         "x = 4"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 2,
+        "u": "Werk eerst de haakjes weg: vermenigvuldig elk getal binnen de haakjes met het getal ervoor. Breng daarna de x-termen naar één kant en de getallen naar de andere kant, deel door het getal bij x en controleer je antwoord door in te vullen.",
+        "uo": [
+         "Koos je x = 12? Dan deel je niet door 3. Na 3x = 12 moet je delen. Zo hoort het: 4x − x = 9 + 3, dus 3x = 12 en x = 4.",
+         "Koos je x = 2? Dan deel je 6 door 3. Je moet 9 + 3 = 12 doen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je x = 6? Dan deel je 12 door 2. De x-term is 3x. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 4x − x = 9 + 3, dus 3x = 12 en x = 4, dus het antwoord is x = 4."
+        ],
+        "uh": "Welk getal moet x zijn als 4x − 3 hetzelfde is als x + 9?",
+        "ctx": "Staat x aan beide kanten, zoals in 5x = 2x + 9, dan haal je de x aan één kant weg door aan beide kanten hetzelfde af te trekken: 3x = 9. Daarna deel je door het getal bij x. Zo houd je x = … over."
+       },
+       {
+        "v": "Klopt x = 4 bij 2(x + 3) = 14?",
+        "o": [
+         "ja, want 2 · 7 = 14",
+         "nee, want 2 · 4 + 3 = 11",
+         "nee, want 4 is niet gelijk aan 14",
+         "ja, want 4 + 3 = 7 en 2 + 7 = 9"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 4,
+        "u": "Werk eerst de haakjes weg: vermenigvuldig elk getal binnen de haakjes met het getal ervoor. Breng daarna de x-termen naar één kant en de getallen naar de andere kant, deel door het getal bij x en controleer je antwoord door in te vullen.",
+        "uo": [
+         "Klopt: 4 + 3 = 7 en 2 · 7 = 14, dus het antwoord is ja, want 2 · 7 = 14.",
+         "Koos je nee, want 2 · 4 + 3 = 11? Dan reken je de haakjes verkeerd uit. De 2 geldt voor x + 3. Zo hoort het: 4 + 3 = 7 en 2 · 7 = 14.",
+         "Koos je nee, want 4 is niet gelijk aan 14? Dan vergelijk je x met 14. Je moet x invullen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je ja, want 4 + 3 = 7 en 2 + 7 = 9? Dan tel je 2 en 7 op. Het is 2 keer 7. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Klopt x = 4 bij 2(x + 3) = 14?",
+        "ctx": "Je controleert een oplossing door x in te vullen in de oorspronkelijke vergelijking. Reken links en rechts uit en kijk of ze gelijk zijn. Zo ontdek je ook een fout bij het wegwerken van haakjes, bijvoorbeeld als een getal niet is meevermenigvuldigd."
+       },
+       {
+        "v": "Drie vrienden betalen samen 21 euro: elk x euro plus 2 euro. Wat is x?",
+        "o": [
+         "7 euro",
+         "9 euro",
+         "5 euro",
+         "4,33 euro"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 4,
+        "u": "Werk eerst de haakjes weg: vermenigvuldig elk getal binnen de haakjes met het getal ervoor. Breng daarna de x-termen naar één kant en de getallen naar de andere kant, deel door het getal bij x en controleer je antwoord door in te vullen.",
+        "uo": [
+         "Koos je 7 euro? Dan deel je 21 door 3 en trek je niets af. Het drankje van 2 euro hoort erbij. Zo hoort het: 3(x + 2) = 21, dus 3x + 6 = 21 en x = 5.",
+         "Koos je 9 euro? Dan trek je 12 af. Werk eerst de haakjes weg. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 3(x + 2) = 21, dus 3x + 6 = 21 en x = 5, dus het antwoord is 5 euro.",
+         "Koos je 4,33 euro? Dan werk je 3(x + 2) uit als 3x + 2. De 2 moet ook met 3 vermenigvuldigd worden. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Drie vrienden betalen samen 21 euro: elk x euro plus 2 euro. Wat is x?",
+        "ctx": "Drie vrienden kopen elk een kaartje van x euro en een drankje van 2 euro. Samen betalen ze 21 euro. Dat past bij de vergelijking 3(x + 2) = 21. Ook bij de omtrek van een rechthoek, 2(l + b), kom je haakjes tegen in een formule."
+       },
+       {
+        "v": "Welke vergelijking hoort bij drie vrienden die elk x euro plus 2 euro betalen, samen 21 euro?",
+        "o": [
+         "3x + 2 = 21",
+         "3(x + 2) = 21",
+         "x + 6 = 21",
+         "3 · x · 2 = 21"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 4,
+        "u": "Werk eerst de haakjes weg: vermenigvuldig elk getal binnen de haakjes met het getal ervoor. Breng daarna de x-termen naar één kant en de getallen naar de andere kant, deel door het getal bij x en controleer je antwoord door in te vullen.",
+        "uo": [
+         "Koos je 3x + 2 = 21? Dan laat je de 2 euro per persoon weg. Elke vriend betaalt x + 2. Zo hoort het: elk betaalt x + 2 en er zijn drie vrienden.",
+         "Klopt: elk betaalt x + 2 en er zijn drie vrienden.",
+         "Koos je x + 6 = 21? Dan tel je de bedragen anders op. 3 vrienden betalen 3 keer x + 2. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 3 · x · 2 = 21? Dan vermenigvuldig je alles. Er staat een plus tussen x en 2. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke vergelijking hoort bij drie vrienden die elk x euro plus 2 euro betalen, samen 21 euro?",
+        "ctx": "Drie vrienden kopen elk een kaartje van x euro en een drankje van 2 euro. Samen betalen ze 21 euro. Dat past bij de vergelijking 3(x + 2) = 21. Ook bij de omtrek van een rechthoek, 2(l + b), kom je haakjes tegen in een formule."
+       },
+       {
+        "v": "Zoek x als 3(x + 2) en 2x + 10 aan elkaar gelijk zijn.",
+        "o": [
+         "x = 8",
+         "x = 16",
+         "x = −4",
+         "x = 4"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 3,
+        "u": "Werk eerst de haakjes weg: vermenigvuldig elk getal binnen de haakjes met het getal ervoor. Breng daarna de x-termen naar één kant en de getallen naar de andere kant, deel door het getal bij x en controleer je antwoord door in te vullen.",
+        "uo": [
+         "Koos je x = 8? Dan werk je 3(x + 2) uit als 3x + 2. Ook de 2 moet met 3 vermenigvuldigd worden. Zo hoort het: 3x + 6 = 2x + 10, dus x = 4.",
+         "Koos je x = 16? Dan tel je 10 en 6 op. Je moet 6 aftrekken van 10. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je x = −4? Dan draai je het teken om. 3x − 2x = 10 − 6. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 3x + 6 = 2x + 10, dus x = 4, dus het antwoord is x = 4."
+        ],
+        "uh": "Zoek x als 3(x + 2) en 2x + 10 aan elkaar gelijk zijn.",
+        "ctx": "Bij een vergelijking met haakjes en x aan beide kanten werk je eerst de haakjes weg, dan haal je de x-termen bij elkaar en de getallen aan de andere kant. Bij 3(x + 2) = 2x + 10 krijg je 3x + 6 = 2x + 10 en dus x = 4."
+       },
+       {
+        "v": "Voor welke x is 2(3x − 1) gelijk aan 4x + 6?",
+        "o": [
+         "x = 4",
+         "x = 3,5",
+         "x = 8",
+         "x = 2"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 3,
+        "u": "Werk eerst de haakjes weg: vermenigvuldig elk getal binnen de haakjes met het getal ervoor. Breng daarna de x-termen naar één kant en de getallen naar de andere kant, deel door het getal bij x en controleer je antwoord door in te vullen.",
+        "uo": [
+         "Klopt: 6x − 2 = 4x + 6, dus 2x = 8 en x = 4, dus het antwoord is x = 4.",
+         "Koos je x = 3,5? Dan werk je 2(3x − 1) uit als 6x − 1. Ook de 1 moet met 2 vermenigvuldigd worden. Zo hoort het: 6x − 2 = 4x + 6, dus 2x = 8 en x = 4.",
+         "Koos je x = 8? Dan deel je niet door 2. Na 2x = 8 moet je delen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je x = 2? Dan deel je 4 door 2. Je moet 8 door 2 delen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Voor welke x is 2(3x − 1) gelijk aan 4x + 6?",
+        "ctx": "Bij een vergelijking met haakjes en x aan beide kanten werk je eerst de haakjes weg, dan haal je de x-termen bij elkaar en de getallen aan de andere kant. Bij 3(x + 2) = 2x + 10 krijg je 3x + 6 = 2x + 10 en dus x = 4."
+       },
+       {
+        "v": "Los op: 10 − (x − 2) = 5.",
+        "o": [
+         "x = 3",
+         "x = 17",
+         "x = 7",
+         "x = −7"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 1,
+        "u": "Werk eerst de haakjes weg: vermenigvuldig elk getal binnen de haakjes met het getal ervoor. Breng daarna de x-termen naar één kant en de getallen naar de andere kant, deel door het getal bij x en controleer je antwoord door in te vullen.",
+        "uo": [
+         "Koos je x = 3? Dan laat je het teken bij 2 staan. Het minteken draait − 2 om naar + 2. Zo hoort het: 10 − x + 2 = 5, dus 12 − x = 5 en x = 7.",
+         "Koos je x = 17? Dan tel je 12 en 5 op. Je moet 12 − x = 5 oplossen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 10 − x + 2 = 5, dus 12 − x = 5 en x = 7, dus het antwoord is x = 7.",
+         "Koos je x = −7? Dan denk je dat het antwoord negatief is. Uit −x = −7 volgt x = 7. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Los op: 10 − (x − 2) = 5.",
+        "ctx": "Staat er een minteken voor de haakjes, dan draai je alle tekens binnen de haakjes om: −(x − 4) = −x + 4. Bij −2(x + 3) vermenigvuldig je met −2: −2x − 6. Let goed op de tekens, want daar gaat het vaak mis."
+       },
+       {
+        "v": "Bepaal x bij 7x − 5 = 3x + 11.",
+        "o": [
+         "x = 16",
+         "x = 4",
+         "x = 6",
+         "x = 1,5"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 2,
+        "u": "Werk eerst de haakjes weg: vermenigvuldig elk getal binnen de haakjes met het getal ervoor. Breng daarna de x-termen naar één kant en de getallen naar de andere kant, deel door het getal bij x en controleer je antwoord door in te vullen.",
+        "uo": [
+         "Koos je x = 16? Dan deel je niet door 4. Na 4x = 16 moet je delen. Zo hoort het: 7x − 3x = 11 + 5, dus 4x = 16 en x = 4.",
+         "Klopt: 7x − 3x = 11 + 5, dus 4x = 16 en x = 4, dus het antwoord is x = 4.",
+         "Koos je x = 6? Dan trek je 5 van 11 af. Je moet 11 + 5 doen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je x = 1,5? Dan deel je 6 door 4. Je moet 16 door 4 delen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bepaal x bij 7x − 5 = 3x + 11.",
+        "ctx": "Staat x aan beide kanten, zoals in 5x = 2x + 9, dan haal je de x aan één kant weg door aan beide kanten hetzelfde af te trekken: 3x = 9. Daarna deel je door het getal bij x. Zo houd je x = … over."
+       },
+       {
+        "v": "Welke waarde van x hoort bij x + 9 = 3x − 1?",
+        "o": [
+         "x = 4",
+         "x = 10",
+         "x = −5",
+         "x = 5"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 2,
+        "u": "Werk eerst de haakjes weg: vermenigvuldig elk getal binnen de haakjes met het getal ervoor. Breng daarna de x-termen naar één kant en de getallen naar de andere kant, deel door het getal bij x en controleer je antwoord door in te vullen.",
+        "uo": [
+         "Koos je x = 4? Dan tel je 9 en 1 verkeerd op. 9 + 1 = 10. Zo hoort het: 9 + 1 = 3x − x, dus 10 = 2x en x = 5.",
+         "Koos je x = 10? Dan deel je niet door 2. Na 10 = 2x moet je delen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je x = −5? Dan zet je een minteken voor je antwoord. 10 = 2x geeft x = 5. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 9 + 1 = 3x − x, dus 10 = 2x en x = 5, dus het antwoord is x = 5."
+        ],
+        "uh": "Welke waarde van x hoort bij x + 9 = 3x − 1?",
+        "ctx": "Staat x aan beide kanten, zoals in 5x = 2x + 9, dan haal je de x aan één kant weg door aan beide kanten hetzelfde af te trekken: 3x = 9. Daarna deel je door het getal bij x. Zo houd je x = … over."
+       },
+       {
+        "v": "Een rechthoek heeft lengte x + 5 en breedte 3. De omtrek is 26 en geldt 2(x + 5 + 3) = 26. Wat is x?",
+        "o": [
+         "x = 5",
+         "x = 13",
+         "x = 10",
+         "x = 18"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 4,
+        "u": "Werk eerst de haakjes weg: vermenigvuldig elk getal binnen de haakjes met het getal ervoor. Breng daarna de x-termen naar één kant en de getallen naar de andere kant, deel door het getal bij x en controleer je antwoord door in te vullen.",
+        "uo": [
+         "Klopt: x + 8 = 13, dus x = 5, dus het antwoord is x = 5.",
+         "Koos je x = 13? Dan deel je 26 door 2 en vergeet je 8 af te trekken. Eerst x + 8 = 13. Zo hoort het: x + 8 = 13, dus x = 5.",
+         "Koos je x = 10? Dan trek je 16 van 26 af. Delen door 2 komt eerst. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je x = 18? Dan trek je 8 van 26 af. De haakjes moeten eerst worden verdeeld. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een rechthoek heeft lengte x + 5 en breedte 3. De omtrek is 26 en geldt 2(x + 5 + 3) = 26. Wat is x?",
+        "ctx": "Drie vrienden kopen elk een kaartje van x euro en een drankje van 2 euro. Samen betalen ze 21 euro. Dat past bij de vergelijking 3(x + 2) = 21. Ook bij de omtrek van een rechthoek, 2(l + b), kom je haakjes tegen in een formule."
+       },
+       {
+        "v": "Een leerling lost 2(x + 4) = 18 op: 2x + 4 = 18, dus x = 7. Wat ging er fout?",
+        "o": [
+         "er is niet door 2 gedeeld",
+         "er is 4 afgetrokken in plaats van opgeteld",
+         "de 4 is niet met 2 vermenigvuldigd",
+         "er ging niets fout"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 4,
+        "u": "Werk eerst de haakjes weg: vermenigvuldig elk getal binnen de haakjes met het getal ervoor. Breng daarna de x-termen naar één kant en de getallen naar de andere kant, deel door het getal bij x en controleer je antwoord door in te vullen.",
+        "uo": [
+         "Koos je er is niet door 2 gedeeld? Dan denk je dat het delen ontbreekt. Het delen is wel gedaan: 14 : 2 = 7. Zo hoort het: 2(x + 4) = 2x + 8 en dan 2x = 10 en x = 5.",
+         "Koos je er is 4 afgetrokken in plaats van opgeteld? Dan denk je dat de volgorde van aftrekken fout is. De fout zit bij de haakjes.",
+         "Klopt: 2(x + 4) = 2x + 8 en dan 2x = 10 en x = 5.",
+         "Koos je er ging niets fout? Dan controleer je niet door in te vullen. 2 · (7 + 4) = 22 en dat is niet 18. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een leerling lost 2(x + 4) = 18 op: 2x + 4 = 18, dus x = 7. Wat ging er fout?",
+        "ctx": "Je controleert een oplossing door x in te vullen in de oorspronkelijke vergelijking. Reken links en rechts uit en kijk of ze gelijk zijn. Zo ontdek je ook een fout bij het wegwerken van haakjes, bijvoorbeeld als een getal niet is meevermenigvuldigd."
+       },
+       {
+        "v": "Hoe groot is x als 4(x − 2) = 2(x + 3)?",
+        "o": [
+         "x = 14",
+         "x = 7",
+         "x = 2",
+         "x = 3,5"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 3,
+        "u": "Werk eerst de haakjes weg: vermenigvuldig elk getal binnen de haakjes met het getal ervoor. Breng daarna de x-termen naar één kant en de getallen naar de andere kant, deel door het getal bij x en controleer je antwoord door in te vullen.",
+        "uo": [
+         "Koos je x = 14? Dan deel je niet door 2. Na 2x = 14 moet je delen. Zo hoort het: 4x − 8 = 2x + 6, dus 2x = 14 en x = 7.",
+         "Klopt: 4x − 8 = 2x + 6, dus 2x = 14 en x = 7, dus het antwoord is x = 7.",
+         "Koos je x = 2? Dan werk je de haakjes verkeerd uit. 4(x − 2) = 4x − 8. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je x = 3,5? Dan deel je 7 door 2. Het is 14 : 2. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe groot is x als 4(x − 2) = 2(x + 3)?",
+        "ctx": "Bij een vergelijking met haakjes en x aan beide kanten werk je eerst de haakjes weg, dan haal je de x-termen bij elkaar en de getallen aan de andere kant. Bij 3(x + 2) = 2x + 10 krijg je 3x + 6 = 2x + 10 en dus x = 4."
+       },
+       {
+        "v": "Controleer x = 4 in 3(x + 2) = 2x + 10: wat blijkt?",
+        "o": [
+         "nee: 18 ≠ 10",
+         "nee: 14 ≠ 18",
+         "ja: 4 = 4",
+         "ja: 3 · 6 = 18 en 2 · 4 + 10 = 18"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 4,
+        "u": "Werk eerst de haakjes weg: vermenigvuldig elk getal binnen de haakjes met het getal ervoor. Breng daarna de x-termen naar één kant en de getallen naar de andere kant, deel door het getal bij x en controleer je antwoord door in te vullen.",
+        "uo": [
+         "Koos je nee: 18 ≠ 10? Dan vergelijk je met alleen 10. Reken beide kanten volledig uit. Zo hoort het: links 18 en rechts 18.",
+         "Koos je nee: 14 ≠ 18? Dan reken je links als 3 · 4 + 2. Eerst x + 2 = 6. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je ja: 4 = 4? Dan vergelijk je x met x. Je moet beide kanten uitrekenen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: links 18 en rechts 18, dus het antwoord is ja: 3 · 6 = 18 en 2 · 4 + 10 = 18."
+        ],
+        "uh": "Controleer x = 4 in 3(x + 2) = 2x + 10: wat blijkt?",
+        "ctx": "Je controleert een oplossing door x in te vullen in de oorspronkelijke vergelijking. Reken links en rechts uit en kijk of ze gelijk zijn. Zo ontdek je ook een fout bij het wegwerken van haakjes, bijvoorbeeld als een getal niet is meevermenigvuldigd."
+       },
+       {
+        "v": "Wat staat er na 6x − 2 = 4x + 6 als je 4x aftrekt en 2 optelt aan beide kanten?",
+        "o": [
+         "2x = 8",
+         "10x = 8",
+         "2x = 4",
+         "2x = 6"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 3,
+        "u": "Werk eerst de haakjes weg: vermenigvuldig elk getal binnen de haakjes met het getal ervoor. Breng daarna de x-termen naar één kant en de getallen naar de andere kant, deel door het getal bij x en controleer je antwoord door in te vullen.",
+        "uo": [
+         "Klopt: 6x − 4x = 2x en 6 + 2 = 8, dus het antwoord is 2x = 8.",
+         "Koos je 10x = 8? Dan tel je 4x erbij op in plaats van af te trekken. Het is 6x − 4x. Zo hoort het: 6x − 4x = 2x en 6 + 2 = 8.",
+         "Koos je 2x = 4? Dan trek je 2 af van 6. Je moet 2 optellen: 6 + 2. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 2x = 6? Dan vergeet je 2 op te tellen aan de rechterkant. Dat geeft 8. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat staat er na 6x − 2 = 4x + 6 als je 4x aftrekt en 2 optelt aan beide kanten?",
+        "ctx": "Bij een vergelijking met haakjes en x aan beide kanten werk je eerst de haakjes weg, dan haal je de x-termen bij elkaar en de getallen aan de andere kant. Bij 3(x + 2) = 2x + 10 krijg je 3x + 6 = 2x + 10 en dus x = 4."
+       }
+      ],
+      "oe": [
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een leerling lost de vergelijking 2(x + 3) = 14 op. Hij werkt eerst de haakjes weg, lost daarna de vergelijking met de weegschaalmethode op en controleert zijn antwoord door x in te vullen.",
+        "v": "Los op: 2(x + 3) = 14 en controleer.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "2x + 6 = 14 (1p). 2x = 8, dus x = 4 (1p). Controle: 2 · (4 + 3) = 14 (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een leerling lost de vergelijking 5x = 2x + 9 op. Hij haalt de x aan één kant bij elkaar door aan beide kanten hetzelfde af te trekken en deelt daarna door het getal bij x.",
+        "v": "Los op: 5x = 2x + 9.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "5x − 2x = 9 (1p). 3x = 9, want 5x − 2x = 3x (1p). x = 9 : 3 = 3; controle: 5 · 3 = 15 en 2 · 3 + 9 = 15 (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een leerling lost de vergelijking 3(x + 2) = 2x + 10 op. Hij werkt de haakjes weg, haalt de x-termen bij elkaar en controleert zijn antwoord door in beide kanten in te vullen.",
+        "v": "Los op: 3(x + 2) = 2x + 10.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "3x + 6 = 2x + 10 (1p). 3x − 2x = 10 − 6, dus x = 4 (1p). Controle: 3 · 6 = 18 en 2 · 4 + 10 = 18 (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Drie vrienden kopen elk een kaartje van x euro en een drankje van 2 euro. Samen betalen ze 21 euro. Een leerling stelt een vergelijking op met haakjes en berekent de prijs van een kaartje.",
+        "v": "Stel een vergelijking op en bereken x.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "3(x + 2) = 21 (1p). 3x + 6 = 21, dus 3x = 15 (1p). x = 5 euro (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een leerling lost 2(x + 4) = 18 op en krijgt x = 7. Een klasgenoot ziet dat er een fout in zit. De leerling zoekt de fout en lost de vergelijking daarna goed op.",
+        "v": "Welke fout is gemaakt? Los de vergelijking goed op.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "De 4 is niet met 2 vermenigvuldigd (1p). 2x + 8 = 18, dus 2x = 10 (1p). x = 5 (1p)."
+       }
+      ]
      }
     ]
    },
