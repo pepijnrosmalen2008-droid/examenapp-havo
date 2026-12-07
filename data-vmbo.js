@@ -47148,6 +47148,688 @@ var VAKKEN_VMBO = [
         "u": "20 minuten = 1/3 uur, dus t = 2⅓ uur (1p). s = 90 · 2⅓ (1p). s = 210 km (1p)."
        }
       ]
+     },
+     {
+      "id": "A2",
+      "lo": "wi.A.2",
+      "gs": 2,
+      "naam": "Eenvoudige vergelijkingen oplossen",
+      "beschrijving": "Je lost eenvoudige vergelijkingen op met de weegschaalmethode: wat je links doet, doe je rechts ook. Je lost vergelijkingen op met één of twee stappen, ook met min en negatieve uitkomsten, en controleert je antwoord door in te vullen.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "De weegschaalmethode",
+       "Vergelijkingen met twee stappen",
+       "Min en negatieve getallen",
+       "Vergelijkingen in situaties",
+       "Controleren door in te vullen"
+      ],
+      "sam": "Een vergelijking los je op met de weegschaalmethode: wat je links doet, doe je rechts ook. Bij plus of min gebruik je de tegengestelde bewerking en bij maal deel je. Bij een vergelijking met twee stappen, zoals 2x + 3 = 11, trek je eerst het losse getal af en deel je daarna door het getal bij x. Let op negatieve getallen en controleer altijd door x in te vullen. In situaties stel je eerst een vergelijking op.",
+      "begrippen": [
+       {
+        "t": "Vergelijking",
+        "d": "Een som met een gelijkteken en een onbekende, zoals 2x + 3 = 11."
+       },
+       {
+        "t": "Oplossen",
+        "d": "De waarde van x zoeken waarvoor de vergelijking klopt."
+       },
+       {
+        "t": "Onbekende",
+        "d": "De letter x waarvan je de waarde zoekt."
+       },
+       {
+        "t": "Weegschaalmethode",
+        "d": "Alles wat je links doet, doe je rechts ook."
+       },
+       {
+        "t": "Tegengestelde bewerking",
+        "d": "Plus en min heffen elkaar op; maal en delen ook."
+       },
+       {
+        "t": "Beide kanten",
+        "d": "Links en rechts van het gelijkteken."
+       },
+       {
+        "t": "Oplossing",
+        "d": "Het getal waarvoor de vergelijking klopt."
+       },
+       {
+        "t": "Controleren",
+        "d": "Je antwoord invullen om te zien of links en rechts gelijk zijn."
+       },
+       {
+        "t": "Vast bedrag",
+        "d": "Een bedrag dat je altijd betaalt, ook bij 0 kilometer of 0 uur."
+       },
+       {
+        "t": "Negatief getal",
+        "d": "Een getal onder nul, zoals −3."
+       },
+       {
+        "t": "Stap",
+        "d": "Eén bewerking aan beide kanten van de vergelijking."
+       },
+       {
+        "t": "Vereenvoudigen",
+        "d": "x + x samenvoegen tot 2x."
+       }
+      ],
+      "sv": [
+       {
+        "v": "Wat betekent het oplossen van een vergelijking?",
+        "o": [
+         "x uit de vergelijking weghalen",
+         "de waarde van x zoeken waarvoor het klopt",
+         "de vergelijking langer maken",
+         "het antwoord afronden op een geheel getal"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 0,
+        "u": "Werk stap voor stap: haal eerst het losse getal weg (optellen of aftrekken aan beide kanten) en deel daarna door het getal bij x. Doe alles links én rechts. Controleer je antwoord door x in te vullen in de oorspronkelijke vergelijking.",
+        "uo": [
+         "Koos je x uit de vergelijking weghalen? Dan denk je dat x moet verdwijnen. Je wilt juist weten welk getal x is. Zo hoort het: je zoekt het getal dat je voor x kunt invullen zodat links en rechts gelijk zijn.",
+         "Klopt: je zoekt het getal dat je voor x kunt invullen zodat links en rechts gelijk zijn.",
+         "Koos je de vergelijking langer maken? Dan denk je dat je er stappen bij schrijft. Je maakt de vergelijking steeds eenvoudiger.",
+         "Koos je het antwoord afronden op een geheel getal? Dan verwar je oplossen met afronden. Een oplossing kan ook een decimaal getal zijn."
+        ],
+        "uh": "Wat betekent het oplossen van een vergelijking?"
+       },
+       {
+        "v": "Wat is x als x + 5 = 12?",
+        "o": [
+         "x = 17",
+         "x = 60",
+         "x = 5",
+         "x = 7"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 1,
+        "u": "Werk stap voor stap: haal eerst het losse getal weg (optellen of aftrekken aan beide kanten) en deel daarna door het getal bij x. Doe alles links én rechts. Controleer je antwoord door x in te vullen in de oorspronkelijke vergelijking.",
+        "uo": [
+         "Koos je x = 17? Dan tel je 5 erbij op. Je moet 5 aftrekken om x vrij te krijgen. Zo hoort het: trek aan beide kanten 5 af: x = 12 − 5.",
+         "Koos je x = 60? Dan vermenigvuldig je 12 met 5. Bij plus hoort aftrekken. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je x = 5? Dan neem je het getal uit de vergelijking over. Dan klopt 5 + 5 niet met 12. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: trek aan beide kanten 5 af: x = 12 − 5, dus het antwoord is x = 7."
+        ],
+        "uh": "Wat is x als x + 5 = 12?"
+       },
+       {
+        "v": "Welke x past bij 3x = 12?",
+        "o": [
+         "x = 4",
+         "x = 9",
+         "x = 36",
+         "x = 15"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 0,
+        "u": "Werk stap voor stap: haal eerst het losse getal weg (optellen of aftrekken aan beide kanten) en deel daarna door het getal bij x. Doe alles links én rechts. Controleer je antwoord door x in te vullen in de oorspronkelijke vergelijking.",
+        "uo": [
+         "Klopt: deel beide kanten door 3: x = 12 : 3, dus het antwoord is x = 4.",
+         "Koos je x = 9? Dan trek je 3 van 12 af. Bij 3x staat een maalteken, dus delen. Zo hoort het: deel beide kanten door 3: x = 12 : 3.",
+         "Koos je x = 36? Dan vermenigvuldig je 12 met 3. Je moet door 3 delen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je x = 15? Dan tel je 3 bij 12 op. Bij 3x hoort delen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke x past bij 3x = 12?"
+       },
+       {
+        "v": "Welk getal moet x zijn als x − 4 = 9?",
+        "o": [
+         "x = 5",
+         "x = 36",
+         "x = 13",
+         "x = −5"
+        ],
+        "c": 2,
+        "d": 1,
+        "s": 1,
+        "u": "Werk stap voor stap: haal eerst het losse getal weg (optellen of aftrekken aan beide kanten) en deel daarna door het getal bij x. Doe alles links én rechts. Controleer je antwoord door x in te vullen in de oorspronkelijke vergelijking.",
+        "uo": [
+         "Koos je x = 5? Dan trek je 4 van 9 af. Bij min hoort optellen om x vrij te krijgen. Zo hoort het: tel aan beide kanten 4 op: x = 9 + 4.",
+         "Koos je x = 36? Dan vermenigvuldig je 9 met 4. Bij min hoort optellen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: tel aan beide kanten 4 op: x = 9 + 4, dus het antwoord is x = 13.",
+         "Koos je x = −5? Dan zet je een minteken voor je antwoord. 13 − 4 = 9 klopt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk getal moet x zijn als x − 4 = 9?"
+       },
+       {
+        "v": "Hoe haal je +5 weg aan de linkerkant van x + 5 = 12?",
+        "o": [
+         "door alleen links 5 af te trekken",
+         "door aan beide kanten 5 af te trekken",
+         "door aan beide kanten 5 op te tellen",
+         "door beide kanten door 5 te delen"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 1,
+        "u": "Werk stap voor stap: haal eerst het losse getal weg (optellen of aftrekken aan beide kanten) en deel daarna door het getal bij x. Doe alles links én rechts. Controleer je antwoord door x in te vullen in de oorspronkelijke vergelijking.",
+        "uo": [
+         "Koos je door alleen links 5 af te trekken? Dan doe je het maar aan één kant. De weegschaal komt dan uit evenwicht. Zo hoort het: je doet het tegenovergestelde van +5 en dat doe je links én rechts.",
+         "Klopt: je doet het tegenovergestelde van +5 en dat doe je links én rechts.",
+         "Koos je door aan beide kanten 5 op te tellen? Dan tel je 5 op in plaats van af te trekken. Dat maakt de + 5 nog groter.",
+         "Koos je door beide kanten door 5 te delen? Dan deel je door 5. Bij plus hoort aftrekken en bij maal hoort delen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe haal je +5 weg aan de linkerkant van x + 5 = 12?"
+       },
+       {
+        "v": "Hoe haal je de 3 weg bij 3x = 12?",
+        "o": [
+         "door aan beide kanten 3 af te trekken",
+         "door beide kanten met 3 te vermenigvuldigen",
+         "door alleen rechts door 3 te delen",
+         "door beide kanten door 3 te delen"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 0,
+        "u": "Werk stap voor stap: haal eerst het losse getal weg (optellen of aftrekken aan beide kanten) en deel daarna door het getal bij x. Doe alles links én rechts. Controleer je antwoord door x in te vullen in de oorspronkelijke vergelijking.",
+        "uo": [
+         "Koos je door aan beide kanten 3 af te trekken? Dan trek je 3 af. Bij 3x staat een keer-teken, geen plus. Zo hoort het: 3x betekent 3 keer x en het tegenovergestelde van maal is delen.",
+         "Koos je door beide kanten met 3 te vermenigvuldigen? Dan vermenigvuldig je met 3. Dan wordt de x nog groter. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je door alleen rechts door 3 te delen? Dan deel je maar één kant. Links én rechts moeten gelijk behandeld worden.",
+         "Klopt: 3x betekent 3 keer x en het tegenovergestelde van maal is delen."
+        ],
+        "uh": "Hoe haal je de 3 weg bij 3x = 12?"
+       },
+       {
+        "v": "Hoe controleer je dat x = 4 klopt bij 3x = 12?",
+        "o": [
+         "x = 4 invullen en kijken of er 12 uitkomt",
+         "x = 4 weglaten en kijken wat er overblijft",
+         "3 bij 12 optellen",
+         "de vergelijking nog een keer opschrijven"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 4,
+        "u": "Werk stap voor stap: haal eerst het losse getal weg (optellen of aftrekken aan beide kanten) en deel daarna door het getal bij x. Doe alles links én rechts. Controleer je antwoord door x in te vullen in de oorspronkelijke vergelijking.",
+        "uo": [
+         "Klopt: 3 · 4 = 12 klopt, dus het antwoord is x = 4 invullen en kijken of er 12 uitkomt.",
+         "Koos je x = 4 weglaten en kijken wat er overblijft? Dan laat je x weg. Bij controleren vul je het getal juist in. Zo hoort het: 3 · 4 = 12 klopt.",
+         "Koos je 3 bij 12 optellen? Dan tel je de getallen op. Dat is geen controle. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de vergelijking nog een keer opschrijven? Dan schrijf je alleen opnieuw op. Een controle doe je door in te vullen."
+        ],
+        "uh": "Hoe controleer je dat x = 4 klopt bij 3x = 12?"
+       },
+       {
+        "v": "Bereken x in 2x + 3 = 11.",
+        "o": [
+         "x = 8",
+         "x = 7",
+         "x = 4",
+         "x = 14"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 1,
+        "u": "Werk stap voor stap: haal eerst het losse getal weg (optellen of aftrekken aan beide kanten) en deel daarna door het getal bij x. Doe alles links én rechts. Controleer je antwoord door x in te vullen in de oorspronkelijke vergelijking.",
+        "uo": [
+         "Koos je x = 8? Dan trek je alleen 3 af en deel je niet door 2. Na 2x = 8 moet je delen. Zo hoort het: 11 − 3 = 8 en 8 : 2 = 4.",
+         "Koos je x = 7? Dan trek je 4 af in plaats van 3. Het losse getal is 3. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 11 − 3 = 8 en 8 : 2 = 4, dus het antwoord is x = 4.",
+         "Koos je x = 14? Dan tel je 3 op in plaats van af te trekken. Dan krijg je 14 en niet 8. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bereken x in 2x + 3 = 11.",
+        "ctx": "Bij een vergelijking met twee stappen, zoals 2x + 3 = 11, haal je eerst het losse getal weg door aan beide kanten 3 af te trekken. Daarna deel je beide kanten door het getal bij x. Zo houd je x = … over en kun je de waarde aflezen."
+       },
+       {
+        "v": "Welke x hoort bij 5x − 4 = 21?",
+        "o": [
+         "x = 25",
+         "x = 5",
+         "x = 3,4",
+         "x = 4,2"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 1,
+        "u": "Werk stap voor stap: haal eerst het losse getal weg (optellen of aftrekken aan beide kanten) en deel daarna door het getal bij x. Doe alles links én rechts. Controleer je antwoord door x in te vullen in de oorspronkelijke vergelijking.",
+        "uo": [
+         "Koos je x = 25? Dan tel je 4 erbij op en deel je niet door 5. Na 5x = 25 moet je delen. Zo hoort het: 21 + 4 = 25 en 25 : 5 = 5.",
+         "Klopt: 21 + 4 = 25 en 25 : 5 = 5, dus het antwoord is x = 5.",
+         "Koos je x = 3,4? Dan trek je 4 af in plaats van op te tellen. 21 − 4 = 17 geeft een vreemd antwoord. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je x = 4,2? Dan deel je 21 meteen door 5. Eerst moet je + 4 doen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke x hoort bij 5x − 4 = 21?",
+        "ctx": "Bij een vergelijking met twee stappen, zoals 2x + 3 = 11, haal je eerst het losse getal weg door aan beide kanten 3 af te trekken. Daarna deel je beide kanten door het getal bij x. Zo houd je x = … over en kun je de waarde aflezen."
+       },
+       {
+        "v": "Los op: x : 4 = 3.",
+        "o": [
+         "x = 0,75",
+         "x = 7",
+         "x = 1",
+         "x = 12"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 0,
+        "u": "Werk stap voor stap: haal eerst het losse getal weg (optellen of aftrekken aan beide kanten) en deel daarna door het getal bij x. Doe alles links én rechts. Controleer je antwoord door x in te vullen in de oorspronkelijke vergelijking.",
+        "uo": [
+         "Koos je x = 0,75? Dan deel je 3 door 4. Bij delen door 4 hoort vermenigvuldigen met 4. Zo hoort het: x : 4 betekent x gedeeld door 4. Doe aan beide kanten maal 4: 3 · 4 = 12.",
+         "Koos je x = 7? Dan tel je 4 bij 3 op. Het gaat om maal 4. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je x = 1? Dan trek je 3 van 4 af. Bij x : 4 hoort maal 4. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: x : 4 betekent x gedeeld door 4. Doe aan beide kanten maal 4: 3 · 4 = 12."
+        ],
+        "uh": "Los op: x : 4 = 3.",
+        "ctx": "Bij een vergelijking met twee stappen, zoals 2x + 3 = 11, haal je eerst het losse getal weg door aan beide kanten 3 af te trekken. Daarna deel je beide kanten door het getal bij x. Zo houd je x = … over en kun je de waarde aflezen."
+       },
+       {
+        "v": "Los op: 3x + 7 = 4.",
+        "o": [
+         "x = −1",
+         "x = 1",
+         "x = 3,67",
+         "x = −3,67"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 2,
+        "u": "Werk stap voor stap: haal eerst het losse getal weg (optellen of aftrekken aan beide kanten) en deel daarna door het getal bij x. Doe alles links én rechts. Controleer je antwoord door x in te vullen in de oorspronkelijke vergelijking.",
+        "uo": [
+         "Klopt: 4 − 7 = −3 en −3 : 3 = −1, dus het antwoord is x = −1.",
+         "Koos je x = 1? Dan laat je het minteken weg. 4 − 7 is negatief. Zo hoort het: 4 − 7 = −3 en −3 : 3 = −1.",
+         "Koos je x = 3,67? Dan tel je 7 bij 4 op en deel je door 3. Je moet 7 aftrekken. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je x = −3,67? Dan tel je 7 en 4 op en maak je het negatief. Eerst 4 − 7 = −3. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Los op: 3x + 7 = 4.",
+        "ctx": "Een vergelijking kan een negatieve oplossing hebben, of een min voor de x. Bij 3x + 7 = 4 trek je eerst 7 af: 3x = −3. Delen door een negatief getal of door 3 met een negatieve uitkomst geeft een negatief antwoord. Let goed op de tekens."
+       },
+       {
+        "v": "Bereken x in −2x = 10.",
+        "o": [
+         "x = 5",
+         "x = −20",
+         "x = −5",
+         "x = 8"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 2,
+        "u": "Werk stap voor stap: haal eerst het losse getal weg (optellen of aftrekken aan beide kanten) en deel daarna door het getal bij x. Doe alles links én rechts. Controleer je antwoord door x in te vullen in de oorspronkelijke vergelijking.",
+        "uo": [
+         "Koos je x = 5? Dan vergeet je het minteken. Een positief getal gedeeld door een negatief getal is negatief. Zo hoort het: deel beide kanten door −2: 10 : (−2) = −5.",
+         "Koos je x = −20? Dan vermenigvuldig je 10 met −2. Je moet delen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: deel beide kanten door −2: 10 : (−2) = −5.",
+         "Koos je x = 8? Dan tel je 10 en −2 op. Bij −2x hoort delen door −2. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bereken x in −2x = 10.",
+        "ctx": "Een vergelijking kan een negatieve oplossing hebben, of een min voor de x. Bij 3x + 7 = 4 trek je eerst 7 af: 3x = −3. Delen door een negatief getal of door 3 met een negatieve uitkomst geeft een negatief antwoord. Let goed op de tekens."
+       },
+       {
+        "v": "Welke x hoort bij 10 − x = 3?",
+        "o": [
+         "x = −7",
+         "x = 7",
+         "x = 13",
+         "x = 30"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 2,
+        "u": "Werk stap voor stap: haal eerst het losse getal weg (optellen of aftrekken aan beide kanten) en deel daarna door het getal bij x. Doe alles links én rechts. Controleer je antwoord door x in te vullen in de oorspronkelijke vergelijking.",
+        "uo": [
+         "Koos je x = −7? Dan denk je dat het minteken bij x het antwoord negatief maakt. 10 − 7 = 3 klopt. Zo hoort het: 10 − 7 = 3, dus x = 7.",
+         "Klopt: 10 − 7 = 3, dus x = 7, dus het antwoord is x = 7.",
+         "Koos je x = 13? Dan tel je 10 en 3 op. Dat levert 10 − 13 = −3. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je x = 30? Dan vermenigvuldig je 10 en 3. Probeer 7 in te vullen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke x hoort bij 10 − x = 3?",
+        "ctx": "Een vergelijking kan een negatieve oplossing hebben, of een min voor de x. Bij 3x + 7 = 4 trek je eerst 7 af: 3x = −3. Delen door een negatief getal of door 3 met een negatieve uitkomst geeft een negatief antwoord. Let goed op de tekens."
+       },
+       {
+        "v": "Een taxirit kost 4 euro plus 2 euro per km. Je betaalt 22 euro. Hoeveel km?",
+        "o": [
+         "11 km",
+         "13 km",
+         "18 km",
+         "9 km"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 3,
+        "u": "Werk stap voor stap: haal eerst het losse getal weg (optellen of aftrekken aan beide kanten) en deel daarna door het getal bij x. Doe alles links én rechts. Controleer je antwoord door x in te vullen in de oorspronkelijke vergelijking.",
+        "uo": [
+         "Koos je 11 km? Dan deel je 22 door 2 en vergeet je de 4 euro. De 4 euro betaal je altijd. Zo hoort het: 4 + 2k = 22, dus 2k = 18 en k = 9.",
+         "Koos je 13 km? Dan tel je 4 erbij op. Je moet 4 juist aftrekken. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 18 km? Dan trek je 4 af maar deel je niet door 2. Het is 2 euro per km. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 4 + 2k = 22, dus 2k = 18 en k = 9, dus het antwoord is 9 km."
+        ],
+        "uh": "Een taxirit kost 4 euro plus 2 euro per km. Je betaalt 22 euro. Hoeveel km?",
+        "ctx": "Een situatie vertaal je naar een vergelijking. Een taxirit kost een vast bedrag plus een bedrag per kilometer. Wil je weten hoeveel kilometer je voor een bepaald bedrag rijdt, dan stel je de kosten gelijk aan dat bedrag en los je de vergelijking op."
+       },
+       {
+        "v": "Sam heeft 50 euro en spaart 8 euro per week. Na hoeveel weken heeft hij 122 euro?",
+        "o": [
+         "9 weken",
+         "15,3 weken",
+         "21,5 weken",
+         "72 weken"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 3,
+        "u": "Werk stap voor stap: haal eerst het losse getal weg (optellen of aftrekken aan beide kanten) en deel daarna door het getal bij x. Doe alles links én rechts. Controleer je antwoord door x in te vullen in de oorspronkelijke vergelijking.",
+        "uo": [
+         "Klopt: 50 + 8w = 122, dus 8w = 72 en w = 9, dus het antwoord is 9 weken.",
+         "Koos je 15,3 weken? Dan deel je 122 door 8 en vergeet je de 50 euro. Je begint al met 50 euro. Zo hoort het: 50 + 8w = 122, dus 8w = 72 en w = 9.",
+         "Koos je 21,5 weken? Dan tel je 50 bij 122 op. Je moet 50 juist aftrekken. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 72 weken? Dan trek je 50 af maar deel je niet door 8. Hij spaart 8 euro per week. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Sam heeft 50 euro en spaart 8 euro per week. Na hoeveel weken heeft hij 122 euro?",
+        "ctx": "Een situatie vertaal je naar een vergelijking. Een taxirit kost een vast bedrag plus een bedrag per kilometer. Wil je weten hoeveel kilometer je voor een bepaald bedrag rijdt, dan stel je de kosten gelijk aan dat bedrag en los je de vergelijking op."
+       },
+       {
+        "v": "Klopt x = 5 bij de vergelijking 4x − 3 = 17?",
+        "o": [
+         "nee, want 4 · 5 = 20 en dat is niet 17",
+         "nee, want 5 is niet gelijk aan 17",
+         "ja, want 4 · 5 − 3 = 17",
+         "ja, want 4 + 5 − 3 = 6"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 4,
+        "u": "Werk stap voor stap: haal eerst het losse getal weg (optellen of aftrekken aan beide kanten) en deel daarna door het getal bij x. Doe alles links én rechts. Controleer je antwoord door x in te vullen in de oorspronkelijke vergelijking.",
+        "uo": [
+         "Koos je nee, want 4 · 5 = 20 en dat is niet 17? Dan kijk je maar naar een deel van de som. Je moet ook nog 3 aftrekken.",
+         "Koos je nee, want 5 is niet gelijk aan 17? Dan vergelijk je x zelf met 17. Je moet x invullen in de hele vergelijking.",
+         "Klopt: 4 · 5 = 20 en 20 − 3 = 17: links en rechts zijn gelijk.",
+         "Koos je ja, want 4 + 5 − 3 = 6? Dan tel je 4 en 5 op. Er staat 4 maal x. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Klopt x = 5 bij de vergelijking 4x − 3 = 17?",
+        "ctx": "Je controleert een oplossing door x in te vullen in de oorspronkelijke vergelijking. Komt links hetzelfde uit als rechts, dan klopt het antwoord. Zo vind je ook rekenfouten, bijvoorbeeld als je bij het oplossen een getal verkeerd aftrok of optelde."
+       },
+       {
+        "v": "Welk getal klopt bij 2x + 1 = 9: x = 3, x = 4 of x = 5?",
+        "o": [
+         "x = 3",
+         "x = 4",
+         "x = 5",
+         "geen van allemaal"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 4,
+        "u": "Werk stap voor stap: haal eerst het losse getal weg (optellen of aftrekken aan beide kanten) en deel daarna door het getal bij x. Doe alles links én rechts. Controleer je antwoord door x in te vullen in de oorspronkelijke vergelijking.",
+        "uo": [
+         "Koos je x = 3? Dan geef je 2 · 3 + 1 = 7. Dat is niet 9. Zo hoort het: 2 · 4 + 1 = 9.",
+         "Klopt: 2 · 4 + 1 = 9, dus het antwoord is x = 4.",
+         "Koos je x = 5? Dan geef je 2 · 5 + 1 = 11. Dat is te groot. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je geen van allemaal? Dan denk je dat het niet past. Invullen van 4 geeft precies 9. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk getal klopt bij 2x + 1 = 9: x = 3, x = 4 of x = 5?",
+        "ctx": "Je controleert een oplossing door x in te vullen in de oorspronkelijke vergelijking. Komt links hetzelfde uit als rechts, dan klopt het antwoord. Zo vind je ook rekenfouten, bijvoorbeeld als je bij het oplossen een getal verkeerd aftrok of optelde."
+       },
+       {
+        "v": "Een getal maal 3 plus 4 is 19. Welk getal is het?",
+        "o": [
+         "7,7",
+         "15",
+         "7",
+         "5"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 2,
+        "u": "Werk stap voor stap: haal eerst het losse getal weg (optellen of aftrekken aan beide kanten) en deel daarna door het getal bij x. Doe alles links én rechts. Controleer je antwoord door x in te vullen in de oorspronkelijke vergelijking.",
+        "uo": [
+         "Koos je 7,7? Dan tel je 4 bij 19 op. Je moet 4 aftrekken. Zo hoort het: 3x + 4 = 19, dus 3x = 15 en x = 5.",
+         "Koos je 15? Dan trek je 4 af maar deel je niet door 3. Na 3x = 15 moet je delen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 7? Dan neem je het verschil van 19 en 12 zonder de som op te schrijven. Schrijf eerst 3x + 4 = 19 op. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 3x + 4 = 19, dus 3x = 15 en x = 5, dus het antwoord is 5."
+        ],
+        "uh": "Een getal maal 3 plus 4 is 19. Welk getal is het?",
+        "ctx": "Een tekst zoals “een getal maal 3 plus 4 is 19” kun je als vergelijking opschrijven: 3x + 4 = 19. Je maakt van het onbekende getal een x, schrijft de bewerkingen in dezelfde volgorde op en lost de vergelijking daarna op met de weegschaalmethode."
+       },
+       {
+        "v": "Twee keer een getal min 6 is 10. Welk getal is het?",
+        "o": [
+         "8",
+         "2",
+         "5",
+         "16"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 2,
+        "u": "Werk stap voor stap: haal eerst het losse getal weg (optellen of aftrekken aan beide kanten) en deel daarna door het getal bij x. Doe alles links én rechts. Controleer je antwoord door x in te vullen in de oorspronkelijke vergelijking.",
+        "uo": [
+         "Klopt: 2x − 6 = 10, dus 2x = 16 en x = 8, dus het antwoord is 8.",
+         "Koos je 2? Dan trek je 6 en 10 van elkaar af. Bij 2x − 6 = 10 tel je eerst 6 op. Zo hoort het: 2x − 6 = 10, dus 2x = 16 en x = 8.",
+         "Koos je 5? Dan deel je 10 door 2 en vergeet je de 6. Eerst + 6, dan delen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 16? Dan tel je 6 op en deel je niet door 2. Na 2x = 16 moet je delen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Twee keer een getal min 6 is 10. Welk getal is het?",
+        "ctx": "Een tekst zoals “een getal maal 3 plus 4 is 19” kun je als vergelijking opschrijven: 3x + 4 = 19. Je maakt van het onbekende getal een x, schrijft de bewerkingen in dezelfde volgorde op en lost de vergelijking daarna op met de weegschaalmethode."
+       },
+       {
+        "v": "Twee keer mijn leeftijd plus 5 is 41. Hoe oud ben ik?",
+        "o": [
+         "36 jaar",
+         "20,5 jaar",
+         "18 jaar",
+         "23 jaar"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 3,
+        "u": "Werk stap voor stap: haal eerst het losse getal weg (optellen of aftrekken aan beide kanten) en deel daarna door het getal bij x. Doe alles links én rechts. Controleer je antwoord door x in te vullen in de oorspronkelijke vergelijking.",
+        "uo": [
+         "Koos je 36 jaar? Dan trek je 5 af maar deel je niet door 2. Het gaat om twee keer je leeftijd. Zo hoort het: 2x + 5 = 41, dus 2x = 36 en x = 18.",
+         "Koos je 20,5 jaar? Dan deel je 41 door 2 en vergeet je de 5. Eerst moet je 5 aftrekken. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 2x + 5 = 41, dus 2x = 36 en x = 18, dus het antwoord is 18 jaar.",
+         "Koos je 23 jaar? Dan tel je 5 bij 41 op. Je moet 5 juist aftrekken. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Twee keer mijn leeftijd plus 5 is 41. Hoe oud ben ik?",
+        "ctx": "Een situatie vertaal je naar een vergelijking. Een taxirit kost een vast bedrag plus een bedrag per kilometer. Wil je weten hoeveel kilometer je voor een bepaald bedrag rijdt, dan stel je de kosten gelijk aan dat bedrag en los je de vergelijking op."
+       },
+       {
+        "v": "Parkeren kost 3 euro plus 1,50 euro per uur. Je betaalt 9 euro. Hoeveel uur?",
+        "o": [
+         "6 uur",
+         "4 uur",
+         "2 uur",
+         "8 uur"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 3,
+        "u": "Werk stap voor stap: haal eerst het losse getal weg (optellen of aftrekken aan beide kanten) en deel daarna door het getal bij x. Doe alles links én rechts. Controleer je antwoord door x in te vullen in de oorspronkelijke vergelijking.",
+        "uo": [
+         "Koos je 6 uur? Dan trek je 3 af maar deel je niet door 1,5. Het is 1,50 euro per uur. Zo hoort het: 3 + 1,5u = 9, dus 1,5u = 6 en u = 4.",
+         "Klopt: 3 + 1,5u = 9, dus 1,5u = 6 en u = 4, dus het antwoord is 4 uur.",
+         "Koos je 2 uur? Dan neem je de helft van 4. Bereken 6 : 1,5. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 8 uur? Dan verdubbel je het juiste antwoord. 1,5 · 4 = 6 en 3 + 6 = 9. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Parkeren kost 3 euro plus 1,50 euro per uur. Je betaalt 9 euro. Hoeveel uur?",
+        "ctx": "Een situatie vertaal je naar een vergelijking. Een taxirit kost een vast bedrag plus een bedrag per kilometer. Wil je weten hoeveel kilometer je voor een bepaald bedrag rijdt, dan stel je de kosten gelijk aan dat bedrag en los je de vergelijking op."
+       },
+       {
+        "v": "Welke waarde heeft x als 4x − 8 = 0?",
+        "o": [
+         "x = 0",
+         "x = −2",
+         "x = 8",
+         "x = 2"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 2,
+        "u": "Werk stap voor stap: haal eerst het losse getal weg (optellen of aftrekken aan beide kanten) en deel daarna door het getal bij x. Doe alles links én rechts. Controleer je antwoord door x in te vullen in de oorspronkelijke vergelijking.",
+        "uo": [
+         "Koos je x = 0? Dan denk je dat 0 het antwoord is omdat rechts 0 staat. Invullen: 4 · 0 − 8 = −8. Zo hoort het: 4x = 8 en x = 2.",
+         "Koos je x = −2? Dan maak je het antwoord negatief. 4 · (−2) − 8 = −16. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je x = 8? Dan tel je 8 op en deel je niet door 4. Na 4x = 8 moet je delen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 4x = 8 en x = 2, dus het antwoord is x = 2."
+        ],
+        "uh": "Welke waarde heeft x als 4x − 8 = 0?",
+        "ctx": "Een vergelijking kan een negatieve oplossing hebben, of een min voor de x. Bij 3x + 7 = 4 trek je eerst 7 af: 3x = −3. Delen door een negatief getal of door 3 met een negatieve uitkomst geeft een negatief antwoord. Let goed op de tekens."
+       },
+       {
+        "v": "Wat is de oplossing van 7 − 3x = 1?",
+        "o": [
+         "x = 2",
+         "x = −2",
+         "x = 2,67",
+         "x = 6"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 2,
+        "u": "Werk stap voor stap: haal eerst het losse getal weg (optellen of aftrekken aan beide kanten) en deel daarna door het getal bij x. Doe alles links én rechts. Controleer je antwoord door x in te vullen in de oorspronkelijke vergelijking.",
+        "uo": [
+         "Klopt: 7 − 1 = 6 en −3x = −6, dus x = 2, dus het antwoord is x = 2.",
+         "Koos je x = −2? Dan verkeerd teken bij het delen. −6 : (−3) is positief. Zo hoort het: 7 − 1 = 6 en −3x = −6, dus x = 2.",
+         "Koos je x = 2,67? Dan tel je 1 bij 7 op. Je moet 1 aftrekken: 7 − 1 = 6. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je x = 6? Dan trek je 1 af maar deel je niet door 3. Het gaat om 3x. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat is de oplossing van 7 − 3x = 1?",
+        "ctx": "Een vergelijking kan een negatieve oplossing hebben, of een min voor de x. Bij 3x + 7 = 4 trek je eerst 7 af: 3x = −3. Delen door een negatief getal of door 3 met een negatieve uitkomst geeft een negatief antwoord. Let goed op de tekens."
+       },
+       {
+        "v": "Welk getal is x als 0,5x + 2 = 9?",
+        "o": [
+         "x = 3,5",
+         "x = 5,5",
+         "x = 14",
+         "x = 22"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 1,
+        "u": "Werk stap voor stap: haal eerst het losse getal weg (optellen of aftrekken aan beide kanten) en deel daarna door het getal bij x. Doe alles links én rechts. Controleer je antwoord door x in te vullen in de oorspronkelijke vergelijking.",
+        "uo": [
+         "Koos je x = 3,5? Dan vermenigvuldig je 7 met 0,5. Delen door 0,5 geeft een groter getal. Zo hoort het: 9 − 2 = 7 en 7 : 0,5 = 14.",
+         "Koos je x = 5,5? Dan tel je 2 bij 9 op en vermenigvuldig je met 0,5. Je moet 2 aftrekken en delen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 9 − 2 = 7 en 7 : 0,5 = 14, dus het antwoord is x = 14.",
+         "Koos je x = 22? Dan tel je 2 bij 9 op en deel je door 0,5. Je moet 2 aftrekken. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk getal is x als 0,5x + 2 = 9?",
+        "ctx": "Bij een vergelijking met twee stappen, zoals 2x + 3 = 11, haal je eerst het losse getal weg door aan beide kanten 3 af te trekken. Daarna deel je beide kanten door het getal bij x. Zo houd je x = … over en kun je de waarde aflezen."
+       },
+       {
+        "v": "Een leerling rekent: 2x + 6 = 14, dus 2x = 20 en x = 10. Wat ging er fout?",
+        "o": [
+         "er is niet door 2 gedeeld",
+         "er is 6 opgeteld in plaats van afgetrokken",
+         "het antwoord moet 7 zijn",
+         "er ging niets fout"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 4,
+        "u": "Werk stap voor stap: haal eerst het losse getal weg (optellen of aftrekken aan beide kanten) en deel daarna door het getal bij x. Doe alles links én rechts. Controleer je antwoord door x in te vullen in de oorspronkelijke vergelijking.",
+        "uo": [
+         "Koos je er is niet door 2 gedeeld? Dan denk je dat het delen ontbreekt. Er is wel gedeeld: 20 : 2 = 10. Zo hoort het: 14 + 6 = 20 is fout; het moet 14 − 6 = 8 zijn, dus x = 4.",
+         "Klopt: 14 + 6 = 20 is fout; het moet 14 − 6 = 8 zijn, dus x = 4.",
+         "Koos je het antwoord moet 7 zijn? Dan neem je 14 : 2. Eerst moet je de 6 aftrekken. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je er ging niets fout? Dan controleer je niet door in te vullen. 2 · 10 + 6 = 26 en dat is niet 14. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een leerling rekent: 2x + 6 = 14, dus 2x = 20 en x = 10. Wat ging er fout?",
+        "ctx": "Je controleert een oplossing door x in te vullen in de oorspronkelijke vergelijking. Komt links hetzelfde uit als rechts, dan klopt het antwoord. Zo vind je ook rekenfouten, bijvoorbeeld als je bij het oplossen een getal verkeerd aftrok of optelde."
+       },
+       {
+        "v": "Los op: x + x + 5 = 17.",
+        "o": [
+         "x = 12",
+         "x = 8,5",
+         "x = 11",
+         "x = 6"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 0,
+        "u": "Werk stap voor stap: haal eerst het losse getal weg (optellen of aftrekken aan beide kanten) en deel daarna door het getal bij x. Doe alles links én rechts. Controleer je antwoord door x in te vullen in de oorspronkelijke vergelijking.",
+        "uo": [
+         "Koos je x = 12? Dan trek je alleen 5 af. Na x + x = 12 moet je nog delen door 2. Zo hoort het: 2x + 5 = 17, dus 2x = 12 en x = 6.",
+         "Koos je x = 8,5? Dan deel je 17 door 2 en vergeet je de 5. Eerst moet je 5 aftrekken. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je x = 11? Dan trek je 6 af in plaats van 5. Het losse getal is 5. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 2x + 5 = 17, dus 2x = 12 en x = 6, dus het antwoord is x = 6."
+        ],
+        "uh": "Los op: x + x + 5 = 17.",
+        "ctx": "Een vergelijking is als een weegschaal in evenwicht: wat je links doet, moet je rechts ook doen. Zo blijft de vergelijking kloppen. Je haalt de x steeds meer vrij, tot er x = … staat. Met een weegschaal met x + 3 kg aan de ene kant en 10 kg aan de andere kant zoek je de waarde van x."
+       },
+       {
+        "v": "Op een weegschaal staat links x + 3 kg en rechts 10 kg. De schaal is in evenwicht. Wat is x?",
+        "o": [
+         "7 kg",
+         "13 kg",
+         "3 kg",
+         "30 kg"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 0,
+        "u": "Werk stap voor stap: haal eerst het losse getal weg (optellen of aftrekken aan beide kanten) en deel daarna door het getal bij x. Doe alles links én rechts. Controleer je antwoord door x in te vullen in de oorspronkelijke vergelijking.",
+        "uo": [
+         "Klopt: x + 3 = 10, dus x = 10 − 3 = 7, dus het antwoord is 7 kg.",
+         "Koos je 13 kg? Dan tel je 3 bij 10 op. Je moet 3 aftrekken. Zo hoort het: x + 3 = 10, dus x = 10 − 3 = 7.",
+         "Koos je 3 kg? Dan neem je het losse getal over. Dan zou links 6 kg zijn. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 30 kg? Dan vermenigvuldig je 10 met 3. Het gaat om een plussom. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Op een weegschaal staat links x + 3 kg en rechts 10 kg. De schaal is in evenwicht. Wat is x?",
+        "ctx": "Een vergelijking is als een weegschaal in evenwicht: wat je links doet, moet je rechts ook doen. Zo blijft de vergelijking kloppen. Je haalt de x steeds meer vrij, tot er x = … staat. Met een weegschaal met x + 3 kg aan de ene kant en 10 kg aan de andere kant zoek je de waarde van x."
+       }
+      ],
+      "oe": [
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een leerling lost de vergelijking 2x + 3 = 11 op met de weegschaalmethode. Hij schrijft elke stap onder elkaar op en doet elke bewerking aan beide kanten. Daarna controleert hij zijn antwoord door x in te vullen.",
+        "v": "Los op: 2x + 3 = 11 en controleer je antwoord.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Eerst 3 aftrekken: 2x = 8 (1p). Delen door 2: x = 4 (1p). Controle: 2 · 4 + 3 = 11 (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een taxirit kost 4 euro plus 2 euro per kilometer. Een leerling betaalt 22 euro en wil weten hoeveel kilometer hij heeft gereden. Hij stelt eerst een vergelijking op en lost die daarna stap voor stap op.",
+        "v": "Stel een vergelijking op en bereken het aantal kilometers.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "4 + 2k = 22 (1p). 2k = 22 − 4 = 18 (1p). k = 18 : 2 = 9, dus 9 kilometer gereden (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een leerling lost de vergelijking 3x + 7 = 4 op. De uitkomst is negatief en hij let goed op de tekens bij het aftrekken en delen. Hij controleert zijn antwoord door in te vullen.",
+        "v": "Los op: 3x + 7 = 4.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "7 aftrekken: 3x = −3 (1p). Delen door 3: x = −1 (1p). Controle: 3 · (−1) + 7 = 4 (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een leerling heeft het volgende opgeschreven: 2x + 6 = 14, dus 2x = 20 en x = 10. Een klasgenoot ziet een fout. De leerling zoekt de fout en lost de vergelijking daarna goed op.",
+        "v": "Welke fout is gemaakt? Los de vergelijking goed op.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Er is 6 opgeteld in plaats van afgetrokken (1p). 2x = 14 − 6 = 8 (1p). x = 4 (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een getal maal 3 plus 4 is 19. Een leerling schrijft dit eerst als vergelijking op, lost de vergelijking op met de weegschaalmethode en controleert zijn antwoord door het getal in te vullen.",
+        "v": "Schrijf een vergelijking op en bereken het getal.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "3x + 4 = 19 (1p). 3x = 15, dus x = 5 (1p). Controle: 3 · 5 + 4 = 19 (1p)."
+       }
+      ]
      }
     ]
    },

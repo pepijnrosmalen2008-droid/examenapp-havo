@@ -1458,6 +1458,27 @@ var VAKKEN_VMBO = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "A2",
+      "lo": "wi.A.2",
+      "gs": 2,
+      "naam": "Eenvoudige vergelijkingen oplossen",
+      "beschrijving": "Je lost eenvoudige vergelijkingen op met de weegschaalmethode: wat je links doet, doe je rechts ook. Je lost vergelijkingen op met één of twee stappen, ook met min en negatieve uitkomsten, en controleert je antwoord door in te vullen.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "De weegschaalmethode",
+       "Vergelijkingen met twee stappen",
+       "Min en negatieve getallen",
+       "Vergelijkingen in situaties",
+       "Controleren door in te vullen"
+      ],
+      "nSv": 27,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },

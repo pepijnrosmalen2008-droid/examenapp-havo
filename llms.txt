@@ -5,7 +5,7 @@
 Volledige beschrijving (functies, inhoud per niveau, prijs, wat Slagio niet is): https://slagio.nl/llms-full.txt
 
 ## In het kort
-- 12 vakken havo, 16 vakken vwo, 12 vakken vmbo; 30.622 oefenvragen en 4.346 begrippen.
+- 12 vakken havo, 16 vakken vwo, 12 vakken vmbo; 30.649 oefenvragen en 4.346 begrippen.
 - Adaptief oefenen: na een fout een vraag over hetzelfde onderwerp, een niveau makkelijker; uitleg bij elk fout antwoord.
 - Foutenboek en herhalen met gespreide herhaling, beheersing per leerdoel, studieplan tot het examen.
 - Examens met klok, proefexamens in examenstijl met modelantwoord en puntenverdeling, archief met officiële oude examens.
@@ -405,6 +405,7 @@ Volledige beschrijving (functies, inhoud per niveau, prijs, wat Slagio niet is):
 - [Goede zinnen bouwen: woordvolgorde (Engels VMBO)](https://slagio.nl/leren/vmbo/engels/goede-zinnen-bouwen-woordvolgorde.html): Je leert in het Engels zinnen met de goede woordvolgorde te schrijven: onderwerp, werkwoord en object, bijwoorden als always op de juiste plek, plaats voor…
 - [Spelling, leestekens en hoofdletters (Engels VMBO)](https://slagio.nl/leren/vmbo/engels/spelling-leestekens-en-hoofdletters.html): Je leert in het Engels goed te spellen en te interpungeren: je gebruikt hoofdletters bij namen, dagen en talen, leestekens zoals komma, vraagteken en…
 - [Formules invullen en uitrekenen (Wiskunde VMBO)](https://slagio.nl/leren/vmbo/wiskunde/formules-invullen-en-uitrekenen.html): Je vult een getal in op de plaats van een letter in een formule en rekent de uitkomst uit in de goede volgorde: eerst haakjes, dan maal en delen, dan plus en…
+- [Eenvoudige vergelijkingen oplossen (Wiskunde VMBO)](https://slagio.nl/leren/vmbo/wiskunde/eenvoudige-vergelijkingen-oplossen.html): Je lost eenvoudige vergelijkingen op met de weegschaalmethode: wat je links doet, doe je rechts ook. Je lost vergelijkingen op met één of twee stappen, ook…
 
 ## Examenvragen in examenstijl (met modelantwoord en puntenverdeling)
 - [Examenvragen Nederlands HAVO](https://slagio.nl/leren/havo/nederlands/examenvragen.html): 11 vragen uit een Slagio-proefexamen
