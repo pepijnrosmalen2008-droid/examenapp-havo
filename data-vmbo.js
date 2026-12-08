@@ -51903,6 +51903,688 @@ var VAKKEN_VMBO = [
         "u": "10% = 12, dus 30% = 36 (1p). 5% = 6 (1p). 35% = 36 + 6 = 42 (1p)."
        }
       ]
+     },
+     {
+      "id": "B2",
+      "lo": "wi.B.2",
+      "gs": 2,
+      "naam": "Korting, btw en procentuele toename uitrekenen",
+      "beschrijving": "Je rekent met korting, btw en een toename of afname in procenten: je berekent de prijs na korting, de prijs met btw, het nieuwe bedrag na een stijging of daling en hoeveel procent iets veranderd is.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Korting berekenen",
+       "Prijs na korting",
+       "Btw berekenen",
+       "Toename en afname",
+       "Procentuele verandering"
+      ],
+      "sam": "Bij korting reken je het percentage van de prijs uit en trek je dat af, of je neemt direct 100% min de korting van de prijs. Btw is een belasting die bovenop de prijs komt: 21% bij het hoge tarief en 9% bij het lage tarief. Bij een toename tel je het percentage erbij op en bij een afname trek je het eraf. Hoeveel procent iets veranderd is, bereken je met verandering : oude bedrag. Een factor zoals 1,05 betekent 5% erbij en 0,9 betekent 10% eraf.",
+      "begrippen": [
+       {
+        "t": "Korting",
+        "d": "Een bedrag dat van de prijs afgaat; een percentage van de prijs."
+       },
+       {
+        "t": "Belasting",
+        "d": "Btw: een bedrag dat bovenop de prijs komt, 21% of 9%."
+       },
+       {
+        "t": "Prijs",
+        "d": "Het bedrag dat je betaalt."
+       },
+       {
+        "t": "Toename",
+        "d": "Een bedrag dat groter wordt met een percentage."
+       },
+       {
+        "t": "Afname",
+        "d": "Een bedrag dat kleiner wordt met een percentage."
+       },
+       {
+        "t": "Percentage",
+        "d": "Een deel per honderd, zoals 25%."
+       },
+       {
+        "t": "Factor",
+        "d": "Het getal waarmee je vermenigvuldigt, zoals 1,05 voor 5% erbij."
+       },
+       {
+        "t": "Exclusief",
+        "d": "Een prijs zonder btw; de btw komt er nog bij."
+       },
+       {
+        "t": "Inclusief",
+        "d": "Een prijs met btw erbij; je betaalt dan het totaalbedrag."
+       },
+       {
+        "t": "Bedrag",
+        "d": "Een hoeveelheid geld in euro."
+       },
+       {
+        "t": "Tarief",
+        "d": "Het btw-percentage: hoog 21%, laag 9%."
+       },
+       {
+        "t": "Verandering",
+        "d": "Het verschil tussen het oude en het nieuwe bedrag."
+       }
+      ],
+      "sv": [
+       {
+        "v": "Waarom betaal je bij korting minder?",
+        "o": [
+         "er komt een deel bij de prijs",
+         "er gaat een deel van de prijs af",
+         "de winkel verhoogt de prijs",
+         "je betaalt een belasting"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 0,
+        "u": "Bereken eerst het percentage van het bedrag (korting, btw of toename) en tel dat erbij op of trek het eraf. Voor de prijs na korting kun je ook direct (100% min de korting) van de prijs nemen. Een verandering in procenten is de verandering gedeeld door het oude bedrag.",
+        "uo": [
+         "Koos je er komt een deel bij de prijs? Dan verwar je korting met een toeslag. Bij korting wordt de prijs lager. Zo hoort het: bij korting betaal je minder dan de normale prijs.",
+         "Klopt: bij korting betaal je minder dan de normale prijs.",
+         "Koos je de winkel verhoogt de prijs? Dan denk je dat de prijs omhoog gaat. Bij korting wordt de prijs lager. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je je betaalt een belasting? Dan verwar je korting met btw. Btw komt bovenop de prijs. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom betaal je bij korting minder?"
+       },
+       {
+        "v": "Hoeveel procent van de prijs betaal je bij 20% korting?",
+        "o": [
+         "20%",
+         "120%",
+         "2%",
+         "80%"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 1,
+        "u": "Bereken eerst het percentage van het bedrag (korting, btw of toename) en tel dat erbij op of trek het eraf. Voor de prijs na korting kun je ook direct (100% min de korting) van de prijs nemen. Een verandering in procenten is de verandering gedeeld door het oude bedrag.",
+        "uo": [
+         "Koos je 20%? Dan neem je het kortingspercentage. Je betaalt de rest. Zo hoort het: 100% min 20% is 80%.",
+         "Koos je 120%? Dan tel je 20% erbij op. Bij korting trek je het af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 2%? Dan deel je 20 door 10. 100% min 20% is 80%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 100% min 20% is 80%, dus het antwoord is 80%."
+        ],
+        "uh": "Hoeveel procent van de prijs betaal je bij 20% korting?"
+       },
+       {
+        "v": "Wat is btw?",
+        "o": [
+         "een belasting die bovenop de prijs komt",
+         "een korting op de prijs",
+         "het verschil tussen twee prijzen",
+         "de kosten van de verpakking"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 2,
+        "u": "Bereken eerst het percentage van het bedrag (korting, btw of toename) en tel dat erbij op of trek het eraf. Voor de prijs na korting kun je ook direct (100% min de korting) van de prijs nemen. Een verandering in procenten is de verandering gedeeld door het oude bedrag.",
+        "uo": [
+         "Klopt: de btw betaal je aan de overheid via de winkel.",
+         "Koos je een korting op de prijs? Dan verwar je btw met korting. Btw maakt de prijs hoger. Zo hoort het: de btw betaal je aan de overheid via de winkel.",
+         "Koos je het verschil tussen twee prijzen? Dan verwar je btw met een prijsverschil. Btw is een belasting. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de kosten van de verpakking? Dan verzin je een uitleg. Btw is een belasting. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat is btw?"
+       },
+       {
+        "v": "Welk percentage heeft het hoge btw-tarief?",
+        "o": [
+         "9%",
+         "12% (cijfers verwisseld)",
+         "21%",
+         "50%"
+        ],
+        "c": 2,
+        "d": 1,
+        "s": 2,
+        "u": "Bereken eerst het percentage van het bedrag (korting, btw of toename) en tel dat erbij op of trek het eraf. Voor de prijs na korting kun je ook direct (100% min de korting) van de prijs nemen. Een verandering in procenten is de verandering gedeeld door het oude bedrag.",
+        "uo": [
+         "Koos je 9%? Dan neem je het lage tarief. Dat is 9%. Zo hoort het: het hoge tarief is 21 procent.",
+         "Koos je 12% (cijfers verwisseld)? Dan verwissel je cijfers. Het hoge tarief is 21%. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: het hoge tarief is 21 procent, dus het antwoord is 21%.",
+         "Koos je 50%? Dan neem je een onjuist tarief. Het hoge tarief is 21%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk percentage heeft het hoge btw-tarief?"
+       },
+       {
+        "v": "Welk percentage heeft het lage btw-tarief?",
+        "o": [
+         "21%",
+         "9%",
+         "19%",
+         "1%"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 2,
+        "u": "Bereken eerst het percentage van het bedrag (korting, btw of toename) en tel dat erbij op of trek het eraf. Voor de prijs na korting kun je ook direct (100% min de korting) van de prijs nemen. Een verandering in procenten is de verandering gedeeld door het oude bedrag.",
+        "uo": [
+         "Koos je 21%? Dan neem je het hoge tarief. Het lage is 9%. Zo hoort het: het lage tarief is 9 procent.",
+         "Klopt: het lage tarief is 9 procent, dus het antwoord is 9%.",
+         "Koos je 19%? Dan verwissel je cijfers. Het lage tarief is 9%. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 1%? Dan neem je een onjuist tarief. Het lage tarief is 9%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk percentage heeft het lage btw-tarief?"
+       },
+       {
+        "v": "Wat doe je bij een toename van 10%?",
+        "o": [
+         "je trekt 10% van het bedrag af",
+         "je deelt het bedrag door 10",
+         "je vermenigvuldigt het bedrag met 10",
+         "je telt 10% van het bedrag erbij op"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 3,
+        "u": "Bereken eerst het percentage van het bedrag (korting, btw of toename) en tel dat erbij op of trek het eraf. Voor de prijs na korting kun je ook direct (100% min de korting) van de prijs nemen. Een verandering in procenten is de verandering gedeeld door het oude bedrag.",
+        "uo": [
+         "Koos je je trekt 10% van het bedrag af? Dan verwar je toename met afname. Bij toename tel je erbij op. Zo hoort het: toename betekent dat het bedrag groter wordt.",
+         "Koos je je deelt het bedrag door 10? Dan deel je door 10. Dat is 10% zelf, niet het nieuwe bedrag. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je je vermenigvuldigt het bedrag met 10? Dan vermenigvuldig je met 10. Dat is 1000%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: toename betekent dat het bedrag groter wordt."
+        ],
+        "uh": "Wat doe je bij een toename van 10%?"
+       },
+       {
+        "v": "Een prijs daalt met 10%. Welke bewerking hoort hierbij?",
+        "o": [
+         "10% van de prijs aftrekken",
+         "10% van de prijs erbij tellen",
+         "10 euro aftrekken",
+         "de prijs delen door 10"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 3,
+        "u": "Bereken eerst het percentage van het bedrag (korting, btw of toename) en tel dat erbij op of trek het eraf. Voor de prijs na korting kun je ook direct (100% min de korting) van de prijs nemen. Een verandering in procenten is de verandering gedeeld door het oude bedrag.",
+        "uo": [
+         "Klopt: dalen betekent dat het bedrag kleiner wordt.",
+         "Koos je 10% van de prijs erbij tellen? Dan tel je erbij op. Dalen is aftrekken. Zo hoort het: dalen betekent dat het bedrag kleiner wordt.",
+         "Koos je 10 euro aftrekken? Dan trek je 10 euro af. Het gaat om 10 procent. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de prijs delen door 10? Dan deel je door 10. Dat is 10% zelf. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een prijs daalt met 10%. Welke bewerking hoort hierbij?"
+       },
+       {
+        "v": "Een jas kost 80 euro met 25% korting. Hoeveel korting is dat?",
+        "o": [
+         "25 euro (het percentage)",
+         "5 euro",
+         "20 euro",
+         "60 euro"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 0,
+        "u": "Bereken eerst het percentage van het bedrag (korting, btw of toename) en tel dat erbij op of trek het eraf. Voor de prijs na korting kun je ook direct (100% min de korting) van de prijs nemen. Een verandering in procenten is de verandering gedeeld door het oude bedrag.",
+        "uo": [
+         "Koos je 25 euro (het percentage)? Dan neem je het percentage als bedrag. Je moet 25% van 80 nemen. Zo hoort het: 25% is een kwart en een kwart van 80 is 20.",
+         "Koos je 5 euro? Dan trek je 75 van 80 af. Reken 25% van 80. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 25% is een kwart en een kwart van 80 is 20.",
+         "Koos je 60 euro? Dan neem je de prijs na korting. Gevraagd is de korting. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een jas kost 80 euro met 25% korting. Hoeveel korting is dat?",
+        "ctx": "Bij korting trekt de winkel een percentage van de prijs af. Je berekent eerst de korting in euro, bijvoorbeeld 25% van 80 euro is 20 euro, en trekt die af van de prijs: 80 min 20 is 60 euro. Dat is wat je betaalt."
+       },
+       {
+        "v": "Wat betaal je voor de jas van 80 euro met 25% korting?",
+        "o": [
+         "20 euro",
+         "60 euro",
+         "105 euro",
+         "55 euro"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 1,
+        "u": "Bereken eerst het percentage van het bedrag (korting, btw of toename) en tel dat erbij op of trek het eraf. Voor de prijs na korting kun je ook direct (100% min de korting) van de prijs nemen. Een verandering in procenten is de verandering gedeeld door het oude bedrag.",
+        "uo": [
+         "Koos je 20 euro? Dan neem je alleen de korting. Trek die af van de prijs. Zo hoort het: 80 min 20 is 60.",
+         "Klopt: 80 min 20 is 60, dus het antwoord is 60 euro.",
+         "Koos je 105 euro? Dan tel je 25 erbij op. Bij korting trek je af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 55 euro? Dan trek je 25 af. Je moet 25% van 80 aftrekken. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat betaal je voor de jas van 80 euro met 25% korting?",
+        "ctx": "Bij korting trekt de winkel een percentage van de prijs af. Je berekent eerst de korting in euro, bijvoorbeeld 25% van 80 euro is 20 euro, en trekt die af van de prijs: 80 min 20 is 60 euro. Dat is wat je betaalt."
+       },
+       {
+        "v": "Je betaalt 80% van de prijs. Hoeveel procent korting is dat?",
+        "o": [
+         "80%",
+         "8%",
+         "100%",
+         "20%"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 1,
+        "u": "Bereken eerst het percentage van het bedrag (korting, btw of toename) en tel dat erbij op of trek het eraf. Voor de prijs na korting kun je ook direct (100% min de korting) van de prijs nemen. Een verandering in procenten is de verandering gedeeld door het oude bedrag.",
+        "uo": [
+         "Koos je 80%? Dan neem je het betaalde percentage. De korting is de rest. Zo hoort het: 100% min 80% is 20%.",
+         "Koos je 8%? Dan deel je 80 door 10. 100 min 80 is 20. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 100%? Dan neem je het geheel. De korting is 20%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 100% min 80% is 20%, dus het antwoord is 20%."
+        ],
+        "uh": "Je betaalt 80% van de prijs. Hoeveel procent korting is dat?",
+        "ctx": "Je kunt ook direct rekenen met wat je betaalt. Bij 20% korting betaal je 80% van de prijs, bij 15% korting 85% en bij 25% korting 75%. Je neemt dan 100% min het kortingspercentage van de oorspronkelijke prijs."
+       },
+       {
+        "v": "Schoenen van 120 euro hebben 15% korting. Wat betaal je?",
+        "o": [
+         "102 euro",
+         "18 euro",
+         "138 euro (korting erbij)",
+         "105 euro"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 1,
+        "u": "Bereken eerst het percentage van het bedrag (korting, btw of toename) en tel dat erbij op of trek het eraf. Voor de prijs na korting kun je ook direct (100% min de korting) van de prijs nemen. Een verandering in procenten is de verandering gedeeld door het oude bedrag.",
+        "uo": [
+         "Klopt: 15% is 18, dus 120 min 18 is 102, dus het antwoord is 102 euro.",
+         "Koos je 18 euro? Dan neem je alleen de korting. Trek die af van 120. Zo hoort het: 15% is 18, dus 120 min 18 is 102.",
+         "Koos je 138 euro (korting erbij)? Dan tel je 18 erbij op. Bij korting trek je af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 105 euro? Dan trek je 15 af van 120. Je moet 15% van 120 aftrekken. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Schoenen van 120 euro hebben 15% korting. Wat betaal je?",
+        "ctx": "Je kunt ook direct rekenen met wat je betaalt. Bij 20% korting betaal je 80% van de prijs, bij 15% korting 85% en bij 25% korting 75%. Je neemt dan 100% min het kortingspercentage van de oorspronkelijke prijs."
+       },
+       {
+        "v": "Een prijs van 200 euro is zonder btw. Hoeveel btw is 21% daarvan?",
+        "o": [
+         "21 euro",
+         "4,20 euro",
+         "42 euro",
+         "221 euro"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 2,
+        "u": "Bereken eerst het percentage van het bedrag (korting, btw of toename) en tel dat erbij op of trek het eraf. Voor de prijs na korting kun je ook direct (100% min de korting) van de prijs nemen. Een verandering in procenten is de verandering gedeeld door het oude bedrag.",
+        "uo": [
+         "Koos je 21 euro? Dan neem je het percentage als bedrag. Je moet 21% van 200 nemen. Zo hoort het: 10% is 20, dus 20% is 40 en 1% is 2, samen 42.",
+         "Koos je 4,20 euro? Dan deel je door 100 en vermenigvuldig je niet met 200. 21% van 200 is 42. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 10% is 20, dus 20% is 40 en 1% is 2, samen 42.",
+         "Koos je 221 euro? Dan tel je 21 erbij op. Gevraagd is de btw. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een prijs van 200 euro is zonder btw. Hoeveel btw is 21% daarvan?",
+        "ctx": "Btw is een belasting die bovenop de prijs komt. Het hoge tarief is 21% en het lage tarief is 9%. Je berekent de btw als percentage van de prijs zonder btw en telt die erbij op voor de prijs met btw."
+       },
+       {
+        "v": "Welke prijs hoort bij 200 euro plus 21% btw?",
+        "o": [
+         "221 euro (21 erbij)",
+         "242 euro",
+         "200 euro",
+         "42 euro"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 2,
+        "u": "Bereken eerst het percentage van het bedrag (korting, btw of toename) en tel dat erbij op of trek het eraf. Voor de prijs na korting kun je ook direct (100% min de korting) van de prijs nemen. Een verandering in procenten is de verandering gedeeld door het oude bedrag.",
+        "uo": [
+         "Koos je 221 euro (21 erbij)? Dan tel je 21 erbij op. Je moet 42 euro btw erbij tellen. Zo hoort het: 200 plus 42 is 242.",
+         "Klopt: 200 plus 42 is 242, dus het antwoord is 242 euro.",
+         "Koos je 200 euro? Dan neem je de prijs zonder btw. Je moet de btw erbij tellen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 42 euro? Dan neem je alleen de btw. Tel die bij de prijs op. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke prijs hoort bij 200 euro plus 21% btw?",
+        "ctx": "Btw is een belasting die bovenop de prijs komt. Het hoge tarief is 21% en het lage tarief is 9%. Je berekent de btw als percentage van de prijs zonder btw en telt die erbij op voor de prijs met btw."
+       },
+       {
+        "v": "Over 50 euro wordt 9% btw gerekend. Hoeveel is dat?",
+        "o": [
+         "45 euro (90%)",
+         "0,45 euro (delen door 1000)",
+         "9 euro",
+         "4,50 euro"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 2,
+        "u": "Bereken eerst het percentage van het bedrag (korting, btw of toename) en tel dat erbij op of trek het eraf. Voor de prijs na korting kun je ook direct (100% min de korting) van de prijs nemen. Een verandering in procenten is de verandering gedeeld door het oude bedrag.",
+        "uo": [
+         "Koos je 45 euro (90%)? Dan neem je 90%. 9% is veel kleiner. Zo hoort het: 10% is 5 en 9% is iets minder: 4,50.",
+         "Koos je 0,45 euro (delen door 1000)? Dan deel je door 1000. 9% van 50 is 4,50. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 9 euro? Dan neem je het percentage als bedrag. Je moet 9% van 50 nemen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 10% is 5 en 9% is iets minder: 4,50, dus het antwoord is 4,50 euro."
+        ],
+        "uh": "Over 50 euro wordt 9% btw gerekend. Hoeveel is dat?",
+        "ctx": "Btw is een belasting die bovenop de prijs komt. Het hoge tarief is 21% en het lage tarief is 9%. Je berekent de btw als percentage van de prijs zonder btw en telt die erbij op voor de prijs met btw."
+       },
+       {
+        "v": "Een loon van 1500 euro stijgt met 4%. Hoeveel komt er bij?",
+        "o": [
+         "60 euro",
+         "4 euro",
+         "600 euro",
+         "1504 euro"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 3,
+        "u": "Bereken eerst het percentage van het bedrag (korting, btw of toename) en tel dat erbij op of trek het eraf. Voor de prijs na korting kun je ook direct (100% min de korting) van de prijs nemen. Een verandering in procenten is de verandering gedeeld door het oude bedrag.",
+        "uo": [
+         "Klopt: 1% is 15 en 4% is 60, dus het antwoord is 60 euro.",
+         "Koos je 4 euro? Dan neem je het percentage als bedrag. Je moet 4% van 1500 nemen. Zo hoort het: 1% is 15 en 4% is 60.",
+         "Koos je 600 euro? Dan neem je 40%. 4% is veel kleiner. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 1504 euro? Dan tel je 4 erbij op. Je moet 4% van 1500 erbij tellen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een loon van 1500 euro stijgt met 4%. Hoeveel komt er bij?",
+        "ctx": "Bij een toename of afname verandert een bedrag met een percentage. Je berekent dat percentage van het oude bedrag en telt het erbij op bij een toename en trekt het eraf bij een afname. Zo vind je het nieuwe bedrag."
+       },
+       {
+        "v": "Hoeveel is het nieuwe loon van 1500 euro na 4% stijging?",
+        "o": [
+         "60 euro",
+         "1504 euro (4 euro erbij)",
+         "1560 euro",
+         "1440 euro (4% eraf)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 3,
+        "u": "Bereken eerst het percentage van het bedrag (korting, btw of toename) en tel dat erbij op of trek het eraf. Voor de prijs na korting kun je ook direct (100% min de korting) van de prijs nemen. Een verandering in procenten is de verandering gedeeld door het oude bedrag.",
+        "uo": [
+         "Koos je 60 euro? Dan neem je alleen de stijging. Tel die bij het loon op. Zo hoort het: 1500 plus 60 is 1560.",
+         "Koos je 1504 euro (4 euro erbij)? Dan tel je 4 euro erbij op. Je moet 4% van 1500 erbij tellen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 1500 plus 60 is 1560, dus het antwoord is 1560 euro.",
+         "Koos je 1440 euro (4% eraf)? Dan trek je 60 af. Bij een stijging tel je erbij op. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel is het nieuwe loon van 1500 euro na 4% stijging?",
+        "ctx": "Bij een toename of afname verandert een bedrag met een percentage. Je berekent dat percentage van het oude bedrag en telt het erbij op bij een toename en trekt het eraf bij een afname. Zo vind je het nieuwe bedrag."
+       },
+       {
+        "v": "Een prijs stijgt van 20 naar 25 euro. Hoeveel procent is dat?",
+        "o": [
+         "5%",
+         "25%",
+         "20%",
+         "125%"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 4,
+        "u": "Bereken eerst het percentage van het bedrag (korting, btw of toename) en tel dat erbij op of trek het eraf. Voor de prijs na korting kun je ook direct (100% min de korting) van de prijs nemen. Een verandering in procenten is de verandering gedeeld door het oude bedrag.",
+        "uo": [
+         "Koos je 5%? Dan neem je het verschil als percentage. Je moet delen door het oude bedrag. Zo hoort het: 5 meer op 20 is 5 : 20 = 0,25.",
+         "Klopt: 5 meer op 20 is 5 : 20 = 0,25, dus het antwoord is 25%.",
+         "Koos je 20%? Dan neem je de oude prijs als percentage. Je moet 5 : 20 uitrekenen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 125%? Dan neem je de nieuwe prijs ten opzichte van de oude. Gevraagd is de toename. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een prijs stijgt van 20 naar 25 euro. Hoeveel procent is dat?",
+        "ctx": "Hoeveel procent een bedrag veranderd is, bereken je met de verandering gedeeld door het oude bedrag. Een toename van 20 naar 25 is 5 meer, dus 5 : 20 = 0,25 en dat is 25%. Reken altijd vanaf het oude bedrag, niet vanaf het nieuwe."
+       },
+       {
+        "v": "Een prijs gaat van 25 terug naar 20 euro. Hoeveel procent is die daling?",
+        "o": [
+         "5%",
+         "25% (door het nieuwe bedrag)",
+         "80% (wat je overhoudt)",
+         "20%"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 4,
+        "u": "Bereken eerst het percentage van het bedrag (korting, btw of toename) en tel dat erbij op of trek het eraf. Voor de prijs na korting kun je ook direct (100% min de korting) van de prijs nemen. Een verandering in procenten is de verandering gedeeld door het oude bedrag.",
+        "uo": [
+         "Koos je 5%? Dan neem je het verschil als percentage. Je moet delen door het oude bedrag. Zo hoort het: 5 minder op 25 is 5 : 25 = 0,20.",
+         "Koos je 25% (door het nieuwe bedrag)? Dan deel je door 20 in plaats van 25. Reken vanaf het oude bedrag. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 80% (wat je overhoudt)? Dan neem je wat je overhoudt. De daling is 20%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 5 minder op 25 is 5 : 25 = 0,20, dus het antwoord is 20%."
+        ],
+        "uh": "Een prijs gaat van 25 terug naar 20 euro. Hoeveel procent is die daling?",
+        "ctx": "Hoeveel procent een bedrag veranderd is, bereken je met de verandering gedeeld door het oude bedrag. Een toename van 20 naar 25 is 5 meer, dus 5 : 20 = 0,25 en dat is 25%. Reken altijd vanaf het oude bedrag, niet vanaf het nieuwe."
+       },
+       {
+        "v": "Een fiets kost 250 euro met 10% korting. Er komt 15 euro bezorgkosten bij. Wat betaal je in totaal?",
+        "o": [
+         "240 euro",
+         "225 euro",
+         "265 euro (zonder korting)",
+         "235 euro"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 1,
+        "u": "Bereken eerst het percentage van het bedrag (korting, btw of toename) en tel dat erbij op of trek het eraf. Voor de prijs na korting kun je ook direct (100% min de korting) van de prijs nemen. Een verandering in procenten is de verandering gedeeld door het oude bedrag.",
+        "uo": [
+         "Klopt: 10% korting is 25, dus 225 en dan 15 erbij is 240.",
+         "Koos je 225 euro? Dan vergeet je de bezorgkosten. Tel de 15 euro erbij op. Zo hoort het: 10% korting is 25, dus 225 en dan 15 erbij is 240.",
+         "Koos je 265 euro (zonder korting)? Dan tel je de bezorgkosten erbij zonder de korting. Trek eerst 25 af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 235 euro? Dan trek je de bezorgkosten af. Die komen erbij. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een fiets kost 250 euro met 10% korting. Er komt 15 euro bezorgkosten bij. Wat betaal je in totaal?",
+        "ctx": "Bij korting trekt de winkel een percentage van de prijs af. Je berekent eerst de korting in euro, bijvoorbeeld 25% van 80 euro is 20 euro, en trekt die af van de prijs: 80 min 20 is 60 euro. Dat is wat je betaalt."
+       },
+       {
+        "v": "Een telefoon heeft 20% korting en kost nu 240 euro. Wat was de oude prijs?",
+        "o": [
+         "288 euro",
+         "260 euro (20 erbij)",
+         "300 euro",
+         "192 euro"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 0,
+        "u": "Bereken eerst het percentage van het bedrag (korting, btw of toename) en tel dat erbij op of trek het eraf. Voor de prijs na korting kun je ook direct (100% min de korting) van de prijs nemen. Een verandering in procenten is de verandering gedeeld door het oude bedrag.",
+        "uo": [
+         "Koos je 288 euro? Dan tel je 20% van 240 erbij op. 240 is 80% van de oude prijs. Zo hoort het: 80% is 240, dus 10% is 30 en 100% is 300.",
+         "Koos je 260 euro (20 erbij)? Dan tel je 20 erbij op. Je moet delen door 0,8. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 80% is 240, dus 10% is 30 en 100% is 300.",
+         "Koos je 192 euro? Dan trek je 20% van 240 af. De oude prijs is hoger dan 240. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een telefoon heeft 20% korting en kost nu 240 euro. Wat was de oude prijs?",
+        "ctx": "In een winkel vergelijk je prijzen met korting. Je rekent bij elk aanbod de prijs na korting uit en vergelijkt de bedragen. Bij een omgekeerde vraag weet je de prijs na korting en zoek je de oorspronkelijke prijs of het kortingspercentage."
+       },
+       {
+        "v": "Een product kost nu 45 euro in plaats van 60 euro. Hoeveel procent korting is dat?",
+        "o": [
+         "15% (de korting zelf)",
+         "25%",
+         "45% (de nieuwe prijs)",
+         "33%"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 4,
+        "u": "Bereken eerst het percentage van het bedrag (korting, btw of toename) en tel dat erbij op of trek het eraf. Voor de prijs na korting kun je ook direct (100% min de korting) van de prijs nemen. Een verandering in procenten is de verandering gedeeld door het oude bedrag.",
+        "uo": [
+         "Koos je 15% (de korting zelf)? Dan neem je de korting als percentage. Je moet delen door de oude prijs. Zo hoort het: 15 euro korting op 60 is 15 : 60 = 0,25.",
+         "Klopt: 15 euro korting op 60 is 15 : 60 = 0,25, dus het antwoord is 25%.",
+         "Koos je 45% (de nieuwe prijs)? Dan neem je de nieuwe prijs als percentage. Gevraagd is de korting. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 33%? Dan deel je 15 door 45. Reken vanaf de oude prijs. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een product kost nu 45 euro in plaats van 60 euro. Hoeveel procent korting is dat?",
+        "ctx": "In een winkel vergelijk je prijzen met korting. Je rekent bij elk aanbod de prijs na korting uit en vergelijkt de bedragen. Bij een omgekeerde vraag weet je de prijs na korting en zoek je de oorspronkelijke prijs of het kortingspercentage."
+       },
+       {
+        "v": "Een prijs inclusief 21% btw is 121 euro. Wat is de prijs zonder btw?",
+        "o": [
+         "95,59 euro",
+         "142,41 euro",
+         "110 euro",
+         "100 euro"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 2,
+        "u": "Bereken eerst het percentage van het bedrag (korting, btw of toename) en tel dat erbij op of trek het eraf. Voor de prijs na korting kun je ook direct (100% min de korting) van de prijs nemen. Een verandering in procenten is de verandering gedeeld door het oude bedrag.",
+        "uo": [
+         "Koos je 95,59 euro? Dan trek je 21% van 121 af. De btw is 21% van de prijs zonder btw. Zo hoort het: 121 is 121% en 100% is dus 121 : 1,21 = 100.",
+         "Koos je 142,41 euro? Dan tel je 21% erbij op. Je zoekt de prijs zonder btw. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 110 euro? Dan trek je 10% af. De prijs zonder btw is 100. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 121 is 121% en 100% is dus 121 : 1,21 = 100."
+        ],
+        "uh": "Een prijs inclusief 21% btw is 121 euro. Wat is de prijs zonder btw?",
+        "ctx": "Btw is een belasting die bovenop de prijs komt. Het hoge tarief is 21% en het lage tarief is 9%. Je berekent de btw als percentage van de prijs zonder btw en telt die erbij op voor de prijs met btw."
+       },
+       {
+        "v": "Een account heeft 500 volgers en groeit in een jaar met 20%. Hoeveel volgers zijn het daarna?",
+        "o": [
+         "600",
+         "520 (20 erbij)",
+         "100",
+         "700 (40% erbij)"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 3,
+        "u": "Bereken eerst het percentage van het bedrag (korting, btw of toename) en tel dat erbij op of trek het eraf. Voor de prijs na korting kun je ook direct (100% min de korting) van de prijs nemen. Een verandering in procenten is de verandering gedeeld door het oude bedrag.",
+        "uo": [
+         "Klopt: 20% van 500 is 100 en 500 plus 100 is 600.",
+         "Koos je 520 (20 erbij)? Dan tel je 20 erbij op. Je moet 20% van 500 erbij tellen. Zo hoort het: 20% van 500 is 100 en 500 plus 100 is 600.",
+         "Koos je 100? Dan neem je alleen de groei. Tel die bij 500 op. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 700 (40% erbij)? Dan tel je 40% erbij op. 20% van 500 is 100. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een account heeft 500 volgers en groeit in een jaar met 20%. Hoeveel volgers zijn het daarna?",
+        "ctx": "Bij een toename of afname verandert een bedrag met een percentage. Je berekent dat percentage van het oude bedrag en telt het erbij op bij een toename en trekt het eraf bij een afname. Zo vind je het nieuwe bedrag."
+       },
+       {
+        "v": "Een bedrag van 200 euro daalt met 30%. Wat is het nieuwe bedrag?",
+        "o": [
+         "60 euro",
+         "170 euro (30 eraf)",
+         "140 euro",
+         "230 euro (30 erbij)"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 3,
+        "u": "Bereken eerst het percentage van het bedrag (korting, btw of toename) en tel dat erbij op of trek het eraf. Voor de prijs na korting kun je ook direct (100% min de korting) van de prijs nemen. Een verandering in procenten is de verandering gedeeld door het oude bedrag.",
+        "uo": [
+         "Koos je 60 euro? Dan neem je alleen de daling. Trek die af van 200. Zo hoort het: 30% van 200 is 60 en 200 min 60 is 140.",
+         "Koos je 170 euro (30 eraf)? Dan trek je 30 af. Je moet 30% van 200 aftrekken. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 30% van 200 is 60 en 200 min 60 is 140, dus het antwoord is 140 euro.",
+         "Koos je 230 euro (30 erbij)? Dan tel je 30 erbij op. Bij een daling trek je af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een bedrag van 200 euro daalt met 30%. Wat is het nieuwe bedrag?",
+        "ctx": "Bij een toename of afname verandert een bedrag met een percentage. Je berekent dat percentage van het oude bedrag en telt het erbij op bij een toename en trekt het eraf bij een afname. Zo vind je het nieuwe bedrag."
+       },
+       {
+        "v": "Welke verandering hoort bij een factor van 1,05?",
+        "o": [
+         "een korting van 5%",
+         "een toename van 5%",
+         "een toename van 105%",
+         "een afname van 5%"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 4,
+        "u": "Bereken eerst het percentage van het bedrag (korting, btw of toename) en tel dat erbij op of trek het eraf. Voor de prijs na korting kun je ook direct (100% min de korting) van de prijs nemen. Een verandering in procenten is de verandering gedeeld door het oude bedrag.",
+        "uo": [
+         "Koos je een korting van 5%? Dan verwar je toename met korting. Boven 1 is toename. Zo hoort het: 1,05 is 105% en dat is 5% meer.",
+         "Klopt: 1,05 is 105% en dat is 5% meer, dus het antwoord is een toename van 5%.",
+         "Koos je een toename van 105%? Dan lees je 105% als toename. Dat is het nieuwe bedrag, de toename is 5%. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je een afname van 5%? Dan verwar je toename met afname. Boven 1 is toename. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke verandering hoort bij een factor van 1,05?",
+        "ctx": "Hoeveel procent een bedrag veranderd is, bereken je met de verandering gedeeld door het oude bedrag. Een toename van 20 naar 25 is 5 meer, dus 5 : 20 = 0,25 en dat is 25%. Reken altijd vanaf het oude bedrag, niet vanaf het nieuwe."
+       },
+       {
+        "v": "Je vermenigvuldigt een bedrag met 0,9. Wat gebeurt er met het bedrag?",
+        "o": [
+         "een afname van 90%",
+         "een toename van 9%",
+         "een toename van 10%",
+         "een afname van 10%"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 4,
+        "u": "Bereken eerst het percentage van het bedrag (korting, btw of toename) en tel dat erbij op of trek het eraf. Voor de prijs na korting kun je ook direct (100% min de korting) van de prijs nemen. Een verandering in procenten is de verandering gedeeld door het oude bedrag.",
+        "uo": [
+         "Koos je een afname van 90%? Dan lees je 90% als afname. Dat is wat overblijft, de afname is 10%. Zo hoort het: 0,9 is 90% en dat is 10% minder.",
+         "Koos je een toename van 9%? Dan verwar je afname met toename. Onder 1 is afname. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je een toename van 10%? Dan verwar je afname met toename. Onder 1 is afname. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 0,9 is 90% en dat is 10% minder, dus het antwoord is een afname van 10%."
+        ],
+        "uh": "Je vermenigvuldigt een bedrag met 0,9. Wat gebeurt er met het bedrag?",
+        "ctx": "Hoeveel procent een bedrag veranderd is, bereken je met de verandering gedeeld door het oude bedrag. Een toename van 20 naar 25 is 5 meer, dus 5 : 20 = 0,25 en dat is 25%. Reken altijd vanaf het oude bedrag, niet vanaf het nieuwe."
+       },
+       {
+        "v": "Winkel A geeft 20% korting op 60 euro. Winkel B vraagt 50 euro. Welke is goedkoper?",
+        "o": [
+         "winkel A, die kost 48 euro",
+         "winkel B",
+         "ze zijn even duur",
+         "dat is niet te zeggen"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 0,
+        "u": "Bereken eerst het percentage van het bedrag (korting, btw of toename) en tel dat erbij op of trek het eraf. Voor de prijs na korting kun je ook direct (100% min de korting) van de prijs nemen. Een verandering in procenten is de verandering gedeeld door het oude bedrag.",
+        "uo": [
+         "Klopt: 20% van 60 is 12 en 60 min 12 is 48, dus het antwoord is winkel A, die kost 48 euro.",
+         "Koos je winkel B? Dan kijk je alleen naar het kortingspercentage. Reken de prijs van A uit: 48 euro. Zo hoort het: 20% van 60 is 12 en 60 min 12 is 48.",
+         "Koos je ze zijn even duur? Dan denk je dat de prijzen gelijk zijn. A kost 48 en B kost 50. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je dat is niet te zeggen? Dan denk je dat het niet te berekenen is. Reken de prijs na korting uit. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Winkel A geeft 20% korting op 60 euro. Winkel B vraagt 50 euro. Welke is goedkoper?",
+        "ctx": "In een winkel vergelijk je prijzen met korting. Je rekent bij elk aanbod de prijs na korting uit en vergelijkt de bedragen. Bij een omgekeerde vraag weet je de prijs na korting en zoek je de oorspronkelijke prijs of het kortingspercentage."
+       }
+      ],
+      "oe": [
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een jas kost 80 euro. Er is 25% korting. Een leerling berekent eerst hoeveel de korting is in euro en daarna wat hij moet betalen. Hij controleert zijn antwoord door 75% van 80 euro uit te rekenen.",
+        "v": "Bereken de korting en de prijs na korting.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "25% van 80 = 20 euro (1p). 80 − 20 = 60 euro (1p). Controle: 75% van 80 = 60 euro (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een prijs is 200 euro zonder btw. Een leerling berekent de btw met het hoge tarief van 21% en bepaalt de prijs inclusief btw. Hij schrijft zijn tussenstappen op en controleert met een schatting.",
+        "v": "Bereken de btw en de prijs inclusief btw.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "21% van 200 = 42 euro (1p). 200 + 42 = 242 euro (1p). De prijs inclusief btw is 242 euro (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een loon van 1500 euro stijgt met 4%. Een leerling berekent hoeveel er bij komt en wat het nieuwe loon is. Daarna rekent hij het loon nog eens uit met de factor 1,04 om te controleren.",
+        "v": "Bereken het nieuwe loon.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "4% van 1500 = 60 euro (1p). 1500 + 60 = 1560 euro (1p). Controle: 1500 · 1,04 = 1560 euro (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een prijs stijgt van 20 naar 25 euro. Een leerling berekent hoeveel procent de stijging is en vergelijkt dat met de daling van 25 naar 20. Hij legt uit waarom de percentages verschillen.",
+        "v": "Bereken beide percentages en leg het verschil uit.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Stijging: 5 : 20 = 25% (1p). Daling: 5 : 25 = 20% (1p). Je deelt telkens door het oude bedrag, en dat verschilt (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een telefoon heeft 20% korting en kost nu 240 euro. Een leerling berekent de oude prijs door te bedenken dat 240 euro gelijk is aan 80% van de oude prijs. Hij controleert zijn antwoord.",
+        "v": "Bereken de oude prijs van de telefoon.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "80% is 240, dus 10% is 30 (1p). 100% is 300 euro (1p). Controle: 20% van 300 = 60 en 300 − 60 = 240 (1p)."
+       }
+      ]
      }
     ]
    },

@@ -1603,6 +1603,27 @@ var VAKKEN_VMBO = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "B2",
+      "lo": "wi.B.2",
+      "gs": 2,
+      "naam": "Korting, btw en procentuele toename uitrekenen",
+      "beschrijving": "Je rekent met korting, btw en een toename of afname in procenten: je berekent de prijs na korting, de prijs met btw, het nieuwe bedrag na een stijging of daling en hoeveel procent iets veranderd is.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Korting berekenen",
+       "Prijs na korting",
+       "Btw berekenen",
+       "Toename en afname",
+       "Procentuele verandering"
+      ],
+      "nSv": 27,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },
