@@ -52585,6 +52585,688 @@ var VAKKEN_VMBO = [
         "u": "80% is 240, dus 10% is 30 (1p). 100% is 300 euro (1p). Controle: 20% van 300 = 60 en 300 − 60 = 240 (1p)."
        }
       ]
+     },
+     {
+      "id": "B3",
+      "lo": "wi.B.3",
+      "gs": 2,
+      "naam": "Eenheden van lengte, gewicht, inhoud en tijd omrekenen",
+      "beschrijving": "Je rekent eenheden van lengte, gewicht, inhoud en tijd om door te vermenigvuldigen of te delen met 10, 100, 1000 of 60, gebruikt dat in situaties met afstanden, recepten en reistijden en rekent een snelheid om van km per uur naar m per seconde.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Lengte omrekenen",
+       "Gewicht omrekenen",
+       "Inhoud omrekenen",
+       "Tijd omrekenen",
+       "Omrekenen in situaties"
+      ],
+      "sam": "Bij omrekenen gaat het om de omrekengetallen: 1 km = 1000 m, 1 m = 100 cm, 1 cm = 10 mm, 1 kg = 1000 g, 1 ton = 1000 kg, 1 l = 1000 ml, 1 uur = 60 minuten, 1 dag = 24 uur. Van een grote naar een kleine eenheid vermenigvuldig je, van een kleine naar een grote deel je. Bij tijd werk je met 60 en niet met 100. In situaties reken je eerst alles om naar dezelfde eenheid. Een snelheid van 72 km per uur is 20 meter per seconde.",
+      "begrippen": [
+       {
+        "t": "Eenheid",
+        "d": "Een maat waarmee je iets meet, zoals meter, gram of liter."
+       },
+       {
+        "t": "Kilometer",
+        "d": "Een lengte-eenheid van 1000 meter, gebruikt voor lange afstanden."
+       },
+       {
+        "t": "Meter",
+        "d": "100 centimeter."
+       },
+       {
+        "t": "Centimeter",
+        "d": "Een honderdste meter, 10 millimeter."
+       },
+       {
+        "t": "Kilogram",
+        "d": "Een gewichtseenheid van 1000 gram, gebruikt voor zwaardere dingen."
+       },
+       {
+        "t": "Gram",
+        "d": "Een duizendste kilogram."
+       },
+       {
+        "t": "Liter",
+        "d": "1000 milliliter, 100 centiliter of 10 deciliter."
+       },
+       {
+        "t": "Milliliter",
+        "d": "Een duizendste liter."
+       },
+       {
+        "t": "Uur",
+        "d": "Een tijdseenheid van 60 minuten; een dag heeft 24 uur."
+       },
+       {
+        "t": "Minuut",
+        "d": "60 seconden."
+       },
+       {
+        "t": "Omrekenen",
+        "d": "Van de ene eenheid naar de andere gaan met maal of delen."
+       },
+       {
+        "t": "Snelheid",
+        "d": "Afstand per tijd, bijvoorbeeld km per uur of m per seconde."
+       }
+      ],
+      "sv": [
+       {
+        "v": "Een kilometer is hoeveel meter?",
+        "o": [
+         "100 meter",
+         "1000 meter",
+         "10 meter",
+         "10 000 meter"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 0,
+        "u": "Reken van een grote naar een kleine eenheid met vermenigvuldigen en van een kleine naar een grote eenheid met delen. Onthoud de omrekengetallen: 1 km = 1000 m, 1 m = 100 cm, 1 kg = 1000 g, 1 l = 1000 ml, 1 uur = 60 minuten. Controleer of het antwoord een logisch getal is.",
+        "uo": [
+         "Koos je 100 meter? Dan verwar je kilometer met hectometer. Kilo is duizend. Zo hoort het: kilo betekent duizend.",
+         "Klopt: kilo betekent duizend, dus het antwoord is 1000 meter.",
+         "Koos je 10 meter? Dan neem je een veel te klein getal. Kilo is duizend. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 10 000 meter? Dan neem je een tien keer te groot getal. Kilo is duizend. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een kilometer is hoeveel meter?"
+       },
+       {
+        "v": "Hoeveel centimeter gaan er in een meter?",
+        "o": [
+         "10 centimeter",
+         "1000 centimeter",
+         "1 centimeter",
+         "100 centimeter"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 0,
+        "u": "Reken van een grote naar een kleine eenheid met vermenigvuldigen en van een kleine naar een grote eenheid met delen. Onthoud de omrekengetallen: 1 km = 1000 m, 1 m = 100 cm, 1 kg = 1000 g, 1 l = 1000 ml, 1 uur = 60 minuten. Controleer of het antwoord een logisch getal is.",
+        "uo": [
+         "Koos je 10 centimeter? Dan verwar je centimeter met decimeter. Er gaan 100 cm in een meter. Zo hoort het: centi betekent honderdste.",
+         "Koos je 1000 centimeter? Dan verwar je met millimeters. Er gaan 100 cm in een meter. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 1 centimeter? Dan denk je dat ze gelijk zijn. Er gaan 100 cm in een meter. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: centi betekent honderdste, dus het antwoord is 100 centimeter."
+        ],
+        "uh": "Hoeveel centimeter gaan er in een meter?"
+       },
+       {
+        "v": "Een kilogram weegt hoeveel gram?",
+        "o": [
+         "1000 gram",
+         "100 gram",
+         "10 gram",
+         "500 gram"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 1,
+        "u": "Reken van een grote naar een kleine eenheid met vermenigvuldigen en van een kleine naar een grote eenheid met delen. Onthoud de omrekengetallen: 1 km = 1000 m, 1 m = 100 cm, 1 kg = 1000 g, 1 l = 1000 ml, 1 uur = 60 minuten. Controleer of het antwoord een logisch getal is.",
+        "uo": [
+         "Klopt: kilo betekent duizend, dus het antwoord is 1000 gram.",
+         "Koos je 100 gram? Dan verwar je kilogram met hectogram. Kilo is duizend. Zo hoort het: kilo betekent duizend.",
+         "Koos je 10 gram? Dan neem je een veel te klein getal. Kilo is duizend. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 500 gram? Dan neem je de helft. Een kilogram is 1000 gram. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een kilogram weegt hoeveel gram?"
+       },
+       {
+        "v": "Een liter is hoeveel milliliter?",
+        "o": [
+         "100 milliliter",
+         "10 milliliter",
+         "1000 milliliter",
+         "60 milliliter"
+        ],
+        "c": 2,
+        "d": 1,
+        "s": 2,
+        "u": "Reken van een grote naar een kleine eenheid met vermenigvuldigen en van een kleine naar een grote eenheid met delen. Onthoud de omrekengetallen: 1 km = 1000 m, 1 m = 100 cm, 1 kg = 1000 g, 1 l = 1000 ml, 1 uur = 60 minuten. Controleer of het antwoord een logisch getal is.",
+        "uo": [
+         "Koos je 100 milliliter? Dan verwar je milliliter met centiliter. Er gaan 1000 ml in een liter. Zo hoort het: milli betekent duizendste.",
+         "Koos je 10 milliliter? Dan neem je een veel te klein getal. Er gaan 1000 ml in een liter. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: milli betekent duizendste, dus het antwoord is 1000 milliliter.",
+         "Koos je 60 milliliter? Dan verwar je met tijd. Er gaan 1000 ml in een liter. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een liter is hoeveel milliliter?"
+       },
+       {
+        "v": "Een uur duurt hoeveel minuten?",
+        "o": [
+         "100 minuten",
+         "60 minuten",
+         "30 minuten",
+         "24 minuten"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 3,
+        "u": "Reken van een grote naar een kleine eenheid met vermenigvuldigen en van een kleine naar een grote eenheid met delen. Onthoud de omrekengetallen: 1 km = 1000 m, 1 m = 100 cm, 1 kg = 1000 g, 1 l = 1000 ml, 1 uur = 60 minuten. Controleer of het antwoord een logisch getal is.",
+        "uo": [
+         "Koos je 100 minuten? Dan reken je met 100. Bij tijd werk je met 60. Zo hoort het: bij tijd werk je met 60.",
+         "Klopt: bij tijd werk je met 60, dus het antwoord is 60 minuten.",
+         "Koos je 30 minuten? Dan neem je een half uur. Een uur is 60 minuten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 24 minuten? Dan verwar je met uren per dag. Een uur is 60 minuten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een uur duurt hoeveel minuten?"
+       },
+       {
+        "v": "Een dag heeft hoeveel uur?",
+        "o": [
+         "12 uur",
+         "60 uur",
+         "100 uur",
+         "24 uur"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 3,
+        "u": "Reken van een grote naar een kleine eenheid met vermenigvuldigen en van een kleine naar een grote eenheid met delen. Onthoud de omrekengetallen: 1 km = 1000 m, 1 m = 100 cm, 1 kg = 1000 g, 1 l = 1000 ml, 1 uur = 60 minuten. Controleer of het antwoord een logisch getal is.",
+        "uo": [
+         "Koos je 12 uur? Dan neem je de helft. Een dag is 24 uur. Zo hoort het: een dag bestaat uit 24 uur.",
+         "Koos je 60 uur? Dan verwar je met minuten. Een dag is 24 uur. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 100 uur? Dan reken je met 100. Een dag is 24 uur. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: een dag bestaat uit 24 uur, dus het antwoord is 24 uur."
+        ],
+        "uh": "Een dag heeft hoeveel uur?"
+       },
+       {
+        "v": "Hoeveel millimeter is 1 centimeter?",
+        "o": [
+         "10 millimeter",
+         "100 millimeter",
+         "1 millimeter",
+         "1000 millimeter"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 0,
+        "u": "Reken van een grote naar een kleine eenheid met vermenigvuldigen en van een kleine naar een grote eenheid met delen. Onthoud de omrekengetallen: 1 km = 1000 m, 1 m = 100 cm, 1 kg = 1000 g, 1 l = 1000 ml, 1 uur = 60 minuten. Controleer of het antwoord een logisch getal is.",
+        "uo": [
+         "Klopt: milli is duizendste en centi honderdste, dus 10 mm per cm.",
+         "Koos je 100 millimeter? Dan verwar je met een meter. Eén centimeter is 10 millimeter. Zo hoort het: milli is duizendste en centi honderdste, dus 10 mm per cm.",
+         "Koos je 1 millimeter? Dan denk je dat ze gelijk zijn. Eén centimeter is 10 millimeter. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 1000 millimeter? Dan verwar je met een meter. Eén centimeter is 10 millimeter. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel millimeter is 1 centimeter?"
+       },
+       {
+        "v": "2,5 km is hoeveel meter?",
+        "o": [
+         "250 meter",
+         "25 meter",
+         "2500 meter",
+         "25 000 meter"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 0,
+        "u": "Reken van een grote naar een kleine eenheid met vermenigvuldigen en van een kleine naar een grote eenheid met delen. Onthoud de omrekengetallen: 1 km = 1000 m, 1 m = 100 cm, 1 kg = 1000 g, 1 l = 1000 ml, 1 uur = 60 minuten. Controleer of het antwoord een logisch getal is.",
+        "uo": [
+         "Koos je 250 meter? Dan vermenigvuldig je met 100. Een kilometer is 1000 meter. Zo hoort het: 2,5 · 1000 = 2500.",
+         "Koos je 25 meter? Dan vermenigvuldig je met 10. Een kilometer is 1000 meter. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 2,5 · 1000 = 2500, dus het antwoord is 2500 meter.",
+         "Koos je 25 000 meter? Dan vermenigvuldig je met 10 000. Een kilometer is 1000 meter. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "2,5 km is hoeveel meter?",
+        "ctx": "Bij lengtes reken je om met 10, 100 en 1000: 1 kilometer is 1000 meter, 1 meter is 100 centimeter en 1 centimeter is 10 millimeter. Zo is 2,5 km gelijk aan 2500 m en 350 cm gelijk aan 3,5 m. Let op de komma: die schuift mee."
+       },
+       {
+        "v": "Reken 350 centimeter om naar meter.",
+        "o": [
+         "35 meter",
+         "3,5 meter",
+         "0,35 meter",
+         "35 000 meter"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 0,
+        "u": "Reken van een grote naar een kleine eenheid met vermenigvuldigen en van een kleine naar een grote eenheid met delen. Onthoud de omrekengetallen: 1 km = 1000 m, 1 m = 100 cm, 1 kg = 1000 g, 1 l = 1000 ml, 1 uur = 60 minuten. Controleer of het antwoord een logisch getal is.",
+        "uo": [
+         "Koos je 35 meter? Dan deel je door 10. Er gaan 100 cm in een meter. Zo hoort het: 350 : 100 = 3,5.",
+         "Klopt: 350 : 100 = 3,5, dus het antwoord is 3,5 meter.",
+         "Koos je 0,35 meter? Dan deel je door 1000. Er gaan 100 cm in een meter. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 35 000 meter? Dan vermenigvuldig je. Van klein naar groot deel je. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Reken 350 centimeter om naar meter.",
+        "ctx": "Bij lengtes reken je om met 10, 100 en 1000: 1 kilometer is 1000 meter, 1 meter is 100 centimeter en 1 centimeter is 10 millimeter. Zo is 2,5 km gelijk aan 2500 m en 350 cm gelijk aan 3,5 m. Let op de komma: die schuift mee."
+       },
+       {
+        "v": "0,75 kg is hoeveel gram?",
+        "o": [
+         "75 gram",
+         "7500 gram",
+         "0,075 gram",
+         "750 gram"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 1,
+        "u": "Reken van een grote naar een kleine eenheid met vermenigvuldigen en van een kleine naar een grote eenheid met delen. Onthoud de omrekengetallen: 1 km = 1000 m, 1 m = 100 cm, 1 kg = 1000 g, 1 l = 1000 ml, 1 uur = 60 minuten. Controleer of het antwoord een logisch getal is.",
+        "uo": [
+         "Koos je 75 gram? Dan vermenigvuldig je met 100. Een kilogram is 1000 gram. Zo hoort het: 0,75 · 1000 = 750.",
+         "Koos je 7500 gram? Dan vermenigvuldig je met 10 000. Een kilogram is 1000 gram. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 0,075 gram? Dan deel je. Van groot naar klein vermenigvuldig je. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 0,75 · 1000 = 750, dus het antwoord is 750 gram."
+        ],
+        "uh": "0,75 kg is hoeveel gram?",
+        "ctx": "Bij gewichten is 1 kilogram gelijk aan 1000 gram en 1 ton gelijk aan 1000 kilogram. Zo is 0,75 kg gelijk aan 750 g en 4500 kg gelijk aan 4,5 ton. Je rekent van een grote naar een kleine eenheid met vermenigvuldigen en andersom met delen."
+       },
+       {
+        "v": "4500 kg is hoeveel ton?",
+        "o": [
+         "4,5 ton",
+         "45 ton",
+         "0,45 ton",
+         "4 500 000 ton"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 1,
+        "u": "Reken van een grote naar een kleine eenheid met vermenigvuldigen en van een kleine naar een grote eenheid met delen. Onthoud de omrekengetallen: 1 km = 1000 m, 1 m = 100 cm, 1 kg = 1000 g, 1 l = 1000 ml, 1 uur = 60 minuten. Controleer of het antwoord een logisch getal is.",
+        "uo": [
+         "Klopt: 4500 : 1000 = 4,5, dus het antwoord is 4,5 ton.",
+         "Koos je 45 ton? Dan deel je door 100. Een ton is 1000 kilogram. Zo hoort het: 4500 : 1000 = 4,5.",
+         "Koos je 0,45 ton? Dan deel je door 10 000. Een ton is 1000 kilogram. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 4 500 000 ton? Dan vermenigvuldig je. Van klein naar groot deel je. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "4500 kg is hoeveel ton?",
+        "ctx": "Bij gewichten is 1 kilogram gelijk aan 1000 gram en 1 ton gelijk aan 1000 kilogram. Zo is 0,75 kg gelijk aan 750 g en 4500 kg gelijk aan 4,5 ton. Je rekent van een grote naar een kleine eenheid met vermenigvuldigen en andersom met delen."
+       },
+       {
+        "v": "2,5 liter is hoeveel milliliter?",
+        "o": [
+         "250 ml",
+         "25 ml",
+         "2500 ml",
+         "0,25 ml"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 2,
+        "u": "Reken van een grote naar een kleine eenheid met vermenigvuldigen en van een kleine naar een grote eenheid met delen. Onthoud de omrekengetallen: 1 km = 1000 m, 1 m = 100 cm, 1 kg = 1000 g, 1 l = 1000 ml, 1 uur = 60 minuten. Controleer of het antwoord een logisch getal is.",
+        "uo": [
+         "Koos je 250 ml? Dan vermenigvuldig je met 100. Een liter is 1000 ml. Zo hoort het: 2,5 · 1000 = 2500.",
+         "Koos je 25 ml? Dan vermenigvuldig je met 10. Een liter is 1000 ml. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 2,5 · 1000 = 2500, dus het antwoord is 2500 ml.",
+         "Koos je 0,25 ml? Dan deel je door 10. Van groot naar klein vermenigvuldig je. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "2,5 liter is hoeveel milliliter?",
+        "ctx": "Bij inhoud is 1 liter gelijk aan 1000 milliliter, 100 centiliter en 10 deciliter. Zo is 2,5 liter gelijk aan 2500 ml en 450 ml gelijk aan 0,45 liter. Een fles van 75 cl bevat dus 750 ml."
+       },
+       {
+        "v": "450 ml is hoeveel liter?",
+        "o": [
+         "4,5 liter",
+         "0,45 liter",
+         "45 liter",
+         "0,045 liter"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 2,
+        "u": "Reken van een grote naar een kleine eenheid met vermenigvuldigen en van een kleine naar een grote eenheid met delen. Onthoud de omrekengetallen: 1 km = 1000 m, 1 m = 100 cm, 1 kg = 1000 g, 1 l = 1000 ml, 1 uur = 60 minuten. Controleer of het antwoord een logisch getal is.",
+        "uo": [
+         "Koos je 4,5 liter? Dan deel je door 100. Een liter is 1000 ml. Zo hoort het: 450 : 1000 = 0,45.",
+         "Klopt: 450 : 1000 = 0,45, dus het antwoord is 0,45 liter.",
+         "Koos je 45 liter? Dan deel je door 10. Een liter is 1000 ml. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 0,045 liter? Dan deel je door 10 000. Een liter is 1000 ml. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "450 ml is hoeveel liter?",
+        "ctx": "Bij inhoud is 1 liter gelijk aan 1000 milliliter, 100 centiliter en 10 deciliter. Zo is 2,5 liter gelijk aan 2500 ml en 450 ml gelijk aan 0,45 liter. Een fles van 75 cl bevat dus 750 ml."
+       },
+       {
+        "v": "Schrijf 90 minuten in uren.",
+        "o": [
+         "1,9 uur",
+         "0,9 uur",
+         "9 uur",
+         "1,5 uur"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 3,
+        "u": "Reken van een grote naar een kleine eenheid met vermenigvuldigen en van een kleine naar een grote eenheid met delen. Onthoud de omrekengetallen: 1 km = 1000 m, 1 m = 100 cm, 1 kg = 1000 g, 1 l = 1000 ml, 1 uur = 60 minuten. Controleer of het antwoord een logisch getal is.",
+        "uo": [
+         "Koos je 1,9 uur? Dan lees je 90 als 1 uur en 90 honderdste. Bij tijd deel je door 60. Zo hoort het: 90 : 60 = 1,5.",
+         "Koos je 0,9 uur? Dan deel je door 100. Een uur is 60 minuten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 9 uur? Dan deel je door 10. Een uur is 60 minuten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 90 : 60 = 1,5, dus het antwoord is 1,5 uur."
+        ],
+        "uh": "Schrijf 90 minuten in uren.",
+        "ctx": "Bij tijd werk je met 60: 1 uur is 60 minuten en 1 minuut is 60 seconden. Een dag heeft 24 uur. Daarom is 1 uur en 15 minuten gelijk aan 75 minuten en 90 minuten gelijk aan 1,5 uur. Bij tijd rekenen met 10 geeft dus een fout."
+       },
+       {
+        "v": "Hoeveel minuten duurt een film van 1 uur en 15 minuten?",
+        "o": [
+         "75 minuten",
+         "115 minuten",
+         "65 minuten",
+         "150 minuten"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 3,
+        "u": "Reken van een grote naar een kleine eenheid met vermenigvuldigen en van een kleine naar een grote eenheid met delen. Onthoud de omrekengetallen: 1 km = 1000 m, 1 m = 100 cm, 1 kg = 1000 g, 1 l = 1000 ml, 1 uur = 60 minuten. Controleer of het antwoord een logisch getal is.",
+        "uo": [
+         "Klopt: 60 + 15 = 75, dus het antwoord is 75 minuten.",
+         "Koos je 115 minuten? Dan zet je 1 en 15 achter elkaar. Een uur is 60 minuten. Zo hoort het: 60 + 15 = 75.",
+         "Koos je 65 minuten? Dan tel je 15 en 50 op. Een uur is 60 minuten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 150 minuten? Dan vermenigvuldig je met 100. Een uur is 60 minuten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel minuten duurt een film van 1 uur en 15 minuten?",
+        "ctx": "Bij tijd werk je met 60: 1 uur is 60 minuten en 1 minuut is 60 seconden. Een dag heeft 24 uur. Daarom is 1 uur en 15 minuten gelijk aan 75 minuten en 90 minuten gelijk aan 1,5 uur. Bij tijd rekenen met 10 geeft dus een fout."
+       },
+       {
+        "v": "Je rekent van meter naar centimeter. Wat doe je?",
+        "o": [
+         "delen",
+         "optellen",
+         "vermenigvuldigen",
+         "aftrekken"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 4,
+        "u": "Reken van een grote naar een kleine eenheid met vermenigvuldigen en van een kleine naar een grote eenheid met delen. Onthoud de omrekengetallen: 1 km = 1000 m, 1 m = 100 cm, 1 kg = 1000 g, 1 l = 1000 ml, 1 uur = 60 minuten. Controleer of het antwoord een logisch getal is.",
+        "uo": [
+         "Koos je delen? Dan deel je. Van groot naar klein vermenigvuldig je. Zo hoort het: van groot naar klein geeft een groter getal.",
+         "Koos je optellen? Dan tel je op. Omrekenen doe je met maal of delen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: van groot naar klein geeft een groter getal.",
+         "Koos je aftrekken? Dan trek je af. Omrekenen doe je met maal of delen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Je rekent van meter naar centimeter. Wat doe je?",
+        "ctx": "Rekenregel: ga je van een grote naar een kleine eenheid, bijvoorbeeld meter naar centimeter, dan krijg je een groter getal en vermenigvuldig je. Ga je van een kleine naar een grote eenheid, bijvoorbeeld gram naar kilogram, dan krijg je een kleiner getal en deel je."
+       },
+       {
+        "v": "Je rekent van gram naar kilogram. Wat doe je?",
+        "o": [
+         "vermenigvuldigen",
+         "delen",
+         "optellen",
+         "aftrekken"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 4,
+        "u": "Reken van een grote naar een kleine eenheid met vermenigvuldigen en van een kleine naar een grote eenheid met delen. Onthoud de omrekengetallen: 1 km = 1000 m, 1 m = 100 cm, 1 kg = 1000 g, 1 l = 1000 ml, 1 uur = 60 minuten. Controleer of het antwoord een logisch getal is.",
+        "uo": [
+         "Koos je vermenigvuldigen? Dan vermenigvuldig je. Van klein naar groot deel je. Zo hoort het: van klein naar groot geeft een kleiner getal.",
+         "Klopt: van klein naar groot geeft een kleiner getal.",
+         "Koos je optellen? Dan tel je op. Omrekenen doe je met maal of delen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je aftrekken? Dan trek je af. Omrekenen doe je met maal of delen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Je rekent van gram naar kilogram. Wat doe je?",
+        "ctx": "Rekenregel: ga je van een grote naar een kleine eenheid, bijvoorbeeld meter naar centimeter, dan krijg je een groter getal en vermenigvuldig je. Ga je van een kleine naar een grote eenheid, bijvoorbeeld gram naar kilogram, dan krijg je een kleiner getal en deel je."
+       },
+       {
+        "v": "Een fles bevat 75 cl. Hoeveel milliliter is dat?",
+        "o": [
+         "75 ml",
+         "7500 ml",
+         "7,5 ml",
+         "750 ml"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 2,
+        "u": "Reken van een grote naar een kleine eenheid met vermenigvuldigen en van een kleine naar een grote eenheid met delen. Onthoud de omrekengetallen: 1 km = 1000 m, 1 m = 100 cm, 1 kg = 1000 g, 1 l = 1000 ml, 1 uur = 60 minuten. Controleer of het antwoord een logisch getal is.",
+        "uo": [
+         "Koos je 75 ml? Dan laat je de omrekening weg. 1 cl is 10 ml. Zo hoort het: 1 cl is 10 ml en 75 · 10 = 750.",
+         "Koos je 7500 ml? Dan vermenigvuldig je met 100. 1 cl is 10 ml. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 7,5 ml? Dan deel je door 10. Van groot naar klein vermenigvuldig je. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 1 cl is 10 ml en 75 · 10 = 750, dus het antwoord is 750 ml."
+        ],
+        "uh": "Een fles bevat 75 cl. Hoeveel milliliter is dat?",
+        "ctx": "In situaties zoals een recept, een wandeling of een treinreis combineer je eenheden. Je rekent alles eerst om naar dezelfde eenheid en rekent dan verder. Een snelheid van 72 km per uur is 72000 meter in 3600 seconden, dus 20 meter per seconde."
+       },
+       {
+        "v": "Een trein vertrekt om 8.45 uur en komt aan om 10.20 uur. Hoe lang duurt de reis?",
+        "o": [
+         "1 uur en 35 minuten",
+         "1 uur en 25 minuten",
+         "2 uur en 35 minuten",
+         "1 uur en 65 minuten"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 3,
+        "u": "Reken van een grote naar een kleine eenheid met vermenigvuldigen en van een kleine naar een grote eenheid met delen. Onthoud de omrekengetallen: 1 km = 1000 m, 1 m = 100 cm, 1 kg = 1000 g, 1 l = 1000 ml, 1 uur = 60 minuten. Controleer of het antwoord een logisch getal is.",
+        "uo": [
+         "Klopt: 8.45 naar 9.00 is 15 min, naar 10.00 is 60 min en naar 10.20 is 20 min: samen 95 min.",
+         "Koos je 1 uur en 25 minuten? Dan reken je 10.20 min 8.45 als 85 minuten. Bij tijd gaat het om 60 per uur. Zo hoort het: 8.45 naar 9.00 is 15 min, naar 10.00 is 60 min en naar 10.20 is 20 min: samen 95 min.",
+         "Koos je 2 uur en 35 minuten? Dan tel je een uur te veel. 8.45 naar 10.20 is minder dan 2 uur. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 1 uur en 65 minuten? Dan schrijf je 65 minuten naast een uur. 65 minuten is zelf al meer dan een uur. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een trein vertrekt om 8.45 uur en komt aan om 10.20 uur. Hoe lang duurt de reis?",
+        "ctx": "In situaties zoals een recept, een wandeling of een treinreis combineer je eenheden. Je rekent alles eerst om naar dezelfde eenheid en rekent dan verder. Een snelheid van 72 km per uur is 72000 meter in 3600 seconden, dus 20 meter per seconde."
+       },
+       {
+        "v": "Een wandeling duurt 2 uur en 20 minuten. Hoeveel minuten is dat?",
+        "o": [
+         "220 minuten",
+         "120 minuten",
+         "140 minuten",
+         "200 minuten"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 3,
+        "u": "Reken van een grote naar een kleine eenheid met vermenigvuldigen en van een kleine naar een grote eenheid met delen. Onthoud de omrekengetallen: 1 km = 1000 m, 1 m = 100 cm, 1 kg = 1000 g, 1 l = 1000 ml, 1 uur = 60 minuten. Controleer of het antwoord een logisch getal is.",
+        "uo": [
+         "Koos je 220 minuten? Dan zet je 2 en 20 achter elkaar. Een uur is 60 minuten. Zo hoort het: 2 · 60 = 120 en 120 + 20 = 140.",
+         "Koos je 120 minuten? Dan laat je de 20 minuten weg. Er komt 20 bij. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 2 · 60 = 120 en 120 + 20 = 140, dus het antwoord is 140 minuten.",
+         "Koos je 200 minuten? Dan reken je met 100 per uur. Een uur is 60 minuten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een wandeling duurt 2 uur en 20 minuten. Hoeveel minuten is dat?",
+        "ctx": "In situaties zoals een recept, een wandeling of een treinreis combineer je eenheden. Je rekent alles eerst om naar dezelfde eenheid en rekent dan verder. Een snelheid van 72 km per uur is 72000 meter in 3600 seconden, dus 20 meter per seconde."
+       },
+       {
+        "v": "Een les duurt 126 minuten. Geef de duur in uren en minuten.",
+        "o": [
+         "1 uur en 26 minuten",
+         "2 uur en 6 minuten",
+         "2 uur en 26 minuten",
+         "12 uur en 6 minuten"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 3,
+        "u": "Reken van een grote naar een kleine eenheid met vermenigvuldigen en van een kleine naar een grote eenheid met delen. Onthoud de omrekengetallen: 1 km = 1000 m, 1 m = 100 cm, 1 kg = 1000 g, 1 l = 1000 ml, 1 uur = 60 minuten. Controleer of het antwoord een logisch getal is.",
+        "uo": [
+         "Koos je 1 uur en 26 minuten? Dan trek je 100 af. Een uur is 60 minuten. Zo hoort het: 126 : 60 = 2 rest 6.",
+         "Klopt: 126 : 60 = 2 rest 6, dus het antwoord is 2 uur en 6 minuten.",
+         "Koos je 2 uur en 26 minuten? Dan trek je 100 af en deel je de rest verkeerd. 126 − 120 = 6. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 12 uur en 6 minuten? Dan deel je door 10. Een uur is 60 minuten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een les duurt 126 minuten. Geef de duur in uren en minuten.",
+        "ctx": "Bij tijd werk je met 60: 1 uur is 60 minuten en 1 minuut is 60 seconden. Een dag heeft 24 uur. Daarom is 1 uur en 15 minuten gelijk aan 75 minuten en 90 minuten gelijk aan 1,5 uur. Bij tijd rekenen met 10 geeft dus een fout."
+       },
+       {
+        "v": "Een tafel is 1,8 m lang en een plank is 45 cm. Hoeveel planken passen naast elkaar?",
+        "o": [
+         "40 planken",
+         "0,4 planken",
+         "8 planken",
+         "4 planken"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 0,
+        "u": "Reken van een grote naar een kleine eenheid met vermenigvuldigen en van een kleine naar een grote eenheid met delen. Onthoud de omrekengetallen: 1 km = 1000 m, 1 m = 100 cm, 1 kg = 1000 g, 1 l = 1000 ml, 1 uur = 60 minuten. Controleer of het antwoord een logisch getal is.",
+        "uo": [
+         "Koos je 40 planken? Dan laat je de eenheid zo. 1,8 m is 180 cm. Zo hoort het: 1,8 m is 180 cm en 180 : 45 = 4.",
+         "Koos je 0,4 planken? Dan deel je 45 door 180. Je moet 180 : 45 doen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 8 planken? Dan reken je 1,8 m als 360 cm. 1,8 m is 180 cm. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 1,8 m is 180 cm en 180 : 45 = 4, dus het antwoord is 4 planken."
+        ],
+        "uh": "Een tafel is 1,8 m lang en een plank is 45 cm. Hoeveel planken passen naast elkaar?",
+        "ctx": "Bij lengtes reken je om met 10, 100 en 1000: 1 kilometer is 1000 meter, 1 meter is 100 centimeter en 1 centimeter is 10 millimeter. Zo is 2,5 km gelijk aan 2500 m en 350 cm gelijk aan 3,5 m. Let op de komma: die schuift mee."
+       },
+       {
+        "v": "Een pak koffie weegt 250 g. Hoeveel pakken zitten er in 2 kg?",
+        "o": [
+         "8 pakken",
+         "80 pakken",
+         "0,8 pakken",
+         "500 pakken"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 1,
+        "u": "Reken van een grote naar een kleine eenheid met vermenigvuldigen en van een kleine naar een grote eenheid met delen. Onthoud de omrekengetallen: 1 km = 1000 m, 1 m = 100 cm, 1 kg = 1000 g, 1 l = 1000 ml, 1 uur = 60 minuten. Controleer of het antwoord een logisch getal is.",
+        "uo": [
+         "Klopt: 2 kg is 2000 g en 2000 : 250 = 8, dus het antwoord is 8 pakken.",
+         "Koos je 80 pakken? Dan reken je 2 kg als 20 000 g. 2 kg is 2000 g. Zo hoort het: 2 kg is 2000 g en 2000 : 250 = 8.",
+         "Koos je 0,8 pakken? Dan deel je 250 door 2000. Je moet 2000 : 250 doen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 500 pakken? Dan vermenigvuldig je 250 en 2. Eerst naar gram omrekenen en dan delen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een pak koffie weegt 250 g. Hoeveel pakken zitten er in 2 kg?",
+        "ctx": "Bij gewichten is 1 kilogram gelijk aan 1000 gram en 1 ton gelijk aan 1000 kilogram. Zo is 0,75 kg gelijk aan 750 g en 4500 kg gelijk aan 4,5 ton. Je rekent van een grote naar een kleine eenheid met vermenigvuldigen en andersom met delen."
+       },
+       {
+        "v": "Een emmer van 10 liter wordt gevuld met bekers van 250 ml. Hoeveel bekers?",
+        "o": [
+         "4 bekers",
+         "25 bekers",
+         "40 bekers",
+         "400 bekers"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 2,
+        "u": "Reken van een grote naar een kleine eenheid met vermenigvuldigen en van een kleine naar een grote eenheid met delen. Onthoud de omrekengetallen: 1 km = 1000 m, 1 m = 100 cm, 1 kg = 1000 g, 1 l = 1000 ml, 1 uur = 60 minuten. Controleer of het antwoord een logisch getal is.",
+        "uo": [
+         "Koos je 4 bekers? Dan reken je 10 liter als 1000 ml. 10 liter is 10 000 ml. Zo hoort het: 10 liter is 10 000 ml en 10 000 : 250 = 40.",
+         "Koos je 25 bekers? Dan deel je 10 000 door 400. Je moet 10 000 : 250 doen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 10 liter is 10 000 ml en 10 000 : 250 = 40.",
+         "Koos je 400 bekers? Dan reken je 10 liter als 100 000 ml. 10 liter is 10 000 ml. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een emmer van 10 liter wordt gevuld met bekers van 250 ml. Hoeveel bekers?",
+        "ctx": "Bij inhoud is 1 liter gelijk aan 1000 milliliter, 100 centiliter en 10 deciliter. Zo is 2,5 liter gelijk aan 2500 ml en 450 ml gelijk aan 0,45 liter. Een fles van 75 cl bevat dus 750 ml."
+       },
+       {
+        "v": "Wat is meer: 0,6 kilometer of 650 meter?",
+        "o": [
+         "0,6 kilometer",
+         "650 meter",
+         "ze zijn gelijk",
+         "dat kun je niet zeggen"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 4,
+        "u": "Reken van een grote naar een kleine eenheid met vermenigvuldigen en van een kleine naar een grote eenheid met delen. Onthoud de omrekengetallen: 1 km = 1000 m, 1 m = 100 cm, 1 kg = 1000 g, 1 l = 1000 ml, 1 uur = 60 minuten. Controleer of het antwoord een logisch getal is.",
+        "uo": [
+         "Koos je 0,6 kilometer? Dan kijk je naar het kleinste getal. Reken om: 0,6 km is 600 m. Zo hoort het: 0,6 km is 600 m en 650 is meer dan 600.",
+         "Klopt: 0,6 km is 600 m en 650 is meer dan 600, dus het antwoord is 650 meter.",
+         "Koos je ze zijn gelijk? Dan denk je dat ze gelijk zijn. 0,6 km is 600 m en dat is niet 650 m. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je dat kun je niet zeggen? Dan denk je dat het niet te vergelijken is. Reken om naar dezelfde eenheid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat is meer: 0,6 kilometer of 650 meter?",
+        "ctx": "Rekenregel: ga je van een grote naar een kleine eenheid, bijvoorbeeld meter naar centimeter, dan krijg je een groter getal en vermenigvuldig je. Ga je van een kleine naar een grote eenheid, bijvoorbeeld gram naar kilogram, dan krijg je een kleiner getal en deel je."
+       },
+       {
+        "v": "Een auto rijdt 72 km per uur. Hoeveel meter per seconde is dat?",
+        "o": [
+         "72 meter per seconde",
+         "7,2 meter per seconde",
+         "200 meter per seconde",
+         "20 meter per seconde"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 4,
+        "u": "Reken van een grote naar een kleine eenheid met vermenigvuldigen en van een kleine naar een grote eenheid met delen. Onthoud de omrekengetallen: 1 km = 1000 m, 1 m = 100 cm, 1 kg = 1000 g, 1 l = 1000 ml, 1 uur = 60 minuten. Controleer of het antwoord een logisch getal is.",
+        "uo": [
+         "Koos je 72 meter per seconde? Dan laat je de omrekening weg. De eenheid moet m per s zijn. Zo hoort het: 72 000 m : 3600 s = 20 m/s.",
+         "Koos je 7,2 meter per seconde? Dan deel je door 10. Deel door 3,6. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 200 meter per seconde? Dan vermenigvuldig je met 100 en 2,8. Deel door 3,6. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 72 000 m : 3600 s = 20 m/s, dus het antwoord is 20 meter per seconde."
+        ],
+        "uh": "Een auto rijdt 72 km per uur. Hoeveel meter per seconde is dat?",
+        "ctx": "In situaties zoals een recept, een wandeling of een treinreis combineer je eenheden. Je rekent alles eerst om naar dezelfde eenheid en rekent dan verder. Een snelheid van 72 km per uur is 72000 meter in 3600 seconden, dus 20 meter per seconde."
+       },
+       {
+        "v": "Je loopt 4 km in 1 uur en 20 minuten. Hoeveel meter per minuut gemiddeld?",
+        "o": [
+         "50 meter per minuut",
+         "40 meter per minuut",
+         "3000 meter per minuut",
+         "4 meter per minuut"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 4,
+        "u": "Reken van een grote naar een kleine eenheid met vermenigvuldigen en van een kleine naar een grote eenheid met delen. Onthoud de omrekengetallen: 1 km = 1000 m, 1 m = 100 cm, 1 kg = 1000 g, 1 l = 1000 ml, 1 uur = 60 minuten. Controleer of het antwoord een logisch getal is.",
+        "uo": [
+         "Klopt: 4000 m : 80 min = 50 m per minuut, dus het antwoord is 50 meter per minuut.",
+         "Koos je 40 meter per minuut? Dan reken je met 100 minuten. 1 uur 20 is 80 minuten. Zo hoort het: 4000 m : 80 min = 50 m per minuut.",
+         "Koos je 3000 meter per minuut? Dan vermenigvuldig je 4000 met 80 zonder te delen. Je moet delen door 80. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 4 meter per minuut? Dan deel je 4 door 1 uur 20. Reken in meters en minuten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Je loopt 4 km in 1 uur en 20 minuten. Hoeveel meter per minuut gemiddeld?",
+        "ctx": "In situaties zoals een recept, een wandeling of een treinreis combineer je eenheden. Je rekent alles eerst om naar dezelfde eenheid en rekent dan verder. Een snelheid van 72 km per uur is 72000 meter in 3600 seconden, dus 20 meter per seconde."
+       }
+      ],
+      "oe": [
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een leerling rekent 2,5 kilometer om naar meter en 350 centimeter naar meter. Hij legt bij elke omrekening uit of hij vermenigvuldigt of deelt en controleert zijn antwoord door terug te rekenen.",
+        "v": "Reken om: 2,5 km naar m en 350 cm naar m.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "2,5 km = 2,5 · 1000 = 2500 m (1p). 350 cm = 350 : 100 = 3,5 m (1p). Groot naar klein is maal, klein naar groot is delen (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een leerling rekent 0,75 kilogram om naar gram en 450 milliliter om naar liter. Hij schrijft de omrekengetallen op en controleert zijn antwoorden met een schatting.",
+        "v": "Reken om: 0,75 kg naar g en 450 ml naar l.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "0,75 kg = 0,75 · 1000 = 750 g (1p). 450 ml = 450 : 1000 = 0,45 l (1p). Van groot naar klein vermenigvuldig je en andersom deel je (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een trein vertrekt om 8.45 uur en komt aan om 10.20 uur. Een leerling berekent hoe lang de reis duurt. Hij rekent met 60 minuten per uur en schrijft zijn tussenstappen op.",
+        "v": "Bereken de reistijd.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "8.45 tot 9.00 is 15 minuten (1p). 9.00 tot 10.20 is 80 minuten (1p). Samen 95 minuten = 1 uur en 35 minuten (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een emmer van 10 liter wordt gevuld met bekers van 250 milliliter. Een leerling rekent eerst alles om naar dezelfde eenheid en berekent daarna hoeveel bekers er nodig zijn.",
+        "v": "Bereken hoeveel bekers er nodig zijn.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "10 liter = 10 000 ml (1p). 10 000 : 250 (1p). 40 bekers (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een auto rijdt 72 kilometer per uur. Een leerling rekent de snelheid om naar meter per seconde door eerst de afstand in meters en de tijd in seconden te schrijven en dan te delen.",
+        "v": "Reken 72 km per uur om naar meter per seconde.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "72 km = 72 000 m en 1 uur = 3600 s (1p). 72 000 : 3600 (1p). 20 meter per seconde (1p)."
+       }
+      ]
      }
     ]
    },

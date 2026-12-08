@@ -1624,6 +1624,27 @@ var VAKKEN_VMBO = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "B3",
+      "lo": "wi.B.3",
+      "gs": 2,
+      "naam": "Eenheden van lengte, gewicht, inhoud en tijd omrekenen",
+      "beschrijving": "Je rekent eenheden van lengte, gewicht, inhoud en tijd om door te vermenigvuldigen of te delen met 10, 100, 1000 of 60, gebruikt dat in situaties met afstanden, recepten en reistijden en rekent een snelheid om van km per uur naar m per seconde.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Lengte omrekenen",
+       "Gewicht omrekenen",
+       "Inhoud omrekenen",
+       "Tijd omrekenen",
+       "Omrekenen in situaties"
+      ],
+      "nSv": 27,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },
