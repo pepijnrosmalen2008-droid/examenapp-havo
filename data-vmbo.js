@@ -53949,6 +53949,688 @@ var VAKKEN_VMBO = [
         "u": "Duizendtallen: 7 is 5 of meer, dus 49 000 (1p). Honderdtallen: het getal eindigt op 00, dus 48 700 (1p). Het verschil is 300 (1p)."
        }
       ]
+     },
+     {
+      "id": "B6",
+      "lo": "wi.B.6",
+      "gs": 2,
+      "naam": "Kwadraten en oppervlakte uitrekenen",
+      "beschrijving": "Je rekent met kwadraten en wortels, berekent de oppervlakte en omtrek van een vierkant, rechthoek en driehoek en lost situaties op met een vloer, tegels of verf, waarbij je de eenheid vierkante meter gebruikt.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Kwadraten",
+       "Wortels",
+       "Vierkant: oppervlakte en omtrek",
+       "Rechthoek",
+       "Driehoek en situaties"
+      ],
+      "sam": "Een kwadraat is een getal keer zichzelf en de wortel is het omgekeerde: 7² = 49 en de wortel uit 49 is 7. De oppervlakte van een vierkant is zijde maal zijde, van een rechthoek lengte maal breedte en van een driehoek een half maal basis maal hoogte. De omtrek is de lengte rondom: bij een vierkant 4 maal de zijde. Schrijf bij oppervlakte m² of cm² en bij omtrek m of cm. 1 m² is 10 000 cm². Bij een som met een vloer, tegels of verf reken je eerst de oppervlakte uit, dan het aantal tegels of de kosten. Bij terugrekenen deel je de oppervlakte door de afmeting die je kent, zodat je de andere afmeting vindt. Controleer altijd met een schatting of je antwoord logisch is.",
+      "begrippen": [
+       {
+        "t": "Kwadraat",
+        "d": "Een getal met zichzelf vermenigvuldigd, zoals 7² = 49."
+       },
+       {
+        "t": "Wortel",
+        "d": "Het omgekeerde van een kwadraat; de wortel uit 36 is 6."
+       },
+       {
+        "t": "Oppervlakte",
+        "d": "Het aantal vierkante eenheden in een figuur."
+       },
+       {
+        "t": "Omtrek",
+        "d": "De lengte rondom een figuur."
+       },
+       {
+        "t": "Vierkant",
+        "d": "Een figuur met vier gelijke zijden en rechte hoeken."
+       },
+       {
+        "t": "Rechthoek",
+        "d": "Een figuur met vier rechte hoeken; lengte en breedte kunnen verschillen."
+       },
+       {
+        "t": "Driehoek",
+        "d": "Een figuur met drie zijden; oppervlakte is een half maal basis maal hoogte."
+       },
+       {
+        "t": "Zijde",
+        "d": "Een rand van een figuur."
+       },
+       {
+        "t": "Lengte",
+        "d": "De langste afmeting van een rechthoek."
+       },
+       {
+        "t": "Breedte",
+        "d": "De kortere afmeting van een rechthoek."
+       },
+       {
+        "t": "Hoogte",
+        "d": "De afstand tot de basis, loodrecht op de basis."
+       },
+       {
+        "t": "Vierkante meter",
+        "d": "Een eenheid van oppervlakte, m²."
+       }
+      ],
+      "sv": [
+       {
+        "v": "Hoeveel is 5²?",
+        "o": [
+         "10",
+         "25",
+         "7",
+         "52"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 0,
+        "u": "Een kwadraat is een getal keer zichzelf en de wortel is het omgekeerde. De oppervlakte van een vierkant is zijde maal zijde, van een rechthoek lengte maal breedte en van een driehoek een half maal basis maal hoogte. Schrijf bij oppervlakte altijd m² of cm² en bij omtrek m of cm.",
+        "uo": [
+         "Koos je 10? Dan reken je 5 + 5 of 2 · 5. 5² is 5 · 5. Zo hoort het: 5² betekent 5 maal 5.",
+         "Klopt: 5² betekent 5 maal 5, dus het antwoord is 25.",
+         "Koos je 7? Dan tel je 5 en 2 op. De 2 geeft het kwadraat aan. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 52? Dan schrijf je 5 en 2 achter elkaar. De 2 staat boven het getal. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel is 5²?"
+       },
+       {
+        "v": "Waaraan is x² gelijk?",
+        "o": [
+         "x + x",
+         "2 · x",
+         "x : 2",
+         "x · x"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 0,
+        "u": "Een kwadraat is een getal keer zichzelf en de wortel is het omgekeerde. De oppervlakte van een vierkant is zijde maal zijde, van een rechthoek lengte maal breedte en van een driehoek een half maal basis maal hoogte. Schrijf bij oppervlakte altijd m² of cm² en bij omtrek m of cm.",
+        "uo": [
+         "Koos je x + x? Dan tel je op. Een kwadraat is vermenigvuldigen. Zo hoort het: een kwadraat is een getal met zichzelf vermenigvuldigd.",
+         "Koos je 2 · x? Dan neem je twee keer x. Een kwadraat is x keer x. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je x : 2? Dan deel je door 2. Een kwadraat is x keer x. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: een kwadraat is een getal met zichzelf vermenigvuldigd."
+        ],
+        "uh": "Waaraan is x² gelijk?"
+       },
+       {
+        "v": "Hoeveel is de wortel uit 49?",
+        "o": [
+         "7",
+         "24,5",
+         "9",
+         "49"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 1,
+        "u": "Een kwadraat is een getal keer zichzelf en de wortel is het omgekeerde. De oppervlakte van een vierkant is zijde maal zijde, van een rechthoek lengte maal breedte en van een driehoek een half maal basis maal hoogte. Schrijf bij oppervlakte altijd m² of cm² en bij omtrek m of cm.",
+        "uo": [
+         "Klopt: 7 · 7 = 49, dus het antwoord is 7. Dit is de juiste stap in de som.",
+         "Koos je 24,5? Dan deel je door 2. De wortel is het getal dat met zichzelf 49 geeft. Zo hoort het: 7 · 7 = 49.",
+         "Koos je 9? Dan verwar je met 3². De wortel uit 49 is 7. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 49? Dan laat je het getal staan. De wortel is kleiner. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel is de wortel uit 49?"
+       },
+       {
+        "v": "Hoe bereken je de oppervlakte van een vierkant?",
+        "o": [
+         "vier maal de zijde",
+         "zijde plus zijde",
+         "zijde maal zijde",
+         "twee maal de zijde"
+        ],
+        "c": 2,
+        "d": 1,
+        "s": 2,
+        "u": "Een kwadraat is een getal keer zichzelf en de wortel is het omgekeerde. De oppervlakte van een vierkant is zijde maal zijde, van een rechthoek lengte maal breedte en van een driehoek een half maal basis maal hoogte. Schrijf bij oppervlakte altijd m² of cm² en bij omtrek m of cm.",
+        "uo": [
+         "Koos je vier maal de zijde? Dan neem je de omtrek. Oppervlakte is zijde maal zijde. Zo hoort het: alle zijden zijn even lang.",
+         "Koos je zijde plus zijde? Dan tel je op. Oppervlakte is vermenigvuldigen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: alle zijden zijn even lang, dus het antwoord is zijde maal zijde.",
+         "Koos je twee maal de zijde? Dan neem je twee keer de zijde. Oppervlakte is zijde maal zijde. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe bereken je de oppervlakte van een vierkant?"
+       },
+       {
+        "v": "Hoe bereken je de oppervlakte van een rechthoek?",
+        "o": [
+         "lengte plus breedte",
+         "lengte maal breedte",
+         "twee maal lengte plus twee maal breedte",
+         "lengte maal lengte"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 3,
+        "u": "Een kwadraat is een getal keer zichzelf en de wortel is het omgekeerde. De oppervlakte van een vierkant is zijde maal zijde, van een rechthoek lengte maal breedte en van een driehoek een half maal basis maal hoogte. Schrijf bij oppervlakte altijd m² of cm² en bij omtrek m of cm.",
+        "uo": [
+         "Koos je lengte plus breedte? Dan tel je op. Oppervlakte is vermenigvuldigen. Zo hoort het: de oppervlakte is het aantal vierkante eenheden in de rechthoek.",
+         "Klopt: de oppervlakte is het aantal vierkante eenheden in de rechthoek.",
+         "Koos je twee maal lengte plus twee maal breedte? Dan neem je de omtrek. Oppervlakte is lengte maal breedte. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je lengte maal lengte? Dan neem je een vierkant. Er is een breedte nodig. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe bereken je de oppervlakte van een rechthoek?"
+       },
+       {
+        "v": "Welke eenheid hoort bij oppervlakte?",
+        "o": [
+         "meter (m) (verkeerde bewerking)",
+         "liter (eenheid vergeten)",
+         "kilogram (andere stap)",
+         "vierkante meter (m²)"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 2,
+        "u": "Een kwadraat is een getal keer zichzelf en de wortel is het omgekeerde. De oppervlakte van een vierkant is zijde maal zijde, van een rechthoek lengte maal breedte en van een driehoek een half maal basis maal hoogte. Schrijf bij oppervlakte altijd m² of cm² en bij omtrek m of cm.",
+        "uo": [
+         "Koos je meter (m) (verkeerde bewerking)? Dan neem je een lengte-eenheid. Oppervlakte heeft een vierkante eenheid. Zo hoort het: oppervlakte gaat om vierkante eenheden.",
+         "Koos je liter (eenheid vergeten)? Dan neem je een inhoudsmaat. Oppervlakte gaat om vierkante meters. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je kilogram (andere stap)? Dan neem je een gewichtseenheid. Oppervlakte gaat om vierkante meters. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: oppervlakte gaat om vierkante eenheden, dus het antwoord is vierkante meter (m²)."
+        ],
+        "uh": "Welke eenheid hoort bij oppervlakte?"
+       },
+       {
+        "v": "Hoe bereken je de omtrek van een vierkant?",
+        "o": [
+         "4 maal de zijde",
+         "zijde maal zijde",
+         "2 maal de zijde",
+         "zijde plus 4"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 2,
+        "u": "Een kwadraat is een getal keer zichzelf en de wortel is het omgekeerde. De oppervlakte van een vierkant is zijde maal zijde, van een rechthoek lengte maal breedte en van een driehoek een half maal basis maal hoogte. Schrijf bij oppervlakte altijd m² of cm² en bij omtrek m of cm.",
+        "uo": [
+         "Klopt: een vierkant heeft vier gelijke zijden, dus het antwoord is 4 maal de zijde.",
+         "Koos je zijde maal zijde? Dan neem je de oppervlakte. De omtrek is 4 maal de zijde. Zo hoort het: een vierkant heeft vier gelijke zijden.",
+         "Koos je 2 maal de zijde? Dan neem je twee zijden. Een vierkant heeft vier zijden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je zijde plus 4? Dan tel je 4 erbij op. Je moet 4 keer de zijde nemen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe bereken je de omtrek van een vierkant?"
+       },
+       {
+        "v": "Wat levert 7² op?",
+        "o": [
+         "14 (7 + 7)",
+         "77",
+         "49",
+         "9"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 0,
+        "u": "Een kwadraat is een getal keer zichzelf en de wortel is het omgekeerde. De oppervlakte van een vierkant is zijde maal zijde, van een rechthoek lengte maal breedte en van een driehoek een half maal basis maal hoogte. Schrijf bij oppervlakte altijd m² of cm² en bij omtrek m of cm.",
+        "uo": [
+         "Koos je 14 (7 + 7)? Dan tel je 7 twee keer op. 7² is 7 maal 7. Zo hoort het: 7 · 7 = 49.",
+         "Koos je 77? Dan schrijf je 7 twee keer achter elkaar. 7² is 7 maal 7. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 7 · 7 = 49, dus het antwoord is 49. Dit is de juiste stap in de som.",
+         "Koos je 9? Dan tel je 7 en 2 op. De 2 geeft het kwadraat aan. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat levert 7² op?",
+        "ctx": "Een kwadraat is een getal met zichzelf vermenigvuldigd: 7² = 7 · 7 = 49 en 12² = 144. Je rekent dus niet 7 · 2. Bij een kommagetal werkt het net zo: 0,5² = 0,5 · 0,5 = 0,25. Een kwadraat is dus niet altijd groter dan het getal zelf."
+       },
+       {
+        "v": "Bereken 12².",
+        "o": [
+         "24 (12 + 12)",
+         "144",
+         "122",
+         "1212"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 0,
+        "u": "Een kwadraat is een getal keer zichzelf en de wortel is het omgekeerde. De oppervlakte van een vierkant is zijde maal zijde, van een rechthoek lengte maal breedte en van een driehoek een half maal basis maal hoogte. Schrijf bij oppervlakte altijd m² of cm² en bij omtrek m of cm.",
+        "uo": [
+         "Koos je 24 (12 + 12)? Dan tel je 12 twee keer op. 12² is 12 maal 12. Zo hoort het: 12 · 12 = 144.",
+         "Klopt: 12 · 12 = 144, dus het antwoord is 144. Dit is de juiste stap in de som.",
+         "Koos je 122? Dan schrijf je 12 en 2 achter elkaar. De 2 staat boven het getal. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 1212? Dan schrijf je 12 twee keer achter elkaar. 12² is 12 maal 12. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bereken 12².",
+        "ctx": "Een kwadraat is een getal met zichzelf vermenigvuldigd: 7² = 7 · 7 = 49 en 12² = 144. Je rekent dus niet 7 · 2. Bij een kommagetal werkt het net zo: 0,5² = 0,5 · 0,5 = 0,25. Een kwadraat is dus niet altijd groter dan het getal zelf."
+       },
+       {
+        "v": "Een zijde is 0,5 m lang. Wat is 0,5² in vierkante meter?",
+        "o": [
+         "1 (0,5 + 0,5)",
+         "0,10",
+         "2,5",
+         "0,25"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 0,
+        "u": "Een kwadraat is een getal keer zichzelf en de wortel is het omgekeerde. De oppervlakte van een vierkant is zijde maal zijde, van een rechthoek lengte maal breedte en van een driehoek een half maal basis maal hoogte. Schrijf bij oppervlakte altijd m² of cm² en bij omtrek m of cm.",
+        "uo": [
+         "Koos je 1 (0,5 + 0,5)? Dan tel je 0,5 twee keer op. 0,5² is 0,5 maal 0,5. Zo hoort het: 0,5 · 0,5 = 0,25.",
+         "Koos je 0,10? Dan reken je 0,5 · 0,2. 0,5² is 0,5 maal 0,5. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 2,5? Dan vermenigvuldig je 0,5 met 5. 0,5² is 0,5 maal 0,5. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 0,5 · 0,5 = 0,25, dus het antwoord is 0,25. Dit is de juiste stap in de som."
+        ],
+        "uh": "Een zijde is 0,5 m lang. Wat is 0,5² in vierkante meter?",
+        "ctx": "Een kwadraat is een getal met zichzelf vermenigvuldigd: 7² = 7 · 7 = 49 en 12² = 144. Je rekent dus niet 7 · 2. Bij een kommagetal werkt het net zo: 0,5² = 0,5 · 0,5 = 0,25. Een kwadraat is dus niet altijd groter dan het getal zelf."
+       },
+       {
+        "v": "Wat is de wortel uit 36?",
+        "o": [
+         "6",
+         "18 (36 : 2)",
+         "9",
+         "1296"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 1,
+        "u": "Een kwadraat is een getal keer zichzelf en de wortel is het omgekeerde. De oppervlakte van een vierkant is zijde maal zijde, van een rechthoek lengte maal breedte en van een driehoek een half maal basis maal hoogte. Schrijf bij oppervlakte altijd m² of cm² en bij omtrek m of cm.",
+        "uo": [
+         "Klopt: 6 · 6 = 36, dus het antwoord is 6. Dit is de juiste stap in de som.",
+         "Koos je 18 (36 : 2)? Dan deel je door 2. De wortel is het getal dat met zichzelf 36 geeft. Zo hoort het: 6 · 6 = 36.",
+         "Koos je 9? Dan verwar je met 3². Het getal dat met zichzelf 36 geeft is 6. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 1296? Dan kwadrateer je 36. De wortel is het omgekeerde. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat is de wortel uit 36?",
+        "ctx": "De wortel is het omgekeerde van het kwadraat. De wortel uit 36 is 6, want 6 · 6 = 36. De wortel uit 81 is 9. Zo vind je uit de oppervlakte van een vierkant de lengte van een zijde."
+       },
+       {
+        "v": "Een vierkant heeft oppervlakte 49 m². Hoe lang is een zijde?",
+        "o": [
+         "24,5 m",
+         "98 m",
+         "7 m",
+         "14 m"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 1,
+        "u": "Een kwadraat is een getal keer zichzelf en de wortel is het omgekeerde. De oppervlakte van een vierkant is zijde maal zijde, van een rechthoek lengte maal breedte en van een driehoek een half maal basis maal hoogte. Schrijf bij oppervlakte altijd m² of cm² en bij omtrek m of cm.",
+        "uo": [
+         "Koos je 24,5 m? Dan deel je 49 door 2. De zijde is de wortel uit 49. Zo hoort het: de zijde is de wortel uit 49.",
+         "Koos je 98 m? Dan verdubbel je 49. De zijde is kleiner dan de oppervlakte. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: de zijde is de wortel uit 49, dus het antwoord is 7 m.",
+         "Koos je 14 m? Dan neem je 7 + 7. De zijde is 7 m. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een vierkant heeft oppervlakte 49 m². Hoe lang is een zijde?",
+        "ctx": "De wortel is het omgekeerde van het kwadraat. De wortel uit 36 is 6, want 6 · 6 = 36. De wortel uit 81 is 9. Zo vind je uit de oppervlakte van een vierkant de lengte van een zijde."
+       },
+       {
+        "v": "Een vierkant heeft zijde 6 m. Wat is de oppervlakte?",
+        "o": [
+         "24 m²",
+         "36 m²",
+         "12 m²",
+         "36 m"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 2,
+        "u": "Een kwadraat is een getal keer zichzelf en de wortel is het omgekeerde. De oppervlakte van een vierkant is zijde maal zijde, van een rechthoek lengte maal breedte en van een driehoek een half maal basis maal hoogte. Schrijf bij oppervlakte altijd m² of cm² en bij omtrek m of cm.",
+        "uo": [
+         "Koos je 24 m²? Dan neem je de omtrek. De oppervlakte is zijde maal zijde. Zo hoort het: 6 · 6 = 36 m².",
+         "Klopt: 6 · 6 = 36 m², dus het antwoord is 36 m². Dit is de juiste stap in de som.",
+         "Koos je 12 m²? Dan tel je 6 + 6. De oppervlakte is zijde maal zijde. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 36 m? Dan vergeet je de vierkante eenheid. Bij oppervlakte hoort m². Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een vierkant heeft zijde 6 m. Wat is de oppervlakte?",
+        "ctx": "Bij een vierkant zijn alle zijden even lang. De oppervlakte is zijde maal zijde, dus zijde in het kwadraat, en de omtrek is vier maal de zijde. Een vierkant met zijde 6 m heeft oppervlakte 36 m² en omtrek 24 m."
+       },
+       {
+        "v": "Een zandbak is vierkant met zijde 6 m. Hoe lang is het hek eromheen?",
+        "o": [
+         "36 m",
+         "12 m",
+         "6 m",
+         "24 m"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 2,
+        "u": "Een kwadraat is een getal keer zichzelf en de wortel is het omgekeerde. De oppervlakte van een vierkant is zijde maal zijde, van een rechthoek lengte maal breedte en van een driehoek een half maal basis maal hoogte. Schrijf bij oppervlakte altijd m² of cm² en bij omtrek m of cm.",
+        "uo": [
+         "Koos je 36 m? Dan neem je de oppervlakte. De omtrek is 4 maal de zijde. Zo hoort het: 4 · 6 = 24 m.",
+         "Koos je 12 m? Dan neem je twee zijden. Een vierkant heeft vier zijden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 6 m? Dan neem je één zijde. De omtrek loopt rond de hele figuur. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 4 · 6 = 24 m, dus het antwoord is 24 m. Dit is de juiste stap in de som."
+        ],
+        "uh": "Een zandbak is vierkant met zijde 6 m. Hoe lang is het hek eromheen?",
+        "ctx": "Bij een vierkant zijn alle zijden even lang. De oppervlakte is zijde maal zijde, dus zijde in het kwadraat, en de omtrek is vier maal de zijde. Een vierkant met zijde 6 m heeft oppervlakte 36 m² en omtrek 24 m."
+       },
+       {
+        "v": "Een rechthoek is 8 m lang en 5 m breed. Wat is de oppervlakte?",
+        "o": [
+         "40 m²",
+         "26 m²",
+         "13 m²",
+         "40 m"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 3,
+        "u": "Een kwadraat is een getal keer zichzelf en de wortel is het omgekeerde. De oppervlakte van een vierkant is zijde maal zijde, van een rechthoek lengte maal breedte en van een driehoek een half maal basis maal hoogte. Schrijf bij oppervlakte altijd m² of cm² en bij omtrek m of cm.",
+        "uo": [
+         "Klopt: 8 · 5 = 40 m², dus het antwoord is 40 m². Dit is de juiste stap in de som.",
+         "Koos je 26 m²? Dan neem je de omtrek. De oppervlakte is lengte maal breedte. Zo hoort het: 8 · 5 = 40 m².",
+         "Koos je 13 m²? Dan tel je 8 + 5. De oppervlakte is lengte maal breedte. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 40 m? Dan vergeet je de vierkante eenheid. Bij oppervlakte hoort m². Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een rechthoek is 8 m lang en 5 m breed. Wat is de oppervlakte?",
+        "ctx": "Bij een rechthoek is de oppervlakte lengte maal breedte en de omtrek twee maal lengte plus twee maal breedte. Een rechthoek van 8 m bij 5 m heeft oppervlakte 40 m² en omtrek 26 m. Oppervlakte is een aantal vierkante eenheden."
+       },
+       {
+        "v": "Hoeveel hekwerk is nodig rondom de rechthoek van 8 m bij 5 m?",
+        "o": [
+         "40 m",
+         "13 m",
+         "26 m",
+         "80 m"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 3,
+        "u": "Een kwadraat is een getal keer zichzelf en de wortel is het omgekeerde. De oppervlakte van een vierkant is zijde maal zijde, van een rechthoek lengte maal breedte en van een driehoek een half maal basis maal hoogte. Schrijf bij oppervlakte altijd m² of cm² en bij omtrek m of cm.",
+        "uo": [
+         "Koos je 40 m? Dan neem je de oppervlakte. De omtrek is 2 maal lengte plus 2 maal breedte. Zo hoort het: 2 · 8 + 2 · 5 = 26 m.",
+         "Koos je 13 m? Dan neem je de helft. De omtrek loopt rond de hele figuur. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 2 · 8 + 2 · 5 = 26 m, dus het antwoord is 26 m.",
+         "Koos je 80 m? Dan vermenigvuldig je 40 met 2. De omtrek is 2 · 8 + 2 · 5. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel hekwerk is nodig rondom de rechthoek van 8 m bij 5 m?",
+        "ctx": "Bij een rechthoek is de oppervlakte lengte maal breedte en de omtrek twee maal lengte plus twee maal breedte. Een rechthoek van 8 m bij 5 m heeft oppervlakte 40 m² en omtrek 26 m. Oppervlakte is een aantal vierkante eenheden."
+       },
+       {
+        "v": "Een driehoek heeft basis 10 cm en hoogte 6 cm. Wat is de oppervlakte?",
+        "o": [
+         "60 cm²",
+         "30 cm²",
+         "16 cm²",
+         "15 cm²"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 4,
+        "u": "Een kwadraat is een getal keer zichzelf en de wortel is het omgekeerde. De oppervlakte van een vierkant is zijde maal zijde, van een rechthoek lengte maal breedte en van een driehoek een half maal basis maal hoogte. Schrijf bij oppervlakte altijd m² of cm² en bij omtrek m of cm.",
+        "uo": [
+         "Koos je 60 cm²? Dan vergeet je de helft. De oppervlakte van een driehoek is een half maal basis maal hoogte. Zo hoort het: een half maal 10 maal 6 is 30 cm².",
+         "Klopt: een half maal 10 maal 6 is 30 cm², dus het antwoord is 30 cm².",
+         "Koos je 16 cm²? Dan tel je 10 en 6 op. De oppervlakte is vermenigvuldigen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 15 cm²? Dan deel je nog eens door 2. Een half maal 10 maal 6 is 30. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een driehoek heeft basis 10 cm en hoogte 6 cm. Wat is de oppervlakte?",
+        "ctx": "De oppervlakte van een driehoek is een half maal de basis maal de hoogte. Een driehoek met basis 10 cm en hoogte 6 cm heeft oppervlakte 30 cm². De hoogte staat altijd loodrecht op de basis."
+       },
+       {
+        "v": "Een vloer van 4 m bij 3 m wordt belegd met laminaat van 15 euro per m². Wat kost dat?",
+        "o": [
+         "105 euro",
+         "45 euro",
+         "12 euro",
+         "180 euro"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 4,
+        "u": "Een kwadraat is een getal keer zichzelf en de wortel is het omgekeerde. De oppervlakte van een vierkant is zijde maal zijde, van een rechthoek lengte maal breedte en van een driehoek een half maal basis maal hoogte. Schrijf bij oppervlakte altijd m² of cm² en bij omtrek m of cm.",
+        "uo": [
+         "Koos je 105 euro? Dan tel je 4 en 3 op. Eerst de oppervlakte: 4 · 3 = 12. Zo hoort het: 4 · 3 = 12 m² en 12 · 15 = 180.",
+         "Koos je 45 euro? Dan vermenigvuldig je 3 met 15. Je moet 12 m² met 15 vermenigvuldigen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 12 euro? Dan neem je de oppervlakte als bedrag. Je moet nog met 15 vermenigvuldigen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 4 · 3 = 12 m² en 12 · 15 = 180, dus het antwoord is 180 euro."
+        ],
+        "uh": "Een vloer van 4 m bij 3 m wordt belegd met laminaat van 15 euro per m². Wat kost dat?",
+        "ctx": "In een situatie reken je met oppervlakte voor een vloer, tegels of verf. Een vloer van 4 m bij 3 m is 12 m². Een tegel van 20 cm bij 20 cm is 400 cm² en 1 m² is 10 000 cm², dus er gaan 25 tegels in een vierkante meter."
+       },
+       {
+        "v": "Een tegel is 20 cm bij 20 cm. Wat is de oppervlakte van een tegel?",
+        "o": [
+         "400 cm²",
+         "40 cm² (verkeerde bewerking)",
+         "80 cm² (eenheid vergeten)",
+         "400 cm (andere stap)"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 3,
+        "u": "Een kwadraat is een getal keer zichzelf en de wortel is het omgekeerde. De oppervlakte van een vierkant is zijde maal zijde, van een rechthoek lengte maal breedte en van een driehoek een half maal basis maal hoogte. Schrijf bij oppervlakte altijd m² of cm² en bij omtrek m of cm.",
+        "uo": [
+         "Klopt: 20 · 20 = 400 cm², dus het antwoord is 400 cm².",
+         "Koos je 40 cm² (verkeerde bewerking)? Dan vergeet je een nul. 20 · 20 = 400. Zo hoort het: 20 · 20 = 400 cm².",
+         "Koos je 80 cm² (eenheid vergeten)? Dan neem je de omtrek. De oppervlakte is 20 · 20. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 400 cm (andere stap)? Dan vergeet je de vierkante eenheid. Bij oppervlakte hoort cm². Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een tegel is 20 cm bij 20 cm. Wat is de oppervlakte van een tegel?",
+        "ctx": "In een situatie reken je met oppervlakte voor een vloer, tegels of verf. Een vloer van 4 m bij 3 m is 12 m². Een tegel van 20 cm bij 20 cm is 400 cm² en 1 m² is 10 000 cm², dus er gaan 25 tegels in een vierkante meter."
+       },
+       {
+        "v": "Hoeveel tegels van 20 bij 20 cm passen op 1 m²?",
+        "o": [
+         "5",
+         "50",
+         "25",
+         "100"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 4,
+        "u": "Een kwadraat is een getal keer zichzelf en de wortel is het omgekeerde. De oppervlakte van een vierkant is zijde maal zijde, van een rechthoek lengte maal breedte en van een driehoek een half maal basis maal hoogte. Schrijf bij oppervlakte altijd m² of cm² en bij omtrek m of cm.",
+        "uo": [
+         "Koos je 5? Dan deel je 100 door 20. Je moet de oppervlakte delen, niet de lengte. Zo hoort het: 1 m² is 10 000 cm² en 10 000 : 400 = 25.",
+         "Koos je 50? Dan deel je 10 000 door 200. Een tegel is 400 cm². Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 1 m² is 10 000 cm² en 10 000 : 400 = 25, dus het antwoord is 25.",
+         "Koos je 100? Dan neem je 100 cm. Het gaat om vierkante centimeters. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel tegels van 20 bij 20 cm passen op 1 m²?",
+        "ctx": "In een situatie reken je met oppervlakte voor een vloer, tegels of verf. Een vloer van 4 m bij 3 m is 12 m². Een tegel van 20 cm bij 20 cm is 400 cm² en 1 m² is 10 000 cm², dus er gaan 25 tegels in een vierkante meter."
+       },
+       {
+        "v": "Een liter verf dekt 8 m². Een muur is 4 m bij 2,5 m. Hoeveel liter is nodig?",
+        "o": [
+         "0,8 liter (verkeerde bewerking)",
+         "1,25 liter",
+         "10 liter (eenheid vergeten)",
+         "80 liter (andere stap)"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 4,
+        "u": "Een kwadraat is een getal keer zichzelf en de wortel is het omgekeerde. De oppervlakte van een vierkant is zijde maal zijde, van een rechthoek lengte maal breedte en van een driehoek een half maal basis maal hoogte. Schrijf bij oppervlakte altijd m² of cm² en bij omtrek m of cm.",
+        "uo": [
+         "Koos je 0,8 liter (verkeerde bewerking)? Dan deel je 8 door 10. Je moet 10 door 8 delen. Zo hoort het: 4 · 2,5 = 10 m² en 10 : 8 = 1,25.",
+         "Klopt: 4 · 2,5 = 10 m² en 10 : 8 = 1,25, dus het antwoord is 1,25 liter.",
+         "Koos je 10 liter (eenheid vergeten)? Dan neem je de oppervlakte als liters. Je moet door 8 delen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 80 liter (andere stap)? Dan vermenigvuldig je 10 met 8. Je moet delen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een liter verf dekt 8 m². Een muur is 4 m bij 2,5 m. Hoeveel liter is nodig?",
+        "ctx": "In een situatie reken je met oppervlakte voor een vloer, tegels of verf. Een vloer van 4 m bij 3 m is 12 m². Een tegel van 20 cm bij 20 cm is 400 cm² en 1 m² is 10 000 cm², dus er gaan 25 tegels in een vierkante meter."
+       },
+       {
+        "v": "Hoeveel is de wortel uit 81?",
+        "o": [
+         "40,5",
+         "8,1",
+         "6561",
+         "9"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 1,
+        "u": "Een kwadraat is een getal keer zichzelf en de wortel is het omgekeerde. De oppervlakte van een vierkant is zijde maal zijde, van een rechthoek lengte maal breedte en van een driehoek een half maal basis maal hoogte. Schrijf bij oppervlakte altijd m² of cm² en bij omtrek m of cm.",
+        "uo": [
+         "Koos je 40,5? Dan deel je 81 door 2. De wortel is het getal dat met zichzelf 81 geeft. Zo hoort het: 9 · 9 = 81.",
+         "Koos je 8,1? Dan deel je door 10. De wortel is 9. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 6561? Dan kwadrateer je 81. De wortel is het omgekeerde. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 9 · 9 = 81, dus het antwoord is 9. Dit is de juiste stap in de som."
+        ],
+        "uh": "Hoeveel is de wortel uit 81?",
+        "ctx": "De wortel is het omgekeerde van het kwadraat. De wortel uit 36 is 6, want 6 · 6 = 36. De wortel uit 81 is 9. Zo vind je uit de oppervlakte van een vierkant de lengte van een zijde."
+       },
+       {
+        "v": "Een vierkante tuin heeft een omtrek van 20 m. Wat is de oppervlakte?",
+        "o": [
+         "25 m²",
+         "100 m²",
+         "20 m²",
+         "80 m²"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 2,
+        "u": "Een kwadraat is een getal keer zichzelf en de wortel is het omgekeerde. De oppervlakte van een vierkant is zijde maal zijde, van een rechthoek lengte maal breedte en van een driehoek een half maal basis maal hoogte. Schrijf bij oppervlakte altijd m² of cm² en bij omtrek m of cm.",
+        "uo": [
+         "Klopt: de zijde is 20 : 4 = 5 en 5 · 5 = 25, dus het antwoord is 25 m².",
+         "Koos je 100 m²? Dan neem je 20 · 5. Eerst de zijde berekenen: 20 : 4. Zo hoort het: de zijde is 20 : 4 = 5 en 5 · 5 = 25.",
+         "Koos je 20 m²? Dan neem je de omtrek als oppervlakte. Bereken eerst de zijde. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 80 m²? Dan vermenigvuldig je 20 met 4. De zijde is 20 : 4. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een vierkante tuin heeft een omtrek van 20 m. Wat is de oppervlakte?",
+        "ctx": "Bij een vierkant zijn alle zijden even lang. De oppervlakte is zijde maal zijde, dus zijde in het kwadraat, en de omtrek is vier maal de zijde. Een vierkant met zijde 6 m heeft oppervlakte 36 m² en omtrek 24 m."
+       },
+       {
+        "v": "Een rechthoek heeft oppervlakte 48 m² en lengte 8 m. Hoe breed is hij?",
+        "o": [
+         "40 m",
+         "384 m",
+         "6 m",
+         "56 m"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 3,
+        "u": "Een kwadraat is een getal keer zichzelf en de wortel is het omgekeerde. De oppervlakte van een vierkant is zijde maal zijde, van een rechthoek lengte maal breedte en van een driehoek een half maal basis maal hoogte. Schrijf bij oppervlakte altijd m² of cm² en bij omtrek m of cm.",
+        "uo": [
+         "Koos je 40 m? Dan trek je 8 af van 48. Je moet delen door de lengte. Zo hoort het: 48 : 8 = 6.",
+         "Koos je 384 m? Dan vermenigvuldig je 48 met 8. Je moet delen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 48 : 8 = 6, dus het antwoord is 6 m. Dit is de juiste stap in de som.",
+         "Koos je 56 m? Dan tel je 8 bij 48 op. Je moet delen door de lengte. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een rechthoek heeft oppervlakte 48 m² en lengte 8 m. Hoe breed is hij?",
+        "ctx": "Bij een rechthoek is de oppervlakte lengte maal breedte en de omtrek twee maal lengte plus twee maal breedte. Een rechthoek van 8 m bij 5 m heeft oppervlakte 40 m² en omtrek 26 m. Oppervlakte is een aantal vierkante eenheden."
+       },
+       {
+        "v": "Een driehoek heeft basis 12 m en oppervlakte 30 m². Hoe hoog is hij?",
+        "o": [
+         "2,5 m",
+         "5 m",
+         "10 m",
+         "360 m"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 4,
+        "u": "Een kwadraat is een getal keer zichzelf en de wortel is het omgekeerde. De oppervlakte van een vierkant is zijde maal zijde, van een rechthoek lengte maal breedte en van een driehoek een half maal basis maal hoogte. Schrijf bij oppervlakte altijd m² of cm² en bij omtrek m of cm.",
+        "uo": [
+         "Koos je 2,5 m? Dan deel je 30 door 12. Reken met een half maal basis. Zo hoort het: een half maal 12 maal h is 30, dus 6h = 30 en h = 5.",
+         "Klopt: een half maal 12 maal h is 30, dus 6h = 30 en h = 5.",
+         "Koos je 10 m? Dan vergeet je de helft. De oppervlakte is een half maal basis maal hoogte. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 360 m? Dan vermenigvuldig je 30 met 12. Je moet delen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een driehoek heeft basis 12 m en oppervlakte 30 m². Hoe hoog is hij?",
+        "ctx": "De oppervlakte van een driehoek is een half maal de basis maal de hoogte. Een driehoek met basis 10 cm en hoogte 6 cm heeft oppervlakte 30 cm². De hoogte staat altijd loodrecht op de basis."
+       },
+       {
+        "v": "Welk getal in het kwadraat geeft 64?",
+        "o": [
+         "32",
+         "6,4",
+         "4096",
+         "8"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 0,
+        "u": "Een kwadraat is een getal keer zichzelf en de wortel is het omgekeerde. De oppervlakte van een vierkant is zijde maal zijde, van een rechthoek lengte maal breedte en van een driehoek een half maal basis maal hoogte. Schrijf bij oppervlakte altijd m² of cm² en bij omtrek m of cm.",
+        "uo": [
+         "Koos je 32? Dan deel je 64 door 2. Het getal moet met zichzelf 64 geven. Zo hoort het: 8 · 8 = 64.",
+         "Koos je 6,4? Dan deel je door 10. Het getal moet met zichzelf 64 geven. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 4096? Dan kwadrateer je 64. Je zoekt de wortel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 8 · 8 = 64, dus het antwoord is 8. Dit is de juiste stap in de som."
+        ],
+        "uh": "Welk getal in het kwadraat geeft 64?",
+        "ctx": "Een kwadraat is een getal met zichzelf vermenigvuldigd: 7² = 7 · 7 = 49 en 12² = 144. Je rekent dus niet 7 · 2. Bij een kommagetal werkt het net zo: 0,5² = 0,5 · 0,5 = 0,25. Een kwadraat is dus niet altijd groter dan het getal zelf."
+       },
+       {
+        "v": "Welke uitkomst is groter: 5² of 5 · 4?",
+        "o": [
+         "5²",
+         "5 · 4",
+         "ze zijn gelijk",
+         "dat hangt ervan af"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 0,
+        "u": "Een kwadraat is een getal keer zichzelf en de wortel is het omgekeerde. De oppervlakte van een vierkant is zijde maal zijde, van een rechthoek lengte maal breedte en van een driehoek een half maal basis maal hoogte. Schrijf bij oppervlakte altijd m² of cm² en bij omtrek m of cm.",
+        "uo": [
+         "Klopt: 5² = 25 en 5 · 4 = 20, dus het antwoord is 5².",
+         "Koos je 5 · 4? Dan reken je 5² als 10. 5² = 25. Zo hoort het: 5² = 25 en 5 · 4 = 20.",
+         "Koos je ze zijn gelijk? Dan denk je dat ze gelijk zijn. 25 is niet 20. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je dat hangt ervan af? Dan denk je dat het niet te berekenen is. Reken beide uit. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke uitkomst is groter: 5² of 5 · 4?",
+        "ctx": "Een kwadraat is een getal met zichzelf vermenigvuldigd: 7² = 7 · 7 = 49 en 12² = 144. Je rekent dus niet 7 · 2. Bij een kommagetal werkt het net zo: 0,5² = 0,5 · 0,5 = 0,25. Een kwadraat is dus niet altijd groter dan het getal zelf."
+       }
+      ],
+      "oe": [
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een vierkant heeft zijde 6 meter. Een leerling berekent de oppervlakte en de omtrek van het vierkant en schrijft bij elk antwoord de juiste eenheid. Hij controleert dat het kwadraat van 6 klopt.",
+        "v": "Bereken de oppervlakte en de omtrek.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Oppervlakte 6 · 6 = 36 m² (1p). Omtrek 4 · 6 = 24 m (1p). Eenheden: m² bij oppervlakte en m bij omtrek (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een rechthoekige vloer is 4 meter lang en 3 meter breed. Een leerling berekent de oppervlakte en de kosten van laminaat van 15 euro per vierkante meter. Hij schrijft zijn tussenstappen op.",
+        "v": "Bereken de oppervlakte en de kosten.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Oppervlakte 4 · 3 = 12 m² (1p). Kosten 12 · 15 euro per m² (1p). Antwoord 180 euro (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een driehoek heeft basis 10 centimeter en hoogte 6 centimeter. Een leerling berekent de oppervlakte van de driehoek en legt uit waarom hij met een half moet vermenigvuldigen.",
+        "v": "Bereken de oppervlakte van de driehoek.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Formule: een half maal basis maal hoogte (1p). Invullen 0,5 · 10 · 6 (1p). Antwoord 30 cm² (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een tegel is 20 centimeter bij 20 centimeter. Een leerling berekent hoeveel tegels er op een vierkante meter passen. Hij rekent eerst alles om naar vierkante centimeters.",
+        "v": "Bereken hoeveel tegels er op 1 m² passen.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Tegel: 20 · 20 = 400 cm² (1p). 1 m² = 10 000 cm² (1p). 10 000 : 400 = 25 tegels (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een vierkante tuin heeft een omtrek van 20 meter. Een leerling berekent eerst de zijde en daarna de oppervlakte van de tuin. Hij controleert met de omtrek.",
+        "v": "Bereken de oppervlakte van de tuin.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Zijde is 20 : 4 = 5 m (1p). Oppervlakte is 5 · 5 (1p). Antwoord 25 m² (1p)."
+       }
+      ]
      }
     ]
    },

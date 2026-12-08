@@ -1666,6 +1666,27 @@ var VAKKEN_VMBO = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "B6",
+      "lo": "wi.B.6",
+      "gs": 2,
+      "naam": "Kwadraten en oppervlakte uitrekenen",
+      "beschrijving": "Je rekent met kwadraten en wortels, berekent de oppervlakte en omtrek van een vierkant, rechthoek en driehoek en lost situaties op met een vloer, tegels of verf, waarbij je de eenheid vierkante meter gebruikt.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Kwadraten",
+       "Wortels",
+       "Vierkant: oppervlakte en omtrek",
+       "Rechthoek",
+       "Driehoek en situaties"
+      ],
+      "nSv": 27,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },
