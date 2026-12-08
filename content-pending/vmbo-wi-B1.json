@@ -1,0 +1,682 @@
+{
+ "id": "B1",
+ "lo": "wi.B.1",
+ "gs": 2,
+ "naam": "Een percentage van een bedrag berekenen",
+ "beschrijving": "Je weet dat procent per honderd betekent, rekent handige percentages als 10%, 25% en 50% uit, berekent elk percentage van een bedrag met 10% en 1% als hulp en rekent uit hoeveel procent een deel van het geheel is.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Wat is procent",
+  "Handige percentages",
+  "Een percentage van een bedrag",
+  "Een deel als percentage",
+  "Procenten in situaties"
+ ],
+ "sam": "Procent betekent per honderd. Handige percentages: 1% is een honderdste (delen door 100), 10% is een tiende (delen door 10), 25% een kwart en 50% de helft. Met 10% en 1% bouw je elk percentage op: 15% is 10% plus 5% en 35% is 30% plus 5%. Een deel als percentage reken je uit met deel : geheel · 100. Controleer altijd met een schatting of het antwoord past bij het geheel.",
+ "begrippen": [
+  {
+   "t": "Procent",
+   "d": "Per honderd; 1% is een honderdste deel."
+  },
+  {
+   "t": "Percentage",
+   "d": "Een getal met een procentteken, zoals 25%."
+  },
+  {
+   "t": "Honderdste",
+   "d": "Een deel van honderd; 1% is een honderdste."
+  },
+  {
+   "t": "Deel",
+   "d": "Een stuk van het geheel, bijvoorbeeld 20 van de 25 leerlingen."
+  },
+  {
+   "t": "Geheel",
+   "d": "Het hele bedrag of aantal; dat is 100%."
+  },
+  {
+   "t": "Helft",
+   "d": "50%, de helft van het geheel."
+  },
+  {
+   "t": "Kwart",
+   "d": "25%, een vierde deel van het geheel."
+  },
+  {
+   "t": "Tiende",
+   "d": "10%, een tiende deel van het geheel."
+  },
+  {
+   "t": "Berekenen",
+   "d": "Met een tussenstap het percentage uitrekenen."
+  },
+  {
+   "t": "Afronden",
+   "d": "Een uitkomst op een eenvoudig getal zetten."
+  },
+  {
+   "t": "Bedrag",
+   "d": "Een hoeveelheid geld in euro."
+  },
+  {
+   "t": "Vergelijken",
+   "d": "Delen en percentages naast elkaar zetten om het grootste te vinden."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Wat betekent het woord procent?",
+   "o": [
+    "per tien",
+    "per honderd",
+    "per duizend",
+    "de helft"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Zoek eerst 10% of 1% door te delen door 10 of door 100 en bouw daarmee het gevraagde percentage op. Een deel als percentage bereken je door het deel te delen door het geheel en met 100 te vermenigvuldigen. Controleer met een schatting.",
+   "uo": [
+    "Koos je per tien? Dan verwar je procent met een tiende deel. Procent heeft met honderd te maken. Zo hoort het: procent is een deel van elke honderd.",
+    "Klopt: procent is een deel van elke honderd, dus het antwoord is per honderd.",
+    "Koos je per duizend? Dan neem je een grotere eenheid. Procent gaat om honderdsten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de helft? Dan denk je dat procent altijd de helft is. 50% is de helft, maar procent zelf is per honderd. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat betekent het woord procent?"
+  },
+  {
+   "v": "Hoeveel is 10% van 200?",
+   "o": [
+    "2",
+    "10",
+    "100",
+    "20"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Zoek eerst 10% of 1% door te delen door 10 of door 100 en bouw daarmee het gevraagde percentage op. Een deel als percentage bereken je door het deel te delen door het geheel en met 100 te vermenigvuldigen. Controleer met een schatting.",
+   "uo": [
+    "Koos je 2? Dan deel je door 100 in plaats van door 10. Dat geeft 1%. Zo hoort het: 10% is een tiende: 200 : 10 = 20.",
+    "Koos je 10? Dan neem je het percentage als antwoord. Je moet 200 delen door 10. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 100? Dan neem je de helft. De helft is 50%, niet 10%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 10% is een tiende: 200 : 10 = 20, dus het antwoord is 20."
+   ],
+   "uh": "Hoeveel is 10% van 200?"
+  },
+  {
+   "v": "Welk deel van een getal is 50%?",
+   "o": [
+    "de helft",
+    "een kwart",
+    "een tiende",
+    "het hele getal"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Zoek eerst 10% of 1% door te delen door 10 of door 100 en bouw daarmee het gevraagde percentage op. Een deel als percentage bereken je door het deel te delen door het geheel en met 100 te vermenigvuldigen. Controleer met een schatting.",
+   "uo": [
+    "Klopt: 50 per honderd is de helft, dus het antwoord is de helft.",
+    "Koos je een kwart? Dan verwar je 50% met 25%. Een kwart is 25%. Zo hoort het: 50 per honderd is de helft.",
+    "Koos je een tiende? Dan verwar je 50% met 10%. Een tiende is 10%. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het hele getal? Dan verwar je 50% met 100%. Het hele getal is 100%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk deel van een getal is 50%?"
+  },
+  {
+   "v": "Hoeveel procent is een kwart?",
+   "o": [
+    "4%",
+    "50%",
+    "25%",
+    "14%"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 1,
+   "u": "Zoek eerst 10% of 1% door te delen door 10 of door 100 en bouw daarmee het gevraagde percentage op. Een deel als percentage bereken je door het deel te delen door het geheel en met 100 te vermenigvuldigen. Controleer met een schatting.",
+   "uo": [
+    "Koos je 4%? Dan neem je het getal 4 als percentage. Een kwart is 25 per honderd. Zo hoort het: 1 : 4 = 0,25 en dat is 25%.",
+    "Koos je 50%? Dan verwar je een kwart met de helft. De helft is 50%. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 1 : 4 = 0,25 en dat is 25%, dus het antwoord is 25%.",
+    "Koos je 14%? Dan tel je 1 en 4 op. Een kwart is een deel van honderd. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel procent is een kwart?"
+  },
+  {
+   "v": "Hoe bereken je 1% van een bedrag?",
+   "o": [
+    "het bedrag delen door 10",
+    "het bedrag delen door 100",
+    "het bedrag maal 100 doen",
+    "het bedrag halveren"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Zoek eerst 10% of 1% door te delen door 10 of door 100 en bouw daarmee het gevraagde percentage op. Een deel als percentage bereken je door het deel te delen door het geheel en met 100 te vermenigvuldigen. Controleer met een schatting.",
+   "uo": [
+    "Koos je het bedrag delen door 10? Dan deel je door 10 in plaats van 100. Dat geeft 10%. Zo hoort het: 1% is een honderdste deel.",
+    "Klopt: 1% is een honderdste deel, dus het antwoord is het bedrag delen door 100.",
+    "Koos je het bedrag maal 100 doen? Dan vermenigvuldig je. 1% is kleiner dan het bedrag. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het bedrag halveren? Dan neem je de helft. De helft is 50%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe bereken je 1% van een bedrag?"
+  },
+  {
+   "v": "Je wilt 10% van 80 euro weten. Welke bewerking doe je?",
+   "o": [
+    "80 maal 10",
+    "80 delen door 100",
+    "80 min 10",
+    "80 delen door 10"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Zoek eerst 10% of 1% door te delen door 10 of door 100 en bouw daarmee het gevraagde percentage op. Een deel als percentage bereken je door het deel te delen door het geheel en met 100 te vermenigvuldigen. Controleer met een schatting.",
+   "uo": [
+    "Koos je 80 maal 10? Dan vermenigvuldig je. 10% is kleiner dan 80 euro. Zo hoort het: 10% is een tiende deel.",
+    "Koos je 80 delen door 100? Dan deel je door 100. Dat geeft 1%. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 80 min 10? Dan trek je 10 af. Procent heeft met delen te maken. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 10% is een tiende deel, dus het antwoord is 80 delen door 10."
+   ],
+   "uh": "Je wilt 10% van 80 euro weten. Welke bewerking doe je?"
+  },
+  {
+   "v": "Hoeveel is 100% van 45 euro?",
+   "o": [
+    "45 euro",
+    "100 euro",
+    "4,50 euro",
+    "0,45 euro"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 2,
+   "u": "Zoek eerst 10% of 1% door te delen door 10 of door 100 en bouw daarmee het gevraagde percentage op. Een deel als percentage bereken je door het deel te delen door het geheel en met 100 te vermenigvuldigen. Controleer met een schatting.",
+   "uo": [
+    "Klopt: 100% is het hele bedrag, dus het antwoord is 45 euro.",
+    "Koos je 100 euro? Dan neem je 100 als antwoord. 100% van 45 is 45. Zo hoort het: 100% is het hele bedrag.",
+    "Koos je 4,50 euro? Dan neem je 10%. 100% is het geheel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 0,45 euro? Dan neem je 1%. 100% is het geheel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel is 100% van 45 euro?"
+  },
+  {
+   "v": "Hoeveel is 20% van 150?",
+   "o": [
+    "15",
+    "3",
+    "30",
+    "170"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Zoek eerst 10% of 1% door te delen door 10 of door 100 en bouw daarmee het gevraagde percentage op. Een deel als percentage bereken je door het deel te delen door het geheel en met 100 te vermenigvuldigen. Controleer met een schatting.",
+   "uo": [
+    "Koos je 15? Dan neem je alleen 10%. 20% is twee keer 10%. Zo hoort het: 10% = 15 en 20% is twee keer zoveel: 30.",
+    "Koos je 3? Dan deel je door 50. Gebruik eerst 10% van 150. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 10% = 15 en 20% is twee keer zoveel: 30, dus het antwoord is 30.",
+    "Koos je 170? Dan tel je 20 bij 150 op. Een percentage van een bedrag is een deel van dat bedrag. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel is 20% van 150?",
+   "ctx": "Een percentage van een bedrag reken je uit met een tussenstap. Eerst bereken je 10%: deel het bedrag door 10. Daarna vermenigvuldig je dat met het aantal tienen: 20% is twee keer 10%, 30% is drie keer 10%. Zo reken je zonder rekenmachine."
+  },
+  {
+   "v": "Bereken 30% van 90.",
+   "o": [
+    "9 (alleen 10%)",
+    "27",
+    "270 (maal 3 en 90)",
+    "60 (90 − 30)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Zoek eerst 10% of 1% door te delen door 10 of door 100 en bouw daarmee het gevraagde percentage op. Een deel als percentage bereken je door het deel te delen door het geheel en met 100 te vermenigvuldigen. Controleer met een schatting.",
+   "uo": [
+    "Koos je 9 (alleen 10%)? Dan neem je alleen 10%. 30% is drie keer 10%. Zo hoort het: 10% = 9 en 30% = 3 · 9 = 27.",
+    "Klopt: 10% = 9 en 30% = 3 · 9 = 27, dus het antwoord is 27.",
+    "Koos je 270 (maal 3 en 90)? Dan vermenigvuldig je 90 en 3. Eerst 10% berekenen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 60 (90 − 30)? Dan trek je 30 af. Een percentage is geen aftrekking. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bereken 30% van 90.",
+   "ctx": "Een percentage van een bedrag reken je uit met een tussenstap. Eerst bereken je 10%: deel het bedrag door 10. Daarna vermenigvuldig je dat met het aantal tienen: 20% is twee keer 10%, 30% is drie keer 10%. Zo reken je zonder rekenmachine."
+  },
+  {
+   "v": "Wat is 5% van 80?",
+   "o": [
+    "8",
+    "0,4",
+    "40",
+    "4"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Zoek eerst 10% of 1% door te delen door 10 of door 100 en bouw daarmee het gevraagde percentage op. Een deel als percentage bereken je door het deel te delen door het geheel en met 100 te vermenigvuldigen. Controleer met een schatting.",
+   "uo": [
+    "Koos je 8? Dan neem je 10%. 5% is de helft van 10%. Zo hoort het: 10% = 8 en de helft daarvan is 4.",
+    "Koos je 0,4? Dan deel je door 200. Eerst 10% berekenen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 40? Dan neem je 50%. 5% is veel kleiner. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 10% = 8 en de helft daarvan is 4, dus het antwoord is 4."
+   ],
+   "uh": "Wat is 5% van 80?",
+   "ctx": "Met 10% en 1% bouw je elk percentage op. Voor 5% neem je de helft van 10%, voor 15% tel je 10% en 5% bij elkaar op en voor 12% neem je 10% plus twee keer 1%. Zo kun je met losse stappen elk percentage uitrekenen."
+  },
+  {
+   "v": "Reken 15% van 60 uit.",
+   "o": [
+    "9",
+    "6 (10%)",
+    "15",
+    "3 (5%)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 1,
+   "u": "Zoek eerst 10% of 1% door te delen door 10 of door 100 en bouw daarmee het gevraagde percentage op. Een deel als percentage bereken je door het deel te delen door het geheel en met 100 te vermenigvuldigen. Controleer met een schatting.",
+   "uo": [
+    "Klopt: 10% = 6 en 5% = 3, samen 9, dus het antwoord is 9.",
+    "Koos je 6 (10%)? Dan neem je alleen 10%. Er komt 5% bij. Zo hoort het: 10% = 6 en 5% = 3, samen 9.",
+    "Koos je 15? Dan neem je het percentage als antwoord. Je moet 15% van 60 uitrekenen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 3 (5%)? Dan neem je alleen 5%. Er komt 10% bij. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Reken 15% van 60 uit.",
+   "ctx": "Met 10% en 1% bouw je elk percentage op. Voor 5% neem je de helft van 10%, voor 15% tel je 10% en 5% bij elkaar op en voor 12% neem je 10% plus twee keer 1%. Zo kun je met losse stappen elk percentage uitrekenen."
+  },
+  {
+   "v": "Welk bedrag is 75% van 40?",
+   "o": [
+    "10 (een kwart)",
+    "75",
+    "30",
+    "15"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 1,
+   "u": "Zoek eerst 10% of 1% door te delen door 10 of door 100 en bouw daarmee het gevraagde percentage op. Een deel als percentage bereken je door het deel te delen door het geheel en met 100 te vermenigvuldigen. Controleer met een schatting.",
+   "uo": [
+    "Koos je 10 (een kwart)? Dan neem je 25%. 75% is drie keer 25%. Zo hoort het: 75% is drie kwart: 10 · 3 = 30.",
+    "Koos je 75? Dan neem je het percentage als antwoord. Je moet het van 40 nemen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 75% is drie kwart: 10 · 3 = 30, dus het antwoord is 30.",
+    "Koos je 15? Dan neem je de helft van 30. 75% van 40 is 30. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk bedrag is 75% van 40?",
+   "ctx": "Met 10% en 1% bouw je elk percentage op. Voor 5% neem je de helft van 10%, voor 15% tel je 10% en 5% bij elkaar op en voor 12% neem je 10% plus twee keer 1%. Zo kun je met losse stappen elk percentage uitrekenen."
+  },
+  {
+   "v": "In een klas van 25 leerlingen zijn er 20 aanwezig. Hoeveel procent is aanwezig?",
+   "o": [
+    "20%",
+    "80%",
+    "5%",
+    "25%"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Zoek eerst 10% of 1% door te delen door 10 of door 100 en bouw daarmee het gevraagde percentage op. Een deel als percentage bereken je door het deel te delen door het geheel en met 100 te vermenigvuldigen. Controleer met een schatting.",
+   "uo": [
+    "Koos je 20%? Dan neem je het aantal aanwezigen als percentage. Je moet delen door het geheel. Zo hoort het: 20 : 25 = 0,8 en dat is 80%.",
+    "Klopt: 20 : 25 = 0,8 en dat is 80%, dus het antwoord is 80%.",
+    "Koos je 5%? Dan neem je de afwezigen. Er zijn 5 afwezig, 20% van de klas. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 25%? Dan neem je het aantal leerlingen. Reken 20 : 25 uit. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "In een klas van 25 leerlingen zijn er 20 aanwezig. Hoeveel procent is aanwezig?",
+   "ctx": "Een deel kun je als percentage schrijven. Je deelt het deel door het geheel en vermenigvuldigt met 100. Zo is 20 van de 25 leerlingen gelijk aan 20 : 25 = 0,8 en dat is 80%. Een percentage is altijd een deel per honderd."
+  },
+  {
+   "v": "Van 60 leerlingen doen er 15 mee aan een toernooi. Hoeveel procent is dat?",
+   "o": [
+    "15%",
+    "4%",
+    "45%",
+    "25%"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Zoek eerst 10% of 1% door te delen door 10 of door 100 en bouw daarmee het gevraagde percentage op. Een deel als percentage bereken je door het deel te delen door het geheel en met 100 te vermenigvuldigen. Controleer met een schatting.",
+   "uo": [
+    "Koos je 15%? Dan neem je het aantal als percentage. Je moet delen door 60. Zo hoort het: 15 : 60 = 0,25 en dat is 25%.",
+    "Koos je 4%? Dan deel je 60 door 15. Het deel moet door het geheel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 45%? Dan tel je 15 en 30 op. Reken 15 : 60 uit. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 15 : 60 = 0,25 en dat is 25%, dus het antwoord is 25%."
+   ],
+   "uh": "Van 60 leerlingen doen er 15 mee aan een toernooi. Hoeveel procent is dat?",
+   "ctx": "Een deel kun je als percentage schrijven. Je deelt het deel door het geheel en vermenigvuldigt met 100. Zo is 20 van de 25 leerlingen gelijk aan 20 : 25 = 0,8 en dat is 80%. Een percentage is altijd een deel per honderd."
+  },
+  {
+   "v": "Op een toets haalt Sam 18 van de 24 punten. Hoeveel procent is dat?",
+   "o": [
+    "75%",
+    "18%",
+    "24%",
+    "42%"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 3,
+   "u": "Zoek eerst 10% of 1% door te delen door 10 of door 100 en bouw daarmee het gevraagde percentage op. Een deel als percentage bereken je door het deel te delen door het geheel en met 100 te vermenigvuldigen. Controleer met een schatting.",
+   "uo": [
+    "Klopt: 18 : 24 = 0,75 en dat is 75%, dus het antwoord is 75%.",
+    "Koos je 18%? Dan neem je de punten als percentage. Je moet delen door 24. Zo hoort het: 18 : 24 = 0,75 en dat is 75%.",
+    "Koos je 24%? Dan neem je het maximum als percentage. Het gaat om het deel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 42%? Dan tel je 18 en 24 op. Je moet 18 : 24 uitrekenen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Op een toets haalt Sam 18 van de 24 punten. Hoeveel procent is dat?",
+   "ctx": "Bij een toets of een aanbetaling gebruik je procenten om een deel of een rest te berekenen. Je bepaalt eerst het gevraagde percentage van het bedrag en trekt dat zo nodig af om de rest te krijgen. Controleer of het antwoord kleiner is dan het geheel."
+  },
+  {
+   "v": "10% van het bedrag is 8 euro. Hoe groot is het hele bedrag?",
+   "o": [
+    "0,80 euro",
+    "18 euro",
+    "80 euro",
+    "800 euro"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Zoek eerst 10% of 1% door te delen door 10 of door 100 en bouw daarmee het gevraagde percentage op. Een deel als percentage bereken je door het deel te delen door het geheel en met 100 te vermenigvuldigen. Controleer met een schatting.",
+   "uo": [
+    "Koos je 0,80 euro? Dan deel je door 10. Het geheel is groter dan het deel. Zo hoort het: 10% is een tiende, dus het geheel is 10 · 8.",
+    "Koos je 18 euro? Dan tel je 10 bij 8 op. Het geheel is tien keer zo groot. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 10% is een tiende, dus het geheel is 10 · 8.",
+    "Koos je 800 euro? Dan vermenigvuldig je met 100. 10% is een tiende, dus tien keer 8. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "10% van het bedrag is 8 euro. Hoe groot is het hele bedrag?",
+   "ctx": "Bij een toets of een aanbetaling gebruik je procenten om een deel of een rest te berekenen. Je bepaalt eerst het gevraagde percentage van het bedrag en trekt dat zo nodig af om de rest te krijgen. Controleer of het antwoord kleiner is dan het geheel."
+  },
+  {
+   "v": "Lisa krijgt 20% van 45 euro zakgeld extra. Hoeveel is dat?",
+   "o": [
+    "4,50 euro",
+    "9 euro",
+    "90 euro",
+    "25 euro"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 4,
+   "u": "Zoek eerst 10% of 1% door te delen door 10 of door 100 en bouw daarmee het gevraagde percentage op. Een deel als percentage bereken je door het deel te delen door het geheel en met 100 te vermenigvuldigen. Controleer met een schatting.",
+   "uo": [
+    "Koos je 4,50 euro? Dan neem je alleen 10%. 20% is twee keer 10%. Zo hoort het: 10% is 4,50 en 20% is 9.",
+    "Klopt: 10% is 4,50 en 20% is 9, dus het antwoord is 9 euro.",
+    "Koos je 90 euro? Dan vermenigvuldig je 45 met 2. Eerst 10% berekenen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 25 euro? Dan trek je 20 af van 45. Een percentage is geen aftrekking. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Lisa krijgt 20% van 45 euro zakgeld extra. Hoeveel is dat?",
+   "ctx": "Procenten komen voor bij zakgeld, kortingen en spaarbedragen. Een percentage geeft aan hoeveel van elke honderd euro je krijgt of betaalt. Bij 1% deel je door 100: 1% van 350 euro is dus 3,50 euro, en 2% is twee keer zoveel."
+  },
+  {
+   "v": "Bereken 35 procent van 120.",
+   "o": [
+    "36 (30%)",
+    "4,2",
+    "155",
+    "42"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Zoek eerst 10% of 1% door te delen door 10 of door 100 en bouw daarmee het gevraagde percentage op. Een deel als percentage bereken je door het deel te delen door het geheel en met 100 te vermenigvuldigen. Controleer met een schatting.",
+   "uo": [
+    "Koos je 36 (30%)? Dan neem je 30% en vergeet je 5%. 35% is 30% plus 5%. Zo hoort het: 10% = 12, 30% = 36 en 5% = 6, samen 42.",
+    "Koos je 4,2? Dan deel je door 100 en vermenigvuldig je niet met 35. Reken stap voor stap. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 155? Dan tel je 35 bij 120 op. Je moet 35% van 120 nemen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 10% = 12, 30% = 36 en 5% = 6, samen 42, dus het antwoord is 42."
+   ],
+   "uh": "Bereken 35 procent van 120.",
+   "ctx": "Een percentage van een bedrag reken je uit met een tussenstap. Eerst bereken je 10%: deel het bedrag door 10. Daarna vermenigvuldig je dat met het aantal tienen: 20% is twee keer 10%, 30% is drie keer 10%. Zo reken je zonder rekenmachine."
+  },
+  {
+   "v": "Hoeveel is twaalf procent van 50?",
+   "o": [
+    "6",
+    "60",
+    "0,6",
+    "12"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Zoek eerst 10% of 1% door te delen door 10 of door 100 en bouw daarmee het gevraagde percentage op. Een deel als percentage bereken je door het deel te delen door het geheel en met 100 te vermenigvuldigen. Controleer met een schatting.",
+   "uo": [
+    "Klopt: 1% = 0,50 en 12% is 12 · 0,50 = 6, dus het antwoord is 6.",
+    "Koos je 60? Dan vermenigvuldig je 12 met 5. Dat is 120% van 5. Zo hoort het: 1% = 0,50 en 12% is 12 · 0,50 = 6.",
+    "Koos je 0,6? Dan deel je 12 door 20. Je moet vermenigvuldigen met 0,50. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 12? Dan neem je het percentage als antwoord. Reken 12% van 50 uit. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel is twaalf procent van 50?",
+   "ctx": "Met 10% en 1% bouw je elk percentage op. Voor 5% neem je de helft van 10%, voor 15% tel je 10% en 5% bij elkaar op en voor 12% neem je 10% plus twee keer 1%. Zo kun je met losse stappen elk percentage uitrekenen."
+  },
+  {
+   "v": "Van 40 leerlingen hebben er 14 een fiets met lampen. Hoeveel procent is dat?",
+   "o": [
+    "14%",
+    "40%",
+    "35%",
+    "26%"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Zoek eerst 10% of 1% door te delen door 10 of door 100 en bouw daarmee het gevraagde percentage op. Een deel als percentage bereken je door het deel te delen door het geheel en met 100 te vermenigvuldigen. Controleer met een schatting.",
+   "uo": [
+    "Koos je 14%? Dan neem je het aantal als percentage. Je moet delen door 40. Zo hoort het: 14 : 40 = 0,35 en dat is 35%.",
+    "Koos je 40%? Dan neem je het totaal als percentage. Het gaat om het deel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 14 : 40 = 0,35 en dat is 35%, dus het antwoord is 35%.",
+    "Koos je 26%? Dan trek je 14 van 40 af. Je moet het deel door het geheel delen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Van 40 leerlingen hebben er 14 een fiets met lampen. Hoeveel procent is dat?",
+   "ctx": "Een deel kun je als percentage schrijven. Je deelt het deel door het geheel en vermenigvuldigt met 100. Zo is 20 van de 25 leerlingen gelijk aan 20 : 25 = 0,8 en dat is 80%. Een percentage is altijd een deel per honderd."
+  },
+  {
+   "v": "Een fiets kost 200 euro. De aanbetaling is 40%. Hoeveel is de aanbetaling?",
+   "o": [
+    "40 euro",
+    "80 euro",
+    "8 euro",
+    "160 euro"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Zoek eerst 10% of 1% door te delen door 10 of door 100 en bouw daarmee het gevraagde percentage op. Een deel als percentage bereken je door het deel te delen door het geheel en met 100 te vermenigvuldigen. Controleer met een schatting.",
+   "uo": [
+    "Koos je 40 euro? Dan neem je het percentage als bedrag. Je moet 40% van 200 uitrekenen. Zo hoort het: 10% = 20 en 40% = 4 · 20 = 80.",
+    "Klopt: 10% = 20 en 40% = 4 · 20 = 80, dus het antwoord is 80 euro.",
+    "Koos je 8 euro? Dan deel je door 25. Eerst 10% berekenen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 160 euro? Dan neem je 80%. De aanbetaling is 40%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een fiets kost 200 euro. De aanbetaling is 40%. Hoeveel is de aanbetaling?",
+   "ctx": "Bij een toets of een aanbetaling gebruik je procenten om een deel of een rest te berekenen. Je bepaalt eerst het gevraagde percentage van het bedrag en trekt dat zo nodig af om de rest te krijgen. Controleer of het antwoord kleiner is dan het geheel."
+  },
+  {
+   "v": "De aanbetaling van 40% van de 200 euro is betaald. Hoeveel moet nog betaald worden?",
+   "o": [
+    "80 euro",
+    "160 euro",
+    "60 euro",
+    "120 euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Zoek eerst 10% of 1% door te delen door 10 of door 100 en bouw daarmee het gevraagde percentage op. Een deel als percentage bereken je door het deel te delen door het geheel en met 100 te vermenigvuldigen. Controleer met een schatting.",
+   "uo": [
+    "Koos je 80 euro? Dan neem je de aanbetaling. Het gaat om wat nog moet. Zo hoort het: 200 − 80 = 120.",
+    "Koos je 160 euro? Dan trek je 40 af van 200. Je moet de aanbetaling van 80 euro aftrekken. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 60 euro? Dan neem je 30%. Je moet 200 − 80 uitrekenen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 200 − 80 = 120, dus het antwoord is 120 euro."
+   ],
+   "uh": "De aanbetaling van 40% van de 200 euro is betaald. Hoeveel moet nog betaald worden?",
+   "ctx": "Bij een toets of een aanbetaling gebruik je procenten om een deel of een rest te berekenen. Je bepaalt eerst het gevraagde percentage van het bedrag en trekt dat zo nodig af om de rest te krijgen. Controleer of het antwoord kleiner is dan het geheel."
+  },
+  {
+   "v": "Hoe groot is een honderdste deel van 350 euro?",
+   "o": [
+    "3,50 euro",
+    "35 euro",
+    "0,35 euro",
+    "350 euro"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Zoek eerst 10% of 1% door te delen door 10 of door 100 en bouw daarmee het gevraagde percentage op. Een deel als percentage bereken je door het deel te delen door het geheel en met 100 te vermenigvuldigen. Controleer met een schatting.",
+   "uo": [
+    "Klopt: 350 : 100 = 3,50, dus het antwoord is 3,50 euro.",
+    "Koos je 35 euro? Dan deel je door 10. Dat geeft 10%. Zo hoort het: 350 : 100 = 3,50.",
+    "Koos je 0,35 euro? Dan deel je door 1000. 1% is een honderdste. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 350 euro? Dan neem je het hele bedrag. 1% is veel kleiner. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe groot is een honderdste deel van 350 euro?",
+   "ctx": "Procenten komen voor bij zakgeld, kortingen en spaarbedragen. Een percentage geeft aan hoeveel van elke honderd euro je krijgt of betaalt. Bij 1% deel je door 100: 1% van 350 euro is dus 3,50 euro, en 2% is twee keer zoveel."
+  },
+  {
+   "v": "Hoeveel is 2% van 350 euro?",
+   "o": [
+    "70 euro",
+    "0,70 euro",
+    "7 euro",
+    "3,50 euro"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 2,
+   "u": "Zoek eerst 10% of 1% door te delen door 10 of door 100 en bouw daarmee het gevraagde percentage op. Een deel als percentage bereken je door het deel te delen door het geheel en met 100 te vermenigvuldigen. Controleer met een schatting.",
+   "uo": [
+    "Koos je 70 euro? Dan neem je 20%. 2% is veel kleiner. Zo hoort het: 1% = 3,50 en 2% is twee keer zoveel.",
+    "Koos je 0,70 euro? Dan deel je door 500. 1% is 3,50. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 1% = 3,50 en 2% is twee keer zoveel, dus het antwoord is 7 euro.",
+    "Koos je 3,50 euro? Dan neem je maar 1%. 2% is twee keer zoveel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel is 2% van 350 euro?",
+   "ctx": "Procenten komen voor bij zakgeld, kortingen en spaarbedragen. Een percentage geeft aan hoeveel van elke honderd euro je krijgt of betaalt. Bij 1% deel je door 100: 1% van 350 euro is dus 3,50 euro, en 2% is twee keer zoveel."
+  },
+  {
+   "v": "Wie is het grootst: 3 van de 8, 40% of 0,35?",
+   "o": [
+    "3 van de 8",
+    "40%",
+    "0,35",
+    "ze zijn gelijk"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Zoek eerst 10% of 1% door te delen door 10 of door 100 en bouw daarmee het gevraagde percentage op. Een deel als percentage bereken je door het deel te delen door het geheel en met 100 te vermenigvuldigen. Controleer met een schatting.",
+   "uo": [
+    "Koos je 3 van de 8? Dan reken je 3 : 8 verkeerd uit. Dat is 37,5%, kleiner dan 40%. Zo hoort het: 3 van 8 is 37,5%, 0,35 is 35% en 40% is het grootst.",
+    "Klopt: 3 van 8 is 37,5%, 0,35 is 35% en 40% is het grootst.",
+    "Koos je 0,35? Dan neem je het kleinste getal. 0,35 is 35%. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze zijn gelijk? Dan denk je dat ze gelijk zijn. De percentages zijn 37,5, 40 en 35. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wie is het grootst: 3 van de 8, 40% of 0,35?",
+   "ctx": "Om percentages en delen te vergelijken zet je alles om naar procenten. Een breuk zoals 3 van de 8 is 3 : 8 = 0,375, dus 37,5%. Een kommagetal als 0,35 is 35%. Zo zie je meteen welk deel het grootst is."
+  },
+  {
+   "v": "25% van 80 euro wordt eerlijk verdeeld over 4 mensen. Hoeveel krijgt iedereen?",
+   "o": [
+    "20 euro",
+    "10 euro",
+    "80 euro",
+    "5 euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Zoek eerst 10% of 1% door te delen door 10 of door 100 en bouw daarmee het gevraagde percentage op. Een deel als percentage bereken je door het deel te delen door het geheel en met 100 te vermenigvuldigen. Controleer met een schatting.",
+   "uo": [
+    "Koos je 20 euro? Dan neem je het hele bedrag voor één persoon. Het wordt gedeeld door 4. Zo hoort het: 25% van 80 is 20 en 20 : 4 = 5.",
+    "Koos je 10 euro? Dan deel je door 2. Het bedrag gaat naar 4 mensen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 80 euro? Dan neem je het geheel. Eerst 25% berekenen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 25% van 80 is 20 en 20 : 4 = 5, dus het antwoord is 5 euro."
+   ],
+   "uh": "25% van 80 euro wordt eerlijk verdeeld over 4 mensen. Hoeveel krijgt iedereen?",
+   "ctx": "Om percentages en delen te vergelijken zet je alles om naar procenten. Een breuk zoals 3 van de 8 is 3 : 8 = 0,375, dus 37,5%. Een kommagetal als 0,35 is 35%. Zo zie je meteen welk deel het grootst is."
+  },
+  {
+   "v": "Hoeveel procent is 4,50 euro van 30 euro?",
+   "o": [
+    "15%",
+    "4,5%",
+    "135%",
+    "1,5%"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "Zoek eerst 10% of 1% door te delen door 10 of door 100 en bouw daarmee het gevraagde percentage op. Een deel als percentage bereken je door het deel te delen door het geheel en met 100 te vermenigvuldigen. Controleer met een schatting.",
+   "uo": [
+    "Klopt: 4,50 : 30 = 0,15 en dat is 15%, dus het antwoord is 15%.",
+    "Koos je 4,5%? Dan neem je het bedrag als percentage. Je moet delen door 30. Zo hoort het: 4,50 : 30 = 0,15 en dat is 15%.",
+    "Koos je 135%? Dan vermenigvuldig je 4,50 met 30. Je moet delen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 1,5%? Dan deel je door 300. 4,50 : 30 = 0,15. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel procent is 4,50 euro van 30 euro?",
+   "ctx": "Om percentages en delen te vergelijken zet je alles om naar procenten. Een breuk zoals 3 van de 8 is 3 : 8 = 0,375, dus 37,5%. Een kommagetal als 0,35 is 35%. Zo zie je meteen welk deel het grootst is."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling berekent 20% van 150 euro zonder rekenmachine. Hij rekent eerst 10% uit en gebruikt dat om 20% te vinden. Hij schrijft zijn tussenstap op en controleert zijn antwoord met een schatting.",
+   "v": "Bereken 20% van 150 euro.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "10% van 150 = 15 (1p). 20% is twee keer 10% (1p). 20% van 150 = 30 euro (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling haalt 18 van de 24 punten op een toets. Hij berekent het deel als percentage door het deel te delen door het geheel en schrijft zijn antwoord als percentage op.",
+   "v": "Hoeveel procent van de punten haalt hij?",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "18 : 24 = 0,75 (1p). 0,75 · 100 = 75 (1p). Dus 75% van de punten is gehaald, want 75 per honderd (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een fiets kost 200 euro. De aanbetaling is 40%. Een leerling berekent hoeveel de aanbetaling is en hoeveel nog betaald moet worden. Hij gebruikt 10% als tussenstap.",
+   "v": "Bereken de aanbetaling en het bedrag dat nog betaald moet worden.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "10% van 200 = 20, dus 40% = 80 euro (1p). Aanbetaling 80 euro (1p). Nog te betalen: 200 − 80 = 120 euro (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling rekent 15% van 60 uit. Hij rekent eerst 10% uit, daarna 5% als helft van 10% en telt de uitkomsten op. Hij controleert met een schatting.",
+   "v": "Bereken 15% van 60.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "10% van 60 = 6 (1p). 5% van 60 = 3 (1p). 15% = 6 + 3 = 9 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling berekent 35% van 120 zonder rekenmachine. Hij gebruikt 10% en 5% als tussenstappen en telt de uitkomsten op. Hij schrijft elke stap op.",
+   "v": "Bereken 35% van 120.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "10% = 12, dus 30% = 36 (1p). 5% = 6 (1p). 35% = 36 + 6 = 42 (1p)."
+  }
+ ]
+}

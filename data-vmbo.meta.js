@@ -1581,7 +1581,30 @@ var VAKKEN_VMBO = [
     "nSv": 32,
     "nOe": 0,
     "nBeg": 8,
-    "hasSam": true
+    "hasSam": true,
+    "leerdoelen": [
+     {
+      "id": "B1",
+      "lo": "wi.B.1",
+      "gs": 2,
+      "naam": "Een percentage van een bedrag berekenen",
+      "beschrijving": "Je weet dat procent per honderd betekent, rekent handige percentages als 10%, 25% en 50% uit, berekent elk percentage van een bedrag met 10% en 1% als hulp en rekent uit hoeveel procent een deel van het geheel is.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Wat is procent",
+       "Handige percentages",
+       "Een percentage van een bedrag",
+       "Een deel als percentage",
+       "Procenten in situaties"
+      ],
+      "nSv": 27,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
+     }
+    ]
    },
    {
     "id": "C",

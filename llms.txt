@@ -5,7 +5,7 @@
 Volledige beschrijving (functies, inhoud per niveau, prijs, wat Slagio niet is): https://slagio.nl/llms-full.txt
 
 ## In het kort
-- 12 vakken havo, 16 vakken vwo, 12 vakken vmbo; 30.757 oefenvragen en 4.346 begrippen.
+- 12 vakken havo, 16 vakken vwo, 12 vakken vmbo; 30.784 oefenvragen en 4.346 begrippen.
 - Adaptief oefenen: na een fout een vraag over hetzelfde onderwerp, een niveau makkelijker; uitleg bij elk fout antwoord.
 - Foutenboek en herhalen met gespreide herhaling, beheersing per leerdoel, studieplan tot het examen.
 - Examens met klok, proefexamens in examenstijl met modelantwoord en puntenverdeling, archief met officiële oude examens.
@@ -410,6 +410,7 @@ Volledige beschrijving (functies, inhoud per niveau, prijs, wat Slagio niet is):
 - [Startgetal en richtingscoëfficiënt bepalen en een formule opstellen (Wiskunde VMBO)](https://slagio.nl/leren/vmbo/wiskunde/startgetal-en-richtingscoefficient-bepalen-en-een-formule-opstellen.html): Je bepaalt het startgetal en de richtingscoëfficiënt van een lineair verband uit een formule, een tabel, een grafiek of twee punten en stelt daarmee de…
 - [Twee lineaire formules vergelijken en het snijpunt bepalen (Wiskunde VMBO)](https://slagio.nl/leren/vmbo/wiskunde/twee-lineaire-formules-vergelijken-en-het-snijpunt-bepalen.html): Je vergelijkt twee abonnementen of spaarplannen met formules, tabellen en grafieken, vindt het snijpunt door de formules aan elkaar gelijk te stellen en…
 - [Vergelijkingen met haakjes en x aan beide kanten oplossen (Wiskunde VMBO)](https://slagio.nl/leren/vmbo/wiskunde/vergelijkingen-met-haakjes-en-x-aan-beide-kanten-oplossen.html): Je werkt haakjes weg, ook met een minteken ervoor, en lost vergelijkingen op met x aan beide kanten of met haakjes met de weegschaalmethode. Je controleert je…
+- [Een percentage van een bedrag berekenen (Wiskunde VMBO)](https://slagio.nl/leren/vmbo/wiskunde/een-percentage-van-een-bedrag-berekenen.html): Je weet dat procent per honderd betekent, rekent handige percentages als 10%, 25% en 50% uit, berekent elk percentage van een bedrag met 10% en 1% als hulp en…
 
 ## Examenvragen in examenstijl (met modelantwoord en puntenverdeling)
 - [Examenvragen Nederlands HAVO](https://slagio.nl/leren/havo/nederlands/examenvragen.html): 11 vragen uit een Slagio-proefexamen
