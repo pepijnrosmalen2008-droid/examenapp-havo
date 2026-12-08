@@ -53267,6 +53267,688 @@ var VAKKEN_VMBO = [
         "u": "72 km = 72 000 m en 1 uur = 3600 s (1p). 72 000 : 3600 (1p). 20 meter per seconde (1p)."
        }
       ]
+     },
+     {
+      "id": "B5",
+      "lo": "wi.B.5",
+      "gs": 2,
+      "naam": "Afronden en schatten",
+      "beschrijving": "Je rondt getallen af op hele getallen, tientallen, honderdtallen en decimalen volgens de afrondregel, rondt kassabedragen af op 5 cent en schat een uitkomst door te rekenen met afgeronde getallen om je antwoord te controleren.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Afronden op hele getallen",
+       "Afronden op tientallen en meer",
+       "Afronden op decimalen",
+       "Schatten",
+       "Controleren en afronden in situaties"
+      ],
+      "sam": "Bij afronden kijk je naar het cijfer rechts van de plek waarop je afrondt: 5 of meer betekent omhoog, minder dan 5 omlaag. Je kunt afronden op hele getallen, tientallen, honderdtallen, duizendtallen en decimalen. Bij schatten rond je de getallen eerst af en rekent daarmee: 19 · 21 is ongeveer 20 · 20 = 400. Controleer een rekenmachine-antwoord altijd met een schatting. Kassabedragen worden contant afgerond op 5 cent.",
+      "begrippen": [
+       {
+        "t": "Afronden",
+        "d": "Een getal korter opschrijven; 5 of meer rond je omhoog af."
+       },
+       {
+        "t": "Schatten",
+        "d": "Een uitkomst bij benadering bepalen met afgeronde getallen."
+       },
+       {
+        "t": "Geheel getal",
+        "d": "Een getal zonder cijfers achter de komma."
+       },
+       {
+        "t": "Tiental",
+        "d": "Een groep van tien; afronden op tientallen betekent op 10, 20, 30."
+       },
+       {
+        "t": "Honderdtal",
+        "d": "Een groep van honderd; afronden op honderdtallen betekent op 100, 200, 300."
+       },
+       {
+        "t": "Decimaal",
+        "d": "Een cijfer achter de komma."
+       },
+       {
+        "t": "Benadering",
+        "d": "Een getal dat dicht bij de echte uitkomst ligt."
+       },
+       {
+        "t": "Kommagetal",
+        "d": "Een getal met cijfers achter de komma."
+       },
+       {
+        "t": "Rekenmachine",
+        "d": "Een hulpmiddel dat veel decimalen geeft, die je zelf moet afronden."
+       },
+       {
+        "t": "Controleren",
+        "d": "Met een schatting kijken of je antwoord logisch is."
+       },
+       {
+        "t": "Kassabedrag",
+        "d": "Een bedrag dat in de winkel op 5 cent wordt afgerond."
+       },
+       {
+        "t": "Duizendtal",
+        "d": "Een groep van duizend; afronden op duizendtallen betekent op 1000, 2000, 3000."
+       }
+      ],
+      "sv": [
+       {
+        "v": "Rond 3,7 af op een heel getal.",
+        "o": [
+         "3 (omlaag in plaats van omhoog)",
+         "4",
+         "3,7",
+         "37"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 0,
+        "u": "Kijk bij afronden naar het cijfer rechts van de plek waarop je afrondt: 5 of meer betekent omhoog, minder dan 5 betekent omlaag. Bij schatten rond je de getallen eerst af op handige getallen en reken je daarmee. Controleer je rekenmachine-antwoord altijd met een schatting.",
+        "uo": [
+         "Koos je 3 (omlaag in plaats van omhoog)? Dan rond je omlaag af. Bij 7 rond je omhoog. Zo hoort het: het eerste cijfer na de komma is 7, dus omhoog.",
+         "Klopt: het eerste cijfer na de komma is 7, dus omhoog.",
+         "Koos je 3,7? Dan laat je het getal staan. Je moet afronden op een heel getal. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 37? Dan haal je de komma weg. Afronden geeft een heel getal dicht bij 3,7. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Rond 3,7 af op een heel getal."
+       },
+       {
+        "v": "Wat wordt 3,2 als je het afrondt op een geheel getal?",
+        "o": [
+         "4 (omhoog in plaats van omlaag)",
+         "3,2",
+         "2",
+         "3"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 0,
+        "u": "Kijk bij afronden naar het cijfer rechts van de plek waarop je afrondt: 5 of meer betekent omhoog, minder dan 5 betekent omlaag. Bij schatten rond je de getallen eerst af op handige getallen en reken je daarmee. Controleer je rekenmachine-antwoord altijd met een schatting.",
+        "uo": [
+         "Koos je 4 (omhoog in plaats van omlaag)? Dan rond je omhoog af. Bij 2 rond je omlaag. Zo hoort het: het eerste cijfer na de komma is 2, dus omlaag.",
+         "Koos je 3,2? Dan laat je het getal staan. Je moet afronden op een geheel getal. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 2? Dan neem je het cijfer na de komma. Je moet afronden op een geheel getal. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: het eerste cijfer na de komma is 2, dus omlaag."
+        ],
+        "uh": "Wat wordt 3,2 als je het afrondt op een geheel getal?"
+       },
+       {
+        "v": "Wanneer rond je een getal omhoog af?",
+        "o": [
+         "als het volgende cijfer 5 of meer is",
+         "als het volgende cijfer 4 of minder is",
+         "altijd",
+         "als het getal even is"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 0,
+        "u": "Kijk bij afronden naar het cijfer rechts van de plek waarop je afrondt: 5 of meer betekent omhoog, minder dan 5 betekent omlaag. Bij schatten rond je de getallen eerst af op handige getallen en reken je daarmee. Controleer je rekenmachine-antwoord altijd met een schatting.",
+        "uo": [
+         "Klopt: 5 of hoger betekent omhoog, dus het antwoord is als het volgende cijfer 5 of meer is.",
+         "Koos je als het volgende cijfer 4 of minder is? Dan draai je de regel om. Bij 4 of minder rond je omlaag. Zo hoort het: 5 of hoger betekent omhoog.",
+         "Koos je altijd? Dan rond je altijd omhoog af. De regel hangt van het volgende cijfer af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je als het getal even is? Dan kijk je naar even of oneven. Je kijkt naar het volgende cijfer. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wanneer rond je een getal omhoog af?"
+       },
+       {
+        "v": "Waarvoor gebruik je schatten?",
+        "o": [
+         "om een antwoord precies uit te rekenen",
+         "om de komma weg te laten",
+         "om snel te controleren of een antwoord logisch is",
+         "om een som over te slaan"
+        ],
+        "c": 2,
+        "d": 1,
+        "s": 3,
+        "u": "Kijk bij afronden naar het cijfer rechts van de plek waarop je afrondt: 5 of meer betekent omhoog, minder dan 5 betekent omlaag. Bij schatten rond je de getallen eerst af op handige getallen en reken je daarmee. Controleer je rekenmachine-antwoord altijd met een schatting.",
+        "uo": [
+         "Koos je om een antwoord precies uit te rekenen? Dan denk je dat schatten precies is. Een schatting is bij benadering. Zo hoort het: een schatting geeft een idee van de grootte.",
+         "Koos je om de komma weg te laten? Dan verwar je schatten met afronden op hele getallen. Schatten controleert een antwoord.",
+         "Klopt: een schatting geeft een idee van de grootte.",
+         "Koos je om een som over te slaan? Dan sla je de som over. Een schatting vervangt niet het rekenen, maar controleert het."
+        ],
+        "uh": "Waarvoor gebruik je schatten?"
+       },
+       {
+        "v": "Rond 148 af op tientallen.",
+        "o": [
+         "140 (omlaag in plaats van omhoog)",
+         "150",
+         "100",
+         "148"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 1,
+        "u": "Kijk bij afronden naar het cijfer rechts van de plek waarop je afrondt: 5 of meer betekent omhoog, minder dan 5 betekent omlaag. Bij schatten rond je de getallen eerst af op handige getallen en reken je daarmee. Controleer je rekenmachine-antwoord altijd met een schatting.",
+        "uo": [
+         "Koos je 140 (omlaag in plaats van omhoog)? Dan rond je omlaag af. Bij 8 rond je omhoog. Zo hoort het: het cijfer 8 is 5 of meer, dus omhoog naar 150.",
+         "Klopt: het cijfer 8 is 5 of meer, dus omhoog naar 150.",
+         "Koos je 100? Dan rond je af op honderdtallen. Je moet op tientallen afronden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 148? Dan laat je het getal staan. Je moet afronden. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Rond 148 af op tientallen."
+       },
+       {
+        "v": "Rond 148 af op honderdtallen.",
+        "o": [
+         "150 (op tientallen)",
+         "200",
+         "140",
+         "100"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 1,
+        "u": "Kijk bij afronden naar het cijfer rechts van de plek waarop je afrondt: 5 of meer betekent omhoog, minder dan 5 betekent omlaag. Bij schatten rond je de getallen eerst af op handige getallen en reken je daarmee. Controleer je rekenmachine-antwoord altijd met een schatting.",
+        "uo": [
+         "Koos je 150 (op tientallen)? Dan rond je af op tientallen. Je moet op honderdtallen afronden. Zo hoort het: het cijfer 4 is minder dan 5, dus omlaag naar 100.",
+         "Koos je 200? Dan rond je omhoog af. Bij 4 rond je omlaag. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 140? Dan rond je af op tientallen. Je moet op honderdtallen afronden. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: het cijfer 4 is minder dan 5, dus omlaag naar 100."
+        ],
+        "uh": "Rond 148 af op honderdtallen."
+       },
+       {
+        "v": "Schat 19 · 21 door af te ronden op tientallen.",
+        "o": [
+         "400",
+         "40 (een nul te weinig)",
+         "4000",
+         "40 000"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 3,
+        "u": "Kijk bij afronden naar het cijfer rechts van de plek waarop je afrondt: 5 of meer betekent omhoog, minder dan 5 betekent omlaag. Bij schatten rond je de getallen eerst af op handige getallen en reken je daarmee. Controleer je rekenmachine-antwoord altijd met een schatting.",
+        "uo": [
+         "Klopt: 19 wordt 20 en 21 wordt 20: 20 · 20 = 400.",
+         "Koos je 40 (een nul te weinig)? Dan vergeet je een nul. 20 · 20 = 400. Zo hoort het: 19 wordt 20 en 21 wordt 20: 20 · 20 = 400.",
+         "Koos je 4000? Dan tel je een nul te veel. 20 · 20 = 400. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 40 000? Dan vermenigvuldig je met 100. 20 · 20 = 400. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Schat 19 · 21 door af te ronden op tientallen."
+       },
+       {
+        "v": "Hoe luidt 7,5 afgerond op een heel getal?",
+        "o": [
+         "7 (omlaag in plaats van omhoog)",
+         "75",
+         "8",
+         "7,0"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 0,
+        "u": "Kijk bij afronden naar het cijfer rechts van de plek waarop je afrondt: 5 of meer betekent omhoog, minder dan 5 betekent omlaag. Bij schatten rond je de getallen eerst af op handige getallen en reken je daarmee. Controleer je rekenmachine-antwoord altijd met een schatting.",
+        "uo": [
+         "Koos je 7 (omlaag in plaats van omhoog)? Dan rond je omlaag af. Bij 5 rond je omhoog. Zo hoort het: het cijfer na de komma is 5, dus omhoog.",
+         "Koos je 75? Dan haal je de komma weg. Afronden geeft een heel getal. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: het cijfer na de komma is 5, dus omhoog, dus het antwoord is 8.",
+         "Koos je 7,0? Dan schrijf je een nul achter de komma. Je moet afronden op een heel getal. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe luidt 7,5 afgerond op een heel getal?",
+        "ctx": "Bij afronden op een heel getal kijk je naar het eerste cijfer na de komma. Is dat 5 of hoger, dan rond je omhoog af, anders omlaag. Zo wordt 3,7 gelijk aan 4, 3,2 gelijk aan 3, 7,5 gelijk aan 8 en 4,49 gelijk aan 4."
+       },
+       {
+        "v": "Schrijf 4,49 afgerond op een heel getal.",
+        "o": [
+         "5 (omhoog in plaats van omlaag)",
+         "4",
+         "4,5",
+         "49"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 0,
+        "u": "Kijk bij afronden naar het cijfer rechts van de plek waarop je afrondt: 5 of meer betekent omhoog, minder dan 5 betekent omlaag. Bij schatten rond je de getallen eerst af op handige getallen en reken je daarmee. Controleer je rekenmachine-antwoord altijd met een schatting.",
+        "uo": [
+         "Koos je 5 (omhoog in plaats van omlaag)? Dan rond je omhoog af omdat 49 bijna 50 is. Alleen het eerste cijfer na de komma telt. Zo hoort het: het eerste cijfer na de komma is 4, dus omlaag.",
+         "Klopt: het eerste cijfer na de komma is 4, dus omlaag.",
+         "Koos je 4,5? Dan rond je af op één decimaal. Je moet op een heel getal afronden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 49? Dan haal je de komma weg. Afronden geeft een heel getal. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Schrijf 4,49 afgerond op een heel getal.",
+        "ctx": "Bij afronden op een heel getal kijk je naar het eerste cijfer na de komma. Is dat 5 of hoger, dan rond je omhoog af, anders omlaag. Zo wordt 3,7 gelijk aan 4, 3,2 gelijk aan 3, 7,5 gelijk aan 8 en 4,49 gelijk aan 4."
+       },
+       {
+        "v": "Rond 1250 af op honderdtallen.",
+        "o": [
+         "1200 (omlaag in plaats van omhoog)",
+         "1250",
+         "1000",
+         "1300"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 1,
+        "u": "Kijk bij afronden naar het cijfer rechts van de plek waarop je afrondt: 5 of meer betekent omhoog, minder dan 5 betekent omlaag. Bij schatten rond je de getallen eerst af op handige getallen en reken je daarmee. Controleer je rekenmachine-antwoord altijd met een schatting.",
+        "uo": [
+         "Koos je 1200 (omlaag in plaats van omhoog)? Dan rond je omlaag af. Bij 5 rond je omhoog. Zo hoort het: het cijfer 5 is 5 of meer, dus omhoog.",
+         "Koos je 1250? Dan laat je het getal staan. Je moet afronden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 1000? Dan rond je af op duizendtallen. Je moet op honderdtallen afronden. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: het cijfer 5 is 5 of meer, dus omhoog, dus het antwoord is 1300."
+        ],
+        "uh": "Rond 1250 af op honderdtallen.",
+        "ctx": "Bij afronden op tientallen, honderdtallen of duizendtallen kijk je naar het cijfer rechts van die plaats. 148 wordt op tientallen 150 en op honderdtallen 100. 1250 wordt op honderdtallen 1300 en 4638 op duizendtallen 5000."
+       },
+       {
+        "v": "Rond 4638 af op duizendtallen.",
+        "o": [
+         "5000",
+         "4000 (omlaag in plaats van omhoog)",
+         "4600",
+         "4640"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 1,
+        "u": "Kijk bij afronden naar het cijfer rechts van de plek waarop je afrondt: 5 of meer betekent omhoog, minder dan 5 betekent omlaag. Bij schatten rond je de getallen eerst af op handige getallen en reken je daarmee. Controleer je rekenmachine-antwoord altijd met een schatting.",
+        "uo": [
+         "Klopt: het cijfer 6 is 5 of meer, dus omhoog, dus het antwoord is 5000.",
+         "Koos je 4000 (omlaag in plaats van omhoog)? Dan rond je omlaag af. Bij 6 rond je omhoog. Zo hoort het: het cijfer 6 is 5 of meer, dus omhoog.",
+         "Koos je 4600? Dan rond je af op honderdtallen. Je moet op duizendtallen afronden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 4640? Dan rond je af op tientallen. Je moet op duizendtallen afronden. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Rond 4638 af op duizendtallen.",
+        "ctx": "Bij afronden op tientallen, honderdtallen of duizendtallen kijk je naar het cijfer rechts van die plaats. 148 wordt op tientallen 150 en op honderdtallen 100. 1250 wordt op honderdtallen 1300 en 4638 op duizendtallen 5000."
+       },
+       {
+        "v": "Rond 7,56 af op één decimaal.",
+        "o": [
+         "7,5 (omlaag in plaats van omhoog)",
+         "7,56",
+         "7,6",
+         "8"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 2,
+        "u": "Kijk bij afronden naar het cijfer rechts van de plek waarop je afrondt: 5 of meer betekent omhoog, minder dan 5 betekent omlaag. Bij schatten rond je de getallen eerst af op handige getallen en reken je daarmee. Controleer je rekenmachine-antwoord altijd met een schatting.",
+        "uo": [
+         "Koos je 7,5 (omlaag in plaats van omhoog)? Dan rond je omlaag af. Bij 6 rond je omhoog. Zo hoort het: het tweede cijfer is 6, dus omhoog: 7,6.",
+         "Koos je 7,56? Dan laat je het getal staan. Je moet op één decimaal afronden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: het tweede cijfer is 6, dus omhoog: 7,6, dus het antwoord is 7,6.",
+         "Koos je 8? Dan rond je af op een heel getal. Je moet op één decimaal afronden. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Rond 7,56 af op één decimaal.",
+        "ctx": "Bij afronden op decimalen schrijf je een bepaald aantal cijfers achter de komma. Kijk naar het volgende cijfer: 5 of hoger betekent omhoog. Zo wordt 7,56 op één decimaal 7,6 en 0,849 op twee decimalen 0,85. Een rekenmachine geeft vaak veel decimalen, die je zelf moet afronden."
+       },
+       {
+        "v": "Rond 0,849 af op twee decimalen.",
+        "o": [
+         "0,84 (omlaag in plaats van omhoog)",
+         "0,85",
+         "0,8",
+         "0,9"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 2,
+        "u": "Kijk bij afronden naar het cijfer rechts van de plek waarop je afrondt: 5 of meer betekent omhoog, minder dan 5 betekent omlaag. Bij schatten rond je de getallen eerst af op handige getallen en reken je daarmee. Controleer je rekenmachine-antwoord altijd met een schatting.",
+        "uo": [
+         "Koos je 0,84 (omlaag in plaats van omhoog)? Dan rond je omlaag af. Bij 9 rond je omhoog. Zo hoort het: het derde cijfer is 9, dus omhoog: 0,85.",
+         "Klopt: het derde cijfer is 9, dus omhoog: 0,85, dus het antwoord is 0,85.",
+         "Koos je 0,8? Dan rond je af op één decimaal. Je moet op twee decimalen afronden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 0,9? Dan rond je af op één decimaal. Je moet op twee decimalen afronden. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Rond 0,849 af op twee decimalen.",
+        "ctx": "Bij afronden op decimalen schrijf je een bepaald aantal cijfers achter de komma. Kijk naar het volgende cijfer: 5 of hoger betekent omhoog. Zo wordt 7,56 op één decimaal 7,6 en 0,849 op twee decimalen 0,85. Een rekenmachine geeft vaak veel decimalen, die je zelf moet afronden."
+       },
+       {
+        "v": "Schat 49 + 52 door af te ronden.",
+        "o": [
+         "90 (52 als 40)",
+         "110",
+         "101",
+         "100"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 3,
+        "u": "Kijk bij afronden naar het cijfer rechts van de plek waarop je afrondt: 5 of meer betekent omhoog, minder dan 5 betekent omlaag. Bij schatten rond je de getallen eerst af op handige getallen en reken je daarmee. Controleer je rekenmachine-antwoord altijd met een schatting.",
+        "uo": [
+         "Koos je 90 (52 als 40)? Dan rond je 52 af op 40. 52 wordt 50. Zo hoort het: 50 + 50 = 100.",
+         "Koos je 110? Dan rond je beide getallen omhoog. 49 wordt 50 en 52 wordt 50. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 101? Dan reken je precies. Een schatting rondt eerst af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 50 + 50 = 100, dus het antwoord is 100."
+        ],
+        "uh": "Schat 49 + 52 door af te ronden.",
+        "ctx": "Bij schatten rond je de getallen eerst af op handige getallen en reken je daarmee. Zo is 19 · 21 ongeveer 20 · 20 = 400 en 49 + 52 ongeveer 50 + 50 = 100. Een schatting hoeft niet precies te kloppen, maar moet wel in de buurt komen."
+       },
+       {
+        "v": "Schat 3,9 · 5,1.",
+        "o": [
+         "20",
+         "15 (5,1 als 4)",
+         "25",
+         "8"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 3,
+        "u": "Kijk bij afronden naar het cijfer rechts van de plek waarop je afrondt: 5 of meer betekent omhoog, minder dan 5 betekent omlaag. Bij schatten rond je de getallen eerst af op handige getallen en reken je daarmee. Controleer je rekenmachine-antwoord altijd met een schatting.",
+        "uo": [
+         "Klopt: 3,9 wordt 4 en 5,1 wordt 5, en 4 · 5 = 20.",
+         "Koos je 15 (5,1 als 4)? Dan rond je 5,1 af op 4. 5,1 wordt 5. Zo hoort het: 3,9 wordt 4 en 5,1 wordt 5, en 4 · 5 = 20.",
+         "Koos je 25? Dan rond je beide omhoog. 3,9 wordt 4 en 5,1 wordt 5. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 8? Dan tel je 3,9 en 5,1 op. Er staat een keer-teken. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Schat 3,9 · 5,1.",
+        "ctx": "Bij schatten rond je de getallen eerst af op handige getallen en reken je daarmee. Zo is 19 · 21 ongeveer 20 · 20 = 400 en 49 + 52 ongeveer 50 + 50 = 100. Een schatting hoeft niet precies te kloppen, maar moet wel in de buurt komen."
+       },
+       {
+        "v": "Een kassabedrag van 3,47 euro wordt afgerond op 5 cent. Wat wordt het?",
+        "o": [
+         "3,40 euro (op 10 cent)",
+         "3,50 euro",
+         "3,45 euro",
+         "3,47 euro"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 4,
+        "u": "Kijk bij afronden naar het cijfer rechts van de plek waarop je afrondt: 5 of meer betekent omhoog, minder dan 5 betekent omlaag. Bij schatten rond je de getallen eerst af op handige getallen en reken je daarmee. Controleer je rekenmachine-antwoord altijd met een schatting.",
+        "uo": [
+         "Koos je 3,40 euro (op 10 cent)? Dan rond je af op 10 cent omlaag. Een 7 wordt 5. Zo hoort het: een 7 wordt een 5.",
+         "Koos je 3,50 euro? Dan rond je af op 10 cent omhoog. Een 7 wordt 5. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: een 7 wordt een 5, dus het antwoord is 3,45 euro.",
+         "Koos je 3,47 euro? Dan laat je het bedrag staan. Je moet afronden op 5 cent. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een kassabedrag van 3,47 euro wordt afgerond op 5 cent. Wat wordt het?",
+        "ctx": "Een schatting gebruik je om te controleren of een antwoord logisch is. Krijg je met een rekenmachine een uitkomst die ver van je schatting afligt, dan heb je een fout gemaakt, bijvoorbeeld een komma op de verkeerde plaats. Kassabedragen rond je af op 5 cent."
+       },
+       {
+        "v": "Bij de kassa staat 3,48 euro. Wat betaal je contant na afronden op 5 cent?",
+        "o": [
+         "3,45 euro (omlaag in plaats van omhoog)",
+         "3,50 euro",
+         "3,40 euro",
+         "3,48 euro"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 4,
+        "u": "Kijk bij afronden naar het cijfer rechts van de plek waarop je afrondt: 5 of meer betekent omhoog, minder dan 5 betekent omlaag. Bij schatten rond je de getallen eerst af op handige getallen en reken je daarmee. Controleer je rekenmachine-antwoord altijd met een schatting.",
+        "uo": [
+         "Koos je 3,45 euro (omlaag in plaats van omhoog)? Dan rond je omlaag. Een 8 wordt omhoog. Zo hoort het: een 8 wordt omhoog naar 0.",
+         "Klopt: een 8 wordt omhoog naar 0, dus het antwoord is 3,50 euro.",
+         "Koos je 3,40 euro? Dan rond je af op 10 cent omlaag. Een 8 wordt omhoog. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 3,48 euro? Dan laat je het bedrag staan. Je moet afronden op 5 cent. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bij de kassa staat 3,48 euro. Wat betaal je contant na afronden op 5 cent?",
+        "ctx": "Een schatting gebruik je om te controleren of een antwoord logisch is. Krijg je met een rekenmachine een uitkomst die ver van je schatting afligt, dan heb je een fout gemaakt, bijvoorbeeld een komma op de verkeerde plaats. Kassabedragen rond je af op 5 cent."
+       },
+       {
+        "v": "Jan rekent 19 · 21 en krijgt 3990. Klopt dat?",
+        "o": [
+         "ja, want 19 · 21 is groot",
+         "nee, want 20 · 20 = 40",
+         "nee, want 20 · 20 = 4000",
+         "nee, want 20 · 20 = 400"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 3,
+        "u": "Kijk bij afronden naar het cijfer rechts van de plek waarop je afrondt: 5 of meer betekent omhoog, minder dan 5 betekent omlaag. Bij schatten rond je de getallen eerst af op handige getallen en reken je daarmee. Controleer je rekenmachine-antwoord altijd met een schatting.",
+        "uo": [
+         "Koos je ja, want 19 · 21 is groot? Dan denk je dat het antwoord groot mag zijn. De schatting is 400. Zo hoort het: de schatting is 400, niet 4000.",
+         "Koos je nee, want 20 · 20 = 40? Dan vergeet je een nul. 20 · 20 = 400. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je nee, want 20 · 20 = 4000? Dan tel je een nul te veel. 20 · 20 = 400. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: de schatting is 400, niet 4000, dus het antwoord is nee, want 20 · 20 = 400."
+        ],
+        "uh": "Jan rekent 19 · 21 en krijgt 3990. Klopt dat?",
+        "ctx": "Bij schatten rond je de getallen eerst af op handige getallen en reken je daarmee. Zo is 19 · 21 ongeveer 20 · 20 = 400 en 49 + 52 ongeveer 50 + 50 = 100. Een schatting hoeft niet precies te kloppen, maar moet wel in de buurt komen."
+       },
+       {
+        "v": "Een rekenmachine geeft 8,2 · 4,9 = 4018. Past dat bij een schatting?",
+        "o": [
+         "nee, want 8 · 5 = 40",
+         "ja, want 4018 is een groot getal",
+         "nee, want 8 · 5 = 4",
+         "nee, want 8 + 5 = 13"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 3,
+        "u": "Kijk bij afronden naar het cijfer rechts van de plek waarop je afrondt: 5 of meer betekent omhoog, minder dan 5 betekent omlaag. Bij schatten rond je de getallen eerst af op handige getallen en reken je daarmee. Controleer je rekenmachine-antwoord altijd met een schatting.",
+        "uo": [
+         "Klopt: de schatting is 40, dus er ontbreekt een komma.",
+         "Koos je ja, want 4018 is een groot getal? Dan denk je dat het goed is. De schatting is 40. Zo hoort het: de schatting is 40, dus er ontbreekt een komma.",
+         "Koos je nee, want 8 · 5 = 4? Dan vergeet je een nul. 8 · 5 = 40. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je nee, want 8 + 5 = 13? Dan tel je op in plaats van te vermenigvuldigen. De som heeft een keer-teken. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een rekenmachine geeft 8,2 · 4,9 = 4018. Past dat bij een schatting?",
+        "ctx": "Een schatting gebruik je om te controleren of een antwoord logisch is. Krijg je met een rekenmachine een uitkomst die ver van je schatting afligt, dan heb je een fout gemaakt, bijvoorbeeld een komma op de verkeerde plaats. Kassabedragen rond je af op 5 cent."
+       },
+       {
+        "v": "Drie broden kosten 1,89 euro per stuk, samen 5,67 euro. Wat betaal je bij afronden op 5 cent?",
+        "o": [
+         "5,70 euro (omhoog in plaats van omlaag)",
+         "5,60 euro",
+         "5,65 euro",
+         "5,67 euro"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 4,
+        "u": "Kijk bij afronden naar het cijfer rechts van de plek waarop je afrondt: 5 of meer betekent omhoog, minder dan 5 betekent omlaag. Bij schatten rond je de getallen eerst af op handige getallen en reken je daarmee. Controleer je rekenmachine-antwoord altijd met een schatting.",
+        "uo": [
+         "Koos je 5,70 euro (omhoog in plaats van omlaag)? Dan rond je omhoog af. Een 7 wordt omlaag naar 5. Zo hoort het: een 7 wordt 5.",
+         "Koos je 5,60 euro? Dan rond je af op 10 cent omlaag. Een 7 wordt 5. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: een 7 wordt 5, dus het antwoord is 5,65 euro.",
+         "Koos je 5,67 euro? Dan laat je het bedrag staan. Je moet afronden. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Drie broden kosten 1,89 euro per stuk, samen 5,67 euro. Wat betaal je bij afronden op 5 cent?",
+        "ctx": "In een winkel wordt een totaalbedrag afgerond op 5 cent als je contant betaalt: eindigt het bedrag op 1 of 2, dan wordt het naar beneden afgerond op 0; op 3 of 4 naar boven op 5; op 6 of 7 naar beneden op 5; op 8 of 9 naar boven op 0. Zo wordt 5,67 gelijk aan 5,65."
+       },
+       {
+        "v": "Je berekent 16 : 3 en rondt af op één decimaal. Wat is het antwoord?",
+        "o": [
+         "5,4 (omhoog in plaats van omlaag)",
+         "5,3",
+         "5,0",
+         "5,33"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 2,
+        "u": "Kijk bij afronden naar het cijfer rechts van de plek waarop je afrondt: 5 of meer betekent omhoog, minder dan 5 betekent omlaag. Bij schatten rond je de getallen eerst af op handige getallen en reken je daarmee. Controleer je rekenmachine-antwoord altijd met een schatting.",
+        "uo": [
+         "Koos je 5,4 (omhoog in plaats van omlaag)? Dan rond je omhoog af. Het tweede cijfer is 3, dus omlaag. Zo hoort het: 16 : 3 = 5,333… en het tweede cijfer is 3, dus omlaag.",
+         "Klopt: 16 : 3 = 5,333… en het tweede cijfer is 3, dus omlaag.",
+         "Koos je 5,0? Dan rond je af op een heel getal. Je moet op één decimaal afronden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 5,33? Dan rond je af op twee decimalen. Je moet op één decimaal afronden. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Je berekent 16 : 3 en rondt af op één decimaal. Wat is het antwoord?",
+        "ctx": "Bij afronden op decimalen schrijf je een bepaald aantal cijfers achter de komma. Kijk naar het volgende cijfer: 5 of hoger betekent omhoog. Zo wordt 7,56 op één decimaal 7,6 en 0,849 op twee decimalen 0,85. Een rekenmachine geeft vaak veel decimalen, die je zelf moet afronden."
+       },
+       {
+        "v": "Een stad heeft 48 700 inwoners. Rond af op duizendtallen.",
+        "o": [
+         "48 000 (omlaag in plaats van omhoog)",
+         "50 000",
+         "48 700",
+         "49 000"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 1,
+        "u": "Kijk bij afronden naar het cijfer rechts van de plek waarop je afrondt: 5 of meer betekent omhoog, minder dan 5 betekent omlaag. Bij schatten rond je de getallen eerst af op handige getallen en reken je daarmee. Controleer je rekenmachine-antwoord altijd met een schatting.",
+        "uo": [
+         "Koos je 48 000 (omlaag in plaats van omhoog)? Dan rond je omlaag af. Bij 7 rond je omhoog. Zo hoort het: het cijfer 7 is 5 of meer, dus omhoog.",
+         "Koos je 50 000? Dan rond je af op tienduizendtallen. Je moet op duizendtallen afronden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 48 700? Dan laat je het getal staan. Je moet afronden. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: het cijfer 7 is 5 of meer, dus omhoog, dus het antwoord is 49 000."
+        ],
+        "uh": "Een stad heeft 48 700 inwoners. Rond af op duizendtallen.",
+        "ctx": "Bij afronden op tientallen, honderdtallen of duizendtallen kijk je naar het cijfer rechts van die plaats. 148 wordt op tientallen 150 en op honderdtallen 100. 1250 wordt op honderdtallen 1300 en 4638 op duizendtallen 5000."
+       },
+       {
+        "v": "Geef een schatting van 304 gedeeld door 10.",
+        "o": [
+         "30",
+         "3 (een nul te weinig)",
+         "300",
+         "31"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 3,
+        "u": "Kijk bij afronden naar het cijfer rechts van de plek waarop je afrondt: 5 of meer betekent omhoog, minder dan 5 betekent omlaag. Bij schatten rond je de getallen eerst af op handige getallen en reken je daarmee. Controleer je rekenmachine-antwoord altijd met een schatting.",
+        "uo": [
+         "Klopt: 300 : 10 = 30, dus het antwoord is 30.",
+         "Koos je 3 (een nul te weinig)? Dan vergeet je een nul. 300 : 10 = 30. Zo hoort het: 300 : 10 = 30.",
+         "Koos je 300? Dan deel je niet door 10. Deel 300 door 10. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 31? Dan reken je precies. Een schatting rondt eerst af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Geef een schatting van 304 gedeeld door 10.",
+        "ctx": "Bij schatten rond je de getallen eerst af op handige getallen en reken je daarmee. Zo is 19 · 21 ongeveer 20 · 20 = 400 en 49 + 52 ongeveer 50 + 50 = 100. Een schatting hoeft niet precies te kloppen, maar moet wel in de buurt komen."
+       },
+       {
+        "v": "Schat 51 · 19 met afronden op tientallen.",
+        "o": [
+         "100 (een nul te weinig)",
+         "500",
+         "1000",
+         "1100"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 3,
+        "u": "Kijk bij afronden naar het cijfer rechts van de plek waarop je afrondt: 5 of meer betekent omhoog, minder dan 5 betekent omlaag. Bij schatten rond je de getallen eerst af op handige getallen en reken je daarmee. Controleer je rekenmachine-antwoord altijd met een schatting.",
+        "uo": [
+         "Koos je 100 (een nul te weinig)? Dan vergeet je een nul. 50 · 20 = 1000. Zo hoort het: 50 · 20 = 1000.",
+         "Koos je 500? Dan rond je 19 af op 10. 19 wordt 20. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 50 · 20 = 1000, dus het antwoord is 1000.",
+         "Koos je 1100? Dan rond je beide omhoog. 51 wordt 50. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Schat 51 · 19 met afronden op tientallen.",
+        "ctx": "Bij schatten rond je de getallen eerst af op handige getallen en reken je daarmee. Zo is 19 · 21 ongeveer 20 · 20 = 400 en 49 + 52 ongeveer 50 + 50 = 100. Een schatting hoeft niet precies te kloppen, maar moet wel in de buurt komen."
+       },
+       {
+        "v": "Rond 2,449 af op één decimaal.",
+        "o": [
+         "2,5 (stap voor stap afgerond)",
+         "2,4",
+         "2,45",
+         "2"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 2,
+        "u": "Kijk bij afronden naar het cijfer rechts van de plek waarop je afrondt: 5 of meer betekent omhoog, minder dan 5 betekent omlaag. Bij schatten rond je de getallen eerst af op handige getallen en reken je daarmee. Controleer je rekenmachine-antwoord altijd met een schatting.",
+        "uo": [
+         "Koos je 2,5 (stap voor stap afgerond)? Dan rond je stap voor stap omhoog af: 2,449 wordt 2,45 en dan 2,5. Alleen het tweede cijfer telt. Zo hoort het: het tweede cijfer is 4, dus omlaag.",
+         "Klopt: het tweede cijfer is 4, dus omlaag, dus het antwoord is 2,4.",
+         "Koos je 2,45? Dan rond je af op twee decimalen. Je moet op één decimaal afronden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 2? Dan rond je af op een heel getal. Je moet op één decimaal afronden. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Rond 2,449 af op één decimaal.",
+        "ctx": "Een schatting gebruik je om te controleren of een antwoord logisch is. Krijg je met een rekenmachine een uitkomst die ver van je schatting afligt, dan heb je een fout gemaakt, bijvoorbeeld een komma op de verkeerde plaats. Kassabedragen rond je af op 5 cent."
+       },
+       {
+        "v": "Een leerling rondt 6,48 af op een heel getal. Welk getal schrijft hij op?",
+        "o": [
+         "7 (omhoog in plaats van omlaag)",
+         "6,5",
+         "6,48",
+         "6"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 0,
+        "u": "Kijk bij afronden naar het cijfer rechts van de plek waarop je afrondt: 5 of meer betekent omhoog, minder dan 5 betekent omlaag. Bij schatten rond je de getallen eerst af op handige getallen en reken je daarmee. Controleer je rekenmachine-antwoord altijd met een schatting.",
+        "uo": [
+         "Koos je 7 (omhoog in plaats van omlaag)? Dan rond je omhoog af omdat 48 bijna 50 is. Alleen het eerste cijfer telt. Zo hoort het: het eerste cijfer na de komma is 4, dus omlaag.",
+         "Koos je 6,5? Dan rond je af op één decimaal. Je moet op een heel getal afronden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 6,48? Dan laat je het getal staan. Je moet afronden. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: het eerste cijfer na de komma is 4, dus omlaag."
+        ],
+        "uh": "Een leerling rondt 6,48 af op een heel getal. Welk getal schrijft hij op?",
+        "ctx": "Bij afronden op een heel getal kijk je naar het eerste cijfer na de komma. Is dat 5 of hoger, dan rond je omhoog af, anders omlaag. Zo wordt 3,7 gelijk aan 4, 3,2 gelijk aan 3, 7,5 gelijk aan 8 en 4,49 gelijk aan 4."
+       },
+       {
+        "v": "Een leerling schat 49 · 51 ongeveer 2500 en rekent precies 2499 uit. Wat zegt dat?",
+        "o": [
+         "het antwoord is aannemelijk",
+         "het antwoord is fout",
+         "de schatting is fout",
+         "je moet opnieuw rekenen"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 4,
+        "u": "Kijk bij afronden naar het cijfer rechts van de plek waarop je afrondt: 5 of meer betekent omhoog, minder dan 5 betekent omlaag. Bij schatten rond je de getallen eerst af op handige getallen en reken je daarmee. Controleer je rekenmachine-antwoord altijd met een schatting.",
+        "uo": [
+         "Klopt: de uitkomst ligt dicht bij de schatting, dus het antwoord is het antwoord is aannemelijk.",
+         "Koos je het antwoord is fout? Dan denk je dat het niet precies hetzelfde is. Een schatting hoeft niet exact te zijn. Zo hoort het: de uitkomst ligt dicht bij de schatting.",
+         "Koos je de schatting is fout? Dan denk je dat de schatting niet klopt. 2500 is een goede schatting. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je je moet opnieuw rekenen? Dan denk je dat het opnieuw moet. De uitkomst past bij de schatting. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een leerling schat 49 · 51 ongeveer 2500 en rekent precies 2499 uit. Wat zegt dat?",
+        "ctx": "Een schatting gebruik je om te controleren of een antwoord logisch is. Krijg je met een rekenmachine een uitkomst die ver van je schatting afligt, dan heb je een fout gemaakt, bijvoorbeeld een komma op de verkeerde plaats. Kassabedragen rond je af op 5 cent."
+       }
+      ],
+      "oe": [
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een leerling rondt 3,7 af op een heel getal, 148 op tientallen en 7,56 op één decimaal. Hij schrijft op naar welk cijfer hij kijkt en of hij omhoog of omlaag afrondt.",
+        "v": "Rond af: 3,7 op een heel getal, 148 op tientallen en 7,56 op één decimaal.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "3,7 wordt 4 omdat 7 vijf of meer is (1p). 148 wordt 150 omdat 8 vijf of meer is (1p). 7,56 wordt 7,6 omdat 6 vijf of meer is (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een leerling schat 19 · 21 door af te ronden op tientallen en rekent daarna precies. Hij vergelijkt de schatting met het exacte antwoord en schrijft zijn conclusie op.",
+        "v": "Schat 19 · 21 en reken het precieze antwoord uit.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "19 wordt 20 en 21 wordt 20 (1p). Schatting 20 · 20 = 400 (1p). Precies 399, dat past bij de schatting (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een leerling rekent met de rekenmachine 8,2 · 4,9 uit en krijgt 4018. Hij maakt een schatting door af te ronden en beslist of het antwoord logisch is.",
+        "v": "Controleer de uitkomst 4018 met een schatting.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "8,2 wordt 8 en 4,9 wordt 5 (1p). Schatting 8 · 5 = 40 (1p). 4018 is te groot, de komma staat verkeerd: het antwoord is 40,18 (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een leerling betaalt in een winkel contant 5,67 euro en rondt het bedrag af op 5 cent zoals de kassa. Hij legt uit welke regel hij gebruikt.",
+        "v": "Rond 5,67 euro af op 5 cent en leg uit.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Het bedrag eindigt op 7 (1p). Een 7 wordt een 5 (1p). Het bedrag wordt 5,65 euro (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een stad heeft 48 700 inwoners. Een leerling rondt dat getal af op duizendtallen en op honderdtallen en schrijft op wat het verschil is tussen de twee afrondingen.",
+        "v": "Rond 48 700 af op duizendtallen en op honderdtallen.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Duizendtallen: 7 is 5 of meer, dus 49 000 (1p). Honderdtallen: het getal eindigt op 00, dus 48 700 (1p). Het verschil is 300 (1p)."
+       }
+      ]
      }
     ]
    },

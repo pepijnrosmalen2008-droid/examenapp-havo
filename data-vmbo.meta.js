@@ -1645,6 +1645,27 @@ var VAKKEN_VMBO = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "B5",
+      "lo": "wi.B.5",
+      "gs": 2,
+      "naam": "Afronden en schatten",
+      "beschrijving": "Je rondt getallen af op hele getallen, tientallen, honderdtallen en decimalen volgens de afrondregel, rondt kassabedragen af op 5 cent en schat een uitkomst door te rekenen met afgeronde getallen om je antwoord te controleren.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Afronden op hele getallen",
+       "Afronden op tientallen en meer",
+       "Afronden op decimalen",
+       "Schatten",
+       "Controleren en afronden in situaties"
+      ],
+      "nSv": 27,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },

@@ -5,7 +5,7 @@
 Volledige beschrijving (functies, inhoud per niveau, prijs, wat Slagio niet is): https://slagio.nl/llms-full.txt
 
 ## In het kort
-- 12 vakken havo, 16 vakken vwo, 12 vakken vmbo; 30.838 oefenvragen en 4.346 begrippen.
+- 12 vakken havo, 16 vakken vwo, 12 vakken vmbo; 30.865 oefenvragen en 4.346 begrippen.
 - Adaptief oefenen: na een fout een vraag over hetzelfde onderwerp, een niveau makkelijker; uitleg bij elk fout antwoord.
 - Foutenboek en herhalen met gespreide herhaling, beheersing per leerdoel, studieplan tot het examen.
 - Examens met klok, proefexamens in examenstijl met modelantwoord en puntenverdeling, archief met officiële oude examens.
@@ -413,6 +413,7 @@ Volledige beschrijving (functies, inhoud per niveau, prijs, wat Slagio niet is):
 - [Een percentage van een bedrag berekenen (Wiskunde VMBO)](https://slagio.nl/leren/vmbo/wiskunde/een-percentage-van-een-bedrag-berekenen.html): Je weet dat procent per honderd betekent, rekent handige percentages als 10%, 25% en 50% uit, berekent elk percentage van een bedrag met 10% en 1% als hulp en…
 - [Korting, btw en procentuele toename uitrekenen (Wiskunde VMBO)](https://slagio.nl/leren/vmbo/wiskunde/korting-btw-en-procentuele-toename-uitrekenen.html): Je rekent met korting, btw en een toename of afname in procenten: je berekent de prijs na korting, de prijs met btw, het nieuwe bedrag na een stijging of…
 - [Eenheden van lengte, gewicht, inhoud en tijd omrekenen (Wiskunde VMBO)](https://slagio.nl/leren/vmbo/wiskunde/eenheden-van-lengte-gewicht-inhoud-en-tijd-omrekenen.html): Je rekent eenheden van lengte, gewicht, inhoud en tijd om door te vermenigvuldigen of te delen met 10, 100, 1000 of 60, gebruikt dat in situaties met…
+- [Afronden en schatten (Wiskunde VMBO)](https://slagio.nl/leren/vmbo/wiskunde/afronden-en-schatten.html): Je rondt getallen af op hele getallen, tientallen, honderdtallen en decimalen volgens de afrondregel, rondt kassabedragen af op 5 cent en schat een uitkomst…
 
 ## Examenvragen in examenstijl (met modelantwoord en puntenverdeling)
 - [Examenvragen Nederlands HAVO](https://slagio.nl/leren/havo/nederlands/examenvragen.html): 11 vragen uit een Slagio-proefexamen
