@@ -1811,6 +1811,27 @@ var VAKKEN_VMBO = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "C6",
+      "lo": "wi.C.6",
+      "gs": 2,
+      "naam": "Het volume van een prisma en inhoud in liters berekenen",
+      "beschrijving": "Je berekent het volume van een prisma met oppervlakte van het grondvlak maal hoogte, ook bij een driehoekig prisma, en rekent volume om naar liters voor aquaria, tanks en gedeeltelijk gevulde bakken.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Prisma: grondvlak maal hoogte",
+       "Driehoekig prisma",
+       "Liters, dm³ en omrekenen",
+       "Gedeeltelijk gevulde bakken",
+       "Aquarium, tank en tent"
+      ],
+      "nSv": 27,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },

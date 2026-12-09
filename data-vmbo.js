@@ -58704,6 +58704,688 @@ var VAKKEN_VMBO = [
         "u": "Doos 10 · 6 · 4 = 240 cm³ (1p). Blokje 2 · 2 · 2 = 8 cm³ (1p). 240 : 8 = 30 blokjes (1p)."
        }
       ]
+     },
+     {
+      "id": "C6",
+      "lo": "wi.C.6",
+      "gs": 2,
+      "naam": "Het volume van een prisma en inhoud in liters berekenen",
+      "beschrijving": "Je berekent het volume van een prisma met oppervlakte van het grondvlak maal hoogte, ook bij een driehoekig prisma, en rekent volume om naar liters voor aquaria, tanks en gedeeltelijk gevulde bakken.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Prisma: grondvlak maal hoogte",
+       "Driehoekig prisma",
+       "Liters, dm³ en omrekenen",
+       "Gedeeltelijk gevulde bakken",
+       "Aquarium, tank en tent"
+      ],
+      "sam": "Het volume van een prisma is de oppervlakte van het grondvlak maal de hoogte. Bij een driehoekig prisma is het grondvlak een half maal basis maal hoogte van de driehoek. Een liter is 1 dm³ en 1000 cm³, en 1 m³ is 1000 liter. Bij een deels gevulde bak reken je met de hoogte van het water.",
+      "begrippen": [
+       {
+        "t": "Prisma",
+        "d": "Een lichaam met over de hele hoogte hetzelfde grondvlak."
+       },
+       {
+        "t": "Grondvlak",
+        "d": "Het vlak waarop een prisma staat; je gebruikt de oppervlakte ervan."
+       },
+       {
+        "t": "Driehoekig prisma",
+        "d": "Een prisma met een driehoek als grondvlak."
+       },
+       {
+        "t": "Volume",
+        "d": "De ruimte die een lichaam inneemt, in kubieke eenheden."
+       },
+       {
+        "t": "Inhoud",
+        "d": "Hoeveel een bak of tank kan bevatten, vaak in liters."
+       },
+       {
+        "t": "Liter",
+        "d": "Een eenheid van inhoud; 1 liter is 1 dm³ en 1000 cm³."
+       },
+       {
+        "t": "Kubieke decimeter",
+        "d": "Een eenheid van volume, dm³; gelijk aan 1 liter."
+       },
+       {
+        "t": "Milliliter",
+        "d": "Een duizendste liter; 1 milliliter is 1 cm³."
+       },
+       {
+        "t": "Kubieke meter",
+        "d": "Een eenheid van volume, m³; gelijk aan 1000 liter."
+       },
+       {
+        "t": "Hoogte van het prisma",
+        "d": "De afstand tussen de twee grondvlakken, loodrecht daarop."
+       },
+       {
+        "t": "Waterhoogte",
+        "d": "Hoe hoog het water in een bak staat; daarmee reken je bij een deels gevulde bak."
+       },
+       {
+        "t": "Omrekenen",
+        "d": "Een maat in een andere eenheid zetten, zoals dm³ naar liters."
+       }
+      ],
+      "sv": [
+       {
+        "v": "Hoe bereken je het volume van een prisma?",
+        "o": [
+         "omtrek van het grondvlak maal hoogte",
+         "oppervlakte van het grondvlak maal hoogte",
+         "lengte plus breedte plus hoogte",
+         "oppervlakte van het grondvlak delen door hoogte"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 0,
+        "u": "Het volume van een prisma is de oppervlakte van het grondvlak maal de hoogte. Een liter is een kubieke decimeter, dus 1 liter is 1000 cm³ en 1 m³ is 1000 liter. Reken bij een gedeeltelijk gevulde bak met de hoogte van het water.",
+        "uo": [
+         "Koos je omtrek van het grondvlak maal hoogte? Dan neem je de omtrek in plaats van de oppervlakte. Het grondvlak telt met zijn oppervlakte.",
+         "Klopt: het grondvlak heeft over de hele hoogte dezelfde vorm.",
+         "Koos je lengte plus breedte plus hoogte? Dan tel je de maten op. Voor volume moet je vermenigvuldigen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je oppervlakte van het grondvlak delen door hoogte? Dan deel je in plaats van te vermenigvuldigen. Volume is grondvlak maal hoogte."
+        ],
+        "uh": "Hoe bereken je het volume van een prisma?"
+       },
+       {
+        "v": "Een pak melk is 1 liter. Hoeveel cm³ melk zit erin?",
+        "o": [
+         "10 cm³",
+         "100 cm³",
+         "10 000 cm³",
+         "1000 cm³"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 2,
+        "u": "Het volume van een prisma is de oppervlakte van het grondvlak maal de hoogte. Een liter is een kubieke decimeter, dus 1 liter is 1000 cm³ en 1 m³ is 1000 liter. Reken bij een gedeeltelijk gevulde bak met de hoogte van het water.",
+        "uo": [
+         "Koos je 10 cm³? Dan reken je met een lengte van 10 cm. Een liter is 10 · 10 · 10 cm³. Zo hoort het: 1 liter is 1 dm³ en 1 dm = 10 cm, dus 10 · 10 · 10.",
+         "Koos je 100 cm³? Dan vermenigvuldig je maar twee keer 10. Er zijn drie maten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 10 000 cm³? Dan zet je een nul te veel. 10 · 10 · 10 is 1000. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 1 liter is 1 dm³ en 1 dm = 10 cm, dus 10 · 10 · 10."
+        ],
+        "uh": "Een pak melk is 1 liter. Hoeveel cm³ melk zit erin?"
+       },
+       {
+        "v": "Een kubus van 1 dm bij 1 dm bij 1 dm is vol water. Hoeveel liter is dat?",
+        "o": [
+         "1 liter",
+         "10 liter",
+         "100 liter",
+         "1000 liter"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 2,
+        "u": "Het volume van een prisma is de oppervlakte van het grondvlak maal de hoogte. Een liter is een kubieke decimeter, dus 1 liter is 1000 cm³ en 1 m³ is 1000 liter. Reken bij een gedeeltelijk gevulde bak met de hoogte van het water.",
+        "uo": [
+         "Klopt: een liter is precies een kubieke decimeter. Dit is de juiste stap in de som.",
+         "Koos je 10 liter? Dan vergelijk je met een lengte van 10 cm. Een liter is een kubieke decimeter. Zo hoort het: een liter is precies een kubieke decimeter.",
+         "Koos je 100 liter? Dan vergelijk je met een vlak van 10 bij 10 cm. Een liter is een kubieke decimeter. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 1000 liter? Dan neem je een kubieke meter. Een liter is een kubieke decimeter. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een kubus van 1 dm bij 1 dm bij 1 dm is vol water. Hoeveel liter is dat?"
+       },
+       {
+        "v": "Een container van 1 m³ is vol water. Hoeveel liter zit erin?",
+        "o": [
+         "100 liter",
+         "10 000 liter",
+         "1000 liter",
+         "1 000 000 liter"
+        ],
+        "c": 2,
+        "d": 1,
+        "s": 2,
+        "u": "Het volume van een prisma is de oppervlakte van het grondvlak maal de hoogte. Een liter is een kubieke decimeter, dus 1 liter is 1000 cm³ en 1 m³ is 1000 liter. Reken bij een gedeeltelijk gevulde bak met de hoogte van het water.",
+        "uo": [
+         "Koos je 100 liter? Dan vermenigvuldig je maar twee keer 10. Er zijn drie maten. Zo hoort het: 1 m³ is 10 · 10 · 10 dm³ en elke dm³ is 1 liter.",
+         "Koos je 10 000 liter? Dan zet je een nul te veel. 10 · 10 · 10 is 1000. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 1 m³ is 10 · 10 · 10 dm³ en elke dm³ is 1 liter.",
+         "Koos je 1 000 000 liter? Dan neem je het aantal cm³. Elke dm³ is 1 liter. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een container van 1 m³ is vol water. Hoeveel liter zit erin?"
+       },
+       {
+        "v": "Bereken de oppervlakte van een driehoek met basis 6 cm en hoogte 4 cm.",
+        "o": [
+         "24 cm² (verkeerde bewerking)",
+         "12 cm²",
+         "10 cm² (eenheid vergeten)",
+         "12 cm³ (andere stap)"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 1,
+        "u": "Het volume van een prisma is de oppervlakte van het grondvlak maal de hoogte. Een liter is een kubieke decimeter, dus 1 liter is 1000 cm³ en 1 m³ is 1000 liter. Reken bij een gedeeltelijk gevulde bak met de hoogte van het water.",
+        "uo": [
+         "Koos je 24 cm² (verkeerde bewerking)? Dan vergeet je de helft. De oppervlakte van een driehoek is een half maal basis maal hoogte. Zo hoort het: een half maal 6 maal 4 is 12 cm².",
+         "Klopt: een half maal 6 maal 4 is 12 cm², dus het antwoord is 12 cm².",
+         "Koos je 10 cm² (eenheid vergeten)? Dan tel je de maten op. Oppervlakte is vermenigvuldigen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 12 cm³ (andere stap)? Dan gebruik je de eenheid van volume. Oppervlakte hoort bij cm². Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bereken de oppervlakte van een driehoek met basis 6 cm en hoogte 4 cm."
+       },
+       {
+        "v": "Een prisma is 5 cm hoog en het grondvlak is 8 cm². Hoeveel cm³ past erin?",
+        "o": [
+         "13 cm³",
+         "1,6 cm³",
+         "40 cm²",
+         "40 cm³"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 0,
+        "u": "Het volume van een prisma is de oppervlakte van het grondvlak maal de hoogte. Een liter is een kubieke decimeter, dus 1 liter is 1000 cm³ en 1 m³ is 1000 liter. Reken bij een gedeeltelijk gevulde bak met de hoogte van het water.",
+        "uo": [
+         "Koos je 13 cm³? Dan tel je de maten op. Voor volume moet je vermenigvuldigen. Zo hoort het: 8 · 5 = 40 cm³.",
+         "Koos je 1,6 cm³? Dan deel je 8 door 5. Je moet grondvlak en hoogte vermenigvuldigen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 40 cm²? Dan vergeet je de kubieke eenheid. Bij volume hoort cm³. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 8 · 5 = 40 cm³, dus het antwoord is 40 cm³. Dit is de juiste stap in de som."
+        ],
+        "uh": "Een prisma is 5 cm hoog en het grondvlak is 8 cm². Hoeveel cm³ past erin?"
+       },
+       {
+        "v": "Hoeveel milliliter is 1 cm³?",
+        "o": [
+         "1 milliliter",
+         "10 milliliter",
+         "100 milliliter",
+         "1000 milliliter"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 2,
+        "u": "Het volume van een prisma is de oppervlakte van het grondvlak maal de hoogte. Een liter is een kubieke decimeter, dus 1 liter is 1000 cm³ en 1 m³ is 1000 liter. Reken bij een gedeeltelijk gevulde bak met de hoogte van het water.",
+        "uo": [
+         "Klopt: 1 cm³ is precies 1 milliliter, dus het antwoord is 1 milliliter.",
+         "Koos je 10 milliliter? Dan neem je tien keer te veel. 1 cm³ is 1 milliliter. Zo hoort het: 1 cm³ is precies 1 milliliter.",
+         "Koos je 100 milliliter? Dan neem je honderd keer te veel. 1 cm³ is 1 milliliter. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 1000 milliliter? Dan neem je een liter. Een liter is 1000 cm³, niet 1 cm³. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel milliliter is 1 cm³?"
+       },
+       {
+        "v": "Een balk van 5 cm bij 4 cm bij 3 cm staat op het vlak van 5 bij 4. Hoe groot is dat grondvlak?",
+        "o": [
+         "60 cm² (verkeerde bewerking)",
+         "12 cm² (eenheid vergeten)",
+         "20 cm²",
+         "20 cm³ (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 0,
+        "u": "Het volume van een prisma is de oppervlakte van het grondvlak maal de hoogte. Een liter is een kubieke decimeter, dus 1 liter is 1000 cm³ en 1 m³ is 1000 liter. Reken bij een gedeeltelijk gevulde bak met de hoogte van het water.",
+        "uo": [
+         "Koos je 60 cm² (verkeerde bewerking)? Dan neem je alle drie de maten. Het grondvlak is alleen lengte maal breedte. Zo hoort het: 5 · 4 = 20 cm².",
+         "Koos je 12 cm² (eenheid vergeten)? Dan neem je 4 · 3. Het grondvlak is het vlak van 5 bij 4. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 5 · 4 = 20 cm², dus het antwoord is 20 cm². Dit is de juiste stap in de som.",
+         "Koos je 20 cm³ (andere stap)? Dan gebruik je de eenheid van volume. Het grondvlak is een vlak: cm². Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een balk van 5 cm bij 4 cm bij 3 cm staat op het vlak van 5 bij 4. Hoe groot is dat grondvlak?",
+        "ctx": "Een prisma heeft over de hele hoogte dezelfde vorm. Het volume is de oppervlakte van het grondvlak maal de hoogte: V = G · h. Een balk is ook een prisma, met een rechthoek als grondvlak. Staat het grondvlak niet onderaan, dan is de hoogte het stuk dat loodrecht op het grondvlak staat."
+       },
+       {
+        "v": "Een prisma van 10 cm lang heeft als grondvlak een driehoek (basis 6 cm, hoogte 4 cm). Volume?",
+        "o": [
+         "240 cm³ (verkeerde bewerking)",
+         "120 cm³",
+         "20 cm³ (eenheid vergeten)",
+         "60 cm³ (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 1,
+        "u": "Het volume van een prisma is de oppervlakte van het grondvlak maal de hoogte. Een liter is een kubieke decimeter, dus 1 liter is 1000 cm³ en 1 m³ is 1000 liter. Reken bij een gedeeltelijk gevulde bak met de hoogte van het water.",
+        "uo": [
+         "Koos je 240 cm³ (verkeerde bewerking)? Dan vergeet je de helft bij de driehoek. Het grondvlak is 12 cm², niet 24 cm². Zo hoort het: 12 · 10 = 120 cm³.",
+         "Klopt: 12 · 10 = 120 cm³, dus het antwoord is 120 cm³.",
+         "Koos je 20 cm³ (eenheid vergeten)? Dan tel je de maten op. Voor volume moet je vermenigvuldigen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 60 cm³ (andere stap)? Dan neem je alleen een half maal 6 maal 10. De hoogte van 4 cm hoort er ook bij. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een prisma van 10 cm lang heeft als grondvlak een driehoek (basis 6 cm, hoogte 4 cm). Volume?",
+        "ctx": "Bij een driehoekig prisma is het grondvlak een driehoek, met oppervlakte een half maal basis maal hoogte van de driehoek. Een driehoek met basis 6 cm en hoogte 4 cm heeft oppervlakte 12 cm². Is het prisma 10 cm lang, dan is het volume 12 · 10 = 120 cm³."
+       },
+       {
+        "v": "Welke oppervlakte gebruik je als grondvlak bij een driehoekig prisma?",
+        "o": [
+         "de omtrek van de driehoek",
+         "de oppervlakte van de rechthoek eromheen",
+         "de som van de drie zijden",
+         "de oppervlakte van de driehoek"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 1,
+        "u": "Het volume van een prisma is de oppervlakte van het grondvlak maal de hoogte. Een liter is een kubieke decimeter, dus 1 liter is 1000 cm³ en 1 m³ is 1000 liter. Reken bij een gedeeltelijk gevulde bak met de hoogte van het water.",
+        "uo": [
+         "Koos je de omtrek van de driehoek? Dan neem je de omtrek. Het grondvlak telt met zijn oppervlakte. Zo hoort het: het grondvlak is de driehoek waaraan het prisma is vastgemaakt.",
+         "Koos je de oppervlakte van de rechthoek eromheen? Dan neem je een rechthoek om de driehoek. Het grondvlak is de driehoek zelf.",
+         "Koos je de som van de drie zijden? Dan tel je de zijden op. Dat is de omtrek, niet de oppervlakte. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: het grondvlak is de driehoek waaraan het prisma is vastgemaakt."
+        ],
+        "uh": "Welke oppervlakte gebruik je als grondvlak bij een driehoekig prisma?",
+        "ctx": "Bij een driehoekig prisma is het grondvlak een driehoek, met oppervlakte een half maal basis maal hoogte van de driehoek. Een driehoek met basis 6 cm en hoogte 4 cm heeft oppervlakte 12 cm². Is het prisma 10 cm lang, dan is het volume 12 · 10 = 120 cm³."
+       },
+       {
+        "v": "Reken 2 500 cm³ om naar liters.",
+        "o": [
+         "2,5 liter",
+         "25 liter",
+         "250 liter",
+         "2 500 liter"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 2,
+        "u": "Het volume van een prisma is de oppervlakte van het grondvlak maal de hoogte. Een liter is een kubieke decimeter, dus 1 liter is 1000 cm³ en 1 m³ is 1000 liter. Reken bij een gedeeltelijk gevulde bak met de hoogte van het water.",
+        "uo": [
+         "Klopt: 2 500 : 1000 = 2,5 liter, dus het antwoord is 2,5 liter.",
+         "Koos je 25 liter? Dan deel je door 100. 1 liter is 1000 cm³. Zo hoort het: 2 500 : 1000 = 2,5 liter.",
+         "Koos je 250 liter? Dan deel je door 10. 1 liter is 1000 cm³. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 2 500 liter? Dan laat je het getal staan. Een liter is 1000 cm³, dus het getal wordt kleiner. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Reken 2 500 cm³ om naar liters.",
+        "ctx": "Inhoud meet je vaak in liters. 1 liter is 1 dm³, dus 1 liter is 1000 cm³. 1 m³ is 1000 liter en 1 milliliter is 1 cm³. Bij omrekenen kijk je steeds of de uitkomst groter of kleiner moet worden."
+       },
+       {
+        "v": "Reken 3 liter om naar cm³.",
+        "o": [
+         "30 cm³ (verkeerde bewerking)",
+         "300 cm³ (eenheid vergeten)",
+         "3000 cm³",
+         "3 cm³ (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 2,
+        "u": "Het volume van een prisma is de oppervlakte van het grondvlak maal de hoogte. Een liter is een kubieke decimeter, dus 1 liter is 1000 cm³ en 1 m³ is 1000 liter. Reken bij een gedeeltelijk gevulde bak met de hoogte van het water.",
+        "uo": [
+         "Koos je 30 cm³ (verkeerde bewerking)? Dan vermenigvuldig je met 10. 1 liter is 1000 cm³. Zo hoort het: 3 · 1000 = 3000 cm³.",
+         "Koos je 300 cm³ (eenheid vergeten)? Dan vermenigvuldig je met 100. 1 liter is 1000 cm³. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 3 · 1000 = 3000 cm³, dus het antwoord is 3000 cm³.",
+         "Koos je 3 cm³ (andere stap)? Dan laat je het getal staan. Een liter is 1000 cm³, dus het getal wordt groter. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Reken 3 liter om naar cm³.",
+        "ctx": "Inhoud meet je vaak in liters. 1 liter is 1 dm³, dus 1 liter is 1000 cm³. 1 m³ is 1000 liter en 1 milliliter is 1 cm³. Bij omrekenen kijk je steeds of de uitkomst groter of kleiner moet worden."
+       },
+       {
+        "v": "Een aquarium is 5 dm lang, 4 dm breed en 3 dm hoog. Hoeveel liter past erin?",
+        "o": [
+         "12 liter",
+         "60 liter",
+         "600 liter",
+         "60 cm³"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 4,
+        "u": "Het volume van een prisma is de oppervlakte van het grondvlak maal de hoogte. Een liter is een kubieke decimeter, dus 1 liter is 1000 cm³ en 1 m³ is 1000 liter. Reken bij een gedeeltelijk gevulde bak met de hoogte van het water.",
+        "uo": [
+         "Koos je 12 liter? Dan tel je de maten op. Voor volume moet je vermenigvuldigen. Zo hoort het: 5 · 4 · 3 = 60 dm³ en dat is 60 liter.",
+         "Klopt: 5 · 4 · 3 = 60 dm³ en dat is 60 liter, dus het antwoord is 60 liter.",
+         "Koos je 600 liter? Dan zet je een nul te veel. 5 · 4 · 3 is 60. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 60 cm³? Dan gebruik je de verkeerde eenheid. Met maten in dm krijg je dm³, dus liters. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een aquarium is 5 dm lang, 4 dm breed en 3 dm hoog. Hoeveel liter past erin?",
+        "ctx": "Een aquarium is een balk. Zijn de maten in decimeter, dan geeft lengte maal breedte maal hoogte direct de inhoud in liters: 5 dm bij 4 dm bij 3 dm is 60 dm³, dus 60 liter. Staan de maten in cm, dan bereken je cm³ en deel je door 1000 voor het aantal liters."
+       },
+       {
+        "v": "Een regenton bevat 0,5 m³ water. Hoeveel liter is dat?",
+        "o": [
+         "5 liter",
+         "50 liter",
+         "5 000 liter",
+         "500 liter"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 2,
+        "u": "Het volume van een prisma is de oppervlakte van het grondvlak maal de hoogte. Een liter is een kubieke decimeter, dus 1 liter is 1000 cm³ en 1 m³ is 1000 liter. Reken bij een gedeeltelijk gevulde bak met de hoogte van het water.",
+        "uo": [
+         "Koos je 5 liter? Dan deel je door 10 in plaats van te vermenigvuldigen met 1000. 1 m³ is 1000 liter. Zo hoort het: 0,5 · 1000 = 500 liter.",
+         "Koos je 50 liter? Dan vermenigvuldig je met 100. 1 m³ is 1000 liter. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 5 000 liter? Dan vermenigvuldig je met 10 000. 1 m³ is 1000 liter. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 0,5 · 1000 = 500 liter, dus het antwoord is 500 liter."
+        ],
+        "uh": "Een regenton bevat 0,5 m³ water. Hoeveel liter is dat?",
+        "ctx": "Inhoud meet je vaak in liters. 1 liter is 1 dm³, dus 1 liter is 1000 cm³. 1 m³ is 1000 liter en 1 milliliter is 1 cm³. Bij omrekenen kijk je steeds of de uitkomst groter of kleiner moet worden."
+       },
+       {
+        "v": "Een bak is 50 cm lang en 30 cm breed. Het water staat 20 cm hoog. Hoeveel cm³ water zit erin?",
+        "o": [
+         "30 000 cm³",
+         "100 cm³ (verkeerde bewerking)",
+         "3 000 cm³ (eenheid vergeten)",
+         "30 000 cm² (andere stap)"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 3,
+        "u": "Het volume van een prisma is de oppervlakte van het grondvlak maal de hoogte. Een liter is een kubieke decimeter, dus 1 liter is 1000 cm³ en 1 m³ is 1000 liter. Reken bij een gedeeltelijk gevulde bak met de hoogte van het water.",
+        "uo": [
+         "Klopt: 50 · 30 · 20 = 30 000 cm³, dus het antwoord is 30 000 cm³.",
+         "Koos je 100 cm³ (verkeerde bewerking)? Dan tel je de maten op. Voor volume moet je vermenigvuldigen. Zo hoort het: 50 · 30 · 20 = 30 000 cm³.",
+         "Koos je 3 000 cm³ (eenheid vergeten)? Dan laat je een nul weg. 50 · 30 · 20 is 30 000. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 30 000 cm² (andere stap)? Dan vergeet je de kubieke eenheid. Bij volume hoort cm³. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een bak is 50 cm lang en 30 cm breed. Het water staat 20 cm hoog. Hoeveel cm³ water zit erin?",
+        "ctx": "Is een bak maar deels gevuld, dan vormt het water een balk met dezelfde lengte en breedte als de bak maar met de hoogte van het water. Reken dus met de hoogte van het water, niet met de hoogte van de bak."
+       },
+       {
+        "v": "Een bak van 50 cm bij 30 cm bij 40 cm is half gevuld. Hoeveel liter water zit erin?",
+        "o": [
+         "60 liter",
+         "3 liter",
+         "30 liter",
+         "30 000 liter"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 3,
+        "u": "Het volume van een prisma is de oppervlakte van het grondvlak maal de hoogte. Een liter is een kubieke decimeter, dus 1 liter is 1000 cm³ en 1 m³ is 1000 liter. Reken bij een gedeeltelijk gevulde bak met de hoogte van het water.",
+        "uo": [
+         "Koos je 60 liter? Dan reken je met de volle bak. De bak is maar half gevuld. Zo hoort het: het water is 20 cm hoog: 50 · 30 · 20 = 30 000 cm³, dus 30 liter.",
+         "Koos je 3 liter? Dan deel je door 10 000. 1 liter is 1000 cm³. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: het water is 20 cm hoog: 50 · 30 · 20 = 30 000 cm³, dus 30 liter.",
+         "Koos je 30 000 liter? Dan vergeet je door 1000 te delen. Dat zijn cm³, geen liters. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een bak van 50 cm bij 30 cm bij 40 cm is half gevuld. Hoeveel liter water zit erin?",
+        "ctx": "Is een bak maar deels gevuld, dan vormt het water een balk met dezelfde lengte en breedte als de bak maar met de hoogte van het water. Reken dus met de hoogte van het water, niet met de hoogte van de bak."
+       },
+       {
+        "v": "Een tank is 2 m lang, 1 m breed en 1 m hoog. Hoeveel liter past erin?",
+        "o": [
+         "2 liter",
+         "2000 liter",
+         "200 liter",
+         "20 000 liter"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 4,
+        "u": "Het volume van een prisma is de oppervlakte van het grondvlak maal de hoogte. Een liter is een kubieke decimeter, dus 1 liter is 1000 cm³ en 1 m³ is 1000 liter. Reken bij een gedeeltelijk gevulde bak met de hoogte van het water.",
+        "uo": [
+         "Koos je 2 liter? Dan neem je het aantal m³. Een m³ is 1000 liter. Zo hoort het: 20 · 10 · 10 = 2000 dm³ en dat is 2000 liter.",
+         "Klopt: 20 · 10 · 10 = 2000 dm³ en dat is 2000 liter.",
+         "Koos je 200 liter? Dan vermenigvuldig je met 100. 1 m³ is 1000 liter. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 20 000 liter? Dan vermenigvuldig je met 10 000. 1 m³ is 1000 liter. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een tank is 2 m lang, 1 m breed en 1 m hoog. Hoeveel liter past erin?",
+        "ctx": "Wil je het aantal liters, zet dan de maten eerst om naar decimeter: 1 m = 10 dm en 1 cm = 0,1 dm. Een tank van 2 m bij 1 m bij 1 m is 20 dm bij 10 dm bij 10 dm, dus 2000 dm³ en dat is 2000 liter."
+       },
+       {
+        "v": "Een tent is een driehoekig prisma: voorkant 2 m breed en 1,5 m hoog, lengte 3 m. Hoeveel m³ ruimte?",
+        "o": [
+         "9 m³ (verkeerde bewerking)",
+         "6,5 m³ (eenheid vergeten)",
+         "4,5 m² (andere stap)",
+         "4,5 m³"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 1,
+        "u": "Het volume van een prisma is de oppervlakte van het grondvlak maal de hoogte. Een liter is een kubieke decimeter, dus 1 liter is 1000 cm³ en 1 m³ is 1000 liter. Reken bij een gedeeltelijk gevulde bak met de hoogte van het water.",
+        "uo": [
+         "Koos je 9 m³ (verkeerde bewerking)? Dan vergeet je de helft bij de driehoek. Het grondvlak is 1,5 m², niet 3 m². Zo hoort het: het grondvlak is een half maal 2 maal 1,5 = 1,5 m² en 1,5 · 3 = 4,5 m³.",
+         "Koos je 6,5 m³ (eenheid vergeten)? Dan tel je de maten op. Voor volume moet je vermenigvuldigen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 4,5 m² (andere stap)? Dan vergeet je de kubieke eenheid. Bij volume hoort m³. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: het grondvlak is een half maal 2 maal 1,5 = 1,5 m² en 1,5 · 3 = 4,5 m³."
+        ],
+        "uh": "Een tent is een driehoekig prisma: voorkant 2 m breed en 1,5 m hoog, lengte 3 m. Hoeveel m³ ruimte?",
+        "ctx": "Bij een driehoekig prisma is het grondvlak een driehoek, met oppervlakte een half maal basis maal hoogte van de driehoek. Een driehoek met basis 6 cm en hoogte 4 cm heeft oppervlakte 12 cm². Is het prisma 10 cm lang, dan is het volume 12 · 10 = 120 cm³."
+       },
+       {
+        "v": "Een zwembadje is 3 m lang, 2 m breed en het water staat 0,5 m hoog. Hoeveel liter water is dat?",
+        "o": [
+         "3000 liter",
+         "3 liter",
+         "300 liter",
+         "30 000 liter"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 4,
+        "u": "Het volume van een prisma is de oppervlakte van het grondvlak maal de hoogte. Een liter is een kubieke decimeter, dus 1 liter is 1000 cm³ en 1 m³ is 1000 liter. Reken bij een gedeeltelijk gevulde bak met de hoogte van het water.",
+        "uo": [
+         "Klopt: 30 · 20 · 5 = 3000 dm³ en dat is 3000 liter. Dit is de juiste stap in de som.",
+         "Koos je 3 liter? Dan neem je het aantal m³. Een m³ is 1000 liter. Zo hoort het: 30 · 20 · 5 = 3000 dm³ en dat is 3000 liter.",
+         "Koos je 300 liter? Dan vermenigvuldig je met 100. 1 m³ is 1000 liter. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 30 000 liter? Dan vermenigvuldig je met 10 000. 1 m³ is 1000 liter. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een zwembadje is 3 m lang, 2 m breed en het water staat 0,5 m hoog. Hoeveel liter water is dat?",
+        "ctx": "Wil je het aantal liters, zet dan de maten eerst om naar decimeter: 1 m = 10 dm en 1 cm = 0,1 dm. Een tank van 2 m bij 1 m bij 1 m is 20 dm bij 10 dm bij 10 dm, dus 2000 dm³ en dat is 2000 liter."
+       },
+       {
+        "v": "Een bak van 40 cm bij 25 cm is gevuld tot 12 cm hoogte. Hoeveel liter water is dat?",
+        "o": [
+         "1,2 liter",
+         "120 liter",
+         "12 liter",
+         "12 000 liter"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 3,
+        "u": "Het volume van een prisma is de oppervlakte van het grondvlak maal de hoogte. Een liter is een kubieke decimeter, dus 1 liter is 1000 cm³ en 1 m³ is 1000 liter. Reken bij een gedeeltelijk gevulde bak met de hoogte van het water.",
+        "uo": [
+         "Koos je 1,2 liter? Dan deel je door 10 000. 1 liter is 1000 cm³. Zo hoort het: 40 · 25 · 12 = 12 000 cm³ en dat is 12 liter.",
+         "Koos je 120 liter? Dan deel je door 100. 1 liter is 1000 cm³. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 40 · 25 · 12 = 12 000 cm³ en dat is 12 liter.",
+         "Koos je 12 000 liter? Dan vergeet je door 1000 te delen. Dat zijn cm³, geen liters. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een bak van 40 cm bij 25 cm is gevuld tot 12 cm hoogte. Hoeveel liter water is dat?",
+        "ctx": "Is een bak maar deels gevuld, dan vormt het water een balk met dezelfde lengte en breedte als de bak maar met de hoogte van het water. Reken dus met de hoogte van het water, niet met de hoogte van de bak."
+       },
+       {
+        "v": "Een glazen bak meet 80 cm bij 40 cm bij 50 cm. Hoeveel liter kan erin?",
+        "o": [
+         "16 liter",
+         "160 liter",
+         "1 600 liter",
+         "160 000 liter"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 4,
+        "u": "Het volume van een prisma is de oppervlakte van het grondvlak maal de hoogte. Een liter is een kubieke decimeter, dus 1 liter is 1000 cm³ en 1 m³ is 1000 liter. Reken bij een gedeeltelijk gevulde bak met de hoogte van het water.",
+        "uo": [
+         "Koos je 16 liter? Dan deel je door 10 000. 1 liter is 1000 cm³. Zo hoort het: 80 · 40 · 50 = 160 000 cm³ en dat is 160 liter.",
+         "Klopt: 80 · 40 · 50 = 160 000 cm³ en dat is 160 liter.",
+         "Koos je 1 600 liter? Dan deel je door 100. 1 liter is 1000 cm³. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 160 000 liter? Dan vergeet je door 1000 te delen. Dat zijn cm³, geen liters. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een glazen bak meet 80 cm bij 40 cm bij 50 cm. Hoeveel liter kan erin?",
+        "ctx": "Een aquarium is een balk. Zijn de maten in decimeter, dan geeft lengte maal breedte maal hoogte direct de inhoud in liters: 5 dm bij 4 dm bij 3 dm is 60 dm³, dus 60 liter. Staan de maten in cm, dan bereken je cm³ en deel je door 1000 voor het aantal liters."
+       },
+       {
+        "v": "Een ton van 120 liter wordt gevuld met een tuinslang. Hoeveel m³ water is dat?",
+        "o": [
+         "12 m³",
+         "1,2 m³",
+         "0,012 m³",
+         "0,12 m³"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 2,
+        "u": "Het volume van een prisma is de oppervlakte van het grondvlak maal de hoogte. Een liter is een kubieke decimeter, dus 1 liter is 1000 cm³ en 1 m³ is 1000 liter. Reken bij een gedeeltelijk gevulde bak met de hoogte van het water.",
+        "uo": [
+         "Koos je 12 m³? Dan vermenigvuldig je in plaats van te delen. 1 m³ is 1000 liter. Zo hoort het: 120 : 1000 = 0,12 m³.",
+         "Koos je 1,2 m³? Dan deel je door 100. 1 m³ is 1000 liter. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 0,012 m³? Dan deel je door 10 000. 1 m³ is 1000 liter. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 120 : 1000 = 0,12 m³, dus het antwoord is 0,12 m³."
+        ],
+        "uh": "Een ton van 120 liter wordt gevuld met een tuinslang. Hoeveel m³ water is dat?",
+        "ctx": "Inhoud meet je vaak in liters. 1 liter is 1 dm³, dus 1 liter is 1000 cm³. 1 m³ is 1000 liter en 1 milliliter is 1 cm³. Bij omrekenen kijk je steeds of de uitkomst groter of kleiner moet worden."
+       },
+       {
+        "v": "Een prisma heeft een grondvlak van 24 cm² en een volume van 144 cm³. Hoe hoog is het prisma?",
+        "o": [
+         "6 cm",
+         "120 cm",
+         "3 456 cm",
+         "168 cm"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 0,
+        "u": "Het volume van een prisma is de oppervlakte van het grondvlak maal de hoogte. Een liter is een kubieke decimeter, dus 1 liter is 1000 cm³ en 1 m³ is 1000 liter. Reken bij een gedeeltelijk gevulde bak met de hoogte van het water.",
+        "uo": [
+         "Klopt: 144 : 24 = 6 cm, dus het antwoord is 6 cm. Dit is de juiste stap in de som.",
+         "Koos je 120 cm? Dan trek je 24 van 144 af. Je moet het volume delen door het grondvlak. Zo hoort het: 144 : 24 = 6 cm.",
+         "Koos je 3 456 cm? Dan vermenigvuldig je de getallen. Om de hoogte te vinden moet je delen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 168 cm? Dan tel je de getallen op. Je moet het volume delen door het grondvlak. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een prisma heeft een grondvlak van 24 cm² en een volume van 144 cm³. Hoe hoog is het prisma?",
+        "ctx": "Een prisma heeft over de hele hoogte dezelfde vorm. Het volume is de oppervlakte van het grondvlak maal de hoogte: V = G · h. Een balk is ook een prisma, met een rechthoek als grondvlak. Staat het grondvlak niet onderaan, dan is de hoogte het stuk dat loodrecht op het grondvlak staat."
+       },
+       {
+        "v": "Een driehoekig prisma van 90 cm³ heeft een driehoek met basis 6 cm en hoogte 5 cm. Hoe lang is het?",
+        "o": [
+         "3 cm",
+         "15 cm",
+         "6 cm",
+         "1 350 cm"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 1,
+        "u": "Het volume van een prisma is de oppervlakte van het grondvlak maal de hoogte. Een liter is een kubieke decimeter, dus 1 liter is 1000 cm³ en 1 m³ is 1000 liter. Reken bij een gedeeltelijk gevulde bak met de hoogte van het water.",
+        "uo": [
+         "Koos je 3 cm? Dan deel je door 30 in plaats van 15. Het grondvlak is een half maal 6 maal 5. Zo hoort het: het grondvlak is 15 cm² en 90 : 15 = 6 cm.",
+         "Koos je 15 cm? Dan neem je het grondvlak. Je moet het volume daardoor delen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: het grondvlak is 15 cm² en 90 : 15 = 6 cm. Dit is de juiste stap in de som.",
+         "Koos je 1 350 cm? Dan vermenigvuldig je het volume met het grondvlak. Je moet delen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een driehoekig prisma van 90 cm³ heeft een driehoek met basis 6 cm en hoogte 5 cm. Hoe lang is het?",
+        "ctx": "Bij een driehoekig prisma is het grondvlak een driehoek, met oppervlakte een half maal basis maal hoogte van de driehoek. Een driehoek met basis 6 cm en hoogte 4 cm heeft oppervlakte 12 cm². Is het prisma 10 cm lang, dan is het volume 12 · 10 = 120 cm³."
+       },
+       {
+        "v": "Een regenwaterkelder meet 1,5 m bij 1 m bij 80 cm. Hoeveel liter water is dat?",
+        "o": [
+         "1,2 liter",
+         "1200 liter",
+         "120 liter",
+         "12 000 liter"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 4,
+        "u": "Het volume van een prisma is de oppervlakte van het grondvlak maal de hoogte. Een liter is een kubieke decimeter, dus 1 liter is 1000 cm³ en 1 m³ is 1000 liter. Reken bij een gedeeltelijk gevulde bak met de hoogte van het water.",
+        "uo": [
+         "Koos je 1,2 liter? Dan neem je het aantal m³ als liters. Een m³ is 1000 liter. Zo hoort het: 15 · 10 · 8 = 1200 dm³ en dat is 1200 liter.",
+         "Klopt: 15 · 10 · 8 = 1200 dm³ en dat is 1200 liter. Dit is de juiste stap in de som.",
+         "Koos je 120 liter? Dan laat je een nul weg. 15 · 10 · 8 is 1200. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 12 000 liter? Dan zet je een nul te veel. 15 · 10 · 8 is 1200. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een regenwaterkelder meet 1,5 m bij 1 m bij 80 cm. Hoeveel liter water is dat?",
+        "ctx": "Wil je het aantal liters, zet dan de maten eerst om naar decimeter: 1 m = 10 dm en 1 cm = 0,1 dm. Een tank van 2 m bij 1 m bij 1 m is 20 dm bij 10 dm bij 10 dm, dus 2000 dm³ en dat is 2000 liter."
+       },
+       {
+        "v": "Een tankwagen heeft 8 m³ water. Hoeveel emmers van 10 liter kun je ermee vullen?",
+        "o": [
+         "80",
+         "8 000",
+         "8",
+         "800"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 2,
+        "u": "Het volume van een prisma is de oppervlakte van het grondvlak maal de hoogte. Een liter is een kubieke decimeter, dus 1 liter is 1000 cm³ en 1 m³ is 1000 liter. Reken bij een gedeeltelijk gevulde bak met de hoogte van het water.",
+        "uo": [
+         "Koos je 80? Dan reken je met 8 m³ = 800 liter. 1 m³ is 1000 liter. Zo hoort het: 8 m³ is 8000 liter en 8000 : 10 = 800 emmers.",
+         "Koos je 8 000? Dan neem je het aantal liters. Je moet nog delen door 10. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 8? Dan neem je het aantal m³. Je moet omrekenen naar liters en delen door 10. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 8 m³ is 8000 liter en 8000 : 10 = 800 emmers."
+        ],
+        "uh": "Een tankwagen heeft 8 m³ water. Hoeveel emmers van 10 liter kun je ermee vullen?",
+        "ctx": "Inhoud meet je vaak in liters. 1 liter is 1 dm³, dus 1 liter is 1000 cm³. 1 m³ is 1000 liter en 1 milliliter is 1 cm³. Bij omrekenen kijk je steeds of de uitkomst groter of kleiner moet worden."
+       },
+       {
+        "v": "Een leerling berekent het water in een bak die voor een kwart vol is met V = 50 · 30 · 40. Wat is fout?",
+        "o": [
+         "hij gebruikt de bakhoogte; hij moet de hoogte van het water nemen",
+         "niets, bij een bak neem je altijd de bakhoogte (verkeerde bewerking)",
+         "hij moet de maten optellen (eenheid vergeten)",
+         "hij moet door 1000 delen en is dan klaar (andere stap)"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 3,
+        "u": "Het volume van een prisma is de oppervlakte van het grondvlak maal de hoogte. Een liter is een kubieke decimeter, dus 1 liter is 1000 cm³ en 1 m³ is 1000 liter. Reken bij een gedeeltelijk gevulde bak met de hoogte van het water.",
+        "uo": [
+         "Klopt: het water vormt een balk met de hoogte van het water.",
+         "Koos je niets, bij een bak neem je altijd de bakhoogte (verkeerde bewerking)? Dan denk je dat de bak bepalend is. Het gaat om de hoogte van het water.",
+         "Koos je hij moet de maten optellen (eenheid vergeten)? Dan denk je dat optellen moet. Voor volume vermenigvuldig je de maten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je hij moet door 1000 delen en is dan klaar (andere stap)? Dan denk je dat alleen omrekenen mist. Eerst moet de waterhoogte kloppen."
+        ],
+        "uh": "Een leerling berekent het water in een bak die voor een kwart vol is met V = 50 · 30 · 40. Wat is fout?",
+        "ctx": "Is een bak maar deels gevuld, dan vormt het water een balk met dezelfde lengte en breedte als de bak maar met de hoogte van het water. Reken dus met de hoogte van het water, niet met de hoogte van de bak."
+       }
+      ],
+      "oe": [
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een driehoekig prisma is 10 centimeter lang. De driehoek aan de voorkant heeft een basis van 6 centimeter en een hoogte van 4 centimeter. Een leerling berekent het volume van het prisma.",
+        "v": "Bereken het volume van het prisma.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Grondvlak is een half maal 6 maal 4 = 12 cm² (1p). Volume is grondvlak maal lengte: 12 · 10 (1p). Antwoord 120 cm³ (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een aquarium is 80 centimeter lang, 40 centimeter breed en 50 centimeter hoog. Een leerling berekent hoeveel liter water erin past als het aquarium helemaal vol is.",
+        "v": "Bereken het aantal liters.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Volume 80 · 40 · 50 = 160 000 cm³ (1p). 1 liter is 1000 cm³ (1p). Dat is 160 liter (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een bak is 50 centimeter lang en 30 centimeter breed en 40 centimeter hoog. De bak is half gevuld met water. Een leerling berekent hoeveel liter water er in de bak zit.",
+        "v": "Bereken het aantal liters water.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Het water is 20 cm hoog (1p). Volume 50 · 30 · 20 = 30 000 cm³ (1p). Dat is 30 liter (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een tank is 2 meter lang, 1 meter breed en 1 meter hoog. Een leerling rekent de maten om naar decimeter om het aantal liters uit te rekenen en controleert zijn uitkomst.",
+        "v": "Bereken hoeveel liter de tank bevat.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "2 m = 20 dm, 1 m = 10 dm (1p). 20 · 10 · 10 = 2000 dm³ (1p). 1 dm³ is 1 liter, dus 2000 liter (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een tent is een driehoekig prisma. De voorkant is 2 meter breed en 1,5 meter hoog en de tent is 3 meter lang. Een leerling berekent hoeveel kubieke meter ruimte de tent heeft.",
+        "v": "Bereken het volume van de tent.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Grondvlak is een half maal 2 maal 1,5 = 1,5 m² (1p). Volume is 1,5 · 3 (1p). Antwoord 4,5 m³ (1p)."
+       }
+      ]
      }
     ]
    },
