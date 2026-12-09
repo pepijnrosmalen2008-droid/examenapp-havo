@@ -1727,6 +1727,27 @@ var VAKKEN_VMBO = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "C2",
+      "lo": "wi.C.2",
+      "gs": 2,
+      "naam": "Omtrek en oppervlakte van samengestelde figuren berekenen",
+      "beschrijving": "Je deelt een samengestelde figuur op in rechthoeken en driehoeken, rekent de oppervlakte uit door op te tellen of af te trekken, telt voor de omtrek alleen de buitenkant mee en lost situaties met hekwerk, gras en tegels op.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Een figuur opdelen",
+       "Oppervlakte optellen of aftrekken",
+       "Omtrek aan de buitenkant",
+       "Rechthoek met driehoek",
+       "Situaties met kosten en tegels"
+      ],
+      "nSv": 27,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },

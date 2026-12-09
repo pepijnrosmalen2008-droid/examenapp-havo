@@ -55976,6 +55976,688 @@ var VAKKEN_VMBO = [
         "u": "De scherpe hoeken zijn samen 90°, dus 90 − 35 = 55° (1p). Controle 90 + 35 + 55 (1p). Dat is 180°, dus klopt (1p)."
        }
       ]
+     },
+     {
+      "id": "C2",
+      "lo": "wi.C.2",
+      "gs": 2,
+      "naam": "Omtrek en oppervlakte van samengestelde figuren berekenen",
+      "beschrijving": "Je deelt een samengestelde figuur op in rechthoeken en driehoeken, rekent de oppervlakte uit door op te tellen of af te trekken, telt voor de omtrek alleen de buitenkant mee en lost situaties met hekwerk, gras en tegels op.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Een figuur opdelen",
+       "Oppervlakte optellen of aftrekken",
+       "Omtrek aan de buitenkant",
+       "Rechthoek met driehoek",
+       "Situaties met kosten en tegels"
+      ],
+      "sam": "Bij een samengestelde figuur deel je op in rechthoeken en driehoeken, reken je elk deel uit en tel je op, of je vult aan en trekt het ontbrekende deel af. Bij de omtrek tel je alleen de buitenkant. Een hek reken je met de omtrek, gras met de oppervlakte.",
+      "begrippen": [
+       {
+        "t": "Samengestelde figuur",
+        "d": "Een figuur die bestaat uit meerdere rechthoeken of driehoeken."
+       },
+       {
+        "t": "Deelfiguur",
+        "d": "Een stuk van een samengestelde figuur, zoals een rechthoek of driehoek."
+       },
+       {
+        "t": "Opdelen",
+        "d": "Een figuur in stukken verdelen om elk deel apart uit te rekenen."
+       },
+       {
+        "t": "Aanvullen",
+        "d": "Een figuur aanvullen tot een rechthoek en het toegevoegde stuk aftrekken."
+       },
+       {
+        "t": "Oppervlakte",
+        "d": "Het aantal vierkante eenheden in een figuur."
+       },
+       {
+        "t": "Omtrek",
+        "d": "De lengte van de rand aan de buitenkant van een figuur."
+       },
+       {
+        "t": "L-vorm",
+        "d": "Een figuur die bestaat uit twee rechthoeken in de vorm van een L."
+       },
+       {
+        "t": "Uitsparing",
+        "d": "Een deel dat uit een figuur is weggehaald."
+       },
+       {
+        "t": "Rechthoek",
+        "d": "Een figuur met vier rechte hoeken; oppervlakte is lengte maal breedte."
+       },
+       {
+        "t": "Driehoek",
+        "d": "Een figuur met drie zijden; oppervlakte is een half maal basis maal hoogte."
+       },
+       {
+        "t": "Basis",
+        "d": "De zijde van een driehoek waar de hoogte loodrecht op staat."
+       },
+       {
+        "t": "Hoogte",
+        "d": "De afstand van de basis tot de overstaande punt, loodrecht op de basis."
+       }
+      ],
+      "sv": [
+       {
+        "v": "Hoe bereken je de oppervlakte van een L-vormige figuur?",
+        "o": [
+         "alle zijden bij elkaar optellen",
+         "opdelen in rechthoeken en optellen",
+         "de langste zijde maal de kortste zijde",
+         "de omtrek delen door twee"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 0,
+        "u": "Deel een samengestelde figuur op in rechthoeken en driehoeken, bereken elk deel en tel op of trek af. Bij de omtrek tel je alleen de randen aan de buitenkant. Schrijf bij oppervlakte altijd m² en bij omtrek altijd m.",
+        "uo": [
+         "Koos je alle zijden bij elkaar optellen? Dan tel je alle zijden op. Dat geeft de omtrek, niet de oppervlakte. Zo hoort het: je rekent elk deel apart uit en telt de oppervlakten op.",
+         "Klopt: je rekent elk deel apart uit en telt de oppervlakten op.",
+         "Koos je de langste zijde maal de kortste zijde? Dan vermenigvuldig je alleen twee zijden. Een L-vorm is geen rechthoek.",
+         "Koos je de omtrek delen door twee? Dan deel je de omtrek. Dat geeft nooit de oppervlakte. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe bereken je de oppervlakte van een L-vormige figuur?"
+       },
+       {
+        "v": "Wat tel je mee bij de omtrek van een samengestelde figuur?",
+        "o": [
+         "ook de randen binnen in de figuur",
+         "alleen de langste zijde",
+         "de oppervlakten van de delen",
+         "alle randen aan de buitenkant"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 2,
+        "u": "Deel een samengestelde figuur op in rechthoeken en driehoeken, bereken elk deel en tel op of trek af. Bij de omtrek tel je alleen de randen aan de buitenkant. Schrijf bij oppervlakte altijd m² en bij omtrek altijd m.",
+        "uo": [
+         "Koos je ook de randen binnen in de figuur? Dan tel je randen mee die niet aan de buitenkant liggen. Die horen er niet bij.",
+         "Koos je alleen de langste zijde? Dan tel je maar één zijde. Je loopt helemaal rond de figuur. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de oppervlakten van de delen? Dan tel je oppervlakten op. Dat is iets anders dan de omtrek. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: de omtrek is de lengte van de rand rondom de figuur."
+        ],
+        "uh": "Wat tel je mee bij de omtrek van een samengestelde figuur?"
+       },
+       {
+        "v": "Bereken de oppervlakte van een rechthoek van 5 m bij 3 m.",
+        "o": [
+         "15 m²",
+         "16 m² (verkeerde bewerking)",
+         "8 m² (eenheid vergeten)",
+         "15 m (andere stap)"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 1,
+        "u": "Deel een samengestelde figuur op in rechthoeken en driehoeken, bereken elk deel en tel op of trek af. Bij de omtrek tel je alleen de randen aan de buitenkant. Schrijf bij oppervlakte altijd m² en bij omtrek altijd m.",
+        "uo": [
+         "Klopt: 5 · 3 = 15 m², dus het antwoord is 15 m². Dit is de juiste stap in de som.",
+         "Koos je 16 m² (verkeerde bewerking)? Dan tel je 5 en 3 op en verdubbel je dat. Dat is de omtrek, geen oppervlakte. Zo hoort het: 5 · 3 = 15 m².",
+         "Koos je 8 m² (eenheid vergeten)? Dan tel je 5 en 3 op. Oppervlakte is vermenigvuldigen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 15 m (andere stap)? Dan vergeet je de vierkante eenheid. Bij oppervlakte hoort m². Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bereken de oppervlakte van een rechthoek van 5 m bij 3 m."
+       },
+       {
+        "v": "Bereken de oppervlakte van een driehoek met basis 4 cm en hoogte 3 cm.",
+        "o": [
+         "12 cm²",
+         "7 cm²",
+         "6 cm²",
+         "3 cm²"
+        ],
+        "c": 2,
+        "d": 1,
+        "s": 3,
+        "u": "Deel een samengestelde figuur op in rechthoeken en driehoeken, bereken elk deel en tel op of trek af. Bij de omtrek tel je alleen de randen aan de buitenkant. Schrijf bij oppervlakte altijd m² en bij omtrek altijd m.",
+        "uo": [
+         "Koos je 12 cm²? Dan vergeet je de helft. De oppervlakte van een driehoek is een half maal basis maal hoogte. Zo hoort het: een half maal 4 maal 3 is 6 cm².",
+         "Koos je 7 cm²? Dan tel je 4 en 3 op. Oppervlakte is vermenigvuldigen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: een half maal 4 maal 3 is 6 cm², dus het antwoord is 6 cm².",
+         "Koos je 3 cm²? Dan deel je nog eens door 2. Een half maal 4 maal 3 is 6. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bereken de oppervlakte van een driehoek met basis 4 cm en hoogte 3 cm."
+       },
+       {
+        "v": "Een tuin is 12 m bij 8 m. In welke eenheid geef je de omtrek?",
+        "o": [
+         "vierkante meter (m²)",
+         "meter (m)",
+         "kubieke meter (m³)",
+         "liter"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 2,
+        "u": "Deel een samengestelde figuur op in rechthoeken en driehoeken, bereken elk deel en tel op of trek af. Bij de omtrek tel je alleen de randen aan de buitenkant. Schrijf bij oppervlakte altijd m² en bij omtrek altijd m.",
+        "uo": [
+         "Koos je vierkante meter (m²)? Dan neem je de eenheid van oppervlakte. De omtrek is een lengte. Zo hoort het: de omtrek is een lengte.",
+         "Klopt: de omtrek is een lengte, dus het antwoord is meter (m).",
+         "Koos je kubieke meter (m³)? Dan neem je de eenheid van volume. De omtrek is een lengte. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je liter? Dan neem je een inhoudsmaat. De omtrek is een lengte. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een tuin is 12 m bij 8 m. In welke eenheid geef je de omtrek?"
+       },
+       {
+        "v": "Een figuur bestaat uit twee delen van 6 m² en 9 m². Wat is de oppervlakte samen?",
+        "o": [
+         "54 m² (verkeerde bewerking)",
+         "3 m² (eenheid vergeten)",
+         "15 m (andere stap)",
+         "15 m²"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 1,
+        "u": "Deel een samengestelde figuur op in rechthoeken en driehoeken, bereken elk deel en tel op of trek af. Bij de omtrek tel je alleen de randen aan de buitenkant. Schrijf bij oppervlakte altijd m² en bij omtrek altijd m.",
+        "uo": [
+         "Koos je 54 m² (verkeerde bewerking)? Dan vermenigvuldig je de oppervlakten. Je moet ze optellen. Zo hoort het: de oppervlakten tel je bij elkaar op.",
+         "Koos je 3 m² (eenheid vergeten)? Dan trek je ze van elkaar af. Je moet ze optellen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 15 m (andere stap)? Dan vergeet je de vierkante eenheid. Bij oppervlakte hoort m². Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: de oppervlakten tel je bij elkaar op, dus het antwoord is 15 m²."
+        ],
+        "uh": "Een figuur bestaat uit twee delen van 6 m² en 9 m². Wat is de oppervlakte samen?"
+       },
+       {
+        "v": "Van een rechthoek van 10 m² wordt een stuk van 4 m² weggehaald. Hoeveel m² blijft over?",
+        "o": [
+         "6 m²",
+         "14 m²",
+         "40 m²",
+         "6 m"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 1,
+        "u": "Deel een samengestelde figuur op in rechthoeken en driehoeken, bereken elk deel en tel op of trek af. Bij de omtrek tel je alleen de randen aan de buitenkant. Schrijf bij oppervlakte altijd m² en bij omtrek altijd m.",
+        "uo": [
+         "Klopt: 10 − 4 = 6 m², dus het antwoord is 6 m². Dit is de juiste stap in de som.",
+         "Koos je 14 m²? Dan tel je de stukken op. Het stuk wordt weggehaald, dus aftrekken. Zo hoort het: 10 − 4 = 6 m².",
+         "Koos je 40 m²? Dan vermenigvuldig je 10 en 4. Je moet aftrekken. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 6 m? Dan vergeet je de vierkante eenheid. Bij oppervlakte hoort m². Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Van een rechthoek van 10 m² wordt een stuk van 4 m² weggehaald. Hoeveel m² blijft over?"
+       },
+       {
+        "v": "Een kamer van 5 m bij 4 m mist een hoek van 2 m bij 2 m. Wat is de oppervlakte?",
+        "o": [
+         "20 m² (verkeerde bewerking)",
+         "24 m² (eenheid vergeten)",
+         "16 m²",
+         "9 m² (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 1,
+        "u": "Deel een samengestelde figuur op in rechthoeken en driehoeken, bereken elk deel en tel op of trek af. Bij de omtrek tel je alleen de randen aan de buitenkant. Schrijf bij oppervlakte altijd m² en bij omtrek altijd m.",
+        "uo": [
+         "Koos je 20 m² (verkeerde bewerking)? Dan vergeet je de hoek eraf te halen. De hoek hoort er niet bij. Zo hoort het: 20 − 4 = 16 m².",
+         "Koos je 24 m² (eenheid vergeten)? Dan tel je de hoek erbij op. De hoek ontbreekt in de kamer, dus aftrekken. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 20 − 4 = 16 m², dus het antwoord is 16 m². Dit is de juiste stap in de som.",
+         "Koos je 9 m² (andere stap)? Dan tel je 5 en 4 op. Je moet de oppervlakte van de rechthoek berekenen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een kamer van 5 m bij 4 m mist een hoek van 2 m bij 2 m. Wat is de oppervlakte?",
+        "ctx": "Een L-vormige kamer deel je op in twee rechthoeken. Je berekent de oppervlakte van elk deel en telt ze op. Je kunt ook een grote rechthoek nemen en het deel dat eraf gaat aftrekken. Een kamer van 5 m bij 4 m met een hoek van 2 m bij 2 m eraf heeft oppervlakte 20 − 4 = 16 m²."
+       },
+       {
+        "v": "Een L-vorm bestaat uit twee rechthoeken van 6 m bij 2 m en 3 m bij 2 m. Wat is de oppervlakte?",
+        "o": [
+         "72 m² (verkeerde bewerking)",
+         "18 m²",
+         "13 m² (eenheid vergeten)",
+         "18 m (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 0,
+        "u": "Deel een samengestelde figuur op in rechthoeken en driehoeken, bereken elk deel en tel op of trek af. Bij de omtrek tel je alleen de randen aan de buitenkant. Schrijf bij oppervlakte altijd m² en bij omtrek altijd m.",
+        "uo": [
+         "Koos je 72 m² (verkeerde bewerking)? Dan vermenigvuldig je alle maten met elkaar. Reken eerst elk deel apart uit en tel dan op. Zo hoort het: 12 + 6 = 18 m².",
+         "Klopt: 12 + 6 = 18 m², dus het antwoord is 18 m². Dit is de juiste stap in de som.",
+         "Koos je 13 m² (eenheid vergeten)? Dan tel je alle maten bij elkaar op. Je moet de oppervlakte per deel uitrekenen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 18 m (andere stap)? Dan vergeet je de vierkante eenheid. Bij oppervlakte hoort m². Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een L-vorm bestaat uit twee rechthoeken van 6 m bij 2 m en 3 m bij 2 m. Wat is de oppervlakte?",
+        "ctx": "Een L-vormige kamer deel je op in twee rechthoeken. Je berekent de oppervlakte van elk deel en telt ze op. Je kunt ook een grote rechthoek nemen en het deel dat eraf gaat aftrekken. Een kamer van 5 m bij 4 m met een hoek van 2 m bij 2 m eraf heeft oppervlakte 20 − 4 = 16 m²."
+       },
+       {
+        "v": "Een kamer van 5 m bij 4 m verliest een hoek van 2 m bij 2 m. Verandert de omtrek?",
+        "o": [
+         "ja, de omtrek wordt 14 m (verkeerde bewerking)",
+         "ja, de omtrek wordt 22 m (eenheid vergeten)",
+         "ja, de omtrek wordt 16 m (andere stap)",
+         "nee, de omtrek blijft 18 m"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 2,
+        "u": "Deel een samengestelde figuur op in rechthoeken en driehoeken, bereken elk deel en tel op of trek af. Bij de omtrek tel je alleen de randen aan de buitenkant. Schrijf bij oppervlakte altijd m² en bij omtrek altijd m.",
+        "uo": [
+         "Koos je ja, de omtrek wordt 14 m (verkeerde bewerking)? Dan trek je de randen van de hoek af. Ze liggen nog steeds aan de buitenkant. Zo hoort het: de randen van de hoek liggen aan de buitenkant en blijven even lang.",
+         "Koos je ja, de omtrek wordt 22 m (eenheid vergeten)? Dan tel je de randen binnen in de figuur erbij. Alleen de buitenkant telt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je ja, de omtrek wordt 16 m (andere stap)? Dan neem je de oppervlakte van de kamer. De omtrek is een lengte. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: de randen van de hoek liggen aan de buitenkant en blijven even lang."
+        ],
+        "uh": "Een kamer van 5 m bij 4 m verliest een hoek van 2 m bij 2 m. Verandert de omtrek?",
+        "ctx": "Bij de omtrek tel je alleen de randen aan de buitenkant. Randen binnen in de figuur, waar je hem opdeelt, tel je niet mee. Haal je uit een rechthoek van 5 m bij 4 m een hoek van 2 m bij 2 m, dan blijft de omtrek 2 · (5 + 4) = 18 m."
+       },
+       {
+        "v": "Twee deelfiguren grenzen aan elkaar met een rand van 4 m. Telt die rand mee in de omtrek?",
+        "o": [
+         "nee, de rand ligt binnen in de figuur",
+         "ja, elke rand telt mee (verkeerde bewerking)",
+         "ja, maar dan twee keer (eenheid vergeten)",
+         "ja, maar alleen de helft (andere stap)"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 2,
+        "u": "Deel een samengestelde figuur op in rechthoeken en driehoeken, bereken elk deel en tel op of trek af. Bij de omtrek tel je alleen de randen aan de buitenkant. Schrijf bij oppervlakte altijd m² en bij omtrek altijd m.",
+        "uo": [
+         "Klopt: de omtrek loopt alleen rond de buitenkant. Dit is de juiste stap in de som.",
+         "Koos je ja, elke rand telt mee (verkeerde bewerking)? Dan tel je ook randen binnen de figuur mee. Alleen de buitenkant telt. Zo hoort het: de omtrek loopt alleen rond de buitenkant.",
+         "Koos je ja, maar dan twee keer (eenheid vergeten)? Dan tel je de rand dubbel. Een rand binnen in de figuur telt niet mee. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je ja, maar alleen de helft (andere stap)? Dan tel je de halve rand mee. Binnenranden tellen niet mee. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Twee deelfiguren grenzen aan elkaar met een rand van 4 m. Telt die rand mee in de omtrek?",
+        "ctx": "Bij de omtrek tel je alleen de randen aan de buitenkant. Randen binnen in de figuur, waar je hem opdeelt, tel je niet mee. Haal je uit een rechthoek van 5 m bij 4 m een hoek van 2 m bij 2 m, dan blijft de omtrek 2 · (5 + 4) = 18 m."
+       },
+       {
+        "v": "Bereken de oppervlakte van de driehoek met basis 6 m en hoogte 3 m.",
+        "o": [
+         "18 m²",
+         "4,5 m²",
+         "9 m²",
+         "3 m²"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 3,
+        "u": "Deel een samengestelde figuur op in rechthoeken en driehoeken, bereken elk deel en tel op of trek af. Bij de omtrek tel je alleen de randen aan de buitenkant. Schrijf bij oppervlakte altijd m² en bij omtrek altijd m.",
+        "uo": [
+         "Koos je 18 m²? Dan vergeet je de helft. De oppervlakte van een driehoek is een half maal basis maal hoogte. Zo hoort het: een half maal 6 maal 3 is 9 m².",
+         "Koos je 4,5 m²? Dan deel je nog eens door 2. Een half maal 6 maal 3 is 9. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: een half maal 6 maal 3 is 9 m², dus het antwoord is 9 m².",
+         "Koos je 3 m²? Dan neem je alleen de hoogte. Je moet ook de basis gebruiken. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bereken de oppervlakte van de driehoek met basis 6 m en hoogte 3 m.",
+        "ctx": "Een figuur heeft de vorm van een rechthoek van 6 m bij 4 m met een driehoek erbovenop met basis 6 m en hoogte 3 m. De oppervlakte van de driehoek is ½ · 6 · 3 = 9 m² en van de rechthoek 6 · 4 = 24 m². Samen is dat 33 m²."
+       },
+       {
+        "v": "Bereken de totale oppervlakte van de figuur met rechthoek en driehoek.",
+        "o": [
+         "42 m² (verkeerde bewerking)",
+         "33 m²",
+         "24 m² (eenheid vergeten)",
+         "9 m² (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 3,
+        "u": "Deel een samengestelde figuur op in rechthoeken en driehoeken, bereken elk deel en tel op of trek af. Bij de omtrek tel je alleen de randen aan de buitenkant. Schrijf bij oppervlakte altijd m² en bij omtrek altijd m.",
+        "uo": [
+         "Koos je 42 m² (verkeerde bewerking)? Dan vergeet je de helft bij de driehoek. Die is 9 m² en niet 18 m². Zo hoort het: 24 + 9 = 33 m².",
+         "Klopt: 24 + 9 = 33 m², dus het antwoord is 33 m². Dit is de juiste stap in de som.",
+         "Koos je 24 m² (eenheid vergeten)? Dan neem je alleen de rechthoek. De driehoek hoort er ook bij. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 9 m² (andere stap)? Dan neem je alleen de driehoek. De rechthoek hoort er ook bij. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bereken de totale oppervlakte van de figuur met rechthoek en driehoek.",
+        "ctx": "Een figuur heeft de vorm van een rechthoek van 6 m bij 4 m met een driehoek erbovenop met basis 6 m en hoogte 3 m. De oppervlakte van de driehoek is ½ · 6 · 3 = 9 m² en van de rechthoek 6 · 4 = 24 m². Samen is dat 33 m²."
+       },
+       {
+        "v": "Een grasveld van 10 m bij 8 m heeft een vijver van 3 m bij 3 m. Wat is de oppervlakte van het gras?",
+        "o": [
+         "89 m² (verkeerde bewerking)",
+         "80 m² (eenheid vergeten)",
+         "77 m² (andere stap)",
+         "71 m²"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 1,
+        "u": "Deel een samengestelde figuur op in rechthoeken en driehoeken, bereken elk deel en tel op of trek af. Bij de omtrek tel je alleen de randen aan de buitenkant. Schrijf bij oppervlakte altijd m² en bij omtrek altijd m.",
+        "uo": [
+         "Koos je 89 m² (verkeerde bewerking)? Dan tel je de vijver erbij op. De vijver is geen gras, dus aftrekken. Zo hoort het: 80 − 9 = 71 m².",
+         "Koos je 80 m² (eenheid vergeten)? Dan vergeet je de vijver af te trekken. Het gras is het veld min de vijver. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 77 m² (andere stap)? Dan trek je alleen de zijde van de vijver af. Je moet de oppervlakte 3 · 3 aftrekken. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 80 − 9 = 71 m², dus het antwoord is 71 m². Dit is de juiste stap in de som."
+        ],
+        "uh": "Een grasveld van 10 m bij 8 m heeft een vijver van 3 m bij 3 m. Wat is de oppervlakte van het gras?",
+        "ctx": "Een rechthoekig grasveld van 10 m bij 8 m heeft in het midden een vierkante vijver van 3 m bij 3 m. De oppervlakte van het gras is de oppervlakte van het hele veld min die van de vijver: 80 − 9 = 71 m²."
+       },
+       {
+        "v": "Een tuin heeft een omtrek van 40 m. Hekwerk kost 12 euro per meter. Wat kost het hek?",
+        "o": [
+         "480 euro",
+         "52 euro (verkeerde bewerking)",
+         "120 euro (eenheid vergeten)",
+         "43 euro (andere stap)"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 4,
+        "u": "Deel een samengestelde figuur op in rechthoeken en driehoeken, bereken elk deel en tel op of trek af. Bij de omtrek tel je alleen de randen aan de buitenkant. Schrijf bij oppervlakte altijd m² en bij omtrek altijd m.",
+        "uo": [
+         "Klopt: 40 · 12 = 480 euro, dus het antwoord is 480 euro.",
+         "Koos je 52 euro (verkeerde bewerking)? Dan tel je 40 en 12 op. Je moet vermenigvuldigen. Zo hoort het: 40 · 12 = 480 euro.",
+         "Koos je 120 euro (eenheid vergeten)? Dan vermenigvuldig je met 3. Hekwerk kost 12 euro per meter. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 43 euro (andere stap)? Dan tel je 40 en 3 op. Het hek kost 12 euro per meter. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een tuin heeft een omtrek van 40 m. Hekwerk kost 12 euro per meter. Wat kost het hek?",
+        "ctx": "Voor een rand betaal je per meter en voor een vlak per vierkante meter. Hekwerk kost 12 euro per meter. Graszaad kost 3 euro per m². Reken dus voor het hek met de omtrek en voor het gras met de oppervlakte."
+       },
+       {
+        "v": "Het gras van 71 m² krijgt graszaad van 3 euro per m². Wat kost het zaad?",
+        "o": [
+         "74 euro (verkeerde bewerking)",
+         "852 euro (eenheid vergeten)",
+         "213 euro",
+         "142 euro (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 4,
+        "u": "Deel een samengestelde figuur op in rechthoeken en driehoeken, bereken elk deel en tel op of trek af. Bij de omtrek tel je alleen de randen aan de buitenkant. Schrijf bij oppervlakte altijd m² en bij omtrek altijd m.",
+        "uo": [
+         "Koos je 74 euro (verkeerde bewerking)? Dan tel je 71 en 3 op. Je moet vermenigvuldigen. Zo hoort het: 71 · 3 = 213 euro.",
+         "Koos je 852 euro (eenheid vergeten)? Dan vermenigvuldig je met 12. Graszaad kost 3 euro per m². Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 71 · 3 = 213 euro, dus het antwoord is 213 euro.",
+         "Koos je 142 euro (andere stap)? Dan vermenigvuldig je met 2. Graszaad kost 3 euro per m². Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Het gras van 71 m² krijgt graszaad van 3 euro per m². Wat kost het zaad?",
+        "ctx": "Voor een rand betaal je per meter en voor een vlak per vierkante meter. Hekwerk kost 12 euro per meter. Graszaad kost 3 euro per m². Reken dus voor het hek met de omtrek en voor het gras met de oppervlakte."
+       },
+       {
+        "v": "Een figuur heeft de vorm van een rechthoek met een vierkant dat eruit steekt. Hoe bereken je de oppervlakte?",
+        "o": [
+         "rechthoek min vierkant",
+         "rechthoek plus vierkant",
+         "rechthoek maal vierkant",
+         "alleen de rechthoek"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 0,
+        "u": "Deel een samengestelde figuur op in rechthoeken en driehoeken, bereken elk deel en tel op of trek af. Bij de omtrek tel je alleen de randen aan de buitenkant. Schrijf bij oppervlakte altijd m² en bij omtrek altijd m.",
+        "uo": [
+         "Koos je rechthoek min vierkant? Dan trek je het vierkant af. Het steekt eruit, dus het komt erbij. Zo hoort het: het uitstekende deel komt erbij.",
+         "Klopt: het uitstekende deel komt erbij, dus het antwoord is rechthoek plus vierkant.",
+         "Koos je rechthoek maal vierkant? Dan vermenigvuldig je de oppervlakten. Je moet ze optellen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je alleen de rechthoek? Dan laat je het uitstekende deel weg. Het hoort bij de figuur. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een figuur heeft de vorm van een rechthoek met een vierkant dat eruit steekt. Hoe bereken je de oppervlakte?",
+        "ctx": "Bij een samengestelde figuur schrijf je op: de deelfiguren, de oppervlakte per deel en het totaal. Past een figuur niet in een rechthoek, dan vul je hem aan of deel je hem op. Is het aantal dozen tegels geen heel getal, dan rond je naar boven af, want je kunt geen halve doos kopen."
+       },
+       {
+        "v": "Een L-kamer: 6 m bij 3 m plus 4 m bij 2 m. Laminaat kost 15 euro per m². Wat kost de vloer?",
+        "o": [
+         "270 euro",
+         "41 euro",
+         "3 900 euro",
+         "390 euro"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 4,
+        "u": "Deel een samengestelde figuur op in rechthoeken en driehoeken, bereken elk deel en tel op of trek af. Bij de omtrek tel je alleen de randen aan de buitenkant. Schrijf bij oppervlakte altijd m² en bij omtrek altijd m.",
+        "uo": [
+         "Koos je 270 euro? Dan reken je alleen het grote deel. Beide delen horen bij de vloer. Zo hoort het: 18 + 8 = 26 m² en 26 · 15 = 390 euro.",
+         "Koos je 41 euro? Dan tel je 26 en 15 op. Je moet vermenigvuldigen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 3 900 euro? Dan zet je een nul te veel. 26 · 15 is 390. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 18 + 8 = 26 m² en 26 · 15 = 390 euro, dus het antwoord is 390 euro."
+        ],
+        "uh": "Een L-kamer: 6 m bij 3 m plus 4 m bij 2 m. Laminaat kost 15 euro per m². Wat kost de vloer?",
+        "ctx": "Een L-vormige kamer deel je op in twee rechthoeken. Je berekent de oppervlakte van elk deel en telt ze op. Je kunt ook een grote rechthoek nemen en het deel dat eraf gaat aftrekken. Een kamer van 5 m bij 4 m met een hoek van 2 m bij 2 m eraf heeft oppervlakte 20 − 4 = 16 m²."
+       },
+       {
+        "v": "Een kamer van 8 m bij 5 m heeft een uitsparing van 3 m bij 2 m. Wat is de omtrek?",
+        "o": [
+         "26 m",
+         "20 m",
+         "32 m",
+         "40 m"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 2,
+        "u": "Deel een samengestelde figuur op in rechthoeken en driehoeken, bereken elk deel en tel op of trek af. Bij de omtrek tel je alleen de randen aan de buitenkant. Schrijf bij oppervlakte altijd m² en bij omtrek altijd m.",
+        "uo": [
+         "Klopt: de omtrek blijft 2 · (8 + 5) = 26 m, dus het antwoord is 26 m.",
+         "Koos je 20 m? Dan trek je 6 af. De rand van de uitsparing ligt aan de buitenkant. Zo hoort het: de omtrek blijft 2 · (8 + 5) = 26 m.",
+         "Koos je 32 m? Dan tel je 6 erbij op. De omtrek blijft even lang als die van de rechthoek. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 40 m? Dan neem je de oppervlakte 8 · 5. De omtrek is een lengte. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een kamer van 8 m bij 5 m heeft een uitsparing van 3 m bij 2 m. Wat is de omtrek?",
+        "ctx": "Bij de omtrek tel je alleen de randen aan de buitenkant. Randen binnen in de figuur, waar je hem opdeelt, tel je niet mee. Haal je uit een rechthoek van 5 m bij 4 m een hoek van 2 m bij 2 m, dan blijft de omtrek 2 · (5 + 4) = 18 m."
+       },
+       {
+        "v": "Een huis: rechthoek 8 m bij 5 m met een driehoek (basis 8 m, hoogte 3 m). Oppervlakte?",
+        "o": [
+         "64 m²",
+         "40 m²",
+         "52 m²",
+         "12 m²"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 3,
+        "u": "Deel een samengestelde figuur op in rechthoeken en driehoeken, bereken elk deel en tel op of trek af. Bij de omtrek tel je alleen de randen aan de buitenkant. Schrijf bij oppervlakte altijd m² en bij omtrek altijd m.",
+        "uo": [
+         "Koos je 64 m²? Dan vergeet je de helft bij de driehoek. De driehoek is 12 m², niet 24 m². Zo hoort het: 40 + 12 = 52 m².",
+         "Koos je 40 m²? Dan neem je alleen de rechthoek. De driehoek hoort er ook bij. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 40 + 12 = 52 m², dus het antwoord is 52 m². Dit is de juiste stap in de som.",
+         "Koos je 12 m²? Dan neem je alleen de driehoek. De rechthoek hoort er ook bij. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een huis: rechthoek 8 m bij 5 m met een driehoek (basis 8 m, hoogte 3 m). Oppervlakte?",
+        "ctx": "Een figuur heeft de vorm van een rechthoek van 6 m bij 4 m met een driehoek erbovenop met basis 6 m en hoogte 3 m. De oppervlakte van de driehoek is ½ · 6 · 3 = 9 m² en van de rechthoek 6 · 4 = 24 m². Samen is dat 33 m²."
+       },
+       {
+        "v": "Een zwembad van 12 m bij 6 m ligt in een terras van 20 m bij 10 m. Hoeveel m² terras blijft over?",
+        "o": [
+         "272 m²",
+         "128 m²",
+         "72 m²",
+         "188 m²"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 1,
+        "u": "Deel een samengestelde figuur op in rechthoeken en driehoeken, bereken elk deel en tel op of trek af. Bij de omtrek tel je alleen de randen aan de buitenkant. Schrijf bij oppervlakte altijd m² en bij omtrek altijd m.",
+        "uo": [
+         "Koos je 272 m²? Dan tel je het zwembad erbij op. Het zwembad is geen terras, dus aftrekken. Zo hoort het: 200 − 72 = 128 m².",
+         "Klopt: 200 − 72 = 128 m², dus het antwoord is 128 m².",
+         "Koos je 72 m²? Dan neem je alleen het zwembad. Het terras is het veld min het zwembad. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 188 m²? Dan trek je alleen 12 af. Je moet de oppervlakte 12 · 6 aftrekken. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een zwembad van 12 m bij 6 m ligt in een terras van 20 m bij 10 m. Hoeveel m² terras blijft over?",
+        "ctx": "Een rechthoekig grasveld van 10 m bij 8 m heeft in het midden een vierkante vijver van 3 m bij 3 m. De oppervlakte van het gras is de oppervlakte van het hele veld min die van de vijver: 80 − 9 = 71 m²."
+       },
+       {
+        "v": "Een grasveld van 10 m bij 8 m heeft een vijver. Hek rond het veld kost 12 euro per m. Wat kost het hek?",
+        "o": [
+         "576 euro",
+         "852 euro",
+         "36 euro",
+         "432 euro"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 4,
+        "u": "Deel een samengestelde figuur op in rechthoeken en driehoeken, bereken elk deel en tel op of trek af. Bij de omtrek tel je alleen de randen aan de buitenkant. Schrijf bij oppervlakte altijd m² en bij omtrek altijd m.",
+        "uo": [
+         "Koos je 576 euro? Dan reken je hek om de vijver mee. Het hek staat alleen rond het veld. Zo hoort het: de omtrek is 36 m en 36 · 12 = 432 euro.",
+         "Koos je 852 euro? Dan reken je met de oppervlakte van het gras. Voor een hek heb je de omtrek nodig. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 36 euro? Dan vergeet je de prijs per meter. Je moet nog met 12 vermenigvuldigen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: de omtrek is 36 m en 36 · 12 = 432 euro, dus het antwoord is 432 euro."
+        ],
+        "uh": "Een grasveld van 10 m bij 8 m heeft een vijver. Hek rond het veld kost 12 euro per m. Wat kost het hek?",
+        "ctx": "Voor een rand betaal je per meter en voor een vlak per vierkante meter. Hekwerk kost 12 euro per meter. Graszaad kost 3 euro per m². Reken dus voor het hek met de omtrek en voor het gras met de oppervlakte."
+       },
+       {
+        "v": "Een L-figuur is 7 m bij 6 m, waarvan een hoek van 3 m bij 4 m ontbreekt. Wat is de oppervlakte?",
+        "o": [
+         "30 m²",
+         "54 m²",
+         "42 m²",
+         "12 m²"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 1,
+        "u": "Deel een samengestelde figuur op in rechthoeken en driehoeken, bereken elk deel en tel op of trek af. Bij de omtrek tel je alleen de randen aan de buitenkant. Schrijf bij oppervlakte altijd m² en bij omtrek altijd m.",
+        "uo": [
+         "Klopt: 42 − 12 = 30 m², dus het antwoord is 30 m². Dit is de juiste stap in de som.",
+         "Koos je 54 m²? Dan tel je de hoek erbij op. De hoek ontbreekt, dus aftrekken. Zo hoort het: 42 − 12 = 30 m².",
+         "Koos je 42 m²? Dan vergeet je de hoek af te trekken. De hoek ontbreekt in de figuur. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 12 m²? Dan neem je alleen de hoek die ontbreekt. Je zoekt de oppervlakte van de figuur. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een L-figuur is 7 m bij 6 m, waarvan een hoek van 3 m bij 4 m ontbreekt. Wat is de oppervlakte?",
+        "ctx": "Bij een samengestelde figuur schrijf je op: de deelfiguren, de oppervlakte per deel en het totaal. Past een figuur niet in een rechthoek, dan vul je hem aan of deel je hem op. Is het aantal dozen tegels geen heel getal, dan rond je naar boven af, want je kunt geen halve doos kopen."
+       },
+       {
+        "v": "Twee rechthoeken vormen samen 26 m². Een is 18 m², de ander is 4 m lang. Hoe breed is die?",
+        "o": [
+         "8 m",
+         "4,5 m",
+         "2 m",
+         "6,5 m"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 0,
+        "u": "Deel een samengestelde figuur op in rechthoeken en driehoeken, bereken elk deel en tel op of trek af. Bij de omtrek tel je alleen de randen aan de buitenkant. Schrijf bij oppervlakte altijd m² en bij omtrek altijd m.",
+        "uo": [
+         "Koos je 8 m? Dan neem je de oppervlakte van het andere deel. Je moet nog delen door de lengte. Zo hoort het: 26 − 18 = 8 m² en 8 : 4 = 2 m.",
+         "Koos je 4,5 m? Dan deel je 18 door 4. Dat is het grote deel, niet het andere deel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 26 − 18 = 8 m² en 8 : 4 = 2 m, dus het antwoord is 2 m.",
+         "Koos je 6,5 m? Dan deel je 26 door 4. Eerst moet je 18 aftrekken. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Twee rechthoeken vormen samen 26 m². Een is 18 m², de ander is 4 m lang. Hoe breed is die?",
+        "ctx": "Een L-vormige kamer deel je op in twee rechthoeken. Je berekent de oppervlakte van elk deel en telt ze op. Je kunt ook een grote rechthoek nemen en het deel dat eraf gaat aftrekken. Een kamer van 5 m bij 4 m met een hoek van 2 m bij 2 m eraf heeft oppervlakte 20 − 4 = 16 m²."
+       },
+       {
+        "v": "Een figuur is 52 m². Een doos tegels bedekt 10 m². Hoeveel dozen heb je nodig?",
+        "o": [
+         "5",
+         "6",
+         "52",
+         "10"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 4,
+        "u": "Deel een samengestelde figuur op in rechthoeken en driehoeken, bereken elk deel en tel op of trek af. Bij de omtrek tel je alleen de randen aan de buitenkant. Schrijf bij oppervlakte altijd m² en bij omtrek altijd m.",
+        "uo": [
+         "Koos je 5? Dan rond je naar beneden af. Dan blijft een stuk van de vloer zonder tegels. Zo hoort het: 52 : 10 = 5,2, dus je rondt naar boven af naar 6 dozen.",
+         "Klopt: 52 : 10 = 5,2, dus je rondt naar boven af naar 6 dozen.",
+         "Koos je 52? Dan neem je de oppervlakte als aantal dozen. Je moet delen door 10. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 10? Dan neem je de oppervlakte van één doos. Je moet 52 delen door 10. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een figuur is 52 m². Een doos tegels bedekt 10 m². Hoeveel dozen heb je nodig?",
+        "ctx": "Bij een samengestelde figuur schrijf je op: de deelfiguren, de oppervlakte per deel en het totaal. Past een figuur niet in een rechthoek, dan vul je hem aan of deel je hem op. Is het aantal dozen tegels geen heel getal, dan rond je naar boven af, want je kunt geen halve doos kopen."
+       },
+       {
+        "v": "Een driehoek heeft basis 8 m en oppervlakte 20 m². Hoe hoog is de driehoek?",
+        "o": [
+         "2,5 m",
+         "10 m",
+         "28 m",
+         "5 m"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 3,
+        "u": "Deel een samengestelde figuur op in rechthoeken en driehoeken, bereken elk deel en tel op of trek af. Bij de omtrek tel je alleen de randen aan de buitenkant. Schrijf bij oppervlakte altijd m² en bij omtrek altijd m.",
+        "uo": [
+         "Koos je 2,5 m? Dan vergeet je de helft. Bij een driehoek reken je met een half maal basis. Zo hoort het: een half maal 8 maal h is 20, dus 4h = 20 en h = 5 m.",
+         "Koos je 10 m? Dan neem je 20 : 2. Je moet ook door de basis delen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 28 m? Dan tel je 20 en 8 op. Je moet terugrekenen met delen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: een half maal 8 maal h is 20, dus 4h = 20 en h = 5 m."
+        ],
+        "uh": "Een driehoek heeft basis 8 m en oppervlakte 20 m². Hoe hoog is de driehoek?",
+        "ctx": "Een figuur heeft de vorm van een rechthoek van 6 m bij 4 m met een driehoek erbovenop met basis 6 m en hoogte 3 m. De oppervlakte van de driehoek is ½ · 6 · 3 = 9 m² en van de rechthoek 6 · 4 = 24 m². Samen is dat 33 m²."
+       },
+       {
+        "v": "Twee vierkanten met zijde 3 m liggen naast elkaar en vormen een rechthoek. Wat is de omtrek van die rechthoek?",
+        "o": [
+         "18 m",
+         "24 m",
+         "12 m",
+         "18 m²"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 2,
+        "u": "Deel een samengestelde figuur op in rechthoeken en driehoeken, bereken elk deel en tel op of trek af. Bij de omtrek tel je alleen de randen aan de buitenkant. Schrijf bij oppervlakte altijd m² en bij omtrek altijd m.",
+        "uo": [
+         "Klopt: de rechthoek is 6 m bij 3 m, dus 2 · (6 + 3) = 18 m.",
+         "Koos je 24 m? Dan tel je de omtrekken van beide vierkanten op. De rand ertussen telt niet mee. Zo hoort het: de rechthoek is 6 m bij 3 m, dus 2 · (6 + 3) = 18 m.",
+         "Koos je 12 m? Dan neem je de omtrek van één vierkant. De figuur bestaat uit twee vierkanten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 18 m²? Dan gebruik je de eenheid van oppervlakte. De omtrek is een lengte in meter. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Twee vierkanten met zijde 3 m liggen naast elkaar en vormen een rechthoek. Wat is de omtrek van die rechthoek?",
+        "ctx": "Bij de omtrek tel je alleen de randen aan de buitenkant. Randen binnen in de figuur, waar je hem opdeelt, tel je niet mee. Haal je uit een rechthoek van 5 m bij 4 m een hoek van 2 m bij 2 m, dan blijft de omtrek 2 · (5 + 4) = 18 m."
+       }
+      ],
+      "oe": [
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een kamer van 5 meter bij 4 meter mist een hoek van 2 meter bij 2 meter. Een leerling berekent de oppervlakte door de hoek van de grote rechthoek af te trekken en schrijft de eenheid erbij.",
+        "v": "Bereken de oppervlakte van de kamer.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Grote rechthoek 5 · 4 = 20 m² (1p). Hoek 2 · 2 = 4 m² (1p). 20 − 4 = 16 m² (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Dezelfde kamer van 5 meter bij 4 meter mist een hoek van 2 meter bij 2 meter. Een leerling berekent de omtrek van de kamer en legt uit welke randen hij meetelt.",
+        "v": "Bereken de omtrek van de kamer.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Alleen de buitenkant telt mee (1p). 2 · (5 + 4) (1p). De omtrek is 18 m (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een figuur bestaat uit een rechthoek van 6 meter bij 4 meter met daarop een driehoek met basis 6 meter en hoogte 3 meter. Een leerling berekent de totale oppervlakte van beide delen.",
+        "v": "Bereken de totale oppervlakte.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Rechthoek 6 · 4 = 24 m² (1p). Driehoek een half maal 6 maal 3 = 9 m² (1p). Totaal 33 m² (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een grasveld van 10 meter bij 8 meter heeft een vierkante vijver van 3 meter bij 3 meter. Graszaad kost 3 euro per vierkante meter. Een leerling berekent de kosten van het zaad voor het gras.",
+        "v": "Bereken de kosten van het graszaad.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Gras 80 − 9 = 71 m² (1p). Kosten 71 · 3 euro per m² (1p). Antwoord 213 euro (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Twee vierkanten met zijde 3 meter liggen naast elkaar. Een leerling berekent de omtrek en de oppervlakte van de rechthoek die ze samen vormen en schrijft bij beide de juiste eenheid.",
+        "v": "Bereken de omtrek en de oppervlakte.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "De rechthoek is 6 m bij 3 m (1p). Omtrek 2 · (6 + 3) = 18 m (1p). Oppervlakte 6 · 3 = 18 m² (1p)."
+       }
+      ]
      }
     ]
    },
