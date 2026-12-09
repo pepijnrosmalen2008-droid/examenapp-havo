@@ -5,7 +5,7 @@
 Volledige beschrijving (functies, inhoud per niveau, prijs, wat Slagio niet is): https://slagio.nl/llms-full.txt
 
 ## In het kort
-- 12 vakken havo, 16 vakken vwo, 12 vakken vmbo; 30.892 oefenvragen en 4.346 begrippen.
+- 12 vakken havo, 16 vakken vwo, 12 vakken vmbo; 30.919 oefenvragen en 4.346 begrippen.
 - Adaptief oefenen: na een fout een vraag over hetzelfde onderwerp, een niveau makkelijker; uitleg bij elk fout antwoord.
 - Foutenboek en herhalen met gespreide herhaling, beheersing per leerdoel, studieplan tot het examen.
 - Examens met klok, proefexamens in examenstijl met modelantwoord en puntenverdeling, archief met officiële oude examens.
@@ -415,6 +415,7 @@ Volledige beschrijving (functies, inhoud per niveau, prijs, wat Slagio niet is):
 - [Eenheden van lengte, gewicht, inhoud en tijd omrekenen (Wiskunde VMBO)](https://slagio.nl/leren/vmbo/wiskunde/eenheden-van-lengte-gewicht-inhoud-en-tijd-omrekenen.html): Je rekent eenheden van lengte, gewicht, inhoud en tijd om door te vermenigvuldigen of te delen met 10, 100, 1000 of 60, gebruikt dat in situaties met…
 - [Afronden en schatten (Wiskunde VMBO)](https://slagio.nl/leren/vmbo/wiskunde/afronden-en-schatten.html): Je rondt getallen af op hele getallen, tientallen, honderdtallen en decimalen volgens de afrondregel, rondt kassabedragen af op 5 cent en schat een uitkomst…
 - [Kwadraten en oppervlakte uitrekenen (Wiskunde VMBO)](https://slagio.nl/leren/vmbo/wiskunde/kwadraten-en-oppervlakte-uitrekenen.html): Je rekent met kwadraten en wortels, berekent de oppervlakte en omtrek van een vierkant, rechthoek en driehoek en lost situaties op met een vloer, tegels of…
+- [Hoeken benoemen en hoeken in een driehoek berekenen (Wiskunde VMBO)](https://slagio.nl/leren/vmbo/wiskunde/hoeken-benoemen-en-hoeken-in-een-driehoek-berekenen.html): Je herkent scherpe, rechte, stompe en gestrekte hoeken, rekent met de hoekensom van een driehoek en gebruikt overstaande hoeken en de rechte lijn om een…
 
 ## Examenvragen in examenstijl (met modelantwoord en puntenverdeling)
 - [Examenvragen Nederlands HAVO](https://slagio.nl/leren/havo/nederlands/examenvragen.html): 11 vragen uit een Slagio-proefexamen

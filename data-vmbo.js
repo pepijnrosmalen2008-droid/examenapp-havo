@@ -55293,7 +55293,691 @@ var VAKKEN_VMBO = [
       "d": "de opening tussen twee lijnen, gemeten in graden"
      }
     ],
-    "sam": "<div class=\"sam-intro\">In de <strong>meetkunde</strong> reken je met <strong>oppervlakte</strong>, <strong>omtrek</strong>, <strong>hoeken</strong> en de <strong>stelling van Pythagoras</strong>.</div><div class=\"sam-head\">1. Oppervlakte en omtrek</div><p>De <strong>oppervlakte</strong> van een rechthoek is <em>lengte · breedte</em>; de <strong>omtrek</strong> is de lengte van de rand: <em>2 · (lengte + breedte)</em>. De oppervlakte van een <strong>driehoek</strong> is <em>½ · basis · hoogte</em>.</p><div class=\"sam-formula-box\"><div class=\"sam-formula-label\">Rechthoek en driehoek</div><div class=\"sam-formula-eq\">A(rechthoek) = l · b   ·   A(driehoek) = ½ · b · h</div><div class=\"sam-formula-note\">Omtrek rechthoek = 2 · (l + b).</div></div><div class=\"sam-worked\"><div class=\"sam-worked-h\">✍️ Voorbeeldopgave</div><div class=\"sam-worked-q\">Oppervlakte van een driehoek met basis 6 en hoogte 4</div><ol class=\"sam-worked-steps\"><li>Gebruik ½ · basis · hoogte</li><li>½ · 6 · 4 = 12</li></ol><div class=\"sam-worked-ans\">✅ 12</div></div><div class=\"sam-head\">2. Hoeken en Pythagoras</div><p>Een <strong>rechte hoek</strong> is 90°, een <strong>gestrekte hoek</strong> 180°. De hoeken van een driehoek zijn samen 180°. In een <strong>rechthoekige driehoek</strong> geldt de <strong>stelling van Pythagoras</strong>: <em>a² + b² = c²</em>, met c de langste zijde (schuine zijde).</p><div class=\"sam-formula-box\"><div class=\"sam-formula-label\">Stelling van Pythagoras</div><div class=\"sam-formula-eq\">a² + b² = c²</div><div class=\"sam-formula-note\">c is de schuine zijde. Bij a = 3 en b = 4: c = √(9 + 16) = 5.</div></div><div class=\"sam-head\">Begrippen op een rij</div><div class=\"sam-definitie\"><div class=\"sam-definitie-term\">Oppervlakte</div><div class=\"sam-definitie-body\">de grootte van een vlak: lengte maal breedte.</div></div><div class=\"sam-definitie\"><div class=\"sam-definitie-term\">Omtrek</div><div class=\"sam-definitie-body\">de lengte van de rand rondom een figuur.</div></div><div class=\"sam-definitie\"><div class=\"sam-definitie-term\">Rechte hoek</div><div class=\"sam-definitie-body\">een hoek van 90 graden.</div></div><div class=\"sam-definitie\"><div class=\"sam-definitie-term\">Gestrekte hoek</div><div class=\"sam-definitie-body\">een hoek van 180 graden.</div></div><div class=\"sam-definitie\"><div class=\"sam-definitie-term\">Stelling van Pythagoras</div><div class=\"sam-definitie-body\">a² + b² = c² in een rechthoekige driehoek.</div></div><div class=\"sam-definitie\"><div class=\"sam-definitie-term\">Schuine zijde</div><div class=\"sam-definitie-body\">de langste zijde (c) tegenover de rechte hoek.</div></div><div class=\"sam-definitie\"><div class=\"sam-definitie-term\">Volume</div><div class=\"sam-definitie-body\">de inhoud van een lichaam: lengte · breedte · hoogte.</div></div><div class=\"sam-definitie\"><div class=\"sam-definitie-term\">Hoek</div><div class=\"sam-definitie-body\">de opening tussen twee lijnen, gemeten in graden.</div></div><div class=\"sam-onthoud\"><b>Let op de verschillen.</b> <b>«Oppervlakte»</b> is l · b, terwijl <b>«Omtrek»</b> lengte van de rand is. <b>«Rechte hoek»</b> is 90 graden, terwijl <b>«Gestrekte hoek»</b> 180 graden is. <b>«Stelling van Pythagoras»</b> is a² + b² = c², terwijl <b>«Oppervlakte»</b> l · b is. <b>«Schuine zijde»</b> is langste zijde c, terwijl <b>«Rechte hoek»</b> 90 graden is.</div>"
+    "sam": "<div class=\"sam-intro\">In de <strong>meetkunde</strong> reken je met <strong>oppervlakte</strong>, <strong>omtrek</strong>, <strong>hoeken</strong> en de <strong>stelling van Pythagoras</strong>.</div><div class=\"sam-head\">1. Oppervlakte en omtrek</div><p>De <strong>oppervlakte</strong> van een rechthoek is <em>lengte · breedte</em>; de <strong>omtrek</strong> is de lengte van de rand: <em>2 · (lengte + breedte)</em>. De oppervlakte van een <strong>driehoek</strong> is <em>½ · basis · hoogte</em>.</p><div class=\"sam-formula-box\"><div class=\"sam-formula-label\">Rechthoek en driehoek</div><div class=\"sam-formula-eq\">A(rechthoek) = l · b   ·   A(driehoek) = ½ · b · h</div><div class=\"sam-formula-note\">Omtrek rechthoek = 2 · (l + b).</div></div><div class=\"sam-worked\"><div class=\"sam-worked-h\">✍️ Voorbeeldopgave</div><div class=\"sam-worked-q\">Oppervlakte van een driehoek met basis 6 en hoogte 4</div><ol class=\"sam-worked-steps\"><li>Gebruik ½ · basis · hoogte</li><li>½ · 6 · 4 = 12</li></ol><div class=\"sam-worked-ans\">✅ 12</div></div><div class=\"sam-head\">2. Hoeken en Pythagoras</div><p>Een <strong>rechte hoek</strong> is 90°, een <strong>gestrekte hoek</strong> 180°. De hoeken van een driehoek zijn samen 180°. In een <strong>rechthoekige driehoek</strong> geldt de <strong>stelling van Pythagoras</strong>: <em>a² + b² = c²</em>, met c de langste zijde (schuine zijde).</p><div class=\"sam-formula-box\"><div class=\"sam-formula-label\">Stelling van Pythagoras</div><div class=\"sam-formula-eq\">a² + b² = c²</div><div class=\"sam-formula-note\">c is de schuine zijde. Bij a = 3 en b = 4: c = √(9 + 16) = 5.</div></div><div class=\"sam-head\">Begrippen op een rij</div><div class=\"sam-definitie\"><div class=\"sam-definitie-term\">Oppervlakte</div><div class=\"sam-definitie-body\">de grootte van een vlak: lengte maal breedte.</div></div><div class=\"sam-definitie\"><div class=\"sam-definitie-term\">Omtrek</div><div class=\"sam-definitie-body\">de lengte van de rand rondom een figuur.</div></div><div class=\"sam-definitie\"><div class=\"sam-definitie-term\">Rechte hoek</div><div class=\"sam-definitie-body\">een hoek van 90 graden.</div></div><div class=\"sam-definitie\"><div class=\"sam-definitie-term\">Gestrekte hoek</div><div class=\"sam-definitie-body\">een hoek van 180 graden.</div></div><div class=\"sam-definitie\"><div class=\"sam-definitie-term\">Stelling van Pythagoras</div><div class=\"sam-definitie-body\">a² + b² = c² in een rechthoekige driehoek.</div></div><div class=\"sam-definitie\"><div class=\"sam-definitie-term\">Schuine zijde</div><div class=\"sam-definitie-body\">de langste zijde (c) tegenover de rechte hoek.</div></div><div class=\"sam-definitie\"><div class=\"sam-definitie-term\">Volume</div><div class=\"sam-definitie-body\">de inhoud van een lichaam: lengte · breedte · hoogte.</div></div><div class=\"sam-definitie\"><div class=\"sam-definitie-term\">Hoek</div><div class=\"sam-definitie-body\">de opening tussen twee lijnen, gemeten in graden.</div></div><div class=\"sam-onthoud\"><b>Let op de verschillen.</b> <b>«Oppervlakte»</b> is l · b, terwijl <b>«Omtrek»</b> lengte van de rand is. <b>«Rechte hoek»</b> is 90 graden, terwijl <b>«Gestrekte hoek»</b> 180 graden is. <b>«Stelling van Pythagoras»</b> is a² + b² = c², terwijl <b>«Oppervlakte»</b> l · b is. <b>«Schuine zijde»</b> is langste zijde c, terwijl <b>«Rechte hoek»</b> 90 graden is.</div>",
+    "leerdoelen": [
+     {
+      "id": "C1",
+      "lo": "wi.C.1",
+      "gs": 2,
+      "naam": "Hoeken benoemen en hoeken in een driehoek berekenen",
+      "beschrijving": "Je herkent scherpe, rechte, stompe en gestrekte hoeken, rekent met de hoekensom van een driehoek en gebruikt overstaande hoeken en de rechte lijn om een ontbrekende hoek te vinden.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Soorten hoeken",
+       "Hoeken in een driehoek",
+       "Rechte lijn en overstaande hoeken",
+       "Gelijkbenige en gelijkzijdige driehoek",
+       "Rechthoekige driehoek en situaties"
+      ],
+      "sam": "Een hoek meet je in graden: scherp is kleiner dan 90°, recht is 90°, stomp ligt tussen 90° en 180° en gestrekt is 180°. De hoeken van een driehoek zijn samen 180°. Twee hoeken naast elkaar op een rechte lijn zijn samen 180° en overstaande hoeken zijn even groot. Bij een gelijkbenige driehoek zijn de basishoeken gelijk en bij een gelijkzijdige driehoek is elke hoek 60°.",
+      "begrippen": [
+       {
+        "t": "Hoek",
+        "d": "De opening tussen twee lijnen, gemeten in graden."
+       },
+       {
+        "t": "Graad",
+        "d": "De eenheid waarin je een hoek meet; een volle draai is 360 graden."
+       },
+       {
+        "t": "Scherpe hoek",
+        "d": "Een hoek kleiner dan 90 graden."
+       },
+       {
+        "t": "Rechte hoek",
+        "d": "Een hoek van precies 90 graden."
+       },
+       {
+        "t": "Stompe hoek",
+        "d": "Een hoek tussen 90 en 180 graden."
+       },
+       {
+        "t": "Gestrekte hoek",
+        "d": "Een hoek van precies 180 graden, een rechte lijn."
+       },
+       {
+        "t": "Hoekensom",
+        "d": "De som van de hoeken van een figuur; bij een driehoek is die 180 graden."
+       },
+       {
+        "t": "Overstaande hoeken",
+        "d": "Twee even grote hoeken tegenover elkaar bij twee snijdende lijnen."
+       },
+       {
+        "t": "Gelijkbenige driehoek",
+        "d": "Een driehoek met twee even lange zijden en twee even grote hoeken."
+       },
+       {
+        "t": "Gelijkzijdige driehoek",
+        "d": "Een driehoek met drie gelijke zijden en drie hoeken van 60 graden."
+       },
+       {
+        "t": "Tophoek",
+        "d": "De hoek tussen de twee gelijke zijden van een gelijkbenige driehoek."
+       },
+       {
+        "t": "Basishoek",
+        "d": "Een van de twee even grote hoeken onderaan een gelijkbenige driehoek."
+       }
+      ],
+      "sv": [
+       {
+        "v": "Hoeveel graden is een rechte hoek?",
+        "o": [
+         "180°",
+         "90°",
+         "45°",
+         "360°"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 0,
+        "u": "Een hoek meet je in graden. De drie hoeken van een driehoek zijn samen 180°, twee hoeken naast elkaar op een rechte lijn zijn samen 180° en overstaande hoeken zijn even groot. Reken altijd eerst uit wat gegeven is, trek het van de som af en controleer of het totaal klopt.",
+        "uo": [
+         "Koos je 180°? Dan noem je een gestrekte hoek. Een rechte hoek is 90°. Zo hoort het: een rechte hoek is een kwart van een volle draai.",
+         "Klopt: een rechte hoek is een kwart van een volle draai.",
+         "Koos je 45°? Dan neem je de helft van een rechte hoek. Een rechte hoek is 90°. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 360°? Dan noem je een volle draai. Een rechte hoek is 90°. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel graden is een rechte hoek?"
+       },
+       {
+        "v": "Hoeveel graden is een gestrekte hoek?",
+        "o": [
+         "90°",
+         "360°",
+         "100°",
+         "180°"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 2,
+        "u": "Een hoek meet je in graden. De drie hoeken van een driehoek zijn samen 180°, twee hoeken naast elkaar op een rechte lijn zijn samen 180° en overstaande hoeken zijn even groot. Reken altijd eerst uit wat gegeven is, trek het van de som af en controleer of het totaal klopt.",
+        "uo": [
+         "Koos je 90°? Dan noem je een rechte hoek. Een gestrekte hoek is 180°. Zo hoort het: de benen van een gestrekte hoek vormen samen een rechte lijn.",
+         "Koos je 360°? Dan noem je een volle draai. Een gestrekte hoek is 180°. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 100°? Dan is dat een stompe hoek. Een gestrekte hoek is precies 180°. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: de benen van een gestrekte hoek vormen samen een rechte lijn."
+        ],
+        "uh": "Hoeveel graden is een gestrekte hoek?"
+       },
+       {
+        "v": "Hoe noem je een hoek van 120°?",
+        "o": [
+         "stomp",
+         "scherp",
+         "recht",
+         "gestrekt"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 0,
+        "u": "Een hoek meet je in graden. De drie hoeken van een driehoek zijn samen 180°, twee hoeken naast elkaar op een rechte lijn zijn samen 180° en overstaande hoeken zijn even groot. Reken altijd eerst uit wat gegeven is, trek het van de som af en controleer of het totaal klopt.",
+        "uo": [
+         "Klopt: 120° ligt tussen 90° en 180°, dus het antwoord is stomp.",
+         "Koos je scherp? Dan is een scherpe hoek kleiner dan 90°. 120° is groter. Zo hoort het: 120° ligt tussen 90° en 180°.",
+         "Koos je recht? Dan is een rechte hoek precies 90°. 120° is groter. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je gestrekt? Dan is een gestrekte hoek precies 180°. 120° is kleiner. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe noem je een hoek van 120°?"
+       },
+       {
+        "v": "Hoeveel graden zijn de hoeken van een driehoek samen?",
+        "o": [
+         "90°",
+         "360°",
+         "180°",
+         "270°"
+        ],
+        "c": 2,
+        "d": 1,
+        "s": 1,
+        "u": "Een hoek meet je in graden. De drie hoeken van een driehoek zijn samen 180°, twee hoeken naast elkaar op een rechte lijn zijn samen 180° en overstaande hoeken zijn even groot. Reken altijd eerst uit wat gegeven is, trek het van de som af en controleer of het totaal klopt.",
+        "uo": [
+         "Koos je 90°? Dan neem je een rechte hoek. De hoeken van een driehoek zijn samen 180°. Zo hoort het: dit geldt voor elke driehoek.",
+         "Koos je 360°? Dan neem je de som van een vierhoek. Bij een driehoek is dat 180°. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: dit geldt voor elke driehoek, dus het antwoord is 180°.",
+         "Koos je 270°? Dan kies je een som die niet bij een driehoek hoort. Het is 180°. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel graden zijn de hoeken van een driehoek samen?"
+       },
+       {
+        "v": "Een hoek van 35° is een ...",
+        "o": [
+         "stompe hoek",
+         "scherpe hoek",
+         "rechte hoek",
+         "gestrekte hoek"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 0,
+        "u": "Een hoek meet je in graden. De drie hoeken van een driehoek zijn samen 180°, twee hoeken naast elkaar op een rechte lijn zijn samen 180° en overstaande hoeken zijn even groot. Reken altijd eerst uit wat gegeven is, trek het van de som af en controleer of het totaal klopt.",
+        "uo": [
+         "Koos je stompe hoek? Dan is een stompe hoek groter dan 90°. 35° is kleiner. Zo hoort het: 35° is kleiner dan 90°.",
+         "Klopt: 35° is kleiner dan 90°, dus het antwoord is scherpe hoek.",
+         "Koos je rechte hoek? Dan is een rechte hoek precies 90°. 35° is kleiner. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je gestrekte hoek? Dan is een gestrekte hoek 180°. 35° is veel kleiner. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een hoek van 35° is een ..."
+       },
+       {
+        "v": "Wat zijn overstaande hoeken bij twee snijdende lijnen?",
+        "o": [
+         "hoeken naast elkaar, samen 180° (verkeerde bewerking)",
+         "hoeken die samen 90° zijn (eenheid vergeten)",
+         "hoeken van verschillende grootte (andere stap)",
+         "hoeken tegenover elkaar, even groot"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 2,
+        "u": "Een hoek meet je in graden. De drie hoeken van een driehoek zijn samen 180°, twee hoeken naast elkaar op een rechte lijn zijn samen 180° en overstaande hoeken zijn even groot. Reken altijd eerst uit wat gegeven is, trek het van de som af en controleer of het totaal klopt.",
+        "uo": [
+         "Koos je hoeken naast elkaar, samen 180° (verkeerde bewerking)? Dan beschrijf je aanliggende hoeken. Overstaande hoeken liggen tegenover elkaar.",
+         "Koos je hoeken die samen 90° zijn (eenheid vergeten)? Dan neem je een rechte hoek. Overstaande hoeken zijn gewoon even groot. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je hoeken van verschillende grootte (andere stap)? Dan denk je dat ze verschillen. Overstaande hoeken zijn gelijk. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: ze liggen recht tegenover elkaar bij het snijpunt."
+        ],
+        "uh": "Wat zijn overstaande hoeken bij twee snijdende lijnen?"
+       },
+       {
+        "v": "Hoeveel graden is een volle draai?",
+        "o": [
+         "360°",
+         "180°",
+         "90°",
+         "270°"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 0,
+        "u": "Een hoek meet je in graden. De drie hoeken van een driehoek zijn samen 180°, twee hoeken naast elkaar op een rechte lijn zijn samen 180° en overstaande hoeken zijn even groot. Reken altijd eerst uit wat gegeven is, trek het van de som af en controleer of het totaal klopt.",
+        "uo": [
+         "Klopt: je draait helemaal rond tot je weer terug bent.",
+         "Koos je 180°? Dan neem je een halve draai. Een volle draai is 360°. Zo hoort het: je draait helemaal rond tot je weer terug bent.",
+         "Koos je 90°? Dan neem je een kwart draai. Een volle draai is 360°. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 270°? Dan neem je driekwart draai. Een volle draai is 360°. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel graden is een volle draai?"
+       },
+       {
+        "v": "Een hoek is 135°. Welke soort hoek is dit?",
+        "o": [
+         "scherp",
+         "recht",
+         "stomp",
+         "gestrekt"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 0,
+        "u": "Een hoek meet je in graden. De drie hoeken van een driehoek zijn samen 180°, twee hoeken naast elkaar op een rechte lijn zijn samen 180° en overstaande hoeken zijn even groot. Reken altijd eerst uit wat gegeven is, trek het van de som af en controleer of het totaal klopt.",
+        "uo": [
+         "Koos je scherp? Dan is een scherpe hoek kleiner dan 90°. 135° is groter dan 90°. Zo hoort het: 135° ligt tussen 90° en 180°.",
+         "Koos je recht? Dan is een rechte hoek precies 90°. 135° is meer. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 135° ligt tussen 90° en 180°, dus het antwoord is stomp.",
+         "Koos je gestrekt? Dan is een gestrekte hoek precies 180°. 135° is minder. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een hoek is 135°. Welke soort hoek is dit?",
+        "ctx": "Een hoek meet je in graden. Een scherpe hoek is kleiner dan 90°, een rechte hoek is precies 90°, een stompe hoek ligt tussen 90° en 180° en een gestrekte hoek is precies 180°. Een volle draai is 360°. Een klok is een cirkel van 360°, dus elk uur is 30°."
+       },
+       {
+        "v": "Welke van deze hoeken is een scherpe hoek?",
+        "o": [
+         "90°",
+         "85°",
+         "95°",
+         "180°"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 0,
+        "u": "Een hoek meet je in graden. De drie hoeken van een driehoek zijn samen 180°, twee hoeken naast elkaar op een rechte lijn zijn samen 180° en overstaande hoeken zijn even groot. Reken altijd eerst uit wat gegeven is, trek het van de som af en controleer of het totaal klopt.",
+        "uo": [
+         "Koos je 90°? Dan is dat een rechte hoek. Een scherpe hoek is kleiner dan 90°. Zo hoort het: 85° is kleiner dan 90°.",
+         "Klopt: 85° is kleiner dan 90°, dus het antwoord is 85°.",
+         "Koos je 95°? Dan is dat een stompe hoek, want 95° is groter dan 90°. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 180°? Dan is dat een gestrekte hoek. Een scherpe hoek is kleiner dan 90°. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke van deze hoeken is een scherpe hoek?",
+        "ctx": "Een hoek meet je in graden. Een scherpe hoek is kleiner dan 90°, een rechte hoek is precies 90°, een stompe hoek ligt tussen 90° en 180° en een gestrekte hoek is precies 180°. Een volle draai is 360°. Een klok is een cirkel van 360°, dus elk uur is 30°."
+       },
+       {
+        "v": "Twee hoeken van een driehoek zijn 50° en 60°. Hoe groot is de derde hoek?",
+        "o": [
+         "110°",
+         "130°",
+         "120°",
+         "70°"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 1,
+        "u": "Een hoek meet je in graden. De drie hoeken van een driehoek zijn samen 180°, twee hoeken naast elkaar op een rechte lijn zijn samen 180° en overstaande hoeken zijn even groot. Reken altijd eerst uit wat gegeven is, trek het van de som af en controleer of het totaal klopt.",
+        "uo": [
+         "Koos je 110°? Dan tel je alleen 50 en 60 op. Daarna moet je dat van 180 aftrekken. Zo hoort het: 180 − 50 − 60 = 70°.",
+         "Koos je 130°? Dan trek je alleen 50 van 180 af. Je moet ook 60 aftrekken. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 120°? Dan trek je alleen 60 van 180 af. Je moet ook 50 aftrekken. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 180 − 50 − 60 = 70°, dus het antwoord is 70°."
+        ],
+        "uh": "Twee hoeken van een driehoek zijn 50° en 60°. Hoe groot is de derde hoek?",
+        "ctx": "In elke driehoek zijn de drie hoeken samen 180°. Zijn twee hoeken 50° en 60°, dan is de derde hoek 180 − 50 − 60 = 70°. Je telt eerst de bekende hoeken op en trekt die som af van 180°."
+       },
+       {
+        "v": "Hoeveel graden zijn de twee scherpe hoeken van een rechthoekige driehoek samen?",
+        "o": [
+         "90°",
+         "180°",
+         "45°",
+         "270°"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 4,
+        "u": "Een hoek meet je in graden. De drie hoeken van een driehoek zijn samen 180°, twee hoeken naast elkaar op een rechte lijn zijn samen 180° en overstaande hoeken zijn even groot. Reken altijd eerst uit wat gegeven is, trek het van de som af en controleer of het totaal klopt.",
+        "uo": [
+         "Klopt: de hoekensom is 180° en de rechte hoek is al 90°.",
+         "Koos je 180°? Dan neem je de hoekensom van de hele driehoek. De rechte hoek is er al af. Zo hoort het: de hoekensom is 180° en de rechte hoek is al 90°.",
+         "Koos je 45°? Dan neem je één scherpe hoek bij gelijke hoeken. Gevraagd is de som van beide. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 270°? Dan tel je drie rechte hoeken op. Er is maar één rechte hoek. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel graden zijn de twee scherpe hoeken van een rechthoekige driehoek samen?",
+        "ctx": "In een rechthoekige driehoek is één hoek 90°. De andere twee hoeken zijn dus samen 90°. Een rechthoek heeft vier rechte hoeken, samen 360°. Verdeel je een vierhoek met een diagonaal in twee driehoeken, dan zijn de hoeken samen 2 · 180° = 360°."
+       },
+       {
+        "v": "Twee hoeken liggen samen op een rechte lijn. De ene is 70°. Hoe groot is de andere?",
+        "o": [
+         "20°",
+         "70°",
+         "110°",
+         "290°"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 2,
+        "u": "Een hoek meet je in graden. De drie hoeken van een driehoek zijn samen 180°, twee hoeken naast elkaar op een rechte lijn zijn samen 180° en overstaande hoeken zijn even groot. Reken altijd eerst uit wat gegeven is, trek het van de som af en controleer of het totaal klopt.",
+        "uo": [
+         "Koos je 20°? Dan trek je 70 van 90 af. Op een rechte lijn is de som 180°. Zo hoort het: samen zijn ze 180°, dus 180 − 70 = 110°.",
+         "Koos je 70°? Dan neem je de overstaande hoek in plaats van de hoek ernaast. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: samen zijn ze 180°, dus 180 − 70 = 110°, dus het antwoord is 110°.",
+         "Koos je 290°? Dan trek je 70 van 360 af. Op een rechte lijn is de som 180°. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Twee hoeken liggen samen op een rechte lijn. De ene is 70°. Hoe groot is de andere?",
+        "ctx": "Staan twee hoeken samen op een rechte lijn, dan zijn ze samen 180°. Snijden twee lijnen elkaar, dan zijn de overstaande hoeken even groot. Is een hoek 70°, dan is de hoek ernaast 110° en de overstaande hoek weer 70°."
+       },
+       {
+        "v": "Twee lijnen snijden elkaar. Een hoek is 70°. Hoe groot is de overstaande hoek?",
+        "o": [
+         "110°",
+         "70°",
+         "20°",
+         "140°"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 2,
+        "u": "Een hoek meet je in graden. De drie hoeken van een driehoek zijn samen 180°, twee hoeken naast elkaar op een rechte lijn zijn samen 180° en overstaande hoeken zijn even groot. Reken altijd eerst uit wat gegeven is, trek het van de som af en controleer of het totaal klopt.",
+        "uo": [
+         "Koos je 110°? Dan neem je de hoek ernaast. Overstaande hoeken zijn even groot. Zo hoort het: overstaande hoeken zijn even groot.",
+         "Klopt: overstaande hoeken zijn even groot, dus het antwoord is 70°.",
+         "Koos je 20°? Dan trek je 70 van 90 af. Overstaande hoeken zijn gelijk. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 140°? Dan verdubbel je de hoek. Overstaande hoeken zijn gelijk. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Twee lijnen snijden elkaar. Een hoek is 70°. Hoe groot is de overstaande hoek?",
+        "ctx": "Staan twee hoeken samen op een rechte lijn, dan zijn ze samen 180°. Snijden twee lijnen elkaar, dan zijn de overstaande hoeken even groot. Is een hoek 70°, dan is de hoek ernaast 110° en de overstaande hoek weer 70°."
+       },
+       {
+        "v": "Hoe groot is elke hoek van een gelijkzijdige driehoek?",
+        "o": [
+         "90°",
+         "45°",
+         "30°",
+         "60°"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 3,
+        "u": "Een hoek meet je in graden. De drie hoeken van een driehoek zijn samen 180°, twee hoeken naast elkaar op een rechte lijn zijn samen 180° en overstaande hoeken zijn even groot. Reken altijd eerst uit wat gegeven is, trek het van de som af en controleer of het totaal klopt.",
+        "uo": [
+         "Koos je 90°? Dan neem je een rechte hoek. Alle drie de hoeken zijn gelijk en samen 180°. Zo hoort het: 180 : 3 = 60°.",
+         "Koos je 45°? Dan deel je 90 door 2. De som is 180°, gedeeld door 3. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 30°? Dan deel je 180 door 6. Je moet door 3 delen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 180 : 3 = 60°, dus het antwoord is 60°. Dit is de juiste stap in de som."
+        ],
+        "uh": "Hoe groot is elke hoek van een gelijkzijdige driehoek?",
+        "ctx": "Een gelijkbenige driehoek heeft twee even lange zijden en twee even grote hoeken, de basishoeken. De hoek tussen de twee gelijke zijden heet de tophoek. Een gelijkzijdige driehoek heeft drie gelijke zijden en drie hoeken van 60°."
+       },
+       {
+        "v": "Een gelijkbenige driehoek heeft een tophoek van 40°. Hoe groot is elke basishoek?",
+        "o": [
+         "70°",
+         "140°",
+         "40°",
+         "35°"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 3,
+        "u": "Een hoek meet je in graden. De drie hoeken van een driehoek zijn samen 180°, twee hoeken naast elkaar op een rechte lijn zijn samen 180° en overstaande hoeken zijn even groot. Reken altijd eerst uit wat gegeven is, trek het van de som af en controleer of het totaal klopt.",
+        "uo": [
+         "Klopt: (180 − 40) : 2 = 70°, dus het antwoord is 70°.",
+         "Koos je 140°? Dan trek je alleen de tophoek af. Daarna moet je nog door 2 delen. Zo hoort het: (180 − 40) : 2 = 70°.",
+         "Koos je 40°? Dan neem je de tophoek zelf. De basishoeken zijn even groot en samen 140°. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 35°? Dan deel je 70 nog eens door 2. Je moet 140 delen door 2. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een gelijkbenige driehoek heeft een tophoek van 40°. Hoe groot is elke basishoek?",
+        "ctx": "Een gelijkbenige driehoek heeft twee even lange zijden en twee even grote hoeken, de basishoeken. De hoek tussen de twee gelijke zijden heet de tophoek. Een gelijkzijdige driehoek heeft drie gelijke zijden en drie hoeken van 60°."
+       },
+       {
+        "v": "Een rechthoekige driehoek heeft een hoek van 50° naast de rechte hoek. Hoe groot is de derde hoek?",
+        "o": [
+         "130°",
+         "90°",
+         "40°",
+         "50°"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 4,
+        "u": "Een hoek meet je in graden. De drie hoeken van een driehoek zijn samen 180°, twee hoeken naast elkaar op een rechte lijn zijn samen 180° en overstaande hoeken zijn even groot. Reken altijd eerst uit wat gegeven is, trek het van de som af en controleer of het totaal klopt.",
+        "uo": [
+         "Koos je 130°? Dan trek je 50 van 180 af. De rechte hoek van 90° gaat er ook af. Zo hoort het: de twee scherpe hoeken zijn samen 90°, dus 90 − 50 = 40°.",
+         "Koos je 90°? Dan neem je de rechte hoek. Je zoekt de derde hoek. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: de twee scherpe hoeken zijn samen 90°, dus 90 − 50 = 40°.",
+         "Koos je 50°? Dan denk je dat beide scherpe hoeken gelijk zijn. De som is 90°. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een rechthoekige driehoek heeft een hoek van 50° naast de rechte hoek. Hoe groot is de derde hoek?",
+        "ctx": "In een rechthoekige driehoek is één hoek 90°. De andere twee hoeken zijn dus samen 90°. Een rechthoek heeft vier rechte hoeken, samen 360°. Verdeel je een vierhoek met een diagonaal in twee driehoeken, dan zijn de hoeken samen 2 · 180° = 360°."
+       },
+       {
+        "v": "Kan een driehoek hoeken van 80°, 45° en 65° hebben?",
+        "o": [
+         "ja, het is een gewone driehoek",
+         "nee, samen is het 190°",
+         "ja, want 80° is kleiner dan 90°",
+         "nee, een driehoek heeft twee hoeken"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 1,
+        "u": "Een hoek meet je in graden. De drie hoeken van een driehoek zijn samen 180°, twee hoeken naast elkaar op een rechte lijn zijn samen 180° en overstaande hoeken zijn even groot. Reken altijd eerst uit wat gegeven is, trek het van de som af en controleer of het totaal klopt.",
+        "uo": [
+         "Koos je ja, het is een gewone driehoek? Dan denk je dat elke drie hoeken kunnen. De som moet 180° zijn. Zo hoort het: de som van een driehoek is altijd 180°.",
+         "Klopt: de som van een driehoek is altijd 180°, dus het antwoord is nee, samen is het 190°.",
+         "Koos je ja, want 80° is kleiner dan 90°? Dan kijk je naar één hoek. De som van alle drie moet 180° zijn. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je nee, een driehoek heeft twee hoeken? Dan telt je een hoek te weinig. Een driehoek heeft drie hoeken. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Kan een driehoek hoeken van 80°, 45° en 65° hebben?",
+        "ctx": "In elke driehoek zijn de drie hoeken samen 180°. Zijn twee hoeken 50° en 60°, dan is de derde hoek 180 − 50 − 60 = 70°. Je telt eerst de bekende hoeken op en trekt die som af van 180°."
+       },
+       {
+        "v": "Een dakspant heeft een tophoek van 100°. Hoe groot is elke hoek onderaan?",
+        "o": [
+         "80°",
+         "100°",
+         "20°",
+         "40°"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 3,
+        "u": "Een hoek meet je in graden. De drie hoeken van een driehoek zijn samen 180°, twee hoeken naast elkaar op een rechte lijn zijn samen 180° en overstaande hoeken zijn even groot. Reken altijd eerst uit wat gegeven is, trek het van de som af en controleer of het totaal klopt.",
+        "uo": [
+         "Koos je 80°? Dan trek je 100 van 180 af maar deel je niet door 2. Er zijn twee hoeken onderaan. Zo hoort het: (180 − 100) : 2 = 40°.",
+         "Koos je 100°? Dan neem je de tophoek zelf. De twee hoeken onderaan zijn samen 80°. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 20°? Dan deel je 80 door 4. Je moet 80 door 2 delen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: (180 − 100) : 2 = 40°, dus het antwoord is 40°."
+        ],
+        "uh": "Een dakspant heeft een tophoek van 100°. Hoe groot is elke hoek onderaan?",
+        "ctx": "Een dakspant heeft de vorm van een gelijkbenige driehoek. De hoek bij de nok is de tophoek. De twee hoeken onderaan zijn even groot. Samen met de tophoek zijn alle drie de hoeken 180°."
+       },
+       {
+        "v": "Een driehoek heeft hoeken x, 2x en 3x. Hoe groot is x?",
+        "o": [
+         "30°",
+         "60°",
+         "90°",
+         "36°"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 1,
+        "u": "Een hoek meet je in graden. De drie hoeken van een driehoek zijn samen 180°, twee hoeken naast elkaar op een rechte lijn zijn samen 180° en overstaande hoeken zijn even groot. Reken altijd eerst uit wat gegeven is, trek het van de som af en controleer of het totaal klopt.",
+        "uo": [
+         "Klopt: x + 2x + 3x = 6x = 180, dus x = 30°, dus het antwoord is 30°.",
+         "Koos je 60°? Dan deel je 180 door 3. De hoeken zijn x, 2x en 3x, samen 6x. Zo hoort het: x + 2x + 3x = 6x = 180, dus x = 30°.",
+         "Koos je 90°? Dan neem je 180 : 2. Samen zijn de drie hoeken 6x. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 36°? Dan deel je 180 door 5. Samen zijn de drie hoeken 6x, niet 5x. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een driehoek heeft hoeken x, 2x en 3x. Hoe groot is x?",
+        "ctx": "In elke driehoek zijn de drie hoeken samen 180°. Zijn twee hoeken 50° en 60°, dan is de derde hoek 180 − 50 − 60 = 70°. Je telt eerst de bekende hoeken op en trekt die som af van 180°."
+       },
+       {
+        "v": "Twee lijnen snijden elkaar en een hoek is 40°. Hoeveel hoeken van 40° staan er bij het snijpunt?",
+        "o": [
+         "1",
+         "3",
+         "2",
+         "4"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 2,
+        "u": "Een hoek meet je in graden. De drie hoeken van een driehoek zijn samen 180°, twee hoeken naast elkaar op een rechte lijn zijn samen 180° en overstaande hoeken zijn even groot. Reken altijd eerst uit wat gegeven is, trek het van de som af en controleer of het totaal klopt.",
+        "uo": [
+         "Koos je 1? Dan tel je alleen de gegeven hoek. De overstaande hoek is ook 40°. Zo hoort het: de overstaande hoek is ook 40°; de twee andere zijn 140°.",
+         "Koos je 3? Dan denk je dat drie hoeken even groot zijn. De twee andere zijn 140°. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: de overstaande hoek is ook 40°; de twee andere zijn 140°.",
+         "Koos je 4? Dan denk je dat alle vier even groot zijn. Dat geldt alleen als de lijnen loodrecht staan. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Twee lijnen snijden elkaar en een hoek is 40°. Hoeveel hoeken van 40° staan er bij het snijpunt?",
+        "ctx": "Staan twee hoeken samen op een rechte lijn, dan zijn ze samen 180°. Snijden twee lijnen elkaar, dan zijn de overstaande hoeken even groot. Is een hoek 70°, dan is de hoek ernaast 110° en de overstaande hoek weer 70°."
+       },
+       {
+        "v": "Een diagonaal verdeelt een vierhoek in twee driehoeken. Hoeveel graden zijn de vier hoeken samen?",
+        "o": [
+         "180°",
+         "360°",
+         "270°",
+         "720°"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 4,
+        "u": "Een hoek meet je in graden. De drie hoeken van een driehoek zijn samen 180°, twee hoeken naast elkaar op een rechte lijn zijn samen 180° en overstaande hoeken zijn even groot. Reken altijd eerst uit wat gegeven is, trek het van de som af en controleer of het totaal klopt.",
+        "uo": [
+         "Koos je 180°? Dan neem je de som van één driehoek. Er zijn twee driehoeken. Zo hoort het: 2 · 180° = 360°.",
+         "Klopt: 2 · 180° = 360°, dus het antwoord is 360°. Dit is de juiste stap in de som.",
+         "Koos je 270°? Dan kies je een getal dat niet bij een vierhoek hoort. Het is 2 · 180°. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 720°? Dan neem je 4 · 180°. Er zijn maar twee driehoeken. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een diagonaal verdeelt een vierhoek in twee driehoeken. Hoeveel graden zijn de vier hoeken samen?",
+        "ctx": "In een rechthoekige driehoek is één hoek 90°. De andere twee hoeken zijn dus samen 90°. Een rechthoek heeft vier rechte hoeken, samen 360°. Verdeel je een vierhoek met een diagonaal in twee driehoeken, dan zijn de hoeken samen 2 · 180° = 360°."
+       },
+       {
+        "v": "In een driehoek is hoek A 40° en hoek B twee keer zo groot. Hoe groot is hoek C?",
+        "o": [
+         "100°",
+         "140°",
+         "80°",
+         "60°"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 1,
+        "u": "Een hoek meet je in graden. De drie hoeken van een driehoek zijn samen 180°, twee hoeken naast elkaar op een rechte lijn zijn samen 180° en overstaande hoeken zijn even groot. Reken altijd eerst uit wat gegeven is, trek het van de som af en controleer of het totaal klopt.",
+        "uo": [
+         "Koos je 100°? Dan trek je alleen B af van 180. Ook hoek A moet eraf. Zo hoort het: B = 80°, dus C = 180 − 40 − 80 = 60°.",
+         "Koos je 140°? Dan trek je alleen A af van 180. Eerst moet je B uitrekenen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 80°? Dan neem je hoek B. Je zoekt hoek C. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: B = 80°, dus C = 180 − 40 − 80 = 60°, dus het antwoord is 60°."
+        ],
+        "uh": "In een driehoek is hoek A 40° en hoek B twee keer zo groot. Hoe groot is hoek C?",
+        "ctx": "In elke driehoek zijn de drie hoeken samen 180°. Zijn twee hoeken 50° en 60°, dan is de derde hoek 180 − 50 − 60 = 70°. Je telt eerst de bekende hoeken op en trekt die som af van 180°."
+       },
+       {
+        "v": "Een driehoek heeft hoeken van 65°, 65° en 50°. Welke soort driehoek is dit?",
+        "o": [
+         "gelijkbenig",
+         "gelijkzijdig",
+         "rechthoekig",
+         "stomphoekig"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 3,
+        "u": "Een hoek meet je in graden. De drie hoeken van een driehoek zijn samen 180°, twee hoeken naast elkaar op een rechte lijn zijn samen 180° en overstaande hoeken zijn even groot. Reken altijd eerst uit wat gegeven is, trek het van de som af en controleer of het totaal klopt.",
+        "uo": [
+         "Klopt: twee hoeken zijn gelijk, dus twee zijden zijn ook gelijk.",
+         "Koos je gelijkzijdig? Dan heef je een gelijkzijdige driehoek drie hoeken van 60°. Hier zijn er maar twee gelijk. Zo hoort het: twee hoeken zijn gelijk, dus twee zijden zijn ook gelijk.",
+         "Koos je rechthoekig? Dan mis je een rechthoekige driehoek hier de hoek van 90°. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je stomphoekig? Dan mis je een stomphoekige driehoek hier een hoek groter dan 90°. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een driehoek heeft hoeken van 65°, 65° en 50°. Welke soort driehoek is dit?",
+        "ctx": "Een gelijkbenige driehoek heeft twee even lange zijden en twee even grote hoeken, de basishoeken. De hoek tussen de twee gelijke zijden heet de tophoek. Een gelijkzijdige driehoek heeft drie gelijke zijden en drie hoeken van 60°."
+       },
+       {
+        "v": "Hoe groot is de hoek tussen de wijzers van een klok om 4 uur?",
+        "o": [
+         "90°",
+         "60°",
+         "120°",
+         "150°"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 0,
+        "u": "Een hoek meet je in graden. De drie hoeken van een driehoek zijn samen 180°, twee hoeken naast elkaar op een rechte lijn zijn samen 180° en overstaande hoeken zijn even groot. Reken altijd eerst uit wat gegeven is, trek het van de som af en controleer of het totaal klopt.",
+        "uo": [
+         "Koos je 90°? Dan neem je de hoek van 3 uur. Om 4 uur is het 4 · 30°. Zo hoort het: 4 · 30° = 120°.",
+         "Koos je 60°? Dan neem je de hoek van 2 uur. Om 4 uur is het 4 · 30°. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 4 · 30° = 120°, dus het antwoord is 120°. Dit is de juiste stap in de som.",
+         "Koos je 150°? Dan neem je de hoek van 5 uur. Om 4 uur is het 4 · 30°. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe groot is de hoek tussen de wijzers van een klok om 4 uur?",
+        "ctx": "Een hoek meet je in graden. Een scherpe hoek is kleiner dan 90°, een rechte hoek is precies 90°, een stompe hoek ligt tussen 90° en 180° en een gestrekte hoek is precies 180°. Een volle draai is 360°. Een klok is een cirkel van 360°, dus elk uur is 30°."
+       },
+       {
+        "v": "Op een rechte lijn liggen drie hoeken naast elkaar: 50°, 70° en x. Hoe groot is x?",
+        "o": [
+         "120°",
+         "60°",
+         "40°",
+         "110°"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 2,
+        "u": "Een hoek meet je in graden. De drie hoeken van een driehoek zijn samen 180°, twee hoeken naast elkaar op een rechte lijn zijn samen 180° en overstaande hoeken zijn even groot. Reken altijd eerst uit wat gegeven is, trek het van de som af en controleer of het totaal klopt.",
+        "uo": [
+         "Koos je 120°? Dan trek je alleen 60 van 180 af. Je moet 50 en 70 optellen: 120, en trek die af. Zo hoort het: 50 + 70 + x = 180, dus x = 60°.",
+         "Klopt: 50 + 70 + x = 180, dus x = 60°, dus het antwoord is 60°.",
+         "Koos je 40°? Dan trek je 140 van 180 af. 50 + 70 is 120. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 110°? Dan trek je 70 van 180 af. Ook de hoek van 50° hoort erbij. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Op een rechte lijn liggen drie hoeken naast elkaar: 50°, 70° en x. Hoe groot is x?",
+        "ctx": "Staan twee hoeken samen op een rechte lijn, dan zijn ze samen 180°. Snijden twee lijnen elkaar, dan zijn de overstaande hoeken even groot. Is een hoek 70°, dan is de hoek ernaast 110° en de overstaande hoek weer 70°."
+       },
+       {
+        "v": "Een rechthoekige driehoek heeft twee even grote scherpe hoeken. Hoe groot is elke scherpe hoek?",
+        "o": [
+         "90°",
+         "60°",
+         "30°",
+         "45°"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 4,
+        "u": "Een hoek meet je in graden. De drie hoeken van een driehoek zijn samen 180°, twee hoeken naast elkaar op een rechte lijn zijn samen 180° en overstaande hoeken zijn even groot. Reken altijd eerst uit wat gegeven is, trek het van de som af en controleer of het totaal klopt.",
+        "uo": [
+         "Koos je 90°? Dan neem je de rechte hoek. De twee scherpe hoeken zijn samen 90°. Zo hoort het: 90 : 2 = 45°.",
+         "Koos je 60°? Dan neem je de hoek van een gelijkzijdige driehoek. Hier is de som 90°. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 30°? Dan deel je 90 door 3. Er zijn twee scherpe hoeken. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 90 : 2 = 45°, dus het antwoord is 45°. Dit is de juiste stap in de som."
+        ],
+        "uh": "Een rechthoekige driehoek heeft twee even grote scherpe hoeken. Hoe groot is elke scherpe hoek?",
+        "ctx": "In een rechthoekige driehoek is één hoek 90°. De andere twee hoeken zijn dus samen 90°. Een rechthoek heeft vier rechte hoeken, samen 360°. Verdeel je een vierhoek met een diagonaal in twee driehoeken, dan zijn de hoeken samen 2 · 180° = 360°."
+       },
+       {
+        "v": "Een driehoek heeft een stompe hoek van 110°. Hoeveel graden zijn de andere twee hoeken samen?",
+        "o": [
+         "70°",
+         "110°",
+         "250°",
+         "35°"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 1,
+        "u": "Een hoek meet je in graden. De drie hoeken van een driehoek zijn samen 180°, twee hoeken naast elkaar op een rechte lijn zijn samen 180° en overstaande hoeken zijn even groot. Reken altijd eerst uit wat gegeven is, trek het van de som af en controleer of het totaal klopt.",
+        "uo": [
+         "Klopt: 180 − 110 = 70°, dus het antwoord is 70°. Dit is de juiste stap in de som.",
+         "Koos je 110°? Dan neem je de stompe hoek zelf. De andere twee zijn samen 70°. Zo hoort het: 180 − 110 = 70°.",
+         "Koos je 250°? Dan trek je 110 van 360 af. In een driehoek is de som 180°. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 35°? Dan deel je 70 door 2. Gevraagd is de som van beide hoeken. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een driehoek heeft een stompe hoek van 110°. Hoeveel graden zijn de andere twee hoeken samen?",
+        "ctx": "In elke driehoek zijn de drie hoeken samen 180°. Zijn twee hoeken 50° en 60°, dan is de derde hoek 180 − 50 − 60 = 70°. Je telt eerst de bekende hoeken op en trekt die som af van 180°."
+       }
+      ],
+      "oe": [
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een leerling bekijkt een driehoek waarvan twee hoeken 50° en 60° zijn. Hij schrijft op welke rekenregel hij gebruikt en berekent de derde hoek van de driehoek.",
+        "v": "Bereken de derde hoek.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "De hoeken van een driehoek zijn samen 180° (1p). 180 − 50 − 60 (1p). De derde hoek is 70° (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een dakspant is een gelijkbenige driehoek met een tophoek van 100°. Een leerling berekent hoe groot elke hoek onderaan is en legt uit waarom die twee hoeken even groot zijn.",
+        "v": "Bereken de hoeken onderaan.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "De hoeken zijn samen 180°, dus de twee onderste samen 80° (1p). Ze zijn even groot, dus 80 : 2 (1p). Elke hoek is 40° (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Twee rechte lijnen snijden elkaar. Een van de vier hoeken is 70°. Een leerling berekent de drie andere hoeken en schrijft erbij welke regel hij gebruikt.",
+        "v": "Bereken de drie andere hoeken.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "De overstaande hoek is ook 70° (1p). Hoeken naast elkaar zijn samen 180° (1p). De twee andere hoeken zijn 110° (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een leerling ziet een hoek van 135° en een hoek van 85°. Hij beslist bij elke hoek of die scherp, recht of stomp is en legt uit hoe hij dat weet.",
+        "v": "Welke soort hoek is 135° en welke 85°?",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "135° is groter dan 90°, dus stomp (1p). 85° is kleiner dan 90°, dus scherp (1p). Reden: 90° is de grens, een rechte hoek (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een rechthoekige driehoek heeft een scherpe hoek van 35°. Een leerling berekent de derde hoek en controleert met de som van alle drie de hoeken van de driehoek.",
+        "v": "Bereken de derde hoek en controleer.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "De scherpe hoeken zijn samen 90°, dus 90 − 35 = 55° (1p). Controle 90 + 35 + 55 (1p). Dat is 180°, dus klopt (1p)."
+       }
+      ]
+     }
+    ]
    },
    {
     "id": "D",

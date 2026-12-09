@@ -1705,7 +1705,30 @@ var VAKKEN_VMBO = [
     "nSv": 32,
     "nOe": 0,
     "nBeg": 8,
-    "hasSam": true
+    "hasSam": true,
+    "leerdoelen": [
+     {
+      "id": "C1",
+      "lo": "wi.C.1",
+      "gs": 2,
+      "naam": "Hoeken benoemen en hoeken in een driehoek berekenen",
+      "beschrijving": "Je herkent scherpe, rechte, stompe en gestrekte hoeken, rekent met de hoekensom van een driehoek en gebruikt overstaande hoeken en de rechte lijn om een ontbrekende hoek te vinden.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Soorten hoeken",
+       "Hoeken in een driehoek",
+       "Rechte lijn en overstaande hoeken",
+       "Gelijkbenige en gelijkzijdige driehoek",
+       "Rechthoekige driehoek en situaties"
+      ],
+      "nSv": 27,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
+     }
+    ]
    },
    {
     "id": "D",
