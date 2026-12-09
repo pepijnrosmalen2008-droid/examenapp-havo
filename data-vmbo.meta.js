@@ -1769,6 +1769,27 @@ var VAKKEN_VMBO = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "C4",
+      "lo": "wi.C.4",
+      "gs": 2,
+      "naam": "Een rechthoekszijde berekenen en controleren of een driehoek rechthoekig is",
+      "beschrijving": "Je berekent een ontbrekende rechthoekszijde door de kwadraten af te trekken, lost situaties met ladders, schermen en kabels op en controleert met a² + b² = c² of een driehoek een rechte hoek heeft.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "De formule b² = c² − a²",
+       "Kwadraten aftrekken en de wortel nemen",
+       "Afronden met de rekenmachine",
+       "Ladder, diagonaal en kabel",
+       "Controleren of een driehoek rechthoekig is"
+      ],
+      "nSv": 27,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },

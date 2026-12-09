@@ -1,0 +1,682 @@
+{
+ "id": "C4",
+ "lo": "wi.C.4",
+ "gs": 2,
+ "naam": "Een rechthoekszijde berekenen en controleren of een driehoek rechthoekig is",
+ "beschrijving": "Je berekent een ontbrekende rechthoekszijde door de kwadraten af te trekken, lost situaties met ladders, schermen en kabels op en controleert met a² + b² = c² of een driehoek een rechte hoek heeft.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "De formule b² = c² − a²",
+  "Kwadraten aftrekken en de wortel nemen",
+  "Afronden met de rekenmachine",
+  "Ladder, diagonaal en kabel",
+  "Controleren of een driehoek rechthoekig is"
+ ],
+ "sam": "Zoek je de schuine zijde, dan tel je de kwadraten op: c² = a² + b². Zoek je een rechthoekszijde, dan trek je af: b² = c² − a², en daarna neem je de wortel. Bij c = 5 en a = 3 is b = 4. Controleer of een driehoek rechthoekig is door a² + b² te vergelijken met c².",
+ "begrippen": [
+  {
+   "t": "Rechthoekszijde",
+   "d": "Een zijde die aan de rechte hoek ligt, in de formule a of b."
+  },
+  {
+   "t": "Schuine zijde",
+   "d": "De langste zijde, tegenover de rechte hoek, in de formule c."
+  },
+  {
+   "t": "Stelling van Pythagoras",
+   "d": "In een rechthoekige driehoek geldt a² + b² = c²."
+  },
+  {
+   "t": "Kwadraat",
+   "d": "Een getal met zichzelf vermenigvuldigd, zoals 4² = 16."
+  },
+  {
+   "t": "Wortel",
+   "d": "Het omgekeerde van een kwadraat; de wortel uit 16 is 4."
+  },
+  {
+   "t": "Rechthoekige driehoek",
+   "d": "Een driehoek met een hoek van 90 graden."
+  },
+  {
+   "t": "Diagonaal",
+   "d": "Een lijn van hoek naar hoek in een rechthoek."
+  },
+  {
+   "t": "Controleren",
+   "d": "Nagaan of a² + b² gelijk is aan c²."
+  },
+  {
+   "t": "Drietal",
+   "d": "Drie hele getallen die een rechthoekige driehoek vormen, zoals 5-12-13."
+  },
+  {
+   "t": "Afronden",
+   "d": "Een getal korter opschrijven, bijvoorbeeld op een decimaal."
+  },
+  {
+   "t": "Rekenmachine",
+   "d": "Een hulpmiddel om de wortel van een getal te bepalen."
+  },
+  {
+   "t": "Aftrekken",
+   "d": "Bij een rechthoekszijde trek je het kwadraat van de ene zijde af van c²."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Welke formule gebruik je om een rechthoekszijde b te berekenen?",
+   "o": [
+    "b² = c² + a² (verkeerde bewerking)",
+    "b² = c² − a²",
+    "b = c − a (eenheid vergeten)",
+    "b = a · c (andere stap)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Zoek je de schuine zijde, dan tel je de kwadraten op. Zoek je een rechthoekszijde, dan trek je af: b² = c² − a². Neem daarna de wortel. Controleer of een driehoek rechthoekig is door te kijken of a² + b² gelijk is aan c².",
+   "uo": [
+    "Koos je b² = c² + a² (verkeerde bewerking)? Dan tel je de kwadraten op. Je zoekt een rechthoekszijde, dus je trekt af. Zo hoort het: de kwadraten van de twee rechthoekszijden zijn samen c², dus b² is c² min a².",
+    "Klopt: de kwadraten van de twee rechthoekszijden zijn samen c², dus b² is c² min a².",
+    "Koos je b = c − a (eenheid vergeten)? Dan trek je de zijden zelf af. Je moet eerst kwadrateren. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je b = a · c (andere stap)? Dan vermenigvuldig je de zijden. De stelling gaat over kwadraten die je optelt of aftrekt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke formule gebruik je om een rechthoekszijde b te berekenen?"
+  },
+  {
+   "v": "Hoeveel is 5² − 3²?",
+   "o": [
+    "4 (verkeerde bewerking)",
+    "34 (eenheid vergeten)",
+    "2 (andere stap)",
+    "16"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Zoek je de schuine zijde, dan tel je de kwadraten op. Zoek je een rechthoekszijde, dan trek je af: b² = c² − a². Neem daarna de wortel. Controleer of een driehoek rechthoekig is door te kijken of a² + b² gelijk is aan c².",
+   "uo": [
+    "Koos je 4 (verkeerde bewerking)? Dan trek je 5 − 3 = 2 af en kwadrateer je dat. Kwadrateer elk getal eerst apart. Zo hoort het: 25 − 9 = 16.",
+    "Koos je 34 (eenheid vergeten)? Dan tel je de kwadraten op. Hier moet je aftrekken. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 2 (andere stap)? Dan trek je alleen de getallen af. Je moet de kwadraten aftrekken. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 25 − 9 = 16, dus het antwoord is 16. Dit is de juiste stap in de som."
+   ],
+   "uh": "Hoeveel is 5² − 3²?"
+  },
+  {
+   "v": "Hoeveel is de wortel uit 16?",
+   "o": [
+    "4",
+    "8",
+    "256",
+    "16"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Zoek je de schuine zijde, dan tel je de kwadraten op. Zoek je een rechthoekszijde, dan trek je af: b² = c² − a². Neem daarna de wortel. Controleer of een driehoek rechthoekig is door te kijken of a² + b² gelijk is aan c².",
+   "uo": [
+    "Klopt: 4 · 4 = 16, dus het antwoord is 4. Dit is de juiste stap in de som.",
+    "Koos je 8? Dan deel je 16 door 2. De wortel is het getal dat met zichzelf 16 geeft. Zo hoort het: 4 · 4 = 16.",
+    "Koos je 256? Dan kwadrateer je 16. De wortel is het omgekeerde van het kwadraat. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 16? Dan laat je het getal staan. De wortel is kleiner. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel is de wortel uit 16?"
+  },
+  {
+   "v": "Wat doe je met de uitkomst van c² − a² om b te krijgen?",
+   "o": [
+    "kwadrateren (verkeerde bewerking)",
+    "optellen bij a (eenheid vergeten)",
+    "de wortel nemen",
+    "delen door twee (andere stap)"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 0,
+   "u": "Zoek je de schuine zijde, dan tel je de kwadraten op. Zoek je een rechthoekszijde, dan trek je af: b² = c² − a². Neem daarna de wortel. Controleer of een driehoek rechthoekig is door te kijken of a² + b² gelijk is aan c².",
+   "uo": [
+    "Koos je kwadrateren (verkeerde bewerking)? Dan kwadrateer je nog eens. De uitkomst is al b². Zo hoort het: c² − a² is b², dus je neemt de wortel.",
+    "Koos je optellen bij a (eenheid vergeten)? Dan tel je a erbij op. Je moet de wortel nemen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: c² − a² is b², dus je neemt de wortel, dus het antwoord is de wortel nemen.",
+    "Koos je delen door twee (andere stap)? Dan deel je door 2. Je moet de wortel nemen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat doe je met de uitkomst van c² − a² om b te krijgen?"
+  },
+  {
+   "v": "Welke zijde is altijd de langste in een rechthoekige driehoek?",
+   "o": [
+    "een rechthoekszijde",
+    "de schuine zijde",
+    "de zijde die onderaan staat",
+    "dat verschilt per driehoek"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Zoek je de schuine zijde, dan tel je de kwadraten op. Zoek je een rechthoekszijde, dan trek je af: b² = c² − a². Neem daarna de wortel. Controleer of een driehoek rechthoekig is door te kijken of a² + b² gelijk is aan c².",
+   "uo": [
+    "Koos je een rechthoekszijde? Dan kies je een zijde aan de rechte hoek. De langste ligt tegenover de rechte hoek. Zo hoort het: de schuine zijde ligt tegenover de rechte hoek.",
+    "Klopt: de schuine zijde ligt tegenover de rechte hoek.",
+    "Koos je de zijde die onderaan staat? Dan kijk je naar de plaats op het papier. Het gaat om de zijde tegenover de rechte hoek.",
+    "Koos je dat verschilt per driehoek? Dan denk je dat het wisselt. Bij een rechte hoek is het altijd de schuine zijde. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke zijde is altijd de langste in een rechthoekige driehoek?"
+  },
+  {
+   "v": "Trek 5² af van 13². Wat blijft over?",
+   "o": [
+    "64 (verkeerde bewerking)",
+    "194 (eenheid vergeten)",
+    "8 (andere stap)",
+    "144"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Zoek je de schuine zijde, dan tel je de kwadraten op. Zoek je een rechthoekszijde, dan trek je af: b² = c² − a². Neem daarna de wortel. Controleer of een driehoek rechthoekig is door te kijken of a² + b² gelijk is aan c².",
+   "uo": [
+    "Koos je 64 (verkeerde bewerking)? Dan trek je 13 − 5 = 8 af en kwadrateer je dat. Kwadrateer elk getal eerst apart. Zo hoort het: 169 − 25 = 144.",
+    "Koos je 194 (eenheid vergeten)? Dan tel je de kwadraten op. Je moet aftrekken. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 8 (andere stap)? Dan trek je alleen de getallen af. Je moet de kwadraten aftrekken. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 169 − 25 = 144, dus het antwoord is 144. Dit is de juiste stap in de som."
+   ],
+   "uh": "Trek 5² af van 13². Wat blijft over?"
+  },
+  {
+   "v": "Welk getal in het kwadraat geeft 144?",
+   "o": [
+    "12",
+    "72",
+    "14",
+    "1,2"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Zoek je de schuine zijde, dan tel je de kwadraten op. Zoek je een rechthoekszijde, dan trek je af: b² = c² − a². Neem daarna de wortel. Controleer of een driehoek rechthoekig is door te kijken of a² + b² gelijk is aan c².",
+   "uo": [
+    "Klopt: 12 · 12 = 144, dus het antwoord is 12. Dit is de juiste stap in de som.",
+    "Koos je 72? Dan deel je 144 door 2. Het getal moet met zichzelf 144 geven. Zo hoort het: 12 · 12 = 144.",
+    "Koos je 14? Dan kies je een getal dat dicht bij 144 lijkt. Het getal moet met zichzelf 144 geven. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 1,2? Dan zet je de komma verkeerd. 1,2 · 1,2 is 1,44. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk getal in het kwadraat geeft 144?"
+  },
+  {
+   "v": "De schuine zijde is 5 cm en een rechthoekszijde 3 cm. Hoe lang is de derde zijde?",
+   "o": [
+    "8 cm",
+    "16 cm",
+    "4 cm",
+    "2 cm"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 1,
+   "u": "Zoek je de schuine zijde, dan tel je de kwadraten op. Zoek je een rechthoekszijde, dan trek je af: b² = c² − a². Neem daarna de wortel. Controleer of een driehoek rechthoekig is door te kijken of a² + b² gelijk is aan c².",
+   "uo": [
+    "Koos je 8 cm? Dan tel je de zijden op. Je moet kwadrateren, aftrekken en dan de wortel nemen. Zo hoort het: 25 − 9 = 16 en de wortel uit 16 is 4.",
+    "Koos je 16 cm? Dan vergeet je de wortel. 16 is b², niet b. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 25 − 9 = 16 en de wortel uit 16 is 4, dus het antwoord is 4 cm.",
+    "Koos je 2 cm? Dan trek je de zijden zonder kwadraat van elkaar af. Je moet eerst kwadrateren. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "De schuine zijde is 5 cm en een rechthoekszijde 3 cm. Hoe lang is de derde zijde?",
+   "ctx": "Bij a = 3 en c = 5 is b² = 25 − 9 = 16, dus b = 4. De schuine zijde c is altijd groter dan elke rechthoekszijde. Daarom staat c² vooraan in de aftrekking."
+  },
+  {
+   "v": "In een rechthoekige driehoek is c = 10 cm en a = 6 cm. Hoe lang is b?",
+   "o": [
+    "16 cm",
+    "8 cm",
+    "64 cm",
+    "4 cm"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Zoek je de schuine zijde, dan tel je de kwadraten op. Zoek je een rechthoekszijde, dan trek je af: b² = c² − a². Neem daarna de wortel. Controleer of een driehoek rechthoekig is door te kijken of a² + b² gelijk is aan c².",
+   "uo": [
+    "Koos je 16 cm? Dan tel je de zijden op. Je moet kwadrateren, aftrekken en dan de wortel nemen. Zo hoort het: 100 − 36 = 64 en de wortel uit 64 is 8.",
+    "Klopt: 100 − 36 = 64 en de wortel uit 64 is 8, dus het antwoord is 8 cm.",
+    "Koos je 64 cm? Dan vergeet je de wortel. 64 is b², niet b. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 4 cm? Dan trek je de zijden zonder kwadraat van elkaar af. Je moet eerst kwadrateren. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "In een rechthoekige driehoek is c = 10 cm en a = 6 cm. Hoe lang is b?",
+   "ctx": "Ken je de schuine zijde c en één rechthoekszijde a, en zoek je de andere rechthoekszijde, dan geldt b² = c² − a². Je trekt dus af in plaats van op te tellen, en daarna neem je de wortel. De schuine zijde is altijd de langste zijde."
+  },
+  {
+   "v": "Een rechthoekszijde is 5 cm en de schuine zijde 13 cm. Hoe lang is de andere rechthoekszijde?",
+   "o": [
+    "18 cm",
+    "144 cm",
+    "8 cm",
+    "12 cm"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Zoek je de schuine zijde, dan tel je de kwadraten op. Zoek je een rechthoekszijde, dan trek je af: b² = c² − a². Neem daarna de wortel. Controleer of een driehoek rechthoekig is door te kijken of a² + b² gelijk is aan c².",
+   "uo": [
+    "Koos je 18 cm? Dan tel je de zijden op. Je moet kwadrateren, aftrekken en dan de wortel nemen. Zo hoort het: 169 − 25 = 144 en de wortel uit 144 is 12.",
+    "Koos je 144 cm? Dan vergeet je de wortel. 144 is het kwadraat van de zijde. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 8 cm? Dan trek je de zijden zonder kwadraat van elkaar af. Je moet eerst kwadrateren. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 169 − 25 = 144 en de wortel uit 144 is 12. Dit is de juiste stap in de som."
+   ],
+   "uh": "Een rechthoekszijde is 5 cm en de schuine zijde 13 cm. Hoe lang is de andere rechthoekszijde?",
+   "ctx": "Ken je de schuine zijde c en één rechthoekszijde a, en zoek je de andere rechthoekszijde, dan geldt b² = c² − a². Je trekt dus af in plaats van op te tellen, en daarna neem je de wortel. De schuine zijde is altijd de langste zijde."
+  },
+  {
+   "v": "In een rechthoekige driehoek is c² = 100 en a² = 36. Hoe groot is b²?",
+   "o": [
+    "64",
+    "136",
+    "8",
+    "4"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 0,
+   "u": "Zoek je de schuine zijde, dan tel je de kwadraten op. Zoek je een rechthoekszijde, dan trek je af: b² = c² − a². Neem daarna de wortel. Controleer of een driehoek rechthoekig is door te kijken of a² + b² gelijk is aan c².",
+   "uo": [
+    "Klopt: b² is c² min a², dus het antwoord is 64. Dit is de juiste stap in de som.",
+    "Koos je 136? Dan tel je de kwadraten op. Je zoekt een rechthoekszijde, dus je trekt af. Zo hoort het: b² is c² min a².",
+    "Koos je 8? Dan neem je al de wortel. Gevraagd is b², nog niet b. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 4? Dan trek je 10 − 6 af. Je moet c² min a² doen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "In een rechthoekige driehoek is c² = 100 en a² = 36. Hoe groot is b²?",
+   "ctx": "Bij a = 3 en c = 5 is b² = 25 − 9 = 16, dus b = 4. De schuine zijde c is altijd groter dan elke rechthoekszijde. Daarom staat c² vooraan in de aftrekking."
+  },
+  {
+   "v": "Een leerling berekent b met b² = c² + a². Wat is er fout?",
+   "o": [
+    "hij moet delen: b² = c² : a²",
+    "hij moet geen kwadraten gebruiken",
+    "hij moet aftrekken: b² = c² − a²",
+    "er is niets fout aan"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Zoek je de schuine zijde, dan tel je de kwadraten op. Zoek je een rechthoekszijde, dan trek je af: b² = c² − a². Neem daarna de wortel. Controleer of een driehoek rechthoekig is door te kijken of a² + b² gelijk is aan c².",
+   "uo": [
+    "Koos je hij moet delen: b² = c² : a²? Dan denk je dat delen moet. Je trekt de kwadraten van elkaar af. Zo hoort het: de schuine zijde c² is de som van a² en b², dus b² is c² min a².",
+    "Koos je hij moet geen kwadraten gebruiken? Dan denk je dat kwadrateren onnodig is. De stelling gaat juist over kwadraten.",
+    "Klopt: de schuine zijde c² is de som van a² en b², dus b² is c² min a².",
+    "Koos je er is niets fout aan? Dan keur je de formule goed. Voor een rechthoekszijde moet je aftrekken. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een leerling berekent b met b² = c² + a². Wat is er fout?",
+   "ctx": "Ken je de schuine zijde c en één rechthoekszijde a, en zoek je de andere rechthoekszijde, dan geldt b² = c² − a². Je trekt dus af in plaats van op te tellen, en daarna neem je de wortel. De schuine zijde is altijd de langste zijde."
+  },
+  {
+   "v": "De schuine zijde is 7 cm en een rechthoekszijde 4 cm. Hoe lang is de andere zijde, op een decimaal?",
+   "o": [
+    "3 cm (verkeerde bewerking)",
+    "5,7 cm",
+    "33 cm (eenheid vergeten)",
+    "8,1 cm (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Zoek je de schuine zijde, dan tel je de kwadraten op. Zoek je een rechthoekszijde, dan trek je af: b² = c² − a². Neem daarna de wortel. Controleer of een driehoek rechthoekig is door te kijken of a² + b² gelijk is aan c².",
+   "uo": [
+    "Koos je 3 cm (verkeerde bewerking)? Dan trek je de zijden zonder kwadraat van elkaar af. Je moet eerst kwadrateren. Zo hoort het: 49 − 16 = 33 en de wortel uit 33 is ongeveer 5,7.",
+    "Klopt: 49 − 16 = 33 en de wortel uit 33 is ongeveer 5,7.",
+    "Koos je 33 cm (eenheid vergeten)? Dan vergeet je de wortel. 33 is het kwadraat van de zijde. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 8,1 cm (andere stap)? Dan tel je de kwadraten op in plaats van af. De schuine zijde is hier gegeven. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "De schuine zijde is 7 cm en een rechthoekszijde 4 cm. Hoe lang is de andere zijde, op een decimaal?",
+   "ctx": "Is de uitkomst geen heel getal, dan gebruik je de rekenmachine en rond je af. Bij c = 7 en a = 4 is b² = 49 − 16 = 33 en b ≈ 5,7. Rond pas aan het eind af."
+  },
+  {
+   "v": "Een ladder van 6,5 m staat met zijn voet 2,5 m van de muur. Hoe hoog reikt hij?",
+   "o": [
+    "9 m",
+    "36 m",
+    "4 m",
+    "6 m"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Zoek je de schuine zijde, dan tel je de kwadraten op. Zoek je een rechthoekszijde, dan trek je af: b² = c² − a². Neem daarna de wortel. Controleer of een driehoek rechthoekig is door te kijken of a² + b² gelijk is aan c².",
+   "uo": [
+    "Koos je 9 m? Dan tel je de maten op. Je moet kwadrateren, aftrekken en dan de wortel nemen. Zo hoort het: 42,25 − 6,25 = 36 en de wortel uit 36 is 6.",
+    "Koos je 36 m? Dan vergeet je de wortel. 36 is het kwadraat van de hoogte. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 4 m? Dan trek je de maten zonder kwadraat van elkaar af. Je moet eerst kwadrateren. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 42,25 − 6,25 = 36 en de wortel uit 36 is 6. Dit is de juiste stap in de som."
+   ],
+   "uh": "Een ladder van 6,5 m staat met zijn voet 2,5 m van de muur. Hoe hoog reikt hij?",
+   "ctx": "Een ladder tegen een muur vormt een rechthoekige driehoek: de ladder is de schuine zijde c, de muur en de grond zijn de rechthoekszijden. Een ladder van 5 m met zijn voet 3 m van de muur reikt 4 m hoog."
+  },
+  {
+   "v": "Is een driehoek met zijden 6 cm, 8 cm en 10 cm rechthoekig? Wat klopt?",
+   "o": [
+    "ja, want 36 + 64 = 100",
+    "nee, want 6 + 8 is niet gelijk aan 10",
+    "ja, want 6 + 8 = 14 en dat is groter dan 10",
+    "nee, want 10 is groter dan 8"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "Zoek je de schuine zijde, dan tel je de kwadraten op. Zoek je een rechthoekszijde, dan trek je af: b² = c² − a². Neem daarna de wortel. Controleer of een driehoek rechthoekig is door te kijken of a² + b² gelijk is aan c².",
+   "uo": [
+    "Klopt: a² + b² = c² geldt, dus er is een rechte hoek.",
+    "Koos je nee, want 6 + 8 is niet gelijk aan 10? Dan vergelijk je de zijden zonder kwadraat. Je moet de kwadraten vergelijken.",
+    "Koos je ja, want 6 + 8 = 14 en dat is groter dan 10? Dan kijk je naar de som van de zijden. Je moet de kwadraten vergelijken.",
+    "Koos je nee, want 10 is groter dan 8? Dan denk je dat de langste zijde dat verbiedt. Reken a² + b² en c² na. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Is een driehoek met zijden 6 cm, 8 cm en 10 cm rechthoekig? Wat klopt?",
+   "ctx": "Controleer of een driehoek rechthoekig is: kwadrateer de twee korte zijden, tel ze op en vergelijk met het kwadraat van de langste zijde. Is a² + b² = c², dan is de driehoek rechthoekig. Is het niet gelijk, dan niet."
+  },
+  {
+   "v": "Kan een driehoek met zijden 5, 6 en 9 cm een rechte hoek hebben?",
+   "o": [
+    "ja, want 5 + 6 = 11 en dat is groter dan 9",
+    "ja, want 9 is de langste zijde",
+    "nee, want 25 + 36 = 61 en dat is niet 81",
+    "nee, want 5 is te kort"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Zoek je de schuine zijde, dan tel je de kwadraten op. Zoek je een rechthoekszijde, dan trek je af: b² = c² − a². Neem daarna de wortel. Controleer of een driehoek rechthoekig is door te kijken of a² + b² gelijk is aan c².",
+   "uo": [
+    "Koos je ja, want 5 + 6 = 11 en dat is groter dan 9? Dan vergelijk je de zijden zonder kwadraat. Je moet de kwadraten vergelijken.",
+    "Koos je ja, want 9 is de langste zijde? Dan denk je dat de langste zijde genoeg is. Reken a² + b² en c² na. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: a² + b² is niet gelijk aan c², dus geen rechte hoek.",
+    "Koos je nee, want 5 is te kort? Dan denk je dat de lengte van één zijde beslist. Reken a² + b² en c² na. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Kan een driehoek met zijden 5, 6 en 9 cm een rechte hoek hebben?",
+   "ctx": "Controleer of een driehoek rechthoekig is: kwadrateer de twee korte zijden, tel ze op en vergelijk met het kwadraat van de langste zijde. Is a² + b² = c², dan is de driehoek rechthoekig. Is het niet gelijk, dan niet."
+  },
+  {
+   "v": "Een rechthoek heeft een diagonaal van 17 cm en is 15 cm lang. Hoe breed is hij?",
+   "o": [
+    "2 cm",
+    "8 cm",
+    "32 cm",
+    "64 cm"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Zoek je de schuine zijde, dan tel je de kwadraten op. Zoek je een rechthoekszijde, dan trek je af: b² = c² − a². Neem daarna de wortel. Controleer of een driehoek rechthoekig is door te kijken of a² + b² gelijk is aan c².",
+   "uo": [
+    "Koos je 2 cm? Dan trek je de maten zonder kwadraat van elkaar af. Je moet eerst kwadrateren. Zo hoort het: 289 − 225 = 64 en de wortel uit 64 is 8.",
+    "Klopt: 289 − 225 = 64 en de wortel uit 64 is 8, dus het antwoord is 8 cm.",
+    "Koos je 32 cm? Dan tel je de maten op. Je moet kwadrateren, aftrekken en dan de wortel nemen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 64 cm? Dan vergeet je de wortel. 64 is het kwadraat van de breedte. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een rechthoek heeft een diagonaal van 17 cm en is 15 cm lang. Hoe breed is hij?",
+   "ctx": "In een rechthoek is de diagonaal de schuine zijde c, en zijn de lengte en de breedte de rechthoekszijden a en b. Een rechthoek met diagonaal 10 cm en lengte 8 cm is 6 cm breed."
+  },
+  {
+   "v": "Een brandweerwagen zet een ladder van 17 m neer, 8 m van de gevel. Tot welke hoogte komt de top?",
+   "o": [
+    "25 m",
+    "225 m",
+    "9 m",
+    "15 m"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "Zoek je de schuine zijde, dan tel je de kwadraten op. Zoek je een rechthoekszijde, dan trek je af: b² = c² − a². Neem daarna de wortel. Controleer of een driehoek rechthoekig is door te kijken of a² + b² gelijk is aan c².",
+   "uo": [
+    "Koos je 25 m? Dan tel je de maten op. Je moet kwadrateren, aftrekken en dan de wortel nemen. Zo hoort het: 289 − 64 = 225 en de wortel uit 225 is 15.",
+    "Koos je 225 m? Dan vergeet je de wortel. 225 is het kwadraat van de hoogte. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 9 m? Dan trek je de maten zonder kwadraat van elkaar af. Je moet eerst kwadrateren. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 289 − 64 = 225 en de wortel uit 225 is 15. Dit is de juiste stap in de som."
+   ],
+   "uh": "Een brandweerwagen zet een ladder van 17 m neer, 8 m van de gevel. Tot welke hoogte komt de top?",
+   "ctx": "Een ladder tegen een muur vormt een rechthoekige driehoek: de ladder is de schuine zijde c, de muur en de grond zijn de rechthoekszijden. Een ladder van 5 m met zijn voet 3 m van de muur reikt 4 m hoog."
+  },
+  {
+   "v": "Een scherm heeft een diagonaal van 50 cm en is 40 cm breed. Hoe hoog is het scherm?",
+   "o": [
+    "30 cm",
+    "90 cm",
+    "900 cm",
+    "10 cm"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "Zoek je de schuine zijde, dan tel je de kwadraten op. Zoek je een rechthoekszijde, dan trek je af: b² = c² − a². Neem daarna de wortel. Controleer of een driehoek rechthoekig is door te kijken of a² + b² gelijk is aan c².",
+   "uo": [
+    "Klopt: 2 500 − 1 600 = 900 en de wortel uit 900 is 30.",
+    "Koos je 90 cm? Dan tel je de maten op. Je moet kwadrateren, aftrekken en dan de wortel nemen. Zo hoort het: 2 500 − 1 600 = 900 en de wortel uit 900 is 30.",
+    "Koos je 900 cm? Dan vergeet je de wortel. 900 is het kwadraat van de hoogte. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 10 cm? Dan trek je de maten zonder kwadraat van elkaar af. Je moet eerst kwadrateren. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een scherm heeft een diagonaal van 50 cm en is 40 cm breed. Hoe hoog is het scherm?",
+   "ctx": "In een rechthoek is de diagonaal de schuine zijde c, en zijn de lengte en de breedte de rechthoekszijden a en b. Een rechthoek met diagonaal 10 cm en lengte 8 cm is 6 cm breed."
+  },
+  {
+   "v": "Een rechthoekige driehoek heeft c = 10 cm en a = 5 cm. Hoe lang is b, op een decimaal?",
+   "o": [
+    "5 cm",
+    "75 cm",
+    "8,7 cm",
+    "11,2 cm"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 2,
+   "u": "Zoek je de schuine zijde, dan tel je de kwadraten op. Zoek je een rechthoekszijde, dan trek je af: b² = c² − a². Neem daarna de wortel. Controleer of een driehoek rechthoekig is door te kijken of a² + b² gelijk is aan c².",
+   "uo": [
+    "Koos je 5 cm? Dan trek je de maten zonder kwadraat van elkaar af. Je moet eerst kwadrateren. Zo hoort het: 100 − 25 = 75 en de wortel uit 75 is ongeveer 8,7.",
+    "Koos je 75 cm? Dan vergeet je de wortel. 75 is het kwadraat van de zijde. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 100 − 25 = 75 en de wortel uit 75 is ongeveer 8,7.",
+    "Koos je 11,2 cm? Dan tel je de kwadraten op in plaats van af. De schuine zijde is hier gegeven. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een rechthoekige driehoek heeft c = 10 cm en a = 5 cm. Hoe lang is b, op een decimaal?",
+   "ctx": "Is de uitkomst geen heel getal, dan gebruik je de rekenmachine en rond je af. Bij c = 7 en a = 4 is b² = 49 − 16 = 33 en b ≈ 5,7. Rond pas aan het eind af."
+  },
+  {
+   "v": "Een bouwvakker meet zijden van 0,9 m, 4 m en 4,1 m. Is de hoek tussen de korte zijden recht?",
+   "o": [
+    "nee, want 0,9 + 4 is niet gelijk aan 4,1",
+    "ja, want 0,81 + 16 = 16,81 = 4,1²",
+    "ja, want 4,1 is de langste zijde",
+    "nee, want 0,9 is te kort"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Zoek je de schuine zijde, dan tel je de kwadraten op. Zoek je een rechthoekszijde, dan trek je af: b² = c² − a². Neem daarna de wortel. Controleer of een driehoek rechthoekig is door te kijken of a² + b² gelijk is aan c².",
+   "uo": [
+    "Koos je nee, want 0,9 + 4 is niet gelijk aan 4,1? Dan vergelijk je de zijden zonder kwadraat. Je moet de kwadraten vergelijken.",
+    "Klopt: a² + b² is gelijk aan c², dus de hoek is recht.",
+    "Koos je ja, want 4,1 is de langste zijde? Dan denk je dat de langste zijde genoeg is. Reken a² + b² en c² na. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je nee, want 0,9 is te kort? Dan denk je dat de lengte van één zijde beslist. Reken a² + b² en c² na. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een bouwvakker meet zijden van 0,9 m, 4 m en 4,1 m. Is de hoek tussen de korte zijden recht?",
+   "ctx": "Controleer of een driehoek rechthoekig is: kwadrateer de twee korte zijden, tel ze op en vergelijk met het kwadraat van de langste zijde. Is a² + b² = c², dan is de driehoek rechthoekig. Is het niet gelijk, dan niet."
+  },
+  {
+   "v": "Een tentdoek hangt van de nok, 2,5 m schuin, naar een punt 1,5 m van het midden. Hoe hoog is de nok?",
+   "o": [
+    "4 m",
+    "1 m",
+    "2,9 m",
+    "2 m"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "Zoek je de schuine zijde, dan tel je de kwadraten op. Zoek je een rechthoekszijde, dan trek je af: b² = c² − a². Neem daarna de wortel. Controleer of een driehoek rechthoekig is door te kijken of a² + b² gelijk is aan c².",
+   "uo": [
+    "Koos je 4 m? Dan vergeet je de wortel. 4 is het kwadraat van de hoogte. Zo hoort het: 6,25 − 2,25 = 4 en de wortel uit 4 is 2.",
+    "Koos je 1 m? Dan trek je de maten zonder kwadraat van elkaar af. Je moet eerst kwadrateren. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 2,9 m? Dan tel je de kwadraten op in plaats van af. De schuine zijde is hier gegeven. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 6,25 − 2,25 = 4 en de wortel uit 4 is 2, dus het antwoord is 2 m."
+   ],
+   "uh": "Een tentdoek hangt van de nok, 2,5 m schuin, naar een punt 1,5 m van het midden. Hoe hoog is de nok?",
+   "ctx": "Ken je de schuine zijde c en één rechthoekszijde a, en zoek je de andere rechthoekszijde, dan geldt b² = c² − a². Je trekt dus af in plaats van op te tellen, en daarna neem je de wortel. De schuine zijde is altijd de langste zijde."
+  },
+  {
+   "v": "Een leerling vindt b² = 64 en antwoordt b = 32, omdat hij door 2 deelt. Wat is de juiste stap?",
+   "o": [
+    "de wortel nemen, dus b = 8",
+    "delen door 2 is goed, dus b = 32",
+    "optellen bij 64, dus b = 128",
+    "aftrekken van 64, dus b = 0"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 1,
+   "u": "Zoek je de schuine zijde, dan tel je de kwadraten op. Zoek je een rechthoekszijde, dan trek je af: b² = c² − a². Neem daarna de wortel. Controleer of een driehoek rechthoekig is door te kijken of a² + b² gelijk is aan c².",
+   "uo": [
+    "Klopt: de wortel uit 64 is 8, want 8 · 8 = 64, dus het antwoord is de wortel nemen, dus b = 8.",
+    "Koos je delen door 2 is goed, dus b = 32? Dan keur je het delen goed. Je moet de wortel nemen, niet delen. Zo hoort het: de wortel uit 64 is 8, want 8 · 8 = 64.",
+    "Koos je optellen bij 64, dus b = 128? Dan tel je de getallen op. Je moet de wortel nemen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je aftrekken van 64, dus b = 0? Dan trek je het getal van zichzelf af. Je moet de wortel nemen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een leerling vindt b² = 64 en antwoordt b = 32, omdat hij door 2 deelt. Wat is de juiste stap?",
+   "ctx": "Bij a = 3 en c = 5 is b² = 25 − 9 = 16, dus b = 4. De schuine zijde c is altijd groter dan elke rechthoekszijde. Daarom staat c² vooraan in de aftrekking."
+  },
+  {
+   "v": "Een rechthoek heeft een diagonaal van 13 cm en een breedte van 5 cm. Wat is de omtrek?",
+   "o": [
+    "17 cm (verkeerde bewerking)",
+    "60 cm (eenheid vergeten)",
+    "34 cm",
+    "26 cm (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Zoek je de schuine zijde, dan tel je de kwadraten op. Zoek je een rechthoekszijde, dan trek je af: b² = c² − a². Neem daarna de wortel. Controleer of een driehoek rechthoekig is door te kijken of a² + b² gelijk is aan c².",
+   "uo": [
+    "Koos je 17 cm (verkeerde bewerking)? Dan tel je alleen de lengte en de breedte op. De omtrek is twee keer zoveel. Zo hoort het: de lengte is 12 cm en 2 · (12 + 5) = 34 cm.",
+    "Koos je 60 cm (eenheid vergeten)? Dan neem je de oppervlakte 12 · 5. De omtrek is een lengte. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: de lengte is 12 cm en 2 · (12 + 5) = 34 cm. Dit is de juiste stap in de som.",
+    "Koos je 26 cm (andere stap)? Dan neem je twee keer de diagonaal. Eerst moet je de lengte berekenen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een rechthoek heeft een diagonaal van 13 cm en een breedte van 5 cm. Wat is de omtrek?",
+   "ctx": "In een rechthoek is de diagonaal de schuine zijde c, en zijn de lengte en de breedte de rechthoekszijden a en b. Een rechthoek met diagonaal 10 cm en lengte 8 cm is 6 cm breed."
+  },
+  {
+   "v": "Een kabel van 26 m loopt van een paal naar de grond, 10 m van de voet. Hoe hoog zit hij vast?",
+   "o": [
+    "36 m",
+    "24 m",
+    "576 m",
+    "16 m"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Zoek je de schuine zijde, dan tel je de kwadraten op. Zoek je een rechthoekszijde, dan trek je af: b² = c² − a². Neem daarna de wortel. Controleer of een driehoek rechthoekig is door te kijken of a² + b² gelijk is aan c².",
+   "uo": [
+    "Koos je 36 m? Dan tel je de maten op. Je moet kwadrateren, aftrekken en dan de wortel nemen. Zo hoort het: 676 − 100 = 576 en de wortel uit 576 is 24.",
+    "Klopt: 676 − 100 = 576 en de wortel uit 576 is 24. Dit is de juiste stap in de som.",
+    "Koos je 576 m? Dan vergeet je de wortel. 576 is het kwadraat van de hoogte. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 16 m? Dan trek je de maten zonder kwadraat van elkaar af. Je moet eerst kwadrateren. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een kabel van 26 m loopt van een paal naar de grond, 10 m van de voet. Hoe hoog zit hij vast?",
+   "ctx": "Een ladder tegen een muur vormt een rechthoekige driehoek: de ladder is de schuine zijde c, de muur en de grond zijn de rechthoekszijden. Een ladder van 5 m met zijn voet 3 m van de muur reikt 4 m hoog."
+  },
+  {
+   "v": "Een glijbaan van 3 m loopt naar een punt op 2 m van de trapvoet. Hoe hoog is de top, op een decimaal?",
+   "o": [
+    "1 m (verkeerde bewerking)",
+    "5 m (eenheid vergeten)",
+    "3,6 m (andere stap)",
+    "2,2 m"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Zoek je de schuine zijde, dan tel je de kwadraten op. Zoek je een rechthoekszijde, dan trek je af: b² = c² − a². Neem daarna de wortel. Controleer of een driehoek rechthoekig is door te kijken of a² + b² gelijk is aan c².",
+   "uo": [
+    "Koos je 1 m (verkeerde bewerking)? Dan trek je de maten zonder kwadraat van elkaar af. Je moet eerst kwadrateren. Zo hoort het: 9 − 4 = 5 en de wortel uit 5 is ongeveer 2,2.",
+    "Koos je 5 m (eenheid vergeten)? Dan vergeet je de wortel. 5 is het kwadraat van de hoogte. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 3,6 m (andere stap)? Dan tel je de kwadraten op in plaats van af. De schuine zijde is hier gegeven. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 9 − 4 = 5 en de wortel uit 5 is ongeveer 2,2."
+   ],
+   "uh": "Een glijbaan van 3 m loopt naar een punt op 2 m van de trapvoet. Hoe hoog is de top, op een decimaal?",
+   "ctx": "Is de uitkomst geen heel getal, dan gebruik je de rekenmachine en rond je af. Bij c = 7 en a = 4 is b² = 49 − 16 = 33 en b ≈ 5,7. Rond pas aan het eind af."
+  },
+  {
+   "v": "Welke drie zijden horen bij een rechthoekige driehoek?",
+   "o": [
+    "7 cm, 24 cm en 25 cm",
+    "4 cm, 5 cm en 7 cm (verkeerde bewerking)",
+    "6 cm, 7 cm en 10 cm (eenheid vergeten)",
+    "8 cm, 9 cm en 12 cm (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Zoek je de schuine zijde, dan tel je de kwadraten op. Zoek je een rechthoekszijde, dan trek je af: b² = c² − a². Neem daarna de wortel. Controleer of een driehoek rechthoekig is door te kijken of a² + b² gelijk is aan c².",
+   "uo": [
+    "Klopt: 49 + 576 = 625 en 25² is 625, dus het antwoord is 7 cm, 24 cm en 25 cm.",
+    "Koos je 4 cm, 5 cm en 7 cm (verkeerde bewerking)? Dan kies je zijden die niet kloppen. 16 + 25 = 41, en dat is niet 49. Zo hoort het: 49 + 576 = 625 en 25² is 625.",
+    "Koos je 6 cm, 7 cm en 10 cm (eenheid vergeten)? Dan kies je zijden die niet kloppen. 36 + 49 = 85, en dat is niet 100. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 8 cm, 9 cm en 12 cm (andere stap)? Dan kies je zijden die bijna kloppen. 64 + 81 = 145, en dat is niet 144. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke drie zijden horen bij een rechthoekige driehoek?",
+   "ctx": "Controleer of een driehoek rechthoekig is: kwadrateer de twee korte zijden, tel ze op en vergelijk met het kwadraat van de langste zijde. Is a² + b² = c², dan is de driehoek rechthoekig. Is het niet gelijk, dan niet."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "In een rechthoekige driehoek is de schuine zijde 10 centimeter en een rechthoekszijde 6 centimeter. Een leerling berekent de andere rechthoekszijde en schrijft zijn tussenstappen op.",
+   "v": "Bereken de andere rechthoekszijde.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "b² = c² − a² (1p). b² = 100 − 36 = 64 (1p). b is de wortel uit 64, dus 8 cm (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een ladder van 6,5 meter staat met zijn voet 2,5 meter van de muur. Een leerling berekent hoe hoog de ladder tegen de muur reikt en let op de eenheid van zijn antwoord.",
+   "v": "Bereken hoe hoog de ladder reikt.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "De ladder is de schuine zijde (1p). h² = 42,25 − 6,25 = 36 (1p). h = 6 m (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een rechthoek heeft een diagonaal van 17 centimeter en een lengte van 15 centimeter. Een leerling berekent de breedte van de rechthoek en laat zien dat de diagonaal de schuine zijde is.",
+   "v": "Bereken de breedte van de rechthoek.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "De diagonaal is de schuine zijde (1p). b² = 289 − 225 = 64 (1p). De breedte is 8 cm (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling meet een driehoek met zijden van 6 centimeter, 8 centimeter en 10 centimeter en wil weten of de driehoek een rechte hoek heeft. Hij gebruikt de stelling van Pythagoras.",
+   "v": "Controleer of de driehoek rechthoekig is.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "a² + b² = 36 + 64 = 100 (1p). c² = 10² = 100 (1p). Gelijk, dus de driehoek is rechthoekig (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een rechthoekige driehoek heeft een schuine zijde van 7 centimeter en een rechthoekszijde van 4 centimeter. Een leerling gebruikt de rekenmachine en rondt het antwoord af op een decimaal.",
+   "v": "Bereken de andere zijde, afgerond op een decimaal.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "b² = 49 − 16 = 33 (1p). De wortel uit 33 is ongeveer 5,74 (1p). Afgerond is dat 5,7 cm (1p)."
+  }
+ ]
+}
