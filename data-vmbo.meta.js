@@ -1748,6 +1748,27 @@ var VAKKEN_VMBO = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "C3",
+      "lo": "wi.C.3",
+      "gs": 2,
+      "naam": "De schuine zijde berekenen met de stelling van Pythagoras",
+      "beschrijving": "Je herkent de schuine zijde van een rechthoekige driehoek, gebruikt a² + b² = c² en rekent de schuine zijde uit voor ladders, schermen, diagonalen en afstanden, met en zonder rekenmachine.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Schuine zijde en formule",
+       "Kwadraten en wortels",
+       "De schuine zijde met een heel getal",
+       "Afronden met de rekenmachine",
+       "Toepassingen: ladder, diagonaal, afstand"
+      ],
+      "nSv": 27,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },

@@ -56658,6 +56658,688 @@ var VAKKEN_VMBO = [
         "u": "De rechthoek is 6 m bij 3 m (1p). Omtrek 2 · (6 + 3) = 18 m (1p). Oppervlakte 6 · 3 = 18 m² (1p)."
        }
       ]
+     },
+     {
+      "id": "C3",
+      "lo": "wi.C.3",
+      "gs": 2,
+      "naam": "De schuine zijde berekenen met de stelling van Pythagoras",
+      "beschrijving": "Je herkent de schuine zijde van een rechthoekige driehoek, gebruikt a² + b² = c² en rekent de schuine zijde uit voor ladders, schermen, diagonalen en afstanden, met en zonder rekenmachine.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Schuine zijde en formule",
+       "Kwadraten en wortels",
+       "De schuine zijde met een heel getal",
+       "Afronden met de rekenmachine",
+       "Toepassingen: ladder, diagonaal, afstand"
+      ],
+      "sam": "In een rechthoekige driehoek geldt a² + b² = c², met c de schuine zijde. Kwadrateer a en b, tel ze op en neem de wortel. Bij 3 en 4 is c = 5, bij 6 en 8 is c = 10. Is de uitkomst geen heel getal, gebruik dan de rekenmachine en rond af op het eind.",
+      "begrippen": [
+       {
+        "t": "Rechthoekige driehoek",
+        "d": "Een driehoek met een hoek van 90 graden."
+       },
+       {
+        "t": "Rechthoekszijde",
+        "d": "Een zijde die aan de rechte hoek ligt, in de formule a of b."
+       },
+       {
+        "t": "Schuine zijde",
+        "d": "De langste zijde, tegenover de rechte hoek, in de formule c."
+       },
+       {
+        "t": "Stelling van Pythagoras",
+        "d": "In een rechthoekige driehoek geldt a² + b² = c²."
+       },
+       {
+        "t": "Kwadraat",
+        "d": "Een getal met zichzelf vermenigvuldigd, zoals 5² = 25."
+       },
+       {
+        "t": "Wortel",
+        "d": "Het omgekeerde van een kwadraat; de wortel uit 25 is 5."
+       },
+       {
+        "t": "Diagonaal",
+        "d": "Een lijn van hoek naar hoek in een rechthoek of vierkant."
+       },
+       {
+        "t": "Rechte hoek",
+        "d": "Een hoek van precies 90 graden."
+       },
+       {
+        "t": "Drietal",
+        "d": "Drie hele getallen die een rechthoekige driehoek vormen, zoals 3-4-5."
+       },
+       {
+        "t": "Afronden",
+        "d": "Een getal korter opschrijven, bijvoorbeeld op een decimaal."
+       },
+       {
+        "t": "Rekenmachine",
+        "d": "Een hulpmiddel om de wortel van een getal te bepalen."
+       },
+       {
+        "t": "Loodrecht",
+        "d": "Onder een hoek van 90 graden op elkaar."
+       }
+      ],
+      "sv": [
+       {
+        "v": "Welke zijde noem je de schuine zijde van een rechthoekige driehoek?",
+        "o": [
+         "de kortste zijde (verkeerde bewerking)",
+         "de langste zijde, tegenover de rechte hoek",
+         "een zijde die naast de rechte hoek ligt (eenheid vergeten)",
+         "elke zijde van de driehoek (andere stap)"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 0,
+        "u": "Je gebruikt de stelling van Pythagoras alleen in een rechthoekige driehoek. Kwadrateer de twee rechthoekszijden, tel ze op en neem daarna de wortel: dan heb je de schuine zijde. Vergeet de wortel niet.",
+        "uo": [
+         "Koos je de kortste zijde (verkeerde bewerking)? Dan kies je de kortste zijde. De schuine zijde is juist de langste. Zo hoort het: de schuine zijde ligt tegenover de rechte hoek en is de langste.",
+         "Klopt: de schuine zijde ligt tegenover de rechte hoek en is de langste.",
+         "Koos je een zijde die naast de rechte hoek ligt (eenheid vergeten)? Dan kies je een rechthoekszijde. De schuine zijde ligt tegenover de rechte hoek.",
+         "Koos je elke zijde van de driehoek (andere stap)? Dan denk je dat alle zijden zo heten. Alleen de zijde tegenover de rechte hoek is de schuine zijde."
+        ],
+        "uh": "Welke zijde noem je de schuine zijde van een rechthoekige driehoek?"
+       },
+       {
+        "v": "Welke formule hoort bij de stelling van Pythagoras?",
+        "o": [
+         "a + b = c (verkeerde bewerking)",
+         "a · b = c (eenheid vergeten)",
+         "a² − b² = c² (andere stap)",
+         "a² + b² = c²"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 0,
+        "u": "Je gebruikt de stelling van Pythagoras alleen in een rechthoekige driehoek. Kwadrateer de twee rechthoekszijden, tel ze op en neem daarna de wortel: dan heb je de schuine zijde. Vergeet de wortel niet.",
+        "uo": [
+         "Koos je a + b = c (verkeerde bewerking)? Dan tel je de zijden op zonder kwadraat. Elke zijde moet eerst in het kwadraat. Zo hoort het: de kwadraten van de rechthoekszijden zijn samen het kwadraat van de schuine zijde.",
+         "Koos je a · b = c (eenheid vergeten)? Dan vermenigvuldig je de zijden. De stelling gaat over kwadraten die je optelt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je a² − b² = c² (andere stap)? Dan trek je de kwadraten af. Je moet de kwadraten van a en b optellen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: de kwadraten van de rechthoekszijden zijn samen het kwadraat van de schuine zijde."
+        ],
+        "uh": "Welke formule hoort bij de stelling van Pythagoras?"
+       },
+       {
+        "v": "Hoeveel is 3² + 4²?",
+        "o": [
+         "25",
+         "49 (verkeerde bewerking)",
+         "14 (eenheid vergeten)",
+         "12 (andere stap)"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 1,
+        "u": "Je gebruikt de stelling van Pythagoras alleen in een rechthoekige driehoek. Kwadrateer de twee rechthoekszijden, tel ze op en neem daarna de wortel: dan heb je de schuine zijde. Vergeet de wortel niet.",
+        "uo": [
+         "Klopt: 9 + 16 = 25, dus het antwoord is 25. Dit is de juiste stap in de som.",
+         "Koos je 49 (verkeerde bewerking)? Dan tel je eerst 3 en 4 op en kwadrateer dan. Kwadrateer elk getal apart. Zo hoort het: 9 + 16 = 25.",
+         "Koos je 14 (eenheid vergeten)? Dan verdubbel je de getallen: 6 + 8. Een kwadraat is een getal keer zichzelf. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 12 (andere stap)? Dan vermenigvuldig je 3 en 4. Je moet beide eerst in het kwadraat zetten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel is 3² + 4²?"
+       },
+       {
+        "v": "Hoeveel is de wortel uit 25?",
+        "o": [
+         "12,5",
+         "625",
+         "5",
+         "25"
+        ],
+        "c": 2,
+        "d": 1,
+        "s": 1,
+        "u": "Je gebruikt de stelling van Pythagoras alleen in een rechthoekige driehoek. Kwadrateer de twee rechthoekszijden, tel ze op en neem daarna de wortel: dan heb je de schuine zijde. Vergeet de wortel niet.",
+        "uo": [
+         "Koos je 12,5? Dan deel je 25 door 2. De wortel is het getal dat met zichzelf 25 geeft. Zo hoort het: 5 · 5 = 25.",
+         "Koos je 625? Dan kwadrateer je 25. De wortel is het omgekeerde van het kwadraat. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 5 · 5 = 25, dus het antwoord is 5. Dit is de juiste stap in de som.",
+         "Koos je 25? Dan laat je het getal staan. De wortel is kleiner. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel is de wortel uit 25?"
+       },
+       {
+        "v": "In welk soort driehoek gebruik je de stelling van Pythagoras?",
+        "o": [
+         "in elke driehoek",
+         "in een rechthoekige driehoek",
+         "alleen in een gelijkzijdige driehoek",
+         "alleen in een stompe driehoek"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 0,
+        "u": "Je gebruikt de stelling van Pythagoras alleen in een rechthoekige driehoek. Kwadrateer de twee rechthoekszijden, tel ze op en neem daarna de wortel: dan heb je de schuine zijde. Vergeet de wortel niet.",
+        "uo": [
+         "Koos je in elke driehoek? Dan denk je dat het altijd werkt. Je hebt een rechte hoek nodig. Zo hoort het: de stelling geldt alleen als er een rechte hoek is.",
+         "Klopt: de stelling geldt alleen als er een rechte hoek is.",
+         "Koos je alleen in een gelijkzijdige driehoek? Dan denk je aan de driehoek met drie gelijke zijden. Hier gaat het om een rechte hoek.",
+         "Koos je alleen in een stompe driehoek? Dan denk je aan een stompe hoek. Je hebt een rechte hoek nodig. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "In welk soort driehoek gebruik je de stelling van Pythagoras?"
+       },
+       {
+        "v": "Welke letter staat voor de schuine zijde in a² + b² = c²?",
+        "o": [
+         "a",
+         "b",
+         "a en b samen",
+         "c"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 0,
+        "u": "Je gebruikt de stelling van Pythagoras alleen in een rechthoekige driehoek. Kwadrateer de twee rechthoekszijden, tel ze op en neem daarna de wortel: dan heb je de schuine zijde. Vergeet de wortel niet.",
+        "uo": [
+         "Koos je a? Dan kies je een rechthoekszijde. De schuine zijde is c. Zo hoort het: de schuine zijde staat alleen aan de rechterkant van de formule.",
+         "Koos je b? Dan kies je een rechthoekszijde. De schuine zijde is c. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je a en b samen? Dan kies je beide rechthoekszijden. De schuine zijde is c. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: de schuine zijde staat alleen aan de rechterkant van de formule."
+        ],
+        "uh": "Welke letter staat voor de schuine zijde in a² + b² = c²?"
+       },
+       {
+        "v": "Wat levert 6 in het kwadraat op?",
+        "o": [
+         "36",
+         "12 (verkeerde bewerking)",
+         "8 (eenheid vergeten)",
+         "66 (andere stap)"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 1,
+        "u": "Je gebruikt de stelling van Pythagoras alleen in een rechthoekige driehoek. Kwadrateer de twee rechthoekszijden, tel ze op en neem daarna de wortel: dan heb je de schuine zijde. Vergeet de wortel niet.",
+        "uo": [
+         "Klopt: 6 · 6 = 36, dus het antwoord is 36. Dit is de juiste stap in de som.",
+         "Koos je 12 (verkeerde bewerking)? Dan neem je 6 · 2. Een kwadraat is een getal keer zichzelf. Zo hoort het: 6 · 6 = 36.",
+         "Koos je 8 (eenheid vergeten)? Dan tel je 6 en 2 op. De 2 geeft het kwadraat aan. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 66 (andere stap)? Dan schrijf je 6 twee keer achter elkaar. Je moet 6 maal 6 doen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat levert 6 in het kwadraat op?"
+       },
+       {
+        "v": "Een rechthoekige driehoek heeft rechthoekszijden van 3 cm en 4 cm. Bereken c.",
+        "o": [
+         "7 cm",
+         "25 cm",
+         "5 cm",
+         "12 cm"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 2,
+        "u": "Je gebruikt de stelling van Pythagoras alleen in een rechthoekige driehoek. Kwadrateer de twee rechthoekszijden, tel ze op en neem daarna de wortel: dan heb je de schuine zijde. Vergeet de wortel niet.",
+        "uo": [
+         "Koos je 7 cm? Dan tel je de zijden op. Je moet kwadrateren, optellen en dan de wortel nemen. Zo hoort het: c² = 9 + 16 = 25 en de wortel uit 25 is 5.",
+         "Koos je 25 cm? Dan vergeet je de wortel. 25 is c², niet c. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: c² = 9 + 16 = 25 en de wortel uit 25 is 5. Dit is de juiste stap in de som.",
+         "Koos je 12 cm? Dan vermenigvuldig je de zijden. Je moet de kwadraten optellen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een rechthoekige driehoek heeft rechthoekszijden van 3 cm en 4 cm. Bereken c.",
+        "ctx": "Zo reken je c uit: kwadrateer a en b, tel de uitkomsten op en neem de wortel. Bij a = 3 en b = 4 is c² = 9 + 16 = 25, dus c = 5. De wortel nemen is de laatste stap."
+       },
+       {
+        "v": "Bereken de schuine zijde als a = 6 cm en b = 8 cm.",
+        "o": [
+         "14 cm",
+         "10 cm",
+         "100 cm",
+         "48 cm"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 2,
+        "u": "Je gebruikt de stelling van Pythagoras alleen in een rechthoekige driehoek. Kwadrateer de twee rechthoekszijden, tel ze op en neem daarna de wortel: dan heb je de schuine zijde. Vergeet de wortel niet.",
+        "uo": [
+         "Koos je 14 cm? Dan tel je de zijden op. Je moet kwadrateren, optellen en dan de wortel nemen. Zo hoort het: 36 + 64 = 100 en de wortel uit 100 is 10.",
+         "Klopt: 36 + 64 = 100 en de wortel uit 100 is 10. Dit is de juiste stap in de som.",
+         "Koos je 100 cm? Dan vergeet je de wortel. 100 is c², niet c. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 48 cm? Dan vermenigvuldig je de zijden. Je moet de kwadraten optellen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bereken de schuine zijde als a = 6 cm en b = 8 cm.",
+        "ctx": "Zo reken je c uit: kwadrateer a en b, tel de uitkomsten op en neem de wortel. Bij a = 3 en b = 4 is c² = 9 + 16 = 25, dus c = 5. De wortel nemen is de laatste stap."
+       },
+       {
+        "v": "Met a = 5 cm en b = 12 cm: hoe lang is c?",
+        "o": [
+         "17 cm",
+         "169 cm",
+         "60 cm",
+         "13 cm"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 2,
+        "u": "Je gebruikt de stelling van Pythagoras alleen in een rechthoekige driehoek. Kwadrateer de twee rechthoekszijden, tel ze op en neem daarna de wortel: dan heb je de schuine zijde. Vergeet de wortel niet.",
+        "uo": [
+         "Koos je 17 cm? Dan tel je de zijden op. Je moet kwadrateren, optellen en dan de wortel nemen. Zo hoort het: 25 + 144 = 169 en de wortel uit 169 is 13.",
+         "Koos je 169 cm? Dan vergeet je de wortel. 169 is c², niet c. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 60 cm? Dan vermenigvuldig je de zijden. Je moet de kwadraten optellen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 25 + 144 = 169 en de wortel uit 169 is 13. Dit is de juiste stap in de som."
+        ],
+        "uh": "Met a = 5 cm en b = 12 cm: hoe lang is c?",
+        "ctx": "Er zijn drietallen waarbij alle zijden hele getallen zijn: 3-4-5, 6-8-10, 5-12-13 en 8-15-17. Vermenigvuldig je alle drie de zijden met hetzelfde getal, dan blijft het een rechthoekige driehoek. 9-12-15 is dus ook zo’n drietal."
+       },
+       {
+        "v": "In een rechthoekige driehoek is a² = 9 en b² = 16. Hoe groot is c²?",
+        "o": [
+         "25",
+         "7",
+         "5",
+         "144"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 1,
+        "u": "Je gebruikt de stelling van Pythagoras alleen in een rechthoekige driehoek. Kwadrateer de twee rechthoekszijden, tel ze op en neem daarna de wortel: dan heb je de schuine zijde. Vergeet de wortel niet.",
+        "uo": [
+         "Klopt: c² is de som van a² en b², dus het antwoord is 25.",
+         "Koos je 7? Dan trek je de wortels van 9 en 16 op. Je moet 9 en 16 zelf optellen. Zo hoort het: c² is de som van a² en b².",
+         "Koos je 5? Dan neem je al de wortel. Gevraagd is c², dus nog niet de wortel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 144? Dan vermenigvuldig je 9 en 16. Je moet ze optellen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "In een rechthoekige driehoek is a² = 9 en b² = 16. Hoe groot is c²?",
+        "ctx": "Zo reken je c uit: kwadrateer a en b, tel de uitkomsten op en neem de wortel. Bij a = 3 en b = 4 is c² = 9 + 16 = 25, dus c = 5. De wortel nemen is de laatste stap."
+       },
+       {
+        "v": "Een driehoek met zijden 5, 12 en 13 cm heeft de rechte hoek tegenover de 13. Welke zijde is schuin?",
+        "o": [
+         "5 cm",
+         "12 cm",
+         "13 cm",
+         "alle drie"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 0,
+        "u": "Je gebruikt de stelling van Pythagoras alleen in een rechthoekige driehoek. Kwadrateer de twee rechthoekszijden, tel ze op en neem daarna de wortel: dan heb je de schuine zijde. Vergeet de wortel niet.",
+        "uo": [
+         "Koos je 5 cm? Dan kies je de kortste zijde. De schuine zijde is juist de langste. Zo hoort het: de schuine zijde ligt tegenover de rechte hoek.",
+         "Koos je 12 cm? Dan kies je een rechthoekszijde. De schuine zijde ligt tegenover de rechte hoek. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: de schuine zijde ligt tegenover de rechte hoek.",
+         "Koos je alle drie? Dan denk je dat alle zijden zo heten. Alleen de zijde tegenover de rechte hoek is de schuine zijde."
+        ],
+        "uh": "Een driehoek met zijden 5, 12 en 13 cm heeft de rechte hoek tegenover de 13. Welke zijde is schuin?",
+        "ctx": "In een rechthoekige driehoek zijn a en b de rechthoekszijden en c is de schuine zijde, tegenover de rechte hoek. De stelling van Pythagoras zegt a² + b² = c². De schuine zijde is altijd de langste zijde."
+       },
+       {
+        "v": "Bereken c voor a = 2 cm en b = 3 cm, afgerond op een decimaal.",
+        "o": [
+         "5 cm (verkeerde bewerking)",
+         "3,6 cm",
+         "13 cm (eenheid vergeten)",
+         "6 cm (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 3,
+        "u": "Je gebruikt de stelling van Pythagoras alleen in een rechthoekige driehoek. Kwadrateer de twee rechthoekszijden, tel ze op en neem daarna de wortel: dan heb je de schuine zijde. Vergeet de wortel niet.",
+        "uo": [
+         "Koos je 5 cm (verkeerde bewerking)? Dan tel je de zijden op. Je moet kwadrateren, optellen en dan de wortel nemen. Zo hoort het: c² = 13 en de wortel uit 13 is ongeveer 3,6.",
+         "Klopt: c² = 13 en de wortel uit 13 is ongeveer 3,6. Dit is de juiste stap in de som.",
+         "Koos je 13 cm (eenheid vergeten)? Dan vergeet je de wortel. 13 is c², niet c. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 6 cm (andere stap)? Dan vermenigvuldig je de zijden. Je moet de kwadraten optellen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bereken c voor a = 2 cm en b = 3 cm, afgerond op een decimaal.",
+        "ctx": "Is de uitkomst geen heel getal, dan gebruik je de rekenmachine en rond je af. Bij a = 2 en b = 3 is c² = 4 + 9 = 13 en c ≈ 3,6. Rond pas aan het eind af, niet tussendoor."
+       },
+       {
+        "v": "Een vierkant van 1 cm bij 1 cm heeft een diagonaal. Hoe lang is die, op een decimaal?",
+        "o": [
+         "2 cm (verkeerde bewerking)",
+         "1 cm (eenheid vergeten)",
+         "4 cm (andere stap)",
+         "1,4 cm"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 3,
+        "u": "Je gebruikt de stelling van Pythagoras alleen in een rechthoekige driehoek. Kwadrateer de twee rechthoekszijden, tel ze op en neem daarna de wortel: dan heb je de schuine zijde. Vergeet de wortel niet.",
+        "uo": [
+         "Koos je 2 cm (verkeerde bewerking)? Dan tel je de zijden op of vergeet je de wortel. 2 is c², niet c. Zo hoort het: c² = 2 en de wortel uit 2 is ongeveer 1,4.",
+         "Koos je 1 cm (eenheid vergeten)? Dan neem je een rechthoekszijde. De schuine zijde is langer. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 4 cm (andere stap)? Dan kwadrateer je de uitkomst nog eens. Je moet de wortel nemen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: c² = 2 en de wortel uit 2 is ongeveer 1,4. Dit is de juiste stap in de som."
+        ],
+        "uh": "Een vierkant van 1 cm bij 1 cm heeft een diagonaal. Hoe lang is die, op een decimaal?",
+        "ctx": "Is de uitkomst geen heel getal, dan gebruik je de rekenmachine en rond je af. Bij a = 2 en b = 3 is c² = 4 + 9 = 13 en c ≈ 3,6. Rond pas aan het eind af, niet tussendoor."
+       },
+       {
+        "v": "Een rechthoek is 12 m lang en 5 m breed. Hoe lang is de diagonaal?",
+        "o": [
+         "13 m",
+         "17 m",
+         "60 m",
+         "169 m"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 4,
+        "u": "Je gebruikt de stelling van Pythagoras alleen in een rechthoekige driehoek. Kwadrateer de twee rechthoekszijden, tel ze op en neem daarna de wortel: dan heb je de schuine zijde. Vergeet de wortel niet.",
+        "uo": [
+         "Klopt: 144 + 25 = 169 en de wortel uit 169 is 13. Dit is de juiste stap in de som.",
+         "Koos je 17 m? Dan tel je de lengte en de breedte op. Je moet kwadrateren, optellen en dan de wortel nemen. Zo hoort het: 144 + 25 = 169 en de wortel uit 169 is 13.",
+         "Koos je 60 m? Dan vermenigvuldig je lengte en breedte. Dat is bijna de oppervlakte. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 169 m? Dan vergeet je de wortel. 169 is het kwadraat van de diagonaal. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een rechthoek is 12 m lang en 5 m breed. Hoe lang is de diagonaal?",
+        "ctx": "Een rechthoek heeft twee diagonalen. Elke diagonaal is de schuine zijde van een rechthoekige driehoek met de lengte en de breedte van de rechthoek als rechthoekszijden. Bij een rechthoek van 12 m bij 5 m is de diagonaal 13 m."
+       },
+       {
+        "v": "Een ladder staat met zijn voet 1,5 m van de muur en reikt 2 m hoog. Hoe lang is de ladder?",
+        "o": [
+         "3,5 m",
+         "6,25 m",
+         "2,5 m",
+         "0,5 m"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 4,
+        "u": "Je gebruikt de stelling van Pythagoras alleen in een rechthoekige driehoek. Kwadrateer de twee rechthoekszijden, tel ze op en neem daarna de wortel: dan heb je de schuine zijde. Vergeet de wortel niet.",
+        "uo": [
+         "Koos je 3,5 m? Dan tel je 1,5 en 2 op. Je moet kwadrateren, optellen en dan de wortel nemen. Zo hoort het: 2,25 + 4 = 6,25 en de wortel uit 6,25 is 2,5.",
+         "Koos je 6,25 m? Dan vergeet je de wortel. 6,25 is het kwadraat van de ladderlengte. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 2,25 + 4 = 6,25 en de wortel uit 6,25 is 2,5.",
+         "Koos je 0,5 m? Dan trek je de afstanden van elkaar af. De ladder is de langste zijde. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een ladder staat met zijn voet 1,5 m van de muur en reikt 2 m hoog. Hoe lang is de ladder?",
+        "ctx": "Twee richtingen die loodrecht op elkaar staan, zoals oost en noord of een muur en de grond, vormen een rechte hoek. De afstand in een rechte lijn is dan de schuine zijde van een rechthoekige driehoek, bijvoorbeeld de ladder tegen een muur of de diagonaal van een scherm."
+       },
+       {
+        "v": "Een driehoekig zeil heeft een rechte hoek met zijden van 9 dm en 12 dm. Hoe lang is de derde zijde?",
+        "o": [
+         "21 cm",
+         "15 cm",
+         "225 cm",
+         "108 cm"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 2,
+        "u": "Je gebruikt de stelling van Pythagoras alleen in een rechthoekige driehoek. Kwadrateer de twee rechthoekszijden, tel ze op en neem daarna de wortel: dan heb je de schuine zijde. Vergeet de wortel niet.",
+        "uo": [
+         "Koos je 21 cm? Dan tel je de zijden op. Je moet kwadrateren, optellen en dan de wortel nemen. Zo hoort het: 81 + 144 = 225 en de wortel uit 225 is 15.",
+         "Klopt: 81 + 144 = 225 en de wortel uit 225 is 15. Dit is de juiste stap in de som.",
+         "Koos je 225 cm? Dan vergeet je de wortel. 225 is c², niet c. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 108 cm? Dan vermenigvuldig je de zijden. Je moet de kwadraten optellen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een driehoekig zeil heeft een rechte hoek met zijden van 9 dm en 12 dm. Hoe lang is de derde zijde?",
+        "ctx": "Er zijn drietallen waarbij alle zijden hele getallen zijn: 3-4-5, 6-8-10, 5-12-13 en 8-15-17. Vermenigvuldig je alle drie de zijden met hetzelfde getal, dan blijft het een rechthoekige driehoek. 9-12-15 is dus ook zo’n drietal."
+       },
+       {
+        "v": "Een veld is 24 m bij 7 m. Je loopt langs de diagonaal in plaats van langs twee zijden. Hoeveel scheelt dat?",
+        "o": [
+         "25 m",
+         "31 m",
+         "17 m",
+         "6 m"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 4,
+        "u": "Je gebruikt de stelling van Pythagoras alleen in een rechthoekige driehoek. Kwadrateer de twee rechthoekszijden, tel ze op en neem daarna de wortel: dan heb je de schuine zijde. Vergeet de wortel niet.",
+        "uo": [
+         "Koos je 25 m? Dan geef je de lengte van de diagonaal. Gevraagd is het verschil met de omweg van 31 m. Zo hoort het: de diagonaal is 25 m en langs de zijden is het 31 m.",
+         "Koos je 31 m? Dan geef je de omweg langs de zijden. Gevraagd is hoeveel korter de diagonaal is. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 17 m? Dan trek je 7 van 24 af. Je moet de diagonaal en de omweg vergelijken. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: de diagonaal is 25 m en langs de zijden is het 31 m."
+        ],
+        "uh": "Een veld is 24 m bij 7 m. Je loopt langs de diagonaal in plaats van langs twee zijden. Hoeveel scheelt dat?",
+        "ctx": "Twee richtingen die loodrecht op elkaar staan, zoals oost en noord of een muur en de grond, vormen een rechte hoek. De afstand in een rechte lijn is dan de schuine zijde van een rechthoekige driehoek, bijvoorbeeld de ladder tegen een muur of de diagonaal van een scherm."
+       },
+       {
+        "v": "Een mast van 20 m heeft een kabel naar een punt op 21 m van de voet. Hoe lang is de kabel?",
+        "o": [
+         "29 m",
+         "41 m",
+         "841 m",
+         "420 m"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 2,
+        "u": "Je gebruikt de stelling van Pythagoras alleen in een rechthoekige driehoek. Kwadrateer de twee rechthoekszijden, tel ze op en neem daarna de wortel: dan heb je de schuine zijde. Vergeet de wortel niet.",
+        "uo": [
+         "Klopt: 400 + 441 = 841 en de wortel uit 841 is 29. Dit is de juiste stap in de som.",
+         "Koos je 41 m? Dan tel je 20 en 21 op. Je moet kwadrateren, optellen en dan de wortel nemen. Zo hoort het: 400 + 441 = 841 en de wortel uit 841 is 29.",
+         "Koos je 841 m? Dan vergeet je de wortel. 841 is het kwadraat van de kabellengte. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 420 m? Dan vermenigvuldig je de maten. Je moet de kwadraten optellen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een mast van 20 m heeft een kabel naar een punt op 21 m van de voet. Hoe lang is de kabel?",
+        "ctx": "Er zijn drietallen waarbij alle zijden hele getallen zijn: 3-4-5, 6-8-10, 5-12-13 en 8-15-17. Vermenigvuldig je alle drie de zijden met hetzelfde getal, dan blijft het een rechthoekige driehoek. 9-12-15 is dus ook zo’n drietal."
+       },
+       {
+        "v": "Een fietser rijdt 8 km oost en dan 15 km noord. Hoe ver is hij in een rechte lijn van huis?",
+        "o": [
+         "23 km",
+         "289 km",
+         "17 km",
+         "120 km"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 4,
+        "u": "Je gebruikt de stelling van Pythagoras alleen in een rechthoekige driehoek. Kwadrateer de twee rechthoekszijden, tel ze op en neem daarna de wortel: dan heb je de schuine zijde. Vergeet de wortel niet.",
+        "uo": [
+         "Koos je 23 km? Dan tel je de afstanden op. De rechte afstand is korter dan de route. Zo hoort het: 64 + 225 = 289 en de wortel uit 289 is 17.",
+         "Koos je 289 km? Dan vergeet je de wortel. 289 is het kwadraat van de afstand. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 64 + 225 = 289 en de wortel uit 289 is 17. Dit is de juiste stap in de som.",
+         "Koos je 120 km? Dan vermenigvuldig je de afstanden. Je moet de kwadraten optellen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een fietser rijdt 8 km oost en dan 15 km noord. Hoe ver is hij in een rechte lijn van huis?",
+        "ctx": "Twee richtingen die loodrecht op elkaar staan, zoals oost en noord of een muur en de grond, vormen een rechte hoek. De afstand in een rechte lijn is dan de schuine zijde van een rechthoekige driehoek, bijvoorbeeld de ladder tegen een muur of de diagonaal van een scherm."
+       },
+       {
+        "v": "Een scherm is 40 cm breed en 30 cm hoog. Hoe lang is de diagonaal?",
+        "o": [
+         "70 cm",
+         "50 cm",
+         "2 500 cm",
+         "1 200 cm"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 4,
+        "u": "Je gebruikt de stelling van Pythagoras alleen in een rechthoekige driehoek. Kwadrateer de twee rechthoekszijden, tel ze op en neem daarna de wortel: dan heb je de schuine zijde. Vergeet de wortel niet.",
+        "uo": [
+         "Koos je 70 cm? Dan tel je de breedte en de hoogte op. Je moet kwadrateren, optellen en dan de wortel nemen. Zo hoort het: 1 600 + 900 = 2 500 en de wortel uit 2 500 is 50.",
+         "Klopt: 1 600 + 900 = 2 500 en de wortel uit 2 500 is 50.",
+         "Koos je 2 500 cm? Dan vergeet je de wortel. 2 500 is het kwadraat van de diagonaal. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 1 200 cm? Dan vermenigvuldig je de maten. Je moet de kwadraten optellen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een scherm is 40 cm breed en 30 cm hoog. Hoe lang is de diagonaal?",
+        "ctx": "Twee richtingen die loodrecht op elkaar staan, zoals oost en noord of een muur en de grond, vormen een rechte hoek. De afstand in een rechte lijn is dan de schuine zijde van een rechthoekige driehoek, bijvoorbeeld de ladder tegen een muur of de diagonaal van een scherm."
+       },
+       {
+        "v": "Een rechthoekige tegel is 0,6 m lang en 0,8 m breed. Hoe lang is een snede langs de diagonaal?",
+        "o": [
+         "1,4 m",
+         "0,48 m",
+         "10 m",
+         "1 m"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 2,
+        "u": "Je gebruikt de stelling van Pythagoras alleen in een rechthoekige driehoek. Kwadrateer de twee rechthoekszijden, tel ze op en neem daarna de wortel: dan heb je de schuine zijde. Vergeet de wortel niet.",
+        "uo": [
+         "Koos je 1,4 m? Dan tel je de zijden op. Je moet kwadrateren, optellen en dan de wortel nemen. Zo hoort het: 0,36 + 0,64 = 1 en de wortel uit 1 is 1.",
+         "Koos je 0,48 m? Dan vermenigvuldig je de zijden. Je moet de kwadraten optellen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 10 m? Dan zet je de komma verkeerd. 0,36 + 0,64 is 1, niet 100. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 0,36 + 0,64 = 1 en de wortel uit 1 is 1, dus het antwoord is 1 m."
+        ],
+        "uh": "Een rechthoekige tegel is 0,6 m lang en 0,8 m breed. Hoe lang is een snede langs de diagonaal?",
+        "ctx": "Er zijn drietallen waarbij alle zijden hele getallen zijn: 3-4-5, 6-8-10, 5-12-13 en 8-15-17. Vermenigvuldig je alle drie de zijden met hetzelfde getal, dan blijft het een rechthoekige driehoek. 9-12-15 is dus ook zo’n drietal."
+       },
+       {
+        "v": "Een drone stijgt 7 m recht omhoog en vliegt dan 4 m opzij. Hoe ver is hij van de start, op een decimaal?",
+        "o": [
+         "8,1 cm",
+         "11 cm (verkeerde bewerking)",
+         "65 cm (eenheid vergeten)",
+         "8,0 cm (andere stap)"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 3,
+        "u": "Je gebruikt de stelling van Pythagoras alleen in een rechthoekige driehoek. Kwadrateer de twee rechthoekszijden, tel ze op en neem daarna de wortel: dan heb je de schuine zijde. Vergeet de wortel niet.",
+        "uo": [
+         "Klopt: 16 + 49 = 65 en de wortel uit 65 is ongeveer 8,1.",
+         "Koos je 11 cm (verkeerde bewerking)? Dan tel je de zijden op. Je moet kwadrateren, optellen en dan de wortel nemen. Zo hoort het: 16 + 49 = 65 en de wortel uit 65 is ongeveer 8,1.",
+         "Koos je 65 cm (eenheid vergeten)? Dan vergeet je de wortel. 65 is c², niet c. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 8,0 cm (andere stap)? Dan rond je af op de verkeerde manier. De wortel uit 65 is 8,06 en dat rond je af op 8,1. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een drone stijgt 7 m recht omhoog en vliegt dan 4 m opzij. Hoe ver is hij van de start, op een decimaal?",
+        "ctx": "Is de uitkomst geen heel getal, dan gebruik je de rekenmachine en rond je af. Bij a = 2 en b = 3 is c² = 4 + 9 = 13 en c ≈ 3,6. Rond pas aan het eind af, niet tussendoor."
+       },
+       {
+        "v": "Een tentpaal is 2,4 m hoog en het touw zit 1,8 m van de paal in de grond. Hoe lang is het touw?",
+        "o": [
+         "4,2 m",
+         "9 m",
+         "3 m",
+         "0,6 m"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 4,
+        "u": "Je gebruikt de stelling van Pythagoras alleen in een rechthoekige driehoek. Kwadrateer de twee rechthoekszijden, tel ze op en neem daarna de wortel: dan heb je de schuine zijde. Vergeet de wortel niet.",
+        "uo": [
+         "Koos je 4,2 m? Dan tel je de maten op. Je moet kwadrateren, optellen en dan de wortel nemen. Zo hoort het: 5,76 + 3,24 = 9 en de wortel uit 9 is 3.",
+         "Koos je 9 m? Dan vergeet je de wortel. 9 is het kwadraat van de touwlengte. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 5,76 + 3,24 = 9 en de wortel uit 9 is 3, dus het antwoord is 3 m.",
+         "Koos je 0,6 m? Dan trek je de maten van elkaar af. Het touw is de langste zijde. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een tentpaal is 2,4 m hoog en het touw zit 1,8 m van de paal in de grond. Hoe lang is het touw?",
+        "ctx": "Twee richtingen die loodrecht op elkaar staan, zoals oost en noord of een muur en de grond, vormen een rechte hoek. De afstand in een rechte lijn is dan de schuine zijde van een rechthoekige driehoek, bijvoorbeeld de ladder tegen een muur of de diagonaal van een scherm."
+       },
+       {
+        "v": "Een plank steunt 1,2 m hoog tegen een kast en staat 1,6 m van de kast. Hoe lang is de plank?",
+        "o": [
+         "2,8 m",
+         "2 m",
+         "4 m",
+         "1,92 m"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 4,
+        "u": "Je gebruikt de stelling van Pythagoras alleen in een rechthoekige driehoek. Kwadrateer de twee rechthoekszijden, tel ze op en neem daarna de wortel: dan heb je de schuine zijde. Vergeet de wortel niet.",
+        "uo": [
+         "Koos je 2,8 m? Dan tel je 1,2 en 1,6 op. Je moet kwadrateren, optellen en dan de wortel nemen. Zo hoort het: 1,44 + 2,56 = 4 en de wortel uit 4 is 2.",
+         "Klopt: 1,44 + 2,56 = 4 en de wortel uit 4 is 2, dus het antwoord is 2 m.",
+         "Koos je 4 m? Dan vergeet je de wortel. 4 is het kwadraat van de plank. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 1,92 m? Dan vermenigvuldig je de maten. Je moet de kwadraten optellen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een plank steunt 1,2 m hoog tegen een kast en staat 1,6 m van de kast. Hoe lang is de plank?",
+        "ctx": "Twee richtingen die loodrecht op elkaar staan, zoals oost en noord of een muur en de grond, vormen een rechte hoek. De afstand in een rechte lijn is dan de schuine zijde van een rechthoekige driehoek, bijvoorbeeld de ladder tegen een muur of de diagonaal van een scherm."
+       },
+       {
+        "v": "Een driehoekig stuk grond: rechthoekszijden 15 m en 20 m. Hek langs de schuine zijde: 20 euro per m. Kosten?",
+        "o": [
+         "700 euro",
+         "12 500 euro",
+         "25 euro",
+         "500 euro"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 4,
+        "u": "Je gebruikt de stelling van Pythagoras alleen in een rechthoekige driehoek. Kwadrateer de twee rechthoekszijden, tel ze op en neem daarna de wortel: dan heb je de schuine zijde. Vergeet de wortel niet.",
+        "uo": [
+         "Koos je 700 euro? Dan tel je de rechthoekszijden op voor het hek. Je moet de schuine zijde berekenen. Zo hoort het: c = 25 m en 25 · 20 = 500 euro.",
+         "Koos je 12 500 euro? Dan reken je met c² in plaats van c. Eerst de wortel nemen: 25 m. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 25 euro? Dan vergeet je de prijs per meter. Je moet nog met 20 vermenigvuldigen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: c = 25 m en 25 · 20 = 500 euro, dus het antwoord is 500 euro."
+        ],
+        "uh": "Een driehoekig stuk grond: rechthoekszijden 15 m en 20 m. Hek langs de schuine zijde: 20 euro per m. Kosten?",
+        "ctx": "Een rechthoek heeft twee diagonalen. Elke diagonaal is de schuine zijde van een rechthoekige driehoek met de lengte en de breedte van de rechthoek als rechthoekszijden. Bij een rechthoek van 12 m bij 5 m is de diagonaal 13 m."
+       },
+       {
+        "v": "Een leerling schrijft: c² = 36 + 64 = 100, dus c = 100. Wat ging er mis?",
+        "o": [
+         "hij nam de wortel niet; c is 10",
+         "hij moest 64 van 36 aftrekken",
+         "hij had 36 en 64 moeten optellen voor c",
+         "er ging niets mis"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 1,
+        "u": "Je gebruikt de stelling van Pythagoras alleen in een rechthoekige driehoek. Kwadrateer de twee rechthoekszijden, tel ze op en neem daarna de wortel: dan heb je de schuine zijde. Vergeet de wortel niet.",
+        "uo": [
+         "Klopt: c² is 100, dus c is de wortel uit 100, dus het antwoord is hij nam de wortel niet; c is 10.",
+         "Koos je hij moest 64 van 36 aftrekken? Dan denk je dat aftrekken moet. Bij de stelling tel je de kwadraten op. Zo hoort het: c² is 100, dus c is de wortel uit 100.",
+         "Koos je hij had 36 en 64 moeten optellen voor c? Dan denk je dat de som zelf c is. De som is c², daarna neem je de wortel.",
+         "Koos je er ging niets mis? Dan keur je de fout goed. De schuine zijde van 6 en 8 is 10, niet 100. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een leerling schrijft: c² = 36 + 64 = 100, dus c = 100. Wat ging er mis?",
+        "ctx": "Zo reken je c uit: kwadrateer a en b, tel de uitkomsten op en neem de wortel. Bij a = 3 en b = 4 is c² = 9 + 16 = 25, dus c = 5. De wortel nemen is de laatste stap."
+       }
+      ],
+      "oe": [
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een rechthoekige driehoek heeft rechthoekszijden van 6 centimeter en 8 centimeter. Een leerling rekent de lengte van de schuine zijde uit en schrijft de tussenstappen op.",
+        "v": "Bereken de schuine zijde.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Stelling van Pythagoras: c² = 6² + 8² (1p). c² = 36 + 64 = 100 (1p). c is de wortel uit 100, dus 10 cm (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een ladder staat met zijn voet 1,5 meter van de muur en reikt 2 meter hoog tegen de muur. Een leerling berekent hoe lang de ladder is en controleert zijn antwoord met een schatting.",
+        "v": "Bereken de lengte van de ladder.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "De ladder is de schuine zijde (1p). c² = 2,25 + 4 = 6,25 (1p). c is de wortel uit 6,25, dus 2,5 m (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een rechthoek is 12 meter lang en 5 meter breed. Een leerling berekent de lengte van de diagonaal en laat zien welke rechthoekige driehoek hij gebruikt.",
+        "v": "Bereken de diagonaal.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "De diagonaal is de schuine zijde van een rechthoekige driehoek met zijden 12 en 5 (1p). c² = 144 + 25 = 169 (1p). De diagonaal is 13 m (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "De rechthoekszijden van een driehoek zijn 4 centimeter en 7 centimeter. Een leerling gebruikt de rekenmachine voor de wortel en rondt het antwoord af op een decimaal.",
+        "v": "Bereken de schuine zijde, afgerond op een decimaal.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "c² = 16 + 49 = 65 (1p). De wortel uit 65 is ongeveer 8,06 (1p). Afgerond is dat 8,1 cm (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een leerling berekent bij zijden van 3 en 4 de uitkomst c² = 25 en schrijft c = 25. Een klasgenoot zegt dat dit niet klopt. Leg uit wat de fout is en geef het juiste antwoord.",
+        "v": "Wat is de fout en wat is c?",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "De fout is dat de wortel niet is genomen (1p). c² = 25 betekent dat c de wortel uit 25 is (1p). Dus c = 5 (1p)."
+       }
+      ]
      }
     ]
    },
