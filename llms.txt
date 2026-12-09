@@ -5,7 +5,7 @@
 Volledige beschrijving (functies, inhoud per niveau, prijs, wat Slagio niet is): https://slagio.nl/llms-full.txt
 
 ## In het kort
-- 12 vakken havo, 16 vakken vwo, 12 vakken vmbo; 31.000 oefenvragen en 4.346 begrippen.
+- 12 vakken havo, 16 vakken vwo, 12 vakken vmbo; 31.027 oefenvragen en 4.346 begrippen.
 - Adaptief oefenen: na een fout een vraag over hetzelfde onderwerp, een niveau makkelijker; uitleg bij elk fout antwoord.
 - Foutenboek en herhalen met gespreide herhaling, beheersing per leerdoel, studieplan tot het examen.
 - Examens met klok, proefexamens in examenstijl met modelantwoord en puntenverdeling, archief met officiële oude examens.
@@ -419,6 +419,7 @@ Volledige beschrijving (functies, inhoud per niveau, prijs, wat Slagio niet is):
 - [Omtrek en oppervlakte van samengestelde figuren berekenen (Wiskunde VMBO)](https://slagio.nl/leren/vmbo/wiskunde/omtrek-en-oppervlakte-van-samengestelde-figuren-berekenen.html): Je deelt een samengestelde figuur op in rechthoeken en driehoeken, rekent de oppervlakte uit door op te tellen of af te trekken, telt voor de omtrek alleen de…
 - [De schuine zijde berekenen met de stelling van Pythagoras (Wiskunde VMBO)](https://slagio.nl/leren/vmbo/wiskunde/de-schuine-zijde-berekenen-met-de-stelling-van-pythagoras.html): Je herkent de schuine zijde van een rechthoekige driehoek, gebruikt a² + b² = c² en rekent de schuine zijde uit voor ladders, schermen, diagonalen en…
 - [Een rechthoekszijde berekenen en controleren of een driehoek rechthoekig is (Wiskunde VMBO)](https://slagio.nl/leren/vmbo/wiskunde/een-rechthoekszijde-berekenen-en-controleren-of-een-driehoek-rechthoek.html): Je berekent een ontbrekende rechthoekszijde door de kwadraten af te trekken, lost situaties met ladders, schermen en kabels op en controleert met a² + b² = c²…
+- [Het volume van een balk en kubus berekenen (Wiskunde VMBO)](https://slagio.nl/leren/vmbo/wiskunde/het-volume-van-een-balk-en-kubus-berekenen.html): Je berekent het volume van een balk en een kubus met lengte maal breedte maal hoogte en met ribbe maal ribbe maal ribbe, rekent een ontbrekende maat terug en…
 
 ## Examenvragen in examenstijl (met modelantwoord en puntenverdeling)
 - [Examenvragen Nederlands HAVO](https://slagio.nl/leren/havo/nederlands/examenvragen.html): 11 vragen uit een Slagio-proefexamen

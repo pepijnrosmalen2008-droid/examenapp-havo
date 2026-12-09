@@ -1,0 +1,682 @@
+{
+ "id": "C5",
+ "lo": "wi.C.5",
+ "gs": 2,
+ "naam": "Het volume van een balk en kubus berekenen",
+ "beschrijving": "Je berekent het volume van een balk en een kubus met lengte maal breedte maal hoogte en met ribbe maal ribbe maal ribbe, rekent een ontbrekende maat terug en gebruikt kubieke eenheden zoals cm³ en m³ in situaties met dozen en kisten.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Volume van een balk",
+  "Volume van een kubus",
+  "Grondvlak maal hoogte en terugrekenen",
+  "Kubieke eenheden en omrekenen",
+  "Situaties met dozen en kisten"
+ ],
+ "sam": "Het volume van een balk is lengte maal breedte maal hoogte en dat van een kubus is ribbe maal ribbe maal ribbe. Het is ook grondvlak maal hoogte. Volume meet je in kubieke eenheden, zoals cm³ en m³, en 1 m³ is 1 000 000 cm³. Een ontbrekende maat vind je door het volume te delen door de andere maten.",
+ "begrippen": [
+  {
+   "t": "Volume",
+   "d": "De inhoud van een lichaam, gemeten in kubieke eenheden."
+  },
+  {
+   "t": "Balk",
+   "d": "Een lichaam met zes rechthoekige zijvlakken: lengte, breedte en hoogte."
+  },
+  {
+   "t": "Kubus",
+   "d": "Een balk waarvan alle ribben even lang zijn."
+  },
+  {
+   "t": "Ribbe",
+   "d": "Een lijn waar twee zijvlakken van een lichaam elkaar raken."
+  },
+  {
+   "t": "Grondvlak",
+   "d": "Het vlak waarop een lichaam staat."
+  },
+  {
+   "t": "Lengte",
+   "d": "De langste afmeting van het grondvlak van een balk."
+  },
+  {
+   "t": "Breedte",
+   "d": "De kortere afmeting van het grondvlak van een balk."
+  },
+  {
+   "t": "Hoogte",
+   "d": "De afmeting loodrecht op het grondvlak."
+  },
+  {
+   "t": "Kubieke centimeter",
+   "d": "Een eenheid van volume, cm³: een kubusje van 1 cm bij 1 cm bij 1 cm."
+  },
+  {
+   "t": "Kubieke meter",
+   "d": "Een eenheid van volume, m³; 1 m³ is 1 000 000 cm³."
+  },
+  {
+   "t": "Derde macht",
+   "d": "Een getal drie keer met zichzelf vermenigvuldigd, zoals 3³ = 27."
+  },
+  {
+   "t": "Blokje",
+   "d": "Een klein lichaam waarvan je het volume deelt door dat van een grote doos."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Hoe bereken je het volume van een balk?",
+   "o": [
+    "lengte plus breedte plus hoogte",
+    "lengte maal breedte maal hoogte",
+    "lengte maal breedte",
+    "twee keer lengte plus twee keer breedte"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Het volume van een balk is lengte maal breedte maal hoogte en dat van een kubus is ribbe maal ribbe maal ribbe. Reken eerst alle maten om naar dezelfde eenheid en schrijf in je antwoord een kubieke eenheid, zoals cm³ of m³.",
+   "uo": [
+    "Koos je lengte plus breedte plus hoogte? Dan tel je de maten op. Voor volume moet je vermenigvuldigen. Zo hoort het: je vermenigvuldigt alle drie de maten.",
+    "Klopt: je vermenigvuldigt alle drie de maten, dus het antwoord is lengte maal breedte maal hoogte.",
+    "Koos je lengte maal breedte? Dan vergeet je de hoogte. Dat is alleen de oppervlakte van het grondvlak. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je twee keer lengte plus twee keer breedte? Dan neem je de omtrek van het grondvlak. Volume vraagt om drie maten."
+   ],
+   "uh": "Hoe bereken je het volume van een balk?"
+  },
+  {
+   "v": "Welke eenheid hoort bij volume?",
+   "o": [
+    "centimeter (cm)",
+    "vierkante centimeter (cm²)",
+    "gram",
+    "kubieke centimeter (cm³)"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 3,
+   "u": "Het volume van een balk is lengte maal breedte maal hoogte en dat van een kubus is ribbe maal ribbe maal ribbe. Reken eerst alle maten om naar dezelfde eenheid en schrijf in je antwoord een kubieke eenheid, zoals cm³ of m³.",
+   "uo": [
+    "Koos je centimeter (cm)? Dan neem je de eenheid van lengte. Volume heeft een kubieke eenheid. Zo hoort het: volume is het aantal kubieke eenheden dat in een lichaam past.",
+    "Koos je vierkante centimeter (cm²)? Dan neem je de eenheid van oppervlakte. Volume heeft een kubieke eenheid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je gram? Dan neem je een gewichtseenheid. Volume heeft een kubieke eenheid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: volume is het aantal kubieke eenheden dat in een lichaam past."
+   ],
+   "uh": "Welke eenheid hoort bij volume?"
+  },
+  {
+   "v": "Bereken het volume van een kubus met een ribbe van 2 cm.",
+   "o": [
+    "8 cm³",
+    "4 cm³ (verkeerde bewerking)",
+    "6 cm³ (eenheid vergeten)",
+    "8 cm² (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Het volume van een balk is lengte maal breedte maal hoogte en dat van een kubus is ribbe maal ribbe maal ribbe. Reken eerst alle maten om naar dezelfde eenheid en schrijf in je antwoord een kubieke eenheid, zoals cm³ of m³.",
+   "uo": [
+    "Klopt: 2 · 2 · 2 = 8 cm³, dus het antwoord is 8 cm³.",
+    "Koos je 4 cm³ (verkeerde bewerking)? Dan vermenigvuldig je maar twee keer. Een kubus heeft drie maten: 2 · 2 · 2. Zo hoort het: 2 · 2 · 2 = 8 cm³.",
+    "Koos je 6 cm³ (eenheid vergeten)? Dan vermenigvuldig je 2 met 3. Je moet 2 drie keer met zichzelf vermenigvuldigen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 8 cm² (andere stap)? Dan vergeet je de kubieke eenheid. Bij volume hoort cm³. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bereken het volume van een kubus met een ribbe van 2 cm."
+  },
+  {
+   "v": "Hoeveel is 3³?",
+   "o": [
+    "9 (verkeerde bewerking)",
+    "33 (eenheid vergeten)",
+    "27",
+    "6 (andere stap)"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 1,
+   "u": "Het volume van een balk is lengte maal breedte maal hoogte en dat van een kubus is ribbe maal ribbe maal ribbe. Reken eerst alle maten om naar dezelfde eenheid en schrijf in je antwoord een kubieke eenheid, zoals cm³ of m³.",
+   "uo": [
+    "Koos je 9 (verkeerde bewerking)? Dan vermenigvuldig je maar twee keer. 3³ is 3 · 3 · 3. Zo hoort het: 3 · 3 · 3 = 27.",
+    "Koos je 33 (eenheid vergeten)? Dan schrijf je 3 twee keer achter elkaar. 3³ is 3 · 3 · 3. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 3 · 3 · 3 = 27, dus het antwoord is 27. Dit is de juiste stap in de som.",
+    "Koos je 6 (andere stap)? Dan tel je 3 en 3 op. 3³ is 3 · 3 · 3. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel is 3³?"
+  },
+  {
+   "v": "Een balk is 5 cm lang, 2 cm breed en 3 cm hoog. Wat is het volume?",
+   "o": [
+    "10 cm³ (verkeerde bewerking)",
+    "30 cm³",
+    "10 cm (eenheid vergeten)",
+    "30 cm² (andere stap)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Het volume van een balk is lengte maal breedte maal hoogte en dat van een kubus is ribbe maal ribbe maal ribbe. Reken eerst alle maten om naar dezelfde eenheid en schrijf in je antwoord een kubieke eenheid, zoals cm³ of m³.",
+   "uo": [
+    "Koos je 10 cm³ (verkeerde bewerking)? Dan vergeet je de hoogte. Je moet alle drie de maten vermenigvuldigen. Zo hoort het: 5 · 2 · 3 = 30 cm³.",
+    "Klopt: 5 · 2 · 3 = 30 cm³, dus het antwoord is 30 cm³.",
+    "Koos je 10 cm (eenheid vergeten)? Dan tel je de maten op. Voor volume moet je vermenigvuldigen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 30 cm² (andere stap)? Dan vergeet je de kubieke eenheid. Bij volume hoort cm³. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een balk is 5 cm lang, 2 cm breed en 3 cm hoog. Wat is het volume?"
+  },
+  {
+   "v": "Welke formule geeft het volume van een kubus?",
+   "o": [
+    "3 maal r (verkeerde bewerking)",
+    "r maal r (eenheid vergeten)",
+    "6 maal r maal r (andere stap)",
+    "r maal r maal r"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Het volume van een balk is lengte maal breedte maal hoogte en dat van een kubus is ribbe maal ribbe maal ribbe. Reken eerst alle maten om naar dezelfde eenheid en schrijf in je antwoord een kubieke eenheid, zoals cm³ of m³.",
+   "uo": [
+    "Koos je 3 maal r (verkeerde bewerking)? Dan neem je drie keer de ribbe. Je moet r drie keer met zichzelf vermenigvuldigen. Zo hoort het: alle ribben van een kubus zijn even lang.",
+    "Koos je r maal r (eenheid vergeten)? Dan vergeet je de derde maat. Dat is alleen de oppervlakte van één vlak. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 6 maal r maal r (andere stap)? Dan neem je de oppervlakte van alle zijvlakken. Volume is r maal r maal r. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: alle ribben van een kubus zijn even lang. Dit is de juiste stap in de som."
+   ],
+   "uh": "Welke formule geeft het volume van een kubus?"
+  },
+  {
+   "v": "Een balk is 4 cm lang en 3 cm breed. Wat is de oppervlakte van het grondvlak?",
+   "o": [
+    "12 cm²",
+    "7 cm² (verkeerde bewerking)",
+    "24 cm² (eenheid vergeten)",
+    "12 cm³ (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 2,
+   "u": "Het volume van een balk is lengte maal breedte maal hoogte en dat van een kubus is ribbe maal ribbe maal ribbe. Reken eerst alle maten om naar dezelfde eenheid en schrijf in je antwoord een kubieke eenheid, zoals cm³ of m³.",
+   "uo": [
+    "Klopt: 4 · 3 = 12 cm², dus het antwoord is 12 cm². Dit is de juiste stap in de som.",
+    "Koos je 7 cm² (verkeerde bewerking)? Dan tel je de maten op. Oppervlakte is vermenigvuldigen. Zo hoort het: 4 · 3 = 12 cm².",
+    "Koos je 24 cm² (eenheid vergeten)? Dan verdubbel je het antwoord. Het grondvlak is één rechthoek. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 12 cm³ (andere stap)? Dan gebruik je de eenheid van volume. Een grondvlak is een vlak: cm². Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een balk is 4 cm lang en 3 cm breed. Wat is de oppervlakte van het grondvlak?"
+  },
+  {
+   "v": "Bereken het volume van een balk van 4 cm bij 3 cm bij 2 cm.",
+   "o": [
+    "9 cm³ (verkeerde bewerking)",
+    "12 cm³ (eenheid vergeten)",
+    "24 cm³",
+    "24 cm² (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Het volume van een balk is lengte maal breedte maal hoogte en dat van een kubus is ribbe maal ribbe maal ribbe. Reken eerst alle maten om naar dezelfde eenheid en schrijf in je antwoord een kubieke eenheid, zoals cm³ of m³.",
+   "uo": [
+    "Koos je 9 cm³ (verkeerde bewerking)? Dan tel je de maten op. Voor volume moet je vermenigvuldigen. Zo hoort het: 4 · 3 · 2 = 24 cm³.",
+    "Koos je 12 cm³ (eenheid vergeten)? Dan vergeet je de hoogte. Je moet alle drie de maten vermenigvuldigen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 4 · 3 · 2 = 24 cm³, dus het antwoord is 24 cm³.",
+    "Koos je 24 cm² (andere stap)? Dan vergeet je de kubieke eenheid. Bij volume hoort cm³. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bereken het volume van een balk van 4 cm bij 3 cm bij 2 cm.",
+   "ctx": "Het volume van een balk is lengte maal breedte maal hoogte: V = l · b · h. Een balk van 4 cm bij 3 cm bij 2 cm heeft volume 4 · 3 · 2 = 24 cm³. Volume meet je in kubieke eenheden, zoals cm³ en m³."
+  },
+  {
+   "v": "Een kubus heeft ribben van 3 cm. Hoe groot is het volume?",
+   "o": [
+    "9 cm³ (verkeerde bewerking)",
+    "27 cm³",
+    "18 cm³ (eenheid vergeten)",
+    "81 cm³ (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Het volume van een balk is lengte maal breedte maal hoogte en dat van een kubus is ribbe maal ribbe maal ribbe. Reken eerst alle maten om naar dezelfde eenheid en schrijf in je antwoord een kubieke eenheid, zoals cm³ of m³.",
+   "uo": [
+    "Koos je 9 cm³ (verkeerde bewerking)? Dan vermenigvuldig je maar twee keer. Een kubus heeft drie maten. Zo hoort het: 3 · 3 · 3 = 27 cm³.",
+    "Klopt: 3 · 3 · 3 = 27 cm³, dus het antwoord is 27 cm³.",
+    "Koos je 18 cm³ (eenheid vergeten)? Dan neem je 3 · 6. Je moet 3 drie keer met zichzelf vermenigvuldigen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 81 cm³ (andere stap)? Dan vermenigvuldig je vier keer. Het zijn er drie: 3 · 3 · 3. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een kubus heeft ribben van 3 cm. Hoe groot is het volume?",
+   "ctx": "Een kubus heeft alle ribben even lang. Het volume is ribbe maal ribbe maal ribbe: V = r · r · r = r³. Bij r = 3 cm is V = 3 · 3 · 3 = 27 cm³. Omgekeerd: een kubus van 27 cm³ heeft ribben van 3 cm, want 3 · 3 · 3 = 27."
+  },
+  {
+   "v": "Een balk is 10 cm lang, 5 cm breed en 2 cm hoog. Hoeveel cm³ is het volume?",
+   "o": [
+    "17 cm³ (verkeerde bewerking)",
+    "50 cm³ (eenheid vergeten)",
+    "100 cm² (andere stap)",
+    "100 cm³"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 0,
+   "u": "Het volume van een balk is lengte maal breedte maal hoogte en dat van een kubus is ribbe maal ribbe maal ribbe. Reken eerst alle maten om naar dezelfde eenheid en schrijf in je antwoord een kubieke eenheid, zoals cm³ of m³.",
+   "uo": [
+    "Koos je 17 cm³ (verkeerde bewerking)? Dan tel je de maten op. Voor volume moet je vermenigvuldigen. Zo hoort het: 10 · 5 · 2 = 100 cm³.",
+    "Koos je 50 cm³ (eenheid vergeten)? Dan vergeet je de hoogte. Je moet alle drie de maten vermenigvuldigen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 100 cm² (andere stap)? Dan vergeet je de kubieke eenheid. Bij volume hoort cm³. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 10 · 5 · 2 = 100 cm³, dus het antwoord is 100 cm³."
+   ],
+   "uh": "Een balk is 10 cm lang, 5 cm breed en 2 cm hoog. Hoeveel cm³ is het volume?",
+   "ctx": "Het volume van een balk is lengte maal breedte maal hoogte: V = l · b · h. Een balk van 4 cm bij 3 cm bij 2 cm heeft volume 4 · 3 · 2 = 24 cm³. Volume meet je in kubieke eenheden, zoals cm³ en m³."
+  },
+  {
+   "v": "Een balk heeft een grondvlak van 12 cm² en is 5 cm hoog. Hoe groot is het volume?",
+   "o": [
+    "60 cm³",
+    "17 cm³",
+    "2,4 cm³",
+    "120 cm³"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Het volume van een balk is lengte maal breedte maal hoogte en dat van een kubus is ribbe maal ribbe maal ribbe. Reken eerst alle maten om naar dezelfde eenheid en schrijf in je antwoord een kubieke eenheid, zoals cm³ of m³.",
+   "uo": [
+    "Klopt: 12 · 5 = 60 cm³, dus het antwoord is 60 cm³. Dit is de juiste stap in de som.",
+    "Koos je 17 cm³? Dan tel je de maten op. Voor volume moet je vermenigvuldigen. Zo hoort het: 12 · 5 = 60 cm³.",
+    "Koos je 2,4 cm³? Dan deel je 12 door 5. Je moet grondvlak en hoogte vermenigvuldigen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 120 cm³? Dan verdubbel je het antwoord. Het volume is grondvlak maal hoogte, dus 60. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een balk heeft een grondvlak van 12 cm² en is 5 cm hoog. Hoe groot is het volume?",
+   "ctx": "Je kunt het volume ook berekenen als de oppervlakte van het grondvlak maal de hoogte. Een balk met grondvlak 12 cm² en hoogte 5 cm heeft volume 60 cm³. Zo reken je ook een ontbrekende maat terug."
+  },
+  {
+   "v": "Een balk van 60 cm³ heeft een grondvlak van 12 cm². Hoe hoog is de balk?",
+   "o": [
+    "720 cm",
+    "48 cm",
+    "5 cm",
+    "0,2 cm"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Het volume van een balk is lengte maal breedte maal hoogte en dat van een kubus is ribbe maal ribbe maal ribbe. Reken eerst alle maten om naar dezelfde eenheid en schrijf in je antwoord een kubieke eenheid, zoals cm³ of m³.",
+   "uo": [
+    "Koos je 720 cm? Dan vermenigvuldig je de getallen. Om de hoogte te vinden moet je delen. Zo hoort het: 60 : 12 = 5 cm.",
+    "Koos je 48 cm? Dan trek je de getallen van elkaar af. Je moet het volume door het grondvlak delen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 60 : 12 = 5 cm, dus het antwoord is 5 cm. Dit is de juiste stap in de som.",
+    "Koos je 0,2 cm? Dan deel je 12 door 60. Je moet 60 door 12 delen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een balk van 60 cm³ heeft een grondvlak van 12 cm². Hoe hoog is de balk?",
+   "ctx": "Weet je het volume en de oppervlakte van het grondvlak, dan deel je het volume door de oppervlakte om de hoogte te vinden. Een balk van 60 cm³ met grondvlak 12 cm² is 60 : 12 = 5 cm hoog."
+  },
+  {
+   "v": "Een kubusvormige kist heeft ribben van 5 dm. Hoeveel dm³ past erin?",
+   "o": [
+    "15 dm³ (verkeerde bewerking)",
+    "125 dm³",
+    "25 dm³ (eenheid vergeten)",
+    "625 dm³ (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Het volume van een balk is lengte maal breedte maal hoogte en dat van een kubus is ribbe maal ribbe maal ribbe. Reken eerst alle maten om naar dezelfde eenheid en schrijf in je antwoord een kubieke eenheid, zoals cm³ of m³.",
+   "uo": [
+    "Koos je 15 dm³ (verkeerde bewerking)? Dan tel je de ribben op. Je moet 5 drie keer met zichzelf vermenigvuldigen. Zo hoort het: 5 · 5 · 5 = 125 dm³.",
+    "Klopt: 5 · 5 · 5 = 125 dm³, dus het antwoord is 125 dm³.",
+    "Koos je 25 dm³ (eenheid vergeten)? Dan vermenigvuldig je maar twee keer. Een kubus heeft drie maten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 625 dm³ (andere stap)? Dan vermenigvuldig je vier keer. Het zijn er drie: 5 · 5 · 5. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een kubusvormige kist heeft ribben van 5 dm. Hoeveel dm³ past erin?",
+   "ctx": "Een kubus heeft alle ribben even lang. Het volume is ribbe maal ribbe maal ribbe: V = r · r · r = r³. Bij r = 3 cm is V = 3 · 3 · 3 = 27 cm³. Omgekeerd: een kubus van 27 cm³ heeft ribben van 3 cm, want 3 · 3 · 3 = 27."
+  },
+  {
+   "v": "Een balk heeft volume 24 cm³, is 4 cm lang en 3 cm breed. Hoe hoog is hij?",
+   "o": [
+    "17 cm",
+    "288 cm",
+    "6 cm",
+    "2 cm"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 2,
+   "u": "Het volume van een balk is lengte maal breedte maal hoogte en dat van een kubus is ribbe maal ribbe maal ribbe. Reken eerst alle maten om naar dezelfde eenheid en schrijf in je antwoord een kubieke eenheid, zoals cm³ of m³.",
+   "uo": [
+    "Koos je 17 cm? Dan tel je de maten op. Je moet het volume delen door lengte en breedte. Zo hoort het: het grondvlak is 12 cm² en 24 : 12 = 2 cm.",
+    "Koos je 288 cm? Dan vermenigvuldig je alle getallen. Je moet delen om een ontbrekende maat te vinden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 6 cm? Dan deel je 24 alleen door 4. Je moet ook door de breedte delen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: het grondvlak is 12 cm² en 24 : 12 = 2 cm. Dit is de juiste stap in de som."
+   ],
+   "uh": "Een balk heeft volume 24 cm³, is 4 cm lang en 3 cm breed. Hoe hoog is hij?",
+   "ctx": "Je kunt het volume ook berekenen als de oppervlakte van het grondvlak maal de hoogte. Een balk met grondvlak 12 cm² en hoogte 5 cm heeft volume 60 cm³. Zo reken je ook een ontbrekende maat terug."
+  },
+  {
+   "v": "Hoeveel cm³ is 1 m³?",
+   "o": [
+    "1 000 000 cm³",
+    "100 cm³ (verkeerde bewerking)",
+    "1 000 cm³ (eenheid vergeten)",
+    "10 000 cm³ (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 3,
+   "u": "Het volume van een balk is lengte maal breedte maal hoogte en dat van een kubus is ribbe maal ribbe maal ribbe. Reken eerst alle maten om naar dezelfde eenheid en schrijf in je antwoord een kubieke eenheid, zoals cm³ of m³.",
+   "uo": [
+    "Klopt: 1 m = 100 cm en 100 · 100 · 100 = 1 000 000. Dit is de juiste stap in de som.",
+    "Koos je 100 cm³ (verkeerde bewerking)? Dan neem je de omrekening van lengte. Bij kubieke eenheden reken je met de derde macht. Zo hoort het: 1 m = 100 cm en 100 · 100 · 100 = 1 000 000.",
+    "Koos je 1 000 cm³ (eenheid vergeten)? Dan vermenigvuldig je maar twee keer 10. Er zijn drie keer 100. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 10 000 cm³ (andere stap)? Dan neem je 100 · 100. Het zijn drie maten: 100 · 100 · 100. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel cm³ is 1 m³?",
+   "ctx": "Bij kubieke eenheden reken je om met de derde macht: 1 m = 100 cm, dus 1 m³ = 100 · 100 · 100 = 1 000 000 cm³. Reken eerst alle maten om naar dezelfde eenheid en bereken daarna pas het volume."
+  },
+  {
+   "v": "Een verhuisdoos meet 50 bij 40 bij 20 cm. Hoeveel cm³ past erin?",
+   "o": [
+    "110 cm³",
+    "4 000 cm³",
+    "40 000 cm³",
+    "40 000 cm²"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 3,
+   "u": "Het volume van een balk is lengte maal breedte maal hoogte en dat van een kubus is ribbe maal ribbe maal ribbe. Reken eerst alle maten om naar dezelfde eenheid en schrijf in je antwoord een kubieke eenheid, zoals cm³ of m³.",
+   "uo": [
+    "Koos je 110 cm³? Dan tel je de maten op. Voor volume moet je vermenigvuldigen. Zo hoort het: 50 · 40 · 20 = 40 000 cm³.",
+    "Koos je 4 000 cm³? Dan laat je een nul weg. 50 · 40 · 20 is 40 000. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 50 · 40 · 20 = 40 000 cm³, dus het antwoord is 40 000 cm³.",
+    "Koos je 40 000 cm²? Dan vergeet je de kubieke eenheid. Bij volume hoort cm³. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een verhuisdoos meet 50 bij 40 bij 20 cm. Hoeveel cm³ past erin?",
+   "ctx": "Bij kubieke eenheden reken je om met de derde macht: 1 m = 100 cm, dus 1 m³ = 100 · 100 · 100 = 1 000 000 cm³. Reken eerst alle maten om naar dezelfde eenheid en bereken daarna pas het volume."
+  },
+  {
+   "v": "Een doos van 60 cm³ is helemaal gevuld met blokjes van 3 cm³. Hoeveel blokjes zijn dat?",
+   "o": [
+    "57",
+    "20",
+    "180",
+    "63"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 4,
+   "u": "Het volume van een balk is lengte maal breedte maal hoogte en dat van een kubus is ribbe maal ribbe maal ribbe. Reken eerst alle maten om naar dezelfde eenheid en schrijf in je antwoord een kubieke eenheid, zoals cm³ of m³.",
+   "uo": [
+    "Koos je 57? Dan trek je 3 van 60 af. Je moet het volume van de doos delen door dat van één blokje. Zo hoort het: 60 : 3 = 20 blokjes.",
+    "Klopt: 60 : 3 = 20 blokjes, dus het antwoord is 20. Dit is de juiste stap in de som.",
+    "Koos je 180? Dan vermenigvuldig je de volumes. Je moet delen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 63? Dan tel je de volumes op. Je moet het volume van de doos delen door dat van één blokje. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een doos van 60 cm³ is helemaal gevuld met blokjes van 3 cm³. Hoeveel blokjes zijn dat?",
+   "ctx": "In een situatie schrijf je op welke maten gegeven zijn, reken je ze om naar dezelfde eenheid en bereken je het volume. Passen kleine blokjes precies in een grote doos, dan deel je het volume van de doos door het volume van één blokje."
+  },
+  {
+   "v": "Een kist is 1,2 m lang, 0,5 m breed en 0,5 m hoog. Hoeveel m³ is het volume?",
+   "o": [
+    "2,2 m³",
+    "0,6 m³",
+    "0,3 m²",
+    "0,3 m³"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Het volume van een balk is lengte maal breedte maal hoogte en dat van een kubus is ribbe maal ribbe maal ribbe. Reken eerst alle maten om naar dezelfde eenheid en schrijf in je antwoord een kubieke eenheid, zoals cm³ of m³.",
+   "uo": [
+    "Koos je 2,2 m³? Dan tel je de maten op. Voor volume moet je vermenigvuldigen. Zo hoort het: 1,2 · 0,5 · 0,5 = 0,3 m³.",
+    "Koos je 0,6 m³? Dan vermenigvuldig je maar twee van de drie maten. Je moet alle drie vermenigvuldigen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 0,3 m²? Dan vergeet je de kubieke eenheid. Bij volume hoort m³. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 1,2 · 0,5 · 0,5 = 0,3 m³, dus het antwoord is 0,3 m³."
+   ],
+   "uh": "Een kist is 1,2 m lang, 0,5 m breed en 0,5 m hoog. Hoeveel m³ is het volume?",
+   "ctx": "In een situatie schrijf je op welke maten gegeven zijn, reken je ze om naar dezelfde eenheid en bereken je het volume. Passen kleine blokjes precies in een grote doos, dan deel je het volume van de doos door het volume van één blokje."
+  },
+  {
+   "v": "Een tafelblad is 2 m lang, 0,8 m breed en 5 cm dik. Hoeveel cm³ hout is dat?",
+   "o": [
+    "80 000 cm³",
+    "8 000 cm³",
+    "800 000 cm³",
+    "8 cm³"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "Het volume van een balk is lengte maal breedte maal hoogte en dat van een kubus is ribbe maal ribbe maal ribbe. Reken eerst alle maten om naar dezelfde eenheid en schrijf in je antwoord een kubieke eenheid, zoals cm³ of m³.",
+   "uo": [
+    "Klopt: 200 · 80 · 5 = 80 000 cm³, dus het antwoord is 80 000 cm³.",
+    "Koos je 8 000 cm³? Dan laat je een nul weg. 200 · 80 · 5 is 80 000. Zo hoort het: 200 · 80 · 5 = 80 000 cm³.",
+    "Koos je 800 000 cm³? Dan zet je een nul te veel. 200 · 80 · 5 is 80 000. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 8 cm³? Dan rekent je met meters en centimeters door elkaar. Zet alle maten eerst in centimeters. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een tafelblad is 2 m lang, 0,8 m breed en 5 cm dik. Hoeveel cm³ hout is dat?",
+   "ctx": "Bij kubieke eenheden reken je om met de derde macht: 1 m = 100 cm, dus 1 m³ = 100 · 100 · 100 = 1 000 000 cm³. Reken eerst alle maten om naar dezelfde eenheid en bereken daarna pas het volume."
+  },
+  {
+   "v": "Een opslagruimte met een vloer van 20 m² is samen 140 m³ groot. Hoe hoog is de ruimte?",
+   "o": [
+    "160 m",
+    "2 800 m",
+    "7 m",
+    "0,14 m"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 2,
+   "u": "Het volume van een balk is lengte maal breedte maal hoogte en dat van een kubus is ribbe maal ribbe maal ribbe. Reken eerst alle maten om naar dezelfde eenheid en schrijf in je antwoord een kubieke eenheid, zoals cm³ of m³.",
+   "uo": [
+    "Koos je 160 m? Dan tel je de getallen op. Je moet het volume delen door het grondvlak. Zo hoort het: 140 : 20 = 7 m.",
+    "Koos je 2 800 m? Dan vermenigvuldig je de getallen. Om de hoogte te vinden moet je delen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 140 : 20 = 7 m, dus het antwoord is 7 m. Dit is de juiste stap in de som.",
+    "Koos je 0,14 m? Dan deel je 20 door 140. Je moet 140 door 20 delen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een opslagruimte met een vloer van 20 m² is samen 140 m³ groot. Hoe hoog is de ruimte?",
+   "ctx": "Weet je het volume en de oppervlakte van het grondvlak, dan deel je het volume door de oppervlakte om de hoogte te vinden. Een balk van 60 cm³ met grondvlak 12 cm² is 60 : 12 = 5 cm hoog."
+  },
+  {
+   "v": "Een kubus heeft een volume van 64 cm³. Hoe lang is een ribbe?",
+   "o": [
+    "8 cm",
+    "4 cm",
+    "32 cm",
+    "16 cm"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "Het volume van een balk is lengte maal breedte maal hoogte en dat van een kubus is ribbe maal ribbe maal ribbe. Reken eerst alle maten om naar dezelfde eenheid en schrijf in je antwoord een kubieke eenheid, zoals cm³ of m³.",
+   "uo": [
+    "Koos je 8 cm? Dan deel je 64 door 8. Controleer: 8 · 8 · 8 is 512, veel te groot. Zo hoort het: 4 · 4 · 4 = 64.",
+    "Klopt: 4 · 4 · 4 = 64, dus het antwoord is 4 cm. Dit is de juiste stap in de som.",
+    "Koos je 32 cm? Dan halveer je het volume. De ribbe is het getal dat drie keer met zichzelf 64 geeft. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 16 cm? Dan kwadrateer je de wortel uit 64. Je hebt een derde macht nodig: 4 · 4 · 4 = 64. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een kubus heeft een volume van 64 cm³. Hoe lang is een ribbe?",
+   "ctx": "Een kubus heeft alle ribben even lang. Het volume is ribbe maal ribbe maal ribbe: V = r · r · r = r³. Bij r = 3 cm is V = 3 · 3 · 3 = 27 cm³. Omgekeerd: een kubus van 27 cm³ heeft ribben van 3 cm, want 3 · 3 · 3 = 27."
+  },
+  {
+   "v": "Balk A is 4 bij 3 bij 2 cm en balk B is 6 bij 2 bij 3 cm. Welke balk heeft het grootste volume?",
+   "o": [
+    "balk A, want 4 en 3 zijn samen 7",
+    "ze zijn even groot",
+    "balk A, 24 cm³ tegen 18 cm³",
+    "balk B, 36 cm³ tegen 24 cm³"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 0,
+   "u": "Het volume van een balk is lengte maal breedte maal hoogte en dat van een kubus is ribbe maal ribbe maal ribbe. Reken eerst alle maten om naar dezelfde eenheid en schrijf in je antwoord een kubieke eenheid, zoals cm³ of m³.",
+   "uo": [
+    "Koos je balk A, want 4 en 3 zijn samen 7? Dan tel je maten op en vergelijk je alleen twee ervan. Bereken van beide balken het volume.",
+    "Koos je ze zijn even groot? Dan denk je dat het gelijk is. 24 en 36 zijn niet gelijk. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je balk A, 24 cm³ tegen 18 cm³? Dan rekent je B verkeerd uit. 6 · 2 · 3 is 36, niet 18. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 4 · 3 · 2 = 24 en 6 · 2 · 3 = 36, dus het antwoord is balk B, 36 cm³ tegen 24 cm³."
+   ],
+   "uh": "Balk A is 4 bij 3 bij 2 cm en balk B is 6 bij 2 bij 3 cm. Welke balk heeft het grootste volume?",
+   "ctx": "Het volume van een balk is lengte maal breedte maal hoogte: V = l · b · h. Een balk van 4 cm bij 3 cm bij 2 cm heeft volume 4 · 3 · 2 = 24 cm³. Volume meet je in kubieke eenheden, zoals cm³ en m³."
+  },
+  {
+   "v": "Hoeveel blokjes van 2 bij 2 bij 2 cm passen precies in een doos van 10 bij 6 bij 4 cm?",
+   "o": [
+    "30",
+    "240",
+    "60",
+    "120"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Het volume van een balk is lengte maal breedte maal hoogte en dat van een kubus is ribbe maal ribbe maal ribbe. Reken eerst alle maten om naar dezelfde eenheid en schrijf in je antwoord een kubieke eenheid, zoals cm³ of m³.",
+   "uo": [
+    "Klopt: 240 : 8 = 30 blokjes, dus het antwoord is 30.",
+    "Koos je 240? Dan neem je het volume van de doos. Je moet nog delen door het volume van één blokje. Zo hoort het: 240 : 8 = 30 blokjes.",
+    "Koos je 60? Dan deel je 240 door 4. Een blokje heeft volume 2 · 2 · 2 = 8. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 120? Dan deel je 240 door 2. Een blokje heeft volume 2 · 2 · 2 = 8. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel blokjes van 2 bij 2 bij 2 cm passen precies in een doos van 10 bij 6 bij 4 cm?",
+   "ctx": "In een situatie schrijf je op welke maten gegeven zijn, reken je ze om naar dezelfde eenheid en bereken je het volume. Passen kleine blokjes precies in een grote doos, dan deel je het volume van de doos door het volume van één blokje."
+  },
+  {
+   "v": "Een zwembad is 12 m lang, 5 m breed en 1,5 m diep. Hoeveel m³ is het volume?",
+   "o": [
+    "18,5 m³",
+    "60 m³",
+    "90 m³",
+    "90 m²"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Het volume van een balk is lengte maal breedte maal hoogte en dat van een kubus is ribbe maal ribbe maal ribbe. Reken eerst alle maten om naar dezelfde eenheid en schrijf in je antwoord een kubieke eenheid, zoals cm³ of m³.",
+   "uo": [
+    "Koos je 18,5 m³? Dan tel je de maten op. Voor volume moet je vermenigvuldigen. Zo hoort het: 12 · 5 · 1,5 = 90 m³.",
+    "Koos je 60 m³? Dan vergeet je de diepte. Je moet alle drie de maten vermenigvuldigen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 12 · 5 · 1,5 = 90 m³, dus het antwoord is 90 m³.",
+    "Koos je 90 m²? Dan vergeet je de kubieke eenheid. Bij volume hoort m³. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een zwembad is 12 m lang, 5 m breed en 1,5 m diep. Hoeveel m³ is het volume?",
+   "ctx": "In een situatie schrijf je op welke maten gegeven zijn, reken je ze om naar dezelfde eenheid en bereken je het volume. Passen kleine blokjes precies in een grote doos, dan deel je het volume van de doos door het volume van één blokje."
+  },
+  {
+   "v": "Een kubus met ribbe 3 cm en een balk van 3 bij 3 bij 6 cm: hoeveel keer zo groot is de balk?",
+   "o": [
+    "3 keer",
+    "2 keer",
+    "6 keer",
+    "9 keer"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "Het volume van een balk is lengte maal breedte maal hoogte en dat van een kubus is ribbe maal ribbe maal ribbe. Reken eerst alle maten om naar dezelfde eenheid en schrijf in je antwoord een kubieke eenheid, zoals cm³ of m³.",
+   "uo": [
+    "Koos je 3 keer? Dan vergelijk je de ribben in plaats van de volumes. Bereken beide volumes. Zo hoort het: kubus 27 cm³ en balk 54 cm³.",
+    "Klopt: kubus 27 cm³ en balk 54 cm³, dus het antwoord is 2 keer.",
+    "Koos je 6 keer? Dan vergelijk je 6 met 1. Bereken beide volumes. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 9 keer? Dan vergelijk je de oppervlakten van het grondvlak. Bereken beide volumes. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een kubus met ribbe 3 cm en een balk van 3 bij 3 bij 6 cm: hoeveel keer zo groot is de balk?",
+   "ctx": "Je kunt het volume ook berekenen als de oppervlakte van het grondvlak maal de hoogte. Een balk met grondvlak 12 cm² en hoogte 5 cm heeft volume 60 cm³. Zo reken je ook een ontbrekende maat terug."
+  },
+  {
+   "v": "Een doos van 20 cm bij 15 cm heeft een volume van 4 500 cm³. Hoe hoog is de doos?",
+   "o": [
+    "35 cm",
+    "150 cm",
+    "13 500 cm",
+    "15 cm"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Het volume van een balk is lengte maal breedte maal hoogte en dat van een kubus is ribbe maal ribbe maal ribbe. Reken eerst alle maten om naar dezelfde eenheid en schrijf in je antwoord een kubieke eenheid, zoals cm³ of m³.",
+   "uo": [
+    "Koos je 35 cm? Dan tel je de maten op. Je moet het volume delen door het grondvlak. Zo hoort het: het grondvlak is 300 cm² en 4 500 : 300 = 15 cm.",
+    "Koos je 150 cm? Dan deel je alleen door 30. Het grondvlak is 20 · 15 = 300. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 13 500 cm? Dan vermenigvuldig je het volume met het grondvlak. Je moet delen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: het grondvlak is 300 cm² en 4 500 : 300 = 15 cm."
+   ],
+   "uh": "Een doos van 20 cm bij 15 cm heeft een volume van 4 500 cm³. Hoe hoog is de doos?",
+   "ctx": "Weet je het volume en de oppervlakte van het grondvlak, dan deel je het volume door de oppervlakte om de hoogte te vinden. Een balk van 60 cm³ met grondvlak 12 cm² is 60 : 12 = 5 cm hoog."
+  },
+  {
+   "v": "Een leerling rekent 2 + 5 + 4 = 11 cm³ voor een balk van 2 bij 5 bij 4 cm. Wat ging mis?",
+   "o": [
+    "hij telde op; het volume is 2 · 5 · 4 = 40 cm³",
+    "niets, want de eenheid klopt",
+    "hij moest delen, dus 2 : 5 : 4",
+    "hij vergat de hoogte, dus 2 · 5 = 10 cm³"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 0,
+   "u": "Het volume van een balk is lengte maal breedte maal hoogte en dat van een kubus is ribbe maal ribbe maal ribbe. Reken eerst alle maten om naar dezelfde eenheid en schrijf in je antwoord een kubieke eenheid, zoals cm³ of m³.",
+   "uo": [
+    "Klopt: volume is lengte maal breedte maal hoogte. Dit is de juiste stap in de som.",
+    "Koos je niets, want de eenheid klopt? Dan denk je dat alleen de eenheid telt. Het getal is fout: je moet vermenigvuldigen.",
+    "Koos je hij moest delen, dus 2 : 5 : 4? Dan denk je dat delen moet. Voor het volume vermenigvuldig je de maten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je hij vergat de hoogte, dus 2 · 5 = 10 cm³? Dan denk je dat de hoogte ontbrak. Hij gebruikte alle maten, maar telde op."
+   ],
+   "uh": "Een leerling rekent 2 + 5 + 4 = 11 cm³ voor een balk van 2 bij 5 bij 4 cm. Wat ging mis?",
+   "ctx": "Het volume van een balk is lengte maal breedte maal hoogte: V = l · b · h. Een balk van 4 cm bij 3 cm bij 2 cm heeft volume 4 · 3 · 2 = 24 cm³. Volume meet je in kubieke eenheden, zoals cm³ en m³."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een balk is 4 centimeter lang, 3 centimeter breed en 2 centimeter hoog. Een leerling berekent het volume en schrijft de juiste eenheid bij zijn antwoord.",
+   "v": "Bereken het volume van de balk.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Formule V = l · b · h met l = 4 cm, b = 3 cm en h = 2 cm (1p). V = 4 · 3 · 2 (1p). V = 24 cm³, met de kubieke eenheid erbij (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een kubus heeft een ribbe van 5 decimeter. Een leerling berekent het volume van de kubus en legt uit waarom hij drie keer met de ribbe vermenigvuldigt.",
+   "v": "Bereken het volume van de kubus.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Alle ribben zijn even lang (1p). V = 5 · 5 · 5 (1p). V = 125 dm³ (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een balk heeft een grondvlak van 12 vierkante centimeter en een volume van 60 kubieke centimeter. Een leerling berekent hoe hoog de balk is en controleert zijn antwoord door terug te rekenen.",
+   "v": "Bereken de hoogte van de balk.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Het volume is grondvlak maal hoogte (1p). Hoogte is 60 : 12 (1p). De hoogte is 5 cm (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een doos is 50 centimeter lang, 40 centimeter breed en 20 centimeter hoog. Een leerling berekent het volume van de doos en schrijft de juiste eenheid erbij.",
+   "v": "Bereken het volume van de doos in cm³.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "V = 50 · 40 · 20 (1p). V = 40 000 cm³ (1p). Eenheid kubieke centimeter, want het is een volume (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een doos van 10 bij 6 bij 4 centimeter wordt gevuld met kubusvormige blokjes met een ribbe van 2 centimeter. Een leerling berekent hoeveel blokjes er precies in de doos passen.",
+   "v": "Bereken hoeveel blokjes er in de doos passen.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Doos 10 · 6 · 4 = 240 cm³ (1p). Blokje 2 · 2 · 2 = 8 cm³ (1p). 240 : 8 = 30 blokjes (1p)."
+  }
+ ]
+}

@@ -1790,6 +1790,27 @@ var VAKKEN_VMBO = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "C5",
+      "lo": "wi.C.5",
+      "gs": 2,
+      "naam": "Het volume van een balk en kubus berekenen",
+      "beschrijving": "Je berekent het volume van een balk en een kubus met lengte maal breedte maal hoogte en met ribbe maal ribbe maal ribbe, rekent een ontbrekende maat terug en gebruikt kubieke eenheden zoals cm³ en m³ in situaties met dozen en kisten.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Volume van een balk",
+       "Volume van een kubus",
+       "Grondvlak maal hoogte en terugrekenen",
+       "Kubieke eenheden en omrekenen",
+       "Situaties met dozen en kisten"
+      ],
+      "nSv": 27,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },
