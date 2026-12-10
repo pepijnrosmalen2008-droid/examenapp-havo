@@ -1,0 +1,682 @@
+{
+ "id": "D1",
+ "lo": "wi.D.1",
+ "gs": 2,
+ "naam": "Gegevens ordenen in een frequentietabel en een staafdiagram lezen",
+ "beschrijving": "Je telt gegevens met een streepjeslijst, maakt er een frequentietabel van, leest de frequentie af in een staafdiagram en controleert of het totaal klopt.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Frequentie en frequentietabel",
+  "Streepjeslijst en tellen",
+  "Een staafdiagram lezen",
+  "Schaal en as van een diagram",
+  "Gegevens in situaties"
+ ],
+ "sam": "Een frequentie is het aantal keren dat een waarde voorkomt. Je telt met een streepjeslijst en zet de uitkomst in een frequentietabel; het totaal is het aantal gegevens. In een staafdiagram lees je de frequentie af aan de hoogte van de staaf, op een verticale as die bij 0 begint.",
+ "begrippen": [
+  {
+   "t": "Frequentie",
+   "d": "Het aantal keren dat een waarde voorkomt."
+  },
+  {
+   "t": "Frequentietabel",
+   "d": "Een tabel die laat zien hoe vaak elke waarde voorkomt."
+  },
+  {
+   "t": "Streepjeslijst",
+   "d": "Een lijst waarin je voor elk gegeven een streepje zet om te tellen."
+  },
+  {
+   "t": "Staafdiagram",
+   "d": "Een diagram met staven waarvan de hoogte de frequentie toont."
+  },
+  {
+   "t": "Categorie",
+   "d": "Een groep waarbij je gegevens telt, zoals voetbal of tennis."
+  },
+  {
+   "t": "Verticale as",
+   "d": "De as van onder naar boven waarop je de aantallen afleest."
+  },
+  {
+   "t": "Horizontale as",
+   "d": "De as van links naar rechts waar de categorieën staan."
+  },
+  {
+   "t": "Schaal",
+   "d": "Wat een streepje op de as voorstelt, zoals 1, 2 of 5."
+  },
+  {
+   "t": "Totaal",
+   "d": "Alle frequenties bij elkaar; gelijk aan het aantal gegevens."
+  },
+  {
+   "t": "Gegeven",
+   "d": "Eén waarde of antwoord dat je verzamelt, zoals een cijfer."
+  },
+  {
+   "t": "Waarde",
+   "d": "Het getal of de categorie waarvan je de frequentie telt."
+  },
+  {
+   "t": "Aantal",
+   "d": "Hoeveel gegevens of keren er zijn."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Hoe noem je het aantal keren dat een waarde voorkomt?",
+   "o": [
+    "gemiddelde (verkeerde bewerking)",
+    "frequentie",
+    "modus (eenheid vergeten)",
+    "kans (andere stap)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "De frequentie is het aantal keren dat een waarde voorkomt. Tel met een streepjeslijst en controleer of de frequenties samen het aantal gegevens vormen. In een staafdiagram lees je de frequentie af aan de hoogte van de staaf op de verticale as.",
+   "uo": [
+    "Koos je gemiddelde (verkeerde bewerking)? Dan noem je de som gedeeld door het aantal. Het aantal keren heet frequentie. Zo hoort het: de frequentie is het aantal keren dat een waarde voorkomt.",
+    "Klopt: de frequentie is het aantal keren dat een waarde voorkomt.",
+    "Koos je modus (eenheid vergeten)? Dan noem je de waarde die het vaakst voorkomt. Het aantal keren heet frequentie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je kans (andere stap)? Dan noem je gunstige uitkomsten gedeeld door het totaal. Het aantal keren heet frequentie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe noem je het aantal keren dat een waarde voorkomt?"
+  },
+  {
+   "v": "Waarvoor gebruik je een streepjeslijst?",
+   "o": [
+    "om het gemiddelde te tekenen (verkeerde bewerking)",
+    "om een kans uit te rekenen (eenheid vergeten)",
+    "om een cirkel in te delen (andere stap)",
+    "om gegevens te tellen voor een tabel"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "De frequentie is het aantal keren dat een waarde voorkomt. Tel met een streepjeslijst en controleer of de frequenties samen het aantal gegevens vormen. In een staafdiagram lees je de frequentie af aan de hoogte van de staaf op de verticale as.",
+   "uo": [
+    "Koos je om het gemiddelde te tekenen (verkeerde bewerking)? Dan denk je dat een streepjeslijst een gemiddelde toont. Hij helpt bij tellen. Zo hoort het: je zet voor elk gegeven een streepje en telt ze daarna.",
+    "Koos je om een kans uit te rekenen (eenheid vergeten)? Dan denk je dat het om kansen gaat. Je telt er gegevens mee. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je om een cirkel in te delen (andere stap)? Dan denk je aan een cirkeldiagram. Een streepjeslijst is voor tellen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: je zet voor elk gegeven een streepje en telt ze daarna."
+   ],
+   "uh": "Waarvoor gebruik je een streepjeslijst?"
+  },
+  {
+   "v": "Je telt 2 keer een 5 en 3 keer een 6. Wat is de frequentie van 6?",
+   "o": [
+    "3",
+    "2 (verkeerde bewerking)",
+    "5 (eenheid vergeten)",
+    "6 (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 0,
+   "u": "De frequentie is het aantal keren dat een waarde voorkomt. Tel met een streepjeslijst en controleer of de frequenties samen het aantal gegevens vormen. In een staafdiagram lees je de frequentie af aan de hoogte van de staaf op de verticale as.",
+   "uo": [
+    "Klopt: de frequentie is het aantal keren dat de 6 voorkomt.",
+    "Koos je 2 (verkeerde bewerking)? Dan neem je de frequentie van de 5. Je zoekt die van de 6. Zo hoort het: de frequentie is het aantal keren dat de 6 voorkomt.",
+    "Koos je 5 (eenheid vergeten)? Dan neem je de waarde 5 als aantal. De frequentie van 6 is hoe vaak de 6 voorkomt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 6 (andere stap)? Dan neem je de waarde zelf. De frequentie is het aantal keren. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Je telt 2 keer een 5 en 3 keer een 6. Wat is de frequentie van 6?"
+  },
+  {
+   "v": "Op welke as van een staafdiagram lees je de aantallen af?",
+   "o": [
+    "op de horizontale as",
+    "op beide assen",
+    "op de verticale as",
+    "op geen enkele as"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 2,
+   "u": "De frequentie is het aantal keren dat een waarde voorkomt. Tel met een streepjeslijst en controleer of de frequenties samen het aantal gegevens vormen. In een staafdiagram lees je de frequentie af aan de hoogte van de staaf op de verticale as.",
+   "uo": [
+    "Koos je op de horizontale as? Dan kies je de as waar de categorieën staan. De aantallen staan op de verticale as. Zo hoort het: je leest de hoogte van de staaf af op de verticale as.",
+    "Koos je op beide assen? Dan denk je dat beide assen aantallen tonen. Onder de staven staan de categorieën. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: je leest de hoogte van de staaf af op de verticale as.",
+    "Koos je op geen enkele as? Dan denk je dat je moet tellen. De schaal staat op de verticale as. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Op welke as van een staafdiagram lees je de aantallen af?"
+  },
+  {
+   "v": "Wat staat er onder elke staaf van een staafdiagram?",
+   "o": [
+    "de frequentie",
+    "de categorie",
+    "het gemiddelde",
+    "de kans"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 2,
+   "u": "De frequentie is het aantal keren dat een waarde voorkomt. Tel met een streepjeslijst en controleer of de frequenties samen het aantal gegevens vormen. In een staafdiagram lees je de frequentie af aan de hoogte van de staaf op de verticale as.",
+   "uo": [
+    "Koos je de frequentie? Dan kies je het aantal. Dat lees je af naast de staaf, op de verticale as. Zo hoort het: elke staaf hoort bij een categorie of waarde.",
+    "Klopt: elke staaf hoort bij een categorie of waarde.",
+    "Koos je het gemiddelde? Dan denk je dat een staafdiagram altijd een gemiddelde toont. Onder de staaf staat de categorie.",
+    "Koos je de kans? Dan denk je aan een kansdiagram. Onder de staaf staat de categorie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat staat er onder elke staaf van een staafdiagram?"
+  },
+  {
+   "v": "Hoe lees je het aantal bij een staaf af?",
+   "o": [
+    "aan de breedte van de staaf",
+    "aan de plaats van de staaf",
+    "aan de kleur van de staaf",
+    "aan de hoogte van de staaf"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 2,
+   "u": "De frequentie is het aantal keren dat een waarde voorkomt. Tel met een streepjeslijst en controleer of de frequenties samen het aantal gegevens vormen. In een staafdiagram lees je de frequentie af aan de hoogte van de staaf op de verticale as.",
+   "uo": [
+    "Koos je aan de breedte van de staaf? Dan kijk je naar de breedte. Alle staven zijn even breed; de hoogte telt. Zo hoort het: de hoogte van de staaf laat de frequentie zien.",
+    "Koos je aan de plaats van de staaf? Dan kijk je naar de volgorde. De hoogte van de staaf telt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je aan de kleur van de staaf? Dan kijk je naar de kleur. Alleen de hoogte geeft het aantal. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: de hoogte van de staaf laat de frequentie zien."
+   ],
+   "uh": "Hoe lees je het aantal bij een staaf af?"
+  },
+  {
+   "v": "Hoeveel gegevens zijn er samen als de frequenties 3, 4 en 2 zijn?",
+   "o": [
+    "9",
+    "24",
+    "3",
+    "2"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 0,
+   "u": "De frequentie is het aantal keren dat een waarde voorkomt. Tel met een streepjeslijst en controleer of de frequenties samen het aantal gegevens vormen. In een staafdiagram lees je de frequentie af aan de hoogte van de staaf op de verticale as.",
+   "uo": [
+    "Klopt: 3 + 4 + 2 = 9, dus het antwoord is 9. Dit is de juiste stap in de som.",
+    "Koos je 24? Dan vermenigvuldig je de frequenties. Je moet ze optellen. Zo hoort het: 3 + 4 + 2 = 9.",
+    "Koos je 3? Dan neem je alleen de eerste frequentie. Tel alle frequenties op. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 2? Dan neem je alleen de laatste frequentie. Tel alle frequenties op. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel gegevens zijn er samen als de frequenties 3, 4 en 2 zijn?"
+  },
+  {
+   "v": "Hoe vaak komt het cijfer 7 voor in 6, 7, 7, 8, 7, 6?",
+   "o": [
+    "2 keer (verkeerde bewerking)",
+    "7 keer (eenheid vergeten)",
+    "3 keer",
+    "6 keer (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "De frequentie is het aantal keren dat een waarde voorkomt. Tel met een streepjeslijst en controleer of de frequenties samen het aantal gegevens vormen. In een staafdiagram lees je de frequentie af aan de hoogte van de staaf op de verticale as.",
+   "uo": [
+    "Koos je 2 keer (verkeerde bewerking)? Dan tel je de zesjes. Je zoekt de frequentie van de 7. Zo hoort het: de 7 staat op drie plekken, dus de frequentie is 3.",
+    "Koos je 7 keer (eenheid vergeten)? Dan neem je de waarde als aantal. De frequentie van 7 is hoe vaak de 7 voorkomt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: de 7 staat op drie plekken, dus de frequentie is 3.",
+    "Koos je 6 keer (andere stap)? Dan neem je het aantal gegevens. De frequentie van 7 is hoe vaak de 7 voorkomt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe vaak komt het cijfer 7 voor in 6, 7, 7, 8, 7, 6?",
+   "ctx": "Een frequentietabel laat zien hoe vaak elke waarde voorkomt. Dat aantal keren heet de frequentie. Bij de cijfers 6, 7, 7, 8, 7, 6 is de frequentie van 7 gelijk aan 3, van 6 gelijk aan 2 en van 8 gelijk aan 1. Alle frequenties samen zijn 6, het aantal gegevens."
+  },
+  {
+   "v": "Hoeveel gegevens bevat de rij 6, 7, 7, 8, 7, 6 in totaal?",
+   "o": [
+    "3",
+    "6",
+    "41",
+    "8"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "De frequentie is het aantal keren dat een waarde voorkomt. Tel met een streepjeslijst en controleer of de frequenties samen het aantal gegevens vormen. In een staafdiagram lees je de frequentie af aan de hoogte van de staaf op de verticale as.",
+   "uo": [
+    "Koos je 3? Dan tel je alleen de verschillende waarden. Je telt alle gegevens, ook dubbele. Zo hoort het: alle frequenties samen: 2 + 3 + 1 = 6.",
+    "Klopt: alle frequenties samen: 2 + 3 + 1 = 6, dus het antwoord is 6.",
+    "Koos je 41? Dan tel je de waarden zelf op. Je telt het aantal gegevens, niet de som. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 8? Dan neem je de grootste waarde. Je telt het aantal gegevens. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel gegevens bevat de rij 6, 7, 7, 8, 7, 6 in totaal?",
+   "ctx": "Een frequentietabel laat zien hoe vaak elke waarde voorkomt. Dat aantal keren heet de frequentie. Bij de cijfers 6, 7, 7, 8, 7, 6 is de frequentie van 7 gelijk aan 3, van 6 gelijk aan 2 en van 8 gelijk aan 1. Alle frequenties samen zijn 6, het aantal gegevens."
+  },
+  {
+   "v": "Bij de waarde 4 staat een bundel van 5 streepjes en nog 2 streepjes. Wat is de frequentie van 4?",
+   "o": [
+    "5",
+    "2",
+    "52",
+    "7"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "De frequentie is het aantal keren dat een waarde voorkomt. Tel met een streepjeslijst en controleer of de frequenties samen het aantal gegevens vormen. In een staafdiagram lees je de frequentie af aan de hoogte van de staaf op de verticale as.",
+   "uo": [
+    "Koos je 5? Dan tel je alleen de bundel. De twee losse streepjes tellen ook mee. Zo hoort het: 5 + 2 = 7 keer.",
+    "Koos je 2? Dan tel je alleen de losse streepjes. De bundel van 5 telt ook mee. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 52? Dan schrijf je de getallen achter elkaar. Je moet ze optellen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 5 + 2 = 7 keer, dus het antwoord is 7. Dit is de juiste stap in de som."
+   ],
+   "uh": "Bij de waarde 4 staat een bundel van 5 streepjes en nog 2 streepjes. Wat is de frequentie van 4?",
+   "ctx": "Een streepjeslijst helpt bij het tellen: voor elk gegeven zet je een streepje bij die waarde. Elke vijf streepjes bundel je tot een groepje, zodat je ze makkelijk telt. Daarna tel je de streepjes per waarde: dat is de frequentie."
+  },
+  {
+   "v": "In een staafdiagram is de staaf bij fiets 12 hoog en bij bus 8 hoog. Hoeveel meer leerlingen fietsen?",
+   "o": [
+    "4",
+    "20",
+    "12",
+    "1,5"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "De frequentie is het aantal keren dat een waarde voorkomt. Tel met een streepjeslijst en controleer of de frequenties samen het aantal gegevens vormen. In een staafdiagram lees je de frequentie af aan de hoogte van de staaf op de verticale as.",
+   "uo": [
+    "Klopt: 12 − 8 = 4 leerlingen meer, dus het antwoord is 4.",
+    "Koos je 20? Dan tel je de twee staven op. Je zoekt het verschil. Zo hoort het: 12 − 8 = 4 leerlingen meer.",
+    "Koos je 12? Dan neem je de staaf van de fiets. Je moet het verschil met de bus nemen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 1,5? Dan deel je 12 door 8. Je zoekt het verschil, niet de verhouding. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "In een staafdiagram is de staaf bij fiets 12 hoog en bij bus 8 hoog. Hoeveel meer leerlingen fietsen?",
+   "ctx": "In een staafdiagram staat onder elke staaf een categorie en lees je de hoogte van de staaf af op de verticale as. Hoe hoger de staaf, hoe groter de frequentie. Bij categorieën zoals sporten of vervoer staan de staven los van elkaar."
+  },
+  {
+   "v": "Een staaf reikt tot het derde streepje en elk streepje is 5. Hoe groot is de frequentie?",
+   "o": [
+    "3 (verkeerde bewerking)",
+    "8 (eenheid vergeten)",
+    "15",
+    "35 (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 3,
+   "u": "De frequentie is het aantal keren dat een waarde voorkomt. Tel met een streepjeslijst en controleer of de frequenties samen het aantal gegevens vormen. In een staafdiagram lees je de frequentie af aan de hoogte van de staaf op de verticale as.",
+   "uo": [
+    "Koos je 3 (verkeerde bewerking)? Dan neem je het aantal streepjes. Elk streepje is 5, dus vermenigvuldig. Zo hoort het: 3 · 5 = 15.",
+    "Koos je 8 (eenheid vergeten)? Dan tel je 3 en 5 op. Je moet 3 keer 5 doen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 3 · 5 = 15, dus het antwoord is 15. Dit is de juiste stap in de som.",
+    "Koos je 35 (andere stap)? Dan schrijf je de getallen achter elkaar. Je moet 3 keer 5 doen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een staaf reikt tot het derde streepje en elk streepje is 5. Hoe groot is de frequentie?",
+   "ctx": "Lees bij een staafdiagram altijd de schaal van de verticale as. Een streepje kan 1, 2 of 5 voorstellen. De as begint bij 0; begint hij hoger, dan lijken de verschillen tussen de staven groter dan ze zijn."
+  },
+  {
+   "v": "Lees in de gegevens af: hoeveel leerlingen doen 2 uur?",
+   "o": [
+    "2",
+    "7",
+    "20",
+    "4"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 4,
+   "u": "De frequentie is het aantal keren dat een waarde voorkomt. Tel met een streepjeslijst en controleer of de frequenties samen het aantal gegevens vormen. In een staafdiagram lees je de frequentie af aan de hoogte van de staaf op de verticale as.",
+   "uo": [
+    "Koos je 2? Dan neem je het aantal uren. De vraag is hoeveel leerlingen. Zo hoort het: in de rij 2 uur staat 7 leerlingen.",
+    "Klopt: in de rij 2 uur staat 7 leerlingen, dus het antwoord is 7.",
+    "Koos je 20? Dan neem je het totaal. De vraag is het aantal bij 2 uur. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 4? Dan neem je de frequentie van 3 uur. De vraag gaat over 2 uur. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Lees in de gegevens af: hoeveel leerlingen doen 2 uur?",
+   "ctx": "Een klas van 20 leerlingen is gevraagd hoeveel uur ze per week sporten. De frequenties zijn: 0 uur: 2 leerlingen, 1 uur: 5, 2 uur: 7, 3 uur: 4 en 4 uur: 2 leerlingen. Samen zijn dat alle 20 leerlingen."
+  },
+  {
+   "v": "Tel de leerlingen die minstens 3 uur sporten.",
+   "o": [
+    "4",
+    "2",
+    "14",
+    "6"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 4,
+   "u": "De frequentie is het aantal keren dat een waarde voorkomt. Tel met een streepjeslijst en controleer of de frequenties samen het aantal gegevens vormen. In een staafdiagram lees je de frequentie af aan de hoogte van de staaf op de verticale as.",
+   "uo": [
+    "Koos je 4? Dan tel je alleen de leerlingen van 3 uur. Ook 4 uur hoort bij ‘of meer’. Zo hoort het: 4 leerlingen sporten 3 uur en 2 leerlingen 4 uur.",
+    "Koos je 2? Dan tel je alleen de leerlingen van 4 uur. Ook 3 uur hoort erbij. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 14? Dan tel je de leerlingen met minder dan 3 uur. Je zoekt 3 uur of meer. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 4 leerlingen sporten 3 uur en 2 leerlingen 4 uur."
+   ],
+   "uh": "Tel de leerlingen die minstens 3 uur sporten.",
+   "ctx": "Een klas van 20 leerlingen is gevraagd hoeveel uur ze per week sporten. De frequenties zijn: 0 uur: 2 leerlingen, 1 uur: 5, 2 uur: 7, 3 uur: 4 en 4 uur: 2 leerlingen. Samen zijn dat alle 20 leerlingen."
+  },
+  {
+   "v": "Een tabel heeft frequenties die samen 19 zijn, maar er zijn 20 gegevens. Wat klopt er niet?",
+   "o": [
+    "er is een gegeven vergeten",
+    "dat is normaal",
+    "er is een gegeven dubbel geteld",
+    "de tabel is altijd juist"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 0,
+   "u": "De frequentie is het aantal keren dat een waarde voorkomt. Tel met een streepjeslijst en controleer of de frequenties samen het aantal gegevens vormen. In een staafdiagram lees je de frequentie af aan de hoogte van de staaf op de verticale as.",
+   "uo": [
+    "Klopt: het totaal van de frequenties moet gelijk zijn aan het aantal gegevens.",
+    "Koos je dat is normaal? Dan denk je dat een verschil niet erg is. Het totaal moet kloppen. Zo hoort het: het totaal van de frequenties moet gelijk zijn aan het aantal gegevens.",
+    "Koos je er is een gegeven dubbel geteld? Dan denk je dat er te veel is geteld. Het totaal is juist te laag. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de tabel is altijd juist? Dan vertrouw je blind op de tabel. Controleer het totaal. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een tabel heeft frequenties die samen 19 zijn, maar er zijn 20 gegevens. Wat klopt er niet?",
+   "ctx": "Het totaal van de frequenties is gelijk aan het aantal gegevens. Klopt dat niet, dan is er een gegeven vergeten of dubbel geteld. Een deel van het totaal bereken je als frequentie gedeeld door het totaal, bijvoorbeeld 5 van de 20 is 5 : 20 = 0,25, dus 25%."
+  },
+  {
+   "v": "Van 20 leerlingen sporten er 7 twee uur. Welk deel is dat?",
+   "o": [
+    "7 van de 13 (verkeerde bewerking)",
+    "20 van de 7 (eenheid vergeten)",
+    "7 van de 20, dus 35%",
+    "2 van de 20 (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "De frequentie is het aantal keren dat een waarde voorkomt. Tel met een streepjeslijst en controleer of de frequenties samen het aantal gegevens vormen. In een staafdiagram lees je de frequentie af aan de hoogte van de staaf op de verticale as.",
+   "uo": [
+    "Koos je 7 van de 13 (verkeerde bewerking)? Dan neem je de overige leerlingen als totaal. Het totaal is alle 20 leerlingen. Zo hoort het: 7 : 20 = 0,35.",
+    "Koos je 20 van de 7 (eenheid vergeten)? Dan draai je de getallen om. Het deel is frequentie gedeeld door totaal. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 7 : 20 = 0,35, dus het antwoord is 7 van de 20, dus 35%.",
+    "Koos je 2 van de 20 (andere stap)? Dan neem je het aantal uren als frequentie. De frequentie is 7. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Van 20 leerlingen sporten er 7 twee uur. Welk deel is dat?",
+   "ctx": "Het totaal van de frequenties is gelijk aan het aantal gegevens. Klopt dat niet, dan is er een gegeven vergeten of dubbel geteld. Een deel van het totaal bereken je als frequentie gedeeld door het totaal, bijvoorbeeld 5 van de 20 is 5 : 20 = 0,25, dus 25%."
+  },
+  {
+   "v": "Waarom moet de verticale as van een staafdiagram bij 0 beginnen?",
+   "o": [
+    "anders passen de staven niet (verkeerde bewerking)",
+    "anders lijken de verschillen groter dan ze zijn",
+    "omdat de staven anders te breed zijn (eenheid vergeten)",
+    "dat hoeft nooit (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "De frequentie is het aantal keren dat een waarde voorkomt. Tel met een streepjeslijst en controleer of de frequenties samen het aantal gegevens vormen. In een staafdiagram lees je de frequentie af aan de hoogte van de staaf op de verticale as.",
+   "uo": [
+    "Koos je anders passen de staven niet (verkeerde bewerking)? Dan denk je dat de ruimte beslist. Het gaat om de juiste verhouding tussen staven.",
+    "Klopt: de hoogte van de staaf hoort bij het aantal. Dit is de juiste stap in de som.",
+    "Koos je omdat de staven anders te breed zijn (eenheid vergeten)? Dan denk je aan de breedte. De breedte maakt niet uit. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je dat hoeft nooit (andere stap)? Dan denk je dat de start vrij is. Zonder 0 lijken verschillen groter. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom moet de verticale as van een staafdiagram bij 0 beginnen?",
+   "ctx": "Lees bij een staafdiagram altijd de schaal van de verticale as. Een streepje kan 1, 2 of 5 voorstellen. De as begint bij 0; begint hij hoger, dan lijken de verschillen tussen de staven groter dan ze zijn."
+  },
+  {
+   "v": "Welk aantal uren komt het vaakst voor?",
+   "o": [
+    "7 uur (verkeerde bewerking)",
+    "4 uur (eenheid vergeten)",
+    "0 uur (andere stap)",
+    "2 uur"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "De frequentie is het aantal keren dat een waarde voorkomt. Tel met een streepjeslijst en controleer of de frequenties samen het aantal gegevens vormen. In een staafdiagram lees je de frequentie af aan de hoogte van de staaf op de verticale as.",
+   "uo": [
+    "Koos je 7 uur (verkeerde bewerking)? Dan neem je de frequentie als aantal uren. Je zoekt het aantal uren met de hoogste frequentie. Zo hoort het: bij 2 uur is de frequentie met 7 het grootst.",
+    "Koos je 4 uur (eenheid vergeten)? Dan neem je de grootste waarde. Je zoekt de waarde met de hoogste frequentie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 0 uur (andere stap)? Dan neem je de kleinste waarde. Je zoekt de waarde met de hoogste frequentie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: bij 2 uur is de frequentie met 7 het grootst."
+   ],
+   "uh": "Welk aantal uren komt het vaakst voor?",
+   "ctx": "Een klas van 20 leerlingen is gevraagd hoeveel uur ze per week sporten. De frequenties zijn: 0 uur: 2 leerlingen, 1 uur: 5, 2 uur: 7, 3 uur: 4 en 4 uur: 2 leerlingen. Samen zijn dat alle 20 leerlingen."
+  },
+  {
+   "v": "Hoeveel uur sport de hele klas samen per week?",
+   "o": [
+    "39 uur",
+    "10 uur (verkeerde bewerking)",
+    "20 uur (eenheid vergeten)",
+    "14 uur (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "De frequentie is het aantal keren dat een waarde voorkomt. Tel met een streepjeslijst en controleer of de frequenties samen het aantal gegevens vormen. In een staafdiagram lees je de frequentie af aan de hoogte van de staaf op de verticale as.",
+   "uo": [
+    "Klopt: 0 + 5 + 14 + 12 + 8 = 39, dus het antwoord is 39 uur.",
+    "Koos je 10 uur (verkeerde bewerking)? Dan tel je 0 + 1 + 2 + 3 + 4 op. Je moet elk aantal uren met de frequentie vermenigvuldigen. Zo hoort het: 0 + 5 + 14 + 12 + 8 = 39.",
+    "Koos je 20 uur (eenheid vergeten)? Dan neem je het aantal leerlingen. Je zoekt het totaal aantal uren. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 14 uur (andere stap)? Dan neem je alleen de groep van 2 uur. Alle groepen tellen mee. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel uur sport de hele klas samen per week?",
+   "ctx": "Een klas van 20 leerlingen is gevraagd hoeveel uur ze per week sporten. De frequenties zijn: 0 uur: 2 leerlingen, 1 uur: 5, 2 uur: 7, 3 uur: 4 en 4 uur: 2 leerlingen. Samen zijn dat alle 20 leerlingen."
+  },
+  {
+   "v": "Een staafdiagram toont voetbal 9, tennis 6 en hockey 5. Hoeveel leerlingen zijn gevraagd?",
+   "o": [
+    "9 (verkeerde bewerking)",
+    "11 (eenheid vergeten)",
+    "20",
+    "15 (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 2,
+   "u": "De frequentie is het aantal keren dat een waarde voorkomt. Tel met een streepjeslijst en controleer of de frequenties samen het aantal gegevens vormen. In een staafdiagram lees je de frequentie af aan de hoogte van de staaf op de verticale as.",
+   "uo": [
+    "Koos je 9 (verkeerde bewerking)? Dan neem je de hoogste staaf. Je moet alle staven optellen. Zo hoort het: 9 + 6 + 5 = 20.",
+    "Koos je 11 (eenheid vergeten)? Dan tel je maar twee staven op. Alle drie staven tellen mee. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 9 + 6 + 5 = 20, dus het antwoord is 20. Dit is de juiste stap in de som.",
+    "Koos je 15 (andere stap)? Dan tel je 9 en 6 op. Ook hockey met 5 hoort erbij. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een staafdiagram toont voetbal 9, tennis 6 en hockey 5. Hoeveel leerlingen zijn gevraagd?",
+   "ctx": "In een staafdiagram staat onder elke staaf een categorie en lees je de hoogte van de staaf af op de verticale as. Hoe hoger de staaf, hoe groter de frequentie. Bij categorieën zoals sporten of vervoer staan de staven los van elkaar."
+  },
+  {
+   "v": "In een tabel met 25 gegevens zijn drie frequenties 8, 6 en 5. Hoe groot is de vierde?",
+   "o": [
+    "19",
+    "6",
+    "25",
+    "7"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 0,
+   "u": "De frequentie is het aantal keren dat een waarde voorkomt. Tel met een streepjeslijst en controleer of de frequenties samen het aantal gegevens vormen. In een staafdiagram lees je de frequentie af aan de hoogte van de staaf op de verticale as.",
+   "uo": [
+    "Koos je 19? Dan neem je de som van de drie frequenties. Je zoekt het verschil met 25. Zo hoort het: 25 − 19 = 6.",
+    "Klopt: 25 − 19 = 6, dus het antwoord is 6. Dit is de juiste stap in de som.",
+    "Koos je 25? Dan neem je het totaal. De vierde frequentie is het deel dat nog ontbreekt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 7? Dan rekent je met 18 in plaats van 19. 8 + 6 + 5 is 19. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "In een tabel met 25 gegevens zijn drie frequenties 8, 6 en 5. Hoe groot is de vierde?",
+   "ctx": "Het totaal van de frequenties is gelijk aan het aantal gegevens. Klopt dat niet, dan is er een gegeven vergeten of dubbel geteld. Een deel van het totaal bereken je als frequentie gedeeld door het totaal, bijvoorbeeld 5 van de 20 is 5 : 20 = 0,25, dus 25%."
+  },
+  {
+   "v": "Een leerling telt 3, 3, 5, 2, 3, 5, 2, 3, 5, 2. Welke frequentie hoort bij de 3?",
+   "o": [
+    "3",
+    "5",
+    "10",
+    "4"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "De frequentie is het aantal keren dat een waarde voorkomt. Tel met een streepjeslijst en controleer of de frequenties samen het aantal gegevens vormen. In een staafdiagram lees je de frequentie af aan de hoogte van de staaf op de verticale as.",
+   "uo": [
+    "Koos je 3? Dan neem je de waarde als aantal. De 3 komt vier keer voor. Zo hoort het: de 3 komt vier keer voor.",
+    "Koos je 5? Dan neem je de waarde 5 als aantal. Tel hoe vaak de 3 voorkomt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 10? Dan neem je het totaal. Je zoekt de frequentie van alleen de 3. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: de 3 komt vier keer voor, dus het antwoord is 4."
+   ],
+   "uh": "Een leerling telt 3, 3, 5, 2, 3, 5, 2, 3, 5, 2. Welke frequentie hoort bij de 3?",
+   "ctx": "Een streepjeslijst helpt bij het tellen: voor elk gegeven zet je een streepje bij die waarde. Elke vijf streepjes bundel je tot een groepje, zodat je ze makkelijk telt. Daarna tel je de streepjes per waarde: dat is de frequentie."
+  },
+  {
+   "v": "Staaf A is 6 hoog en staaf B is 12 hoog. Hoeveel keer zo groot is de frequentie van B?",
+   "o": [
+    "2 keer",
+    "6 keer",
+    "18 keer",
+    "3 keer"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "De frequentie is het aantal keren dat een waarde voorkomt. Tel met een streepjeslijst en controleer of de frequenties samen het aantal gegevens vormen. In een staafdiagram lees je de frequentie af aan de hoogte van de staaf op de verticale as.",
+   "uo": [
+    "Klopt: 12 : 6 = 2, dus het antwoord is 2 keer. Dit is de juiste stap in de som.",
+    "Koos je 6 keer? Dan neem je de hoogte van A als aantal keer. Je moet 12 door 6 delen. Zo hoort het: 12 : 6 = 2.",
+    "Koos je 18 keer? Dan tel je de hoogtes op. Je vergelijkt door te delen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 3 keer? Dan neem je het verschil 12 − 6 = 6 en deel je dat door 2. Deel gewoon 12 door 6. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Staaf A is 6 hoog en staaf B is 12 hoog. Hoeveel keer zo groot is de frequentie van B?",
+   "ctx": "In een staafdiagram staat onder elke staaf een categorie en lees je de hoogte van de staaf af op de verticale as. Hoe hoger de staaf, hoe groter de frequentie. Bij categorieën zoals sporten of vervoer staan de staven los van elkaar."
+  },
+  {
+   "v": "Welk percentage van de klas sport 4 uur?",
+   "o": [
+    "2%",
+    "20%",
+    "10%",
+    "5%"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "De frequentie is het aantal keren dat een waarde voorkomt. Tel met een streepjeslijst en controleer of de frequenties samen het aantal gegevens vormen. In een staafdiagram lees je de frequentie af aan de hoogte van de staaf op de verticale as.",
+   "uo": [
+    "Koos je 2%? Dan neem je de frequentie als percentage. Je moet delen door het totaal van 20. Zo hoort het: 2 van de 20 is 2 : 20 = 0,10, dus 10%.",
+    "Koos je 20%? Dan neem je het totaal als percentage. Je moet 2 delen door 20. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 2 van de 20 is 2 : 20 = 0,10, dus 10%, dus het antwoord is 10%.",
+    "Koos je 5%? Dan neem je 1 van de 20. De frequentie is 2. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk percentage van de klas sport 4 uur?",
+   "ctx": "Het totaal van de frequenties is gelijk aan het aantal gegevens. Klopt dat niet, dan is er een gegeven vergeten of dubbel geteld. Een deel van het totaal bereken je als frequentie gedeeld door het totaal, bijvoorbeeld 5 van de 20 is 5 : 20 = 0,25, dus 25%."
+  },
+  {
+   "v": "Een leerling zegt: 7 komt 3 keer voor, dus de frequentie van 7 is 7. Wat is fout?",
+   "o": [
+    "niets, de waarde is de frequentie",
+    "de frequentie is 3, het aantal keren",
+    "de frequentie moet 6 zijn",
+    "de frequentie moet 10 zijn"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 0,
+   "u": "De frequentie is het aantal keren dat een waarde voorkomt. Tel met een streepjeslijst en controleer of de frequenties samen het aantal gegevens vormen. In een staafdiagram lees je de frequentie af aan de hoogte van de staaf op de verticale as.",
+   "uo": [
+    "Koos je niets, de waarde is de frequentie? Dan denk je dat de waarde de frequentie is. De frequentie is hoe vaak ze voorkomt.",
+    "Klopt: de frequentie is het aantal keren, niet de waarde.",
+    "Koos je de frequentie moet 6 zijn? Dan neem je het totaal. De frequentie van 7 is 3. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de frequentie moet 10 zijn? Dan tel je de waarden op. De frequentie is het aantal keren. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een leerling zegt: 7 komt 3 keer voor, dus de frequentie van 7 is 7. Wat is fout?",
+   "ctx": "Een frequentietabel laat zien hoe vaak elke waarde voorkomt. Dat aantal keren heet de frequentie. Bij de cijfers 6, 7, 7, 8, 7, 6 is de frequentie van 7 gelijk aan 3, van 6 gelijk aan 2 en van 8 gelijk aan 1. Alle frequenties samen zijn 6, het aantal gegevens."
+  },
+  {
+   "v": "Staven van 4, 10 en 6 hoog: hoeveel hoger is de hoogste dan de laagste?",
+   "o": [
+    "14",
+    "10",
+    "4",
+    "6"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "De frequentie is het aantal keren dat een waarde voorkomt. Tel met een streepjeslijst en controleer of de frequenties samen het aantal gegevens vormen. In een staafdiagram lees je de frequentie af aan de hoogte van de staaf op de verticale as.",
+   "uo": [
+    "Koos je 14? Dan tel je de hoogste en de laagste op. Je zoekt het verschil. Zo hoort het: 10 − 4 = 6.",
+    "Koos je 10? Dan neem je de hoogste staaf. Je moet het verschil met de laagste nemen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 4? Dan neem je de laagste staaf. Je moet het verschil met de hoogste nemen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 10 − 4 = 6, dus het antwoord is 6. Dit is de juiste stap in de som."
+   ],
+   "uh": "Staven van 4, 10 en 6 hoog: hoeveel hoger is de hoogste dan de laagste?",
+   "ctx": "In een staafdiagram staat onder elke staaf een categorie en lees je de hoogte van de staaf af op de verticale as. Hoe hoger de staaf, hoe groter de frequentie. Bij categorieën zoals sporten of vervoer staan de staven los van elkaar."
+  },
+  {
+   "v": "Welke uitspraak over de sportgegevens van de klas klopt?",
+   "o": [
+    "meer dan de helft sport minstens 2 uur",
+    "de meeste leerlingen sporten 4 uur",
+    "niemand sport 0 uur",
+    "precies de helft sport 3 uur"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "De frequentie is het aantal keren dat een waarde voorkomt. Tel met een streepjeslijst en controleer of de frequenties samen het aantal gegevens vormen. In een staafdiagram lees je de frequentie af aan de hoogte van de staaf op de verticale as.",
+   "uo": [
+    "Klopt: 7 + 4 + 2 = 13 van de 20 sporten 2 uur of meer.",
+    "Koos je de meeste leerlingen sporten 4 uur? Dan denk je dat 4 uur het vaakst is. Bij 4 uur is de frequentie juist het laagst.",
+    "Koos je niemand sport 0 uur? Dan denk je dat 0 niet voorkomt. Er zijn 2 leerlingen met 0 uur. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je precies de helft sport 3 uur? Dan denk je dat 10 leerlingen 3 uur sporten. Dat zijn er 4. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke uitspraak over de sportgegevens van de klas klopt?",
+   "ctx": "Een klas van 20 leerlingen is gevraagd hoeveel uur ze per week sporten. De frequenties zijn: 0 uur: 2 leerlingen, 1 uur: 5, 2 uur: 7, 3 uur: 4 en 4 uur: 2 leerlingen. Samen zijn dat alle 20 leerlingen."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling noteert de cijfers 6, 7, 7, 8, 7 en 6 en maakt er een frequentietabel van. Hij schrijft bij elk cijfer hoe vaak het voorkomt en controleert het totaal.",
+   "v": "Maak de frequentietabel en controleer het totaal.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Frequenties: 6 komt 2 keer voor, 7 komt 3 keer voor en 8 komt 1 keer voor (1p). Tel op: 2 + 3 + 1 = 6 (1p). Dat is het aantal gegevens, dus de tabel klopt (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "In een klas van 20 leerlingen sporten 2 leerlingen 0 uur, 5 leerlingen 1 uur, 7 leerlingen 2 uur, 4 leerlingen 3 uur en 2 leerlingen 4 uur per week. Een leerling bepaalt bij hoeveel uur de meeste leerlingen sporten.",
+   "v": "Bij hoeveel uur sporten de meeste leerlingen?",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "De hoogste frequentie is 7 (1p). Die hoort bij 2 uur (1p). De meeste leerlingen sporten dus 2 uur per week (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een staafdiagram toont drie sporten: voetbal 9, tennis 6 en hockey 5 leerlingen. Een leerling berekent hoeveel leerlingen er in totaal zijn gevraagd en welke sport het populairst is.",
+   "v": "Bereken het totaal en noem de populairste sport.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Totaal 9 + 6 + 5 (1p). Dat is 20 leerlingen (1p). Voetbal heeft de hoogste staaf, dus is het populairst (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "In een tabel met 25 gegevens zijn drie frequenties 8, 6 en 5. Een leerling berekent de vierde frequentie en legt uit waarom het totaal 25 moet zijn.",
+   "v": "Bereken de vierde frequentie.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Het totaal van de frequenties is het aantal gegevens, 25 (1p). Drie frequenties samen zijn 8 + 6 + 5 = 19 (1p). De vierde frequentie is 25 − 19 = 6 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een klas van 20 leerlingen heeft 2 leerlingen die 4 uur per week sporten. Een leerling berekent welk percentage van de klas dat is en schrijft zijn rekenstappen op.",
+   "v": "Bereken het percentage dat 4 uur sport.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Deel is frequentie gedeeld door totaal: 2 : 20 (1p). 2 : 20 = 0,10 (1p). Dat is 10% van de klas (1p)."
+  }
+ ]
+}

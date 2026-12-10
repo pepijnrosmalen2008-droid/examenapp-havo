@@ -1849,7 +1849,30 @@ var VAKKEN_VMBO = [
     "nSv": 32,
     "nOe": 0,
     "nBeg": 8,
-    "hasSam": true
+    "hasSam": true,
+    "leerdoelen": [
+     {
+      "id": "D1",
+      "lo": "wi.D.1",
+      "gs": 2,
+      "naam": "Gegevens ordenen in een frequentietabel en een staafdiagram lezen",
+      "beschrijving": "Je telt gegevens met een streepjeslijst, maakt er een frequentietabel van, leest de frequentie af in een staafdiagram en controleert of het totaal klopt.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Frequentie en frequentietabel",
+       "Streepjeslijst en tellen",
+       "Een staafdiagram lezen",
+       "Schaal en as van een diagram",
+       "Gegevens in situaties"
+      ],
+      "nSv": 27,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
+     }
+    ]
    },
    {
     "id": "E",
