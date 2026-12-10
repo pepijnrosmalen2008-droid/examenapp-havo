@@ -1,0 +1,682 @@
+{
+ "id": "D5",
+ "lo": "wi.D.5",
+ "gs": 2,
+ "naam": "Een kans berekenen",
+ "beschrijving": "Je berekent een kans als gunstige uitkomsten gedeeld door alle uitkomsten, schrijft die als breuk, decimaal getal en percentage, gebruikt de kans op niet en lost opgaven met dobbelstenen, knikkers en kaarten op.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Kans is gunstig gedeeld door totaal",
+  "Kans als breuk, decimaal en percentage",
+  "De kans op niet",
+  "Knikkers en kaarten",
+  "Gunstige uitkomsten en misvattingen"
+ ],
+ "sam": "Kans is het aantal gunstige uitkomsten gedeeld door het totaal aantal uitkomsten en ligt tussen 0 en 1. Je schrijft een kans als breuk, decimaal getal of percentage. De kans dat iets niet gebeurt is 1 min de kans dat het wel gebeurt. Elke worp is onafhankelijk van eerdere worpen.",
+ "begrippen": [
+  {
+   "t": "Kans",
+   "d": "Gunstige uitkomsten gedeeld door het totaal aantal uitkomsten."
+  },
+  {
+   "t": "Uitkomst",
+   "d": "Een mogelijk resultaat van een kansexperiment."
+  },
+  {
+   "t": "Gunstige uitkomst",
+   "d": "Een uitkomst die bij de vraag past."
+  },
+  {
+   "t": "Eerlijke dobbelsteen",
+   "d": "Een dobbelsteen waarbij elk getal evenveel kans heeft."
+  },
+  {
+   "t": "Eerlijke munt",
+   "d": "Een munt waarbij kop en munt evenveel kans hebben."
+  },
+  {
+   "t": "Breuk",
+   "d": "Een kans geschreven als een deel van het totaal, zoals 1/6."
+  },
+  {
+   "t": "Percentage",
+   "d": "Een kans geschreven op de honderd, zoals 25%."
+  },
+  {
+   "t": "Onmogelijk",
+   "d": "Een gebeurtenis met kans 0."
+  },
+  {
+   "t": "Zeker",
+   "d": "Een gebeurtenis met kans 1."
+  },
+  {
+   "t": "Kans op niet",
+   "d": "1 min de kans dat de gebeurtenis wel gebeurt."
+  },
+  {
+   "t": "Totaal aantal uitkomsten",
+   "d": "Alle mogelijke resultaten samen."
+  },
+  {
+   "t": "Onafhankelijk",
+   "d": "Een worp wordt niet beïnvloed door eerdere worpen."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Hoe bereken je een kans?",
+   "o": [
+    "alle uitkomsten delen door de gunstige (verkeerde bewerking)",
+    "gunstige uitkomsten delen door alle uitkomsten",
+    "gunstige uitkomsten maal alle uitkomsten (eenheid vergeten)",
+    "gunstige uitkomsten min alle uitkomsten (andere stap)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Kans is het aantal gunstige uitkomsten gedeeld door het totaal aantal uitkomsten. Een kans ligt tussen 0 en 1. De kans dat iets niet gebeurt is 1 min de kans dat het wel gebeurt. Elke worp of trekking begint opnieuw: de kans verandert niet door wat eerder is gebeurd.",
+   "uo": [
+    "Koos je alle uitkomsten delen door de gunstige (verkeerde bewerking)? Dan draai je de breuk om. Het gunstige aantal staat bovenaan. Zo hoort het: kans is het deel van de uitkomsten dat gunstig is.",
+    "Klopt: kans is het deel van de uitkomsten dat gunstig is.",
+    "Koos je gunstige uitkomsten maal alle uitkomsten (eenheid vergeten)? Dan vermenigvuldig je de aantallen. Je moet delen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je gunstige uitkomsten min alle uitkomsten (andere stap)? Dan trek je de aantallen af. Je moet delen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe bereken je een kans?"
+  },
+  {
+   "v": "Hoe groot is de kans op kop bij een eerlijke munt?",
+   "o": [
+    "1 (verkeerde bewerking)",
+    "2 (eenheid vergeten)",
+    "1/3 (andere stap)",
+    "1/2"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Kans is het aantal gunstige uitkomsten gedeeld door het totaal aantal uitkomsten. Een kans ligt tussen 0 en 1. De kans dat iets niet gebeurt is 1 min de kans dat het wel gebeurt. Elke worp of trekking begint opnieuw: de kans verandert niet door wat eerder is gebeurd.",
+   "uo": [
+    "Koos je 1 (verkeerde bewerking)? Dan neem je het aantal gunstige uitkomsten zonder te delen. De kans is 1 van de 2. Zo hoort het: er is 1 gunstige uitkomst van 2.",
+    "Koos je 2 (eenheid vergeten)? Dan neem je het aantal uitkomsten. De kans is 1 gedeeld door 2. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 1/3 (andere stap)? Dan neem je 3 uitkomsten. Een munt heeft er 2. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: er is 1 gunstige uitkomst van 2, dus het antwoord is 1/2."
+   ],
+   "uh": "Hoe groot is de kans op kop bij een eerlijke munt?"
+  },
+  {
+   "v": "Hoeveel uitkomsten heeft een gewone dobbelsteen?",
+   "o": [
+    "6",
+    "1",
+    "2",
+    "12"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 0,
+   "u": "Kans is het aantal gunstige uitkomsten gedeeld door het totaal aantal uitkomsten. Een kans ligt tussen 0 en 1. De kans dat iets niet gebeurt is 1 min de kans dat het wel gebeurt. Elke worp of trekking begint opnieuw: de kans verandert niet door wat eerder is gebeurd.",
+   "uo": [
+    "Klopt: de ogen 1 tot en met 6, dus het antwoord is 6.",
+    "Koos je 1? Dan neem je het aantal dobbelstenen. Een dobbelsteen heeft zes mogelijke ogen. Zo hoort het: de ogen 1 tot en met 6.",
+    "Koos je 2? Dan neem je het aantal van een munt. Een dobbelsteen heeft zes ogen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 12? Dan neem je twee dobbelstenen. Eén dobbelsteen heeft 6 uitkomsten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel uitkomsten heeft een gewone dobbelsteen?"
+  },
+  {
+   "v": "Wat zegt een kans van 0?",
+   "o": [
+    "de gebeurtenis is zeker",
+    "de kans is 50%",
+    "de gebeurtenis is onmogelijk",
+    "de gebeurtenis gebeurt meestal"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 1,
+   "u": "Kans is het aantal gunstige uitkomsten gedeeld door het totaal aantal uitkomsten. Een kans ligt tussen 0 en 1. De kans dat iets niet gebeurt is 1 min de kans dat het wel gebeurt. Elke worp of trekking begint opnieuw: de kans verandert niet door wat eerder is gebeurd.",
+   "uo": [
+    "Koos je de gebeurtenis is zeker? Dan denk je dat 0 zeker betekent. Dat is kans 1. Zo hoort het: kans 0 betekent dat het nooit gebeurt.",
+    "Koos je de kans is 50%? Dan denk je dat 0 gelijk is aan de helft. Dat is kans 0,5. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: kans 0 betekent dat het nooit gebeurt, dus het antwoord is de gebeurtenis is onmogelijk.",
+    "Koos je de gebeurtenis gebeurt meestal? Dan denk je dat 0 vaak betekent. Het gebeurt nooit. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat zegt een kans van 0?"
+  },
+  {
+   "v": "Welke kans hoort bij een gebeurtenis die zeker gebeurt?",
+   "o": [
+    "0",
+    "1",
+    "0,5",
+    "10"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 1,
+   "u": "Kans is het aantal gunstige uitkomsten gedeeld door het totaal aantal uitkomsten. Een kans ligt tussen 0 en 1. De kans dat iets niet gebeurt is 1 min de kans dat het wel gebeurt. Elke worp of trekking begint opnieuw: de kans verandert niet door wat eerder is gebeurd.",
+   "uo": [
+    "Koos je 0? Dan neem je de kans op een onmogelijke gebeurtenis. Zeker is 1. Zo hoort het: alle uitkomsten zijn gunstig, dus 1.",
+    "Klopt: alle uitkomsten zijn gunstig, dus 1, dus het antwoord is 1.",
+    "Koos je 0,5? Dan neem je een kans van 50%. Zeker is 1. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 10? Dan denk je dat een grote kans hoger kan zijn dan 1. Het maximum is 1. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke kans hoort bij een gebeurtenis die zeker gebeurt?"
+  },
+  {
+   "v": "Hoeveel procent is een kans van 1/2?",
+   "o": [
+    "12% (verkeerde bewerking)",
+    "2% (eenheid vergeten)",
+    "1% (andere stap)",
+    "50%"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Kans is het aantal gunstige uitkomsten gedeeld door het totaal aantal uitkomsten. Een kans ligt tussen 0 en 1. De kans dat iets niet gebeurt is 1 min de kans dat het wel gebeurt. Elke worp of trekking begint opnieuw: de kans verandert niet door wat eerder is gebeurd.",
+   "uo": [
+    "Koos je 12% (verkeerde bewerking)? Dan schrijf je 1 en 2 achter elkaar. Deel 1 door 2. Zo hoort het: 1 : 2 = 0,5 en dat is 50%.",
+    "Koos je 2% (eenheid vergeten)? Dan neem je de noemer als percentage. Deel 1 door 2. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 1% (andere stap)? Dan neem je de teller als percentage. Deel 1 door 2. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 1 : 2 = 0,5 en dat is 50%, dus het antwoord is 50%."
+   ],
+   "uh": "Hoeveel procent is een kans van 1/2?"
+  },
+  {
+   "v": "Tussen welke twee getallen ligt elke kans?",
+   "o": [
+    "0 en 1",
+    "0 en 10",
+    "1 en 100",
+    "−1 en 1"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Kans is het aantal gunstige uitkomsten gedeeld door het totaal aantal uitkomsten. Een kans ligt tussen 0 en 1. De kans dat iets niet gebeurt is 1 min de kans dat het wel gebeurt. Elke worp of trekking begint opnieuw: de kans verandert niet door wat eerder is gebeurd.",
+   "uo": [
+    "Klopt: een kans is nooit negatief en nooit groter dan 1.",
+    "Koos je 0 en 10? Dan denk je dat een kans tot 10 kan gaan. Het maximum is 1. Zo hoort het: een kans is nooit negatief en nooit groter dan 1.",
+    "Koos je 1 en 100? Dan denk je aan percentages als getallen. Een kans ligt tussen 0 en 1. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je −1 en 1? Dan denk je dat een kans negatief kan zijn. De kleinste kans is 0. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Tussen welke twee getallen ligt elke kans?"
+  },
+  {
+   "v": "Je gooit één dobbelsteen. Hoe groot is de kans op een 4?",
+   "o": [
+    "1/4 (verkeerde bewerking)",
+    "4/6 (eenheid vergeten)",
+    "1/6",
+    "1/2 (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Kans is het aantal gunstige uitkomsten gedeeld door het totaal aantal uitkomsten. Een kans ligt tussen 0 en 1. De kans dat iets niet gebeurt is 1 min de kans dat het wel gebeurt. Elke worp of trekking begint opnieuw: de kans verandert niet door wat eerder is gebeurd.",
+   "uo": [
+    "Koos je 1/4 (verkeerde bewerking)? Dan neem je het getal 4 als noemer. Het totaal is 6 uitkomsten. Zo hoort het: er is 1 gunstige uitkomst van de 6.",
+    "Koos je 4/6 (eenheid vergeten)? Dan neem je 4 gunstige uitkomsten. Er is maar één vier. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: er is 1 gunstige uitkomst van de 6, dus het antwoord is 1/6.",
+    "Koos je 1/2 (andere stap)? Dan neem je de kans op kop bij een munt. Een dobbelsteen heeft 6 uitkomsten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Je gooit één dobbelsteen. Hoe groot is de kans op een 4?",
+   "ctx": "De kans is het aantal gunstige uitkomsten gedeeld door het totaal aantal uitkomsten, als alle uitkomsten even waarschijnlijk zijn. Een eerlijke dobbelsteen heeft 6 uitkomsten, dus de kans op een 6 is 1 van de 6, oftewel 1/6. Een eerlijke munt heeft 2 uitkomsten."
+  },
+  {
+   "v": "Hoe groot is de kans op een even getal met één dobbelsteen?",
+   "o": [
+    "1/6 (verkeerde bewerking)",
+    "3/6",
+    "2/6 (eenheid vergeten)",
+    "6/6 (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 4,
+   "u": "Kans is het aantal gunstige uitkomsten gedeeld door het totaal aantal uitkomsten. Een kans ligt tussen 0 en 1. De kans dat iets niet gebeurt is 1 min de kans dat het wel gebeurt. Elke worp of trekking begint opnieuw: de kans verandert niet door wat eerder is gebeurd.",
+   "uo": [
+    "Koos je 1/6 (verkeerde bewerking)? Dan neem je maar één gunstige uitkomst. Er zijn drie even getallen. Zo hoort het: de gunstige uitkomsten zijn 2, 4 en 6.",
+    "Klopt: de gunstige uitkomsten zijn 2, 4 en 6, dus het antwoord is 3/6.",
+    "Koos je 2/6 (eenheid vergeten)? Dan tel je twee even getallen. Het zijn er drie: 2, 4 en 6. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 6/6 (andere stap)? Dan neem je alle uitkomsten. Alleen de even getallen zijn gunstig. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe groot is de kans op een even getal met één dobbelsteen?",
+   "ctx": "Een gunstige uitkomst is een uitkomst die bij de vraag past. Bij een even getal op een dobbelsteen zijn de gunstige uitkomsten 2, 4 en 6. Dat zijn er 3 van de 6, dus de kans is 3/6 = 1/2. Tel altijd eerst de gunstige uitkomsten."
+  },
+  {
+   "v": "Je pakt blindelings een knikker. Hoe groot is de kans dat hij rood is?",
+   "o": [
+    "3/7 (verkeerde bewerking)",
+    "1/3 (eenheid vergeten)",
+    "3 (andere stap)",
+    "3/10"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Kans is het aantal gunstige uitkomsten gedeeld door het totaal aantal uitkomsten. Een kans ligt tussen 0 en 1. De kans dat iets niet gebeurt is 1 min de kans dat het wel gebeurt. Elke worp of trekking begint opnieuw: de kans verandert niet door wat eerder is gebeurd.",
+   "uo": [
+    "Koos je 3/7 (verkeerde bewerking)? Dan deel je door de andere knikkers. Deel door het totaal van 10. Zo hoort het: er zijn 3 rode van de 10 knikkers.",
+    "Koos je 1/3 (eenheid vergeten)? Dan neem je één rode van drie kleuren. Tel de rode knikkers en deel door het totaal. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 3 (andere stap)? Dan neem je het aantal rode knikkers. Je moet nog delen door het totaal. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: er zijn 3 rode van de 10 knikkers, dus het antwoord is 3/10."
+   ],
+   "uh": "Je pakt blindelings een knikker. Hoe groot is de kans dat hij rood is?",
+   "ctx": "In een zak zitten 3 rode, 5 blauwe en 2 gele knikkers, samen 10. Je pakt zonder te kijken één knikker. De kans op rood is 3/10, op blauw 5/10 = 1/2 en op geel 2/10 = 1/5. Alle kansen samen zijn 1."
+  },
+  {
+   "v": "Welke kleur heeft de grootste kans om getrokken te worden, en hoe groot is die kans?",
+   "o": [
+    "blauw, met kans 1/2",
+    "rood, met kans 3/10",
+    "geel, met kans 1/5",
+    "ze hebben evenveel kans"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 3,
+   "u": "Kans is het aantal gunstige uitkomsten gedeeld door het totaal aantal uitkomsten. Een kans ligt tussen 0 en 1. De kans dat iets niet gebeurt is 1 min de kans dat het wel gebeurt. Elke worp of trekking begint opnieuw: de kans verandert niet door wat eerder is gebeurd.",
+   "uo": [
+    "Klopt: blauw heeft 5 van de 10 knikkers, dus het antwoord is blauw, met kans 1/2.",
+    "Koos je rood, met kans 3/10? Dan kies je de kleur met 3 knikkers. Blauw heeft er 5. Zo hoort het: blauw heeft 5 van de 10 knikkers.",
+    "Koos je geel, met kans 1/5? Dan kies je de kleur met 2 knikkers. Blauw heeft er 5. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze hebben evenveel kans? Dan denk je dat de kansen gelijk zijn. Er zijn evenveel kleuren, niet evenveel knikkers."
+   ],
+   "uh": "Welke kleur heeft de grootste kans om getrokken te worden, en hoe groot is die kans?",
+   "ctx": "In een zak zitten 3 rode, 5 blauwe en 2 gele knikkers, samen 10. Je pakt zonder te kijken één knikker. De kans op rood is 3/10, op blauw 5/10 = 1/2 en op geel 2/10 = 1/5. Alle kansen samen zijn 1."
+  },
+  {
+   "v": "Een kans is 1/4. Hoeveel procent is dat?",
+   "o": [
+    "4% (verkeerde bewerking)",
+    "40% (eenheid vergeten)",
+    "25%",
+    "75% (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 1,
+   "u": "Kans is het aantal gunstige uitkomsten gedeeld door het totaal aantal uitkomsten. Een kans ligt tussen 0 en 1. De kans dat iets niet gebeurt is 1 min de kans dat het wel gebeurt. Elke worp of trekking begint opnieuw: de kans verandert niet door wat eerder is gebeurd.",
+   "uo": [
+    "Koos je 4% (verkeerde bewerking)? Dan neem je de noemer als percentage. Deel 1 door 4. Zo hoort het: 1 : 4 = 0,25, dus 25%.",
+    "Koos je 40% (eenheid vergeten)? Dan schrijf je 4 achter de 0. Deel 1 door 4 en vermenigvuldig met 100. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 1 : 4 = 0,25, dus 25%, dus het antwoord is 25%.",
+    "Koos je 75% (andere stap)? Dan neem je de kans op niet. 1/4 is 25%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een kans is 1/4. Hoeveel procent is dat?",
+   "ctx": "Een kans ligt altijd tussen 0 en 1, dus tussen 0% en 100%. Kans 0 is onmogelijk en kans 1 is zeker. Je schrijft een kans als breuk, decimaal getal of percentage: 1/4 = 0,25 = 25%. Om een breuk om te zetten deel je de teller door de noemer."
+  },
+  {
+   "v": "Schrijf de kans 0,6 als percentage.",
+   "o": [
+    "6%",
+    "60%",
+    "0,6%",
+    "600%"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Kans is het aantal gunstige uitkomsten gedeeld door het totaal aantal uitkomsten. Een kans ligt tussen 0 en 1. De kans dat iets niet gebeurt is 1 min de kans dat het wel gebeurt. Elke worp of trekking begint opnieuw: de kans verandert niet door wat eerder is gebeurd.",
+   "uo": [
+    "Koos je 6%? Dan laat je een nul weg. 0,6 maal 100 is 60. Zo hoort het: 0,6 · 100 = 60%.",
+    "Klopt: 0,6 · 100 = 60%, dus het antwoord is 60%. Dit is de juiste stap in de som.",
+    "Koos je 0,6%? Dan vergeet je met 100 te vermenigvuldigen. 0,6 is 60%. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 600%? Dan vermenigvuldig je met 1000. Je moet maal 100 doen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Schrijf de kans 0,6 als percentage.",
+   "ctx": "Een kans ligt altijd tussen 0 en 1, dus tussen 0% en 100%. Kans 0 is onmogelijk en kans 1 is zeker. Je schrijft een kans als breuk, decimaal getal of percentage: 1/4 = 0,25 = 25%. Om een breuk om te zetten deel je de teller door de noemer."
+  },
+  {
+   "v": "De kans op regen is 0,3. Hoe groot is de kans op geen regen?",
+   "o": [
+    "0,3",
+    "1,3",
+    "0,03",
+    "0,7"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 2,
+   "u": "Kans is het aantal gunstige uitkomsten gedeeld door het totaal aantal uitkomsten. Een kans ligt tussen 0 en 1. De kans dat iets niet gebeurt is 1 min de kans dat het wel gebeurt. Elke worp of trekking begint opnieuw: de kans verandert niet door wat eerder is gebeurd.",
+   "uo": [
+    "Koos je 0,3? Dan neem je de kans op regen. Gevraagd is de kans op geen regen. Zo hoort het: 1 − 0,3 = 0,7.",
+    "Koos je 1,3? Dan tel je 1 en 0,3 op. Je moet 0,3 van 1 aftrekken. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 0,03? Dan deel je 0,3 door 10. Je moet 0,3 van 1 aftrekken. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 1 − 0,3 = 0,7, dus het antwoord is 0,7. Dit is de juiste stap in de som."
+   ],
+   "uh": "De kans op regen is 0,3. Hoe groot is de kans op geen regen?",
+   "ctx": "De kans dat iets niet gebeurt is 1 min de kans dat het wel gebeurt. Is de kans op regen 0,3, dan is de kans op geen regen 1 − 0,3 = 0,7. De kansen van alle mogelijke uitkomsten samen zijn 1."
+  },
+  {
+   "v": "De kans op winst is 2/5. Hoe groot is de kans om niet te winnen?",
+   "o": [
+    "3/5",
+    "2/5 (verkeerde bewerking)",
+    "1/5 (eenheid vergeten)",
+    "5/3 (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Kans is het aantal gunstige uitkomsten gedeeld door het totaal aantal uitkomsten. Een kans ligt tussen 0 en 1. De kans dat iets niet gebeurt is 1 min de kans dat het wel gebeurt. Elke worp of trekking begint opnieuw: de kans verandert niet door wat eerder is gebeurd.",
+   "uo": [
+    "Klopt: 1 − 2/5 = 3/5, dus het antwoord is 3/5. Dit is de juiste stap in de som.",
+    "Koos je 2/5 (verkeerde bewerking)? Dan neem je de kans op winst. Gevraagd is de kans om niet te winnen. Zo hoort het: 1 − 2/5 = 3/5.",
+    "Koos je 1/5 (eenheid vergeten)? Dan trek je 1 van de teller af. Je moet 2/5 van 1 aftrekken. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 5/3 (andere stap)? Dan draai je de breuk om. Je moet 2/5 van 1 aftrekken. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "De kans op winst is 2/5. Hoe groot is de kans om niet te winnen?",
+   "ctx": "De kans dat iets niet gebeurt is 1 min de kans dat het wel gebeurt. Is de kans op regen 0,3, dan is de kans op geen regen 1 − 0,3 = 0,7. De kansen van alle mogelijke uitkomsten samen zijn 1."
+  },
+  {
+   "v": "Hoe groot is de kans om blindelings een aas uit 52 kaarten te trekken?",
+   "o": [
+    "1/52 (verkeerde bewerking)",
+    "4/13 (eenheid vergeten)",
+    "1/13",
+    "1/4 (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 3,
+   "u": "Kans is het aantal gunstige uitkomsten gedeeld door het totaal aantal uitkomsten. Een kans ligt tussen 0 en 1. De kans dat iets niet gebeurt is 1 min de kans dat het wel gebeurt. Elke worp of trekking begint opnieuw: de kans verandert niet door wat eerder is gebeurd.",
+   "uo": [
+    "Koos je 1/52 (verkeerde bewerking)? Dan neem je één aas. Er zijn 4 azen. Zo hoort het: 4 azen van 52 kaarten is 4/52 = 1/13.",
+    "Koos je 4/13 (eenheid vergeten)? Dan deel je 4 door 13. Het totaal is 52 kaarten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 4 azen van 52 kaarten is 4/52 = 1/13, dus het antwoord is 1/13.",
+    "Koos je 1/4 (andere stap)? Dan neem je de kans op een soort. Een aas is 4 van 52. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe groot is de kans om blindelings een aas uit 52 kaarten te trekken?",
+   "ctx": "Een kaartspel heeft 52 kaarten, in 4 soorten van 13 kaarten, waaronder harten. Er zijn 4 azen en 4 koningen. Trek je één kaart, dan is de kans op een aas 4/52 = 1/13 en de kans op harten 13/52 = 1/4."
+  },
+  {
+   "v": "Welke kaart heeft de grootste kans: een aas of een hartenkaart?",
+   "o": [
+    "een aas",
+    "een hartenkaart",
+    "ze hebben evenveel kans",
+    "dat is niet te berekenen"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Kans is het aantal gunstige uitkomsten gedeeld door het totaal aantal uitkomsten. Een kans ligt tussen 0 en 1. De kans dat iets niet gebeurt is 1 min de kans dat het wel gebeurt. Elke worp of trekking begint opnieuw: de kans verandert niet door wat eerder is gebeurd.",
+   "uo": [
+    "Koos je een aas? Dan denk je dat een aas de grootste kans heeft. Er zijn meer hartenkaarten dan azen. Zo hoort het: 13/52 is groter dan 4/52.",
+    "Klopt: 13/52 is groter dan 4/52, dus het antwoord is een hartenkaart.",
+    "Koos je ze hebben evenveel kans? Dan denk je dat de kansen gelijk zijn. 13 is meer dan 4. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je dat is niet te berekenen? Dan denk je dat het onmogelijk is. Tel de gunstige kaarten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke kaart heeft de grootste kans: een aas of een hartenkaart?",
+   "ctx": "Een kaartspel heeft 52 kaarten, in 4 soorten van 13 kaarten, waaronder harten. Er zijn 4 azen en 4 koningen. Trek je één kaart, dan is de kans op een aas 4/52 = 1/13 en de kans op harten 13/52 = 1/4."
+  },
+  {
+   "v": "Bereken de kans op een 5 of een 6 bij één worp met een dobbelsteen.",
+   "o": [
+    "4/6 (verkeerde bewerking)",
+    "1/6 (eenheid vergeten)",
+    "2/4 (andere stap)",
+    "2/6"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Kans is het aantal gunstige uitkomsten gedeeld door het totaal aantal uitkomsten. Een kans ligt tussen 0 en 1. De kans dat iets niet gebeurt is 1 min de kans dat het wel gebeurt. Elke worp of trekking begint opnieuw: de kans verandert niet door wat eerder is gebeurd.",
+   "uo": [
+    "Koos je 4/6 (verkeerde bewerking)? Dan neem je de getallen tot en met 4. Gevraagd is groter dan 4. Zo hoort het: gunstig zijn 5 en 6, dus 2 van de 6.",
+    "Koos je 1/6 (eenheid vergeten)? Dan tel je maar één getal. Zowel 5 als 6 is groter dan 4. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 2/4 (andere stap)? Dan deel je door 4 in plaats van 6. Het totaal is 6 uitkomsten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: gunstig zijn 5 en 6, dus 2 van de 6, dus het antwoord is 2/6."
+   ],
+   "uh": "Bereken de kans op een 5 of een 6 bij één worp met een dobbelsteen.",
+   "ctx": "De kans is het aantal gunstige uitkomsten gedeeld door het totaal aantal uitkomsten, als alle uitkomsten even waarschijnlijk zijn. Een eerlijke dobbelsteen heeft 6 uitkomsten, dus de kans op een 6 is 1 van de 6, oftewel 1/6. Een eerlijke munt heeft 2 uitkomsten."
+  },
+  {
+   "v": "Hoe groot is de kans dat je géén 6 gooit met één dobbelsteen?",
+   "o": [
+    "5/6",
+    "1/6",
+    "4/6",
+    "5/5"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Kans is het aantal gunstige uitkomsten gedeeld door het totaal aantal uitkomsten. Een kans ligt tussen 0 en 1. De kans dat iets niet gebeurt is 1 min de kans dat het wel gebeurt. Elke worp of trekking begint opnieuw: de kans verandert niet door wat eerder is gebeurd.",
+   "uo": [
+    "Klopt: 1 − 1/6 = 5/6, dus het antwoord is 5/6. Dit is de juiste stap in de som.",
+    "Koos je 1/6? Dan neem je de kans op een 6. Gevraagd is de kans op geen 6. Zo hoort het: 1 − 1/6 = 5/6.",
+    "Koos je 4/6? Dan trek je twee af in plaats van één. Er is maar één zes. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 5/5? Dan deel je door 5. Het totaal is 6 uitkomsten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe groot is de kans dat je géén 6 gooit met één dobbelsteen?",
+   "ctx": "De kans dat iets niet gebeurt is 1 min de kans dat het wel gebeurt. Is de kans op regen 0,3, dan is de kans op geen regen 1 − 0,3 = 0,7. De kansen van alle mogelijke uitkomsten samen zijn 1."
+  },
+  {
+   "v": "Hoe groot is de kans dat de knikker niet geel is?",
+   "o": [
+    "2/10",
+    "3/10",
+    "8/10",
+    "8/2"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 2,
+   "u": "Kans is het aantal gunstige uitkomsten gedeeld door het totaal aantal uitkomsten. Een kans ligt tussen 0 en 1. De kans dat iets niet gebeurt is 1 min de kans dat het wel gebeurt. Elke worp of trekking begint opnieuw: de kans verandert niet door wat eerder is gebeurd.",
+   "uo": [
+    "Koos je 2/10? Dan neem je de kans op geel. Gevraagd is de kans op niet geel. Zo hoort het: 3 + 5 = 8 knikkers zijn niet geel, dus 8/10.",
+    "Koos je 3/10? Dan neem je de kans op rood. Rood en blauw samen zijn niet geel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 3 + 5 = 8 knikkers zijn niet geel, dus 8/10. Dit is de juiste stap in de som.",
+    "Koos je 8/2? Dan draai je de breuk om. Het totaal is 10 knikkers. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe groot is de kans dat de knikker niet geel is?",
+   "ctx": "In een zak zitten 3 rode, 5 blauwe en 2 gele knikkers, samen 10. Je pakt zonder te kijken één knikker. De kans op rood is 3/10, op blauw 5/10 = 1/2 en op geel 2/10 = 1/5. Alle kansen samen zijn 1."
+  },
+  {
+   "v": "Er komen 2 gele knikkers bij de zak. Hoe groot is dan de kans op geel?",
+   "o": [
+    "4/10",
+    "4/12",
+    "2/12",
+    "2/10"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Kans is het aantal gunstige uitkomsten gedeeld door het totaal aantal uitkomsten. Een kans ligt tussen 0 en 1. De kans dat iets niet gebeurt is 1 min de kans dat het wel gebeurt. Elke worp of trekking begint opnieuw: de kans verandert niet door wat eerder is gebeurd.",
+   "uo": [
+    "Koos je 4/10? Dan laat je het totaal gelijk. Er zijn nu 12 knikkers. Zo hoort het: er zijn nu 4 gele van de 12 knikkers.",
+    "Klopt: er zijn nu 4 gele van de 12 knikkers, dus het antwoord is 4/12.",
+    "Koos je 2/12? Dan laat je de gele knikkers gelijk. Er zijn nu 4 gele. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 2/10? Dan neem je de oude kans. Er zijn knikkers bijgekomen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Er komen 2 gele knikkers bij de zak. Hoe groot is dan de kans op geel?",
+   "ctx": "In een zak zitten 3 rode, 5 blauwe en 2 gele knikkers, samen 10. Je pakt zonder te kijken één knikker. De kans op rood is 3/10, op blauw 5/10 = 1/2 en op geel 2/10 = 1/5. Alle kansen samen zijn 1."
+  },
+  {
+   "v": "Een leerling zegt dat de kans op regen 1,2 is. Wat is er fout?",
+   "o": [
+    "niets, 1,2 is mogelijk",
+    "het moet een percentage zijn",
+    "de kans moet een heel getal zijn",
+    "een kans kan nooit groter zijn dan 1"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Kans is het aantal gunstige uitkomsten gedeeld door het totaal aantal uitkomsten. Een kans ligt tussen 0 en 1. De kans dat iets niet gebeurt is 1 min de kans dat het wel gebeurt. Elke worp of trekking begint opnieuw: de kans verandert niet door wat eerder is gebeurd.",
+   "uo": [
+    "Koos je niets, 1,2 is mogelijk? Dan denk je dat een kans groter dan 1 kan. Het maximum is 1. Zo hoort het: het maximum van een kans is 1 of 100%.",
+    "Koos je het moet een percentage zijn? Dan denk je dat 1,2 een percentage moet zijn. De kans ligt tussen 0 en 1. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de kans moet een heel getal zijn? Dan denk je dat een kans geheel moet zijn. Een kans mag een decimaal zijn. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: het maximum van een kans is 1 of 100%, dus het antwoord is een kans kan nooit groter zijn dan 1."
+   ],
+   "uh": "Een leerling zegt dat de kans op regen 1,2 is. Wat is er fout?",
+   "ctx": "Een kans ligt altijd tussen 0 en 1, dus tussen 0% en 100%. Kans 0 is onmogelijk en kans 1 is zeker. Je schrijft een kans als breuk, decimaal getal of percentage: 1/4 = 0,25 = 25%. Om een breuk om te zetten deel je de teller door de noemer."
+  },
+  {
+   "v": "Een draaischijf heeft 8 even grote vakken, waarvan 3 rood. Hoe groot is de kans op rood?",
+   "o": [
+    "3/8",
+    "3/5",
+    "5/8",
+    "8/3"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 0,
+   "u": "Kans is het aantal gunstige uitkomsten gedeeld door het totaal aantal uitkomsten. Een kans ligt tussen 0 en 1. De kans dat iets niet gebeurt is 1 min de kans dat het wel gebeurt. Elke worp of trekking begint opnieuw: de kans verandert niet door wat eerder is gebeurd.",
+   "uo": [
+    "Klopt: 3 gunstige uitkomsten van 8, dus het antwoord is 3/8.",
+    "Koos je 3/5? Dan deel je door de niet-rode vakken. Het totaal is 8 vakken. Zo hoort het: 3 gunstige uitkomsten van 8.",
+    "Koos je 5/8? Dan neem je de kans op niet rood. Gevraagd is de kans op rood. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 8/3? Dan draai je de breuk om. De gunstige uitkomsten staan bovenaan. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een draaischijf heeft 8 even grote vakken, waarvan 3 rood. Hoe groot is de kans op rood?",
+   "ctx": "De kans is het aantal gunstige uitkomsten gedeeld door het totaal aantal uitkomsten, als alle uitkomsten even waarschijnlijk zijn. Een eerlijke dobbelsteen heeft 6 uitkomsten, dus de kans op een 6 is 1 van de 6, oftewel 1/6. Een eerlijke munt heeft 2 uitkomsten."
+  },
+  {
+   "v": "De kans op winst is 0,35 en op verlies 0,45. De rest is gelijkspel. Hoe groot is de kans op gelijkspel?",
+   "o": [
+    "0,8",
+    "0,1",
+    "0,2",
+    "0,35"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 2,
+   "u": "Kans is het aantal gunstige uitkomsten gedeeld door het totaal aantal uitkomsten. Een kans ligt tussen 0 en 1. De kans dat iets niet gebeurt is 1 min de kans dat het wel gebeurt. Elke worp of trekking begint opnieuw: de kans verandert niet door wat eerder is gebeurd.",
+   "uo": [
+    "Koos je 0,8? Dan tel je de twee kansen op. Het gelijkspel is wat nog ontbreekt tot 1. Zo hoort het: 1 − 0,35 − 0,45 = 0,2.",
+    "Koos je 0,1? Dan trek je maar één van beide af en deel je nog door iets. Trek beide kansen van 1 af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 1 − 0,35 − 0,45 = 0,2, dus het antwoord is 0,2.",
+    "Koos je 0,35? Dan neem je de kans op winst. Gevraagd is de kans op gelijkspel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "De kans op winst is 0,35 en op verlies 0,45. De rest is gelijkspel. Hoe groot is de kans op gelijkspel?",
+   "ctx": "De kans dat iets niet gebeurt is 1 min de kans dat het wel gebeurt. Is de kans op regen 0,3, dan is de kans op geen regen 1 − 0,3 = 0,7. De kansen van alle mogelijke uitkomsten samen zijn 1."
+  },
+  {
+   "v": "Welke kans is het grootst: 1/3, 0,4 of 30%?",
+   "o": [
+    "1/3",
+    "0,4",
+    "30%",
+    "ze zijn gelijk"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "Kans is het aantal gunstige uitkomsten gedeeld door het totaal aantal uitkomsten. Een kans ligt tussen 0 en 1. De kans dat iets niet gebeurt is 1 min de kans dat het wel gebeurt. Elke worp of trekking begint opnieuw: de kans verandert niet door wat eerder is gebeurd.",
+   "uo": [
+    "Koos je 1/3? Dan denk je dat een breuk altijd groter is. 1/3 is ongeveer 0,33, kleiner dan 0,4. Zo hoort het: 1/3 is ongeveer 0,33, 0,4 is 0,4 en 30% is 0,3.",
+    "Klopt: 1/3 is ongeveer 0,33, 0,4 is 0,4 en 30% is 0,3.",
+    "Koos je 30%? Dan denk je dat een percentage hoger is. 30% is 0,3, kleiner dan 0,4. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze zijn gelijk? Dan denk je dat ze gelijk zijn. Reken ze eerst om naar decimalen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke kans is het grootst: 1/3, 0,4 of 30%?",
+   "ctx": "Een kans ligt altijd tussen 0 en 1, dus tussen 0% en 100%. Kans 0 is onmogelijk en kans 1 is zeker. Je schrijft een kans als breuk, decimaal getal of percentage: 1/4 = 0,25 = 25%. Om een breuk om te zetten deel je de teller door de noemer."
+  },
+  {
+   "v": "Uit een spel van 52 kaarten trek je er één. Is het een koning of een aas, hoe groot is die kans?",
+   "o": [
+    "4/52",
+    "1/13",
+    "16/52",
+    "8/52"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "Kans is het aantal gunstige uitkomsten gedeeld door het totaal aantal uitkomsten. Een kans ligt tussen 0 en 1. De kans dat iets niet gebeurt is 1 min de kans dat het wel gebeurt. Elke worp of trekking begint opnieuw: de kans verandert niet door wat eerder is gebeurd.",
+   "uo": [
+    "Koos je 4/52? Dan tel je maar één soort. Koningen en azen tellen allebei mee. Zo hoort het: 4 koningen en 4 azen zijn 8 gunstige kaarten.",
+    "Koos je 1/13? Dan neem je alleen de kans op een aas. Gevraagd is koning of aas. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 16/52? Dan tel je te veel kaarten. Er zijn 4 koningen en 4 azen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 4 koningen en 4 azen zijn 8 gunstige kaarten."
+   ],
+   "uh": "Uit een spel van 52 kaarten trek je er één. Is het een koning of een aas, hoe groot is die kans?",
+   "ctx": "Een kaartspel heeft 52 kaarten, in 4 soorten van 13 kaarten, waaronder harten. Er zijn 4 azen en 4 koningen. Trek je één kaart, dan is de kans op een aas 4/52 = 1/13 en de kans op harten 13/52 = 1/4."
+  },
+  {
+   "v": "Een leerling gooit twee keer kop en zegt dat munt nu meer kans heeft. Wat is er fout?",
+   "o": [
+    "elke worp is onafhankelijk; de kans blijft 1/2",
+    "niets, na twee keer kop is munt aan de beurt",
+    "de kans op kop is nu 0",
+    "de kans op munt is nu 1"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Kans is het aantal gunstige uitkomsten gedeeld door het totaal aantal uitkomsten. Een kans ligt tussen 0 en 1. De kans dat iets niet gebeurt is 1 min de kans dat het wel gebeurt. Elke worp of trekking begint opnieuw: de kans verandert niet door wat eerder is gebeurd.",
+   "uo": [
+    "Klopt: een munt onthoudt niets van eerdere worpen. Dit is de juiste stap in de som.",
+    "Koos je niets, na twee keer kop is munt aan de beurt? Dan denk je dat de munt het goedmaakt. De kans blijft 1/2. Zo hoort het: een munt onthoudt niets van eerdere worpen.",
+    "Koos je de kans op kop is nu 0? Dan denk je dat kop is opgebruikt. De kans blijft 1/2. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de kans op munt is nu 1? Dan denk je dat munt zeker is. De kans blijft 1/2. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een leerling gooit twee keer kop en zegt dat munt nu meer kans heeft. Wat is er fout?",
+   "ctx": "De kans is het aantal gunstige uitkomsten gedeeld door het totaal aantal uitkomsten, als alle uitkomsten even waarschijnlijk zijn. Een eerlijke dobbelsteen heeft 6 uitkomsten, dus de kans op een 6 is 1 van de 6, oftewel 1/6. Een eerlijke munt heeft 2 uitkomsten."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een eerlijke dobbelsteen wordt één keer gegooid en alle zes de uitkomsten hebben evenveel kans. Een leerling berekent de kans op een even getal en schrijft de gunstige uitkomsten op.",
+   "v": "Bereken de kans op een even getal.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "De gunstige uitkomsten zijn 2, 4 en 6 (1p). Dat zijn 3 van de 6 uitkomsten (1p). De kans is 3/6 = 1/2 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "In een zak zitten 3 rode, 5 blauwe en 2 gele knikkers. Een leerling pakt zonder te kijken één knikker en berekent de kans dat de knikker rood is. Hij schrijft de kans daarna ook als percentage op.",
+   "v": "Bereken de kans op rood als breuk en als percentage.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Er zijn 10 knikkers, waarvan 3 rood (1p). De kans is 3/10 (1p). Dat is 30% (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "De weerdienst meldt dat de kans op regen morgen 0,3 is. Een leerling berekent hoe groot de kans is dat het niet regent en legt de regel uit die hij daarvoor gebruikt.",
+   "v": "Bereken de kans dat het niet regent.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "De kans op niet is 1 min de kans op wel (1p). 1 − 0,3 (1p). De kans is 0,7 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een kaartspel heeft 52 kaarten, waaronder 4 azen en 13 hartenkaarten. Een leerling trekt één kaart zonder te kijken en vergelijkt de kans op een aas met de kans op harten.",
+   "v": "Vergelijk de kans op een aas met de kans op harten.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Kans op een aas is 4/52 = 1/13 (1p). Kans op harten is 13/52 = 1/4 (1p). De kans op harten is groter (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling gooit een munt twee keer en krijgt twee keer kop. Hij zegt dat de volgende worp vaker munt moet zijn. Een klasgenoot vindt dat niet kloppen.",
+   "v": "Leg uit wat de kans op munt bij de volgende worp is.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "De worpen zijn onafhankelijk (1p). Een munt onthoudt eerdere worpen niet (1p). De kans op munt blijft 1/2 (1p)."
+  }
+ ]
+}

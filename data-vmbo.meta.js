@@ -1934,6 +1934,27 @@ var VAKKEN_VMBO = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "D5",
+      "lo": "wi.D.5",
+      "gs": 2,
+      "naam": "Een kans berekenen",
+      "beschrijving": "Je berekent een kans als gunstige uitkomsten gedeeld door alle uitkomsten, schrijft die als breuk, decimaal getal en percentage, gebruikt de kans op niet en lost opgaven met dobbelstenen, knikkers en kaarten op.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Kans is gunstig gedeeld door totaal",
+       "Kans als breuk, decimaal en percentage",
+       "De kans op niet",
+       "Knikkers en kaarten",
+       "Gunstige uitkomsten en misvattingen"
+      ],
+      "nSv": 27,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },
