@@ -61412,6 +61412,688 @@ var VAKKEN_VMBO = [
         "u": "Met de 18: 30 : 5 = 6 (1p). Zonder de 18: 12 : 4 = 3 (1p). De uitschieter trekt het gemiddelde omhoog (1p)."
        }
       ]
+     },
+     {
+      "id": "D3",
+      "lo": "wi.D.3",
+      "gs": 2,
+      "naam": "De modus en de mediaan bepalen",
+      "beschrijving": "Je bepaalt de modus als de waarde die het vaakst voorkomt en de mediaan als het middelste getal, ook bij een even aantal gegevens en in een frequentietabel, en vergelijkt ze met het gemiddelde.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "De modus",
+       "De mediaan bij een oneven aantal",
+       "De mediaan bij een even aantal",
+       "Modus en mediaan in een frequentietabel",
+       "Vergelijken en uitschieters"
+      ],
+      "sam": "De modus is de waarde die het vaakst voorkomt. De mediaan is het middelste getal nadat je de getallen op volgorde hebt gezet; bij een even aantal neem je het gemiddelde van de twee middelste. Het gemiddelde is de som gedeeld door het aantal. Een uitschieter verandert het gemiddelde veel, maar de modus en mediaan nauwelijks.",
+      "begrippen": [
+       {
+        "t": "Modus",
+        "d": "De waarde die het vaakst voorkomt, met de hoogste frequentie."
+       },
+       {
+        "t": "Mediaan",
+        "d": "Het middelste getal als je de getallen op volgorde zet."
+       },
+       {
+        "t": "Gemiddelde",
+        "d": "De som van de getallen gedeeld door het aantal getallen."
+       },
+       {
+        "t": "Frequentie",
+        "d": "Hoe vaak een waarde voorkomt."
+       },
+       {
+        "t": "Uitschieter",
+        "d": "Een waarde die veel groter of kleiner is dan de rest."
+       },
+       {
+        "t": "Op volgorde zetten",
+        "d": "De getallen van klein naar groot ordenen."
+       },
+       {
+        "t": "Middelste getal",
+        "d": "Het getal met evenveel getallen links als rechts."
+       },
+       {
+        "t": "Twee modi",
+        "d": "Wanneer twee waarden even vaak het vaakst voorkomen."
+       },
+       {
+        "t": "Plaats van de mediaan",
+        "d": "Bij een oneven aantal n is dat plaats (n + 1) : 2."
+       },
+       {
+        "t": "Frequentietabel",
+        "d": "Een tabel met elke waarde en hoe vaak ze voorkomt."
+       },
+       {
+        "t": "Even aantal",
+        "d": "Een aantal gegevens waarbij je twee middelste getallen hebt."
+       },
+       {
+        "t": "Oneven aantal",
+        "d": "Een aantal gegevens waarbij één getal precies in het midden staat."
+       }
+      ],
+      "sv": [
+       {
+        "v": "Hoe heet het getal dat het vaakst voorkomt?",
+        "o": [
+         "mediaan",
+         "modus",
+         "gemiddelde",
+         "frequentie"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 0,
+        "u": "De modus is de waarde die het vaakst voorkomt. Zet voor de mediaan de getallen eerst van klein naar groot en neem het middelste; bij een even aantal neem je het gemiddelde van de twee middelste. Een uitschieter verandert het gemiddelde veel, de mediaan en modus nauwelijks.",
+        "uo": [
+         "Koos je mediaan? Dan noem je het middelste getal. Het vaakst voorkomende getal heet modus. Zo hoort het: de modus is de waarde met de hoogste frequentie.",
+         "Klopt: de modus is de waarde met de hoogste frequentie.",
+         "Koos je gemiddelde? Dan noem je de som gedeeld door het aantal. Het vaakst voorkomende getal heet modus. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je frequentie? Dan noem je het aantal keren. De waarde die het vaakst voorkomt heet modus. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe heet het getal dat het vaakst voorkomt?"
+       },
+       {
+        "v": "Hoe heet het middelste getal als je de getallen op volgorde zet?",
+        "o": [
+         "modus",
+         "gemiddelde",
+         "som",
+         "mediaan"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 1,
+        "u": "De modus is de waarde die het vaakst voorkomt. Zet voor de mediaan de getallen eerst van klein naar groot en neem het middelste; bij een even aantal neem je het gemiddelde van de twee middelste. Een uitschieter verandert het gemiddelde veel, de mediaan en modus nauwelijks.",
+        "uo": [
+         "Koos je modus? Dan noem je het getal dat het vaakst voorkomt. Het middelste getal heet mediaan. Zo hoort het: de mediaan staat precies in het midden van de geordende rij.",
+         "Koos je gemiddelde? Dan noem je de som gedeeld door het aantal. Het middelste getal heet mediaan. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je som? Dan noem je het totaal van de getallen. Het middelste getal heet mediaan. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: de mediaan staat precies in het midden van de geordende rij."
+        ],
+        "uh": "Hoe heet het middelste getal als je de getallen op volgorde zet?"
+       },
+       {
+        "v": "Welk getal komt het vaakst voor in 2, 3, 3, 5?",
+        "o": [
+         "3",
+         "2 (verkeerde bewerking)",
+         "5 (eenheid vergeten)",
+         "4 (andere stap)"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 0,
+        "u": "De modus is de waarde die het vaakst voorkomt. Zet voor de mediaan de getallen eerst van klein naar groot en neem het middelste; bij een even aantal neem je het gemiddelde van de twee middelste. Een uitschieter verandert het gemiddelde veel, de mediaan en modus nauwelijks.",
+        "uo": [
+         "Klopt: de 3 komt twee keer voor, de rest één keer. Dit is de juiste stap in de som.",
+         "Koos je 2 (verkeerde bewerking)? Dan kies je het kleinste getal. Het vaakst voorkomende getal is de 3. Zo hoort het: de 3 komt twee keer voor, de rest één keer.",
+         "Koos je 5 (eenheid vergeten)? Dan kies je het grootste getal. Het vaakst voorkomende getal is de 3. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 4 (andere stap)? Dan neem je het midden van de rij. Het vaakst voorkomende getal is de 3. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk getal komt het vaakst voor in 2, 3, 3, 5?"
+       },
+       {
+        "v": "Welk getal staat in het midden bij 1, 3 en 5?",
+        "o": [
+         "1 (verkeerde bewerking)",
+         "5 (eenheid vergeten)",
+         "3",
+         "9 (andere stap)"
+        ],
+        "c": 2,
+        "d": 1,
+        "s": 1,
+        "u": "De modus is de waarde die het vaakst voorkomt. Zet voor de mediaan de getallen eerst van klein naar groot en neem het middelste; bij een even aantal neem je het gemiddelde van de twee middelste. Een uitschieter verandert het gemiddelde veel, de mediaan en modus nauwelijks.",
+        "uo": [
+         "Koos je 1 (verkeerde bewerking)? Dan kies je het eerste getal. Het middelste getal is het tweede van drie. Zo hoort het: op volgorde staat de 3 in het midden.",
+         "Koos je 5 (eenheid vergeten)? Dan kies je het laatste getal. Het middelste getal is het tweede van drie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: op volgorde staat de 3 in het midden, dus het antwoord is 3.",
+         "Koos je 9 (andere stap)? Dan tel je de getallen op. De mediaan is het middelste getal, geen som. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk getal staat in het midden bij 1, 3 en 5?"
+       },
+       {
+        "v": "Wat moet je eerst doen voordat je de mediaan bepaalt?",
+        "o": [
+         "alle getallen optellen",
+         "de getallen op volgorde zetten",
+         "het vaakst voorkomende getal zoeken",
+         "het grootste getal weglaten"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 1,
+        "u": "De modus is de waarde die het vaakst voorkomt. Zet voor de mediaan de getallen eerst van klein naar groot en neem het middelste; bij een even aantal neem je het gemiddelde van de twee middelste. Een uitschieter verandert het gemiddelde veel, de mediaan en modus nauwelijks.",
+        "uo": [
+         "Koos je alle getallen optellen? Dan neem je het gemiddelde. Voor de mediaan zet je de getallen op volgorde. Zo hoort het: alleen op volgorde staat het middelste getal op de juiste plek.",
+         "Klopt: alleen op volgorde staat het middelste getal op de juiste plek.",
+         "Koos je het vaakst voorkomende getal zoeken? Dan zoek je de modus. Voor de mediaan zet je de getallen op volgorde. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je het grootste getal weglaten? Dan laat je een getal weg. Alle getallen blijven staan, maar op volgorde. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat moet je eerst doen voordat je de mediaan bepaalt?"
+       },
+       {
+        "v": "Welke waarde hoort bij de hoogste staaf van een staafdiagram?",
+        "o": [
+         "de mediaan",
+         "het gemiddelde",
+         "de som",
+         "de modus"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 0,
+        "u": "De modus is de waarde die het vaakst voorkomt. Zet voor de mediaan de getallen eerst van klein naar groot en neem het middelste; bij een even aantal neem je het gemiddelde van de twee middelste. Een uitschieter verandert het gemiddelde veel, de mediaan en modus nauwelijks.",
+        "uo": [
+         "Koos je de mediaan? Dan kies je het middelste getal. De hoogste staaf geeft de modus. Zo hoort het: de hoogste staaf is de waarde met de hoogste frequentie.",
+         "Koos je het gemiddelde? Dan kies je een som gedeeld door het aantal. De hoogste staaf geeft de modus. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de som? Dan kies je een totaal. De hoogste staaf geeft de modus. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: de hoogste staaf is de waarde met de hoogste frequentie."
+        ],
+        "uh": "Welke waarde hoort bij de hoogste staaf van een staafdiagram?"
+       },
+       {
+        "v": "Is de mediaan altijd hetzelfde als het gemiddelde?",
+        "o": [
+         "nee, ze kunnen verschillen",
+         "ja, altijd",
+         "ja, maar alleen bij een even aantal",
+         "ja, maar alleen bij drie getallen"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 4,
+        "u": "De modus is de waarde die het vaakst voorkomt. Zet voor de mediaan de getallen eerst van klein naar groot en neem het middelste; bij een even aantal neem je het gemiddelde van de twee middelste. Een uitschieter verandert het gemiddelde veel, de mediaan en modus nauwelijks.",
+        "uo": [
+         "Klopt: de mediaan is het midden, het gemiddelde is som gedeeld door aantal.",
+         "Koos je ja, altijd? Dan denk je dat ze altijd gelijk zijn. Bij 1, 2, 2, 3, 12 zijn ze verschillend. Zo hoort het: de mediaan is het midden, het gemiddelde is som gedeeld door aantal.",
+         "Koos je ja, maar alleen bij een even aantal? Dan denk je dat het aantal bepaalt. Ze kunnen ook bij even aantallen verschillen.",
+         "Koos je ja, maar alleen bij drie getallen? Dan denk je dat drie getallen genoeg is. Ook dan kunnen ze verschillen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Is de mediaan altijd hetzelfde als het gemiddelde?"
+       },
+       {
+        "v": "Bepaal de modus van 4, 5, 5, 6, 5, 7.",
+        "o": [
+         "6 (verkeerde bewerking)",
+         "4 (eenheid vergeten)",
+         "5",
+         "3 (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 0,
+        "u": "De modus is de waarde die het vaakst voorkomt. Zet voor de mediaan de getallen eerst van klein naar groot en neem het middelste; bij een even aantal neem je het gemiddelde van de twee middelste. Een uitschieter verandert het gemiddelde veel, de mediaan en modus nauwelijks.",
+        "uo": [
+         "Koos je 6 (verkeerde bewerking)? Dan kies je een getal in het midden. De modus is het getal dat het vaakst voorkomt. Zo hoort het: de 5 komt drie keer voor en vaker dan elk ander getal.",
+         "Koos je 4 (eenheid vergeten)? Dan kies je het kleinste getal. De modus is het getal dat het vaakst voorkomt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: de 5 komt drie keer voor en vaker dan elk ander getal.",
+         "Koos je 3 (andere stap)? Dan neem je de frequentie van 5. De modus is de waarde zelf, niet hoe vaak ze voorkomt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bepaal de modus van 4, 5, 5, 6, 5, 7.",
+        "ctx": "De modus is de waarde die het vaakst voorkomt, dus de waarde met de hoogste frequentie. In 2, 3, 3, 5 is de modus 3. Komen twee waarden even vaak het vaakst voor, dan zijn er twee modi."
+       },
+       {
+        "v": "In 2, 2, 3, 3, 4 komen twee getallen even vaak het vaakst voor. Wat is de modus?",
+        "o": [
+         "alleen 2",
+         "2 en 3",
+         "alleen 3",
+         "er is geen modus"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 0,
+        "u": "De modus is de waarde die het vaakst voorkomt. Zet voor de mediaan de getallen eerst van klein naar groot en neem het middelste; bij een even aantal neem je het gemiddelde van de twee middelste. Een uitschieter verandert het gemiddelde veel, de mediaan en modus nauwelijks.",
+        "uo": [
+         "Koos je alleen 2? Dan kies je maar één van de twee. Beide komen even vaak voor. Zo hoort het: beide komen twee keer voor, dus er zijn twee modi.",
+         "Klopt: beide komen twee keer voor, dus er zijn twee modi.",
+         "Koos je alleen 3? Dan kies je maar één van de twee. Beide komen even vaak voor. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je er is geen modus? Dan denk je dat gelijkspel geen modus geeft. Er zijn dan twee modi. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "In 2, 2, 3, 3, 4 komen twee getallen even vaak het vaakst voor. Wat is de modus?",
+        "ctx": "De modus is de waarde die het vaakst voorkomt, dus de waarde met de hoogste frequentie. In 2, 3, 3, 5 is de modus 3. Komen twee waarden even vaak het vaakst voor, dan zijn er twee modi."
+       },
+       {
+        "v": "Welk getal is de mediaan van 7, 3, 9, 1 en 5?",
+        "o": [
+         "9",
+         "7",
+         "25",
+         "5"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 1,
+        "u": "De modus is de waarde die het vaakst voorkomt. Zet voor de mediaan de getallen eerst van klein naar groot en neem het middelste; bij een even aantal neem je het gemiddelde van de twee middelste. Een uitschieter verandert het gemiddelde veel, de mediaan en modus nauwelijks.",
+        "uo": [
+         "Koos je 9? Dan kies je het middelste getal van de rij zoals ze er staat. Zet de getallen eerst op volgorde. Zo hoort het: op volgorde 1, 3, 5, 7, 9 staat de 5 in het midden.",
+         "Koos je 7? Dan kies je het getal na de 5. Het middelste getal is het derde van vijf. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 25? Dan tel je alle getallen op. De mediaan is het middelste getal. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: op volgorde 1, 3, 5, 7, 9 staat de 5 in het midden."
+        ],
+        "uh": "Welk getal is de mediaan van 7, 3, 9, 1 en 5?",
+        "ctx": "De mediaan is het middelste getal als je de getallen van klein naar groot zet. Bij 1, 3 en 5 is de mediaan 3. Zet de getallen altijd eerst op volgorde, want anders pak je het verkeerde getal."
+       },
+       {
+        "v": "De getallen 2, 4, 6 en 10 staan op volgorde. Wat is de mediaan?",
+        "o": [
+         "5",
+         "4",
+         "6",
+         "22"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 2,
+        "u": "De modus is de waarde die het vaakst voorkomt. Zet voor de mediaan de getallen eerst van klein naar groot en neem het middelste; bij een even aantal neem je het gemiddelde van de twee middelste. Een uitschieter verandert het gemiddelde veel, de mediaan en modus nauwelijks.",
+        "uo": [
+         "Klopt: de twee middelste zijn 4 en 6 en (4 + 6) : 2 = 5.",
+         "Koos je 4? Dan kies je maar één van de twee middelste getallen. Neem hun gemiddelde. Zo hoort het: de twee middelste zijn 4 en 6 en (4 + 6) : 2 = 5.",
+         "Koos je 6? Dan kies je maar één van de twee middelste getallen. Neem hun gemiddelde. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 22? Dan tel je alle getallen op. De mediaan is het midden van de twee middelste getallen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "De getallen 2, 4, 6 en 10 staan op volgorde. Wat is de mediaan?",
+        "ctx": "Is het aantal getallen even, dan is er geen enkel middelste getal. De mediaan is dan het gemiddelde van de twee middelste getallen. Bij 2, 4, 6 en 10 is dat (4 + 6) : 2 = 5."
+       },
+       {
+        "v": "Een rij heeft zes getallen: 1, 2, 3, 4, 5, 6. Waar ligt de mediaan?",
+        "o": [
+         "3 (verkeerde bewerking)",
+         "4 (eenheid vergeten)",
+         "3,5",
+         "21 (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 2,
+        "u": "De modus is de waarde die het vaakst voorkomt. Zet voor de mediaan de getallen eerst van klein naar groot en neem het middelste; bij een even aantal neem je het gemiddelde van de twee middelste. Een uitschieter verandert het gemiddelde veel, de mediaan en modus nauwelijks.",
+        "uo": [
+         "Koos je 3 (verkeerde bewerking)? Dan kies je alleen het derde getal. Neem het gemiddelde van het derde en vierde getal. Zo hoort het: de middelste twee zijn 3 en 4 en (3 + 4) : 2 = 3,5.",
+         "Koos je 4 (eenheid vergeten)? Dan kies je alleen het vierde getal. Neem het gemiddelde van het derde en vierde getal. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: de middelste twee zijn 3 en 4 en (3 + 4) : 2 = 3,5.",
+         "Koos je 21 (andere stap)? Dan tel je alle getallen op. De mediaan ligt in het midden van de rij. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een rij heeft zes getallen: 1, 2, 3, 4, 5, 6. Waar ligt de mediaan?",
+        "ctx": "Is het aantal getallen even, dan is er geen enkel middelste getal. De mediaan is dan het gemiddelde van de twee middelste getallen. Bij 2, 4, 6 en 10 is dat (4 + 6) : 2 = 5."
+       },
+       {
+        "v": "Bij 7 getallen op volgorde: op welke plaats staat de mediaan?",
+        "o": [
+         "de derde plaats",
+         "de vierde plaats",
+         "de zevende plaats",
+         "plaats 3,5"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 1,
+        "u": "De modus is de waarde die het vaakst voorkomt. Zet voor de mediaan de getallen eerst van klein naar groot en neem het middelste; bij een even aantal neem je het gemiddelde van de twee middelste. Een uitschieter verandert het gemiddelde veel, de mediaan en modus nauwelijks.",
+        "uo": [
+         "Koos je de derde plaats? Dan kies je een plaats te vroeg. (7 + 1) : 2 = 4. Zo hoort het: (7 + 1) : 2 = 4.",
+         "Klopt: (7 + 1) : 2 = 4, dus het antwoord is de vierde plaats.",
+         "Koos je de zevende plaats? Dan kies je de laatste plaats. De mediaan staat in het midden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je plaats 3,5? Dan neem je 7 : 2. Bij een oneven aantal is het (7 + 1) : 2. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bij 7 getallen op volgorde: op welke plaats staat de mediaan?",
+        "ctx": "Bij een oneven aantal n getallen op volgorde staat de mediaan op plaats (n + 1) : 2. Bij 7 getallen is dat de vierde plaats, bij 9 getallen de vijfde. Zo hoef je niet alles af te tellen."
+       },
+       {
+        "v": "Bepaal de modus bij 5 (2 keer), 6 (3 keer) en 8 (1 keer).",
+        "o": [
+         "3 (verkeerde bewerking)",
+         "8 (eenheid vergeten)",
+         "5 (andere stap)",
+         "6"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 3,
+        "u": "De modus is de waarde die het vaakst voorkomt. Zet voor de mediaan de getallen eerst van klein naar groot en neem het middelste; bij een even aantal neem je het gemiddelde van de twee middelste. Een uitschieter verandert het gemiddelde veel, de mediaan en modus nauwelijks.",
+        "uo": [
+         "Koos je 3 (verkeerde bewerking)? Dan neem je de frequentie. De modus is de waarde zelf, dus 6. Zo hoort het: de 6 heeft de hoogste frequentie, namelijk 3.",
+         "Koos je 8 (eenheid vergeten)? Dan neem je de grootste waarde. De modus heeft de hoogste frequentie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 5 (andere stap)? Dan neem je de kleinste waarde. De modus heeft de hoogste frequentie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: de 6 heeft de hoogste frequentie, namelijk 3."
+        ],
+        "uh": "Bepaal de modus bij 5 (2 keer), 6 (3 keer) en 8 (1 keer).",
+        "ctx": "In een frequentietabel vind je de modus bij de hoogste frequentie. Voor de mediaan zet je de gegevens op volgorde met hun frequenties. Bij 5 (2 keer), 6 (3 keer) en 8 (1 keer) zijn het 6 gegevens: 5, 5, 6, 6, 6, 8. De mediaan is (6 + 6) : 2 = 6 en de modus is ook 6."
+       },
+       {
+        "v": "De gegevens 5, 5, 6, 6, 6, 8 staan op volgorde. Wat is de mediaan?",
+        "o": [
+         "6",
+         "5 (verkeerde bewerking)",
+         "8 (eenheid vergeten)",
+         "3 (andere stap)"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 3,
+        "u": "De modus is de waarde die het vaakst voorkomt. Zet voor de mediaan de getallen eerst van klein naar groot en neem het middelste; bij een even aantal neem je het gemiddelde van de twee middelste. Een uitschieter verandert het gemiddelde veel, de mediaan en modus nauwelijks.",
+        "uo": [
+         "Klopt: de derde en vierde zijn allebei 6, dus (6 + 6) : 2 = 6.",
+         "Koos je 5 (verkeerde bewerking)? Dan kies je de eerste waarde. De mediaan is het midden van de geordende rij. Zo hoort het: de derde en vierde zijn allebei 6, dus (6 + 6) : 2 = 6.",
+         "Koos je 8 (eenheid vergeten)? Dan kies je de laatste waarde. De mediaan is het midden van de geordende rij. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 3 (andere stap)? Dan neem je de frequentie van 6. De mediaan is een waarde uit de rij. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "De gegevens 5, 5, 6, 6, 6, 8 staan op volgorde. Wat is de mediaan?",
+        "ctx": "In een frequentietabel vind je de modus bij de hoogste frequentie. Voor de mediaan zet je de gegevens op volgorde met hun frequenties. Bij 5 (2 keer), 6 (3 keer) en 8 (1 keer) zijn het 6 gegevens: 5, 5, 6, 6, 6, 8. De mediaan is (6 + 6) : 2 = 6 en de modus is ook 6."
+       },
+       {
+        "v": "Bereken het gemiddelde van 1, 2, 2, 3 en 12.",
+        "o": [
+         "2",
+         "20",
+         "4",
+         "3"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 4,
+        "u": "De modus is de waarde die het vaakst voorkomt. Zet voor de mediaan de getallen eerst van klein naar groot en neem het middelste; bij een even aantal neem je het gemiddelde van de twee middelste. Een uitschieter verandert het gemiddelde veel, de mediaan en modus nauwelijks.",
+        "uo": [
+         "Koos je 2? Dan neem je de mediaan of de modus. Het gemiddelde is de som gedeeld door het aantal. Zo hoort het: 20 : 5 = 4.",
+         "Koos je 20? Dan neem je de som. Je moet nog delen door 5. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 20 : 5 = 4, dus het antwoord is 4. Dit is de juiste stap in de som.",
+         "Koos je 3? Dan neem je het getal naast het midden. Het gemiddelde is de som gedeeld door het aantal. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bereken het gemiddelde van 1, 2, 2, 3 en 12.",
+        "ctx": "Modus, mediaan en gemiddelde kunnen verschillen. Bij 1, 2, 2, 3 en 12 is de modus 2, de mediaan 2 en het gemiddelde 4. Een uitschieter als de 12 verandert het gemiddelde sterk, maar de mediaan en de modus bijna niet."
+       },
+       {
+        "v": "Waarom geeft de mediaan bij 1, 2, 2, 3 en 12 een eerlijker beeld dan het gemiddelde?",
+        "o": [
+         "de mediaan is altijd groter (verkeerde bewerking)",
+         "de uitschieter 12 verandert de mediaan nauwelijks",
+         "het gemiddelde bestaat niet bij 5 getallen (eenheid vergeten)",
+         "de mediaan telt alle getallen op (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 4,
+        "u": "De modus is de waarde die het vaakst voorkomt. Zet voor de mediaan de getallen eerst van klein naar groot en neem het middelste; bij een even aantal neem je het gemiddelde van de twee middelste. Een uitschieter verandert het gemiddelde veel, de mediaan en modus nauwelijks.",
+        "uo": [
+         "Koos je de mediaan is altijd groter (verkeerde bewerking)? Dan denk je dat de mediaan hoger is. Hier is hij juist kleiner dan het gemiddelde.",
+         "Klopt: de mediaan is het midden en volgt de uitschieter niet.",
+         "Koos je het gemiddelde bestaat niet bij 5 getallen (eenheid vergeten)? Dan denk je dat het gemiddelde hier onmogelijk is. Het is gewoon 4.",
+         "Koos je de mediaan telt alle getallen op (andere stap)? Dan denk je aan de som. De mediaan is het middelste getal. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom geeft de mediaan bij 1, 2, 2, 3 en 12 een eerlijker beeld dan het gemiddelde?",
+        "ctx": "Modus, mediaan en gemiddelde kunnen verschillen. Bij 1, 2, 2, 3 en 12 is de modus 2, de mediaan 2 en het gemiddelde 4. Een uitschieter als de 12 verandert het gemiddelde sterk, maar de mediaan en de modus bijna niet."
+       },
+       {
+        "v": "Zes getallen zijn 3, 8, 5, 9, 4 en 7. Wat is de mediaan?",
+        "o": [
+         "5",
+         "7",
+         "36",
+         "6"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 2,
+        "u": "De modus is de waarde die het vaakst voorkomt. Zet voor de mediaan de getallen eerst van klein naar groot en neem het middelste; bij een even aantal neem je het gemiddelde van de twee middelste. Een uitschieter verandert het gemiddelde veel, de mediaan en modus nauwelijks.",
+        "uo": [
+         "Koos je 5? Dan kies je alleen het derde getal. Neem het gemiddelde van het derde en vierde getal. Zo hoort het: op volgorde 3, 4, 5, 7, 8, 9 en (5 + 7) : 2 = 6.",
+         "Koos je 7? Dan kies je alleen het vierde getal. Neem het gemiddelde van het derde en vierde getal. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 36? Dan tel je alle getallen op. De mediaan is het midden van de geordende rij. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: op volgorde 3, 4, 5, 7, 8, 9 en (5 + 7) : 2 = 6."
+        ],
+        "uh": "Zes getallen zijn 3, 8, 5, 9, 4 en 7. Wat is de mediaan?",
+        "ctx": "Is het aantal getallen even, dan is er geen enkel middelste getal. De mediaan is dan het gemiddelde van de twee middelste getallen. Bij 2, 4, 6 en 10 is dat (4 + 6) : 2 = 5."
+       },
+       {
+        "v": "Vijf getallen hebben mediaan 8. Twee getallen zijn kleiner dan 8. Hoeveel zijn groter dan 8?",
+        "o": [
+         "2",
+         "3 (verkeerde bewerking)",
+         "1 (eenheid vergeten)",
+         "4 (andere stap)"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 1,
+        "u": "De modus is de waarde die het vaakst voorkomt. Zet voor de mediaan de getallen eerst van klein naar groot en neem het middelste; bij een even aantal neem je het gemiddelde van de twee middelste. Een uitschieter verandert het gemiddelde veel, de mediaan en modus nauwelijks.",
+        "uo": [
+         "Klopt: de mediaan staat in het midden: twee eronder, één erop, twee erboven.",
+         "Koos je 3 (verkeerde bewerking)? Dan denk je dat er meer boven staan. Bij vijf getallen staan er twee aan elke kant. Zo hoort het: de mediaan staat in het midden: twee eronder, één erop, twee erboven.",
+         "Koos je 1 (eenheid vergeten)? Dan denk je dat er minder boven staan. Bij vijf getallen staan er twee aan elke kant. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 4 (andere stap)? Dan denk je dat alle andere groter zijn. Twee getallen zijn kleiner, twee groter. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Vijf getallen hebben mediaan 8. Twee getallen zijn kleiner dan 8. Hoeveel zijn groter dan 8?",
+        "ctx": "De mediaan is het middelste getal als je de getallen van klein naar groot zet. Bij 1, 3 en 5 is de mediaan 3. Zet de getallen altijd eerst op volgorde, want anders pak je het verkeerde getal."
+       },
+       {
+        "v": "In een tabel komt 4 drie keer voor, 6 vijf keer en 7 twee keer. Bepaal de mediaan.",
+        "o": [
+         "5",
+         "5,7",
+         "6",
+         "10"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 3,
+        "u": "De modus is de waarde die het vaakst voorkomt. Zet voor de mediaan de getallen eerst van klein naar groot en neem het middelste; bij een even aantal neem je het gemiddelde van de twee middelste. Een uitschieter verandert het gemiddelde veel, de mediaan en modus nauwelijks.",
+        "uo": [
+         "Koos je 5? Dan neem je het midden van de waarden 4 en 6. Gebruik de frequenties: op volgorde staan alle gegevens. Zo hoort het: de 5e en 6e van 10 gegevens zijn beide 6.",
+         "Koos je 5,7? Dan neem je het gemiddelde van 4, 6 en 7. De mediaan is het midden van alle 10 gegevens. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: de 5e en 6e van 10 gegevens zijn beide 6. Dit is de juiste stap in de som.",
+         "Koos je 10? Dan neem je het aantal gegevens. De mediaan is een waarde uit de rij. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "In een tabel komt 4 drie keer voor, 6 vijf keer en 7 twee keer. Bepaal de mediaan.",
+        "ctx": "In een frequentietabel vind je de modus bij de hoogste frequentie. Voor de mediaan zet je de gegevens op volgorde met hun frequenties. Bij 5 (2 keer), 6 (3 keer) en 8 (1 keer) zijn het 6 gegevens: 5, 5, 6, 6, 6, 8. De mediaan is (6 + 6) : 2 = 6 en de modus is ook 6."
+       },
+       {
+        "v": "Bij 1, 2, 2, 3 en 12 noemt een leerling het gemiddelde het meest typisch. Wat past beter?",
+        "o": [
+         "het gemiddelde, want dat telt alles mee (verkeerde bewerking)",
+         "de mediaan, want die wordt niet door de 12 beïnvloed",
+         "de modus, want die is altijd het gemiddelde (eenheid vergeten)",
+         "geen van beide (andere stap)"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 4,
+        "u": "De modus is de waarde die het vaakst voorkomt. Zet voor de mediaan de getallen eerst van klein naar groot en neem het middelste; bij een even aantal neem je het gemiddelde van de twee middelste. Een uitschieter verandert het gemiddelde veel, de mediaan en modus nauwelijks.",
+        "uo": [
+         "Koos je het gemiddelde, want dat telt alles mee (verkeerde bewerking)? Dan denk je dat meetellen beter is. De uitschieter vertekent het beeld.",
+         "Klopt: de mediaan 2 past beter bij de meeste getallen dan het gemiddelde 4.",
+         "Koos je de modus, want die is altijd het gemiddelde (eenheid vergeten)? Dan denk je dat modus en gemiddelde gelijk zijn. Ze verschillen vaak.",
+         "Koos je geen van beide (andere stap)? Dan denk je dat geen maat bruikbaar is. De mediaan past hier goed. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bij 1, 2, 2, 3 en 12 noemt een leerling het gemiddelde het meest typisch. Wat past beter?",
+        "ctx": "Modus, mediaan en gemiddelde kunnen verschillen. Bij 1, 2, 2, 3 en 12 is de modus 2, de mediaan 2 en het gemiddelde 4. Een uitschieter als de 12 verandert het gemiddelde sterk, maar de mediaan en de modus bijna niet."
+       },
+       {
+        "v": "Een winkel verkocht maat 38 vier keer, 39 zeven keer en 40 vijf keer. Welke maat bestelt hij het meest?",
+        "o": [
+         "7 (verkeerde bewerking)",
+         "40 (eenheid vergeten)",
+         "38 (andere stap)",
+         "39"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 0,
+        "u": "De modus is de waarde die het vaakst voorkomt. Zet voor de mediaan de getallen eerst van klein naar groot en neem het middelste; bij een even aantal neem je het gemiddelde van de twee middelste. Een uitschieter verandert het gemiddelde veel, de mediaan en modus nauwelijks.",
+        "uo": [
+         "Koos je 7 (verkeerde bewerking)? Dan neem je de frequentie in plaats van de maat. Je zoekt de maat met de hoogste frequentie. Zo hoort het: 39 heeft de hoogste frequentie.",
+         "Koos je 40 (eenheid vergeten)? Dan neem je de grootste maat. Je zoekt de maat die het vaakst voorkomt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 38 (andere stap)? Dan neem je de kleinste maat. Je zoekt de maat die het vaakst voorkomt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 39 heeft de hoogste frequentie, dus het antwoord is 39."
+        ],
+        "uh": "Een winkel verkocht maat 38 vier keer, 39 zeven keer en 40 vijf keer. Welke maat bestelt hij het meest?",
+        "ctx": "De modus is de waarde die het vaakst voorkomt, dus de waarde met de hoogste frequentie. In 2, 3, 3, 5 is de modus 3. Komen twee waarden even vaak het vaakst voor, dan zijn er twee modi."
+       },
+       {
+        "v": "Drie lengtes zijn 160, 150 en 155 cm. Welke lengte is de mediaan?",
+        "o": [
+         "155 cm",
+         "160 cm",
+         "150 cm",
+         "465 cm"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 1,
+        "u": "De modus is de waarde die het vaakst voorkomt. Zet voor de mediaan de getallen eerst van klein naar groot en neem het middelste; bij een even aantal neem je het gemiddelde van de twee middelste. Een uitschieter verandert het gemiddelde veel, de mediaan en modus nauwelijks.",
+        "uo": [
+         "Klopt: op volgorde 150, 155, 160 staat 155 in het midden.",
+         "Koos je 160 cm? Dan kies je het middelste getal van de rij zoals ze er staat. Zet de getallen eerst op volgorde. Zo hoort het: op volgorde 150, 155, 160 staat 155 in het midden.",
+         "Koos je 150 cm? Dan kies je het kleinste getal. De mediaan staat in het midden van de geordende rij. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 465 cm? Dan tel je alle lengtes op. De mediaan is het middelste getal. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Drie lengtes zijn 160, 150 en 155 cm. Welke lengte is de mediaan?",
+        "ctx": "De mediaan is het middelste getal als je de getallen van klein naar groot zet. Bij 1, 3 en 5 is de mediaan 3. Zet de getallen altijd eerst op volgorde, want anders pak je het verkeerde getal."
+       },
+       {
+        "v": "Een geordende rij heeft 99 getallen. Het hoeveelste getal is de mediaan?",
+        "o": [
+         "het 49e",
+         "het 99e",
+         "het 50e",
+         "het 49,5e"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 1,
+        "u": "De modus is de waarde die het vaakst voorkomt. Zet voor de mediaan de getallen eerst van klein naar groot en neem het middelste; bij een even aantal neem je het gemiddelde van de twee middelste. Een uitschieter verandert het gemiddelde veel, de mediaan en modus nauwelijks.",
+        "uo": [
+         "Koos je het 49e? Dan kies je een plaats te vroeg. (99 + 1) : 2 = 50. Zo hoort het: (99 + 1) : 2 = 50.",
+         "Koos je het 99e? Dan kies je het laatste getal. De mediaan staat in het midden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: (99 + 1) : 2 = 50, dus het antwoord is het 50e.",
+         "Koos je het 49,5e? Dan neem je 99 : 2. Bij een oneven aantal is het (99 + 1) : 2. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een geordende rij heeft 99 getallen. Het hoeveelste getal is de mediaan?",
+        "ctx": "Bij een oneven aantal n getallen op volgorde staat de mediaan op plaats (n + 1) : 2. Bij 7 getallen is dat de vierde plaats, bij 9 getallen de vijfde. Zo hoef je niet alles af te tellen."
+       },
+       {
+        "v": "De twee middelste getallen van een geordende rij zijn 12 en 15. Wat is de mediaan?",
+        "o": [
+         "12",
+         "13,5",
+         "15",
+         "27"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 2,
+        "u": "De modus is de waarde die het vaakst voorkomt. Zet voor de mediaan de getallen eerst van klein naar groot en neem het middelste; bij een even aantal neem je het gemiddelde van de twee middelste. Een uitschieter verandert het gemiddelde veel, de mediaan en modus nauwelijks.",
+        "uo": [
+         "Koos je 12? Dan kies je alleen de kleinste van de twee middelste getallen. Neem hun gemiddelde. Zo hoort het: (12 + 15) : 2 = 13,5.",
+         "Klopt: (12 + 15) : 2 = 13,5, dus het antwoord is 13,5.",
+         "Koos je 15? Dan neem je alleen de grootste van de twee. De mediaan ligt precies tussen beide in. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 27? Dan tel je de getallen alleen op. Deel de som nog door 2. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "De twee middelste getallen van een geordende rij zijn 12 en 15. Wat is de mediaan?",
+        "ctx": "Is het aantal getallen even, dan is er geen enkel middelste getal. De mediaan is dan het gemiddelde van de twee middelste getallen. Bij 2, 4, 6 en 10 is dat (4 + 6) : 2 = 5."
+       },
+       {
+        "v": "De 12 in 1, 2, 2, 3, 12 wordt 100. Wat gebeurt er met gemiddelde en mediaan?",
+        "o": [
+         "beide blijven gelijk",
+         "beide worden veel groter",
+         "de mediaan wordt 21,6 en het gemiddelde blijft 4",
+         "het gemiddelde wordt 21,6 en de mediaan blijft 2"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 4,
+        "u": "De modus is de waarde die het vaakst voorkomt. Zet voor de mediaan de getallen eerst van klein naar groot en neem het middelste; bij een even aantal neem je het gemiddelde van de twee middelste. Een uitschieter verandert het gemiddelde veel, de mediaan en modus nauwelijks.",
+        "uo": [
+         "Koos je beide blijven gelijk? Dan denk je dat de uitschieter niets doet. Het gemiddelde stijgt sterk. Zo hoort het: 108 : 5 = 21,6 en het middelste getal blijft 2.",
+         "Koos je beide worden veel groter? Dan denk je dat ook de mediaan stijgt. De mediaan is het middelste getal en blijft 2.",
+         "Koos je de mediaan wordt 21,6 en het gemiddelde blijft 4? Dan draai je de twee om. Het gemiddelde verandert, de mediaan niet.",
+         "Klopt: 108 : 5 = 21,6 en het middelste getal blijft 2."
+        ],
+        "uh": "De 12 in 1, 2, 2, 3, 12 wordt 100. Wat gebeurt er met gemiddelde en mediaan?",
+        "ctx": "Modus, mediaan en gemiddelde kunnen verschillen. Bij 1, 2, 2, 3 en 12 is de modus 2, de mediaan 2 en het gemiddelde 4. Een uitschieter als de 12 verandert het gemiddelde sterk, maar de mediaan en de modus bijna niet."
+       },
+       {
+        "v": "Een klas van 20 leerlingen sport 0 uur (2), 1 uur (5), 2 uur (7), 3 uur (4) en 4 uur (2). Wat is de mediaan?",
+        "o": [
+         "2 uur",
+         "1,5 uur",
+         "3 uur",
+         "7 uur"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 3,
+        "u": "De modus is de waarde die het vaakst voorkomt. Zet voor de mediaan de getallen eerst van klein naar groot en neem het middelste; bij een even aantal neem je het gemiddelde van de twee middelste. Een uitschieter verandert het gemiddelde veel, de mediaan en modus nauwelijks.",
+        "uo": [
+         "Klopt: de 10e en 11e gegevens zijn allebei 2 uur. Dit is de juiste stap in de som.",
+         "Koos je 1,5 uur? Dan neem je het midden van 1 en 2. Tel de frequenties op tot het 10e en 11e gegeven. Zo hoort het: de 10e en 11e gegevens zijn allebei 2 uur.",
+         "Koos je 3 uur? Dan neem je het midden van 0 en 4. De mediaan is het midden van de 20 gegevens. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 7 uur? Dan neem je de hoogste frequentie. De mediaan is een aantal uren. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een klas van 20 leerlingen sport 0 uur (2), 1 uur (5), 2 uur (7), 3 uur (4) en 4 uur (2). Wat is de mediaan?",
+        "ctx": "In een frequentietabel vind je de modus bij de hoogste frequentie. Voor de mediaan zet je de gegevens op volgorde met hun frequenties. Bij 5 (2 keer), 6 (3 keer) en 8 (1 keer) zijn het 6 gegevens: 5, 5, 6, 6, 6, 8. De mediaan is (6 + 6) : 2 = 6 en de modus is ook 6."
+       }
+      ],
+      "oe": [
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een leerling krijgt de getallen 7, 3, 9, 1 en 5 en wil de mediaan bepalen. Hij schrijft op wat hij eerst doet en welk getal in het midden staat.",
+        "v": "Bepaal de mediaan.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Eerst op volgorde zetten: 1, 3, 5, 7, 9 (1p). Er zijn 5 getallen, dus het derde staat in het midden (1p). De mediaan is 5 (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een leerling heeft de getallen 3, 8, 5, 9, 4 en 7 en bepaalt de mediaan. Omdat het aantal getallen even is, moet hij met twee middelste getallen werken en dat uitleggen.",
+        "v": "Bepaal de mediaan.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Op volgorde: 3, 4, 5, 7, 8, 9 (1p). De middelste twee zijn 5 en 7 (1p). De mediaan is (5 + 7) : 2 = 6 (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een winkel verkoopt schoenmaat 38 vier keer, maat 39 zeven keer en maat 40 vijf keer. De eigenaar wil weten welke maat het vaakst voorkomt en legt uit waarom.",
+        "v": "Bepaal de modus.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "De modus heeft de hoogste frequentie (1p). Frequenties 4, 7 en 5 (1p). De modus is maat 39 (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een tabel toont 4 drie keer, 6 vijf keer en 7 twee keer. Een leerling bepaalt de mediaan door de gegevens op volgorde te zetten en de twee middelste te zoeken.",
+        "v": "Bepaal de mediaan.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Er zijn 10 gegevens, dus de 5e en 6e zijn de middelste (1p). De 5e en 6e zijn allebei 6 (1p). De mediaan is 6 (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Bij de getallen 1, 2, 2, 3 en 12 zegt een leerling dat het gemiddelde het beste past. Een klasgenoot kiest de mediaan en wijst op de uitschieter in de rij.",
+        "v": "Bepaal gemiddelde en mediaan en leg uit welke beter past.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Gemiddelde 20 : 5 = 4 en mediaan 2 (1p). De 12 is een uitschieter die het gemiddelde omhoog trekt (1p). De mediaan past beter bij de meeste getallen (1p)."
+       }
+      ]
      }
     ]
    },

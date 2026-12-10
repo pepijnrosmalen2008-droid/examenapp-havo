@@ -1892,6 +1892,27 @@ var VAKKEN_VMBO = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "D3",
+      "lo": "wi.D.3",
+      "gs": 2,
+      "naam": "De modus en de mediaan bepalen",
+      "beschrijving": "Je bepaalt de modus als de waarde die het vaakst voorkomt en de mediaan als het middelste getal, ook bij een even aantal gegevens en in een frequentietabel, en vergelijkt ze met het gemiddelde.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "De modus",
+       "De mediaan bij een oneven aantal",
+       "De mediaan bij een even aantal",
+       "Modus en mediaan in een frequentietabel",
+       "Vergelijken en uitschieters"
+      ],
+      "nSv": 27,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },
