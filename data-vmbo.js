@@ -62094,6 +62094,688 @@ var VAKKEN_VMBO = [
         "u": "Gemiddelde 20 : 5 = 4 en mediaan 2 (1p). De 12 is een uitschieter die het gemiddelde omhoog trekt (1p). De mediaan past beter bij de meeste getallen (1p)."
        }
       ]
+     },
+     {
+      "id": "D4",
+      "lo": "wi.D.4",
+      "gs": 2,
+      "naam": "Een cirkeldiagram lezen en berekenen",
+      "beschrijving": "Je leest een cirkeldiagram, rekent percentages om naar graden en terug, berekent aantallen uit een percentage van het totaal en vindt een ontbrekend deel door de som van 100% of 360° te gebruiken.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Cirkel, procent en graden",
+       "Van percentage naar graden en terug",
+       "Aantal en percentage van het totaal",
+       "Een ontbrekend deel vinden",
+       "Een cirkeldiagram lezen en vergelijken"
+      ],
+      "sam": "In een cirkeldiagram is de hele cirkel 100% en 360°, dus 1% is 3,6°. Vermenigvuldig een percentage met 3,6 voor de graden en deel graden door 360 en vermenigvuldig met 100 voor het percentage. Het aantal in een sector is het percentage van het totaal. Alle delen samen zijn 100%, dus een ontbrekend deel vind je door de rest af te trekken.",
+      "begrippen": [
+       {
+        "t": "Cirkeldiagram",
+        "d": "Een diagram waarin de hele cirkel 100% en 360 graden is."
+       },
+       {
+        "t": "Sector",
+        "d": "Een taartpunt van het cirkeldiagram; een deel van het geheel."
+       },
+       {
+        "t": "Percentage",
+        "d": "Een deel uitgedrukt als aantal op de honderd."
+       },
+       {
+        "t": "Graad",
+        "d": "De eenheid waarin je een hoek meet; de hele cirkel is 360 graden."
+       },
+       {
+        "t": "Totaal",
+        "d": "Het hele geheel; in het diagram de hele cirkel."
+       },
+       {
+        "t": "Deel",
+        "d": "Een stuk van het geheel, zoals een sector."
+       },
+       {
+        "t": "Hoek van een sector",
+        "d": "De hoek in graden die bij een sector hoort."
+       },
+       {
+        "t": "Een kwart",
+        "d": "25% van het geheel, een hoek van 90 graden."
+       },
+       {
+        "t": "De helft",
+        "d": "50% van het geheel, een hoek van 180 graden."
+       },
+       {
+        "t": "Aantal",
+        "d": "Hoeveel mensen of dingen in een sector zitten."
+       },
+       {
+        "t": "Verhouding",
+        "d": "Hoeveel keer groter een sector is dan een andere."
+       },
+       {
+        "t": "Som van de delen",
+        "d": "Alle delen samen zijn 100% en 360 graden."
+       }
+      ],
+      "sv": [
+       {
+        "v": "Hoeveel graden is een hele cirkel?",
+        "o": [
+         "180° (verkeerde bewerking)",
+         "360°",
+         "100° (eenheid vergeten)",
+         "90° (andere stap)"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 0,
+        "u": "In een cirkeldiagram is de hele cirkel 100% en 360°, dus 1% is 3,6°. Voor graden vermenigvuldig je het percentage met 3,6, en voor het percentage deel je de graden door 360 en vermenigvuldig je met 100. Alle delen samen zijn altijd 100%.",
+        "uo": [
+         "Koos je 180° (verkeerde bewerking)? Dan neem je een halve cirkel. Een hele cirkel is 360°. Zo hoort het: een hele cirkel is een volle draai.",
+         "Klopt: een hele cirkel is een volle draai, dus het antwoord is 360°.",
+         "Koos je 100° (eenheid vergeten)? Dan neem je het aantal procent. Een hele cirkel is 360°. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 90° (andere stap)? Dan neem je een kwart cirkel. Een hele cirkel is 360°. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel graden is een hele cirkel?"
+       },
+       {
+        "v": "Hoeveel procent is de hele cirkel in een cirkeldiagram?",
+        "o": [
+         "50% (verkeerde bewerking)",
+         "360% (eenheid vergeten)",
+         "10% (andere stap)",
+         "100%"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 0,
+        "u": "In een cirkeldiagram is de hele cirkel 100% en 360°, dus 1% is 3,6°. Voor graden vermenigvuldig je het percentage met 3,6, en voor het percentage deel je de graden door 360 en vermenigvuldig je met 100. Alle delen samen zijn altijd 100%.",
+        "uo": [
+         "Koos je 50% (verkeerde bewerking)? Dan neem je de helft. De hele cirkel is 100%. Zo hoort het: de hele cirkel is het hele geheel.",
+         "Koos je 360% (eenheid vergeten)? Dan neem je het aantal graden. De hele cirkel is 100%. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 10% (andere stap)? Dan neem je een tiende deel. De hele cirkel is 100%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: de hele cirkel is het hele geheel, dus het antwoord is 100%."
+        ],
+        "uh": "Hoeveel procent is de hele cirkel in een cirkeldiagram?"
+       },
+       {
+        "v": "Een halve cirkel is hoeveel graden?",
+        "o": [
+         "180°",
+         "50° (verkeerde bewerking)",
+         "90° (eenheid vergeten)",
+         "360° (andere stap)"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 1,
+        "u": "In een cirkeldiagram is de hele cirkel 100% en 360°, dus 1% is 3,6°. Voor graden vermenigvuldig je het percentage met 3,6, en voor het percentage deel je de graden door 360 en vermenigvuldig je met 100. Alle delen samen zijn altijd 100%.",
+        "uo": [
+         "Klopt: de helft van 360° is 180°, dus het antwoord is 180°.",
+         "Koos je 50° (verkeerde bewerking)? Dan neem je het percentage als graden. 50% is de helft van 360°. Zo hoort het: de helft van 360° is 180°.",
+         "Koos je 90° (eenheid vergeten)? Dan neem je een kwart. 50% is de helft van 360°. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 360° (andere stap)? Dan neem je de hele cirkel. 50% is de helft. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een halve cirkel is hoeveel graden?"
+       },
+       {
+        "v": "Welk percentage is een kwart van de cirkel?",
+        "o": [
+         "4% (verkeerde bewerking)",
+         "50% (eenheid vergeten)",
+         "25%",
+         "75% (andere stap)"
+        ],
+        "c": 2,
+        "d": 1,
+        "s": 0,
+        "u": "In een cirkeldiagram is de hele cirkel 100% en 360°, dus 1% is 3,6°. Voor graden vermenigvuldig je het percentage met 3,6, en voor het percentage deel je de graden door 360 en vermenigvuldig je met 100. Alle delen samen zijn altijd 100%.",
+        "uo": [
+         "Koos je 4% (verkeerde bewerking)? Dan neem je het aantal delen. Een kwart is 100% : 4. Zo hoort het: een kwart is 100% : 4.",
+         "Koos je 50% (eenheid vergeten)? Dan neem je de helft. Een kwart is 25%. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: een kwart is 100% : 4, dus het antwoord is 25%.",
+         "Koos je 75% (andere stap)? Dan neem je driekwart. Een kwart is 25%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk percentage is een kwart van de cirkel?"
+       },
+       {
+        "v": "Hoeveel graden hoort bij 25% van de cirkel?",
+        "o": [
+         "25°",
+         "90°",
+         "180°",
+         "45°"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 1,
+        "u": "In een cirkeldiagram is de hele cirkel 100% en 360°, dus 1% is 3,6°. Voor graden vermenigvuldig je het percentage met 3,6, en voor het percentage deel je de graden door 360 en vermenigvuldig je met 100. Alle delen samen zijn altijd 100%.",
+        "uo": [
+         "Koos je 25°? Dan neem je het percentage als graden. 25% is een kwart van 360°. Zo hoort het: een kwart van 360° is 90°.",
+         "Klopt: een kwart van 360° is 90°, dus het antwoord is 90°.",
+         "Koos je 180°? Dan neem je de helft. 25% is een kwart van 360°. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 45°? Dan neem je een achtste. 25% is een kwart van 360°. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel graden hoort bij 25% van de cirkel?"
+       },
+       {
+        "v": "Wat zegt een grotere sector in een cirkeldiagram?",
+        "o": [
+         "een hogere waarde (verkeerde bewerking)",
+         "een kleiner totaal (eenheid vergeten)",
+         "een andere eenheid (andere stap)",
+         "een groter deel van het geheel"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 4,
+        "u": "In een cirkeldiagram is de hele cirkel 100% en 360°, dus 1% is 3,6°. Voor graden vermenigvuldig je het percentage met 3,6, en voor het percentage deel je de graden door 360 en vermenigvuldig je met 100. Alle delen samen zijn altijd 100%.",
+        "uo": [
+         "Koos je een hogere waarde (verkeerde bewerking)? Dan denk je dat de hoogte telt. Bij een cirkeldiagram telt de grootte van de sector. Zo hoort het: de grootte van een sector toont het deel van het totaal.",
+         "Koos je een kleiner totaal (eenheid vergeten)? Dan denk je dat het totaal verandert. Het totaal is altijd de hele cirkel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je een andere eenheid (andere stap)? Dan denk je dat de eenheid verandert. Elke sector is een deel van hetzelfde geheel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: de grootte van een sector toont het deel van het totaal."
+        ],
+        "uh": "Wat zegt een grotere sector in een cirkeldiagram?"
+       },
+       {
+        "v": "Hoeveel graden is 1% van de cirkel?",
+        "o": [
+         "3,6°",
+         "1°",
+         "36°",
+         "0,36°"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 1,
+        "u": "In een cirkeldiagram is de hele cirkel 100% en 360°, dus 1% is 3,6°. Voor graden vermenigvuldig je het percentage met 3,6, en voor het percentage deel je de graden door 360 en vermenigvuldig je met 100. Alle delen samen zijn altijd 100%.",
+        "uo": [
+         "Klopt: 360° : 100 = 3,6°, dus het antwoord is 3,6°. Dit is de juiste stap in de som.",
+         "Koos je 1°? Dan neem je het percentage als graden. 1% is 360 : 100. Zo hoort het: 360° : 100 = 3,6°.",
+         "Koos je 36°? Dan neem je 10%. 1% is 3,6°. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 0,36°? Dan zet je de komma verkeerd. 1% is 3,6°. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel graden is 1% van de cirkel?"
+       },
+       {
+        "v": "Hoeveel graden hoort bij 10% van de cirkel?",
+        "o": [
+         "10°",
+         "3,6°",
+         "36°",
+         "360°"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 1,
+        "u": "In een cirkeldiagram is de hele cirkel 100% en 360°, dus 1% is 3,6°. Voor graden vermenigvuldig je het percentage met 3,6, en voor het percentage deel je de graden door 360 en vermenigvuldig je met 100. Alle delen samen zijn altijd 100%.",
+        "uo": [
+         "Koos je 10°? Dan neem je het percentage als graden. Vermenigvuldig het percentage met 3,6. Zo hoort het: 10 · 3,6 = 36°.",
+         "Koos je 3,6°? Dan neem je 1%. 10% is tien keer zoveel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 10 · 3,6 = 36°, dus het antwoord is 36°. Dit is de juiste stap in de som.",
+         "Koos je 360°? Dan neem je de hele cirkel. 10% is een tiende deel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel graden hoort bij 10% van de cirkel?",
+        "ctx": "Van percentage naar graden: 1% is 3,6°, dus 10% is 36° en 25% is 90°. Van graden naar percentage: deel de graden door 360 en vermenigvuldig met 100. Een hoek van 72° is 72 : 360 = 0,2, dus 20%."
+       },
+       {
+        "v": "Een vijfde deel van de cirkel is hoeveel graden?",
+        "o": [
+         "20°",
+         "72°",
+         "36°",
+         "7,2°"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 1,
+        "u": "In een cirkeldiagram is de hele cirkel 100% en 360°, dus 1% is 3,6°. Voor graden vermenigvuldig je het percentage met 3,6, en voor het percentage deel je de graden door 360 en vermenigvuldig je met 100. Alle delen samen zijn altijd 100%.",
+        "uo": [
+         "Koos je 20°? Dan neem je het percentage als graden. Vermenigvuldig het percentage met 3,6. Zo hoort het: 20 · 3,6 = 72°.",
+         "Klopt: 20 · 3,6 = 72°, dus het antwoord is 72°. Dit is de juiste stap in de som.",
+         "Koos je 36°? Dan neem je 10%. 20% is twee keer zoveel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 7,2°? Dan zet je de komma verkeerd. 20 · 3,6 = 72. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een vijfde deel van de cirkel is hoeveel graden?",
+        "ctx": "Van percentage naar graden: 1% is 3,6°, dus 10% is 36° en 25% is 90°. Van graden naar percentage: deel de graden door 360 en vermenigvuldig met 100. Een hoek van 72° is 72 : 360 = 0,2, dus 20%."
+       },
+       {
+        "v": "Een sector heeft een hoek van 72°. Welk percentage is dat?",
+        "o": [
+         "72% (verkeerde bewerking)",
+         "25% (eenheid vergeten)",
+         "5% (andere stap)",
+         "20%"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 1,
+        "u": "In een cirkeldiagram is de hele cirkel 100% en 360°, dus 1% is 3,6°. Voor graden vermenigvuldig je het percentage met 3,6, en voor het percentage deel je de graden door 360 en vermenigvuldig je met 100. Alle delen samen zijn altijd 100%.",
+        "uo": [
+         "Koos je 72% (verkeerde bewerking)? Dan neem je de graden als percentage. Deel eerst door 360 en vermenigvuldig met 100. Zo hoort het: 72 : 360 = 0,2, dus 20%.",
+         "Koos je 25% (eenheid vergeten)? Dan neem je een kwart. 72° is 20% van 360°. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 5% (andere stap)? Dan deel je 360 door 72 en vergeet je daarna te vermenigvuldigen. Het is 72 : 360. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 72 : 360 = 0,2, dus 20%, dus het antwoord is 20%."
+        ],
+        "uh": "Een sector heeft een hoek van 72°. Welk percentage is dat?",
+        "ctx": "Van percentage naar graden: 1% is 3,6°, dus 10% is 36° en 25% is 90°. Van graden naar percentage: deel de graden door 360 en vermenigvuldig met 100. Een hoek van 72° is 72 : 360 = 0,2, dus 20%."
+       },
+       {
+        "v": "Een cirkeldiagram heeft een sector van 108°. Hoeveel procent van de gegevens zit daarin?",
+        "o": [
+         "30%",
+         "108%",
+         "10,8%",
+         "3%"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 1,
+        "u": "In een cirkeldiagram is de hele cirkel 100% en 360°, dus 1% is 3,6°. Voor graden vermenigvuldig je het percentage met 3,6, en voor het percentage deel je de graden door 360 en vermenigvuldig je met 100. Alle delen samen zijn altijd 100%.",
+        "uo": [
+         "Klopt: 108 : 360 = 0,3, dus 30%, dus het antwoord is 30%.",
+         "Koos je 108%? Dan neem je de graden als percentage. Deel eerst door 360 en vermenigvuldig met 100. Zo hoort het: 108 : 360 = 0,3, dus 30%.",
+         "Koos je 10,8%? Dan zet je de komma verkeerd. 108 : 360 = 0,3 en dat is 30%. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 3%? Dan laat je een nul weg. 108 : 360 = 0,30, dus 30%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een cirkeldiagram heeft een sector van 108°. Hoeveel procent van de gegevens zit daarin?",
+        "ctx": "Van percentage naar graden: 1% is 3,6°, dus 10% is 36° en 25% is 90°. Van graden naar percentage: deel de graden door 360 en vermenigvuldig met 100. Een hoek van 72° is 72 : 360 = 0,2, dus 20%."
+       },
+       {
+        "v": "Van 200 leerlingen kiest 30% voor de bus. Hoeveel leerlingen zijn dat?",
+        "o": [
+         "30",
+         "6",
+         "60",
+         "230"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 2,
+        "u": "In een cirkeldiagram is de hele cirkel 100% en 360°, dus 1% is 3,6°. Voor graden vermenigvuldig je het percentage met 3,6, en voor het percentage deel je de graden door 360 en vermenigvuldig je met 100. Alle delen samen zijn altijd 100%.",
+        "uo": [
+         "Koos je 30? Dan neem je het percentage als aantal. Je moet het percentage van 200 nemen. Zo hoort het: 0,30 · 200 = 60.",
+         "Koos je 6? Dan laat je een nul weg. 30% van 200 is 60. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 0,30 · 200 = 60, dus het antwoord is 60. Dit is de juiste stap in de som.",
+         "Koos je 230? Dan tel je het percentage bij het totaal op. Je zoekt een deel van het totaal. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Van 200 leerlingen kiest 30% voor de bus. Hoeveel leerlingen zijn dat?",
+        "ctx": "Het aantal in een sector is het percentage van het totaal: bij 200 leerlingen en 30% zijn dat 0,30 · 200 = 60 leerlingen. Andersom: het percentage is het aantal gedeeld door het totaal, maal 100."
+       },
+       {
+        "v": "Een sector is 15% van 60 mensen. Hoeveel mensen zijn dat?",
+        "o": [
+         "15",
+         "9",
+         "45",
+         "4"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 2,
+        "u": "In een cirkeldiagram is de hele cirkel 100% en 360°, dus 1% is 3,6°. Voor graden vermenigvuldig je het percentage met 3,6, en voor het percentage deel je de graden door 360 en vermenigvuldig je met 100. Alle delen samen zijn altijd 100%.",
+        "uo": [
+         "Koos je 15? Dan neem je het percentage als aantal. Je moet het percentage van 60 nemen. Zo hoort het: 0,15 · 60 = 9.",
+         "Klopt: 0,15 · 60 = 9, dus het antwoord is 9. Dit is de juiste stap in de som.",
+         "Koos je 45? Dan trek je 15 van 60 af. Je zoekt 15% van 60. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 4? Dan deel je 60 door 15. Je moet 15% van 60 uitrekenen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een sector is 15% van 60 mensen. Hoeveel mensen zijn dat?",
+        "ctx": "Het aantal in een sector is het percentage van het totaal: bij 200 leerlingen en 30% zijn dat 0,30 · 200 = 60 leerlingen. Andersom: het percentage is het aantal gedeeld door het totaal, maal 100."
+       },
+       {
+        "v": "Twee sectoren zijn 40% en 35%. Hoeveel procent is de derde sector?",
+        "o": [
+         "75%",
+         "60%",
+         "100%",
+         "25%"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 3,
+        "u": "In een cirkeldiagram is de hele cirkel 100% en 360°, dus 1% is 3,6°. Voor graden vermenigvuldig je het percentage met 3,6, en voor het percentage deel je de graden door 360 en vermenigvuldig je met 100. Alle delen samen zijn altijd 100%.",
+        "uo": [
+         "Koos je 75%? Dan tel je de twee sectoren op. De derde is wat nog ontbreekt tot 100%. Zo hoort het: 100 − 40 − 35 = 25.",
+         "Koos je 60%? Dan trek je alleen 40 af. Je moet ook de 35% aftrekken. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 100%? Dan neem je het totaal. De derde sector is wat nog ontbreekt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 100 − 40 − 35 = 25, dus het antwoord is 25%. Dit is de juiste stap in de som."
+        ],
+        "uh": "Twee sectoren zijn 40% en 35%. Hoeveel procent is de derde sector?",
+        "ctx": "De delen van een cirkeldiagram zijn samen altijd 100% en 360°. Ontbreekt één deel, dan trek je de andere af van 100% of 360°. Bij 40%, 35% en een derde deel is het derde deel 100 − 75 = 25%."
+       },
+       {
+        "v": "Twee sectoren zijn 150° en 100°. Hoe groot is de derde sector?",
+        "o": [
+         "110°",
+         "250° (verkeerde bewerking)",
+         "210° (eenheid vergeten)",
+         "100° (andere stap)"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 3,
+        "u": "In een cirkeldiagram is de hele cirkel 100% en 360°, dus 1% is 3,6°. Voor graden vermenigvuldig je het percentage met 3,6, en voor het percentage deel je de graden door 360 en vermenigvuldig je met 100. Alle delen samen zijn altijd 100%.",
+        "uo": [
+         "Klopt: 360 − 150 − 100 = 110°, dus het antwoord is 110°.",
+         "Koos je 250° (verkeerde bewerking)? Dan tel je de twee sectoren op. De derde is wat nog ontbreekt tot 360°. Zo hoort het: 360 − 150 − 100 = 110°.",
+         "Koos je 210° (eenheid vergeten)? Dan trek je alleen 150 af. Je moet ook de 100° aftrekken. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 100° (andere stap)? Dan neem je een van de gegeven sectoren. De derde is wat nog ontbreekt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Twee sectoren zijn 150° en 100°. Hoe groot is de derde sector?",
+        "ctx": "De delen van een cirkeldiagram zijn samen altijd 100% en 360°. Ontbreekt één deel, dan trek je de andere af van 100% of 360°. Bij 40%, 35% en een derde deel is het derde deel 100 − 75 = 25%."
+       },
+       {
+        "v": "Sector A is 60° en sector B is 120°. Hoeveel keer zo groot is B?",
+        "o": [
+         "60 keer",
+         "3 keer",
+         "2 keer",
+         "180 keer"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 4,
+        "u": "In een cirkeldiagram is de hele cirkel 100% en 360°, dus 1% is 3,6°. Voor graden vermenigvuldig je het percentage met 3,6, en voor het percentage deel je de graden door 360 en vermenigvuldig je met 100. Alle delen samen zijn altijd 100%.",
+        "uo": [
+         "Koos je 60 keer? Dan neem je de graden als aantal keren. Deel 120 door 60. Zo hoort het: 120 : 60 = 2.",
+         "Koos je 3 keer? Dan tel je 60 en 120 en deel je door 60. Deel gewoon 120 door 60. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 120 : 60 = 2, dus het antwoord is 2 keer. Dit is de juiste stap in de som.",
+         "Koos je 180 keer? Dan tel je de hoeken op. Je vergelijkt door te delen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Sector A is 60° en sector B is 120°. Hoeveel keer zo groot is B?",
+        "ctx": "In een cirkeldiagram vergelijk je sectoren: een sector die dubbel zo groot is, heeft dubbel zoveel graden en dubbel zoveel procent. Een groter percentage betekent alleen een groter aantal als het totaal gelijk is."
+       },
+       {
+        "v": "Bij welke gegevens past een cirkeldiagram het best?",
+        "o": [
+         "aantallen per categorie met een schaal (verkeerde bewerking)",
+         "delen van een geheel, zoals percentages van een totaal",
+         "een verloop in de tijd (eenheid vergeten)",
+         "één enkel getal (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 4,
+        "u": "In een cirkeldiagram is de hele cirkel 100% en 360°, dus 1% is 3,6°. Voor graden vermenigvuldig je het percentage met 3,6, en voor het percentage deel je de graden door 360 en vermenigvuldig je met 100. Alle delen samen zijn altijd 100%.",
+        "uo": [
+         "Koos je aantallen per categorie met een schaal (verkeerde bewerking)? Dan denk je aan een staafdiagram. Een cirkeldiagram toont delen van een geheel.",
+         "Klopt: een cirkeldiagram toont hoe een geheel is verdeeld.",
+         "Koos je een verloop in de tijd (eenheid vergeten)? Dan denk je aan een lijndiagram. Een cirkeldiagram toont delen van een geheel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je één enkel getal (andere stap)? Dan denk je dat een diagram één getal toont. Een cirkeldiagram verdeelt een geheel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bij welke gegevens past een cirkeldiagram het best?",
+        "ctx": "Een cirkeldiagram toont delen van een geheel. De hele cirkel is 100% en 360°. Een kwart van de cirkel is 25% en 90°, de helft is 50% en 180°. Een grotere sector is een groter deel van het geheel."
+       },
+       {
+        "v": "In de klas van 25 leerlingen kiest 32% hockey. Hoeveel leerlingen zijn dat?",
+        "o": [
+         "32",
+         "7",
+         "10",
+         "8"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 2,
+        "u": "In een cirkeldiagram is de hele cirkel 100% en 360°, dus 1% is 3,6°. Voor graden vermenigvuldig je het percentage met 3,6, en voor het percentage deel je de graden door 360 en vermenigvuldig je met 100. Alle delen samen zijn altijd 100%.",
+        "uo": [
+         "Koos je 32? Dan neem je het percentage als aantal. Je moet 32% van 25 nemen. Zo hoort het: 0,32 · 25 = 8.",
+         "Koos je 7? Dan neem je het aantal van tennis. Hockey is 32% van 25. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 10? Dan neem je het aantal van voetbal. Hockey is 32% van 25. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 0,32 · 25 = 8, dus het antwoord is 8. Dit is de juiste stap in de som."
+        ],
+        "uh": "In de klas van 25 leerlingen kiest 32% hockey. Hoeveel leerlingen zijn dat?",
+        "ctx": "In een klas van 25 leerlingen kiest 40% voetbal, 28% tennis en de rest hockey. Hockey is dan 100 − 40 − 28 = 32%. In aantallen zijn dat 10, 7 en 8 leerlingen. Samen zijn dat alle 25 leerlingen."
+       },
+       {
+        "v": "Voetbal is 40% van een cirkeldiagram. Hoeveel graden is die sector?",
+        "o": [
+         "144°",
+         "40°",
+         "14,4°",
+         "160°"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 1,
+        "u": "In een cirkeldiagram is de hele cirkel 100% en 360°, dus 1% is 3,6°. Voor graden vermenigvuldig je het percentage met 3,6, en voor het percentage deel je de graden door 360 en vermenigvuldig je met 100. Alle delen samen zijn altijd 100%.",
+        "uo": [
+         "Klopt: 40 · 3,6 = 144°, dus het antwoord is 144°. Dit is de juiste stap in de som.",
+         "Koos je 40°? Dan neem je het percentage als graden. Vermenigvuldig het percentage met 3,6. Zo hoort het: 40 · 3,6 = 144°.",
+         "Koos je 14,4°? Dan zet je de komma verkeerd. 40 · 3,6 = 144. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 160°? Dan neem je 40% van 400. Een cirkel is 360°, dus 40% is 144°. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Voetbal is 40% van een cirkeldiagram. Hoeveel graden is die sector?",
+        "ctx": "In een klas van 25 leerlingen kiest 40% voetbal, 28% tennis en de rest hockey. Hockey is dan 100 − 40 − 28 = 32%. In aantallen zijn dat 10, 7 en 8 leerlingen. Samen zijn dat alle 25 leerlingen."
+       },
+       {
+        "v": "Een cirkeldiagram toont 600 mensen en een sector is 90°. Hoeveel mensen zijn dat?",
+        "o": [
+         "90 (verkeerde bewerking)",
+         "540 (eenheid vergeten)",
+         "150",
+         "25 (andere stap)"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 2,
+        "u": "In een cirkeldiagram is de hele cirkel 100% en 360°, dus 1% is 3,6°. Voor graden vermenigvuldig je het percentage met 3,6, en voor het percentage deel je de graden door 360 en vermenigvuldig je met 100. Alle delen samen zijn altijd 100%.",
+        "uo": [
+         "Koos je 90 (verkeerde bewerking)? Dan neem je de graden als aantal. Reken eerst naar 25% en dan naar mensen. Zo hoort het: 90° is 25% en 25% van 600 is 150.",
+         "Koos je 540 (eenheid vergeten)? Dan trek je 90 van 600 af. Je zoekt het deel van het totaal. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 90° is 25% en 25% van 600 is 150, dus het antwoord is 150.",
+         "Koos je 25 (andere stap)? Dan neem je het percentage als aantal. Je moet 25% van 600 uitrekenen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een cirkeldiagram toont 600 mensen en een sector is 90°. Hoeveel mensen zijn dat?",
+        "ctx": "Het aantal in een sector is het percentage van het totaal: bij 200 leerlingen en 30% zijn dat 0,30 · 200 = 60 leerlingen. Andersom: het percentage is het aantal gedeeld door het totaal, maal 100."
+       },
+       {
+        "v": "Van 360 mensen kiezen er 54 voor de bus. Welk percentage is dat?",
+        "o": [
+         "54%",
+         "15%",
+         "6,7%",
+         "1,5%"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 2,
+        "u": "In een cirkeldiagram is de hele cirkel 100% en 360°, dus 1% is 3,6°. Voor graden vermenigvuldig je het percentage met 3,6, en voor het percentage deel je de graden door 360 en vermenigvuldig je met 100. Alle delen samen zijn altijd 100%.",
+        "uo": [
+         "Koos je 54%? Dan neem je het aantal als percentage. Deel eerst door het totaal. Zo hoort het: 54 : 360 = 0,15, dus 15%.",
+         "Klopt: 54 : 360 = 0,15, dus 15%, dus het antwoord is 15%.",
+         "Koos je 6,7%? Dan deel je 360 door 54. Je moet 54 delen door 360. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 1,5%? Dan zet je de komma verkeerd. 54 : 360 = 0,15 en dat is 15%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Van 360 mensen kiezen er 54 voor de bus. Welk percentage is dat?",
+        "ctx": "Het aantal in een sector is het percentage van het totaal: bij 200 leerlingen en 30% zijn dat 0,30 · 200 = 60 leerlingen. Andersom: het percentage is het aantal gedeeld door het totaal, maal 100."
+       },
+       {
+        "v": "Drie sectoren zijn 45%, 30% en 10%. Hoeveel graden is de vierde sector?",
+        "o": [
+         "15°",
+         "85°",
+         "306°",
+         "54°"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 3,
+        "u": "In een cirkeldiagram is de hele cirkel 100% en 360°, dus 1% is 3,6°. Voor graden vermenigvuldig je het percentage met 3,6, en voor het percentage deel je de graden door 360 en vermenigvuldig je met 100. Alle delen samen zijn altijd 100%.",
+        "uo": [
+         "Koos je 15°? Dan neem je het percentage als graden. Reken 15% om met 3,6. Zo hoort het: de vierde is 15% en 15 · 3,6 = 54°.",
+         "Koos je 85°? Dan neem je de som van de drie sectoren in procent. Zoek de vierde sector in graden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 306°? Dan neem je de graden van de drie sectoren. De vierde is 15%, dus 54°. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: de vierde is 15% en 15 · 3,6 = 54°, dus het antwoord is 54°."
+        ],
+        "uh": "Drie sectoren zijn 45%, 30% en 10%. Hoeveel graden is de vierde sector?",
+        "ctx": "De delen van een cirkeldiagram zijn samen altijd 100% en 360°. Ontbreekt één deel, dan trek je de andere af van 100% of 360°. Bij 40%, 35% en een derde deel is het derde deel 100 − 75 = 25%."
+       },
+       {
+        "v": "Een leerling tekent drie sectoren van 40%, 40% en 40%. Wat is er fout?",
+        "o": [
+         "samen is het 120%; het moet 100% zijn",
+         "niets, elk deel is even groot (verkeerde bewerking)",
+         "de sectoren moeten 360% zijn (eenheid vergeten)",
+         "elke sector moet 50% zijn (andere stap)"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 3,
+        "u": "In een cirkeldiagram is de hele cirkel 100% en 360°, dus 1% is 3,6°. Voor graden vermenigvuldig je het percentage met 3,6, en voor het percentage deel je de graden door 360 en vermenigvuldig je met 100. Alle delen samen zijn altijd 100%.",
+        "uo": [
+         "Klopt: alle delen van een cirkeldiagram zijn samen 100%.",
+         "Koos je niets, elk deel is even groot (verkeerde bewerking)? Dan denk je dat gelijke delen altijd kunnen. Samen moeten ze 100% zijn. Zo hoort het: alle delen van een cirkeldiagram zijn samen 100%.",
+         "Koos je de sectoren moeten 360% zijn (eenheid vergeten)? Dan neem je de graden als percentage. De som is 100% of 360°. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je elke sector moet 50% zijn (andere stap)? Dan denk je dat drie sectoren 50% zijn. Dat komt samen op 150%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een leerling tekent drie sectoren van 40%, 40% en 40%. Wat is er fout?",
+        "ctx": "De delen van een cirkeldiagram zijn samen altijd 100% en 360°. Ontbreekt één deel, dan trek je de andere af van 100% of 360°. Bij 40%, 35% en een derde deel is het derde deel 100 − 75 = 25%."
+       },
+       {
+        "v": "Een sector van 25% van 200 mensen of een sector van 40% van 100 mensen. Welke bevat meer mensen?",
+        "o": [
+         "de tweede, want 40% is groter",
+         "ze bevatten evenveel",
+         "de eerste, 50 tegen 40 mensen",
+         "dat is niet te berekenen"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 4,
+        "u": "In een cirkeldiagram is de hele cirkel 100% en 360°, dus 1% is 3,6°. Voor graden vermenigvuldig je het percentage met 3,6, en voor het percentage deel je de graden door 360 en vermenigvuldig je met 100. Alle delen samen zijn altijd 100%.",
+        "uo": [
+         "Koos je de tweede, want 40% is groter? Dan kijk je alleen naar het percentage. De totalen verschillen. Zo hoort het: 25% van 200 is 50 en 40% van 100 is 40.",
+         "Koos je ze bevatten evenveel? Dan denk je dat het gelijk is. 50 is niet 40. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 25% van 200 is 50 en 40% van 100 is 40, dus het antwoord is de eerste, 50 tegen 40 mensen.",
+         "Koos je dat is niet te berekenen? Dan denk je dat het onmogelijk is. Je kunt beide aantallen uitrekenen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een sector van 25% van 200 mensen of een sector van 40% van 100 mensen. Welke bevat meer mensen?",
+        "ctx": "In een cirkeldiagram vergelijk je sectoren: een sector die dubbel zo groot is, heeft dubbel zoveel graden en dubbel zoveel procent. Een groter percentage betekent alleen een groter aantal als het totaal gelijk is."
+       },
+       {
+        "v": "Een sector is 12% van een cirkeldiagram. Hoeveel graden is dat?",
+        "o": [
+         "12°",
+         "43,2°",
+         "4,32°",
+         "432°"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 1,
+        "u": "In een cirkeldiagram is de hele cirkel 100% en 360°, dus 1% is 3,6°. Voor graden vermenigvuldig je het percentage met 3,6, en voor het percentage deel je de graden door 360 en vermenigvuldig je met 100. Alle delen samen zijn altijd 100%.",
+        "uo": [
+         "Koos je 12°? Dan neem je het percentage als graden. Vermenigvuldig het percentage met 3,6. Zo hoort het: 12 · 3,6 = 43,2°.",
+         "Klopt: 12 · 3,6 = 43,2°, dus het antwoord is 43,2°. Dit is de juiste stap in de som.",
+         "Koos je 4,32°? Dan zet je de komma verkeerd. 12 · 3,6 = 43,2. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 432°? Dan zet je de komma te ver naar rechts. 12 · 3,6 is 43,2. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een sector is 12% van een cirkeldiagram. Hoeveel graden is dat?",
+        "ctx": "Van percentage naar graden: 1% is 3,6°, dus 10% is 36° en 25% is 90°. Van graden naar percentage: deel de graden door 360 en vermenigvuldig met 100. Een hoek van 72° is 72 : 360 = 0,2, dus 20%."
+       },
+       {
+        "v": "Een leerling berekent 60 : 200 = 0,3 en schrijft 0,3% op. Wat is er fout?",
+        "o": [
+         "niets, 0,3% is correct",
+         "hij moest 60 door 100 delen",
+         "hij moest 200 door 60 delen",
+         "hij moet met 100 vermenigvuldigen; het is 30%"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 2,
+        "u": "In een cirkeldiagram is de hele cirkel 100% en 360°, dus 1% is 3,6°. Voor graden vermenigvuldig je het percentage met 3,6, en voor het percentage deel je de graden door 360 en vermenigvuldig je met 100. Alle delen samen zijn altijd 100%.",
+        "uo": [
+         "Koos je niets, 0,3% is correct? Dan denk je dat 0,3 al een percentage is. Je moet nog met 100 vermenigvuldigen. Zo hoort het: 0,3 is een deel van het geheel, dus 30%.",
+         "Koos je hij moest 60 door 100 delen? Dan denk je dat je door 100 deelt. Je moet het deel door het totaal delen en dan maal 100.",
+         "Koos je hij moest 200 door 60 delen? Dan draai je de getallen om. Je deelt het deel door het totaal. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 0,3 is een deel van het geheel, dus 30%, dus het antwoord is hij moet met 100 vermenigvuldigen; het is 30%."
+        ],
+        "uh": "Een leerling berekent 60 : 200 = 0,3 en schrijft 0,3% op. Wat is er fout?",
+        "ctx": "Het aantal in een sector is het percentage van het totaal: bij 200 leerlingen en 30% zijn dat 0,30 · 200 = 60 leerlingen. Andersom: het percentage is het aantal gedeeld door het totaal, maal 100."
+       },
+       {
+        "v": "Welke uitspraak klopt voor voetbal 40%, tennis 28% en hockey 32%?",
+        "o": [
+         "tennis en hockey samen zijn 60%",
+         "voetbal is meer dan de helft",
+         "hockey is de kleinste sector",
+         "samen zijn de sectoren 90%"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 4,
+        "u": "In een cirkeldiagram is de hele cirkel 100% en 360°, dus 1% is 3,6°. Voor graden vermenigvuldig je het percentage met 3,6, en voor het percentage deel je de graden door 360 en vermenigvuldig je met 100. Alle delen samen zijn altijd 100%.",
+        "uo": [
+         "Klopt: 28 + 32 = 60, dus het antwoord is tennis en hockey samen zijn 60%.",
+         "Koos je voetbal is meer dan de helft? Dan denk je dat 40% meer is dan 50%. Het is minder dan de helft. Zo hoort het: 28 + 32 = 60.",
+         "Koos je hockey is de kleinste sector? Dan denk je dat hockey kleiner is dan tennis. Tennis is met 28% de kleinste. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je samen zijn de sectoren 90%? Dan tel je verkeerd op. 40 + 28 + 32 is 100. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke uitspraak klopt voor voetbal 40%, tennis 28% en hockey 32%?",
+        "ctx": "In een klas van 25 leerlingen kiest 40% voetbal, 28% tennis en de rest hockey. Hockey is dan 100 − 40 − 28 = 32%. In aantallen zijn dat 10, 7 en 8 leerlingen. Samen zijn dat alle 25 leerlingen."
+       }
+      ],
+      "oe": [
+       {
+        "bron": "Examenstijl",
+        "ctx": "In een cirkeldiagram is een sector 20% van het geheel. Een leerling wil de hoek van die sector in graden weten en schrijft de omrekening van procent naar graden erbij.",
+        "v": "Bereken de hoek van de sector.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "De hele cirkel is 360°, dus 1% is 3,6° (1p). Rekenen: 20 · 3,6 (1p). De hoek is 72° (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een sector in een cirkeldiagram heeft een hoek van 108 graden. Een leerling berekent welk percentage van het geheel die sector is en schrijft zijn rekenstappen op.",
+        "v": "Bereken het percentage van de sector.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Deel de hoek door 360: 108 : 360 (1p). 108 : 360 = 0,3 (1p). Dat is 30% (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Van 200 leerlingen kiest 30 procent voor de bus. Een leerling berekent hoeveel leerlingen dat zijn en schrijft de tussenstap met het percentage als decimaal erbij.",
+        "v": "Bereken het aantal leerlingen.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "30% is 0,30 (1p). 0,30 · 200 (1p). Dat zijn 60 leerlingen (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Drie sectoren van een cirkeldiagram zijn 40 procent, 35 procent en een derde deel dat niet is ingevuld. Een leerling berekent het derde deel en de bijbehorende hoek.",
+        "v": "Bereken het derde deel in procent en graden.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "De delen zijn samen 100%, dus 100 − 40 − 35 (1p). Dat is 25% (1p). De hoek is 25 · 3,6 = 90° (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "In een klas van 25 leerlingen kiest 40 procent voetbal, 28 procent tennis en de rest hockey. Een leerling berekent het percentage en het aantal leerlingen voor hockey.",
+        "v": "Bereken het percentage en het aantal voor hockey.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Hockey is 100 − 40 − 28 (1p). Dat is 32% (1p). 0,32 · 25 = 8 leerlingen (1p)."
+       }
+      ]
      }
     ]
    },

@@ -5,7 +5,7 @@
 Volledige beschrijving (functies, inhoud per niveau, prijs, wat Slagio niet is): https://slagio.nl/llms-full.txt
 
 ## In het kort
-- 12 vakken havo, 16 vakken vwo, 12 vakken vmbo; 31.135 oefenvragen en 4.346 begrippen.
+- 12 vakken havo, 16 vakken vwo, 12 vakken vmbo; 31.162 oefenvragen en 4.346 begrippen.
 - Adaptief oefenen: na een fout een vraag over hetzelfde onderwerp, een niveau makkelijker; uitleg bij elk fout antwoord.
 - Foutenboek en herhalen met gespreide herhaling, beheersing per leerdoel, studieplan tot het examen.
 - Examens met klok, proefexamens in examenstijl met modelantwoord en puntenverdeling, archief met officiële oude examens.
@@ -424,6 +424,7 @@ Volledige beschrijving (functies, inhoud per niveau, prijs, wat Slagio niet is):
 - [Gegevens ordenen in een frequentietabel en een staafdiagram lezen (Wiskunde VMBO)](https://slagio.nl/leren/vmbo/wiskunde/gegevens-ordenen-in-een-frequentietabel-en-een-staafdiagram-lezen.html): Je telt gegevens met een streepjeslijst, maakt er een frequentietabel van, leest de frequentie af in een staafdiagram en controleert of het totaal klopt.
 - [Het gemiddelde berekenen (Wiskunde VMBO)](https://slagio.nl/leren/vmbo/wiskunde/het-gemiddelde-berekenen.html): Je berekent het gemiddelde van een rij getallen en van gegevens met frequenties, rondt af, rekent terug naar de som of een ontbrekend getal en herkent hoe een…
 - [De modus en de mediaan bepalen (Wiskunde VMBO)](https://slagio.nl/leren/vmbo/wiskunde/de-modus-en-de-mediaan-bepalen.html): Je bepaalt de modus als de waarde die het vaakst voorkomt en de mediaan als het middelste getal, ook bij een even aantal gegevens en in een frequentietabel,…
+- [Een cirkeldiagram lezen en berekenen (Wiskunde VMBO)](https://slagio.nl/leren/vmbo/wiskunde/een-cirkeldiagram-lezen-en-berekenen.html): Je leest een cirkeldiagram, rekent percentages om naar graden en terug, berekent aantallen uit een percentage van het totaal en vindt een ontbrekend deel door…
 
 ## Examenvragen in examenstijl (met modelantwoord en puntenverdeling)
 - [Examenvragen Nederlands HAVO](https://slagio.nl/leren/havo/nederlands/examenvragen.html): 11 vragen uit een Slagio-proefexamen

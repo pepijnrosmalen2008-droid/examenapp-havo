@@ -1913,6 +1913,27 @@ var VAKKEN_VMBO = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "D4",
+      "lo": "wi.D.4",
+      "gs": 2,
+      "naam": "Een cirkeldiagram lezen en berekenen",
+      "beschrijving": "Je leest een cirkeldiagram, rekent percentages om naar graden en terug, berekent aantallen uit een percentage van het totaal en vindt een ontbrekend deel door de som van 100% of 360° te gebruiken.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Cirkel, procent en graden",
+       "Van percentage naar graden en terug",
+       "Aantal en percentage van het totaal",
+       "Een ontbrekend deel vinden",
+       "Een cirkeldiagram lezen en vergelijken"
+      ],
+      "nSv": 27,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },
