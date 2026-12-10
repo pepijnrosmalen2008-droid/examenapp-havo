@@ -60730,6 +60730,688 @@ var VAKKEN_VMBO = [
         "u": "Deel is frequentie gedeeld door totaal: 2 : 20 (1p). 2 : 20 = 0,10 (1p). Dat is 10% van de klas (1p)."
        }
       ]
+     },
+     {
+      "id": "D2",
+      "lo": "wi.D.2",
+      "gs": 2,
+      "naam": "Het gemiddelde berekenen",
+      "beschrijving": "Je berekent het gemiddelde van een rij getallen en van gegevens met frequenties, rondt af, rekent terug naar de som of een ontbrekend getal en herkent hoe een uitschieter het gemiddelde beïnvloedt.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Het gemiddelde berekenen",
+       "Gemiddelde met frequenties",
+       "Afronden en controleren",
+       "Terugrekenen met de som",
+       "Uitschieters en situaties"
+      ],
+      "sam": "Het gemiddelde is de som van de getallen gedeeld door het aantal. Bij frequenties vermenigvuldig je elke waarde met zijn frequentie. De som is gemiddelde maal aantal, waarmee je een ontbrekend getal vindt. Het gemiddelde ligt tussen het kleinste en grootste getal en een uitschieter trekt het naar zich toe.",
+      "begrippen": [
+       {
+        "t": "Gemiddelde",
+        "d": "De som van de getallen gedeeld door het aantal getallen."
+       },
+       {
+        "t": "Som",
+        "d": "De uitkomst van het optellen van alle getallen."
+       },
+       {
+        "t": "Aantal",
+        "d": "Hoeveel getallen of gegevens je hebt."
+       },
+       {
+        "t": "Frequentie",
+        "d": "Hoe vaak een waarde voorkomt."
+       },
+       {
+        "t": "Uitschieter",
+        "d": "Een waarde die veel groter of kleiner is dan de rest."
+       },
+       {
+        "t": "Afronden",
+        "d": "Een getal korter opschrijven, bijvoorbeeld op één decimaal."
+       },
+       {
+        "t": "Decimaal",
+        "d": "Een cijfer achter de komma."
+       },
+       {
+        "t": "Gegevens",
+        "d": "De getallen of waarden die je verzamelt."
+       },
+       {
+        "t": "Waarde",
+        "d": "Het getal waarvan je de frequentie telt."
+       },
+       {
+        "t": "Ontbrekend getal",
+        "d": "Een getal dat je zoekt met de som min de bekende getallen."
+       },
+       {
+        "t": "Totaal",
+        "d": "Alle gegevens samen, het aantal waarmee je deelt."
+       },
+       {
+        "t": "Verschil",
+        "d": "De uitkomst van aftrekken, bijvoorbeeld tussen grootste en kleinste getal."
+       }
+      ],
+      "sv": [
+       {
+        "v": "Hoe bereken je een gemiddelde?",
+        "o": [
+         "het grootste min het kleinste getal",
+         "de som delen door het aantal getallen",
+         "het middelste getal nemen",
+         "het getal nemen dat het vaakst voorkomt"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 0,
+        "u": "Het gemiddelde is de som van de getallen gedeeld door het aantal getallen. Reken met frequenties door elke waarde met zijn frequentie te vermenigvuldigen. Controleer dat het gemiddelde tussen het kleinste en het grootste getal ligt.",
+        "uo": [
+         "Koos je het grootste min het kleinste getal? Dan neem je het verschil tussen grootste en kleinste. Dat is de spreiding, niet het gemiddelde.",
+         "Klopt: het gemiddelde is de som gedeeld door het aantal.",
+         "Koos je het middelste getal nemen? Dan neem je de mediaan. Het gemiddelde is de som gedeeld door het aantal. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je het getal nemen dat het vaakst voorkomt? Dan neem je de modus. Het gemiddelde is de som gedeeld door het aantal."
+        ],
+        "uh": "Hoe bereken je een gemiddelde?"
+       },
+       {
+        "v": "Bereken het gemiddelde van 4 en 6.",
+        "o": [
+         "10",
+         "2",
+         "24",
+         "5"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 0,
+        "u": "Het gemiddelde is de som van de getallen gedeeld door het aantal getallen. Reken met frequenties door elke waarde met zijn frequentie te vermenigvuldigen. Controleer dat het gemiddelde tussen het kleinste en het grootste getal ligt.",
+        "uo": [
+         "Koos je 10? Dan tel je de getallen alleen op. Je moet de som nog delen door het aantal. Zo hoort het: (4 + 6) : 2 = 5.",
+         "Koos je 2? Dan trek je de getallen van elkaar af. Het gemiddelde is de som gedeeld door het aantal. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 24? Dan vermenigvuldig je de getallen. Je moet optellen en delen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: (4 + 6) : 2 = 5, dus het antwoord is 5. Dit is de juiste stap in de som."
+        ],
+        "uh": "Bereken het gemiddelde van 4 en 6."
+       },
+       {
+        "v": "De som van drie getallen is 18. Hoe groot is het gemiddelde?",
+        "o": [
+         "6",
+         "54",
+         "15",
+         "3"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 0,
+        "u": "Het gemiddelde is de som van de getallen gedeeld door het aantal getallen. Reken met frequenties door elke waarde met zijn frequentie te vermenigvuldigen. Controleer dat het gemiddelde tussen het kleinste en het grootste getal ligt.",
+        "uo": [
+         "Klopt: 18 : 3 = 6, dus het antwoord is 6. Dit is de juiste stap in de som.",
+         "Koos je 54? Dan vermenigvuldig je 18 met 3. Je moet de som delen door het aantal. Zo hoort het: 18 : 3 = 6.",
+         "Koos je 15? Dan trek je 3 van 18 af. Je moet delen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 3? Dan neem je het aantal getallen. Het gemiddelde is de som gedeeld door dat aantal. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "De som van drie getallen is 18. Hoe groot is het gemiddelde?"
+       },
+       {
+        "v": "Je deelt de som door 5 om het gemiddelde te vinden. Hoeveel getallen waren het?",
+        "o": [
+         "4",
+         "10",
+         "5",
+         "15"
+        ],
+        "c": 2,
+        "d": 1,
+        "s": 0,
+        "u": "Het gemiddelde is de som van de getallen gedeeld door het aantal getallen. Reken met frequenties door elke waarde met zijn frequentie te vermenigvuldigen. Controleer dat het gemiddelde tussen het kleinste en het grootste getal ligt.",
+        "uo": [
+         "Koos je 4? Dan denk je dat het één minder is. Je deelt door het aantal getallen zelf. Zo hoort het: je deelt altijd door het aantal getallen.",
+         "Koos je 10? Dan denk je dat het dubbel is. Je deelt door het aantal getallen zelf. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: je deelt altijd door het aantal getallen. Dit is de juiste stap in de som.",
+         "Koos je 15? Dan denk je aan de som. Je deelt door het aantal getallen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Je deelt de som door 5 om het gemiddelde te vinden. Hoeveel getallen waren het?"
+       },
+       {
+        "v": "Welk getal is het gemiddelde van 3, 5 en 7?",
+        "o": [
+         "15",
+         "5",
+         "7",
+         "3"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 0,
+        "u": "Het gemiddelde is de som van de getallen gedeeld door het aantal getallen. Reken met frequenties door elke waarde met zijn frequentie te vermenigvuldigen. Controleer dat het gemiddelde tussen het kleinste en het grootste getal ligt.",
+        "uo": [
+         "Koos je 15? Dan neem je de som. Je moet nog door 3 delen. Zo hoort het: (3 + 5 + 7) : 3 = 15 : 3 = 5.",
+         "Klopt: (3 + 5 + 7) : 3 = 15 : 3 = 5, dus het antwoord is 5.",
+         "Koos je 7? Dan neem je het grootste getal. Het gemiddelde ligt in het midden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 3? Dan neem je het kleinste getal. Het gemiddelde ligt in het midden. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk getal is het gemiddelde van 3, 5 en 7?"
+       },
+       {
+        "v": "Waar ligt het gemiddelde altijd?",
+        "o": [
+         "altijd bij het grootste getal (verkeerde bewerking)",
+         "altijd bij het kleinste getal (eenheid vergeten)",
+         "altijd boven het grootste getal (andere stap)",
+         "tussen het kleinste en het grootste getal"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 2,
+        "u": "Het gemiddelde is de som van de getallen gedeeld door het aantal getallen. Reken met frequenties door elke waarde met zijn frequentie te vermenigvuldigen. Controleer dat het gemiddelde tussen het kleinste en het grootste getal ligt.",
+        "uo": [
+         "Koos je altijd bij het grootste getal (verkeerde bewerking)? Dan denk je dat het gemiddelde het grootste getal is. Het ligt ertussen. Zo hoort het: een gemiddelde kan niet groter zijn dan het grootste of kleiner dan het kleinste getal.",
+         "Koos je altijd bij het kleinste getal (eenheid vergeten)? Dan denk je dat het gemiddelde het kleinste getal is. Het ligt ertussen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je altijd boven het grootste getal (andere stap)? Dan denk je dat het hoger kan zijn. Het blijft tussen kleinste en grootste. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: een gemiddelde kan niet groter zijn dan het grootste of kleiner dan het kleinste getal."
+        ],
+        "uh": "Waar ligt het gemiddelde altijd?"
+       },
+       {
+        "v": "Wat is het gemiddelde van 8, 8 en 8?",
+        "o": [
+         "8",
+         "24",
+         "3",
+         "0"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 0,
+        "u": "Het gemiddelde is de som van de getallen gedeeld door het aantal getallen. Reken met frequenties door elke waarde met zijn frequentie te vermenigvuldigen. Controleer dat het gemiddelde tussen het kleinste en het grootste getal ligt.",
+        "uo": [
+         "Klopt: (8 + 8 + 8) : 3 = 8, dus het antwoord is 8. Dit is de juiste stap in de som.",
+         "Koos je 24? Dan neem je de som. Je moet nog delen door het aantal. Zo hoort het: (8 + 8 + 8) : 3 = 8.",
+         "Koos je 3? Dan neem je het aantal. Het gemiddelde is de som gedeeld door het aantal. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 0? Dan trek je de getallen van elkaar af. Het gemiddelde is de som gedeeld door het aantal. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat is het gemiddelde van 8, 8 en 8?"
+       },
+       {
+        "v": "Een klas haalt de cijfers 6, 7, 8 en 7. Wat is het gemiddelde cijfer?",
+        "o": [
+         "28",
+         "4",
+         "7",
+         "6,5"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 0,
+        "u": "Het gemiddelde is de som van de getallen gedeeld door het aantal getallen. Reken met frequenties door elke waarde met zijn frequentie te vermenigvuldigen. Controleer dat het gemiddelde tussen het kleinste en het grootste getal ligt.",
+        "uo": [
+         "Koos je 28? Dan neem je de som. Je moet nog delen door 4. Zo hoort het: 28 : 4 = 7.",
+         "Koos je 4? Dan neem je het aantal cijfers. Het gemiddelde is de som gedeeld door het aantal. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 28 : 4 = 7, dus het antwoord is 7. Dit is de juiste stap in de som.",
+         "Koos je 6,5? Dan neem je het midden van 6 en 7. Tel alle vier de cijfers op en deel door 4. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een klas haalt de cijfers 6, 7, 8 en 7. Wat is het gemiddelde cijfer?",
+        "ctx": "Het gemiddelde is de som van de getallen gedeeld door het aantal getallen. Bij 2, 4 en 6 is de som 12 en het aantal 3, dus het gemiddelde is 12 : 3 = 4. Let op: je deelt de hele som, niet alleen het laatste getal."
+       },
+       {
+        "v": "Op vier dagen is het 12, 15, 9 en 14 graden. Hoe groot is de gemiddelde temperatuur?",
+        "o": [
+         "50 graden (verkeerde bewerking)",
+         "12,5 graden",
+         "12 graden (eenheid vergeten)",
+         "14 graden (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 0,
+        "u": "Het gemiddelde is de som van de getallen gedeeld door het aantal getallen. Reken met frequenties door elke waarde met zijn frequentie te vermenigvuldigen. Controleer dat het gemiddelde tussen het kleinste en het grootste getal ligt.",
+        "uo": [
+         "Koos je 50 graden (verkeerde bewerking)? Dan neem je de som. Je moet nog delen door 4. Zo hoort het: (12 + 15 + 9 + 14) : 4 = 50 : 4 = 12,5.",
+         "Klopt: (12 + 15 + 9 + 14) : 4 = 50 : 4 = 12,5, dus het antwoord is 12,5 graden.",
+         "Koos je 12 graden (eenheid vergeten)? Dan neem je de eerste temperatuur. Je moet alle vier de dagen meetellen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 14 graden (andere stap)? Dan neem je de laatste temperatuur. Je moet alle vier de dagen meetellen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Op vier dagen is het 12, 15, 9 en 14 graden. Hoe groot is de gemiddelde temperatuur?",
+        "ctx": "Het gemiddelde is de som van de getallen gedeeld door het aantal getallen. Bij 2, 4 en 6 is de som 12 en het aantal 3, dus het gemiddelde is 12 : 3 = 4. Let op: je deelt de hele som, niet alleen het laatste getal."
+       },
+       {
+        "v": "Bereken het gemiddelde van de cijfers 5 (2 keer), 6 (3 keer) en 8 (1 keer).",
+        "o": [
+         "6,3",
+         "19",
+         "3",
+         "6"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 1,
+        "u": "Het gemiddelde is de som van de getallen gedeeld door het aantal getallen. Reken met frequenties door elke waarde met zijn frequentie te vermenigvuldigen. Controleer dat het gemiddelde tussen het kleinste en het grootste getal ligt.",
+        "uo": [
+         "Koos je 6,3? Dan neem je het gemiddelde van alleen 5, 6 en 8. Elke waarde telt zo vaak mee als haar frequentie. Zo hoort het: (10 + 18 + 8) : 6 = 36 : 6 = 6.",
+         "Koos je 19? Dan tel je de waarden op. Je moet met de frequenties vermenigvuldigen en door 6 delen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 3? Dan neem je het aantal verschillende cijfers. Je moet door het totaal van 6 delen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: (10 + 18 + 8) : 6 = 36 : 6 = 6, dus het antwoord is 6."
+        ],
+        "uh": "Bereken het gemiddelde van de cijfers 5 (2 keer), 6 (3 keer) en 8 (1 keer).",
+        "ctx": "Bij gegevens met frequenties vermenigvuldig je elke waarde met zijn frequentie, tel je die uitkomsten op en deel je door het totaal aantal gegevens. Bij de cijfers 5 (2 keer), 6 (3 keer) en 8 (1 keer) is het gemiddelde (10 + 18 + 8) : 6 = 6."
+       },
+       {
+        "v": "Waarom vermenigvuldig je elke waarde met zijn frequentie?",
+        "o": [
+         "elke waarde telt zo vaak mee als ze voorkomt",
+         "omdat je anders te weinig getallen hebt om te delen",
+         "omdat de frequentie het gemiddelde is",
+         "dat hoeft niet; je telt de waarden gewoon op"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 1,
+        "u": "Het gemiddelde is de som van de getallen gedeeld door het aantal getallen. Reken met frequenties door elke waarde met zijn frequentie te vermenigvuldigen. Controleer dat het gemiddelde tussen het kleinste en het grootste getal ligt.",
+        "uo": [
+         "Klopt: je telt alle gegevens, ook de dubbele, mee in de som.",
+         "Koos je omdat je anders te weinig getallen hebt om te delen? Dan denk je dat het om het aantal getallen gaat. Het gaat om de som van alle gegevens.",
+         "Koos je omdat de frequentie het gemiddelde is? Dan denk je dat de frequentie het gemiddelde is. De frequentie is het aantal keren.",
+         "Koos je dat hoeft niet; je telt de waarden gewoon op? Dan tel je elke waarde maar één keer. Dubbele gegevens tellen mee."
+        ],
+        "uh": "Waarom vermenigvuldig je elke waarde met zijn frequentie?",
+        "ctx": "Bij gegevens met frequenties vermenigvuldig je elke waarde met zijn frequentie, tel je die uitkomsten op en deel je door het totaal aantal gegevens. Bij de cijfers 5 (2 keer), 6 (3 keer) en 8 (1 keer) is het gemiddelde (10 + 18 + 8) : 6 = 6."
+       },
+       {
+        "v": "Een leerling haalt 7, 8 en 8. Wat is het gemiddelde, op één decimaal?",
+        "o": [
+         "8 (verkeerde bewerking)",
+         "23 (eenheid vergeten)",
+         "7,7",
+         "7,6 (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 2,
+        "u": "Het gemiddelde is de som van de getallen gedeeld door het aantal getallen. Reken met frequenties door elke waarde met zijn frequentie te vermenigvuldigen. Controleer dat het gemiddelde tussen het kleinste en het grootste getal ligt.",
+        "uo": [
+         "Koos je 8 (verkeerde bewerking)? Dan neem je het cijfer dat het vaakst voorkomt. Het gemiddelde is 23 : 3. Zo hoort het: 23 : 3 = 7,666…, afgerond 7,7.",
+         "Koos je 23 (eenheid vergeten)? Dan neem je de som. Je moet nog delen door 3. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 23 : 3 = 7,666…, afgerond 7,7, dus het antwoord is 7,7.",
+         "Koos je 7,6 (andere stap)? Dan kap je het getal af in plaats van af te ronden. 7,666… rond je af op 7,7. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een leerling haalt 7, 8 en 8. Wat is het gemiddelde, op één decimaal?",
+        "ctx": "Het gemiddelde hoeft geen heel getal te zijn en hoeft niet in de rij voor te komen. Rond af zoals gevraagd, bijvoorbeeld op één decimaal: 23 : 3 = 7,666…, dus 7,7. Het gemiddelde ligt altijd tussen het kleinste en het grootste getal."
+       },
+       {
+        "v": "Het gemiddelde over 5 toetsen is 7. Wat is de som van de cijfers?",
+        "o": [
+         "12",
+         "35",
+         "1,4",
+         "7"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 3,
+        "u": "Het gemiddelde is de som van de getallen gedeeld door het aantal getallen. Reken met frequenties door elke waarde met zijn frequentie te vermenigvuldigen. Controleer dat het gemiddelde tussen het kleinste en het grootste getal ligt.",
+        "uo": [
+         "Koos je 12? Dan tel je 7 en 5 op. De som is gemiddelde maal aantal. Zo hoort het: 7 · 5 = 35.",
+         "Klopt: 7 · 5 = 35, dus het antwoord is 35. Dit is de juiste stap in de som.",
+         "Koos je 1,4? Dan deel je 7 door 5. De som is gemiddelde maal aantal. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 7? Dan neem je het gemiddelde. De som is gemiddelde maal aantal. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Het gemiddelde over 5 toetsen is 7. Wat is de som van de cijfers?",
+        "ctx": "Weet je het gemiddelde en het aantal getallen, dan is de som gelijk aan het gemiddelde maal het aantal. Bij gemiddeld 7 over 5 toetsen is de som 35. Een ontbrekend getal vind je door van die som de bekende getallen af te trekken."
+       },
+       {
+        "v": "Drie toetsen zijn 6, 7 en 5. Het gemiddelde van vier toetsen moet 6 zijn. Welk cijfer is de vierde?",
+        "o": [
+         "24",
+         "18",
+         "4",
+         "6"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 3,
+        "u": "Het gemiddelde is de som van de getallen gedeeld door het aantal getallen. Reken met frequenties door elke waarde met zijn frequentie te vermenigvuldigen. Controleer dat het gemiddelde tussen het kleinste en het grootste getal ligt.",
+        "uo": [
+         "Koos je 24? Dan neem je de som van alle vier de cijfers. Trek daar de bekende cijfers van af. Zo hoort het: 4 · 6 = 24 en 24 − 18 = 6.",
+         "Koos je 18? Dan neem je de som van de drie bekende cijfers. Je zoekt het ontbrekende cijfer. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 4? Dan deel je 24 door 6. Je moet de bekende cijfers van de som aftrekken. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 4 · 6 = 24 en 24 − 18 = 6, dus het antwoord is 6."
+        ],
+        "uh": "Drie toetsen zijn 6, 7 en 5. Het gemiddelde van vier toetsen moet 6 zijn. Welk cijfer is de vierde?",
+        "ctx": "Weet je het gemiddelde en het aantal getallen, dan is de som gelijk aan het gemiddelde maal het aantal. Bij gemiddeld 7 over 5 toetsen is de som 35. Een ontbrekend getal vind je door van die som de bekende getallen af te trekken."
+       },
+       {
+        "v": "Wat is een uitschieter?",
+        "o": [
+         "een waarde die veel groter of kleiner is dan de rest",
+         "het getal dat het vaakst voorkomt (verkeerde bewerking)",
+         "het middelste getal (eenheid vergeten)",
+         "het gemiddelde van alle getallen (andere stap)"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 4,
+        "u": "Het gemiddelde is de som van de getallen gedeeld door het aantal getallen. Reken met frequenties door elke waarde met zijn frequentie te vermenigvuldigen. Controleer dat het gemiddelde tussen het kleinste en het grootste getal ligt.",
+        "uo": [
+         "Klopt: de waarde valt ver buiten de andere gegevens.",
+         "Koos je het getal dat het vaakst voorkomt (verkeerde bewerking)? Dan noem je de modus. Een uitschieter wijkt juist sterk af. Zo hoort het: de waarde valt ver buiten de andere gegevens.",
+         "Koos je het middelste getal (eenheid vergeten)? Dan noem je de mediaan. Een uitschieter wijkt juist sterk af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je het gemiddelde van alle getallen (andere stap)? Dan verwar je het met het gemiddelde. Een uitschieter is één afwijkende waarde."
+        ],
+        "uh": "Wat is een uitschieter?",
+        "ctx": "Een uitschieter is een waarde die veel groter of kleiner is dan de rest. Een uitschieter trekt het gemiddelde naar zich toe. Bij 2, 3, 4, 3 en 18 is het gemiddelde 6, terwijl vier van de vijf getallen kleiner zijn dan 5."
+       },
+       {
+        "v": "Bereken het gemiddelde van 2, 3, 4, 3 en 18.",
+        "o": [
+         "3",
+         "30",
+         "6",
+         "4"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 4,
+        "u": "Het gemiddelde is de som van de getallen gedeeld door het aantal getallen. Reken met frequenties door elke waarde met zijn frequentie te vermenigvuldigen. Controleer dat het gemiddelde tussen het kleinste en het grootste getal ligt.",
+        "uo": [
+         "Koos je 3? Dan laat je de 18 weg. Alle vijf de getallen tellen mee. Zo hoort het: 30 : 5 = 6.",
+         "Koos je 30? Dan neem je de som. Je moet nog delen door 5. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 30 : 5 = 6, dus het antwoord is 6. Dit is de juiste stap in de som.",
+         "Koos je 4? Dan neem je het getal in het midden. Het gemiddelde is de som gedeeld door het aantal. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bereken het gemiddelde van 2, 3, 4, 3 en 18.",
+        "ctx": "Een uitschieter is een waarde die veel groter of kleiner is dan de rest. Een uitschieter trekt het gemiddelde naar zich toe. Bij 2, 3, 4, 3 en 18 is het gemiddelde 6, terwijl vier van de vijf getallen kleiner zijn dan 5."
+       },
+       {
+        "v": "Welke waarde kan niet het gemiddelde zijn van de getallen 4, 6 en 8?",
+        "o": [
+         "5 (verkeerde bewerking)",
+         "9",
+         "6 (eenheid vergeten)",
+         "7 (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 2,
+        "u": "Het gemiddelde is de som van de getallen gedeeld door het aantal getallen. Reken met frequenties door elke waarde met zijn frequentie te vermenigvuldigen. Controleer dat het gemiddelde tussen het kleinste en het grootste getal ligt.",
+        "uo": [
+         "Koos je 5 (verkeerde bewerking)? Dan denk je dat 5 onmogelijk is. 5 ligt tussen 4 en 8, dus dat kan. Zo hoort het: het gemiddelde ligt tussen 4 en 8, en 9 is groter dan 8.",
+         "Klopt: het gemiddelde ligt tussen 4 en 8, en 9 is groter dan 8.",
+         "Koos je 6 (eenheid vergeten)? Dan denk je dat 6 onmogelijk is. 6 ligt tussen 4 en 8, en is zelfs het echte gemiddelde. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 7 (andere stap)? Dan denk je dat 7 onmogelijk is. 7 ligt tussen 4 en 8, dus dat kan. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke waarde kan niet het gemiddelde zijn van de getallen 4, 6 en 8?",
+        "ctx": "Bij een situatie schrijf je op: de getallen, de som, het aantal en het gemiddelde. Controleer daarna of je uitkomst tussen het kleinste en het grootste getal ligt. Is dat niet zo, dan heb je een fout gemaakt."
+       },
+       {
+        "v": "Twee leerlingen haalden een 4, twee een 6 en vier een 8. Wat is het gemiddelde?",
+        "o": [
+         "6 (verkeerde bewerking)",
+         "52 (eenheid vergeten)",
+         "8 (andere stap)",
+         "6,5"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 1,
+        "u": "Het gemiddelde is de som van de getallen gedeeld door het aantal getallen. Reken met frequenties door elke waarde met zijn frequentie te vermenigvuldigen. Controleer dat het gemiddelde tussen het kleinste en het grootste getal ligt.",
+        "uo": [
+         "Koos je 6 (verkeerde bewerking)? Dan neem je het gemiddelde van 4, 6 en 8. De 8 komt vaker voor en telt zwaarder. Zo hoort het: (8 + 12 + 32) : 8 = 52 : 8 = 6,5.",
+         "Koos je 52 (eenheid vergeten)? Dan neem je de som. Je moet nog delen door 8. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 8 (andere stap)? Dan neem je het cijfer dat het vaakst voorkomt. Dat is de modus, niet het gemiddelde. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: (8 + 12 + 32) : 8 = 52 : 8 = 6,5, dus het antwoord is 6,5."
+        ],
+        "uh": "Twee leerlingen haalden een 4, twee een 6 en vier een 8. Wat is het gemiddelde?",
+        "ctx": "Bij gegevens met frequenties vermenigvuldig je elke waarde met zijn frequentie, tel je die uitkomsten op en deel je door het totaal aantal gegevens. Bij de cijfers 5 (2 keer), 6 (3 keer) en 8 (1 keer) is het gemiddelde (10 + 18 + 8) : 6 = 6."
+       },
+       {
+        "v": "Vier toetsen hebben gemiddeld 6,5. Welk cijfer is nodig op de vijfde toets voor gemiddeld 7?",
+        "o": [
+         "9",
+         "7",
+         "8",
+         "10"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 3,
+        "u": "Het gemiddelde is de som van de getallen gedeeld door het aantal getallen. Reken met frequenties door elke waarde met zijn frequentie te vermenigvuldigen. Controleer dat het gemiddelde tussen het kleinste en het grootste getal ligt.",
+        "uo": [
+         "Klopt: 5 · 7 = 35, vier toetsen geven 26, dus 35 − 26 = 9.",
+         "Koos je 7? Dan neem je het gewenste gemiddelde. Je moet de som van alle vijf berekenen. Zo hoort het: 5 · 7 = 35, vier toetsen geven 26, dus 35 − 26 = 9.",
+         "Koos je 8? Dan neem je een cijfer dat te laag is. 26 + 8 = 34, dat geeft gemiddeld 6,8. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 10? Dan neem je een te hoog cijfer. 26 + 10 = 36, dat geeft gemiddeld 7,2. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Vier toetsen hebben gemiddeld 6,5. Welk cijfer is nodig op de vijfde toets voor gemiddeld 7?",
+        "ctx": "Weet je het gemiddelde en het aantal getallen, dan is de som gelijk aan het gemiddelde maal het aantal. Bij gemiddeld 7 over 5 toetsen is de som 35. Een ontbrekend getal vind je door van die som de bekende getallen af te trekken."
+       },
+       {
+        "v": "Twee getallen hebben gemiddeld 9. Het ene getal is 6. Wat is het andere?",
+        "o": [
+         "3 (verkeerde bewerking)",
+         "9 (eenheid vergeten)",
+         "12",
+         "24 (andere stap)"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 3,
+        "u": "Het gemiddelde is de som van de getallen gedeeld door het aantal getallen. Reken met frequenties door elke waarde met zijn frequentie te vermenigvuldigen. Controleer dat het gemiddelde tussen het kleinste en het grootste getal ligt.",
+        "uo": [
+         "Koos je 3 (verkeerde bewerking)? Dan trek je 6 van 9 af. Je moet eerst de som van beide getallen berekenen. Zo hoort het: de som is 2 · 9 = 18 en 18 − 6 = 12.",
+         "Koos je 9 (eenheid vergeten)? Dan neem je het gemiddelde zelf. De twee getallen liggen aan weerszijden van 9. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: de som is 2 · 9 = 18 en 18 − 6 = 12, dus het antwoord is 12.",
+         "Koos je 24 (andere stap)? Dan vermenigvuldig je 6 met 4. Je moet de som 18 min 6 doen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Twee getallen hebben gemiddeld 9. Het ene getal is 6. Wat is het andere?",
+        "ctx": "Weet je het gemiddelde en het aantal getallen, dan is de som gelijk aan het gemiddelde maal het aantal. Bij gemiddeld 7 over 5 toetsen is de som 35. Een ontbrekend getal vind je door van die som de bekende getallen af te trekken."
+       },
+       {
+        "v": "De 18 in 2, 3, 4, 3 en 18 wordt vervangen door 3. Wat is het nieuwe gemiddelde?",
+        "o": [
+         "6",
+         "3",
+         "15",
+         "4"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 4,
+        "u": "Het gemiddelde is de som van de getallen gedeeld door het aantal getallen. Reken met frequenties door elke waarde met zijn frequentie te vermenigvuldigen. Controleer dat het gemiddelde tussen het kleinste en het grootste getal ligt.",
+        "uo": [
+         "Koos je 6? Dan neem je het oude gemiddelde. Door de nieuwe waarde verandert het gemiddelde. Zo hoort het: 2 + 3 + 4 + 3 + 3 = 15 en 15 : 5 = 3.",
+         "Klopt: 2 + 3 + 4 + 3 + 3 = 15 en 15 : 5 = 3, dus het antwoord is 3.",
+         "Koos je 15? Dan neem je de som. Je moet nog delen door 5. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 4? Dan neem je het middelste getal. Het gemiddelde is de som gedeeld door 5. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "De 18 in 2, 3, 4, 3 en 18 wordt vervangen door 3. Wat is het nieuwe gemiddelde?",
+        "ctx": "Een uitschieter is een waarde die veel groter of kleiner is dan de rest. Een uitschieter trekt het gemiddelde naar zich toe. Bij 2, 3, 4, 3 en 18 is het gemiddelde 6, terwijl vier van de vijf getallen kleiner zijn dan 5."
+       },
+       {
+        "v": "Een leerling rekent 4 + 6 + 8 : 3 = 12,67 voor het gemiddelde. Wat ging mis?",
+        "o": [
+         "niets, de uitkomst klopt (verkeerde bewerking)",
+         "hij moest vermenigvuldigen (eenheid vergeten)",
+         "hij moest door 2 delen (andere stap)",
+         "hij deelde alleen de 8 door 3; eerst moet hij optellen"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 0,
+        "u": "Het gemiddelde is de som van de getallen gedeeld door het aantal getallen. Reken met frequenties door elke waarde met zijn frequentie te vermenigvuldigen. Controleer dat het gemiddelde tussen het kleinste en het grootste getal ligt.",
+        "uo": [
+         "Koos je niets, de uitkomst klopt (verkeerde bewerking)? Dan keur je de uitkomst goed. Het gemiddelde van 4, 6 en 8 is 6, niet 12,67. Zo hoort het: de hele som moet door het aantal gedeeld worden.",
+         "Koos je hij moest vermenigvuldigen (eenheid vergeten)? Dan denk je dat vermenigvuldigen moet. Je telt op en deelt door het aantal. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je hij moest door 2 delen (andere stap)? Dan denk je dat het aantal 2 is. Er zijn drie getallen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: de hele som moet door het aantal gedeeld worden."
+        ],
+        "uh": "Een leerling rekent 4 + 6 + 8 : 3 = 12,67 voor het gemiddelde. Wat ging mis?",
+        "ctx": "Het gemiddelde is de som van de getallen gedeeld door het aantal getallen. Bij 2, 4 en 6 is de som 12 en het aantal 3, dus het gemiddelde is 12 : 3 = 4. Let op: je deelt de hele som, niet alleen het laatste getal."
+       },
+       {
+        "v": "Op drie dagen valt 3, 0 en 4 mm regen. Wat is de gemiddelde hoeveelheid, op één decimaal?",
+        "o": [
+         "2,3 mm",
+         "7 mm (verkeerde bewerking)",
+         "2 mm (eenheid vergeten)",
+         "2,4 mm (andere stap)"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 2,
+        "u": "Het gemiddelde is de som van de getallen gedeeld door het aantal getallen. Reken met frequenties door elke waarde met zijn frequentie te vermenigvuldigen. Controleer dat het gemiddelde tussen het kleinste en het grootste getal ligt.",
+        "uo": [
+         "Klopt: 7 : 3 = 2,33…, afgerond 2,3, dus het antwoord is 2,3 mm.",
+         "Koos je 7 mm (verkeerde bewerking)? Dan neem je de som. Je moet nog delen door 3. Zo hoort het: 7 : 3 = 2,33…, afgerond 2,3.",
+         "Koos je 2 mm (eenheid vergeten)? Dan rond je af op een heel getal. Gevraagd is één decimaal. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 2,4 mm (andere stap)? Dan rond je 2,33 omhoog af. De tweede decimaal is 3, dus je rondt naar beneden af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Op drie dagen valt 3, 0 en 4 mm regen. Wat is de gemiddelde hoeveelheid, op één decimaal?",
+        "ctx": "Het gemiddelde hoeft geen heel getal te zijn en hoeft niet in de rij voor te komen. Rond af zoals gevraagd, bijvoorbeeld op één decimaal: 23 : 3 = 7,666…, dus 7,7. Het gemiddelde ligt altijd tussen het kleinste en het grootste getal."
+       },
+       {
+        "v": "Een toets leverde vijf zesjes, drie zevens en twee achten op. Hoe hoog is het gemiddelde cijfer?",
+        "o": [
+         "7 (verkeerde bewerking)",
+         "67 (eenheid vergeten)",
+         "6,7",
+         "6,5 (andere stap)"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 1,
+        "u": "Het gemiddelde is de som van de getallen gedeeld door het aantal getallen. Reken met frequenties door elke waarde met zijn frequentie te vermenigvuldigen. Controleer dat het gemiddelde tussen het kleinste en het grootste getal ligt.",
+        "uo": [
+         "Koos je 7 (verkeerde bewerking)? Dan neem je het gemiddelde van 6, 7 en 8. De 6 komt het vaakst voor en telt zwaarder. Zo hoort het: (30 + 21 + 16) : 10 = 67 : 10 = 6,7.",
+         "Koos je 67 (eenheid vergeten)? Dan neem je de som. Je moet nog delen door 10. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: (30 + 21 + 16) : 10 = 67 : 10 = 6,7, dus het antwoord is 6,7.",
+         "Koos je 6,5 (andere stap)? Dan neem je het midden van 6 en 7. Gebruik alle 10 leerlingen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een toets leverde vijf zesjes, drie zevens en twee achten op. Hoe hoog is het gemiddelde cijfer?",
+        "ctx": "Bij gegevens met frequenties vermenigvuldig je elke waarde met zijn frequentie, tel je die uitkomsten op en deel je door het totaal aantal gegevens. Bij de cijfers 5 (2 keer), 6 (3 keer) en 8 (1 keer) is het gemiddelde (10 + 18 + 8) : 6 = 6."
+       },
+       {
+        "v": "Bereken het gemiddelde van de getallen 0, 0, 10 en 10.",
+        "o": [
+         "10",
+         "5",
+         "0",
+         "20"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 2,
+        "u": "Het gemiddelde is de som van de getallen gedeeld door het aantal getallen. Reken met frequenties door elke waarde met zijn frequentie te vermenigvuldigen. Controleer dat het gemiddelde tussen het kleinste en het grootste getal ligt.",
+        "uo": [
+         "Koos je 10? Dan neem je het grootste getal. Het gemiddelde ligt tussen 0 en 10. Zo hoort het: 20 : 4 = 5, en 5 komt niet in de rij voor.",
+         "Klopt: 20 : 4 = 5, en 5 komt niet in de rij voor. Dit is de juiste stap in de som.",
+         "Koos je 0? Dan neem je het kleinste getal. Het gemiddelde ligt tussen 0 en 10. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 20? Dan neem je de som. Je moet nog delen door 4. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bereken het gemiddelde van de getallen 0, 0, 10 en 10.",
+        "ctx": "Het gemiddelde hoeft geen heel getal te zijn en hoeft niet in de rij voor te komen. Rond af zoals gevraagd, bijvoorbeeld op één decimaal: 23 : 3 = 7,666…, dus 7,7. Het gemiddelde ligt altijd tussen het kleinste en het grootste getal."
+       },
+       {
+        "v": "Vier mensen zijn gemiddeld 15 jaar. Er komt iemand van 20 jaar bij. Wat is het nieuwe gemiddelde?",
+        "o": [
+         "17,5 jaar",
+         "35 jaar",
+         "15 jaar",
+         "16 jaar"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 3,
+        "u": "Het gemiddelde is de som van de getallen gedeeld door het aantal getallen. Reken met frequenties door elke waarde met zijn frequentie te vermenigvuldigen. Controleer dat het gemiddelde tussen het kleinste en het grootste getal ligt.",
+        "uo": [
+         "Koos je 17,5 jaar? Dan neem je het midden van 15 en 20. De groep van vier telt zwaarder. Zo hoort het: de som was 60, nu 80, en 80 : 5 = 16.",
+         "Koos je 35 jaar? Dan tel je de twee leeftijden op. Je moet de som van allen delen door 5. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 15 jaar? Dan denk je dat het gemiddelde niet verandert. De nieuwe persoon is ouder. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: de som was 60, nu 80, en 80 : 5 = 16, dus het antwoord is 16 jaar."
+        ],
+        "uh": "Vier mensen zijn gemiddeld 15 jaar. Er komt iemand van 20 jaar bij. Wat is het nieuwe gemiddelde?",
+        "ctx": "Weet je het gemiddelde en het aantal getallen, dan is de som gelijk aan het gemiddelde maal het aantal. Bij gemiddeld 7 over 5 toetsen is de som 35. Een ontbrekend getal vind je door van die som de bekende getallen af te trekken."
+       },
+       {
+        "v": "Een leerling zegt: het gemiddelde van 5, 7 en 15 is 15. Wat is er mis?",
+        "o": [
+         "het gemiddelde ligt tussen 5 en 15; het is 9",
+         "niets, het grootste getal is altijd het gemiddelde",
+         "het gemiddelde is 15 : 3 = 5",
+         "het gemiddelde is 27"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 2,
+        "u": "Het gemiddelde is de som van de getallen gedeeld door het aantal getallen. Reken met frequenties door elke waarde met zijn frequentie te vermenigvuldigen. Controleer dat het gemiddelde tussen het kleinste en het grootste getal ligt.",
+        "uo": [
+         "Klopt: (5 + 7 + 15) : 3 = 9, dus het antwoord is het gemiddelde ligt tussen 5 en 15; het is 9.",
+         "Koos je niets, het grootste getal is altijd het gemiddelde? Dan denk je dat het gemiddelde het grootste getal is. Het ligt ertussen.",
+         "Koos je het gemiddelde is 15 : 3 = 5? Dan deel je alleen het grootste getal door 3. Je moet de hele som door 3 delen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je het gemiddelde is 27? Dan neem je de som. Je moet nog delen door 3. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een leerling zegt: het gemiddelde van 5, 7 en 15 is 15. Wat is er mis?",
+        "ctx": "Bij een situatie schrijf je op: de getallen, de som, het aantal en het gemiddelde. Controleer daarna of je uitkomst tussen het kleinste en het grootste getal ligt. Is dat niet zo, dan heb je een fout gemaakt."
+       }
+      ],
+      "oe": [
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een klas haalt de cijfers 6, 7, 8 en 7 voor een toets en de docent wil weten wat het gemiddelde cijfer van de klas is. Een leerling berekent het gemiddelde cijfer en schrijft de som en het aantal erbij.",
+        "v": "Bereken het gemiddelde cijfer.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Som 6 + 7 + 8 + 7 = 28 (1p). Aantal is 4 (1p). Gemiddelde 28 : 4 = 7 (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Op drie dagen achter elkaar valt 3, 0 en 4 millimeter regen en een leerling wil weten hoeveel het gemiddeld per dag was. Een leerling berekent de gemiddelde hoeveelheid regen en rondt af op één decimaal.",
+        "v": "Bereken de gemiddelde hoeveelheid regen.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Som 3 + 0 + 4 = 7 (1p). 7 : 3 = 2,33… (1p). Afgerond is dat 2,3 mm (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Vier toetsen hebben samen een gemiddelde van 6,5. Een leerling wil na de vijfde toets een gemiddelde van 7 halen voor zijn rapport en berekent welk cijfer hij daarvoor nodig heeft op die toets.",
+        "v": "Welk cijfer is nodig voor gemiddeld 7?",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Som van vijf toetsen is 5 · 7 = 35 (1p). Vier toetsen geven 4 · 6,5 = 26 (1p). Het cijfer is 35 − 26 = 9 (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Van 10 leerlingen haalden er 5 een 6, 3 een 7 en 2 een 8. Een leerling berekent het gemiddelde met de frequenties en legt uit waarom hij vermenigvuldigt.",
+        "v": "Bereken het gemiddelde cijfer.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Elke waarde telt zo vaak mee als haar frequentie (1p). Som 30 + 21 + 16 = 67 (1p). Gemiddelde 67 : 10 = 6,7 (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een leerling berekent het gemiddelde van de getallen 2, 3, 4, 3 en 18 en vergelijkt het met het gemiddelde zonder de 18. Hij legt daarna uit wat een uitschieter met het gemiddelde doet.",
+        "v": "Bereken beide gemiddelden en leg het verschil uit.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Met de 18: 30 : 5 = 6 (1p). Zonder de 18: 12 : 4 = 3 (1p). De uitschieter trekt het gemiddelde omhoog (1p)."
+       }
+      ]
      }
     ]
    },

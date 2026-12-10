@@ -1871,6 +1871,27 @@ var VAKKEN_VMBO = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "D2",
+      "lo": "wi.D.2",
+      "gs": 2,
+      "naam": "Het gemiddelde berekenen",
+      "beschrijving": "Je berekent het gemiddelde van een rij getallen en van gegevens met frequenties, rondt af, rekent terug naar de som of een ontbrekend getal en herkent hoe een uitschieter het gemiddelde beïnvloedt.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Het gemiddelde berekenen",
+       "Gemiddelde met frequenties",
+       "Afronden en controleren",
+       "Terugrekenen met de som",
+       "Uitschieters en situaties"
+      ],
+      "nSv": 27,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },
