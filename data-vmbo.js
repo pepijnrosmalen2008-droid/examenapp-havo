@@ -63458,6 +63458,688 @@ var VAKKEN_VMBO = [
         "u": "De worpen zijn onafhankelijk (1p). Een munt onthoudt eerdere worpen niet (1p). De kans op munt blijft 1/2 (1p)."
        }
       ]
+     },
+     {
+      "id": "D6",
+      "lo": "wi.D.6",
+      "gs": 2,
+      "naam": "Het verwachte aantal berekenen en kansen vergelijken",
+      "beschrijving": "Je berekent het verwachte aantal als kans maal aantal pogingen, weet dat de werkelijkheid kan afwijken, vergelijkt kansen in verschillende vormen en bepaalt kansen bij twee munten en twee dobbelstenen.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Het verwachte aantal berekenen",
+       "Verwachting en toeval",
+       "Kansen vergelijken",
+       "Twee munten",
+       "Twee dobbelstenen"
+      ],
+      "sam": "Het verwachte aantal is de kans maal het aantal pogingen, maar een verwachting is geen zekerheid door toeval. Zet kansen om naar hetzelfde soort getal om ze te vergelijken. Bij twee munten zijn er 4 uitkomsten en bij twee dobbelstenen 36. Schrijf alle uitkomsten op, tel de gunstige en deel door het totaal.",
+      "begrippen": [
+       {
+        "t": "Verwacht aantal",
+        "d": "De kans maal het aantal pogingen."
+       },
+       {
+        "t": "Kans",
+        "d": "Gunstige uitkomsten gedeeld door het totaal aantal uitkomsten."
+       },
+       {
+        "t": "Toeval",
+        "d": "Het feit dat de uitkomst van een worp niet te voorspellen is."
+       },
+       {
+        "t": "Poging",
+        "d": "Eén keer een kansexperiment doen, zoals een worp."
+       },
+       {
+        "t": "Uitkomst",
+        "d": "Een mogelijk resultaat van een kansexperiment."
+       },
+       {
+        "t": "Gunstige uitkomst",
+        "d": "Een uitkomst die bij de vraag past."
+       },
+       {
+        "t": "Rooster",
+        "d": "Een tabel met alle uitkomsten van twee dobbelstenen."
+       },
+       {
+        "t": "Som",
+        "d": "De uitkomst van het optellen van de ogen."
+       },
+       {
+        "t": "Vergelijken",
+        "d": "Kansen omzetten naar hetzelfde soort getal en dan beoordelen."
+       },
+       {
+        "t": "Eerlijk",
+        "d": "Een munt of dobbelsteen waarbij alle uitkomsten even waarschijnlijk zijn."
+       },
+       {
+        "t": "Percentage",
+        "d": "Een kans geschreven op de honderd."
+       },
+       {
+        "t": "Experiment",
+        "d": "Een handeling met een onzekere uitkomst, zoals gooien."
+       }
+      ],
+      "sv": [
+       {
+        "v": "Hoe bereken je het verwachte aantal?",
+        "o": [
+         "kans plus het aantal pogingen",
+         "kans maal het aantal pogingen",
+         "het aantal pogingen delen door de kans",
+         "de kans delen door het aantal pogingen"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 0,
+        "u": "Het verwachte aantal is de kans maal het aantal pogingen, maar de werkelijkheid kan afwijken. Zet kansen om naar hetzelfde soort getal voor je ze vergelijkt. Bij twee worpen schrijf je alle uitkomsten op en tel je de gunstige.",
+        "uo": [
+         "Koos je kans plus het aantal pogingen? Dan tel je de getallen op. Je moet de kans met het aantal pogingen vermenigvuldigen.",
+         "Klopt: je verwacht dat een deel van de pogingen lukt.",
+         "Koos je het aantal pogingen delen door de kans? Dan deel je door de kans. Je moet vermenigvuldigen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de kans delen door het aantal pogingen? Dan deel je de kans door het aantal. Je moet vermenigvuldigen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe bereken je het verwachte aantal?"
+       },
+       {
+        "v": "Hoeveel keer verwacht je kop bij 10 worpen met een eerlijke munt?",
+        "o": [
+         "10",
+         "2",
+         "1",
+         "5"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 0,
+        "u": "Het verwachte aantal is de kans maal het aantal pogingen, maar de werkelijkheid kan afwijken. Zet kansen om naar hetzelfde soort getal voor je ze vergelijkt. Bij twee worpen schrijf je alle uitkomsten op en tel je de gunstige.",
+        "uo": [
+         "Koos je 10? Dan neem je alle worpen. De kans op kop is 1/2. Zo hoort het: 10 · 1/2 = 5.",
+         "Koos je 2? Dan deel je 10 door 5. Vermenigvuldig 10 met 1/2. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 1? Dan neem je de kans in procenten. Vermenigvuldig 10 met 1/2. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 10 · 1/2 = 5, dus het antwoord is 5. Dit is de juiste stap in de som."
+        ],
+        "uh": "Hoeveel keer verwacht je kop bij 10 worpen met een eerlijke munt?"
+       },
+       {
+        "v": "Is het verwachte aantal altijd precies wat je krijgt?",
+        "o": [
+         "nee, de werkelijkheid kan afwijken",
+         "ja, altijd precies",
+         "ja, maar alleen bij een dobbelsteen",
+         "nee, het verwachte aantal bestaat niet"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 1,
+        "u": "Het verwachte aantal is de kans maal het aantal pogingen, maar de werkelijkheid kan afwijken. Zet kansen om naar hetzelfde soort getal voor je ze vergelijkt. Bij twee worpen schrijf je alle uitkomsten op en tel je de gunstige.",
+        "uo": [
+         "Klopt: een verwachting is geen zekerheid, dus het antwoord is nee, de werkelijkheid kan afwijken.",
+         "Koos je ja, altijd precies? Dan denk je dat het verwachte aantal altijd klopt. Door toeval kan het afwijken. Zo hoort het: een verwachting is geen zekerheid.",
+         "Koos je ja, maar alleen bij een dobbelsteen? Dan denk je dat het bij een dobbelsteen altijd klopt. Ook dan wijkt het soms af.",
+         "Koos je nee, het verwachte aantal bestaat niet? Dan denk je dat verwachten niet kan. Je kunt het berekenen, maar het is geen garantie."
+        ],
+        "uh": "Is het verwachte aantal altijd precies wat je krijgt?"
+       },
+       {
+        "v": "Hoeveel uitkomsten heeft het gooien van twee munten?",
+        "o": [
+         "2 (verkeerde bewerking)",
+         "3 (eenheid vergeten)",
+         "4",
+         "6 (andere stap)"
+        ],
+        "c": 2,
+        "d": 1,
+        "s": 3,
+        "u": "Het verwachte aantal is de kans maal het aantal pogingen, maar de werkelijkheid kan afwijken. Zet kansen om naar hetzelfde soort getal voor je ze vergelijkt. Bij twee worpen schrijf je alle uitkomsten op en tel je de gunstige.",
+        "uo": [
+         "Koos je 2 (verkeerde bewerking)? Dan neem je de uitkomsten van één munt. Bij twee munten vermenigvuldig je 2 met 2. Zo hoort het: elke munt heeft 2 uitkomsten en 2 · 2 = 4.",
+         "Koos je 3 (eenheid vergeten)? Dan tel je alleen de verschillende aantallen keer kop. Er zijn 4 uitkomsten: KK, KM, MK en MM. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: elke munt heeft 2 uitkomsten en 2 · 2 = 4. Dit is de juiste stap in de som.",
+         "Koos je 6 (andere stap)? Dan neem je de uitkomsten van een dobbelsteen. Twee munten geven 4 uitkomsten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel uitkomsten heeft het gooien van twee munten?"
+       },
+       {
+        "v": "Je gooit twee dobbelstenen. Hoeveel combinaties van ogen zijn er?",
+        "o": [
+         "12 (verkeerde bewerking)",
+         "36",
+         "6 (eenheid vergeten)",
+         "18 (andere stap)"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 4,
+        "u": "Het verwachte aantal is de kans maal het aantal pogingen, maar de werkelijkheid kan afwijken. Zet kansen om naar hetzelfde soort getal voor je ze vergelijkt. Bij twee worpen schrijf je alle uitkomsten op en tel je de gunstige.",
+        "uo": [
+         "Koos je 12 (verkeerde bewerking)? Dan tel je 6 en 6 op. Je moet vermenigvuldigen. Zo hoort het: 6 · 6 = 36.",
+         "Klopt: 6 · 6 = 36, dus het antwoord is 36. Dit is de juiste stap in de som.",
+         "Koos je 6 (eenheid vergeten)? Dan neem je de uitkomsten van één dobbelsteen. Bij twee dobbelstenen vermenigvuldig je 6 met 6. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 18 (andere stap)? Dan neem je drie keer 6. Het zijn twee dobbelstenen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Je gooit twee dobbelstenen. Hoeveel combinaties van ogen zijn er?"
+       },
+       {
+        "v": "Welke kans is groter: 1/2 of 1/3?",
+        "o": [
+         "1/3",
+         "ze zijn gelijk",
+         "dat hangt ervan af",
+         "1/2"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 2,
+        "u": "Het verwachte aantal is de kans maal het aantal pogingen, maar de werkelijkheid kan afwijken. Zet kansen om naar hetzelfde soort getal voor je ze vergelijkt. Bij twee worpen schrijf je alle uitkomsten op en tel je de gunstige.",
+        "uo": [
+         "Koos je 1/3? Dan denk je dat een grotere noemer een grotere kans geeft. Een grotere noemer geeft een kleinere breuk. Zo hoort het: een half is meer dan een derde.",
+         "Koos je ze zijn gelijk? Dan denk je dat ze gelijk zijn. Een half is meer dan een derde. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je dat hangt ervan af? Dan denk je dat het niet te zeggen is. Je kunt breuken altijd vergelijken. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: een half is meer dan een derde, dus het antwoord is 1/2."
+        ],
+        "uh": "Welke kans is groter: 1/2 of 1/3?"
+       },
+       {
+        "v": "Hoeveel keer verwacht je een 6 bij 6 worpen met een dobbelsteen?",
+        "o": [
+         "1 keer",
+         "6 keer (verkeerde bewerking)",
+         "0 keer (eenheid vergeten)",
+         "3 keer (andere stap)"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 0,
+        "u": "Het verwachte aantal is de kans maal het aantal pogingen, maar de werkelijkheid kan afwijken. Zet kansen om naar hetzelfde soort getal voor je ze vergelijkt. Bij twee worpen schrijf je alle uitkomsten op en tel je de gunstige.",
+        "uo": [
+         "Klopt: 6 · 1/6 = 1, dus het antwoord is 1 keer. Dit is de juiste stap in de som.",
+         "Koos je 6 keer (verkeerde bewerking)? Dan neem je alle worpen. De kans op een 6 is 1/6. Zo hoort het: 6 · 1/6 = 1.",
+         "Koos je 0 keer (eenheid vergeten)? Dan denk je dat het niet verwacht wordt. 6 · 1/6 = 1. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 3 keer (andere stap)? Dan neem je de helft. 6 · 1/6 = 1. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel keer verwacht je een 6 bij 6 worpen met een dobbelsteen?"
+       },
+       {
+        "v": "Je gooit 60 keer met een dobbelsteen. Hoe vaak verwacht je een 6?",
+        "o": [
+         "6 keer (verkeerde bewerking)",
+         "60 keer (eenheid vergeten)",
+         "10 keer",
+         "1 keer (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 0,
+        "u": "Het verwachte aantal is de kans maal het aantal pogingen, maar de werkelijkheid kan afwijken. Zet kansen om naar hetzelfde soort getal voor je ze vergelijkt. Bij twee worpen schrijf je alle uitkomsten op en tel je de gunstige.",
+        "uo": [
+         "Koos je 6 keer (verkeerde bewerking)? Dan neem je het aantal ogen. Vermenigvuldig 60 met 1/6. Zo hoort het: 60 · 1/6 = 10.",
+         "Koos je 60 keer (eenheid vergeten)? Dan neem je alle worpen. De kans op een 6 is 1/6. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 60 · 1/6 = 10, dus het antwoord is 10 keer. Dit is de juiste stap in de som.",
+         "Koos je 1 keer (andere stap)? Dan neem je de kans zonder te vermenigvuldigen. Vermenigvuldig 60 met 1/6. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Je gooit 60 keer met een dobbelsteen. Hoe vaak verwacht je een 6?",
+        "ctx": "Het verwachte aantal is de kans maal het aantal keren dat je iets doet. Gooi je 60 keer met een dobbelsteen, dan verwacht je 60 · 1/6 = 10 keer een zes. Dat is een verwachting en geen zekerheid."
+       },
+       {
+        "v": "De kans op een prijs is 20%. Je doet 150 pogingen. Hoeveel prijzen verwacht je?",
+        "o": [
+         "20",
+         "30",
+         "150",
+         "3"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 0,
+        "u": "Het verwachte aantal is de kans maal het aantal pogingen, maar de werkelijkheid kan afwijken. Zet kansen om naar hetzelfde soort getal voor je ze vergelijkt. Bij twee worpen schrijf je alle uitkomsten op en tel je de gunstige.",
+        "uo": [
+         "Koos je 20? Dan neem je het percentage als aantal. Vermenigvuldig 0,20 met 150. Zo hoort het: 0,20 · 150 = 30.",
+         "Klopt: 0,20 · 150 = 30, dus het antwoord is 30. Dit is de juiste stap in de som.",
+         "Koos je 150? Dan neem je alle pogingen. De kans is 20%. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 3? Dan laat je een nul weg. 0,20 · 150 = 30. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "De kans op een prijs is 20%. Je doet 150 pogingen. Hoeveel prijzen verwacht je?",
+        "ctx": "Is de kans in procenten gegeven, reken dan met het percentage: bij een kans van 20% en 150 pogingen is het verwachte aantal 0,20 · 150 = 30. Zo bereken je ook hoeveel producten defect zijn of hoeveel loten winnen."
+       },
+       {
+        "v": "De kans op winst is 1/4 en je speelt 80 keer. Hoeveel keer verwacht je te winnen?",
+        "o": [
+         "4 keer",
+         "80 keer",
+         "320 keer",
+         "20 keer"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 0,
+        "u": "Het verwachte aantal is de kans maal het aantal pogingen, maar de werkelijkheid kan afwijken. Zet kansen om naar hetzelfde soort getal voor je ze vergelijkt. Bij twee worpen schrijf je alle uitkomsten op en tel je de gunstige.",
+        "uo": [
+         "Koos je 4 keer? Dan neem je de noemer. Vermenigvuldig 80 met 1/4. Zo hoort het: 80 · 1/4 = 20.",
+         "Koos je 80 keer? Dan neem je alle pogingen. De kans is 1/4. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 320 keer? Dan vermenigvuldig je 80 met 4. Je moet 80 met 1/4 vermenigvuldigen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 80 · 1/4 = 20, dus het antwoord is 20 keer. Dit is de juiste stap in de som."
+        ],
+        "uh": "De kans op winst is 1/4 en je speelt 80 keer. Hoeveel keer verwacht je te winnen?",
+        "ctx": "Het verwachte aantal is de kans maal het aantal keren dat je iets doet. Gooi je 60 keer met een dobbelsteen, dan verwacht je 60 · 1/6 = 10 keer een zes. Dat is een verwachting en geen zekerheid."
+       },
+       {
+        "v": "Bij 6 worpen krijg je geen enkele 6. Wat zegt dat over de dobbelsteen?",
+        "o": [
+         "niets bijzonders; bij weinig worpen is dat mogelijk",
+         "de dobbelsteen is oneerlijk (verkeerde bewerking)",
+         "de kans op een 6 is 0 (eenheid vergeten)",
+         "er moet nu zeker een 6 komen (andere stap)"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 1,
+        "u": "Het verwachte aantal is de kans maal het aantal pogingen, maar de werkelijkheid kan afwijken. Zet kansen om naar hetzelfde soort getal voor je ze vergelijkt. Bij twee worpen schrijf je alle uitkomsten op en tel je de gunstige.",
+        "uo": [
+         "Klopt: de werkelijkheid kan bij weinig worpen sterk afwijken.",
+         "Koos je de dobbelsteen is oneerlijk (verkeerde bewerking)? Dan denk je dat dit bewijst dat hij oneerlijk is. Bij 6 worpen kan 0 zessen toeval zijn.",
+         "Koos je de kans op een 6 is 0 (eenheid vergeten)? Dan denk je dat de kans nul is. De kans blijft 1/6. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je er moet nu zeker een 6 komen (andere stap)? Dan denk je dat een 6 achterloopt. Elke worp begint opnieuw. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bij 6 worpen krijg je geen enkele 6. Wat zegt dat over de dobbelsteen?",
+        "ctx": "Het echte aantal wijkt vaak af van het verwachte aantal. Hoe vaker je het experiment herhaalt, hoe dichter de uitkomst bij de kans komt. Bij 6 worpen kun je 0 of 3 zessen krijgen, bij 600 worpen zit je dicht bij 100."
+       },
+       {
+        "v": "Bij 12 of bij 1200 worpen ligt het aandeel zessen waarschijnlijk dichter bij 1/6. Welke?",
+        "o": [
+         "bij 12 worpen",
+         "bij beide even dicht",
+         "bij 1200 worpen",
+         "dat is niet te zeggen"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 1,
+        "u": "Het verwachte aantal is de kans maal het aantal pogingen, maar de werkelijkheid kan afwijken. Zet kansen om naar hetzelfde soort getal voor je ze vergelijkt. Bij twee worpen schrijf je alle uitkomsten op en tel je de gunstige.",
+        "uo": [
+         "Koos je bij 12 worpen? Dan denk je dat weinig worpen nauwkeuriger zijn. Meer worpen komen dichter bij de kans. Zo hoort het: hoe vaker je gooit, hoe dichter het aandeel bij de kans komt.",
+         "Koos je bij beide even dicht? Dan denk je dat het aantal niet uitmaakt. Het maakt veel uit. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: hoe vaker je gooit, hoe dichter het aandeel bij de kans komt.",
+         "Koos je dat is niet te zeggen? Dan denk je dat het onvoorspelbaar is. Meer worpen komen dichter bij de kans. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bij 12 of bij 1200 worpen ligt het aandeel zessen waarschijnlijk dichter bij 1/6. Welke?",
+        "ctx": "Het echte aantal wijkt vaak af van het verwachte aantal. Hoe vaker je het experiment herhaalt, hoe dichter de uitkomst bij de kans komt. Bij 6 worpen kun je 0 of 3 zessen krijgen, bij 600 worpen zit je dicht bij 100."
+       },
+       {
+        "v": "Welke kans is het grootst: 1/5, 0,25 of 18%?",
+        "o": [
+         "1/5",
+         "0,25",
+         "18%",
+         "ze zijn gelijk"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 2,
+        "u": "Het verwachte aantal is de kans maal het aantal pogingen, maar de werkelijkheid kan afwijken. Zet kansen om naar hetzelfde soort getal voor je ze vergelijkt. Bij twee worpen schrijf je alle uitkomsten op en tel je de gunstige.",
+        "uo": [
+         "Koos je 1/5? Dan denk je dat een breuk altijd groter is. 1/5 is 0,20, kleiner dan 0,25. Zo hoort het: 1/5 is 0,20, 0,25 is 0,25 en 18% is 0,18.",
+         "Klopt: 1/5 is 0,20, 0,25 is 0,25 en 18% is 0,18. Dit is de juiste stap in de som.",
+         "Koos je 18%? Dan denk je dat het grootste getal wint. 18% is 0,18, kleiner dan 0,25. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je ze zijn gelijk? Dan denk je dat ze gelijk zijn. Reken ze eerst om naar decimalen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke kans is het grootst: 1/5, 0,25 of 18%?",
+        "ctx": "Om kansen te vergelijken zet je ze om naar hetzelfde soort getal. Bij 1/5, 0,25 en 18% zijn dat 0,20, 0,25 en 0,18. De grootste kans is dan 0,25. Een breuk zet je om door de teller door de noemer te delen."
+       },
+       {
+        "v": "Hoeveel procent is een kans van 3/4?",
+        "o": [
+         "34%",
+         "3,4%",
+         "43%",
+         "75%"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 2,
+        "u": "Het verwachte aantal is de kans maal het aantal pogingen, maar de werkelijkheid kan afwijken. Zet kansen om naar hetzelfde soort getal voor je ze vergelijkt. Bij twee worpen schrijf je alle uitkomsten op en tel je de gunstige.",
+        "uo": [
+         "Koos je 34%? Dan schrijf je 3 en 4 achter elkaar. Deel 3 door 4. Zo hoort het: 3 : 4 = 0,75, dus 75%.",
+         "Koos je 3,4%? Dan zet je de komma verkeerd. 3 : 4 = 0,75. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 43%? Dan draai je de getallen om. Deel 3 door 4. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 3 : 4 = 0,75, dus 75%, dus het antwoord is 75%."
+        ],
+        "uh": "Hoeveel procent is een kans van 3/4?",
+        "ctx": "Om kansen te vergelijken zet je ze om naar hetzelfde soort getal. Bij 1/5, 0,25 en 18% zijn dat 0,20, 0,25 en 0,18. De grootste kans is dan 0,25. Een breuk zet je om door de teller door de noemer te delen."
+       },
+       {
+        "v": "Hoe groot is de kans dat beide munten kop tonen?",
+        "o": [
+         "1/4",
+         "1/2 (verkeerde bewerking)",
+         "2/4 (eenheid vergeten)",
+         "1/3 (andere stap)"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 3,
+        "u": "Het verwachte aantal is de kans maal het aantal pogingen, maar de werkelijkheid kan afwijken. Zet kansen om naar hetzelfde soort getal voor je ze vergelijkt. Bij twee worpen schrijf je alle uitkomsten op en tel je de gunstige.",
+        "uo": [
+         "Klopt: er is 1 gunstige uitkomst van de 4, dus het antwoord is 1/4.",
+         "Koos je 1/2 (verkeerde bewerking)? Dan neem je de kans op één munt. Bij twee munten zijn er 4 uitkomsten. Zo hoort het: er is 1 gunstige uitkomst van de 4.",
+         "Koos je 2/4 (eenheid vergeten)? Dan tel je twee gunstige uitkomsten. Alleen kop-kop past. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 1/3 (andere stap)? Dan denk je aan drie uitkomsten. Er zijn er vier. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe groot is de kans dat beide munten kop tonen?",
+        "ctx": "Gooi je twee munten, dan zijn er 4 uitkomsten: kop-kop, kop-munt, munt-kop en munt-munt. Elke uitkomst heeft kans 1/4. De kans op één keer kop en één keer munt is 2/4 = 1/2, want er zijn twee uitkomsten die passen."
+       },
+       {
+        "v": "Hoe groot is de kans op verschillende kanten, dus één kop en één munt?",
+        "o": [
+         "1/4 (verkeerde bewerking)",
+         "1/3 (eenheid vergeten)",
+         "1/2",
+         "2 (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 3,
+        "u": "Het verwachte aantal is de kans maal het aantal pogingen, maar de werkelijkheid kan afwijken. Zet kansen om naar hetzelfde soort getal voor je ze vergelijkt. Bij twee worpen schrijf je alle uitkomsten op en tel je de gunstige.",
+        "uo": [
+         "Koos je 1/4 (verkeerde bewerking)? Dan tel je maar één gunstige uitkomst. Kop-munt en munt-kop passen allebei. Zo hoort het: kop-munt en munt-kop zijn twee van de vier uitkomsten.",
+         "Koos je 1/3 (eenheid vergeten)? Dan denk je aan drie uitkomsten. Er zijn er vier. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: kop-munt en munt-kop zijn twee van de vier uitkomsten.",
+         "Koos je 2 (andere stap)? Dan neem je het aantal gunstige uitkomsten. Je moet nog delen door 4. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe groot is de kans op verschillende kanten, dus één kop en één munt?",
+        "ctx": "Gooi je twee munten, dan zijn er 4 uitkomsten: kop-kop, kop-munt, munt-kop en munt-munt. Elke uitkomst heeft kans 1/4. De kans op één keer kop en één keer munt is 2/4 = 1/2, want er zijn twee uitkomsten die passen."
+       },
+       {
+        "v": "Hoe groot is de kans op som 7 bij twee dobbelstenen?",
+        "o": [
+         "1/36",
+         "1/6",
+         "7/36",
+         "1/7"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 4,
+        "u": "Het verwachte aantal is de kans maal het aantal pogingen, maar de werkelijkheid kan afwijken. Zet kansen om naar hetzelfde soort getal voor je ze vergelijkt. Bij twee worpen schrijf je alle uitkomsten op en tel je de gunstige.",
+        "uo": [
+         "Koos je 1/36? Dan neem je maar één gunstige uitkomst. Er zijn er zes. Zo hoort het: 6 gunstige uitkomsten van de 36.",
+         "Klopt: 6 gunstige uitkomsten van de 36, dus het antwoord is 1/6.",
+         "Koos je 7/36? Dan neem je het getal 7 als aantal gunstige uitkomsten. Er zijn er zes. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 1/7? Dan neem je het getal 7 als noemer. Het totaal is 36. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe groot is de kans op som 7 bij twee dobbelstenen?",
+        "ctx": "Bij twee dobbelstenen zijn er 6 · 6 = 36 uitkomsten. Er zijn 6 uitkomsten met som 7: (1,6), (2,5), (3,4), (4,3), (5,2) en (6,1). De kans op som 7 is dus 6/36 = 1/6. Schrijf de uitkomsten in een rooster om niets te vergeten."
+       },
+       {
+        "v": "Een loterij heeft 400 loten en een kans van 0,05 op een prijs per lot. Hoeveel prijzen verwacht je?",
+        "o": [
+         "2",
+         "200",
+         "0,05",
+         "20"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 0,
+        "u": "Het verwachte aantal is de kans maal het aantal pogingen, maar de werkelijkheid kan afwijken. Zet kansen om naar hetzelfde soort getal voor je ze vergelijkt. Bij twee worpen schrijf je alle uitkomsten op en tel je de gunstige.",
+        "uo": [
+         "Koos je 2? Dan laat je een nul weg. 0,05 · 400 = 20. Zo hoort het: 0,05 · 400 = 20.",
+         "Koos je 200? Dan zet je een nul te veel. 0,05 · 400 = 20. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 0,05? Dan neem je de kans zelf. Vermenigvuldig met 400. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 0,05 · 400 = 20, dus het antwoord is 20. Dit is de juiste stap in de som."
+        ],
+        "uh": "Een loterij heeft 400 loten en een kans van 0,05 op een prijs per lot. Hoeveel prijzen verwacht je?",
+        "ctx": "Is de kans in procenten gegeven, reken dan met het percentage: bij een kans van 20% en 150 pogingen is het verwachte aantal 0,20 · 150 = 30. Zo bereken je ook hoeveel producten defect zijn of hoeveel loten winnen."
+       },
+       {
+        "v": "Bij 500 producten is 2% defect. Hoeveel defecte producten verwacht je?",
+        "o": [
+         "10",
+         "2",
+         "100",
+         "20"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 0,
+        "u": "Het verwachte aantal is de kans maal het aantal pogingen, maar de werkelijkheid kan afwijken. Zet kansen om naar hetzelfde soort getal voor je ze vergelijkt. Bij twee worpen schrijf je alle uitkomsten op en tel je de gunstige.",
+        "uo": [
+         "Klopt: 0,02 · 500 = 10, dus het antwoord is 10. Dit is de juiste stap in de som.",
+         "Koos je 2? Dan neem je het percentage als aantal. Vermenigvuldig 0,02 met 500. Zo hoort het: 0,02 · 500 = 10.",
+         "Koos je 100? Dan zet je een nul te veel. 0,02 · 500 = 10. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 20? Dan vermenigvuldig je met 0,04 in plaats van 0,02. 2% is 0,02. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bij 500 producten is 2% defect. Hoeveel defecte producten verwacht je?",
+        "ctx": "Is de kans in procenten gegeven, reken dan met het percentage: bij een kans van 20% en 150 pogingen is het verwachte aantal 0,20 · 150 = 30. Zo bereken je ook hoeveel producten defect zijn of hoeveel loten winnen."
+       },
+       {
+        "v": "Een leerling gooit 12 keer en krijgt 4 zessen. Hij zegt dat de dobbelsteen oneerlijk is. Wat klopt?",
+        "o": [
+         "hij heeft gelijk, want 4 is niet 2 (verkeerde bewerking)",
+         "de kans op een 6 is nu 1/3 (eenheid vergeten)",
+         "4 zessen kan toeval zijn; verwacht werden er 2",
+         "hij moet nog 6 worpen doen en dan klopt het (andere stap)"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 1,
+        "u": "Het verwachte aantal is de kans maal het aantal pogingen, maar de werkelijkheid kan afwijken. Zet kansen om naar hetzelfde soort getal voor je ze vergelijkt. Bij twee worpen schrijf je alle uitkomsten op en tel je de gunstige.",
+        "uo": [
+         "Koos je hij heeft gelijk, want 4 is niet 2 (verkeerde bewerking)? Dan denk je dat elke afwijking bewijst. Bij 12 worpen is dit mogelijk. Zo hoort het: bij weinig worpen kan de uitkomst flink afwijken.",
+         "Koos je de kans op een 6 is nu 1/3 (eenheid vergeten)? Dan denk je dat de kans verandert. De kans blijft 1/6. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: bij weinig worpen kan de uitkomst flink afwijken.",
+         "Koos je hij moet nog 6 worpen doen en dan klopt het (andere stap)? Dan denk je dat het wordt rechtgezet. Elke worp begint opnieuw. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een leerling gooit 12 keer en krijgt 4 zessen. Hij zegt dat de dobbelsteen oneerlijk is. Wat klopt?",
+        "ctx": "Het echte aantal wijkt vaak af van het verwachte aantal. Hoe vaker je het experiment herhaalt, hoe dichter de uitkomst bij de kans komt. Bij 6 worpen kun je 0 of 3 zessen krijgen, bij 600 worpen zit je dicht bij 100."
+       },
+       {
+        "v": "Bij twee worpen met een munt valt minstens één keer kop. Hoe groot is die kans?",
+        "o": [
+         "1/4 (verkeerde bewerking)",
+         "3/4",
+         "1/2 (eenheid vergeten)",
+         "2/4 (andere stap)"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 3,
+        "u": "Het verwachte aantal is de kans maal het aantal pogingen, maar de werkelijkheid kan afwijken. Zet kansen om naar hetzelfde soort getal voor je ze vergelijkt. Bij twee worpen schrijf je alle uitkomsten op en tel je de gunstige.",
+        "uo": [
+         "Koos je 1/4 (verkeerde bewerking)? Dan neem je alleen kop-kop. Ook kop-munt en munt-kop tellen mee. Zo hoort het: kop-kop, kop-munt en munt-kop zijn drie van de vier.",
+         "Klopt: kop-kop, kop-munt en munt-kop zijn drie van de vier.",
+         "Koos je 1/2 (eenheid vergeten)? Dan neem je alleen de uitkomsten met precies één kop. Ook kop-kop telt mee. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 2/4 (andere stap)? Dan tel je twee gunstige uitkomsten. Het zijn er drie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bij twee worpen met een munt valt minstens één keer kop. Hoe groot is die kans?",
+        "ctx": "Gooi je twee munten, dan zijn er 4 uitkomsten: kop-kop, kop-munt, munt-kop en munt-munt. Elke uitkomst heeft kans 1/4. De kans op één keer kop en één keer munt is 2/4 = 1/2, want er zijn twee uitkomsten die passen."
+       },
+       {
+        "v": "Twee dobbelstenen tonen samen 5 ogen. Hoe groot is die kans?",
+        "o": [
+         "1/36 (verkeerde bewerking)",
+         "5/36 (eenheid vergeten)",
+         "4/6 (andere stap)",
+         "4/36"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 4,
+        "u": "Het verwachte aantal is de kans maal het aantal pogingen, maar de werkelijkheid kan afwijken. Zet kansen om naar hetzelfde soort getal voor je ze vergelijkt. Bij twee worpen schrijf je alle uitkomsten op en tel je de gunstige.",
+        "uo": [
+         "Koos je 1/36 (verkeerde bewerking)? Dan neem je maar één gunstige uitkomst. Er zijn er vier. Zo hoort het: de uitkomsten (1,4), (2,3), (3,2) en (4,1).",
+         "Koos je 5/36 (eenheid vergeten)? Dan neem je het getal 5 als aantal gunstige uitkomsten. Er zijn er vier. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 4/6 (andere stap)? Dan deel je door 6. Het totaal is 36 uitkomsten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: de uitkomsten (1,4), (2,3), (3,2) en (4,1). Dit is de juiste stap in de som."
+        ],
+        "uh": "Twee dobbelstenen tonen samen 5 ogen. Hoe groot is die kans?",
+        "ctx": "Bij twee dobbelstenen zijn er 6 · 6 = 36 uitkomsten. Er zijn 6 uitkomsten met som 7: (1,6), (2,5), (3,4), (4,3), (5,2) en (6,1). De kans op som 7 is dus 6/36 = 1/6. Schrijf de uitkomsten in een rooster om niets te vergeten."
+       },
+       {
+        "v": "Hoe groot is de kans dat twee dobbelstenen hetzelfde aantal ogen tonen?",
+        "o": [
+         "6/36",
+         "1/36",
+         "2/6",
+         "12/36"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 4,
+        "u": "Het verwachte aantal is de kans maal het aantal pogingen, maar de werkelijkheid kan afwijken. Zet kansen om naar hetzelfde soort getal voor je ze vergelijkt. Bij twee worpen schrijf je alle uitkomsten op en tel je de gunstige.",
+        "uo": [
+         "Klopt: de uitkomsten (1,1) tot en met (6,6) zijn gunstig.",
+         "Koos je 1/36? Dan neem je één gelijke uitkomst. Er zijn er zes. Zo hoort het: de uitkomsten (1,1) tot en met (6,6) zijn gunstig.",
+         "Koos je 2/6? Dan deel je door 6. Het totaal is 36 uitkomsten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 12/36? Dan tel je twee keer zoveel. Er zijn zes gelijke paren. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe groot is de kans dat twee dobbelstenen hetzelfde aantal ogen tonen?",
+        "ctx": "Bij twee dobbelstenen zijn er 6 · 6 = 36 uitkomsten. Er zijn 6 uitkomsten met som 7: (1,6), (2,5), (3,4), (4,3), (5,2) en (6,1). De kans op som 7 is dus 6/36 = 1/6. Schrijf de uitkomsten in een rooster om niets te vergeten."
+       },
+       {
+        "v": "Bij 120 worpen met een dobbelsteen: hoe vaak komt naar verwachting een even getal?",
+        "o": [
+         "20 keer",
+         "30 keer",
+         "60 keer",
+         "120 keer"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 0,
+        "u": "Het verwachte aantal is de kans maal het aantal pogingen, maar de werkelijkheid kan afwijken. Zet kansen om naar hetzelfde soort getal voor je ze vergelijkt. Bij twee worpen schrijf je alle uitkomsten op en tel je de gunstige.",
+        "uo": [
+         "Koos je 20 keer? Dan neem je de kans op een 6. Even is 1/2. Zo hoort het: de kans is 1/2 en 120 · 1/2 = 60.",
+         "Koos je 30 keer? Dan neem je een kwart. Even is 1/2. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: de kans is 1/2 en 120 · 1/2 = 60, dus het antwoord is 60 keer.",
+         "Koos je 120 keer? Dan neem je alle worpen. De kans op even is 1/2. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bij 120 worpen met een dobbelsteen: hoe vaak komt naar verwachting een even getal?",
+        "ctx": "Het verwachte aantal is de kans maal het aantal keren dat je iets doet. Gooi je 60 keer met een dobbelsteen, dan verwacht je 60 · 1/6 = 10 keer een zes. Dat is een verwachting en geen zekerheid."
+       },
+       {
+        "v": "Lot A heeft kans 3/10 en lot B heeft kans 0,25. Welk lot is beter en hoeveel scheelt het?",
+        "o": [
+         "lot B, 0,05 meer",
+         "lot A, 0,05 meer",
+         "lot A, 0,5 meer",
+         "ze zijn even goed"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 2,
+        "u": "Het verwachte aantal is de kans maal het aantal pogingen, maar de werkelijkheid kan afwijken. Zet kansen om naar hetzelfde soort getal voor je ze vergelijkt. Bij twee worpen schrijf je alle uitkomsten op en tel je de gunstige.",
+        "uo": [
+         "Koos je lot B, 0,05 meer? Dan denk je dat 0,25 groter is dan 0,3. 0,30 is groter. Zo hoort het: 3/10 is 0,30 en 0,30 − 0,25 = 0,05.",
+         "Klopt: 3/10 is 0,30 en 0,30 − 0,25 = 0,05, dus het antwoord is lot A, 0,05 meer.",
+         "Koos je lot A, 0,5 meer? Dan trek je verkeerd af. 0,30 − 0,25 = 0,05. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je ze zijn even goed? Dan denk je dat de kansen gelijk zijn. 0,30 en 0,25 verschillen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Lot A heeft kans 3/10 en lot B heeft kans 0,25. Welk lot is beter en hoeveel scheelt het?",
+        "ctx": "Om kansen te vergelijken zet je ze om naar hetzelfde soort getal. Bij 1/5, 0,25 en 18% zijn dat 0,20, 0,25 en 0,18. De grootste kans is dan 0,25. Een breuk zet je om door de teller door de noemer te delen."
+       },
+       {
+        "v": "Van de leerlingen heeft 40% een fiets. Bij 35 leerlingen, hoeveel fietsen verwacht je?",
+        "o": [
+         "4",
+         "40",
+         "35",
+         "14"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 0,
+        "u": "Het verwachte aantal is de kans maal het aantal pogingen, maar de werkelijkheid kan afwijken. Zet kansen om naar hetzelfde soort getal voor je ze vergelijkt. Bij twee worpen schrijf je alle uitkomsten op en tel je de gunstige.",
+        "uo": [
+         "Koos je 4? Dan laat je een cijfer weg. 0,40 · 35 = 14. Zo hoort het: 0,40 · 35 = 14.",
+         "Koos je 40? Dan neem je het percentage als aantal. Vermenigvuldig 0,40 met 35. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 35? Dan neem je alle leerlingen. 40% is een deel ervan. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 0,40 · 35 = 14, dus het antwoord is 14. Dit is de juiste stap in de som."
+        ],
+        "uh": "Van de leerlingen heeft 40% een fiets. Bij 35 leerlingen, hoeveel fietsen verwacht je?",
+        "ctx": "Is de kans in procenten gegeven, reken dan met het percentage: bij een kans van 20% en 150 pogingen is het verwachte aantal 0,20 · 150 = 30. Zo bereken je ook hoeveel producten defect zijn of hoeveel loten winnen."
+       },
+       {
+        "v": "Een leerling zegt dat hij bij 600 worpen precies 100 zessen krijgt. Wat klopt?",
+        "o": [
+         "ongeveer 100, maar precies 100 hoeft niet",
+         "precies 100, anders is de dobbelsteen oneerlijk",
+         "zeker meer dan 100",
+         "het is niet te voorspellen"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 1,
+        "u": "Het verwachte aantal is de kans maal het aantal pogingen, maar de werkelijkheid kan afwijken. Zet kansen om naar hetzelfde soort getal voor je ze vergelijkt. Bij twee worpen schrijf je alle uitkomsten op en tel je de gunstige.",
+        "uo": [
+         "Klopt: het verwachte aantal is 100, maar de werkelijkheid kan een beetje afwijken.",
+         "Koos je precies 100, anders is de dobbelsteen oneerlijk? Dan denk je dat afwijkingen onmogelijk zijn. Kleine afwijkingen horen bij toeval.",
+         "Koos je zeker meer dan 100? Dan denk je dat er meer komen. De verwachting is 100, niet meer. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je het is niet te voorspellen? Dan denk je dat verwachten niets zegt. Je verwacht ongeveer 100. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een leerling zegt dat hij bij 600 worpen precies 100 zessen krijgt. Wat klopt?",
+        "ctx": "Het echte aantal wijkt vaak af van het verwachte aantal. Hoe vaker je het experiment herhaalt, hoe dichter de uitkomst bij de kans komt. Bij 6 worpen kun je 0 of 3 zessen krijgen, bij 600 worpen zit je dicht bij 100."
+       }
+      ],
+      "oe": [
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een leerling gooit 60 keer met een eerlijke dobbelsteen en wil weten hoe vaak hij een zes verwacht. Hij schrijft op welke kans hij gebruikt en welke berekening hij doet.",
+        "v": "Bereken hoe vaak een zes wordt verwacht.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "De kans op een zes is 1/6 (1p). Verwacht aantal is 60 · 1/6 (1p). Dat is 10 keer (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een fabriek maakt 500 producten waarvan 2 procent defect is. Een leerling berekent hoeveel producten hij defect verwacht en legt uit waarom het een verwachting is en geen zekerheid.",
+        "v": "Bereken het verwachte aantal defecte producten.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "2% is 0,02 (1p). 0,02 · 500 = 10 (1p). Het is een verwachting, het werkelijke aantal kan afwijken (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een leerling gooit twee eerlijke munten tegelijk en schrijft alle mogelijke uitkomsten op. Daarna bepaalt hij de kans op minstens één keer kop en controleert hij zijn lijst.",
+        "v": "Bepaal de kans op minstens één keer kop.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "De uitkomsten zijn KK, KM, MK en MM (1p). Drie daarvan hebben minstens één kop (1p). De kans is 3/4 (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een leerling gooit met twee eerlijke dobbelstenen en tekent een rooster met alle uitkomsten. Hij bepaalt de kans dat de som van de ogen 7 is en legt zijn aanpak uit.",
+        "v": "Bereken de kans op som 7.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Er zijn 36 uitkomsten (1p). Er zijn 6 uitkomsten met som 7 (1p). De kans is 6/36 = 1/6 (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Lot A heeft een kans van 3/10 en lot B een kans van 0,25. Een leerling zet beide kansen om naar hetzelfde soort getal en bepaalt welk lot de grootste kans geeft.",
+        "v": "Welk lot is beter en hoeveel scheelt het?",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "3/10 = 0,30 en lot B is 0,25 (1p). Lot A heeft de grootste kans (1p). Het verschil is 0,30 − 0,25 = 0,05 (1p)."
+       }
+      ]
      }
     ]
    },

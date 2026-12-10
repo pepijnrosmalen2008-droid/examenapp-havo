@@ -1955,6 +1955,27 @@ var VAKKEN_VMBO = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "D6",
+      "lo": "wi.D.6",
+      "gs": 2,
+      "naam": "Het verwachte aantal berekenen en kansen vergelijken",
+      "beschrijving": "Je berekent het verwachte aantal als kans maal aantal pogingen, weet dat de werkelijkheid kan afwijken, vergelijkt kansen in verschillende vormen en bepaalt kansen bij twee munten en twee dobbelstenen.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Het verwachte aantal berekenen",
+       "Verwachting en toeval",
+       "Kansen vergelijken",
+       "Twee munten",
+       "Twee dobbelstenen"
+      ],
+      "nSv": 27,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },
