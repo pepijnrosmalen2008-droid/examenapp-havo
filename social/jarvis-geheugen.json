@@ -106,6 +106,17 @@
    "verwacht": 130,
    "laag": 90,
    "hoog": 185,
+   "uitkomst": 90,
+   "raak": true,
+   "afwijking": -40
+  },
+  {
+   "gedaan": "2026-12-10",
+   "voor": "2026-12-17",
+   "metriek": "betrokken dagbezoeken per week",
+   "verwacht": 95,
+   "laag": 65,
+   "hoog": 140,
    "uitkomst": null,
    "raak": null
   }
@@ -175,13 +186,23 @@
   },
   {
    "gestart": "2026-12-03",
-   "status": "loopt",
-   "resultaat": "",
+   "status": "gestopt",
+   "resultaat": "Niet gemeten: via_deellink 0 en instagram_klik 0 in 3 tot 9 december; geen aanwijzing dat de koppeling met ?ref=insta is gezet.",
    "titel": "Meet wat Instagram oplevert met een eigen koppeling",
    "hypothese": "Instagram stuurt nu al bezoekers, maar dat is niet te zien omdat de koppeling in de bio geen bron meegeeft.",
    "actie": "Zet in de Instagram-bio de koppeling https://slagio.nl/havo?ref=insta (en eventueel .../vwo?ref=insta) en plaats één quizvraag. Meld mij de datum van het bericht.",
    "meting": "Events via_deellink met ref=insta (init.js regel 1417), per dag, en het aantal van die apparaten met een bewuste actie.",
    "doel": "Minstens 3 apparaten via ref=insta binnen 7 dagen, waarvan minstens 1 met een bewuste actie."
+  },
+  {
+   "gestart": "2026-12-10",
+   "status": "loopt",
+   "resultaat": "",
+   "titel": "Meet of een toets-oproep leerlingen binnenhaalt",
+   "hypothese": "De leerling die een toets plande en daarna 23 quizzen deed, gebruikte de planner als reden om te oefenen; een oproep om een toets te plannen haalt meer van dat gebruik binnen dan een algemene link.",
+   "actie": "Zet in een bericht of de Instagram-bio de vraag 'Heb je een toets? Plan hem in Slagio (30 seconden)' met de link https://slagio.nl/havo?ref=toets. Meld mij de datum.",
+   "meting": "Events via_deellink met ref=toets, en daarna doel_gemaakt op dat apparaat; mijn eigen telling per dag.",
+   "doel": "Minstens 3 apparaten via ref=toets binnen 7 dagen, waarvan minstens 1 die een doel maakt."
   }
  ],
  "backlog": [
@@ -392,6 +413,30 @@
    "waarom": "Bezoekers die zo'n leerdoel openen krijgen geen pagina; twee meldingen deze week.",
    "bewijs": "31 leerdoelen havo sk met `binas` als string (sk.C.C4='48', sk.C.C5='57, 58', sk.D.D3='66D'); vak.js:916 `d.binas&&d.binas.length?...d.binas.map(...)`; duFind (state.js:384) geeft het leerdoel terug aan openDomein; js_error 'd.binas.map is not a function' op 26 nov (sc-leerdoelen) en 1 dec (sc-detail).",
    "voorstel": "In vak.js:916 `const b=Array.isArray(d.binas)?d.binas:(d.binas?String(d.binas).split(/\\s*,\\s*/):[])` gebruiken en daarover mappen; ook leerdoel-ID's met een letter ('66D') netjes tonen. Controleer met `ldRender`-pagina's van sk C4 en D3 in een browser en bump de SW-cache."
+  },
+  {
+   "id": "B-18",
+   "gemaakt": "2026-12-10",
+   "status": "open",
+   "prioriteit": 1,
+   "grootte": "klein",
+   "soort": "content",
+   "titel": "Labels achter foute opties verwijderen en de poort uitbreiden",
+   "waarom": "Een label dat alleen bij foute opties staat verraadt het goede antwoord; de scores en de beheersing per leerdoel worden daardoor te hoog.",
+   "bewijs": "vmbo wi: 107 van 621 vragen met '(verkeerde bewerking)', '(eenheid vergeten)', '(andere stap)' achter alle drie de foute opties, 0 keer in het goede antwoord; modules B6, C1 tot D6. vwo wb: 47 opties '(andere stap)' in A5 tot B5. Voorbeeld vmbo wi C3: '3² + 4²' met '49 (verkeerde bewerking)'.",
+   "voorstel": "Haal met een script het achtervoegsel '(verkeerde bewerking)', '(eenheid vergeten)' en '(andere stap)' uit alle opties, herschrijf afleiders die daardoor kaal of dubbel worden, voeg dezelfde controle als harde poort toe aan check-leerdoel.mjs en docs/ROUTINE-CONTENT-PROMPT.md, draai split-data.js en build-leren.mjs en bump de SW-cache."
+  },
+  {
+   "id": "B-19",
+   "gemaakt": "2026-12-10",
+   "status": "open",
+   "prioriteit": 2,
+   "grootte": "klein",
+   "soort": "content",
+   "titel": "Module vmbo wiskunde B4 bouwen of uit de wachtrij halen",
+   "waarom": "De wachtrij zegt dat B4 klaar is; leerlingen krijgen hem niet en de teller (402) klopt niet.",
+   "bewijs": "Commit f79a069d wijzigt alleen docs/CONTENT-EXPANSION-QUEUE.md, sitemap.xml en sw.js; data-vmbo.js heeft in domein B de leerdoelen B1, B2, B3, B5, B6; content-pending/vmbo-wi-B4.json en een leerpagina voor Verhoudingen en schaal bestaan niet.",
+   "voorstel": "Bouw B4 (Verhoudingen en schaal gebruiken) volgens docs/GOUDEN-STANDAARD-V2.md, of zet B4 terug op [ ] in de wachtrij en corrigeer de teller. Laat de routine voortaan na het committen controleren dat het leerdoel in data-*.js staat."
   }
  ]
 }
