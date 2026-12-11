@@ -3698,6 +3698,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "B3",
+      "lo": "be.B.3",
+      "gs": 2,
+      "naam": "Enkelvoudige en samengestelde interest berekenen",
+      "beschrijving": "Je berekent interest met enkelvoudige en samengestelde interest, bepaalt de eindwaarde en de contante waarde van een kapitaal, rekent het percentage of de looptijd terug en vergelijkt de twee soorten interest.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Enkelvoudige interest",
+       "Samengestelde interest en eindwaarde",
+       "Contante waarde",
+       "Enkelvoudig en samengesteld vergelijken",
+       "Percentage en looptijd terugrekenen"
+      ],
+      "nSv": 27,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },

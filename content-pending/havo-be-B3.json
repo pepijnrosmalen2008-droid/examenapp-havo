@@ -1,0 +1,682 @@
+{
+ "id": "B3",
+ "lo": "be.B.3",
+ "gs": 2,
+ "naam": "Enkelvoudige en samengestelde interest berekenen",
+ "beschrijving": "Je berekent interest met enkelvoudige en samengestelde interest, bepaalt de eindwaarde en de contante waarde van een kapitaal, rekent het percentage of de looptijd terug en vergelijkt de twee soorten interest.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Enkelvoudige interest",
+  "Samengestelde interest en eindwaarde",
+  "Contante waarde",
+  "Enkelvoudig en samengesteld vergelijken",
+  "Percentage en looptijd terugrekenen"
+ ],
+ "sam": "Bij enkelvoudige interest reken je steeds over het beginkapitaal: interest is K0 maal i maal n. Bij samengestelde interest krijg je ook interest over eerder bijgeschreven interest, met eindwaarde Kn = K0 · (1 + i)^n. De contante waarde is Kn gedeeld door (1 + i)^n. Samengestelde interest groeit sneller dan enkelvoudige.",
+ "begrippen": [
+  {
+   "t": "Interest",
+   "d": "De vergoeding voor het uitlenen of sparen van geld."
+  },
+  {
+   "t": "Beginkapitaal",
+   "d": "Het bedrag waarmee je begint, K0."
+  },
+  {
+   "t": "Enkelvoudige interest",
+   "d": "Interest die alleen over het beginkapitaal wordt berekend."
+  },
+  {
+   "t": "Samengestelde interest",
+   "d": "Interest die ook over eerder bijgeschreven interest wordt berekend."
+  },
+  {
+   "t": "Eindwaarde",
+   "d": "Het kapitaal aan het einde van de looptijd, K0 maal (1 + i) tot de macht n."
+  },
+  {
+   "t": "Contante waarde",
+   "d": "Wat een bedrag in de toekomst nu waard is, Kn gedeeld door (1 + i) tot de macht n."
+  },
+  {
+   "t": "Groeifactor",
+   "d": "1 plus het interestpercentage, bijvoorbeeld 1,05 bij 5%."
+  },
+  {
+   "t": "Looptijd",
+   "d": "Het aantal jaren dat het geld is uitgezet."
+  },
+  {
+   "t": "Interestpercentage",
+   "d": "Het percentage per jaar waarmee de interest wordt berekend."
+  },
+  {
+   "t": "Saldo",
+   "d": "Het bedrag op de rekening op een bepaald moment."
+  },
+  {
+   "t": "Rente over rente",
+   "d": "Het effect van samengestelde interest."
+  },
+  {
+   "t": "Bijschrijven",
+   "d": "De interest bij het saldo optellen."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Over welk bedrag berekent men bij enkelvoudige interest de interest?",
+   "o": [
+    "over het beginkapitaal plus de eerder bijgeschreven interest",
+    "alleen over het beginkapitaal",
+    "over het eindkapitaal van het vorige jaar",
+    "alleen over de interest van het vorige jaar"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Bij enkelvoudige interest reken je steeds over het beginkapitaal, bij samengestelde interest ook over de eerder bijgeschreven interest. De eindwaarde is K0 · (1 + i)^n en de contante waarde is Kn : (1 + i)^n. Reken pas aan het eind af.",
+   "uo": [
+    "Koos je over het beginkapitaal plus de eerder bijgeschreven interest? Dan noem je samengestelde interest. Bij enkelvoudige interest blijft het beginkapitaal de grondslag.",
+    "Klopt: bij enkelvoudige interest groeit de rekengrondslag niet mee.",
+    "Koos je over het eindkapitaal van het vorige jaar? Dan noem je samengestelde interest. Bij enkelvoudige interest reken je steeds over het beginkapitaal.",
+    "Koos je alleen over de interest van het vorige jaar? Dan denk je aan rente over rente. Enkelvoudig rekent over het beginkapitaal."
+   ],
+   "uh": "Over welk bedrag berekent men bij enkelvoudige interest de interest?"
+  },
+  {
+   "v": "Waaraan herken je samengestelde interest?",
+   "o": [
+    "de interest wordt alleen over het beginkapitaal berekend (verkeerde bewerking)",
+    "het kapitaal blijft elk jaar gelijk (eenheid vergeten)",
+    "de interest is elk jaar een vast bedrag (andere stap)",
+    "de interest wordt ook berekend over eerder bijgeschreven interest"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Bij enkelvoudige interest reken je steeds over het beginkapitaal, bij samengestelde interest ook over de eerder bijgeschreven interest. De eindwaarde is K0 · (1 + i)^n en de contante waarde is Kn : (1 + i)^n. Reken pas aan het eind af.",
+   "uo": [
+    "Koos je de interest wordt alleen over het beginkapitaal berekend (verkeerde bewerking)? Dan noem je enkelvoudige interest. Bij samengestelde interest krijg je rente over rente.",
+    "Koos je het kapitaal blijft elk jaar gelijk (eenheid vergeten)? Dan denk je dat het saldo niet groeit. Bij samengestelde interest groeit het.",
+    "Koos je de interest is elk jaar een vast bedrag (andere stap)? Dan noem je enkelvoudige interest. Samengestelde interest groeit elk jaar.",
+    "Klopt: er is rente over rente, dus het antwoord is de interest wordt ook berekend over eerder bijgeschreven interest."
+   ],
+   "uh": "Waaraan herken je samengestelde interest?"
+  },
+  {
+   "v": "Hoe bereken je de interest per jaar bij enkelvoudige interest?",
+   "o": [
+    "beginkapitaal maal interestpercentage",
+    "beginkapitaal gedeeld door interestpercentage",
+    "beginkapitaal plus interestpercentage",
+    "beginkapitaal maal aantal jaren"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 0,
+   "u": "Bij enkelvoudige interest reken je steeds over het beginkapitaal, bij samengestelde interest ook over de eerder bijgeschreven interest. De eindwaarde is K0 · (1 + i)^n en de contante waarde is Kn : (1 + i)^n. Reken pas aan het eind af.",
+   "uo": [
+    "Klopt: elk jaar is de interest even groot, dus het antwoord is beginkapitaal maal interestpercentage.",
+    "Koos je beginkapitaal gedeeld door interestpercentage? Dan deel je in plaats van te vermenigvuldigen. De interest is een deel van het kapitaal.",
+    "Koos je beginkapitaal plus interestpercentage? Dan tel je het kapitaal en het percentage op. Je moet vermenigvuldigen.",
+    "Koos je beginkapitaal maal aantal jaren? Dan laat je het percentage weg. De interest is een percentage van het kapitaal."
+   ],
+   "uh": "Hoe bereken je de interest per jaar bij enkelvoudige interest?"
+  },
+  {
+   "v": "Hoe noem je het kapitaal na n jaar samengestelde interest?",
+   "o": [
+    "contante waarde",
+    "beginkapitaal",
+    "eindwaarde",
+    "interest"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 1,
+   "u": "Bij enkelvoudige interest reken je steeds over het beginkapitaal, bij samengestelde interest ook over de eerder bijgeschreven interest. De eindwaarde is K0 · (1 + i)^n en de contante waarde is Kn : (1 + i)^n. Reken pas aan het eind af.",
+   "uo": [
+    "Koos je contante waarde? Dan noem je wat een toekomstig bedrag nu waard is. Het kapitaal na n jaar is de eindwaarde. Zo hoort het: de eindwaarde is het kapitaal aan het einde van de looptijd.",
+    "Koos je beginkapitaal? Dan noem je het kapitaal aan het begin. Het kapitaal na n jaar is de eindwaarde. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: de eindwaarde is het kapitaal aan het einde van de looptijd.",
+    "Koos je interest? Dan noem je alleen het rentebedrag. Het kapitaal na n jaar is de eindwaarde. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe noem je het kapitaal na n jaar samengestelde interest?"
+  },
+  {
+   "v": "Hoe noem je wat een bedrag in de toekomst nu waard is?",
+   "o": [
+    "eindwaarde (verkeerde bewerking)",
+    "contante waarde",
+    "interest (eenheid vergeten)",
+    "rendement (andere stap)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 2,
+   "u": "Bij enkelvoudige interest reken je steeds over het beginkapitaal, bij samengestelde interest ook over de eerder bijgeschreven interest. De eindwaarde is K0 · (1 + i)^n en de contante waarde is Kn : (1 + i)^n. Reken pas aan het eind af.",
+   "uo": [
+    "Koos je eindwaarde (verkeerde bewerking)? Dan noem je het kapitaal in de toekomst. Wat het nu waard is, is de contante waarde. Zo hoort het: de contante waarde reken je terug naar nu.",
+    "Klopt: de contante waarde reken je terug naar nu. Dit is de juiste stap in de som.",
+    "Koos je interest (eenheid vergeten)? Dan noem je het rentebedrag. Wat het nu waard is, is de contante waarde. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je rendement (andere stap)? Dan noem je de opbrengst. Wat het nu waard is, is de contante waarde. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe noem je wat een bedrag in de toekomst nu waard is?"
+  },
+  {
+   "v": "Welke formule geeft de eindwaarde bij samengestelde interest?",
+   "o": [
+    "Kn = K0 · i · n (verkeerde bewerking)",
+    "Kn = K0 : (1 + i)^n (eenheid vergeten)",
+    "Kn = K0 + i · n (andere stap)",
+    "Kn = K0 · (1 + i)^n"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Bij enkelvoudige interest reken je steeds over het beginkapitaal, bij samengestelde interest ook over de eerder bijgeschreven interest. De eindwaarde is K0 · (1 + i)^n en de contante waarde is Kn : (1 + i)^n. Reken pas aan het eind af.",
+   "uo": [
+    "Koos je Kn = K0 · i · n (verkeerde bewerking)? Dan noem je de formule voor enkelvoudige interest. Samengesteld gebruikt een macht. Zo hoort het: je vermenigvuldigt n keer met de groeifactor.",
+    "Koos je Kn = K0 : (1 + i)^n (eenheid vergeten)? Dan noem je de formule voor de contante waarde. Voor de eindwaarde vermenigvuldig je. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je Kn = K0 + i · n (andere stap)? Dan tel je enkelvoudige interest op. Samengesteld gebruikt een macht. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: je vermenigvuldigt n keer met de groeifactor."
+   ],
+   "uh": "Welke formule geeft de eindwaarde bij samengestelde interest?"
+  },
+  {
+   "v": "Bij welke soort interest groeit het saldo het snelst?",
+   "o": [
+    "bij samengestelde interest",
+    "bij enkelvoudige interest",
+    "ze groeien even snel",
+    "dat hangt alleen af van het beginkapitaal"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 3,
+   "u": "Bij enkelvoudige interest reken je steeds over het beginkapitaal, bij samengestelde interest ook over de eerder bijgeschreven interest. De eindwaarde is K0 · (1 + i)^n en de contante waarde is Kn : (1 + i)^n. Reken pas aan het eind af.",
+   "uo": [
+    "Klopt: rente over rente laat het saldo steeds sneller groeien.",
+    "Koos je bij enkelvoudige interest? Dan denk je dat vaste rente sneller groeit. Samengestelde interest groeit sneller. Zo hoort het: rente over rente laat het saldo steeds sneller groeien.",
+    "Koos je ze groeien even snel? Dan denk je dat het hetzelfde is. Bij samengestelde interest komt rente over rente erbij.",
+    "Koos je dat hangt alleen af van het beginkapitaal? Dan denk je dat alleen het beginkapitaal telt. Ook de soort interest maakt uit."
+   ],
+   "uh": "Bij welke soort interest groeit het saldo het snelst?"
+  },
+  {
+   "v": "Hoeveel enkelvoudige interest ontvangt Lars in drie jaar over 1 000 euro tegen 5%?",
+   "o": [
+    "50 euro",
+    "157,63 euro",
+    "150 euro",
+    "1 150 euro"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Bij enkelvoudige interest reken je steeds over het beginkapitaal, bij samengestelde interest ook over de eerder bijgeschreven interest. De eindwaarde is K0 · (1 + i)^n en de contante waarde is Kn : (1 + i)^n. Reken pas aan het eind af.",
+   "uo": [
+    "Koos je 50 euro? Dan neem je maar één jaar. Het gaat om drie jaar. Zo hoort het: 1 000 · 0,05 · 3 = 150 euro.",
+    "Koos je 157,63 euro? Dan reken je met samengestelde interest. Hier is de interest enkelvoudig. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 1 000 · 0,05 · 3 = 150 euro, dus het antwoord is 150 euro.",
+    "Koos je 1 150 euro? Dan neem je het saldo. Gevraagd is de interest. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel enkelvoudige interest ontvangt Lars in drie jaar over 1 000 euro tegen 5%?",
+   "ctx": "Bij enkelvoudige interest wordt de interest alleen berekend over het beginkapitaal: interest = beginkapitaal × percentage × aantal jaren. Zet Lars 1 000 euro vast tegen 5% enkelvoudige interest per jaar, dan ontvangt hij elk jaar 50 euro en na drie jaar 150 euro interest. Zijn saldo na drie jaar is 1 150 euro."
+  },
+  {
+   "v": "Hoe groot is het saldo van Lars na drie jaar enkelvoudige interest?",
+   "o": [
+    "1 200 euro",
+    "1 150 euro",
+    "1 157,63 euro",
+    "1 050 euro"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Bij enkelvoudige interest reken je steeds over het beginkapitaal, bij samengestelde interest ook over de eerder bijgeschreven interest. De eindwaarde is K0 · (1 + i)^n en de contante waarde is Kn : (1 + i)^n. Reken pas aan het eind af.",
+   "uo": [
+    "Koos je 1 200 euro? Dan tel je de interest dubbel. Het saldo is beginkapitaal plus 150 euro interest. Zo hoort het: 1 000 + 150 = 1 150 euro.",
+    "Klopt: 1 000 + 150 = 1 150 euro, dus het antwoord is 1 150 euro.",
+    "Koos je 1 157,63 euro? Dan reken je met samengestelde interest. Hier is de interest enkelvoudig. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 1 050 euro? Dan neem je het saldo na één jaar. Het gaat om drie jaar. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe groot is het saldo van Lars na drie jaar enkelvoudige interest?",
+   "ctx": "Bij enkelvoudige interest wordt de interest alleen berekend over het beginkapitaal: interest = beginkapitaal × percentage × aantal jaren. Zet Lars 1 000 euro vast tegen 5% enkelvoudige interest per jaar, dan ontvangt hij elk jaar 50 euro en na drie jaar 150 euro interest. Zijn saldo na drie jaar is 1 150 euro."
+  },
+  {
+   "v": "Bereken de eindwaarde van 1 000 euro na 3 jaar tegen 5% samengestelde interest.",
+   "o": [
+    "1 150 euro (verkeerde bewerking)",
+    "1 050 euro (eenheid vergeten)",
+    "1 215,51 euro (andere stap)",
+    "1 157,63 euro"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Bij enkelvoudige interest reken je steeds over het beginkapitaal, bij samengestelde interest ook over de eerder bijgeschreven interest. De eindwaarde is K0 · (1 + i)^n en de contante waarde is Kn : (1 + i)^n. Reken pas aan het eind af.",
+   "uo": [
+    "Koos je 1 150 euro (verkeerde bewerking)? Dan reken je met enkelvoudige interest. Bij samengestelde interest gebruik je 1,05³. Zo hoort het: 1 000 · 1,05³ = 1 157,63.",
+    "Koos je 1 050 euro (eenheid vergeten)? Dan neem je het saldo na één jaar. Het gaat om drie jaar. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 1 215,51 euro (andere stap)? Dan gebruik je 1,05 tot de vierde macht. Het zijn drie jaar. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 1 000 · 1,05³ = 1 157,63, dus het antwoord is 1 157,63 euro."
+   ],
+   "uh": "Bereken de eindwaarde van 1 000 euro na 3 jaar tegen 5% samengestelde interest.",
+   "ctx": "Bij samengestelde interest wordt de interest elk jaar bijgeschreven en krijg je het volgende jaar ook interest over die interest. De eindwaarde is Kn = K0 × (1 + i)^n. Bij 1 000 euro, 5% en 3 jaar is dat 1 000 × 1,05³ = 1 157,63 euro. Rond pas aan het eind van de berekening af."
+  },
+  {
+   "v": "Waarom is de eindwaarde bij samengestelde interest hoger dan bij enkelvoudige interest?",
+   "o": [
+    "omdat je ook interest krijgt over de eerder bijgeschreven interest",
+    "omdat het percentage hoger is (verkeerde bewerking)",
+    "omdat het beginkapitaal hoger is (eenheid vergeten)",
+    "omdat je langer spaart (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 3,
+   "u": "Bij enkelvoudige interest reken je steeds over het beginkapitaal, bij samengestelde interest ook over de eerder bijgeschreven interest. De eindwaarde is K0 · (1 + i)^n en de contante waarde is Kn : (1 + i)^n. Reken pas aan het eind af.",
+   "uo": [
+    "Klopt: rente over rente laat het saldo sneller groeien.",
+    "Koos je omdat het percentage hoger is (verkeerde bewerking)? Dan denk je dat het percentage verschilt. Het percentage is gelijk. Zo hoort het: rente over rente laat het saldo sneller groeien.",
+    "Koos je omdat het beginkapitaal hoger is (eenheid vergeten)? Dan denk je dat het beginkapitaal verschilt. Dat is gelijk. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat je langer spaart (andere stap)? Dan denk je dat de looptijd verschilt. De looptijd is gelijk. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is de eindwaarde bij samengestelde interest hoger dan bij enkelvoudige interest?",
+   "ctx": "Bij samengestelde interest wordt de interest elk jaar bijgeschreven en krijg je het volgende jaar ook interest over die interest. De eindwaarde is Kn = K0 × (1 + i)^n. Bij 1 000 euro, 5% en 3 jaar is dat 1 000 × 1,05³ = 1 157,63 euro. Rond pas aan het eind van de berekening af."
+  },
+  {
+   "v": "Bereken de contante waarde van 1 102,50 euro over 2 jaar bij 5% samengestelde interest.",
+   "o": [
+    "1 102,50 euro",
+    "1 052,50 euro",
+    "1 000 euro",
+    "1 215,51 euro"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Bij enkelvoudige interest reken je steeds over het beginkapitaal, bij samengestelde interest ook over de eerder bijgeschreven interest. De eindwaarde is K0 · (1 + i)^n en de contante waarde is Kn : (1 + i)^n. Reken pas aan het eind af.",
+   "uo": [
+    "Koos je 1 102,50 euro? Dan neem je het bedrag in de toekomst. De contante waarde is lager. Zo hoort het: 1 102,50 : 1,05² = 1 000.",
+    "Koos je 1 052,50 euro? Dan trek je 50 af. Je moet delen door 1,05 tot de tweede macht. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 1 102,50 : 1,05² = 1 000, dus het antwoord is 1 000 euro.",
+    "Koos je 1 215,51 euro? Dan vermenigvuldig je met 1,05². De contante waarde reken je met delen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bereken de contante waarde van 1 102,50 euro over 2 jaar bij 5% samengestelde interest.",
+   "ctx": "De contante waarde is wat een bedrag in de toekomst nu waard is. Je rekent terug met K0 = Kn : (1 + i)^n. Wil Aisha over 2 jaar 1 102,50 euro hebben bij 5% samengestelde interest per jaar, dan is de contante waarde 1 102,50 : 1,05² = 1 000 euro. Bij een hogere rente is de contante waarde lager."
+  },
+  {
+   "v": "Hoe groot is het saldo na 10 jaar op 1 000 euro tegen 5% enkelvoudige interest?",
+   "o": [
+    "1 628,89 euro",
+    "1 500 euro",
+    "1 050 euro",
+    "5 000 euro"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Bij enkelvoudige interest reken je steeds over het beginkapitaal, bij samengestelde interest ook over de eerder bijgeschreven interest. De eindwaarde is K0 · (1 + i)^n en de contante waarde is Kn : (1 + i)^n. Reken pas aan het eind af.",
+   "uo": [
+    "Koos je 1 628,89 euro? Dan reken je met samengestelde interest. Hier is de interest enkelvoudig. Zo hoort het: 10 · 50 = 500 interest en 1 000 + 500 = 1 500.",
+    "Klopt: 10 · 50 = 500 interest en 1 000 + 500 = 1 500.",
+    "Koos je 1 050 euro? Dan neem je één jaar. Het gaat om tien jaar. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 5 000 euro? Dan neem je 10 · 500. De interest is 50 per jaar, dus 500 in totaal. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe groot is het saldo na 10 jaar op 1 000 euro tegen 5% enkelvoudige interest?",
+   "ctx": "Bij dezelfde beginstand en hetzelfde percentage groeit het saldo bij samengestelde interest sneller dan bij enkelvoudige interest, omdat je ook interest over interest krijgt. Op 1 000 euro tegen 5% is het saldo na 10 jaar bij enkelvoudige interest 1 500 euro en bij samengestelde interest 1 628,89 euro."
+  },
+  {
+   "v": "Hoeveel meer interest levert samengestelde dan enkelvoudige interest op in 10 jaar?",
+   "o": [
+    "628,89 euro",
+    "500 euro",
+    "1 128,89 euro",
+    "128,89 euro"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Bij enkelvoudige interest reken je steeds over het beginkapitaal, bij samengestelde interest ook over de eerder bijgeschreven interest. De eindwaarde is K0 · (1 + i)^n en de contante waarde is Kn : (1 + i)^n. Reken pas aan het eind af.",
+   "uo": [
+    "Koos je 628,89 euro? Dan neem je de totale samengestelde interest. Trek er de enkelvoudige interest van af. Zo hoort het: 1 628,89 − 1 500 = 128,89.",
+    "Koos je 500 euro? Dan neem je de enkelvoudige interest. Gevraagd is het verschil. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 1 128,89 euro? Dan tel je het beginkapitaal erbij. Gevraagd is het verschil in interest. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 1 628,89 − 1 500 = 128,89, dus het antwoord is 128,89 euro."
+   ],
+   "uh": "Hoeveel meer interest levert samengestelde dan enkelvoudige interest op in 10 jaar?",
+   "ctx": "Bij dezelfde beginstand en hetzelfde percentage groeit het saldo bij samengestelde interest sneller dan bij enkelvoudige interest, omdat je ook interest over interest krijgt. Op 1 000 euro tegen 5% is het saldo na 10 jaar bij enkelvoudige interest 1 500 euro en bij samengestelde interest 1 628,89 euro."
+  },
+  {
+   "v": "Hoe groot is het saldo na 2 jaar op 2 000 euro tegen 4% samengestelde interest?",
+   "o": [
+    "2 163,20 euro",
+    "2 160 euro (verkeerde bewerking)",
+    "2 080 euro (eenheid vergeten)",
+    "2 240 euro (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 1,
+   "u": "Bij enkelvoudige interest reken je steeds over het beginkapitaal, bij samengestelde interest ook over de eerder bijgeschreven interest. De eindwaarde is K0 · (1 + i)^n en de contante waarde is Kn : (1 + i)^n. Reken pas aan het eind af.",
+   "uo": [
+    "Klopt: 2 000 · 1,04² = 2 163,20, dus het antwoord is 2 163,20 euro.",
+    "Koos je 2 160 euro (verkeerde bewerking)? Dan reken je met enkelvoudige interest. Samengesteld geeft 2 163,20. Zo hoort het: 2 000 · 1,04² = 2 163,20.",
+    "Koos je 2 080 euro (eenheid vergeten)? Dan neem je het saldo na één jaar. Het gaat om twee jaar. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 2 240 euro (andere stap)? Dan reken je met drie jaar enkelvoudig. Het zijn twee jaar samengesteld. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe groot is het saldo na 2 jaar op 2 000 euro tegen 4% samengestelde interest?",
+   "ctx": "Ouders zetten bij de geboorte van hun kind 2 000 euro op een spaarrekening met 4% samengestelde interest per jaar. Ze laten het geld staan. Na 2 jaar is het saldo 2 000 × 1,04² = 2 163,20 euro. Een spaarrekening met enkelvoudige interest zou in dezelfde tijd minder opleveren."
+  },
+  {
+   "v": "Hoeveel interest krijgen de ouders in 2 jaar tegen samengestelde interest?",
+   "o": [
+    "160 euro",
+    "80 euro",
+    "163,20 euro",
+    "2 163,20 euro"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 1,
+   "u": "Bij enkelvoudige interest reken je steeds over het beginkapitaal, bij samengestelde interest ook over de eerder bijgeschreven interest. De eindwaarde is K0 · (1 + i)^n en de contante waarde is Kn : (1 + i)^n. Reken pas aan het eind af.",
+   "uo": [
+    "Koos je 160 euro? Dan reken je met enkelvoudige interest. Samengesteld geeft 163,20. Zo hoort het: 2 163,20 − 2 000 = 163,20.",
+    "Koos je 80 euro? Dan neem je de interest van één jaar. Het gaat om twee jaar. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 2 163,20 − 2 000 = 163,20, dus het antwoord is 163,20 euro.",
+    "Koos je 2 163,20 euro? Dan neem je het saldo. Gevraagd is de interest. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel interest krijgen de ouders in 2 jaar tegen samengestelde interest?",
+   "ctx": "Ouders zetten bij de geboorte van hun kind 2 000 euro op een spaarrekening met 4% samengestelde interest per jaar. Ze laten het geld staan. Na 2 jaar is het saldo 2 000 × 1,04² = 2 163,20 euro. Een spaarrekening met enkelvoudige interest zou in dezelfde tijd minder opleveren."
+  },
+  {
+   "v": "Bij 1 000 euro en 5% enkelvoudig is 250 euro interest ontvangen. Na hoeveel jaar?",
+   "o": [
+    "25 jaar",
+    "5 jaar",
+    "2 jaar",
+    "0,2 jaar"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 4,
+   "u": "Bij enkelvoudige interest reken je steeds over het beginkapitaal, bij samengestelde interest ook over de eerder bijgeschreven interest. De eindwaarde is K0 · (1 + i)^n en de contante waarde is Kn : (1 + i)^n. Reken pas aan het eind af.",
+   "uo": [
+    "Koos je 25 jaar? Dan deel je 250 door 10. De interest per jaar is 50. Zo hoort het: de interest per jaar is 50 en 250 : 50 = 5.",
+    "Klopt: de interest per jaar is 50 en 250 : 50 = 5. Dit is de juiste stap in de som.",
+    "Koos je 2 jaar? Dan deel je 250 door 125. De interest per jaar is 50. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 0,2 jaar? Dan deel je 50 door 250. Je moet 250 door 50 delen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bij 1 000 euro en 5% enkelvoudig is 250 euro interest ontvangen. Na hoeveel jaar?",
+   "ctx": "Je kunt de interest ook gebruiken om het percentage of de looptijd te berekenen. Bij enkelvoudige interest geldt: interest = beginkapitaal × percentage × aantal jaren. Die formule vorm je om: het percentage is de interest gedeeld door beginkapitaal maal jaren, en het aantal jaren is de interest gedeeld door de interest per jaar."
+  },
+  {
+   "v": "Welke is beter na 2 jaar voor 2 000 euro: 4% samengesteld of 4,1% enkelvoudig?",
+   "o": [
+    "4% samengesteld, want samengesteld is altijd beter",
+    "ze zijn precies gelijk",
+    "dat kun je niet berekenen",
+    "4,1% enkelvoudig, 2 164 euro tegen 2 163,20 euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "Bij enkelvoudige interest reken je steeds over het beginkapitaal, bij samengestelde interest ook over de eerder bijgeschreven interest. De eindwaarde is K0 · (1 + i)^n en de contante waarde is Kn : (1 + i)^n. Reken pas aan het eind af.",
+   "uo": [
+    "Koos je 4% samengesteld, want samengesteld is altijd beter? Dan denk je dat samengesteld altijd wint. Bij een hoger percentage kan enkelvoudig even winnen.",
+    "Koos je ze zijn precies gelijk? Dan denk je dat de uitkomsten gelijk zijn. 2 164 is meer dan 2 163,20. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je dat kun je niet berekenen? Dan denk je dat het niet te berekenen is. Reken beide uit. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 2 000 + 2 · 82 = 2 164 en dat is iets meer dan 2 163,20."
+   ],
+   "uh": "Welke is beter na 2 jaar voor 2 000 euro: 4% samengesteld of 4,1% enkelvoudig?",
+   "ctx": "Ouders zetten bij de geboorte van hun kind 2 000 euro op een spaarrekening met 4% samengestelde interest per jaar. Ze laten het geld staan. Na 2 jaar is het saldo 2 000 × 1,04² = 2 163,20 euro. Een spaarrekening met enkelvoudige interest zou in dezelfde tijd minder opleveren."
+  },
+  {
+   "v": "Een spaarder legt 800 euro vast tegen 6% rente op rente. Hoeveel staat er na drie jaar?",
+   "o": [
+    "952,81 euro",
+    "944 euro",
+    "848 euro",
+    "1 191,02 euro"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 1,
+   "u": "Bij enkelvoudige interest reken je steeds over het beginkapitaal, bij samengestelde interest ook over de eerder bijgeschreven interest. De eindwaarde is K0 · (1 + i)^n en de contante waarde is Kn : (1 + i)^n. Reken pas aan het eind af.",
+   "uo": [
+    "Klopt: 800 · 1,06³ = 952,81, dus het antwoord is 952,81 euro.",
+    "Koos je 944 euro? Dan reken je met enkelvoudige interest. Samengesteld geeft 952,81. Zo hoort het: 800 · 1,06³ = 952,81.",
+    "Koos je 848 euro? Dan neem je het saldo na één jaar. Het gaat om drie jaar. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 1 191,02 euro? Dan vergeet je de 800 te vermenigvuldigen met de groeifactor. Het is 800 · 1,06³. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een spaarder legt 800 euro vast tegen 6% rente op rente. Hoeveel staat er na drie jaar?",
+   "ctx": "Bij samengestelde interest wordt de interest elk jaar bijgeschreven en krijg je het volgende jaar ook interest over die interest. De eindwaarde is Kn = K0 × (1 + i)^n. Bij 1 000 euro, 5% en 3 jaar is dat 1 000 × 1,05³ = 1 157,63 euro. Rond pas aan het eind van de berekening af."
+  },
+  {
+   "v": "Hoeveel moet je nu inleggen om over 3 jaar 5 000 euro te hebben bij 4% rente op rente?",
+   "o": [
+    "4 464,29 euro (verkeerde bewerking)",
+    "5 624,32 euro (eenheid vergeten)",
+    "4 444,98 euro",
+    "4 800 euro (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 2,
+   "u": "Bij enkelvoudige interest reken je steeds over het beginkapitaal, bij samengestelde interest ook over de eerder bijgeschreven interest. De eindwaarde is K0 · (1 + i)^n en de contante waarde is Kn : (1 + i)^n. Reken pas aan het eind af.",
+   "uo": [
+    "Koos je 4 464,29 euro (verkeerde bewerking)? Dan deel je door 1,12 in plaats van door 1,04³. Gebruik de derde macht. Zo hoort het: 5 000 : 1,04³ = 4 444,98.",
+    "Koos je 5 624,32 euro (eenheid vergeten)? Dan vermenigvuldig je met 1,04³. De contante waarde reken je met delen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 5 000 : 1,04³ = 4 444,98, dus het antwoord is 4 444,98 euro.",
+    "Koos je 4 800 euro (andere stap)? Dan trek je 4% af van het bedrag. Je moet delen door de groeifactor tot de macht n. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel moet je nu inleggen om over 3 jaar 5 000 euro te hebben bij 4% rente op rente?",
+   "ctx": "De contante waarde is wat een bedrag in de toekomst nu waard is. Je rekent terug met K0 = Kn : (1 + i)^n. Wil Aisha over 2 jaar 1 102,50 euro hebben bij 5% samengestelde interest per jaar, dan is de contante waarde 1 102,50 : 1,05² = 1 000 euro. Bij een hogere rente is de contante waarde lager."
+  },
+  {
+   "v": "Een leerling zegt dat enkelvoudige interest sneller groeit omdat het percentage vast is. Wat klopt?",
+   "o": [
+    "de leerling heeft gelijk (verkeerde bewerking)",
+    "samengestelde interest groeit sneller door interest over interest",
+    "ze groeien even snel (eenheid vergeten)",
+    "het hangt af van het jaar (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Bij enkelvoudige interest reken je steeds over het beginkapitaal, bij samengestelde interest ook over de eerder bijgeschreven interest. De eindwaarde is K0 · (1 + i)^n en de contante waarde is Kn : (1 + i)^n. Reken pas aan het eind af.",
+   "uo": [
+    "Koos je de leerling heeft gelijk (verkeerde bewerking)? Dan keur je de uitspraak goed. Een vast percentage groeit niet sneller. Zo hoort het: bij samengestelde interest komt elk jaar rente over rente bij.",
+    "Klopt: bij samengestelde interest komt elk jaar rente over rente bij.",
+    "Koos je ze groeien even snel (eenheid vergeten)? Dan denk je dat het gelijk is. Samengesteld groeit sneller. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het hangt af van het jaar (andere stap)? Dan denk je dat het wisselt. Samengesteld wint steeds meer. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een leerling zegt dat enkelvoudige interest sneller groeit omdat het percentage vast is. Wat klopt?",
+   "ctx": "Bij dezelfde beginstand en hetzelfde percentage groeit het saldo bij samengestelde interest sneller dan bij enkelvoudige interest, omdat je ook interest over interest krijgt. Op 1 000 euro tegen 5% is het saldo na 10 jaar bij enkelvoudige interest 1 500 euro en bij samengestelde interest 1 628,89 euro."
+  },
+  {
+   "v": "Ouders laten 2 000 euro drie jaar staan tegen 4% rente op rente. Wat is het saldo?",
+   "o": [
+    "2 240 euro (verkeerde bewerking)",
+    "2 163,20 euro (eenheid vergeten)",
+    "2 120 euro (andere stap)",
+    "2 249,73 euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Bij enkelvoudige interest reken je steeds over het beginkapitaal, bij samengestelde interest ook over de eerder bijgeschreven interest. De eindwaarde is K0 · (1 + i)^n en de contante waarde is Kn : (1 + i)^n. Reken pas aan het eind af.",
+   "uo": [
+    "Koos je 2 240 euro (verkeerde bewerking)? Dan reken je met enkelvoudige interest. Samengesteld geeft 2 249,73. Zo hoort het: 2 000 · 1,04³ = 2 249,73.",
+    "Koos je 2 163,20 euro (eenheid vergeten)? Dan neem je het saldo na twee jaar. Het gaat om drie jaar. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 2 120 euro (andere stap)? Dan neem je 3 · 40 euro. Gebruik de groeifactor 1,04³. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 2 000 · 1,04³ = 2 249,73, dus het antwoord is 2 249,73 euro."
+   ],
+   "uh": "Ouders laten 2 000 euro drie jaar staan tegen 4% rente op rente. Wat is het saldo?",
+   "ctx": "Ouders zetten bij de geboorte van hun kind 2 000 euro op een spaarrekening met 4% samengestelde interest per jaar. Ze laten het geld staan. Na 2 jaar is het saldo 2 000 × 1,04² = 2 163,20 euro. Een spaarrekening met enkelvoudige interest zou in dezelfde tijd minder opleveren."
+  },
+  {
+   "v": "Wat gebeurt er met de contante waarde als de rente hoger is?",
+   "o": [
+    "de contante waarde wordt lager",
+    "de contante waarde wordt hoger",
+    "de contante waarde blijft gelijk",
+    "de contante waarde wordt nul"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Bij enkelvoudige interest reken je steeds over het beginkapitaal, bij samengestelde interest ook over de eerder bijgeschreven interest. De eindwaarde is K0 · (1 + i)^n en de contante waarde is Kn : (1 + i)^n. Reken pas aan het eind af.",
+   "uo": [
+    "Klopt: je hebt nu minder nodig om hetzelfde bedrag later te krijgen.",
+    "Koos je de contante waarde wordt hoger? Dan denk je dat een hogere rente meer nodig heeft. Je hebt juist minder nodig.",
+    "Koos je de contante waarde blijft gelijk? Dan denk je dat de rente niets uitmaakt. De deler is groter. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de contante waarde wordt nul? Dan denk je dat de waarde verdwijnt. Ze wordt kleiner, niet nul. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat gebeurt er met de contante waarde als de rente hoger is?",
+   "ctx": "De contante waarde is wat een bedrag in de toekomst nu waard is. Je rekent terug met K0 = Kn : (1 + i)^n. Wil Aisha over 2 jaar 1 102,50 euro hebben bij 5% samengestelde interest per jaar, dan is de contante waarde 1 102,50 : 1,05² = 1 000 euro. Bij een hogere rente is de contante waarde lager."
+  },
+  {
+   "v": "Lars zet 2 000 euro vast voor 4 jaar tegen 3% enkelvoudige interest. Hoeveel interest ontvangt hij in totaal?",
+   "o": [
+    "60 euro",
+    "2 240 euro",
+    "240 euro",
+    "251,02 euro"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 0,
+   "u": "Bij enkelvoudige interest reken je steeds over het beginkapitaal, bij samengestelde interest ook over de eerder bijgeschreven interest. De eindwaarde is K0 · (1 + i)^n en de contante waarde is Kn : (1 + i)^n. Reken pas aan het eind af.",
+   "uo": [
+    "Koos je 60 euro? Dan neem je maar één jaar. Het gaat om vier jaar. Zo hoort het: 2 000 · 0,03 · 4 = 240 euro.",
+    "Koos je 2 240 euro? Dan neem je het saldo. Gevraagd is de interest. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 2 000 · 0,03 · 4 = 240 euro, dus het antwoord is 240 euro.",
+    "Koos je 251,02 euro? Dan reken je met samengestelde interest. Hier is de interest enkelvoudig. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Lars zet 2 000 euro vast voor 4 jaar tegen 3% enkelvoudige interest. Hoeveel interest ontvangt hij in totaal?",
+   "ctx": "Bij enkelvoudige interest wordt de interest alleen berekend over het beginkapitaal: interest = beginkapitaal × percentage × aantal jaren. Zet Lars 1 000 euro vast tegen 5% enkelvoudige interest per jaar, dan ontvangt hij elk jaar 50 euro en na drie jaar 150 euro interest. Zijn saldo na drie jaar is 1 150 euro."
+  },
+  {
+   "v": "Lars zet 2 000 euro 4 jaar uit tegen 3%. Hoeveel meer interest geeft samengesteld dan enkelvoudig?",
+   "o": [
+    "251,02 euro",
+    "11,02 euro",
+    "240 euro",
+    "1,02 euro"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Bij enkelvoudige interest reken je steeds over het beginkapitaal, bij samengestelde interest ook over de eerder bijgeschreven interest. De eindwaarde is K0 · (1 + i)^n en de contante waarde is Kn : (1 + i)^n. Reken pas aan het eind af.",
+   "uo": [
+    "Koos je 251,02 euro? Dan neem je de samengestelde interest. Gevraagd is het verschil met 240. Zo hoort het: samengesteld 2 000 · 1,03⁴ − 2 000 = 251,02 en 251,02 − 240 = 11,02.",
+    "Klopt: samengesteld 2 000 · 1,03⁴ − 2 000 = 251,02 en 251,02 − 240 = 11,02.",
+    "Koos je 240 euro? Dan neem je de enkelvoudige interest. Gevraagd is het verschil. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 1,02 euro? Dan rekent je met een verkeerd getal. 251,02 − 240 is 11,02. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Lars zet 2 000 euro 4 jaar uit tegen 3%. Hoeveel meer interest geeft samengesteld dan enkelvoudig?",
+   "ctx": "Bij dezelfde beginstand en hetzelfde percentage groeit het saldo bij samengestelde interest sneller dan bij enkelvoudige interest, omdat je ook interest over interest krijgt. Op 1 000 euro tegen 5% is het saldo na 10 jaar bij enkelvoudige interest 1 500 euro en bij samengestelde interest 1 628,89 euro."
+  },
+  {
+   "v": "Op 4 000 euro is in 4 jaar 480 euro enkelvoudige interest ontvangen. Hoe hoog is het jaarpercentage?",
+   "o": [
+    "12%",
+    "0,3%",
+    "30%",
+    "3%"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Bij enkelvoudige interest reken je steeds over het beginkapitaal, bij samengestelde interest ook over de eerder bijgeschreven interest. De eindwaarde is K0 · (1 + i)^n en de contante waarde is Kn : (1 + i)^n. Reken pas aan het eind af.",
+   "uo": [
+    "Koos je 12%? Dan deel je 480 door 4 000 zonder de jaren. Deel door beginkapitaal maal jaren. Zo hoort het: 480 : (4 000 · 4) = 0,03.",
+    "Koos je 0,3%? Dan zet je de komma verkeerd. 480 : 16 000 is 0,03 en dat is 3%. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 30%? Dan vermenigvuldig je met 10 te veel. 0,03 is 3%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 480 : (4 000 · 4) = 0,03, dus het antwoord is 3%."
+   ],
+   "uh": "Op 4 000 euro is in 4 jaar 480 euro enkelvoudige interest ontvangen. Hoe hoog is het jaarpercentage?",
+   "ctx": "Je kunt de interest ook gebruiken om het percentage of de looptijd te berekenen. Bij enkelvoudige interest geldt: interest = beginkapitaal × percentage × aantal jaren. Die formule vorm je om: het percentage is de interest gedeeld door beginkapitaal maal jaren, en het aantal jaren is de interest gedeeld door de interest per jaar."
+  },
+  {
+   "v": "Een leerling berekent de eindwaarde als 1 000 · 1,05 · 3 = 3 150. Wat is er fout?",
+   "o": [
+    "hij moet 1,05 tot de derde macht nemen in plaats van maal 3",
+    "niets, de uitkomst klopt (verkeerde bewerking)",
+    "hij moet delen door 3 (eenheid vergeten)",
+    "hij moet optellen: 1 000 + 3 · 1,05 (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 1,
+   "u": "Bij enkelvoudige interest reken je steeds over het beginkapitaal, bij samengestelde interest ook over de eerder bijgeschreven interest. De eindwaarde is K0 · (1 + i)^n en de contante waarde is Kn : (1 + i)^n. Reken pas aan het eind af.",
+   "uo": [
+    "Klopt: de groeifactor wordt n keer herhaald vermenigvuldigd.",
+    "Koos je niets, de uitkomst klopt (verkeerde bewerking)? Dan keur je de uitkomst goed. Het saldo kan nooit boven 1 200 komen. Zo hoort het: de groeifactor wordt n keer herhaald vermenigvuldigd.",
+    "Koos je hij moet delen door 3 (eenheid vergeten)? Dan denk je dat delen moet. Je neemt de derde macht. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je hij moet optellen: 1 000 + 3 · 1,05 (andere stap)? Dan denk je dat optellen moet. Je neemt de derde macht van 1,05. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een leerling berekent de eindwaarde als 1 000 · 1,05 · 3 = 3 150. Wat is er fout?",
+   "ctx": "Bij samengestelde interest wordt de interest elk jaar bijgeschreven en krijg je het volgende jaar ook interest over die interest. De eindwaarde is Kn = K0 × (1 + i)^n. Bij 1 000 euro, 5% en 3 jaar is dat 1 000 × 1,05³ = 1 157,63 euro. Rond pas aan het eind van de berekening af."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Lars zet 1 000 euro vast tegen 5% enkelvoudige interest per jaar. Hij laat de interest elk jaar op een aparte rekening zetten en wil na drie jaar weten hoeveel interest en welk totaalbedrag hij heeft ontvangen.",
+   "v": "Bereken de interest en het totaalbedrag na drie jaar.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Interest per jaar 1 000 · 0,05 = 50 euro (1p). Interest in drie jaar 150 euro (1p). Totaal 1 150 euro (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Aisha zet 1 000 euro uit tegen 5% samengestelde interest per jaar en laat het geld drie jaar staan. Een klasgenoot beweert dat dit hetzelfde oplevert als enkelvoudige interest en Aisha wil hem het tegendeel laten zien.",
+   "v": "Bereken de eindwaarde en vergelijk met enkelvoudige interest.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Eindwaarde 1 000 · 1,05³ = 1 157,63 euro (1p). Enkelvoudig is 1 150 euro (1p). Samengesteld levert meer op door rente over rente (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Aisha wil over 2 jaar precies 1 102,50 euro op haar rekening hebben. De bank geeft 5% samengestelde interest per jaar. Ze wil weten hoeveel ze nu moet inleggen om dat bedrag te halen.",
+   "v": "Bereken de contante waarde van 1 102,50 euro.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Contante waarde is Kn : (1 + i)^n (1p). 1 102,50 : 1,05² (1p). De contante waarde is 1 000 euro (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Ouders zetten bij de geboorte van hun kind 2 000 euro op een spaarrekening met 4% samengestelde interest per jaar. Ze laten het geld staan. Ze willen weten wat het saldo na twee jaar is en hoeveel interest ze hebben ontvangen.",
+   "v": "Bereken het saldo en de interest na twee jaar.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Saldo 2 000 · 1,04² = 2 163,20 euro (1p). Interest is saldo min beginkapitaal (1p). De interest is 163,20 euro (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Op 4 000 euro heeft Pieter in 4 jaar 480 euro enkelvoudige interest ontvangen. Hij wil weten wat het jaarlijkse interestpercentage was en gebruikt daarvoor de formule voor enkelvoudige interest.",
+   "v": "Bereken het interestpercentage per jaar.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Interest = beginkapitaal · percentage · jaren (1p). Percentage is 480 : (4 000 · 4) (1p). Dat is 0,03, dus 3% per jaar (1p)."
+  }
+ ]
+}
