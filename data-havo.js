@@ -140265,6 +140265,688 @@ var VAKKEN = [
         "u": "Uitkering 1 000 − 200 = 800 euro (1p). Schadeverzekering vergoedt geleden schade (1p). Levensverzekering keert uit bij overlijden (1p)."
        }
       ]
+     },
+     {
+      "id": "B2",
+      "lo": "be.B.2",
+      "gs": 2,
+      "naam": "Sparen en beleggen: risico en rendement vergelijken",
+      "beschrijving": "Je kent de spaarvormen vrij opneembaar en niet vrij opneembaar, legt aandelen, obligaties en beleggingsfondsen uit en vergelijkt hun risico en rendement, inclusief het berekenen van een rendement.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Sparen: vrij en niet vrij opneembaar",
+       "Aandelen en rendement",
+       "Obligaties",
+       "Beleggingsfondsen en spreiding",
+       "Risico, rendement en de effectenbeurs"
+      ],
+      "sam": "Sparen is veilig en levert weinig op; beleggen geeft een hoger verwacht rendement tegen een hoger risico. Een aandeel is eigen vermogen, een obligatie is een lening met vaste rente en een beleggingsfonds spreidt het risico. Rendement is koerswinst plus dividend of rente, gedeeld door de inleg, en de koers ontstaat op de effectenbeurs door vraag en aanbod.",
+      "begrippen": [
+       {
+        "t": "Sparen",
+        "d": "Geld veilig opzijleggen tegen een lage rente."
+       },
+       {
+        "t": "Vrij opneembaar",
+        "d": "Je kunt het geld altijd opnemen."
+       },
+       {
+        "t": "Niet vrij opneembaar",
+        "d": "Het geld staat vast tot het einde van de looptijd, zoals bij een deposito."
+       },
+       {
+        "t": "Beleggen",
+        "d": "Vermogenstitels kopen voor rendement."
+       },
+       {
+        "t": "Aandeel",
+        "d": "Een bewijs van deelname in het eigen vermogen van een bedrijf."
+       },
+       {
+        "t": "Obligatie",
+        "d": "Een lening aan een bedrijf of overheid met vaste rente en aflossing."
+       },
+       {
+        "t": "Beleggingsfonds",
+        "d": "Een pot geld van veel beleggers, belegd in veel aandelen en obligaties."
+       },
+       {
+        "t": "Dividend",
+        "d": "Het deel van de winst dat aan aandeelhouders wordt uitgekeerd."
+       },
+       {
+        "t": "Koers",
+        "d": "De prijs van een aandeel of obligatie op de effectenbeurs."
+       },
+       {
+        "t": "Rendement",
+        "d": "Koerswinst plus dividend of rente, gedeeld door het ingelegde bedrag."
+       },
+       {
+        "t": "Effectenbeurs",
+        "d": "De markt waar aandelen en obligaties worden verhandeld."
+       },
+       {
+        "t": "Spreiding",
+        "d": "Beleggen in veel verschillende vormen om het risico te verkleinen."
+       }
+      ],
+      "sv": [
+       {
+        "v": "Hoe noem je geld opzijleggen op een spaarrekening?",
+        "o": [
+         "beleggen",
+         "sparen",
+         "lenen",
+         "verzekeren"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 0,
+        "u": "Sparen is veilig en vrij beschikbaar maar levert weinig op. Beleggen geeft een hoger verwacht rendement tegen een hoger risico. Een rendement bestaat uit koerswinst plus dividend of rente, gedeeld door het bedrag dat je inlegde.",
+        "uo": [
+         "Koos je beleggen? Dan noem je het kopen van aandelen of obligaties. Geld opzijleggen op een rekening is sparen. Zo hoort het: bij sparen leg je geld veilig weg tegen een lage rente.",
+         "Klopt: bij sparen leg je geld veilig weg tegen een lage rente.",
+         "Koos je lenen? Dan noem je geld krijgen dat je later terugbetaalt. Geld opzijleggen is sparen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je verzekeren? Dan noem je een risico overdragen. Geld opzijleggen is sparen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe noem je geld opzijleggen op een spaarrekening?"
+       },
+       {
+        "v": "Hoe noem je het kopen van aandelen of obligaties om er winst mee te maken?",
+        "o": [
+         "sparen",
+         "lenen",
+         "afschrijven",
+         "beleggen"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 4,
+        "u": "Sparen is veilig en vrij beschikbaar maar levert weinig op. Beleggen geeft een hoger verwacht rendement tegen een hoger risico. Een rendement bestaat uit koerswinst plus dividend of rente, gedeeld door het bedrag dat je inlegde.",
+        "uo": [
+         "Koos je sparen? Dan noem je geld veilig wegzetten. Aandelen en obligaties kopen is beleggen. Zo hoort het: bij beleggen koop je vermogenstitels voor rendement.",
+         "Koos je lenen? Dan noem je geld krijgen dat je moet terugbetalen. Aandelen kopen is beleggen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je afschrijven? Dan noem je een boekhoudkundige term. Aandelen kopen is beleggen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: bij beleggen koop je vermogenstitels voor rendement."
+        ],
+        "uh": "Hoe noem je het kopen van aandelen of obligaties om er winst mee te maken?"
+       },
+       {
+        "v": "Welke spaarvorm is vrij opneembaar?",
+        "o": [
+         "een spaarrekening waar je op elk moment bij kunt",
+         "een deposito met een looptijd van drie jaar (verkeerde bewerking)",
+         "een aandeel (eenheid vergeten)",
+         "een obligatie (andere stap)"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 0,
+        "u": "Sparen is veilig en vrij beschikbaar maar levert weinig op. Beleggen geeft een hoger verwacht rendement tegen een hoger risico. Een rendement bestaat uit koerswinst plus dividend of rente, gedeeld door het bedrag dat je inlegde.",
+        "uo": [
+         "Klopt: vrij opneembaar betekent dat je het geld altijd kunt opnemen.",
+         "Koos je een deposito met een looptijd van drie jaar (verkeerde bewerking)? Dan noem je een niet vrij opneembare vorm. Het geld staat vast tot het einde.",
+         "Koos je een aandeel (eenheid vergeten)? Dan noem je een belegging. Een spaarvorm is een spaarrekening of deposito. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je een obligatie (andere stap)? Dan noem je een lening aan een bedrijf. Een spaarvorm is een spaarrekening of deposito. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke spaarvorm is vrij opneembaar?"
+       },
+       {
+        "v": "Wat krijg je als je een aandeel koopt?",
+        "o": [
+         "een lening aan het bedrijf (verkeerde bewerking)",
+         "een vaste rente en aflossing (eenheid vergeten)",
+         "een deel van het eigen vermogen van het bedrijf",
+         "een verzekering tegen schade (andere stap)"
+        ],
+        "c": 2,
+        "d": 1,
+        "s": 1,
+        "u": "Sparen is veilig en vrij beschikbaar maar levert weinig op. Beleggen geeft een hoger verwacht rendement tegen een hoger risico. Een rendement bestaat uit koerswinst plus dividend of rente, gedeeld door het bedrag dat je inlegde.",
+        "uo": [
+         "Koos je een lening aan het bedrijf (verkeerde bewerking)? Dan denk je aan een obligatie. Bij een aandeel word je mede-eigenaar. Zo hoort het: een aandeelhouder is mede-eigenaar van de onderneming.",
+         "Koos je een vaste rente en aflossing (eenheid vergeten)? Dan denk je aan een obligatie. Een aandeel geeft geen vaste rente. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: een aandeelhouder is mede-eigenaar van de onderneming.",
+         "Koos je een verzekering tegen schade (andere stap)? Dan denk je aan een verzekering. Een aandeel geeft deelname in het eigen vermogen."
+        ],
+        "uh": "Wat krijg je als je een aandeel koopt?"
+       },
+       {
+        "v": "Welke beschrijving past bij een obligatie?",
+        "o": [
+         "een deel van het eigen vermogen van een bedrijf (verkeerde bewerking)",
+         "een lening aan een bedrijf of overheid met vaste rente en aflossing",
+         "een pot van veel beleggers met veel bedrijven (eenheid vergeten)",
+         "een verzekering tegen schade (andere stap)"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 2,
+        "u": "Sparen is veilig en vrij beschikbaar maar levert weinig op. Beleggen geeft een hoger verwacht rendement tegen een hoger risico. Een rendement bestaat uit koerswinst plus dividend of rente, gedeeld door het bedrag dat je inlegde.",
+        "uo": [
+         "Koos je een deel van het eigen vermogen van een bedrijf (verkeerde bewerking)? Dan denk je aan een aandeel. Bij een obligatie leen je geld uit.",
+         "Klopt: de houder leent geld uit en ontvangt rente. Dit is de juiste stap in de som.",
+         "Koos je een pot van veel beleggers met veel bedrijven (eenheid vergeten)? Dan denk je aan een beleggingsfonds. Een obligatie is een lening.",
+         "Koos je een verzekering tegen schade (andere stap)? Dan denk je aan een verzekering. Een obligatie is een lening. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke beschrijving past bij een obligatie?"
+       },
+       {
+        "v": "Waar worden aandelen en obligaties verhandeld?",
+        "o": [
+         "op de spaarbank",
+         "bij de belastingdienst",
+         "op de groothandelsmarkt",
+         "op de effectenbeurs"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 4,
+        "u": "Sparen is veilig en vrij beschikbaar maar levert weinig op. Beleggen geeft een hoger verwacht rendement tegen een hoger risico. Een rendement bestaat uit koerswinst plus dividend of rente, gedeeld door het bedrag dat je inlegde.",
+        "uo": [
+         "Koos je op de spaarbank? Dan denk je aan een bank. Een bank is geen markt voor aandelen. Zo hoort het: de effectenbeurs is de markt voor vermogenstitels.",
+         "Koos je bij de belastingdienst? Dan denk je aan de overheid. Aandelen worden op een beurs verhandeld. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je op de groothandelsmarkt? Dan denk je aan goederen. Aandelen worden op de effectenbeurs verhandeld. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: de effectenbeurs is de markt voor vermogenstitels."
+        ],
+        "uh": "Waar worden aandelen en obligaties verhandeld?"
+       },
+       {
+        "v": "Welke belegging heeft meestal het hoogste risico?",
+        "o": [
+         "aandelen",
+         "een vrij opneembare spaarrekening",
+         "een obligatie met vaste rente",
+         "een deposito"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 4,
+        "u": "Sparen is veilig en vrij beschikbaar maar levert weinig op. Beleggen geeft een hoger verwacht rendement tegen een hoger risico. Een rendement bestaat uit koerswinst plus dividend of rente, gedeeld door het bedrag dat je inlegde.",
+        "uo": [
+         "Klopt: een aandeel geeft geen vaste uitkering en kan sterk in waarde veranderen.",
+         "Koos je een vrij opneembare spaarrekening? Dan noem je de veiligste vorm. Een spaarrekening heeft juist een laag risico.",
+         "Koos je een obligatie met vaste rente? Dan noem je een vorm met een vaste uitkering. Aandelen hebben meer risico. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je een deposito? Dan noem je een veilige spaarvorm. Aandelen hebben meer risico. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke belegging heeft meestal het hoogste risico?"
+       },
+       {
+        "v": "Hoeveel rente krijgt Mila na een jaar op de vrij opneembare spaarrekening?",
+        "o": [
+         "500 euro",
+         "5 euro",
+         "50 euro",
+         "5 050 euro"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 0,
+        "u": "Sparen is veilig en vrij beschikbaar maar levert weinig op. Beleggen geeft een hoger verwacht rendement tegen een hoger risico. Een rendement bestaat uit koerswinst plus dividend of rente, gedeeld door het bedrag dat je inlegde.",
+        "uo": [
+         "Koos je 500 euro? Dan neem je 10% in plaats van 1%. 1% van 5 000 is 50. Zo hoort het: 1% van 5 000 is 50 euro.",
+         "Koos je 5 euro? Dan neem je 0,1%. 1% van 5 000 is 50. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 1% van 5 000 is 50 euro, dus het antwoord is 50 euro.",
+         "Koos je 5 050 euro? Dan neem je het saldo na een jaar. Gevraagd is alleen de rente. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel rente krijgt Mila na een jaar op de vrij opneembare spaarrekening?",
+        "ctx": "Mila heeft 5 000 euro. Op een vrij opneembare spaarrekening krijgt ze 1% rente per jaar en kan ze het geld op elk moment opnemen. Een deposito met een looptijd van drie jaar geeft 2% rente per jaar, maar het geld kan pas na drie jaar worden opgenomen. Ze rekent met enkelvoudige interest."
+       },
+       {
+        "v": "Hoeveel rente ontvangt Mila in totaal over drie jaar op het deposito?",
+        "o": [
+         "100 euro",
+         "300 euro",
+         "150 euro",
+         "5 300 euro"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 0,
+        "u": "Sparen is veilig en vrij beschikbaar maar levert weinig op. Beleggen geeft een hoger verwacht rendement tegen een hoger risico. Een rendement bestaat uit koerswinst plus dividend of rente, gedeeld door het bedrag dat je inlegde.",
+        "uo": [
+         "Koos je 100 euro? Dan neem je maar één jaar. Het gaat om drie jaar. Zo hoort het: 2% van 5 000 is 100 per jaar en 3 · 100 = 300 euro.",
+         "Klopt: 2% van 5 000 is 100 per jaar en 3 · 100 = 300 euro.",
+         "Koos je 150 euro? Dan neem je 1% per jaar over drie jaar. Het deposito geeft 2%. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 5 300 euro? Dan neem je het saldo na drie jaar. Gevraagd is alleen de rente. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel rente ontvangt Mila in totaal over drie jaar op het deposito?",
+        "ctx": "Mila heeft 5 000 euro. Op een vrij opneembare spaarrekening krijgt ze 1% rente per jaar en kan ze het geld op elk moment opnemen. Een deposito met een looptijd van drie jaar geeft 2% rente per jaar, maar het geld kan pas na drie jaar worden opgenomen. Ze rekent met enkelvoudige interest."
+       },
+       {
+        "v": "Welk nadeel heeft het deposito in vergelijking met de spaarrekening?",
+        "o": [
+         "het deposito geeft minder rente (verkeerde bewerking)",
+         "het deposito heeft geen risico (eenheid vergeten)",
+         "je moet extra premie betalen (andere stap)",
+         "het geld is niet vrij opneembaar tot het einde van de looptijd"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 0,
+        "u": "Sparen is veilig en vrij beschikbaar maar levert weinig op. Beleggen geeft een hoger verwacht rendement tegen een hoger risico. Een rendement bestaat uit koerswinst plus dividend of rente, gedeeld door het bedrag dat je inlegde.",
+        "uo": [
+         "Koos je het deposito geeft minder rente (verkeerde bewerking)? Dan denk je dat het deposito minder oplevert. Het geeft 2% tegen 1%. Zo hoort het: je krijgt meer rente, maar het geld staat vast.",
+         "Koos je het deposito heeft geen risico (eenheid vergeten)? Dan denk je dat een gebrek aan risico een nadeel is. Het nadeel is het vaste geld.",
+         "Koos je je moet extra premie betalen (andere stap)? Dan denk je aan een verzekering. Bij een deposito betaal je geen premie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: je krijgt meer rente, maar het geld staat vast."
+        ],
+        "uh": "Welk nadeel heeft het deposito in vergelijking met de spaarrekening?",
+        "ctx": "Mila heeft 5 000 euro. Op een vrij opneembare spaarrekening krijgt ze 1% rente per jaar en kan ze het geld op elk moment opnemen. Een deposito met een looptijd van drie jaar geeft 2% rente per jaar, maar het geld kan pas na drie jaar worden opgenomen. Ze rekent met enkelvoudige interest."
+       },
+       {
+        "v": "Hoe groot is de koerswinst van Jonas na het eerste jaar?",
+        "o": [
+         "240 euro",
+         "6 euro (verkeerde bewerking)",
+         "60 euro (eenheid vergeten)",
+         "300 euro (andere stap)"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 1,
+        "u": "Sparen is veilig en vrij beschikbaar maar levert weinig op. Beleggen geeft een hoger verwacht rendement tegen een hoger risico. Een rendement bestaat uit koerswinst plus dividend of rente, gedeeld door het bedrag dat je inlegde.",
+        "uo": [
+         "Klopt: 40 aandelen stijgen 6 euro, dus 40 · 6 = 240.",
+         "Koos je 6 euro (verkeerde bewerking)? Dan neem je de winst per aandeel. Gevraagd is de totale koerswinst. Zo hoort het: 40 aandelen stijgen 6 euro, dus 40 · 6 = 240.",
+         "Koos je 60 euro (eenheid vergeten)? Dan neem je het dividend. Gevraagd is de koerswinst. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 300 euro (andere stap)? Dan tel je het dividend erbij. Gevraagd is alleen de koerswinst. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe groot is de koerswinst van Jonas na het eerste jaar?",
+        "ctx": "Jonas koopt voor 2 000 euro aandelen: 40 aandelen van 50 euro. Na een jaar is de koers 56 euro en keert het bedrijf 1,50 euro dividend per aandeel uit. Een jaar later zakt de koers naar 45 euro en is er dat jaar geen dividend. Een aandeel is een deel van het eigen vermogen van het bedrijf."
+       },
+       {
+        "v": "Hoeveel dividend ontvangt Jonas na het eerste jaar in totaal?",
+        "o": [
+         "1,50 euro",
+         "240 euro",
+         "60 euro",
+         "300 euro"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 1,
+        "u": "Sparen is veilig en vrij beschikbaar maar levert weinig op. Beleggen geeft een hoger verwacht rendement tegen een hoger risico. Een rendement bestaat uit koerswinst plus dividend of rente, gedeeld door het bedrag dat je inlegde.",
+        "uo": [
+         "Koos je 1,50 euro? Dan neem je het dividend per aandeel. Gevraagd is het totaal. Zo hoort het: 40 aandelen · 1,50 euro is 60 euro.",
+         "Koos je 240 euro? Dan neem je de koerswinst. Gevraagd is het dividend. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 40 aandelen · 1,50 euro is 60 euro, dus het antwoord is 60 euro.",
+         "Koos je 300 euro? Dan tel je koerswinst en dividend samen. Gevraagd is alleen het dividend. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel dividend ontvangt Jonas na het eerste jaar in totaal?",
+        "ctx": "Jonas koopt voor 2 000 euro aandelen: 40 aandelen van 50 euro. Na een jaar is de koers 56 euro en keert het bedrijf 1,50 euro dividend per aandeel uit. Een jaar later zakt de koers naar 45 euro en is er dat jaar geen dividend. Een aandeel is een deel van het eigen vermogen van het bedrijf."
+       },
+       {
+        "v": "Welk percentage van zijn inleg heeft Jonas na een jaar verdiend, met koerswinst en dividend samen?",
+        "o": [
+         "12%",
+         "15%",
+         "3%",
+         "300%"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 1,
+        "u": "Sparen is veilig en vrij beschikbaar maar levert weinig op. Beleggen geeft een hoger verwacht rendement tegen een hoger risico. Een rendement bestaat uit koerswinst plus dividend of rente, gedeeld door het bedrag dat je inlegde.",
+        "uo": [
+         "Koos je 12%? Dan neem je alleen de koerswinst. Het dividend hoort ook bij het rendement. Zo hoort het: (240 + 60) : 2 000 = 15%.",
+         "Klopt: (240 + 60) : 2 000 = 15%, dus het antwoord is 15%.",
+         "Koos je 3%? Dan neem je alleen het dividend. De koerswinst hoort ook bij het rendement. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 300%? Dan neem je het bedrag als percentage. Deel 300 door 2 000. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk percentage van zijn inleg heeft Jonas na een jaar verdiend, met koerswinst en dividend samen?",
+        "ctx": "Jonas koopt voor 2 000 euro aandelen: 40 aandelen van 50 euro. Na een jaar is de koers 56 euro en keert het bedrijf 1,50 euro dividend per aandeel uit. Een jaar later zakt de koers naar 45 euro en is er dat jaar geen dividend. Een aandeel is een deel van het eigen vermogen van het bedrijf."
+       },
+       {
+        "v": "Hoeveel rente ontvangt de houder van de obligatie per jaar?",
+        "o": [
+         "4 euro",
+         "1 000 euro",
+         "200 euro",
+         "40 euro"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 2,
+        "u": "Sparen is veilig en vrij beschikbaar maar levert weinig op. Beleggen geeft een hoger verwacht rendement tegen een hoger risico. Een rendement bestaat uit koerswinst plus dividend of rente, gedeeld door het bedrag dat je inlegde.",
+        "uo": [
+         "Koos je 4 euro? Dan neem je 0,4%. 4% van 1 000 is 40. Zo hoort het: 4% van 1 000 euro is 40 euro.",
+         "Koos je 1 000 euro? Dan neem je de nominale waarde. Gevraagd is de rente per jaar. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 200 euro? Dan neem je de rente over vijf jaar. Gevraagd is de rente per jaar. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 4% van 1 000 euro is 40 euro, dus het antwoord is 40 euro."
+        ],
+        "uh": "Hoeveel rente ontvangt de houder van de obligatie per jaar?",
+        "ctx": "Een obligatie met een nominale waarde van 1 000 euro heeft een rente van 4% per jaar en een looptijd van 5 jaar. De houder ontvangt elk jaar 40 euro rente en krijgt aan het einde 1 000 euro terug, als het bedrijf dat kan betalen. Een obligatie is een lening aan een bedrijf of de overheid."
+       },
+       {
+        "v": "Welk bedrag krijgt de houder aan het einde van de looptijd terug als aflossing?",
+        "o": [
+         "1 000 euro",
+         "40 euro (verkeerde bewerking)",
+         "200 euro (eenheid vergeten)",
+         "1 200 euro (andere stap)"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 2,
+        "u": "Sparen is veilig en vrij beschikbaar maar levert weinig op. Beleggen geeft een hoger verwacht rendement tegen een hoger risico. Een rendement bestaat uit koerswinst plus dividend of rente, gedeeld door het bedrag dat je inlegde.",
+        "uo": [
+         "Klopt: de nominale waarde wordt afgelost, dus het antwoord is 1 000 euro.",
+         "Koos je 40 euro (verkeerde bewerking)? Dan neem je de jaarlijkse rente. Aflossing is de nominale waarde. Zo hoort het: de nominale waarde wordt afgelost.",
+         "Koos je 200 euro (eenheid vergeten)? Dan neem je alle rente samen. Aflossing is de nominale waarde. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 1 200 euro (andere stap)? Dan tel je alle rente bij de aflossing op. Gevraagd is alleen de aflossing. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk bedrag krijgt de houder aan het einde van de looptijd terug als aflossing?",
+        "ctx": "Een obligatie met een nominale waarde van 1 000 euro heeft een rente van 4% per jaar en een looptijd van 5 jaar. De houder ontvangt elk jaar 40 euro rente en krijgt aan het einde 1 000 euro terug, als het bedrijf dat kan betalen. Een obligatie is een lening aan een bedrijf of de overheid."
+       },
+       {
+        "v": "Welk nadeel heeft een beleggingsfonds?",
+        "o": [
+         "het risico is niet gespreid (verkeerde bewerking)",
+         "het fonds geeft altijd verlies (eenheid vergeten)",
+         "de belegger betaalt beheerkosten",
+         "je mag maar één bedrijf kiezen (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 3,
+        "u": "Sparen is veilig en vrij beschikbaar maar levert weinig op. Beleggen geeft een hoger verwacht rendement tegen een hoger risico. Een rendement bestaat uit koerswinst plus dividend of rente, gedeeld door het bedrag dat je inlegde.",
+        "uo": [
+         "Koos je het risico is niet gespreid (verkeerde bewerking)? Dan denk je dat het fonds niet spreidt. Een fonds spreidt juist het risico. Zo hoort het: het fonds rekent kosten voor het beheer.",
+         "Koos je het fonds geeft altijd verlies (eenheid vergeten)? Dan denk je dat een fonds verlies garandeert. De uitkomst is onzeker. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: het fonds rekent kosten voor het beheer, dus het antwoord is de belegger betaalt beheerkosten.",
+         "Koos je je mag maar één bedrijf kiezen (andere stap)? Dan denk je aan een los aandeel. Een fonds belegt in veel bedrijven. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk nadeel heeft een beleggingsfonds?",
+        "ctx": "Een beleggingsfonds verzamelt geld van duizenden beleggers en koopt daarmee aandelen en obligaties van veel bedrijven. Een belegger koopt participaties in het fonds. De spreiding over veel bedrijven verkleint het risico, maar het fonds rekent beheerkosten en een goede uitkomst is niet gegarandeerd."
+       },
+       {
+        "v": "Wat gebeurt er met de koers als er meer kopers dan verkopers zijn?",
+        "o": [
+         "de koers daalt",
+         "de koers stijgt",
+         "de koers blijft gelijk",
+         "de koers wordt nul"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 4,
+        "u": "Sparen is veilig en vrij beschikbaar maar levert weinig op. Beleggen geeft een hoger verwacht rendement tegen een hoger risico. Een rendement bestaat uit koerswinst plus dividend of rente, gedeeld door het bedrag dat je inlegde.",
+        "uo": [
+         "Koos je de koers daalt? Dan denk je dat meer vraag de koers verlaagt. Meer kopers duwen de koers omhoog. Zo hoort het: vraag en aanbod bepalen de koers.",
+         "Klopt: vraag en aanbod bepalen de koers, dus het antwoord is de koers stijgt.",
+         "Koos je de koers blijft gelijk? Dan denk je dat vraag en aanbod niets doen. Ze bepalen de koers. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de koers wordt nul? Dan denk je dat de koers instort. Meer kopers verhogen de koers. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat gebeurt er met de koers als er meer kopers dan verkopers zijn?",
+        "ctx": "Op de effectenbeurs worden aandelen en obligaties verhandeld. De koers ontstaat door vraag en aanbod: bij meer kopers dan verkopers stijgt de koers, bij meer verkopers dan kopers daalt de koers. De koers van vandaag zegt niets zeker over de koers van morgen."
+       },
+       {
+        "v": "Na twee jaar is de koers 45 euro. Wat is het rendement over beide jaren, met het dividend van jaar 1?",
+        "o": [
+         "−10%",
+         "3%",
+         "−14%",
+         "−7%"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 1,
+        "u": "Sparen is veilig en vrij beschikbaar maar levert weinig op. Beleggen geeft een hoger verwacht rendement tegen een hoger risico. Een rendement bestaat uit koerswinst plus dividend of rente, gedeeld door het bedrag dat je inlegde.",
+        "uo": [
+         "Koos je −10%? Dan neem je alleen het koersverlies. Het dividend van 60 euro hoort ook bij het rendement. Zo hoort het: koersverlies −200 plus dividend 60 is −140 en −140 : 2 000 = −7%.",
+         "Koos je 3%? Dan neem je alleen het dividend. Het koersverlies telt ook mee. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je −14%? Dan deel je −140 door 1 000. Deel door het ingelegde bedrag van 2 000. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: koersverlies −200 plus dividend 60 is −140 en −140 : 2 000 = −7%."
+        ],
+        "uh": "Na twee jaar is de koers 45 euro. Wat is het rendement over beide jaren, met het dividend van jaar 1?",
+        "ctx": "Jonas koopt voor 2 000 euro aandelen: 40 aandelen van 50 euro. Na een jaar is de koers 56 euro en keert het bedrijf 1,50 euro dividend per aandeel uit. Een jaar later zakt de koers naar 45 euro en is er dat jaar geen dividend. Een aandeel is een deel van het eigen vermogen van het bedrijf."
+       },
+       {
+        "v": "Welke volgorde gaat van laag naar hoog risico?",
+        "o": [
+         "spaarrekening, obligatie, aandeel",
+         "aandeel, obligatie, spaarrekening (verkeerde bewerking)",
+         "obligatie, spaarrekening, aandeel (eenheid vergeten)",
+         "spaarrekening, aandeel, obligatie (andere stap)"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 4,
+        "u": "Sparen is veilig en vrij beschikbaar maar levert weinig op. Beleggen geeft een hoger verwacht rendement tegen een hoger risico. Een rendement bestaat uit koerswinst plus dividend of rente, gedeeld door het bedrag dat je inlegde.",
+        "uo": [
+         "Klopt: de spaarrekening heeft het laagste en het aandeel het hoogste risico.",
+         "Koos je aandeel, obligatie, spaarrekening (verkeerde bewerking)? Dan draai je de volgorde om. Een aandeel heeft het hoogste risico. Zo hoort het: de spaarrekening heeft het laagste en het aandeel het hoogste risico.",
+         "Koos je obligatie, spaarrekening, aandeel (eenheid vergeten)? Dan denk je dat een obligatie veiliger is dan sparen. Een spaarrekening is veiliger en vrij opneembaar.",
+         "Koos je spaarrekening, aandeel, obligatie (andere stap)? Dan denk je dat een aandeel veiliger is dan een obligatie. Een obligatie heeft vaste rente en aflossing."
+        ],
+        "uh": "Welke volgorde gaat van laag naar hoog risico?",
+        "ctx": "Hoe hoger het verwachte rendement, hoe hoger meestal het risico. Sparen op een spaarrekening heeft een laag risico en een laag rendement. Obligaties hebben een gemiddeld risico, aandelen een hoger risico met kans op winst of verlies. Spreiding over meerdere beleggingen verkleint het risico."
+       },
+       {
+        "v": "Waarom is een beleggingsfonds meestal minder riskant dan één los aandeel?",
+        "o": [
+         "omdat het fonds geen kosten heeft (verkeerde bewerking)",
+         "omdat het fonds altijd winst maakt (eenheid vergeten)",
+         "het risico is gespreid over veel bedrijven",
+         "omdat het fonds alleen obligaties heeft (andere stap)"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 3,
+        "u": "Sparen is veilig en vrij beschikbaar maar levert weinig op. Beleggen geeft een hoger verwacht rendement tegen een hoger risico. Een rendement bestaat uit koerswinst plus dividend of rente, gedeeld door het bedrag dat je inlegde.",
+        "uo": [
+         "Koos je omdat het fonds geen kosten heeft (verkeerde bewerking)? Dan denk je dat een fonds gratis is. Het fonds rekent beheerkosten. Zo hoort het: één slecht bedrijf raakt maar een klein deel van het fonds.",
+         "Koos je omdat het fonds altijd winst maakt (eenheid vergeten)? Dan denk je dat winst gegarandeerd is. De uitkomst blijft onzeker. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: één slecht bedrijf raakt maar een klein deel van het fonds.",
+         "Koos je omdat het fonds alleen obligaties heeft (andere stap)? Dan denk je dat een fonds maar één soort bevat. Spreiding betekent veel verschillende beleggingen."
+        ],
+        "uh": "Waarom is een beleggingsfonds meestal minder riskant dan één los aandeel?",
+        "ctx": "Een beleggingsfonds verzamelt geld van duizenden beleggers en koopt daarmee aandelen en obligaties van veel bedrijven. Een belegger koopt participaties in het fonds. De spreiding over veel bedrijven verkleint het risico, maar het fonds rekent beheerkosten en een goede uitkomst is niet gegarandeerd."
+       },
+       {
+        "v": "Welk risico loopt de houder van de obligatie?",
+        "o": [
+         "de koers van het bedrijf stijgt niet (verkeerde bewerking)",
+         "het bedrijf kan de rente of aflossing niet betalen",
+         "de rente verandert elk jaar (eenheid vergeten)",
+         "er is geen enkel risico (andere stap)"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 2,
+        "u": "Sparen is veilig en vrij beschikbaar maar levert weinig op. Beleggen geeft een hoger verwacht rendement tegen een hoger risico. Een rendement bestaat uit koerswinst plus dividend of rente, gedeeld door het bedrag dat je inlegde.",
+        "uo": [
+         "Koos je de koers van het bedrijf stijgt niet (verkeerde bewerking)? Dan denk je aan een aandeel. Bij een obligatie ontvang je vaste rente. Zo hoort het: de houder is afhankelijk van de betaalkracht van de lener.",
+         "Klopt: de houder is afhankelijk van de betaalkracht van de lener.",
+         "Koos je de rente verandert elk jaar (eenheid vergeten)? Dan denk je dat de rente niet vaststaat. De rente is bij een obligatie vast. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je er is geen enkel risico (andere stap)? Dan denk je dat een vaste rente zeker is. De lener kan failliet gaan. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk risico loopt de houder van de obligatie?",
+        "ctx": "Een obligatie met een nominale waarde van 1 000 euro heeft een rente van 4% per jaar en een looptijd van 5 jaar. De houder ontvangt elk jaar 40 euro rente en krijgt aan het einde 1 000 euro terug, als het bedrijf dat kan betalen. Een obligatie is een lening aan een bedrijf of de overheid."
+       },
+       {
+        "v": "Een belegger wil geen risico lopen en op elk moment bij zijn geld kunnen. Welke vorm past het best?",
+        "o": [
+         "een aandeel",
+         "een deposito met een lange looptijd",
+         "een beleggingsfonds met aandelen",
+         "een vrij opneembare spaarrekening"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 0,
+        "u": "Sparen is veilig en vrij beschikbaar maar levert weinig op. Beleggen geeft een hoger verwacht rendement tegen een hoger risico. Een rendement bestaat uit koerswinst plus dividend of rente, gedeeld door het bedrag dat je inlegde.",
+        "uo": [
+         "Koos je een aandeel? Dan kies je een risicovolle vorm. Een aandeel kan verliezen en is niet gegarandeerd. Zo hoort het: die is veilig en direct beschikbaar.",
+         "Koos je een deposito met een lange looptijd? Dan kies je een vorm die vaststaat. Het geld is niet direct beschikbaar. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je een beleggingsfonds met aandelen? Dan kies je een risicovolle vorm. De waarde kan dalen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: die is veilig en direct beschikbaar, dus het antwoord is een vrij opneembare spaarrekening."
+        ],
+        "uh": "Een belegger wil geen risico lopen en op elk moment bij zijn geld kunnen. Welke vorm past het best?",
+        "ctx": "Mila heeft 5 000 euro. Op een vrij opneembare spaarrekening krijgt ze 1% rente per jaar en kan ze het geld op elk moment opnemen. Een deposito met een looptijd van drie jaar geeft 2% rente per jaar, maar het geld kan pas na drie jaar worden opgenomen. Ze rekent met enkelvoudige interest."
+       },
+       {
+        "v": "Waarom beleggen toch veel mensen in aandelen, ondanks het risico?",
+        "o": [
+         "het verwachte rendement is hoger dan bij sparen",
+         "omdat aandelen geen risico hebben",
+         "omdat aandelen altijd stijgen",
+         "omdat de overheid winst garandeert"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 4,
+        "u": "Sparen is veilig en vrij beschikbaar maar levert weinig op. Beleggen geeft een hoger verwacht rendement tegen een hoger risico. Een rendement bestaat uit koerswinst plus dividend of rente, gedeeld door het bedrag dat je inlegde.",
+        "uo": [
+         "Klopt: meer risico gaat samen met een hogere kans op rendement.",
+         "Koos je omdat aandelen geen risico hebben? Dan denk je dat er geen risico is. Aandelen hebben juist een hoog risico. Zo hoort het: meer risico gaat samen met een hogere kans op rendement.",
+         "Koos je omdat aandelen altijd stijgen? Dan denk je dat de koers altijd stijgt. De koers kan ook dalen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat de overheid winst garandeert? Dan denk je dat winst gegarandeerd wordt. Er is geen garantie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom beleggen toch veel mensen in aandelen, ondanks het risico?",
+        "ctx": "Hoe hoger het verwachte rendement, hoe hoger meestal het risico. Sparen op een spaarrekening heeft een laag risico en een laag rendement. Obligaties hebben een gemiddeld risico, aandelen een hoger risico met kans op winst of verlies. Spreiding over meerdere beleggingen verkleint het risico."
+       },
+       {
+        "v": "De koers van een aandeel steeg vandaag. Welke conclusie is onjuist?",
+        "o": [
+         "er waren meer kopers dan verkopers",
+         "wie gisteren kocht, heeft koerswinst",
+         "de koers stijgt morgen zeker ook",
+         "de koers wordt bepaald door vraag en aanbod"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 4,
+        "u": "Sparen is veilig en vrij beschikbaar maar levert weinig op. Beleggen geeft een hoger verwacht rendement tegen een hoger risico. Een rendement bestaat uit koerswinst plus dividend of rente, gedeeld door het bedrag dat je inlegde.",
+        "uo": [
+         "Koos je er waren meer kopers dan verkopers? Dan keur je een juiste conclusie af. Een stijgende koers komt door meer kopers.",
+         "Koos je wie gisteren kocht, heeft koerswinst? Dan keur je een juiste conclusie af. Wie gisteren kocht heeft winst. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: de koers van vandaag zegt niets zeker over morgen.",
+         "Koos je de koers wordt bepaald door vraag en aanbod? Dan keur je een juiste conclusie af. Dat is juist. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "De koers van een aandeel steeg vandaag. Welke conclusie is onjuist?",
+        "ctx": "Op de effectenbeurs worden aandelen en obligaties verhandeld. De koers ontstaat door vraag en aanbod: bij meer kopers dan verkopers stijgt de koers, bij meer verkopers dan kopers daalt de koers. De koers van vandaag zegt niets zeker over de koers van morgen."
+       },
+       {
+        "v": "Hoeveel rente ontvangt de houder over de hele looptijd van de obligatie?",
+        "o": [
+         "40 euro",
+         "200 euro",
+         "1 200 euro",
+         "1 000 euro"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 2,
+        "u": "Sparen is veilig en vrij beschikbaar maar levert weinig op. Beleggen geeft een hoger verwacht rendement tegen een hoger risico. Een rendement bestaat uit koerswinst plus dividend of rente, gedeeld door het bedrag dat je inlegde.",
+        "uo": [
+         "Koos je 40 euro? Dan neem je maar één jaar. De looptijd is vijf jaar. Zo hoort het: 5 jaar · 40 euro is 200 euro.",
+         "Klopt: 5 jaar · 40 euro is 200 euro, dus het antwoord is 200 euro.",
+         "Koos je 1 200 euro? Dan tel je de aflossing erbij. Gevraagd is alleen de rente. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 1 000 euro? Dan neem je de aflossing. Gevraagd is de rente. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel rente ontvangt de houder over de hele looptijd van de obligatie?",
+        "ctx": "Een obligatie met een nominale waarde van 1 000 euro heeft een rente van 4% per jaar en een looptijd van 5 jaar. De houder ontvangt elk jaar 40 euro rente en krijgt aan het einde 1 000 euro terug, als het bedrijf dat kan betalen. Een obligatie is een lening aan een bedrijf of de overheid."
+       },
+       {
+        "v": "Mila kiest het deposito, maar na een jaar heeft ze 2 000 euro nodig. Wat is het probleem?",
+        "o": [
+         "het deposito geeft geen rente",
+         "de rente is negatief",
+         "ze moet belasting betalen over de premie",
+         "het geld is vastgezet en niet vrij opneembaar"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 0,
+        "u": "Sparen is veilig en vrij beschikbaar maar levert weinig op. Beleggen geeft een hoger verwacht rendement tegen een hoger risico. Een rendement bestaat uit koerswinst plus dividend of rente, gedeeld door het bedrag dat je inlegde.",
+        "uo": [
+         "Koos je het deposito geeft geen rente? Dan denk je dat er geen rente is. Het deposito geeft 2%. Zo hoort het: een deposito staat vast tot het einde van de looptijd.",
+         "Koos je de rente is negatief? Dan denk je dat de rente negatief is. De rente is positief. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je ze moet belasting betalen over de premie? Dan denk je aan een verzekering. Bij een deposito betaal je geen premie.",
+         "Klopt: een deposito staat vast tot het einde van de looptijd."
+        ],
+        "uh": "Mila kiest het deposito, maar na een jaar heeft ze 2 000 euro nodig. Wat is het probleem?",
+        "ctx": "Mila heeft 5 000 euro. Op een vrij opneembare spaarrekening krijgt ze 1% rente per jaar en kan ze het geld op elk moment opnemen. Een deposito met een looptijd van drie jaar geeft 2% rente per jaar, maar het geld kan pas na drie jaar worden opgenomen. Ze rekent met enkelvoudige interest."
+       },
+       {
+        "v": "Jonas verkoopt na jaar 1 alle aandelen voor 56 euro. Hoeveel heeft hij dan in totaal, met het dividend?",
+        "o": [
+         "2 300 euro",
+         "2 240 euro",
+         "300 euro",
+         "2 000 euro"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 1,
+        "u": "Sparen is veilig en vrij beschikbaar maar levert weinig op. Beleggen geeft een hoger verwacht rendement tegen een hoger risico. Een rendement bestaat uit koerswinst plus dividend of rente, gedeeld door het bedrag dat je inlegde.",
+        "uo": [
+         "Klopt: 40 · 56 = 2 240 en 2 240 + 60 = 2 300 euro. Dit is de juiste stap in de som.",
+         "Koos je 2 240 euro? Dan vergeet je het dividend. Het dividend van 60 euro komt erbij. Zo hoort het: 40 · 56 = 2 240 en 2 240 + 60 = 2 300 euro.",
+         "Koos je 300 euro? Dan neem je alleen de winst. Gevraagd is het totaal in handen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 2 000 euro? Dan neem je het ingelegde bedrag. Gevraagd is wat hij nu in handen heeft. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Jonas verkoopt na jaar 1 alle aandelen voor 56 euro. Hoeveel heeft hij dan in totaal, met het dividend?",
+        "ctx": "Jonas koopt voor 2 000 euro aandelen: 40 aandelen van 50 euro. Na een jaar is de koers 56 euro en keert het bedrijf 1,50 euro dividend per aandeel uit. Een jaar later zakt de koers naar 45 euro en is er dat jaar geen dividend. Een aandeel is een deel van het eigen vermogen van het bedrijf."
+       }
+      ],
+      "oe": [
+       {
+        "bron": "Examenstijl",
+        "ctx": "Mila heeft 5 000 euro. Op een vrij opneembare spaarrekening krijgt ze 1% rente per jaar. Een deposito met een looptijd van drie jaar geeft 2% rente per jaar, maar het geld kan niet eerder worden opgenomen. Ze rekent met enkelvoudige interest en twijfelt tussen beide vormen.",
+        "v": "Bereken de rente op het deposito over drie jaar en noem een nadeel.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Rente per jaar 2% van 5 000 is 100 euro (1p). Over drie jaar 300 euro (1p). Nadeel: het geld is niet vrij opneembaar (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Jonas koopt voor 2 000 euro 40 aandelen van 50 euro. Na een jaar is de koers 56 euro en keert het bedrijf 1,50 euro dividend per aandeel uit. Hij wil weten hoeveel rendement hij na dat eerste jaar heeft gemaakt.",
+        "v": "Bereken het rendement over het eerste jaar.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Koerswinst 40 · 6 = 240 euro (1p). Dividend 40 · 1,50 = 60 euro (1p). Rendement 300 : 2 000 = 15% (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een obligatie met een nominale waarde van 1 000 euro heeft een rente van 4% per jaar en een looptijd van 5 jaar. De houder ontvangt elk jaar rente en krijgt aan het einde de nominale waarde terug. Een beginnend belegger wil de totale opbrengst weten.",
+        "v": "Bereken de totale rente en noem het belangrijkste risico.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Rente per jaar 40 euro en over vijf jaar 200 euro (1p). Aflossing 1 000 euro aan het einde (1p). Risico: het bedrijf kan niet betalen (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een beleggingsfonds koopt aandelen en obligaties van veel bedrijven met geld van duizenden beleggers. Een belegger vergelijkt het fonds met het kopen van één aandeel en let op het risico en de kosten van beide.",
+        "v": "Leg uit welk voordeel en welk nadeel een beleggingsfonds heeft.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Voordeel: spreiding van het risico over veel bedrijven (1p). Nadeel: het fonds rekent beheerkosten (1p). Winst is niet gegarandeerd (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Op de effectenbeurs worden aandelen en obligaties verhandeld en de koers wordt bepaald door vraag en aanbod. Een belegger ziet dat de koers van zijn aandeel vandaag is gestegen en denkt dat de koers morgen ook zeker stijgt.",
+        "v": "Leg uit hoe de koers ontstaat en waarom zijn verwachting niet zeker is.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "De koers ontstaat door vraag en aanbod (1p). Meer kopers dan verkopers laat de koers stijgen (1p). De koers van vandaag zegt niets zeker over morgen (1p)."
+       }
+      ]
      }
     ]
    },

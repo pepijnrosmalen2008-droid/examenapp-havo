@@ -3677,6 +3677,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "B2",
+      "lo": "be.B.2",
+      "gs": 2,
+      "naam": "Sparen en beleggen: risico en rendement vergelijken",
+      "beschrijving": "Je kent de spaarvormen vrij opneembaar en niet vrij opneembaar, legt aandelen, obligaties en beleggingsfondsen uit en vergelijkt hun risico en rendement, inclusief het berekenen van een rendement.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Sparen: vrij en niet vrij opneembaar",
+       "Aandelen en rendement",
+       "Obligaties",
+       "Beleggingsfondsen en spreiding",
+       "Risico, rendement en de effectenbeurs"
+      ],
+      "nSv": 27,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },
