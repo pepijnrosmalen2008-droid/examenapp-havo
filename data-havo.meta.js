@@ -3655,7 +3655,30 @@ var VAKKEN = [
     "nSv": 160,
     "nOe": 3,
     "nBeg": 35,
-    "hasSam": true
+    "hasSam": true,
+    "leerdoelen": [
+     {
+      "id": "B1",
+      "lo": "be.B.1",
+      "gs": 2,
+      "naam": "Een opleiding als investering en de keuze om te verzekeren",
+      "beschrijving": "Je beoordeelt een opleiding als investering met kosten en opbrengsten, onderscheidt financiële en niet-financiële overwegingen en legt uit wanneer verzekeren verstandig is, met het verschil tussen een levens- en een schadeverzekering.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Een opleiding als investering",
+       "Financiële en niet-financiële overwegingen",
+       "Verzekeren: voor- en nadelen",
+       "Levensverzekering en schadeverzekering",
+       "Berekeningen bij opleiding en verzekering"
+      ],
+      "nSv": 27,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
+     }
+    ]
    },
    {
     "id": "C",

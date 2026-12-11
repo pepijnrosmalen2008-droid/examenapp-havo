@@ -1,0 +1,682 @@
+{
+ "id": "B1",
+ "lo": "be.B.1",
+ "gs": 2,
+ "naam": "Een opleiding als investering en de keuze om te verzekeren",
+ "beschrijving": "Je beoordeelt een opleiding als investering met kosten en opbrengsten, onderscheidt financiële en niet-financiële overwegingen en legt uit wanneer verzekeren verstandig is, met het verschil tussen een levens- en een schadeverzekering.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Een opleiding als investering",
+  "Financiële en niet-financiële overwegingen",
+  "Verzekeren: voor- en nadelen",
+  "Levensverzekering en schadeverzekering",
+  "Berekeningen bij opleiding en verzekering"
+ ],
+ "sam": "Een opleiding is een investering: je maakt nu kosten, inclusief gemiste inkomsten, voor een hoger inkomen later, en je weegt ook niet-financiële overwegingen mee. Verzekeren draagt een groot risico over aan de verzekeraar tegen een premie. Een schadeverzekering vergoedt geleden schade en een levensverzekering keert uit bij overlijden.",
+ "begrippen": [
+  {
+   "t": "Investering",
+   "d": "Een uitgave nu voor opbrengsten later, zoals een opleiding."
+  },
+  {
+   "t": "Gemiste inkomsten",
+   "d": "Het inkomen dat je misloopt door te studeren in plaats van te werken."
+  },
+  {
+   "t": "Financiële overweging",
+   "d": "Een afweging die over geld gaat, zoals kosten en salaris."
+  },
+  {
+   "t": "Niet-financiële overweging",
+   "d": "Een afweging zonder geldbedrag, zoals interesse en werkplezier."
+  },
+  {
+   "t": "Verzekeren",
+   "d": "Een risico overdragen aan een verzekeraar tegen betaling van een premie."
+  },
+  {
+   "t": "Premie",
+   "d": "Het bedrag dat je betaalt voor een verzekering."
+  },
+  {
+   "t": "Uitkering",
+   "d": "Het bedrag dat de verzekeraar uitbetaalt bij schade of overlijden."
+  },
+  {
+   "t": "Risico",
+   "d": "De kans op schade of verlies."
+  },
+  {
+   "t": "Eigen risico",
+   "d": "Het deel van de schade dat de verzekerde zelf betaalt."
+  },
+  {
+   "t": "Levensverzekering",
+   "d": "Een verzekering die uitkeert bij overlijden, soms ook op de einddatum."
+  },
+  {
+   "t": "Schadeverzekering",
+   "d": "Een verzekering die geleden schade vergoedt."
+  },
+  {
+   "t": "Verwachte schade",
+   "d": "De kans op schade maal de hoogte van de schade."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Waarom noem je een opleiding een investeringsvraagstuk?",
+   "o": [
+    "omdat een opleiding altijd gratis is (verkeerde bewerking)",
+    "je maakt nu kosten voor opbrengsten die later komen",
+    "omdat je er direct winst mee maakt (eenheid vergeten)",
+    "omdat de overheid alle kosten betaalt (andere stap)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Bij een opleiding zet je de kosten, inclusief gemiste inkomsten, tegenover de opbrengsten later, en je weegt ook niet-financiële overwegingen mee. Verzekeren draagt een groot risico over aan de verzekeraar tegen een vaste premie.",
+   "uo": [
+    "Koos je omdat een opleiding altijd gratis is (verkeerde bewerking)? Dan denk je dat een opleiding niets kost. Er zijn collegegeld, boeken en gemiste inkomsten.",
+    "Klopt: bij een investering betaal je eerst en verdien je later.",
+    "Koos je omdat je er direct winst mee maakt (eenheid vergeten)? Dan denk je dat de opbrengst meteen komt. Bij een opleiding komt het inkomen pas later.",
+    "Koos je omdat de overheid alle kosten betaalt (andere stap)? Dan denk je dat de overheid alles betaalt. De student draagt een groot deel van de kosten."
+   ],
+   "uh": "Waarom noem je een opleiding een investeringsvraagstuk?"
+  },
+  {
+   "v": "Hoe noem je het bedrag dat je aan de verzekeraar betaalt voor een verzekering?",
+   "o": [
+    "uitkering",
+    "eigen risico",
+    "rente",
+    "premie"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 2,
+   "u": "Bij een opleiding zet je de kosten, inclusief gemiste inkomsten, tegenover de opbrengsten later, en je weegt ook niet-financiële overwegingen mee. Verzekeren draagt een groot risico over aan de verzekeraar tegen een vaste premie.",
+   "uo": [
+    "Koos je uitkering? Dan noem je het bedrag dat de verzekeraar uitbetaalt. De prijs die je betaalt is de premie. Zo hoort het: de premie is de prijs van de verzekering.",
+    "Koos je eigen risico? Dan noem je het deel van de schade dat je zelf betaalt. De prijs is de premie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je rente? Dan noem je de vergoeding voor geleend geld. De prijs van een verzekering is de premie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: de premie is de prijs van de verzekering. Dit is de juiste stap in de som."
+   ],
+   "uh": "Hoe noem je het bedrag dat je aan de verzekeraar betaalt voor een verzekering?"
+  },
+  {
+   "v": "Hoe noem je de kans op schade of verlies?",
+   "o": [
+    "risico",
+    "premie",
+    "rendement",
+    "uitkering"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 2,
+   "u": "Bij een opleiding zet je de kosten, inclusief gemiste inkomsten, tegenover de opbrengsten later, en je weegt ook niet-financiële overwegingen mee. Verzekeren draagt een groot risico over aan de verzekeraar tegen een vaste premie.",
+   "uo": [
+    "Klopt: een risico is de kans dat er iets misgaat. Dit is de juiste stap in de som.",
+    "Koos je premie? Dan noem je het bedrag dat je betaalt. De kans op schade heet risico. Zo hoort het: een risico is de kans dat er iets misgaat.",
+    "Koos je rendement? Dan noem je de opbrengst van een belegging. De kans op schade heet risico. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je uitkering? Dan noem je het bedrag dat de verzekeraar betaalt. De kans op schade heet risico. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe noem je de kans op schade of verlies?"
+  },
+  {
+   "v": "Hoe noem je het bedrag dat een verzekeraar uitbetaalt als er schade is?",
+   "o": [
+    "premie",
+    "eigen risico",
+    "uitkering",
+    "aflossing"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 2,
+   "u": "Bij een opleiding zet je de kosten, inclusief gemiste inkomsten, tegenover de opbrengsten later, en je weegt ook niet-financiële overwegingen mee. Verzekeren draagt een groot risico over aan de verzekeraar tegen een vaste premie.",
+   "uo": [
+    "Koos je premie? Dan noem je het bedrag dat de verzekerde betaalt. Wat de verzekeraar betaalt, is de uitkering. Zo hoort het: de verzekeraar keert het schadebedrag uit.",
+    "Koos je eigen risico? Dan noem je het deel dat de verzekerde zelf betaalt. Wat de verzekeraar betaalt, is de uitkering.",
+    "Klopt: de verzekeraar keert het schadebedrag uit. Dit is de juiste stap in de som.",
+    "Koos je aflossing? Dan noem je het terugbetalen van een lening. Een verzekeraar doet een uitkering. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe noem je het bedrag dat een verzekeraar uitbetaalt als er schade is?"
+  },
+  {
+   "v": "Welk soort verzekering vergoedt geleden schade?",
+   "o": [
+    "levensverzekering (verkeerde bewerking)",
+    "schadeverzekering",
+    "spaarverzekering (eenheid vergeten)",
+    "beleggingsfonds (andere stap)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 3,
+   "u": "Bij een opleiding zet je de kosten, inclusief gemiste inkomsten, tegenover de opbrengsten later, en je weegt ook niet-financiële overwegingen mee. Verzekeren draagt een groot risico over aan de verzekeraar tegen een vaste premie.",
+   "uo": [
+    "Koos je levensverzekering (verkeerde bewerking)? Dan noem je de verzekering die uitkeert bij overlijden. Voor geleden schade heb je een schadeverzekering.",
+    "Klopt: een schadeverzekering vergoedt de schade die je hebt geleden.",
+    "Koos je spaarverzekering (eenheid vergeten)? Dan denk je aan sparen. Een schade vergoed je met een schadeverzekering. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je beleggingsfonds (andere stap)? Dan denk je aan beleggen. Een schade vergoed je met een schadeverzekering. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk soort verzekering vergoedt geleden schade?"
+  },
+  {
+   "v": "Hoe noem je het deel van de schade dat de verzekerde zelf betaalt?",
+   "o": [
+    "premie (verkeerde bewerking)",
+    "uitkering (eenheid vergeten)",
+    "rendement (andere stap)",
+    "eigen risico"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 2,
+   "u": "Bij een opleiding zet je de kosten, inclusief gemiste inkomsten, tegenover de opbrengsten later, en je weegt ook niet-financiële overwegingen mee. Verzekeren draagt een groot risico over aan de verzekeraar tegen een vaste premie.",
+   "uo": [
+    "Koos je premie (verkeerde bewerking)? Dan noem je wat je betaalt voor de verzekering. Het deel van de schade dat je zelf betaalt, is het eigen risico.",
+    "Koos je uitkering (eenheid vergeten)? Dan noem je wat de verzekeraar betaalt. Het deel dat je zelf betaalt, is het eigen risico. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je rendement (andere stap)? Dan noem je de opbrengst van een belegging. Het deel dat je zelf betaalt, is het eigen risico. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: het eigen risico blijft voor rekening van de verzekerde."
+   ],
+   "uh": "Hoe noem je het deel van de schade dat de verzekerde zelf betaalt?"
+  },
+  {
+   "v": "Welk voordeel heeft een verzekering voor de verzekerde?",
+   "o": [
+    "het risico van grote schade wordt overgedragen aan de verzekeraar",
+    "de kans op schade wordt kleiner (verkeerde bewerking)",
+    "je krijgt de premie altijd terug (eenheid vergeten)",
+    "je hoeft nooit meer iets te betalen (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 2,
+   "u": "Bij een opleiding zet je de kosten, inclusief gemiste inkomsten, tegenover de opbrengsten later, en je weegt ook niet-financiële overwegingen mee. Verzekeren draagt een groot risico over aan de verzekeraar tegen een vaste premie.",
+   "uo": [
+    "Klopt: de verzekerde betaalt een vaste premie en is beschermd tegen een grote schade.",
+    "Koos je de kans op schade wordt kleiner (verkeerde bewerking)? Dan denk je dat verzekeren schade voorkomt. De kans blijft gelijk, alleen de financiële gevolgen verschuiven.",
+    "Koos je je krijgt de premie altijd terug (eenheid vergeten)? Dan denk je dat je de premie terugkrijgt. Zonder schade betaal je de premie toch.",
+    "Koos je je hoeft nooit meer iets te betalen (andere stap)? Dan denk je dat alles gedekt is. Er blijft een premie en vaak een eigen risico."
+   ],
+   "uh": "Welk voordeel heeft een verzekering voor de verzekerde?"
+  },
+  {
+   "v": "Hoeveel betaalt Sanne in totaal aan collegegeld en boeken tijdens haar studie?",
+   "o": [
+    "3 100 euro",
+    "10 000 euro",
+    "12 400 euro",
+    "108 400 euro"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Bij een opleiding zet je de kosten, inclusief gemiste inkomsten, tegenover de opbrengsten later, en je weegt ook niet-financiële overwegingen mee. Verzekeren draagt een groot risico over aan de verzekeraar tegen een vaste premie.",
+   "uo": [
+    "Koos je 3 100 euro? Dan neem je maar één jaar. De studie duurt vier jaar. Zo hoort het: 4 · (2 500 + 600) = 12 400 euro.",
+    "Koos je 10 000 euro? Dan laat je de boeken weg. Ook de 600 euro per jaar telt mee. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 4 · (2 500 + 600) = 12 400 euro, dus het antwoord is 12 400 euro.",
+    "Koos je 108 400 euro? Dan tel je ook de gemiste inkomsten mee. Gevraagd zijn alleen collegegeld en boeken. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel betaalt Sanne in totaal aan collegegeld en boeken tijdens haar studie?",
+   "ctx": "Sanne twijfelt tussen direct werken voor 24 000 euro per jaar en vier jaar hbo studeren. Tijdens de studie betaalt ze per jaar 2 500 euro collegegeld en 600 euro aan boeken en ze verdient niets. Na haar studie verwacht ze 36 000 euro per jaar te verdienen. Ze beschouwt de opleiding als een investering."
+  },
+  {
+   "v": "Hoeveel inkomen laat Sanne in vier jaar liggen door te studeren?",
+   "o": [
+    "24 000 euro (verkeerde bewerking)",
+    "96 000 euro",
+    "12 400 euro (eenheid vergeten)",
+    "36 000 euro (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Bij een opleiding zet je de kosten, inclusief gemiste inkomsten, tegenover de opbrengsten later, en je weegt ook niet-financiële overwegingen mee. Verzekeren draagt een groot risico over aan de verzekeraar tegen een vaste premie.",
+   "uo": [
+    "Koos je 24 000 euro (verkeerde bewerking)? Dan neem je maar één jaar. De studie duurt vier jaar. Zo hoort het: 4 · 24 000 = 96 000 euro.",
+    "Klopt: 4 · 24 000 = 96 000 euro, dus het antwoord is 96 000 euro.",
+    "Koos je 12 400 euro (eenheid vergeten)? Dan neem je de studiekosten. Gevraagd is het inkomen dat ze misloopt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 36 000 euro (andere stap)? Dan neem je het salaris na de studie. Het gaat om het salaris dat ze nu zou verdienen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel inkomen laat Sanne in vier jaar liggen door te studeren?",
+   "ctx": "Sanne twijfelt tussen direct werken voor 24 000 euro per jaar en vier jaar hbo studeren. Tijdens de studie betaalt ze per jaar 2 500 euro collegegeld en 600 euro aan boeken en ze verdient niets. Na haar studie verwacht ze 36 000 euro per jaar te verdienen. Ze beschouwt de opleiding als een investering."
+  },
+  {
+   "v": "Hoeveel meer verdient Sanne per jaar na de opleiding dan wanneer ze was gaan werken?",
+   "o": [
+    "36 000 euro (verkeerde bewerking)",
+    "24 000 euro (eenheid vergeten)",
+    "60 000 euro (andere stap)",
+    "12 000 euro"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 0,
+   "u": "Bij een opleiding zet je de kosten, inclusief gemiste inkomsten, tegenover de opbrengsten later, en je weegt ook niet-financiële overwegingen mee. Verzekeren draagt een groot risico over aan de verzekeraar tegen een vaste premie.",
+   "uo": [
+    "Koos je 36 000 euro (verkeerde bewerking)? Dan neem je het hele salaris na de studie. Gevraagd is het verschil met 24 000. Zo hoort het: 36 000 − 24 000 = 12 000 euro.",
+    "Koos je 24 000 euro (eenheid vergeten)? Dan neem je het salaris zonder studie. Gevraagd is het verschil met 36 000. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 60 000 euro (andere stap)? Dan tel je de salarissen op. Je moet het verschil nemen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 36 000 − 24 000 = 12 000 euro, dus het antwoord is 12 000 euro."
+   ],
+   "uh": "Hoeveel meer verdient Sanne per jaar na de opleiding dan wanneer ze was gaan werken?",
+   "ctx": "Sanne twijfelt tussen direct werken voor 24 000 euro per jaar en vier jaar hbo studeren. Tijdens de studie betaalt ze per jaar 2 500 euro collegegeld en 600 euro aan boeken en ze verdient niets. Na haar studie verwacht ze 36 000 euro per jaar te verdienen. Ze beschouwt de opleiding als een investering."
+  },
+  {
+   "v": "Welke overweging van Daan is niet-financieel?",
+   "o": [
+    "hij vindt sporten het leukst",
+    "zijn ouders letten op het salaris",
+    "de opleiding duurt langer en kost meer",
+    "het salaris is later hoger"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 1,
+   "u": "Bij een opleiding zet je de kosten, inclusief gemiste inkomsten, tegenover de opbrengsten later, en je weegt ook niet-financiële overwegingen mee. Verzekeren draagt een groot risico over aan de verzekeraar tegen een vaste premie.",
+   "uo": [
+    "Klopt: een persoonlijke interesse is geen geldkwestie.",
+    "Koos je zijn ouders letten op het salaris? Dan neem je een financiële overweging. Het salaris gaat over geld. Zo hoort het: een persoonlijke interesse is geen geldkwestie.",
+    "Koos je de opleiding duurt langer en kost meer? Dan neem je een financiële overweging. Duur en kosten gaan over geld. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het salaris is later hoger? Dan neem je een financiële overweging. Het salaris gaat over geld. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke overweging van Daan is niet-financieel?",
+   "ctx": "Daan kiest tussen een opleiding tot loodgieter en tot fysiotherapeut. De opleiding tot fysiotherapeut duurt langer en geeft later een hoger salaris, de opleiding tot loodgieter geeft sneller inkomen. Daan zegt dat hij sporten het leukst vindt. Zijn ouders letten vooral op het salaris. In zijn regio zijn er tekorten aan zorgverleners en aan vakmensen."
+  },
+  {
+   "v": "Welk voordeel heeft een hogere opleiding voor de samenleving?",
+   "o": [
+    "een hoger inkomen voor de student (verkeerde bewerking)",
+    "minder kennis en innovatie (eenheid vergeten)",
+    "meer belastingopbrengsten en minder werkloosheid",
+    "hogere premies voor iedereen (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 1,
+   "u": "Bij een opleiding zet je de kosten, inclusief gemiste inkomsten, tegenover de opbrengsten later, en je weegt ook niet-financiële overwegingen mee. Verzekeren draagt een groot risico over aan de verzekeraar tegen een vaste premie.",
+   "uo": [
+    "Koos je een hoger inkomen voor de student (verkeerde bewerking)? Dan noem je een voordeel voor het individu. Gevraagd is het voordeel voor de samenleving.",
+    "Koos je minder kennis en innovatie (eenheid vergeten)? Dan noem je het omgekeerde. Een hogere opleiding geeft juist meer kennis. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: goed opgeleide mensen verdienen meer en betalen meer belasting.",
+    "Koos je hogere premies voor iedereen (andere stap)? Dan denk je aan verzekeren. Het gaat om belastingopbrengsten en werk. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk voordeel heeft een hogere opleiding voor de samenleving?",
+   "ctx": "Een hogere opleiding levert voor een individu meestal een hoger inkomen en meer kans op werk op, maar kost tijd en geld. Voor de samenleving geeft een goed opgeleide bevolking minder werkloosheid, meer belastingopbrengsten en meer kennis en innovatie, waardoor de overheid meer kan uitgeven aan bijvoorbeeld zorg en onderwijs."
+  },
+  {
+   "v": "Hoe groot is de verwachte schade per jaar bij Familie De Vries?",
+   "o": [
+    "8 000 euro",
+    "80 euro",
+    "120 euro",
+    "800 euro"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 4,
+   "u": "Bij een opleiding zet je de kosten, inclusief gemiste inkomsten, tegenover de opbrengsten later, en je weegt ook niet-financiële overwegingen mee. Verzekeren draagt een groot risico over aan de verzekeraar tegen een vaste premie.",
+   "uo": [
+    "Koos je 8 000 euro? Dan neem je de schade zelf. De verwachte schade houdt rekening met de kans van 1%. Zo hoort het: 0,01 · 8 000 = 80 euro.",
+    "Klopt: 0,01 · 8 000 = 80 euro, dus het antwoord is 80 euro.",
+    "Koos je 120 euro? Dan neem je de premie. De verwachte schade is kans maal schade. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 800 euro? Dan zet je de kans op 10%. De kans is 1%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe groot is de verwachte schade per jaar bij Familie De Vries?",
+   "ctx": "Familie De Vries heeft een inboedel van 20 000 euro. De kans op brand of inbraak is volgens de verzekeraar 1% per jaar en de gemiddelde schade is dan 8 000 euro. De inboedelverzekering kost 120 euro premie per jaar. Zonder verzekering draagt de familie een schade geheel zelf. De verwachte schade is 0,01 × 8 000 = 80 euro per jaar."
+  },
+  {
+   "v": "Wat is een voordeel van de inboedelverzekering voor de familie?",
+   "o": [
+    "ze betalen de premie alleen als er schade is (verkeerde bewerking)",
+    "de kans op brand wordt kleiner (eenheid vergeten)",
+    "ze krijgen elk jaar geld uitgekeerd (andere stap)",
+    "ze hoeven een schade van 8 000 euro niet zelf te dragen"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 2,
+   "u": "Bij een opleiding zet je de kosten, inclusief gemiste inkomsten, tegenover de opbrengsten later, en je weegt ook niet-financiële overwegingen mee. Verzekeren draagt een groot risico over aan de verzekeraar tegen een vaste premie.",
+   "uo": [
+    "Koos je ze betalen de premie alleen als er schade is (verkeerde bewerking)? Dan denk je dat de premie alleen bij schade geldt. De premie betaal je elk jaar.",
+    "Koos je de kans op brand wordt kleiner (eenheid vergeten)? Dan denk je dat verzekeren schade voorkomt. De kans blijft gelijk. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze krijgen elk jaar geld uitgekeerd (andere stap)? Dan denk je dat er jaarlijks een uitkering is. Alleen bij schade keert de verzekeraar uit.",
+    "Klopt: de verzekeraar neemt het financiële risico over."
+   ],
+   "uh": "Wat is een voordeel van de inboedelverzekering voor de familie?",
+   "ctx": "Familie De Vries heeft een inboedel van 20 000 euro. De kans op brand of inbraak is volgens de verzekeraar 1% per jaar en de gemiddelde schade is dan 8 000 euro. De inboedelverzekering kost 120 euro premie per jaar. Zonder verzekering draagt de familie een schade geheel zelf. De verwachte schade is 0,01 × 8 000 = 80 euro per jaar."
+  },
+  {
+   "v": "Welk nadeel heeft de verzekering voor de familie als er geen schade is?",
+   "o": [
+    "de premie is betaald zonder dat er iets wordt uitgekeerd",
+    "de familie moet de schade zelf betalen (verkeerde bewerking)",
+    "de familie krijgt de spullen niet terug (eenheid vergeten)",
+    "er is geen nadeel (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Bij een opleiding zet je de kosten, inclusief gemiste inkomsten, tegenover de opbrengsten later, en je weegt ook niet-financiële overwegingen mee. Verzekeren draagt een groot risico over aan de verzekeraar tegen een vaste premie.",
+   "uo": [
+    "Klopt: de premie betaal je elk jaar, ook zonder schade.",
+    "Koos je de familie moet de schade zelf betalen (verkeerde bewerking)? Dan denk je dat de verzekering niet dekt. Zonder schade is er niets te betalen.",
+    "Koos je de familie krijgt de spullen niet terug (eenheid vergeten)? Dan denk je dat spullen niet vergoed worden. Er is hier geen schade. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je er is geen nadeel (andere stap)? Dan denk je dat een premie niets kost. De premie is een vaste uitgave. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk nadeel heeft de verzekering voor de familie als er geen schade is?",
+   "ctx": "Familie De Vries heeft een inboedel van 20 000 euro. De kans op brand of inbraak is volgens de verzekeraar 1% per jaar en de gemiddelde schade is dan 8 000 euro. De inboedelverzekering kost 120 euro premie per jaar. Zonder verzekering draagt de familie een schade geheel zelf. De verwachte schade is 0,01 × 8 000 = 80 euro per jaar."
+  },
+  {
+   "v": "Bij het overlijden van de verzekerde krijgt zijn partner een bedrag uitgekeerd. Welke verzekering is dit?",
+   "o": [
+    "een schadeverzekering",
+    "een inboedelverzekering",
+    "een levensverzekering",
+    "een autoverzekering"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 3,
+   "u": "Bij een opleiding zet je de kosten, inclusief gemiste inkomsten, tegenover de opbrengsten later, en je weegt ook niet-financiële overwegingen mee. Verzekeren draagt een groot risico over aan de verzekeraar tegen een vaste premie.",
+   "uo": [
+    "Koos je een schadeverzekering? Dan denk je aan geleden schade aan spullen of aan een ander. Bij overlijden keert een levensverzekering uit.",
+    "Koos je een inboedelverzekering? Dan denk je aan de spullen in huis. Een inboedelverzekering vergoedt geen overlijden.",
+    "Klopt: een levensverzekering keert uit bij overlijden.",
+    "Koos je een autoverzekering? Dan denk je aan een voertuig. Een autoverzekering dekt schade aan of door de auto. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bij het overlijden van de verzekerde krijgt zijn partner een bedrag uitgekeerd. Welke verzekering is dit?",
+   "ctx": "Een schadeverzekering vergoedt geleden schade, zoals schade door brand, diefstal of een ongeluk waarbij je schade aan een ander veroorzaakt. Een levensverzekering keert uit als de verzekerde overlijdt, en soms ook als hij op de einddatum nog leeft, bijvoorbeeld om nabestaanden financieel te helpen. Voor beide betaal je een premie."
+  },
+  {
+   "v": "Welk gevolg heeft een hoger eigen risico meestal voor de premie?",
+   "o": [
+    "de premie wordt hoger",
+    "de premie wordt lager",
+    "de premie blijft hetzelfde",
+    "de premie vervalt"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Bij een opleiding zet je de kosten, inclusief gemiste inkomsten, tegenover de opbrengsten later, en je weegt ook niet-financiële overwegingen mee. Verzekeren draagt een groot risico over aan de verzekeraar tegen een vaste premie.",
+   "uo": [
+    "Koos je de premie wordt hoger? Dan denk je dat meer eigen risico duurder is. De verzekerde draagt meer zelf, dus de premie is lager.",
+    "Klopt: de verzekeraar hoeft minder uit te keren, dus kan de premie lager zijn.",
+    "Koos je de premie blijft hetzelfde? Dan denk je dat het eigen risico niets uitmaakt. De premie hangt ervan af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de premie vervalt? Dan denk je dat de premie dan verdwijnt. Je blijft premie betalen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk gevolg heeft een hoger eigen risico meestal voor de premie?",
+   "ctx": "Bij een eigen risico betaalt de verzekerde een deel van de schade zelf. Bij een eigen risico van 200 euro en een schade van 1 000 euro betaalt de verzekeraar 800 euro. Een hoger eigen risico geeft meestal een lagere premie, omdat de verzekeraar minder vaak en minder hoeft uit te keren."
+  },
+  {
+   "v": "Na hoeveel jaar werken verdient Sanne haar totale kosten ongeveer terug?",
+   "o": [
+    "ongeveer 1 jaar (verkeerde bewerking)",
+    "4 jaar (eenheid vergeten)",
+    "3 jaar (andere stap)",
+    "ongeveer 9 jaar"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 0,
+   "u": "Bij een opleiding zet je de kosten, inclusief gemiste inkomsten, tegenover de opbrengsten later, en je weegt ook niet-financiële overwegingen mee. Verzekeren draagt een groot risico over aan de verzekeraar tegen een vaste premie.",
+   "uo": [
+    "Koos je ongeveer 1 jaar (verkeerde bewerking)? Dan tel je alleen de studiekosten mee. De gemiste inkomsten horen ook bij de kosten. Zo hoort het: de kosten zijn 12 400 + 96 000 = 108 400 en 108 400 : 12 000 is ongeveer 9.",
+    "Koos je 4 jaar (eenheid vergeten)? Dan neem je de duur van de studie. De terugverdientijd is kosten gedeeld door extra inkomen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 3 jaar (andere stap)? Dan rekent je met een te laag bedrag. Kosten 108 400 gedeeld door 12 000 is ongeveer 9. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: de kosten zijn 12 400 + 96 000 = 108 400 en 108 400 : 12 000 is ongeveer 9."
+   ],
+   "uh": "Na hoeveel jaar werken verdient Sanne haar totale kosten ongeveer terug?",
+   "ctx": "Sanne twijfelt tussen direct werken voor 24 000 euro per jaar en vier jaar hbo studeren. Tijdens de studie betaalt ze per jaar 2 500 euro collegegeld en 600 euro aan boeken en ze verdient niets. Na haar studie verwacht ze 36 000 euro per jaar te verdienen. Ze beschouwt de opleiding als een investering."
+  },
+  {
+   "v": "Een klasgenoot zegt dat de gemiddelde inkomsten die Sanne misloopt niet bij de kosten horen. Wat klopt?",
+   "o": [
+    "ze horen wel bij de kosten, want ze geeft ze op door te studeren",
+    "ze horen niet bij de kosten, want ze betaalt ze niet uit",
+    "ze horen alleen bij de opbrengst",
+    "ze tellen alleen mee als ze meer dan 100 000 zijn"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 0,
+   "u": "Bij een opleiding zet je de kosten, inclusief gemiste inkomsten, tegenover de opbrengsten later, en je weegt ook niet-financiële overwegingen mee. Verzekeren draagt een groot risico over aan de verzekeraar tegen een vaste premie.",
+   "uo": [
+    "Klopt: de gemiste inkomsten zijn kosten van de keuze.",
+    "Koos je ze horen niet bij de kosten, want ze betaalt ze niet uit? Dan denk je dat alleen betaalde bedragen kosten zijn. Gemiste inkomsten zijn ook een offer.",
+    "Koos je ze horen alleen bij de opbrengst? Dan denk je dat het opbrengsten zijn. Het zijn juist gemiste inkomsten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze tellen alleen mee als ze meer dan 100 000 zijn? Dan denk je dat er een grens is. Ze tellen altijd mee. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een klasgenoot zegt dat de gemiddelde inkomsten die Sanne misloopt niet bij de kosten horen. Wat klopt?",
+   "ctx": "Sanne twijfelt tussen direct werken voor 24 000 euro per jaar en vier jaar hbo studeren. Tijdens de studie betaalt ze per jaar 2 500 euro collegegeld en 600 euro aan boeken en ze verdient niets. Na haar studie verwacht ze 36 000 euro per jaar te verdienen. Ze beschouwt de opleiding als een investering."
+  },
+  {
+   "v": "Daans ouders letten alleen op het salaris. Waarom is dat geen volledige afweging?",
+   "o": [
+    "omdat salaris geen rol speelt bij een opleiding",
+    "omdat de ouders de opleiding betalen",
+    "niet-financiële overwegingen zoals interesse en werkplezier tellen ook mee",
+    "omdat een opleiding altijd gratis is"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 1,
+   "u": "Bij een opleiding zet je de kosten, inclusief gemiste inkomsten, tegenover de opbrengsten later, en je weegt ook niet-financiële overwegingen mee. Verzekeren draagt een groot risico over aan de verzekeraar tegen een vaste premie.",
+   "uo": [
+    "Koos je omdat salaris geen rol speelt bij een opleiding? Dan denk je dat salaris niet telt. Het is wel een belangrijke financiële overweging.",
+    "Koos je omdat de ouders de opleiding betalen? Dan denk je dat de betaler beslist. Het gaat om de afweging van de keuze zelf.",
+    "Klopt: een opleiding kies je niet alleen op geld. Dit is de juiste stap in de som.",
+    "Koos je omdat een opleiding altijd gratis is? Dan denk je dat een opleiding niets kost. Er zijn kosten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Daans ouders letten alleen op het salaris. Waarom is dat geen volledige afweging?",
+   "ctx": "Daan kiest tussen een opleiding tot loodgieter en tot fysiotherapeut. De opleiding tot fysiotherapeut duurt langer en geeft later een hoger salaris, de opleiding tot loodgieter geeft sneller inkomen. Daan zegt dat hij sporten het leukst vindt. Zijn ouders letten vooral op het salaris. In zijn regio zijn er tekorten aan zorgverleners en aan vakmensen."
+  },
+  {
+   "v": "Welk gevolg hebben meer hoogopgeleiden voor de overheid?",
+   "o": [
+    "minder belastingopbrengsten",
+    "meer belastingopbrengsten en minder uitkeringen",
+    "meer werkloosheid",
+    "hogere premies voor schadeverzekeringen"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "Bij een opleiding zet je de kosten, inclusief gemiste inkomsten, tegenover de opbrengsten later, en je weegt ook niet-financiële overwegingen mee. Verzekeren draagt een groot risico over aan de verzekeraar tegen een vaste premie.",
+   "uo": [
+    "Koos je minder belastingopbrengsten? Dan denk je dat hogere inkomens minder belasting geven. Ze geven juist meer. Zo hoort het: hogere inkomens en minder werkloosheid verbeteren de overheidsfinanciën.",
+    "Klopt: hogere inkomens en minder werkloosheid verbeteren de overheidsfinanciën.",
+    "Koos je meer werkloosheid? Dan denk je dat opleiding werkloosheid verhoogt. Gemiddeld is de werkloosheid lager. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je hogere premies voor schadeverzekeringen? Dan denk je aan verzekeren. Het gaat om belasting en uitkeringen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk gevolg hebben meer hoogopgeleiden voor de overheid?",
+   "ctx": "Een hogere opleiding levert voor een individu meestal een hoger inkomen en meer kans op werk op, maar kost tijd en geld. Voor de samenleving geeft een goed opgeleide bevolking minder werkloosheid, meer belastingopbrengsten en meer kennis en innovatie, waardoor de overheid meer kan uitgeven aan bijvoorbeeld zorg en onderwijs."
+  },
+  {
+   "v": "De premie is 120 euro en de verwachte schade 80 euro. Waarom verzekert de familie zich toch?",
+   "o": [
+    "omdat de premie lager is dan de verwachte schade",
+    "omdat verzekeren de kans op brand kleiner maakt",
+    "omdat de verzekeraar nooit winst maakt",
+    "een schade van 8 000 euro is een groot risico dat ze niet zelf willen dragen"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Bij een opleiding zet je de kosten, inclusief gemiste inkomsten, tegenover de opbrengsten later, en je weegt ook niet-financiële overwegingen mee. Verzekeren draagt een groot risico over aan de verzekeraar tegen een vaste premie.",
+   "uo": [
+    "Koos je omdat de premie lager is dan de verwachte schade? Dan denk je dat de premie goedkoper is. De premie is hoger dan de verwachte schade.",
+    "Koos je omdat verzekeren de kans op brand kleiner maakt? Dan denk je dat de kans kleiner wordt. De kans blijft gelijk.",
+    "Koos je omdat de verzekeraar nooit winst maakt? Dan denk je dat er geen winst is. De verzekeraar heeft kosten en winst, dus de premie is hoger.",
+    "Klopt: verzekeren draagt een groot risico over tegen een vaste, kleine premie."
+   ],
+   "uh": "De premie is 120 euro en de verwachte schade 80 euro. Waarom verzekert de familie zich toch?",
+   "ctx": "Familie De Vries heeft een inboedel van 20 000 euro. De kans op brand of inbraak is volgens de verzekeraar 1% per jaar en de gemiddelde schade is dan 8 000 euro. De inboedelverzekering kost 120 euro premie per jaar. Zonder verzekering draagt de familie een schade geheel zelf. De verwachte schade is 0,01 × 8 000 = 80 euro per jaar."
+  },
+  {
+   "v": "De schade is 2 300 euro en het eigen risico is 500 euro. Hoeveel keert de verzekeraar uit?",
+   "o": [
+    "1 800 euro",
+    "500 euro",
+    "2 300 euro",
+    "2 800 euro"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Bij een opleiding zet je de kosten, inclusief gemiste inkomsten, tegenover de opbrengsten later, en je weegt ook niet-financiële overwegingen mee. Verzekeren draagt een groot risico over aan de verzekeraar tegen een vaste premie.",
+   "uo": [
+    "Klopt: 2 300 − 500 = 1 800 euro, dus het antwoord is 1 800 euro.",
+    "Koos je 500 euro? Dan neem je het eigen risico. De uitkering is de schade min het eigen risico. Zo hoort het: 2 300 − 500 = 1 800 euro.",
+    "Koos je 2 300 euro? Dan vergeet je het eigen risico. De verzekerde betaalt eerst 500 euro zelf. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 2 800 euro? Dan tel je het eigen risico erbij op. Je moet het aftrekken. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "De schade is 2 300 euro en het eigen risico is 500 euro. Hoeveel keert de verzekeraar uit?",
+   "ctx": "Bij een eigen risico betaalt de verzekerde een deel van de schade zelf. Bij een eigen risico van 200 euro en een schade van 1 000 euro betaalt de verzekeraar 800 euro. Een hoger eigen risico geeft meestal een lagere premie, omdat de verzekeraar minder vaak en minder hoeft uit te keren."
+  },
+  {
+   "v": "Welk verschil bestaat er tussen een levensverzekering en een schadeverzekering?",
+   "o": [
+    "een levensverzekering vergoedt schade aan spullen, een schadeverzekering keert uit bij overlijden",
+    "er is geen verschil, beide keren uit bij overlijden",
+    "een levensverzekering keert uit bij overlijden, een schadeverzekering vergoedt geleden schade",
+    "bij een levensverzekering betaal je geen premie"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Bij een opleiding zet je de kosten, inclusief gemiste inkomsten, tegenover de opbrengsten later, en je weegt ook niet-financiële overwegingen mee. Verzekeren draagt een groot risico over aan de verzekeraar tegen een vaste premie.",
+   "uo": [
+    "Koos je een levensverzekering vergoedt schade aan spullen, een schadeverzekering keert uit bij overlijden? Dan draai je de twee om. De levensverzekering keert uit bij overlijden.",
+    "Koos je er is geen verschil, beide keren uit bij overlijden? Dan denk je dat ze hetzelfde dekken. Een schadeverzekering vergoedt schade.",
+    "Klopt: de twee verzekeren een ander risico, dus het antwoord is een levensverzekering keert uit bij overlijden, een schadeverzekering vergoedt geleden schade.",
+    "Koos je bij een levensverzekering betaal je geen premie? Dan denk je dat er geen premie is. Bij beide betaal je premie."
+   ],
+   "uh": "Welk verschil bestaat er tussen een levensverzekering en een schadeverzekering?",
+   "ctx": "Een schadeverzekering vergoedt geleden schade, zoals schade door brand, diefstal of een ongeluk waarbij je schade aan een ander veroorzaakt. Een levensverzekering keert uit als de verzekerde overlijdt, en soms ook als hij op de einddatum nog leeft, bijvoorbeeld om nabestaanden financieel te helpen. Voor beide betaal je een premie."
+  },
+  {
+   "v": "Familie De Vries betaalt 10 jaar premie zonder schade. Hoeveel premie is dat in totaal?",
+   "o": [
+    "12 000 euro",
+    "1 200 euro",
+    "800 euro",
+    "80 000 euro"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Bij een opleiding zet je de kosten, inclusief gemiste inkomsten, tegenover de opbrengsten later, en je weegt ook niet-financiële overwegingen mee. Verzekeren draagt een groot risico over aan de verzekeraar tegen een vaste premie.",
+   "uo": [
+    "Koos je 12 000 euro? Dan zet je twee nullen te veel. 10 · 120 is 1 200. Zo hoort het: 10 · 120 = 1 200 euro.",
+    "Klopt: 10 · 120 = 1 200 euro, dus het antwoord is 1 200 euro.",
+    "Koos je 800 euro? Dan neem je de verwachte schade over tien jaar. Gevraagd is de betaalde premie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 80 000 euro? Dan neem je de schade maal tien. Gevraagd is de betaalde premie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Familie De Vries betaalt 10 jaar premie zonder schade. Hoeveel premie is dat in totaal?",
+   "ctx": "Familie De Vries heeft een inboedel van 20 000 euro. De kans op brand of inbraak is volgens de verzekeraar 1% per jaar en de gemiddelde schade is dan 8 000 euro. De inboedelverzekering kost 120 euro premie per jaar. Zonder verzekering draagt de familie een schade geheel zelf. De verwachte schade is 0,01 × 8 000 = 80 euro per jaar."
+  },
+  {
+   "v": "Sanne werkt 20 jaar met 12 000 euro per jaar extra. Hoeveel is dat meer dan haar kosten van 108 400 euro?",
+   "o": [
+    "240 000 euro",
+    "108 400 euro",
+    "12 000 euro",
+    "131 600 euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Bij een opleiding zet je de kosten, inclusief gemiste inkomsten, tegenover de opbrengsten later, en je weegt ook niet-financiële overwegingen mee. Verzekeren draagt een groot risico over aan de verzekeraar tegen een vaste premie.",
+   "uo": [
+    "Koos je 240 000 euro? Dan neem je alleen het extra inkomen. Je moet er de kosten van aftrekken. Zo hoort het: 20 · 12 000 = 240 000 en 240 000 − 108 400 = 131 600 euro.",
+    "Koos je 108 400 euro? Dan neem je alleen de kosten. Je moet het extra inkomen er tegenover zetten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 12 000 euro? Dan neem je het extra inkomen van één jaar. Het gaat om 20 jaar. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 20 · 12 000 = 240 000 en 240 000 − 108 400 = 131 600 euro."
+   ],
+   "uh": "Sanne werkt 20 jaar met 12 000 euro per jaar extra. Hoeveel is dat meer dan haar kosten van 108 400 euro?",
+   "ctx": "Sanne twijfelt tussen direct werken voor 24 000 euro per jaar en vier jaar hbo studeren. Tijdens de studie betaalt ze per jaar 2 500 euro collegegeld en 600 euro aan boeken en ze verdient niets. Na haar studie verwacht ze 36 000 euro per jaar te verdienen. Ze beschouwt de opleiding als een investering."
+  },
+  {
+   "v": "Welke uitspraak plaatst de voordelen bij de juiste partij?",
+   "o": [
+    "een hoger inkomen is een voordeel voor het individu, meer belastingopbrengst voor de samenleving",
+    "een hoger inkomen is een voordeel voor de samenleving, meer belastingopbrengst voor het individu",
+    "beide voordelen gelden alleen voor het individu",
+    "beide voordelen gelden alleen voor de samenleving"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 1,
+   "u": "Bij een opleiding zet je de kosten, inclusief gemiste inkomsten, tegenover de opbrengsten later, en je weegt ook niet-financiële overwegingen mee. Verzekeren draagt een groot risico over aan de verzekeraar tegen een vaste premie.",
+   "uo": [
+    "Klopt: het individu verdient meer en de overheid ontvangt meer belasting.",
+    "Koos je een hoger inkomen is een voordeel voor de samenleving, meer belastingopbrengst voor het individu? Dan draai je de partijen om. Het inkomen gaat naar het individu.",
+    "Koos je beide voordelen gelden alleen voor het individu? Dan denk je dat de samenleving niets heeft aan opleiding. Belasting komt bij de overheid.",
+    "Koos je beide voordelen gelden alleen voor de samenleving? Dan denk je dat het individu niets verdient. Een hoger inkomen is voor het individu."
+   ],
+   "uh": "Welke uitspraak plaatst de voordelen bij de juiste partij?",
+   "ctx": "Een hogere opleiding levert voor een individu meestal een hoger inkomen en meer kans op werk op, maar kost tijd en geld. Voor de samenleving geeft een goed opgeleide bevolking minder werkloosheid, meer belastingopbrengsten en meer kennis en innovatie, waardoor de overheid meer kan uitgeven aan bijvoorbeeld zorg en onderwijs."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Sanne kiest tussen direct werken voor 24 000 euro per jaar en vier jaar hbo studeren. De studie kost 2 500 euro collegegeld en 600 euro boeken per jaar. Na de studie verdient ze 36 000 euro per jaar. Ze wil de opleiding als investering beoordelen met alle kosten, ook de gemiste inkomsten.",
+   "v": "Bereken de totale kosten van de studie en de terugverdientijd na afstuderen.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Studiekosten 4 · 3 100 = 12 400 euro (1p). Gemiste inkomsten 4 · 24 000 = 96 000 euro, totaal 108 400 euro (1p). Terugverdientijd 108 400 : 12 000 is ongeveer 9 jaar (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Daan kiest tussen een opleiding tot loodgieter en tot fysiotherapeut. Zijn ouders letten alleen op het salaris maar Daan zegt dat hij sporten het leukst vindt. Een adviseur zegt dat een opleidingskeuze zowel financiële als niet-financiële overwegingen heeft.",
+   "v": "Noem een financiële en een niet-financiële overweging van Daan.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Financieel: het salaris of de kosten en duur van de opleiding (1p). Niet-financieel: interesse of werkplezier, zoals sporten (1p). Beide horen in de afweging (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een hogere opleiding levert een individu een hoger inkomen en meer kans op werk op en geeft de samenleving meer belastingopbrengsten en meer kennis. De gemeente wil weten waarom studeren niet alleen een zaak van de student is en vraagt een leerling dat uit te leggen.",
+   "v": "Leg uit waarom opleiding ook voor de samenleving belangrijk is.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Hogere opleiding geeft meer inkomen en dus meer belasting (1p). Minder werkloosheid en uitkeringen (1p). Meer kennis en innovatie (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Familie De Vries heeft een inboedel van 20 000 euro. De kans op brand of inbraak is 1% per jaar met een gemiddelde schade van 8 000 euro. De inboedelverzekering kost 120 euro premie per jaar. De familie twijfelt of verzekeren verstandig is.",
+   "v": "Bereken de verwachte schade en leg uit waarom verzekeren toch verstandig kan zijn.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Verwachte schade 0,01 · 8 000 = 80 euro (1p). De premie van 120 euro is hoger dan 80 euro (1p). Een schade van 8 000 euro is een groot risico dat ze liever overdragen (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Bij een schade van 1 000 euro heeft Pieter een verzekering met een eigen risico van 200 euro. Zijn zus heeft een levensverzekering waarbij haar partner bij overlijden een bedrag krijgt. Pieter vraagt zich af wat het verschil is tussen die twee verzekeringen.",
+   "v": "Bereken de uitkering voor Pieter en noem het verschil tussen de verzekeringen.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Uitkering 1 000 − 200 = 800 euro (1p). Schadeverzekering vergoedt geleden schade (1p). Levensverzekering keert uit bij overlijden (1p)."
+  }
+ ]
+}
