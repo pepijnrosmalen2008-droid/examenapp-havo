@@ -142993,6 +142993,688 @@ var VAKKEN = [
         "u": "Belastingvoordeel 30% van 12 000 = 3 600 euro (1p). Bij lineair daalt de interest elk jaar (1p). Daardoor daalt het belastingvoordeel ook (1p)."
        }
       ]
+     },
+     {
+      "id": "B6",
+      "lo": "be.B.6",
+      "gs": 2,
+      "naam": "De financiële gevolgen van samenwonen, trouwen en scheiden",
+      "beschrijving": "Je legt uit welke financiële en wettelijke gevolgen samenwonen, trouwen en een geregistreerd partnerschap hebben, rekent een verdeling bij scheiding uit en kent kinderalimentatie, partneralimentatie en pensioenrechten.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Samenwonen en samenlevingscontract",
+       "Trouwen en geregistreerd partnerschap",
+       "Gemeenschap van goederen en huwelijkse voorwaarden",
+       "Verdelen bij scheiding",
+       "Alimentatie en pensioen"
+      ],
+      "sam": "Samenwonen zonder samenlevingscontract geeft geen wettelijke rechten; trouwen of een geregistreerd partnerschap wel. Standaard geldt een beperkte gemeenschap van goederen, die bij scheiding in gelijke delen wordt verdeeld, terwijl bezit van voor het huwelijk en erfenissen privé blijven. Alimentatie hangt af van behoefte en draagkracht en pensioen wordt in principe gedeeld.",
+      "begrippen": [
+       {
+        "t": "Samenlevingscontract",
+        "d": "Een overeenkomst waarin samenwonenden afspraken vastleggen over bezittingen, schulden en kosten."
+       },
+       {
+        "t": "Geregistreerd partnerschap",
+        "d": "Een formele relatie met wettelijke rechten en plichten, vergelijkbaar met een huwelijk."
+       },
+       {
+        "t": "Huwelijk",
+        "d": "Een formele relatie met wettelijke rechten en plichten."
+       },
+       {
+        "t": "Beperkte gemeenschap van goederen",
+        "d": "Wat tijdens het huwelijk wordt verdiend is gemeenschappelijk, wat je voor het huwelijk had en erft is privé."
+       },
+       {
+        "t": "Huwelijkse voorwaarden",
+        "d": "Afspraken bij de notaris die afwijken van de wettelijke gemeenschap van goederen."
+       },
+       {
+        "t": "Partnerschapsvoorwaarden",
+        "d": "Huwelijkse voorwaarden voor een geregistreerd partnerschap."
+       },
+       {
+        "t": "Scheiden",
+        "d": "Het beëindigen van een huwelijk of partnerschap, bij een huwelijk via de rechtbank."
+       },
+       {
+        "t": "Kinderalimentatie",
+        "d": "Bijdrage in de kosten van opvoeding en verzorging van kinderen."
+       },
+       {
+        "t": "Partneralimentatie",
+        "d": "Bijdrage in het levensonderhoud van de ex-partner."
+       },
+       {
+        "t": "Partnerpensioen",
+        "d": "Het pensioen dat een partner ontvangt na overlijden van de pensioenspaarder."
+       },
+       {
+        "t": "Draagkracht",
+        "d": "Wat iemand financieel kan betalen."
+       },
+       {
+        "t": "Privévermogen",
+        "d": "Bezittingen die niet in de gemeenschap vallen, zoals een erfenis."
+       }
+      ],
+      "sv": [
+       {
+        "v": "Wat leg je vast in een samenlevingscontract?",
+        "o": [
+         "de verdeling van de erfenis van ouders (verkeerde bewerking)",
+         "afspraken over bezittingen, schulden en de huishouding",
+         "de hoogte van de alimentatie (eenheid vergeten)",
+         "de verplichting om te trouwen (andere stap)"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 0,
+        "u": "Samenwonen zonder contract geeft geen wettelijke rechten, trouwen en een geregistreerd partnerschap wel. Standaard geldt een beperkte gemeenschap van goederen die bij scheiding in gelijke delen wordt verdeeld, met privé wat je voor het huwelijk had en erfde. Alimentatie hangt af van behoefte en draagkracht.",
+        "uo": [
+         "Koos je de verdeling van de erfenis van ouders (verkeerde bewerking)? Dan denk je aan erfrecht. Het contract regelt afspraken tussen de partners.",
+         "Klopt: het contract regelt de financiën van twee samenwonende partners.",
+         "Koos je de hoogte van de alimentatie (eenheid vergeten)? Dan denk je aan scheiden. Het contract regelt afspraken over bezittingen en schulden.",
+         "Koos je de verplichting om te trouwen (andere stap)? Dan denk je aan huwelijk. Samenwonen blijft een eigen vorm. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat leg je vast in een samenlevingscontract?"
+       },
+       {
+        "v": "Welke twee relatievormen geven wettelijke rechten en plichten tegenover elkaar?",
+        "o": [
+         "samenwonen en een vriendschap (verkeerde bewerking)",
+         "samenwonen zonder contract en trouwen (eenheid vergeten)",
+         "samenwonen met een huisdier (andere stap)",
+         "trouwen en een geregistreerd partnerschap"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 1,
+        "u": "Samenwonen zonder contract geeft geen wettelijke rechten, trouwen en een geregistreerd partnerschap wel. Standaard geldt een beperkte gemeenschap van goederen die bij scheiding in gelijke delen wordt verdeeld, met privé wat je voor het huwelijk had en erfde. Alimentatie hangt af van behoefte en draagkracht.",
+        "uo": [
+         "Koos je samenwonen en een vriendschap (verkeerde bewerking)? Dan denk je dat samenwonen wettelijke rechten geeft. Zonder contract is dat niet zo.",
+         "Koos je samenwonen zonder contract en trouwen (eenheid vergeten)? Dan denk je dat samenwonen zonder contract rechten geeft. Dat is niet het geval.",
+         "Koos je samenwonen met een huisdier (andere stap)? Dan denk je aan iets anders. Het gaat om relatievormen met rechten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: beide zijn formele relaties met rechten en plichten."
+        ],
+        "uh": "Welke twee relatievormen geven wettelijke rechten en plichten tegenover elkaar?"
+       },
+       {
+        "v": "Welke gemeenschap van goederen geldt standaard bij trouwen?",
+        "o": [
+         "beperkte gemeenschap van goederen",
+         "geen enkele gemeenschap (verkeerde bewerking)",
+         "alleen gemeenschap van schulden (eenheid vergeten)",
+         "scheiding van goederen (andere stap)"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 2,
+        "u": "Samenwonen zonder contract geeft geen wettelijke rechten, trouwen en een geregistreerd partnerschap wel. Standaard geldt een beperkte gemeenschap van goederen die bij scheiding in gelijke delen wordt verdeeld, met privé wat je voor het huwelijk had en erfde. Alimentatie hangt af van behoefte en draagkracht.",
+        "uo": [
+         "Klopt: privé blijft wat je voor het huwelijk had en erft.",
+         "Koos je geen enkele gemeenschap (verkeerde bewerking)? Dan denk je dat er standaard geen gemeenschap is. Er is een beperkte gemeenschap. Zo hoort het: privé blijft wat je voor het huwelijk had en erft.",
+         "Koos je alleen gemeenschap van schulden (eenheid vergeten)? Dan denk je dat alleen schulden gedeeld worden. Er is een gemeenschap van goederen.",
+         "Koos je scheiding van goederen (andere stap)? Dan noem je de afwijking met huwelijkse voorwaarden. De standaard is beperkte gemeenschap."
+        ],
+        "uh": "Welke gemeenschap van goederen geldt standaard bij trouwen?"
+       },
+       {
+        "v": "Wat kun je met huwelijkse voorwaarden regelen?",
+        "o": [
+         "de hoogte van de belasting (verkeerde bewerking)",
+         "het aantal kinderen (eenheid vergeten)",
+         "afwijken van de wettelijke gemeenschap van goederen",
+         "de duur van het huwelijk (andere stap)"
+        ],
+        "c": 2,
+        "d": 1,
+        "s": 2,
+        "u": "Samenwonen zonder contract geeft geen wettelijke rechten, trouwen en een geregistreerd partnerschap wel. Standaard geldt een beperkte gemeenschap van goederen die bij scheiding in gelijke delen wordt verdeeld, met privé wat je voor het huwelijk had en erfde. Alimentatie hangt af van behoefte en draagkracht.",
+        "uo": [
+         "Koos je de hoogte van de belasting (verkeerde bewerking)? Dan denk je aan de overheid. Huwelijkse voorwaarden regelen eigendom. Zo hoort het: je kunt zelf afspreken wat van wie is.",
+         "Koos je het aantal kinderen (eenheid vergeten)? Dan denk je aan gezinsplanning. Huwelijkse voorwaarden regelen eigendom. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: je kunt zelf afspreken wat van wie is, dus het antwoord is afwijken van de wettelijke gemeenschap van goederen.",
+         "Koos je de duur van het huwelijk (andere stap)? Dan denk je aan de looptijd. Huwelijkse voorwaarden regelen eigendom. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat kun je met huwelijkse voorwaarden regelen?"
+       },
+       {
+        "v": "Hoe noem je de bijdrage in de kosten van opvoeding en verzorging van kinderen na een scheiding?",
+        "o": [
+         "partneralimentatie",
+         "kinderalimentatie",
+         "partnerpensioen",
+         "hypotheekrenteaftrek"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 4,
+        "u": "Samenwonen zonder contract geeft geen wettelijke rechten, trouwen en een geregistreerd partnerschap wel. Standaard geldt een beperkte gemeenschap van goederen die bij scheiding in gelijke delen wordt verdeeld, met privé wat je voor het huwelijk had en erfde. Alimentatie hangt af van behoefte en draagkracht.",
+        "uo": [
+         "Koos je partneralimentatie? Dan noem je de bijdrage aan de ex-partner. Voor de kinderen is het kinderalimentatie. Zo hoort het: dit is een vaste bijdrage voor de kinderen.",
+         "Klopt: dit is een vaste bijdrage voor de kinderen. Dit is de juiste stap in de som.",
+         "Koos je partnerpensioen? Dan noem je het pensioen na overlijden. Voor de kinderen is het kinderalimentatie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je hypotheekrenteaftrek? Dan denk je aan een belastingvoordeel. Voor de kinderen is het kinderalimentatie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe noem je de bijdrage in de kosten van opvoeding en verzorging van kinderen na een scheiding?"
+       },
+       {
+        "v": "Hoe noem je de bijdrage in het levensonderhoud van de ex-partner na een scheiding?",
+        "o": [
+         "kinderalimentatie",
+         "partnerpensioen",
+         "samenlevingscontract",
+         "partneralimentatie"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 4,
+        "u": "Samenwonen zonder contract geeft geen wettelijke rechten, trouwen en een geregistreerd partnerschap wel. Standaard geldt een beperkte gemeenschap van goederen die bij scheiding in gelijke delen wordt verdeeld, met privé wat je voor het huwelijk had en erfde. Alimentatie hangt af van behoefte en draagkracht.",
+        "uo": [
+         "Koos je kinderalimentatie? Dan noem je de bijdrage voor de kinderen. Voor de ex-partner is het partneralimentatie. Zo hoort het: dit is een bijdrage aan de ex-partner.",
+         "Koos je partnerpensioen? Dan noem je het pensioen na overlijden. Voor de ex-partner is het partneralimentatie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je samenlevingscontract? Dan denk je aan afspraken tijdens samenwonen. Het gaat om alimentatie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: dit is een bijdrage aan de ex-partner, dus het antwoord is partneralimentatie."
+        ],
+        "uh": "Hoe noem je de bijdrage in het levensonderhoud van de ex-partner na een scheiding?"
+       },
+       {
+        "v": "Hoe noem je het pensioen dat een partner ontvangt na het overlijden van de pensioenspaarder?",
+        "o": [
+         "partnerpensioen",
+         "kinderalimentatie",
+         "ouderdomspensioen",
+         "hypotheekrente"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 4,
+        "u": "Samenwonen zonder contract geeft geen wettelijke rechten, trouwen en een geregistreerd partnerschap wel. Standaard geldt een beperkte gemeenschap van goederen die bij scheiding in gelijke delen wordt verdeeld, met privé wat je voor het huwelijk had en erfde. Alimentatie hangt af van behoefte en draagkracht.",
+        "uo": [
+         "Klopt: dit pensioen gaat naar de overblijvende partner.",
+         "Koos je kinderalimentatie? Dan noem je de bijdrage voor kinderen. Het pensioen voor de partner is het partnerpensioen.",
+         "Koos je ouderdomspensioen? Dan noem je het pensioen voor de spaarder zelf. Voor de partner is het partnerpensioen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je hypotheekrente? Dan denk je aan een lening. Het gaat om een pensioen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe noem je het pensioen dat een partner ontvangt na het overlijden van de pensioenspaarder?"
+       },
+       {
+        "v": "Wat geldt zonder samenlevingscontract bij het overlijden van een van de partners?",
+        "o": [
+         "de overblijvende partner erft alles (verkeerde bewerking)",
+         "de overblijvende partner krijgt alimentatie (eenheid vergeten)",
+         "de overblijvende partner erft niet automatisch",
+         "de gemeente regelt de erfenis (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 0,
+        "u": "Samenwonen zonder contract geeft geen wettelijke rechten, trouwen en een geregistreerd partnerschap wel. Standaard geldt een beperkte gemeenschap van goederen die bij scheiding in gelijke delen wordt verdeeld, met privé wat je voor het huwelijk had en erfde. Alimentatie hangt af van behoefte en draagkracht.",
+        "uo": [
+         "Koos je de overblijvende partner erft alles (verkeerde bewerking)? Dan denk je dat samenwonen hetzelfde is als trouwen. Er is geen automatisch erfrecht.",
+         "Koos je de overblijvende partner krijgt alimentatie (eenheid vergeten)? Dan denk je aan scheiden. Alimentatie is bij overlijden niet aan de orde.",
+         "Klopt: samenwonen geeft geen wettelijk erfrecht. Dit is de juiste stap in de som.",
+         "Koos je de gemeente regelt de erfenis (andere stap)? Dan denk je dat de gemeente beslist. Zonder afspraken erft de partner niet automatisch."
+        ],
+        "uh": "Wat geldt zonder samenlevingscontract bij het overlijden van een van de partners?",
+        "ctx": "Bart en Lisa wonen samen zonder samenlevingscontract. Ze hebben geen wettelijke afspraken over hun huishouding. Bij het overlijden van een van beiden erft de ander niet automatisch, en bij uit elkaar gaan is er geen wettelijke verdeling. Een samenlevingscontract legt afspraken vast over bezittingen, schulden en kosten van de huishouding."
+       },
+       {
+        "v": "Waarom is een samenlevingscontract voor Bart en Lisa verstandig?",
+        "o": [
+         "omdat ze dan getrouwd zijn (verkeerde bewerking)",
+         "de afspraken over bezittingen en schulden staan vast",
+         "omdat ze dan geen belasting betalen (eenheid vergeten)",
+         "omdat de wet dan alles regelt (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 0,
+        "u": "Samenwonen zonder contract geeft geen wettelijke rechten, trouwen en een geregistreerd partnerschap wel. Standaard geldt een beperkte gemeenschap van goederen die bij scheiding in gelijke delen wordt verdeeld, met privé wat je voor het huwelijk had en erfde. Alimentatie hangt af van behoefte en draagkracht.",
+        "uo": [
+         "Koos je omdat ze dan getrouwd zijn (verkeerde bewerking)? Dan denk je dat het contract een huwelijk is. Het is alleen een afspraak. Zo hoort het: zekerheid vooraf voorkomt ruzie en onduidelijkheid.",
+         "Klopt: zekerheid vooraf voorkomt ruzie en onduidelijkheid.",
+         "Koos je omdat ze dan geen belasting betalen (eenheid vergeten)? Dan denk je aan belasting. Het contract regelt afspraken. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat de wet dan alles regelt (andere stap)? Dan denk je dat de wet dan alles regelt. Het contract bevat eigen afspraken. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom is een samenlevingscontract voor Bart en Lisa verstandig?",
+        "ctx": "Bart en Lisa wonen samen zonder samenlevingscontract. Ze hebben geen wettelijke afspraken over hun huishouding. Bij het overlijden van een van beiden erft de ander niet automatisch, en bij uit elkaar gaan is er geen wettelijke verdeling. Een samenlevingscontract legt afspraken vast over bezittingen, schulden en kosten van de huishouding."
+       },
+       {
+        "v": "Welk verschil is er tussen samenwonen en trouwen?",
+        "o": [
+         "bij samenwonen is er altijd een wettelijk erfrecht (verkeerde bewerking)",
+         "bij trouwen zijn er geen plichten (eenheid vergeten)",
+         "er is geen verschil (andere stap)",
+         "bij trouwen krijg je wettelijke rechten en plichten, bij samenwonen niet vanzelf"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 1,
+        "u": "Samenwonen zonder contract geeft geen wettelijke rechten, trouwen en een geregistreerd partnerschap wel. Standaard geldt een beperkte gemeenschap van goederen die bij scheiding in gelijke delen wordt verdeeld, met privé wat je voor het huwelijk had en erfde. Alimentatie hangt af van behoefte en draagkracht.",
+        "uo": [
+         "Koos je bij samenwonen is er altijd een wettelijk erfrecht (verkeerde bewerking)? Dan denk je dat samenwonen dat geeft. Dat heb je bij trouwen.",
+         "Koos je bij trouwen zijn er geen plichten (eenheid vergeten)? Dan denk je dat trouwen geen plichten geeft. Er zijn juist plichten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je er is geen verschil (andere stap)? Dan denk je dat ze gelijk zijn. Trouwen geeft wettelijke rechten en plichten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: trouwen geeft rechten zoals onderhoud en erfrecht."
+        ],
+        "uh": "Welk verschil is er tussen samenwonen en trouwen?",
+        "ctx": "Bij trouwen of een geregistreerd partnerschap krijg je wettelijke rechten en plichten tegenover elkaar, zoals de plicht om elkaar financieel te onderhouden en een wettelijk erfrecht. Een huwelijk of partnerschap beëindigen is een formele procedure. Bij een echtscheiding gaat het via de rechtbank, meestal met een advocaat. Dat kost tijd en geld."
+       },
+       {
+        "v": "Via welke instantie loopt een echtscheiding bij een huwelijk?",
+        "o": [
+         "de rechtbank",
+         "de belastingdienst",
+         "de gemeente",
+         "de bank"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 1,
+        "u": "Samenwonen zonder contract geeft geen wettelijke rechten, trouwen en een geregistreerd partnerschap wel. Standaard geldt een beperkte gemeenschap van goederen die bij scheiding in gelijke delen wordt verdeeld, met privé wat je voor het huwelijk had en erfde. Alimentatie hangt af van behoefte en draagkracht.",
+        "uo": [
+         "Klopt: een echtscheiding is een formele procedure bij de rechter.",
+         "Koos je de belastingdienst? Dan denk je aan belasting. Een echtscheiding loopt via de rechtbank. Zo hoort het: een echtscheiding is een formele procedure bij de rechter.",
+         "Koos je de gemeente? Dan denk je aan het huwelijk sluiten. Voor de scheiding is de rechtbank nodig. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de bank? Dan denk je aan geld. Voor de scheiding is de rechtbank nodig. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Via welke instantie loopt een echtscheiding bij een huwelijk?",
+        "ctx": "Bij trouwen of een geregistreerd partnerschap krijg je wettelijke rechten en plichten tegenover elkaar, zoals de plicht om elkaar financieel te onderhouden en een wettelijk erfrecht. Een huwelijk of partnerschap beëindigen is een formele procedure. Bij een echtscheiding gaat het via de rechtbank, meestal met een advocaat. Dat kost tijd en geld."
+       },
+       {
+        "v": "Welke bezittingen blijven bij beperkte gemeenschap privé?",
+        "o": [
+         "alles wat tijdens het huwelijk is gekocht (verkeerde bewerking)",
+         "alleen de schulden (eenheid vergeten)",
+         "wat je voor het huwelijk had en wat je tijdens het huwelijk erft of krijgt",
+         "niets, alles is gemeenschappelijk (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 2,
+        "u": "Samenwonen zonder contract geeft geen wettelijke rechten, trouwen en een geregistreerd partnerschap wel. Standaard geldt een beperkte gemeenschap van goederen die bij scheiding in gelijke delen wordt verdeeld, met privé wat je voor het huwelijk had en erfde. Alimentatie hangt af van behoefte en draagkracht.",
+        "uo": [
+         "Koos je alles wat tijdens het huwelijk is gekocht (verkeerde bewerking)? Dan denk je dat gekochte goederen privé zijn. Die zijn gemeenschappelijk.",
+         "Koos je alleen de schulden (eenheid vergeten)? Dan denk je dat alleen schulden privé zijn. Ook bezittingen kunnen privé zijn. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: alleen wat tijdens het huwelijk wordt verdiend of gekocht, is gemeenschappelijk.",
+         "Koos je niets, alles is gemeenschappelijk (andere stap)? Dan denk je aan de oude algehele gemeenschap. Nu geldt beperkte gemeenschap."
+        ],
+        "uh": "Welke bezittingen blijven bij beperkte gemeenschap privé?",
+        "ctx": "Standaard trouwt iemand in beperkte gemeenschap van goederen. Wat tijdens het huwelijk wordt verdiend of gekocht is van beide partners, maar wat iemand voor het huwelijk al had en wat iemand tijdens het huwelijk erft of krijgt, blijft privé. Bij een scheiding wordt de gemeenschap in twee gelijke delen verdeeld. Met huwelijkse voorwaarden, die bij de notaris worden vastgelegd, kunnen partners iets anders afspreken, bijvoorbeeld geen gemeenschap."
+       },
+       {
+        "v": "Hoe wordt de gemeenschap bij een scheiding verdeeld?",
+        "o": [
+         "naar rato van het inkomen",
+         "in twee gelijke delen",
+         "de rechter wijst alles toe aan één partner",
+         "de oudste partner krijgt alles"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 2,
+        "u": "Samenwonen zonder contract geeft geen wettelijke rechten, trouwen en een geregistreerd partnerschap wel. Standaard geldt een beperkte gemeenschap van goederen die bij scheiding in gelijke delen wordt verdeeld, met privé wat je voor het huwelijk had en erfde. Alimentatie hangt af van behoefte en draagkracht.",
+        "uo": [
+         "Koos je naar rato van het inkomen? Dan denk je dat het inkomen beslist. De gemeenschap wordt gelijk verdeeld. Zo hoort het: de gemeenschap wordt gelijk gedeeld.",
+         "Klopt: de gemeenschap wordt gelijk gedeeld, dus het antwoord is in twee gelijke delen.",
+         "Koos je de rechter wijst alles toe aan één partner? Dan denk je dat één partner alles krijgt. Beide krijgen de helft. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de oudste partner krijgt alles? Dan denk je dat leeftijd beslist. Beide krijgen de helft. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe wordt de gemeenschap bij een scheiding verdeeld?",
+        "ctx": "Standaard trouwt iemand in beperkte gemeenschap van goederen. Wat tijdens het huwelijk wordt verdiend of gekocht is van beide partners, maar wat iemand voor het huwelijk al had en wat iemand tijdens het huwelijk erft of krijgt, blijft privé. Bij een scheiding wordt de gemeenschap in twee gelijke delen verdeeld. Met huwelijkse voorwaarden, die bij de notaris worden vastgelegd, kunnen partners iets anders afspreken, bijvoorbeeld geen gemeenschap."
+       },
+       {
+        "v": "Hoe groot is de gemeenschap van Eva en Tom na aftrek van de schuld?",
+        "o": [
+         "150 000 euro (verkeerde bewerking)",
+         "160 000 euro (eenheid vergeten)",
+         "90 000 euro (andere stap)",
+         "120 000 euro"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 3,
+        "u": "Samenwonen zonder contract geeft geen wettelijke rechten, trouwen en een geregistreerd partnerschap wel. Standaard geldt een beperkte gemeenschap van goederen die bij scheiding in gelijke delen wordt verdeeld, met privé wat je voor het huwelijk had en erfde. Alimentatie hangt af van behoefte en draagkracht.",
+        "uo": [
+         "Koos je 150 000 euro (verkeerde bewerking)? Dan vergeet je de schuld af te trekken. Ook de schuld hoort bij de gemeenschap. Zo hoort het: 60 000 + 90 000 − 30 000 = 120 000.",
+         "Koos je 160 000 euro (eenheid vergeten)? Dan tel je de erfenis erbij. De erfenis blijft privé en de schuld gaat eraf. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 90 000 euro (andere stap)? Dan neem je alleen de overwaarde. Ook het spaargeld hoort erbij. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 60 000 + 90 000 − 30 000 = 120 000, dus het antwoord is 120 000 euro."
+        ],
+        "uh": "Hoe groot is de gemeenschap van Eva en Tom na aftrek van de schuld?",
+        "ctx": "Eva en Tom scheiden. Tijdens het huwelijk hadden ze samen 60 000 euro spaargeld en 90 000 euro overwaarde van hun huis, en samen een schuld van 30 000 euro. Tijdens het huwelijk erfde Eva 40 000 euro. Ze waren getrouwd in beperkte gemeenschap van goederen en verdelen de gemeenschap in twee gelijke delen."
+       },
+       {
+        "v": "Hoeveel krijgt Tom uit de gemeenschap?",
+        "o": [
+         "60 000 euro",
+         "120 000 euro",
+         "80 000 euro",
+         "75 000 euro"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 3,
+        "u": "Samenwonen zonder contract geeft geen wettelijke rechten, trouwen en een geregistreerd partnerschap wel. Standaard geldt een beperkte gemeenschap van goederen die bij scheiding in gelijke delen wordt verdeeld, met privé wat je voor het huwelijk had en erfde. Alimentatie hangt af van behoefte en draagkracht.",
+        "uo": [
+         "Klopt: 120 000 : 2 = 60 000, dus het antwoord is 60 000 euro.",
+         "Koos je 120 000 euro? Dan neem je de hele gemeenschap. Hij krijgt de helft. Zo hoort het: 120 000 : 2 = 60 000.",
+         "Koos je 80 000 euro? Dan neem je de helft van 160 000. De erfenis van Eva is privé en de schuld gaat eraf. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 75 000 euro? Dan neem je de helft van 150 000. De schuld gaat eraf. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel krijgt Tom uit de gemeenschap?",
+        "ctx": "Eva en Tom scheiden. Tijdens het huwelijk hadden ze samen 60 000 euro spaargeld en 90 000 euro overwaarde van hun huis, en samen een schuld van 30 000 euro. Tijdens het huwelijk erfde Eva 40 000 euro. Ze waren getrouwd in beperkte gemeenschap van goederen en verdelen de gemeenschap in twee gelijke delen."
+       },
+       {
+        "v": "Hoeveel heeft Eva na de verdeling in totaal, met haar erfenis?",
+        "o": [
+         "60 000 euro (verkeerde bewerking)",
+         "120 000 euro (eenheid vergeten)",
+         "100 000 euro",
+         "80 000 euro (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 3,
+        "u": "Samenwonen zonder contract geeft geen wettelijke rechten, trouwen en een geregistreerd partnerschap wel. Standaard geldt een beperkte gemeenschap van goederen die bij scheiding in gelijke delen wordt verdeeld, met privé wat je voor het huwelijk had en erfde. Alimentatie hangt af van behoefte en draagkracht.",
+        "uo": [
+         "Koos je 60 000 euro (verkeerde bewerking)? Dan neem je alleen haar deel van de gemeenschap. Haar privé-erfenis komt erbij. Zo hoort het: 60 000 + 40 000 = 100 000.",
+         "Koos je 120 000 euro (eenheid vergeten)? Dan neem je de hele gemeenschap. Eva krijgt de helft plus haar erfenis. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 60 000 + 40 000 = 100 000, dus het antwoord is 100 000 euro.",
+         "Koos je 80 000 euro (andere stap)? Dan neem je de helft van 160 000. De erfenis is privé, niet gedeeld. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel heeft Eva na de verdeling in totaal, met haar erfenis?",
+        "ctx": "Eva en Tom scheiden. Tijdens het huwelijk hadden ze samen 60 000 euro spaargeld en 90 000 euro overwaarde van hun huis, en samen een schuld van 30 000 euro. Tijdens het huwelijk erfde Eva 40 000 euro. Ze waren getrouwd in beperkte gemeenschap van goederen en verdelen de gemeenschap in twee gelijke delen."
+       },
+       {
+        "v": "De kinderalimentatie is 300 euro per maand per kind. Hoeveel is het per jaar voor twee kinderen?",
+        "o": [
+         "3 600 euro",
+         "7 200 euro",
+         "600 euro",
+         "72 000 euro"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 4,
+        "u": "Samenwonen zonder contract geeft geen wettelijke rechten, trouwen en een geregistreerd partnerschap wel. Standaard geldt een beperkte gemeenschap van goederen die bij scheiding in gelijke delen wordt verdeeld, met privé wat je voor het huwelijk had en erfde. Alimentatie hangt af van behoefte en draagkracht.",
+        "uo": [
+         "Koos je 3 600 euro? Dan neem je één kind. Het gaat om twee kinderen. Zo hoort het: 2 · 300 · 12 = 7 200.",
+         "Klopt: 2 · 300 · 12 = 7 200, dus het antwoord is 7 200 euro.",
+         "Koos je 600 euro? Dan neem je twee kinderen voor één maand. Het gaat om twaalf maanden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 72 000 euro? Dan zet je een nul te veel. 2 · 300 · 12 is 7 200. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "De kinderalimentatie is 300 euro per maand per kind. Hoeveel is het per jaar voor twee kinderen?",
+        "ctx": "Bij een scheiding kan alimentatie worden vastgesteld. Kinderalimentatie is een bijdrage in de kosten van opvoeding en verzorging van de kinderen, tot hun 21e. Partneralimentatie is een bijdrage in het levensonderhoud van de ex-partner en duurt in principe maximaal vijf jaar. De hoogte hangt af van de behoefte van de ontvanger en de draagkracht van de betaler."
+       },
+       {
+        "v": "Een ex-partner ontvangt 500 euro per maand partneralimentatie, vijf jaar lang. Hoeveel is dat in totaal?",
+        "o": [
+         "6 000 euro (verkeerde bewerking)",
+         "2 500 euro (eenheid vergeten)",
+         "3 000 euro (andere stap)",
+         "30 000 euro"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 4,
+        "u": "Samenwonen zonder contract geeft geen wettelijke rechten, trouwen en een geregistreerd partnerschap wel. Standaard geldt een beperkte gemeenschap van goederen die bij scheiding in gelijke delen wordt verdeeld, met privé wat je voor het huwelijk had en erfde. Alimentatie hangt af van behoefte en draagkracht.",
+        "uo": [
+         "Koos je 6 000 euro (verkeerde bewerking)? Dan neem je één jaar. De alimentatie loopt vijf jaar. Zo hoort het: 500 · 12 · 5 = 30 000.",
+         "Koos je 2 500 euro (eenheid vergeten)? Dan neem je vijf maanden. Het gaat om vijf jaar. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 3 000 euro (andere stap)? Dan vergeet je een nul. 500 · 60 is 30 000. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 500 · 12 · 5 = 30 000, dus het antwoord is 30 000 euro."
+        ],
+        "uh": "Een ex-partner ontvangt 500 euro per maand partneralimentatie, vijf jaar lang. Hoeveel is dat in totaal?",
+        "ctx": "Bij een scheiding kan alimentatie worden vastgesteld. Kinderalimentatie is een bijdrage in de kosten van opvoeding en verzorging van de kinderen, tot hun 21e. Partneralimentatie is een bijdrage in het levensonderhoud van de ex-partner en duurt in principe maximaal vijf jaar. De hoogte hangt af van de behoefte van de ontvanger en de draagkracht van de betaler."
+       },
+       {
+        "v": "Wie ontvangt de kinderalimentatie na de scheiding?",
+        "o": [
+         "de ouder bij wie de kinderen wonen, voor de kosten van de kinderen",
+         "de ouder die de alimentatie betaalt (verkeerde bewerking)",
+         "de rechtbank (eenheid vergeten)",
+         "de nieuwe partner van de ex (andere stap)"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 4,
+        "u": "Samenwonen zonder contract geeft geen wettelijke rechten, trouwen en een geregistreerd partnerschap wel. Standaard geldt een beperkte gemeenschap van goederen die bij scheiding in gelijke delen wordt verdeeld, met privé wat je voor het huwelijk had en erfde. Alimentatie hangt af van behoefte en draagkracht.",
+        "uo": [
+         "Klopt: de bijdrage is bedoeld voor de kosten van de kinderen.",
+         "Koos je de ouder die de alimentatie betaalt (verkeerde bewerking)? Dan denk je dat de betaler het ontvangt. De bijdrage gaat naar de verzorgende ouder.",
+         "Koos je de rechtbank (eenheid vergeten)? Dan denk je dat de rechtbank het bedrag houdt. De rechtbank stelt het vast. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de nieuwe partner van de ex (andere stap)? Dan denk je dat een nieuwe partner het krijgt. De bijdrage is voor de kinderen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wie ontvangt de kinderalimentatie na de scheiding?",
+        "ctx": "Bij een scheiding kan alimentatie worden vastgesteld. Kinderalimentatie is een bijdrage in de kosten van opvoeding en verzorging van de kinderen, tot hun 21e. Partneralimentatie is een bijdrage in het levensonderhoud van de ex-partner en duurt in principe maximaal vijf jaar. De hoogte hangt af van de behoefte van de ontvanger en de draagkracht van de betaler."
+       },
+       {
+        "v": "Wat gebeurt er in principe met het pensioen dat tijdens het huwelijk is opgebouwd?",
+        "o": [
+         "het blijft altijd helemaal van de spaarder (verkeerde bewerking)",
+         "het vervalt aan de pensioenfondsen (eenheid vergeten)",
+         "het wordt gedeeld, tenzij anders is afgesproken",
+         "het gaat altijd naar de kinderen (andere stap)"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 4,
+        "u": "Samenwonen zonder contract geeft geen wettelijke rechten, trouwen en een geregistreerd partnerschap wel. Standaard geldt een beperkte gemeenschap van goederen die bij scheiding in gelijke delen wordt verdeeld, met privé wat je voor het huwelijk had en erfde. Alimentatie hangt af van behoefte en draagkracht.",
+        "uo": [
+         "Koos je het blijft altijd helemaal van de spaarder (verkeerde bewerking)? Dan denk je dat het pensioen niet wordt gedeeld. In principe wordt het gedeeld.",
+         "Koos je het vervalt aan de pensioenfondsen (eenheid vergeten)? Dan denk je dat het pensioen verdwijnt. Het wordt verdeeld. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: de opbouw tijdens het huwelijk wordt verdeeld.",
+         "Koos je het gaat altijd naar de kinderen (andere stap)? Dan denk je dat kinderen het krijgen. Het wordt tussen de ex-partners gedeeld."
+        ],
+        "uh": "Wat gebeurt er in principe met het pensioen dat tijdens het huwelijk is opgebouwd?",
+        "ctx": "Bij een scheiding wordt het pensioen dat tijdens het huwelijk is opgebouwd in principe gedeeld, tenzij anders is afgesproken. Partnerpensioen is het pensioen dat een partner ontvangt na het overlijden van de pensioenspaarder. Veel pensioenregelingen vragen een huwelijk, geregistreerd partnerschap of samenlevingscontract voordat een partner partnerpensioen krijgt."
+       },
+       {
+        "v": "Waarom kan samenwonen zonder contract een risico zijn voor het partnerpensioen?",
+        "o": [
+         "omdat partnerpensioen alleen voor kinderen is (verkeerde bewerking)",
+         "veel pensioenregelingen vragen een formele relatie of contract",
+         "omdat samenwonenden altijd meer pensioen krijgen (eenheid vergeten)",
+         "omdat partnerpensioen na een jaar vervalt (andere stap)"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 0,
+        "u": "Samenwonen zonder contract geeft geen wettelijke rechten, trouwen en een geregistreerd partnerschap wel. Standaard geldt een beperkte gemeenschap van goederen die bij scheiding in gelijke delen wordt verdeeld, met privé wat je voor het huwelijk had en erfde. Alimentatie hangt af van behoefte en draagkracht.",
+        "uo": [
+         "Koos je omdat partnerpensioen alleen voor kinderen is (verkeerde bewerking)? Dan denk je dat kinderen het krijgen. Het is voor de partner. Zo hoort het: zonder formele relatie kan het partnerpensioen ontbreken.",
+         "Klopt: zonder formele relatie kan het partnerpensioen ontbreken.",
+         "Koos je omdat samenwonenden altijd meer pensioen krijgen (eenheid vergeten)? Dan denk je dat samenwonen meer geeft. Vaak is er juist minder zekerheid.",
+         "Koos je omdat partnerpensioen na een jaar vervalt (andere stap)? Dan denk je dat het snel vervalt. Het probleem is dat het kan ontbreken."
+        ],
+        "uh": "Waarom kan samenwonen zonder contract een risico zijn voor het partnerpensioen?",
+        "ctx": "Bij een scheiding wordt het pensioen dat tijdens het huwelijk is opgebouwd in principe gedeeld, tenzij anders is afgesproken. Partnerpensioen is het pensioen dat een partner ontvangt na het overlijden van de pensioenspaarder. Veel pensioenregelingen vragen een huwelijk, geregistreerd partnerschap of samenlevingscontract voordat een partner partnerpensioen krijgt."
+       },
+       {
+        "v": "Tom en Eva trouwen op huwelijkse voorwaarden zonder gemeenschap. Van wie is Toms spaarrekening?",
+        "o": [
+         "die is van beiden",
+         "die is van Eva",
+         "die wordt verdeeld door de rechter",
+         "die blijft van Tom"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 2,
+        "u": "Samenwonen zonder contract geeft geen wettelijke rechten, trouwen en een geregistreerd partnerschap wel. Standaard geldt een beperkte gemeenschap van goederen die bij scheiding in gelijke delen wordt verdeeld, met privé wat je voor het huwelijk had en erfde. Alimentatie hangt af van behoefte en draagkracht.",
+        "uo": [
+         "Koos je die is van beiden? Dan denk je aan de wettelijke gemeenschap. Met huwelijkse voorwaarden zonder gemeenschap blijft het van Tom.",
+         "Koos je die is van Eva? Dan denk je dat de ander het krijgt. De rekening staat op naam van Tom en blijft van hem. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je die wordt verdeeld door de rechter? Dan denk je dat de rechter altijd verdeelt. Zonder gemeenschap blijft het van Tom.",
+         "Klopt: zonder gemeenschap blijft het eigendom bij de eigenaar."
+        ],
+        "uh": "Tom en Eva trouwen op huwelijkse voorwaarden zonder gemeenschap. Van wie is Toms spaarrekening?",
+        "ctx": "Standaard trouwt iemand in beperkte gemeenschap van goederen. Wat tijdens het huwelijk wordt verdiend of gekocht is van beide partners, maar wat iemand voor het huwelijk al had en wat iemand tijdens het huwelijk erft of krijgt, blijft privé. Bij een scheiding wordt de gemeenschap in twee gelijke delen verdeeld. Met huwelijkse voorwaarden, die bij de notaris worden vastgelegd, kunnen partners iets anders afspreken, bijvoorbeeld geen gemeenschap."
+       },
+       {
+        "v": "Waarom krijgt Eva haar erfenis van 40 000 euro bij beperkte gemeenschap niet met Tom te delen?",
+        "o": [
+         "een erfenis blijft privé bij beperkte gemeenschap",
+         "omdat Eva ouder is (verkeerde bewerking)",
+         "omdat Tom de schulden betaalt (eenheid vergeten)",
+         "omdat de rechter dat zo besluit (andere stap)"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 3,
+        "u": "Samenwonen zonder contract geeft geen wettelijke rechten, trouwen en een geregistreerd partnerschap wel. Standaard geldt een beperkte gemeenschap van goederen die bij scheiding in gelijke delen wordt verdeeld, met privé wat je voor het huwelijk had en erfde. Alimentatie hangt af van behoefte en draagkracht.",
+        "uo": [
+         "Klopt: wat je erft is privé, dus het antwoord is een erfenis blijft privé bij beperkte gemeenschap.",
+         "Koos je omdat Eva ouder is (verkeerde bewerking)? Dan denk je dat leeftijd beslist. Een erfenis is privé. Zo hoort het: wat je erft is privé.",
+         "Koos je omdat Tom de schulden betaalt (eenheid vergeten)? Dan denk je dat de schuld daarmee te maken heeft. Een erfenis is gewoon privé. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat de rechter dat zo besluit (andere stap)? Dan denk je dat de rechter dit bepaalt. De wet zegt dat een erfenis privé is."
+        ],
+        "uh": "Waarom krijgt Eva haar erfenis van 40 000 euro bij beperkte gemeenschap niet met Tom te delen?",
+        "ctx": "Eva en Tom scheiden. Tijdens het huwelijk hadden ze samen 60 000 euro spaargeld en 90 000 euro overwaarde van hun huis, en samen een schuld van 30 000 euro. Tijdens het huwelijk erfde Eva 40 000 euro. Ze waren getrouwd in beperkte gemeenschap van goederen en verdelen de gemeenschap in twee gelijke delen."
+       },
+       {
+        "v": "Welke kosten kan een echtscheiding met zich meebrengen?",
+        "o": [
+         "geen kosten, het is gratis (verkeerde bewerking)",
+         "alleen belasting (eenheid vergeten)",
+         "kosten voor een advocaat en de rechtbank en tijd",
+         "alleen kosten van de verhuizing (andere stap)"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 1,
+        "u": "Samenwonen zonder contract geeft geen wettelijke rechten, trouwen en een geregistreerd partnerschap wel. Standaard geldt een beperkte gemeenschap van goederen die bij scheiding in gelijke delen wordt verdeeld, met privé wat je voor het huwelijk had en erfde. Alimentatie hangt af van behoefte en draagkracht.",
+        "uo": [
+         "Koos je geen kosten, het is gratis (verkeerde bewerking)? Dan denk je dat de scheiding niets kost. Een advocaat en rechtbank kosten geld. Zo hoort het: het is een formele procedure bij de rechtbank.",
+         "Koos je alleen belasting (eenheid vergeten)? Dan denk je dat er alleen belasting is. Er zijn ook proceskosten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: het is een formele procedure bij de rechtbank.",
+         "Koos je alleen kosten van de verhuizing (andere stap)? Dan denk je aan verhuizen. De procedure heeft eigen kosten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke kosten kan een echtscheiding met zich meebrengen?",
+        "ctx": "Bij trouwen of een geregistreerd partnerschap krijg je wettelijke rechten en plichten tegenover elkaar, zoals de plicht om elkaar financieel te onderhouden en een wettelijk erfrecht. Een huwelijk of partnerschap beëindigen is een formele procedure. Bij een echtscheiding gaat het via de rechtbank, meestal met een advocaat. Dat kost tijd en geld."
+       },
+       {
+        "v": "Een kind van 19 studeert. Betaalt een ouder dan nog kinderalimentatie?",
+        "o": [
+         "nee, het kind is volwassen",
+         "ja, want de onderhoudsplicht loopt tot het kind 21 is",
+         "nee, het kind studeert",
+         "ja, tot het kind 30 is"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 4,
+        "u": "Samenwonen zonder contract geeft geen wettelijke rechten, trouwen en een geregistreerd partnerschap wel. Standaard geldt een beperkte gemeenschap van goederen die bij scheiding in gelijke delen wordt verdeeld, met privé wat je voor het huwelijk had en erfde. Alimentatie hangt af van behoefte en draagkracht.",
+        "uo": [
+         "Koos je nee, het kind is volwassen? Dan denk je dat 18 de grens is. De onderhoudsplicht loopt tot 21. Zo hoort het: tot 21 jaar blijven ouders bijdragen.",
+         "Klopt: tot 21 jaar blijven ouders bijdragen, dus het antwoord is ja, want de onderhoudsplicht loopt tot het kind 21 is.",
+         "Koos je nee, het kind studeert? Dan denk je dat studeren dat stopt. De plicht loopt tot 21. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je ja, tot het kind 30 is? Dan denk je dat de plicht veel langer loopt. Het is tot 21. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een kind van 19 studeert. Betaalt een ouder dan nog kinderalimentatie?",
+        "ctx": "Bij een scheiding kan alimentatie worden vastgesteld. Kinderalimentatie is een bijdrage in de kosten van opvoeding en verzorging van de kinderen, tot hun 21e. Partneralimentatie is een bijdrage in het levensonderhoud van de ex-partner en duurt in principe maximaal vijf jaar. De hoogte hangt af van de behoefte van de ontvanger en de draagkracht van de betaler."
+       },
+       {
+        "v": "Een ouder heeft weinig inkomen. Wat betekent dit voor de kinderalimentatie?",
+        "o": [
+         "de bijdrage is altijd even hoog",
+         "de ouder betaalt dan niets",
+         "de bijdrage is hoger omdat het inkomen laag is",
+         "de draagkracht is laag, dus de bijdrage kan lager zijn"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 4,
+        "u": "Samenwonen zonder contract geeft geen wettelijke rechten, trouwen en een geregistreerd partnerschap wel. Standaard geldt een beperkte gemeenschap van goederen die bij scheiding in gelijke delen wordt verdeeld, met privé wat je voor het huwelijk had en erfde. Alimentatie hangt af van behoefte en draagkracht.",
+        "uo": [
+         "Koos je de bijdrage is altijd even hoog? Dan denk je dat het bedrag vaststaat. De draagkracht beïnvloedt het. Zo hoort het: de hoogte hangt af van behoefte en draagkracht.",
+         "Koos je de ouder betaalt dan niets? Dan denk je dat de plicht vervalt. De bijdrage kan lager zijn. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de bijdrage is hoger omdat het inkomen laag is? Dan denk je dat een laag inkomen hoger geeft. Het geeft meestal een lagere bijdrage.",
+         "Klopt: de hoogte hangt af van behoefte en draagkracht."
+        ],
+        "uh": "Een ouder heeft weinig inkomen. Wat betekent dit voor de kinderalimentatie?",
+        "ctx": "Bij een scheiding kan alimentatie worden vastgesteld. Kinderalimentatie is een bijdrage in de kosten van opvoeding en verzorging van de kinderen, tot hun 21e. Partneralimentatie is een bijdrage in het levensonderhoud van de ex-partner en duurt in principe maximaal vijf jaar. De hoogte hangt af van de behoefte van de ontvanger en de draagkracht van de betaler."
+       },
+       {
+        "v": "Welke uitspraak over huwelijkse voorwaarden klopt?",
+        "o": [
+         "ze worden bij de notaris vastgelegd",
+         "ze kunnen mondeling worden afgesproken",
+         "ze worden door de gemeente geregeld",
+         "ze gelden alleen voor schulden"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 2,
+        "u": "Samenwonen zonder contract geeft geen wettelijke rechten, trouwen en een geregistreerd partnerschap wel. Standaard geldt een beperkte gemeenschap van goederen die bij scheiding in gelijke delen wordt verdeeld, met privé wat je voor het huwelijk had en erfde. Alimentatie hangt af van behoefte en draagkracht.",
+        "uo": [
+         "Klopt: huwelijkse voorwaarden worden in een notariële akte opgemaakt.",
+         "Koos je ze kunnen mondeling worden afgesproken? Dan denk je dat een mondelinge afspraak genoeg is. De notaris moet het vastleggen.",
+         "Koos je ze worden door de gemeente geregeld? Dan denk je dat de gemeente het doet. Het gaat via de notaris. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je ze gelden alleen voor schulden? Dan denk je dat het alleen over schulden gaat. Ze gaan over alle bezittingen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke uitspraak over huwelijkse voorwaarden klopt?",
+        "ctx": "Standaard trouwt iemand in beperkte gemeenschap van goederen. Wat tijdens het huwelijk wordt verdiend of gekocht is van beide partners, maar wat iemand voor het huwelijk al had en wat iemand tijdens het huwelijk erft of krijgt, blijft privé. Bij een scheiding wordt de gemeenschap in twee gelijke delen verdeeld. Met huwelijkse voorwaarden, die bij de notaris worden vastgelegd, kunnen partners iets anders afspreken, bijvoorbeeld geen gemeenschap."
+       }
+      ],
+      "oe": [
+       {
+        "bron": "Examenstijl",
+        "ctx": "Bart en Lisa wonen samen zonder samenlevingscontract. Ze willen weten wat dat betekent als een van beiden overlijdt of als ze uit elkaar gaan. Een vriend adviseert een samenlevingscontract en vraagt een leerling het verschil met trouwen uit te leggen.",
+        "v": "Leg uit wat zonder samenlevingscontract geldt en noem het voordeel van een contract.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Zonder contract is er geen automatisch erfrecht of wettelijke verdeling (1p). Een contract legt afspraken over bezittingen en schulden vast (1p). Trouwen geeft wél wettelijke rechten en plichten (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Eva en Tom scheiden en zijn getrouwd in beperkte gemeenschap van goederen. Tijdens het huwelijk hadden ze samen 60 000 euro spaargeld, 90 000 euro overwaarde van hun huis en een schuld van 30 000 euro. Eva erfde 40 000 euro. Ze willen weten wat ieder krijgt.",
+        "v": "Bereken wat Tom krijgt en wat Eva in totaal heeft.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Gemeenschap 60 000 + 90 000 − 30 000 = 120 000 euro (1p). Tom krijgt de helft: 60 000 euro (1p). Eva heeft 60 000 + 40 000 = 100 000 euro (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een stel trouwt en overweegt huwelijkse voorwaarden. Ze weten niet wat standaard geldt zonder voorwaarden en wat ze zelf kunnen afspreken. Ze vragen een leerling uit te leggen wat de beperkte gemeenschap van goederen en huwelijkse voorwaarden betekenen.",
+        "v": "Leg uit wat beperkte gemeenschap van goederen is en wat huwelijkse voorwaarden regelen.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Beperkte gemeenschap: verdiend of gekocht tijdens het huwelijk is gemeenschappelijk (1p). Wat voor het huwelijk al bezeten en geërfd is blijft privé (1p). Huwelijkse voorwaarden worden bij de notaris vastgelegd en wijken af (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Bij een scheiding stelt de rechter kinderalimentatie vast van 300 euro per maand per kind voor twee kinderen. Daarnaast ontvangt de ex-partner 500 euro per maand partneralimentatie gedurende vijf jaar. Een leerling berekent wat de betaler in totaal betaalt.",
+        "v": "Bereken de kinderalimentatie per jaar en de totale partneralimentatie.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Kinderalimentatie 2 · 300 · 12 = 7 200 euro per jaar (1p). Partneralimentatie 500 · 12 · 5 (1p). Totaal 30 000 euro (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een paar scheidt na een lang huwelijk. De hoogte van de alimentatie hangt af van de behoefte van de ontvanger en van de draagkracht van de betaler. Het pensioen dat tijdens het huwelijk is opgebouwd wordt in principe gedeeld. Een leerling legt dat uit aan de ex-partners.",
+        "v": "Noem waarvan alimentatie afhangt en wat er met het pensioen gebeurt.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Alimentatie hangt af van behoefte van de ontvanger (1p). Ook van de draagkracht van de betaler (1p). Het opgebouwde pensioen wordt in principe gedeeld (1p)."
+       }
+      ]
      }
     ]
    },

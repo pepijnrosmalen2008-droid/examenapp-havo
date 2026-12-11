@@ -3761,6 +3761,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "B6",
+      "lo": "be.B.6",
+      "gs": 2,
+      "naam": "De financiële gevolgen van samenwonen, trouwen en scheiden",
+      "beschrijving": "Je legt uit welke financiële en wettelijke gevolgen samenwonen, trouwen en een geregistreerd partnerschap hebben, rekent een verdeling bij scheiding uit en kent kinderalimentatie, partneralimentatie en pensioenrechten.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Samenwonen en samenlevingscontract",
+       "Trouwen en geregistreerd partnerschap",
+       "Gemeenschap van goederen en huwelijkse voorwaarden",
+       "Verdelen bij scheiding",
+       "Alimentatie en pensioen"
+      ],
+      "nSv": 27,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },
