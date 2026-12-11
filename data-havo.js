@@ -142311,6 +142311,688 @@ var VAKKEN = [
         "u": "Interest 5% van 240 000 = 12 000 euro (1p). Totaal 12 000 + 8 000 = 20 000 euro (1p). Schuldrest 240 000 − 8 000 = 232 000 euro (1p)."
        }
       ]
+     },
+     {
+      "id": "B5",
+      "lo": "be.B.5",
+      "gs": 2,
+      "naam": "Huren of kopen en de hypotheekvormen lineair en annuïteit vergelijken",
+      "beschrijving": "Je vergelijkt huren en kopen, kent de partijen op de hypotheekmarkt en berekent interest, aflossing en bruto lasten bij een lineaire hypotheek en een annuïteitenhypotheek, inclusief het belastingvoordeel van de hypotheekrente.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Huren of kopen",
+       "Partijen op de hypotheekmarkt",
+       "Lineaire hypotheek",
+       "Annuïteitenhypotheek",
+       "Fiscale gevolgen en vergelijken"
+      ],
+      "sam": "Een huurder is flexibel zonder vermogensopbouw, een koper bouwt vermogen op en loopt risico op waardedaling. De hypotheekgever is de woningeigenaar en de hypotheeknemer is de bank; de makelaar bemiddelt, de adviseur adviseert en de notaris legt de akte vast. Bij lineair is de aflossing gelijk en dalen de lasten, bij een annuïteit is het jaarbedrag gelijk. De hypotheekrente is onder voorwaarden aftrekbaar.",
+      "begrippen": [
+       {
+        "t": "Huren",
+        "d": "Een woning gebruiken tegen betaling van huur, zonder eigenaar te zijn."
+       },
+       {
+        "t": "Kopen",
+        "d": "Eigenaar worden van een woning, meestal met een hypotheek."
+       },
+       {
+        "t": "Hypotheekgever",
+        "d": "De woningeigenaar die de bank het recht van hypotheek geeft."
+       },
+       {
+        "t": "Hypotheeknemer",
+        "d": "De bank die de hypotheek verstrekt en het recht van hypotheek krijgt."
+       },
+       {
+        "t": "Hypotheekadviseur",
+        "d": "Iemand die adviseert over de hypotheek."
+       },
+       {
+        "t": "Makelaar",
+        "d": "Iemand die bemiddelt bij de koop en verkoop van een woning."
+       },
+       {
+        "t": "Notaris",
+        "d": "Iemand die de koop en de hypotheek vastlegt in een akte."
+       },
+       {
+        "t": "Lineaire hypotheek",
+        "d": "Een hypotheek met elk jaar dezelfde aflossing."
+       },
+       {
+        "t": "Annuïteitenhypotheek",
+        "d": "Een hypotheek met elk jaar hetzelfde bedrag aan interest plus aflossing."
+       },
+       {
+        "t": "Bruto lasten",
+        "d": "Interest plus aflossing voor belasting."
+       },
+       {
+        "t": "Hypotheekrenteaftrek",
+        "d": "Hypotheekrente is onder voorwaarden aftrekbaar van het inkomen."
+       },
+       {
+        "t": "Schuldrest",
+        "d": "Het bedrag dat nog openstaat op de hypotheek."
+       }
+      ],
+      "sv": [
+       {
+        "v": "Wie is de hypotheeknemer?",
+        "o": [
+         "de koper van de woning (verkeerde bewerking)",
+         "de bank die de lening verstrekt",
+         "de notaris (eenheid vergeten)",
+         "de makelaar (andere stap)"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 1,
+        "u": "Bij een lineaire hypotheek is de aflossing steeds gelijk en dalen de bruto lasten; bij een annuïteit is het jaarbedrag gelijk en neemt de aflossing toe. Reken interest steeds over de schuldrest aan het begin van het jaar.",
+        "uo": [
+         "Koos je de koper van de woning (verkeerde bewerking)? Dan noem je de hypotheekgever. De hypotheeknemer is de bank. Zo hoort het: de hypotheeknemer ontvangt het recht van hypotheek.",
+         "Klopt: de hypotheeknemer ontvangt het recht van hypotheek.",
+         "Koos je de notaris (eenheid vergeten)? Dan denk je aan de akte. De hypotheeknemer is de bank. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de makelaar (andere stap)? Dan denk je aan de bemiddelaar. De hypotheeknemer is de bank. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wie is de hypotheeknemer?"
+       },
+       {
+        "v": "Wie is de hypotheekgever?",
+        "o": [
+         "de bank (verkeerde bewerking)",
+         "de hypotheekadviseur (eenheid vergeten)",
+         "de notaris (andere stap)",
+         "de woningeigenaar die het recht van hypotheek geeft"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 1,
+        "u": "Bij een lineaire hypotheek is de aflossing steeds gelijk en dalen de bruto lasten; bij een annuïteit is het jaarbedrag gelijk en neemt de aflossing toe. Reken interest steeds over de schuldrest aan het begin van het jaar.",
+        "uo": [
+         "Koos je de bank (verkeerde bewerking)? Dan noem je de hypotheeknemer. De hypotheekgever is de woningeigenaar. Zo hoort het: de hypotheekgever geeft de bank het recht van hypotheek.",
+         "Koos je de hypotheekadviseur (eenheid vergeten)? Dan denk je aan de adviseur. De hypotheekgever is de woningeigenaar. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de notaris (andere stap)? Dan denk je aan de akte. De hypotheekgever is de woningeigenaar. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: de hypotheekgever geeft de bank het recht van hypotheek."
+        ],
+        "uh": "Wie is de hypotheekgever?"
+       },
+       {
+        "v": "Welke partij bemiddelt bij de koop en verkoop van een woning?",
+        "o": [
+         "de makelaar",
+         "de notaris",
+         "de hypotheekadviseur",
+         "de bank"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 1,
+        "u": "Bij een lineaire hypotheek is de aflossing steeds gelijk en dalen de bruto lasten; bij een annuïteit is het jaarbedrag gelijk en neemt de aflossing toe. Reken interest steeds over de schuldrest aan het begin van het jaar.",
+        "uo": [
+         "Klopt: de makelaar brengt kopers en verkopers samen.",
+         "Koos je de notaris? Dan noem je degene die de akte maakt. De makelaar bemiddelt. Zo hoort het: de makelaar brengt kopers en verkopers samen.",
+         "Koos je de hypotheekadviseur? Dan noem je degene die over de hypotheek adviseert. De makelaar bemiddelt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de bank? Dan noem je de geldverstrekker. De makelaar bemiddelt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke partij bemiddelt bij de koop en verkoop van een woning?"
+       },
+       {
+        "v": "Welke partij legt de koop en de hypotheek vast in een akte?",
+        "o": [
+         "de makelaar",
+         "de hypotheekadviseur",
+         "de notaris",
+         "de belastingdienst"
+        ],
+        "c": 2,
+        "d": 1,
+        "s": 1,
+        "u": "Bij een lineaire hypotheek is de aflossing steeds gelijk en dalen de bruto lasten; bij een annuïteit is het jaarbedrag gelijk en neemt de aflossing toe. Reken interest steeds over de schuldrest aan het begin van het jaar.",
+        "uo": [
+         "Koos je de makelaar? Dan noem je de bemiddelaar. De notaris maakt de akte. Zo hoort het: de notaris maakt de akte op.",
+         "Koos je de hypotheekadviseur? Dan noem je de adviseur. De notaris maakt de akte. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: de notaris maakt de akte op, dus het antwoord is de notaris.",
+         "Koos je de belastingdienst? Dan denk je aan belasting. De notaris maakt de akte. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke partij legt de koop en de hypotheek vast in een akte?"
+       },
+       {
+        "v": "Hoe noem je een hypotheek waarbij je elk jaar hetzelfde bedrag aflost?",
+        "o": [
+         "annuïteitenhypotheek",
+         "lineaire hypotheek",
+         "consumptief krediet",
+         "doorlopend krediet"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 2,
+        "u": "Bij een lineaire hypotheek is de aflossing steeds gelijk en dalen de bruto lasten; bij een annuïteit is het jaarbedrag gelijk en neemt de aflossing toe. Reken interest steeds over de schuldrest aan het begin van het jaar.",
+        "uo": [
+         "Koos je annuïteitenhypotheek? Dan noem je de hypotheek met een gelijk jaarbedrag. Bij gelijke aflossing is het lineair.",
+         "Klopt: bij lineair is de aflossing steeds gelijk. Dit is de juiste stap in de som.",
+         "Koos je consumptief krediet? Dan denk je aan een lening voor consumptiegoederen. Hier gaat het om een hypotheek. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je doorlopend krediet? Dan denk je aan een limiet. Hier gaat het om een hypotheek. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe noem je een hypotheek waarbij je elk jaar hetzelfde bedrag aflost?"
+       },
+       {
+        "v": "Hoe noem je een hypotheek waarbij het jaarbedrag aan interest plus aflossing gelijk blijft?",
+        "o": [
+         "lineaire hypotheek (verkeerde bewerking)",
+         "private lease (eenheid vergeten)",
+         "huurkoop (andere stap)",
+         "annuïteitenhypotheek"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 3,
+        "u": "Bij een lineaire hypotheek is de aflossing steeds gelijk en dalen de bruto lasten; bij een annuïteit is het jaarbedrag gelijk en neemt de aflossing toe. Reken interest steeds over de schuldrest aan het begin van het jaar.",
+        "uo": [
+         "Koos je lineaire hypotheek (verkeerde bewerking)? Dan noem je de hypotheek met gelijke aflossing. Bij een gelijk jaarbedrag is het een annuïteit.",
+         "Koos je private lease (eenheid vergeten)? Dan denk je aan gebruik van een auto. Hier gaat het om een hypotheek. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je huurkoop (andere stap)? Dan denk je aan consumptief krediet. Hier gaat het om een hypotheek. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: de annuïteit is elk jaar even hoog, dus het antwoord is annuïteitenhypotheek."
+        ],
+        "uh": "Hoe noem je een hypotheek waarbij het jaarbedrag aan interest plus aflossing gelijk blijft?"
+       },
+       {
+        "v": "Welk nadeel heeft huren vergeleken met kopen?",
+        "o": [
+         "je bouwt geen eigen vermogen in de woning op",
+         "je hebt hoge onderhoudskosten (verkeerde bewerking)",
+         "je loopt risico op waardedaling (eenheid vergeten)",
+         "je betaalt interest over een hypotheek (andere stap)"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 0,
+        "u": "Bij een lineaire hypotheek is de aflossing steeds gelijk en dalen de bruto lasten; bij een annuïteit is het jaarbedrag gelijk en neemt de aflossing toe. Reken interest steeds over de schuldrest aan het begin van het jaar.",
+        "uo": [
+         "Klopt: de huur is een uitgave zonder bezit, dus het antwoord is je bouwt geen eigen vermogen in de woning op.",
+         "Koos je je hebt hoge onderhoudskosten (verkeerde bewerking)? Dan denk je aan een koper. Een huurder heeft meestal geen onderhoudskosten. Zo hoort het: de huur is een uitgave zonder bezit.",
+         "Koos je je loopt risico op waardedaling (eenheid vergeten)? Dan denk je aan een koper. Een huurder heeft geen waardedaling. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je je betaalt interest over een hypotheek (andere stap)? Dan denk je aan een koper. Een huurder heeft geen hypotheek. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk nadeel heeft huren vergeleken met kopen?"
+       },
+       {
+        "v": "Welk risico loopt een koper dat een huurder niet loopt?",
+        "o": [
+         "de huur kan worden verhoogd",
+         "er zijn geen onderhoudskosten",
+         "de woning kan in waarde dalen",
+         "de koper bouwt geen vermogen op"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 0,
+        "u": "Bij een lineaire hypotheek is de aflossing steeds gelijk en dalen de bruto lasten; bij een annuïteit is het jaarbedrag gelijk en neemt de aflossing toe. Reken interest steeds over de schuldrest aan het begin van het jaar.",
+        "uo": [
+         "Koos je de huur kan worden verhoogd? Dan denk je aan een huurder. Een koper betaalt geen huur. Zo hoort het: de koper is eigenaar en draagt het waardeverloop.",
+         "Koos je er zijn geen onderhoudskosten? Dan denk je dat het een nadeel is. Een koper heeft juist onderhoudskosten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: de koper is eigenaar en draagt het waardeverloop.",
+         "Koos je de koper bouwt geen vermogen op? Dan denk je dat een koper niets opbouwt. Aflossen bouwt vermogen op. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk risico loopt een koper dat een huurder niet loopt?",
+        "ctx": "Familie Bakker kan een huis huren voor 900 euro per maand of kopen voor 300 000 euro. Een huurder betaalt huur en heeft geen onderhoudskosten en blijft flexibel. Een koper betaalt rente en aflossing, onderhoud, belastingen en verzekeringen, maar bouwt vermogen op en profiteert van waardestijging, met het risico op waardedaling."
+       },
+       {
+        "v": "Hoeveel huur betaalt familie Bakker per jaar?",
+        "o": [
+         "1 800 euro",
+         "10 800 euro",
+         "3 600 euro",
+         "108 000 euro"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 0,
+        "u": "Bij een lineaire hypotheek is de aflossing steeds gelijk en dalen de bruto lasten; bij een annuïteit is het jaarbedrag gelijk en neemt de aflossing toe. Reken interest steeds over de schuldrest aan het begin van het jaar.",
+        "uo": [
+         "Koos je 1 800 euro? Dan neem je twee maanden. Het gaat om twaalf maanden. Zo hoort het: 12 · 900 = 10 800 euro.",
+         "Klopt: 12 · 900 = 10 800 euro, dus het antwoord is 10 800 euro.",
+         "Koos je 3 600 euro? Dan neem je vier maanden. Het gaat om twaalf maanden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 108 000 euro? Dan zet je een nul te veel. 12 · 900 is 10 800. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel huur betaalt familie Bakker per jaar?",
+        "ctx": "Familie Bakker kan een huis huren voor 900 euro per maand of kopen voor 300 000 euro. Een huurder betaalt huur en heeft geen onderhoudskosten en blijft flexibel. Een koper betaalt rente en aflossing, onderhoud, belastingen en verzekeringen, maar bouwt vermogen op en profiteert van waardestijging, met het risico op waardedaling."
+       },
+       {
+        "v": "Wie is in deze situatie de hypotheekgever?",
+        "o": [
+         "de bank (verkeerde bewerking)",
+         "de notaris (eenheid vergeten)",
+         "de makelaar (andere stap)",
+         "de koper van het huis"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 1,
+        "u": "Bij een lineaire hypotheek is de aflossing steeds gelijk en dalen de bruto lasten; bij een annuïteit is het jaarbedrag gelijk en neemt de aflossing toe. Reken interest steeds over de schuldrest aan het begin van het jaar.",
+        "uo": [
+         "Koos je de bank (verkeerde bewerking)? Dan noem je de hypotheeknemer. De hypotheekgever is de koper. Zo hoort het: de koper geeft het recht van hypotheek aan de bank.",
+         "Koos je de notaris (eenheid vergeten)? Dan denk je aan de akte. De hypotheekgever is de koper. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de makelaar (andere stap)? Dan denk je aan bemiddelen. De hypotheekgever is de koper. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: de koper geeft het recht van hypotheek aan de bank."
+        ],
+        "uh": "Wie is in deze situatie de hypotheekgever?",
+        "ctx": "Bij de koop van een huis zijn meerdere partijen betrokken. De makelaar bemiddelt bij aankoop en verkoop, de hypotheekadviseur adviseert over de hypotheek, de bank is hypotheeknemer en verstrekt de lening, de koper is hypotheekgever en geeft de bank het recht van hypotheek, en de notaris legt de koop en de hypotheek vast in een akte."
+       },
+       {
+        "v": "Hoe groot is de aflossing per jaar bij de lineaire hypotheek van 240 000 euro over 30 jaar?",
+        "o": [
+         "8 000 euro",
+         "12 000 euro",
+         "20 000 euro",
+         "240 000 euro"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 2,
+        "u": "Bij een lineaire hypotheek is de aflossing steeds gelijk en dalen de bruto lasten; bij een annuïteit is het jaarbedrag gelijk en neemt de aflossing toe. Reken interest steeds over de schuldrest aan het begin van het jaar.",
+        "uo": [
+         "Klopt: 240 000 : 30 = 8 000, dus het antwoord is 8 000 euro.",
+         "Koos je 12 000 euro? Dan neem je de interest van jaar 1. Gevraagd is de aflossing. Zo hoort het: 240 000 : 30 = 8 000.",
+         "Koos je 20 000 euro? Dan neem je de totale last in jaar 1. Gevraagd is de aflossing. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 240 000 euro? Dan neem je de hele lening. De aflossing is de lening gedeeld door de looptijd. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe groot is de aflossing per jaar bij de lineaire hypotheek van 240 000 euro over 30 jaar?",
+        "ctx": "Bij een lineaire hypotheek lost de hypotheekgever elk jaar hetzelfde bedrag af. De interest daalt omdat de schuldrest daalt, dus de bruto lasten dalen. Bij een lening van 240 000 euro, 30 jaar en 5% rente is de aflossing 8 000 euro per jaar. Jaar 1: interest 12 000 en totaal 20 000. Jaar 2: schuldrest 232 000, interest 11 600 en totaal 19 600."
+       },
+       {
+        "v": "Wat betaalt de hypotheekgever in jaar 1 in totaal aan interest en aflossing?",
+        "o": [
+         "12 000 euro (verkeerde bewerking)",
+         "8 000 euro (eenheid vergeten)",
+         "20 000 euro",
+         "19 600 euro (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 2,
+        "u": "Bij een lineaire hypotheek is de aflossing steeds gelijk en dalen de bruto lasten; bij een annuïteit is het jaarbedrag gelijk en neemt de aflossing toe. Reken interest steeds over de schuldrest aan het begin van het jaar.",
+        "uo": [
+         "Koos je 12 000 euro (verkeerde bewerking)? Dan neem je alleen de interest. De aflossing komt erbij. Zo hoort het: 12 000 + 8 000 = 20 000.",
+         "Koos je 8 000 euro (eenheid vergeten)? Dan neem je alleen de aflossing. De interest komt erbij. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 12 000 + 8 000 = 20 000, dus het antwoord is 20 000 euro.",
+         "Koos je 19 600 euro (andere stap)? Dan neem je de last van jaar 2. Gevraagd is jaar 1. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat betaalt de hypotheekgever in jaar 1 in totaal aan interest en aflossing?",
+        "ctx": "Bij een lineaire hypotheek lost de hypotheekgever elk jaar hetzelfde bedrag af. De interest daalt omdat de schuldrest daalt, dus de bruto lasten dalen. Bij een lening van 240 000 euro, 30 jaar en 5% rente is de aflossing 8 000 euro per jaar. Jaar 1: interest 12 000 en totaal 20 000. Jaar 2: schuldrest 232 000, interest 11 600 en totaal 19 600."
+       },
+       {
+        "v": "Hoe groot is de interest in jaar 2 van de lineaire hypotheek?",
+        "o": [
+         "12 000 euro (verkeerde bewerking)",
+         "11 600 euro",
+         "11 200 euro (eenheid vergeten)",
+         "1 160 euro (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 2,
+        "u": "Bij een lineaire hypotheek is de aflossing steeds gelijk en dalen de bruto lasten; bij een annuïteit is het jaarbedrag gelijk en neemt de aflossing toe. Reken interest steeds over de schuldrest aan het begin van het jaar.",
+        "uo": [
+         "Koos je 12 000 euro (verkeerde bewerking)? Dan neem je de interest van jaar 1. De schuldrest is lager. Zo hoort het: 5% van 232 000 is 11 600.",
+         "Klopt: 5% van 232 000 is 11 600, dus het antwoord is 11 600 euro.",
+         "Koos je 11 200 euro (eenheid vergeten)? Dan neem je de interest van jaar 3. Gevraagd is jaar 2. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 1 160 euro (andere stap)? Dan neem je 0,5%. 5% van 232 000 is 11 600. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe groot is de interest in jaar 2 van de lineaire hypotheek?",
+        "ctx": "Bij een lineaire hypotheek lost de hypotheekgever elk jaar hetzelfde bedrag af. De interest daalt omdat de schuldrest daalt, dus de bruto lasten dalen. Bij een lening van 240 000 euro, 30 jaar en 5% rente is de aflossing 8 000 euro per jaar. Jaar 1: interest 12 000 en totaal 20 000. Jaar 2: schuldrest 232 000, interest 11 600 en totaal 19 600."
+       },
+       {
+        "v": "Waarom dalen de bruto lasten bij een lineaire hypotheek elk jaar?",
+        "o": [
+         "de aflossing wordt elk jaar kleiner (verkeerde bewerking)",
+         "het rentepercentage daalt elk jaar (eenheid vergeten)",
+         "de bank geeft korting (andere stap)",
+         "de interest daalt doordat de schuldrest lager wordt"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 2,
+        "u": "Bij een lineaire hypotheek is de aflossing steeds gelijk en dalen de bruto lasten; bij een annuïteit is het jaarbedrag gelijk en neemt de aflossing toe. Reken interest steeds over de schuldrest aan het begin van het jaar.",
+        "uo": [
+         "Koos je de aflossing wordt elk jaar kleiner (verkeerde bewerking)? Dan denk je dat de aflossing verandert. Bij lineair is ze gelijk. Zo hoort het: de aflossing blijft gelijk en de interest daalt.",
+         "Koos je het rentepercentage daalt elk jaar (eenheid vergeten)? Dan denk je dat de rente daalt. Het percentage blijft gelijk. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de bank geeft korting (andere stap)? Dan denk je aan een korting. De interest daalt door de lagere schuldrest. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: de aflossing blijft gelijk en de interest daalt."
+        ],
+        "uh": "Waarom dalen de bruto lasten bij een lineaire hypotheek elk jaar?",
+        "ctx": "Bij een lineaire hypotheek lost de hypotheekgever elk jaar hetzelfde bedrag af. De interest daalt omdat de schuldrest daalt, dus de bruto lasten dalen. Bij een lening van 240 000 euro, 30 jaar en 5% rente is de aflossing 8 000 euro per jaar. Jaar 1: interest 12 000 en totaal 20 000. Jaar 2: schuldrest 232 000, interest 11 600 en totaal 19 600."
+       },
+       {
+        "v": "Welk deel van de annuïteit in jaar 1 is aflossing?",
+        "o": [
+         "1 783 euro",
+         "4 000 euro",
+         "5 783 euro",
+         "98 217 euro"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 3,
+        "u": "Bij een lineaire hypotheek is de aflossing steeds gelijk en dalen de bruto lasten; bij een annuïteit is het jaarbedrag gelijk en neemt de aflossing toe. Reken interest steeds over de schuldrest aan het begin van het jaar.",
+        "uo": [
+         "Klopt: 5 783 − 4 000 = 1 783, dus het antwoord is 1 783 euro.",
+         "Koos je 4 000 euro? Dan neem je de interest. Gevraagd is de aflossing. Zo hoort het: 5 783 − 4 000 = 1 783.",
+         "Koos je 5 783 euro? Dan neem je de annuïteit. De aflossing is annuïteit min interest. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 98 217 euro? Dan neem je de schuldrest. Gevraagd is de aflossing. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk deel van de annuïteit in jaar 1 is aflossing?",
+        "ctx": "Bij een annuïteitenhypotheek is het bedrag per jaar, de annuïteit, steeds gelijk: interest plus aflossing. In het begin is de interest groot en de aflossing klein, later neemt de aflossing toe. Bij een lening van 100 000 euro, 4% en een annuïteit van 5 783 euro is in jaar 1 de interest 4 000, de aflossing 1 783 en de schuldrest 98 217. In jaar 2 zijn interest 3 929 en aflossing 1 854."
+       },
+       {
+        "v": "Hoeveel schuld blijft er na jaar 1 over bij de annuïteit?",
+        "o": [
+         "100 000 euro",
+         "94 217 euro",
+         "98 217 euro",
+         "1 783 euro"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 3,
+        "u": "Bij een lineaire hypotheek is de aflossing steeds gelijk en dalen de bruto lasten; bij een annuïteit is het jaarbedrag gelijk en neemt de aflossing toe. Reken interest steeds over de schuldrest aan het begin van het jaar.",
+        "uo": [
+         "Koos je 100 000 euro? Dan neem je de oorspronkelijke lening. De aflossing verlaagt de schuldrest. Zo hoort het: 100 000 − 1 783 = 98 217.",
+         "Koos je 94 217 euro? Dan trek je de annuïteit af. Alleen de aflossing verlaagt de schuldrest. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 100 000 − 1 783 = 98 217, dus het antwoord is 98 217 euro.",
+         "Koos je 1 783 euro? Dan neem je de aflossing. Gevraagd is de schuldrest. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel schuld blijft er na jaar 1 over bij de annuïteit?",
+        "ctx": "Bij een annuïteitenhypotheek is het bedrag per jaar, de annuïteit, steeds gelijk: interest plus aflossing. In het begin is de interest groot en de aflossing klein, later neemt de aflossing toe. Bij een lening van 100 000 euro, 4% en een annuïteit van 5 783 euro is in jaar 1 de interest 4 000, de aflossing 1 783 en de schuldrest 98 217. In jaar 2 zijn interest 3 929 en aflossing 1 854."
+       },
+       {
+        "v": "Waarom neemt de aflossing bij een annuïteit elk jaar toe?",
+        "o": [
+         "de bank vraagt steeds meer aflossing (verkeerde bewerking)",
+         "de interest daalt en de annuïteit blijft gelijk",
+         "het rentepercentage stijgt (eenheid vergeten)",
+         "de lening wordt elk jaar groter (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 3,
+        "u": "Bij een lineaire hypotheek is de aflossing steeds gelijk en dalen de bruto lasten; bij een annuïteit is het jaarbedrag gelijk en neemt de aflossing toe. Reken interest steeds over de schuldrest aan het begin van het jaar.",
+        "uo": [
+         "Koos je de bank vraagt steeds meer aflossing (verkeerde bewerking)? Dan denk je dat de bank meer eist. Het jaarbedrag blijft gelijk. Zo hoort het: wat niet naar interest gaat, gaat naar aflossing.",
+         "Klopt: wat niet naar interest gaat, gaat naar aflossing.",
+         "Koos je het rentepercentage stijgt (eenheid vergeten)? Dan denk je dat de rente stijgt. Het percentage blijft gelijk. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de lening wordt elk jaar groter (andere stap)? Dan denk je dat de lening groeit. De schuldrest daalt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom neemt de aflossing bij een annuïteit elk jaar toe?",
+        "ctx": "Bij een annuïteitenhypotheek is het bedrag per jaar, de annuïteit, steeds gelijk: interest plus aflossing. In het begin is de interest groot en de aflossing klein, later neemt de aflossing toe. Bij een lening van 100 000 euro, 4% en een annuïteit van 5 783 euro is in jaar 1 de interest 4 000, de aflossing 1 783 en de schuldrest 98 217. In jaar 2 zijn interest 3 929 en aflossing 1 854."
+       },
+       {
+        "v": "Hoeveel dalen de bruto lasten van jaar 1 naar jaar 2 bij de lineaire hypotheek?",
+        "o": [
+         "11 600 euro",
+         "8 000 euro",
+         "4 000 euro",
+         "400 euro"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 2,
+        "u": "Bij een lineaire hypotheek is de aflossing steeds gelijk en dalen de bruto lasten; bij een annuïteit is het jaarbedrag gelijk en neemt de aflossing toe. Reken interest steeds over de schuldrest aan het begin van het jaar.",
+        "uo": [
+         "Koos je 11 600 euro? Dan neem je de interest van jaar 2. Gevraagd is de daling van de last. Zo hoort het: 20 000 − 19 600 = 400, ofwel 5% van 8 000.",
+         "Koos je 8 000 euro? Dan neem je de aflossing. Die blijft gelijk. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 4 000 euro? Dan neem je een tiende van 40 000. De daling is 5% van de aflossing. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 20 000 − 19 600 = 400, ofwel 5% van 8 000. Dit is de juiste stap in de som."
+        ],
+        "uh": "Hoeveel dalen de bruto lasten van jaar 1 naar jaar 2 bij de lineaire hypotheek?",
+        "ctx": "Bij een lineaire hypotheek lost de hypotheekgever elk jaar hetzelfde bedrag af. De interest daalt omdat de schuldrest daalt, dus de bruto lasten dalen. Bij een lening van 240 000 euro, 30 jaar en 5% rente is de aflossing 8 000 euro per jaar. Jaar 1: interest 12 000 en totaal 20 000. Jaar 2: schuldrest 232 000, interest 11 600 en totaal 19 600."
+       },
+       {
+        "v": "Bereken de interest plus aflossing in jaar 3 bij een schuldrest van 224 000 euro.",
+        "o": [
+         "19 200 euro",
+         "20 000 euro (verkeerde bewerking)",
+         "11 200 euro (eenheid vergeten)",
+         "19 600 euro (andere stap)"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 2,
+        "u": "Bij een lineaire hypotheek is de aflossing steeds gelijk en dalen de bruto lasten; bij een annuïteit is het jaarbedrag gelijk en neemt de aflossing toe. Reken interest steeds over de schuldrest aan het begin van het jaar.",
+        "uo": [
+         "Klopt: schuldrest 224 000, interest 11 200 en aflossing 8 000.",
+         "Koos je 20 000 euro (verkeerde bewerking)? Dan neem je de last van jaar 1. De last daalt elk jaar met 400. Zo hoort het: schuldrest 224 000, interest 11 200 en aflossing 8 000.",
+         "Koos je 11 200 euro (eenheid vergeten)? Dan neem je alleen de interest. De aflossing komt erbij. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 19 600 euro (andere stap)? Dan neem je de last van jaar 2. Gevraagd is jaar 3. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bereken de interest plus aflossing in jaar 3 bij een schuldrest van 224 000 euro.",
+        "ctx": "Bij een lineaire hypotheek lost de hypotheekgever elk jaar hetzelfde bedrag af. De interest daalt omdat de schuldrest daalt, dus de bruto lasten dalen. Bij een lening van 240 000 euro, 30 jaar en 5% rente is de aflossing 8 000 euro per jaar. Jaar 1: interest 12 000 en totaal 20 000. Jaar 2: schuldrest 232 000, interest 11 600 en totaal 19 600."
+       },
+       {
+        "v": "Bij de annuïteit is in jaar 2 de aflossing 1 854 euro. Wat is de schuldrest na jaar 2?",
+        "o": [
+         "98 217 euro",
+         "94 288 euro",
+         "96 363 euro",
+         "96 288 euro"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 3,
+        "u": "Bij een lineaire hypotheek is de aflossing steeds gelijk en dalen de bruto lasten; bij een annuïteit is het jaarbedrag gelijk en neemt de aflossing toe. Reken interest steeds over de schuldrest aan het begin van het jaar.",
+        "uo": [
+         "Koos je 98 217 euro? Dan neem je de schuldrest na jaar 1. Trek de aflossing van jaar 2 af. Zo hoort het: 98 217 − 1 854 = 96 363.",
+         "Koos je 94 288 euro? Dan trek je de interest af. Alleen de aflossing verlaagt de schuldrest. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 98 217 − 1 854 = 96 363, dus het antwoord is 96 363 euro.",
+         "Koos je 96 288 euro? Dan trek je 1 929 af in plaats van 1 854. De aflossing van jaar 2 is 1 854. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bij de annuïteit is in jaar 2 de aflossing 1 854 euro. Wat is de schuldrest na jaar 2?",
+        "ctx": "Bij een annuïteitenhypotheek is het bedrag per jaar, de annuïteit, steeds gelijk: interest plus aflossing. In het begin is de interest groot en de aflossing klein, later neemt de aflossing toe. Bij een lening van 100 000 euro, 4% en een annuïteit van 5 783 euro is in jaar 1 de interest 4 000, de aflossing 1 783 en de schuldrest 98 217. In jaar 2 zijn interest 3 929 en aflossing 1 854."
+       },
+       {
+        "v": "Welke hypotheekvorm heeft elk jaar dezelfde bruto lasten?",
+        "o": [
+         "de lineaire hypotheek",
+         "de annuïteitenhypotheek",
+         "beide vormen",
+         "geen van beide"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 4,
+        "u": "Bij een lineaire hypotheek is de aflossing steeds gelijk en dalen de bruto lasten; bij een annuïteit is het jaarbedrag gelijk en neemt de aflossing toe. Reken interest steeds over de schuldrest aan het begin van het jaar.",
+        "uo": [
+         "Koos je de lineaire hypotheek? Dan noem je de hypotheek met dalende lasten. Gelijke lasten horen bij een annuïteit. Zo hoort het: de annuïteit is elk jaar gelijk.",
+         "Klopt: de annuïteit is elk jaar gelijk, dus het antwoord is de annuïteitenhypotheek.",
+         "Koos je beide vormen? Dan denk je dat beide gelijk zijn. Bij lineair dalen de lasten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je geen van beide? Dan denk je dat de lasten altijd veranderen. Bij een annuïteit zijn ze gelijk. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke hypotheekvorm heeft elk jaar dezelfde bruto lasten?",
+        "ctx": "Bij een lineaire hypotheek zijn de bruto lasten in het begin hoog en dalen ze. Bij een annuïteit zijn ze elk jaar gelijk. Bij 240 000 euro, 5% en 30 jaar is de annuïteit ongeveer 15 612 euro per jaar, tegen 20 000 euro in jaar 1 bij lineair. Omdat een lineaire lening sneller wordt afgelost, is de totale interest over de looptijd lager."
+       },
+       {
+        "v": "Waarom is de totale interest bij een lineaire hypotheek lager dan bij een annuïteit?",
+        "o": [
+         "het rentepercentage is lager",
+         "de looptijd is korter",
+         "de bank rekent geen interest bij lineair",
+         "er wordt sneller afgelost, dus de schuldrest is lager"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 4,
+        "u": "Bij een lineaire hypotheek is de aflossing steeds gelijk en dalen de bruto lasten; bij een annuïteit is het jaarbedrag gelijk en neemt de aflossing toe. Reken interest steeds over de schuldrest aan het begin van het jaar.",
+        "uo": [
+         "Koos je het rentepercentage is lager? Dan denk je dat het percentage verschilt. Het percentage is gelijk. Zo hoort het: een lagere schuldrest geeft minder interest.",
+         "Koos je de looptijd is korter? Dan denk je dat de looptijd verschilt. Die is gelijk. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de bank rekent geen interest bij lineair? Dan denk je dat er geen interest is. De interest is lager door de lagere schuldrest.",
+         "Klopt: een lagere schuldrest geeft minder interest. Dit is de juiste stap in de som."
+        ],
+        "uh": "Waarom is de totale interest bij een lineaire hypotheek lager dan bij een annuïteit?",
+        "ctx": "Bij een lineaire hypotheek zijn de bruto lasten in het begin hoog en dalen ze. Bij een annuïteit zijn ze elk jaar gelijk. Bij 240 000 euro, 5% en 30 jaar is de annuïteit ongeveer 15 612 euro per jaar, tegen 20 000 euro in jaar 1 bij lineair. Omdat een lineaire lening sneller wordt afgelost, is de totale interest over de looptijd lager."
+       },
+       {
+        "v": "Wat is het belastingvoordeel in jaar 1 bij 30% en een interest van 12 000 euro?",
+        "o": [
+         "3 600 euro",
+         "12 000 euro",
+         "36 000 euro",
+         "360 euro"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 4,
+        "u": "Bij een lineaire hypotheek is de aflossing steeds gelijk en dalen de bruto lasten; bij een annuïteit is het jaarbedrag gelijk en neemt de aflossing toe. Reken interest steeds over de schuldrest aan het begin van het jaar.",
+        "uo": [
+         "Klopt: 30% van 12 000 is 3 600, dus het antwoord is 3 600 euro.",
+         "Koos je 12 000 euro? Dan neem je de interest zelf. Het voordeel is 30% ervan. Zo hoort het: 30% van 12 000 is 3 600.",
+         "Koos je 36 000 euro? Dan neem je 300%. 30% van 12 000 is 3 600. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 360 euro? Dan neem je 3%. 30% van 12 000 is 3 600. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat is het belastingvoordeel in jaar 1 bij 30% en een interest van 12 000 euro?",
+        "ctx": "Hypotheekrente is onder voorwaarden aftrekbaar van het inkomen, waardoor de hypotheekgever minder belasting betaalt. Stel dat het belastingvoordeel 30% van de betaalde interest is. Bij een lineaire hypotheek daalt de interest elk jaar en dus ook het belastingvoordeel. Bij een annuïteit daalt de interest in het begin langzamer. Bij een lineaire lening is de interest in jaar 1 12 000 euro."
+       },
+       {
+        "v": "Wat is de netto interestlast in jaar 1 na aftrek van het belastingvoordeel van 3 600 euro?",
+        "o": [
+         "3 600 euro",
+         "15 600 euro",
+         "8 400 euro",
+         "12 000 euro"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 4,
+        "u": "Bij een lineaire hypotheek is de aflossing steeds gelijk en dalen de bruto lasten; bij een annuïteit is het jaarbedrag gelijk en neemt de aflossing toe. Reken interest steeds over de schuldrest aan het begin van het jaar.",
+        "uo": [
+         "Koos je 3 600 euro? Dan neem je het belastingvoordeel. Trek dat af van de interest. Zo hoort het: 12 000 − 3 600 = 8 400.",
+         "Koos je 15 600 euro? Dan tel je het voordeel erbij op. Je moet het aftrekken. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 12 000 − 3 600 = 8 400, dus het antwoord is 8 400 euro.",
+         "Koos je 12 000 euro? Dan neem je de interest zonder aftrek. Het belastingvoordeel gaat eraf. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat is de netto interestlast in jaar 1 na aftrek van het belastingvoordeel van 3 600 euro?",
+        "ctx": "Hypotheekrente is onder voorwaarden aftrekbaar van het inkomen, waardoor de hypotheekgever minder belasting betaalt. Stel dat het belastingvoordeel 30% van de betaalde interest is. Bij een lineaire hypotheek daalt de interest elk jaar en dus ook het belastingvoordeel. Bij een annuïteit daalt de interest in het begin langzamer. Bij een lineaire lening is de interest in jaar 1 12 000 euro."
+       },
+       {
+        "v": "Wat gebeurt er bij een lineaire hypotheek met het belastingvoordeel door de jaren heen?",
+        "o": [
+         "het stijgt, omdat de lasten stijgen",
+         "het daalt, omdat de interest daalt",
+         "het blijft gelijk",
+         "het vervalt na het eerste jaar"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 4,
+        "u": "Bij een lineaire hypotheek is de aflossing steeds gelijk en dalen de bruto lasten; bij een annuïteit is het jaarbedrag gelijk en neemt de aflossing toe. Reken interest steeds over de schuldrest aan het begin van het jaar.",
+        "uo": [
+         "Koos je het stijgt, omdat de lasten stijgen? Dan denk je dat de lasten stijgen. Ze dalen bij lineair. Zo hoort het: minder interest geeft minder aftrek.",
+         "Klopt: minder interest geeft minder aftrek, dus het antwoord is het daalt, omdat de interest daalt.",
+         "Koos je het blijft gelijk? Dan denk je dat de interest gelijk blijft. De interest daalt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je het vervalt na het eerste jaar? Dan denk je dat de aftrek eindigt. Zolang er interest is, is er aftrek. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat gebeurt er bij een lineaire hypotheek met het belastingvoordeel door de jaren heen?",
+        "ctx": "Hypotheekrente is onder voorwaarden aftrekbaar van het inkomen, waardoor de hypotheekgever minder belasting betaalt. Stel dat het belastingvoordeel 30% van de betaalde interest is. Bij een lineaire hypotheek daalt de interest elk jaar en dus ook het belastingvoordeel. Bij een annuïteit daalt de interest in het begin langzamer. Bij een lineaire lening is de interest in jaar 1 12 000 euro."
+       },
+       {
+        "v": "Waarom kan een jong gezin dat flexibel wil blijven beter huren?",
+        "o": [
+         "omdat huren altijd goedkoper is dan kopen",
+         "omdat een huurder eigenaar wordt",
+         "omdat een koper nooit onderhoud betaalt",
+         "er is geen grote schuld en geen verkoopkosten bij verhuizen"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 0,
+        "u": "Bij een lineaire hypotheek is de aflossing steeds gelijk en dalen de bruto lasten; bij een annuïteit is het jaarbedrag gelijk en neemt de aflossing toe. Reken interest steeds over de schuldrest aan het begin van het jaar.",
+        "uo": [
+         "Koos je omdat huren altijd goedkoper is dan kopen? Dan denk je dat huren altijd goedkoper is. Het hangt van de situatie af.",
+         "Koos je omdat een huurder eigenaar wordt? Dan denk je dat de huurder eigenaar is. Een huurder bezit de woning niet. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat een koper nooit onderhoud betaalt? Dan denk je dat een koper geen onderhoud heeft. Een koper betaalt onderhoud wel.",
+         "Klopt: een huurder kan makkelijker verhuizen, dus het antwoord is er is geen grote schuld en geen verkoopkosten bij verhuizen."
+        ],
+        "uh": "Waarom kan een jong gezin dat flexibel wil blijven beter huren?",
+        "ctx": "Familie Bakker kan een huis huren voor 900 euro per maand of kopen voor 300 000 euro. Een huurder betaalt huur en heeft geen onderhoudskosten en blijft flexibel. Een koper betaalt rente en aflossing, onderhoud, belastingen en verzekeringen, maar bouwt vermogen op en profiteert van waardestijging, met het risico op waardedaling."
+       },
+       {
+        "v": "Een koper wil advies over welke hypotheekvorm het best past. Naar wie gaat hij?",
+        "o": [
+         "de hypotheekadviseur",
+         "de makelaar",
+         "de notaris",
+         "de belastingdienst"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 1,
+        "u": "Bij een lineaire hypotheek is de aflossing steeds gelijk en dalen de bruto lasten; bij een annuïteit is het jaarbedrag gelijk en neemt de aflossing toe. Reken interest steeds over de schuldrest aan het begin van het jaar.",
+        "uo": [
+         "Klopt: de hypotheekadviseur adviseert over de hypotheek.",
+         "Koos je de makelaar? Dan denk je aan de bemiddelaar. Voor advies over de hypotheek gaat hij naar de adviseur. Zo hoort het: de hypotheekadviseur adviseert over de hypotheek.",
+         "Koos je de notaris? Dan denk je aan de akte. Voor advies over de hypotheek gaat hij naar de adviseur. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de belastingdienst? Dan denk je aan belasting. Voor advies over de hypotheek gaat hij naar de adviseur. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een koper wil advies over welke hypotheekvorm het best past. Naar wie gaat hij?",
+        "ctx": "Bij de koop van een huis zijn meerdere partijen betrokken. De makelaar bemiddelt bij aankoop en verkoop, de hypotheekadviseur adviseert over de hypotheek, de bank is hypotheeknemer en verstrekt de lening, de koper is hypotheekgever en geeft de bank het recht van hypotheek, en de notaris legt de koop en de hypotheek vast in een akte."
+       }
+      ],
+      "oe": [
+       {
+        "bron": "Examenstijl",
+        "ctx": "Familie Bakker kan een huis huren voor 900 euro per maand of het kopen voor 300 000 euro. Zij willen de voor- en nadelen van huren en kopen op een rij hebben voordat ze een keuze maken en vragen een leerling dat uit te leggen.",
+        "v": "Noem een voordeel van huren en een voordeel van kopen.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Voordeel huren: geen onderhoudskosten of meer flexibiliteit (1p). Voordeel kopen: vermogen opbouwen of profiteren van waardestijging (1p). Een kopersrisico is waardedaling (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Bij de koop van een huis zijn de makelaar, de hypotheekadviseur, de bank en de notaris betrokken. Een koper kent de rollen niet en vraagt aan een leerling welke taak elke partij heeft, ook wie de hypotheekgever en de hypotheeknemer zijn.",
+        "v": "Noem de taak van drie partijen.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Makelaar bemiddelt bij aankoop of verkoop (1p). Hypotheekadviseur adviseert over de hypotheek en de notaris legt koop en hypotheek vast in een akte (1p). De bank is hypotheeknemer en de koper is hypotheekgever (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een koper neemt een lineaire hypotheek van 240 000 euro met een looptijd van 30 jaar en 5% rente per jaar. Hij wil weten hoeveel hij in de eerste twee jaar betaalt aan interest en aflossing, en hoe de lasten zich ontwikkelen.",
+        "v": "Bereken de bruto lasten in jaar 1 en jaar 2.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Aflossing 240 000 : 30 = 8 000 euro per jaar (1p). Jaar 1: interest 12 000 en totaal 20 000 euro (1p). Jaar 2: interest 11 600 en totaal 19 600 euro (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een koper neemt een annuïteitenhypotheek van 100 000 euro tegen 4% met een jaarlijkse annuïteit van 5 783 euro. Hij wil weten hoe de interest en de aflossing in het eerste jaar verdeeld zijn en hoeveel schuld er daarna overblijft.",
+        "v": "Bereken de interest, de aflossing en de schuldrest na jaar 1.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Interest 4% van 100 000 = 4 000 euro (1p). Aflossing 5 783 − 4 000 = 1 783 euro (1p). Schuldrest 100 000 − 1 783 = 98 217 euro (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een lineaire hypotheek heeft in jaar 1 12 000 euro interest en een annuïteit geeft elk jaar dezelfde last. De hypotheekrente is aftrekbaar en het belastingvoordeel is 30% van de interest. Een koper vergelijkt beide vormen en let ook op het belastingvoordeel.",
+        "v": "Bereken het belastingvoordeel in jaar 1 en leg uit hoe het zich ontwikkelt bij lineair.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Belastingvoordeel 30% van 12 000 = 3 600 euro (1p). Bij lineair daalt de interest elk jaar (1p). Daardoor daalt het belastingvoordeel ook (1p)."
+       }
+      ]
      }
     ]
    },

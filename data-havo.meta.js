@@ -3740,6 +3740,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "B5",
+      "lo": "be.B.5",
+      "gs": 2,
+      "naam": "Huren of kopen en de hypotheekvormen lineair en annuïteit vergelijken",
+      "beschrijving": "Je vergelijkt huren en kopen, kent de partijen op de hypotheekmarkt en berekent interest, aflossing en bruto lasten bij een lineaire hypotheek en een annuïteitenhypotheek, inclusief het belastingvoordeel van de hypotheekrente.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Huren of kopen",
+       "Partijen op de hypotheekmarkt",
+       "Lineaire hypotheek",
+       "Annuïteitenhypotheek",
+       "Fiscale gevolgen en vergelijken"
+      ],
+      "nSv": 27,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },
