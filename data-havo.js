@@ -141629,6 +141629,688 @@ var VAKKEN = [
         "u": "Interest = beginkapitaal · percentage · jaren (1p). Percentage is 480 : (4 000 · 4) (1p). Dat is 0,03, dus 3% per jaar (1p)."
        }
       ]
+     },
+     {
+      "id": "B4",
+      "lo": "be.B.4",
+      "gs": 2,
+      "naam": "Consumptief en hypothecair krediet: interest, aflossing en schuldrest berekenen",
+      "beschrijving": "Je maakt onderscheid tussen consumptief en hypothecair krediet, kent de vormen van consumptief krediet en berekent de interest, de aflossing en de schuldrest, met de financiële gevolgen voor de lener.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Consumptief en hypothecair krediet",
+       "Vormen van consumptief krediet",
+       "Interest, aflossing en schuldrest berekenen",
+       "Koop op afbetaling en doorlopend krediet",
+       "Hypothecair krediet en gevolgen voor de lener"
+      ],
+      "sam": "Consumptief krediet is voor goederen en heeft een korte looptijd en hogere rente; hypothecair krediet is voor een woning met recht van hypotheek en een lagere rente. De interest is de schuldrest maal het percentage, de termijn is interest plus aflossing en de nieuwe schuldrest is de oude minus de aflossing. Bereken ook de totale kosten van het krediet.",
+      "begrippen": [
+       {
+        "t": "Krediet",
+        "d": "Geleend geld dat je later met interest terugbetaalt."
+       },
+       {
+        "t": "Consumptief krediet",
+        "d": "Een lening voor consumptiegoederen, met korte looptijd en hogere rente."
+       },
+       {
+        "t": "Hypothecair krediet",
+        "d": "Een lening voor de aankoop van een woning, met de woning als onderpand."
+       },
+       {
+        "t": "Persoonlijke lening",
+        "d": "Een lening met een vast bedrag, vaste looptijd en vaste termijnen."
+       },
+       {
+        "t": "Koop op afbetaling",
+        "d": "Je koopt een product en betaalt het in termijnen."
+       },
+       {
+        "t": "Huurkoop",
+        "d": "Je huurt het product en wordt eigenaar na de laatste termijn."
+       },
+       {
+        "t": "Private lease",
+        "d": "Je betaalt voor het gebruik van een auto en wordt geen eigenaar."
+       },
+       {
+        "t": "Doorlopend krediet",
+        "d": "Een krediet met een limiet waarbinnen je kunt opnemen en aflossen."
+       },
+       {
+        "t": "Interest",
+        "d": "De vergoeding voor het lenen, berekend over de schuldrest."
+       },
+       {
+        "t": "Aflossing",
+        "d": "Het deel van de lening dat je terugbetaalt."
+       },
+       {
+        "t": "Schuldrest",
+        "d": "Het bedrag dat nog openstaat."
+       },
+       {
+        "t": "Recht van hypotheek",
+        "d": "Het recht van de bank om de woning te verkopen bij niet betalen."
+       }
+      ],
+      "sv": [
+       {
+        "v": "Waarvoor gebruik je consumptief krediet?",
+        "o": [
+         "voor de aankoop van een woning (verkeerde bewerking)",
+         "voor consumptiegoederen zoals een auto of meubels",
+         "voor het kopen van aandelen (eenheid vergeten)",
+         "voor het betalen van belasting (andere stap)"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 0,
+        "u": "De interest van een periode is de schuldrest aan het begin maal het interestpercentage. De termijn is interest plus aflossing en de nieuwe schuldrest is de oude schuldrest min de aflossing. Reken ook de totale kosten van krediet uit.",
+        "uo": [
+         "Koos je voor de aankoop van een woning (verkeerde bewerking)? Dan denk je aan een hypothecair krediet. Consumptief krediet is voor consumptiegoederen.",
+         "Klopt: het gaat om lenen voor uitgaven aan goederen en diensten.",
+         "Koos je voor het kopen van aandelen (eenheid vergeten)? Dan denk je aan beleggen. Consumptief krediet is voor consumptiegoederen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je voor het betalen van belasting (andere stap)? Dan denk je aan de overheid. Consumptief krediet is voor consumptiegoederen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarvoor gebruik je consumptief krediet?"
+       },
+       {
+        "v": "Waarvoor is hypothecair krediet bedoeld?",
+        "o": [
+         "voor het kopen van een auto",
+         "voor een vakantie",
+         "voor het kopen van een telefoon",
+         "voor de aankoop van een woning"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 0,
+        "u": "De interest van een periode is de schuldrest aan het begin maal het interestpercentage. De termijn is interest plus aflossing en de nieuwe schuldrest is de oude schuldrest min de aflossing. Reken ook de totale kosten van krediet uit.",
+        "uo": [
+         "Koos je voor het kopen van een auto? Dan denk je aan consumptief krediet. Hypothecair krediet is voor een woning. Zo hoort het: de lening heeft de woning als onderpand.",
+         "Koos je voor een vakantie? Dan denk je aan consumptief krediet. Hypothecair krediet is voor een woning. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je voor het kopen van een telefoon? Dan denk je aan consumptief krediet. Hypothecair krediet is voor een woning. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: de lening heeft de woning als onderpand, dus het antwoord is voor de aankoop van een woning."
+        ],
+        "uh": "Waarvoor is hypothecair krediet bedoeld?"
+       },
+       {
+        "v": "Hoe noem je het bedrag dat je nog moet terugbetalen op een lening?",
+        "o": [
+         "schuldrest",
+         "aflossing (verkeerde bewerking)",
+         "interest (eenheid vergeten)",
+         "premie (andere stap)"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 2,
+        "u": "De interest van een periode is de schuldrest aan het begin maal het interestpercentage. De termijn is interest plus aflossing en de nieuwe schuldrest is de oude schuldrest min de aflossing. Reken ook de totale kosten van krediet uit.",
+        "uo": [
+         "Klopt: de schuldrest is wat nog openstaat, dus het antwoord is schuldrest.",
+         "Koos je aflossing (verkeerde bewerking)? Dan noem je het deel dat je per termijn terugbetaalt. Wat nog openstaat is de schuldrest. Zo hoort het: de schuldrest is wat nog openstaat.",
+         "Koos je interest (eenheid vergeten)? Dan noem je de vergoeding voor het lenen. Wat nog openstaat is de schuldrest. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je premie (andere stap)? Dan noem je de prijs van een verzekering. Wat nog openstaat is de schuldrest. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe noem je het bedrag dat je nog moet terugbetalen op een lening?"
+       },
+       {
+        "v": "Hoe noem je het deel van de lening dat je per termijn terugbetaalt, zonder interest?",
+        "o": [
+         "interest",
+         "schuldrest",
+         "aflossing",
+         "termijnbedrag"
+        ],
+        "c": 2,
+        "d": 1,
+        "s": 2,
+        "u": "De interest van een periode is de schuldrest aan het begin maal het interestpercentage. De termijn is interest plus aflossing en de nieuwe schuldrest is de oude schuldrest min de aflossing. Reken ook de totale kosten van krediet uit.",
+        "uo": [
+         "Koos je interest? Dan noem je de vergoeding voor het lenen. Het terugbetaalde deel van de lening is aflossing. Zo hoort het: de aflossing verlaagt de schuldrest.",
+         "Koos je schuldrest? Dan noem je wat nog openstaat. Het terugbetaalde deel is aflossing. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: de aflossing verlaagt de schuldrest, dus het antwoord is aflossing.",
+         "Koos je termijnbedrag? Dan noem je interest plus aflossing samen. Alleen het terugbetaalde deel is aflossing. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe noem je het deel van de lening dat je per termijn terugbetaalt, zonder interest?"
+       },
+       {
+        "v": "Hoe noem je de vergoeding die je betaalt voor het lenen van geld?",
+        "o": [
+         "aflossing",
+         "interest",
+         "dividend",
+         "premie"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 2,
+        "u": "De interest van een periode is de schuldrest aan het begin maal het interestpercentage. De termijn is interest plus aflossing en de nieuwe schuldrest is de oude schuldrest min de aflossing. Reken ook de totale kosten van krediet uit.",
+        "uo": [
+         "Koos je aflossing? Dan noem je het terugbetaalde deel van de lening. De vergoeding voor het lenen is interest. Zo hoort het: de interest is de prijs van het geleende geld.",
+         "Klopt: de interest is de prijs van het geleende geld.",
+         "Koos je dividend? Dan noem je de winstuitkering aan aandeelhouders. De vergoeding voor het lenen is interest. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je premie? Dan noem je de prijs van een verzekering. De vergoeding voor het lenen is interest. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe noem je de vergoeding die je betaalt voor het lenen van geld?"
+       },
+       {
+        "v": "Welke vorm van consumptief krediet kent een kredietlimiet waarbinnen je kunt opnemen en aflossen?",
+        "o": [
+         "persoonlijke lening",
+         "huurkoop",
+         "private lease",
+         "doorlopend krediet"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 1,
+        "u": "De interest van een periode is de schuldrest aan het begin maal het interestpercentage. De termijn is interest plus aflossing en de nieuwe schuldrest is de oude schuldrest min de aflossing. Reken ook de totale kosten van krediet uit.",
+        "uo": [
+         "Koos je persoonlijke lening? Dan noem je een lening met vast bedrag en looptijd. Een limiet hoort bij een doorlopend krediet.",
+         "Koos je huurkoop? Dan noem je huren tot het betaald is. Een limiet hoort bij een doorlopend krediet. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je private lease? Dan noem je gebruik tegen een vast bedrag. Een limiet hoort bij een doorlopend krediet. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: je mag binnen de limiet steeds opnieuw opnemen."
+        ],
+        "uh": "Welke vorm van consumptief krediet kent een kredietlimiet waarbinnen je kunt opnemen en aflossen?"
+       },
+       {
+        "v": "Welk recht heeft de bank bij een hypothecaire lening op de woning?",
+        "o": [
+         "het recht van hypotheek",
+         "het recht van opstal (verkeerde bewerking)",
+         "het recht op huur (eenheid vergeten)",
+         "geen enkel recht (andere stap)"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 4,
+        "u": "De interest van een periode is de schuldrest aan het begin maal het interestpercentage. De termijn is interest plus aflossing en de nieuwe schuldrest is de oude schuldrest min de aflossing. Reken ook de totale kosten van krediet uit.",
+        "uo": [
+         "Klopt: de woning is het onderpand voor de lening. Dit is de juiste stap in de som.",
+         "Koos je het recht van opstal (verkeerde bewerking)? Dan noem je een ander recht. De bank heeft een recht van hypotheek. Zo hoort het: de woning is het onderpand voor de lening.",
+         "Koos je het recht op huur (eenheid vergeten)? Dan denk je dat de bank de woning verhuurt. De bank heeft een recht van hypotheek. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je geen enkel recht (andere stap)? Dan denk je dat er geen onderpand is. De woning is onderpand. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk recht heeft de bank bij een hypothecaire lening op de woning?"
+       },
+       {
+        "v": "Hoeveel interest betaalt Femke in het eerste jaar?",
+        "o": [
+         "3 000 euro",
+         "3 720 euro",
+         "720 euro",
+         "72 euro"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 2,
+        "u": "De interest van een periode is de schuldrest aan het begin maal het interestpercentage. De termijn is interest plus aflossing en de nieuwe schuldrest is de oude schuldrest min de aflossing. Reken ook de totale kosten van krediet uit.",
+        "uo": [
+         "Koos je 3 000 euro? Dan neem je de aflossing. Gevraagd is de interest. Zo hoort het: 6% van 12 000 is 720.",
+         "Koos je 3 720 euro? Dan tel je interest en aflossing op. Gevraagd is alleen de interest. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 6% van 12 000 is 720, dus het antwoord is 720 euro.",
+         "Koos je 72 euro? Dan neem je 0,6%. 6% van 12 000 is 720. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel interest betaalt Femke in het eerste jaar?",
+        "ctx": "Femke leent 12 000 euro voor een auto. De looptijd is 4 jaar en de interest is 6% per jaar over de schuldrest aan het begin van het jaar. Elk jaar lost ze 3 000 euro af. Aan het einde van elk jaar betaalt ze de interest en de aflossing. Jaar 1: interest 720 euro, aflossing 3 000 euro, schuldrest daarna 9 000 euro."
+       },
+       {
+        "v": "Hoe groot is de schuldrest van Femke na het eerste jaar?",
+        "o": [
+         "12 000 euro",
+         "9 000 euro",
+         "8 280 euro",
+         "3 000 euro"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 2,
+        "u": "De interest van een periode is de schuldrest aan het begin maal het interestpercentage. De termijn is interest plus aflossing en de nieuwe schuldrest is de oude schuldrest min de aflossing. Reken ook de totale kosten van krediet uit.",
+        "uo": [
+         "Koos je 12 000 euro? Dan neem je de oorspronkelijke lening. Na de aflossing is de schuldrest lager. Zo hoort het: 12 000 − 3 000 = 9 000.",
+         "Klopt: 12 000 − 3 000 = 9 000, dus het antwoord is 9 000 euro.",
+         "Koos je 8 280 euro? Dan trek je de interest af. Alleen de aflossing verlaagt de schuldrest. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 3 000 euro? Dan neem je de aflossing. Gevraagd is de schuldrest. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe groot is de schuldrest van Femke na het eerste jaar?",
+        "ctx": "Femke leent 12 000 euro voor een auto. De looptijd is 4 jaar en de interest is 6% per jaar over de schuldrest aan het begin van het jaar. Elk jaar lost ze 3 000 euro af. Aan het einde van elk jaar betaalt ze de interest en de aflossing. Jaar 1: interest 720 euro, aflossing 3 000 euro, schuldrest daarna 9 000 euro."
+       },
+       {
+        "v": "Welk termijnbedrag betaalt Femke aan het einde van jaar 1 aan de bank?",
+        "o": [
+         "2 280 euro",
+         "3 000 euro",
+         "12 720 euro",
+         "3 720 euro"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 2,
+        "u": "De interest van een periode is de schuldrest aan het begin maal het interestpercentage. De termijn is interest plus aflossing en de nieuwe schuldrest is de oude schuldrest min de aflossing. Reken ook de totale kosten van krediet uit.",
+        "uo": [
+         "Koos je 2 280 euro? Dan trek je de interest af van de aflossing. Beide worden opgeteld. Zo hoort het: 720 + 3 000 = 3 720.",
+         "Koos je 3 000 euro? Dan neem je alleen de aflossing. De interest hoort er ook bij. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 12 720 euro? Dan tel je de hele lening erbij. Gevraagd is het bedrag van het eerste jaar. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 720 + 3 000 = 3 720, dus het antwoord is 3 720 euro."
+        ],
+        "uh": "Welk termijnbedrag betaalt Femke aan het einde van jaar 1 aan de bank?",
+        "ctx": "Femke leent 12 000 euro voor een auto. De looptijd is 4 jaar en de interest is 6% per jaar over de schuldrest aan het begin van het jaar. Elk jaar lost ze 3 000 euro af. Aan het einde van elk jaar betaalt ze de interest en de aflossing. Jaar 1: interest 720 euro, aflossing 3 000 euro, schuldrest daarna 9 000 euro."
+       },
+       {
+        "v": "Waarom is de interest van Femke in jaar 2 lager dan in jaar 1?",
+        "o": [
+         "de interest wordt berekend over een lagere schuldrest",
+         "het interestpercentage is gedaald (verkeerde bewerking)",
+         "Femke heeft in jaar 2 niets afgelost (eenheid vergeten)",
+         "de bank rekent in jaar 2 geen interest (andere stap)"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 2,
+        "u": "De interest van een periode is de schuldrest aan het begin maal het interestpercentage. De termijn is interest plus aflossing en de nieuwe schuldrest is de oude schuldrest min de aflossing. Reken ook de totale kosten van krediet uit.",
+        "uo": [
+         "Klopt: de schuldrest is gedaald door de aflossing. Dit is de juiste stap in de som.",
+         "Koos je het interestpercentage is gedaald (verkeerde bewerking)? Dan denk je dat het percentage verandert. Het percentage blijft 6%. Zo hoort het: de schuldrest is gedaald door de aflossing.",
+         "Koos je Femke heeft in jaar 2 niets afgelost (eenheid vergeten)? Dan denk je dat er niet is afgelost. Elk jaar lost ze 3 000 af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de bank rekent in jaar 2 geen interest (andere stap)? Dan denk je dat er geen interest is. De interest is 6% van 9 000. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom is de interest van Femke in jaar 2 lager dan in jaar 1?",
+        "ctx": "Femke leent 12 000 euro voor een auto. De looptijd is 4 jaar en de interest is 6% per jaar over de schuldrest aan het begin van het jaar. Elk jaar lost ze 3 000 euro af. Aan het einde van elk jaar betaalt ze de interest en de aflossing. Jaar 1: interest 720 euro, aflossing 3 000 euro, schuldrest daarna 9 000 euro."
+       },
+       {
+        "v": "Hoeveel betaalt Jan in totaal bij koop op afbetaling?",
+        "o": [
+         "1 100 euro (verkeerde bewerking)",
+         "1 200 euro (eenheid vergeten)",
+         "1 300 euro",
+         "310 euro (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 3,
+        "u": "De interest van een periode is de schuldrest aan het begin maal het interestpercentage. De termijn is interest plus aflossing en de nieuwe schuldrest is de oude schuldrest min de aflossing. Reken ook de totale kosten van krediet uit.",
+        "uo": [
+         "Koos je 1 100 euro (verkeerde bewerking)? Dan tel je alleen de termijnen. De aanbetaling hoort er ook bij. Zo hoort het: 200 + 10 · 110 = 1 300.",
+         "Koos je 1 200 euro (eenheid vergeten)? Dan neem je de contante prijs. Gevraagd is het bedrag bij afbetalen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 200 + 10 · 110 = 1 300, dus het antwoord is 1 300 euro.",
+         "Koos je 310 euro (andere stap)? Dan tel je aanbetaling en één termijn. Er zijn tien termijnen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel betaalt Jan in totaal bij koop op afbetaling?",
+        "ctx": "Een tv kost 1 200 euro. Bij koop op afbetaling betaalt Jan 200 euro aanbetaling en daarna tien maandelijkse termijnen van 110 euro. Betaalt hij cash, dan is het 1 200 euro. Het extra bedrag bij afbetalen zijn de kosten van het krediet."
+       },
+       {
+        "v": "Hoeveel duurder is de tv bij koop op afbetaling dan cash?",
+        "o": [
+         "1 300 euro",
+         "100 euro",
+         "200 euro",
+         "10 euro"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 3,
+        "u": "De interest van een periode is de schuldrest aan het begin maal het interestpercentage. De termijn is interest plus aflossing en de nieuwe schuldrest is de oude schuldrest min de aflossing. Reken ook de totale kosten van krediet uit.",
+        "uo": [
+         "Koos je 1 300 euro? Dan neem je het totaal bij afbetalen. Gevraagd is het verschil met cash. Zo hoort het: 1 300 − 1 200 = 100.",
+         "Klopt: 1 300 − 1 200 = 100, dus het antwoord is 100 euro.",
+         "Koos je 200 euro? Dan neem je de aanbetaling. Gevraagd is het verschil met cash. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 10 euro? Dan neem je het verschil per termijn. Gevraagd is het totale verschil. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel duurder is de tv bij koop op afbetaling dan cash?",
+        "ctx": "Een tv kost 1 200 euro. Bij koop op afbetaling betaalt Jan 200 euro aanbetaling en daarna tien maandelijkse termijnen van 110 euro. Betaalt hij cash, dan is het 1 200 euro. Het extra bedrag bij afbetalen zijn de kosten van het krediet."
+       },
+       {
+        "v": "Bij welke vorm van krediet word je na de laatste termijn eigenaar, terwijl je tot dan huurder bent?",
+        "o": [
+         "private lease",
+         "doorlopend krediet",
+         "persoonlijke lening",
+         "huurkoop"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 1,
+        "u": "De interest van een periode is de schuldrest aan het begin maal het interestpercentage. De termijn is interest plus aflossing en de nieuwe schuldrest is de oude schuldrest min de aflossing. Reken ook de totale kosten van krediet uit.",
+        "uo": [
+         "Koos je private lease? Dan denk je dat je daar eigenaar wordt. Bij private lease blijf je gebruiker. Zo hoort het: dat is het kenmerk van huurkoop.",
+         "Koos je doorlopend krediet? Dan denk je aan een limiet. Eigendom na de laatste termijn is huurkoop. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je persoonlijke lening? Dan denk je aan een lening. Bij huurkoop huur je tot de laatste termijn. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: dat is het kenmerk van huurkoop, dus het antwoord is huurkoop."
+        ],
+        "uh": "Bij welke vorm van krediet word je na de laatste termijn eigenaar, terwijl je tot dan huurder bent?",
+        "ctx": "Vormen van consumptief krediet zijn de persoonlijke lening (vast bedrag en vaste looptijd), koop op afbetaling (je betaalt het product in termijnen), huurkoop (je huurt het product tot de laatste termijn is betaald en wordt dan eigenaar), private lease (je betaalt maandelijks voor het gebruik en wordt geen eigenaar) en doorlopend krediet (binnen een limiet opnemen en aflossen)."
+       },
+       {
+        "v": "Bij welke vorm van consumptief krediet word je nooit eigenaar van het gebruikte voorwerp?",
+        "o": [
+         "private lease",
+         "huurkoop",
+         "koop op afbetaling",
+         "persoonlijke lening"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 1,
+        "u": "De interest van een periode is de schuldrest aan het begin maal het interestpercentage. De termijn is interest plus aflossing en de nieuwe schuldrest is de oude schuldrest min de aflossing. Reken ook de totale kosten van krediet uit.",
+        "uo": [
+         "Klopt: je betaalt voor het gebruik, niet voor eigendom.",
+         "Koos je huurkoop? Dan denk je dat je geen eigenaar wordt. Bij huurkoop word je dat na de laatste termijn. Zo hoort het: je betaalt voor het gebruik, niet voor eigendom.",
+         "Koos je koop op afbetaling? Dan denk je dat je geen eigenaar wordt. Bij koop op afbetaling koop je het product. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je persoonlijke lening? Dan denk je dat je geen eigenaar wordt. Met een lening koop je zelf iets. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bij welke vorm van consumptief krediet word je nooit eigenaar van het gebruikte voorwerp?",
+        "ctx": "Vormen van consumptief krediet zijn de persoonlijke lening (vast bedrag en vaste looptijd), koop op afbetaling (je betaalt het product in termijnen), huurkoop (je huurt het product tot de laatste termijn is betaald en wordt dan eigenaar), private lease (je betaalt maandelijks voor het gebruik en wordt geen eigenaar) en doorlopend krediet (binnen een limiet opnemen en aflossen)."
+       },
+       {
+        "v": "Hoeveel interest betaalt Stijn per jaar over zijn opgenomen krediet?",
+        "o": [
+         "360 euro",
+         "12 euro",
+         "120 euro",
+         "3 000 euro"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 3,
+        "u": "De interest van een periode is de schuldrest aan het begin maal het interestpercentage. De termijn is interest plus aflossing en de nieuwe schuldrest is de oude schuldrest min de aflossing. Reken ook de totale kosten van krediet uit.",
+        "uo": [
+         "Koos je 360 euro? Dan neem je 12% van de limiet. De interest wordt over het opgenomen bedrag berekend. Zo hoort het: 12% van 1 000 is 120.",
+         "Koos je 12 euro? Dan neem je 1,2%. 12% van 1 000 is 120. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 12% van 1 000 is 120, dus het antwoord is 120 euro.",
+         "Koos je 3 000 euro? Dan neem je de limiet. Gevraagd is de interest. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel interest betaalt Stijn per jaar over zijn opgenomen krediet?",
+        "ctx": "Stijn heeft een doorlopend krediet met een kredietlimiet van 3 000 euro. Hij heeft 1 000 euro opgenomen. De interest is 12% per jaar over het opgenomen bedrag. Hij mag binnen de limiet flexibel opnemen en aflossen. De rente is vaak variabel, dus de maandlast kan veranderen."
+       },
+       {
+        "v": "Waarom is de rente bij hypothecair krediet meestal lager dan bij consumptief krediet?",
+        "o": [
+         "omdat de looptijd korter is (verkeerde bewerking)",
+         "de bank heeft de woning als onderpand",
+         "omdat het bedrag kleiner is (eenheid vergeten)",
+         "omdat de lener geen interest betaalt (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 4,
+        "u": "De interest van een periode is de schuldrest aan het begin maal het interestpercentage. De termijn is interest plus aflossing en de nieuwe schuldrest is de oude schuldrest min de aflossing. Reken ook de totale kosten van krediet uit.",
+        "uo": [
+         "Koos je omdat de looptijd korter is (verkeerde bewerking)? Dan denk je dat de looptijd korter is. Een hypotheek loopt juist lang. Zo hoort het: door het recht van hypotheek loopt de bank minder risico.",
+         "Klopt: door het recht van hypotheek loopt de bank minder risico.",
+         "Koos je omdat het bedrag kleiner is (eenheid vergeten)? Dan denk je dat het bedrag klein is. Een hypotheek is vaak groot. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat de lener geen interest betaalt (andere stap)? Dan denk je dat er geen interest is. Er is interest, maar lager. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom is de rente bij hypothecair krediet meestal lager dan bij consumptief krediet?",
+        "ctx": "Consumptief krediet gebruik je voor uitgaven aan consumptiegoederen, zoals een auto, meubels of een vakantie. De looptijd is meestal kort en de rente is hoger. Hypothecair krediet is een lening voor de aankoop van een woning, met een lange looptijd van bijvoorbeeld 30 jaar en een lagere rente, omdat de bank een recht van hypotheek op de woning heeft."
+       },
+       {
+        "v": "Hoeveel interest betaalt Femke in totaal over de hele looptijd?",
+        "o": [
+         "720 euro (verkeerde bewerking)",
+         "2 880 euro (eenheid vergeten)",
+         "4 800 euro (andere stap)",
+         "1 800 euro"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 2,
+        "u": "De interest van een periode is de schuldrest aan het begin maal het interestpercentage. De termijn is interest plus aflossing en de nieuwe schuldrest is de oude schuldrest min de aflossing. Reken ook de totale kosten van krediet uit.",
+        "uo": [
+         "Koos je 720 euro (verkeerde bewerking)? Dan neem je alleen het eerste jaar. De interest daalt per jaar maar telt vier jaar. Zo hoort het: 720 + 540 + 360 + 180 = 1 800 euro.",
+         "Koos je 2 880 euro (eenheid vergeten)? Dan neem je 4 · 720. De schuldrest daalt, dus de interest daalt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 4 800 euro (andere stap)? Dan tel je het hele bedrag erbij. Gevraagd is alleen de interest. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 720 + 540 + 360 + 180 = 1 800 euro, dus het antwoord is 1 800 euro."
+        ],
+        "uh": "Hoeveel interest betaalt Femke in totaal over de hele looptijd?",
+        "ctx": "Femke leent 12 000 euro voor een auto. De looptijd is 4 jaar en de interest is 6% per jaar over de schuldrest aan het begin van het jaar. Elk jaar lost ze 3 000 euro af. Aan het einde van elk jaar betaalt ze de interest en de aflossing. Jaar 1: interest 720 euro, aflossing 3 000 euro, schuldrest daarna 9 000 euro."
+       },
+       {
+        "v": "Hoeveel betaalt Femke in totaal aan de bank, aflossing en interest samen?",
+        "o": [
+         "13 800 euro",
+         "12 000 euro (verkeerde bewerking)",
+         "14 880 euro (eenheid vergeten)",
+         "1 800 euro (andere stap)"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 2,
+        "u": "De interest van een periode is de schuldrest aan het begin maal het interestpercentage. De termijn is interest plus aflossing en de nieuwe schuldrest is de oude schuldrest min de aflossing. Reken ook de totale kosten van krediet uit.",
+        "uo": [
+         "Klopt: 12 000 + 1 800 = 13 800, dus het antwoord is 13 800 euro.",
+         "Koos je 12 000 euro (verkeerde bewerking)? Dan neem je alleen de aflossing. De interest komt erbij. Zo hoort het: 12 000 + 1 800 = 13 800.",
+         "Koos je 14 880 euro (eenheid vergeten)? Dan neem je 12 000 + 4 · 720. De interest is lager door de lagere schuldrest. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 1 800 euro (andere stap)? Dan neem je alleen de interest. De aflossing komt erbij. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel betaalt Femke in totaal aan de bank, aflossing en interest samen?",
+        "ctx": "Femke leent 12 000 euro voor een auto. De looptijd is 4 jaar en de interest is 6% per jaar over de schuldrest aan het begin van het jaar. Elk jaar lost ze 3 000 euro af. Aan het einde van elk jaar betaalt ze de interest en de aflossing. Jaar 1: interest 720 euro, aflossing 3 000 euro, schuldrest daarna 9 000 euro."
+       },
+       {
+        "v": "Hoeveel staat er nog open na drie jaar aflossen?",
+        "o": [
+         "6 000 euro (verkeerde bewerking)",
+         "9 000 euro (eenheid vergeten)",
+         "3 000 euro",
+         "0 euro (andere stap)"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 2,
+        "u": "De interest van een periode is de schuldrest aan het begin maal het interestpercentage. De termijn is interest plus aflossing en de nieuwe schuldrest is de oude schuldrest min de aflossing. Reken ook de totale kosten van krediet uit.",
+        "uo": [
+         "Koos je 6 000 euro (verkeerde bewerking)? Dan neem je de schuldrest na twee jaar. Het gaat om drie jaar. Zo hoort het: 12 000 − 3 · 3 000 = 3 000.",
+         "Koos je 9 000 euro (eenheid vergeten)? Dan neem je de schuldrest na één jaar. Het gaat om drie jaar. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 12 000 − 3 · 3 000 = 3 000, dus het antwoord is 3 000 euro.",
+         "Koos je 0 euro (andere stap)? Dan neem je de schuldrest na vier jaar. Het gaat om drie jaar. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel staat er nog open na drie jaar aflossen?",
+        "ctx": "Femke leent 12 000 euro voor een auto. De looptijd is 4 jaar en de interest is 6% per jaar over de schuldrest aan het begin van het jaar. Elk jaar lost ze 3 000 euro af. Aan het einde van elk jaar betaalt ze de interest en de aflossing. Jaar 1: interest 720 euro, aflossing 3 000 euro, schuldrest daarna 9 000 euro."
+       },
+       {
+        "v": "Stijn lost 400 euro af. Hoe groot is zijn interest per jaar daarna?",
+        "o": [
+         "120 euro",
+         "72 euro",
+         "360 euro",
+         "7,20 euro"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 3,
+        "u": "De interest van een periode is de schuldrest aan het begin maal het interestpercentage. De termijn is interest plus aflossing en de nieuwe schuldrest is de oude schuldrest min de aflossing. Reken ook de totale kosten van krediet uit.",
+        "uo": [
+         "Koos je 120 euro? Dan neem je de oude interest. Na de aflossing is het opgenomen bedrag lager. Zo hoort het: de opname is 600 euro en 12% van 600 is 72.",
+         "Klopt: de opname is 600 euro en 12% van 600 is 72. Dit is de juiste stap in de som.",
+         "Koos je 360 euro? Dan neem je 12% van de limiet. Rekent over het opgenomen bedrag. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 7,20 euro? Dan neem je 1,2%. 12% van 600 is 72. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Stijn lost 400 euro af. Hoe groot is zijn interest per jaar daarna?",
+        "ctx": "Stijn heeft een doorlopend krediet met een kredietlimiet van 3 000 euro. Hij heeft 1 000 euro opgenomen. De interest is 12% per jaar over het opgenomen bedrag. Hij mag binnen de limiet flexibel opnemen en aflossen. De rente is vaak variabel, dus de maandlast kan veranderen."
+       },
+       {
+        "v": "Wat is een voordeel en een nadeel van cash betalen in plaats van afbetalen?",
+        "o": [
+         "het is duurder en je hebt het geld niet nodig (verkeerde bewerking)",
+         "het is even duur en je hebt het geld niet nodig (eenheid vergeten)",
+         "het is goedkoper en je hebt het geld niet nodig (andere stap)",
+         "het is 100 euro goedkoper, maar je hebt het hele bedrag in één keer nodig"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 3,
+        "u": "De interest van een periode is de schuldrest aan het begin maal het interestpercentage. De termijn is interest plus aflossing en de nieuwe schuldrest is de oude schuldrest min de aflossing. Reken ook de totale kosten van krediet uit.",
+        "uo": [
+         "Koos je het is duurder en je hebt het geld niet nodig (verkeerde bewerking)? Dan denk je dat cash duurder is. Cash is hier goedkoper. Zo hoort het: afbetalen kost extra, cash vraagt direct geld.",
+         "Koos je het is even duur en je hebt het geld niet nodig (eenheid vergeten)? Dan denk je dat er geen verschil is. Afbetalen kost extra. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je het is goedkoper en je hebt het geld niet nodig (andere stap)? Dan denk je dat cash geen geld vraagt. Je betaalt direct het hele bedrag.",
+         "Klopt: afbetalen kost extra, cash vraagt direct geld."
+        ],
+        "uh": "Wat is een voordeel en een nadeel van cash betalen in plaats van afbetalen?",
+        "ctx": "Een tv kost 1 200 euro. Bij koop op afbetaling betaalt Jan 200 euro aanbetaling en daarna tien maandelijkse termijnen van 110 euro. Betaalt hij cash, dan is het 1 200 euro. Het extra bedrag bij afbetalen zijn de kosten van het krediet."
+       },
+       {
+        "v": "Hoe groot is de interest van de hypotheek in het tweede jaar bij een schuldrest van 232 000 euro en 5%?",
+        "o": [
+         "11 600 euro",
+         "12 000 euro",
+         "11 000 euro",
+         "1 160 euro"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 4,
+        "u": "De interest van een periode is de schuldrest aan het begin maal het interestpercentage. De termijn is interest plus aflossing en de nieuwe schuldrest is de oude schuldrest min de aflossing. Reken ook de totale kosten van krediet uit.",
+        "uo": [
+         "Klopt: 5% van 232 000 is 11 600, dus het antwoord is 11 600 euro.",
+         "Koos je 12 000 euro? Dan neem je de interest van het eerste jaar. De schuldrest is lager geworden. Zo hoort het: 5% van 232 000 is 11 600.",
+         "Koos je 11 000 euro? Dan trek je de aflossing van 8 000 af van de interest. Reken 5% over de schuldrest. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 1 160 euro? Dan neem je 0,5%. 5% van 232 000 is 11 600. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe groot is de interest van de hypotheek in het tweede jaar bij een schuldrest van 232 000 euro en 5%?",
+        "ctx": "Bij een hypothecaire lening van 240 000 euro met een rente van 5% per jaar en een aflossing van 8 000 euro per jaar is de interest in het eerste jaar 12 000 euro. Na de aflossing is de schuldrest 232 000 euro. De bank heeft een recht van hypotheek op de woning en kan die verkopen als de lener niet meer betaalt."
+       },
+       {
+        "v": "Hoeveel betaalt de lener in het eerste jaar aan interest en aflossing samen?",
+        "o": [
+         "12 000 euro",
+         "8 000 euro",
+         "20 000 euro",
+         "240 000 euro"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 4,
+        "u": "De interest van een periode is de schuldrest aan het begin maal het interestpercentage. De termijn is interest plus aflossing en de nieuwe schuldrest is de oude schuldrest min de aflossing. Reken ook de totale kosten van krediet uit.",
+        "uo": [
+         "Koos je 12 000 euro? Dan neem je alleen de interest. De aflossing komt erbij. Zo hoort het: 12 000 + 8 000 = 20 000.",
+         "Koos je 8 000 euro? Dan neem je alleen de aflossing. De interest komt erbij. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 12 000 + 8 000 = 20 000, dus het antwoord is 20 000 euro.",
+         "Koos je 240 000 euro? Dan neem je de hele lening. Gevraagd is het bedrag van één jaar. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel betaalt de lener in het eerste jaar aan interest en aflossing samen?",
+        "ctx": "Bij een hypothecaire lening van 240 000 euro met een rente van 5% per jaar en een aflossing van 8 000 euro per jaar is de interest in het eerste jaar 12 000 euro. Na de aflossing is de schuldrest 232 000 euro. De bank heeft een recht van hypotheek op de woning en kan die verkopen als de lener niet meer betaalt."
+       },
+       {
+        "v": "Waarom mag de bank de woning verkopen als de lener niet meer betaalt?",
+        "o": [
+         "omdat de bank de eigenaar van de woning is",
+         "door het recht van hypotheek heeft de bank de woning als onderpand",
+         "omdat de interest te hoog is",
+         "omdat de lener geen aflossing hoeft te doen"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 4,
+        "u": "De interest van een periode is de schuldrest aan het begin maal het interestpercentage. De termijn is interest plus aflossing en de nieuwe schuldrest is de oude schuldrest min de aflossing. Reken ook de totale kosten van krediet uit.",
+        "uo": [
+         "Koos je omdat de bank de eigenaar van de woning is? Dan denk je dat de bank eigenaar is. De lener is eigenaar, de bank heeft een recht van hypotheek.",
+         "Klopt: dat recht dekt de lening, dus het antwoord is door het recht van hypotheek heeft de bank de woning als onderpand.",
+         "Koos je omdat de interest te hoog is? Dan denk je dat de hoogte beslist. Het gaat om het onderpand. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat de lener geen aflossing hoeft te doen? Dan denk je dat er geen aflossing is. Het recht van hypotheek geldt bij niet betalen."
+        ],
+        "uh": "Waarom mag de bank de woning verkopen als de lener niet meer betaalt?",
+        "ctx": "Bij een hypothecaire lening van 240 000 euro met een rente van 5% per jaar en een aflossing van 8 000 euro per jaar is de interest in het eerste jaar 12 000 euro. Na de aflossing is de schuldrest 232 000 euro. De bank heeft een recht van hypotheek op de woning en kan die verkopen als de lener niet meer betaalt."
+       },
+       {
+        "v": "Mara leaset een auto via private lease: 450 euro per maand, 4 jaar. Wat betaalt ze en is ze eigenaar?",
+        "o": [
+         "21 600 euro en ze is wel de eigenaar",
+         "5 400 euro en ze is niet de eigenaar",
+         "450 euro en ze is de eigenaar",
+         "21 600 euro en ze is niet de eigenaar"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 1,
+        "u": "De interest van een periode is de schuldrest aan het begin maal het interestpercentage. De termijn is interest plus aflossing en de nieuwe schuldrest is de oude schuldrest min de aflossing. Reken ook de totale kosten van krediet uit.",
+        "uo": [
+         "Koos je 21 600 euro en ze is wel de eigenaar? Dan denk je dat je eigenaar wordt. Bij private lease blijft het eigendom bij de leasemaatschappij.",
+         "Koos je 5 400 euro en ze is niet de eigenaar? Dan neem je maar één jaar. Het gaat om vier jaar. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 450 euro en ze is de eigenaar? Dan neem je één maand. Het gaat om 48 maanden. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 48 maanden · 450 = 21 600 en bij private lease word je geen eigenaar."
+        ],
+        "uh": "Mara leaset een auto via private lease: 450 euro per maand, 4 jaar. Wat betaalt ze en is ze eigenaar?",
+        "ctx": "Vormen van consumptief krediet zijn de persoonlijke lening (vast bedrag en vaste looptijd), koop op afbetaling (je betaalt het product in termijnen), huurkoop (je huurt het product tot de laatste termijn is betaald en wordt dan eigenaar), private lease (je betaalt maandelijks voor het gebruik en wordt geen eigenaar) en doorlopend krediet (binnen een limiet opnemen en aflossen)."
+       },
+       {
+        "v": "Waarom is een doorlopend krediet riskant voor de lener?",
+        "o": [
+         "de rente is hoog en variabel en de schuld kan oplopen door steeds opnieuw opnemen",
+         "omdat de lening een vaste looptijd heeft",
+         "omdat je altijd de hele limiet moet opnemen",
+         "omdat de lener nooit interest betaalt"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 3,
+        "u": "De interest van een periode is de schuldrest aan het begin maal het interestpercentage. De termijn is interest plus aflossing en de nieuwe schuldrest is de oude schuldrest min de aflossing. Reken ook de totale kosten van krediet uit.",
+        "uo": [
+         "Klopt: je kunt blijven opnemen binnen de limiet. Dit is de juiste stap in de som.",
+         "Koos je omdat de lening een vaste looptijd heeft? Dan denk je aan een persoonlijke lening. Een doorlopend krediet heeft geen vaste looptijd.",
+         "Koos je omdat je altijd de hele limiet moet opnemen? Dan denk je dat opnemen verplicht is. Je kunt flexibel opnemen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat de lener nooit interest betaalt? Dan denk je dat er geen interest is. De interest is juist hoog. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom is een doorlopend krediet riskant voor de lener?",
+        "ctx": "Stijn heeft een doorlopend krediet met een kredietlimiet van 3 000 euro. Hij heeft 1 000 euro opgenomen. De interest is 12% per jaar over het opgenomen bedrag. Hij mag binnen de limiet flexibel opnemen en aflossen. De rente is vaak variabel, dus de maandlast kan veranderen."
+       }
+      ],
+      "oe": [
+       {
+        "bron": "Examenstijl",
+        "ctx": "Femke leent 12 000 euro voor een auto met een looptijd van 4 jaar. De interest is 6% per jaar over de schuldrest aan het begin van het jaar en ze lost elk jaar 3 000 euro af. Aan het einde van elk jaar betaalt ze interest en aflossing.",
+        "v": "Bereken de interest en de schuldrest in jaar 1 en de interest in jaar 2.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Interest jaar 1 is 6% van 12 000 = 720 euro (1p). Schuldrest 12 000 − 3 000 = 9 000 euro (1p). Interest jaar 2 is 6% van 9 000 = 540 euro (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Femke leent 12 000 euro en lost elk jaar 3 000 euro af tegen 6% interest over de schuldrest. De interest in de vier jaren is 720, 540, 360 en 180 euro. Ze wil weten wat de lening haar in totaal heeft gekost.",
+        "v": "Bereken de totale interest en het totale betaalde bedrag.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Totale interest 720 + 540 + 360 + 180 = 1 800 euro (1p). Totaal betaald is lening plus interest (1p). 12 000 + 1 800 = 13 800 euro (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een tv kost 1 200 euro. Bij koop op afbetaling betaalt Jan 200 euro aanbetaling en tien termijnen van 110 euro. Hij wil weten wat het afbetalen hem extra kost ten opzichte van cash betalen.",
+        "v": "Bereken hoeveel duurder afbetalen is dan cash.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Totaal bij afbetalen 200 + 10 · 110 = 1 300 euro (1p). Cash is 1 200 euro (1p). Verschil 100 euro, de kosten van krediet (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een persoonlijke lening heeft een vast bedrag en looptijd. Bij huurkoop word je eigenaar na de laatste termijn. Bij private lease word je dat nooit en bij een doorlopend krediet geldt een kredietlimiet. Een leerling vergelijkt de vormen van consumptief krediet.",
+        "v": "Noem twee vormen van consumptief krediet en een kenmerk van elk.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Persoonlijke lening: vast bedrag en looptijd (1p). Huurkoop: eigenaar na de laatste termijn (1p). Private lease of doorlopend krediet met het juiste kenmerk (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een hypothecaire lening van 240 000 euro heeft 5% rente per jaar en een aflossing van 8 000 euro per jaar. De bank heeft een recht van hypotheek op de woning. De lener wil de eerste jaarlast en de schuldrest weten.",
+        "v": "Bereken de interest in jaar 1, het totaal van interest en aflossing en de schuldrest.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Interest 5% van 240 000 = 12 000 euro (1p). Totaal 12 000 + 8 000 = 20 000 euro (1p). Schuldrest 240 000 − 8 000 = 232 000 euro (1p)."
+       }
+      ]
      }
     ]
    },

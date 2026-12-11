@@ -3719,6 +3719,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "B4",
+      "lo": "be.B.4",
+      "gs": 2,
+      "naam": "Consumptief en hypothecair krediet: interest, aflossing en schuldrest berekenen",
+      "beschrijving": "Je maakt onderscheid tussen consumptief en hypothecair krediet, kent de vormen van consumptief krediet en berekent de interest, de aflossing en de schuldrest, met de financiële gevolgen voor de lener.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Consumptief en hypothecair krediet",
+       "Vormen van consumptief krediet",
+       "Interest, aflossing en schuldrest berekenen",
+       "Koop op afbetaling en doorlopend krediet",
+       "Hypothecair krediet en gevolgen voor de lener"
+      ],
+      "nSv": 27,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },
