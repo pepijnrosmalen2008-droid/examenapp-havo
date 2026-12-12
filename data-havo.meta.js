@@ -3803,6 +3803,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "B8",
+      "lo": "be.B.8",
+      "gs": 2,
+      "naam": "Rechtsvormen en rechtspersoon tegenover natuurlijk persoon",
+      "beschrijving": "Je legt het verschil uit tussen een natuurlijk persoon en een rechtspersoon en tussen commerciële en niet-commerciële organisaties, kent de kenmerken van de eenmanszaak, VOF, BV, NV, stichting en vereniging en kiest een passende rechtsvorm.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Natuurlijk persoon en rechtspersoon",
+       "Commercieel en niet-commercieel",
+       "Aansprakelijkheid",
+       "Continuïteit, financiering en belasting",
+       "Leiding en de keuze van een rechtsvorm"
+      ],
+      "nSv": 27,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },

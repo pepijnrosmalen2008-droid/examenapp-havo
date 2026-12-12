@@ -1,0 +1,682 @@
+{
+ "id": "B8",
+ "lo": "be.B.8",
+ "gs": 2,
+ "naam": "Rechtsvormen en rechtspersoon tegenover natuurlijk persoon",
+ "beschrijving": "Je legt het verschil uit tussen een natuurlijk persoon en een rechtspersoon en tussen commerciële en niet-commerciële organisaties, kent de kenmerken van de eenmanszaak, VOF, BV, NV, stichting en vereniging en kiest een passende rechtsvorm.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Natuurlijk persoon en rechtspersoon",
+  "Commercieel en niet-commercieel",
+  "Aansprakelijkheid",
+  "Continuïteit, financiering en belasting",
+  "Leiding en de keuze van een rechtsvorm"
+ ],
+ "sam": "Een natuurlijk persoon is een mens, een rechtspersoon is een organisatie met eigen rechten en plichten. Eenmanszaak en vof zijn geen rechtspersoon en hebben onbeperkte aansprakelijkheid, bv en nv wel met beperkte aansprakelijkheid. Stichting en vereniging zijn niet-commercieel. Kies een rechtsvorm op aansprakelijkheid, continuïteit, financiering, belasting en zeggenschap.",
+ "begrippen": [
+  {
+   "t": "Natuurlijk persoon",
+   "d": "Een mens als drager van rechten en plichten."
+  },
+  {
+   "t": "Rechtspersoon",
+   "d": "Een organisatie die zelf rechten en plichten kan hebben."
+  },
+  {
+   "t": "Eenmanszaak",
+   "d": "Een onderneming van één eigenaar die persoonlijk onbeperkt aansprakelijk is."
+  },
+  {
+   "t": "Vennootschap onder firma",
+   "d": "Een samenwerking van twee of meer vennoten die hoofdelijk aansprakelijk zijn."
+  },
+  {
+   "t": "Besloten vennootschap",
+   "d": "Een rechtspersoon met beperkte aansprakelijkheid en niet vrij verhandelbare aandelen."
+  },
+  {
+   "t": "Naamloze vennootschap",
+   "d": "Een rechtspersoon met vrij verhandelbare aandelen."
+  },
+  {
+   "t": "Stichting",
+   "d": "Een rechtspersoon met een doel en zonder leden."
+  },
+  {
+   "t": "Vereniging",
+   "d": "Een rechtspersoon met leden en een gezamenlijk doel."
+  },
+  {
+   "t": "Commerciële organisatie",
+   "d": "Een organisatie die naar winst streeft."
+  },
+  {
+   "t": "Niet-commerciële organisatie",
+   "d": "Een organisatie met een maatschappelijk of ideëel doel."
+  },
+  {
+   "t": "Hoofdelijke aansprakelijkheid",
+   "d": "Iedere vennoot kan voor de hele schuld worden aangesproken."
+  },
+  {
+   "t": "Beperkte aansprakelijkheid",
+   "d": "Aansprakelijk tot het ingebrachte kapitaal."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Hoe noem je een mens als drager van rechten en plichten?",
+   "o": [
+    "rechtspersoon (verkeerde bewerking)",
+    "natuurlijk persoon",
+    "aandeelhouder (eenheid vergeten)",
+    "vennoot (andere stap)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Eenmanszaak en VOF zijn geen rechtspersoon en hebben onbeperkte aansprakelijkheid, BV en NV zijn rechtspersonen met beperkte aansprakelijkheid. Kies een rechtsvorm op basis van aansprakelijkheid, continuïteit, financiering, belasting en zeggenschap.",
+   "uo": [
+    "Koos je rechtspersoon (verkeerde bewerking)? Dan noem je een organisatie met eigen rechten. Een mens is een natuurlijk persoon. Zo hoort het: een mens is een natuurlijk persoon.",
+    "Klopt: een mens is een natuurlijk persoon, dus het antwoord is natuurlijk persoon.",
+    "Koos je aandeelhouder (eenheid vergeten)? Dan noem je een eigenaar van aandelen. Een mens is een natuurlijk persoon. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je vennoot (andere stap)? Dan noem je een deelnemer in een vof. Een mens is een natuurlijk persoon. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe noem je een mens als drager van rechten en plichten?"
+  },
+  {
+   "v": "Welke van deze organisaties is een rechtspersoon?",
+   "o": [
+    "de eenmanszaak",
+    "de vennootschap onder firma",
+    "de zelfstandige zonder personeel",
+    "de besloten vennootschap"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Eenmanszaak en VOF zijn geen rechtspersoon en hebben onbeperkte aansprakelijkheid, BV en NV zijn rechtspersonen met beperkte aansprakelijkheid. Kies een rechtsvorm op basis van aansprakelijkheid, continuïteit, financiering, belasting en zeggenschap.",
+   "uo": [
+    "Koos je de eenmanszaak? Dan denk je dat de eenmanszaak een eigen persoon is. De ondernemer is de natuurlijke persoon. Zo hoort het: een bv is zelfstandig drager van rechten en plichten.",
+    "Koos je de vennootschap onder firma? Dan denk je dat de vof een rechtspersoon is. De vennoten zijn de natuurlijke personen.",
+    "Koos je de zelfstandige zonder personeel? Dan denk je aan een ondernemer. Dat is een natuurlijk persoon. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: een bv is zelfstandig drager van rechten en plichten."
+   ],
+   "uh": "Welke van deze organisaties is een rechtspersoon?"
+  },
+  {
+   "v": "Welke rechtsvorm heeft één eigenaar die onbeperkt aansprakelijk is?",
+   "o": [
+    "de eenmanszaak",
+    "de besloten vennootschap",
+    "de stichting",
+    "de vereniging"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 2,
+   "u": "Eenmanszaak en VOF zijn geen rechtspersoon en hebben onbeperkte aansprakelijkheid, BV en NV zijn rechtspersonen met beperkte aansprakelijkheid. Kies een rechtsvorm op basis van aansprakelijkheid, continuïteit, financiering, belasting en zeggenschap.",
+   "uo": [
+    "Klopt: de ondernemer en zijn zaak zijn één, dus het antwoord is de eenmanszaak.",
+    "Koos je de besloten vennootschap? Dan denk je aan beperkte aansprakelijkheid. De eenmanszaak is onbeperkt aansprakelijk.",
+    "Koos je de stichting? Dan denk je aan een rechtspersoon zonder eigenaar. De eenmanszaak heeft één eigenaar. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de vereniging? Dan denk je aan leden. De eenmanszaak heeft één eigenaar. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke rechtsvorm heeft één eigenaar die onbeperkt aansprakelijk is?"
+  },
+  {
+   "v": "Welk doel heeft een niet-commerciële organisatie?",
+   "o": [
+    "zoveel mogelijk winst voor de eigenaren",
+    "een hoog dividend",
+    "een maatschappelijk of ideëel doel",
+    "een hogere beurskoers"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 1,
+   "u": "Eenmanszaak en VOF zijn geen rechtspersoon en hebben onbeperkte aansprakelijkheid, BV en NV zijn rechtspersonen met beperkte aansprakelijkheid. Kies een rechtsvorm op basis van aansprakelijkheid, continuïteit, financiering, belasting en zeggenschap.",
+   "uo": [
+    "Koos je zoveel mogelijk winst voor de eigenaren? Dan denk je aan een commerciële organisatie. Een niet-commerciële organisatie streeft naar een doel.",
+    "Koos je een hoog dividend? Dan denk je aan aandeelhouders. Een niet-commerciële organisatie keert geen winst uit. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: winst is niet het doel, dus het antwoord is een maatschappelijk of ideëel doel.",
+    "Koos je een hogere beurskoers? Dan denk je aan een nv. Een niet-commerciële organisatie is niet op de beurs gericht. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk doel heeft een niet-commerciële organisatie?"
+  },
+  {
+   "v": "Wat geldt voor een vennoot bij hoofdelijke aansprakelijkheid?",
+   "o": [
+    "hij is alleen aansprakelijk voor zijn deel (verkeerde bewerking)",
+    "hij kan voor de hele schuld worden aangesproken",
+    "hij is niet aansprakelijk (eenheid vergeten)",
+    "alleen de eerste vennoot is aansprakelijk (andere stap)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 2,
+   "u": "Eenmanszaak en VOF zijn geen rechtspersoon en hebben onbeperkte aansprakelijkheid, BV en NV zijn rechtspersonen met beperkte aansprakelijkheid. Kies een rechtsvorm op basis van aansprakelijkheid, continuïteit, financiering, belasting en zeggenschap.",
+   "uo": [
+    "Koos je hij is alleen aansprakelijk voor zijn deel (verkeerde bewerking)? Dan denk je aan een evenredig deel. Hoofdelijk betekent voor het geheel.",
+    "Klopt: iedere vennoot is voor het geheel verantwoordelijk.",
+    "Koos je hij is niet aansprakelijk (eenheid vergeten)? Dan denk je aan een bv. Bij een vof ben je aansprakelijk. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je alleen de eerste vennoot is aansprakelijk (andere stap)? Dan denk je dat één persoon beslist. Elke vennoot kan worden aangesproken."
+   ],
+   "uh": "Wat geldt voor een vennoot bij hoofdelijke aansprakelijkheid?"
+  },
+  {
+   "v": "Bij welke rechtsvorm zijn de aandelen vrij verhandelbaar op de beurs?",
+   "o": [
+    "de besloten vennootschap (verkeerde bewerking)",
+    "de stichting (eenheid vergeten)",
+    "de eenmanszaak (andere stap)",
+    "de naamloze vennootschap"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 3,
+   "u": "Eenmanszaak en VOF zijn geen rechtspersoon en hebben onbeperkte aansprakelijkheid, BV en NV zijn rechtspersonen met beperkte aansprakelijkheid. Kies een rechtsvorm op basis van aansprakelijkheid, continuïteit, financiering, belasting en zeggenschap.",
+   "uo": [
+    "Koos je de besloten vennootschap (verkeerde bewerking)? Dan denk je aan een bv. De aandelen van een bv zijn niet vrij verhandelbaar. Zo hoort het: de nv kan aandelen op de beurs brengen.",
+    "Koos je de stichting (eenheid vergeten)? Dan denk je aan een rechtspersoon zonder aandelen. Een stichting heeft geen aandeelhouders. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de eenmanszaak (andere stap)? Dan denk je aan één eigenaar. Een eenmanszaak heeft geen aandelen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: de nv kan aandelen op de beurs brengen, dus het antwoord is de naamloze vennootschap."
+   ],
+   "uh": "Bij welke rechtsvorm zijn de aandelen vrij verhandelbaar op de beurs?"
+  },
+  {
+   "v": "Welke organisatie heeft leden en een algemene ledenvergadering?",
+   "o": [
+    "de vereniging",
+    "de stichting (verkeerde bewerking)",
+    "de nv (eenheid vergeten)",
+    "de vof (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 4,
+   "u": "Eenmanszaak en VOF zijn geen rechtspersoon en hebben onbeperkte aansprakelijkheid, BV en NV zijn rechtspersonen met beperkte aansprakelijkheid. Kies een rechtsvorm op basis van aansprakelijkheid, continuïteit, financiering, belasting en zeggenschap.",
+   "uo": [
+    "Klopt: leden beslissen in de ledenvergadering, dus het antwoord is de vereniging.",
+    "Koos je de stichting (verkeerde bewerking)? Dan denk je aan een rechtspersoon zonder leden. Een stichting heeft een bestuur. Zo hoort het: leden beslissen in de ledenvergadering.",
+    "Koos je de nv (eenheid vergeten)? Dan denk je aan aandeelhouders. Een nv heeft een algemene vergadering van aandeelhouders. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de vof (andere stap)? Dan denk je aan vennoten. Een vof heeft geen ledenvergadering. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke organisatie heeft leden en een algemene ledenvergadering?"
+  },
+  {
+   "v": "Is een vof een rechtspersoon?",
+   "o": [
+    "ja, net als een bv (verkeerde bewerking)",
+    "ja, maar alleen bij meer dan twee vennoten (eenheid vergeten)",
+    "nee, de vennoten zijn de natuurlijke personen",
+    "nee, want een vof heeft geen vennoten (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Eenmanszaak en VOF zijn geen rechtspersoon en hebben onbeperkte aansprakelijkheid, BV en NV zijn rechtspersonen met beperkte aansprakelijkheid. Kies een rechtsvorm op basis van aansprakelijkheid, continuïteit, financiering, belasting en zeggenschap.",
+   "uo": [
+    "Koos je ja, net als een bv (verkeerde bewerking)? Dan denk je dat de vof een eigen persoon is. De vennoten dragen de rechten en plichten. Zo hoort het: een vof is geen zelfstandige drager van rechten.",
+    "Koos je ja, maar alleen bij meer dan twee vennoten (eenheid vergeten)? Dan denk je dat het aantal beslist. Een vof is nooit een rechtspersoon.",
+    "Klopt: een vof is geen zelfstandige drager van rechten.",
+    "Koos je nee, want een vof heeft geen vennoten (andere stap)? Dan denk je dat er geen vennoten zijn. Een vof heeft juist vennoten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Is een vof een rechtspersoon?",
+   "ctx": "Een natuurlijk persoon is een mens. Een rechtspersoon, zoals een bv, nv, stichting of vereniging, is een organisatie die zelf rechten en plichten kan hebben: ze kan contracten sluiten, bezittingen hebben en worden aangeklaagd. Een eenmanszaak en een vof zijn geen rechtspersoon: de ondernemer of de vennoten zelf zijn de natuurlijke personen die de rechten en plichten dragen."
+  },
+  {
+   "v": "Welke rechtsvorm is niet-commercieel?",
+   "o": [
+    "de bv (verkeerde bewerking)",
+    "de stichting",
+    "de nv (eenheid vergeten)",
+    "de vof (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Eenmanszaak en VOF zijn geen rechtspersoon en hebben onbeperkte aansprakelijkheid, BV en NV zijn rechtspersonen met beperkte aansprakelijkheid. Kies een rechtsvorm op basis van aansprakelijkheid, continuïteit, financiering, belasting en zeggenschap.",
+   "uo": [
+    "Koos je de bv (verkeerde bewerking)? Dan denk je aan winst voor eigenaren. Een bv is commercieel. Zo hoort het: een stichting streeft een doel na, geen winst.",
+    "Klopt: een stichting streeft een doel na, geen winst.",
+    "Koos je de nv (eenheid vergeten)? Dan denk je aan winst voor aandeelhouders. Een nv is commercieel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de vof (andere stap)? Dan denk je aan winst voor vennoten. Een vof is commercieel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke rechtsvorm is niet-commercieel?",
+   "ctx": "Een commerciële organisatie, zoals een bv of nv, streeft naar winst voor de eigenaren. Een niet-commerciële organisatie, zoals een stichting of vereniging, streeft naar een maatschappelijk of ideëel doel. Eventuele winst wordt niet uitgekeerd aan leden of bestuurders maar gebruikt voor dat doel."
+  },
+  {
+   "v": "Welk bedrag kan een schuldeiser vorderen bij één vennoot van de vof?",
+   "o": [
+    "30 000 euro",
+    "270 000 euro",
+    "45 000 euro",
+    "90 000 euro"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 2,
+   "u": "Eenmanszaak en VOF zijn geen rechtspersoon en hebben onbeperkte aansprakelijkheid, BV en NV zijn rechtspersonen met beperkte aansprakelijkheid. Kies een rechtsvorm op basis van aansprakelijkheid, continuïteit, financiering, belasting en zeggenschap.",
+   "uo": [
+    "Koos je 30 000 euro? Dan neem je één derde. Hoofdelijk betekent voor de hele schuld. Zo hoort het: bij hoofdelijke aansprakelijkheid kan de hele schuld bij één vennoot worden gevorderd.",
+    "Koos je 270 000 euro? Dan vermenigvuldig je de schuld met drie. De schuld is 90 000 euro. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 45 000 euro? Dan neem je de helft. De hele schuld kan worden gevorderd. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: bij hoofdelijke aansprakelijkheid kan de hele schuld bij één vennoot worden gevorderd."
+   ],
+   "uh": "Welk bedrag kan een schuldeiser vorderen bij één vennoot van de vof?",
+   "ctx": "Bij een eenmanszaak en een vof zijn de ondernemers met hun privévermogen aansprakelijk, bij een vof ook hoofdelijk: iedere vennoot kan voor de hele schuld worden aangesproken. Bij een bv of nv is de aansprakelijkheid beperkt tot het ingebrachte kapitaal. Een vof met drie vennoten heeft een schuld van 90 000 euro. Een bv met 18 000 euro aandelenkapitaal gaat failliet met een schuld van 100 000 euro. In een vof met twee vennoten die 50% delen is een winst van 60 000 euro 30 000 euro per vennoot."
+  },
+  {
+   "v": "Hoeveel verliest de aandeelhouder van de bv maximaal?",
+   "o": [
+    "18 000 euro",
+    "100 000 euro",
+    "82 000 euro",
+    "9 000 euro"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Eenmanszaak en VOF zijn geen rechtspersoon en hebben onbeperkte aansprakelijkheid, BV en NV zijn rechtspersonen met beperkte aansprakelijkheid. Kies een rechtsvorm op basis van aansprakelijkheid, continuïteit, financiering, belasting en zeggenschap.",
+   "uo": [
+    "Klopt: de aansprakelijkheid is beperkt tot het ingebrachte kapitaal.",
+    "Koos je 100 000 euro? Dan neem je de hele schuld. De aansprakelijkheid is beperkt. Zo hoort het: de aansprakelijkheid is beperkt tot het ingebrachte kapitaal.",
+    "Koos je 82 000 euro? Dan neem je het deel dat de aandeelhouder niet verliest. Hij verliest zijn inbreng. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 9 000 euro? Dan neem je de helft van het kapitaal. Hij verliest zijn hele inbreng van 18 000 euro. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel verliest de aandeelhouder van de bv maximaal?",
+   "ctx": "Bij een eenmanszaak en een vof zijn de ondernemers met hun privévermogen aansprakelijk, bij een vof ook hoofdelijk: iedere vennoot kan voor de hele schuld worden aangesproken. Bij een bv of nv is de aansprakelijkheid beperkt tot het ingebrachte kapitaal. Een vof met drie vennoten heeft een schuld van 90 000 euro. Een bv met 18 000 euro aandelenkapitaal gaat failliet met een schuld van 100 000 euro. In een vof met twee vennoten die 50% delen is een winst van 60 000 euro 30 000 euro per vennoot."
+  },
+  {
+   "v": "Hoeveel winst krijgt elke vennoot in de vof met twee vennoten die 50% delen?",
+   "o": [
+    "60 000 euro (verkeerde bewerking)",
+    "20 000 euro (eenheid vergeten)",
+    "30 000 euro",
+    "15 000 euro (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Eenmanszaak en VOF zijn geen rechtspersoon en hebben onbeperkte aansprakelijkheid, BV en NV zijn rechtspersonen met beperkte aansprakelijkheid. Kies een rechtsvorm op basis van aansprakelijkheid, continuïteit, financiering, belasting en zeggenschap.",
+   "uo": [
+    "Koos je 60 000 euro (verkeerde bewerking)? Dan neem je de hele winst. Elke vennoot krijgt de helft. Zo hoort het: 60 000 : 2 = 30 000.",
+    "Koos je 20 000 euro (eenheid vergeten)? Dan deel je door drie. Er zijn twee vennoten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 60 000 : 2 = 30 000, dus het antwoord is 30 000 euro.",
+    "Koos je 15 000 euro (andere stap)? Dan neem je een kwart. Elke vennoot krijgt de helft. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel winst krijgt elke vennoot in de vof met twee vennoten die 50% delen?",
+   "ctx": "Bij een eenmanszaak en een vof zijn de ondernemers met hun privévermogen aansprakelijk, bij een vof ook hoofdelijk: iedere vennoot kan voor de hele schuld worden aangesproken. Bij een bv of nv is de aansprakelijkheid beperkt tot het ingebrachte kapitaal. Een vof met drie vennoten heeft een schuld van 90 000 euro. Een bv met 18 000 euro aandelenkapitaal gaat failliet met een schuld van 100 000 euro. In een vof met twee vennoten die 50% delen is een winst van 60 000 euro 30 000 euro per vennoot."
+  },
+  {
+   "v": "Wat gebeurt er met de eenmanszaak als de eigenaar overlijdt?",
+   "o": [
+    "de zaak bestaat vanzelf voort (verkeerde bewerking)",
+    "de zaak stopt, de continuïteit hangt van de eigenaar af",
+    "de aandeelhouders nemen over (eenheid vergeten)",
+    "de zaak wordt een stichting (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Eenmanszaak en VOF zijn geen rechtspersoon en hebben onbeperkte aansprakelijkheid, BV en NV zijn rechtspersonen met beperkte aansprakelijkheid. Kies een rechtsvorm op basis van aansprakelijkheid, continuïteit, financiering, belasting en zeggenschap.",
+   "uo": [
+    "Koos je de zaak bestaat vanzelf voort (verkeerde bewerking)? Dan denk je aan een bv. Een eenmanszaak is aan de persoon verbonden. Zo hoort het: een eenmanszaak is verbonden aan de ondernemer.",
+    "Klopt: een eenmanszaak is verbonden aan de ondernemer.",
+    "Koos je de aandeelhouders nemen over (eenheid vergeten)? Dan denk je aan aandelen. Een eenmanszaak heeft geen aandeelhouders. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de zaak wordt een stichting (andere stap)? Dan denk je dat de vorm verandert. De zaak stopt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat gebeurt er met de eenmanszaak als de eigenaar overlijdt?",
+   "ctx": "Een eenmanszaak stopt als de eigenaar stopt of overlijdt, een vof kan bij het uittreden van een vennoot worden beëindigd en een bv of nv bestaat voort als aandeelhouders wisselen. Een nv heeft een wettelijk minimumkapitaal van 45 000 euro en kan geld ophalen via de beurs, een bv heeft geen minimumkapitaal. De winst van een eenmanszaak en vof wordt belast met inkomstenbelasting, die van een bv of nv met vennootschapsbelasting."
+  },
+  {
+   "v": "Welke belasting betaalt een bv over haar winst?",
+   "o": [
+    "inkomstenbelasting (verkeerde bewerking)",
+    "erfbelasting (eenheid vergeten)",
+    "geen belasting (andere stap)",
+    "vennootschapsbelasting"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Eenmanszaak en VOF zijn geen rechtspersoon en hebben onbeperkte aansprakelijkheid, BV en NV zijn rechtspersonen met beperkte aansprakelijkheid. Kies een rechtsvorm op basis van aansprakelijkheid, continuïteit, financiering, belasting en zeggenschap.",
+   "uo": [
+    "Koos je inkomstenbelasting (verkeerde bewerking)? Dan denk je aan een eenmanszaak. Een bv betaalt vennootschapsbelasting. Zo hoort het: de winst van een rechtspersoon wordt met vennootschapsbelasting belast.",
+    "Koos je erfbelasting (eenheid vergeten)? Dan denk je aan een erfenis. Over de winst betaalt een bv vennootschapsbelasting. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je geen belasting (andere stap)? Dan denk je dat een bv vrijgesteld is. Ze betaalt vennootschapsbelasting. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: de winst van een rechtspersoon wordt met vennootschapsbelasting belast."
+   ],
+   "uh": "Welke belasting betaalt een bv over haar winst?",
+   "ctx": "Een eenmanszaak stopt als de eigenaar stopt of overlijdt, een vof kan bij het uittreden van een vennoot worden beëindigd en een bv of nv bestaat voort als aandeelhouders wisselen. Een nv heeft een wettelijk minimumkapitaal van 45 000 euro en kan geld ophalen via de beurs, een bv heeft geen minimumkapitaal. De winst van een eenmanszaak en vof wordt belast met inkomstenbelasting, die van een bv of nv met vennootschapsbelasting."
+  },
+  {
+   "v": "Welke rechtsvorm kan geld ophalen via de beurs?",
+   "o": [
+    "de nv",
+    "de eenmanszaak",
+    "de vof",
+    "de stichting"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 3,
+   "u": "Eenmanszaak en VOF zijn geen rechtspersoon en hebben onbeperkte aansprakelijkheid, BV en NV zijn rechtspersonen met beperkte aansprakelijkheid. Kies een rechtsvorm op basis van aansprakelijkheid, continuïteit, financiering, belasting en zeggenschap.",
+   "uo": [
+    "Klopt: een nv kan aandelen aan de beurs verkopen. Dit is de juiste stap in de som.",
+    "Koos je de eenmanszaak? Dan denk je aan een eigenaar. Een eenmanszaak heeft geen aandelen. Zo hoort het: een nv kan aandelen aan de beurs verkopen.",
+    "Koos je de vof? Dan denk je aan vennoten. Een vof heeft geen aandelen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de stichting? Dan denk je aan een rechtspersoon zonder aandelen. Een stichting haalt geen geld via aandelen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke rechtsvorm kan geld ophalen via de beurs?",
+   "ctx": "Een eenmanszaak stopt als de eigenaar stopt of overlijdt, een vof kan bij het uittreden van een vennoot worden beëindigd en een bv of nv bestaat voort als aandeelhouders wisselen. Een nv heeft een wettelijk minimumkapitaal van 45 000 euro en kan geld ophalen via de beurs, een bv heeft geen minimumkapitaal. De winst van een eenmanszaak en vof wordt belast met inkomstenbelasting, die van een bv of nv met vennootschapsbelasting."
+  },
+  {
+   "v": "Wie beslist bij een eenmanszaak?",
+   "o": [
+    "de algemene vergadering van aandeelhouders",
+    "de raad van commissarissen",
+    "de eigenaar alleen",
+    "de leden"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Eenmanszaak en VOF zijn geen rechtspersoon en hebben onbeperkte aansprakelijkheid, BV en NV zijn rechtspersonen met beperkte aansprakelijkheid. Kies een rechtsvorm op basis van aansprakelijkheid, continuïteit, financiering, belasting en zeggenschap.",
+   "uo": [
+    "Koos je de algemene vergadering van aandeelhouders? Dan denk je aan een bv of nv. Een eenmanszaak heeft geen aandeelhouders.",
+    "Koos je de raad van commissarissen? Dan denk je aan een nv. Een eenmanszaak heeft geen raad. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: de eigenaar leidt de zaak zelf, dus het antwoord is de eigenaar alleen.",
+    "Koos je de leden? Dan denk je aan een vereniging. Een eenmanszaak heeft geen leden. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wie beslist bij een eenmanszaak?",
+   "ctx": "Bij een eenmanszaak beslist de eigenaar alleen. Bij een vof beslissen de vennoten samen. Bij een bv of nv leidt het bestuur, houdt bij een nv vaak een raad van commissarissen toezicht en nemen aandeelhouders belangrijke besluiten in de algemene vergadering van aandeelhouders. Een vereniging heeft leden en een algemene ledenvergadering, een stichting heeft een bestuur maar geen leden."
+  },
+  {
+   "v": "Welk orgaan neemt bij een bv belangrijke besluiten namens de aandeelhouders?",
+   "o": [
+    "de ondernemingsraad (verkeerde bewerking)",
+    "de algemene vergadering van aandeelhouders",
+    "de algemene ledenvergadering (eenheid vergeten)",
+    "de rechtbank (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 4,
+   "u": "Eenmanszaak en VOF zijn geen rechtspersoon en hebben onbeperkte aansprakelijkheid, BV en NV zijn rechtspersonen met beperkte aansprakelijkheid. Kies een rechtsvorm op basis van aansprakelijkheid, continuïteit, financiering, belasting en zeggenschap.",
+   "uo": [
+    "Koos je de ondernemingsraad (verkeerde bewerking)? Dan denk je aan medewerkers. De aandeelhouders besluiten in de algemene vergadering. Zo hoort het: de aandeelhouders besluiten daar samen.",
+    "Klopt: de aandeelhouders besluiten daar samen, dus het antwoord is de algemene vergadering van aandeelhouders.",
+    "Koos je de algemene ledenvergadering (eenheid vergeten)? Dan denk je aan een vereniging. Bij een bv zijn het aandeelhouders. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de rechtbank (andere stap)? Dan denk je aan de rechter. De aandeelhouders besluiten zelf. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk orgaan neemt bij een bv belangrijke besluiten namens de aandeelhouders?",
+   "ctx": "Bij een eenmanszaak beslist de eigenaar alleen. Bij een vof beslissen de vennoten samen. Bij een bv of nv leidt het bestuur, houdt bij een nv vaak een raad van commissarissen toezicht en nemen aandeelhouders belangrijke besluiten in de algemene vergadering van aandeelhouders. Een vereniging heeft leden en een algemene ledenvergadering, een stichting heeft een bestuur maar geen leden."
+  },
+  {
+   "v": "Ali en Bo willen samen beslissen met weinig kapitaal en beperkte aansprakelijkheid. Welke rechtsvorm past?",
+   "o": [
+    "de vof",
+    "de eenmanszaak",
+    "de nv",
+    "de bv"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Eenmanszaak en VOF zijn geen rechtspersoon en hebben onbeperkte aansprakelijkheid, BV en NV zijn rechtspersonen met beperkte aansprakelijkheid. Kies een rechtsvorm op basis van aansprakelijkheid, continuïteit, financiering, belasting en zeggenschap.",
+   "uo": [
+    "Koos je de vof? Dan denk je aan samen beslissen. Bij een vof zijn de vennoten hoofdelijk aansprakelijk. Zo hoort het: een bv heeft beperkte aansprakelijkheid en geen minimumkapitaal.",
+    "Koos je de eenmanszaak? Dan denk je aan weinig kapitaal. Een eenmanszaak heeft één eigenaar en onbeperkte aansprakelijkheid.",
+    "Koos je de nv? Dan denk je aan groei. Een nv heeft een minimumkapitaal van 45 000 euro. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: een bv heeft beperkte aansprakelijkheid en geen minimumkapitaal."
+   ],
+   "uh": "Ali en Bo willen samen beslissen met weinig kapitaal en beperkte aansprakelijkheid. Welke rechtsvorm past?",
+   "ctx": "Twee vrienden, Ali en Bo, starten een webwinkel. Ze willen samen beslissen, hebben weinig startkapitaal en willen niet met hun privévermogen opdraaien als het misgaat. Later willen ze groeien met geld van investeerders. Buurtbewoners willen daarnaast een buurtfeest organiseren zonder winstdoel, met veel betrokken bewoners."
+  },
+  {
+   "v": "Waarom past een vof niet bij de wens van Ali en Bo?",
+   "o": [
+    "de vennoten zijn hoofdelijk met hun privévermogen aansprakelijk",
+    "omdat een vof geen winst mag maken (verkeerde bewerking)",
+    "omdat een vof maar één eigenaar heeft (eenheid vergeten)",
+    "omdat een vof meer belasting betaalt dan een bv (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Eenmanszaak en VOF zijn geen rechtspersoon en hebben onbeperkte aansprakelijkheid, BV en NV zijn rechtspersonen met beperkte aansprakelijkheid. Kies een rechtsvorm op basis van aansprakelijkheid, continuïteit, financiering, belasting en zeggenschap.",
+   "uo": [
+    "Klopt: een vof heeft onbeperkte aansprakelijkheid. Dit is de juiste stap in de som.",
+    "Koos je omdat een vof geen winst mag maken (verkeerde bewerking)? Dan denk je dat winst niet mag. Een vof is commercieel. Zo hoort het: een vof heeft onbeperkte aansprakelijkheid.",
+    "Koos je omdat een vof maar één eigenaar heeft (eenheid vergeten)? Dan denk je aan de eenmanszaak. Een vof heeft twee of meer vennoten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat een vof meer belasting betaalt dan een bv (andere stap)? Dan denk je aan belasting. De aansprakelijkheid is het probleem."
+   ],
+   "uh": "Waarom past een vof niet bij de wens van Ali en Bo?",
+   "ctx": "Twee vrienden, Ali en Bo, starten een webwinkel. Ze willen samen beslissen, hebben weinig startkapitaal en willen niet met hun privévermogen opdraaien als het misgaat. Later willen ze groeien met geld van investeerders. Buurtbewoners willen daarnaast een buurtfeest organiseren zonder winstdoel, met veel betrokken bewoners."
+  },
+  {
+   "v": "Welke rechtsvorm past bij het buurtfeest zonder winstdoel met veel betrokken bewoners?",
+   "o": [
+    "de nv",
+    "de vof",
+    "de vereniging",
+    "de eenmanszaak"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Eenmanszaak en VOF zijn geen rechtspersoon en hebben onbeperkte aansprakelijkheid, BV en NV zijn rechtspersonen met beperkte aansprakelijkheid. Kies een rechtsvorm op basis van aansprakelijkheid, continuïteit, financiering, belasting en zeggenschap.",
+   "uo": [
+    "Koos je de nv? Dan denk je aan winst voor aandeelhouders. Er is geen winstdoel. Zo hoort het: een vereniging heeft leden en een ideëel doel.",
+    "Koos je de vof? Dan denk je aan winst voor vennoten. Er is geen winstdoel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: een vereniging heeft leden en een ideëel doel.",
+    "Koos je de eenmanszaak? Dan denk je aan één eigenaar met winst. Er zijn veel betrokken bewoners. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke rechtsvorm past bij het buurtfeest zonder winstdoel met veel betrokken bewoners?",
+   "ctx": "Twee vrienden, Ali en Bo, starten een webwinkel. Ze willen samen beslissen, hebben weinig startkapitaal en willen niet met hun privévermogen opdraaien als het misgaat. Later willen ze groeien met geld van investeerders. Buurtbewoners willen daarnaast een buurtfeest organiseren zonder winstdoel, met veel betrokken bewoners."
+  },
+  {
+   "v": "Van de schuld van 100 000 euro van de bv: hoeveel kan niet bij de aandeelhouder worden verhaald?",
+   "o": [
+    "18 000 euro",
+    "82 000 euro",
+    "100 000 euro",
+    "118 000 euro"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 2,
+   "u": "Eenmanszaak en VOF zijn geen rechtspersoon en hebben onbeperkte aansprakelijkheid, BV en NV zijn rechtspersonen met beperkte aansprakelijkheid. Kies een rechtsvorm op basis van aansprakelijkheid, continuïteit, financiering, belasting en zeggenschap.",
+   "uo": [
+    "Koos je 18 000 euro? Dan neem je wat de aandeelhouder verliest. Gevraagd is wat niet verhaald kan worden. Zo hoort het: de aandeelhouder verliest alleen 18 000 euro.",
+    "Klopt: de aandeelhouder verliest alleen 18 000 euro.",
+    "Koos je 100 000 euro? Dan neem je de hele schuld. Een deel is door de aandeelhouder gedekt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 118 000 euro? Dan tel je het kapitaal bij de schuld op. De schuld is 100 000 euro en het niet-verhaalbare deel is kleiner."
+   ],
+   "uh": "Van de schuld van 100 000 euro van de bv: hoeveel kan niet bij de aandeelhouder worden verhaald?",
+   "ctx": "Bij een eenmanszaak en een vof zijn de ondernemers met hun privévermogen aansprakelijk, bij een vof ook hoofdelijk: iedere vennoot kan voor de hele schuld worden aangesproken. Bij een bv of nv is de aansprakelijkheid beperkt tot het ingebrachte kapitaal. Een vof met drie vennoten heeft een schuld van 90 000 euro. Een bv met 18 000 euro aandelenkapitaal gaat failliet met een schuld van 100 000 euro. In een vof met twee vennoten die 50% delen is een winst van 60 000 euro 30 000 euro per vennoot."
+  },
+  {
+   "v": "Welk verschil is er tussen de eenmanszaak en de bv voor het privévermogen van de eigenaar?",
+   "o": [
+    "er is geen verschil (verkeerde bewerking)",
+    "bij een eenmanszaak zijn bedrijf en eigenaar gescheiden (eenheid vergeten)",
+    "bij een bv is de eigenaar altijd onbeperkt aansprakelijk (andere stap)",
+    "bij een bv zijn bedrijf en eigenaar gescheiden, bij een eenmanszaak niet"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 0,
+   "u": "Eenmanszaak en VOF zijn geen rechtspersoon en hebben onbeperkte aansprakelijkheid, BV en NV zijn rechtspersonen met beperkte aansprakelijkheid. Kies een rechtsvorm op basis van aansprakelijkheid, continuïteit, financiering, belasting en zeggenschap.",
+   "uo": [
+    "Koos je er is geen verschil (verkeerde bewerking)? Dan denk je dat beide gelijk zijn. De bv is een rechtspersoon. Zo hoort het: een bv is een zelfstandige rechtspersoon.",
+    "Koos je bij een eenmanszaak zijn bedrijf en eigenaar gescheiden (eenheid vergeten)? Dan draai je de vormen om. Bij een eenmanszaak zijn ze één.",
+    "Koos je bij een bv is de eigenaar altijd onbeperkt aansprakelijk (andere stap)? Dan denk je aan een eenmanszaak. Bij een bv is de aansprakelijkheid beperkt.",
+    "Klopt: een bv is een zelfstandige rechtspersoon. Dit is de juiste stap in de som."
+   ],
+   "uh": "Welk verschil is er tussen de eenmanszaak en de bv voor het privévermogen van de eigenaar?",
+   "ctx": "Bij een eenmanszaak en een vof zijn de ondernemers met hun privévermogen aansprakelijk, bij een vof ook hoofdelijk: iedere vennoot kan voor de hele schuld worden aangesproken. Bij een bv of nv is de aansprakelijkheid beperkt tot het ingebrachte kapitaal. Een vof met drie vennoten heeft een schuld van 90 000 euro. Een bv met 18 000 euro aandelenkapitaal gaat failliet met een schuld van 100 000 euro. In een vof met twee vennoten die 50% delen is een winst van 60 000 euro 30 000 euro per vennoot."
+  },
+  {
+   "v": "Waarom is de continuïteit bij een bv groter dan bij een eenmanszaak?",
+   "o": [
+    "een bv bestaat voort als aandeelhouders wisselen of overlijden",
+    "omdat een bv minder belasting betaalt (verkeerde bewerking)",
+    "omdat een bv één eigenaar heeft (eenheid vergeten)",
+    "omdat een bv geen schulden heeft (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "Eenmanszaak en VOF zijn geen rechtspersoon en hebben onbeperkte aansprakelijkheid, BV en NV zijn rechtspersonen met beperkte aansprakelijkheid. Kies een rechtsvorm op basis van aansprakelijkheid, continuïteit, financiering, belasting en zeggenschap.",
+   "uo": [
+    "Klopt: de rechtspersoon is los van de eigenaren. Dit is de juiste stap in de som.",
+    "Koos je omdat een bv minder belasting betaalt (verkeerde bewerking)? Dan denk je aan belasting. Continuïteit gaat over voortbestaan. Zo hoort het: de rechtspersoon is los van de eigenaren.",
+    "Koos je omdat een bv één eigenaar heeft (eenheid vergeten)? Dan denk je aan een eenmanszaak. Een bv heeft aandeelhouders. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat een bv geen schulden heeft (andere stap)? Dan denk je dat een bv geen schulden kan hebben. Het gaat om het voortbestaan."
+   ],
+   "uh": "Waarom is de continuïteit bij een bv groter dan bij een eenmanszaak?",
+   "ctx": "Een eenmanszaak stopt als de eigenaar stopt of overlijdt, een vof kan bij het uittreden van een vennoot worden beëindigd en een bv of nv bestaat voort als aandeelhouders wisselen. Een nv heeft een wettelijk minimumkapitaal van 45 000 euro en kan geld ophalen via de beurs, een bv heeft geen minimumkapitaal. De winst van een eenmanszaak en vof wordt belast met inkomstenbelasting, die van een bv of nv met vennootschapsbelasting."
+  },
+  {
+   "v": "Welke rechtsvorm heeft een wettelijk minimumkapitaal van 45 000 euro?",
+   "o": [
+    "de bv",
+    "de vof",
+    "de nv",
+    "de eenmanszaak"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Eenmanszaak en VOF zijn geen rechtspersoon en hebben onbeperkte aansprakelijkheid, BV en NV zijn rechtspersonen met beperkte aansprakelijkheid. Kies een rechtsvorm op basis van aansprakelijkheid, continuïteit, financiering, belasting en zeggenschap.",
+   "uo": [
+    "Koos je de bv? Dan denk je aan een bv. Een bv heeft geen minimumkapitaal. Zo hoort het: de nv heeft dat wettelijke minimum.",
+    "Koos je de vof? Dan denk je aan vennoten. Een vof heeft geen minimumkapitaal. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: de nv heeft dat wettelijke minimum, dus het antwoord is de nv.",
+    "Koos je de eenmanszaak? Dan denk je aan één eigenaar. Een eenmanszaak heeft geen minimumkapitaal. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke rechtsvorm heeft een wettelijk minimumkapitaal van 45 000 euro?",
+   "ctx": "Een eenmanszaak stopt als de eigenaar stopt of overlijdt, een vof kan bij het uittreden van een vennoot worden beëindigd en een bv of nv bestaat voort als aandeelhouders wisselen. Een nv heeft een wettelijk minimumkapitaal van 45 000 euro en kan geld ophalen via de beurs, een bv heeft geen minimumkapitaal. De winst van een eenmanszaak en vof wordt belast met inkomstenbelasting, die van een bv of nv met vennootschapsbelasting."
+  },
+  {
+   "v": "Wie houdt bij een nv toezicht op het bestuur?",
+   "o": [
+    "de algemene ledenvergadering",
+    "de raad van commissarissen",
+    "de ondernemingsraad",
+    "het bestuur zelf"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Eenmanszaak en VOF zijn geen rechtspersoon en hebben onbeperkte aansprakelijkheid, BV en NV zijn rechtspersonen met beperkte aansprakelijkheid. Kies een rechtsvorm op basis van aansprakelijkheid, continuïteit, financiering, belasting en zeggenschap.",
+   "uo": [
+    "Koos je de algemene ledenvergadering? Dan denk je aan een vereniging. Bij een nv is het de raad van commissarissen. Zo hoort het: de raad van commissarissen controleert het bestuur.",
+    "Klopt: de raad van commissarissen controleert het bestuur.",
+    "Koos je de ondernemingsraad? Dan denk je aan de medewerkers. Het toezicht ligt bij de raad van commissarissen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het bestuur zelf? Dan denk je dat het bestuur zichzelf controleert. De raad van commissarissen doet het toezicht."
+   ],
+   "uh": "Wie houdt bij een nv toezicht op het bestuur?",
+   "ctx": "Bij een eenmanszaak beslist de eigenaar alleen. Bij een vof beslissen de vennoten samen. Bij een bv of nv leidt het bestuur, houdt bij een nv vaak een raad van commissarissen toezicht en nemen aandeelhouders belangrijke besluiten in de algemene vergadering van aandeelhouders. Een vereniging heeft leden en een algemene ledenvergadering, een stichting heeft een bestuur maar geen leden."
+  },
+  {
+   "v": "Een stichting maakt 20 000 euro winst. Wat gebeurt er met die winst?",
+   "o": [
+    "ze wordt verdeeld onder de aandeelhouders (verkeerde bewerking)",
+    "ze wordt verdeeld onder de bestuurders (eenheid vergeten)",
+    "ze gaat naar de leden (andere stap)",
+    "ze wordt gebruikt voor het doel en niet uitgekeerd aan bestuurders"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Eenmanszaak en VOF zijn geen rechtspersoon en hebben onbeperkte aansprakelijkheid, BV en NV zijn rechtspersonen met beperkte aansprakelijkheid. Kies een rechtsvorm op basis van aansprakelijkheid, continuïteit, financiering, belasting en zeggenschap.",
+   "uo": [
+    "Koos je ze wordt verdeeld onder de aandeelhouders (verkeerde bewerking)? Dan denk je aan een nv. Een stichting heeft geen aandeelhouders. Zo hoort het: een stichting keert geen winst uit.",
+    "Koos je ze wordt verdeeld onder de bestuurders (eenheid vergeten)? Dan denk je dat bestuurders winst krijgen. Winst gaat naar het doel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze gaat naar de leden (andere stap)? Dan denk je aan een vereniging. Een stichting heeft geen leden. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: een stichting keert geen winst uit, dus het antwoord is ze wordt gebruikt voor het doel en niet uitgekeerd aan bestuurders."
+   ],
+   "uh": "Een stichting maakt 20 000 euro winst. Wat gebeurt er met die winst?",
+   "ctx": "Een commerciële organisatie, zoals een bv of nv, streeft naar winst voor de eigenaren. Een niet-commerciële organisatie, zoals een stichting of vereniging, streeft naar een maatschappelijk of ideëel doel. Eventuele winst wordt niet uitgekeerd aan leden of bestuurders maar gebruikt voor dat doel."
+  },
+  {
+   "v": "Wie sluit de contracten bij een eenmanszaak?",
+   "o": [
+    "de ondernemer zelf als natuurlijk persoon",
+    "de eenmanszaak als rechtspersoon (verkeerde bewerking)",
+    "de Kamer van Koophandel (eenheid vergeten)",
+    "de raad van commissarissen (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 0,
+   "u": "Eenmanszaak en VOF zijn geen rechtspersoon en hebben onbeperkte aansprakelijkheid, BV en NV zijn rechtspersonen met beperkte aansprakelijkheid. Kies een rechtsvorm op basis van aansprakelijkheid, continuïteit, financiering, belasting en zeggenschap.",
+   "uo": [
+    "Klopt: de eenmanszaak is geen rechtspersoon, dus het antwoord is de ondernemer zelf als natuurlijk persoon.",
+    "Koos je de eenmanszaak als rechtspersoon (verkeerde bewerking)? Dan denk je dat de zaak een eigen persoon is. Dat is een bv. Zo hoort het: de eenmanszaak is geen rechtspersoon.",
+    "Koos je de Kamer van Koophandel (eenheid vergeten)? Dan denk je aan de inschrijving. De KvK sluit geen contracten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de raad van commissarissen (andere stap)? Dan denk je aan een nv. Een eenmanszaak heeft geen raad. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wie sluit de contracten bij een eenmanszaak?",
+   "ctx": "Een natuurlijk persoon is een mens. Een rechtspersoon, zoals een bv, nv, stichting of vereniging, is een organisatie die zelf rechten en plichten kan hebben: ze kan contracten sluiten, bezittingen hebben en worden aangeklaagd. Een eenmanszaak en een vof zijn geen rechtspersoon: de ondernemer of de vennoten zelf zijn de natuurlijke personen die de rechten en plichten dragen."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een eenmanszaak en een bv hebben een verschillende rechtsvorm. Een startende ondernemer wil weten wat het verschil is tussen een natuurlijk persoon en een rechtspersoon en welke van de twee vormen een rechtspersoon is.",
+   "v": "Leg het verschil tussen natuurlijk persoon en rechtspersoon uit.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Een natuurlijk persoon is een mens (1p). Een rechtspersoon kan zelf contracten sluiten en bezittingen hebben (1p). Een bv is een rechtspersoon, een eenmanszaak niet (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een vof met drie vennoten heeft een schuld van 90 000 euro en een bv met 18 000 euro aandelenkapitaal heeft een schuld van 100 000 euro bij faillissement. Een leerling vergelijkt de aansprakelijkheid van de vennoten en van de aandeelhouder.",
+   "v": "Leg uit wat een schuldeiser kan vorderen en wat de aandeelhouder verliest.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Vennoot is hoofdelijk aansprakelijk: de hele 90 000 euro kan bij één vennoot (1p). De aandeelhouder is beperkt aansprakelijk (1p). Hij verliest hoogstens zijn inbreng van 18 000 euro (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Ali en Bo willen samen een webwinkel beginnen, hebben weinig startkapitaal en willen niet met hun privévermogen opdraaien. Later willen ze groeien met investeerders. Een adviseur helpt hen een rechtsvorm te kiezen.",
+   "v": "Kies een rechtsvorm en onderbouw die met twee kenmerken.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "De bv past (1p). Beperkte aansprakelijkheid (1p). Geen minimumkapitaal en uitgifte van aandelen aan investeerders (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een nv en een bv zijn beide rechtspersonen, maar verschillen in minimumkapitaal en verhandelbaarheid van de aandelen. Een leerling legt een klasgenoot uit waarin ze verschillen en noemt ook de belasting over de winst.",
+   "v": "Noem twee verschillen tussen nv en bv en de belasting.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Nv: minimumkapitaal 45 000 euro, bv niet (1p). Aandelen van een nv zijn vrij verhandelbaar op de beurs (1p). Beide betalen vennootschapsbelasting (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Buurtbewoners willen een buurtfeest organiseren zonder winstdoel en met veel betrokken bewoners. Een kennis vraagt of dat een commerciële of niet-commerciële organisatie is en welke rechtsvorm bij hun doel past.",
+   "v": "Noem de soort organisatie en een passende rechtsvorm.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Niet-commerciële organisatie (1p). Een vereniging past met leden en een algemene ledenvergadering (1p). Een stichting is ook mogelijk, zonder leden maar met een bestuur (1p)."
+  }
+ ]
+}
