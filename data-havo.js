@@ -145039,6 +145039,688 @@ var VAKKEN = [
         "u": "Niet-commerciële organisatie (1p). Een vereniging past met leden en een algemene ledenvergadering (1p). Een stichting is ook mogelijk, zonder leden maar met een bestuur (1p)."
        }
       ]
+     },
+     {
+      "id": "B9",
+      "lo": "be.B.9",
+      "gs": 2,
+      "naam": "Organen, beëindiging en faillissement van een organisatie",
+      "beschrijving": "Je kent de organen van een organisatie en hun bevoegdheden, legt uit waarom organisaties worden beëindigd en beschrijft een faillissement met de gevolgen voor werknemers, schuldeisers, eigenaren en klanten.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Bestuur, raad van commissarissen en aandeelhouders",
+       "Vereniging, stichting en medezeggenschap",
+       "Ondernemingsraad",
+       "Beëindigen van een organisatie",
+       "Faillissement en de gevolgen voor stakeholders"
+      ],
+      "sam": "Het bestuur leidt, de raad van commissarissen of raad van toezicht houdt toezicht en de vergadering van aandeelhouders of leden besluit over grote zaken. De ondernemingsraad vertegenwoordigt de werknemers. Een organisatie wordt beëindigd bijvoorbeeld door pensioen zonder opvolger of faillissement. Bij faillissement worden de bezittingen verkocht en verdeeld over de schuldeisers, de eigenaren krijgen als laatste.",
+      "begrippen": [
+       {
+        "t": "Bestuur",
+        "d": "Het orgaan dat de organisatie leidt en vertegenwoordigt."
+       },
+       {
+        "t": "Raad van commissarissen",
+        "d": "Het orgaan dat toezicht houdt op het bestuur van een bv of nv."
+       },
+       {
+        "t": "Raad van toezicht",
+        "d": "Het orgaan dat toezicht houdt op het bestuur van een stichting."
+       },
+       {
+        "t": "Algemene vergadering van aandeelhouders",
+        "d": "Het hoogste orgaan van een bv of nv."
+       },
+       {
+        "t": "Algemene ledenvergadering",
+        "d": "Het hoogste orgaan van een vereniging."
+       },
+       {
+        "t": "Ondernemingsraad",
+        "d": "Het orgaan dat de werknemers vertegenwoordigt."
+       },
+       {
+        "t": "Medezeggenschapsraad",
+        "d": "Het orgaan voor personeel, ouders en leerlingen in het onderwijs."
+       },
+       {
+        "t": "Faillissement",
+        "d": "De toestand waarin een organisatie haar schulden niet meer kan betalen en de rechtbank dit uitspreekt."
+       },
+       {
+        "t": "Curator",
+        "d": "De persoon die bij een faillissement het vermogen beheert en verdeelt."
+       },
+       {
+        "t": "Schuldeiser",
+        "d": "Iemand aan wie de organisatie nog geld verschuldigd is."
+       },
+       {
+        "t": "Bedrijfsopvolging",
+        "d": "Het overdragen van een organisatie aan een opvolger."
+       },
+       {
+        "t": "Stakeholder",
+        "d": "Een partij die belang heeft bij de organisatie."
+       }
+      ],
+      "sv": [
+       {
+        "v": "Welk orgaan leidt de organisatie en vertegenwoordigt haar naar buiten?",
+        "o": [
+         "de raad van commissarissen",
+         "het bestuur",
+         "de ondernemingsraad",
+         "de algemene vergadering van aandeelhouders"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 0,
+        "u": "Het bestuur leidt, de raad van commissarissen of raad van toezicht houdt toezicht en de vergadering van aandeelhouders of leden besluit over de grote zaken. Bij een faillissement worden eerst de schuldeisers betaald en de eigenaren zelden of nooit.",
+        "uo": [
+         "Koos je de raad van commissarissen? Dan denk je aan het toezicht. Het bestuur leidt en vertegenwoordigt. Zo hoort het: het bestuur voert de leiding en vertegenwoordigt.",
+         "Klopt: het bestuur voert de leiding en vertegenwoordigt.",
+         "Koos je de ondernemingsraad? Dan denk je aan de werknemers. Het bestuur leidt en vertegenwoordigt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de algemene vergadering van aandeelhouders? Dan denk je aan de eigenaren. Het bestuur leidt en vertegenwoordigt."
+        ],
+        "uh": "Welk orgaan leidt de organisatie en vertegenwoordigt haar naar buiten?"
+       },
+       {
+        "v": "Welk orgaan houdt toezicht op het bestuur van een nv?",
+        "o": [
+         "de ondernemingsraad",
+         "de algemene ledenvergadering",
+         "de medezeggenschapsraad",
+         "de raad van commissarissen"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 0,
+        "u": "Het bestuur leidt, de raad van commissarissen of raad van toezicht houdt toezicht en de vergadering van aandeelhouders of leden besluit over de grote zaken. Bij een faillissement worden eerst de schuldeisers betaald en de eigenaren zelden of nooit.",
+        "uo": [
+         "Koos je de ondernemingsraad? Dan denk je aan de werknemers. Het toezicht ligt bij de raad van commissarissen. Zo hoort het: de raad van commissarissen controleert en adviseert het bestuur.",
+         "Koos je de algemene ledenvergadering? Dan denk je aan een vereniging. Bij een nv is het de raad van commissarissen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de medezeggenschapsraad? Dan denk je aan een school. Bij een nv is het de raad van commissarissen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: de raad van commissarissen controleert en adviseert het bestuur."
+        ],
+        "uh": "Welk orgaan houdt toezicht op het bestuur van een nv?"
+       },
+       {
+        "v": "Een stichting heeft een bestuur. Welk orgaan controleert dat bestuur?",
+        "o": [
+         "de raad van toezicht",
+         "de algemene ledenvergadering",
+         "de raad van commissarissen",
+         "de algemene vergadering van aandeelhouders"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 1,
+        "u": "Het bestuur leidt, de raad van commissarissen of raad van toezicht houdt toezicht en de vergadering van aandeelhouders of leden besluit over de grote zaken. Bij een faillissement worden eerst de schuldeisers betaald en de eigenaren zelden of nooit.",
+        "uo": [
+         "Klopt: een stichting heeft een raad van toezicht. Dit is de juiste stap in de som.",
+         "Koos je de algemene ledenvergadering? Dan denk je aan een vereniging. Een stichting heeft geen leden. Zo hoort het: een stichting heeft een raad van toezicht.",
+         "Koos je de raad van commissarissen? Dan denk je aan een nv. Bij een stichting heet het orgaan raad van toezicht. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de algemene vergadering van aandeelhouders? Dan denk je aan een bv of nv. Een stichting heeft geen aandeelhouders."
+        ],
+        "uh": "Een stichting heeft een bestuur. Welk orgaan controleert dat bestuur?"
+       },
+       {
+        "v": "Welk orgaan vertegenwoordigt de werknemers van een onderneming?",
+        "o": [
+         "de raad van commissarissen",
+         "het bestuur",
+         "de ondernemingsraad",
+         "de algemene ledenvergadering"
+        ],
+        "c": 2,
+        "d": 1,
+        "s": 2,
+        "u": "Het bestuur leidt, de raad van commissarissen of raad van toezicht houdt toezicht en de vergadering van aandeelhouders of leden besluit over de grote zaken. Bij een faillissement worden eerst de schuldeisers betaald en de eigenaren zelden of nooit.",
+        "uo": [
+         "Koos je de raad van commissarissen? Dan denk je aan het toezicht op het bestuur. De werknemers worden door de ondernemingsraad vertegenwoordigd.",
+         "Koos je het bestuur? Dan denk je aan de leiding. De ondernemingsraad vertegenwoordigt de werknemers. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: de ondernemingsraad komt op voor de werknemers.",
+         "Koos je de algemene ledenvergadering? Dan denk je aan een vereniging. De ondernemingsraad vertegenwoordigt de werknemers."
+        ],
+        "uh": "Welk orgaan vertegenwoordigt de werknemers van een onderneming?"
+       },
+       {
+        "v": "Waar nemen de leden van een vereniging de grote besluiten?",
+        "o": [
+         "de algemene vergadering van aandeelhouders",
+         "de algemene ledenvergadering",
+         "de raad van toezicht",
+         "de ondernemingsraad"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 1,
+        "u": "Het bestuur leidt, de raad van commissarissen of raad van toezicht houdt toezicht en de vergadering van aandeelhouders of leden besluit over de grote zaken. Bij een faillissement worden eerst de schuldeisers betaald en de eigenaren zelden of nooit.",
+        "uo": [
+         "Koos je de algemene vergadering van aandeelhouders? Dan denk je aan een bv of nv. Een vereniging heeft leden. Zo hoort het: de leden besluiten samen.",
+         "Klopt: de leden besluiten samen, dus het antwoord is de algemene ledenvergadering.",
+         "Koos je de raad van toezicht? Dan denk je aan een stichting. Een vereniging heeft een ledenvergadering. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de ondernemingsraad? Dan denk je aan werknemers. Het hoogste orgaan van een vereniging is de ledenvergadering."
+        ],
+        "uh": "Waar nemen de leden van een vereniging de grote besluiten?"
+       },
+       {
+        "v": "In welk orgaan besluiten de aandeelhouders van een bv of nv samen?",
+        "o": [
+         "de algemene ledenvergadering (verkeerde bewerking)",
+         "de raad van commissarissen (eenheid vergeten)",
+         "het bestuur (andere stap)",
+         "de algemene vergadering van aandeelhouders"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 0,
+        "u": "Het bestuur leidt, de raad van commissarissen of raad van toezicht houdt toezicht en de vergadering van aandeelhouders of leden besluit over de grote zaken. Bij een faillissement worden eerst de schuldeisers betaald en de eigenaren zelden of nooit.",
+        "uo": [
+         "Koos je de algemene ledenvergadering (verkeerde bewerking)? Dan denk je aan een vereniging. Een bv of nv heeft aandeelhouders. Zo hoort het: de aandeelhouders besluiten samen.",
+         "Koos je de raad van commissarissen (eenheid vergeten)? Dan denk je aan het toezicht. De aandeelhouders vormen het hoogste orgaan. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je het bestuur (andere stap)? Dan denk je aan de leiding. Het hoogste orgaan is de vergadering van aandeelhouders. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: de aandeelhouders besluiten samen, dus het antwoord is de algemene vergadering van aandeelhouders."
+        ],
+        "uh": "In welk orgaan besluiten de aandeelhouders van een bv of nv samen?"
+       },
+       {
+        "v": "Welke instantie verklaart een organisatie failliet?",
+        "o": [
+         "de rechtbank",
+         "de Kamer van Koophandel",
+         "de belastingdienst",
+         "de raad van commissarissen"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 4,
+        "u": "Het bestuur leidt, de raad van commissarissen of raad van toezicht houdt toezicht en de vergadering van aandeelhouders of leden besluit over de grote zaken. Bij een faillissement worden eerst de schuldeisers betaald en de eigenaren zelden of nooit.",
+        "uo": [
+         "Klopt: de rechter spreekt het faillissement uit. Dit is de juiste stap in de som.",
+         "Koos je de Kamer van Koophandel? Dan denk je aan het Handelsregister. De rechtbank verklaart failliet. Zo hoort het: de rechter spreekt het faillissement uit.",
+         "Koos je de belastingdienst? Dan denk je aan belasting. De rechtbank verklaart failliet. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de raad van commissarissen? Dan denk je aan toezicht. De rechtbank verklaart failliet. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke instantie verklaart een organisatie failliet?"
+       },
+       {
+        "v": "Welk orgaan benoemt de bestuurders van een bv?",
+        "o": [
+         "de ondernemingsraad (verkeerde bewerking)",
+         "de rechtbank (eenheid vergeten)",
+         "de algemene vergadering van aandeelhouders",
+         "het bestuur zelf (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 0,
+        "u": "Het bestuur leidt, de raad van commissarissen of raad van toezicht houdt toezicht en de vergadering van aandeelhouders of leden besluit over de grote zaken. Bij een faillissement worden eerst de schuldeisers betaald en de eigenaren zelden of nooit.",
+        "uo": [
+         "Koos je de ondernemingsraad (verkeerde bewerking)? Dan denk je aan de werknemers. De aandeelhouders benoemen het bestuur. Zo hoort het: de aandeelhouders benoemen het bestuur.",
+         "Koos je de rechtbank (eenheid vergeten)? Dan denk je aan faillissement. De aandeelhouders benoemen het bestuur. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: de aandeelhouders benoemen het bestuur, dus het antwoord is de algemene vergadering van aandeelhouders.",
+         "Koos je het bestuur zelf (andere stap)? Dan denk je dat het bestuur zichzelf benoemt. De aandeelhouders benoemen het bestuur. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk orgaan benoemt de bestuurders van een bv?",
+        "ctx": "In een bv of nv leidt het bestuur de organisatie en vertegenwoordigt het die naar buiten. De raad van commissarissen houdt toezicht op het bestuur en adviseert het. De algemene vergadering van aandeelhouders benoemt de bestuurders, stelt de jaarrekening vast en besluit over de winstbestemming en over wijziging van de statuten."
+       },
+       {
+        "v": "Welke taak heeft de raad van commissarissen?",
+        "o": [
+         "de dagelijkse leiding voeren (verkeerde bewerking)",
+         "toezicht houden op het bestuur en het adviseren",
+         "de winst uitkeren aan aandeelhouders (eenheid vergeten)",
+         "de werknemers vertegenwoordigen (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 0,
+        "u": "Het bestuur leidt, de raad van commissarissen of raad van toezicht houdt toezicht en de vergadering van aandeelhouders of leden besluit over de grote zaken. Bij een faillissement worden eerst de schuldeisers betaald en de eigenaren zelden of nooit.",
+        "uo": [
+         "Koos je de dagelijkse leiding voeren (verkeerde bewerking)? Dan denk je aan het bestuur. De raad houdt toezicht. Zo hoort het: dat is de kerntaak van de raad.",
+         "Klopt: dat is de kerntaak van de raad, dus het antwoord is toezicht houden op het bestuur en het adviseren.",
+         "Koos je de winst uitkeren aan aandeelhouders (eenheid vergeten)? Dan denk je aan de aandeelhouders. De raad houdt toezicht. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de werknemers vertegenwoordigen (andere stap)? Dan denk je aan de ondernemingsraad. De raad houdt toezicht op het bestuur. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke taak heeft de raad van commissarissen?",
+        "ctx": "In een bv of nv leidt het bestuur de organisatie en vertegenwoordigt het die naar buiten. De raad van commissarissen houdt toezicht op het bestuur en adviseert het. De algemene vergadering van aandeelhouders benoemt de bestuurders, stelt de jaarrekening vast en besluit over de winstbestemming en over wijziging van de statuten."
+       },
+       {
+        "v": "Wie kiest bij een vereniging het bestuur?",
+        "o": [
+         "de rechtbank (verkeerde bewerking)",
+         "de raad van commissarissen (eenheid vergeten)",
+         "de ondernemingsraad (andere stap)",
+         "de leden in de algemene ledenvergadering"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 1,
+        "u": "Het bestuur leidt, de raad van commissarissen of raad van toezicht houdt toezicht en de vergadering van aandeelhouders of leden besluit over de grote zaken. Bij een faillissement worden eerst de schuldeisers betaald en de eigenaren zelden of nooit.",
+        "uo": [
+         "Koos je de rechtbank (verkeerde bewerking)? Dan denk je aan faillissement. De leden kiezen het bestuur. Zo hoort het: de ledenvergadering is het hoogste orgaan.",
+         "Koos je de raad van commissarissen (eenheid vergeten)? Dan denk je aan een nv. Een vereniging heeft een ledenvergadering. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de ondernemingsraad (andere stap)? Dan denk je aan werknemers. De leden kiezen het bestuur. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: de ledenvergadering is het hoogste orgaan. Dit is de juiste stap in de som."
+        ],
+        "uh": "Wie kiest bij een vereniging het bestuur?",
+        "ctx": "Bij een vereniging is de algemene ledenvergadering het hoogste orgaan: de leden kiezen het bestuur en stellen de begroting en jaarrekening vast. Een stichting heeft geen leden; het bestuur leidt en een raad van toezicht controleert het bestuur. In het onderwijs heeft een school een medezeggenschapsraad met personeel, ouders en leerlingen."
+       },
+       {
+        "v": "Welk orgaan hoort bij een school waar personeel, ouders en leerlingen meepraten?",
+        "o": [
+         "de medezeggenschapsraad",
+         "de ondernemingsraad",
+         "de raad van commissarissen",
+         "de algemene ledenvergadering"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 1,
+        "u": "Het bestuur leidt, de raad van commissarissen of raad van toezicht houdt toezicht en de vergadering van aandeelhouders of leden besluit over de grote zaken. Bij een faillissement worden eerst de schuldeisers betaald en de eigenaren zelden of nooit.",
+        "uo": [
+         "Klopt: dat is het orgaan van medezeggenschap in het onderwijs.",
+         "Koos je de ondernemingsraad? Dan denk je aan een bedrijf. Bij een school is het de medezeggenschapsraad. Zo hoort het: dat is het orgaan van medezeggenschap in het onderwijs.",
+         "Koos je de raad van commissarissen? Dan denk je aan een nv. Bij een school is het de medezeggenschapsraad. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de algemene ledenvergadering? Dan denk je aan een vereniging. Bij een school is het de medezeggenschapsraad. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk orgaan hoort bij een school waar personeel, ouders en leerlingen meepraten?",
+        "ctx": "Bij een vereniging is de algemene ledenvergadering het hoogste orgaan: de leden kiezen het bestuur en stellen de begroting en jaarrekening vast. Een stichting heeft geen leden; het bestuur leidt en een raad van toezicht controleert het bestuur. In het onderwijs heeft een school een medezeggenschapsraad met personeel, ouders en leerlingen."
+       },
+       {
+        "v": "Vanaf hoeveel werknemers is een ondernemingsraad verplicht?",
+        "o": [
+         "10",
+         "100",
+         "50",
+         "5"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 2,
+        "u": "Het bestuur leidt, de raad van commissarissen of raad van toezicht houdt toezicht en de vergadering van aandeelhouders of leden besluit over de grote zaken. Bij een faillissement worden eerst de schuldeisers betaald en de eigenaren zelden of nooit.",
+        "uo": [
+         "Koos je 10? Dan denk je dat het al bij tien werknemers verplicht is. De grens is 50. Zo hoort het: de wet verplicht een ondernemingsraad vanaf 50 werknemers.",
+         "Koos je 100? Dan denk je dat de grens bij honderd ligt. De grens is 50. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: de wet verplicht een ondernemingsraad vanaf 50 werknemers.",
+         "Koos je 5? Dan denk je dat het bij elke kleine zaak verplicht is. De grens is 50. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Vanaf hoeveel werknemers is een ondernemingsraad verplicht?",
+        "ctx": "Een ondernemingsraad vertegenwoordigt de werknemers en is verplicht bij ondernemingen met minstens 50 werknemers. De ondernemingsraad heeft adviesrecht en bij sommige besluiten instemmingsrecht, bijvoorbeeld over de arbeidstijden. Het bestuur moet de ondernemingsraad raadplegen bij belangrijke besluiten, zoals een overname of een reorganisatie."
+       },
+       {
+        "v": "Bij welk besluit moet het bestuur de ondernemingsraad raadplegen?",
+        "o": [
+         "bij het kopen van een bureaustoel",
+         "bij een overname of reorganisatie",
+         "bij het sluiten van een klein contract",
+         "bij geen enkel besluit"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 2,
+        "u": "Het bestuur leidt, de raad van commissarissen of raad van toezicht houdt toezicht en de vergadering van aandeelhouders of leden besluit over de grote zaken. Bij een faillissement worden eerst de schuldeisers betaald en de eigenaren zelden of nooit.",
+        "uo": [
+         "Koos je bij het kopen van een bureaustoel? Dan denk je dat elk besluit telt. Het gaat om belangrijke besluiten. Zo hoort het: dat zijn belangrijke besluiten voor de werknemers.",
+         "Klopt: dat zijn belangrijke besluiten voor de werknemers.",
+         "Koos je bij het sluiten van een klein contract? Dan denk je dat elk contract telt. Het gaat om belangrijke besluiten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je bij geen enkel besluit? Dan denk je dat de ondernemingsraad geen rol heeft. Er is adviesrecht. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bij welk besluit moet het bestuur de ondernemingsraad raadplegen?",
+        "ctx": "Een ondernemingsraad vertegenwoordigt de werknemers en is verplicht bij ondernemingen met minstens 50 werknemers. De ondernemingsraad heeft adviesrecht en bij sommige besluiten instemmingsrecht, bijvoorbeeld over de arbeidstijden. Het bestuur moet de ondernemingsraad raadplegen bij belangrijke besluiten, zoals een overname of een reorganisatie."
+       },
+       {
+        "v": "Welke reden voor beëindiging is geen faillissement?",
+        "o": [
+         "de rechtbank verklaart de organisatie failliet",
+         "de organisatie kan haar schulden niet betalen",
+         "de curator verkoopt de bezittingen",
+         "de eigenaar gaat met pensioen zonder opvolger"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 3,
+        "u": "Het bestuur leidt, de raad van commissarissen of raad van toezicht houdt toezicht en de vergadering van aandeelhouders of leden besluit over de grote zaken. Bij een faillissement worden eerst de schuldeisers betaald en de eigenaren zelden of nooit.",
+        "uo": [
+         "Koos je de rechtbank verklaart de organisatie failliet? Dan noem je juist een faillissement. Gevraagd is een andere reden.",
+         "Koos je de organisatie kan haar schulden niet betalen? Dan noem je de voorwaarde voor faillissement. Gevraagd is een andere reden.",
+         "Koos je de curator verkoopt de bezittingen? Dan noem je een gevolg van faillissement. Gevraagd is een andere reden. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: de organisatie stopt zonder dat de schulden onbetaalbaar zijn."
+        ],
+        "uh": "Welke reden voor beëindiging is geen faillissement?",
+        "ctx": "Redenen om een organisatie te beëindigen zijn onder meer: de eigenaar stopt of gaat met pensioen zonder opvolger, de organisatie is niet meer rendabel, de eigenaren besluiten tot opheffing of de organisatie gaat failliet. Bij verkoop of bedrijfsopvolging gaat de organisatie in andere handen verder en bestaat ze voort."
+       },
+       {
+        "v": "Wat gebeurt er bij verkoop of bedrijfsopvolging met de organisatie?",
+        "o": [
+         "ze bestaat voort in andere handen",
+         "ze wordt altijd opgeheven (verkeerde bewerking)",
+         "ze gaat failliet (eenheid vergeten)",
+         "de werknemers worden ontslagen (andere stap)"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 3,
+        "u": "Het bestuur leidt, de raad van commissarissen of raad van toezicht houdt toezicht en de vergadering van aandeelhouders of leden besluit over de grote zaken. Bij een faillissement worden eerst de schuldeisers betaald en de eigenaren zelden of nooit.",
+        "uo": [
+         "Klopt: de organisatie gaat verder met een nieuwe eigenaar.",
+         "Koos je ze wordt altijd opgeheven (verkeerde bewerking)? Dan denk je dat verkoop beëindigt. De organisatie gaat verder. Zo hoort het: de organisatie gaat verder met een nieuwe eigenaar.",
+         "Koos je ze gaat failliet (eenheid vergeten)? Dan denk je dat verkoop gelijk is aan faillissement. De organisatie bestaat voort. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de werknemers worden ontslagen (andere stap)? Dan denk je dat verkoop ontslag betekent. De organisatie bestaat voort. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat gebeurt er bij verkoop of bedrijfsopvolging met de organisatie?",
+        "ctx": "Redenen om een organisatie te beëindigen zijn onder meer: de eigenaar stopt of gaat met pensioen zonder opvolger, de organisatie is niet meer rendabel, de eigenaren besluiten tot opheffing of de organisatie gaat failliet. Bij verkoop of bedrijfsopvolging gaat de organisatie in andere handen verder en bestaat ze voort."
+       },
+       {
+        "v": "Welke taak heeft de curator bij een faillissement?",
+        "o": [
+         "de organisatie leiden als bestuurder (verkeerde bewerking)",
+         "de werknemers aannemen (eenheid vergeten)",
+         "het vermogen beheren, de bezittingen verkopen en de opbrengst verdelen",
+         "het faillissement uitspreken (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 4,
+        "u": "Het bestuur leidt, de raad van commissarissen of raad van toezicht houdt toezicht en de vergadering van aandeelhouders of leden besluit over de grote zaken. Bij een faillissement worden eerst de schuldeisers betaald en de eigenaren zelden of nooit.",
+        "uo": [
+         "Koos je de organisatie leiden als bestuurder (verkeerde bewerking)? Dan denk je dat de curator het bestuur overneemt. Hij wikkelt het faillissement af.",
+         "Koos je de werknemers aannemen (eenheid vergeten)? Dan denk je aan personeel. De curator beheert het vermogen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: de curator wikkelt het faillissement af, dus het antwoord is het vermogen beheren, de bezittingen verkopen en de opbrengst verdelen.",
+         "Koos je het faillissement uitspreken (andere stap)? Dan denk je aan de rechtbank. De curator voert uit. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke taak heeft de curator bij een faillissement?",
+        "ctx": "Bij een faillissement verklaart de rechtbank een organisatie failliet omdat ze haar schulden niet kan betalen. Een curator beheert het vermogen, verkoopt de bezittingen en verdeelt de opbrengst over de schuldeisers. Eigenaren en aandeelhouders krijgen pas iets als alle schuldeisers zijn betaald, en dat gebeurt zelden."
+       },
+       {
+        "v": "Wie krijgt bij een faillissement als laatste iets uitbetaald?",
+        "o": [
+         "de leveranciers (verkeerde bewerking)",
+         "de eigenaren en aandeelhouders",
+         "de werknemers (eenheid vergeten)",
+         "de curator (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 4,
+        "u": "Het bestuur leidt, de raad van commissarissen of raad van toezicht houdt toezicht en de vergadering van aandeelhouders of leden besluit over de grote zaken. Bij een faillissement worden eerst de schuldeisers betaald en de eigenaren zelden of nooit.",
+        "uo": [
+         "Koos je de leveranciers (verkeerde bewerking)? Dan denk je dat leveranciers als laatste komen. Zij zijn schuldeisers en komen eerder. Zo hoort het: eerst worden de schuldeisers betaald.",
+         "Klopt: eerst worden de schuldeisers betaald, dus het antwoord is de eigenaren en aandeelhouders.",
+         "Koos je de werknemers (eenheid vergeten)? Dan denk je dat werknemers als laatste komen. Zij hebben een vordering en komen eerder. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de curator (andere stap)? Dan denk je dat de curator als laatste komt. De eigenaren komen als laatste. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wie krijgt bij een faillissement als laatste iets uitbetaald?",
+        "ctx": "Bij een faillissement verklaart de rechtbank een organisatie failliet omdat ze haar schulden niet kan betalen. Een curator beheert het vermogen, verkoopt de bezittingen en verdeelt de opbrengst over de schuldeisers. Eigenaren en aandeelhouders krijgen pas iets als alle schuldeisers zijn betaald, en dat gebeurt zelden."
+       },
+       {
+        "v": "Hoeveel procent van hun vordering krijgen de schuldeisers van Bouwbedrijf Dijk?",
+        "o": [
+         "100%",
+         "60%",
+         "20%",
+         "50%"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 4,
+        "u": "Het bestuur leidt, de raad van commissarissen of raad van toezicht houdt toezicht en de vergadering van aandeelhouders of leden besluit over de grote zaken. Bij een faillissement worden eerst de schuldeisers betaald en de eigenaren zelden of nooit.",
+        "uo": [
+         "Koos je 100%? Dan denk je dat alles wordt betaald. Er is maar 60 000 euro voor 120 000 euro vorderingen. Zo hoort het: 60 000 : 120 000 = 0,5.",
+         "Koos je 60%? Dan neem je 60 000 als percentage. Deel 60 000 door 120 000. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 20%? Dan deel je 120 000 door 60 000 en rekent af. Deel 60 000 door 120 000. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 60 000 : 120 000 = 0,5, dus het antwoord is 50%."
+        ],
+        "uh": "Hoeveel procent van hun vordering krijgen de schuldeisers van Bouwbedrijf Dijk?",
+        "ctx": "Bouwbedrijf Dijk bv gaat failliet. Na verkoop van de bezittingen is 60 000 euro beschikbaar voor schuldeisers met samen 120 000 euro vorderingen, die evenredig worden verdeeld. Leverancier Jansen heeft 10 000 euro tegoed. De 15 werknemers raken hun baan kwijt en een klant die 5 000 euro heeft aanbetaald krijgt het werk niet. De aandeelhouders hebben 18 000 euro ingebracht."
+       },
+       {
+        "v": "Hoeveel krijgt leverancier Jansen met een tegoed van 10 000 euro?",
+        "o": [
+         "5 000 euro",
+         "10 000 euro",
+         "6 000 euro",
+         "50 euro"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 4,
+        "u": "Het bestuur leidt, de raad van commissarissen of raad van toezicht houdt toezicht en de vergadering van aandeelhouders of leden besluit over de grote zaken. Bij een faillissement worden eerst de schuldeisers betaald en de eigenaren zelden of nooit.",
+        "uo": [
+         "Klopt: 50% van 10 000 is 5 000, dus het antwoord is 5 000 euro.",
+         "Koos je 10 000 euro? Dan denk je dat hij alles krijgt. Er is maar de helft beschikbaar. Zo hoort het: 50% van 10 000 is 5 000.",
+         "Koos je 6 000 euro? Dan neem je 60% van zijn tegoed. De verdeling is 50%. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 50 euro? Dan neem je 0,5% van het tegoed. 50% van 10 000 is 5 000. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel krijgt leverancier Jansen met een tegoed van 10 000 euro?",
+        "ctx": "Bouwbedrijf Dijk bv gaat failliet. Na verkoop van de bezittingen is 60 000 euro beschikbaar voor schuldeisers met samen 120 000 euro vorderingen, die evenredig worden verdeeld. Leverancier Jansen heeft 10 000 euro tegoed. De 15 werknemers raken hun baan kwijt en een klant die 5 000 euro heeft aanbetaald krijgt het werk niet. De aandeelhouders hebben 18 000 euro ingebracht."
+       },
+       {
+        "v": "Welk gevolg heeft het faillissement voor de 15 werknemers?",
+        "o": [
+         "ze krijgen het bedrijf in bezit",
+         "ze houden hun baan altijd",
+         "ze raken hun baan kwijt",
+         "ze krijgen de aandelen"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 4,
+        "u": "Het bestuur leidt, de raad van commissarissen of raad van toezicht houdt toezicht en de vergadering van aandeelhouders of leden besluit over de grote zaken. Bij een faillissement worden eerst de schuldeisers betaald en de eigenaren zelden of nooit.",
+        "uo": [
+         "Koos je ze krijgen het bedrijf in bezit? Dan denk je dat werknemers eigenaar worden. Ze raken hun baan kwijt. Zo hoort het: het bedrijf stopt.",
+         "Koos je ze houden hun baan altijd? Dan denk je dat niets verandert. Het bedrijf stopt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: het bedrijf stopt, dus het antwoord is ze raken hun baan kwijt.",
+         "Koos je ze krijgen de aandelen? Dan denk je aan aandeelhouders. Werknemers raken hun baan kwijt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk gevolg heeft het faillissement voor de 15 werknemers?",
+        "ctx": "Bouwbedrijf Dijk bv gaat failliet. Na verkoop van de bezittingen is 60 000 euro beschikbaar voor schuldeisers met samen 120 000 euro vorderingen, die evenredig worden verdeeld. Leverancier Jansen heeft 10 000 euro tegoed. De 15 werknemers raken hun baan kwijt en een klant die 5 000 euro heeft aanbetaald krijgt het werk niet. De aandeelhouders hebben 18 000 euro ingebracht."
+       },
+       {
+        "v": "Welk gevolg heeft het faillissement voor de klant die 5 000 euro heeft aanbetaald?",
+        "o": [
+         "hij krijgt zijn aanbetaling altijd volledig terug (verkeerde bewerking)",
+         "hij krijgt het werk niet en krijgt zijn aanbetaling vaak maar deels terug",
+         "hij krijgt het werk gratis uitgevoerd (eenheid vergeten)",
+         "hij moet de schulden van het bedrijf betalen (andere stap)"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 4,
+        "u": "Het bestuur leidt, de raad van commissarissen of raad van toezicht houdt toezicht en de vergadering van aandeelhouders of leden besluit over de grote zaken. Bij een faillissement worden eerst de schuldeisers betaald en de eigenaren zelden of nooit.",
+        "uo": [
+         "Koos je hij krijgt zijn aanbetaling altijd volledig terug (verkeerde bewerking)? Dan denk je dat hij alles terugkrijgt. Als schuldeiser krijgt hij een deel.",
+         "Klopt: de klant is schuldeiser en krijgt een deel. Dit is de juiste stap in de som.",
+         "Koos je hij krijgt het werk gratis uitgevoerd (eenheid vergeten)? Dan denk je dat de klant extra krijgt. Het bedrijf stopt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je hij moet de schulden van het bedrijf betalen (andere stap)? Dan denk je dat klanten de schulden dragen. De klant is zelf schuldeiser."
+        ],
+        "uh": "Welk gevolg heeft het faillissement voor de klant die 5 000 euro heeft aanbetaald?",
+        "ctx": "Bouwbedrijf Dijk bv gaat failliet. Na verkoop van de bezittingen is 60 000 euro beschikbaar voor schuldeisers met samen 120 000 euro vorderingen, die evenredig worden verdeeld. Leverancier Jansen heeft 10 000 euro tegoed. De 15 werknemers raken hun baan kwijt en een klant die 5 000 euro heeft aanbetaald krijgt het werk niet. De aandeelhouders hebben 18 000 euro ingebracht."
+       },
+       {
+        "v": "Waarom raken de aandeelhouders van Bouwbedrijf Dijk bv niet met hun privévermogen failliet?",
+        "o": [
+         "omdat een bv geen schulden kan hebben (verkeerde bewerking)",
+         "omdat de curator de schulden betaalt (eenheid vergeten)",
+         "omdat de aandeelhouders altijd winst krijgen (andere stap)",
+         "de aansprakelijkheid is beperkt tot het ingebrachte kapitaal van 18 000 euro"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 4,
+        "u": "Het bestuur leidt, de raad van commissarissen of raad van toezicht houdt toezicht en de vergadering van aandeelhouders of leden besluit over de grote zaken. Bij een faillissement worden eerst de schuldeisers betaald en de eigenaren zelden of nooit.",
+        "uo": [
+         "Koos je omdat een bv geen schulden kan hebben (verkeerde bewerking)? Dan denk je dat een bv schuldenvrij is. De bv heeft schulden maar de aansprakelijkheid is beperkt.",
+         "Koos je omdat de curator de schulden betaalt (eenheid vergeten)? Dan denk je dat de curator betaalt. De aandeelhouders zijn beperkt aansprakelijk.",
+         "Koos je omdat de aandeelhouders altijd winst krijgen (andere stap)? Dan denk je dat er altijd winst is. Het gaat om beperkte aansprakelijkheid.",
+         "Klopt: een bv is een rechtspersoon met beperkte aansprakelijkheid."
+        ],
+        "uh": "Waarom raken de aandeelhouders van Bouwbedrijf Dijk bv niet met hun privévermogen failliet?",
+        "ctx": "Bouwbedrijf Dijk bv gaat failliet. Na verkoop van de bezittingen is 60 000 euro beschikbaar voor schuldeisers met samen 120 000 euro vorderingen, die evenredig worden verdeeld. Leverancier Jansen heeft 10 000 euro tegoed. De 15 werknemers raken hun baan kwijt en een klant die 5 000 euro heeft aanbetaald krijgt het werk niet. De aandeelhouders hebben 18 000 euro ingebracht."
+       },
+       {
+        "v": "Waarom krijgen aandeelhouders bij een faillissement zelden iets terug?",
+        "o": [
+         "alle schuldeisers worden eerst betaald en er blijft meestal niets over",
+         "omdat de rechtbank de aandelen inneemt (verkeerde bewerking)",
+         "omdat aandeelhouders geen recht hebben op winst (eenheid vergeten)",
+         "omdat de curator het geld mag houden (andere stap)"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 4,
+        "u": "Het bestuur leidt, de raad van commissarissen of raad van toezicht houdt toezicht en de vergadering van aandeelhouders of leden besluit over de grote zaken. Bij een faillissement worden eerst de schuldeisers betaald en de eigenaren zelden of nooit.",
+        "uo": [
+         "Klopt: de bezittingen dekken vaak niet eens de schulden.",
+         "Koos je omdat de rechtbank de aandelen inneemt (verkeerde bewerking)? Dan denk je dat de rechtbank de aandelen neemt. Eerst worden schuldeisers betaald.",
+         "Koos je omdat aandeelhouders geen recht hebben op winst (eenheid vergeten)? Dan denk je dat ze nooit iets krijgen. Ze krijgen pas na de schuldeisers.",
+         "Koos je omdat de curator het geld mag houden (andere stap)? Dan denk je dat de curator het houdt. Hij verdeelt het over schuldeisers."
+        ],
+        "uh": "Waarom krijgen aandeelhouders bij een faillissement zelden iets terug?",
+        "ctx": "Bij een faillissement verklaart de rechtbank een organisatie failliet omdat ze haar schulden niet kan betalen. Een curator beheert het vermogen, verkoopt de bezittingen en verdeelt de opbrengst over de schuldeisers. Eigenaren en aandeelhouders krijgen pas iets als alle schuldeisers zijn betaald, en dat gebeurt zelden."
+       },
+       {
+        "v": "Een bv wil een deel van de winst uitkeren. Welk orgaan besluit over de winstbestemming?",
+        "o": [
+         "de ondernemingsraad (verkeerde bewerking)",
+         "de raad van commissarissen alleen (eenheid vergeten)",
+         "de algemene vergadering van aandeelhouders",
+         "de rechtbank (andere stap)"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 0,
+        "u": "Het bestuur leidt, de raad van commissarissen of raad van toezicht houdt toezicht en de vergadering van aandeelhouders of leden besluit over de grote zaken. Bij een faillissement worden eerst de schuldeisers betaald en de eigenaren zelden of nooit.",
+        "uo": [
+         "Koos je de ondernemingsraad (verkeerde bewerking)? Dan denk je aan de werknemers. De aandeelhouders besluiten over de winst. Zo hoort het: de aandeelhouders besluiten over de winstbestemming.",
+         "Koos je de raad van commissarissen alleen (eenheid vergeten)? Dan denk je dat de raad beslist. De aandeelhouders besluiten over de winst.",
+         "Klopt: de aandeelhouders besluiten over de winstbestemming.",
+         "Koos je de rechtbank (andere stap)? Dan denk je aan faillissement. De aandeelhouders besluiten over de winst. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een bv wil een deel van de winst uitkeren. Welk orgaan besluit over de winstbestemming?",
+        "ctx": "In een bv of nv leidt het bestuur de organisatie en vertegenwoordigt het die naar buiten. De raad van commissarissen houdt toezicht op het bestuur en adviseert het. De algemene vergadering van aandeelhouders benoemt de bestuurders, stelt de jaarrekening vast en besluit over de winstbestemming en over wijziging van de statuten."
+       },
+       {
+        "v": "Waarom heeft een stichting geen algemene ledenvergadering?",
+        "o": [
+         "omdat een stichting geen bestuur heeft",
+         "omdat een stichting geen leden heeft",
+         "omdat een stichting altijd winst maakt",
+         "omdat de wet dat verbiedt"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 1,
+        "u": "Het bestuur leidt, de raad van commissarissen of raad van toezicht houdt toezicht en de vergadering van aandeelhouders of leden besluit over de grote zaken. Bij een faillissement worden eerst de schuldeisers betaald en de eigenaren zelden of nooit.",
+        "uo": [
+         "Koos je omdat een stichting geen bestuur heeft? Dan denk je dat er geen bestuur is. Een stichting heeft een bestuur. Zo hoort het: een stichting heeft alleen een bestuur en vaak een raad van toezicht.",
+         "Klopt: een stichting heeft alleen een bestuur en vaak een raad van toezicht.",
+         "Koos je omdat een stichting altijd winst maakt? Dan denk je aan commerciële vormen. Een stichting heeft geen leden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat de wet dat verbiedt? Dan denk je aan een verbod. Het ontbreekt omdat er geen leden zijn. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom heeft een stichting geen algemene ledenvergadering?",
+        "ctx": "Bij een vereniging is de algemene ledenvergadering het hoogste orgaan: de leden kiezen het bestuur en stellen de begroting en jaarrekening vast. Een stichting heeft geen leden; het bestuur leidt en een raad van toezicht controleert het bestuur. In het onderwijs heeft een school een medezeggenschapsraad met personeel, ouders en leerlingen."
+       },
+       {
+        "v": "De directie wil de arbeidstijden wijzigen. Welk recht heeft de ondernemingsraad hier?",
+        "o": [
+         "geen enkel recht",
+         "alleen het recht om te worden geïnformeerd",
+         "het recht om het bestuur te benoemen",
+         "instemmingsrecht"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 2,
+        "u": "Het bestuur leidt, de raad van commissarissen of raad van toezicht houdt toezicht en de vergadering van aandeelhouders of leden besluit over de grote zaken. Bij een faillissement worden eerst de schuldeisers betaald en de eigenaren zelden of nooit.",
+        "uo": [
+         "Koos je geen enkel recht? Dan denk je dat de ondernemingsraad niets heeft. Bij arbeidstijden is instemming nodig. Zo hoort het: over arbeidstijden is instemming nodig.",
+         "Koos je alleen het recht om te worden geïnformeerd? Dan denk je dat informatie genoeg is. Er is instemmingsrecht. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je het recht om het bestuur te benoemen? Dan denk je aan de aandeelhouders. De ondernemingsraad heeft instemmingsrecht.",
+         "Klopt: over arbeidstijden is instemming nodig, dus het antwoord is instemmingsrecht."
+        ],
+        "uh": "De directie wil de arbeidstijden wijzigen. Welk recht heeft de ondernemingsraad hier?",
+        "ctx": "Een ondernemingsraad vertegenwoordigt de werknemers en is verplicht bij ondernemingen met minstens 50 werknemers. De ondernemingsraad heeft adviesrecht en bij sommige besluiten instemmingsrecht, bijvoorbeeld over de arbeidstijden. Het bestuur moet de ondernemingsraad raadplegen bij belangrijke besluiten, zoals een overname of een reorganisatie."
+       },
+       {
+        "v": "Wat is voor de eigenaar het verschil tussen verkoop van de organisatie en faillissement?",
+        "o": [
+         "bij verkoop krijgt hij geld en bestaat de organisatie voort, bij faillissement wordt alles afgewikkeld",
+         "er is geen verschil (verkeerde bewerking)",
+         "bij verkoop betaalt de eigenaar altijd de schulden (eenheid vergeten)",
+         "bij faillissement krijgt hij de hoogste prijs (andere stap)"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 3,
+        "u": "Het bestuur leidt, de raad van commissarissen of raad van toezicht houdt toezicht en de vergadering van aandeelhouders of leden besluit over de grote zaken. Bij een faillissement worden eerst de schuldeisers betaald en de eigenaren zelden of nooit.",
+        "uo": [
+         "Klopt: verkoop is een vrijwillige overdracht, faillissement een afwikkeling.",
+         "Koos je er is geen verschil (verkeerde bewerking)? Dan denk je dat beide gelijk zijn. Bij verkoop gaat de organisatie verder. Zo hoort het: verkoop is een vrijwillige overdracht, faillissement een afwikkeling.",
+         "Koos je bij verkoop betaalt de eigenaar altijd de schulden (eenheid vergeten)? Dan denk je dat de eigenaar betaalt. Hij ontvangt een koopsom.",
+         "Koos je bij faillissement krijgt hij de hoogste prijs (andere stap)? Dan denk je aan de opbrengst. Bij faillissement krijgt hij zelden iets."
+        ],
+        "uh": "Wat is voor de eigenaar het verschil tussen verkoop van de organisatie en faillissement?",
+        "ctx": "Redenen om een organisatie te beëindigen zijn onder meer: de eigenaar stopt of gaat met pensioen zonder opvolger, de organisatie is niet meer rendabel, de eigenaren besluiten tot opheffing of de organisatie gaat failliet. Bij verkoop of bedrijfsopvolging gaat de organisatie in andere handen verder en bestaat ze voort."
+       }
+      ],
+      "oe": [
+       {
+        "bron": "Examenstijl",
+        "ctx": "In een nv leidt het bestuur de organisatie en vertegenwoordigt het die naar buiten. De raad van commissarissen houdt toezicht en de algemene vergadering van aandeelhouders benoemt de bestuurders. Een leerling vergelijkt de taken van deze organen.",
+        "v": "Noem de taak van bestuur, raad van commissarissen en aandeelhouders.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Het bestuur leidt en vertegenwoordigt (1p). De raad van commissarissen houdt toezicht en adviseert (1p). De aandeelhouders benoemen het bestuur en stellen de jaarrekening vast (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een onderneming met 80 werknemers wil de arbeidstijden wijzigen en een andere onderneming overnemen. De werknemers hebben een ondernemingsraad. Een leerling legt uit welke rol de raad bij beide besluiten heeft.",
+        "v": "Leg uit welke rol de ondernemingsraad heeft.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Een ondernemingsraad is verplicht vanaf 50 werknemers (1p). Bij arbeidstijden heeft de raad instemmingsrecht (1p). Bij een overname moet het bestuur de raad raadplegen (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een bakker gaat met pensioen en heeft geen opvolger. Zijn buurman overweegt de bakkerij te kopen. Een andere organisatie in de buurt gaat failliet. Een leerling legt uit wat de redenen zijn om te stoppen en wat het verschil is.",
+        "v": "Noem twee redenen om een organisatie te beëindigen.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Eigenaar stopt zonder opvolger (1p). De organisatie is niet meer rendabel of de eigenaren besluiten tot opheffing (1p). Faillissement is ook een reden, bij verkoop bestaat ze voort (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Bouwbedrijf Dijk bv gaat failliet. Na verkoop van de bezittingen is 60 000 euro beschikbaar voor schuldeisers met samen 120 000 euro vorderingen. Leverancier Jansen heeft 10 000 euro tegoed. De vorderingen worden evenredig verdeeld.",
+        "v": "Bereken welk percentage de schuldeisers krijgen en wat Jansen ontvangt.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "60 000 : 120 000 = 50% (1p). Jansen krijgt 50% van 10 000 (1p). Dat is 5 000 euro (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Bouwbedrijf Dijk bv gaat failliet met 15 werknemers en een klant die 5 000 euro heeft aanbetaald. De aandeelhouders hebben 18 000 euro ingebracht. Een leerling beschrijft de gevolgen voor de verschillende stakeholders.",
+        "v": "Beschrijf de gevolgen voor werknemers, klant en aandeelhouders.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Werknemers raken hun baan kwijt (1p). De klant krijgt het werk niet en vaak maar een deel van de aanbetaling terug (1p). De aandeelhouders verliezen hoogstens hun inbreng van 18 000 euro (1p)."
+       }
+      ]
      }
     ]
    },

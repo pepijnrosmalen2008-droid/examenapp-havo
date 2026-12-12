@@ -3824,6 +3824,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "B9",
+      "lo": "be.B.9",
+      "gs": 2,
+      "naam": "Organen, beëindiging en faillissement van een organisatie",
+      "beschrijving": "Je kent de organen van een organisatie en hun bevoegdheden, legt uit waarom organisaties worden beëindigd en beschrijft een faillissement met de gevolgen voor werknemers, schuldeisers, eigenaren en klanten.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Bestuur, raad van commissarissen en aandeelhouders",
+       "Vereniging, stichting en medezeggenschap",
+       "Ondernemingsraad",
+       "Beëindigen van een organisatie",
+       "Faillissement en de gevolgen voor stakeholders"
+      ],
+      "nSv": 27,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },
