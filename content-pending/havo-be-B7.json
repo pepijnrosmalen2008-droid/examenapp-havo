@@ -1,0 +1,682 @@
+{
+ "id": "B7",
+ "lo": "be.B.7",
+ "gs": 2,
+ "naam": "Werknemer of ondernemer en het ondernemingsplan van een eenmanszaak",
+ "beschrijving": "Je weegt een arbeidsrelatie af tegen zelfstandig ondernemerschap, beschrijft het proces rond de oprichting van een eenmanszaak, kent de onderdelen van een ondernemingsplan met de vier begrotingen en noemt de verplichtingen bij oprichting.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Werknemer of ondernemer",
+  "Idee en creatief proces",
+  "Onderdelen van het ondernemingsplan",
+  "Begrotingen in het financiële plan",
+  "Verplichtingen bij oprichting"
+ ],
+ "sam": "Een werknemer heeft zekerheid, een ondernemer vrijheid en risico met de winst als inkomen. Een ondernemingsplan bestaat uit een persoonlijk plan, een marketingplan en een financieel plan met investerings-, financierings-, exploitatie- en liquiditeitsbegroting. Bij oprichting van een eenmanszaak schrijf je je in bij de Kamer van Koophandel en vraag je zo nodig een vergunning aan.",
+ "begrippen": [
+  {
+   "t": "Arbeidsrelatie",
+   "d": "Werken in loondienst voor een werkgever, met vast loon en sociale zekerheid."
+  },
+  {
+   "t": "Zelfstandig ondernemerschap",
+   "d": "Een eigen bedrijf voeren, met eigen risico en winst als inkomen."
+  },
+  {
+   "t": "Ondernemingsplan",
+   "d": "Een plan met persoonlijk plan, marketingplan en financieel plan."
+  },
+  {
+   "t": "Persoonlijk plan",
+   "d": "Persoonlijke gegevens, motieven en kwaliteiten van de ondernemer."
+  },
+  {
+   "t": "Marketingplan",
+   "d": "Doelgroep, concurrentie, marketingdoelstellingen en marketingmix."
+  },
+  {
+   "t": "Financieel plan",
+   "d": "De begrotingen van de investering, financiering, exploitatie en liquiditeit."
+  },
+  {
+   "t": "Investeringsbegroting",
+   "d": "Wat de ondernemer moet aanschaffen om te starten."
+  },
+  {
+   "t": "Financieringsbegroting",
+   "d": "Hoe de investering wordt betaald, met eigen geld en leningen."
+  },
+  {
+   "t": "Exploitatiebegroting",
+   "d": "De verwachte omzet, kosten en winst van een jaar."
+  },
+  {
+   "t": "Liquiditeitsbegroting",
+   "d": "De verwachte ontvangsten en uitgaven per periode."
+  },
+  {
+   "t": "Kamer van Koophandel",
+   "d": "De instantie waar je een onderneming inschrijft in het Handelsregister."
+  },
+  {
+   "t": "Vergunning",
+   "d": "Toestemming die voor bepaalde bedrijven nodig is."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Welk voordeel heeft een arbeidsrelatie boven zelfstandig ondernemen?",
+   "o": [
+    "de winst is onbeperkt (verkeerde bewerking)",
+    "een vast inkomen en meer zekerheid",
+    "je bent eigen baas (eenheid vergeten)",
+    "je draagt het bedrijfsrisico (andere stap)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Een werknemer heeft een vast inkomen en zekerheid, een ondernemer is eigen baas maar draagt het risico. Een ondernemingsplan heeft een persoonlijk plan, een marketingplan en een financieel plan met investerings-, financierings-, exploitatie- en liquiditeitsbegroting.",
+   "uo": [
+    "Koos je de winst is onbeperkt (verkeerde bewerking)? Dan denk je aan een ondernemer. Een werknemer heeft een vast loon, geen winst. Zo hoort het: een werknemer krijgt vast loon en sociale zekerheid.",
+    "Klopt: een werknemer krijgt vast loon en sociale zekerheid.",
+    "Koos je je bent eigen baas (eenheid vergeten)? Dan denk je aan een ondernemer. Een werknemer heeft een werkgever. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je je draagt het bedrijfsrisico (andere stap)? Dan denk je aan een ondernemer. Een werknemer draagt dat risico niet. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk voordeel heeft een arbeidsrelatie boven zelfstandig ondernemen?"
+  },
+  {
+   "v": "Waarom kiezen sommige mensen voor zelfstandig ondernemerschap?",
+   "o": [
+    "omdat het inkomen altijd vaststaat (verkeerde bewerking)",
+    "omdat er geen risico is (eenheid vergeten)",
+    "omdat de werkgever de kosten betaalt (andere stap)",
+    "ze willen eigen baas zijn en zelf beslissen"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Een werknemer heeft een vast inkomen en zekerheid, een ondernemer is eigen baas maar draagt het risico. Een ondernemingsplan heeft een persoonlijk plan, een marketingplan en een financieel plan met investerings-, financierings-, exploitatie- en liquiditeitsbegroting.",
+   "uo": [
+    "Koos je omdat het inkomen altijd vaststaat (verkeerde bewerking)? Dan denk je dat een ondernemer een vast inkomen heeft. Het inkomen is onzeker.",
+    "Koos je omdat er geen risico is (eenheid vergeten)? Dan denk je dat ondernemen zonder risico is. Er is juist bedrijfsrisico. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de werkgever de kosten betaalt (andere stap)? Dan denk je aan een werknemer. Een ondernemer draagt zelf de kosten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: een ondernemer bepaalt zelf zijn werk en kan meer winst maken."
+   ],
+   "uh": "Waarom kiezen sommige mensen voor zelfstandig ondernemerschap?"
+  },
+  {
+   "v": "Uit welke drie delen bestaat een ondernemingsplan?",
+   "o": [
+    "persoonlijk plan, marketingplan en financieel plan",
+    "inkoopplan, verkoopplan en personeelsplan (verkeerde bewerking)",
+    "financieel plan, belastingplan en verzekeringsplan (eenheid vergeten)",
+    "marketingplan, productieplan en logistiek plan (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 2,
+   "u": "Een werknemer heeft een vast inkomen en zekerheid, een ondernemer is eigen baas maar draagt het risico. Een ondernemingsplan heeft een persoonlijk plan, een marketingplan en een financieel plan met investerings-, financierings-, exploitatie- en liquiditeitsbegroting.",
+   "uo": [
+    "Klopt: deze drie delen vormen samen het plan, dus het antwoord is persoonlijk plan, marketingplan en financieel plan.",
+    "Koos je inkoopplan, verkoopplan en personeelsplan (verkeerde bewerking)? Dan noem je plannen over de bedrijfsvoering. Het ondernemingsplan heeft een persoonlijk, marketing en financieel deel.",
+    "Koos je financieel plan, belastingplan en verzekeringsplan (eenheid vergeten)? Dan mis je het persoonlijk plan en het marketingplan. Belasting en verzekering zijn geen eigen delen.",
+    "Koos je marketingplan, productieplan en logistiek plan (andere stap)? Dan denk je aan de productie. Een ondernemingsplan heeft geen productieplan als vast deel."
+   ],
+   "uh": "Uit welke drie delen bestaat een ondernemingsplan?"
+  },
+  {
+   "v": "Welk deel van het ondernemingsplan beschrijft doelgroep en concurrentie?",
+   "o": [
+    "het persoonlijk plan",
+    "het financieel plan",
+    "het marketingplan",
+    "de liquiditeitsbegroting"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 2,
+   "u": "Een werknemer heeft een vast inkomen en zekerheid, een ondernemer is eigen baas maar draagt het risico. Een ondernemingsplan heeft een persoonlijk plan, een marketingplan en een financieel plan met investerings-, financierings-, exploitatie- en liquiditeitsbegroting.",
+   "uo": [
+    "Koos je het persoonlijk plan? Dan denk je aan de ondernemer zelf. Doelgroep en concurrentie horen in het marketingplan.",
+    "Koos je het financieel plan? Dan denk je aan bedragen. Doelgroep en concurrentie horen in het marketingplan. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: de doelgroep en concurrenten horen bij de markt.",
+    "Koos je de liquiditeitsbegroting? Dan denk je aan geldstromen. Doelgroep en concurrentie horen in het marketingplan. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk deel van het ondernemingsplan beschrijft doelgroep en concurrentie?"
+  },
+  {
+   "v": "Waar beschrijf je persoonlijke motieven en kwaliteiten van de ondernemer?",
+   "o": [
+    "in het marketingplan",
+    "in het persoonlijk plan",
+    "in het financieel plan",
+    "in de exploitatiebegroting"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 2,
+   "u": "Een werknemer heeft een vast inkomen en zekerheid, een ondernemer is eigen baas maar draagt het risico. Een ondernemingsplan heeft een persoonlijk plan, een marketingplan en een financieel plan met investerings-, financierings-, exploitatie- en liquiditeitsbegroting.",
+   "uo": [
+    "Koos je in het marketingplan? Dan denk je aan de markt. Motieven en kwaliteiten horen in het persoonlijk plan. Zo hoort het: het persoonlijk plan gaat over de ondernemer zelf.",
+    "Klopt: het persoonlijk plan gaat over de ondernemer zelf.",
+    "Koos je in het financieel plan? Dan denk je aan bedragen. Motieven en kwaliteiten horen in het persoonlijk plan. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je in de exploitatiebegroting? Dan denk je aan omzet en kosten. Motieven en kwaliteiten horen in het persoonlijk plan."
+   ],
+   "uh": "Waar beschrijf je persoonlijke motieven en kwaliteiten van de ondernemer?"
+  },
+  {
+   "v": "Waar schrijf je een eenmanszaak in bij de oprichting?",
+   "o": [
+    "bij de gemeente als burger (verkeerde bewerking)",
+    "bij de notaris (eenheid vergeten)",
+    "bij de rechtbank (andere stap)",
+    "bij de Kamer van Koophandel"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 4,
+   "u": "Een werknemer heeft een vast inkomen en zekerheid, een ondernemer is eigen baas maar draagt het risico. Een ondernemingsplan heeft een persoonlijk plan, een marketingplan en een financieel plan met investerings-, financierings-, exploitatie- en liquiditeitsbegroting.",
+   "uo": [
+    "Koos je bij de gemeente als burger (verkeerde bewerking)? Dan denk je aan een woonadres. Een bedrijf schrijf je in bij de Kamer van Koophandel.",
+    "Koos je bij de notaris (eenheid vergeten)? Dan denk je aan een akte. Een eenmanszaak schrijf je in bij de Kamer van Koophandel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je bij de rechtbank (andere stap)? Dan denk je aan een procedure. Een eenmanszaak schrijf je in bij de Kamer van Koophandel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: de Kamer van Koophandel houdt het Handelsregister bij."
+   ],
+   "uh": "Waar schrijf je een eenmanszaak in bij de oprichting?"
+  },
+  {
+   "v": "Wanneer heeft een startende ondernemer een vergunning nodig?",
+   "o": [
+    "voor bepaalde bedrijven, bijvoorbeeld horeca",
+    "voor elk bedrijf (verkeerde bewerking)",
+    "nooit (eenheid vergeten)",
+    "alleen bij een bv (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 4,
+   "u": "Een werknemer heeft een vast inkomen en zekerheid, een ondernemer is eigen baas maar draagt het risico. Een ondernemingsplan heeft een persoonlijk plan, een marketingplan en een financieel plan met investerings-, financierings-, exploitatie- en liquiditeitsbegroting.",
+   "uo": [
+    "Klopt: niet elk bedrijf heeft een vergunning nodig. Dit is de juiste stap in de som.",
+    "Koos je voor elk bedrijf (verkeerde bewerking)? Dan denk je dat elke ondernemer een vergunning heeft. Het geldt voor bepaalde branches. Zo hoort het: niet elk bedrijf heeft een vergunning nodig.",
+    "Koos je nooit (eenheid vergeten)? Dan denk je dat vergunningen niet bestaan. Voor bepaalde bedrijven zijn ze nodig. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je alleen bij een bv (andere stap)? Dan denk je dat het van de rechtsvorm afhangt. Het hangt van de branche af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wanneer heeft een startende ondernemer een vergunning nodig?"
+  },
+  {
+   "v": "Welk risico loopt Noor als ondernemer dat ze als werknemer niet loopt?",
+   "o": [
+    "ze krijgt geen vakantie (verkeerde bewerking)",
+    "ze hoeft geen belasting te betalen (eenheid vergeten)",
+    "haar inkomen, de winst, is onzeker",
+    "ze heeft een baas boven zich (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Een werknemer heeft een vast inkomen en zekerheid, een ondernemer is eigen baas maar draagt het risico. Een ondernemingsplan heeft een persoonlijk plan, een marketingplan en een financieel plan met investerings-, financierings-, exploitatie- en liquiditeitsbegroting.",
+   "uo": [
+    "Koos je ze krijgt geen vakantie (verkeerde bewerking)? Dan denk je dat een ondernemer nooit vakantie heeft. Het gaat om het inkomen. Zo hoort het: een ondernemer draagt het bedrijfsrisico.",
+    "Koos je ze hoeft geen belasting te betalen (eenheid vergeten)? Dan denk je dat een ondernemer geen belasting betaalt. Ook ondernemers betalen belasting.",
+    "Klopt: een ondernemer draagt het bedrijfsrisico. Dit is de juiste stap in de som.",
+    "Koos je ze heeft een baas boven zich (andere stap)? Dan denk je aan een werknemer. Een ondernemer is eigen baas. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk risico loopt Noor als ondernemer dat ze als werknemer niet loopt?",
+   "ctx": "Noor werkt als verkoopmedewerker bij een fietsenwinkel voor 36 000 euro bruto per jaar, met vakantiegeld, pensioenopbouw en loon bij ziekte. Ze overweegt een eigen fietsenwinkel als eenmanszaak. Als ondernemer is ze eigen baas en bepaalt ze zelf haar werktijden, maar haar inkomen is de winst, die onzeker is, en ze regelt zelf pensioen en inkomen bij ziekte."
+  },
+  {
+   "v": "Welke zaken moet Noor als ondernemer zelf regelen die een werkgever voor een werknemer regelt?",
+   "o": [
+    "alleen het loon (verkeerde bewerking)",
+    "pensioen en inkomen bij ziekte",
+    "niets, dat doet de overheid (eenheid vergeten)",
+    "alleen de vakantiedagen (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Een werknemer heeft een vast inkomen en zekerheid, een ondernemer is eigen baas maar draagt het risico. Een ondernemingsplan heeft een persoonlijk plan, een marketingplan en een financieel plan met investerings-, financierings-, exploitatie- en liquiditeitsbegroting.",
+   "uo": [
+    "Koos je alleen het loon (verkeerde bewerking)? Dan denk je dat loon het enige is. Ook pensioen en ziekte regelt ze zelf. Zo hoort het: een ondernemer heeft geen werkgever die dit regelt.",
+    "Klopt: een ondernemer heeft geen werkgever die dit regelt.",
+    "Koos je niets, dat doet de overheid (eenheid vergeten)? Dan denk je dat de overheid alles regelt. Ze moet het zelf regelen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je alleen de vakantiedagen (andere stap)? Dan denk je dat vakantie het belangrijkste is. Pensioen en ziekte horen er ook bij. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke zaken moet Noor als ondernemer zelf regelen die een werkgever voor een werknemer regelt?",
+   "ctx": "Noor werkt als verkoopmedewerker bij een fietsenwinkel voor 36 000 euro bruto per jaar, met vakantiegeld, pensioenopbouw en loon bij ziekte. Ze overweegt een eigen fietsenwinkel als eenmanszaak. Als ondernemer is ze eigen baas en bepaalt ze zelf haar werktijden, maar haar inkomen is de winst, die onzeker is, en ze regelt zelf pensioen en inkomen bij ziekte."
+  },
+  {
+   "v": "Welke stap in het proces is het onderzoeken van de markt en het praten met klanten?",
+   "o": [
+    "financiering zoeken",
+    "inschrijven bij de Kamer van Koophandel",
+    "de zaak openen",
+    "marktonderzoek"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Een werknemer heeft een vast inkomen en zekerheid, een ondernemer is eigen baas maar draagt het risico. Een ondernemingsplan heeft een persoonlijk plan, een marketingplan en een financieel plan met investerings-, financierings-, exploitatie- en liquiditeitsbegroting.",
+   "uo": [
+    "Koos je financiering zoeken? Dan denk je aan geld. Het onderzoek naar klanten is marktonderzoek. Zo hoort het: je onderzoekt of er vraag naar het idee is.",
+    "Koos je inschrijven bij de Kamer van Koophandel? Dan denk je aan de formele oprichting. Het onderzoek is marktonderzoek.",
+    "Koos je de zaak openen? Dan denk je aan de start. Het onderzoek gaat daaraan vooraf. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: je onderzoekt of er vraag naar het idee is. Dit is de juiste stap in de som."
+   ],
+   "uh": "Welke stap in het proces is het onderzoeken van de markt en het praten met klanten?",
+   "ctx": "Noor ziet dat veel mensen in haar wijk een elektrische fiets willen kopen, terwijl de dichtstbijzijnde winkel ver weg is. Ze onderzoekt de markt, praat met mogelijke klanten, bedenkt een concept met verkoop en reparatie, schrijft een ondernemingsplan en zoekt financiering voordat ze de eenmanszaak oprichten."
+  },
+  {
+   "v": "In welk deel van het ondernemingsplan staat de investeringsbegroting?",
+   "o": [
+    "in het financieel plan",
+    "in het persoonlijk plan",
+    "in het marketingplan",
+    "in de inschrijving bij de Kamer van Koophandel"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Een werknemer heeft een vast inkomen en zekerheid, een ondernemer is eigen baas maar draagt het risico. Een ondernemingsplan heeft een persoonlijk plan, een marketingplan en een financieel plan met investerings-, financierings-, exploitatie- en liquiditeitsbegroting.",
+   "uo": [
+    "Klopt: begrotingen horen bij het financiële plan. Dit is de juiste stap in de som.",
+    "Koos je in het persoonlijk plan? Dan denk je aan de ondernemer. Begrotingen horen in het financieel plan. Zo hoort het: begrotingen horen bij het financiële plan.",
+    "Koos je in het marketingplan? Dan denk je aan de markt. Begrotingen horen in het financieel plan. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je in de inschrijving bij de Kamer van Koophandel? Dan denk je aan de oprichting. Begrotingen horen in het financieel plan."
+   ],
+   "uh": "In welk deel van het ondernemingsplan staat de investeringsbegroting?",
+   "ctx": "Een ondernemingsplan bestaat uit een persoonlijk plan (persoonlijke gegevens, motieven en kwaliteiten van de ondernemer), een marketingplan (doelgroep, concurrentie, marketingdoelstellingen en marketingmix) en een financieel plan (investerings-, financierings-, exploitatie- en liquiditeitsbegroting). Het plan toont of het idee haalbaar is en overtuigt geldverstrekkers."
+  },
+  {
+   "v": "Hoe groot is de totale investering van Noor?",
+   "o": [
+    "12 000 euro (verkeerde bewerking)",
+    "20 000 euro (eenheid vergeten)",
+    "32 000 euro",
+    "30 000 euro (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 3,
+   "u": "Een werknemer heeft een vast inkomen en zekerheid, een ondernemer is eigen baas maar draagt het risico. Een ondernemingsplan heeft een persoonlijk plan, een marketingplan en een financieel plan met investerings-, financierings-, exploitatie- en liquiditeitsbegroting.",
+   "uo": [
+    "Koos je 12 000 euro (verkeerde bewerking)? Dan neem je alleen de inventaris. Voorraad en kassa horen ook bij de investering. Zo hoort het: 12 000 + 18 000 + 2 000 = 32 000.",
+    "Koos je 20 000 euro (eenheid vergeten)? Dan neem je de banklening. Gevraagd is de investering. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 12 000 + 18 000 + 2 000 = 32 000, dus het antwoord is 32 000 euro.",
+    "Koos je 30 000 euro (andere stap)? Dan vergeet je de kassa en computer. De investering is 32 000. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe groot is de totale investering van Noor?",
+   "ctx": "Noor begroot haar investering: inventaris 12 000 euro, voorraad 18 000 euro en kassa en computer 2 000 euro. De financieringsbegroting laat zien hoe ze dat betaalt: 12 000 euro eigen geld en 20 000 euro banklening. In de liquiditeitsbegroting verwacht ze in de eerste maand 8 000 euro aan ontvangsten en 14 000 euro aan uitgaven, vooral voor voorraad."
+  },
+  {
+   "v": "Hoeveel leent Noor van de bank volgens de financieringsbegroting?",
+   "o": [
+    "12 000 euro (verkeerde bewerking)",
+    "20 000 euro",
+    "32 000 euro (eenheid vergeten)",
+    "8 000 euro (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Een werknemer heeft een vast inkomen en zekerheid, een ondernemer is eigen baas maar draagt het risico. Een ondernemingsplan heeft een persoonlijk plan, een marketingplan en een financieel plan met investerings-, financierings-, exploitatie- en liquiditeitsbegroting.",
+   "uo": [
+    "Koos je 12 000 euro (verkeerde bewerking)? Dan neem je het eigen geld. Gevraagd is de banklening. Zo hoort het: de banklening is 20 000 euro.",
+    "Klopt: de banklening is 20 000 euro, dus het antwoord is 20 000 euro.",
+    "Koos je 32 000 euro (eenheid vergeten)? Dan neem je de totale investering. Gevraagd is de lening. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 8 000 euro (andere stap)? Dan neem je een bedrag uit de liquiditeitsbegroting. De lening is 20 000 euro. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel leent Noor van de bank volgens de financieringsbegroting?",
+   "ctx": "Noor begroot haar investering: inventaris 12 000 euro, voorraad 18 000 euro en kassa en computer 2 000 euro. De financieringsbegroting laat zien hoe ze dat betaalt: 12 000 euro eigen geld en 20 000 euro banklening. In de liquiditeitsbegroting verwacht ze in de eerste maand 8 000 euro aan ontvangsten en 14 000 euro aan uitgaven, vooral voor voorraad."
+  },
+  {
+   "v": "Noor heeft 10 000 euro eigen geld en leent 20 000 euro. Wat klopt er niet?",
+   "o": [
+    "niets, het klopt (verkeerde bewerking)",
+    "de financiering is te hoog (eenheid vergeten)",
+    "de lening moet kleiner zijn dan het eigen geld (andere stap)",
+    "de financiering van 30 000 euro is lager dan de investering van 32 000 euro"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Een werknemer heeft een vast inkomen en zekerheid, een ondernemer is eigen baas maar draagt het risico. Een ondernemingsplan heeft een persoonlijk plan, een marketingplan en een financieel plan met investerings-, financierings-, exploitatie- en liquiditeitsbegroting.",
+   "uo": [
+    "Koos je niets, het klopt (verkeerde bewerking)? Dan denk je dat het genoeg is. Er is 2 000 euro tekort. Zo hoort het: de financiering moet de investering volledig dekken.",
+    "Koos je de financiering is te hoog (eenheid vergeten)? Dan denk je dat er te veel geld is. Het is juist te weinig. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de lening moet kleiner zijn dan het eigen geld (andere stap)? Dan denk je dat er een regel is voor de verdeling. Het totaal moet kloppen.",
+    "Klopt: de financiering moet de investering volledig dekken."
+   ],
+   "uh": "Noor heeft 10 000 euro eigen geld en leent 20 000 euro. Wat klopt er niet?",
+   "ctx": "Noor begroot haar investering: inventaris 12 000 euro, voorraad 18 000 euro en kassa en computer 2 000 euro. De financieringsbegroting laat zien hoe ze dat betaalt: 12 000 euro eigen geld en 20 000 euro banklening. In de liquiditeitsbegroting verwacht ze in de eerste maand 8 000 euro aan ontvangsten en 14 000 euro aan uitgaven, vooral voor voorraad."
+  },
+  {
+   "v": "Hoeveel winst verwacht Noor in jaar 1 volgens de exploitatiebegroting?",
+   "o": [
+    "24 000 euro",
+    "60 000 euro",
+    "36 000 euro",
+    "114 000 euro"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 3,
+   "u": "Een werknemer heeft een vast inkomen en zekerheid, een ondernemer is eigen baas maar draagt het risico. Een ondernemingsplan heeft een persoonlijk plan, een marketingplan en een financieel plan met investerings-, financierings-, exploitatie- en liquiditeitsbegroting.",
+   "uo": [
+    "Klopt: 150 000 − 90 000 − 36 000 = 24 000, dus het antwoord is 24 000 euro.",
+    "Koos je 60 000 euro? Dan neem je de brutowinst. De overige kosten gaan er nog af. Zo hoort het: 150 000 − 90 000 − 36 000 = 24 000.",
+    "Koos je 36 000 euro? Dan neem je de overige kosten. Gevraagd is de winst. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 114 000 euro? Dan trek je alleen de overige kosten af. Ook de inkoopwaarde gaat eraf. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel winst verwacht Noor in jaar 1 volgens de exploitatiebegroting?",
+   "ctx": "In haar exploitatiebegroting verwacht Noor in het eerste jaar 150 000 euro omzet met 90 000 euro inkoopwaarde van de omzet. De overige kosten zijn 36 000 euro: huur, afschrijving, rente en overig. De winst is haar inkomen als ondernemer. Als werknemer verdient ze 36 000 euro bruto per jaar."
+  },
+  {
+   "v": "Vergelijk Noors winst in jaar 1 met haar huidige salaris. Wat klopt?",
+   "o": [
+    "meer, want winst is altijd hoger (verkeerde bewerking)",
+    "evenveel (eenheid vergeten)",
+    "minder, 24 000 tegen 36 000 euro",
+    "dat is niet te berekenen (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Een werknemer heeft een vast inkomen en zekerheid, een ondernemer is eigen baas maar draagt het risico. Een ondernemingsplan heeft een persoonlijk plan, een marketingplan en een financieel plan met investerings-, financierings-, exploitatie- en liquiditeitsbegroting.",
+   "uo": [
+    "Koos je meer, want winst is altijd hoger (verkeerde bewerking)? Dan denk je dat winst altijd hoger is. Hier is ze lager. Zo hoort het: de winst is lager dan het salaris.",
+    "Koos je evenveel (eenheid vergeten)? Dan denk je dat het gelijk is. 24 000 is minder dan 36 000. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: de winst is lager dan het salaris, dus het antwoord is minder, 24 000 tegen 36 000 euro.",
+    "Koos je dat is niet te berekenen (andere stap)? Dan denk je dat het niet kan. Vergelijk winst met salaris. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Vergelijk Noors winst in jaar 1 met haar huidige salaris. Wat klopt?",
+   "ctx": "In haar exploitatiebegroting verwacht Noor in het eerste jaar 150 000 euro omzet met 90 000 euro inkoopwaarde van de omzet. De overige kosten zijn 36 000 euro: huur, afschrijving, rente en overig. De winst is haar inkomen als ondernemer. Als werknemer verdient ze 36 000 euro bruto per jaar."
+  },
+  {
+   "v": "Hoe groot is het verwachte geldtekort in de eerste maand volgens de liquiditeitsbegroting?",
+   "o": [
+    "22 000 euro",
+    "6 000 euro",
+    "8 000 euro",
+    "14 000 euro"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Een werknemer heeft een vast inkomen en zekerheid, een ondernemer is eigen baas maar draagt het risico. Een ondernemingsplan heeft een persoonlijk plan, een marketingplan en een financieel plan met investerings-, financierings-, exploitatie- en liquiditeitsbegroting.",
+   "uo": [
+    "Koos je 22 000 euro? Dan tel je ontvangsten en uitgaven op. Je moet het verschil nemen. Zo hoort het: 14 000 − 8 000 = 6 000.",
+    "Klopt: 14 000 − 8 000 = 6 000, dus het antwoord is 6 000 euro.",
+    "Koos je 8 000 euro? Dan neem je de ontvangsten. Gevraagd is het tekort. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 14 000 euro? Dan neem je de uitgaven. Gevraagd is het tekort. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe groot is het verwachte geldtekort in de eerste maand volgens de liquiditeitsbegroting?",
+   "ctx": "Noor begroot haar investering: inventaris 12 000 euro, voorraad 18 000 euro en kassa en computer 2 000 euro. De financieringsbegroting laat zien hoe ze dat betaalt: 12 000 euro eigen geld en 20 000 euro banklening. In de liquiditeitsbegroting verwacht ze in de eerste maand 8 000 euro aan ontvangsten en 14 000 euro aan uitgaven, vooral voor voorraad."
+  },
+  {
+   "v": "Hoeveel minder verdient Noor in jaar 1 als ondernemer dan als werknemer?",
+   "o": [
+    "24 000 euro (verkeerde bewerking)",
+    "36 000 euro (eenheid vergeten)",
+    "60 000 euro (andere stap)",
+    "12 000 euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 0,
+   "u": "Een werknemer heeft een vast inkomen en zekerheid, een ondernemer is eigen baas maar draagt het risico. Een ondernemingsplan heeft een persoonlijk plan, een marketingplan en een financieel plan met investerings-, financierings-, exploitatie- en liquiditeitsbegroting.",
+   "uo": [
+    "Koos je 24 000 euro (verkeerde bewerking)? Dan neem je de winst. Gevraagd is het verschil met het salaris. Zo hoort het: 36 000 − 24 000 = 12 000.",
+    "Koos je 36 000 euro (eenheid vergeten)? Dan neem je het salaris. Gevraagd is het verschil. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 60 000 euro (andere stap)? Dan tel je winst en salaris op. Je moet het verschil nemen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 36 000 − 24 000 = 12 000, dus het antwoord is 12 000 euro."
+   ],
+   "uh": "Hoeveel minder verdient Noor in jaar 1 als ondernemer dan als werknemer?",
+   "ctx": "In haar exploitatiebegroting verwacht Noor in het eerste jaar 150 000 euro omzet met 90 000 euro inkoopwaarde van de omzet. De overige kosten zijn 36 000 euro: huur, afschrijving, rente en overig. De winst is haar inkomen als ondernemer. Als werknemer verdient ze 36 000 euro bruto per jaar."
+  },
+  {
+   "v": "Noor besluit toch te beginnen. Welke niet-financiële overweging verklaart dat?",
+   "o": [
+    "ze wil eigen baas zijn en zelf beslissen",
+    "de winst is hoger dan haar salaris",
+    "ze krijgt dan zekerheid over haar inkomen",
+    "ze betaalt geen belasting meer"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 0,
+   "u": "Een werknemer heeft een vast inkomen en zekerheid, een ondernemer is eigen baas maar draagt het risico. Een ondernemingsplan heeft een persoonlijk plan, een marketingplan en een financieel plan met investerings-, financierings-, exploitatie- en liquiditeitsbegroting.",
+   "uo": [
+    "Klopt: ondernemen geeft vrijheid, dus het antwoord is ze wil eigen baas zijn en zelf beslissen.",
+    "Koos je de winst is hoger dan haar salaris? Dan denk je dat de winst hoger is. Hij is lager. Zo hoort het: ondernemen geeft vrijheid.",
+    "Koos je ze krijgt dan zekerheid over haar inkomen? Dan denk je dat het inkomen zeker is. Het is onzeker. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze betaalt geen belasting meer? Dan denk je dat belasting vervalt. Ook een ondernemer betaalt belasting. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Noor besluit toch te beginnen. Welke niet-financiële overweging verklaart dat?",
+   "ctx": "In haar exploitatiebegroting verwacht Noor in het eerste jaar 150 000 euro omzet met 90 000 euro inkoopwaarde van de omzet. De overige kosten zijn 36 000 euro: huur, afschrijving, rente en overig. De winst is haar inkomen als ondernemer. Als werknemer verdient ze 36 000 euro bruto per jaar."
+  },
+  {
+   "v": "Waarom moet de financieringsbegroting even groot zijn als de investeringsbegroting?",
+   "o": [
+    "omdat de bank dat altijd eist (verkeerde bewerking)",
+    "omdat de belasting dat bepaalt (eenheid vergeten)",
+    "alles wat ze investeert moet betaald worden uit eigen geld of lening",
+    "omdat het geld dan automatisch winst wordt (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Een werknemer heeft een vast inkomen en zekerheid, een ondernemer is eigen baas maar draagt het risico. Een ondernemingsplan heeft een persoonlijk plan, een marketingplan en een financieel plan met investerings-, financierings-, exploitatie- en liquiditeitsbegroting.",
+   "uo": [
+    "Koos je omdat de bank dat altijd eist (verkeerde bewerking)? Dan denk je dat het alleen een regel van de bank is. De investering moet betaald kunnen worden.",
+    "Koos je omdat de belasting dat bepaalt (eenheid vergeten)? Dan denk je aan belasting. Het gaat om dekking van de investering. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: de financiering dekt de investering, dus het antwoord is alles wat ze investeert moet betaald worden uit eigen geld of lening.",
+    "Koos je omdat het geld dan automatisch winst wordt (andere stap)? Dan denk je aan winst. Het gaat om betalen van de investering. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom moet de financieringsbegroting even groot zijn als de investeringsbegroting?",
+   "ctx": "Noor begroot haar investering: inventaris 12 000 euro, voorraad 18 000 euro en kassa en computer 2 000 euro. De financieringsbegroting laat zien hoe ze dat betaalt: 12 000 euro eigen geld en 20 000 euro banklening. In de liquiditeitsbegroting verwacht ze in de eerste maand 8 000 euro aan ontvangsten en 14 000 euro aan uitgaven, vooral voor voorraad."
+  },
+  {
+   "v": "Noor beschrijft haar opleiding, ervaring en motieven. Welk deel van het plan is dat?",
+   "o": [
+    "het marketingplan",
+    "het persoonlijk plan",
+    "de exploitatiebegroting",
+    "de liquiditeitsbegroting"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 2,
+   "u": "Een werknemer heeft een vast inkomen en zekerheid, een ondernemer is eigen baas maar draagt het risico. Een ondernemingsplan heeft een persoonlijk plan, een marketingplan en een financieel plan met investerings-, financierings-, exploitatie- en liquiditeitsbegroting.",
+   "uo": [
+    "Koos je het marketingplan? Dan denk je aan de markt. Het gaat om de ondernemer zelf. Zo hoort het: het gaat om de ondernemer zelf.",
+    "Klopt: het gaat om de ondernemer zelf, dus het antwoord is het persoonlijk plan.",
+    "Koos je de exploitatiebegroting? Dan denk je aan omzet en kosten. Het gaat om de ondernemer zelf. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de liquiditeitsbegroting? Dan denk je aan geldstromen. Het gaat om de ondernemer zelf. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Noor beschrijft haar opleiding, ervaring en motieven. Welk deel van het plan is dat?",
+   "ctx": "Een ondernemingsplan bestaat uit een persoonlijk plan (persoonlijke gegevens, motieven en kwaliteiten van de ondernemer), een marketingplan (doelgroep, concurrentie, marketingdoelstellingen en marketingmix) en een financieel plan (investerings-, financierings-, exploitatie- en liquiditeitsbegroting). Het plan toont of het idee haalbaar is en overtuigt geldverstrekkers."
+  },
+  {
+   "v": "Welke gegevens staan in de exploitatiebegroting?",
+   "o": [
+    "de verwachte maandelijkse ontvangsten en uitgaven",
+    "de benodigde bezittingen",
+    "hoe de investering betaald wordt",
+    "verwachte omzet, kosten en winst"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "Een werknemer heeft een vast inkomen en zekerheid, een ondernemer is eigen baas maar draagt het risico. Een ondernemingsplan heeft een persoonlijk plan, een marketingplan en een financieel plan met investerings-, financierings-, exploitatie- en liquiditeitsbegroting.",
+   "uo": [
+    "Koos je de verwachte maandelijkse ontvangsten en uitgaven? Dan noem je de liquiditeitsbegroting. De exploitatiebegroting toont omzet, kosten en winst.",
+    "Koos je de benodigde bezittingen? Dan noem je de investeringsbegroting. De exploitatiebegroting toont het resultaat. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je hoe de investering betaald wordt? Dan noem je de financieringsbegroting. De exploitatiebegroting toont het resultaat.",
+    "Klopt: die begroting laat het resultaat zien, dus het antwoord is verwachte omzet, kosten en winst."
+   ],
+   "uh": "Welke gegevens staan in de exploitatiebegroting?",
+   "ctx": "Een ondernemingsplan bestaat uit een persoonlijk plan (persoonlijke gegevens, motieven en kwaliteiten van de ondernemer), een marketingplan (doelgroep, concurrentie, marketingdoelstellingen en marketingmix) en een financieel plan (investerings-, financierings-, exploitatie- en liquiditeitsbegroting). Het plan toont of het idee haalbaar is en overtuigt geldverstrekkers."
+  },
+  {
+   "v": "Welk gevolg heeft persoonlijke aansprakelijkheid bij een eenmanszaak?",
+   "o": [
+    "schulden van het bedrijf kunnen uit het privévermogen worden betaald",
+    "de bank betaalt alle schulden (verkeerde bewerking)",
+    "de schulden vervallen bij faillissement (eenheid vergeten)",
+    "de ondernemer is nooit aansprakelijk (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Een werknemer heeft een vast inkomen en zekerheid, een ondernemer is eigen baas maar draagt het risico. Een ondernemingsplan heeft een persoonlijk plan, een marketingplan en een financieel plan met investerings-, financierings-, exploitatie- en liquiditeitsbegroting.",
+   "uo": [
+    "Klopt: de ondernemer en de zaak zijn één persoon. Dit is de juiste stap in de som.",
+    "Koos je de bank betaalt alle schulden (verkeerde bewerking)? Dan denk je dat de bank de schulden draagt. De ondernemer is zelf aansprakelijk.",
+    "Koos je de schulden vervallen bij faillissement (eenheid vergeten)? Dan denk je dat schulden verdwijnen. De ondernemer blijft aansprakelijk.",
+    "Koos je de ondernemer is nooit aansprakelijk (andere stap)? Dan denk je dat er geen aansprakelijkheid is. Bij een eenmanszaak is die er wel."
+   ],
+   "uh": "Welk gevolg heeft persoonlijke aansprakelijkheid bij een eenmanszaak?",
+   "ctx": "Voor een eenmanszaak moet Noor zich inschrijven bij de Kamer van Koophandel in het Handelsregister. Voor sommige bedrijven zijn vergunningen nodig, bijvoorbeeld voor horeca. Daarnaast regelt ze een financiële administratie en belastingzaken. Bij een eenmanszaak is de ondernemer persoonlijk aansprakelijk voor schulden."
+  },
+  {
+   "v": "Waarom is marktonderzoek belangrijk voor de oprichting?",
+   "o": [
+    "om de belasting te berekenen (verkeerde bewerking)",
+    "om de Kamer van Koophandel te informeren (eenheid vergeten)",
+    "om te weten of er genoeg klanten voor het idee zijn",
+    "om de investering te verlagen (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 1,
+   "u": "Een werknemer heeft een vast inkomen en zekerheid, een ondernemer is eigen baas maar draagt het risico. Een ondernemingsplan heeft een persoonlijk plan, een marketingplan en een financieel plan met investerings-, financierings-, exploitatie- en liquiditeitsbegroting.",
+   "uo": [
+    "Koos je om de belasting te berekenen (verkeerde bewerking)? Dan denk je aan belasting. Marktonderzoek gaat over klanten. Zo hoort het: zonder vraag heeft het idee geen toekomst.",
+    "Koos je om de Kamer van Koophandel te informeren (eenheid vergeten)? Dan denk je aan inschrijving. Marktonderzoek gaat over klanten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: zonder vraag heeft het idee geen toekomst. Dit is de juiste stap in de som.",
+    "Koos je om de investering te verlagen (andere stap)? Dan denk je dat het de kosten verlaagt. Het onderzoekt de vraag. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is marktonderzoek belangrijk voor de oprichting?",
+   "ctx": "Noor ziet dat veel mensen in haar wijk een elektrische fiets willen kopen, terwijl de dichtstbijzijnde winkel ver weg is. Ze onderzoekt de markt, praat met mogelijke klanten, bedenkt een concept met verkoop en reparatie, schrijft een ondernemingsplan en zoekt financiering voordat ze de eenmanszaak oprichten."
+  },
+  {
+   "v": "Wat gebeurt er met Noors inkomen als ze ziek wordt als ondernemer?",
+   "o": [
+    "ze krijgt automatisch loon doorbetaald (verkeerde bewerking)",
+    "niet automatisch loon doorbetaald, ze moet dit zelf regelen",
+    "de Kamer van Koophandel betaalt (eenheid vergeten)",
+    "haar winst stijgt (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 0,
+   "u": "Een werknemer heeft een vast inkomen en zekerheid, een ondernemer is eigen baas maar draagt het risico. Een ondernemingsplan heeft een persoonlijk plan, een marketingplan en een financieel plan met investerings-, financierings-, exploitatie- en liquiditeitsbegroting.",
+   "uo": [
+    "Koos je ze krijgt automatisch loon doorbetaald (verkeerde bewerking)? Dan denk je aan een werknemer. Een ondernemer heeft geen werkgever. Zo hoort het: een ondernemer heeft geen werkgever die loon doorbetaalt.",
+    "Klopt: een ondernemer heeft geen werkgever die loon doorbetaalt.",
+    "Koos je de Kamer van Koophandel betaalt (eenheid vergeten)? Dan denk je dat de KvK uitkeert. Dat is niet haar taak. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je haar winst stijgt (andere stap)? Dan denk je dat ziekte winst verhoogt. De winst kan juist dalen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat gebeurt er met Noors inkomen als ze ziek wordt als ondernemer?",
+   "ctx": "Noor werkt als verkoopmedewerker bij een fietsenwinkel voor 36 000 euro bruto per jaar, met vakantiegeld, pensioenopbouw en loon bij ziekte. Ze overweegt een eigen fietsenwinkel als eenmanszaak. Als ondernemer is ze eigen baas en bepaalt ze zelf haar werktijden, maar haar inkomen is de winst, die onzeker is, en ze regelt zelf pensioen en inkomen bij ziekte."
+  },
+  {
+   "v": "Noor leent 25 000 euro bij de bank voor haar investering van 32 000 euro. Hoeveel eigen geld heeft ze nodig?",
+   "o": [
+    "32 000 euro",
+    "25 000 euro",
+    "12 000 euro",
+    "7 000 euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "Een werknemer heeft een vast inkomen en zekerheid, een ondernemer is eigen baas maar draagt het risico. Een ondernemingsplan heeft een persoonlijk plan, een marketingplan en een financieel plan met investerings-, financierings-, exploitatie- en liquiditeitsbegroting.",
+   "uo": [
+    "Koos je 32 000 euro? Dan neem je de investering. Het eigen geld is het deel dat de lening niet dekt. Zo hoort het: 32 000 − 25 000 = 7 000.",
+    "Koos je 25 000 euro? Dan neem je de lening. Het eigen geld is het verschil. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 12 000 euro? Dan neem je het eigen geld uit het voorbeeld. Bij een lening van 25 000 is het anders. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 32 000 − 25 000 = 7 000, dus het antwoord is 7 000 euro."
+   ],
+   "uh": "Noor leent 25 000 euro bij de bank voor haar investering van 32 000 euro. Hoeveel eigen geld heeft ze nodig?",
+   "ctx": "Noor begroot haar investering: inventaris 12 000 euro, voorraad 18 000 euro en kassa en computer 2 000 euro. De financieringsbegroting laat zien hoe ze dat betaalt: 12 000 euro eigen geld en 20 000 euro banklening. In de liquiditeitsbegroting verwacht ze in de eerste maand 8 000 euro aan ontvangsten en 14 000 euro aan uitgaven, vooral voor voorraad."
+  },
+  {
+   "v": "Welke twee verplichtingen heeft Noor bij de oprichting?",
+   "o": [
+    "inschrijven bij de Kamer van Koophandel en zo nodig een vergunning aanvragen",
+    "een bv oprichten en aandelen uitgeven",
+    "een ondernemingsraad instellen",
+    "de bank inschrijven in het Handelsregister"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Een werknemer heeft een vast inkomen en zekerheid, een ondernemer is eigen baas maar draagt het risico. Een ondernemingsplan heeft een persoonlijk plan, een marketingplan en een financieel plan met investerings-, financierings-, exploitatie- en liquiditeitsbegroting.",
+   "uo": [
+    "Klopt: dit zijn de oprichtingsverplichtingen, dus het antwoord is inschrijven bij de Kamer van Koophandel en zo nodig een vergunning aanvragen.",
+    "Koos je een bv oprichten en aandelen uitgeven? Dan denk je aan een andere rechtsvorm. Ze richt een eenmanszaak op. Zo hoort het: dit zijn de oprichtingsverplichtingen.",
+    "Koos je een ondernemingsraad instellen? Dan denk je aan grote organisaties. Dat is bij oprichting niet nodig. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de bank inschrijven in het Handelsregister? Dan denk je dat de bank zich inschrijft. Noor schrijft haar eigen zaak in."
+   ],
+   "uh": "Welke twee verplichtingen heeft Noor bij de oprichting?",
+   "ctx": "Voor een eenmanszaak moet Noor zich inschrijven bij de Kamer van Koophandel in het Handelsregister. Voor sommige bedrijven zijn vergunningen nodig, bijvoorbeeld voor horeca. Daarnaast regelt ze een financiële administratie en belastingzaken. Bij een eenmanszaak is de ondernemer persoonlijk aansprakelijk voor schulden."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Noor werkt als verkoopmedewerker voor 36 000 euro bruto per jaar met pensioenopbouw en loon bij ziekte. Ze overweegt een eigen fietsenwinkel als eenmanszaak, waarbij haar inkomen de winst wordt. Een vriendin vraagt haar de voor- en nadelen af te wegen.",
+   "v": "Noem een voordeel en een nadeel van ondernemen ten opzichte van loondienst.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Voordeel: eigen baas zijn en zelf beslissen (1p). Nadeel: het inkomen is onzeker en het bedrijfsrisico is voor haar (1p). Ze moet pensioen en inkomen bij ziekte zelf regelen (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een ondernemingsplan van een eenmanszaak bestaat uit een persoonlijk plan, een marketingplan en een financieel plan. Een geldverstrekker wil dat Noor uitlegt wat in elk deel staat voordat hij de lening verstrekt.",
+   "v": "Noem de drie delen met een inhoud per deel.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Persoonlijk plan: motieven en kwaliteiten (1p). Marketingplan: doelgroep en concurrentie (1p). Financieel plan: de begrotingen (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Noor begroot een investering van 12 000 euro inventaris, 18 000 euro voorraad en 2 000 euro kassa en computer. Ze heeft 12 000 euro eigen geld en leent de rest bij de bank. De bank wil weten of het plan sluitend is.",
+   "v": "Bereken de investering en de lening.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Investering 12 000 + 18 000 + 2 000 = 32 000 euro (1p). Lening is 32 000 − 12 000 (1p). De lening is 20 000 euro (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "In haar exploitatiebegroting verwacht Noor 150 000 euro omzet, 90 000 euro inkoopwaarde van de omzet en 36 000 euro overige kosten. Als werknemer verdiende ze 36 000 euro. Ze wil weten wat ondernemen haar in jaar 1 oplevert.",
+   "v": "Bereken de winst en vergelijk met het salaris.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Winst 150 000 − 90 000 − 36 000 = 24 000 euro (1p). Salaris is 36 000 euro (1p). Ze verdient 12 000 euro minder (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Noor richt een eenmanszaak op. Ze moet zich inschrijven bij de Kamer van Koophandel en eventueel een vergunning aanvragen. Bij een eenmanszaak is ze persoonlijk aansprakelijk. Een kennis vraagt wat dat betekent voor haar privévermogen.",
+   "v": "Noem twee oprichtingsverplichtingen en leg de aansprakelijkheid uit.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Inschrijving bij de Kamer van Koophandel (1p). Vergunning waar nodig (1p). Zij is persoonlijk aansprakelijk, dus schulden kunnen uit haar privévermogen betaald worden (1p)."
+  }
+ ]
+}

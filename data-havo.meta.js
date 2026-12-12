@@ -3782,6 +3782,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "B7",
+      "lo": "be.B.7",
+      "gs": 2,
+      "naam": "Werknemer of ondernemer en het ondernemingsplan van een eenmanszaak",
+      "beschrijving": "Je weegt een arbeidsrelatie af tegen zelfstandig ondernemerschap, beschrijft het proces rond de oprichting van een eenmanszaak, kent de onderdelen van een ondernemingsplan met de vier begrotingen en noemt de verplichtingen bij oprichting.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Werknemer of ondernemer",
+       "Idee en creatief proces",
+       "Onderdelen van het ondernemingsplan",
+       "Begrotingen in het financiële plan",
+       "Verplichtingen bij oprichting"
+      ],
+      "nSv": 27,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },
