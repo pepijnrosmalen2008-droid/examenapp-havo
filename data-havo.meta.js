@@ -3845,6 +3845,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "B10",
+      "lo": "be.B.10",
+      "gs": 2,
+      "naam": "De plaats van de organisatie in de maatschappij en maatschappelijk verantwoord ondernemen",
+      "beschrijving": "Je legt uit in welke maatschappelijke behoeften een organisatie voorziet en welke rol ze speelt voor werkgelegenheid, inkomen en belasting, en je beschrijft maatschappelijk verantwoord ondernemen met people, planet en profit, inclusief voor- en nadelen.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Bestaansrecht en maatschappelijke behoeften",
+       "Rol in de maatschappij",
+       "MVO en people, planet, profit",
+       "Voorbeelden en berekeningen bij MVO",
+       "Voor- en nadelen van MVO"
+      ],
+      "nSv": 27,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },

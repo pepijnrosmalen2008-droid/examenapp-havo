@@ -145721,6 +145721,688 @@ var VAKKEN = [
         "u": "Werknemers raken hun baan kwijt (1p). De klant krijgt het werk niet en vaak maar een deel van de aanbetaling terug (1p). De aandeelhouders verliezen hoogstens hun inbreng van 18 000 euro (1p)."
        }
       ]
+     },
+     {
+      "id": "B10",
+      "lo": "be.B.10",
+      "gs": 2,
+      "naam": "De plaats van de organisatie in de maatschappij en maatschappelijk verantwoord ondernemen",
+      "beschrijving": "Je legt uit in welke maatschappelijke behoeften een organisatie voorziet en welke rol ze speelt voor werkgelegenheid, inkomen en belasting, en je beschrijft maatschappelijk verantwoord ondernemen met people, planet en profit, inclusief voor- en nadelen.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Bestaansrecht en maatschappelijke behoeften",
+       "Rol in de maatschappij",
+       "MVO en people, planet, profit",
+       "Voorbeelden en berekeningen bij MVO",
+       "Voor- en nadelen van MVO"
+      ],
+      "sam": "Een organisatie bestaat omdat ze voorziet in een maatschappelijke behoefte en levert werkgelegenheid, inkomen, belasting en innovatie. Maatschappelijk verantwoord ondernemen houdt rekening met people, planet en profit. MVO kan het imago verbeteren en op lange termijn besparen, maar kost op korte termijn meer en kent het risico van greenwashing.",
+      "begrippen": [
+       {
+        "t": "Maatschappelijke behoefte",
+        "d": "Iets wat mensen nodig hebben en waarin een organisatie voorziet."
+       },
+       {
+        "t": "Bestaansrecht",
+        "d": "De reden dat een organisatie bestaat: ze voorziet in een behoefte."
+       },
+       {
+        "t": "Werkgelegenheid",
+        "d": "De banen die een organisatie biedt."
+       },
+       {
+        "t": "Belastingopbrengsten",
+        "d": "Wat de overheid aan belasting van organisaties en medewerkers krijgt."
+       },
+       {
+        "t": "Innovatie",
+        "d": "Vernieuwing van producten of werkwijzen."
+       },
+       {
+        "t": "Maatschappelijk verantwoord ondernemen",
+        "d": "Rekening houden met mens, milieu en winst, kortweg MVO."
+       },
+       {
+        "t": "People",
+        "d": "Het deel van MVO over medewerkers en samenleving."
+       },
+       {
+        "t": "Planet",
+        "d": "Het deel van MVO over het milieu."
+       },
+       {
+        "t": "Profit",
+        "d": "Het deel van MVO over de financiële resultaten."
+       },
+       {
+        "t": "Greenwashing",
+        "d": "Zich groener of socialer voordoen dan je bent."
+       },
+       {
+        "t": "Terugverdientijd",
+        "d": "Investering gedeeld door de jaarlijkse besparing."
+       },
+       {
+        "t": "Stakeholder",
+        "d": "Een partij die belang heeft bij de organisatie."
+       }
+      ],
+      "sv": [
+       {
+        "v": "Waarom bestaat een organisatie volgens het bestaansrecht?",
+        "o": [
+         "om zo groot mogelijk te worden (verkeerde bewerking)",
+         "ze voorziet in een maatschappelijke behoefte",
+         "om belasting te kunnen ontduiken (eenheid vergeten)",
+         "om de concurrent te verdrijven (andere stap)"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 0,
+        "u": "Een organisatie bestaat omdat ze in een maatschappelijke behoefte voorziet en levert daarnaast werk, inkomen en belasting op. MVO houdt rekening met people, planet en profit; noem bij een beoordeling altijd ook de kosten en het risico op greenwashing.",
+        "uo": [
+         "Koos je om zo groot mogelijk te worden (verkeerde bewerking)? Dan denk je dat groei het doel is. De behoefte is de reden van bestaan. Zo hoort het: een organisatie levert iets wat mensen nodig hebben.",
+         "Klopt: een organisatie levert iets wat mensen nodig hebben.",
+         "Koos je om belasting te kunnen ontduiken (eenheid vergeten)? Dan denk je aan belasting ontduiken. Een organisatie bestaat voor een behoefte.",
+         "Koos je om de concurrent te verdrijven (andere stap)? Dan denk je aan concurrentie. De behoefte is de reden van bestaan. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom bestaat een organisatie volgens het bestaansrecht?"
+       },
+       {
+        "v": "Welk deel van MVO gaat over medewerkers en samenleving?",
+        "o": [
+         "het milieu (verkeerde bewerking)",
+         "de winst (eenheid vergeten)",
+         "de concurrenten (andere stap)",
+         "de medewerkers en de samenleving"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 2,
+        "u": "Een organisatie bestaat omdat ze in een maatschappelijke behoefte voorziet en levert daarnaast werk, inkomen en belasting op. MVO houdt rekening met people, planet en profit; noem bij een beoordeling altijd ook de kosten en het risico op greenwashing.",
+        "uo": [
+         "Koos je het milieu (verkeerde bewerking)? Dan noem je planet. Medewerkers en samenleving horen bij people. Zo hoort het: people gaat om de mensen.",
+         "Koos je de winst (eenheid vergeten)? Dan noem je profit. People gaat over mensen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de concurrenten (andere stap)? Dan denk je aan de markt. People gaat over medewerkers en samenleving. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: people gaat om de mensen, dus het antwoord is de medewerkers en de samenleving."
+        ],
+        "uh": "Welk deel van MVO gaat over medewerkers en samenleving?"
+       },
+       {
+        "v": "Bij welke P van MVO hoort het milieu?",
+        "o": [
+         "het milieu",
+         "de medewerkers",
+         "de winst",
+         "de klanten"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 2,
+        "u": "Een organisatie bestaat omdat ze in een maatschappelijke behoefte voorziet en levert daarnaast werk, inkomen en belasting op. MVO houdt rekening met people, planet en profit; noem bij een beoordeling altijd ook de kosten en het risico op greenwashing.",
+        "uo": [
+         "Klopt: planet gaat om de aarde en het milieu, dus het antwoord is het milieu.",
+         "Koos je de medewerkers? Dan noem je people. Planet gaat over het milieu. Zo hoort het: planet gaat om de aarde en het milieu.",
+         "Koos je de winst? Dan noem je profit. Planet gaat over het milieu. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de klanten? Dan denk je aan de markt. Planet gaat over het milieu. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bij welke P van MVO hoort het milieu?"
+       },
+       {
+        "v": "Welke P van MVO gaat over de financiële resultaten van het bedrijf?",
+        "o": [
+         "het milieu (verkeerde bewerking)",
+         "de samenleving (eenheid vergeten)",
+         "de financiële resultaten",
+         "de overheid (andere stap)"
+        ],
+        "c": 2,
+        "d": 1,
+        "s": 2,
+        "u": "Een organisatie bestaat omdat ze in een maatschappelijke behoefte voorziet en levert daarnaast werk, inkomen en belasting op. MVO houdt rekening met people, planet en profit; noem bij een beoordeling altijd ook de kosten en het risico op greenwashing.",
+        "uo": [
+         "Koos je het milieu (verkeerde bewerking)? Dan noem je planet. Profit gaat over de financiële resultaten. Zo hoort het: profit gaat om winst en financiële gezondheid.",
+         "Koos je de samenleving (eenheid vergeten)? Dan noem je people. Profit gaat over de financiële resultaten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: profit gaat om winst en financiële gezondheid.",
+         "Koos je de overheid (andere stap)? Dan denk je aan belasting. Profit gaat over de financiële resultaten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke P van MVO gaat over de financiële resultaten van het bedrijf?"
+       },
+       {
+        "v": "Hoe noem je dat een organisatie rekening houdt met mens, milieu en winst?",
+        "o": [
+         "een fusie (verkeerde bewerking)",
+         "maatschappelijk verantwoord ondernemen",
+         "een faillissement (eenheid vergeten)",
+         "een emissie (andere stap)"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 2,
+        "u": "Een organisatie bestaat omdat ze in een maatschappelijke behoefte voorziet en levert daarnaast werk, inkomen en belasting op. MVO houdt rekening met people, planet en profit; noem bij een beoordeling altijd ook de kosten en het risico op greenwashing.",
+        "uo": [
+         "Koos je een fusie (verkeerde bewerking)? Dan denk je aan samenvoegen. Het gaat om maatschappelijk verantwoord ondernemen. Zo hoort het: dat is de definitie van MVO.",
+         "Klopt: dat is de definitie van MVO, dus het antwoord is maatschappelijk verantwoord ondernemen.",
+         "Koos je een faillissement (eenheid vergeten)? Dan denk je aan stoppen. Het gaat om maatschappelijk verantwoord ondernemen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je een emissie (andere stap)? Dan denk je aan het uitgeven van aandelen. Het gaat om maatschappelijk verantwoord ondernemen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe noem je dat een organisatie rekening houdt met mens, milieu en winst?"
+       },
+       {
+        "v": "Welke bijdrage levert een organisatie aan de overheid?",
+        "o": [
+         "subsidie (verkeerde bewerking)",
+         "een uitkering (eenheid vergeten)",
+         "een lening (andere stap)",
+         "belastingopbrengsten"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 1,
+        "u": "Een organisatie bestaat omdat ze in een maatschappelijke behoefte voorziet en levert daarnaast werk, inkomen en belasting op. MVO houdt rekening met people, planet en profit; noem bij een beoordeling altijd ook de kosten en het risico op greenwashing.",
+        "uo": [
+         "Koos je subsidie (verkeerde bewerking)? Dan denk je dat de organisatie geld krijgt. Ze betaalt belasting. Zo hoort het: organisaties en hun medewerkers betalen belasting.",
+         "Koos je een uitkering (eenheid vergeten)? Dan denk je aan de werknemers. Een organisatie levert belasting op. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je een lening (andere stap)? Dan denk je aan krediet. Een organisatie levert belasting op. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: organisaties en hun medewerkers betalen belasting."
+        ],
+        "uh": "Welke bijdrage levert een organisatie aan de overheid?"
+       },
+       {
+        "v": "Hoe noem je dat een bedrijf zich groener of socialer voordoet dan het is?",
+        "o": [
+         "greenwashing",
+         "maatschappelijk verantwoord ondernemen",
+         "innovatie",
+         "afschrijving"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 4,
+        "u": "Een organisatie bestaat omdat ze in een maatschappelijke behoefte voorziet en levert daarnaast werk, inkomen en belasting op. MVO houdt rekening met people, planet en profit; noem bij een beoordeling altijd ook de kosten en het risico op greenwashing.",
+        "uo": [
+         "Klopt: het bedrijf schetst een te rooskleurig beeld.",
+         "Koos je maatschappelijk verantwoord ondernemen? Dan noem je het echte beleid. Doen alsof heet greenwashing. Zo hoort het: het bedrijf schetst een te rooskleurig beeld.",
+         "Koos je innovatie? Dan denk je aan vernieuwing. Doen alsof heet greenwashing. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je afschrijving? Dan denk je aan boekhouding. Doen alsof heet greenwashing. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe noem je dat een bedrijf zich groener of socialer voordoet dan het is?"
+       },
+       {
+        "v": "Welke maatschappelijke behoefte vervult bakkerij Smit?",
+        "o": [
+         "het innen van belasting",
+         "het bieden van banen aan de gemeente",
+         "vers brood voor de dorpsbewoners",
+         "het uitgeven van aandelen"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 0,
+        "u": "Een organisatie bestaat omdat ze in een maatschappelijke behoefte voorziet en levert daarnaast werk, inkomen en belasting op. MVO houdt rekening met people, planet en profit; noem bij een beoordeling altijd ook de kosten en het risico op greenwashing.",
+        "uo": [
+         "Koos je het innen van belasting? Dan denk je aan de gemeente. De bakkerij levert brood. Zo hoort het: de bakkerij levert een product dat mensen nodig hebben.",
+         "Koos je het bieden van banen aan de gemeente? Dan denk je dat de gemeente de banen biedt. De bakkerij vervult een behoefte aan brood.",
+         "Klopt: de bakkerij levert een product dat mensen nodig hebben.",
+         "Koos je het uitgeven van aandelen? Dan denk je aan het beleggen. De bakkerij levert brood. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke maatschappelijke behoefte vervult bakkerij Smit?",
+        "ctx": "Bakkerij Smit in een klein dorp levert vers brood en heeft 8 werknemers. De winkel is ook een ontmoetingsplek voor het dorp. Als de bakkerij sluit, verliezen 8 mensen hun baan, moeten dorpsbewoners naar een andere plaats voor brood en ontvangt de gemeente minder belasting."
+       },
+       {
+        "v": "Hoeveel banen gaan verloren als de bakkerij sluit?",
+        "o": [
+         "niemand verliest een baan",
+         "8 mensen verliezen hun baan",
+         "8 nieuwe banen ontstaan",
+         "de gemeente neemt de werknemers over"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 1,
+        "u": "Een organisatie bestaat omdat ze in een maatschappelijke behoefte voorziet en levert daarnaast werk, inkomen en belasting op. MVO houdt rekening met people, planet en profit; noem bij een beoordeling altijd ook de kosten en het risico op greenwashing.",
+        "uo": [
+         "Koos je niemand verliest een baan? Dan denk je dat sluiting geen gevolgen heeft. Er gaan 8 banen verloren. Zo hoort het: de bakkerij heeft 8 werknemers.",
+         "Klopt: de bakkerij heeft 8 werknemers, dus het antwoord is 8 mensen verliezen hun baan.",
+         "Koos je 8 nieuwe banen ontstaan? Dan denk je aan het omgekeerde. Er gaan banen verloren. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de gemeente neemt de werknemers over? Dan denk je aan een overname. Ze verliezen hun baan. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel banen gaan verloren als de bakkerij sluit?",
+        "ctx": "Bakkerij Smit in een klein dorp levert vers brood en heeft 8 werknemers. De winkel is ook een ontmoetingsplek voor het dorp. Als de bakkerij sluit, verliezen 8 mensen hun baan, moeten dorpsbewoners naar een andere plaats voor brood en ontvangt de gemeente minder belasting."
+       },
+       {
+        "v": "Wat gebeurt er met de belastingopbrengsten van de gemeente als de bakkerij sluit?",
+        "o": [
+         "de gemeente ontvangt meer belasting",
+         "de gemeente krijgt de bakkerij in bezit",
+         "de gemeente betaalt de schulden",
+         "de gemeente ontvangt minder belasting"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 1,
+        "u": "Een organisatie bestaat omdat ze in een maatschappelijke behoefte voorziet en levert daarnaast werk, inkomen en belasting op. MVO houdt rekening met people, planet en profit; noem bij een beoordeling altijd ook de kosten en het risico op greenwashing.",
+        "uo": [
+         "Koos je de gemeente ontvangt meer belasting? Dan denk je aan het omgekeerde. Er is minder belasting. Zo hoort het: er zijn minder belastingopbrengsten.",
+         "Koos je de gemeente krijgt de bakkerij in bezit? Dan denk je aan overname. Ze verliest belasting. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de gemeente betaalt de schulden? Dan denk je aan faillissement. Ze verliest belasting. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: er zijn minder belastingopbrengsten, dus het antwoord is de gemeente ontvangt minder belasting."
+        ],
+        "uh": "Wat gebeurt er met de belastingopbrengsten van de gemeente als de bakkerij sluit?",
+        "ctx": "Bakkerij Smit in een klein dorp levert vers brood en heeft 8 werknemers. De winkel is ook een ontmoetingsplek voor het dorp. Als de bakkerij sluit, verliezen 8 mensen hun baan, moeten dorpsbewoners naar een andere plaats voor brood en ontvangt de gemeente minder belasting."
+       },
+       {
+        "v": "Welke drie P’s vormen de kern van MVO?",
+        "o": [
+         "people, planet, profit",
+         "product, prijs, plaats",
+         "plan, project, personeel",
+         "winst, verlies, belasting"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 2,
+        "u": "Een organisatie bestaat omdat ze in een maatschappelijke behoefte voorziet en levert daarnaast werk, inkomen en belasting op. MVO houdt rekening met people, planet en profit; noem bij een beoordeling altijd ook de kosten en het risico op greenwashing.",
+        "uo": [
+         "Klopt: mens, milieu en winst, dus het antwoord is people, planet, profit.",
+         "Koos je product, prijs, plaats? Dan noem je de marketingmix. MVO heeft people, planet, profit. Zo hoort het: mens, milieu en winst.",
+         "Koos je plan, project, personeel? Dan noem je losse begrippen. MVO heeft people, planet, profit. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je winst, verlies, belasting? Dan noem je financiële begrippen. MVO heeft people, planet, profit. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke drie P’s vormen de kern van MVO?",
+        "ctx": "Maatschappelijk verantwoord ondernemen (MVO) betekent dat een organisatie rekening houdt met mens, milieu en winst. Dat heet people, planet, profit: people gaat over medewerkers en samenleving, planet over milieu en profit over de financiële resultaten. Een organisatie doet dat uit eigen overtuiging of omdat klanten, overheid en investeerders er om vragen."
+       },
+       {
+        "v": "Bij welke P hoort het gebruik van gerecycled katoen?",
+        "o": [
+         "people",
+         "profit",
+         "planet",
+         "geen enkele"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 3,
+        "u": "Een organisatie bestaat omdat ze in een maatschappelijke behoefte voorziet en levert daarnaast werk, inkomen en belasting op. MVO houdt rekening met people, planet en profit; noem bij een beoordeling altijd ook de kosten en het risico op greenwashing.",
+        "uo": [
+         "Koos je people? Dan denk je aan medewerkers. Gerecycled katoen gaat over het milieu. Zo hoort het: recycling beschermt het milieu.",
+         "Koos je profit? Dan denk je aan winst. Gerecycled katoen gaat over het milieu. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: recycling beschermt het milieu, dus het antwoord is planet.",
+         "Koos je geen enkele? Dan denk je dat het niets met 3P te maken heeft. Het hoort bij planet. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bij welke P hoort het gebruik van gerecycled katoen?",
+        "ctx": "Kledingmerk Nova laat kleding maken van gerecycled katoen (planet), betaalt in de fabrieken eerlijke lonen en zorgt voor veilige werkomstandigheden (people) en heeft winst nodig om te kunnen blijven bestaan (profit). De inkoopprijs per shirt stijgt daardoor van 8 naar 10 euro bij een verkoopprijs van 25 euro. Klanten waarderen het, maar de kosten zijn hoger."
+       },
+       {
+        "v": "Bij welke P horen eerlijke lonen en veilige werkomstandigheden?",
+        "o": [
+         "planet",
+         "people",
+         "profit",
+         "geen enkele"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 3,
+        "u": "Een organisatie bestaat omdat ze in een maatschappelijke behoefte voorziet en levert daarnaast werk, inkomen en belasting op. MVO houdt rekening met people, planet en profit; noem bij een beoordeling altijd ook de kosten en het risico op greenwashing.",
+        "uo": [
+         "Koos je planet? Dan denk je aan het milieu. Lonen horen bij people. Zo hoort het: het gaat om de mensen in de fabrieken.",
+         "Klopt: het gaat om de mensen in de fabrieken, dus het antwoord is people.",
+         "Koos je profit? Dan denk je aan winst. Lonen en veiligheid horen bij people. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je geen enkele? Dan denk je dat het niets met 3P te maken heeft. Het hoort bij people. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bij welke P horen eerlijke lonen en veilige werkomstandigheden?",
+        "ctx": "Kledingmerk Nova laat kleding maken van gerecycled katoen (planet), betaalt in de fabrieken eerlijke lonen en zorgt voor veilige werkomstandigheden (people) en heeft winst nodig om te kunnen blijven bestaan (profit). De inkoopprijs per shirt stijgt daardoor van 8 naar 10 euro bij een verkoopprijs van 25 euro. Klanten waarderen het, maar de kosten zijn hoger."
+       },
+       {
+        "v": "Waarom heeft Nova winst nodig bij MVO?",
+        "o": [
+         "omdat MVO winst verbiedt (verkeerde bewerking)",
+         "omdat de overheid dat eist (eenheid vergeten)",
+         "omdat winst het milieu verbetert (andere stap)",
+         "om te kunnen blijven bestaan en te investeren"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 2,
+        "u": "Een organisatie bestaat omdat ze in een maatschappelijke behoefte voorziet en levert daarnaast werk, inkomen en belasting op. MVO houdt rekening met people, planet en profit; noem bij een beoordeling altijd ook de kosten en het risico op greenwashing.",
+        "uo": [
+         "Koos je omdat MVO winst verbiedt (verkeerde bewerking)? Dan denk je dat MVO tegen winst is. Profit hoort bij de drie P’s. Zo hoort het: zonder winst kan het bedrijf niet voortbestaan.",
+         "Koos je omdat de overheid dat eist (eenheid vergeten)? Dan denk je aan regels. Het bedrijf heeft winst nodig om te blijven bestaan. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat winst het milieu verbetert (andere stap)? Dan denk je dat winst automatisch het milieu helpt. Winst is nodig om te kunnen blijven bestaan.",
+         "Klopt: zonder winst kan het bedrijf niet voortbestaan."
+        ],
+        "uh": "Waarom heeft Nova winst nodig bij MVO?",
+        "ctx": "Kledingmerk Nova laat kleding maken van gerecycled katoen (planet), betaalt in de fabrieken eerlijke lonen en zorgt voor veilige werkomstandigheden (people) en heeft winst nodig om te kunnen blijven bestaan (profit). De inkoopprijs per shirt stijgt daardoor van 8 naar 10 euro bij een verkoopprijs van 25 euro. Klanten waarderen het, maar de kosten zijn hoger."
+       },
+       {
+        "v": "Wat is de terugverdientijd van de zonnepanelen?",
+        "o": [
+         "8 jaar",
+         "5 jaar",
+         "12 jaar",
+         "0,125 jaar"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 3,
+        "u": "Een organisatie bestaat omdat ze in een maatschappelijke behoefte voorziet en levert daarnaast werk, inkomen en belasting op. MVO houdt rekening met people, planet en profit; noem bij een beoordeling altijd ook de kosten en het risico op greenwashing.",
+        "uo": [
+         "Klopt: 40 000 : 5 000 = 8, dus het antwoord is 8 jaar.",
+         "Koos je 5 jaar? Dan neem je het besparingsbedrag in duizenden. Deel 40 000 door 5 000. Zo hoort het: 40 000 : 5 000 = 8.",
+         "Koos je 12 jaar? Dan vergeet je dat de investering 40 000 is. Deel 40 000 door 5 000. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 0,125 jaar? Dan deel je 5 000 door 40 000. Deel de investering door de besparing. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat is de terugverdientijd van de zonnepanelen?",
+        "ctx": "Bakkerij Smit overweegt zonnepanelen van 40 000 euro. Ze besparen 5 000 euro per jaar aan energie en verminderen de CO2-uitstoot. De terugverdientijd is 40 000 : 5 000 = 8 jaar. Daarnaast verbetert het imago bij klanten."
+       },
+       {
+        "v": "Bij welke P hoort de besparing van 5 000 euro per jaar?",
+        "o": [
+         "people",
+         "planet",
+         "profit",
+         "geen enkele"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 3,
+        "u": "Een organisatie bestaat omdat ze in een maatschappelijke behoefte voorziet en levert daarnaast werk, inkomen en belasting op. MVO houdt rekening met people, planet en profit; noem bij een beoordeling altijd ook de kosten en het risico op greenwashing.",
+        "uo": [
+         "Koos je people? Dan denk je aan medewerkers. De besparing gaat over geld. Zo hoort het: de besparing verbetert het financiële resultaat.",
+         "Koos je planet? Dan denk je aan de CO2-uitstoot. De besparing in euro’s hoort bij profit. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: de besparing verbetert het financiële resultaat.",
+         "Koos je geen enkele? Dan denk je dat het niet bij 3P hoort. Het hoort bij profit. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bij welke P hoort de besparing van 5 000 euro per jaar?",
+        "ctx": "Bakkerij Smit overweegt zonnepanelen van 40 000 euro. Ze besparen 5 000 euro per jaar aan energie en verminderen de CO2-uitstoot. De terugverdientijd is 40 000 : 5 000 = 8 jaar. Daarnaast verbetert het imago bij klanten."
+       },
+       {
+        "v": "Welk voordeel kan MVO op lange termijn geven?",
+        "o": [
+         "lagere kosten op korte termijn (verkeerde bewerking)",
+         "een beter imago en meer klantbinding",
+         "geen enkele kosten meer (eenheid vergeten)",
+         "nooit greenwashing (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 4,
+        "u": "Een organisatie bestaat omdat ze in een maatschappelijke behoefte voorziet en levert daarnaast werk, inkomen en belasting op. MVO houdt rekening met people, planet en profit; noem bij een beoordeling altijd ook de kosten en het risico op greenwashing.",
+        "uo": [
+         "Koos je lagere kosten op korte termijn (verkeerde bewerking)? Dan denk je aan korte termijn. Op korte termijn zijn de kosten vaak hoger. Zo hoort het: klanten waarderen verantwoord ondernemen.",
+         "Klopt: klanten waarderen verantwoord ondernemen. Dit is de juiste stap in de som.",
+         "Koos je geen enkele kosten meer (eenheid vergeten)? Dan denk je dat MVO gratis is. Er zijn kosten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je nooit greenwashing (andere stap)? Dan denk je dat het risico verdwijnt. Greenwashing blijft een risico. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk voordeel kan MVO op lange termijn geven?",
+        "ctx": "MVO kan het imago verbeteren, klanten en medewerkers binden en op lange termijn kosten besparen. Nadelen zijn hogere kosten op korte termijn en het risico op greenwashing: een bedrijf zegt groener of socialer te zijn dan het werkelijk is, wat het vertrouwen schaadt."
+       },
+       {
+        "v": "De panelen besparen in 10 jaar 50 000 euro. Hoeveel is dat meer dan de investering?",
+        "o": [
+         "50 000 euro (verkeerde bewerking)",
+         "40 000 euro (eenheid vergeten)",
+         "90 000 euro (andere stap)",
+         "10 000 euro"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 3,
+        "u": "Een organisatie bestaat omdat ze in een maatschappelijke behoefte voorziet en levert daarnaast werk, inkomen en belasting op. MVO houdt rekening met people, planet en profit; noem bij een beoordeling altijd ook de kosten en het risico op greenwashing.",
+        "uo": [
+         "Koos je 50 000 euro (verkeerde bewerking)? Dan neem je alleen de besparing. De investering gaat eraf. Zo hoort het: 50 000 − 40 000 = 10 000.",
+         "Koos je 40 000 euro (eenheid vergeten)? Dan neem je de investering. Gevraagd is het nettoresultaat. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 90 000 euro (andere stap)? Dan tel je besparing en investering op. Je moet aftrekken. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 50 000 − 40 000 = 10 000, dus het antwoord is 10 000 euro."
+        ],
+        "uh": "De panelen besparen in 10 jaar 50 000 euro. Hoeveel is dat meer dan de investering?",
+        "ctx": "Bakkerij Smit overweegt zonnepanelen van 40 000 euro. Ze besparen 5 000 euro per jaar aan energie en verminderen de CO2-uitstoot. De terugverdientijd is 40 000 : 5 000 = 8 jaar. Daarnaast verbetert het imago bij klanten."
+       },
+       {
+        "v": "Welk nadeel heeft MVO op korte termijn?",
+        "o": [
+         "hogere kosten",
+         "lagere kwaliteit",
+         "minder klanten",
+         "meer belasting"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 4,
+        "u": "Een organisatie bestaat omdat ze in een maatschappelijke behoefte voorziet en levert daarnaast werk, inkomen en belasting op. MVO houdt rekening met people, planet en profit; noem bij een beoordeling altijd ook de kosten en het risico op greenwashing.",
+        "uo": [
+         "Klopt: duurzame keuzes kosten vaak eerst meer, dus het antwoord is hogere kosten.",
+         "Koos je lagere kwaliteit? Dan denk je dat kwaliteit daalt. Het nadeel is vooral kostenstijging. Zo hoort het: duurzame keuzes kosten vaak eerst meer.",
+         "Koos je minder klanten? Dan denk je dat klanten weglopen. Klanten waarderen MVO juist. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je meer belasting? Dan denk je aan de overheid. Het nadeel is hogere kosten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk nadeel heeft MVO op korte termijn?",
+        "ctx": "MVO kan het imago verbeteren, klanten en medewerkers binden en op lange termijn kosten besparen. Nadelen zijn hogere kosten op korte termijn en het risico op greenwashing: een bedrijf zegt groener of socialer te zijn dan het werkelijk is, wat het vertrouwen schaadt."
+       },
+       {
+        "v": "Welk risico geeft greenwashing voor een bedrijf?",
+        "o": [
+         "het bedrijf krijgt meer vertrouwen (verkeerde bewerking)",
+         "het bedrijf betaalt minder belasting (eenheid vergeten)",
+         "het vertrouwen van klanten wordt geschaad",
+         "het bedrijf wordt winstgevender (andere stap)"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 4,
+        "u": "Een organisatie bestaat omdat ze in een maatschappelijke behoefte voorziet en levert daarnaast werk, inkomen en belasting op. MVO houdt rekening met people, planet en profit; noem bij een beoordeling altijd ook de kosten en het risico op greenwashing.",
+        "uo": [
+         "Koos je het bedrijf krijgt meer vertrouwen (verkeerde bewerking)? Dan denk je dat doen alsof loont. Het schaadt het vertrouwen. Zo hoort het: klanten voelen zich bedrogen als het niet waar blijkt.",
+         "Koos je het bedrijf betaalt minder belasting (eenheid vergeten)? Dan denk je aan belasting. Het risico is verlies van vertrouwen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: klanten voelen zich bedrogen als het niet waar blijkt.",
+         "Koos je het bedrijf wordt winstgevender (andere stap)? Dan denk je dat het altijd loont. Het kan het imago schaden. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk risico geeft greenwashing voor een bedrijf?",
+        "ctx": "MVO kan het imago verbeteren, klanten en medewerkers binden en op lange termijn kosten besparen. Nadelen zijn hogere kosten op korte termijn en het risico op greenwashing: een bedrijf zegt groener of socialer te zijn dan het werkelijk is, wat het vertrouwen schaadt."
+       },
+       {
+        "v": "Wat is de winst per shirt (verkoopprijs min inkoopprijs) bij Nova na de verandering?",
+        "o": [
+         "17 euro (verkeerde bewerking)",
+         "15 euro",
+         "10 euro (eenheid vergeten)",
+         "2 euro (andere stap)"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 3,
+        "u": "Een organisatie bestaat omdat ze in een maatschappelijke behoefte voorziet en levert daarnaast werk, inkomen en belasting op. MVO houdt rekening met people, planet en profit; noem bij een beoordeling altijd ook de kosten en het risico op greenwashing.",
+        "uo": [
+         "Koos je 17 euro (verkeerde bewerking)? Dan neem je de oude inkoopprijs van 8 euro. De inkoopprijs is nu 10 euro. Zo hoort het: 25 − 10 = 15.",
+         "Klopt: 25 − 10 = 15, dus het antwoord is 15 euro. Dit is de juiste stap in de som.",
+         "Koos je 10 euro (eenheid vergeten)? Dan neem je de inkoopprijs. Gevraagd is de winst per shirt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 2 euro (andere stap)? Dan neem je de stijging van de inkoopprijs. Gevraagd is de winst per shirt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat is de winst per shirt (verkoopprijs min inkoopprijs) bij Nova na de verandering?",
+        "ctx": "Kledingmerk Nova laat kleding maken van gerecycled katoen (planet), betaalt in de fabrieken eerlijke lonen en zorgt voor veilige werkomstandigheden (people) en heeft winst nodig om te kunnen blijven bestaan (profit). De inkoopprijs per shirt stijgt daardoor van 8 naar 10 euro bij een verkoopprijs van 25 euro. Klanten waarderen het, maar de kosten zijn hoger."
+       },
+       {
+        "v": "Welke partijen raakt de sluiting van bakkerij Smit?",
+        "o": [
+         "alleen de eigenaar (verkeerde bewerking)",
+         "alleen de werknemers (eenheid vergeten)",
+         "niemand, het is maar een kleine winkel (andere stap)",
+         "werknemers, dorpsbewoners en de gemeente"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 1,
+        "u": "Een organisatie bestaat omdat ze in een maatschappelijke behoefte voorziet en levert daarnaast werk, inkomen en belasting op. MVO houdt rekening met people, planet en profit; noem bij een beoordeling altijd ook de kosten en het risico op greenwashing.",
+        "uo": [
+         "Koos je alleen de eigenaar (verkeerde bewerking)? Dan denk je dat alleen de eigenaar telt. Ook andere partijen hebben belang. Zo hoort het: alle drie hebben belang bij de bakkerij.",
+         "Koos je alleen de werknemers (eenheid vergeten)? Dan denk je dat alleen werknemers worden geraakt. Ook bewoners en gemeente. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je niemand, het is maar een kleine winkel (andere stap)? Dan denk je dat een kleine winkel niets betekent. Meerdere partijen worden geraakt.",
+         "Klopt: alle drie hebben belang bij de bakkerij, dus het antwoord is werknemers, dorpsbewoners en de gemeente."
+        ],
+        "uh": "Welke partijen raakt de sluiting van bakkerij Smit?",
+        "ctx": "Bakkerij Smit in een klein dorp levert vers brood en heeft 8 werknemers. De winkel is ook een ontmoetingsplek voor het dorp. Als de bakkerij sluit, verliezen 8 mensen hun baan, moeten dorpsbewoners naar een andere plaats voor brood en ontvangt de gemeente minder belasting."
+       },
+       {
+        "v": "Waarom doen organisaties aan MVO ook als niemand het verplicht?",
+        "o": [
+         "klanten, overheid en investeerders verwachten het en het verbetert het imago",
+         "omdat MVO altijd wettelijk verplicht is (verkeerde bewerking)",
+         "omdat het geen geld kost (eenheid vergeten)",
+         "omdat winst dan niet meer nodig is (andere stap)"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 2,
+        "u": "Een organisatie bestaat omdat ze in een maatschappelijke behoefte voorziet en levert daarnaast werk, inkomen en belasting op. MVO houdt rekening met people, planet en profit; noem bij een beoordeling altijd ook de kosten en het risico op greenwashing.",
+        "uo": [
+         "Klopt: organisaties willen goed overkomen en voldoen aan verwachtingen.",
+         "Koos je omdat MVO altijd wettelijk verplicht is (verkeerde bewerking)? Dan denk je dat MVO wettelijk geregeld is. Het is deels vrijwillig. Zo hoort het: organisaties willen goed overkomen en voldoen aan verwachtingen.",
+         "Koos je omdat het geen geld kost (eenheid vergeten)? Dan denk je dat het gratis is. Het kan kosten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat winst dan niet meer nodig is (andere stap)? Dan denk je dat winst verdwijnt. Profit blijft een van de drie P’s. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom doen organisaties aan MVO ook als niemand het verplicht?",
+        "ctx": "Maatschappelijk verantwoord ondernemen (MVO) betekent dat een organisatie rekening houdt met mens, milieu en winst. Dat heet people, planet, profit: people gaat over medewerkers en samenleving, planet over milieu en profit over de financiële resultaten. Een organisatie doet dat uit eigen overtuiging of omdat klanten, overheid en investeerders er om vragen."
+       },
+       {
+        "v": "Wat gebeurt er met een organisatie waar geen maatschappelijke behoefte aan is?",
+        "o": [
+         "ze blijft altijd bestaan (verkeerde bewerking)",
+         "de overheid betaalt haar kosten (eenheid vergeten)",
+         "de vraag blijft weg en ze verdwijnt vanzelf",
+         "ze maakt meer winst (andere stap)"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 0,
+        "u": "Een organisatie bestaat omdat ze in een maatschappelijke behoefte voorziet en levert daarnaast werk, inkomen en belasting op. MVO houdt rekening met people, planet en profit; noem bij een beoordeling altijd ook de kosten en het risico op greenwashing.",
+        "uo": [
+         "Koos je ze blijft altijd bestaan (verkeerde bewerking)? Dan denk je dat een organisatie altijd blijft. Zonder behoefte verdwijnt ze. Zo hoort het: zonder klanten heeft de organisatie geen bestaansrecht.",
+         "Koos je de overheid betaalt haar kosten (eenheid vergeten)? Dan denk je aan subsidie. Zonder behoefte is er geen bestaansrecht. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: zonder klanten heeft de organisatie geen bestaansrecht.",
+         "Koos je ze maakt meer winst (andere stap)? Dan denk je dat de winst stijgt. Zonder vraag valt de winst weg. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat gebeurt er met een organisatie waar geen maatschappelijke behoefte aan is?",
+        "ctx": "Een organisatie bestaat omdat ze voorziet in een maatschappelijke behoefte: ze levert een product of dienst die mensen nodig hebben, zoals voedsel, zorg of onderwijs. Daarnaast geeft ze werkgelegenheid en inkomen, betaalt ze belasting en zorgt ze soms voor innovatie. Een organisatie waar geen behoefte aan is, verdwijnt vanzelf."
+       },
+       {
+        "v": "Welke maatschappelijke functie heeft innovatie van organisaties?",
+        "o": [
+         "minder werkgelegenheid (verkeerde bewerking)",
+         "nieuwe producten en werkwijzen die de samenleving vooruithelpen",
+         "hogere belasting voor burgers (eenheid vergeten)",
+         "het sluiten van bedrijven (andere stap)"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 1,
+        "u": "Een organisatie bestaat omdat ze in een maatschappelijke behoefte voorziet en levert daarnaast werk, inkomen en belasting op. MVO houdt rekening met people, planet en profit; noem bij een beoordeling altijd ook de kosten en het risico op greenwashing.",
+        "uo": [
+         "Koos je minder werkgelegenheid (verkeerde bewerking)? Dan denk je dat innovatie banen kost. Het draagt bij aan vooruitgang. Zo hoort het: organisaties ontwikkelen vernieuwing.",
+         "Klopt: organisaties ontwikkelen vernieuwing, dus het antwoord is nieuwe producten en werkwijzen die de samenleving vooruithelpen.",
+         "Koos je hogere belasting voor burgers (eenheid vergeten)? Dan denk je aan belasting. Innovatie gaat over vernieuwing. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je het sluiten van bedrijven (andere stap)? Dan denk je aan faillissement. Innovatie is vernieuwing. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke maatschappelijke functie heeft innovatie van organisaties?",
+        "ctx": "Een organisatie bestaat omdat ze voorziet in een maatschappelijke behoefte: ze levert een product of dienst die mensen nodig hebben, zoals voedsel, zorg of onderwijs. Daarnaast geeft ze werkgelegenheid en inkomen, betaalt ze belasting en zorgt ze soms voor innovatie. Een organisatie waar geen behoefte aan is, verdwijnt vanzelf."
+       },
+       {
+        "v": "Een bedrijf kijkt alleen naar profit. Welke twee P’s vergeet het?",
+        "o": [
+         "product en prijs",
+         "plan en project",
+         "geen enkele, profit is genoeg",
+         "people en planet"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 2,
+        "u": "Een organisatie bestaat omdat ze in een maatschappelijke behoefte voorziet en levert daarnaast werk, inkomen en belasting op. MVO houdt rekening met people, planet en profit; noem bij een beoordeling altijd ook de kosten en het risico op greenwashing.",
+        "uo": [
+         "Koos je product en prijs? Dan noem je de marketingmix. De drie P’s van MVO zijn people, planet, profit. Zo hoort het: profit is maar een van de drie P’s.",
+         "Koos je plan en project? Dan noem je losse begrippen. Het bedrijf vergeet people en planet. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je geen enkele, profit is genoeg? Dan denk je dat winst alles is. MVO vraagt ook om people en planet. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: profit is maar een van de drie P’s, dus het antwoord is people en planet."
+        ],
+        "uh": "Een bedrijf kijkt alleen naar profit. Welke twee P’s vergeet het?",
+        "ctx": "Maatschappelijk verantwoord ondernemen (MVO) betekent dat een organisatie rekening houdt met mens, milieu en winst. Dat heet people, planet, profit: people gaat over medewerkers en samenleving, planet over milieu en profit over de financiële resultaten. Een organisatie doet dat uit eigen overtuiging of omdat klanten, overheid en investeerders er om vragen."
+       },
+       {
+        "v": "De panelen besparen 5 000 euro per jaar en gaan 25 jaar mee. Hoeveel besparen ze in totaal?",
+        "o": [
+         "125 000 euro",
+         "5 000 euro (verkeerde bewerking)",
+         "40 000 euro (eenheid vergeten)",
+         "12 500 euro (andere stap)"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 3,
+        "u": "Een organisatie bestaat omdat ze in een maatschappelijke behoefte voorziet en levert daarnaast werk, inkomen en belasting op. MVO houdt rekening met people, planet en profit; noem bij een beoordeling altijd ook de kosten en het risico op greenwashing.",
+        "uo": [
+         "Klopt: 25 · 5 000 = 125 000, dus het antwoord is 125 000 euro.",
+         "Koos je 5 000 euro (verkeerde bewerking)? Dan neem je één jaar. De panelen gaan 25 jaar mee. Zo hoort het: 25 · 5 000 = 125 000.",
+         "Koos je 40 000 euro (eenheid vergeten)? Dan neem je de investering. Gevraagd is de totale besparing. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 12 500 euro (andere stap)? Dan laat je een nul weg. 25 · 5 000 is 125 000. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "De panelen besparen 5 000 euro per jaar en gaan 25 jaar mee. Hoeveel besparen ze in totaal?",
+        "ctx": "Bakkerij Smit overweegt zonnepanelen van 40 000 euro. Ze besparen 5 000 euro per jaar aan energie en verminderen de CO2-uitstoot. De terugverdientijd is 40 000 : 5 000 = 8 jaar. Daarnaast verbetert het imago bij klanten."
+       }
+      ],
+      "oe": [
+       {
+        "bron": "Examenstijl",
+        "ctx": "Bakkerij Smit levert vers brood in een klein dorp en heeft 8 werknemers. De bakkerij dreigt te sluiten. Een leerling beschrijft de maatschappelijke rol van de bakkerij en de gevolgen van de sluiting voor drie partijen.",
+        "v": "Noem de behoefte die de bakkerij vervult en drie gevolgen van sluiting.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Behoefte: vers brood voor de dorpsbewoners (1p). 8 mensen verliezen hun baan (1p). De gemeente ontvangt minder belasting en bewoners verliezen een voorziening (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Maatschappelijk verantwoord ondernemen draait om people, planet en profit. Kledingmerk Nova gebruikt gerecycled katoen, betaalt eerlijke lonen en heeft winst nodig om te blijven bestaan. Een leerling koppelt elke maatregel aan een P.",
+        "v": "Koppel elke maatregel van Nova aan people, planet of profit.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Gerecycled katoen hoort bij planet (1p). Eerlijke lonen horen bij people (1p). Winst om te blijven bestaan hoort bij profit (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Bij Nova stijgt de inkoopprijs per shirt van 8 naar 10 euro door gerecycled katoen. De verkoopprijs blijft 25 euro. Een leerling berekent de gevolgen voor de winst per shirt en bespreekt dat met de directie.",
+        "v": "Bereken de winst per shirt voor en na de verandering.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Voor 25 − 8 = 17 euro (1p). Na 25 − 10 = 15 euro (1p). De winst per shirt daalt met 2 euro (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Bakkerij Smit overweegt zonnepanelen van 40 000 euro die 5 000 euro per jaar aan energie besparen en gebruikt dat ook om het imago te verbeteren. Een leerling berekent de terugverdientijd en noemt een niet-financieel voordeel.",
+        "v": "Bereken de terugverdientijd en noem een niet-financieel voordeel.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Terugverdientijd 40 000 : 5 000 (1p). Dat is 8 jaar (1p). Een lagere CO2-uitstoot of beter imago is een niet-financieel voordeel (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een bedrijf zegt dat al zijn producten klimaatneutraal zijn, terwijl dat niet klopt. Klanten ontdekken dit en een journalist schrijft erover. Een leerling legt uit wat dit voor het bedrijf betekent.",
+        "v": "Leg uit wat greenwashing is en welk risico het geeft.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Greenwashing is zich groener of socialer voordoen dan je bent (1p). Het schaadt het vertrouwen van klanten (1p). Het imago en de verkoop kunnen daardoor dalen (1p)."
+       }
+      ]
      }
     ]
    },
