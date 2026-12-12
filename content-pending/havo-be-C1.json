@@ -1,0 +1,682 @@
+{
+ "id": "C1",
+ "lo": "be.C.1",
+ "gs": 2,
+ "naam": "Organisatiestructuren lezen: lijn, lijn-staf, functioneel en matrix",
+ "beschrijving": "Je leest een organogram, onderscheidt de lijn-, lijn-staf-, functionele en matrixorganisatie, noemt voor- en nadelen van elke structuur en kiest de structuur die bij een organisatie past.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Het organogram lezen",
+  "Lijn en lijn-staf",
+  "Functionele organisatie",
+  "Matrixorganisatie",
+  "Een structuur kiezen"
+ ],
+ "sam": "Een organogram toont wie aan wie rapporteert. Bij een lijnorganisatie heeft iedere medewerker één baas, bij een lijn-staforganisatie adviseert de staf zonder bevelsbevoegdheid, bij een functionele organisatie zijn afdelingen verdeeld naar taken en bij een matrix heeft een medewerker twee leidinggevenden. De keuze past bij grootte, aard van het werk en doelstelling.",
+ "begrippen": [
+  {
+   "t": "Organogram",
+   "d": "Een schema dat de structuur en gezagsverhoudingen toont."
+  },
+  {
+   "t": "Lijnorganisatie",
+   "d": "Eén gezagslijn van boven naar beneden."
+  },
+  {
+   "t": "Lijn-staforganisatie",
+   "d": "Een lijn aangevuld met adviserende stafafdelingen zonder bevel."
+  },
+  {
+   "t": "Functionele organisatie",
+   "d": "Afdelingen naar taken, zoals inkoop, productie en verkoop."
+  },
+  {
+   "t": "Matrixorganisatie",
+   "d": "Medewerkers hebben twee leidinggevenden."
+  },
+  {
+   "t": "Eenheid van bevel",
+   "d": "Een medewerker heeft maar één baas."
+  },
+  {
+   "t": "Staf",
+   "d": "Specialisten die adviseren zonder bevelsbevoegdheid."
+  },
+  {
+   "t": "Hiërarchische laag",
+   "d": "Een niveau in het organogram."
+  },
+  {
+   "t": "Afdeling",
+   "d": "Een onderdeel van de organisatie met een eigen taak."
+  },
+  {
+   "t": "Gezagslijn",
+   "d": "De lijn waarlangs opdrachten lopen."
+  },
+  {
+   "t": "Coördinatie",
+   "d": "Het op elkaar afstemmen van afdelingen."
+  },
+  {
+   "t": "Specialisatie",
+   "d": "Zich richten op één taak om efficiënter te werken."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Welk schema toont de structuur en de gezagsverhoudingen van een organisatie?",
+   "o": [
+    "de balans",
+    "het organogram",
+    "de begroting",
+    "het ondernemingsplan"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "In een organogram zie je wie aan wie rapporteert. Bij een lijnorganisatie is er één baas per medewerker, bij een lijn-staf helpt de staf met advies zonder bevel, bij een functionele organisatie zijn afdelingen per taak en bij een matrix heeft een medewerker twee leidinggevenden.",
+   "uo": [
+    "Koos je de balans? Dan denk je aan de financiën. Een organogram toont de structuur. Zo hoort het: een organogram laat zien wie aan wie rapporteert.",
+    "Klopt: een organogram laat zien wie aan wie rapporteert.",
+    "Koos je de begroting? Dan denk je aan geld. Een organogram toont de structuur. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het ondernemingsplan? Dan denk je aan de oprichting. Een organogram toont de structuur. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk schema toont de structuur en de gezagsverhoudingen van een organisatie?"
+  },
+  {
+   "v": "Welk principe houdt in dat een medewerker maar één baas heeft?",
+   "o": [
+    "span of control (verkeerde bewerking)",
+    "delegeren (eenheid vergeten)",
+    "functiescheiding (andere stap)",
+    "eenheid van bevel"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "In een organogram zie je wie aan wie rapporteert. Bij een lijnorganisatie is er één baas per medewerker, bij een lijn-staf helpt de staf met advies zonder bevel, bij een functionele organisatie zijn afdelingen per taak en bij een matrix heeft een medewerker twee leidinggevenden.",
+   "uo": [
+    "Koos je span of control (verkeerde bewerking)? Dan noem je het aantal medewerkers per leidinggevende. Eén baas heet eenheid van bevel. Zo hoort het: iedereen heeft één leidinggevende.",
+    "Koos je delegeren (eenheid vergeten)? Dan noem je het overdragen van taken. Eén baas heet eenheid van bevel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je functiescheiding (andere stap)? Dan denk je aan een controleprincipe. Eén baas heet eenheid van bevel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: iedereen heeft één leidinggevende, dus het antwoord is eenheid van bevel."
+   ],
+   "uh": "Welk principe houdt in dat een medewerker maar één baas heeft?"
+  },
+  {
+   "v": "Hoe heet de organisatiestructuur met één gezagslijn van boven naar beneden?",
+   "o": [
+    "de lijnorganisatie",
+    "de matrixorganisatie",
+    "de functionele organisatie",
+    "de stichting"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "In een organogram zie je wie aan wie rapporteert. Bij een lijnorganisatie is er één baas per medewerker, bij een lijn-staf helpt de staf met advies zonder bevel, bij een functionele organisatie zijn afdelingen per taak en bij een matrix heeft een medewerker twee leidinggevenden.",
+   "uo": [
+    "Klopt: alle opdrachten lopen langs één lijn, dus het antwoord is de lijnorganisatie.",
+    "Koos je de matrixorganisatie? Dan denk je aan twee leidinggevenden. Eén gezagslijn is een lijnorganisatie. Zo hoort het: alle opdrachten lopen langs één lijn.",
+    "Koos je de functionele organisatie? Dan denk je aan afdelingen per taak. Eén gezagslijn is een lijnorganisatie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de stichting? Dan denk je aan een rechtsvorm. Het gaat om een structuur. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe heet de organisatiestructuur met één gezagslijn van boven naar beneden?"
+  },
+  {
+   "v": "Welke afdelingen horen bij een functionele organisatie?",
+   "o": [
+    "Noord, Zuid en Oost",
+    "product A, product B en product C",
+    "inkoop, productie en verkoop",
+    "de directeur, de commissarissen en de aandeelhouders"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 2,
+   "u": "In een organogram zie je wie aan wie rapporteert. Bij een lijnorganisatie is er één baas per medewerker, bij een lijn-staf helpt de staf met advies zonder bevel, bij een functionele organisatie zijn afdelingen per taak en bij een matrix heeft een medewerker twee leidinggevenden.",
+   "uo": [
+    "Koos je Noord, Zuid en Oost? Dan denk je aan regio’s. Een functionele indeling is naar taken. Zo hoort het: afdelingen zijn verdeeld naar taken.",
+    "Koos je product A, product B en product C? Dan denk je aan een indeling per product. Een functionele indeling is naar taken.",
+    "Klopt: afdelingen zijn verdeeld naar taken, dus het antwoord is inkoop, productie en verkoop.",
+    "Koos je de directeur, de commissarissen en de aandeelhouders? Dan noem je organen. Een functionele indeling is naar taken."
+   ],
+   "uh": "Welke afdelingen horen bij een functionele organisatie?"
+  },
+  {
+   "v": "Wat is de taak van de staf in een lijn-staforganisatie?",
+   "o": [
+    "opdrachten geven aan de lijn (verkeerde bewerking)",
+    "adviseren zonder bevelsbevoegdheid",
+    "de dagelijkse leiding voeren (eenheid vergeten)",
+    "de winst uitkeren (andere stap)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 1,
+   "u": "In een organogram zie je wie aan wie rapporteert. Bij een lijnorganisatie is er één baas per medewerker, bij een lijn-staf helpt de staf met advies zonder bevel, bij een functionele organisatie zijn afdelingen per taak en bij een matrix heeft een medewerker twee leidinggevenden.",
+   "uo": [
+    "Koos je opdrachten geven aan de lijn (verkeerde bewerking)? Dan denk je dat de staf mag bevelen. De staf heeft geen bevelsbevoegdheid. Zo hoort het: de staf geeft advies aan de lijn.",
+    "Klopt: de staf geeft advies aan de lijn, dus het antwoord is adviseren zonder bevelsbevoegdheid.",
+    "Koos je de dagelijkse leiding voeren (eenheid vergeten)? Dan denk je aan de lijn. De staf adviseert. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de winst uitkeren (andere stap)? Dan denk je aan de aandeelhouders. De staf adviseert. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat is de taak van de staf in een lijn-staforganisatie?"
+  },
+  {
+   "v": "Bij welke structuur heeft een medewerker twee leidinggevenden?",
+   "o": [
+    "de lijnorganisatie",
+    "de functionele organisatie",
+    "de lijn-staforganisatie",
+    "de matrixorganisatie"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 3,
+   "u": "In een organogram zie je wie aan wie rapporteert. Bij een lijnorganisatie is er één baas per medewerker, bij een lijn-staf helpt de staf met advies zonder bevel, bij een functionele organisatie zijn afdelingen per taak en bij een matrix heeft een medewerker twee leidinggevenden.",
+   "uo": [
+    "Koos je de lijnorganisatie? Dan denk je aan één baas. Twee leidinggevenden horen bij de matrix. Zo hoort het: een medewerker rapporteert aan een afdelingschef en een projectleider.",
+    "Koos je de functionele organisatie? Dan denk je aan afdelingen. Twee leidinggevenden horen bij de matrix. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de lijn-staforganisatie? Dan denk je aan adviseurs. Twee leidinggevenden horen bij de matrix. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: een medewerker rapporteert aan een afdelingschef en een projectleider."
+   ],
+   "uh": "Bij welke structuur heeft een medewerker twee leidinggevenden?"
+  },
+  {
+   "v": "Welk voordeel heeft een lijnorganisatie?",
+   "o": [
+    "duidelijke gezagsverhoudingen en snelle besluiten",
+    "veel specialistische adviezen (verkeerde bewerking)",
+    "twee leidinggevenden per medewerker (eenheid vergeten)",
+    "geen enkele overbelasting van de leiding (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "In een organogram zie je wie aan wie rapporteert. Bij een lijnorganisatie is er één baas per medewerker, bij een lijn-staf helpt de staf met advies zonder bevel, bij een functionele organisatie zijn afdelingen per taak en bij een matrix heeft een medewerker twee leidinggevenden.",
+   "uo": [
+    "Klopt: er is één baas per medewerker, dus het antwoord is duidelijke gezagsverhoudingen en snelle besluiten.",
+    "Koos je veel specialistische adviezen (verkeerde bewerking)? Dan denk je aan de staf. Een lijnorganisatie heeft duidelijke gezagslijnen. Zo hoort het: er is één baas per medewerker.",
+    "Koos je twee leidinggevenden per medewerker (eenheid vergeten)? Dan denk je aan de matrix. Een lijnorganisatie heeft één baas. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je geen enkele overbelasting van de leiding (andere stap)? Dan denk je dat de leiding nooit overbelast is. Dat is juist een nadeel."
+   ],
+   "uh": "Welk voordeel heeft een lijnorganisatie?"
+  },
+  {
+   "v": "Hoeveel afdelingshoofden heeft Fietsfabriek Wielen?",
+   "o": [
+    "1 (verkeerde bewerking)",
+    "2 (eenheid vergeten)",
+    "3",
+    "5 (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "In een organogram zie je wie aan wie rapporteert. Bij een lijnorganisatie is er één baas per medewerker, bij een lijn-staf helpt de staf met advies zonder bevel, bij een functionele organisatie zijn afdelingen per taak en bij een matrix heeft een medewerker twee leidinggevenden.",
+   "uo": [
+    "Koos je 1 (verkeerde bewerking)? Dan neem je de directeur. Er zijn drie afdelingshoofden. Zo hoort het: inkoop, productie en verkoop hebben elk een hoofd.",
+    "Koos je 2 (eenheid vergeten)? Dan tel je alleen productie en verkoop. Er zijn drie afdelingshoofden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: inkoop, productie en verkoop hebben elk een hoofd.",
+    "Koos je 5 (andere stap)? Dan neem je de medewerkers van inkoop. Gevraagd zijn de hoofden. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel afdelingshoofden heeft Fietsfabriek Wielen?",
+   "ctx": "Fietsfabriek Wielen bv heeft een directeur. Onder hem werken drie afdelingshoofden: inkoop, productie en verkoop. Productie heeft twee teamleiders en tien medewerkers, inkoop heeft vijf medewerkers en verkoop heeft zes medewerkers. Het organogram toont wie aan wie rapporteert en hoeveel lagen er zijn."
+  },
+  {
+   "v": "Aan wie rapporteren de teamleiders van productie?",
+   "o": [
+    "rechtstreeks aan de directeur",
+    "aan het hoofd productie",
+    "aan het hoofd verkoop",
+    "aan de medewerkers"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "In een organogram zie je wie aan wie rapporteert. Bij een lijnorganisatie is er één baas per medewerker, bij een lijn-staf helpt de staf met advies zonder bevel, bij een functionele organisatie zijn afdelingen per taak en bij een matrix heeft een medewerker twee leidinggevenden.",
+   "uo": [
+    "Koos je rechtstreeks aan de directeur? Dan sla je een laag over. Ze rapporteren aan het afdelingshoofd. Zo hoort het: het organogram toont de lijn naar het afdelingshoofd.",
+    "Klopt: het organogram toont de lijn naar het afdelingshoofd.",
+    "Koos je aan het hoofd verkoop? Dan denk je aan een andere afdeling. Productie heeft een eigen hoofd. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je aan de medewerkers? Dan draai je de lijn om. Teamleiders rapporteren naar boven. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Aan wie rapporteren de teamleiders van productie?",
+   "ctx": "Fietsfabriek Wielen bv heeft een directeur. Onder hem werken drie afdelingshoofden: inkoop, productie en verkoop. Productie heeft twee teamleiders en tien medewerkers, inkoop heeft vijf medewerkers en verkoop heeft zes medewerkers. Het organogram toont wie aan wie rapporteert en hoeveel lagen er zijn."
+  },
+  {
+   "v": "Hoeveel mensen werken er in totaal bij Fietsfabriek Wielen?",
+   "o": [
+    "26 (verkeerde bewerking)",
+    "21 (eenheid vergeten)",
+    "24 (andere stap)",
+    "27"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 0,
+   "u": "In een organogram zie je wie aan wie rapporteert. Bij een lijnorganisatie is er één baas per medewerker, bij een lijn-staf helpt de staf met advies zonder bevel, bij een functionele organisatie zijn afdelingen per taak en bij een matrix heeft een medewerker twee leidinggevenden.",
+   "uo": [
+    "Koos je 26 (verkeerde bewerking)? Dan vergeet je de directeur. Die telt ook mee. Zo hoort het: 1 + 3 + 2 + 10 + 5 + 6 = 27.",
+    "Koos je 21 (eenheid vergeten)? Dan tel je alleen de medewerkers. Ook directeur, hoofden en teamleiders tellen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 24 (andere stap)? Dan vergeet je de teamleiders en de directeur. Ze tellen allemaal mee. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 1 + 3 + 2 + 10 + 5 + 6 = 27, dus het antwoord is 27."
+   ],
+   "uh": "Hoeveel mensen werken er in totaal bij Fietsfabriek Wielen?",
+   "ctx": "Fietsfabriek Wielen bv heeft een directeur. Onder hem werken drie afdelingshoofden: inkoop, productie en verkoop. Productie heeft twee teamleiders en tien medewerkers, inkoop heeft vijf medewerkers en verkoop heeft zes medewerkers. Het organogram toont wie aan wie rapporteert en hoeveel lagen er zijn."
+  },
+  {
+   "v": "Welk nadeel heeft een lijnorganisatie?",
+   "o": [
+    "de leiding kan overbelast raken",
+    "een medewerker heeft twee bazen",
+    "er is geen duidelijke gezagslijn",
+    "de staf heeft te veel macht"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 1,
+   "u": "In een organogram zie je wie aan wie rapporteert. Bij een lijnorganisatie is er één baas per medewerker, bij een lijn-staf helpt de staf met advies zonder bevel, bij een functionele organisatie zijn afdelingen per taak en bij een matrix heeft een medewerker twee leidinggevenden.",
+   "uo": [
+    "Klopt: de leiding krijgt veel taken, dus het antwoord is de leiding kan overbelast raken.",
+    "Koos je een medewerker heeft twee bazen? Dan denk je aan de matrix. Bij een lijnorganisatie is er één baas. Zo hoort het: de leiding krijgt veel taken.",
+    "Koos je er is geen duidelijke gezagslijn? Dan denk je dat de lijn onduidelijk is. Dat is juist een voordeel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de staf heeft te veel macht? Dan denk je aan lijn-staf. Een lijnorganisatie heeft geen staf. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk nadeel heeft een lijnorganisatie?",
+   "ctx": "Bij een lijnorganisatie loopt één gezagslijn van de directie naar de medewerkers. Iedere medewerker heeft één baas, dat heet eenheid van bevel. Dat is duidelijk en snel, maar de leiding krijgt veel taken en kan overbelast raken, zeker bij een groeiende organisatie."
+  },
+  {
+   "v": "Welke afdeling is een voorbeeld van een staf?",
+   "o": [
+    "de productieafdeling (verkeerde bewerking)",
+    "de inkoopafdeling (eenheid vergeten)",
+    "de juridische dienst",
+    "de verkoopafdeling (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 1,
+   "u": "In een organogram zie je wie aan wie rapporteert. Bij een lijnorganisatie is er één baas per medewerker, bij een lijn-staf helpt de staf met advies zonder bevel, bij een functionele organisatie zijn afdelingen per taak en bij een matrix heeft een medewerker twee leidinggevenden.",
+   "uo": [
+    "Koos je de productieafdeling (verkeerde bewerking)? Dan denk je aan de lijn. De productie voert uit. Zo hoort het: de staf adviseert met specialistische kennis.",
+    "Koos je de inkoopafdeling (eenheid vergeten)? Dan denk je aan de lijn. Inkoop is een uitvoerende afdeling. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: de staf adviseert met specialistische kennis.",
+    "Koos je de verkoopafdeling (andere stap)? Dan denk je aan de lijn. Verkoop is een uitvoerende afdeling. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke afdeling is een voorbeeld van een staf?",
+   "ctx": "Bij een lijn-staforganisatie krijgt de lijn hulp van stafafdelingen met specialisten, zoals een juridische dienst of een afdeling personeelszaken. De staf adviseert, maar heeft geen bevelsbevoegdheid over de lijn. Zo gebruikt de leiding specialistische kennis, maar adviezen kunnen traag zijn."
+  },
+  {
+   "v": "Mag de staf bevelen geven aan de lijn?",
+   "o": [
+    "ja, de staf mag altijd bevelen",
+    "nee, de staf adviseert alleen",
+    "ja, maar alleen over de productie",
+    "ja, als de directeur afwezig is"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "In een organogram zie je wie aan wie rapporteert. Bij een lijnorganisatie is er één baas per medewerker, bij een lijn-staf helpt de staf met advies zonder bevel, bij een functionele organisatie zijn afdelingen per taak en bij een matrix heeft een medewerker twee leidinggevenden.",
+   "uo": [
+    "Koos je ja, de staf mag altijd bevelen? Dan denk je dat de staf bevelsbevoegdheid heeft. Ze adviseert alleen. Zo hoort het: de staf heeft geen bevelsbevoegdheid.",
+    "Klopt: de staf heeft geen bevelsbevoegdheid, dus het antwoord is nee, de staf adviseert alleen.",
+    "Koos je ja, maar alleen over de productie? Dan denk je dat de staf bij productie beslist. Ze adviseert alleen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ja, als de directeur afwezig is? Dan denk je dat de staf kan overnemen. Ze adviseert alleen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Mag de staf bevelen geven aan de lijn?",
+   "ctx": "Bij een lijn-staforganisatie krijgt de lijn hulp van stafafdelingen met specialisten, zoals een juridische dienst of een afdeling personeelszaken. De staf adviseert, maar heeft geen bevelsbevoegdheid over de lijn. Zo gebruikt de leiding specialistische kennis, maar adviezen kunnen traag zijn."
+  },
+  {
+   "v": "Waarom is een functionele indeling efficiënt voor een afdeling?",
+   "o": [
+    "elke medewerker heeft twee bazen (verkeerde bewerking)",
+    "er is geen coördinatie nodig (eenheid vergeten)",
+    "de directeur heeft geen taken (andere stap)",
+    "elke afdeling is gespecialiseerd, wat efficiëntie geeft"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 2,
+   "u": "In een organogram zie je wie aan wie rapporteert. Bij een lijnorganisatie is er één baas per medewerker, bij een lijn-staf helpt de staf met advies zonder bevel, bij een functionele organisatie zijn afdelingen per taak en bij een matrix heeft een medewerker twee leidinggevenden.",
+   "uo": [
+    "Koos je elke medewerker heeft twee bazen (verkeerde bewerking)? Dan denk je aan de matrix. Bij functioneel zijn de afdelingen gespecialiseerd.",
+    "Koos je er is geen coördinatie nodig (eenheid vergeten)? Dan denk je dat samenwerking vanzelf gaat. Coördinatie is juist nodig. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de directeur heeft geen taken (andere stap)? Dan denk je dat de directeur niets doet. Hij coördineert. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: afdelingen richten zich op één taak, dus het antwoord is elke afdeling is gespecialiseerd, wat efficiëntie geeft."
+   ],
+   "uh": "Waarom is een functionele indeling efficiënt voor een afdeling?",
+   "ctx": "Bij een functionele organisatie is het bedrijf verdeeld in afdelingen naar functie: inkoop, productie, verkoop en administratie. Elke afdeling is gespecialiseerd, wat efficiëntie geeft, maar samenwerking tussen de afdelingen vraagt coördinatie."
+  },
+  {
+   "v": "Waar moet de leiding bij een functionele indeling extra op letten?",
+   "o": [
+    "samenwerking tussen afdelingen vraagt coördinatie",
+    "de afdelingen zijn niet gespecialiseerd (verkeerde bewerking)",
+    "er is geen gezagslijn (eenheid vergeten)",
+    "de staf heeft te veel macht (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "In een organogram zie je wie aan wie rapporteert. Bij een lijnorganisatie is er één baas per medewerker, bij een lijn-staf helpt de staf met advies zonder bevel, bij een functionele organisatie zijn afdelingen per taak en bij een matrix heeft een medewerker twee leidinggevenden.",
+   "uo": [
+    "Klopt: afdelingen werken apart, dus het antwoord is samenwerking tussen afdelingen vraagt coördinatie.",
+    "Koos je de afdelingen zijn niet gespecialiseerd (verkeerde bewerking)? Dan denk je dat afdelingen niet specialiseren. Ze zijn juist gespecialiseerd.",
+    "Koos je er is geen gezagslijn (eenheid vergeten)? Dan denk je dat gezag ontbreekt. Er zijn gezagslijnen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de staf heeft te veel macht (andere stap)? Dan denk je aan lijn-staf. Het nadeel is coördinatie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waar moet de leiding bij een functionele indeling extra op letten?",
+   "ctx": "Bij een functionele organisatie is het bedrijf verdeeld in afdelingen naar functie: inkoop, productie, verkoop en administratie. Elke afdeling is gespecialiseerd, wat efficiëntie geeft, maar samenwerking tussen de afdelingen vraagt coördinatie."
+  },
+  {
+   "v": "Waarom is een matrix flexibel?",
+   "o": [
+    "eenheid van bevel (verkeerde bewerking)",
+    "geen overleg nodig (eenheid vergeten)",
+    "flexibele inzet van kennis in projecten",
+    "één baas per medewerker (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 3,
+   "u": "In een organogram zie je wie aan wie rapporteert. Bij een lijnorganisatie is er één baas per medewerker, bij een lijn-staf helpt de staf met advies zonder bevel, bij een functionele organisatie zijn afdelingen per taak en bij een matrix heeft een medewerker twee leidinggevenden.",
+   "uo": [
+    "Koos je eenheid van bevel (verkeerde bewerking)? Dan denk je aan de lijn. Bij de matrix verdwijnt de eenheid van bevel. Zo hoort het: specialisten werken in verschillende projecten.",
+    "Koos je geen overleg nodig (eenheid vergeten)? Dan denk je dat overleg overbodig is. Er is juist veel overleg. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: specialisten werken in verschillende projecten.",
+    "Koos je één baas per medewerker (andere stap)? Dan denk je aan de lijn. Bij de matrix zijn er twee. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is een matrix flexibel?",
+   "ctx": "Bij een matrixorganisatie hebben medewerkers twee leidinggevenden: de afdelingschef en de projectleider. Dat geeft flexibiliteit en gebruik van kennis in projecten, maar kan tot conflicten leiden omdat de eenheid van bevel verdwijnt."
+  },
+  {
+   "v": "Welk risico geeft het werken met twee leidinggevenden?",
+   "o": [
+    "te weinig flexibiliteit (verkeerde bewerking)",
+    "conflicten door twee leidinggevenden",
+    "te weinig gebruik van kennis (eenheid vergeten)",
+    "geen projecten mogelijk (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "In een organogram zie je wie aan wie rapporteert. Bij een lijnorganisatie is er één baas per medewerker, bij een lijn-staf helpt de staf met advies zonder bevel, bij een functionele organisatie zijn afdelingen per taak en bij een matrix heeft een medewerker twee leidinggevenden.",
+   "uo": [
+    "Koos je te weinig flexibiliteit (verkeerde bewerking)? Dan denk je dat de matrix star is. Ze is juist flexibel. Zo hoort het: twee bazen kunnen tegenstrijdige opdrachten geven.",
+    "Klopt: twee bazen kunnen tegenstrijdige opdrachten geven.",
+    "Koos je te weinig gebruik van kennis (eenheid vergeten)? Dan denk je dat kennis onbenut blijft. De matrix benut kennis juist. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je geen projecten mogelijk (andere stap)? Dan denk je dat projecten niet kunnen. Ze zijn juist de kern. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk risico geeft het werken met twee leidinggevenden?",
+   "ctx": "Bij een matrixorganisatie hebben medewerkers twee leidinggevenden: de afdelingschef en de projectleider. Dat geeft flexibiliteit en gebruik van kennis in projecten, maar kan tot conflicten leiden omdat de eenheid van bevel verdwijnt."
+  },
+  {
+   "v": "Welke structuur kiest de kleine bakkerij met 6 medewerkers?",
+   "o": [
+    "een organisatie met een vaste projectstructuur",
+    "een lijn-staforganisatie met veel staf",
+    "een functionele organisatie met zes afdelingen",
+    "een eenvoudige lijnorganisatie"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "In een organogram zie je wie aan wie rapporteert. Bij een lijnorganisatie is er één baas per medewerker, bij een lijn-staf helpt de staf met advies zonder bevel, bij een functionele organisatie zijn afdelingen per taak en bij een matrix heeft een medewerker twee leidinggevenden.",
+   "uo": [
+    "Koos je een organisatie met een vaste projectstructuur? Dan denk je aan grote projecten. Voor 6 medewerkers is een lijn genoeg.",
+    "Koos je een lijn-staforganisatie met veel staf? Dan denk je aan een groot bedrijf. Een kleine bakkerij heeft geen stafafdelingen.",
+    "Koos je een functionele organisatie met zes afdelingen? Dan denk je aan veel afdelingen. Een kleine bakkerij heeft een eenvoudige structuur.",
+    "Klopt: bij een klein bedrijf is één baas genoeg. Dit is de juiste stap in de som."
+   ],
+   "uh": "Welke structuur kiest de kleine bakkerij met 6 medewerkers?",
+   "ctx": "Een kleine bakkerij met 6 medewerkers kiest een eenvoudige lijnorganisatie. Een groot ingenieursbureau met wisselende projecten kiest een matrixorganisatie. Een ziekenhuis heeft specialistische afdelingen en veel stafdiensten. De keuze past bij de grootte, de aard van het werk en de doelstelling."
+  },
+  {
+   "v": "Waarom past een matrixorganisatie bij het ingenieursbureau?",
+   "o": [
+    "de projecten wisselen en kennis moet flexibel worden ingezet",
+    "omdat er maar één project is (verkeerde bewerking)",
+    "omdat een matrix altijd goedkoper is (eenheid vergeten)",
+    "omdat eenheid van bevel belangrijk is (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "In een organogram zie je wie aan wie rapporteert. Bij een lijnorganisatie is er één baas per medewerker, bij een lijn-staf helpt de staf met advies zonder bevel, bij een functionele organisatie zijn afdelingen per taak en bij een matrix heeft een medewerker twee leidinggevenden.",
+   "uo": [
+    "Klopt: de matrix combineert afdeling en project. Dit is de juiste stap in de som.",
+    "Koos je omdat er maar één project is (verkeerde bewerking)? Dan denk je dat er weinig projecten zijn. Er zijn juist wisselende projecten. Zo hoort het: de matrix combineert afdeling en project.",
+    "Koos je omdat een matrix altijd goedkoper is (eenheid vergeten)? Dan denk je aan kosten. Het gaat om flexibele inzet van kennis. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat eenheid van bevel belangrijk is (andere stap)? Dan denk je aan de lijn. De matrix kent twee leidinggevenden. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom past een matrixorganisatie bij het ingenieursbureau?",
+   "ctx": "Een kleine bakkerij met 6 medewerkers kiest een eenvoudige lijnorganisatie. Een groot ingenieursbureau met wisselende projecten kiest een matrixorganisatie. Een ziekenhuis heeft specialistische afdelingen en veel stafdiensten. De keuze past bij de grootte, de aard van het werk en de doelstelling."
+  },
+  {
+   "v": "Waarom heeft een ziekenhuis veel stafdiensten?",
+   "o": [
+    "omdat de staf de patiënten behandelt (verkeerde bewerking)",
+    "omdat het ziekenhuis geen leiding heeft (eenheid vergeten)",
+    "specialistische adviezen zijn nodig voor de afdelingen",
+    "omdat het ziekenhuis een matrix is (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "In een organogram zie je wie aan wie rapporteert. Bij een lijnorganisatie is er één baas per medewerker, bij een lijn-staf helpt de staf met advies zonder bevel, bij een functionele organisatie zijn afdelingen per taak en bij een matrix heeft een medewerker twee leidinggevenden.",
+   "uo": [
+    "Koos je omdat de staf de patiënten behandelt (verkeerde bewerking)? Dan denk je dat de staf behandelt. De staf adviseert de lijn. Zo hoort het: de staf biedt specialistische kennis.",
+    "Koos je omdat het ziekenhuis geen leiding heeft (eenheid vergeten)? Dan denk je dat er geen leiding is. De lijn blijft de leiding. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: de staf biedt specialistische kennis, dus het antwoord is specialistische adviezen zijn nodig voor de afdelingen.",
+    "Koos je omdat het ziekenhuis een matrix is (andere stap)? Dan denk je dat het altijd een matrix is. Staf hoort bij lijn-staf. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom heeft een ziekenhuis veel stafdiensten?",
+   "ctx": "Een kleine bakkerij met 6 medewerkers kiest een eenvoudige lijnorganisatie. Een groot ingenieursbureau met wisselende projecten kiest een matrixorganisatie. Een ziekenhuis heeft specialistische afdelingen en veel stafdiensten. De keuze past bij de grootte, de aard van het werk en de doelstelling."
+  },
+  {
+   "v": "Een lijnorganisatie groeit sterk. Welk probleem ontstaat?",
+   "o": [
+    "medewerkers krijgen twee bazen",
+    "de leiding wordt overbelast",
+    "de gezagslijn verdwijnt",
+    "de staf neemt de leiding over"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "In een organogram zie je wie aan wie rapporteert. Bij een lijnorganisatie is er één baas per medewerker, bij een lijn-staf helpt de staf met advies zonder bevel, bij een functionele organisatie zijn afdelingen per taak en bij een matrix heeft een medewerker twee leidinggevenden.",
+   "uo": [
+    "Koos je medewerkers krijgen twee bazen? Dan denk je aan de matrix. Bij lijn blijft het één baas. Zo hoort het: de leiding krijgt te veel taken.",
+    "Klopt: de leiding krijgt te veel taken, dus het antwoord is de leiding wordt overbelast.",
+    "Koos je de gezagslijn verdwijnt? Dan denk je dat de lijn verdwijnt. Ze blijft bestaan. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de staf neemt de leiding over? Dan denk je aan de staf. De lijn blijft leiden. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een lijnorganisatie groeit sterk. Welk probleem ontstaat?",
+   "ctx": "Bij een lijnorganisatie loopt één gezagslijn van de directie naar de medewerkers. Iedere medewerker heeft één baas, dat heet eenheid van bevel. Dat is duidelijk en snel, maar de leiding krijgt veel taken en kan overbelast raken, zeker bij een groeiende organisatie."
+  },
+  {
+   "v": "Een medewerker krijgt opdrachten van de hoofden inkoop en productie. Welk principe wordt geschonden?",
+   "o": [
+    "span of control (verkeerde bewerking)",
+    "delegeren (eenheid vergeten)",
+    "centralisatie (andere stap)",
+    "eenheid van bevel"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "In een organogram zie je wie aan wie rapporteert. Bij een lijnorganisatie is er één baas per medewerker, bij een lijn-staf helpt de staf met advies zonder bevel, bij een functionele organisatie zijn afdelingen per taak en bij een matrix heeft een medewerker twee leidinggevenden.",
+   "uo": [
+    "Koos je span of control (verkeerde bewerking)? Dan denk je aan het aantal medewerkers per baas. Het gaat om twee bazen. Zo hoort het: een medewerker heeft maar één baas.",
+    "Koos je delegeren (eenheid vergeten)? Dan denk je aan het overdragen van taken. Het gaat om twee bazen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je centralisatie (andere stap)? Dan denk je aan beslissingen bovenaan. Het gaat om twee bazen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: een medewerker heeft maar één baas, dus het antwoord is eenheid van bevel."
+   ],
+   "uh": "Een medewerker krijgt opdrachten van de hoofden inkoop en productie. Welk principe wordt geschonden?",
+   "ctx": "Fietsfabriek Wielen bv heeft een directeur. Onder hem werken drie afdelingshoofden: inkoop, productie en verkoop. Productie heeft twee teamleiders en tien medewerkers, inkoop heeft vijf medewerkers en verkoop heeft zes medewerkers. Het organogram toont wie aan wie rapporteert en hoeveel lagen er zijn."
+  },
+  {
+   "v": "Een jurist uit de staf geeft een afdeling opdrachten. Wat is er mis?",
+   "o": [
+    "de staf heeft geen bevelsbevoegdheid, alleen advies",
+    "niets, de jurist is een specialist (verkeerde bewerking)",
+    "de afdeling moet de jurist als hoofd erkennen (eenheid vergeten)",
+    "de jurist is geen medewerker (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 1,
+   "u": "In een organogram zie je wie aan wie rapporteert. Bij een lijnorganisatie is er één baas per medewerker, bij een lijn-staf helpt de staf met advies zonder bevel, bij een functionele organisatie zijn afdelingen per taak en bij een matrix heeft een medewerker twee leidinggevenden.",
+   "uo": [
+    "Klopt: de lijn geeft opdrachten, dus het antwoord is de staf heeft geen bevelsbevoegdheid, alleen advies.",
+    "Koos je niets, de jurist is een specialist (verkeerde bewerking)? Dan denk je dat een specialist bevelen mag geven. De staf adviseert. Zo hoort het: de lijn geeft opdrachten.",
+    "Koos je de afdeling moet de jurist als hoofd erkennen (eenheid vergeten)? Dan denk je dat de staf leiding heeft. Ze adviseert. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de jurist is geen medewerker (andere stap)? Dan denk je dat de jurist niet bij de organisatie hoort. Hij is staf, zonder bevel."
+   ],
+   "uh": "Een jurist uit de staf geeft een afdeling opdrachten. Wat is er mis?",
+   "ctx": "Bij een lijn-staforganisatie krijgt de lijn hulp van stafafdelingen met specialisten, zoals een juridische dienst of een afdeling personeelszaken. De staf adviseert, maar heeft geen bevelsbevoegdheid over de lijn. Zo gebruikt de leiding specialistische kennis, maar adviezen kunnen traag zijn."
+  },
+  {
+   "v": "Een medewerker in een matrixorganisatie krijgt tegenstrijdige opdrachten. Waardoor komt dat?",
+   "o": [
+    "omdat de organisatie een lijnorganisatie is",
+    "omdat de staf bevelen geeft",
+    "hij heeft twee leidinggevenden",
+    "omdat er geen organogram is"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "In een organogram zie je wie aan wie rapporteert. Bij een lijnorganisatie is er één baas per medewerker, bij een lijn-staf helpt de staf met advies zonder bevel, bij een functionele organisatie zijn afdelingen per taak en bij een matrix heeft een medewerker twee leidinggevenden.",
+   "uo": [
+    "Koos je omdat de organisatie een lijnorganisatie is? Dan denk je dat dit bij lijn voorkomt. Daar is één baas. Zo hoort het: de matrix kent twee bazen.",
+    "Koos je omdat de staf bevelen geeft? Dan denk je aan de staf. Het komt door twee leidinggevenden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: de matrix kent twee bazen, dus het antwoord is hij heeft twee leidinggevenden.",
+    "Koos je omdat er geen organogram is? Dan denk je dat het organogram ontbreekt. Het komt door twee bazen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een medewerker in een matrixorganisatie krijgt tegenstrijdige opdrachten. Waardoor komt dat?",
+   "ctx": "Bij een matrixorganisatie hebben medewerkers twee leidinggevenden: de afdelingschef en de projectleider. Dat geeft flexibiliteit en gebruik van kennis in projecten, maar kan tot conflicten leiden omdat de eenheid van bevel verdwijnt."
+  },
+  {
+   "v": "Hoeveel hiërarchische lagen telt de productieafdeling van directeur tot medewerker?",
+   "o": [
+    "3 (verkeerde bewerking)",
+    "4",
+    "5 (eenheid vergeten)",
+    "2 (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 0,
+   "u": "In een organogram zie je wie aan wie rapporteert. Bij een lijnorganisatie is er één baas per medewerker, bij een lijn-staf helpt de staf met advies zonder bevel, bij een functionele organisatie zijn afdelingen per taak en bij een matrix heeft een medewerker twee leidinggevenden.",
+   "uo": [
+    "Koos je 3 (verkeerde bewerking)? Dan vergeet je een laag. Er zijn directeur, hoofd, teamleider en medewerker. Zo hoort het: directeur, afdelingshoofd, teamleider, medewerker.",
+    "Klopt: directeur, afdelingshoofd, teamleider, medewerker.",
+    "Koos je 5 (eenheid vergeten)? Dan tel je een laag te veel. Het zijn vier lagen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 2 (andere stap)? Dan tel je alleen directeur en medewerker. Het zijn vier lagen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel hiërarchische lagen telt de productieafdeling van directeur tot medewerker?",
+   "ctx": "Fietsfabriek Wielen bv heeft een directeur. Onder hem werken drie afdelingshoofden: inkoop, productie en verkoop. Productie heeft twee teamleiders en tien medewerkers, inkoop heeft vijf medewerkers en verkoop heeft zes medewerkers. Het organogram toont wie aan wie rapporteert en hoeveel lagen er zijn."
+  },
+  {
+   "v": "Waarom geeft een functionele indeling efficiëntie?",
+   "o": [
+    "omdat er geen coördinatie nodig is (verkeerde bewerking)",
+    "omdat elke medewerker alles doet (eenheid vergeten)",
+    "omdat er minder afdelingen zijn (andere stap)",
+    "elke afdeling specialiseert zich in één taak"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "In een organogram zie je wie aan wie rapporteert. Bij een lijnorganisatie is er één baas per medewerker, bij een lijn-staf helpt de staf met advies zonder bevel, bij een functionele organisatie zijn afdelingen per taak en bij een matrix heeft een medewerker twee leidinggevenden.",
+   "uo": [
+    "Koos je omdat er geen coördinatie nodig is (verkeerde bewerking)? Dan denk je dat samenwerking vanzelf gaat. Coördinatie blijft nodig. Zo hoort het: specialisatie geeft meer vaardigheid.",
+    "Koos je omdat elke medewerker alles doet (eenheid vergeten)? Dan denk je aan een generalist. Specialisatie geeft efficiëntie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat er minder afdelingen zijn (andere stap)? Dan denk je dat het aantal afdelingen uitmaakt. Specialisatie geeft efficiëntie.",
+    "Klopt: specialisatie geeft meer vaardigheid, dus het antwoord is elke afdeling specialiseert zich in één taak."
+   ],
+   "uh": "Waarom geeft een functionele indeling efficiëntie?",
+   "ctx": "Bij een functionele organisatie is het bedrijf verdeeld in afdelingen naar functie: inkoop, productie, verkoop en administratie. Elke afdeling is gespecialiseerd, wat efficiëntie geeft, maar samenwerking tussen de afdelingen vraagt coördinatie."
+  },
+  {
+   "v": "Waarom past een matrixorganisatie niet bij de kleine bakkerij?",
+   "o": [
+    "er zijn te weinig projecten en extra overleg heeft geen nut",
+    "omdat een bakkerij geen medewerkers heeft",
+    "omdat een matrix verboden is voor kleine bedrijven",
+    "omdat een matrix altijd te goedkoop is"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "In een organogram zie je wie aan wie rapporteert. Bij een lijnorganisatie is er één baas per medewerker, bij een lijn-staf helpt de staf met advies zonder bevel, bij een functionele organisatie zijn afdelingen per taak en bij een matrix heeft een medewerker twee leidinggevenden.",
+   "uo": [
+    "Klopt: een kleine zaak heeft een eenvoudige structuur nodig.",
+    "Koos je omdat een bakkerij geen medewerkers heeft? Dan denk je dat er geen personeel is. Er zijn zes medewerkers. Zo hoort het: een kleine zaak heeft een eenvoudige structuur nodig.",
+    "Koos je omdat een matrix verboden is voor kleine bedrijven? Dan denk je aan een regel. Het gaat om nut. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat een matrix altijd te goedkoop is? Dan denk je aan kosten. Het gaat om nut en eenvoud. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom past een matrixorganisatie niet bij de kleine bakkerij?",
+   "ctx": "Een kleine bakkerij met 6 medewerkers kiest een eenvoudige lijnorganisatie. Een groot ingenieursbureau met wisselende projecten kiest een matrixorganisatie. Een ziekenhuis heeft specialistische afdelingen en veel stafdiensten. De keuze past bij de grootte, de aard van het werk en de doelstelling."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Fietsfabriek Wielen bv heeft een directeur met drie afdelingshoofden voor inkoop, productie en verkoop. Productie heeft twee teamleiders en tien medewerkers, inkoop vijf en verkoop zes medewerkers. Een leerling leest het organogram en bepaalt het totaal.",
+   "v": "Bereken het aantal medewerkers in totaal en noem het aantal lagen bij productie.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Totaal 1 + 3 + 2 + 10 + 5 + 6 = 27 (1p). Productie heeft vier lagen (1p). Directeur, hoofd, teamleider en medewerker (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een lijnorganisatie kent één gezagslijn en een lijn-staforganisatie voegt staf toe. Een directeur twijfelt tussen beide en vraagt een leerling een voordeel en een nadeel van een lijnorganisatie te noemen.",
+   "v": "Noem een voordeel en een nadeel van een lijnorganisatie.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Voordeel: duidelijke gezagslijnen en snelle besluiten (1p). Nadeel: de leiding kan overbelast raken (1p). Eenheid van bevel: één baas per medewerker (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een ziekenhuis heeft specialistische afdelingen en veel stafdiensten, zoals een juridische dienst. Een leerling legt uit wat de rol van de staf is en wat de staf wel en niet mag.",
+   "v": "Beschrijf de rol van de staf in een lijn-staforganisatie.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "De staf adviseert met specialistische kennis (1p). De staf heeft geen bevelsbevoegdheid (1p). De lijn blijft leiding geven en beslissen (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een groot ingenieursbureau werkt met wisselende projecten waarin specialisten uit verschillende afdelingen samenwerken. De directeur overweegt een matrixorganisatie en wil de voor- en nadelen weten.",
+   "v": "Noem een voordeel en een nadeel van een matrixorganisatie.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Voordeel: flexibele inzet van kennis in projecten (1p). Nadeel: twee leidinggevenden kunnen tot conflicten leiden (1p). De eenheid van bevel verdwijnt (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een kleine bakkerij met 6 medewerkers, een groot ingenieursbureau en een ziekenhuis kiezen elk een eigen organisatiestructuur die past bij hun grootte en doel. Een leerling legt de keuze uit voor de bakkerij en het ingenieursbureau.",
+   "v": "Kies een structuur voor de bakkerij en het ingenieursbureau en onderbouw.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Bakkerij: eenvoudige lijnorganisatie omdat het klein is (1p). Ingenieursbureau: matrix omdat de projecten wisselen (1p). De structuur past bij grootte, werk en doelstelling (1p)."
+  }
+ ]
+}

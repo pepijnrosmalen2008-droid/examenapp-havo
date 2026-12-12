@@ -3884,7 +3884,30 @@ var VAKKEN = [
     "nSv": 141,
     "nOe": 3,
     "nBeg": 31,
-    "hasSam": true
+    "hasSam": true,
+    "leerdoelen": [
+     {
+      "id": "C1",
+      "lo": "be.C.1",
+      "gs": 2,
+      "naam": "Organisatiestructuren lezen: lijn, lijn-staf, functioneel en matrix",
+      "beschrijving": "Je leest een organogram, onderscheidt de lijn-, lijn-staf-, functionele en matrixorganisatie, noemt voor- en nadelen van elke structuur en kiest de structuur die bij een organisatie past.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Het organogram lezen",
+       "Lijn en lijn-staf",
+       "Functionele organisatie",
+       "Matrixorganisatie",
+       "Een structuur kiezen"
+      ],
+      "nSv": 27,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
+     }
+    ]
    },
    {
     "id": "D",
