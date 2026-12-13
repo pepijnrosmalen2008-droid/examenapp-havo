@@ -1,0 +1,682 @@
+{
+ "id": "C4",
+ "lo": "be.C.4",
+ "gs": 2,
+ "naam": "Personeelsbehoefte, werven en selecteren",
+ "beschrijving": "Je bepaalt de personeelsbehoefte, beschrijft de stappen van werven en selecteren en berekent de wervingskosten.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Personeelsbehoefte",
+  "Functieprofiel en vacature",
+  "Werven: intern en extern",
+  "Selecteren",
+  "Kosten van werven"
+ ],
+ "sam": "De personeelsbehoefte volgt uit de verwachte productie, het bestand en het verloop. Een functieprofiel beschrijft taken en eisen en een vacature is de open plek. Intern werven is goedkoper, extern werven geeft nieuwe kennis. Bij het selecteren worden de kandidaten getoetst aan de selectiecriteria via brieven, gesprekken, tests en referenties. De wervingskosten bestaan uit advertenties, uren en reiskosten.",
+ "begrippen": [
+  {
+   "t": "Personeelsbehoefte",
+   "d": "Het aantal en de kwaliteit van de medewerkers die een organisatie nodig heeft."
+  },
+  {
+   "t": "Functieprofiel",
+   "d": "Beschrijving van taken, verantwoordelijkheden en benodigde kwaliteiten van een functie."
+  },
+  {
+   "t": "Vacature",
+   "d": "Een open plek in de organisatie die ingevuld moet worden."
+  },
+  {
+   "t": "Werven",
+   "d": "Kandidaten zoeken voor een vacature."
+  },
+  {
+   "t": "Intern werven",
+   "d": "Kandidaten zoeken binnen het eigen bedrijf."
+  },
+  {
+   "t": "Extern werven",
+   "d": "Kandidaten zoeken buiten het bedrijf."
+  },
+  {
+   "t": "Selecteren",
+   "d": "Uit de kandidaten de beste kiezen."
+  },
+  {
+   "t": "Selectiecriteria",
+   "d": "De eisen waaraan een kandidaat wordt getoetst."
+  },
+  {
+   "t": "Referentie",
+   "d": "Informatie over een kandidaat van een vorige werkgever."
+  },
+  {
+   "t": "Assessment",
+   "d": "Test van vaardigheden in een praktijksituatie."
+  },
+  {
+   "t": "Wervingskosten",
+   "d": "De kosten van advertenties, uren en reizen bij het werven."
+  },
+  {
+   "t": "Tekort aan personeel",
+   "d": "De behoefte is groter dan het huidige bestand."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Welke omschrijving past bij de personeelsbehoefte van een organisatie?",
+   "o": [
+    "het aantal klanten dat het bedrijf heeft (verkeerde bewerking)",
+    "het aantal en de kwaliteiten van de medewerkers die nodig zijn",
+    "het totale salaris dat betaald wordt (eenheid vergeten)",
+    "het aantal vacatures bij andere bedrijven (andere stap)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Eerst bepaal je hoeveel mensen met welke kwaliteiten nodig zijn, dan werf je kandidaten en tot slot selecteer je de beste. Intern werven is goedkoper, extern werven brengt nieuwe kennis.",
+   "uo": [
+    "Koos je het aantal klanten dat het bedrijf heeft (verkeerde bewerking)? Dan denk je aan de afzet. De behoefte gaat over benodigd personeel. Zo hoort het: dit is de definitie.",
+    "Klopt: dit is de definitie, dus het antwoord is het aantal en de kwaliteiten van de medewerkers die nodig zijn.",
+    "Koos je het totale salaris dat betaald wordt (eenheid vergeten)? Dan denk je aan de loonkosten. De behoefte gaat over het aantal en de kwaliteit van medewerkers.",
+    "Koos je het aantal vacatures bij andere bedrijven (andere stap)? Dan kijk je naar andere organisaties. Het gaat om de eigen organisatie."
+   ],
+   "uh": "Welke omschrijving past bij de personeelsbehoefte van een organisatie?"
+  },
+  {
+   "v": "Waarvan hangt de personeelsbehoefte vooral af?",
+   "o": [
+    "de kleur van het bedrijfslogo",
+    "het aantal parkeerplaatsen",
+    "de prijs van grondstoffen alleen",
+    "de verwachte productie of omzet"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Eerst bepaal je hoeveel mensen met welke kwaliteiten nodig zijn, dan werf je kandidaten en tot slot selecteer je de beste. Intern werven is goedkoper, extern werven brengt nieuwe kennis.",
+   "uo": [
+    "Koos je de kleur van het bedrijfslogo? Dan is dit niet van invloed. De behoefte hangt van de werkzaamheden af. Zo hoort het: meer productie vraagt vaak meer personeel.",
+    "Koos je het aantal parkeerplaatsen? Dan heef je dat geen relatie. De behoefte volgt uit de verwachte productie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de prijs van grondstoffen alleen? Dan is dat niet het bepalende. Het gaat om de benodigde arbeid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: meer productie vraagt vaak meer personeel. Dit is de juiste stap in de som."
+   ],
+   "uh": "Waarvan hangt de personeelsbehoefte vooral af?"
+  },
+  {
+   "v": "Welke informatie vind je in een functieprofiel?",
+   "o": [
+    "taken, verantwoordelijkheden en benodigde kwaliteiten van een functie",
+    "het salaris van alle medewerkers (verkeerde bewerking)",
+    "de winst van de afdeling (eenheid vergeten)",
+    "de organisatiestructuur van het bedrijf (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Eerst bepaal je hoeveel mensen met welke kwaliteiten nodig zijn, dan werf je kandidaten en tot slot selecteer je de beste. Intern werven is goedkoper, extern werven brengt nieuwe kennis.",
+   "uo": [
+    "Klopt: dit is het doel van het functieprofiel, dus het antwoord is taken, verantwoordelijkheden en benodigde kwaliteiten van een functie.",
+    "Koos je het salaris van alle medewerkers (verkeerde bewerking)? Dan denk je aan de loonlijst. Een functieprofiel beschrijft één functie. Zo hoort het: dit is het doel van het functieprofiel.",
+    "Koos je de winst van de afdeling (eenheid vergeten)? Dan denk je aan de resultaten. Het gaat om de functie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de organisatiestructuur van het bedrijf (andere stap)? Dan denk je aan het organigram. Een functieprofiel beschrijft één functie."
+   ],
+   "uh": "Welke informatie vind je in een functieprofiel?"
+  },
+  {
+   "v": "Hoe heet het werven van kandidaten binnen het eigen bedrijf?",
+   "o": [
+    "extern werven (verkeerde bewerking)",
+    "selecteren (eenheid vergeten)",
+    "intern werven",
+    "outsourcen (andere stap)"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 2,
+   "u": "Eerst bepaal je hoeveel mensen met welke kwaliteiten nodig zijn, dan werf je kandidaten en tot slot selecteer je de beste. Intern werven is goedkoper, extern werven brengt nieuwe kennis.",
+   "uo": [
+    "Koos je extern werven (verkeerde bewerking)? Dan denk je aan buiten het bedrijf. Binnen het bedrijf is intern. Zo hoort het: binnen het bedrijf zoeken is intern.",
+    "Koos je selecteren (eenheid vergeten)? Dan denk je aan kiezen. Zoeken binnen het bedrijf is intern werven. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: binnen het bedrijf zoeken is intern, dus het antwoord is intern werven.",
+    "Koos je outsourcen (andere stap)? Dan denk je aan uitbesteden. Zoeken binnen het bedrijf is intern werven. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe heet het werven van kandidaten binnen het eigen bedrijf?"
+  },
+  {
+   "v": "Welke wervingsvorm gebruikt een bedrijf met een advertentie in een krant?",
+   "o": [
+    "intern werven (verkeerde bewerking)",
+    "extern werven",
+    "promotie (eenheid vergeten)",
+    "overplaatsing (andere stap)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 2,
+   "u": "Eerst bepaal je hoeveel mensen met welke kwaliteiten nodig zijn, dan werf je kandidaten en tot slot selecteer je de beste. Intern werven is goedkoper, extern werven brengt nieuwe kennis.",
+   "uo": [
+    "Koos je intern werven (verkeerde bewerking)? Dan denk je aan het eigen personeel. Een krant bereikt mensen buiten het bedrijf. Zo hoort het: een advertentie bereikt mensen buiten het bedrijf.",
+    "Klopt: een advertentie bereikt mensen buiten het bedrijf.",
+    "Koos je promotie (eenheid vergeten)? Dan denk je aan doorstroming. Een krant is extern werven. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je overplaatsing (andere stap)? Dan denk je aan verplaatsing binnen het bedrijf. Een krant is extern werven. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke wervingsvorm gebruikt een bedrijf met een advertentie in een krant?"
+  },
+  {
+   "v": "Waaraan worden kandidaten getoetst bij het selecteren?",
+   "o": [
+    "de tijden waarop gesprekken plaatsvinden (verkeerde bewerking)",
+    "de kosten van de advertentie (eenheid vergeten)",
+    "het aantal kandidaten (andere stap)",
+    "de eisen uit het functieprofiel waaraan kandidaten worden getoetst"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 3,
+   "u": "Eerst bepaal je hoeveel mensen met welke kwaliteiten nodig zijn, dan werf je kandidaten en tot slot selecteer je de beste. Intern werven is goedkoper, extern werven brengt nieuwe kennis.",
+   "uo": [
+    "Koos je de tijden waarop gesprekken plaatsvinden (verkeerde bewerking)? Dan denk je aan planning. Criteria zijn de eisen. Zo hoort het: ze komen uit het functieprofiel.",
+    "Koos je de kosten van de advertentie (eenheid vergeten)? Dan denk je aan de wervingskosten. Criteria zijn de eisen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het aantal kandidaten (andere stap)? Dan denk je aan de reacties. Criteria zijn de eisen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: ze komen uit het functieprofiel, dus het antwoord is de eisen uit het functieprofiel waaraan kandidaten worden getoetst."
+   ],
+   "uh": "Waaraan worden kandidaten getoetst bij het selecteren?"
+  },
+  {
+   "v": "Waarvoor navraagt een organisatie referenties van een kandidaat?",
+   "o": [
+    "om gegevens van een vorige werkgever te controleren",
+    "om het salaris vast te stellen (verkeerde bewerking)",
+    "om de advertentie te schrijven (eenheid vergeten)",
+    "om de personeelsbehoefte te bepalen (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 3,
+   "u": "Eerst bepaal je hoeveel mensen met welke kwaliteiten nodig zijn, dan werf je kandidaten en tot slot selecteer je de beste. Intern werven is goedkoper, extern werven brengt nieuwe kennis.",
+   "uo": [
+    "Klopt: een referentie checkt het verleden, dus het antwoord is om gegevens van een vorige werkgever te controleren.",
+    "Koos je om het salaris vast te stellen (verkeerde bewerking)? Dan denk je aan onderhandelen. Referenties checken het verleden. Zo hoort het: een referentie checkt het verleden.",
+    "Koos je om de advertentie te schrijven (eenheid vergeten)? Dan denk je aan werven. Referenties horen bij selecteren. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je om de personeelsbehoefte te bepalen (andere stap)? Dan denk je aan de planning. Referenties horen bij selecteren. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarvoor navraagt een organisatie referenties van een kandidaat?"
+  },
+  {
+   "v": "Een bedrijf verwacht meer productie en heeft 5 mensen te weinig. Hoe heet dit?",
+   "o": [
+    "een overschot aan personeel",
+    "een gelijke bezetting",
+    "een tekort aan personeel",
+    "een hoog verloop"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Eerst bepaal je hoeveel mensen met welke kwaliteiten nodig zijn, dan werf je kandidaten en tot slot selecteer je de beste. Intern werven is goedkoper, extern werven brengt nieuwe kennis.",
+   "uo": [
+    "Koos je een overschot aan personeel? Dan denk je aan het omgekeerde. Te weinig mensen is een tekort. Zo hoort het: de behoefte is groter dan het bestand.",
+    "Koos je een gelijke bezetting? Dan denk je aan evenwicht. Er missen mensen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: de behoefte is groter dan het bestand, dus het antwoord is een tekort aan personeel.",
+    "Koos je een hoog verloop? Dan denk je aan vertrek. Het gaat om het verschil met de behoefte. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een bedrijf verwacht meer productie en heeft 5 mensen te weinig. Hoe heet dit?",
+   "ctx": "De personeelsbehoefte is het aantal medewerkers en de kwaliteiten die een organisatie nodig heeft om de doelen te halen. De behoefte hangt af van de verwachte productie of omzet, het huidige personeelsbestand en het verloop. Is de behoefte groter dan het bestand, dan ontstaat een tekort en moet er worden geworven."
+  },
+  {
+   "v": "Welk gevolg heeft een tekort aan personeel voor de organisatie?",
+   "o": [
+    "er moet worden ontslagen",
+    "er moet worden geworven",
+    "het salaris moet omlaag",
+    "de productie neemt automatisch toe"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Eerst bepaal je hoeveel mensen met welke kwaliteiten nodig zijn, dan werf je kandidaten en tot slot selecteer je de beste. Intern werven is goedkoper, extern werven brengt nieuwe kennis.",
+   "uo": [
+    "Koos je er moet worden ontslagen? Dan denk je aan een overschot. Bij een tekort wordt geworven. Zo hoort het: er moeten extra mensen komen.",
+    "Klopt: er moeten extra mensen komen, dus het antwoord is er moet worden geworven.",
+    "Koos je het salaris moet omlaag? Dan denk je aan kosten bezuinigen. Een tekort vraagt werving. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de productie neemt automatisch toe? Dan denk je aan het omgekeerde. Een tekort remt de productie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk gevolg heeft een tekort aan personeel voor de organisatie?",
+   "ctx": "De personeelsbehoefte is het aantal medewerkers en de kwaliteiten die een organisatie nodig heeft om de doelen te halen. De behoefte hangt af van de verwachte productie of omzet, het huidige personeelsbestand en het verloop. Is de behoefte groter dan het bestand, dan ontstaat een tekort en moet er worden geworven."
+  },
+  {
+   "v": "Welk onderdeel hoort niet in een functieprofiel maar in een vacaturetekst?",
+   "o": [
+    "de taken van de functie (verkeerde bewerking)",
+    "de benodigde vaardigheden (eenheid vergeten)",
+    "de verantwoordelijkheden (andere stap)",
+    "de manier waarop je kunt reageren"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Eerst bepaal je hoeveel mensen met welke kwaliteiten nodig zijn, dan werf je kandidaten en tot slot selecteer je de beste. Intern werven is goedkoper, extern werven brengt nieuwe kennis.",
+   "uo": [
+    "Koos je de taken van de functie (verkeerde bewerking)? Dan hoor je in het profiel. De reactiewijze hoort in de vacature. Zo hoort het: de reactiewijze staat in de vacature.",
+    "Koos je de benodigde vaardigheden (eenheid vergeten)? Dan hoor je in het profiel. De reactiewijze hoort in de vacature. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de verantwoordelijkheden (andere stap)? Dan hoor je in het profiel. De reactiewijze hoort in de vacature. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: de reactiewijze staat in de vacature, dus het antwoord is de manier waarop je kunt reageren."
+   ],
+   "uh": "Welk onderdeel hoort niet in een functieprofiel maar in een vacaturetekst?",
+   "ctx": "Een functieprofiel beschrijft de taken, verantwoordelijkheden en benodigde kennis, vaardigheden en ervaring van een functie. Een vacature is de open plek die de organisatie wil invullen. De vacaturetekst bevat meestal de functie, de eisen, de arbeidsvoorwaarden en de manier van reageren."
+  },
+  {
+   "v": "Welk voordeel heeft intern werven?",
+   "o": [
+    "het is goedkoper en de kandidaat kent het bedrijf",
+    "het brengt altijd nieuwe kennis mee (verkeerde bewerking)",
+    "het kost meer dan extern werven (eenheid vergeten)",
+    "het is alleen mogelijk via een bureau (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Eerst bepaal je hoeveel mensen met welke kwaliteiten nodig zijn, dan werf je kandidaten en tot slot selecteer je de beste. Intern werven is goedkoper, extern werven brengt nieuwe kennis.",
+   "uo": [
+    "Klopt: dit zijn voordelen van intern werven, dus het antwoord is het is goedkoper en de kandidaat kent het bedrijf.",
+    "Koos je het brengt altijd nieuwe kennis mee (verkeerde bewerking)? Dan denk je aan extern werven. Intern is goedkoper. Zo hoort het: dit zijn voordelen van intern werven.",
+    "Koos je het kost meer dan extern werven (eenheid vergeten)? Dan denk je aan het omgekeerde. Intern werven is goedkoper. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het is alleen mogelijk via een bureau (andere stap)? Dan denk je aan extern werven. Intern werf je zelf. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk voordeel heeft intern werven?",
+   "ctx": "Bij intern werven zoekt de organisatie kandidaten binnen het eigen bedrijf, bijvoorbeeld via promotie of overplaatsing. Dat is goedkoper en de kandidaat kent het bedrijf al. Bij extern werven zoekt men buiten het bedrijf, via een advertentie, uitzendbureau of werving en selectiebureau. Dat geeft nieuwe kennis, maar kost meer en inwerken duurt langer."
+  },
+  {
+   "v": "Welk nadeel heeft extern werven?",
+   "o": [
+    "de kandidaat kent het bedrijf al (verkeerde bewerking)",
+    "er is geen keuze aan kandidaten (eenheid vergeten)",
+    "het kost meer en inwerken duurt langer",
+    "er komt geen nieuwe kennis binnen (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Eerst bepaal je hoeveel mensen met welke kwaliteiten nodig zijn, dan werf je kandidaten en tot slot selecteer je de beste. Intern werven is goedkoper, extern werven brengt nieuwe kennis.",
+   "uo": [
+    "Koos je de kandidaat kent het bedrijf al (verkeerde bewerking)? Dan denk je aan intern werven. Extern is de kandidaat nieuw. Zo hoort het: nieuwe mensen kennen het bedrijf nog niet.",
+    "Koos je er is geen keuze aan kandidaten (eenheid vergeten)? Dan denk je aan het omgekeerde. Extern is de keuze groter. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: nieuwe mensen kennen het bedrijf nog niet. Dit is de juiste stap in de som.",
+    "Koos je er komt geen nieuwe kennis binnen (andere stap)? Dan denk je aan intern. Extern geeft juist nieuwe kennis. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk nadeel heeft extern werven?",
+   "ctx": "Bij intern werven zoekt de organisatie kandidaten binnen het eigen bedrijf, bijvoorbeeld via promotie of overplaatsing. Dat is goedkoper en de kandidaat kent het bedrijf al. Bij extern werven zoekt men buiten het bedrijf, via een advertentie, uitzendbureau of werving en selectiebureau. Dat geeft nieuwe kennis, maar kost meer en inwerken duurt langer."
+  },
+  {
+   "v": "Welke stap hoort bij het selecteren?",
+   "o": [
+    "de vacature plaatsen (verkeerde bewerking)",
+    "gesprekken voeren en referenties navragen",
+    "de personeelsbehoefte berekenen (eenheid vergeten)",
+    "een advertentie in de krant zetten (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Eerst bepaal je hoeveel mensen met welke kwaliteiten nodig zijn, dan werf je kandidaten en tot slot selecteer je de beste. Intern werven is goedkoper, extern werven brengt nieuwe kennis.",
+   "uo": [
+    "Koos je de vacature plaatsen (verkeerde bewerking)? Dan denk je aan werven. Plaatsen is werven. Zo hoort het: selecteren is kiezen uit kandidaten.",
+    "Klopt: selecteren is kiezen uit kandidaten, dus het antwoord is gesprekken voeren en referenties navragen.",
+    "Koos je de personeelsbehoefte berekenen (eenheid vergeten)? Dan denk je aan de planning. Dat gaat vooraf. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een advertentie in de krant zetten (andere stap)? Dan denk je aan werven. Een advertentie is werven. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke stap hoort bij het selecteren?",
+   "ctx": "Bij het selecteren kiest de organisatie uit de kandidaten de beste. De stappen zijn: brieven en cv’s beoordelen, gesprekken voeren, eventueel een test of assessment doen en referenties navragen. Selectiecriteria zijn de eisen uit het functieprofiel. De organisatie kiest de kandidaat die daar het best bij past."
+  },
+  {
+   "v": "Waarom gebruikt een organisatie selectiecriteria?",
+   "o": [
+    "om de salariskosten te verlagen (verkeerde bewerking)",
+    "om de vacature langer open te houden (eenheid vergeten)",
+    "om het aantal kandidaten te vergroten (andere stap)",
+    "om kandidaten objectief met elkaar te kunnen vergelijken"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Eerst bepaal je hoeveel mensen met welke kwaliteiten nodig zijn, dan werf je kandidaten en tot slot selecteer je de beste. Intern werven is goedkoper, extern werven brengt nieuwe kennis.",
+   "uo": [
+    "Koos je om de salariskosten te verlagen (verkeerde bewerking)? Dan denk je aan bezuinigen. Criteria gaan over de geschiktheid. Zo hoort het: criteria geven een gemeenschappelijke maat.",
+    "Koos je om de vacature langer open te houden (eenheid vergeten)? Dan denk je aan uitstel. Criteria gaan over de geschiktheid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je om het aantal kandidaten te vergroten (andere stap)? Dan denk je aan werving. Criteria beperken juist. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: criteria geven een gemeenschappelijke maat. Dit is de juiste stap in de som."
+   ],
+   "uh": "Waarom gebruikt een organisatie selectiecriteria?",
+   "ctx": "Bij het selecteren kiest de organisatie uit de kandidaten de beste. De stappen zijn: brieven en cv’s beoordelen, gesprekken voeren, eventueel een test of assessment doen en referenties navragen. Selectiecriteria zijn de eisen uit het functieprofiel. De organisatie kiest de kandidaat die daar het best bij past."
+  },
+  {
+   "v": "Bereken de kosten van 30 uur personeelszaken à 40 euro.",
+   "o": [
+    "1 200 euro",
+    "70 euro",
+    "120 euro",
+    "12 000 euro"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "Eerst bepaal je hoeveel mensen met welke kwaliteiten nodig zijn, dan werf je kandidaten en tot slot selecteer je de beste. Intern werven is goedkoper, extern werven brengt nieuwe kennis.",
+   "uo": [
+    "Klopt: 30 · 40 = 1 200, dus het antwoord is 1 200 euro.",
+    "Koos je 70 euro? Dan tel je uren en tarief op. Vermenigvuldig ze. Zo hoort het: 30 · 40 = 1 200.",
+    "Koos je 120 euro? Dan vermenigvuldig je met 4 in plaats van 40. 30 · 40 = 1 200. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 12 000 euro? Dan voeg je een nul toe. 30 · 40 = 1 200. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bereken de kosten van 30 uur personeelszaken à 40 euro.",
+   "ctx": "Bij een wervingsactie van een bedrijf met 20 werknemers in de productie ontstaat een vacature voor een monteur. De wervingskosten bestaan uit de advertentiekosten van 1 800 euro, de uren van de afdeling personeelszaken (30 uur à 40 euro) en de reiskosten van de kandidaten van 300 euro. Ook inwerkkosten komen daarna."
+  },
+  {
+   "v": "Welke kosten horen ook bij een wervingsactie?",
+   "o": [
+    "de afschrijving op de machines",
+    "de loonkosten van de productie",
+    "reiskosten van kandidaten",
+    "de huur van het fabrieksgebouw"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Eerst bepaal je hoeveel mensen met welke kwaliteiten nodig zijn, dan werf je kandidaten en tot slot selecteer je de beste. Intern werven is goedkoper, extern werven brengt nieuwe kennis.",
+   "uo": [
+    "Koos je de afschrijving op de machines? Dan denk je aan productiekosten. Het gaat om werving. Zo hoort het: dit zijn wervingskosten.",
+    "Koos je de loonkosten van de productie? Dan denk je aan het productieproces. Het gaat om werving. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: dit zijn wervingskosten, dus het antwoord is reiskosten van kandidaten.",
+    "Koos je de huur van het fabrieksgebouw? Dan denk je aan vaste lasten. Het gaat om werving. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke kosten horen ook bij een wervingsactie?",
+   "ctx": "Bij een wervingsactie van een bedrijf met 20 werknemers in de productie ontstaat een vacature voor een monteur. De wervingskosten bestaan uit de advertentiekosten van 1 800 euro, de uren van de afdeling personeelszaken (30 uur à 40 euro) en de reiskosten van de kandidaten van 300 euro. Ook inwerkkosten komen daarna."
+  },
+  {
+   "v": "Welke wervingsmethode hoort bij extern werven?",
+   "o": [
+    "een medewerker promoveren (verkeerde bewerking)",
+    "een uitzendbureau inschakelen",
+    "een medewerker overplaatsen (eenheid vergeten)",
+    "een prikbord in het bedrijf (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Eerst bepaal je hoeveel mensen met welke kwaliteiten nodig zijn, dan werf je kandidaten en tot slot selecteer je de beste. Intern werven is goedkoper, extern werven brengt nieuwe kennis.",
+   "uo": [
+    "Koos je een medewerker promoveren (verkeerde bewerking)? Dan denk je aan intern. Promotie is intern werven. Zo hoort het: een uitzendbureau is extern.",
+    "Klopt: een uitzendbureau is extern, dus het antwoord is een uitzendbureau inschakelen.",
+    "Koos je een medewerker overplaatsen (eenheid vergeten)? Dan denk je aan intern. Overplaatsing is intern werven. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een prikbord in het bedrijf (andere stap)? Dan denk je aan intern. Een prikbord bereikt het eigen personeel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke wervingsmethode hoort bij extern werven?",
+   "ctx": "Bij intern werven zoekt de organisatie kandidaten binnen het eigen bedrijf, bijvoorbeeld via promotie of overplaatsing. Dat is goedkoper en de kandidaat kent het bedrijf al. Bij extern werven zoekt men buiten het bedrijf, via een advertentie, uitzendbureau of werving en selectiebureau. Dat geeft nieuwe kennis, maar kost meer en inwerken duurt langer."
+  },
+  {
+   "v": "Bereken de totale wervingskosten: 1 800 euro advertentie, 1 200 euro uren en 300 euro reiskosten.",
+   "o": [
+    "3 000 euro (verkeerde bewerking)",
+    "2 100 euro (eenheid vergeten)",
+    "2 340 euro (andere stap)",
+    "3 300 euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Eerst bepaal je hoeveel mensen met welke kwaliteiten nodig zijn, dan werf je kandidaten en tot slot selecteer je de beste. Intern werven is goedkoper, extern werven brengt nieuwe kennis.",
+   "uo": [
+    "Koos je 3 000 euro (verkeerde bewerking)? Dan laat je de reiskosten weg. Tel alle drie op. Zo hoort het: 1 800 + 1 200 + 300 = 3 300.",
+    "Koos je 2 100 euro (eenheid vergeten)? Dan laat je de advertentie weg. Tel alle drie op. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 2 340 euro (andere stap)? Dan vermenigvuldig je de bedragen verkeerd. Tel de drie bedragen op. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 1 800 + 1 200 + 300 = 3 300, dus het antwoord is 3 300 euro."
+   ],
+   "uh": "Bereken de totale wervingskosten: 1 800 euro advertentie, 1 200 euro uren en 300 euro reiskosten.",
+   "ctx": "Bij een wervingsactie van een bedrijf met 20 werknemers in de productie ontstaat een vacature voor een monteur. De wervingskosten bestaan uit de advertentiekosten van 1 800 euro, de uren van de afdeling personeelszaken (30 uur à 40 euro) en de reiskosten van de kandidaten van 300 euro. Ook inwerkkosten komen daarna."
+  },
+  {
+   "v": "Bij 4 aangenomen medewerkers is het totaal 3 300 euro. Wat zijn de kosten per aangenomen medewerker?",
+   "o": [
+    "825 euro",
+    "13 200 euro",
+    "3 296 euro",
+    "82,50 euro"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Eerst bepaal je hoeveel mensen met welke kwaliteiten nodig zijn, dan werf je kandidaten en tot slot selecteer je de beste. Intern werven is goedkoper, extern werven brengt nieuwe kennis.",
+   "uo": [
+    "Klopt: 3 300 : 4 = 825, dus het antwoord is 825 euro.",
+    "Koos je 13 200 euro? Dan vermenigvuldig je. Deel door 4. Zo hoort het: 3 300 : 4 = 825.",
+    "Koos je 3 296 euro? Dan trek je 4 af. Deel door 4. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 82,50 euro? Dan zet je de komma verkeerd. 3 300 : 4 = 825. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bij 4 aangenomen medewerkers is het totaal 3 300 euro. Wat zijn de kosten per aangenomen medewerker?",
+   "ctx": "Bij een wervingsactie van een bedrijf met 20 werknemers in de productie ontstaat een vacature voor een monteur. De wervingskosten bestaan uit de advertentiekosten van 1 800 euro, de uren van de afdeling personeelszaken (30 uur à 40 euro) en de reiskosten van de kandidaten van 300 euro. Ook inwerkkosten komen daarna."
+  },
+  {
+   "v": "Het bestand is 60 mensen, de behoefte 66. Het verloop is 3. Hoeveel mensen moeten er worden geworven?",
+   "o": [
+    "6",
+    "3",
+    "9",
+    "63"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 0,
+   "u": "Eerst bepaal je hoeveel mensen met welke kwaliteiten nodig zijn, dan werf je kandidaten en tot slot selecteer je de beste. Intern werven is goedkoper, extern werven brengt nieuwe kennis.",
+   "uo": [
+    "Koos je 6? Dan vergeet je het verloop. Tel het verloop erbij. Zo hoort het: 6 tekort plus 3 vertrekkers = 9.",
+    "Koos je 3? Dan neem je alleen het verloop. Neem ook het tekort mee. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 6 tekort plus 3 vertrekkers = 9, dus het antwoord is 9.",
+    "Koos je 63? Dan tel je bij de behoefte op. Bereken het tekort plus verloop. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Het bestand is 60 mensen, de behoefte 66. Het verloop is 3. Hoeveel mensen moeten er worden geworven?",
+   "ctx": "De personeelsbehoefte is het aantal medewerkers en de kwaliteiten die een organisatie nodig heeft om de doelen te halen. De behoefte hangt af van de verwachte productie of omzet, het huidige personeelsbestand en het verloop. Is de behoefte groter dan het bestand, dan ontstaat een tekort en moet er worden geworven."
+  },
+  {
+   "v": "Een bedrijf zoekt iemand met nieuwe ICT-kennis die het nog niet heeft. Welke wervingsvorm past?",
+   "o": [
+    "intern werven",
+    "extern werven",
+    "overplaatsen",
+    "niet werven en bestaand personeel overwerken"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 2,
+   "u": "Eerst bepaal je hoeveel mensen met welke kwaliteiten nodig zijn, dan werf je kandidaten en tot slot selecteer je de beste. Intern werven is goedkoper, extern werven brengt nieuwe kennis.",
+   "uo": [
+    "Koos je intern werven? Dan denk je aan het eigen personeel. Nieuwe kennis haal je buiten. Zo hoort het: nieuwe kennis haal je van buiten.",
+    "Klopt: nieuwe kennis haal je van buiten, dus het antwoord is extern werven.",
+    "Koos je overplaatsen? Dan denk je aan intern. Nieuwe kennis haal je buiten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je niet werven en bestaand personeel overwerken? Dan denk je aan uitstel. Nieuwe kennis haal je buiten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een bedrijf zoekt iemand met nieuwe ICT-kennis die het nog niet heeft. Welke wervingsvorm past?",
+   "ctx": "Bij intern werven zoekt de organisatie kandidaten binnen het eigen bedrijf, bijvoorbeeld via promotie of overplaatsing. Dat is goedkoper en de kandidaat kent het bedrijf al. Bij extern werven zoekt men buiten het bedrijf, via een advertentie, uitzendbureau of werving en selectiebureau. Dat geeft nieuwe kennis, maar kost meer en inwerken duurt langer."
+  },
+  {
+   "v": "Een bedrijf wil snel en goedkoop een vacature invullen met bekend personeel. Welke vorm past?",
+   "o": [
+    "extern werven",
+    "een wervingsbureau inschakelen",
+    "een landelijke campagne starten",
+    "intern werven"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Eerst bepaal je hoeveel mensen met welke kwaliteiten nodig zijn, dan werf je kandidaten en tot slot selecteer je de beste. Intern werven is goedkoper, extern werven brengt nieuwe kennis.",
+   "uo": [
+    "Koos je extern werven? Dan denk je aan een advertentie. Dat is duurder. Zo hoort het: intern is goedkoop en snel.",
+    "Koos je een wervingsbureau inschakelen? Dan denk je aan een bureau. Dat is duurder. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een landelijke campagne starten? Dan denk je aan duur extern werven. Intern is goedkoper. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: intern is goedkoop en snel, dus het antwoord is intern werven."
+   ],
+   "uh": "Een bedrijf wil snel en goedkoop een vacature invullen met bekend personeel. Welke vorm past?",
+   "ctx": "Bij intern werven zoekt de organisatie kandidaten binnen het eigen bedrijf, bijvoorbeeld via promotie of overplaatsing. Dat is goedkoper en de kandidaat kent het bedrijf al. Bij extern werven zoekt men buiten het bedrijf, via een advertentie, uitzendbureau of werving en selectiebureau. Dat geeft nieuwe kennis, maar kost meer en inwerken duurt langer."
+  },
+  {
+   "v": "In welke volgorde verloopt de selectie meestal?",
+   "o": [
+    "brieven beoordelen, gesprekken, test en referenties",
+    "referenties, brieven, test, gesprekken (verkeerde bewerking)",
+    "test, referenties, gesprekken, brieven (eenheid vergeten)",
+    "gesprekken, brieven, referenties, test (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "Eerst bepaal je hoeveel mensen met welke kwaliteiten nodig zijn, dan werf je kandidaten en tot slot selecteer je de beste. Intern werven is goedkoper, extern werven brengt nieuwe kennis.",
+   "uo": [
+    "Klopt: dit is de gebruikelijke volgorde, dus het antwoord is brieven beoordelen, gesprekken, test en referenties.",
+    "Koos je referenties, brieven, test, gesprekken (verkeerde bewerking)? Dan zet je het begin achteraan. Eerst brieven en cv’s. Zo hoort het: dit is de gebruikelijke volgorde.",
+    "Koos je test, referenties, gesprekken, brieven (eenheid vergeten)? Dan zet je de brieven achteraan. Eerst brieven en cv’s. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je gesprekken, brieven, referenties, test (andere stap)? Dan zet je de gesprekken te vroeg. Eerst brieven en cv’s. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "In welke volgorde verloopt de selectie meestal?",
+   "ctx": "Bij het selecteren kiest de organisatie uit de kandidaten de beste. De stappen zijn: brieven en cv’s beoordelen, gesprekken voeren, eventueel een test of assessment doen en referenties navragen. Selectiecriteria zijn de eisen uit het functieprofiel. De organisatie kiest de kandidaat die daar het best bij past."
+  },
+  {
+   "v": "Een vacature vraagt geen ervaring, maar het functieprofiel eist drie jaar. Wat is het gevolg?",
+   "o": [
+    "de selectie gaat sneller (verkeerde bewerking)",
+    "de kosten dalen automatisch (eenheid vergeten)",
+    "kandidaten worden geselecteerd op andere eisen dan de functie vraagt",
+    "er zijn geen consequenties (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 1,
+   "u": "Eerst bepaal je hoeveel mensen met welke kwaliteiten nodig zijn, dan werf je kandidaten en tot slot selecteer je de beste. Intern werven is goedkoper, extern werven brengt nieuwe kennis.",
+   "uo": [
+    "Koos je de selectie gaat sneller (verkeerde bewerking)? Dan denk je aan tijdwinst. Tegenstrijdige eisen vertragen. Zo hoort het: de tekst en het profiel horen gelijk te zijn.",
+    "Koos je de kosten dalen automatisch (eenheid vergeten)? Dan denk je aan bezuiniging. Het geeft verwarring. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: de tekst en het profiel horen gelijk te zijn.",
+    "Koos je er zijn geen consequenties (andere stap)? Dan denk je dat het niet uitmaakt. Kandidaten worden verkeerd gekozen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een vacature vraagt geen ervaring, maar het functieprofiel eist drie jaar. Wat is het gevolg?",
+   "ctx": "Een functieprofiel beschrijft de taken, verantwoordelijkheden en benodigde kennis, vaardigheden en ervaring van een functie. Een vacature is de open plek die de organisatie wil invullen. De vacaturetekst bevat meestal de functie, de eisen, de arbeidsvoorwaarden en de manier van reageren."
+  },
+  {
+   "v": "Waarom is een assessment een aanvulling op het gesprek?",
+   "o": [
+    "het vervangt de referenties altijd (verkeerde bewerking)",
+    "het toont vaardigheden in een praktijksituatie",
+    "het is goedkoper dan het gesprek (eenheid vergeten)",
+    "het bepaalt het salaris (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Eerst bepaal je hoeveel mensen met welke kwaliteiten nodig zijn, dan werf je kandidaten en tot slot selecteer je de beste. Intern werven is goedkoper, extern werven brengt nieuwe kennis.",
+   "uo": [
+    "Koos je het vervangt de referenties altijd (verkeerde bewerking)? Dan denk je dat alles overbodig is. Het is een aanvulling. Zo hoort het: het laat zien wat iemand echt kan.",
+    "Klopt: het laat zien wat iemand echt kan, dus het antwoord is het toont vaardigheden in een praktijksituatie.",
+    "Koos je het is goedkoper dan het gesprek (eenheid vergeten)? Dan denk je aan de prijs. Het gaat om de informatie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het bepaalt het salaris (andere stap)? Dan denk je aan beloning. Het gaat om de geschiktheid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is een assessment een aanvulling op het gesprek?",
+   "ctx": "Bij het selecteren kiest de organisatie uit de kandidaten de beste. De stappen zijn: brieven en cv’s beoordelen, gesprekken voeren, eventueel een test of assessment doen en referenties navragen. Selectiecriteria zijn de eisen uit het functieprofiel. De organisatie kiest de kandidaat die daar het best bij past."
+  },
+  {
+   "v": "De omzet daalt en er zijn 4 mensen te veel. Welke maatregel past?",
+   "o": [
+    "extra vacatures plaatsen",
+    "de lonen verhogen",
+    "extra mensen inhuren",
+    "werven stoppen en eventueel ontslag of natuurlijk verloop benutten"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 0,
+   "u": "Eerst bepaal je hoeveel mensen met welke kwaliteiten nodig zijn, dan werf je kandidaten en tot slot selecteer je de beste. Intern werven is goedkoper, extern werven brengt nieuwe kennis.",
+   "uo": [
+    "Koos je extra vacatures plaatsen? Dan denk je aan een tekort. Er is een overschot. Zo hoort het: er is een overschot.",
+    "Koos je de lonen verhogen? Dan denk je aan motivatie. Er is een overschot. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je extra mensen inhuren? Dan denk je aan een tekort. Er is een overschot. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: er is een overschot, dus het antwoord is werven stoppen en eventueel ontslag of natuurlijk verloop benutten."
+   ],
+   "uh": "De omzet daalt en er zijn 4 mensen te veel. Welke maatregel past?",
+   "ctx": "De personeelsbehoefte is het aantal medewerkers en de kwaliteiten die een organisatie nodig heeft om de doelen te halen. De behoefte hangt af van de verwachte productie of omzet, het huidige personeelsbestand en het verloop. Is de behoefte groter dan het bestand, dan ontstaat een tekort en moet er worden geworven."
+  },
+  {
+   "v": "Welke gegevens horen in een goede vacaturetekst?",
+   "o": [
+    "functie, eisen, arbeidsvoorwaarden en reactiewijze",
+    "alleen de naam van het bedrijf",
+    "alleen het salaris van de directeur",
+    "de winstcijfers van het bedrijf"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 1,
+   "u": "Eerst bepaal je hoeveel mensen met welke kwaliteiten nodig zijn, dan werf je kandidaten en tot slot selecteer je de beste. Intern werven is goedkoper, extern werven brengt nieuwe kennis.",
+   "uo": [
+    "Klopt: dit zijn de gebruikelijke onderdelen, dus het antwoord is functie, eisen, arbeidsvoorwaarden en reactiewijze.",
+    "Koos je alleen de naam van het bedrijf? Dan denk je aan een reclame. Een vacature moet meer vertellen. Zo hoort het: dit zijn de gebruikelijke onderdelen.",
+    "Koos je alleen het salaris van de directeur? Dan denk je aan beloningen. Het gaat om de functie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de winstcijfers van het bedrijf? Dan denk je aan het jaarverslag. Het gaat om de functie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke gegevens horen in een goede vacaturetekst?",
+   "ctx": "Een functieprofiel beschrijft de taken, verantwoordelijkheden en benodigde kennis, vaardigheden en ervaring van een functie. Een vacature is de open plek die de organisatie wil invullen. De vacaturetekst bevat meestal de functie, de eisen, de arbeidsvoorwaarden en de manier van reageren."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een bedrijf met 60 medewerkers verwacht meer productie en heeft 66 mensen nodig. Er vertrekken dit jaar bovendien 3 medewerkers met pensioen. De directeur wil weten hoeveel mensen het bedrijf moet werven.",
+   "v": "Bereken hoeveel mensen er geworven moeten worden.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Tekort 66 − 60 = 6 (1p). Verloop 3 erbij (1p). Totaal 9 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een bedrijf zoekt een monteur. De afdeling personeelszaken stelt een functieprofiel op met taken, verantwoordelijkheden en eisen. Daarna wordt een vacature geplaatst. De directeur wil het verschil tussen beide uitleggen aan een nieuwe collega.",
+   "v": "Leg uit wat het verschil is tussen een functieprofiel en een vacature.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Functieprofiel beschrijft taken, verantwoordelijkheden en kwaliteiten van de functie (1p). Vacature is de open plek die ingevuld moet worden (1p). In de vacaturetekst staan o.a. de reactiewijze en arbeidsvoorwaarden (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een bedrijf wil een vacature voor een teamleider invullen. Een medewerker van de afdeling wil graag promotie, maar een externe kandidaat heeft ervaring in een groot bedrijf. De directie wil de voor- en nadelen van beide wegen kennen.",
+   "v": "Noem een voordeel van intern en een voordeel van extern werven.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Intern: goedkoper of kent het bedrijf (1p). Extern: nieuwe kennis (1p). Extern kost meer en inwerken duurt langer (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een bedrijf plaatst een advertentie voor een monteur. De kosten zijn 1 800 euro voor de advertentie, 30 uur personeelszaken à 40 euro en 300 euro reiskosten van kandidaten. Uiteindelijk worden 4 mensen aangenomen.",
+   "v": "Bereken de wervingskosten per aangenomen medewerker.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Uren 30 · 40 = 1 200 (1p). Totaal 1 800 + 1 200 + 300 = 3 300 (1p). Per medewerker 3 300 : 4 = 825 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Bij de selectie van een nieuwe medewerker beoordeelt het bedrijf eerst de brieven en cv’s, voert gesprekken, laat een assessment doen en vraagt referenties na. Een nieuwe collega vraagt waarom zoveel stappen nodig zijn.",
+   "v": "Geef twee redenen voor deze stappen.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Elke stap geeft extra informatie (1p). Selectiecriteria worden objectief getoetst (1p). Een slechte keuze kost veel geld (1p)."
+  }
+ ]
+}

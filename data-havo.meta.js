@@ -3948,6 +3948,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "C4",
+      "lo": "be.C.4",
+      "gs": 2,
+      "naam": "Personeelsbehoefte, werven en selecteren",
+      "beschrijving": "Je bepaalt de personeelsbehoefte, beschrijft de stappen van werven en selecteren en berekent de wervingskosten.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Personeelsbehoefte",
+       "Functieprofiel en vacature",
+       "Werven: intern en extern",
+       "Selecteren",
+       "Kosten van werven"
+      ],
+      "nSv": 27,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },
