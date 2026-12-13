@@ -1,0 +1,682 @@
+{
+ "id": "C2",
+ "lo": "be.C.2",
+ "gs": 2,
+ "naam": "Span of control, platte en steile organisatie, centralisatie en delegeren",
+ "beschrijving": "Je berekent wat de span of control betekent voor het aantal lagen en leidinggevenden, vergelijkt platte en steile organisaties, legt het verschil uit tussen centralisatie en decentralisatie en gebruikt delegeren in een casus.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Span of control en lagen",
+  "Platte en steile organisatie",
+  "Centralisatie en decentralisatie",
+  "Delegeren",
+  "Een structuur kiezen en de gevolgen"
+ ],
+ "sam": "De span of control is het aantal medewerkers per leidinggevende: groot bij een platte, klein bij een steile organisatie. Centralisatie legt beslissingen bij de top, decentralisatie bij lagere niveaus. Delegeren is taken en bevoegdheden overdragen. De structuur past bij de aard en het doel van de organisatie.",
+ "begrippen": [
+  {
+   "t": "Span of control",
+   "d": "Het aantal medewerkers dat direct onder één leidinggevende valt."
+  },
+  {
+   "t": "Platte organisatie",
+   "d": "Weinig lagen en een grote span of control."
+  },
+  {
+   "t": "Steile organisatie",
+   "d": "Veel lagen en een kleine span of control."
+  },
+  {
+   "t": "Hiërarchische laag",
+   "d": "Een niveau in het organogram."
+  },
+  {
+   "t": "Centralisatie",
+   "d": "Beslissingsbevoegdheid bij de top."
+  },
+  {
+   "t": "Decentralisatie",
+   "d": "Beslissingsbevoegdheid bij lagere niveaus."
+  },
+  {
+   "t": "Delegeren",
+   "d": "Taken en bevoegdheden overdragen aan een lager niveau."
+  },
+  {
+   "t": "Bevoegdheid",
+   "d": "Het recht om beslissingen te nemen."
+  },
+  {
+   "t": "Verantwoordelijkheid",
+   "d": "Het afleggen van rekenschap voor een taak."
+  },
+  {
+   "t": "Leidinggevende",
+   "d": "Iemand die anderen aanstuurt."
+  },
+  {
+   "t": "Hoofdkantoor",
+   "d": "Het centrale deel van een organisatie met meerdere vestigingen."
+  },
+  {
+   "t": "Filiaal",
+   "d": "Een vestiging van een keten."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Hoe noem je het aantal medewerkers dat direct onder één leidinggevende valt?",
+   "o": [
+    "eenheid van bevel",
+    "span of control",
+    "delegeren",
+    "centralisatie"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Een grote span of control geeft een platte organisatie met weinig lagen, een kleine span geeft een steile organisatie met veel lagen. Bij delegeren geef je ook de bevoegdheid mee. Centralisatie geeft eenheid, decentralisatie snelheid en betrokkenheid.",
+   "uo": [
+    "Koos je eenheid van bevel? Dan noem je het principe van één baas. Het aantal medewerkers per baas is de span of control.",
+    "Klopt: de span of control is de leidinggevende spanwijdte.",
+    "Koos je delegeren? Dan noem je het overdragen van taken. Het aantal medewerkers per baas is de span of control. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je centralisatie? Dan noem je beslissingen bij de top. Het aantal medewerkers per baas is de span of control. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe noem je het aantal medewerkers dat direct onder één leidinggevende valt?"
+  },
+  {
+   "v": "Welke structuur heeft weinig lagen en een grote span of control?",
+   "o": [
+    "de steile organisatie",
+    "de matrixorganisatie",
+    "de functionele organisatie",
+    "de platte organisatie"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Een grote span of control geeft een platte organisatie met weinig lagen, een kleine span geeft een steile organisatie met veel lagen. Bij delegeren geef je ook de bevoegdheid mee. Centralisatie geeft eenheid, decentralisatie snelheid en betrokkenheid.",
+   "uo": [
+    "Koos je de steile organisatie? Dan denk je aan veel lagen. Weinig lagen horen bij een platte organisatie. Zo hoort het: weinig lagen horen bij veel medewerkers per leidinggevende.",
+    "Koos je de matrixorganisatie? Dan denk je aan twee leidinggevenden. Weinig lagen horen bij een platte organisatie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de functionele organisatie? Dan denk je aan afdelingen per taak. Weinig lagen horen bij een platte organisatie.",
+    "Klopt: weinig lagen horen bij veel medewerkers per leidinggevende."
+   ],
+   "uh": "Welke structuur heeft weinig lagen en een grote span of control?"
+  },
+  {
+   "v": "Welke structuur heeft veel lagen en een kleine span of control?",
+   "o": [
+    "de steile organisatie",
+    "de platte organisatie (verkeerde bewerking)",
+    "de lijnorganisatie (eenheid vergeten)",
+    "de stafafdeling (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Een grote span of control geeft een platte organisatie met weinig lagen, een kleine span geeft een steile organisatie met veel lagen. Bij delegeren geef je ook de bevoegdheid mee. Centralisatie geeft eenheid, decentralisatie snelheid en betrokkenheid.",
+   "uo": [
+    "Klopt: veel lagen horen bij weinig medewerkers per leidinggevende.",
+    "Koos je de platte organisatie (verkeerde bewerking)? Dan denk je aan weinig lagen. Veel lagen horen bij een steile organisatie. Zo hoort het: veel lagen horen bij weinig medewerkers per leidinggevende.",
+    "Koos je de lijnorganisatie (eenheid vergeten)? Dan denk je aan één gezagslijn. Veel lagen horen bij een steile organisatie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de stafafdeling (andere stap)? Dan denk je aan adviseurs. Veel lagen horen bij een steile organisatie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke structuur heeft veel lagen en een kleine span of control?"
+  },
+  {
+   "v": "Hoe heet het toewijzen van beslissingsbevoegdheden aan lagere niveaus?",
+   "o": [
+    "centralisatie (verkeerde bewerking)",
+    "reorganisatie (eenheid vergeten)",
+    "decentralisatie",
+    "fusie (andere stap)"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 2,
+   "u": "Een grote span of control geeft een platte organisatie met weinig lagen, een kleine span geeft een steile organisatie met veel lagen. Bij delegeren geef je ook de bevoegdheid mee. Centralisatie geeft eenheid, decentralisatie snelheid en betrokkenheid.",
+   "uo": [
+    "Koos je centralisatie (verkeerde bewerking)? Dan noem je beslissingen bij de top. Naar beneden toewijzen is decentralisatie. Zo hoort het: de bevoegdheden gaan naar beneden.",
+    "Koos je reorganisatie (eenheid vergeten)? Dan denk je aan een nieuwe structuur. Naar beneden toewijzen is decentralisatie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: de bevoegdheden gaan naar beneden, dus het antwoord is decentralisatie.",
+    "Koos je fusie (andere stap)? Dan denk je aan samenvoegen. Naar beneden toewijzen is decentralisatie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe heet het toewijzen van beslissingsbevoegdheden aan lagere niveaus?"
+  },
+  {
+   "v": "Hoe heet het samenbrengen van de beslissingsbevoegdheid bij de top?",
+   "o": [
+    "decentralisatie",
+    "centralisatie",
+    "delegeren",
+    "motiveren"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 2,
+   "u": "Een grote span of control geeft een platte organisatie met weinig lagen, een kleine span geeft een steile organisatie met veel lagen. Bij delegeren geef je ook de bevoegdheid mee. Centralisatie geeft eenheid, decentralisatie snelheid en betrokkenheid.",
+   "uo": [
+    "Koos je decentralisatie? Dan noem je bevoegdheden naar beneden. Bij de top is centralisatie. Zo hoort het: de top beslist.",
+    "Klopt: de top beslist, dus het antwoord is centralisatie.",
+    "Koos je delegeren? Dan noem je taken overdragen. Bij de top is centralisatie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je motiveren? Dan denk je aan personeel. Bij de top is centralisatie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe heet het samenbrengen van de beslissingsbevoegdheid bij de top?"
+  },
+  {
+   "v": "Hoe heet het overdragen van taken en bevoegdheden aan een lager niveau?",
+   "o": [
+    "centraliseren",
+    "controleren",
+    "plannen",
+    "delegeren"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 3,
+   "u": "Een grote span of control geeft een platte organisatie met weinig lagen, een kleine span geeft een steile organisatie met veel lagen. Bij delegeren geef je ook de bevoegdheid mee. Centralisatie geeft eenheid, decentralisatie snelheid en betrokkenheid.",
+   "uo": [
+    "Koos je centraliseren? Dan noem je het naar de top halen. Overdragen naar beneden is delegeren. Zo hoort het: de taak én de bevoegdheid gaan mee.",
+    "Koos je controleren? Dan denk je aan toetsen. Overdragen is delegeren. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je plannen? Dan denk je aan vooruitkijken. Overdragen is delegeren. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: de taak én de bevoegdheid gaan mee, dus het antwoord is delegeren."
+   ],
+   "uh": "Hoe heet het overdragen van taken en bevoegdheden aan een lager niveau?"
+  },
+  {
+   "v": "Welk voordeel heeft een platte organisatie?",
+   "o": [
+    "korte lijnen en snelle besluiten",
+    "veel controle door veel leidinggevenden",
+    "lage zelfstandigheid van medewerkers",
+    "hoge managementkosten"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Een grote span of control geeft een platte organisatie met weinig lagen, een kleine span geeft een steile organisatie met veel lagen. Bij delegeren geef je ook de bevoegdheid mee. Centralisatie geeft eenheid, decentralisatie snelheid en betrokkenheid.",
+   "uo": [
+    "Klopt: weinig lagen betekent snelle informatie, dus het antwoord is korte lijnen en snelle besluiten.",
+    "Koos je veel controle door veel leidinggevenden? Dan denk je aan een steile organisatie. Een platte heeft weinig leidinggevenden.",
+    "Koos je lage zelfstandigheid van medewerkers? Dan denk je dat medewerkers weinig zelf doen. Bij plat is de zelfstandigheid juist groot.",
+    "Koos je hoge managementkosten? Dan denk je aan een steile organisatie. Plat is goedkoper. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk voordeel heeft een platte organisatie?"
+  },
+  {
+   "v": "Een span of control van 10 bij 100 medewerkers: hoeveel leidinggevenden zijn dat?",
+   "o": [
+    "10",
+    "100",
+    "11",
+    "12"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Een grote span of control geeft een platte organisatie met weinig lagen, een kleine span geeft een steile organisatie met veel lagen. Bij delegeren geef je ook de bevoegdheid mee. Centralisatie geeft eenheid, decentralisatie snelheid en betrokkenheid.",
+   "uo": [
+    "Koos je 10? Dan vergeet je de manager. Ook die is leidinggevende. Zo hoort het: 10 teamleiders en 1 manager.",
+    "Koos je 100? Dan neem je het aantal medewerkers. Gevraagd zijn de leidinggevenden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 10 teamleiders en 1 manager, dus het antwoord is 11.",
+    "Koos je 12? Dan tel je een leidinggevende te veel. Het zijn 10 teamleiders en 1 manager. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een span of control van 10 bij 100 medewerkers: hoeveel leidinggevenden zijn dat?",
+   "ctx": "De span of control is het aantal medewerkers dat direct onder één leidinggevende valt. Bij een grote span of control zijn er weinig lagen, bij een kleine span veel lagen. Een organisatie met 100 uitvoerende medewerkers heeft bij een span of control van 10 drie lagen en 11 leidinggevenden: 10 teamleiders en 1 manager. Bij een span of control van 5 zijn er vier lagen en 25 leidinggevenden: 20 teamleiders, 4 managers en 1 directeur."
+  },
+  {
+   "v": "Hoeveel lagen heeft de organisatie bij een span of control van 5?",
+   "o": [
+    "3",
+    "4",
+    "5",
+    "25"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Een grote span of control geeft een platte organisatie met weinig lagen, een kleine span geeft een steile organisatie met veel lagen. Bij delegeren geef je ook de bevoegdheid mee. Centralisatie geeft eenheid, decentralisatie snelheid en betrokkenheid.",
+   "uo": [
+    "Koos je 3? Dan neem je de lagen bij span 10. Bij span 5 komt er een laag bij. Zo hoort het: medewerkers, teamleiders, managers en directeur.",
+    "Klopt: medewerkers, teamleiders, managers en directeur.",
+    "Koos je 5? Dan neem je de span zelf. Gevraagd zijn de lagen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 25? Dan neem je het aantal leidinggevenden. Gevraagd zijn de lagen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel lagen heeft de organisatie bij een span of control van 5?",
+   "ctx": "De span of control is het aantal medewerkers dat direct onder één leidinggevende valt. Bij een grote span of control zijn er weinig lagen, bij een kleine span veel lagen. Een organisatie met 100 uitvoerende medewerkers heeft bij een span of control van 10 drie lagen en 11 leidinggevenden: 10 teamleiders en 1 manager. Bij een span of control van 5 zijn er vier lagen en 25 leidinggevenden: 20 teamleiders, 4 managers en 1 directeur."
+  },
+  {
+   "v": "Tel alle leidinggevenden bij de span van 5: hoeveel zijn het?",
+   "o": [
+    "20 (verkeerde bewerking)",
+    "24 (eenheid vergeten)",
+    "4 (andere stap)",
+    "25"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 0,
+   "u": "Een grote span of control geeft een platte organisatie met weinig lagen, een kleine span geeft een steile organisatie met veel lagen. Bij delegeren geef je ook de bevoegdheid mee. Centralisatie geeft eenheid, decentralisatie snelheid en betrokkenheid.",
+   "uo": [
+    "Koos je 20 (verkeerde bewerking)? Dan vergeet je de managers en de directeur. Alle leidinggevenden tellen. Zo hoort het: 20 teamleiders, 4 managers en 1 directeur.",
+    "Koos je 24 (eenheid vergeten)? Dan vergeet je de directeur. Die telt ook mee. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 4 (andere stap)? Dan neem je alleen de managers. Alle leidinggevenden tellen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 20 teamleiders, 4 managers en 1 directeur. Dit is de juiste stap in de som."
+   ],
+   "uh": "Tel alle leidinggevenden bij de span van 5: hoeveel zijn het?",
+   "ctx": "De span of control is het aantal medewerkers dat direct onder één leidinggevende valt. Bij een grote span of control zijn er weinig lagen, bij een kleine span veel lagen. Een organisatie met 100 uitvoerende medewerkers heeft bij een span of control van 10 drie lagen en 11 leidinggevenden: 10 teamleiders en 1 manager. Bij een span of control van 5 zijn er vier lagen en 25 leidinggevenden: 20 teamleiders, 4 managers en 1 directeur."
+  },
+  {
+   "v": "Noem een nadeel van veel hiërarchische lagen.",
+   "o": [
+    "trage besluitvorming en hogere managementkosten",
+    "de leidinggevende raakt overbelast (verkeerde bewerking)",
+    "medewerkers hebben te veel zelfstandigheid (eenheid vergeten)",
+    "de lijnen zijn te kort (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 1,
+   "u": "Een grote span of control geeft een platte organisatie met weinig lagen, een kleine span geeft een steile organisatie met veel lagen. Bij delegeren geef je ook de bevoegdheid mee. Centralisatie geeft eenheid, decentralisatie snelheid en betrokkenheid.",
+   "uo": [
+    "Klopt: veel lagen vertragen en kosten geld, dus het antwoord is trage besluitvorming en hogere managementkosten.",
+    "Koos je de leidinggevende raakt overbelast (verkeerde bewerking)? Dan denk je aan een platte organisatie. Bij steil is de span klein. Zo hoort het: veel lagen vertragen en kosten geld.",
+    "Koos je medewerkers hebben te veel zelfstandigheid (eenheid vergeten)? Dan denk je aan plat. Bij steil is er veel controle. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de lijnen zijn te kort (andere stap)? Dan denk je aan plat. Bij steil zijn de lijnen lang. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Noem een nadeel van veel hiërarchische lagen.",
+   "ctx": "Een platte organisatie heeft weinig lagen en een grote span of control. Dat geeft korte lijnen, snelle besluiten, lage managementkosten en veel zelfstandigheid voor medewerkers, maar een leidinggevende kan overbelast raken. Een steile organisatie heeft veel lagen en een kleine span of control. Dat geeft veel begeleiding en controle, maar de besluitvorming is traag, de managementkosten zijn hoger en informatie kan onderweg vervormen."
+  },
+  {
+   "v": "Welk risico loopt de leidinggevende bij een grote span of control?",
+   "o": [
+    "trage besluitvorming (verkeerde bewerking)",
+    "veel managementkosten (eenheid vergeten)",
+    "een leidinggevende kan overbelast raken",
+    "te weinig zelfstandigheid (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 1,
+   "u": "Een grote span of control geeft een platte organisatie met weinig lagen, een kleine span geeft een steile organisatie met veel lagen. Bij delegeren geef je ook de bevoegdheid mee. Centralisatie geeft eenheid, decentralisatie snelheid en betrokkenheid.",
+   "uo": [
+    "Koos je trage besluitvorming (verkeerde bewerking)? Dan denk je aan steil. Bij plat zijn de lijnen kort. Zo hoort het: de span of control is groot.",
+    "Koos je veel managementkosten (eenheid vergeten)? Dan denk je aan steil. Plat heeft weinig leidinggevenden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: de span of control is groot, dus het antwoord is een leidinggevende kan overbelast raken.",
+    "Koos je te weinig zelfstandigheid (andere stap)? Dan denk je aan steil. Bij plat is er veel zelfstandigheid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk risico loopt de leidinggevende bij een grote span of control?",
+   "ctx": "Een platte organisatie heeft weinig lagen en een grote span of control. Dat geeft korte lijnen, snelle besluiten, lage managementkosten en veel zelfstandigheid voor medewerkers, maar een leidinggevende kan overbelast raken. Een steile organisatie heeft veel lagen en een kleine span of control. Dat geeft veel begeleiding en controle, maar de besluitvorming is traag, de managementkosten zijn hoger en informatie kan onderweg vervormen."
+  },
+  {
+   "v": "Welk voordeel heeft centralisatie?",
+   "o": [
+    "snelle besluiten op de werkvloer (verkeerde bewerking)",
+    "eenheid en overzicht in beslissingen",
+    "meer betrokkenheid van lagere lagen (eenheid vergeten)",
+    "maatwerk per filiaal (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Een grote span of control geeft een platte organisatie met weinig lagen, een kleine span geeft een steile organisatie met veel lagen. Bij delegeren geef je ook de bevoegdheid mee. Centralisatie geeft eenheid, decentralisatie snelheid en betrokkenheid.",
+   "uo": [
+    "Koos je snelle besluiten op de werkvloer (verkeerde bewerking)? Dan denk je aan decentralisatie. Bij centralisatie beslist de top. Zo hoort het: de top bepaalt voor iedereen hetzelfde.",
+    "Klopt: de top bepaalt voor iedereen hetzelfde, dus het antwoord is eenheid en overzicht in beslissingen.",
+    "Koos je meer betrokkenheid van lagere lagen (eenheid vergeten)? Dan denk je aan decentralisatie. Bij centralisatie zijn lagere lagen minder betrokken.",
+    "Koos je maatwerk per filiaal (andere stap)? Dan denk je aan decentralisatie. Bij centralisatie is er eenheid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk voordeel heeft centralisatie?",
+   "ctx": "Bij centralisatie nemen de top en het hoofdkantoor de belangrijke beslissingen. Dat geeft eenheid en overzicht, maar beslissingen duren langer en medewerkers in lagere lagen zijn minder betrokken. Bij decentralisatie liggen bevoegdheden bij lagere niveaus, zoals filiaalmanagers. Dat geeft snelle besluiten, maatwerk en meer motivatie, maar er kunnen verschillen ontstaan tussen onderdelen."
+  },
+  {
+   "v": "Welk voordeel heeft decentralisatie?",
+   "o": [
+    "eenheid in alle onderdelen",
+    "meer controle door de top",
+    "minder motivatie van medewerkers",
+    "snelle besluiten en maatwerk"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 2,
+   "u": "Een grote span of control geeft een platte organisatie met weinig lagen, een kleine span geeft een steile organisatie met veel lagen. Bij delegeren geef je ook de bevoegdheid mee. Centralisatie geeft eenheid, decentralisatie snelheid en betrokkenheid.",
+   "uo": [
+    "Koos je eenheid in alle onderdelen? Dan denk je aan centralisatie. Bij decentralisatie ontstaan verschillen. Zo hoort het: lagere niveaus beslissen zelf.",
+    "Koos je meer controle door de top? Dan denk je aan centralisatie. Bij decentralisatie beslissen lagere niveaus. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je minder motivatie van medewerkers? Dan denk je aan het omgekeerde. Decentralisatie geeft meer motivatie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: lagere niveaus beslissen zelf, dus het antwoord is snelle besluiten en maatwerk."
+   ],
+   "uh": "Welk voordeel heeft decentralisatie?",
+   "ctx": "Bij centralisatie nemen de top en het hoofdkantoor de belangrijke beslissingen. Dat geeft eenheid en overzicht, maar beslissingen duren langer en medewerkers in lagere lagen zijn minder betrokken. Bij decentralisatie liggen bevoegdheden bij lagere niveaus, zoals filiaalmanagers. Dat geeft snelle besluiten, maatwerk en meer motivatie, maar er kunnen verschillen ontstaan tussen onderdelen."
+  },
+  {
+   "v": "Wat gebeurt er als een manager een taak delegeert zonder de bevoegdheid mee te geven?",
+   "o": [
+    "de medewerker kan de taak niet goed uitvoeren",
+    "de medewerker voert de taak sneller uit (verkeerde bewerking)",
+    "de manager houdt meer tijd over (eenheid vergeten)",
+    "de taak wordt automatisch beter (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 3,
+   "u": "Een grote span of control geeft een platte organisatie met weinig lagen, een kleine span geeft een steile organisatie met veel lagen. Bij delegeren geef je ook de bevoegdheid mee. Centralisatie geeft eenheid, decentralisatie snelheid en betrokkenheid.",
+   "uo": [
+    "Klopt: zonder bevoegdheid kan hij niet zelf beslissen.",
+    "Koos je de medewerker voert de taak sneller uit (verkeerde bewerking)? Dan denk je dat het sneller gaat. Zonder bevoegdheid is hij afhankelijk.",
+    "Koos je de manager houdt meer tijd over (eenheid vergeten)? Dan denk je dat de manager profiteert. Hij blijft betrokken bij elk besluit. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de taak wordt automatisch beter (andere stap)? Dan denk je dat het vanzelf klopt. Zonder bevoegdheid lukt het niet goed. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat gebeurt er als een manager een taak delegeert zonder de bevoegdheid mee te geven?",
+   "ctx": "Delegeren is het overdragen van taken en de bijbehorende bevoegdheden aan een lager niveau. Een manager die delegeert houdt tijd over voor andere taken en medewerkers krijgen meer verantwoordelijkheid. Delegeer je alleen de taak maar niet de bevoegdheid, dan kan de medewerker de taak niet goed uitvoeren."
+  },
+  {
+   "v": "Welk voordeel heeft delegeren voor de manager?",
+   "o": [
+    "hij hoeft nooit meer te controleren (verkeerde bewerking)",
+    "hij krijgt meer taken (eenheid vergeten)",
+    "hij houdt tijd over voor andere taken",
+    "hij verliest zijn functie (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 3,
+   "u": "Een grote span of control geeft een platte organisatie met weinig lagen, een kleine span geeft een steile organisatie met veel lagen. Bij delegeren geef je ook de bevoegdheid mee. Centralisatie geeft eenheid, decentralisatie snelheid en betrokkenheid.",
+   "uo": [
+    "Koos je hij hoeft nooit meer te controleren (verkeerde bewerking)? Dan denk je dat controle vervalt. De manager blijft verantwoordelijk. Zo hoort het: taken gaan naar een lager niveau.",
+    "Koos je hij krijgt meer taken (eenheid vergeten)? Dan denk je aan het omgekeerde. Delegeren geeft tijd over. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: taken gaan naar een lager niveau, dus het antwoord is hij houdt tijd over voor andere taken.",
+    "Koos je hij verliest zijn functie (andere stap)? Dan denk je dat de manager overbodig wordt. Hij houdt tijd over. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk voordeel heeft delegeren voor de manager?",
+   "ctx": "Delegeren is het overdragen van taken en de bijbehorende bevoegdheden aan een lager niveau. Een manager die delegeert houdt tijd over voor andere taken en medewerkers krijgen meer verantwoordelijkheid. Delegeer je alleen de taak maar niet de bevoegdheid, dan kan de medewerker de taak niet goed uitvoeren."
+  },
+  {
+   "v": "Is supermarktketen Groenhof gecentraliseerd of gedecentraliseerd?",
+   "o": [
+    "gedecentraliseerd, de filiaalmanagers bepalen alles",
+    "gecentraliseerd, het hoofdkantoor bepaalt het meeste",
+    "gedecentraliseerd, elk filiaal kiest zijn assortiment",
+    "geen van beide"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Een grote span of control geeft een platte organisatie met weinig lagen, een kleine span geeft een steile organisatie met veel lagen. Bij delegeren geef je ook de bevoegdheid mee. Centralisatie geeft eenheid, decentralisatie snelheid en betrokkenheid.",
+   "uo": [
+    "Koos je gedecentraliseerd, de filiaalmanagers bepalen alles? Dan denk je aan decentralisatie. Hier beslist het hoofdkantoor.",
+    "Klopt: prijzen, assortiment en openingstijden worden centraal bepaald.",
+    "Koos je gedecentraliseerd, elk filiaal kiest zijn assortiment? Dan denk je dat filialen kiezen. Het assortiment wordt centraal bepaald.",
+    "Koos je geen van beide? Dan denk je dat het niet te bepalen is. Er is centrale besluitvorming. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Is supermarktketen Groenhof gecentraliseerd of gedecentraliseerd?",
+   "ctx": "Supermarktketen Groenhof heeft 40 filialen. Het hoofdkantoor bepaalt prijzen, assortiment en openingstijden voor alle filialen. Filiaalmanagers mogen alleen kleine uitgaven doen. Een filiaalmanager vindt dat hij daardoor te langzaam kan reageren op wat klanten in zijn buurt willen, bijvoorbeeld een kortingsactie voor een lokaal evenement."
+  },
+  {
+   "v": "Welk probleem ervaart de filiaalmanager bij Groenhof?",
+   "o": [
+    "hij heeft te veel bevoegdheden (verkeerde bewerking)",
+    "hij heeft te weinig leidinggevenden (eenheid vergeten)",
+    "hij heeft geen vaste prijzen (andere stap)",
+    "hij kan niet snel inspelen op lokale wensen van klanten"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Een grote span of control geeft een platte organisatie met weinig lagen, een kleine span geeft een steile organisatie met veel lagen. Bij delegeren geef je ook de bevoegdheid mee. Centralisatie geeft eenheid, decentralisatie snelheid en betrokkenheid.",
+   "uo": [
+    "Koos je hij heeft te veel bevoegdheden (verkeerde bewerking)? Dan denk je aan het omgekeerde. Hij heeft te weinig bevoegdheden. Zo hoort het: hij mag maar weinig zelf beslissen.",
+    "Koos je hij heeft te weinig leidinggevenden (eenheid vergeten)? Dan denk je aan span of control. Zijn probleem is de centrale besluitvorming.",
+    "Koos je hij heeft geen vaste prijzen (andere stap)? Dan denk je dat prijzen ontbreken. Prijzen worden centraal vastgesteld. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: hij mag maar weinig zelf beslissen, dus het antwoord is hij kan niet snel inspelen op lokale wensen van klanten."
+   ],
+   "uh": "Welk probleem ervaart de filiaalmanager bij Groenhof?",
+   "ctx": "Supermarktketen Groenhof heeft 40 filialen. Het hoofdkantoor bepaalt prijzen, assortiment en openingstijden voor alle filialen. Filiaalmanagers mogen alleen kleine uitgaven doen. Een filiaalmanager vindt dat hij daardoor te langzaam kan reageren op wat klanten in zijn buurt willen, bijvoorbeeld een kortingsactie voor een lokaal evenement."
+  },
+  {
+   "v": "Welke verandering zou het probleem van de filiaalmanager verkleinen?",
+   "o": [
+    "meer bevoegdheden naar de filiaalmanagers, dus decentraliseren",
+    "alle besluiten nog meer centraliseren (verkeerde bewerking)",
+    "meer lagen toevoegen (eenheid vergeten)",
+    "de filiaalmanagers minder bevoegdheid geven (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Een grote span of control geeft een platte organisatie met weinig lagen, een kleine span geeft een steile organisatie met veel lagen. Bij delegeren geef je ook de bevoegdheid mee. Centralisatie geeft eenheid, decentralisatie snelheid en betrokkenheid.",
+   "uo": [
+    "Klopt: dan kunnen filialen lokaal besluiten, dus het antwoord is meer bevoegdheden naar de filiaalmanagers, dus decentraliseren.",
+    "Koos je alle besluiten nog meer centraliseren (verkeerde bewerking)? Dan denk je dat meer centraal helpt. Dat maakt het trager. Zo hoort het: dan kunnen filialen lokaal besluiten.",
+    "Koos je meer lagen toevoegen (eenheid vergeten)? Dan denk je dat extra lagen helpen. Dat vertraagt juist. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de filiaalmanagers minder bevoegdheid geven (andere stap)? Dan denk je aan nog minder ruimte. Meer ruimte lost het op. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke verandering zou het probleem van de filiaalmanager verkleinen?",
+   "ctx": "Supermarktketen Groenhof heeft 40 filialen. Het hoofdkantoor bepaalt prijzen, assortiment en openingstijden voor alle filialen. Filiaalmanagers mogen alleen kleine uitgaven doen. Een filiaalmanager vindt dat hij daardoor te langzaam kan reageren op wat klanten in zijn buurt willen, bijvoorbeeld een kortingsactie voor een lokaal evenement."
+  },
+  {
+   "v": "Welk risico geeft decentraliseren voor Groenhof?",
+   "o": [
+    "alle filialen worden precies gelijk (verkeerde bewerking)",
+    "het hoofdkantoor krijgt meer taken (eenheid vergeten)",
+    "de filialen kunnen sterk van elkaar gaan verschillen",
+    "besluiten worden trager (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Een grote span of control geeft een platte organisatie met weinig lagen, een kleine span geeft een steile organisatie met veel lagen. Bij delegeren geef je ook de bevoegdheid mee. Centralisatie geeft eenheid, decentralisatie snelheid en betrokkenheid.",
+   "uo": [
+    "Koos je alle filialen worden precies gelijk (verkeerde bewerking)? Dan denk je aan centralisatie. Bij decentralisatie ontstaan verschillen. Zo hoort het: lokale besluiten geven verschillen.",
+    "Koos je het hoofdkantoor krijgt meer taken (eenheid vergeten)? Dan denk je dat de top meer doet. Bij decentralisatie krijgen lagere niveaus meer taken.",
+    "Klopt: lokale besluiten geven verschillen, dus het antwoord is de filialen kunnen sterk van elkaar gaan verschillen.",
+    "Koos je besluiten worden trager (andere stap)? Dan denk je aan centralisatie. Decentralisatie versnelt besluiten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk risico geeft decentraliseren voor Groenhof?",
+   "ctx": "Supermarktketen Groenhof heeft 40 filialen. Het hoofdkantoor bepaalt prijzen, assortiment en openingstijden voor alle filialen. Filiaalmanagers mogen alleen kleine uitgaven doen. Een filiaalmanager vindt dat hij daardoor te langzaam kan reageren op wat klanten in zijn buurt willen, bijvoorbeeld een kortingsactie voor een lokaal evenement."
+  },
+  {
+   "v": "Waarom past een platte structuur bij het reclamebureau?",
+   "o": [
+    "omdat creatief werk veel controle van boven nodig heeft (verkeerde bewerking)",
+    "creatief werk vraagt zelfstandigheid en snelle besluiten in kleine teams",
+    "omdat een plat bureau de hoogste managementkosten heeft (eenheid vergeten)",
+    "omdat een plat bureau geen leidinggevenden heeft (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Een grote span of control geeft een platte organisatie met weinig lagen, een kleine span geeft een steile organisatie met veel lagen. Bij delegeren geef je ook de bevoegdheid mee. Centralisatie geeft eenheid, decentralisatie snelheid en betrokkenheid.",
+   "uo": [
+    "Koos je omdat creatief werk veel controle van boven nodig heeft (verkeerde bewerking)? Dan denk je aan een steile structuur. Creatief werk vraagt zelfstandigheid.",
+    "Klopt: weinig lagen geven vrijheid, dus het antwoord is creatief werk vraagt zelfstandigheid en snelle besluiten in kleine teams.",
+    "Koos je omdat een plat bureau de hoogste managementkosten heeft (eenheid vergeten)? Dan denk je dat plat duur is. Plat heeft lage managementkosten.",
+    "Koos je omdat een plat bureau geen leidinggevenden heeft (andere stap)? Dan denk je dat er geen leiding is. Er zijn weinig lagen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom past een platte structuur bij het reclamebureau?",
+   "ctx": "Een creatief reclamebureau met 30 medewerkers werkt in kleine teams die veel zelf beslissen. Een grote bank met duizenden medewerkers heeft veel regels, veel lagen en centrale besluitvorming. Beide structuren passen bij de aard van het werk en bij de eisen die aan controle en snelheid worden gesteld."
+  },
+  {
+   "v": "Waarom past een steile, gecentraliseerde structuur bij de grote bank?",
+   "o": [
+    "omdat een bank geen regels heeft (verkeerde bewerking)",
+    "omdat een bank snel en creatief moet beslissen (eenheid vergeten)",
+    "omdat een bank maar weinig medewerkers heeft (andere stap)",
+    "veel regels en controle zijn nodig bij duizenden medewerkers"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Een grote span of control geeft een platte organisatie met weinig lagen, een kleine span geeft een steile organisatie met veel lagen. Bij delegeren geef je ook de bevoegdheid mee. Centralisatie geeft eenheid, decentralisatie snelheid en betrokkenheid.",
+   "uo": [
+    "Koos je omdat een bank geen regels heeft (verkeerde bewerking)? Dan denk je dat er geen regels zijn. Een bank heeft juist veel regels. Zo hoort het: de bank vraagt eenheid en toezicht.",
+    "Koos je omdat een bank snel en creatief moet beslissen (eenheid vergeten)? Dan denk je aan een reclamebureau. Een bank vraagt controle. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat een bank maar weinig medewerkers heeft (andere stap)? Dan denk je dat het klein is. Een bank heeft duizenden medewerkers.",
+    "Klopt: de bank vraagt eenheid en toezicht, dus het antwoord is veel regels en controle zijn nodig bij duizenden medewerkers."
+   ],
+   "uh": "Waarom past een steile, gecentraliseerde structuur bij de grote bank?",
+   "ctx": "Een creatief reclamebureau met 30 medewerkers werkt in kleine teams die veel zelf beslissen. Een grote bank met duizenden medewerkers heeft veel regels, veel lagen en centrale besluitvorming. Beide structuren passen bij de aard van het werk en bij de eisen die aan controle en snelheid worden gesteld."
+  },
+  {
+   "v": "De span wordt verdubbeld van 5 naar 10. Hoeveel leidinggevenden minder zijn er dan bij 100 medewerkers?",
+   "o": [
+    "14",
+    "25 (verkeerde bewerking)",
+    "11 (eenheid vergeten)",
+    "5 (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 0,
+   "u": "Een grote span of control geeft een platte organisatie met weinig lagen, een kleine span geeft een steile organisatie met veel lagen. Bij delegeren geef je ook de bevoegdheid mee. Centralisatie geeft eenheid, decentralisatie snelheid en betrokkenheid.",
+   "uo": [
+    "Klopt: 25 − 11 = 14, dus het antwoord is 14. Dit is de juiste stap in de som.",
+    "Koos je 25 (verkeerde bewerking)? Dan neem je het aantal bij span 5. Gevraagd is het verschil. Zo hoort het: 25 − 11 = 14.",
+    "Koos je 11 (eenheid vergeten)? Dan neem je het aantal bij span 10. Gevraagd is het verschil. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 5 (andere stap)? Dan neem je de oude span. Gevraagd is het verschil in leidinggevenden. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "De span wordt verdubbeld van 5 naar 10. Hoeveel leidinggevenden minder zijn er dan bij 100 medewerkers?",
+   "ctx": "De span of control is het aantal medewerkers dat direct onder één leidinggevende valt. Bij een grote span of control zijn er weinig lagen, bij een kleine span veel lagen. Een organisatie met 100 uitvoerende medewerkers heeft bij een span of control van 10 drie lagen en 11 leidinggevenden: 10 teamleiders en 1 manager. Bij een span of control van 5 zijn er vier lagen en 25 leidinggevenden: 20 teamleiders, 4 managers en 1 directeur."
+  },
+  {
+   "v": "Wat verandert er in het aantal lagen als de span of control van 5 naar 10 gaat?",
+   "o": [
+    "het aantal lagen stijgt van drie naar vier",
+    "het aantal lagen blijft vier",
+    "het aantal lagen daalt van vier naar drie",
+    "het aantal lagen daalt naar twee"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 0,
+   "u": "Een grote span of control geeft een platte organisatie met weinig lagen, een kleine span geeft een steile organisatie met veel lagen. Bij delegeren geef je ook de bevoegdheid mee. Centralisatie geeft eenheid, decentralisatie snelheid en betrokkenheid.",
+   "uo": [
+    "Koos je het aantal lagen stijgt van drie naar vier? Dan draai je de richting om. Een grotere span geeft minder lagen. Zo hoort het: met een grotere span zijn er minder lagen nodig.",
+    "Koos je het aantal lagen blijft vier? Dan denk je dat de span niets verandert. Een grotere span geeft minder lagen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: met een grotere span zijn er minder lagen nodig.",
+    "Koos je het aantal lagen daalt naar twee? Dan tel je een laag te veel weg. Het worden er drie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat verandert er in het aantal lagen als de span of control van 5 naar 10 gaat?",
+   "ctx": "De span of control is het aantal medewerkers dat direct onder één leidinggevende valt. Bij een grote span of control zijn er weinig lagen, bij een kleine span veel lagen. Een organisatie met 100 uitvoerende medewerkers heeft bij een span of control van 10 drie lagen en 11 leidinggevenden: 10 teamleiders en 1 manager. Bij een span of control van 5 zijn er vier lagen en 25 leidinggevenden: 20 teamleiders, 4 managers en 1 directeur."
+  },
+  {
+   "v": "Waarom kan informatie in een steile organisatie vervormen?",
+   "o": [
+    "omdat er maar één laag is (verkeerde bewerking)",
+    "er zijn veel lagen waar de boodschap doorheen moet",
+    "omdat de span of control groot is (eenheid vergeten)",
+    "omdat er geen leidinggevenden zijn (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "Een grote span of control geeft een platte organisatie met weinig lagen, een kleine span geeft een steile organisatie met veel lagen. Bij delegeren geef je ook de bevoegdheid mee. Centralisatie geeft eenheid, decentralisatie snelheid en betrokkenheid.",
+   "uo": [
+    "Koos je omdat er maar één laag is (verkeerde bewerking)? Dan denk je aan een platte organisatie. Een steile heeft veel lagen. Zo hoort het: elke laag kan de boodschap veranderen.",
+    "Klopt: elke laag kan de boodschap veranderen, dus het antwoord is er zijn veel lagen waar de boodschap doorheen moet.",
+    "Koos je omdat de span of control groot is (eenheid vergeten)? Dan denk je aan plat. Steil heeft een kleine span. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat er geen leidinggevenden zijn (andere stap)? Dan denk je dat leiding ontbreekt. Er zijn juist veel leidinggevenden. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom kan informatie in een steile organisatie vervormen?",
+   "ctx": "Een platte organisatie heeft weinig lagen en een grote span of control. Dat geeft korte lijnen, snelle besluiten, lage managementkosten en veel zelfstandigheid voor medewerkers, maar een leidinggevende kan overbelast raken. Een steile organisatie heeft veel lagen en een kleine span of control. Dat geeft veel begeleiding en controle, maar de besluitvorming is traag, de managementkosten zijn hoger en informatie kan onderweg vervormen."
+  },
+  {
+   "v": "Een manager delegeert het opstellen van het rooster maar keurt elke wijziging zelf goed. Wat is er mis?",
+   "o": [
+    "niets, dat is goed delegeren (verkeerde bewerking)",
+    "hij delegeert te veel taken (eenheid vergeten)",
+    "hij moet de taak centraliseren (andere stap)",
+    "hij geeft de taak maar niet de bevoegdheid"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "Een grote span of control geeft een platte organisatie met weinig lagen, een kleine span geeft een steile organisatie met veel lagen. Bij delegeren geef je ook de bevoegdheid mee. Centralisatie geeft eenheid, decentralisatie snelheid en betrokkenheid.",
+   "uo": [
+    "Koos je niets, dat is goed delegeren (verkeerde bewerking)? Dan denk je dat controle bij delegeren hoort. Bevoegdheid moet mee. Zo hoort het: de medewerker kan zelf niet beslissen.",
+    "Koos je hij delegeert te veel taken (eenheid vergeten)? Dan denk je aan teveel werk. Het probleem is de ontbrekende bevoegdheid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je hij moet de taak centraliseren (andere stap)? Dan denk je aan beslissen bij de top. Hij moet de bevoegdheid meegeven. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: de medewerker kan zelf niet beslissen, dus het antwoord is hij geeft de taak maar niet de bevoegdheid."
+   ],
+   "uh": "Een manager delegeert het opstellen van het rooster maar keurt elke wijziging zelf goed. Wat is er mis?",
+   "ctx": "Delegeren is het overdragen van taken en de bijbehorende bevoegdheden aan een lager niveau. Een manager die delegeert houdt tijd over voor andere taken en medewerkers krijgen meer verantwoordelijkheid. Delegeer je alleen de taak maar niet de bevoegdheid, dan kan de medewerker de taak niet goed uitvoeren."
+  },
+  {
+   "v": "Een keten wil overal dezelfde prijzen en uitstraling. Welke aanpak past?",
+   "o": [
+    "centralisatie van de besluitvorming",
+    "volledige decentralisatie",
+    "geen enkele structuur",
+    "een steile organisatie zonder beslissingen"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Een grote span of control geeft een platte organisatie met weinig lagen, een kleine span geeft een steile organisatie met veel lagen. Bij delegeren geef je ook de bevoegdheid mee. Centralisatie geeft eenheid, decentralisatie snelheid en betrokkenheid.",
+   "uo": [
+    "Klopt: de top bepaalt voor alle onderdelen hetzelfde.",
+    "Koos je volledige decentralisatie? Dan denk je dat filialen hun eigen gang gaan. Dan verschillen ze juist. Zo hoort het: de top bepaalt voor alle onderdelen hetzelfde.",
+    "Koos je geen enkele structuur? Dan denk je dat structuur overbodig is. Eenheid vraagt centrale besluitvorming. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een steile organisatie zonder beslissingen? Dan denk je aan lagen. Het gaat om centrale besluitvorming. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een keten wil overal dezelfde prijzen en uitstraling. Welke aanpak past?",
+   "ctx": "Bij centralisatie nemen de top en het hoofdkantoor de belangrijke beslissingen. Dat geeft eenheid en overzicht, maar beslissingen duren langer en medewerkers in lagere lagen zijn minder betrokken. Bij decentralisatie liggen bevoegdheden bij lagere niveaus, zoals filiaalmanagers. Dat geeft snelle besluiten, maatwerk en meer motivatie, maar er kunnen verschillen ontstaan tussen onderdelen."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een organisatie heeft 100 uitvoerende medewerkers. Bij een span of control van 10 zijn er 10 teamleiders en 1 manager, bij een span of control van 5 zijn er 20 teamleiders, 4 managers en 1 directeur. Een leerling vergelijkt beide structuren.",
+   "v": "Bereken het aantal leidinggevenden en lagen bij beide spans.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Span 10: 10 + 1 = 11 leidinggevenden en 3 lagen (1p). Span 5: 20 + 4 + 1 = 25 leidinggevenden en 4 lagen (1p). Grotere span geeft minder lagen en leiders (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een platte organisatie heeft weinig lagen en een steile organisatie veel lagen. Een leerling vergelijkt beide structuren en noemt van elk een voordeel en een nadeel.",
+   "v": "Noem een voordeel en een nadeel van een platte organisatie en van een steile.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Plat: korte lijnen en snelle besluiten, maar de leidinggevende kan overbelast raken (1p). Steil: veel controle, maar trage besluitvorming (1p). Steil heeft ook hogere managementkosten (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Supermarktketen Groenhof laat het hoofdkantoor prijzen, assortiment en openingstijden bepalen en filiaalmanagers mogen alleen kleine uitgaven doen. Een filiaalmanager vindt dat hij te langzaam kan reageren op wensen van klanten in zijn buurt.",
+   "v": "Leg uit welke structuur dit is en welke verandering het probleem verkleint.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Het is gecentraliseerd (1p). Meer bevoegdheden naar de filialen, dus decentraliseren (1p). Risico: verschillen tussen filialen (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een manager wil het opstellen van het rooster delegeren aan een medewerker. De medewerker krijgt de taak maar mag wijzigingen niet zelf goedkeuren. De manager vraagt een leerling wat er beter kan bij het delegeren.",
+   "v": "Leg uit wat delegeren inhoudt en wat hier niet goed gaat.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Delegeren is taken en bevoegdheden overdragen (1p). Hier is alleen de taak overgedragen (1p). De bevoegdheid om te beslissen moet ook mee (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een creatief reclamebureau met 30 medewerkers werkt in kleine teams die veel zelf beslissen. Een grote bank met duizenden medewerkers heeft veel regels en centrale besluitvorming. Een leerling legt uit waarom beide structuren bij hun organisatie passen.",
+   "v": "Onderbouw de structuur van het bureau en van de bank.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Bureau: plat en gedecentraliseerd voor creatief werk en snelheid (1p). Bank: steil en gecentraliseerd voor regels en controle (1p). De structuur past bij aard en doel (1p)."
+  }
+ ]
+}

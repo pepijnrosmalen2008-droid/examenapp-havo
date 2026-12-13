@@ -3906,6 +3906,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "C2",
+      "lo": "be.C.2",
+      "gs": 2,
+      "naam": "Span of control, platte en steile organisatie, centralisatie en delegeren",
+      "beschrijving": "Je berekent wat de span of control betekent voor het aantal lagen en leidinggevenden, vergelijkt platte en steile organisaties, legt het verschil uit tussen centralisatie en decentralisatie en gebruikt delegeren in een casus.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Span of control en lagen",
+       "Platte en steile organisatie",
+       "Centralisatie en decentralisatie",
+       "Delegeren",
+       "Een structuur kiezen en de gevolgen"
+      ],
+      "nSv": 27,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },
