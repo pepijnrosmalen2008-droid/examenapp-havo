@@ -3927,6 +3927,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "C3",
+      "lo": "be.C.3",
+      "gs": 2,
+      "naam": "Managementfuncties en motivatie met de piramide van Maslow",
+      "beschrijving": "Je beschrijft de vier managementfuncties, gebruikt de piramide van Maslow om motivatie van medewerkers te beoordelen en berekent het ziekteverzuim en het personeelsverloop met bijpassende maatregelen.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "De vier managementfuncties",
+       "De piramide van Maslow",
+       "Motivatie van een medewerker",
+       "Ziekteverzuim",
+       "Personeelsverloop en maatregelen"
+      ],
+      "nSv": 27,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },

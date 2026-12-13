@@ -1,0 +1,682 @@
+{
+ "id": "C3",
+ "lo": "be.C.3",
+ "gs": 2,
+ "naam": "Managementfuncties en motivatie met de piramide van Maslow",
+ "beschrijving": "Je beschrijft de vier managementfuncties, gebruikt de piramide van Maslow om motivatie van medewerkers te beoordelen en berekent het ziekteverzuim en het personeelsverloop met bijpassende maatregelen.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "De vier managementfuncties",
+  "De piramide van Maslow",
+  "Motivatie van een medewerker",
+  "Ziekteverzuim",
+  "Personeelsverloop en maatregelen"
+ ],
+ "sam": "Het management plant, organiseert, geeft leiding en controleert, en die functies vormen een cyclus. De piramide van Maslow onderscheidt vijf behoefteniveaus en een hoger niveau wordt pas belangrijk als de lagere zijn vervuld. Ziekteverzuim is ziekteuren gedeeld door te werken uren en verloop is vertrekkers gedeeld door het personeelsbestand. Kies maatregelen die bij het behoefteniveau passen.",
+ "begrippen": [
+  {
+   "t": "Plannen",
+   "d": "Doelen en een plan opstellen."
+  },
+  {
+   "t": "Organiseren",
+   "d": "Taken, mensen en middelen verdelen."
+  },
+  {
+   "t": "Leiding geven",
+   "d": "Mensen aansturen en motiveren."
+  },
+  {
+   "t": "Controleren",
+   "d": "Toetsen of de organisatie op koers ligt en zo nodig bijsturen."
+  },
+  {
+   "t": "Piramide van Maslow",
+   "d": "De behoeftenhiërarchie van fysiologisch tot zelfontplooiing."
+  },
+  {
+   "t": "Motivatie",
+   "d": "De bereidheid om zich voor het werk in te zetten."
+  },
+  {
+   "t": "Waardering",
+   "d": "Erkenning en complimenten, een behoefte in de piramide."
+  },
+  {
+   "t": "Zelfontplooiing",
+   "d": "Jezelf ontwikkelen, het hoogste niveau in de piramide."
+  },
+  {
+   "t": "Ziekteverzuim",
+   "d": "Het deel van de werktijd dat werknemers door ziekte afwezig zijn."
+  },
+  {
+   "t": "Personeelsverloop",
+   "d": "Het percentage werknemers dat een organisatie verlaat."
+  },
+  {
+   "t": "Behoefte",
+   "d": "Iets wat iemand wil of nodig heeft."
+  },
+  {
+   "t": "Maatregel",
+   "d": "Een stap om de motivatie te verhogen."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Welke vier functies heeft het management?",
+   "o": [
+    "inkopen, produceren, verkopen en administreren (verkeerde bewerking)",
+    "plannen, organiseren, leiding geven en controleren",
+    "werven, selecteren, belonen en ontslaan (eenheid vergeten)",
+    "sparen, lenen, beleggen en verzekeren (andere stap)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Plannen, organiseren, leiding geven en controleren vormen een cyclus. De piramide van Maslow helpt om te zien welke behoefte van een medewerker nog niet vervuld is. Ziekteverzuim en verloop kunnen op lage motivatie wijzen en kosten geld.",
+   "uo": [
+    "Koos je inkopen, produceren, verkopen en administreren (verkeerde bewerking)? Dan noem je afdelingen. De managementfuncties zijn plannen, organiseren, leiding geven en controleren.",
+    "Klopt: dit zijn de vier managementfuncties, dus het antwoord is plannen, organiseren, leiding geven en controleren.",
+    "Koos je werven, selecteren, belonen en ontslaan (eenheid vergeten)? Dan noem je personeelszaken. De managementfuncties zijn plannen, organiseren, leiding geven en controleren.",
+    "Koos je sparen, lenen, beleggen en verzekeren (andere stap)? Dan denk je aan persoonlijke financiën. Het gaat om plannen, organiseren, leiding geven en controleren."
+   ],
+   "uh": "Welke vier functies heeft het management?"
+  },
+  {
+   "v": "Welke managementfunctie toetst of de organisatie op koers ligt?",
+   "o": [
+    "plannen",
+    "organiseren",
+    "leiding geven",
+    "controleren"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Plannen, organiseren, leiding geven en controleren vormen een cyclus. De piramide van Maslow helpt om te zien welke behoefte van een medewerker nog niet vervuld is. Ziekteverzuim en verloop kunnen op lage motivatie wijzen en kosten geld.",
+   "uo": [
+    "Koos je plannen? Dan noem je het opstellen van doelen. Toetsen is controleren. Zo hoort het: controleren vergelijkt resultaten met doelen.",
+    "Koos je organiseren? Dan noem je het verdelen van taken. Toetsen is controleren. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je leiding geven? Dan noem je aansturen en motiveren. Toetsen is controleren. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: controleren vergelijkt resultaten met doelen."
+   ],
+   "uh": "Welke managementfunctie toetst of de organisatie op koers ligt?"
+  },
+  {
+   "v": "Welke managementfunctie richt zich op het aansturen en motiveren van mensen?",
+   "o": [
+    "leiding geven",
+    "plannen (verkeerde bewerking)",
+    "controleren (eenheid vergeten)",
+    "organiseren (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 0,
+   "u": "Plannen, organiseren, leiding geven en controleren vormen een cyclus. De piramide van Maslow helpt om te zien welke behoefte van een medewerker nog niet vervuld is. Ziekteverzuim en verloop kunnen op lage motivatie wijzen en kosten geld.",
+   "uo": [
+    "Klopt: leiding geven gaat om mensen, dus het antwoord is leiding geven.",
+    "Koos je plannen (verkeerde bewerking)? Dan noem je het opstellen van doelen. Aansturen en motiveren is leiding geven. Zo hoort het: leiding geven gaat om mensen.",
+    "Koos je controleren (eenheid vergeten)? Dan noem je toetsen. Aansturen en motiveren is leiding geven. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je organiseren (andere stap)? Dan noem je het verdelen van taken en middelen. Aansturen en motiveren is leiding geven. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke managementfunctie richt zich op het aansturen en motiveren van mensen?"
+  },
+  {
+   "v": "Welke managementfunctie stelt de doelen en een plan op?",
+   "o": [
+    "controleren",
+    "organiseren",
+    "plannen",
+    "leiding geven"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 0,
+   "u": "Plannen, organiseren, leiding geven en controleren vormen een cyclus. De piramide van Maslow helpt om te zien welke behoefte van een medewerker nog niet vervuld is. Ziekteverzuim en verloop kunnen op lage motivatie wijzen en kosten geld.",
+   "uo": [
+    "Koos je controleren? Dan noem je toetsen achteraf. Doelen opstellen is plannen. Zo hoort het: plannen kijkt vooruit.",
+    "Koos je organiseren? Dan noem je het verdelen van taken. Doelen opstellen is plannen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: plannen kijkt vooruit, dus het antwoord is plannen.",
+    "Koos je leiding geven? Dan noem je aansturen. Doelen opstellen is plannen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke managementfunctie stelt de doelen en een plan op?"
+  },
+  {
+   "v": "Hoeveel behoefteniveaus onderscheidt de piramide van Maslow?",
+   "o": [
+    "drie",
+    "vijf",
+    "vier",
+    "zeven"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 1,
+   "u": "Plannen, organiseren, leiding geven en controleren vormen een cyclus. De piramide van Maslow helpt om te zien welke behoefte van een medewerker nog niet vervuld is. Ziekteverzuim en verloop kunnen op lage motivatie wijzen en kosten geld.",
+   "uo": [
+    "Koos je drie? Dan denk je aan drie lagen. Maslow onderscheidt er vijf. Zo hoort het: fysiologisch, veiligheid, sociaal, waardering en zelfontplooiing.",
+    "Klopt: fysiologisch, veiligheid, sociaal, waardering en zelfontplooiing.",
+    "Koos je vier? Dan mis je een niveau. Maslow onderscheidt er vijf. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je zeven? Dan tel je er twee te veel. Maslow onderscheidt er vijf. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel behoefteniveaus onderscheidt de piramide van Maslow?"
+  },
+  {
+   "v": "Welk behoefteniveau staat onderaan de piramide van Maslow?",
+   "o": [
+    "zelfontplooiing (verkeerde bewerking)",
+    "waardering (eenheid vergeten)",
+    "sociale behoeften (andere stap)",
+    "fysiologische behoeften"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Plannen, organiseren, leiding geven en controleren vormen een cyclus. De piramide van Maslow helpt om te zien welke behoefte van een medewerker nog niet vervuld is. Ziekteverzuim en verloop kunnen op lage motivatie wijzen en kosten geld.",
+   "uo": [
+    "Koos je zelfontplooiing (verkeerde bewerking)? Dan denk je aan de top. Onderaan staan de fysiologische behoeften. Zo hoort het: eten, drinken en slapen komen eerst.",
+    "Koos je waardering (eenheid vergeten)? Dan denk je aan een hoger niveau. Onderaan staan de fysiologische behoeften. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je sociale behoeften (andere stap)? Dan denk je aan een hoger niveau. Onderaan staan de fysiologische behoeften. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: eten, drinken en slapen komen eerst, dus het antwoord is fysiologische behoeften."
+   ],
+   "uh": "Welk behoefteniveau staat onderaan de piramide van Maslow?"
+  },
+  {
+   "v": "Welk behoefteniveau staat bovenaan de piramide van Maslow?",
+   "o": [
+    "zelfontplooiing",
+    "fysiologische behoeften",
+    "veiligheid",
+    "sociale behoeften"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Plannen, organiseren, leiding geven en controleren vormen een cyclus. De piramide van Maslow helpt om te zien welke behoefte van een medewerker nog niet vervuld is. Ziekteverzuim en verloop kunnen op lage motivatie wijzen en kosten geld.",
+   "uo": [
+    "Klopt: het hoogste niveau gaat om jezelf ontwikkelen.",
+    "Koos je fysiologische behoeften? Dan denk je aan de basis. Bovenaan staat zelfontplooiing. Zo hoort het: het hoogste niveau gaat om jezelf ontwikkelen.",
+    "Koos je veiligheid? Dan denk je aan een laag niveau. Bovenaan staat zelfontplooiing. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je sociale behoeften? Dan denk je aan een lager niveau. Bovenaan staat zelfontplooiing. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk behoefteniveau staat bovenaan de piramide van Maslow?"
+  },
+  {
+   "v": "Bij welk behoefteniveau hoort een vast contract?",
+   "o": [
+    "zelfontplooiing (verkeerde bewerking)",
+    "waardering (eenheid vergeten)",
+    "veiligheid en zekerheid",
+    "sociale behoeften (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 1,
+   "u": "Plannen, organiseren, leiding geven en controleren vormen een cyclus. De piramide van Maslow helpt om te zien welke behoefte van een medewerker nog niet vervuld is. Ziekteverzuim en verloop kunnen op lage motivatie wijzen en kosten geld.",
+   "uo": [
+    "Koos je zelfontplooiing (verkeerde bewerking)? Dan denk je aan uitdagend werk. Een vast contract geeft zekerheid. Zo hoort het: een vast contract geeft zekerheid.",
+    "Koos je waardering (eenheid vergeten)? Dan denk je aan erkenning. Een vast contract geeft zekerheid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: een vast contract geeft zekerheid, dus het antwoord is veiligheid en zekerheid.",
+    "Koos je sociale behoeften (andere stap)? Dan denk je aan collega’s. Een vast contract geeft zekerheid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bij welk behoefteniveau hoort een vast contract?",
+   "ctx": "De piramide van Maslow onderscheidt vijf behoefteniveaus: fysiologisch (eten, slapen), veiligheid en zekerheid, sociaal (erbij horen), waardering en zelfontplooiing. Een hoger niveau wordt pas belangrijk als de lagere behoeften zijn vervuld. In het werk hoort loon bij de basisbehoeften, een vast contract bij zekerheid, collega’s bij het sociale, erkenning bij waardering en uitdagend werk bij zelfontplooiing."
+  },
+  {
+   "v": "Bij welk behoefteniveau horen collega’s en teamgevoel?",
+   "o": [
+    "fysiologische behoeften",
+    "sociale behoeften",
+    "zelfontplooiing",
+    "veiligheid"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Plannen, organiseren, leiding geven en controleren vormen een cyclus. De piramide van Maslow helpt om te zien welke behoefte van een medewerker nog niet vervuld is. Ziekteverzuim en verloop kunnen op lage motivatie wijzen en kosten geld.",
+   "uo": [
+    "Koos je fysiologische behoeften? Dan denk je aan basisbehoeften. Teamgevoel is een sociale behoefte. Zo hoort het: erbij horen is een sociale behoefte.",
+    "Klopt: erbij horen is een sociale behoefte, dus het antwoord is sociale behoeften.",
+    "Koos je zelfontplooiing? Dan denk je aan uitdaging. Teamgevoel is een sociale behoefte. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je veiligheid? Dan denk je aan zekerheid. Teamgevoel is een sociale behoefte. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bij welk behoefteniveau horen collega’s en teamgevoel?",
+   "ctx": "De piramide van Maslow onderscheidt vijf behoefteniveaus: fysiologisch (eten, slapen), veiligheid en zekerheid, sociaal (erbij horen), waardering en zelfontplooiing. Een hoger niveau wordt pas belangrijk als de lagere behoeften zijn vervuld. In het werk hoort loon bij de basisbehoeften, een vast contract bij zekerheid, collega’s bij het sociale, erkenning bij waardering en uitdagend werk bij zelfontplooiing."
+  },
+  {
+   "v": "Bij welk behoefteniveau hoort uitdagend werk?",
+   "o": [
+    "veiligheid",
+    "sociale behoeften",
+    "fysiologische behoeften",
+    "zelfontplooiing"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Plannen, organiseren, leiding geven en controleren vormen een cyclus. De piramide van Maslow helpt om te zien welke behoefte van een medewerker nog niet vervuld is. Ziekteverzuim en verloop kunnen op lage motivatie wijzen en kosten geld.",
+   "uo": [
+    "Koos je veiligheid? Dan denk je aan een vast contract. Uitdagend werk past bij zelfontplooiing. Zo hoort het: uitdagend werk laat je groeien.",
+    "Koos je sociale behoeften? Dan denk je aan collega’s. Uitdagend werk past bij zelfontplooiing. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je fysiologische behoeften? Dan denk je aan loon voor de basisbehoeften. Uitdagend werk past bij zelfontplooiing.",
+    "Klopt: uitdagend werk laat je groeien, dus het antwoord is zelfontplooiing."
+   ],
+   "uh": "Bij welk behoefteniveau hoort uitdagend werk?",
+   "ctx": "De piramide van Maslow onderscheidt vijf behoefteniveaus: fysiologisch (eten, slapen), veiligheid en zekerheid, sociaal (erbij horen), waardering en zelfontplooiing. Een hoger niveau wordt pas belangrijk als de lagere behoeften zijn vervuld. In het werk hoort loon bij de basisbehoeften, een vast contract bij zekerheid, collega’s bij het sociale, erkenning bij waardering en uitdagend werk bij zelfontplooiing."
+  },
+  {
+   "v": "Wanneer wordt een hoger niveau van Maslow pas belangrijk?",
+   "o": [
+    "als de lagere behoeften zijn vervuld",
+    "altijd tegelijk met de lagere (verkeerde bewerking)",
+    "als de medewerker ontslagen wordt (eenheid vergeten)",
+    "nooit bij werk (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 1,
+   "u": "Plannen, organiseren, leiding geven en controleren vormen een cyclus. De piramide van Maslow helpt om te zien welke behoefte van een medewerker nog niet vervuld is. Ziekteverzuim en verloop kunnen op lage motivatie wijzen en kosten geld.",
+   "uo": [
+    "Klopt: de piramide werkt van onder naar boven, dus het antwoord is als de lagere behoeften zijn vervuld.",
+    "Koos je altijd tegelijk met de lagere (verkeerde bewerking)? Dan denk je dat alle niveaus gelijktijdig tellen. Eerst de lagere. Zo hoort het: de piramide werkt van onder naar boven.",
+    "Koos je als de medewerker ontslagen wordt (eenheid vergeten)? Dan denk je aan ontslag. Een hoger niveau telt als de lagere vervuld zijn. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je nooit bij werk (andere stap)? Dan denk je dat Maslow niet voor werk geldt. Het geldt ook voor motivatie op het werk. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wanneer wordt een hoger niveau van Maslow pas belangrijk?",
+   "ctx": "De piramide van Maslow onderscheidt vijf behoefteniveaus: fysiologisch (eten, slapen), veiligheid en zekerheid, sociaal (erbij horen), waardering en zelfontplooiing. Een hoger niveau wordt pas belangrijk als de lagere behoeften zijn vervuld. In het werk hoort loon bij de basisbehoeften, een vast contract bij zekerheid, collega’s bij het sociale, erkenning bij waardering en uitdagend werk bij zelfontplooiing."
+  },
+  {
+   "v": "Op welke niveaus van Maslow is Karim al tevreden?",
+   "o": [
+    "waardering en zelfontplooiing (verkeerde bewerking)",
+    "alleen de sociale behoeften (eenheid vergeten)",
+    "de basisbehoeften en zekerheid door loon en een vast contract",
+    "geen enkele behoefte (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Plannen, organiseren, leiding geven en controleren vormen een cyclus. De piramide van Maslow helpt om te zien welke behoefte van een medewerker nog niet vervuld is. Ziekteverzuim en verloop kunnen op lage motivatie wijzen en kosten geld.",
+   "uo": [
+    "Koos je waardering en zelfontplooiing (verkeerde bewerking)? Dan denk je aan de bovenste niveaus. Die zijn juist niet vervuld. Zo hoort het: loon en vast contract dekken de onderste niveaus.",
+    "Koos je alleen de sociale behoeften (eenheid vergeten)? Dan denk je aan collega’s. Het verhaal noemt loon en contract. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: loon en vast contract dekken de onderste niveaus.",
+    "Koos je geen enkele behoefte (andere stap)? Dan denk je dat niets vervuld is. Loon en vast contract zijn er wel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Op welke niveaus van Maslow is Karim al tevreden?",
+   "ctx": "Bij logistiek bedrijf Vlot verdient Karim een goed loon en heeft hij een vast contract, maar zijn werk is eentonig, hij krijgt zelden een compliment en zijn ontwikkeling staat stil. Hij overweegt weg te gaan. Zijn leidinggevende vraagt zich af welke maatregel het best werkt."
+  },
+  {
+   "v": "Wat mist Karim volgens de piramide, gezien zijn eentonige werk?",
+   "o": [
+    "fysiologische behoeften en veiligheid",
+    "waardering en zelfontplooiing",
+    "alleen veiligheid",
+    "alle niveaus"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Plannen, organiseren, leiding geven en controleren vormen een cyclus. De piramide van Maslow helpt om te zien welke behoefte van een medewerker nog niet vervuld is. Ziekteverzuim en verloop kunnen op lage motivatie wijzen en kosten geld.",
+   "uo": [
+    "Koos je fysiologische behoeften en veiligheid? Dan denk je aan de basis. Die zijn vervuld. Zo hoort het: hij krijgt geen complimenten en heeft geen ontwikkeling.",
+    "Klopt: hij krijgt geen complimenten en heeft geen ontwikkeling.",
+    "Koos je alleen veiligheid? Dan denk je dat zekerheid ontbreekt. Hij heeft een vast contract. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je alle niveaus? Dan denk je dat niets vervuld is. De basis is er wel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat mist Karim volgens de piramide, gezien zijn eentonige werk?",
+   "ctx": "Bij logistiek bedrijf Vlot verdient Karim een goed loon en heeft hij een vast contract, maar zijn werk is eentonig, hij krijgt zelden een compliment en zijn ontwikkeling staat stil. Hij overweegt weg te gaan. Zijn leidinggevende vraagt zich af welke maatregel het best werkt."
+  },
+  {
+   "v": "Hoeveel procent is het ziekteverzuim bij 76 000 te werken uren en 3 800 ziekteuren?",
+   "o": [
+    "50%",
+    "0,5%",
+    "20%",
+    "5%"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Plannen, organiseren, leiding geven en controleren vormen een cyclus. De piramide van Maslow helpt om te zien welke behoefte van een medewerker nog niet vervuld is. Ziekteverzuim en verloop kunnen op lage motivatie wijzen en kosten geld.",
+   "uo": [
+    "Koos je 50%? Dan zet je de komma verkeerd. 3 800 : 76 000 is 0,05. Zo hoort het: 3 800 : 76 000 · 100 = 5.",
+    "Koos je 0,5%? Dan zet je de komma verkeerd. 0,05 maal 100 is 5. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 20%? Dan deel je 76 000 door 3 800. Deel de ziekteuren door de te werken uren. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 3 800 : 76 000 · 100 = 5, dus het antwoord is 5%."
+   ],
+   "uh": "Hoeveel procent is het ziekteverzuim bij 76 000 te werken uren en 3 800 ziekteuren?",
+   "ctx": "Het ziekteverzuimpercentage is het aantal ziekteuren gedeeld door het aantal te werken uren, maal 100. Bij 76 000 te werken uren en 3 800 ziekteuren is het verzuim 5%. Een hoog verzuim kan wijzen op lage motivatie, werkdruk of een slechte sfeer en kost geld, want de organisatie betaalt loon zonder dat er wordt gewerkt."
+  },
+  {
+   "v": "Waarop kan een hoog ziekteverzuim wijzen?",
+   "o": [
+    "lage motivatie, werkdruk of een slechte sfeer",
+    "op een zeer tevreden personeel (verkeerde bewerking)",
+    "op een lage vraag naar producten (eenheid vergeten)",
+    "op een lage belasting (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 3,
+   "u": "Plannen, organiseren, leiding geven en controleren vormen een cyclus. De piramide van Maslow helpt om te zien welke behoefte van een medewerker nog niet vervuld is. Ziekteverzuim en verloop kunnen op lage motivatie wijzen en kosten geld.",
+   "uo": [
+    "Klopt: verzuim heeft vaak met het werk te maken. Dit is de juiste stap in de som.",
+    "Koos je op een zeer tevreden personeel (verkeerde bewerking)? Dan denk je aan het omgekeerde. Hoog verzuim wijst vaak op problemen. Zo hoort het: verzuim heeft vaak met het werk te maken.",
+    "Koos je op een lage vraag naar producten (eenheid vergeten)? Dan denk je aan de markt. Verzuim heeft met het werk te maken. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je op een lage belasting (andere stap)? Dan denk je aan de overheid. Verzuim heeft met het werk te maken. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarop kan een hoog ziekteverzuim wijzen?",
+   "ctx": "Het ziekteverzuimpercentage is het aantal ziekteuren gedeeld door het aantal te werken uren, maal 100. Bij 76 000 te werken uren en 3 800 ziekteuren is het verzuim 5%. Een hoog verzuim kan wijzen op lage motivatie, werkdruk of een slechte sfeer en kost geld, want de organisatie betaalt loon zonder dat er wordt gewerkt."
+  },
+  {
+   "v": "Hoeveel procent is het personeelsverloop bij 12 vertrekkers en gemiddeld 80 werknemers?",
+   "o": [
+    "12%",
+    "1,5%",
+    "15%",
+    "6,7%"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Plannen, organiseren, leiding geven en controleren vormen een cyclus. De piramide van Maslow helpt om te zien welke behoefte van een medewerker nog niet vervuld is. Ziekteverzuim en verloop kunnen op lage motivatie wijzen en kosten geld.",
+   "uo": [
+    "Koos je 12%? Dan neem je het aantal vertrekkers als percentage. Deel door het personeelsbestand. Zo hoort het: 12 : 80 · 100 = 15.",
+    "Koos je 1,5%? Dan zet je de komma verkeerd. 12 : 80 is 0,15. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 12 : 80 · 100 = 15, dus het antwoord is 15%. Dit is de juiste stap in de som.",
+    "Koos je 6,7%? Dan deel je 80 door 12. Deel de vertrekkers door het personeelsbestand. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel procent is het personeelsverloop bij 12 vertrekkers en gemiddeld 80 werknemers?",
+   "ctx": "Het personeelsverloop is het aantal vertrekkers in een periode gedeeld door het gemiddelde personeelsbestand, maal 100. Vertrekken er in een jaar 12 van gemiddeld 80 werknemers, dan is het verloop 15%. Hoog verloop betekent hogere kosten voor werven, selecteren en inwerken en verlies van kennis."
+  },
+  {
+   "v": "Welk gevolg heeft hoog personeelsverloop voor de organisatie?",
+   "o": [
+    "lagere werving (verkeerde bewerking)",
+    "hogere kosten voor werven, selecteren en inwerken",
+    "minder kosten (eenheid vergeten)",
+    "meer kennis in de organisatie (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 4,
+   "u": "Plannen, organiseren, leiding geven en controleren vormen een cyclus. De piramide van Maslow helpt om te zien welke behoefte van een medewerker nog niet vervuld is. Ziekteverzuim en verloop kunnen op lage motivatie wijzen en kosten geld.",
+   "uo": [
+    "Koos je lagere werving (verkeerde bewerking)? Dan denk je aan het omgekeerde. Meer vertrek geeft meer werving. Zo hoort het: nieuwe mensen kosten tijd en geld.",
+    "Klopt: nieuwe mensen kosten tijd en geld, dus het antwoord is hogere kosten voor werven, selecteren en inwerken.",
+    "Koos je minder kosten (eenheid vergeten)? Dan denk je dat vertrek geld bespaart. Er zijn juist kosten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je meer kennis in de organisatie (andere stap)? Dan denk je dat kennis toeneemt. Bij vertrek verlies je kennis. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk gevolg heeft hoog personeelsverloop voor de organisatie?",
+   "ctx": "Het personeelsverloop is het aantal vertrekkers in een periode gedeeld door het gemiddelde personeelsbestand, maal 100. Vertrekken er in een jaar 12 van gemiddeld 80 werknemers, dan is het verloop 15%. Hoog verloop betekent hogere kosten voor werven, selecteren en inwerken en verlies van kennis."
+  },
+  {
+   "v": "Welke maatregel past het best bij Karim?",
+   "o": [
+    "zijn loon verlagen (verkeerde bewerking)",
+    "hem alleen een extra vast contract geven (eenheid vergeten)",
+    "hem meer eentonig werk geven (andere stap)",
+    "waardering geven en een ontwikkelingsmogelijkheid bieden"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Plannen, organiseren, leiding geven en controleren vormen een cyclus. De piramide van Maslow helpt om te zien welke behoefte van een medewerker nog niet vervuld is. Ziekteverzuim en verloop kunnen op lage motivatie wijzen en kosten geld.",
+   "uo": [
+    "Koos je zijn loon verlagen (verkeerde bewerking)? Dan denk je aan minder motivatie. Hij mist waardering en ontwikkeling. Zo hoort het: zijn niet-vervulde behoeften zijn waardering en zelfontplooiing.",
+    "Koos je hem alleen een extra vast contract geven (eenheid vergeten)? Dan denk je aan zekerheid. Hij heeft al een vast contract. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je hem meer eentonig werk geven (andere stap)? Dan denk je aan het omgekeerde. Hij heeft meer uitdaging nodig. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: zijn niet-vervulde behoeften zijn waardering en zelfontplooiing."
+   ],
+   "uh": "Welke maatregel past het best bij Karim?",
+   "ctx": "Bij logistiek bedrijf Vlot verdient Karim een goed loon en heeft hij een vast contract, maar zijn werk is eentonig, hij krijgt zelden een compliment en zijn ontwikkeling staat stil. Hij overweegt weg te gaan. Zijn leidinggevende vraagt zich af welke maatregel het best werkt."
+  },
+  {
+   "v": "Waarom helpt een loonsverhoging Karim waarschijnlijk weinig?",
+   "o": [
+    "zijn basisbehoeften zijn al vervuld",
+    "omdat loon nooit motiveert (verkeerde bewerking)",
+    "omdat hij al te veel verdient (eenheid vergeten)",
+    "omdat Karim geen loon wil (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Plannen, organiseren, leiding geven en controleren vormen een cyclus. De piramide van Maslow helpt om te zien welke behoefte van een medewerker nog niet vervuld is. Ziekteverzuim en verloop kunnen op lage motivatie wijzen en kosten geld.",
+   "uo": [
+    "Klopt: de behoeften waar hij naar zoekt zijn waardering en ontwikkeling.",
+    "Koos je omdat loon nooit motiveert (verkeerde bewerking)? Dan denk je dat loon nooit telt. Het hoort bij de basis, die al vervuld is. Zo hoort het: de behoeften waar hij naar zoekt zijn waardering en ontwikkeling.",
+    "Koos je omdat hij al te veel verdient (eenheid vergeten)? Dan denk je dat het te hoog is. Hij mist iets anders. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat Karim geen loon wil (andere stap)? Dan denk je dat hij loon afwijst. Zijn behoefte is waardering. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom helpt een loonsverhoging Karim waarschijnlijk weinig?",
+   "ctx": "Bij logistiek bedrijf Vlot verdient Karim een goed loon en heeft hij een vast contract, maar zijn werk is eentonig, hij krijgt zelden een compliment en zijn ontwikkeling staat stil. Hij overweegt weg te gaan. Zijn leidinggevende vraagt zich af welke maatregel het best werkt."
+  },
+  {
+   "v": "Een ziekteuur kost 30 euro. Wat kost het verzuim van 3 800 uur?",
+   "o": [
+    "3 800 euro (verkeerde bewerking)",
+    "11 400 euro (eenheid vergeten)",
+    "114 000 euro",
+    "76 000 euro (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Plannen, organiseren, leiding geven en controleren vormen een cyclus. De piramide van Maslow helpt om te zien welke behoefte van een medewerker nog niet vervuld is. Ziekteverzuim en verloop kunnen op lage motivatie wijzen en kosten geld.",
+   "uo": [
+    "Koos je 3 800 euro (verkeerde bewerking)? Dan neem je alleen de uren. Vermenigvuldig met 30. Zo hoort het: 3 800 · 30 = 114 000.",
+    "Koos je 11 400 euro (eenheid vergeten)? Dan laat je een nul weg. 3 800 · 30 is 114 000. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 3 800 · 30 = 114 000, dus het antwoord is 114 000 euro.",
+    "Koos je 76 000 euro (andere stap)? Dan neem je de te werken uren. Gevraagd zijn de ziekteuren. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een ziekteuur kost 30 euro. Wat kost het verzuim van 3 800 uur?",
+   "ctx": "Het ziekteverzuimpercentage is het aantal ziekteuren gedeeld door het aantal te werken uren, maal 100. Bij 76 000 te werken uren en 3 800 ziekteuren is het verzuim 5%. Een hoog verzuim kan wijzen op lage motivatie, werkdruk of een slechte sfeer en kost geld, want de organisatie betaalt loon zonder dat er wordt gewerkt."
+  },
+  {
+   "v": "Het verzuim daalt naar 4% van 76 000 uur. Hoeveel ziekteuren zijn dat?",
+   "o": [
+    "3 800 (verkeerde bewerking)",
+    "3 040",
+    "4 000 (eenheid vergeten)",
+    "304 (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Plannen, organiseren, leiding geven en controleren vormen een cyclus. De piramide van Maslow helpt om te zien welke behoefte van een medewerker nog niet vervuld is. Ziekteverzuim en verloop kunnen op lage motivatie wijzen en kosten geld.",
+   "uo": [
+    "Koos je 3 800 (verkeerde bewerking)? Dan neem je de oude uren bij 5%. Bij 4% zijn het minder. Zo hoort het: 0,04 · 76 000 = 3 040.",
+    "Klopt: 0,04 · 76 000 = 3 040, dus het antwoord is 3 040.",
+    "Koos je 4 000 (eenheid vergeten)? Dan neem je 4 000 als aantal. 4% van 76 000 is 3 040. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 304 (andere stap)? Dan laat je een nul weg. 4% van 76 000 is 3 040. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Het verzuim daalt naar 4% van 76 000 uur. Hoeveel ziekteuren zijn dat?",
+   "ctx": "Het ziekteverzuimpercentage is het aantal ziekteuren gedeeld door het aantal te werken uren, maal 100. Bij 76 000 te werken uren en 3 800 ziekteuren is het verzuim 5%. Een hoog verzuim kan wijzen op lage motivatie, werkdruk of een slechte sfeer en kost geld, want de organisatie betaalt loon zonder dat er wordt gewerkt."
+  },
+  {
+   "v": "Bij 80 werknemers is het verloop 10%. Hoeveel werknemers vertrekken?",
+   "o": [
+    "10",
+    "80",
+    "800",
+    "8"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Plannen, organiseren, leiding geven en controleren vormen een cyclus. De piramide van Maslow helpt om te zien welke behoefte van een medewerker nog niet vervuld is. Ziekteverzuim en verloop kunnen op lage motivatie wijzen en kosten geld.",
+   "uo": [
+    "Koos je 10? Dan neem je het percentage als aantal. Neem 10% van 80. Zo hoort het: 0,10 · 80 = 8.",
+    "Koos je 80? Dan neem je het personeelsbestand. Neem 10% daarvan. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 800? Dan vermenigvuldig je 80 met 10. Neem 10% van 80. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 0,10 · 80 = 8, dus het antwoord is 8. Dit is de juiste stap in de som."
+   ],
+   "uh": "Bij 80 werknemers is het verloop 10%. Hoeveel werknemers vertrekken?",
+   "ctx": "Het personeelsverloop is het aantal vertrekkers in een periode gedeeld door het gemiddelde personeelsbestand, maal 100. Vertrekken er in een jaar 12 van gemiddeld 80 werknemers, dan is het verloop 15%. Hoog verloop betekent hogere kosten voor werven, selecteren en inwerken en verlies van kennis."
+  },
+  {
+   "v": "Een manager vergelijkt de behaalde omzet met het doel en stuurt bij. Welke functie voert hij uit?",
+   "o": [
+    "controleren",
+    "plannen",
+    "organiseren",
+    "leiding geven"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 0,
+   "u": "Plannen, organiseren, leiding geven en controleren vormen een cyclus. De piramide van Maslow helpt om te zien welke behoefte van een medewerker nog niet vervuld is. Ziekteverzuim en verloop kunnen op lage motivatie wijzen en kosten geld.",
+   "uo": [
+    "Klopt: toetsen en bijsturen is controleren, dus het antwoord is controleren.",
+    "Koos je plannen? Dan denk je aan het opstellen van doelen. Vergelijken en bijsturen is controleren. Zo hoort het: toetsen en bijsturen is controleren.",
+    "Koos je organiseren? Dan denk je aan het verdelen van taken. Vergelijken en bijsturen is controleren. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je leiding geven? Dan denk je aan aansturen. Vergelijken en bijsturen is controleren. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een manager vergelijkt de behaalde omzet met het doel en stuurt bij. Welke functie voert hij uit?",
+   "ctx": "Het management heeft vier functies: plannen (doelen en een plan opstellen), organiseren (taken, mensen en middelen verdelen), leiding geven (mensen aansturen en motiveren) en controleren (toetsen of de organisatie op koers ligt en zo nodig bijsturen). De functies vormen een cyclus: de uitkomst van het controleren geeft de basis voor een nieuw plan."
+  },
+  {
+   "v": "Een manager verdeelt taken en middelen over de teams. Welke functie voert hij uit?",
+   "o": [
+    "plannen",
+    "controleren",
+    "organiseren",
+    "leiding geven"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 0,
+   "u": "Plannen, organiseren, leiding geven en controleren vormen een cyclus. De piramide van Maslow helpt om te zien welke behoefte van een medewerker nog niet vervuld is. Ziekteverzuim en verloop kunnen op lage motivatie wijzen en kosten geld.",
+   "uo": [
+    "Koos je plannen? Dan denk je aan doelen. Taken en middelen verdelen is organiseren. Zo hoort het: organiseren verdeelt taken, mensen en middelen.",
+    "Koos je controleren? Dan denk je aan toetsen. Taken en middelen verdelen is organiseren. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: organiseren verdeelt taken, mensen en middelen.",
+    "Koos je leiding geven? Dan denk je aan motiveren. Taken en middelen verdelen is organiseren. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een manager verdeelt taken en middelen over de teams. Welke functie voert hij uit?",
+   "ctx": "Het management heeft vier functies: plannen (doelen en een plan opstellen), organiseren (taken, mensen en middelen verdelen), leiding geven (mensen aansturen en motiveren) en controleren (toetsen of de organisatie op koers ligt en zo nodig bijsturen). De functies vormen een cyclus: de uitkomst van het controleren geeft de basis voor een nieuw plan."
+  },
+  {
+   "v": "Welke maatregel past bij de sociale behoefte van medewerkers?",
+   "o": [
+    "een hoger loon",
+    "teamactiviteiten",
+    "een extra vast contract",
+    "een persoonlijke ontwikkeltaak"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Plannen, organiseren, leiding geven en controleren vormen een cyclus. De piramide van Maslow helpt om te zien welke behoefte van een medewerker nog niet vervuld is. Ziekteverzuim en verloop kunnen op lage motivatie wijzen en kosten geld.",
+   "uo": [
+    "Koos je een hoger loon? Dan denk je aan de basisbehoefte. Teamactiviteiten passen bij het sociale. Zo hoort het: samen iets doen versterkt het erbij horen.",
+    "Klopt: samen iets doen versterkt het erbij horen. Dit is de juiste stap in de som.",
+    "Koos je een extra vast contract? Dan denk je aan zekerheid. Teamactiviteiten passen bij het sociale. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een persoonlijke ontwikkeltaak? Dan denk je aan zelfontplooiing. Teamactiviteiten passen bij het sociale. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke maatregel past bij de sociale behoefte van medewerkers?",
+   "ctx": "Een organisatie kan de motivatie verhogen met een goed loon, vaste contracten, teamactiviteiten, waardering en complimenten, uitdagende taken, scholing en doorgroeimogelijkheden. Welke maatregel het best past, hangt af van het behoefteniveau van de medewerker."
+  },
+  {
+   "v": "Waarom werkt dezelfde maatregel niet bij elke medewerker?",
+   "o": [
+    "omdat maatregelen nooit werken (verkeerde bewerking)",
+    "omdat alle medewerkers hetzelfde willen (eenheid vergeten)",
+    "omdat de overheid dat bepaalt (andere stap)",
+    "omdat het behoefteniveau van medewerkers verschilt"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Plannen, organiseren, leiding geven en controleren vormen een cyclus. De piramide van Maslow helpt om te zien welke behoefte van een medewerker nog niet vervuld is. Ziekteverzuim en verloop kunnen op lage motivatie wijzen en kosten geld.",
+   "uo": [
+    "Koos je omdat maatregelen nooit werken (verkeerde bewerking)? Dan denk je dat maatregelen nutteloos zijn. Ze moeten passen. Zo hoort het: elke medewerker zit op een ander niveau.",
+    "Koos je omdat alle medewerkers hetzelfde willen (eenheid vergeten)? Dan denk je dat iedereen gelijk is. De behoeften verschillen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de overheid dat bepaalt (andere stap)? Dan denk je aan wetgeving. Het gaat om behoeften. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: elke medewerker zit op een ander niveau, dus het antwoord is omdat het behoefteniveau van medewerkers verschilt."
+   ],
+   "uh": "Waarom werkt dezelfde maatregel niet bij elke medewerker?",
+   "ctx": "Een organisatie kan de motivatie verhogen met een goed loon, vaste contracten, teamactiviteiten, waardering en complimenten, uitdagende taken, scholing en doorgroeimogelijkheden. Welke maatregel het best past, hangt af van het behoefteniveau van de medewerker."
+  },
+  {
+   "v": "Waarom noemt men de managementfuncties een cyclus?",
+   "o": [
+    "de uitkomst van het controleren geeft de basis voor een nieuw plan",
+    "omdat elke functie maar één keer voorkomt (verkeerde bewerking)",
+    "omdat de functies door verschillende afdelingen gaan (eenheid vergeten)",
+    "omdat het controleren nooit nodig is (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 0,
+   "u": "Plannen, organiseren, leiding geven en controleren vormen een cyclus. De piramide van Maslow helpt om te zien welke behoefte van een medewerker nog niet vervuld is. Ziekteverzuim en verloop kunnen op lage motivatie wijzen en kosten geld.",
+   "uo": [
+    "Klopt: na het controleren begint het plannen weer. Dit is de juiste stap in de som.",
+    "Koos je omdat elke functie maar één keer voorkomt (verkeerde bewerking)? Dan denk je dat de functies eenmalig zijn. Ze herhalen zich. Zo hoort het: na het controleren begint het plannen weer.",
+    "Koos je omdat de functies door verschillende afdelingen gaan (eenheid vergeten)? Dan denk je aan afdelingen. Een cyclus herhaalt zich. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat het controleren nooit nodig is (andere stap)? Dan denk je dat controle overbodig is. Controle voedt het nieuwe plan. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom noemt men de managementfuncties een cyclus?",
+   "ctx": "Het management heeft vier functies: plannen (doelen en een plan opstellen), organiseren (taken, mensen en middelen verdelen), leiding geven (mensen aansturen en motiveren) en controleren (toetsen of de organisatie op koers ligt en zo nodig bijsturen). De functies vormen een cyclus: de uitkomst van het controleren geeft de basis voor een nieuw plan."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een manager stelt doelen voor het komende jaar op, verdeelt de taken over de teams, stuurt de medewerkers aan en vergelijkt na een kwartaal de resultaten met de doelen om bij te sturen. Een leerling koppelt elke handeling aan een managementfunctie.",
+   "v": "Koppel elke handeling aan een managementfunctie.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Doelen opstellen is plannen (1p). Taken verdelen is organiseren en aansturen is leiding geven (1p). Resultaten vergelijken en bijsturen is controleren (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Karim heeft een goed loon en een vast contract, maar zijn werk is eentonig en hij krijgt zelden een compliment. Hij overweegt weg te gaan. Zijn leidinggevende gebruikt de piramide van Maslow om zijn motivatie te beoordelen.",
+   "v": "Leg uit welke behoeften vervuld zijn en welke niet.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Loon en vast contract: fysiologische behoeften en veiligheid zijn vervuld (1p). Waardering ontbreekt door het gebrek aan complimenten (1p). Zelfontplooiing ontbreekt door eentonig werk (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Bij een bedrijf zijn 76 000 uren te werken en worden 3 800 uur ziek gemeld. De directie wil het ziekteverzuim als percentage weten en de kosten bij 30 euro per uur.",
+   "v": "Bereken het verzuimpercentage en de kosten.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Verzuim 3 800 : 76 000 · 100 (1p). Dat is 5% (1p). Kosten 3 800 · 30 = 114 000 euro (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een bedrijf heeft gemiddeld 80 werknemers. In een jaar vertrekken er 12. De directie wil het personeelsverloop weten en wat dat betekent voor de kosten van de organisatie.",
+   "v": "Bereken het verloop en noem een gevolg.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Verloop 12 : 80 · 100 (1p). Dat is 15% (1p). Gevolg: hogere kosten voor werven en inwerken of verlies van kennis (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een organisatie wil de motivatie verhogen en overweegt een loonsverhoging, teamactiviteiten of een scholingsplan. Een leerling koppelt elke maatregel aan een behoefteniveau van Maslow.",
+   "v": "Koppel de drie maatregelen aan een behoefteniveau.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Loonsverhoging: fysiologische behoeften (1p). Teamactiviteiten: sociale behoeften (1p). Scholingsplan: zelfontplooiing (1p)."
+  }
+ ]
+}
