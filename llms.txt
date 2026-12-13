@@ -5,7 +5,7 @@
 Volledige beschrijving (functies, inhoud per niveau, prijs, wat Slagio niet is): https://slagio.nl/llms-full.txt
 
 ## In het kort
-- 12 vakken havo, 16 vakken vwo, 12 vakken vmbo; 31.621 oefenvragen en 4.346 begrippen.
+- 12 vakken havo, 16 vakken vwo, 12 vakken vmbo; 31.647 oefenvragen en 4.346 begrippen.
 - Adaptief oefenen: na een fout een vraag over hetzelfde onderwerp, een niveau makkelijker; uitleg bij elk fout antwoord.
 - Foutenboek en herhalen met gespreide herhaling, beheersing per leerdoel, studieplan tot het examen.
 - Examens met klok, proefexamens in examenstijl met modelantwoord en puntenverdeling, archief met officiële oude examens.
@@ -160,6 +160,7 @@ Volledige beschrijving (functies, inhoud per niveau, prijs, wat Slagio niet is):
 - [Managementfuncties en motivatie met de piramide van Maslow (Bedrijfseconomie HAVO)](https://slagio.nl/leren/havo/bedrijfseconomie/managementfuncties-en-motivatie-met-de-piramide-van-maslow.html): Je beschrijft de vier managementfuncties, gebruikt de piramide van Maslow om motivatie van medewerkers te beoordelen en berekent het ziekteverzuim en het…
 - [Personeelsbehoefte, werven en selecteren (Bedrijfseconomie HAVO)](https://slagio.nl/leren/havo/bedrijfseconomie/personeelsbehoefte-werven-en-selecteren.html): Je bepaalt de personeelsbehoefte, beschrijft de stappen van werven en selecteren en berekent de wervingskosten.
 - [Arbeidsrelaties: arbeidsovereenkomst, zzp en oproepcontract (Bedrijfseconomie HAVO)](https://slagio.nl/leren/havo/bedrijfseconomie/arbeidsrelaties-arbeidsovereenkomst-zzp-en-oproepcontract.html): Je legt uit wanneer er sprake is van een arbeidsovereenkomst, onderscheidt contractvormen (bepaalde tijd, onbepaalde tijd, oproepcontract) en vergelijkt dit…
+- [Ontslagrecht, Arbo en gevolgen voor de organisatie (Bedrijfseconomie HAVO)](https://slagio.nl/leren/havo/bedrijfseconomie/ontslagrecht-arbo-en-gevolgen-voor-de-organisatie.html): Je beschrijft de ontslagroutes, berekent de transitievergoeding, legt uit wat de Arbowet van werkgevers vraagt en noemt de gevolgen van ziekte en ontslag voor…
 - [Woordbetekenis afleiden uit de context (Engels HAVO)](https://slagio.nl/leren/havo/engels/woordbetekenis-afleiden-uit-de-context.html): Je leert de betekenis van een onbekend Engels woord te vinden met aanwijzingen uit de zin eromheen: uitleg, voorbeelden, tegenstellingen en gevolgen. Je…
 - [Woorden bouwen met voor- en achtervoegsels (Engels HAVO)](https://slagio.nl/leren/havo/engels/woorden-bouwen-met-voor-en-achtervoegsels.html): Je herkent voorvoegsels en achtervoegsels in Engelse woorden, leidt daaruit de betekenis af en kiest de juiste woordsoort in een zin.
 - [Collocaties, uitdrukkingen en false friends (Engels HAVO)](https://slagio.nl/leren/havo/engels/collocaties-uitdrukkingen-en-false-friends.html): Je kent de vaste woordcombinaties van het Engels (make a plan, heavy rain), begrijpt uitdrukkingen als break the ice en trapt niet in woorden die op…

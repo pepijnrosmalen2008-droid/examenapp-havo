@@ -1,0 +1,661 @@
+{
+ "id": "C7",
+ "lo": "be.C.7",
+ "gs": 2,
+ "naam": "Ontslagrecht, Arbo en gevolgen voor de organisatie",
+ "beschrijving": "Je beschrijft de ontslagroutes, berekent de transitievergoeding, legt uit wat de Arbowet van werkgevers vraagt en noemt de gevolgen van ziekte en ontslag voor de organisatie.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Ontslagroutes",
+  "Transitievergoeding",
+  "Opzegverboden en ontslag op staande voet",
+  "Arbowet en RI&E",
+  "Ziekte en loondoorbetaling"
+ ],
+ "sam": "Ontslag loopt via wederzijds goedvinden, het UWV (bedrijfseconomisch), de kantonrechter (persoonlijk) of op staande voet bij een dringende reden. De transitievergoeding is een derde maandsalaris per dienstjaar. Een opzegverbod beschermt bijvoorbeeld zwangere en zieke werknemers. De Arbowet vraagt een RI&E en een bedrijfsarts, en bij ziekte betaalt de werkgever minimaal 70% van het loon, maximaal twee jaar.",
+ "begrippen": [
+  {
+   "t": "Wederzijds goedvinden",
+   "d": "Beëindiging van de arbeidsovereenkomst waar beide partijen mee instemmen."
+  },
+  {
+   "t": "Vaststellingsovereenkomst",
+   "d": "Schriftelijke afspraak over het einde van het contract."
+  },
+  {
+   "t": "UWV",
+   "d": "Instantie die ontslag om bedrijfseconomische redenen toetst."
+  },
+  {
+   "t": "Kantonrechter",
+   "d": "Rechter die ontslag om persoonlijke redenen toetst."
+  },
+  {
+   "t": "Ontslag op staande voet",
+   "d": "Direct ontslag vanwege een dringende reden."
+  },
+  {
+   "t": "Transitievergoeding",
+   "d": "Een derde maandsalaris per dienstjaar bij ontslag."
+  },
+  {
+   "t": "Opzegverbod",
+   "d": "Periode waarin ontslag niet mag."
+  },
+  {
+   "t": "Arbowet",
+   "d": "Wet voor veilige en gezonde arbeidsomstandigheden."
+  },
+  {
+   "t": "RI&E",
+   "d": "Risico-inventarisatie en -evaluatie."
+  },
+  {
+   "t": "Bedrijfsarts",
+   "d": "Arts die het bedrijf en de zieke werknemer begeleidt."
+  },
+  {
+   "t": "Loondoorbetaling bij ziekte",
+   "d": "Werkgever betaalt ten minste 70% van het loon tot twee jaar."
+  },
+  {
+   "t": "Inspectie SZW",
+   "d": "Toezichthouder die de Arbowet handhaaft."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Welke route geldt bij ontslag door bedrijfseconomische redenen?",
+   "o": [
+    "de kantonrechter",
+    "het UWV",
+    "alleen de werkgever",
+    "de Belastingdienst"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Een werkgever kan niet zomaar ontslaan: er is altijd een route nodig (wederzijds goedvinden, UWV of kantonrechter) en meestal een transitievergoeding. De Arbowet verplicht de werkgever tot een veilige en gezonde werkplek.",
+   "uo": [
+    "Koos je de kantonrechter? Dan denk je aan persoonlijke redenen. Bedrijfseconomisch loopt via het UWV. Zo hoort het: het UWV toetst of de reden klopt.",
+    "Klopt: het UWV toetst of de reden klopt, dus het antwoord is het UWV.",
+    "Koos je alleen de werkgever? Dan denk je dat de werkgever vrij is. Er is altijd een route. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de Belastingdienst? Dan denk je aan belasting. Bedrijfseconomisch loopt via het UWV. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke route geldt bij ontslag door bedrijfseconomische redenen?"
+  },
+  {
+   "v": "Welke route geldt bij ontslag door persoonlijke redenen zoals disfunctioneren?",
+   "o": [
+    "het UWV (verkeerde bewerking)",
+    "de vakbond (eenheid vergeten)",
+    "de Inspectie SZW (andere stap)",
+    "de kantonrechter"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Een werkgever kan niet zomaar ontslaan: er is altijd een route nodig (wederzijds goedvinden, UWV of kantonrechter) en meestal een transitievergoeding. De Arbowet verplicht de werkgever tot een veilige en gezonde werkplek.",
+   "uo": [
+    "Koos je het UWV (verkeerde bewerking)? Dan denk je aan bedrijfseconomische redenen. Persoonlijk loopt via de kantonrechter. Zo hoort het: de rechter toetst persoonlijke redenen.",
+    "Koos je de vakbond (eenheid vergeten)? Dan denk je aan onderhandelen. De rechter toetst dit. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de Inspectie SZW (andere stap)? Dan denk je aan veiligheid. De rechter toetst dit. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: de rechter toetst persoonlijke redenen, dus het antwoord is de kantonrechter."
+   ],
+   "uh": "Welke route geldt bij ontslag door persoonlijke redenen zoals disfunctioneren?"
+  },
+  {
+   "v": "Hoe heet ontslag waarover werkgever en werknemer het eens zijn?",
+   "o": [
+    "ontslag met wederzijds goedvinden",
+    "ontslag op staande voet (verkeerde bewerking)",
+    "ontslag via de kantonrechter (eenheid vergeten)",
+    "ontslag via het UWV (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 0,
+   "u": "Een werkgever kan niet zomaar ontslaan: er is altijd een route nodig (wederzijds goedvinden, UWV of kantonrechter) en meestal een transitievergoeding. De Arbowet verplicht de werkgever tot een veilige en gezonde werkplek.",
+   "uo": [
+    "Klopt: beide partijen stemmen in, dus het antwoord is ontslag met wederzijds goedvinden.",
+    "Koos je ontslag op staande voet (verkeerde bewerking)? Dan denk je aan een dringende reden. Hier zijn beide partijen het eens. Zo hoort het: beide partijen stemmen in.",
+    "Koos je ontslag via de kantonrechter (eenheid vergeten)? Dan denk je aan een rechter. Hier zijn beide partijen het eens. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ontslag via het UWV (andere stap)? Dan denk je aan het UWV. Hier zijn beide partijen het eens. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe heet ontslag waarover werkgever en werknemer het eens zijn?"
+  },
+  {
+   "v": "Hoeveel bedraagt de transitievergoeding per dienstjaar?",
+   "o": [
+    "een heel maandsalaris",
+    "een half maandsalaris",
+    "een derde maandsalaris",
+    "een tiende maandsalaris"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 1,
+   "u": "Een werkgever kan niet zomaar ontslaan: er is altijd een route nodig (wederzijds goedvinden, UWV of kantonrechter) en meestal een transitievergoeding. De Arbowet verplicht de werkgever tot een veilige en gezonde werkplek.",
+   "uo": [
+    "Koos je een heel maandsalaris? Dan neem je te veel. Het is een derde. Zo hoort het: dit is de wettelijke basis.",
+    "Koos je een half maandsalaris? Dan neem je te veel. Het is een derde. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: dit is de wettelijke basis, dus het antwoord is een derde maandsalaris.",
+    "Koos je een tiende maandsalaris? Dan neem je te weinig. Het is een derde. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel bedraagt de transitievergoeding per dienstjaar?"
+  },
+  {
+   "v": "Welk ontslag vraagt een dringende reden en moet direct worden gegeven?",
+   "o": [
+    "ontslag met wederzijds goedvinden",
+    "ontslag op staande voet",
+    "ontslag via het UWV",
+    "een contract voor bepaalde tijd"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 2,
+   "u": "Een werkgever kan niet zomaar ontslaan: er is altijd een route nodig (wederzijds goedvinden, UWV of kantonrechter) en meestal een transitievergoeding. De Arbowet verplicht de werkgever tot een veilige en gezonde werkplek.",
+   "uo": [
+    "Koos je ontslag met wederzijds goedvinden? Dan denk je aan overeenstemming. Dringende reden hoort bij staande voet. Zo hoort het: alleen bij ernstige redenen.",
+    "Klopt: alleen bij ernstige redenen, dus het antwoord is ontslag op staande voet.",
+    "Koos je ontslag via het UWV? Dan denk je aan bedrijfseconomisch. Dringende reden hoort bij staande voet. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een contract voor bepaalde tijd? Dan denk je aan een einde door tijd. Dringende reden hoort bij staande voet. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk ontslag vraagt een dringende reden en moet direct worden gegeven?"
+  },
+  {
+   "v": "Welke wet verplicht werkgevers tot veilige en gezonde arbeidsomstandigheden?",
+   "o": [
+    "de Wet op de ondernemingsraden",
+    "de Mededingingswet",
+    "de Wet op het minimumloon",
+    "de Arbowet"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 3,
+   "u": "Een werkgever kan niet zomaar ontslaan: er is altijd een route nodig (wederzijds goedvinden, UWV of kantonrechter) en meestal een transitievergoeding. De Arbowet verplicht de werkgever tot een veilige en gezonde werkplek.",
+   "uo": [
+    "Koos je de Wet op de ondernemingsraden? Dan denk je aan medezeggenschap. De Arbowet regelt veiligheid. Zo hoort het: de Arbowet regelt dit.",
+    "Koos je de Mededingingswet? Dan denk je aan concurrentie. De Arbowet regelt veiligheid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de Wet op het minimumloon? Dan denk je aan loon. De Arbowet regelt veiligheid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: de Arbowet regelt dit, dus het antwoord is de Arbowet."
+   ],
+   "uh": "Welke wet verplicht werkgevers tot veilige en gezonde arbeidsomstandigheden?"
+  },
+  {
+   "v": "Waar staat de afkorting RI&E voor?",
+   "o": [
+    "risico-inventarisatie en -evaluatie",
+    "regeling inkomen en ervaring (verkeerde bewerking)",
+    "rapportage inkomsten en exploitatie (eenheid vergeten)",
+    "regeling instroom en ontslag (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 3,
+   "u": "Een werkgever kan niet zomaar ontslaan: er is altijd een route nodig (wederzijds goedvinden, UWV of kantonrechter) en meestal een transitievergoeding. De Arbowet verplicht de werkgever tot een veilige en gezonde werkplek.",
+   "uo": [
+    "Klopt: dit is het onderzoek naar risico’s, dus het antwoord is risico-inventarisatie en -evaluatie.",
+    "Koos je regeling inkomen en ervaring (verkeerde bewerking)? Dan bestaa je niet. RI&E is risico-inventarisatie en -evaluatie. Zo hoort het: dit is het onderzoek naar risico’s.",
+    "Koos je rapportage inkomsten en exploitatie (eenheid vergeten)? Dan bestaa je niet. RI&E is risico-inventarisatie en -evaluatie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je regeling instroom en ontslag (andere stap)? Dan bestaa je niet. RI&E is risico-inventarisatie en -evaluatie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waar staat de afkorting RI&E voor?"
+  },
+  {
+   "v": "Een werknemer wordt ontslagen omdat hij meerdere keren te laat komt en niet functioneert. Welke route?",
+   "o": [
+    "het UWV",
+    "direct ontslag op staande voet",
+    "de kantonrechter",
+    "alleen de werkgever beslist"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Een werkgever kan niet zomaar ontslaan: er is altijd een route nodig (wederzijds goedvinden, UWV of kantonrechter) en meestal een transitievergoeding. De Arbowet verplicht de werkgever tot een veilige en gezonde werkplek.",
+   "uo": [
+    "Koos je het UWV? Dan denk je aan bedrijfseconomische redenen. Dit is persoonlijk. Zo hoort het: persoonlijke redenen gaan naar de rechter.",
+    "Koos je direct ontslag op staande voet? Dan denk je aan een dringende reden. Disfunctioneren is geen dringende reden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: persoonlijke redenen gaan naar de rechter. Dit is de juiste stap in de som.",
+    "Koos je alleen de werkgever beslist? Dan denk je dat er geen route is. Er is altijd een route nodig. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een werknemer wordt ontslagen omdat hij meerdere keren te laat komt en niet functioneert. Welke route?",
+   "ctx": "Een werkgever heeft vier manieren om een arbeidsovereenkomst te beëindigen: ontslag met wederzijds goedvinden (met een vaststellingsovereenkomst), ontslag via het UWV bij bedrijfseconomische redenen of langdurige ziekte, ontslag via de kantonrechter bij persoonlijke redenen zoals disfunctioneren, en ontslag op staande voet bij een dringende reden. Ontslag is nooit alleen de beslissing van de werkgever."
+  },
+  {
+   "v": "Een bedrijf schrapt banen door lagere omzet. Welke route geldt?",
+   "o": [
+    "de kantonrechter",
+    "het UWV",
+    "ontslag op staande voet",
+    "de Inspectie SZW"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Een werkgever kan niet zomaar ontslaan: er is altijd een route nodig (wederzijds goedvinden, UWV of kantonrechter) en meestal een transitievergoeding. De Arbowet verplicht de werkgever tot een veilige en gezonde werkplek.",
+   "uo": [
+    "Koos je de kantonrechter? Dan denk je aan persoonlijke redenen. Dit is bedrijfseconomisch. Zo hoort het: dit is bedrijfseconomisch.",
+    "Klopt: dit is bedrijfseconomisch, dus het antwoord is het UWV.",
+    "Koos je ontslag op staande voet? Dan denk je aan een dringende reden. Dit is bedrijfseconomisch. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de Inspectie SZW? Dan denk je aan veiligheid. Dit is bedrijfseconomisch. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een bedrijf schrapt banen door lagere omzet. Welke route geldt?",
+   "ctx": "Een werkgever heeft vier manieren om een arbeidsovereenkomst te beëindigen: ontslag met wederzijds goedvinden (met een vaststellingsovereenkomst), ontslag via het UWV bij bedrijfseconomische redenen of langdurige ziekte, ontslag via de kantonrechter bij persoonlijke redenen zoals disfunctioneren, en ontslag op staande voet bij een dringende reden. Ontslag is nooit alleen de beslissing van de werkgever."
+  },
+  {
+   "v": "Bij welke situatie is er meestal geen transitievergoeding?",
+   "o": [
+    "bij bedrijfseconomisch ontslag (verkeerde bewerking)",
+    "bij ontslag via de kantonrechter om persoonlijke redenen (eenheid vergeten)",
+    "bij ontslag met wederzijds goedvinden (andere stap)",
+    "bij ontslag op staande voet door de werknemer zelf veroorzaakt"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Een werkgever kan niet zomaar ontslaan: er is altijd een route nodig (wederzijds goedvinden, UWV of kantonrechter) en meestal een transitievergoeding. De Arbowet verplicht de werkgever tot een veilige en gezonde werkplek.",
+   "uo": [
+    "Koos je bij bedrijfseconomisch ontslag (verkeerde bewerking)? Dan denk je aan een vergoeding. Daar krijgt hij die wel. Zo hoort het: dan is hij vaak verwijtbaar.",
+    "Koos je bij ontslag via de kantonrechter om persoonlijke redenen (eenheid vergeten)? Dan denk je aan geen vergoeding. Meestal wel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je bij ontslag met wederzijds goedvinden (andere stap)? Dan denk je aan geen vergoeding. Meestal wel, als onderhandeld. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: dan is hij vaak verwijtbaar, dus het antwoord is bij ontslag op staande voet door de werknemer zelf veroorzaakt."
+   ],
+   "uh": "Bij welke situatie is er meestal geen transitievergoeding?",
+   "ctx": "De transitievergoeding is een vergoeding bij ontslag, bedoeld om de overgang naar ander werk te helpen. Ze bedraagt een derde maandsalaris per dienstjaar. Heeft iemand 4 jaar gewerkt en verdient hij 3 000 euro per maand, dan is dat 4 × 1/3 × 3 000 = 4 000 euro. Bij ontslag op staande voet en bij een eigen ontslag door de werknemer is er meestal geen transitievergoeding."
+  },
+  {
+   "v": "Een werknemer heeft 6 dienstjaren en verdient 3 000 euro. Wat is de transitievergoeding?",
+   "o": [
+    "6 000 euro",
+    "18 000 euro",
+    "3 000 euro",
+    "2 000 euro"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 1,
+   "u": "Een werkgever kan niet zomaar ontslaan: er is altijd een route nodig (wederzijds goedvinden, UWV of kantonrechter) en meestal een transitievergoeding. De Arbowet verplicht de werkgever tot een veilige en gezonde werkplek.",
+   "uo": [
+    "Klopt: 6 · 1/3 · 3 000 = 6 000, dus het antwoord is 6 000 euro.",
+    "Koos je 18 000 euro? Dan neem je een heel maandsalaris per jaar. Het is een derde. Zo hoort het: 6 · 1/3 · 3 000 = 6 000.",
+    "Koos je 3 000 euro? Dan neem je één maandsalaris. Reken per dienstjaar een derde. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 2 000 euro? Dan neem je maar één jaar. Reken met 6 jaar. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een werknemer heeft 6 dienstjaren en verdient 3 000 euro. Wat is de transitievergoeding?",
+   "ctx": "De transitievergoeding is een vergoeding bij ontslag, bedoeld om de overgang naar ander werk te helpen. Ze bedraagt een derde maandsalaris per dienstjaar. Heeft iemand 4 jaar gewerkt en verdient hij 3 000 euro per maand, dan is dat 4 × 1/3 × 3 000 = 4 000 euro. Bij ontslag op staande voet en bij een eigen ontslag door de werknemer is er meestal geen transitievergoeding."
+  },
+  {
+   "v": "Een medewerker is zwanger. Welk gevolg heeft dit voor ontslag?",
+   "o": [
+    "ontslag mag zonder reden",
+    "ontslag is verplicht",
+    "er geldt een opzegverbod",
+    "de transitievergoeding vervalt altijd"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Een werkgever kan niet zomaar ontslaan: er is altijd een route nodig (wederzijds goedvinden, UWV of kantonrechter) en meestal een transitievergoeding. De Arbowet verplicht de werkgever tot een veilige en gezonde werkplek.",
+   "uo": [
+    "Koos je ontslag mag zonder reden? Dan denk je dat het vrij is. Er geldt een opzegverbod. Zo hoort het: zwangerschap is beschermd.",
+    "Koos je ontslag is verplicht? Dan denk je aan het omgekeerde. Er geldt een opzegverbod. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: zwangerschap is beschermd, dus het antwoord is er geldt een opzegverbod.",
+    "Koos je de transitievergoeding vervalt altijd? Dan denk je aan vergoeding. Er geldt een opzegverbod. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een medewerker is zwanger. Welk gevolg heeft dit voor ontslag?",
+   "ctx": "Sommige werknemers mogen in bepaalde periodes niet worden ontslagen, zoals tijdens ziekte in de eerste twee jaar, zwangerschap en bevalling, en lidmaatschap van de ondernemingsraad. Dit heet een opzegverbod. Ontslag op staande voet vraagt een dringende reden, zoals diefstal of ernstig geweld, en moet direct worden gegeven."
+  },
+  {
+   "v": "Welke reden past bij ontslag op staande voet?",
+   "o": [
+    "een dalende omzet",
+    "diefstal uit de kassa",
+    "een reorganisatie",
+    "een matig functioneringsgesprek"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Een werkgever kan niet zomaar ontslaan: er is altijd een route nodig (wederzijds goedvinden, UWV of kantonrechter) en meestal een transitievergoeding. De Arbowet verplicht de werkgever tot een veilige en gezonde werkplek.",
+   "uo": [
+    "Koos je een dalende omzet? Dan denk je aan bedrijfseconomisch. Staande voet vraagt een dringende reden. Zo hoort het: dit is een dringende reden.",
+    "Klopt: dit is een dringende reden, dus het antwoord is diefstal uit de kassa.",
+    "Koos je een reorganisatie? Dan denk je aan bedrijfseconomisch. Staande voet vraagt een dringende reden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een matig functioneringsgesprek? Dan denk je aan disfunctioneren. Dat is geen dringende reden. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke reden past bij ontslag op staande voet?",
+   "ctx": "Sommige werknemers mogen in bepaalde periodes niet worden ontslagen, zoals tijdens ziekte in de eerste twee jaar, zwangerschap en bevalling, en lidmaatschap van de ondernemingsraad. Dit heet een opzegverbod. Ontslag op staande voet vraagt een dringende reden, zoals diefstal of ernstig geweld, en moet direct worden gegeven."
+  },
+  {
+   "v": "Wat moet een werkgever volgens de Arbowet opstellen?",
+   "o": [
+    "een jaarrekening (verkeerde bewerking)",
+    "een marketingplan (eenheid vergeten)",
+    "een cao (andere stap)",
+    "een RI&E met plan van aanpak"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Een werkgever kan niet zomaar ontslaan: er is altijd een route nodig (wederzijds goedvinden, UWV of kantonrechter) en meestal een transitievergoeding. De Arbowet verplicht de werkgever tot een veilige en gezonde werkplek.",
+   "uo": [
+    "Koos je een jaarrekening (verkeerde bewerking)? Dan denk je aan boekhouden. De Arbowet vraagt een RI&E. Zo hoort het: de risico’s moeten in kaart.",
+    "Koos je een marketingplan (eenheid vergeten)? Dan denk je aan verkoop. De Arbowet vraagt een RI&E. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een cao (andere stap)? Dan denk je aan onderhandelen. De Arbowet vraagt een RI&E. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: de risico’s moeten in kaart, dus het antwoord is een RI&E met plan van aanpak."
+   ],
+   "uh": "Wat moet een werkgever volgens de Arbowet opstellen?",
+   "ctx": "De Arbowet verplicht werkgevers te zorgen voor veilige en gezonde arbeidsomstandigheden. Een werkgever stelt een RI&E op (risico-inventarisatie en -evaluatie) met een plan van aanpak, schakelt een bedrijfsarts of arbodienst in en biedt voorlichting. Doet hij dat niet, dan kan de Inspectie SZW een boete opleggen."
+  },
+  {
+   "v": "Welke instantie kan een boete geven als een werkgever de Arbowet overtreedt?",
+   "o": [
+    "de Inspectie SZW",
+    "het UWV (verkeerde bewerking)",
+    "de vakbond (eenheid vergeten)",
+    "de kantonrechter (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 3,
+   "u": "Een werkgever kan niet zomaar ontslaan: er is altijd een route nodig (wederzijds goedvinden, UWV of kantonrechter) en meestal een transitievergoeding. De Arbowet verplicht de werkgever tot een veilige en gezonde werkplek.",
+   "uo": [
+    "Klopt: zij houdt toezicht, dus het antwoord is de Inspectie SZW.",
+    "Koos je het UWV (verkeerde bewerking)? Dan denk je aan ontslag. De Inspectie SZW houdt toezicht. Zo hoort het: zij houdt toezicht.",
+    "Koos je de vakbond (eenheid vergeten)? Dan denk je aan onderhandelen. De Inspectie SZW houdt toezicht. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de kantonrechter (andere stap)? Dan denk je aan ontslag. De Inspectie SZW houdt toezicht. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke instantie kan een boete geven als een werkgever de Arbowet overtreedt?",
+   "ctx": "De Arbowet verplicht werkgevers te zorgen voor veilige en gezonde arbeidsomstandigheden. Een werkgever stelt een RI&E op (risico-inventarisatie en -evaluatie) met een plan van aanpak, schakelt een bedrijfsarts of arbodienst in en biedt voorlichting. Doet hij dat niet, dan kan de Inspectie SZW een boete opleggen."
+  },
+  {
+   "v": "Hoelang moet een werkgever maximaal het loon doorbetalen bij ziekte?",
+   "o": [
+    "zes maanden",
+    "vijf jaar",
+    "twee jaar",
+    "één week"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Een werkgever kan niet zomaar ontslaan: er is altijd een route nodig (wederzijds goedvinden, UWV of kantonrechter) en meestal een transitievergoeding. De Arbowet verplicht de werkgever tot een veilige en gezonde werkplek.",
+   "uo": [
+    "Koos je zes maanden? Dan neem je een te korte periode. Het is twee jaar. Zo hoort het: dit is maximaal 104 weken.",
+    "Koos je vijf jaar? Dan neem je een te lange periode. Het is twee jaar. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: dit is maximaal 104 weken, dus het antwoord is twee jaar.",
+    "Koos je één week? Dan neem je een te korte periode. Het is twee jaar. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoelang moet een werkgever maximaal het loon doorbetalen bij ziekte?",
+   "ctx": "Bij ziekte moet de werkgever het loon doorbetalen. Dat is maximaal twee jaar (104 weken) en minstens 70% van het loon. Werkgever en werknemer werken aan terugkeer in het werk via de bedrijfsarts en een plan van aanpak. Hoog ziekteverzuim of een langdurige zieke werknemer betekent hogere kosten voor de organisatie."
+  },
+  {
+   "v": "Minstens hoeveel procent van het loon moet bij ziekte worden doorbetaald?",
+   "o": [
+    "100% altijd",
+    "70%",
+    "50%",
+    "30%"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 4,
+   "u": "Een werkgever kan niet zomaar ontslaan: er is altijd een route nodig (wederzijds goedvinden, UWV of kantonrechter) en meestal een transitievergoeding. De Arbowet verplicht de werkgever tot een veilige en gezonde werkplek.",
+   "uo": [
+    "Koos je 100% altijd? Dan denk je aan het volle loon. Het minimum is 70%. Zo hoort het: dit is het wettelijke minimum.",
+    "Klopt: dit is het wettelijke minimum, dus het antwoord is 70%.",
+    "Koos je 50%? Dan neem je te laag. Het minimum is 70%. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 30%? Dan neem je te laag. Het minimum is 70%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Minstens hoeveel procent van het loon moet bij ziekte worden doorbetaald?",
+   "ctx": "Bij ziekte moet de werkgever het loon doorbetalen. Dat is maximaal twee jaar (104 weken) en minstens 70% van het loon. Werkgever en werknemer werken aan terugkeer in het werk via de bedrijfsarts en een plan van aanpak. Hoog ziekteverzuim of een langdurige zieke werknemer betekent hogere kosten voor de organisatie."
+  },
+  {
+   "v": "Een medewerker heeft 5 dienstjaren en verdient 2 400 euro. Wat is de transitievergoeding?",
+   "o": [
+    "12 000 euro",
+    "2 400 euro",
+    "800 euro",
+    "4 000 euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Een werkgever kan niet zomaar ontslaan: er is altijd een route nodig (wederzijds goedvinden, UWV of kantonrechter) en meestal een transitievergoeding. De Arbowet verplicht de werkgever tot een veilige en gezonde werkplek.",
+   "uo": [
+    "Koos je 12 000 euro? Dan neem je een heel maandsalaris per jaar. Het is een derde. Zo hoort het: 5 · 1/3 · 2 400 = 4 000.",
+    "Koos je 2 400 euro? Dan neem je één maandsalaris. Reken per dienstjaar een derde. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 800 euro? Dan neem je maar één jaar. Reken met 5 jaar. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 5 · 1/3 · 2 400 = 4 000, dus het antwoord is 4 000 euro."
+   ],
+   "uh": "Een medewerker heeft 5 dienstjaren en verdient 2 400 euro. Wat is de transitievergoeding?",
+   "ctx": "Een bedrijf heeft 40 werknemers. Door een dalende omzet wil het 6 banen schrappen. Een medewerker met 5 dienstjaren verdient 2 400 euro per maand. De directie wil de kosten van het ontslag schatten en kiest eerst de juiste route."
+  },
+  {
+   "v": "Voor 6 banen gelden dezelfde 5 jaar en 2 400 euro. Wat is de totale transitievergoeding?",
+   "o": [
+    "24 000 euro",
+    "4 000 euro (verkeerde bewerking)",
+    "14 400 euro (eenheid vergeten)",
+    "2 400 euro (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 1,
+   "u": "Een werkgever kan niet zomaar ontslaan: er is altijd een route nodig (wederzijds goedvinden, UWV of kantonrechter) en meestal een transitievergoeding. De Arbowet verplicht de werkgever tot een veilige en gezonde werkplek.",
+   "uo": [
+    "Klopt: 6 · 4 000 = 24 000, dus het antwoord is 24 000 euro.",
+    "Koos je 4 000 euro (verkeerde bewerking)? Dan neem je één persoon. Vermenigvuldig met 6. Zo hoort het: 6 · 4 000 = 24 000.",
+    "Koos je 14 400 euro (eenheid vergeten)? Dan neem je een heel maandsalaris. Het is een derde. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 2 400 euro (andere stap)? Dan neem je één salaris. Vermenigvuldig het totaal. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Voor 6 banen gelden dezelfde 5 jaar en 2 400 euro. Wat is de totale transitievergoeding?",
+   "ctx": "Een bedrijf heeft 40 werknemers. Door een dalende omzet wil het 6 banen schrappen. Een medewerker met 5 dienstjaren verdient 2 400 euro per maand. De directie wil de kosten van het ontslag schatten en kiest eerst de juiste route."
+  },
+  {
+   "v": "Welke route kiest de directie om 6 banen om bedrijfseconomische redenen te schrappen?",
+   "o": [
+    "de kantonrechter",
+    "ontslag op staande voet",
+    "het UWV",
+    "geen route nodig"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 0,
+   "u": "Een werkgever kan niet zomaar ontslaan: er is altijd een route nodig (wederzijds goedvinden, UWV of kantonrechter) en meestal een transitievergoeding. De Arbowet verplicht de werkgever tot een veilige en gezonde werkplek.",
+   "uo": [
+    "Koos je de kantonrechter? Dan denk je aan persoonlijke redenen. Dit is bedrijfseconomisch. Zo hoort het: een bedrijfseconomische reden loopt via het UWV.",
+    "Koos je ontslag op staande voet? Dan denk je aan een dringende reden. Dit is bedrijfseconomisch. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: een bedrijfseconomische reden loopt via het UWV.",
+    "Koos je geen route nodig? Dan denk je dat het vrij is. Er is altijd een route. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke route kiest de directie om 6 banen om bedrijfseconomische redenen te schrappen?",
+   "ctx": "Een bedrijf heeft 40 werknemers. Door een dalende omzet wil het 6 banen schrappen. Een medewerker met 5 dienstjaren verdient 2 400 euro per maand. De directie wil de kosten van het ontslag schatten en kiest eerst de juiste route."
+  },
+  {
+   "v": "Een werknemer verdient 3 000 euro en is ziek. Wat is minimaal het doorbetaalde loon per maand?",
+   "o": [
+    "3 000 euro (verkeerde bewerking)",
+    "2 100 euro",
+    "1 500 euro (eenheid vergeten)",
+    "900 euro (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Een werkgever kan niet zomaar ontslaan: er is altijd een route nodig (wederzijds goedvinden, UWV of kantonrechter) en meestal een transitievergoeding. De Arbowet verplicht de werkgever tot een veilige en gezonde werkplek.",
+   "uo": [
+    "Koos je 3 000 euro (verkeerde bewerking)? Dan neem je het volle loon. Het minimum is 70%. Zo hoort het: 70% van 3 000 is 2 100.",
+    "Klopt: 70% van 3 000 is 2 100, dus het antwoord is 2 100 euro.",
+    "Koos je 1 500 euro (eenheid vergeten)? Dan neem je 50%. Het minimum is 70%. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 900 euro (andere stap)? Dan neem je 30%. Het minimum is 70%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een werknemer verdient 3 000 euro en is ziek. Wat is minimaal het doorbetaalde loon per maand?",
+   "ctx": "Bij ziekte moet de werkgever het loon doorbetalen. Dat is maximaal twee jaar (104 weken) en minstens 70% van het loon. Werkgever en werknemer werken aan terugkeer in het werk via de bedrijfsarts en een plan van aanpak. Hoog ziekteverzuim of een langdurige zieke werknemer betekent hogere kosten voor de organisatie."
+  },
+  {
+   "v": "Wat is een gevolg van veel langdurig zieke werknemers voor het bedrijf?",
+   "o": [
+    "lagere kosten door minder werk (verkeerde bewerking)",
+    "hogere winst (eenheid vergeten)",
+    "geen gevolgen voor de planning (andere stap)",
+    "hogere loonkosten en kosten voor vervanging"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Een werkgever kan niet zomaar ontslaan: er is altijd een route nodig (wederzijds goedvinden, UWV of kantonrechter) en meestal een transitievergoeding. De Arbowet verplicht de werkgever tot een veilige en gezonde werkplek.",
+   "uo": [
+    "Koos je lagere kosten door minder werk (verkeerde bewerking)? Dan denk je aan bezuiniging. Er worden kosten gemaakt. Zo hoort het: loon wordt doorbetaald terwijl niet wordt gewerkt.",
+    "Koos je hogere winst (eenheid vergeten)? Dan denk je aan een voordeel. Er worden kosten gemaakt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je geen gevolgen voor de planning (andere stap)? Dan denk je dat het niets uitmaakt. Werk blijft liggen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: loon wordt doorbetaald terwijl niet wordt gewerkt."
+   ],
+   "uh": "Wat is een gevolg van veel langdurig zieke werknemers voor het bedrijf?",
+   "ctx": "Bij ziekte moet de werkgever het loon doorbetalen. Dat is maximaal twee jaar (104 weken) en minstens 70% van het loon. Werkgever en werknemer werken aan terugkeer in het werk via de bedrijfsarts en een plan van aanpak. Hoog ziekteverzuim of een langdurige zieke werknemer betekent hogere kosten voor de organisatie."
+  },
+  {
+   "v": "Waarom is een RI&E belangrijk voor een organisatie?",
+   "o": [
+    "zo worden risico’s voorkomen en verzuim verlaagd",
+    "zo stijgt de omzet automatisch (verkeerde bewerking)",
+    "zo hoeft de cao niet te gelden (eenheid vergeten)",
+    "zo kunnen medewerkers sneller worden ontslagen (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "Een werkgever kan niet zomaar ontslaan: er is altijd een route nodig (wederzijds goedvinden, UWV of kantonrechter) en meestal een transitievergoeding. De Arbowet verplicht de werkgever tot een veilige en gezonde werkplek.",
+   "uo": [
+    "Klopt: preventie scheelt ongelukken en verzuim, dus het antwoord is zo worden risico’s voorkomen en verzuim verlaagd.",
+    "Koos je zo stijgt de omzet automatisch (verkeerde bewerking)? Dan denk je aan verkoop. Het gaat om veiligheid. Zo hoort het: preventie scheelt ongelukken en verzuim.",
+    "Koos je zo hoeft de cao niet te gelden (eenheid vergeten)? Dan denk je aan afspraken. Het gaat om veiligheid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je zo kunnen medewerkers sneller worden ontslagen (andere stap)? Dan denk je aan ontslag. Het gaat om veiligheid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is een RI&E belangrijk voor een organisatie?",
+   "ctx": "De Arbowet verplicht werkgevers te zorgen voor veilige en gezonde arbeidsomstandigheden. Een werkgever stelt een RI&E op (risico-inventarisatie en -evaluatie) met een plan van aanpak, schakelt een bedrijfsarts of arbodienst in en biedt voorlichting. Doet hij dat niet, dan kan de Inspectie SZW een boete opleggen."
+  },
+  {
+   "v": "Waarom bestaan er opzegverboden?",
+   "o": [
+    "om de werkgever te beschermen (verkeerde bewerking)",
+    "om het verzuim te verhogen (eenheid vergeten)",
+    "om werknemers te beschermen tegen ontslag in kwetsbare situaties",
+    "om de cao te vervangen (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 2,
+   "u": "Een werkgever kan niet zomaar ontslaan: er is altijd een route nodig (wederzijds goedvinden, UWV of kantonrechter) en meestal een transitievergoeding. De Arbowet verplicht de werkgever tot een veilige en gezonde werkplek.",
+   "uo": [
+    "Koos je om de werkgever te beschermen (verkeerde bewerking)? Dan denk je aan de werkgever. De werknemer wordt beschermd. Zo hoort het: de wet beschermt kwetsbare werknemers.",
+    "Koos je om het verzuim te verhogen (eenheid vergeten)? Dan denk je aan een nadeel. Het gaat om bescherming. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: de wet beschermt kwetsbare werknemers, dus het antwoord is om werknemers te beschermen tegen ontslag in kwetsbare situaties.",
+    "Koos je om de cao te vervangen (andere stap)? Dan denk je aan afspraken. Het gaat om bescherming. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom bestaan er opzegverboden?",
+   "ctx": "Sommige werknemers mogen in bepaalde periodes niet worden ontslagen, zoals tijdens ziekte in de eerste twee jaar, zwangerschap en bevalling, en lidmaatschap van de ondernemingsraad. Dit heet een opzegverbod. Ontslag op staande voet vraagt een dringende reden, zoals diefstal of ernstig geweld, en moet direct worden gegeven."
+  },
+  {
+   "v": "Waarom is ontslag via het UWV of de kantonrechter beter voor werknemers dan eenzijdig ontslag?",
+   "o": [
+    "het gaat altijd sneller",
+    "er is een toets op de reden",
+    "de werkgever betaalt nooit iets",
+    "de werknemer mag zelf beslissen"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 0,
+   "u": "Een werkgever kan niet zomaar ontslaan: er is altijd een route nodig (wederzijds goedvinden, UWV of kantonrechter) en meestal een transitievergoeding. De Arbowet verplicht de werkgever tot een veilige en gezonde werkplek.",
+   "uo": [
+    "Koos je het gaat altijd sneller? Dan denk je aan tijd. Het gaat om de toets. Zo hoort het: een onafhankelijke instantie toetst.",
+    "Klopt: een onafhankelijke instantie toetst, dus het antwoord is er is een toets op de reden.",
+    "Koos je de werkgever betaalt nooit iets? Dan denk je aan kosten. Het gaat om de toets. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de werknemer mag zelf beslissen? Dan denk je aan eigen beslissing. Het gaat om de toets. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is ontslag via het UWV of de kantonrechter beter voor werknemers dan eenzijdig ontslag?",
+   "ctx": "Een werkgever heeft vier manieren om een arbeidsovereenkomst te beëindigen: ontslag met wederzijds goedvinden (met een vaststellingsovereenkomst), ontslag via het UWV bij bedrijfseconomische redenen of langdurige ziekte, ontslag via de kantonrechter bij persoonlijke redenen zoals disfunctioneren, en ontslag op staande voet bij een dringende reden. Ontslag is nooit alleen de beslissing van de werkgever."
+  },
+  {
+   "v": "Werknemer: 3 dienstjaren, 2 700 euro. Welke vergoeding krijgt hij bij bedrijfseconomisch ontslag?",
+   "o": [
+    "8 100 euro (verkeerde bewerking)",
+    "900 euro (eenheid vergeten)",
+    "0 euro (andere stap)",
+    "2 700 euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Een werkgever kan niet zomaar ontslaan: er is altijd een route nodig (wederzijds goedvinden, UWV of kantonrechter) en meestal een transitievergoeding. De Arbowet verplicht de werkgever tot een veilige en gezonde werkplek.",
+   "uo": [
+    "Koos je 8 100 euro (verkeerde bewerking)? Dan neem je een heel maandsalaris per jaar. Het is een derde. Zo hoort het: 3 · 1/3 · 2 700 = 2 700.",
+    "Koos je 900 euro (eenheid vergeten)? Dan neem je één jaar. Reken met 3 jaar. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 0 euro (andere stap)? Dan denk je dat er niets is. Bij bedrijfseconomisch ontslag is er een vergoeding. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 3 · 1/3 · 2 700 = 2 700, dus het antwoord is 2 700 euro."
+   ],
+   "uh": "Werknemer: 3 dienstjaren, 2 700 euro. Welke vergoeding krijgt hij bij bedrijfseconomisch ontslag?",
+   "ctx": "De transitievergoeding is een vergoeding bij ontslag, bedoeld om de overgang naar ander werk te helpen. Ze bedraagt een derde maandsalaris per dienstjaar. Heeft iemand 4 jaar gewerkt en verdient hij 3 000 euro per maand, dan is dat 4 × 1/3 × 3 000 = 4 000 euro. Bij ontslag op staande voet en bij een eigen ontslag door de werknemer is er meestal geen transitievergoeding."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Door een dalende omzet wil een bedrijf met 40 werknemers 6 banen schrappen. De directie vraagt zich af welke ontslagroute geldt en wie de reden toetst voordat het bedrijf kan ontslaan.",
+   "v": "Welke route geldt hier?",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Bedrijfseconomische redenen (1p). Ontslag loopt via het UWV (1p). Het UWV toetst of de reden klopt (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een medewerker met 5 dienstjaren en een salaris van 2 400 euro per maand wordt via het UWV ontslagen. De directie wil de transitievergoeding berekenen voordat zij de kosten van het ontslag vaststelt.",
+   "v": "Bereken de transitievergoeding.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Een derde maandsalaris per dienstjaar (1p). 5 · 1/3 · 2 400 (1p). 4 000 euro (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een kassamedewerker pakt herhaaldelijk geld uit de kassa. De eigenaar wil hem direct ontslaan en vraagt of dat mag en of hij een transitievergoeding moet betalen.",
+   "v": "Welke ontslagvorm past en moet een transitievergoeding worden betaald?",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Ontslag op staande voet bij een dringende reden (1p). Dit moet direct (1p). Meestal geen transitievergoeding (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een werkgever heeft nooit onderzocht welke risico’s zijn werknemers lopen. Na een ongeluk onderzoekt de Inspectie SZW het bedrijf. De werkgever zegt dat een RI&E niet verplicht is.",
+   "v": "Leg uit wat de Arbowet van de werkgever vraagt.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Veilige en gezonde werkplek (1p). RI&E met plan van aanpak (1p). Bedrijfsarts of arbodienst en boete mogelijk (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een werknemer met een salaris van 3 000 euro per maand is langdurig ziek. De werkgever vraagt hoeveel hij moet doorbetalen en wat de ziekte voor de kosten van het bedrijf betekent.",
+   "v": "Bereken het minimale loon en noem het gevolg voor het bedrijf.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "70% van 3 000 is 2 100 euro (1p). Maximaal twee jaar (1p). Hogere kosten of vervanging nodig (1p)."
+  }
+ ]
+}

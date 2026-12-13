@@ -3990,6 +3990,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "C7",
+      "lo": "be.C.7",
+      "gs": 2,
+      "naam": "Ontslagrecht, Arbo en gevolgen voor de organisatie",
+      "beschrijving": "Je beschrijft de ontslagroutes, berekent de transitievergoeding, legt uit wat de Arbowet van werkgevers vraagt en noemt de gevolgen van ziekte en ontslag voor de organisatie.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Ontslagroutes",
+       "Transitievergoeding",
+       "Opzegverboden en ontslag op staande voet",
+       "Arbowet en RI&E",
+       "Ziekte en loondoorbetaling"
+      ],
+      "nSv": 26,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },
