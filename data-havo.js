@@ -151160,6 +151160,688 @@ var VAKKEN = [
         "u": "Elke stap geeft extra informatie (1p). Selectiecriteria worden objectief getoetst (1p). Een slechte keuze kost veel geld (1p)."
        }
       ]
+     },
+     {
+      "id": "C5",
+      "lo": "be.C.5",
+      "gs": 2,
+      "naam": "Arbeidsrelaties: arbeidsovereenkomst, zzp en oproepcontract",
+      "beschrijving": "Je legt uit wanneer er sprake is van een arbeidsovereenkomst, onderscheidt contractvormen (bepaalde tijd, onbepaalde tijd, oproepcontract) en vergelijkt dit met werken als zzp’er.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Arbeidsovereenkomst",
+       "Contract voor bepaalde en onbepaalde tijd",
+       "Oproepcontract en flexibele arbeid",
+       "Zzp en overeenkomst van opdracht",
+       "Voor- en nadelen voor werkgever en werknemer"
+      ],
+      "sam": "Een arbeidsovereenkomst heeft persoonlijke arbeid, loon en een gezagsverhouding. Een contract voor bepaalde tijd heeft een einddatum en voor onbepaalde tijd niet. De ketenregeling maakt na drie contracten of drie jaar het contract onbepaald, tenzij een tussenpoos van meer dan zes maanden de keten breekt. Een oproepcontract is flexibel. Een zzp’er werkt op een overeenkomst van opdracht zonder gezag en met honorarium.",
+      "begrippen": [
+       {
+        "t": "Arbeidsovereenkomst",
+        "d": "Overeenkomst waarin een werknemer persoonlijk arbeid verricht voor loon in een gezagsverhouding."
+       },
+       {
+        "t": "Gezagsverhouding",
+        "d": "De werkgever mag aanwijzingen geven aan de werknemer."
+       },
+       {
+        "t": "Loon",
+        "d": "Betaling van de werkgever aan de werknemer."
+       },
+       {
+        "t": "Contract voor bepaalde tijd",
+        "d": "Contract met een einddatum."
+       },
+       {
+        "t": "Contract voor onbepaalde tijd",
+        "d": "Contract zonder einddatum."
+       },
+       {
+        "t": "Ketenregeling",
+        "d": "Na drie contracten of drie jaar ontstaat een contract voor onbepaalde tijd."
+       },
+       {
+        "t": "Oproepcontract",
+        "d": "Contract waarbij de werknemer alleen werkt als hij wordt opgeroepen."
+       },
+       {
+        "t": "Nulurencontract",
+        "d": "Oproepcontract zonder vast aantal uren."
+       },
+       {
+        "t": "Zzp’er",
+        "d": "Zelfstandige zonder personeel."
+       },
+       {
+        "t": "Overeenkomst van opdracht",
+        "d": "Overeenkomst waarin een zelfstandige een opdracht uitvoert."
+       },
+       {
+        "t": "Honorarium",
+        "d": "Betaling aan een zzp’er voor zijn werk."
+       },
+       {
+        "t": "Schijnzelfstandigheid",
+        "d": "Formeel zzp’er maar in de praktijk een dienstverband."
+       }
+      ],
+      "sv": [
+       {
+        "v": "Welke drie kenmerken heeft een arbeidsovereenkomst?",
+        "o": [
+         "winst, omzet en kosten (verkeerde bewerking)",
+         "arbeid, loon en een gezagsverhouding",
+         "vakantie, pensioen en bonus (eenheid vergeten)",
+         "eigen risico, honorarium en opdracht (andere stap)"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 0,
+        "u": "Een arbeidsovereenkomst heeft altijd loon, arbeid en een gezagsverhouding. Bij een zzp’er ontbreekt het gezag en werkt hij op basis van een opdracht.",
+        "uo": [
+         "Koos je winst, omzet en kosten (verkeerde bewerking)? Dan noem je financiële begrippen. De kenmerken zijn arbeid, loon en gezag. Zo hoort het: dit zijn de drie kenmerken.",
+         "Klopt: dit zijn de drie kenmerken, dus het antwoord is arbeid, loon en een gezagsverhouding.",
+         "Koos je vakantie, pensioen en bonus (eenheid vergeten)? Dan noem je arbeidsvoorwaarden. De kenmerken zijn arbeid, loon en gezag. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je eigen risico, honorarium en opdracht (andere stap)? Dan noem je kenmerken van een zzp’er. De kenmerken zijn arbeid, loon en gezag."
+        ],
+        "uh": "Welke drie kenmerken heeft een arbeidsovereenkomst?"
+       },
+       {
+        "v": "Welk begrip hoort bij de macht van de werkgever om opdrachten te geven?",
+        "o": [
+         "honorarium (verkeerde bewerking)",
+         "proeftijd (eenheid vergeten)",
+         "ketenregeling (andere stap)",
+         "gezagsverhouding"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 0,
+        "u": "Een arbeidsovereenkomst heeft altijd loon, arbeid en een gezagsverhouding. Bij een zzp’er ontbreekt het gezag en werkt hij op basis van een opdracht.",
+        "uo": [
+         "Koos je honorarium (verkeerde bewerking)? Dan denk je aan de betaling van een zzp’er. Opdrachten geven is gezag. Zo hoort het: de werkgever geeft aanwijzingen.",
+         "Koos je proeftijd (eenheid vergeten)? Dan denk je aan een eerste periode. Opdrachten geven is gezag. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je ketenregeling (andere stap)? Dan denk je aan opeenvolgende contracten. Opdrachten geven is gezag. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: de werkgever geeft aanwijzingen, dus het antwoord is gezagsverhouding."
+        ],
+        "uh": "Welk begrip hoort bij de macht van de werkgever om opdrachten te geven?"
+       },
+       {
+        "v": "Hoe heet een contract zonder einddatum?",
+        "o": [
+         "contract voor onbepaalde tijd",
+         "contract voor bepaalde tijd (verkeerde bewerking)",
+         "oproepcontract (eenheid vergeten)",
+         "overeenkomst van opdracht (andere stap)"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 1,
+        "u": "Een arbeidsovereenkomst heeft altijd loon, arbeid en een gezagsverhouding. Bij een zzp’er ontbreekt het gezag en werkt hij op basis van een opdracht.",
+        "uo": [
+         "Klopt: er is geen einddatum, dus het antwoord is contract voor onbepaalde tijd.",
+         "Koos je contract voor bepaalde tijd (verkeerde bewerking)? Dan denk je aan een eindpunt. Zonder einddatum is onbepaald. Zo hoort het: er is geen einddatum.",
+         "Koos je oproepcontract (eenheid vergeten)? Dan denk je aan flexibele uren. Zonder einddatum is onbepaald. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je overeenkomst van opdracht (andere stap)? Dan denk je aan zzp. Zonder einddatum is onbepaald. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe heet een contract zonder einddatum?"
+       },
+       {
+        "v": "Hoe heet een contract dat automatisch eindigt op een vaste datum?",
+        "o": [
+         "contract voor onbepaalde tijd",
+         "nulurencontract",
+         "contract voor bepaalde tijd",
+         "stukloon"
+        ],
+        "c": 2,
+        "d": 1,
+        "s": 1,
+        "u": "Een arbeidsovereenkomst heeft altijd loon, arbeid en een gezagsverhouding. Bij een zzp’er ontbreekt het gezag en werkt hij op basis van een opdracht.",
+        "uo": [
+         "Koos je contract voor onbepaalde tijd? Dan denk je aan een contract zonder einde. Een vaste datum is bepaalde tijd. Zo hoort het: het eindigt zonder opzegging.",
+         "Koos je nulurencontract? Dan denk je aan oproepwerk. Een vaste datum is bepaalde tijd. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: het eindigt zonder opzegging, dus het antwoord is contract voor bepaalde tijd.",
+         "Koos je stukloon? Dan denk je aan beloning. Een vaste datum is bepaalde tijd. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe heet een contract dat automatisch eindigt op een vaste datum?"
+       },
+       {
+        "v": "Welk contract heeft geen vast aantal uren?",
+        "o": [
+         "contract voor onbepaalde tijd",
+         "nulurencontract",
+         "contract voor bepaalde tijd",
+         "vast contract met 40 uur"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 2,
+        "u": "Een arbeidsovereenkomst heeft altijd loon, arbeid en een gezagsverhouding. Bij een zzp’er ontbreekt het gezag en werkt hij op basis van een opdracht.",
+        "uo": [
+         "Koos je contract voor onbepaalde tijd? Dan denk je aan het einde. Geen vast aantal uren is een nulurencontract. Zo hoort het: de werknemer werkt alleen als hij wordt opgeroepen.",
+         "Klopt: de werknemer werkt alleen als hij wordt opgeroepen.",
+         "Koos je contract voor bepaalde tijd? Dan denk je aan een einddatum. Geen vast aantal uren is een nulurencontract. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je vast contract met 40 uur? Dan is dit juist vast. Geen vast aantal uren is een nulurencontract. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk contract heeft geen vast aantal uren?"
+       },
+       {
+        "v": "Hoe heet de betaling aan een zzp’er voor zijn werk?",
+        "o": [
+         "loon (verkeerde bewerking)",
+         "stukloon (eenheid vergeten)",
+         "provisie (andere stap)",
+         "honorarium"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 3,
+        "u": "Een arbeidsovereenkomst heeft altijd loon, arbeid en een gezagsverhouding. Bij een zzp’er ontbreekt het gezag en werkt hij op basis van een opdracht.",
+        "uo": [
+         "Koos je loon (verkeerde bewerking)? Dan denk je aan een werknemer. Een zzp’er ontvangt honorarium. Zo hoort het: de zzp’er stuurt een factuur.",
+         "Koos je stukloon (eenheid vergeten)? Dan denk je aan de werknemer. Een zzp’er ontvangt honorarium. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je provisie (andere stap)? Dan denk je aan de verkoper. Een zzp’er ontvangt honorarium. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: de zzp’er stuurt een factuur, dus het antwoord is honorarium."
+        ],
+        "uh": "Hoe heet de betaling aan een zzp’er voor zijn werk?"
+       },
+       {
+        "v": "Welke overeenkomst sluit een zzp’er met zijn opdrachtgever?",
+        "o": [
+         "overeenkomst van opdracht",
+         "arbeidsovereenkomst (verkeerde bewerking)",
+         "cao (eenheid vergeten)",
+         "ketenovereenkomst (andere stap)"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 3,
+        "u": "Een arbeidsovereenkomst heeft altijd loon, arbeid en een gezagsverhouding. Bij een zzp’er ontbreekt het gezag en werkt hij op basis van een opdracht.",
+        "uo": [
+         "Klopt: er is geen dienstverband, dus het antwoord is overeenkomst van opdracht.",
+         "Koos je arbeidsovereenkomst (verkeerde bewerking)? Dan denk je aan een werknemer. Een zzp’er heeft een overeenkomst van opdracht. Zo hoort het: er is geen dienstverband.",
+         "Koos je cao (eenheid vergeten)? Dan denk je aan collectieve afspraken. Een zzp’er heeft een overeenkomst van opdracht. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je ketenovereenkomst (andere stap)? Dan bestaa je dit niet. Een zzp’er heeft een overeenkomst van opdracht. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke overeenkomst sluit een zzp’er met zijn opdrachtgever?"
+       },
+       {
+        "v": "Een kok krijgt loon, werkt persoonlijk maar bepaalt zelf alles. Is dit een arbeidsovereenkomst?",
+        "o": [
+         "ja, loon is genoeg",
+         "ja, persoonlijke arbeid is genoeg",
+         "nee, er is geen gezagsverhouding",
+         "ja, als hij vijf dagen werkt"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 0,
+        "u": "Een arbeidsovereenkomst heeft altijd loon, arbeid en een gezagsverhouding. Bij een zzp’er ontbreekt het gezag en werkt hij op basis van een opdracht.",
+        "uo": [
+         "Koos je ja, loon is genoeg? Dan denk je dat loon volstaat. Alle drie de kenmerken zijn nodig. Zo hoort het: één kenmerk ontbreekt.",
+         "Koos je ja, persoonlijke arbeid is genoeg? Dan denk je dat arbeid volstaat. Alle drie de kenmerken zijn nodig. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: één kenmerk ontbreekt, dus het antwoord is nee, er is geen gezagsverhouding.",
+         "Koos je ja, als hij vijf dagen werkt? Dan denk je aan het aantal dagen. Het gaat om de kenmerken. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een kok krijgt loon, werkt persoonlijk maar bepaalt zelf alles. Is dit een arbeidsovereenkomst?",
+        "ctx": "Een arbeidsovereenkomst heeft drie kenmerken: de werknemer verricht persoonlijk arbeid, krijgt daarvoor loon en staat in een gezagsverhouding tot de werkgever, die bepaalt wat, waar en wanneer er gewerkt wordt. Ontbreekt één kenmerk, dan is er geen arbeidsovereenkomst."
+       },
+       {
+        "v": "Een medewerker moet op tijden en plaatsen werken die de baas aangeeft. Welk kenmerk is dit?",
+        "o": [
+         "het loon",
+         "de gezagsverhouding",
+         "de persoonlijke arbeid",
+         "het honorarium"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 0,
+        "u": "Een arbeidsovereenkomst heeft altijd loon, arbeid en een gezagsverhouding. Bij een zzp’er ontbreekt het gezag en werkt hij op basis van een opdracht.",
+        "uo": [
+         "Koos je het loon? Dan denk je aan betaling. Aanwijzingen geven is gezag. Zo hoort het: de baas stuurt aan.",
+         "Klopt: de baas stuurt aan, dus het antwoord is de gezagsverhouding.",
+         "Koos je de persoonlijke arbeid? Dan denk je aan het verrichten van werk. Aanwijzingen geven is gezag. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je het honorarium? Dan denk je aan zzp. Aanwijzingen geven is gezag. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een medewerker moet op tijden en plaatsen werken die de baas aangeeft. Welk kenmerk is dit?",
+        "ctx": "Een arbeidsovereenkomst heeft drie kenmerken: de werknemer verricht persoonlijk arbeid, krijgt daarvoor loon en staat in een gezagsverhouding tot de werkgever, die bepaalt wat, waar en wanneer er gewerkt wordt. Ontbreekt één kenmerk, dan is er geen arbeidsovereenkomst."
+       },
+       {
+        "v": "Een contract eindigt op 31 december. Hoe eindigt dit contract?",
+        "o": [
+         "alleen na opzegging door de werkgever",
+         "alleen met toestemming van de rechter",
+         "het loopt altijd door",
+         "automatisch op die datum"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 1,
+        "u": "Een arbeidsovereenkomst heeft altijd loon, arbeid en een gezagsverhouding. Bij een zzp’er ontbreekt het gezag en werkt hij op basis van een opdracht.",
+        "uo": [
+         "Koos je alleen na opzegging door de werkgever? Dan denk je aan onbepaald. Dit contract eindigt zelf. Zo hoort het: een contract voor bepaalde tijd eindigt vanzelf.",
+         "Koos je alleen met toestemming van de rechter? Dan denk je aan ontslag. Dit contract eindigt zelf. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je het loopt altijd door? Dan denk je aan onbepaald. Dit contract eindigt zelf. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: een contract voor bepaalde tijd eindigt vanzelf."
+        ],
+        "uh": "Een contract eindigt op 31 december. Hoe eindigt dit contract?",
+        "ctx": "Een contract voor bepaalde tijd eindigt automatisch op een vaste datum of na een project. Een contract voor onbepaalde tijd heeft geen einddatum en eindigt alleen door opzegging of ontslag. Bij meerdere opeenvolgende contracten voor bepaalde tijd geldt de ketenregeling: na drie contracten of na drie jaar ontstaat een contract voor onbepaalde tijd. Een tussenpoos van meer dan zes maanden breekt de keten."
+       },
+       {
+        "v": "Welk gevolg heeft de ketenregeling na drie contracten?",
+        "o": [
+         "er ontstaat een contract voor onbepaalde tijd",
+         "het bedrijf moet failliet gaan",
+         "de werknemer krijgt automatisch een hoger loon",
+         "het contract wordt een oproepcontract"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 1,
+        "u": "Een arbeidsovereenkomst heeft altijd loon, arbeid en een gezagsverhouding. Bij een zzp’er ontbreekt het gezag en werkt hij op basis van een opdracht.",
+        "uo": [
+         "Klopt: de keten leidt tot een vast contract, dus het antwoord is er ontstaat een contract voor onbepaalde tijd.",
+         "Koos je het bedrijf moet failliet gaan? Dan heef je dit geen verband. De keten leidt tot een vast contract. Zo hoort het: de keten leidt tot een vast contract.",
+         "Koos je de werknemer krijgt automatisch een hoger loon? Dan denk je aan beloning. De keten leidt tot een vast contract.",
+         "Koos je het contract wordt een oproepcontract? Dan denk je aan flexibel werken. De keten leidt tot een vast contract. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk gevolg heeft de ketenregeling na drie contracten?",
+        "ctx": "Een contract voor bepaalde tijd eindigt automatisch op een vaste datum of na een project. Een contract voor onbepaalde tijd heeft geen einddatum en eindigt alleen door opzegging of ontslag. Bij meerdere opeenvolgende contracten voor bepaalde tijd geldt de ketenregeling: na drie contracten of na drie jaar ontstaat een contract voor onbepaalde tijd. Een tussenpoos van meer dan zes maanden breekt de keten."
+       },
+       {
+        "v": "Wanneer wordt de keten van contracten doorbroken?",
+        "o": [
+         "bij een tussenpoos van een week (verkeerde bewerking)",
+         "bij een tussenpoos van een maand (eenheid vergeten)",
+         "bij een tussenpoos van meer dan zes maanden",
+         "nooit (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 1,
+        "u": "Een arbeidsovereenkomst heeft altijd loon, arbeid en een gezagsverhouding. Bij een zzp’er ontbreekt het gezag en werkt hij op basis van een opdracht.",
+        "uo": [
+         "Koos je bij een tussenpoos van een week (verkeerde bewerking)? Dan denk je aan een korte pauze. Het moet meer dan zes maanden zijn. Zo hoort het: dan begint het opnieuw.",
+         "Koos je bij een tussenpoos van een maand (eenheid vergeten)? Dan denk je aan een korte pauze. Het moet meer dan zes maanden zijn. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: dan begint het opnieuw, dus het antwoord is bij een tussenpoos van meer dan zes maanden.",
+         "Koos je nooit (andere stap)? Dan denk je dat het niet kan. Meer dan zes maanden breekt de keten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wanneer wordt de keten van contracten doorbroken?",
+        "ctx": "Een contract voor bepaalde tijd eindigt automatisch op een vaste datum of na een project. Een contract voor onbepaalde tijd heeft geen einddatum en eindigt alleen door opzegging of ontslag. Bij meerdere opeenvolgende contracten voor bepaalde tijd geldt de ketenregeling: na drie contracten of na drie jaar ontstaat een contract voor onbepaalde tijd. Een tussenpoos van meer dan zes maanden breekt de keten."
+       },
+       {
+        "v": "Welk kenmerk hoort bij een min-maxcontract?",
+        "o": [
+         "geen enkel uur gegarandeerd (verkeerde bewerking)",
+         "een minimum en een maximum aantal uren per week",
+         "altijd precies 40 uur (eenheid vergeten)",
+         "een einddatum van drie jaar (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 2,
+        "u": "Een arbeidsovereenkomst heeft altijd loon, arbeid en een gezagsverhouding. Bij een zzp’er ontbreekt het gezag en werkt hij op basis van een opdracht.",
+        "uo": [
+         "Koos je geen enkel uur gegarandeerd (verkeerde bewerking)? Dan denk je aan nulurencontract. Een min-max heeft een minimum. Zo hoort het: er is een bandbreedte aan uren.",
+         "Klopt: er is een bandbreedte aan uren, dus het antwoord is een minimum en een maximum aantal uren per week.",
+         "Koos je altijd precies 40 uur (eenheid vergeten)? Dan denk je aan een vast contract. Een min-max heeft een bandbreedte. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je een einddatum van drie jaar (andere stap)? Dan denk je aan bepaalde tijd. Een min-max gaat over uren. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk kenmerk hoort bij een min-maxcontract?",
+        "ctx": "Bij een oproepcontract werkt de werknemer alleen als de werkgever hem oproept. Een nulurencontract heeft geen vast aantal uren, een min-maxcontract heeft een minimum en maximum aantal uren per week. Oproepcontracten geven de werkgever flexibiliteit, maar de werknemer heeft minder zekerheid over inkomen en uren."
+       },
+       {
+        "v": "Welk nadeel heeft een oproepcontract voor de werknemer?",
+        "o": [
+         "een hoger inkomen (verkeerde bewerking)",
+         "een gezagsverhouding ontbreekt (eenheid vergeten)",
+         "een einddatum van drie jaar (andere stap)",
+         "minder zekerheid over inkomen en uren"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 2,
+        "u": "Een arbeidsovereenkomst heeft altijd loon, arbeid en een gezagsverhouding. Bij een zzp’er ontbreekt het gezag en werkt hij op basis van een opdracht.",
+        "uo": [
+         "Koos je een hoger inkomen (verkeerde bewerking)? Dan denk je aan voordeel. Het inkomen is onzeker. Zo hoort het: de uren zijn niet vast.",
+         "Koos je een gezagsverhouding ontbreekt (eenheid vergeten)? Dan denk je aan zzp. Een oproepkracht heeft wel een werkgever. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je een einddatum van drie jaar (andere stap)? Dan denk je aan bepaalde tijd. Het gaat om de uren. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: de uren zijn niet vast, dus het antwoord is minder zekerheid over inkomen en uren."
+        ],
+        "uh": "Welk nadeel heeft een oproepcontract voor de werknemer?",
+        "ctx": "Bij een oproepcontract werkt de werknemer alleen als de werkgever hem oproept. Een nulurencontract heeft geen vast aantal uren, een min-maxcontract heeft een minimum en maximum aantal uren per week. Oproepcontracten geven de werkgever flexibiliteit, maar de werknemer heeft minder zekerheid over inkomen en uren."
+       },
+       {
+        "v": "Wie draagt het ondernemersrisico bij een zzp’er?",
+        "o": [
+         "de zzp’er zelf",
+         "de opdrachtgever",
+         "de overheid",
+         "de belastingdienst"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 3,
+        "u": "Een arbeidsovereenkomst heeft altijd loon, arbeid en een gezagsverhouding. Bij een zzp’er ontbreekt het gezag en werkt hij op basis van een opdracht.",
+        "uo": [
+         "Klopt: hij is ondernemer, dus het antwoord is de zzp’er zelf.",
+         "Koos je de opdrachtgever? Dan denk je dat de klant de risico’s draagt. De zzp’er draagt ze zelf. Zo hoort het: hij is ondernemer.",
+         "Koos je de overheid? Dan denk je aan uitkeringen. De zzp’er draagt het risico zelf. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de belastingdienst? Dan denk je aan belastingen. De zzp’er draagt het risico zelf. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wie draagt het ondernemersrisico bij een zzp’er?",
+        "ctx": "Een zzp’er werkt niet in dienst maar op basis van een overeenkomst van opdracht. Hij is zelfstandig, bepaalt zelf hoe hij het werk uitvoert, ontvangt een honorarium en draagt zelf het ondernemersrisico. Er is geen gezagsverhouding. Bij schijnzelfstandigheid werkt iemand formeel als zzp’er, maar lijkt het in de praktijk toch op een dienstverband."
+       },
+       {
+        "v": "Welke situatie noem je schijnzelfstandigheid?",
+        "o": [
+         "een werknemer met een vast contract (verkeerde bewerking)",
+         "een zzp’er met veel opdrachtgevers (eenheid vergeten)",
+         "formeel zzp’er, maar in de praktijk een dienstverband",
+         "een bedrijf zonder personeel (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 3,
+        "u": "Een arbeidsovereenkomst heeft altijd loon, arbeid en een gezagsverhouding. Bij een zzp’er ontbreekt het gezag en werkt hij op basis van een opdracht.",
+        "uo": [
+         "Koos je een werknemer met een vast contract (verkeerde bewerking)? Dan denk je aan gewone werknemers. Bij schijnzelfstandigheid wordt een zzp’er gebruikt.",
+         "Koos je een zzp’er met veel opdrachtgevers (eenheid vergeten)? Dan denk je aan echt zelfstandig werken. Dat is geen schijn. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: het lijkt zelfstandig maar is het niet, dus het antwoord is formeel zzp’er, maar in de praktijk een dienstverband.",
+         "Koos je een bedrijf zonder personeel (andere stap)? Dan denk je aan een eenmanszaak. Het gaat om de werkrelatie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke situatie noem je schijnzelfstandigheid?",
+        "ctx": "Een zzp’er werkt niet in dienst maar op basis van een overeenkomst van opdracht. Hij is zelfstandig, bepaalt zelf hoe hij het werk uitvoert, ontvangt een honorarium en draagt zelf het ondernemersrisico. Er is geen gezagsverhouding. Bij schijnzelfstandigheid werkt iemand formeel als zzp’er, maar lijkt het in de praktijk toch op een dienstverband."
+       },
+       {
+        "v": "Welk voordeel hebben vaste werknemers voor de werkgever?",
+        "o": [
+         "lagere kosten bij dalende vraag",
+         "meer binding en betrokkenheid",
+         "geen loonkosten",
+         "geen verplichtingen"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 4,
+        "u": "Een arbeidsovereenkomst heeft altijd loon, arbeid en een gezagsverhouding. Bij een zzp’er ontbreekt het gezag en werkt hij op basis van een opdracht.",
+        "uo": [
+         "Koos je lagere kosten bij dalende vraag? Dan denk je aan flexibel. Vast is duurder bij een daling. Zo hoort het: vaste mensen blijven langer.",
+         "Klopt: vaste mensen blijven langer, dus het antwoord is meer binding en betrokkenheid.",
+         "Koos je geen loonkosten? Dan denk je aan zzp. Vaste mensen krijgen loon. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je geen verplichtingen? Dan denk je aan zzp. Vaste mensen geven verplichtingen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk voordeel hebben vaste werknemers voor de werkgever?",
+        "ctx": "Een bedrijf met een wisselende drukte zoekt flexibele krachten. Vaste werknemers geven zekerheid en binding, maar zijn duurder bij een daling van de vraag. Flexibele krachten kosten minder zolang ze niet worden ingezet, maar zijn minder betrokken en vertrekken sneller."
+       },
+       {
+        "v": "Is de ontwerper in dienst? Kies de juiste conclusie.",
+        "o": [
+         "ja, want hij werkt voor het bedrijf (verkeerde bewerking)",
+         "ja, omdat hij 4 000 euro krijgt (eenheid vergeten)",
+         "ja, want hij heeft een factuur gestuurd (andere stap)",
+         "nee, het lijkt een zzp’er met een overeenkomst van opdracht"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 3,
+        "u": "Een arbeidsovereenkomst heeft altijd loon, arbeid en een gezagsverhouding. Bij een zzp’er ontbreekt het gezag en werkt hij op basis van een opdracht.",
+        "uo": [
+         "Koos je ja, want hij werkt voor het bedrijf (verkeerde bewerking)? Dan denk je dat werken genoeg is. Gezag en loon ontbreken. Zo hoort het: er is geen gezag en een factuur.",
+         "Koos je ja, omdat hij 4 000 euro krijgt (eenheid vergeten)? Dan denk je dat betaling een dienstverband is. Het is honorarium. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je ja, want hij heeft een factuur gestuurd (andere stap)? Dan denk je dat een factuur dienstverband is. Een factuur hoort bij zzp.",
+         "Klopt: er is geen gezag en een factuur, dus het antwoord is nee, het lijkt een zzp’er met een overeenkomst van opdracht."
+        ],
+        "uh": "Is de ontwerper in dienst? Kies de juiste conclusie.",
+        "ctx": "Een bedrijf huurt voor een project een grafisch ontwerper in. De ontwerper bepaalt zelf zijn werktijden, gebruikt eigen apparatuur, werkt ook voor andere klanten en stuurt een factuur van 4 000 euro. Het bedrijf overweegt wat de juiste vorm is."
+       },
+       {
+        "v": "Welk gegeven in de casus wijst op een zzp’er?",
+        "o": [
+         "hij bepaalt zelf zijn werktijden en werkt voor meerdere klanten",
+         "hij werkt voor het bedrijf (verkeerde bewerking)",
+         "hij werkt aan een project (eenheid vergeten)",
+         "hij is ontwerper (andere stap)"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 3,
+        "u": "Een arbeidsovereenkomst heeft altijd loon, arbeid en een gezagsverhouding. Bij een zzp’er ontbreekt het gezag en werkt hij op basis van een opdracht.",
+        "uo": [
+         "Klopt: dit past bij een zelfstandige, dus het antwoord is hij bepaalt zelf zijn werktijden en werkt voor meerdere klanten.",
+         "Koos je hij werkt voor het bedrijf (verkeerde bewerking)? Dan denk je dat dit genoeg is. Het gaat om de zelfstandigheid. Zo hoort het: dit past bij een zelfstandige.",
+         "Koos je hij werkt aan een project (eenheid vergeten)? Dan denk je aan de opdracht. Het gaat om de zelfstandigheid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je hij is ontwerper (andere stap)? Dan denk je aan het beroep. Het gaat om de zelfstandigheid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk gegeven in de casus wijst op een zzp’er?",
+        "ctx": "Een bedrijf huurt voor een project een grafisch ontwerper in. De ontwerper bepaalt zelf zijn werktijden, gebruikt eigen apparatuur, werkt ook voor andere klanten en stuurt een factuur van 4 000 euro. Het bedrijf overweegt wat de juiste vorm is."
+       },
+       {
+        "v": "Iemand krijgt achter elkaar drie contracten van elk 12 maanden. Wat geldt na het derde?",
+        "o": [
+         "nog een vierde contract voor bepaalde tijd",
+         "automatisch ontslag",
+         "een contract voor onbepaalde tijd",
+         "een proeftijd van twee jaar"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 1,
+        "u": "Een arbeidsovereenkomst heeft altijd loon, arbeid en een gezagsverhouding. Bij een zzp’er ontbreekt het gezag en werkt hij op basis van een opdracht.",
+        "uo": [
+         "Koos je nog een vierde contract voor bepaalde tijd? Dan denk je aan een vervolg. Na drie ontstaat onbepaalde tijd. Zo hoort het: de keten van drie is bereikt.",
+         "Koos je automatisch ontslag? Dan denk je aan het eind. Na drie ontstaat onbepaalde tijd. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: de keten van drie is bereikt, dus het antwoord is een contract voor onbepaalde tijd.",
+         "Koos je een proeftijd van twee jaar? Dan denk je aan een lange proeftijd. Na drie ontstaat onbepaalde tijd. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Iemand krijgt achter elkaar drie contracten van elk 12 maanden. Wat geldt na het derde?",
+        "ctx": "Een contract voor bepaalde tijd eindigt automatisch op een vaste datum of na een project. Een contract voor onbepaalde tijd heeft geen einddatum en eindigt alleen door opzegging of ontslag. Bij meerdere opeenvolgende contracten voor bepaalde tijd geldt de ketenregeling: na drie contracten of na drie jaar ontstaat een contract voor onbepaalde tijd. Een tussenpoos van meer dan zes maanden breekt de keten."
+       },
+       {
+        "v": "Na drie contracten van 10 maanden volgt een pauze van 8 maanden en dan een nieuw contract. Wat geldt?",
+        "o": [
+         "er is al een vast contract (verkeerde bewerking)",
+         "de keten is doorbroken en de teller begint opnieuw",
+         "het nieuwe contract is automatisch onbepaald (eenheid vergeten)",
+         "er mag geen contract meer worden gegeven (andere stap)"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 1,
+        "u": "Een arbeidsovereenkomst heeft altijd loon, arbeid en een gezagsverhouding. Bij een zzp’er ontbreekt het gezag en werkt hij op basis van een opdracht.",
+        "uo": [
+         "Koos je er is al een vast contract (verkeerde bewerking)? Dan denk je dat de keten doorloopt. De pauze breekt de keten. Zo hoort het: de pauze is langer dan zes maanden.",
+         "Klopt: de pauze is langer dan zes maanden, dus het antwoord is de keten is doorbroken en de teller begint opnieuw.",
+         "Koos je het nieuwe contract is automatisch onbepaald (eenheid vergeten)? Dan denk je dat de keten doorloopt. De pauze breekt de keten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je er mag geen contract meer worden gegeven (andere stap)? Dan denk je aan een verbod. De pauze breekt de keten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Na drie contracten van 10 maanden volgt een pauze van 8 maanden en dan een nieuw contract. Wat geldt?",
+        "ctx": "Een contract voor bepaalde tijd eindigt automatisch op een vaste datum of na een project. Een contract voor onbepaalde tijd heeft geen einddatum en eindigt alleen door opzegging of ontslag. Bij meerdere opeenvolgende contracten voor bepaalde tijd geldt de ketenregeling: na drie contracten of na drie jaar ontstaat een contract voor onbepaalde tijd. Een tussenpoos van meer dan zes maanden breekt de keten."
+       },
+       {
+        "v": "Waarom is een nulurencontract aantrekkelijk voor de werkgever?",
+        "o": [
+         "hij moet altijd 40 uur betalen",
+         "het is goedkoper omdat er geen loon is",
+         "de werknemer heeft meer gezag",
+         "hij betaalt alleen voor gewerkte uren"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 2,
+        "u": "Een arbeidsovereenkomst heeft altijd loon, arbeid en een gezagsverhouding. Bij een zzp’er ontbreekt het gezag en werkt hij op basis van een opdracht.",
+        "uo": [
+         "Koos je hij moet altijd 40 uur betalen? Dan denk je aan een vast contract. Bij nul uur betaal je gewerkte uren. Zo hoort het: de kosten volgen de drukte.",
+         "Koos je het is goedkoper omdat er geen loon is? Dan denk je aan een stage. Er is wel loon voor gewerkte uren. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de werknemer heeft meer gezag? Dan denk je aan het gezag. Het gaat om de kosten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: de kosten volgen de drukte, dus het antwoord is hij betaalt alleen voor gewerkte uren."
+        ],
+        "uh": "Waarom is een nulurencontract aantrekkelijk voor de werkgever?",
+        "ctx": "Bij een oproepcontract werkt de werknemer alleen als de werkgever hem oproept. Een nulurencontract heeft geen vast aantal uren, een min-maxcontract heeft een minimum en maximum aantal uren per week. Oproepcontracten geven de werkgever flexibiliteit, maar de werknemer heeft minder zekerheid over inkomen en uren."
+       },
+       {
+        "v": "Welk risico loopt een werkgever bij veel flexibele krachten?",
+        "o": [
+         "minder betrokkenheid en sneller vertrek",
+         "te veel zekerheid voor het personeel (verkeerde bewerking)",
+         "hogere kosten bij lage vraag (eenheid vergeten)",
+         "altijd een hoger loon (andere stap)"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 4,
+        "u": "Een arbeidsovereenkomst heeft altijd loon, arbeid en een gezagsverhouding. Bij een zzp’er ontbreekt het gezag en werkt hij op basis van een opdracht.",
+        "uo": [
+         "Klopt: de binding is lager, dus het antwoord is minder betrokkenheid en sneller vertrek.",
+         "Koos je te veel zekerheid voor het personeel (verkeerde bewerking)? Dan denk je aan vast. Flexibel geeft minder zekerheid. Zo hoort het: de binding is lager.",
+         "Koos je hogere kosten bij lage vraag (eenheid vergeten)? Dan denk je aan vast. Flexibel is goedkoper bij lage vraag. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je altijd een hoger loon (andere stap)? Dan denk je aan beloning. Flexibel is niet altijd duurder. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk risico loopt een werkgever bij veel flexibele krachten?",
+        "ctx": "Een bedrijf met een wisselende drukte zoekt flexibele krachten. Vaste werknemers geven zekerheid en binding, maar zijn duurder bij een daling van de vraag. Flexibele krachten kosten minder zolang ze niet worden ingezet, maar zijn minder betrokken en vertrekken sneller."
+       },
+       {
+        "v": "Welke vorm past bij een bedrijf met een sterk wisselende vraag?",
+        "o": [
+         "alleen vaste werknemers (verkeerde bewerking)",
+         "alleen zzp’ers voor alle taken (eenheid vergeten)",
+         "een mix van vast en flexibel personeel",
+         "geen personeel (andere stap)"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 4,
+        "u": "Een arbeidsovereenkomst heeft altijd loon, arbeid en een gezagsverhouding. Bij een zzp’er ontbreekt het gezag en werkt hij op basis van een opdracht.",
+        "uo": [
+         "Koos je alleen vaste werknemers (verkeerde bewerking)? Dan denk je aan zekerheid. Dan blijven kosten bij een daling. Zo hoort het: zo past het aantal mensen bij de vraag.",
+         "Koos je alleen zzp’ers voor alle taken (eenheid vergeten)? Dan denk je aan flexibiliteit. Het geeft risico bij binding en kennis. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: zo past het aantal mensen bij de vraag, dus het antwoord is een mix van vast en flexibel personeel.",
+         "Koos je geen personeel (andere stap)? Dan denk je dat het zonder kan. De bedrijfsactiviteiten vragen mensen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke vorm past bij een bedrijf met een sterk wisselende vraag?",
+        "ctx": "Een bedrijf met een wisselende drukte zoekt flexibele krachten. Vaste werknemers geven zekerheid en binding, maar zijn duurder bij een daling van de vraag. Flexibele krachten kosten minder zolang ze niet worden ingezet, maar zijn minder betrokken en vertrekken sneller."
+       },
+       {
+        "v": "Een chauffeur rijdt alleen op een route die de baas bepaalt. Hij stuurt een factuur. Wat is hij?",
+        "o": [
+         "een echte zzp’er (verkeerde bewerking)",
+         "mogelijk een schijnzelfstandige",
+         "een uitzendkracht (eenheid vergeten)",
+         "een stagiair (andere stap)"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 0,
+        "u": "Een arbeidsovereenkomst heeft altijd loon, arbeid en een gezagsverhouding. Bij een zzp’er ontbreekt het gezag en werkt hij op basis van een opdracht.",
+        "uo": [
+         "Koos je een echte zzp’er (verkeerde bewerking)? Dan denk je dat de factuur beslist. Het gezag wijst op een dienstverband. Zo hoort het: het gezag van de baas past bij een dienstverband.",
+         "Klopt: het gezag van de baas past bij een dienstverband.",
+         "Koos je een uitzendkracht (eenheid vergeten)? Dan denk je aan een uitzendbureau. Hier is geen bureau. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je een stagiair (andere stap)? Dan denk je aan een opleiding. Hier is geen opleiding. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een chauffeur rijdt alleen op een route die de baas bepaalt. Hij stuurt een factuur. Wat is hij?",
+        "ctx": "Een arbeidsovereenkomst heeft drie kenmerken: de werknemer verricht persoonlijk arbeid, krijgt daarvoor loon en staat in een gezagsverhouding tot de werkgever, die bepaalt wat, waar en wanneer er gewerkt wordt. Ontbreekt één kenmerk, dan is er geen arbeidsovereenkomst."
+       },
+       {
+        "v": "Waarom wil de overheid schijnzelfstandigheid tegengaan?",
+        "o": [
+         "om zzp’ers te verbieden (verkeerde bewerking)",
+         "om lonen te verlagen (eenheid vergeten)",
+         "om bedrijven winst te geven (andere stap)",
+         "om werknemers de bescherming van een arbeidsovereenkomst te geven"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 3,
+        "u": "Een arbeidsovereenkomst heeft altijd loon, arbeid en een gezagsverhouding. Bij een zzp’er ontbreekt het gezag en werkt hij op basis van een opdracht.",
+        "uo": [
+         "Koos je om zzp’ers te verbieden (verkeerde bewerking)? Dan denk je aan een verbod. Echte zzp’ers mogen. Zo hoort het: een zzp’er heeft minder bescherming.",
+         "Koos je om lonen te verlagen (eenheid vergeten)? Dan denk je aan beloning. Het gaat om bescherming. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je om bedrijven winst te geven (andere stap)? Dan denk je aan winst. Het gaat om bescherming. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: een zzp’er heeft minder bescherming, dus het antwoord is om werknemers de bescherming van een arbeidsovereenkomst te geven."
+        ],
+        "uh": "Waarom wil de overheid schijnzelfstandigheid tegengaan?",
+        "ctx": "Een zzp’er werkt niet in dienst maar op basis van een overeenkomst van opdracht. Hij is zelfstandig, bepaalt zelf hoe hij het werk uitvoert, ontvangt een honorarium en draagt zelf het ondernemersrisico. Er is geen gezagsverhouding. Bij schijnzelfstandigheid werkt iemand formeel als zzp’er, maar lijkt het in de praktijk toch op een dienstverband."
+       },
+       {
+        "v": "Een bedrijf wil binding én flexibiliteit. Welke combinatie past het best?",
+        "o": [
+         "een vaste kern aangevuld met oproepkrachten",
+         "alleen nulurencontracten",
+         "alleen contracten van één dag",
+         "alleen vaste contracten voor 40 uur"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 4,
+        "u": "Een arbeidsovereenkomst heeft altijd loon, arbeid en een gezagsverhouding. Bij een zzp’er ontbreekt het gezag en werkt hij op basis van een opdracht.",
+        "uo": [
+         "Klopt: de kern geeft binding en de schil flexibiliteit.",
+         "Koos je alleen nulurencontracten? Dan denk je dat flexibel genoeg is. Dan is er weinig binding. Zo hoort het: de kern geeft binding en de schil flexibiliteit.",
+         "Koos je alleen contracten van één dag? Dan denk je aan flexibel. Dan is er weinig binding. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je alleen vaste contracten voor 40 uur? Dan denk je aan binding. Dan is er weinig flexibiliteit. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een bedrijf wil binding én flexibiliteit. Welke combinatie past het best?",
+        "ctx": "Een bedrijf met een wisselende drukte zoekt flexibele krachten. Vaste werknemers geven zekerheid en binding, maar zijn duurder bij een daling van de vraag. Flexibele krachten kosten minder zolang ze niet worden ingezet, maar zijn minder betrokken en vertrekken sneller."
+       }
+      ],
+      "oe": [
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een kok werkt voor een restaurant, krijgt elke maand loon en moet werken op de tijden die de eigenaar bepaalt. Hij vraagt zich af of hij in dienst is of als zzp’er werkt en of er een arbeidsovereenkomst is.",
+        "v": "Leg uit of er een arbeidsovereenkomst is.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Persoonlijk werk (1p). Loon (1p). Gezagsverhouding doordat de eigenaar de tijden bepaalt (1p). Dus een arbeidsovereenkomst (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een medewerkster heeft achtereenvolgens drie contracten van elk 12 maanden gehad. Het bedrijf wil een vierde contract voor bepaalde tijd aanbieden en vraagt wat de ketenregeling hierover zegt.",
+        "v": "Wat bepaalt de ketenregeling?",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Na drie contracten of drie jaar ontstaat een contract voor onbepaalde tijd (1p). Dus een vierde contract voor bepaalde tijd kan niet (1p). Een tussenpoos van meer dan zes maanden breekt de keten (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een bedrijf met seizoensdrukte werkt met oproepkrachten. Een werknemer met een nulurencontract werkt de ene week 30 uur en de andere week niet. Hij klaagt over onzekerheid. De werkgever zegt dat het zo flexibel blijft.",
+        "v": "Noem een voordeel voor de werkgever en een nadeel voor de werknemer.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Voordeel werkgever: betaalt alleen voor gewerkte uren (1p). Nadeel werknemer: onzeker inkomen en uren (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een ontwerper werkt als zzp’er voor een bedrijf, bepaalt zijn eigen tijden, gebruikt eigen apparatuur, werkt ook voor andere klanten en stuurt een factuur. Het bedrijf wil weten of er een dienstverband is.",
+        "v": "Leg uit waarom dit geen arbeidsovereenkomst is.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Hij bepaalt zelf zijn tijden, dus geen gezag (1p). Hij werkt voor meer klanten (1p). Hij ontvangt honorarium op factuur (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een bedrijf met sterk wisselende vraag wil flexibele krachten inschakelen, maar ook medewerkers die lang blijven. De directeur vraagt zich af welke contractvorm bij welk doel past.",
+        "v": "Welke contractmix past en waarom?",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Een vaste kern voor binding (1p). Flexibele schil met oproepkrachten of zzp’ers voor pieken (1p). Zo passen de kosten bij de vraag (1p)."
+       }
+      ]
      }
     ]
    },

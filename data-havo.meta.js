@@ -3969,6 +3969,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "C5",
+      "lo": "be.C.5",
+      "gs": 2,
+      "naam": "Arbeidsrelaties: arbeidsovereenkomst, zzp en oproepcontract",
+      "beschrijving": "Je legt uit wanneer er sprake is van een arbeidsovereenkomst, onderscheidt contractvormen (bepaalde tijd, onbepaalde tijd, oproepcontract) en vergelijkt dit met werken als zzp’er.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Arbeidsovereenkomst",
+       "Contract voor bepaalde en onbepaalde tijd",
+       "Oproepcontract en flexibele arbeid",
+       "Zzp en overeenkomst van opdracht",
+       "Voor- en nadelen voor werkgever en werknemer"
+      ],
+      "nSv": 27,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },
