@@ -154165,6 +154165,690 @@ var VAKKEN = [
       "t": "Monopolie",
       "d": "een markt met één aanbieder die zelf de prijs kan bepalen"
      }
+    ],
+    "leerdoelen": [
+     {
+      "id": "D1",
+      "lo": "be.D.1",
+      "gs": 2,
+      "naam": "Marketing en doelgroepen: marktgericht werken, segmenteren en marktaandeel",
+      "beschrijving": "Je legt uit wat marketing is, onderscheidt product- en marktgericht werken, verdeelt een markt in segmenten, kiest een doelgroep en berekent het marktaandeel.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Doel van marketing",
+       "Product- en marktgericht werken",
+       "Marktsegmentatie en doelgroep",
+       "Marktaandeel berekenen",
+       "Marktgroei en marktaandeel"
+      ],
+      "sam": "Marketing stemt het aanbod af op de wensen van afnemers. Marktgericht werken begint bij de klant, productgericht werken bij het product. Bij marktsegmentatie deel je de markt op in segmenten en kies je een doelgroep. Het marktaandeel is de eigen omzet gedeeld door de totale marktomzet, maal 100. Bij marktgroei en gelijke omzet daalt het marktaandeel.",
+      "begrippen": [
+       {
+        "t": "Marketing",
+        "d": "Activiteiten om het aanbod af te stemmen op de wensen van afnemers."
+       },
+       {
+        "t": "Marktoriëntatie",
+        "d": "Eerst de behoeften van de klant onderzoeken en dan het aanbod bepalen."
+       },
+       {
+        "t": "Marktgericht werken",
+        "d": "Het aanbod baseren op de uitkomsten van onderzoek naar klanten."
+       },
+       {
+        "t": "Productgericht werken",
+        "d": "Eerst een product maken en daarna kopers zoeken."
+       },
+       {
+        "t": "Markt",
+        "d": "Alle (potentiële) kopers en verkopers van een product."
+       },
+       {
+        "t": "Marktsegmentatie",
+        "d": "De markt opdelen in groepen klanten met gelijke kenmerken."
+       },
+       {
+        "t": "Segment",
+        "d": "Een groep klanten met gelijke kenmerken."
+       },
+       {
+        "t": "Doelgroep",
+        "d": "Het segment waarop de marketing zich richt."
+       },
+       {
+        "t": "Marktaandeel",
+        "d": "Het deel van de totale markt dat een organisatie bedient."
+       },
+       {
+        "t": "Omzet",
+        "d": "De opbrengst van de verkopen in een periode."
+       },
+       {
+        "t": "Afnemer",
+        "d": "De koper of gebruiker van een product."
+       },
+       {
+        "t": "Marktgroei",
+        "d": "De toename van de totale marktomzet."
+       }
+      ],
+      "sv": [
+       {
+        "v": "Welke omschrijving past het best bij marketing?",
+        "o": [
+         "alleen het maken van reclame (verkeerde bewerking)",
+         "activiteiten om het aanbod af te stemmen op de wensen van afnemers",
+         "het produceren van goederen (eenheid vergeten)",
+         "het bijhouden van de boekhouding (andere stap)"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 0,
+        "u": "Marketing begint bij de klant: onderzoek eerst wat de doelgroep wil. Het marktaandeel bereken je als eigen omzet gedeeld door de totale marktomzet, maal 100.",
+        "uo": [
+         "Koos je alleen het maken van reclame (verkeerde bewerking)? Dan denk je aan promotie. Marketing is meer dan reclame alleen. Zo hoort het: dit is de kern van marketing.",
+         "Klopt: dit is de kern van marketing, dus het antwoord is activiteiten om het aanbod af te stemmen op de wensen van afnemers.",
+         "Koos je het produceren van goederen (eenheid vergeten)? Dan denk je aan productie. Marketing richt zich op de afnemers. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je het bijhouden van de boekhouding (andere stap)? Dan denk je aan administratie. Marketing richt zich op de afnemers. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke omschrijving past het best bij marketing?"
+       },
+       {
+        "v": "Voor welk type organisatie is marketing relevant?",
+        "o": [
+         "alleen voor bedrijven met winstdoel (verkeerde bewerking)",
+         "alleen voor grote multinationals (eenheid vergeten)",
+         "alleen voor winkels (andere stap)",
+         "voor commerciële én niet-commerciële organisaties"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 0,
+        "u": "Marketing begint bij de klant: onderzoek eerst wat de doelgroep wil. Het marktaandeel bereken je als eigen omzet gedeeld door de totale marktomzet, maal 100.",
+        "uo": [
+         "Koos je alleen voor bedrijven met winstdoel (verkeerde bewerking)? Dan denk je dat marketing alleen bij winst hoort. Ook een museum doet aan marketing.",
+         "Koos je alleen voor grote multinationals (eenheid vergeten)? Dan denk je aan omvang. Elke organisatie met afnemers kan marketing gebruiken.",
+         "Koos je alleen voor winkels (andere stap)? Dan denk je aan de detailhandel. Elke organisatie met afnemers kan marketing gebruiken. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: ook een museum wil bezoekers bereiken, dus het antwoord is voor commerciële én niet-commerciële organisaties."
+        ],
+        "uh": "Voor welk type organisatie is marketing relevant?"
+       },
+       {
+        "v": "Welke werkwijze begint met onderzoek naar de behoeften van klanten?",
+        "o": [
+         "marktgericht werken",
+         "productgericht werken",
+         "massaproductie",
+         "prijsonderscheid"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 1,
+        "u": "Marketing begint bij de klant: onderzoek eerst wat de doelgroep wil. Het marktaandeel bereken je als eigen omzet gedeeld door de totale marktomzet, maal 100.",
+        "uo": [
+         "Klopt: de markt bepaalt het product, dus het antwoord is marktgericht werken.",
+         "Koos je productgericht werken? Dan denk je aan eerst maken. Eerst onderzoeken is marktgericht. Zo hoort het: de markt bepaalt het product.",
+         "Koos je massaproductie? Dan denk je aan een productiewijze. Het gaat om de volgorde onderzoek en product. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je prijsonderscheid? Dan denk je aan de prijs. Het gaat om de volgorde onderzoek en product. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke werkwijze begint met onderzoek naar de behoeften van klanten?"
+       },
+       {
+        "v": "Een uitvinder maakt eerst een apparaat en zoekt daarna kopers. Welke werkwijze is dit?",
+        "o": [
+         "marktgericht werken (verkeerde bewerking)",
+         "marktsegmentatie (eenheid vergeten)",
+         "productgericht werken",
+         "marktoriëntatie (andere stap)"
+        ],
+        "c": 2,
+        "d": 1,
+        "s": 1,
+        "u": "Marketing begint bij de klant: onderzoek eerst wat de doelgroep wil. Het marktaandeel bereken je als eigen omzet gedeeld door de totale marktomzet, maal 100.",
+        "uo": [
+         "Koos je marktgericht werken (verkeerde bewerking)? Dan denk je aan eerst onderzoeken. Eerst maken is productgericht. Zo hoort het: het product komt eerst.",
+         "Koos je marktsegmentatie (eenheid vergeten)? Dan denk je aan opdelen. Eerst maken is productgericht. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: het product komt eerst, dus het antwoord is productgericht werken.",
+         "Koos je marktoriëntatie (andere stap)? Dan denk je aan onderzoek naar klanten. Eerst maken is productgericht. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een uitvinder maakt eerst een apparaat en zoekt daarna kopers. Welke werkwijze is dit?"
+       },
+       {
+        "v": "Een webwinkel deelt klanten in naar leeftijd en inkomen. Welk begrip hoort hierbij?",
+        "o": [
+         "marktaandeel",
+         "marktsegmentatie",
+         "distributie",
+         "productlevenscyclus"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 2,
+        "u": "Marketing begint bij de klant: onderzoek eerst wat de doelgroep wil. Het marktaandeel bereken je als eigen omzet gedeeld door de totale marktomzet, maal 100.",
+        "uo": [
+         "Koos je marktaandeel? Dan denk je aan een percentage. Opdelen in groepen is segmentatie. Zo hoort het: de groepen heten segmenten.",
+         "Klopt: de groepen heten segmenten, dus het antwoord is marktsegmentatie.",
+         "Koos je distributie? Dan denk je aan de weg naar de klant. Opdelen in groepen is segmentatie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je productlevenscyclus? Dan denk je aan fasen. Opdelen in groepen is segmentatie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een webwinkel deelt klanten in naar leeftijd en inkomen. Welk begrip hoort hierbij?"
+       },
+       {
+        "v": "Een bedrijf verkoopt 20% van alles wat de markt omzet. Welk begrip hoort daarbij?",
+        "o": [
+         "doelgroep (verkeerde bewerking)",
+         "winstmarge (eenheid vergeten)",
+         "omzetgroei (andere stap)",
+         "marktaandeel"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 3,
+        "u": "Marketing begint bij de klant: onderzoek eerst wat de doelgroep wil. Het marktaandeel bereken je als eigen omzet gedeeld door de totale marktomzet, maal 100.",
+        "uo": [
+         "Koos je doelgroep (verkeerde bewerking)? Dan denk je aan het segment. Het deel van de markt is het marktaandeel. Zo hoort het: eigen omzet als deel van de markt.",
+         "Koos je winstmarge (eenheid vergeten)? Dan denk je aan winst. Het deel van de markt is het marktaandeel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omzetgroei (andere stap)? Dan denk je aan stijging. Het deel van de markt is het marktaandeel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: eigen omzet als deel van de markt, dus het antwoord is marktaandeel."
+        ],
+        "uh": "Een bedrijf verkoopt 20% van alles wat de markt omzet. Welk begrip hoort daarbij?"
+       },
+       {
+        "v": "Welke formule geeft het marktaandeel in procenten?",
+        "o": [
+         "eigen omzet : totale marktomzet × 100",
+         "totale marktomzet : eigen omzet × 100 (verkeerde bewerking)",
+         "eigen omzet − totale marktomzet (eenheid vergeten)",
+         "eigen omzet × totale marktomzet : 100 (andere stap)"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 3,
+        "u": "Marketing begint bij de klant: onderzoek eerst wat de doelgroep wil. Het marktaandeel bereken je als eigen omzet gedeeld door de totale marktomzet, maal 100.",
+        "uo": [
+         "Klopt: je deelt je eigen omzet door die van de hele markt.",
+         "Koos je totale marktomzet : eigen omzet × 100 (verkeerde bewerking)? Dan draai je de breuk om. Deel de eigen omzet door de markt. Zo hoort het: je deelt je eigen omzet door die van de hele markt.",
+         "Koos je eigen omzet − totale marktomzet (eenheid vergeten)? Dan trek je af. Het is een verhouding, dus delen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je eigen omzet × totale marktomzet : 100 (andere stap)? Dan vermenigvuldig je de bedragen. Het is een verhouding, dus delen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke formule geeft het marktaandeel in procenten?"
+       },
+       {
+        "v": "Een museum wil meer jongeren trekken met een nieuwe expositie. Welk begrip past hierbij?",
+        "o": [
+         "boekhouding",
+         "afschrijving",
+         "marketing",
+         "uitbesteding"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 0,
+        "u": "Marketing begint bij de klant: onderzoek eerst wat de doelgroep wil. Het marktaandeel bereken je als eigen omzet gedeeld door de totale marktomzet, maal 100.",
+        "uo": [
+         "Koos je boekhouding? Dan denk je aan administratie. Het gaat om afnemers bereiken. Zo hoort het: het aanbod afstemmen op afnemers.",
+         "Koos je afschrijving? Dan denk je aan kosten. Het gaat om afnemers bereiken. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: het aanbod afstemmen op afnemers, dus het antwoord is marketing.",
+         "Koos je uitbesteding? Dan denk je aan uitbesteden. Het gaat om afnemers bereiken. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een museum wil meer jongeren trekken met een nieuwe expositie. Welk begrip past hierbij?",
+        "ctx": "Marketing bestaat uit alle activiteiten van een organisatie om haar aanbod af te stemmen op de wensen van afnemers en die afnemers aan zich te binden. Het doel is het aanbod zo te laten aansluiten bij de vraag dat de organisatie omzet, winst of een ander doel behaalt. Ook niet-commerciële organisaties, zoals een museum of goed doel, doen aan marketing."
+       },
+       {
+        "v": "Een bakkerij onderzoekt eerst of klanten glutenvrij brood willen en bakt het daarna. Hoe werkt ze?",
+        "o": [
+         "productgericht",
+         "marktgericht",
+         "kostengericht",
+         "winstgericht"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 1,
+        "u": "Marketing begint bij de klant: onderzoek eerst wat de doelgroep wil. Het marktaandeel bereken je als eigen omzet gedeeld door de totale marktomzet, maal 100.",
+        "uo": [
+         "Koos je productgericht? Dan denk je aan eerst maken. Hier gaat onderzoek vooraf. Zo hoort het: eerst de wens, dan het product.",
+         "Klopt: eerst de wens, dan het product, dus het antwoord is marktgericht.",
+         "Koos je kostengericht? Dan denk je aan kostenbesparing. Hier gaat onderzoek vooraf. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je winstgericht? Dan denk je aan de winst. Hier gaat onderzoek vooraf. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een bakkerij onderzoekt eerst of klanten glutenvrij brood willen en bakt het daarna. Hoe werkt ze?",
+        "ctx": "Bij productgericht werken maakt een organisatie eerst een product en zoekt daarna kopers. Bij marktgericht werken (marktoriëntatie) onderzoekt een organisatie eerst de behoeften van de klanten en maakt dan het product dat daarbij past. Marktgericht werken verkleint het risico dat een product niet wordt gekocht."
+       },
+       {
+        "v": "Een uitvinder bedenkt een apparaat en zoekt daarna pas klanten. Welke oriëntatie is dit?",
+        "o": [
+         "marktgericht (verkeerde bewerking)",
+         "klantgericht (eenheid vergeten)",
+         "segmentgericht (andere stap)",
+         "productgericht"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 1,
+        "u": "Marketing begint bij de klant: onderzoek eerst wat de doelgroep wil. Het marktaandeel bereken je als eigen omzet gedeeld door de totale marktomzet, maal 100.",
+        "uo": [
+         "Koos je marktgericht (verkeerde bewerking)? Dan denk je aan onderzoek eerst. Hier komt het product eerst. Zo hoort het: het product komt eerst.",
+         "Koos je klantgericht (eenheid vergeten)? Dan denk je aan klant eerst. Hier komt het product eerst. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je segmentgericht (andere stap)? Dan denk je aan segmenten. Hier komt het product eerst. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: het product komt eerst, dus het antwoord is productgericht."
+        ],
+        "uh": "Een uitvinder bedenkt een apparaat en zoekt daarna pas klanten. Welke oriëntatie is dit?",
+        "ctx": "Bij productgericht werken maakt een organisatie eerst een product en zoekt daarna kopers. Bij marktgericht werken (marktoriëntatie) onderzoekt een organisatie eerst de behoeften van de klanten en maakt dan het product dat daarbij past. Marktgericht werken verkleint het risico dat een product niet wordt gekocht."
+       },
+       {
+        "v": "Welk voordeel heeft marktgericht werken?",
+        "o": [
+         "het risico dat het product niet wordt gekocht wordt kleiner",
+         "het kost nooit geld (verkeerde bewerking)",
+         "het product is altijd goedkoper (eenheid vergeten)",
+         "er is geen concurrentie meer (andere stap)"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 1,
+        "u": "Marketing begint bij de klant: onderzoek eerst wat de doelgroep wil. Het marktaandeel bereken je als eigen omzet gedeeld door de totale marktomzet, maal 100.",
+        "uo": [
+         "Klopt: je bouwt voort op wat klanten willen, dus het antwoord is het risico dat het product niet wordt gekocht wordt kleiner.",
+         "Koos je het kost nooit geld (verkeerde bewerking)? Dan denk je dat onderzoek gratis is. Onderzoek kost wel geld. Zo hoort het: je bouwt voort op wat klanten willen.",
+         "Koos je het product is altijd goedkoper (eenheid vergeten)? Dan denk je aan een prijsvoordeel. Het gaat om het verkoopsrisico. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je er is geen concurrentie meer (andere stap)? Dan denk je aan een markt zonder rivalen. Concurrentie blijft bestaan. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk voordeel heeft marktgericht werken?",
+        "ctx": "Bij productgericht werken maakt een organisatie eerst een product en zoekt daarna kopers. Bij marktgericht werken (marktoriëntatie) onderzoekt een organisatie eerst de behoeften van de klanten en maakt dan het product dat daarbij past. Marktgericht werken verkleint het risico dat een product niet wordt gekocht."
+       },
+       {
+        "v": "Welk kenmerk gebruik je bij segmenteren op demografie?",
+        "o": [
+         "levensstijl alleen",
+         "het merk van de koper",
+         "leeftijd",
+         "de verpakking"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 2,
+        "u": "Marketing begint bij de klant: onderzoek eerst wat de doelgroep wil. Het marktaandeel bereken je als eigen omzet gedeeld door de totale marktomzet, maal 100.",
+        "uo": [
+         "Koos je levensstijl alleen? Dan denk je aan een psychografisch kenmerk. Leeftijd is demografisch. Zo hoort het: demografische kenmerken zijn bijvoorbeeld leeftijd en inkomen.",
+         "Koos je het merk van de koper? Dan denk je aan koopgedrag. Leeftijd is demografisch. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: demografische kenmerken zijn bijvoorbeeld leeftijd en inkomen.",
+         "Koos je de verpakking? Dan denk je aan het product. Leeftijd is demografisch. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk kenmerk gebruik je bij segmenteren op demografie?",
+        "ctx": "Bij marktsegmentatie deelt een organisatie een markt op in groepen klanten (segmenten) met gelijke kenmerken, zoals leeftijd, inkomen, woonplaats of levensstijl. Daarna kiest de organisatie een doelgroep: het segment waarop ze haar marketing richt. Zo kan het aanbod beter aansluiten en worden geen kosten gemaakt voor mensen die niet in het product geïnteresseerd zijn."
+       },
+       {
+        "v": "Waarom kiest een organisatie een doelgroep?",
+        "o": [
+         "om de hele markt te bedienen (verkeerde bewerking)",
+         "om de marketing te richten op het segment dat het best past",
+         "om de prijs te verhogen (eenheid vergeten)",
+         "om concurrenten te weren (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 2,
+        "u": "Marketing begint bij de klant: onderzoek eerst wat de doelgroep wil. Het marktaandeel bereken je als eigen omzet gedeeld door de totale marktomzet, maal 100.",
+        "uo": [
+         "Koos je om de hele markt te bedienen (verkeerde bewerking)? Dan denk je aan iedereen. Een doelgroep is één segment. Zo hoort het: dan sluit het aanbod beter aan.",
+         "Klopt: dan sluit het aanbod beter aan, dus het antwoord is om de marketing te richten op het segment dat het best past.",
+         "Koos je om de prijs te verhogen (eenheid vergeten)? Dan denk je aan de prijsstrategie. Een doelgroep is een keuze van klanten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je om concurrenten te weren (andere stap)? Dan denk je aan een toetredingsdrempel. Een doelgroep is een keuze van klanten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom kiest een organisatie een doelgroep?",
+        "ctx": "Bij marktsegmentatie deelt een organisatie een markt op in groepen klanten (segmenten) met gelijke kenmerken, zoals leeftijd, inkomen, woonplaats of levensstijl. Daarna kiest de organisatie een doelgroep: het segment waarop ze haar marketing richt. Zo kan het aanbod beter aansluiten en worden geen kosten gemaakt voor mensen die niet in het product geïnteresseerd zijn."
+       },
+       {
+        "v": "Welk nadeel heeft het bedienen van alle klanten met één aanbod?",
+        "o": [
+         "het levert altijd meer winst op (verkeerde bewerking)",
+         "het kost niets (eenheid vergeten)",
+         "het is verboden (andere stap)",
+         "het sluit slecht aan bij de verschillende wensen"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 2,
+        "u": "Marketing begint bij de klant: onderzoek eerst wat de doelgroep wil. Het marktaandeel bereken je als eigen omzet gedeeld door de totale marktomzet, maal 100.",
+        "uo": [
+         "Koos je het levert altijd meer winst op (verkeerde bewerking)? Dan denk je aan schaalvoordeel. Het sluit niet aan. Zo hoort het: groepen verschillen van elkaar.",
+         "Koos je het kost niets (eenheid vergeten)? Dan denk je dat het gratis is. Slechte aansluiting kost omzet. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je het is verboden (andere stap)? Dan denk je aan wetgeving. Het is gewoon minder effectief. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: groepen verschillen van elkaar, dus het antwoord is het sluit slecht aan bij de verschillende wensen."
+        ],
+        "uh": "Welk nadeel heeft het bedienen van alle klanten met één aanbod?",
+        "ctx": "Bij marktsegmentatie deelt een organisatie een markt op in groepen klanten (segmenten) met gelijke kenmerken, zoals leeftijd, inkomen, woonplaats of levensstijl. Daarna kiest de organisatie een doelgroep: het segment waarop ze haar marketing richt. Zo kan het aanbod beter aansluiten en worden geen kosten gemaakt voor mensen die niet in het product geïnteresseerd zijn."
+       },
+       {
+        "v": "Een bedrijf heeft 3 miljoen omzet in een markt van 12 miljoen. Wat is het marktaandeel?",
+        "o": [
+         "25%",
+         "4% (verkeerde bewerking)",
+         "36% (eenheid vergeten)",
+         "9% (andere stap)"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 3,
+        "u": "Marketing begint bij de klant: onderzoek eerst wat de doelgroep wil. Het marktaandeel bereken je als eigen omzet gedeeld door de totale marktomzet, maal 100.",
+        "uo": [
+         "Klopt: 3 : 12 × 100 = 25, dus het antwoord is 25%. Dit is de juiste stap in de som.",
+         "Koos je 4% (verkeerde bewerking)? Dan deel je de markt door de omzet. Deel de eigen omzet door de markt. Zo hoort het: 3 : 12 × 100 = 25.",
+         "Koos je 36% (eenheid vergeten)? Dan vermenigvuldig je 3 en 12. Deel de eigen omzet door de markt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 9% (andere stap)? Dan trek je af (12 − 3). Deel de eigen omzet door de markt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een bedrijf heeft 3 miljoen omzet in een markt van 12 miljoen. Wat is het marktaandeel?",
+        "ctx": "Het marktaandeel is het deel van de totale markt dat een organisatie voor haar rekening neemt. Marktaandeel in procenten = eigen omzet : totale marktomzet × 100. Heeft een bakkerij een omzet van 2 miljoen euro in een markt van 8 miljoen euro, dan is het marktaandeel 2 : 8 × 100 = 25%."
+       },
+       {
+        "v": "Welke eenheid heeft het marktaandeel?",
+        "o": [
+         "euro (verkeerde bewerking)",
+         "stuks (eenheid vergeten)",
+         "procenten",
+         "jaren (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 3,
+        "u": "Marketing begint bij de klant: onderzoek eerst wat de doelgroep wil. Het marktaandeel bereken je als eigen omzet gedeeld door de totale marktomzet, maal 100.",
+        "uo": [
+         "Koos je euro (verkeerde bewerking)? Dan denk je aan omzet. Het marktaandeel is een percentage. Zo hoort het: het is een deel van het geheel.",
+         "Koos je stuks (eenheid vergeten)? Dan denk je aan afzet. Het marktaandeel is een percentage. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: het is een deel van het geheel, dus het antwoord is procenten.",
+         "Koos je jaren (andere stap)? Dan denk je aan tijd. Het marktaandeel is een percentage. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke eenheid heeft het marktaandeel?",
+        "ctx": "Het marktaandeel is het deel van de totale markt dat een organisatie voor haar rekening neemt. Marktaandeel in procenten = eigen omzet : totale marktomzet × 100. Heeft een bakkerij een omzet van 2 miljoen euro in een markt van 8 miljoen euro, dan is het marktaandeel 2 : 8 × 100 = 25%."
+       },
+       {
+        "v": "Wat gebeurt met het marktaandeel als de eigen omzet stijgt bij gelijke marktomzet?",
+        "o": [
+         "het daalt",
+         "het stijgt",
+         "het blijft gelijk",
+         "het wordt nul"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 3,
+        "u": "Marketing begint bij de klant: onderzoek eerst wat de doelgroep wil. Het marktaandeel bereken je als eigen omzet gedeeld door de totale marktomzet, maal 100.",
+        "uo": [
+         "Koos je het daalt? Dan denk je aan het omgekeerde. Een grotere teller geeft een groter aandeel. Zo hoort het: teller wordt groter, noemer gelijk.",
+         "Klopt: teller wordt groter, noemer gelijk, dus het antwoord is het stijgt.",
+         "Koos je het blijft gelijk? Dan denk je dat alleen de markt telt. Eigen omzet telt mee. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je het wordt nul? Dan denk je aan een verdwijning. Het wordt hoger. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat gebeurt met het marktaandeel als de eigen omzet stijgt bij gelijke marktomzet?",
+        "ctx": "Het marktaandeel is het deel van de totale markt dat een organisatie voor haar rekening neemt. Marktaandeel in procenten = eigen omzet : totale marktomzet × 100. Heeft een bakkerij een omzet van 2 miljoen euro in een markt van 8 miljoen euro, dan is het marktaandeel 2 : 8 × 100 = 25%."
+       },
+       {
+        "v": "Een bedrijf heeft 2 mln omzet in een markt van 8 mln. Bereken het marktaandeel.",
+        "o": [
+         "4% (verkeerde bewerking)",
+         "16% (eenheid vergeten)",
+         "2% (andere stap)",
+         "25%"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 4,
+        "u": "Marketing begint bij de klant: onderzoek eerst wat de doelgroep wil. Het marktaandeel bereken je als eigen omzet gedeeld door de totale marktomzet, maal 100.",
+        "uo": [
+         "Koos je 4% (verkeerde bewerking)? Dan draai je de breuk om. Deel de eigen omzet door de markt. Zo hoort het: 2 : 8 × 100 = 25.",
+         "Koos je 16% (eenheid vergeten)? Dan trek je af (8 − 2). Deel de eigen omzet door de markt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 2% (andere stap)? Dan neem je de omzet als percentage. Deel de eigen omzet door de markt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 2 : 8 × 100 = 25, dus het antwoord is 25%. Dit is de juiste stap in de som."
+        ],
+        "uh": "Een bedrijf heeft 2 mln omzet in een markt van 8 mln. Bereken het marktaandeel.",
+        "ctx": "De markt voor een product groeit van 8 miljoen naar 10 miljoen euro. De omzet van een bedrijf blijft 2 miljoen euro. Het bedrijf gaat daardoor een kleiner deel van de markt bedienen, ook al verkoopt het evenveel als eerst. De directie wil weten wat dit voor haar marktaandeel betekent."
+       },
+       {
+        "v": "Dezelfde omzet van 2 mln, maar de markt is gegroeid tot 10 mln. Hoe groot is het aandeel nu?",
+        "o": [
+         "20%",
+         "25% (verkeerde bewerking)",
+         "5% (eenheid vergeten)",
+         "8% (andere stap)"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 4,
+        "u": "Marketing begint bij de klant: onderzoek eerst wat de doelgroep wil. Het marktaandeel bereken je als eigen omzet gedeeld door de totale marktomzet, maal 100.",
+        "uo": [
+         "Klopt: 2 : 10 × 100 = 20, dus het antwoord is 20%. Dit is de juiste stap in de som.",
+         "Koos je 25% (verkeerde bewerking)? Dan neem je de oude markt. De markt is nu 10 miljoen. Zo hoort het: 2 : 10 × 100 = 20.",
+         "Koos je 5% (eenheid vergeten)? Dan draai je de breuk om. Deel de eigen omzet door de markt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 8% (andere stap)? Dan trek je af (10 − 2). Deel de eigen omzet door de markt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Dezelfde omzet van 2 mln, maar de markt is gegroeid tot 10 mln. Hoe groot is het aandeel nu?",
+        "ctx": "De markt voor een product groeit van 8 miljoen naar 10 miljoen euro. De omzet van een bedrijf blijft 2 miljoen euro. Het bedrijf gaat daardoor een kleiner deel van de markt bedienen, ook al verkoopt het evenveel als eerst. De directie wil weten wat dit voor haar marktaandeel betekent."
+       },
+       {
+        "v": "Hoeveel procentpunt daalt het marktaandeel door de groei van de markt?",
+        "o": [
+         "20 procentpunt",
+         "25 procentpunt",
+         "5 procentpunt",
+         "2 procentpunt"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 4,
+        "u": "Marketing begint bij de klant: onderzoek eerst wat de doelgroep wil. Het marktaandeel bereken je als eigen omzet gedeeld door de totale marktomzet, maal 100.",
+        "uo": [
+         "Koos je 20 procentpunt? Dan neem je het nieuwe aandeel. Trek 20 af van 25. Zo hoort het: 25 − 20 = 5.",
+         "Koos je 25 procentpunt? Dan neem je het oude aandeel. Trek 20 af van 25. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 25 − 20 = 5, dus het antwoord is 5 procentpunt.",
+         "Koos je 2 procentpunt? Dan neem je de omzet. Trek 20 af van 25. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel procentpunt daalt het marktaandeel door de groei van de markt?",
+        "ctx": "De markt voor een product groeit van 8 miljoen naar 10 miljoen euro. De omzet van een bedrijf blijft 2 miljoen euro. Het bedrijf gaat daardoor een kleiner deel van de markt bedienen, ook al verkoopt het evenveel als eerst. De directie wil weten wat dit voor haar marktaandeel betekent."
+       },
+       {
+        "v": "Welke conclusie past bij een gelijke omzet in een groeiende markt?",
+        "o": [
+         "het marktaandeel stijgt (verkeerde bewerking)",
+         "het marktaandeel daalt ondanks gelijke omzet",
+         "het marktaandeel blijft gelijk (eenheid vergeten)",
+         "het bedrijf wordt marktleider (andere stap)"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 4,
+        "u": "Marketing begint bij de klant: onderzoek eerst wat de doelgroep wil. Het marktaandeel bereken je als eigen omzet gedeeld door de totale marktomzet, maal 100.",
+        "uo": [
+         "Koos je het marktaandeel stijgt (verkeerde bewerking)? Dan denk je aan een stijging. Een gelijke omzet in een grotere markt geeft een lager aandeel.",
+         "Klopt: de markt wordt groter, de omzet niet, dus het antwoord is het marktaandeel daalt ondanks gelijke omzet.",
+         "Koos je het marktaandeel blijft gelijk (eenheid vergeten)? Dan denk je aan evenwicht. De markt is groter geworden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je het bedrijf wordt marktleider (andere stap)? Dan denk je aan een omslag. Het aandeel daalt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke conclusie past bij een gelijke omzet in een groeiende markt?",
+        "ctx": "De markt voor een product groeit van 8 miljoen naar 10 miljoen euro. De omzet van een bedrijf blijft 2 miljoen euro. Het bedrijf gaat daardoor een kleiner deel van de markt bedienen, ook al verkoopt het evenveel als eerst. De directie wil weten wat dit voor haar marktaandeel betekent."
+       },
+       {
+        "v": "Welke twee kenmerken gebruikt de sportschool bij het segmenteren?",
+        "o": [
+         "de kleur van de gebouwen (verkeerde bewerking)",
+         "de openingstijden alleen (eenheid vergeten)",
+         "het aantal toestellen (andere stap)",
+         "leeftijd en levensstijl of wensen"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 2,
+        "u": "Marketing begint bij de klant: onderzoek eerst wat de doelgroep wil. Het marktaandeel bereken je als eigen omzet gedeeld door de totale marktomzet, maal 100.",
+        "uo": [
+         "Koos je de kleur van de gebouwen (verkeerde bewerking)? Dan denk je aan het pand. De groepen verschillen in kenmerken van de klant. Zo hoort het: jongeren, gezinnen en 55-plussers verschillen in leeftijd en wensen.",
+         "Koos je de openingstijden alleen (eenheid vergeten)? Dan denk je aan de organisatie. De groepen verschillen in kenmerken van de klant. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je het aantal toestellen (andere stap)? Dan denk je aan het aanbod. De groepen verschillen in kenmerken van de klant. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: jongeren, gezinnen en 55-plussers verschillen in leeftijd en wensen."
+        ],
+        "uh": "Welke twee kenmerken gebruikt de sportschool bij het segmenteren?",
+        "ctx": "Een sportschool in een middelgrote stad wil nieuwe leden werven. Uit onderzoek blijkt dat jongeren van 18 tot 25 jaar veel sporten maar weinig willen betalen, dat gezinnen met kinderen vooral doordeweeks overdag komen en dat 55-plussers vooral rustige groepslessen zoeken. De sportschool kiest één van deze groepen als doelgroep."
+       },
+       {
+        "v": "De sportschool kiest 55-plussers als doelgroep. Welk aanbod past het best?",
+        "o": [
+         "rustige groepslessen overdag",
+         "goedkope abonnementen met nachtopening",
+         "kinderopvang naast het fitnessgedeelte",
+         "wedstrijden met prijzen"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 2,
+        "u": "Marketing begint bij de klant: onderzoek eerst wat de doelgroep wil. Het marktaandeel bereken je als eigen omzet gedeeld door de totale marktomzet, maal 100.",
+        "uo": [
+         "Klopt: dit sluit aan bij de wensen van het segment. Dit is de juiste stap in de som.",
+         "Koos je goedkope abonnementen met nachtopening? Dan denk je aan jongeren. Past niet bij 55-plussers. Zo hoort het: dit sluit aan bij de wensen van het segment.",
+         "Koos je kinderopvang naast het fitnessgedeelte? Dan denk je aan gezinnen. Past niet bij 55-plussers. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je wedstrijden met prijzen? Dan denk je aan een jongere groep. Past niet bij 55-plussers. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "De sportschool kiest 55-plussers als doelgroep. Welk aanbod past het best?",
+        "ctx": "Een sportschool in een middelgrote stad wil nieuwe leden werven. Uit onderzoek blijkt dat jongeren van 18 tot 25 jaar veel sporten maar weinig willen betalen, dat gezinnen met kinderen vooral doordeweeks overdag komen en dat 55-plussers vooral rustige groepslessen zoeken. De sportschool kiest één van deze groepen als doelgroep."
+       },
+       {
+        "v": "Waarom is het riskant dat de sportschool geen doelgroep kiest?",
+        "o": [
+         "de prijs moet dan omlaag",
+         "het is dan verboden te adverteren",
+         "de aanpak sluit bij niemand echt aan",
+         "de sportschool krijgt automatisch meer leden"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 2,
+        "u": "Marketing begint bij de klant: onderzoek eerst wat de doelgroep wil. Het marktaandeel bereken je als eigen omzet gedeeld door de totale marktomzet, maal 100.",
+        "uo": [
+         "Koos je de prijs moet dan omlaag? Dan denk je aan prijsdruk. Het gaat om de aansluiting. Zo hoort het: iedereen willen bedienen sluit niemand echt aan.",
+         "Koos je het is dan verboden te adverteren? Dan denk je aan regels. Het gaat om de aansluiting. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: iedereen willen bedienen sluit niemand echt aan.",
+         "Koos je de sportschool krijgt automatisch meer leden? Dan denk je aan een voordeel. Het gaat om de aansluiting. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom is het riskant dat de sportschool geen doelgroep kiest?",
+        "ctx": "Een sportschool in een middelgrote stad wil nieuwe leden werven. Uit onderzoek blijkt dat jongeren van 18 tot 25 jaar veel sporten maar weinig willen betalen, dat gezinnen met kinderen vooral doordeweeks overdag komen en dat 55-plussers vooral rustige groepslessen zoeken. De sportschool kiest één van deze groepen als doelgroep."
+       },
+       {
+        "v": "Een nieuw product wordt door niemand gekocht. Welke aanpak had dit kunnen voorkomen?",
+        "o": [
+         "meer reclame maken na afloop (verkeerde bewerking)",
+         "eerst de behoeften van klanten onderzoeken",
+         "de productie opschalen (eenheid vergeten)",
+         "het product goedkoper maken (andere stap)"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 1,
+        "u": "Marketing begint bij de klant: onderzoek eerst wat de doelgroep wil. Het marktaandeel bereken je als eigen omzet gedeeld door de totale marktomzet, maal 100.",
+        "uo": [
+         "Koos je meer reclame maken na afloop (verkeerde bewerking)? Dan denk je aan promotie achteraf. Het probleem is de afstemming vooraf. Zo hoort het: marktgericht werken beperkt dit risico.",
+         "Klopt: marktgericht werken beperkt dit risico, dus het antwoord is eerst de behoeften van klanten onderzoeken.",
+         "Koos je de productie opschalen (eenheid vergeten)? Dan denk je aan volume. Het probleem is de afstemming vooraf. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je het product goedkoper maken (andere stap)? Dan denk je aan de prijs. Het probleem is de afstemming vooraf. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een nieuw product wordt door niemand gekocht. Welke aanpak had dit kunnen voorkomen?",
+        "ctx": "Bij productgericht werken maakt een organisatie eerst een product en zoekt daarna kopers. Bij marktgericht werken (marktoriëntatie) onderzoekt een organisatie eerst de behoeften van de klanten en maakt dan het product dat daarbij past. Marktgericht werken verkleint het risico dat een product niet wordt gekocht."
+       },
+       {
+        "v": "In een markt van 20 mln is het aandeel van een bedrijf 15%. Hoeveel omzet heeft het?",
+        "o": [
+         "300 mln",
+         "1,33 mln",
+         "5 mln",
+         "3 mln"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 3,
+        "u": "Marketing begint bij de klant: onderzoek eerst wat de doelgroep wil. Het marktaandeel bereken je als eigen omzet gedeeld door de totale marktomzet, maal 100.",
+        "uo": [
+         "Koos je 300 mln? Dan vermenigvuldig je 20 en 15. Neem 15% van 20. Zo hoort het: 15% van 20 = 3.",
+         "Koos je 1,33 mln? Dan deel je 20 door 15. Neem 15% van 20. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 5 mln? Dan trek je 15 van 20 af. Neem 15% van 20. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 15% van 20 = 3, dus het antwoord is 3 mln. Dit is de juiste stap in de som."
+        ],
+        "uh": "In een markt van 20 mln is het aandeel van een bedrijf 15%. Hoeveel omzet heeft het?",
+        "ctx": "Het marktaandeel is het deel van de totale markt dat een organisatie voor haar rekening neemt. Marktaandeel in procenten = eigen omzet : totale marktomzet × 100. Heeft een bakkerij een omzet van 2 miljoen euro in een markt van 8 miljoen euro, dan is het marktaandeel 2 : 8 × 100 = 25%."
+       },
+       {
+        "v": "Een bedrijf met 4 mln omzet heeft 16% aandeel. Hoe groot is de markt?",
+        "o": [
+         "25 mln",
+         "0,64 mln",
+         "64 mln",
+         "20 mln"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 3,
+        "u": "Marketing begint bij de klant: onderzoek eerst wat de doelgroep wil. Het marktaandeel bereken je als eigen omzet gedeeld door de totale marktomzet, maal 100.",
+        "uo": [
+         "Klopt: 4 : 0,16 = 25, dus het antwoord is 25 mln. Dit is de juiste stap in de som.",
+         "Koos je 0,64 mln? Dan vermenigvuldig je 4 met 0,16. Deel 4 door 0,16. Zo hoort het: 4 : 0,16 = 25.",
+         "Koos je 64 mln? Dan vermenigvuldig je 4 met 16. Deel 4 door 0,16. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 20 mln? Dan trek je 16% van 4 af. Deel 4 door 0,16. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een bedrijf met 4 mln omzet heeft 16% aandeel. Hoe groot is de markt?",
+        "ctx": "Het marktaandeel is het deel van de totale markt dat een organisatie voor haar rekening neemt. Marktaandeel in procenten = eigen omzet : totale marktomzet × 100. Heeft een bakkerij een omzet van 2 miljoen euro in een markt van 8 miljoen euro, dan is het marktaandeel 2 : 8 × 100 = 25%."
+       }
+      ],
+      "oe": [
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een start-up bedenkt een nieuw drankje en zoekt pas na de productie kopers. Een concurrent onderzoekt eerst via een enquête welke smaken jongeren willen en brengt daarna een drankje op de markt. De directie van de start-up vergelijkt beide werkwijzen.",
+        "v": "Welke werkwijze gebruikt elk bedrijf?",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "De start-up werkt productgericht (1p). De concurrent werkt marktgericht (1p). De concurrent onderzoekt eerst de behoeften van klanten (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een fitnessketen verdeelt haar klanten in jongeren, gezinnen en 55-plussers met elk eigen wensen. Zij kiest de gezinnen als doelgroep en richt haar aanbod daarop in. Een leerling moet de gebruikte begrippen benoemen.",
+        "v": "Noem de twee stappen die de keten zet.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Marktsegmentatie: de markt opdelen in groepen (1p). Doelgroep kiezen: het segment waarop zij zich richt (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een bakkerij heeft een omzet van 3 miljoen euro. De totale markt voor brood in de regio is 12 miljoen euro. De eigenaar wil weten welk deel van de markt de bakkerij bedient.",
+        "v": "Bereken het marktaandeel.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Marktaandeel = eigen omzet : totale markt × 100 (1p). 3 : 12 × 100 (1p). 25% (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "De markt voor een product groeit van 8 miljoen euro naar 10 miljoen euro. De omzet van een bedrijf blijft op 2 miljoen euro. De directie denkt dat er niets verandert omdat de verkoop gelijk blijft.",
+        "v": "Laat met een berekening zien dat dit niet klopt.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Eerst 2 : 8 × 100 = 25% (1p). Daarna 2 : 10 × 100 = 20% (1p). Het marktaandeel daalt met 5 procentpunt (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een museum wil meer bezoekers trekken. De marketingmedewerker stelt voor eerst te onderzoeken wat jongeren, gezinnen en toeristen willen en daarna het aanbod te kiezen. De directeur vindt dat overbodig omdat het museum geen winst nastreeft.",
+        "v": "Geef twee argumenten waarom marketing ook voor een museum nuttig is.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Marketing stemt het aanbod af op de wensen van afnemers (1p). Marktgericht werken beperkt het risico dat bezoekers wegblijven (1p). Ook organisaties zonder winstdoel hebben afnemers (1p)."
+       }
+      ]
+     }
     ]
    },
    {

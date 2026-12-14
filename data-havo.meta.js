@@ -4030,7 +4030,30 @@ var VAKKEN = [
     "nSv": 110,
     "nOe": 3,
     "nBeg": 20,
-    "hasSam": true
+    "hasSam": true,
+    "leerdoelen": [
+     {
+      "id": "D1",
+      "lo": "be.D.1",
+      "gs": 2,
+      "naam": "Marketing en doelgroepen: marktgericht werken, segmenteren en marktaandeel",
+      "beschrijving": "Je legt uit wat marketing is, onderscheidt product- en marktgericht werken, verdeelt een markt in segmenten, kiest een doelgroep en berekent het marktaandeel.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Doel van marketing",
+       "Product- en marktgericht werken",
+       "Marktsegmentatie en doelgroep",
+       "Marktaandeel berekenen",
+       "Marktgroei en marktaandeel"
+      ],
+      "nSv": 27,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
+     }
+    ]
    },
    {
     "id": "E",
