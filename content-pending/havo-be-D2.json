@@ -1,0 +1,661 @@
+{
+ "id": "D2",
+ "lo": "be.D.2",
+ "gs": 2,
+ "naam": "Marktonderzoek: primair, secundair, kwalitatief en kwantitatief",
+ "beschrijving": "Je legt uit waarom organisaties marktonderzoek doen, onderscheidt primair en secundair en kwalitatief en kwantitatief onderzoek, kiest een passende onderzoeksmethode en berekent respons en kosten van een onderzoek.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Doel en stappen van marktonderzoek",
+  "Primair en secundair onderzoek",
+  "Kwalitatief en kwantitatief onderzoek",
+  "Steekproef en respons",
+  "Kosten en keuze van een methode"
+ ],
+ "sam": "Marktonderzoek ondersteunt marketingbeslissingen. Secundair onderzoek gebruikt bestaande bronnen en is snel en goedkoop, primair onderzoek verzamelt zelf nieuwe gegevens. Kwantitatief onderzoek levert cijfers over een grote groep, kwalitatief onderzoek diepgang over meningen. Bij een enquête vraag je een representatieve steekproef uit de populatie; de respons is het deel dat de lijst invult.",
+ "begrippen": [
+  {
+   "t": "Marktonderzoek",
+   "d": "Het systematisch verzamelen en analyseren van informatie over de markt."
+  },
+  {
+   "t": "Secundair onderzoek",
+   "d": "Onderzoek met bestaande bronnen zoals CBS-rapporten."
+  },
+  {
+   "t": "Primair onderzoek",
+   "d": "Zelf nieuwe gegevens verzamelen, bijvoorbeeld met een enquête."
+  },
+  {
+   "t": "Deskresearch",
+   "d": "Ander woord voor secundair onderzoek."
+  },
+  {
+   "t": "Fieldresearch",
+   "d": "Ander woord voor primair onderzoek."
+  },
+  {
+   "t": "Kwantitatief onderzoek",
+   "d": "Onderzoek dat cijfers over een grote groep oplevert."
+  },
+  {
+   "t": "Kwalitatief onderzoek",
+   "d": "Onderzoek naar meningen en motieven van een kleine groep."
+  },
+  {
+   "t": "Enquête",
+   "d": "Vragenlijst waarmee veel mensen worden ondervraagd."
+  },
+  {
+   "t": "Steekproef",
+   "d": "Het deel van de populatie dat wordt onderzocht."
+  },
+  {
+   "t": "Populatie",
+   "d": "De hele groep waarover je iets wilt weten."
+  },
+  {
+   "t": "Respons",
+   "d": "Het deel van de benaderde personen dat de lijst invult."
+  },
+  {
+   "t": "Representatief",
+   "d": "Een steekproef die lijkt op de populatie."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Waarvoor doet een organisatie marktonderzoek?",
+   "o": [
+    "om belasting te besparen (verkeerde bewerking)",
+    "om beslissingen over de marketing beter te onderbouwen",
+    "om personeel te ontslaan (eenheid vergeten)",
+    "om de boekhouding te controleren (andere stap)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Secundair onderzoek gebruikt bestaande bronnen en is goedkoop, primair onderzoek verzamel je zelf. Cijfers van een grote groep zijn kwantitatief, meningen en motieven kwalitatief.",
+   "uo": [
+    "Koos je om belasting te besparen (verkeerde bewerking)? Dan denk je aan fiscale voordelen. Onderzoek ondersteunt marketingbeslissingen. Zo hoort het: onderzoek verkleint het risico.",
+    "Klopt: onderzoek verkleint het risico, dus het antwoord is om beslissingen over de marketing beter te onderbouwen.",
+    "Koos je om personeel te ontslaan (eenheid vergeten)? Dan denk je aan personeelsbeleid. Onderzoek ondersteunt marketingbeslissingen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je om de boekhouding te controleren (andere stap)? Dan denk je aan de administratie. Onderzoek ondersteunt marketingbeslissingen."
+   ],
+   "uh": "Waarvoor doet een organisatie marktonderzoek?"
+  },
+  {
+   "v": "Welke stap staat aan het begin van marktonderzoek?",
+   "o": [
+    "de conclusie trekken (verkeerde bewerking)",
+    "de gegevens analyseren (eenheid vergeten)",
+    "de enquête versturen (andere stap)",
+    "het probleem en doel vaststellen"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Secundair onderzoek gebruikt bestaande bronnen en is goedkoop, primair onderzoek verzamel je zelf. Cijfers van een grote groep zijn kwantitatief, meningen en motieven kwalitatief.",
+   "uo": [
+    "Koos je de conclusie trekken (verkeerde bewerking)? Dan denk je aan het einde. Eerst het probleem en doel vaststellen. Zo hoort het: eerst weet je wat je wilt onderzoeken.",
+    "Koos je de gegevens analyseren (eenheid vergeten)? Dan denk je aan een latere stap. Eerst het probleem en doel vaststellen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de enquête versturen (andere stap)? Dan denk je aan uitvoeren. Eerst het probleem en doel vaststellen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: eerst weet je wat je wilt onderzoeken, dus het antwoord is het probleem en doel vaststellen."
+   ],
+   "uh": "Welke stap staat aan het begin van marktonderzoek?"
+  },
+  {
+   "v": "Welk onderzoek gebruikt informatie die al bestaat?",
+   "o": [
+    "secundair onderzoek",
+    "primair onderzoek",
+    "kwalitatief onderzoek",
+    "observatie"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Secundair onderzoek gebruikt bestaande bronnen en is goedkoop, primair onderzoek verzamel je zelf. Cijfers van een grote groep zijn kwantitatief, meningen en motieven kwalitatief.",
+   "uo": [
+    "Klopt: bestaande bronnen zijn secundair, dus het antwoord is secundair onderzoek.",
+    "Koos je primair onderzoek? Dan denk je aan zelf verzamelen. Bestaande bronnen zijn secundair. Zo hoort het: bestaande bronnen zijn secundair.",
+    "Koos je kwalitatief onderzoek? Dan denk je aan meningen. Bestaande bronnen zijn secundair. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je observatie? Dan denk je aan een primaire methode. Bestaande bronnen zijn secundair. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk onderzoek gebruikt informatie die al bestaat?"
+  },
+  {
+   "v": "Welke methode hoort bij primair onderzoek?",
+   "o": [
+    "een CBS-rapport raadplegen",
+    "een jaarverslag lezen",
+    "een enquête",
+    "een brancherapport lezen"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 1,
+   "u": "Secundair onderzoek gebruikt bestaande bronnen en is goedkoop, primair onderzoek verzamel je zelf. Cijfers van een grote groep zijn kwantitatief, meningen en motieven kwalitatief.",
+   "uo": [
+    "Koos je een CBS-rapport raadplegen? Dan denk je aan secundair. Een enquête is zelf verzamelen. Zo hoort het: je verzamelt zelf nieuwe gegevens.",
+    "Koos je een jaarverslag lezen? Dan denk je aan secundair. Een enquête is zelf verzamelen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: je verzamelt zelf nieuwe gegevens, dus het antwoord is een enquête.",
+    "Koos je een brancherapport lezen? Dan denk je aan secundair. Een enquête is zelf verzamelen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke methode hoort bij primair onderzoek?"
+  },
+  {
+   "v": "Welk onderzoek levert cijfers over een grote groep?",
+   "o": [
+    "kwalitatief onderzoek (verkeerde bewerking)",
+    "kwantitatief onderzoek",
+    "secundair onderzoek (eenheid vergeten)",
+    "dieptegesprek (andere stap)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 2,
+   "u": "Secundair onderzoek gebruikt bestaande bronnen en is goedkoop, primair onderzoek verzamel je zelf. Cijfers van een grote groep zijn kwantitatief, meningen en motieven kwalitatief.",
+   "uo": [
+    "Koos je kwalitatief onderzoek (verkeerde bewerking)? Dan denk je aan meningen en motieven. Cijfers zijn kwantitatief. Zo hoort het: cijfers en aantallen zijn kwantitatief.",
+    "Klopt: cijfers en aantallen zijn kwantitatief, dus het antwoord is kwantitatief onderzoek.",
+    "Koos je secundair onderzoek (eenheid vergeten)? Dan denk je aan bestaande bronnen. Cijfers over een grote groep zijn kwantitatief. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je dieptegesprek (andere stap)? Dan denk je aan een kleine groep. Cijfers over een grote groep zijn kwantitatief. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk onderzoek levert cijfers over een grote groep?"
+  },
+  {
+   "v": "Welk onderzoek geeft diepgang over meningen en motieven?",
+   "o": [
+    "kwantitatief onderzoek",
+    "secundair onderzoek",
+    "marktaandeel berekenen",
+    "kwalitatief onderzoek"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 2,
+   "u": "Secundair onderzoek gebruikt bestaande bronnen en is goedkoop, primair onderzoek verzamel je zelf. Cijfers van een grote groep zijn kwantitatief, meningen en motieven kwalitatief.",
+   "uo": [
+    "Koos je kwantitatief onderzoek? Dan denk je aan cijfers. Diepgang is kwalitatief. Zo hoort het: diepgang is kwalitatief.",
+    "Koos je secundair onderzoek? Dan denk je aan bestaande bronnen. Diepgang is kwalitatief. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je marktaandeel berekenen? Dan denk je aan een berekening. Diepgang is kwalitatief. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: diepgang is kwalitatief, dus het antwoord is kwalitatief onderzoek."
+   ],
+   "uh": "Welk onderzoek geeft diepgang over meningen en motieven?"
+  },
+  {
+   "v": "Hoe heet het deel van de populatie dat wordt onderzocht?",
+   "o": [
+    "steekproef",
+    "respons",
+    "segment",
+    "marktaandeel"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 3,
+   "u": "Secundair onderzoek gebruikt bestaande bronnen en is goedkoop, primair onderzoek verzamel je zelf. Cijfers van een grote groep zijn kwantitatief, meningen en motieven kwalitatief.",
+   "uo": [
+    "Klopt: een deel van de populatie, dus het antwoord is steekproef.",
+    "Koos je respons? Dan denk je aan de ingevulde lijsten. Het onderzochte deel is de steekproef. Zo hoort het: een deel van de populatie.",
+    "Koos je segment? Dan denk je aan klantgroepen. Het onderzochte deel is de steekproef. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je marktaandeel? Dan denk je aan omzet. Het onderzochte deel is de steekproef. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe heet het deel van de populatie dat wordt onderzocht?"
+  },
+  {
+   "v": "Wat is een nadeel van secundair onderzoek?",
+   "o": [
+    "het kost altijd veel geld (verkeerde bewerking)",
+    "het duurt altijd maanden (eenheid vergeten)",
+    "de gegevens zijn niet speciaal voor de eigen vraag verzameld",
+    "het is altijd kwalitatief (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 1,
+   "u": "Secundair onderzoek gebruikt bestaande bronnen en is goedkoop, primair onderzoek verzamel je zelf. Cijfers van een grote groep zijn kwantitatief, meningen en motieven kwalitatief.",
+   "uo": [
+    "Koos je het kost altijd veel geld (verkeerde bewerking)? Dan denk je aan primair onderzoek. Secundair is goedkoop. Zo hoort het: bestaande bronnen passen niet altijd.",
+    "Koos je het duurt altijd maanden (eenheid vergeten)? Dan denk je aan primair onderzoek. Secundair is snel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: bestaande bronnen passen niet altijd, dus het antwoord is de gegevens zijn niet speciaal voor de eigen vraag verzameld.",
+    "Koos je het is altijd kwalitatief (andere stap)? Dan denk je aan een methode. Secundair kan zowel cijfers als tekst bevatten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat is een nadeel van secundair onderzoek?",
+   "ctx": "Bij secundair onderzoek (deskresearch) gebruikt de organisatie informatie die al bestaat, zoals CBS-cijfers, brancherapporten en jaarverslagen. Dat is snel en goedkoop, maar de gegevens zijn niet speciaal voor haar vraag verzameld en kunnen verouderd zijn. Bij primair onderzoek (fieldresearch) verzamelt de organisatie zelf nieuwe gegevens, bijvoorbeeld met een enquête, interview of observatie. Dat past precies bij de vraag, maar kost meer tijd en geld."
+  },
+  {
+   "v": "Wat is een voordeel van primair onderzoek?",
+   "o": [
+    "het is altijd goedkoper (verkeerde bewerking)",
+    "de gegevens passen precies bij de eigen vraag",
+    "het is sneller dan secundair (eenheid vergeten)",
+    "de gegevens zijn nooit fout (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Secundair onderzoek gebruikt bestaande bronnen en is goedkoop, primair onderzoek verzamel je zelf. Cijfers van een grote groep zijn kwantitatief, meningen en motieven kwalitatief.",
+   "uo": [
+    "Koos je het is altijd goedkoper (verkeerde bewerking)? Dan denk je aan secundair. Primair kost meer. Zo hoort het: je bepaalt zelf de vragen.",
+    "Klopt: je bepaalt zelf de vragen, dus het antwoord is de gegevens passen precies bij de eigen vraag.",
+    "Koos je het is sneller dan secundair (eenheid vergeten)? Dan denk je aan secundair. Primair kost meer tijd. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de gegevens zijn nooit fout (andere stap)? Dan denk je dat zelf verzamelen vlekkeloos is. Het blijft afhankelijk van de opzet."
+   ],
+   "uh": "Wat is een voordeel van primair onderzoek?",
+   "ctx": "Bij secundair onderzoek (deskresearch) gebruikt de organisatie informatie die al bestaat, zoals CBS-cijfers, brancherapporten en jaarverslagen. Dat is snel en goedkoop, maar de gegevens zijn niet speciaal voor haar vraag verzameld en kunnen verouderd zijn. Bij primair onderzoek (fieldresearch) verzamelt de organisatie zelf nieuwe gegevens, bijvoorbeeld met een enquête, interview of observatie. Dat past precies bij de vraag, maar kost meer tijd en geld."
+  },
+  {
+   "v": "Een ondernemer zoekt cijfers over de omvang van de markt in een CBS-rapport. Welk onderzoek is dit?",
+   "o": [
+    "primair onderzoek (fieldresearch) (verkeerde bewerking)",
+    "kwalitatief onderzoek (eenheid vergeten)",
+    "observatie (andere stap)",
+    "secundair onderzoek (deskresearch)"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Secundair onderzoek gebruikt bestaande bronnen en is goedkoop, primair onderzoek verzamel je zelf. Cijfers van een grote groep zijn kwantitatief, meningen en motieven kwalitatief.",
+   "uo": [
+    "Koos je primair onderzoek (fieldresearch) (verkeerde bewerking)? Dan denk je aan zelf verzamelen. Een CBS-rapport bestaat al. Zo hoort het: hij gebruikt bestaande bronnen.",
+    "Koos je kwalitatief onderzoek (eenheid vergeten)? Dan denk je aan interviews. Een CBS-rapport bestaat al. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je observatie (andere stap)? Dan denk je aan kijken in de winkel. Een CBS-rapport bestaat al. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: hij gebruikt bestaande bronnen, dus het antwoord is secundair onderzoek (deskresearch)."
+   ],
+   "uh": "Een ondernemer zoekt cijfers over de omvang van de markt in een CBS-rapport. Welk onderzoek is dit?",
+   "ctx": "Bij secundair onderzoek (deskresearch) gebruikt de organisatie informatie die al bestaat, zoals CBS-cijfers, brancherapporten en jaarverslagen. Dat is snel en goedkoop, maar de gegevens zijn niet speciaal voor haar vraag verzameld en kunnen verouderd zijn. Bij primair onderzoek (fieldresearch) verzamelt de organisatie zelf nieuwe gegevens, bijvoorbeeld met een enquête, interview of observatie. Dat past precies bij de vraag, maar kost meer tijd en geld."
+  },
+  {
+   "v": "Welke vraag past bij een enquête met gesloten vragen?",
+   "o": [
+    "Hoe tevreden bent u op een schaal van 1 tot 5?",
+    "Vertel eens wat u van het merk vindt. (verkeerde bewerking)",
+    "Wat zou u veranderen aan de winkel en waarom? (eenheid vergeten)",
+    "Hoe voelt u zich bij dit product? (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Secundair onderzoek gebruikt bestaande bronnen en is goedkoop, primair onderzoek verzamel je zelf. Cijfers van een grote groep zijn kwantitatief, meningen en motieven kwalitatief.",
+   "uo": [
+    "Klopt: je krijgt cijfers die je kunt tellen, dus het antwoord is Hoe tevreden bent u op een schaal van 1 tot 5?.",
+    "Koos je Vertel eens wat u van het merk vindt. (verkeerde bewerking)? Dan denk je aan een open interview. Dat is kwalitatief. Zo hoort het: je krijgt cijfers die je kunt tellen.",
+    "Koos je Wat zou u veranderen aan de winkel en waarom? (eenheid vergeten)? Dan denk je aan een open vraag. Dat is kwalitatief. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je Hoe voelt u zich bij dit product? (andere stap)? Dan denk je aan een open vraag. Dat is kwalitatief. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke vraag past bij een enquête met gesloten vragen?",
+   "ctx": "Kwantitatief onderzoek levert cijfers over een grote groep, bijvoorbeeld met een enquête met gesloten vragen. Je kunt er percentages en gemiddelden mee berekenen. Kwalitatief onderzoek geeft diepgang over meningen en motieven van een kleine groep, bijvoorbeeld met een diepte-interview of focusgroep. De uitkomsten zijn minder goed te generaliseren."
+  },
+  {
+   "v": "Welk nadeel heeft kwalitatief onderzoek?",
+   "o": [
+    "de uitkomsten zijn altijd cijfers (verkeerde bewerking)",
+    "het gaat altijd over de hele populatie (eenheid vergeten)",
+    "de uitkomsten zijn minder goed te generaliseren",
+    "het geeft geen diepgang (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Secundair onderzoek gebruikt bestaande bronnen en is goedkoop, primair onderzoek verzamel je zelf. Cijfers van een grote groep zijn kwantitatief, meningen en motieven kwalitatief.",
+   "uo": [
+    "Koos je de uitkomsten zijn altijd cijfers (verkeerde bewerking)? Dan denk je aan kwantitatief. Kwalitatief geeft meningen. Zo hoort het: de groep is klein.",
+    "Koos je het gaat altijd over de hele populatie (eenheid vergeten)? Dan denk je aan een grote steekproef. Kwalitatief gebruikt een kleine groep.",
+    "Klopt: de groep is klein, dus het antwoord is de uitkomsten zijn minder goed te generaliseren.",
+    "Koos je het geeft geen diepgang (andere stap)? Dan denk je aan het omgekeerde. Kwalitatief geeft juist diepgang. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk nadeel heeft kwalitatief onderzoek?",
+   "ctx": "Kwantitatief onderzoek levert cijfers over een grote groep, bijvoorbeeld met een enquête met gesloten vragen. Je kunt er percentages en gemiddelden mee berekenen. Kwalitatief onderzoek geeft diepgang over meningen en motieven van een kleine groep, bijvoorbeeld met een diepte-interview of focusgroep. De uitkomsten zijn minder goed te generaliseren."
+  },
+  {
+   "v": "Er worden 400 vragenlijsten verstuurd en 120 komen ingevuld terug. Bereken de respons.",
+   "o": [
+    "3,3%",
+    "30%",
+    "70%",
+    "280%"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Secundair onderzoek gebruikt bestaande bronnen en is goedkoop, primair onderzoek verzamel je zelf. Cijfers van een grote groep zijn kwantitatief, meningen en motieven kwalitatief.",
+   "uo": [
+    "Koos je 3,3%? Dan draai je de breuk om. Deel de ingevulde lijsten door de verstuurde. Zo hoort het: 120 : 400 × 100 = 30.",
+    "Klopt: 120 : 400 × 100 = 30, dus het antwoord is 30%.",
+    "Koos je 70%? Dan neem je de niet-ingevulde lijsten. Deel de ingevulde lijsten door de verstuurde. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 280%? Dan trek je af. Deel de ingevulde lijsten door de verstuurde. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Er worden 400 vragenlijsten verstuurd en 120 komen ingevuld terug. Bereken de respons.",
+   "ctx": "Bij een enquête vraagt de organisatie niet alle klanten (populatie) maar een steekproef. Een steekproef is representatief als de samenstelling lijkt op die van de populatie. De respons is het deel van de benaderde personen dat de vragenlijst invult: respons in procenten = ingevulde lijsten : verstuurde lijsten × 100. Bij 120 ingevulde van 400 verstuurde lijsten is de respons 30%."
+  },
+  {
+   "v": "Wanneer is een steekproef representatief?",
+   "o": [
+    "als hij zo klein mogelijk is (verkeerde bewerking)",
+    "als alleen klanten meedoen (eenheid vergeten)",
+    "als iedereen dezelfde antwoorden geeft (andere stap)",
+    "als de samenstelling lijkt op die van de populatie"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Secundair onderzoek gebruikt bestaande bronnen en is goedkoop, primair onderzoek verzamel je zelf. Cijfers van een grote groep zijn kwantitatief, meningen en motieven kwalitatief.",
+   "uo": [
+    "Koos je als hij zo klein mogelijk is (verkeerde bewerking)? Dan denk je aan beperken. Het gaat om de samenstelling. Zo hoort het: een verkleind beeld van het geheel.",
+    "Koos je als alleen klanten meedoen (eenheid vergeten)? Dan denk je aan een deel van de populatie. Het gaat om de samenstelling. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je als iedereen dezelfde antwoorden geeft (andere stap)? Dan denk je aan de uitkomst. Het gaat om de samenstelling. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: een verkleind beeld van het geheel, dus het antwoord is als de samenstelling lijkt op die van de populatie."
+   ],
+   "uh": "Wanneer is een steekproef representatief?",
+   "ctx": "Bij een enquête vraagt de organisatie niet alle klanten (populatie) maar een steekproef. Een steekproef is representatief als de samenstelling lijkt op die van de populatie. De respons is het deel van de benaderde personen dat de vragenlijst invult: respons in procenten = ingevulde lijsten : verstuurde lijsten × 100. Bij 120 ingevulde van 400 verstuurde lijsten is de respons 30%."
+  },
+  {
+   "v": "Welke stap volgt na het verzamelen van de gegevens?",
+   "o": [
+    "analyseren en een conclusie met advies",
+    "het probleem vaststellen (verkeerde bewerking)",
+    "de methode kiezen (eenheid vergeten)",
+    "de vragenlijst opstellen (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 0,
+   "u": "Secundair onderzoek gebruikt bestaande bronnen en is goedkoop, primair onderzoek verzamel je zelf. Cijfers van een grote groep zijn kwantitatief, meningen en motieven kwalitatief.",
+   "uo": [
+    "Klopt: na het verzamelen komt de analyse, dus het antwoord is analyseren en een conclusie met advies.",
+    "Koos je het probleem vaststellen (verkeerde bewerking)? Dan denk je aan het begin. Na het verzamelen komt de analyse. Zo hoort het: na het verzamelen komt de analyse.",
+    "Koos je de methode kiezen (eenheid vergeten)? Dan denk je aan een eerdere stap. Na het verzamelen komt de analyse. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de vragenlijst opstellen (andere stap)? Dan denk je aan een eerdere stap. Na het verzamelen komt de analyse. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke stap volgt na het verzamelen van de gegevens?",
+   "ctx": "Marktonderzoek is het systematisch verzamelen en analyseren van informatie over de markt, zoals de wensen van klanten, de concurrentie en de omvang van de vraag. Een organisatie doet dat om beslissingen over haar marketing beter te onderbouwen en risico’s te verkleinen. De stappen zijn: het probleem en doel vaststellen, de methode kiezen, de gegevens verzamelen, analyseren en een conclusie met advies geven."
+  },
+  {
+   "v": "Waarom kan marktonderzoek de kans op mislukking van een product verkleinen?",
+   "o": [
+    "de concurrentie verdwijnt dan (verkeerde bewerking)",
+    "de prijs wordt automatisch lager (eenheid vergeten)",
+    "je weet beter wat afnemers willen",
+    "het product is dan gratis (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Secundair onderzoek gebruikt bestaande bronnen en is goedkoop, primair onderzoek verzamel je zelf. Cijfers van een grote groep zijn kwantitatief, meningen en motieven kwalitatief.",
+   "uo": [
+    "Koos je de concurrentie verdwijnt dan (verkeerde bewerking)? Dan denk je aan een markt zonder rivalen. Onderzoek geeft inzicht. Zo hoort het: onderzoek geeft inzicht in de vraag.",
+    "Koos je de prijs wordt automatisch lager (eenheid vergeten)? Dan denk je aan prijsbeleid. Onderzoek geeft inzicht. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: onderzoek geeft inzicht in de vraag, dus het antwoord is je weet beter wat afnemers willen.",
+    "Koos je het product is dan gratis (andere stap)? Dan denk je aan kosten. Onderzoek geeft inzicht. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom kan marktonderzoek de kans op mislukking van een product verkleinen?",
+   "ctx": "Marktonderzoek is het systematisch verzamelen en analyseren van informatie over de markt, zoals de wensen van klanten, de concurrentie en de omvang van de vraag. Een organisatie doet dat om beslissingen over haar marketing beter te onderbouwen en risico’s te verkleinen. De stappen zijn: het probleem en doel vaststellen, de methode kiezen, de gegevens verzamelen, analyseren en een conclusie met advies geven."
+  },
+  {
+   "v": "Bereken de kosten van de enquête met 400 ingevulde lijsten (500 euro + 4 euro per lijst).",
+   "o": [
+    "1 600 euro (verkeerde bewerking)",
+    "2 100 euro",
+    "504 euro (eenheid vergeten)",
+    "2 900 euro (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Secundair onderzoek gebruikt bestaande bronnen en is goedkoop, primair onderzoek verzamel je zelf. Cijfers van een grote groep zijn kwantitatief, meningen en motieven kwalitatief.",
+   "uo": [
+    "Koos je 1 600 euro (verkeerde bewerking)? Dan laat je de vaste kosten weg. Tel 500 erbij. Zo hoort het: 500 + 4 × 400 = 2 100.",
+    "Klopt: 500 + 4 × 400 = 2 100, dus het antwoord is 2 100 euro.",
+    "Koos je 504 euro (eenheid vergeten)? Dan tel je 4 bij 500 op. Vermenigvuldig 4 met 400. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 2 900 euro (andere stap)? Dan tel je 500 bij 2 400. Reken 4 × 400 = 1 600 plus 500. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bereken de kosten van de enquête met 400 ingevulde lijsten (500 euro + 4 euro per lijst).",
+   "ctx": "Een koffieketen onderzoekt of klanten een nieuwe koffiesmaak willen. Ze wil een snel en goedkoop antwoord en overweegt bestaande rapporten van het CBS, of zelf 400 klanten te enquêteren. Een enquête kost 500 euro vaste kosten plus 4 euro per ingevulde lijst. Een diepte-interview van 40 euro per persoon wordt ook overwogen voor 20 klanten."
+  },
+  {
+   "v": "Wat kosten 20 diepte-interviews van 40 euro per persoon?",
+   "o": [
+    "60 euro",
+    "8 000 euro",
+    "80 euro",
+    "800 euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Secundair onderzoek gebruikt bestaande bronnen en is goedkoop, primair onderzoek verzamel je zelf. Cijfers van een grote groep zijn kwantitatief, meningen en motieven kwalitatief.",
+   "uo": [
+    "Koos je 60 euro? Dan tel je 20 en 40 op. Vermenigvuldig. Zo hoort het: 20 × 40 = 800.",
+    "Koos je 8 000 euro? Dan voeg je een nul toe. 20 × 40 = 800. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 80 euro? Dan neem je 2 × 40. Het zijn 20 personen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 20 × 40 = 800, dus het antwoord is 800 euro. Dit is de juiste stap in de som."
+   ],
+   "uh": "Wat kosten 20 diepte-interviews van 40 euro per persoon?",
+   "ctx": "Een koffieketen onderzoekt of klanten een nieuwe koffiesmaak willen. Ze wil een snel en goedkoop antwoord en overweegt bestaande rapporten van het CBS, of zelf 400 klanten te enquêteren. Een enquête kost 500 euro vaste kosten plus 4 euro per ingevulde lijst. Een diepte-interview van 40 euro per persoon wordt ook overwogen voor 20 klanten."
+  },
+  {
+   "v": "De koffieketen wil snel en goedkoop een eerste indruk. Welke start past het best?",
+   "o": [
+    "eerst secundaire bronnen zoals CBS-rapporten raadplegen",
+    "direct 400 klanten enquêteren (verkeerde bewerking)",
+    "een eigen panel opzetten (eenheid vergeten)",
+    "niets onderzoeken (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Secundair onderzoek gebruikt bestaande bronnen en is goedkoop, primair onderzoek verzamel je zelf. Cijfers van een grote groep zijn kwantitatief, meningen en motieven kwalitatief.",
+   "uo": [
+    "Klopt: dat is snel en goedkoop, dus het antwoord is eerst secundaire bronnen zoals CBS-rapporten raadplegen.",
+    "Koos je direct 400 klanten enquêteren (verkeerde bewerking)? Dan denk je aan de duurste optie. Secundair is eerst goedkoop. Zo hoort het: dat is snel en goedkoop.",
+    "Koos je een eigen panel opzetten (eenheid vergeten)? Dan denk je aan een dure, langdurige methode. Secundair is eerst goedkoop. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je niets onderzoeken (andere stap)? Dan denk je dat onderzoek overbodig is. Een eerste indruk kost weinig. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "De koffieketen wil snel en goedkoop een eerste indruk. Welke start past het best?",
+   "ctx": "Een koffieketen onderzoekt of klanten een nieuwe koffiesmaak willen. Ze wil een snel en goedkoop antwoord en overweegt bestaande rapporten van het CBS, of zelf 400 klanten te enquêteren. Een enquête kost 500 euro vaste kosten plus 4 euro per ingevulde lijst. Een diepte-interview van 40 euro per persoon wordt ook overwogen voor 20 klanten."
+  },
+  {
+   "v": "De keten wil weten waarom klanten een smaak wel of niet lekker vinden. Welke methode past?",
+   "o": [
+    "alleen CBS-cijfers lezen",
+    "een enquête met alleen gesloten vragen",
+    "diepte-interviews (kwalitatief)",
+    "de omzet van vorig jaar bekijken"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Secundair onderzoek gebruikt bestaande bronnen en is goedkoop, primair onderzoek verzamel je zelf. Cijfers van een grote groep zijn kwantitatief, meningen en motieven kwalitatief.",
+   "uo": [
+    "Koos je alleen CBS-cijfers lezen? Dan denk je aan secundair. Motieven vraag je zelf. Zo hoort het: meningen en motieven vraag je in gesprek.",
+    "Koos je een enquête met alleen gesloten vragen? Dan denk je aan kwantitatief. Motieven vraag je in gesprek. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: meningen en motieven vraag je in gesprek. Dit is de juiste stap in de som.",
+    "Koos je de omzet van vorig jaar bekijken? Dan denk je aan cijfers. Motieven vraag je in gesprek. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "De keten wil weten waarom klanten een smaak wel of niet lekker vinden. Welke methode past?",
+   "ctx": "Een koffieketen onderzoekt of klanten een nieuwe koffiesmaak willen. Ze wil een snel en goedkoop antwoord en overweegt bestaande rapporten van het CBS, of zelf 400 klanten te enquêteren. Een enquête kost 500 euro vaste kosten plus 4 euro per ingevulde lijst. Een diepte-interview van 40 euro per persoon wordt ook overwogen voor 20 klanten."
+  },
+  {
+   "v": "Welke bron van het kledingmerk is secundair onderzoek?",
+   "o": [
+    "de gesprekken met jongeren (verkeerde bewerking)",
+    "het brancherapport over de sportmarkt",
+    "een nieuwe enquête onder klanten (eenheid vergeten)",
+    "observatie in de winkel (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 2,
+   "u": "Secundair onderzoek gebruikt bestaande bronnen en is goedkoop, primair onderzoek verzamel je zelf. Cijfers van een grote groep zijn kwantitatief, meningen en motieven kwalitatief.",
+   "uo": [
+    "Koos je de gesprekken met jongeren (verkeerde bewerking)? Dan denk je aan eigen onderzoek. Gesprekken zijn primair. Zo hoort het: het rapport bestaat al.",
+    "Klopt: het rapport bestaat al, dus het antwoord is het brancherapport over de sportmarkt.",
+    "Koos je een nieuwe enquête onder klanten (eenheid vergeten)? Dan denk je aan eigen onderzoek. Een enquête is primair. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je observatie in de winkel (andere stap)? Dan denk je aan eigen onderzoek. Observatie is primair. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke bron van het kledingmerk is secundair onderzoek?",
+   "ctx": "Een kledingmerk merkt dat de verkoop van een sportlijn stagneert. De marketingafdeling vindt in een brancherapport dat de markt voor sportkleding groeit. Zij wil bovendien weten waarom jongeren haar merk minder aantrekkelijk vinden, en plant daarvoor gesprekken met een kleine groep jongeren."
+  },
+  {
+   "v": "Welke onderzoeksvorm zijn de gesprekken met een kleine groep jongeren?",
+   "o": [
+    "secundair en kwantitatief",
+    "secundair en kwalitatief",
+    "primair en kwantitatief",
+    "primair en kwalitatief"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Secundair onderzoek gebruikt bestaande bronnen en is goedkoop, primair onderzoek verzamel je zelf. Cijfers van een grote groep zijn kwantitatief, meningen en motieven kwalitatief.",
+   "uo": [
+    "Koos je secundair en kwantitatief? Dan denk je aan bestaande cijfers. Gesprekken zijn zelf verzameld. Zo hoort het: zelf verzameld en diepgaand.",
+    "Koos je secundair en kwalitatief? Dan denk je aan bestaande bronnen. Gesprekken zijn zelf verzameld. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je primair en kwantitatief? Dan denk je aan cijfers. Gesprekken geven diepgang. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: zelf verzameld en diepgaand, dus het antwoord is primair en kwalitatief."
+   ],
+   "uh": "Welke onderzoeksvorm zijn de gesprekken met een kleine groep jongeren?",
+   "ctx": "Een kledingmerk merkt dat de verkoop van een sportlijn stagneert. De marketingafdeling vindt in een brancherapport dat de markt voor sportkleding groeit. Zij wil bovendien weten waarom jongeren haar merk minder aantrekkelijk vinden, en plant daarvoor gesprekken met een kleine groep jongeren."
+  },
+  {
+   "v": "Van 500 benaderde personen vult 35% de lijst in. Hoeveel lijsten komen binnen?",
+   "o": [
+    "175",
+    "35",
+    "1 750",
+    "465"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "Secundair onderzoek gebruikt bestaande bronnen en is goedkoop, primair onderzoek verzamel je zelf. Cijfers van een grote groep zijn kwantitatief, meningen en motieven kwalitatief.",
+   "uo": [
+    "Klopt: 0,35 × 500 = 175, dus het antwoord is 175. Dit is de juiste stap in de som.",
+    "Koos je 35? Dan neem je het percentage als aantal. Neem 35% van 500. Zo hoort het: 0,35 × 500 = 175.",
+    "Koos je 1 750? Dan zet je de komma verkeerd. Neem 35% van 500. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 465? Dan neem je 500 min 35. Neem 35% van 500. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Van 500 benaderde personen vult 35% de lijst in. Hoeveel lijsten komen binnen?",
+   "ctx": "Bij een enquête vraagt de organisatie niet alle klanten (populatie) maar een steekproef. Een steekproef is representatief als de samenstelling lijkt op die van de populatie. De respons is het deel van de benaderde personen dat de vragenlijst invult: respons in procenten = ingevulde lijsten : verstuurde lijsten × 100. Bij 120 ingevulde van 400 verstuurde lijsten is de respons 30%."
+  },
+  {
+   "v": "Een steekproef van 200 klanten uit 5 000. Welk deel van de populatie is dat?",
+   "o": [
+    "25%",
+    "40%",
+    "4%",
+    "2,5%"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Secundair onderzoek gebruikt bestaande bronnen en is goedkoop, primair onderzoek verzamel je zelf. Cijfers van een grote groep zijn kwantitatief, meningen en motieven kwalitatief.",
+   "uo": [
+    "Koos je 25%? Dan draai je de breuk om. Deel de steekproef door de populatie. Zo hoort het: 200 : 5 000 × 100 = 4.",
+    "Koos je 40%? Dan zet je de komma verkeerd. 200 : 5 000 = 0,04. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 200 : 5 000 × 100 = 4, dus het antwoord is 4%.",
+    "Koos je 2,5%? Dan deel je 5 000 door 200. Deel de steekproef door de populatie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een steekproef van 200 klanten uit 5 000. Welk deel van de populatie is dat?",
+   "ctx": "Bij een enquête vraagt de organisatie niet alle klanten (populatie) maar een steekproef. Een steekproef is representatief als de samenstelling lijkt op die van de populatie. De respons is het deel van de benaderde personen dat de vragenlijst invult: respons in procenten = ingevulde lijsten : verstuurde lijsten × 100. Bij 120 ingevulde van 400 verstuurde lijsten is de respons 30%."
+  },
+  {
+   "v": "Waarom combineert een organisatie vaak secundair en primair onderzoek?",
+   "o": [
+    "omdat primair altijd goedkoper is (verkeerde bewerking)",
+    "secundair geeft een brede basis, primair beantwoordt de specifieke vraag",
+    "omdat secundair verboden is (eenheid vergeten)",
+    "omdat dat de wet verplicht (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "Secundair onderzoek gebruikt bestaande bronnen en is goedkoop, primair onderzoek verzamel je zelf. Cijfers van een grote groep zijn kwantitatief, meningen en motieven kwalitatief.",
+   "uo": [
+    "Koos je omdat primair altijd goedkoper is (verkeerde bewerking)? Dan denk je aan de prijs. Primair kost meer. Zo hoort het: ze vullen elkaar aan.",
+    "Klopt: ze vullen elkaar aan, dus het antwoord is secundair geeft een brede basis, primair beantwoordt de specifieke vraag.",
+    "Koos je omdat secundair verboden is (eenheid vergeten)? Dan denk je aan wetgeving. Het is een gangbare methode. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat dat de wet verplicht (andere stap)? Dan denk je aan regels. Het is een keuze. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom combineert een organisatie vaak secundair en primair onderzoek?",
+   "ctx": "Bij secundair onderzoek (deskresearch) gebruikt de organisatie informatie die al bestaat, zoals CBS-cijfers, brancherapporten en jaarverslagen. Dat is snel en goedkoop, maar de gegevens zijn niet speciaal voor haar vraag verzameld en kunnen verouderd zijn. Bij primair onderzoek (fieldresearch) verzamelt de organisatie zelf nieuwe gegevens, bijvoorbeeld met een enquête, interview of observatie. Dat past precies bij de vraag, maar kost meer tijd en geld."
+  },
+  {
+   "v": "Een onderzoek begint zonder duidelijk doel. Wat is het risico?",
+   "o": [
+    "het onderzoek is gratis (verkeerde bewerking)",
+    "de steekproef wordt groter (eenheid vergeten)",
+    "de populatie verandert (andere stap)",
+    "er worden gegevens verzameld die niet bruikbaar zijn"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 0,
+   "u": "Secundair onderzoek gebruikt bestaande bronnen en is goedkoop, primair onderzoek verzamel je zelf. Cijfers van een grote groep zijn kwantitatief, meningen en motieven kwalitatief.",
+   "uo": [
+    "Koos je het onderzoek is gratis (verkeerde bewerking)? Dan denk je aan kosten. Zonder doel is het gevaarlijk. Zo hoort het: zonder doel weet je niet wat je zoekt.",
+    "Koos je de steekproef wordt groter (eenheid vergeten)? Dan denk je aan opzet. Zonder doel is het gevaarlijk. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de populatie verandert (andere stap)? Dan denk je aan het onderzoeksgebied. Zonder doel is het gevaarlijk. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: zonder doel weet je niet wat je zoekt, dus het antwoord is er worden gegevens verzameld die niet bruikbaar zijn."
+   ],
+   "uh": "Een onderzoek begint zonder duidelijk doel. Wat is het risico?",
+   "ctx": "Marktonderzoek is het systematisch verzamelen en analyseren van informatie over de markt, zoals de wensen van klanten, de concurrentie en de omvang van de vraag. Een organisatie doet dat om beslissingen over haar marketing beter te onderbouwen en risico’s te verkleinen. De stappen zijn: het probleem en doel vaststellen, de methode kiezen, de gegevens verzamelen, analyseren en een conclusie met advies geven."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een ondernemer wil starten met een nieuwe sportdrank. Hij raadpleegt eerst een CBS-rapport over de omvang van de markt en laat daarna 400 sporters een vragenlijst invullen. Een medewerker vraagt welke vorm elk onderzoek heeft.",
+   "v": "Welke vorm van onderzoek is elk?",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "CBS-rapport: secundair onderzoek (1p). Vragenlijst door de ondernemer: primair onderzoek (1p). Beide vormen vullen elkaar aan (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een koffieketen verstuurt 400 vragenlijsten over een nieuwe smaak. Er komen 120 ingevulde lijsten terug. De directie wil weten hoe betrouwbaar de uitkomst is.",
+   "v": "Bereken de respons.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Respons = ingevuld : verstuurd × 100 (1p). 120 : 400 × 100 (1p). 30% (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een koffieketen laat 400 lijsten invullen. De kosten zijn 500 euro vast plus 4 euro per ingevulde lijst. De directie vergelijkt dit met 20 diepte-interviews van 40 euro per persoon.",
+   "v": "Bereken de kosten van beide onderzoeken.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Enquête: 500 + 4 × 400 (1p) = 2 100 euro (1p). Interviews: 20 × 40 = 800 euro (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een kledingmerk wil weten waarom jongeren het merk minder aantrekkelijk vinden. De marketingafdeling twijfelt tussen een enquête met gesloten vragen en gesprekken met een kleine groep jongeren.",
+   "v": "Welke methode past en waarom?",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Gesprekken passen (1p). Het gaat om meningen en motieven, dus kwalitatief (1p). Een enquête met gesloten vragen geeft geen diepgang (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een onderzoeksbureau enquêteert alleen studenten om de wensen van alle inwoners van een stad te bepalen. De opdrachtgever twijfelt aan de uitkomst.",
+   "v": "Waarom is de uitkomst twijfelachtig?",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "De steekproef is niet representatief voor de populatie (1p). Studenten verschillen van de rest van de inwoners (1p). De uitkomst kan niet worden gegeneraliseerd (1p)."
+  }
+ ]
+}

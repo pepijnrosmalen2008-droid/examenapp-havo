@@ -4052,6 +4052,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "D2",
+      "lo": "be.D.2",
+      "gs": 2,
+      "naam": "Marktonderzoek: primair, secundair, kwalitatief en kwantitatief",
+      "beschrijving": "Je legt uit waarom organisaties marktonderzoek doen, onderscheidt primair en secundair en kwalitatief en kwantitatief onderzoek, kiest een passende onderzoeksmethode en berekent respons en kosten van een onderzoek.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Doel en stappen van marktonderzoek",
+       "Primair en secundair onderzoek",
+       "Kwalitatief en kwantitatief onderzoek",
+       "Steekproef en respons",
+       "Kosten en keuze van een methode"
+      ],
+      "nSv": 26,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },
