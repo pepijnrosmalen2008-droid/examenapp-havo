@@ -155509,6 +155509,667 @@ var VAKKEN = [
         "u": "De steekproef is niet representatief voor de populatie (1p). Studenten verschillen van de rest van de inwoners (1p). De uitkomst kan niet worden gegeneraliseerd (1p)."
        }
       ]
+     },
+     {
+      "id": "D3",
+      "lo": "be.D.3",
+      "gs": 2,
+      "naam": "Het product: merk, assortiment en de productlevenscyclus",
+      "beschrijving": "Je beschrijft de onderdelen van het product in de marketingmix, onderscheidt A-merk en huismerk, bepaalt breedte en diepte van een assortiment en herkent de fasen van de productlevenscyclus met passende marketingmaatregelen.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Product en merk",
+       "A-merk en huismerk",
+       "Assortiment: breedte en diepte",
+       "Fasen van de productlevenscyclus",
+       "Marketing per fase"
+      ],
+      "sam": "Het product bestaat uit een kernproduct en een uitgebreid product met merk, verpakking en service. Een A-merk komt van een fabrikant, een huismerk van de winkel. Het assortiment heeft een breedte (productgroepen) en een diepte (varianten). De productlevenscyclus heeft vier fasen: introductie, groei, rijpheid en neergang, en de marketing wordt per fase aangepast.",
+      "begrippen": [
+       {
+        "t": "Product",
+        "d": "De eerste P van de marketingmix: wat je aanbiedt."
+       },
+       {
+        "t": "Kernproduct",
+        "d": "Wat de klant in de kern koopt: de basisbehoefte."
+       },
+       {
+        "t": "Uitgebreid product",
+        "d": "Kernproduct plus verpakking, merk, service en garantie."
+       },
+       {
+        "t": "Merk",
+        "d": "Naam of teken waaraan een product wordt herkend."
+       },
+       {
+        "t": "A-merk",
+        "d": "Bekend merk van een fabrikant dat in veel winkels staat."
+       },
+       {
+        "t": "Huismerk",
+        "d": "Merk van de winkel zelf, vaak goedkoper."
+       },
+       {
+        "t": "Assortiment",
+        "d": "Het geheel van producten dat een organisatie aanbiedt."
+       },
+       {
+        "t": "Breedte van het assortiment",
+        "d": "Het aantal productgroepen."
+       },
+       {
+        "t": "Diepte van het assortiment",
+        "d": "Het aantal varianten per productgroep."
+       },
+       {
+        "t": "Productlevenscyclus",
+        "d": "De omzet van een product van introductie tot neergang."
+       },
+       {
+        "t": "Introductiefase",
+        "d": "De eerste fase, met lage omzet en hoge kosten."
+       },
+       {
+        "t": "Rijpheidsfase",
+        "d": "De fase met de hoogste omzet zonder groei."
+       }
+      ],
+      "sv": [
+       {
+        "v": "Wat wordt bedoeld met het kernproduct?",
+        "o": [
+         "de verpakking van het product (verkeerde bewerking)",
+         "datgene wat de klant in de kern koopt",
+         "de prijs van het product (eenheid vergeten)",
+         "het logo van het product (andere stap)"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 0,
+        "u": "De productlevenscyclus heeft vier fasen: introductie, groei, rijpheid en neergang. Lees de fase af aan het verloop van de omzet en pas de marketing daarop aan.",
+        "uo": [
+         "Koos je de verpakking van het product (verkeerde bewerking)? Dan denk je aan het uitgebreide product. Het kernproduct is de basisbehoefte. Zo hoort het: de basisbehoefte die het product vervult.",
+         "Klopt: de basisbehoefte die het product vervult. Dit is de juiste stap in de som.",
+         "Koos je de prijs van het product (eenheid vergeten)? Dan denk je aan een andere P. Het kernproduct is de basisbehoefte. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je het logo van het product (andere stap)? Dan denk je aan het merk. Het kernproduct is de basisbehoefte. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat wordt bedoeld met het kernproduct?"
+       },
+       {
+        "v": "Welke P van de marketingmix gaat over het merk en de verpakking?",
+        "o": [
+         "prijs",
+         "plaats",
+         "promotie",
+         "product"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 0,
+        "u": "De productlevenscyclus heeft vier fasen: introductie, groei, rijpheid en neergang. Lees de fase af aan het verloop van de omzet en pas de marketing daarop aan.",
+        "uo": [
+         "Koos je prijs? Dan denk je aan het bedrag. Merk en verpakking horen bij product. Zo hoort het: het merk en de verpakking horen bij het product.",
+         "Koos je plaats? Dan denk je aan distributie. Merk en verpakking horen bij product. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je promotie? Dan denk je aan reclame. Merk en verpakking horen bij product. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: het merk en de verpakking horen bij het product."
+        ],
+        "uh": "Welke P van de marketingmix gaat over het merk en de verpakking?"
+       },
+       {
+        "v": "Een bekend fabrieksmerk dat in veel winkels wordt verkocht heet een …",
+        "o": [
+         "A-merk",
+         "huismerk",
+         "streekproduct",
+         "assortiment"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 1,
+        "u": "De productlevenscyclus heeft vier fasen: introductie, groei, rijpheid en neergang. Lees de fase af aan het verloop van de omzet en pas de marketing daarop aan.",
+        "uo": [
+         "Klopt: dit is een bekend merk van de fabrikant, dus het antwoord is A-merk.",
+         "Koos je huismerk? Dan denk je aan een winkelmerk. Een fabrieksmerk in veel winkels is een A-merk. Zo hoort het: dit is een bekend merk van de fabrikant.",
+         "Koos je streekproduct? Dan denk je aan herkomst. Een fabrieksmerk in veel winkels is een A-merk. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je assortiment? Dan denk je aan het geheel van producten. Een fabrieksmerk in veel winkels is een A-merk. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een bekend fabrieksmerk dat in veel winkels wordt verkocht heet een …"
+       },
+       {
+        "v": "Een supermarkt verkoopt cola onder haar eigen naam. Welk merk is dit?",
+        "o": [
+         "A-merk (verkeerde bewerking)",
+         "kernmerk (eenheid vergeten)",
+         "huismerk",
+         "luxemerk (andere stap)"
+        ],
+        "c": 2,
+        "d": 1,
+        "s": 1,
+        "u": "De productlevenscyclus heeft vier fasen: introductie, groei, rijpheid en neergang. Lees de fase af aan het verloop van de omzet en pas de marketing daarop aan.",
+        "uo": [
+         "Koos je A-merk (verkeerde bewerking)? Dan denk je aan een fabrieksmerk. Een merk van de winkel is een huismerk. Zo hoort het: het merk van de winkel zelf.",
+         "Koos je kernmerk (eenheid vergeten)? Dan bestaa je niet. Een merk van de winkel is een huismerk. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: het merk van de winkel zelf, dus het antwoord is huismerk.",
+         "Koos je luxemerk (andere stap)? Dan denk je aan de kwaliteit. Een merk van de winkel is een huismerk. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een supermarkt verkoopt cola onder haar eigen naam. Welk merk is dit?"
+       },
+       {
+        "v": "Waar staat de breedte van een assortiment voor?",
+        "o": [
+         "het aantal varianten per productgroep",
+         "het aantal productgroepen",
+         "de omzet per product",
+         "het aantal winkels"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 2,
+        "u": "De productlevenscyclus heeft vier fasen: introductie, groei, rijpheid en neergang. Lees de fase af aan het verloop van de omzet en pas de marketing daarop aan.",
+        "uo": [
+         "Koos je het aantal varianten per productgroep? Dan denk je aan de diepte. Breedte is het aantal productgroepen. Zo hoort het: breedte is het aantal groepen.",
+         "Klopt: breedte is het aantal groepen, dus het antwoord is het aantal productgroepen.",
+         "Koos je de omzet per product? Dan denk je aan het resultaat. Breedte is het aantal productgroepen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je het aantal winkels? Dan denk je aan distributie. Breedte is het aantal productgroepen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waar staat de breedte van een assortiment voor?"
+       },
+       {
+        "v": "Hoeveel fasen heeft de productlevenscyclus?",
+        "o": [
+         "drie (verkeerde bewerking)",
+         "vijf (eenheid vergeten)",
+         "twee (andere stap)",
+         "vier"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 3,
+        "u": "De productlevenscyclus heeft vier fasen: introductie, groei, rijpheid en neergang. Lees de fase af aan het verloop van de omzet en pas de marketing daarop aan.",
+        "uo": [
+         "Koos je drie (verkeerde bewerking)? Dan mis je een fase. Het zijn er vier. Zo hoort het: introductie, groei, rijpheid en neergang.",
+         "Koos je vijf (eenheid vergeten)? Dan tel je een fase te veel. Het zijn er vier. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je twee (andere stap)? Dan tel je te weinig fasen. Het zijn er vier. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: introductie, groei, rijpheid en neergang. Dit is de juiste stap in de som."
+        ],
+        "uh": "Hoeveel fasen heeft de productlevenscyclus?"
+       },
+       {
+        "v": "In welke fase van de productlevenscyclus is de omzet het hoogst?",
+        "o": [
+         "rijpheid",
+         "introductie",
+         "groei",
+         "neergang"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 3,
+        "u": "De productlevenscyclus heeft vier fasen: introductie, groei, rijpheid en neergang. Lees de fase af aan het verloop van de omzet en pas de marketing daarop aan.",
+        "uo": [
+         "Klopt: de omzet piekt in de rijpheid, dus het antwoord is rijpheid.",
+         "Koos je introductie? Dan denk je aan de start. In de rijpheid is de omzet hoog. Zo hoort het: de omzet piekt in de rijpheid.",
+         "Koos je groei? Dan denk je aan stijging. In de rijpheid is de omzet hoog. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je neergang? Dan denk je aan daling. In de rijpheid is de omzet hoog. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "In welke fase van de productlevenscyclus is de omzet het hoogst?"
+       },
+       {
+        "v": "Welk onderdeel hoort bij het uitgebreide product en niet bij het kernproduct?",
+        "o": [
+         "de basisbehoefte die wordt vervuld",
+         "het doel van de koper",
+         "garantie en service",
+         "de reden van aankoop"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 0,
+        "u": "De productlevenscyclus heeft vier fasen: introductie, groei, rijpheid en neergang. Lees de fase af aan het verloop van de omzet en pas de marketing daarop aan.",
+        "uo": [
+         "Koos je de basisbehoefte die wordt vervuld? Dan dit is het kernproduct. Garantie en service komen er bovenop. Zo hoort het: dit komt bovenop de basis.",
+         "Koos je het doel van de koper? Dan dit is het kernproduct. Garantie en service komen er bovenop. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: dit komt bovenop de basis, dus het antwoord is garantie en service.",
+         "Koos je de reden van aankoop? Dan dit is het kernproduct. Garantie en service komen er bovenop. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk onderdeel hoort bij het uitgebreide product en niet bij het kernproduct?",
+        "ctx": "Het product is de eerste P van de marketingmix. Het kernproduct is wat de klant in de kern koopt, zoals gezond ontbijt bij muesli. Daaromheen zitten de verpakking, het merk, de kwaliteit, garantie en service. Een merk is een naam, logo of teken waaraan klanten een product herkennen. Een sterk merk maakt het makkelijker om trouwe klanten te krijgen en een hogere prijs te vragen."
+       },
+       {
+        "v": "Welk voordeel heeft een sterk merk voor de producent?",
+        "o": [
+         "geen concurrenten meer (verkeerde bewerking)",
+         "trouwe klanten en soms een hogere prijs",
+         "geen reclame meer nodig (eenheid vergeten)",
+         "lagere kwaliteit (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 0,
+        "u": "De productlevenscyclus heeft vier fasen: introductie, groei, rijpheid en neergang. Lees de fase af aan het verloop van de omzet en pas de marketing daarop aan.",
+        "uo": [
+         "Koos je geen concurrenten meer (verkeerde bewerking)? Dan denk je dat het markt wegneemt. Concurrenten blijven. Zo hoort het: een merk bindt klanten.",
+         "Klopt: een merk bindt klanten, dus het antwoord is trouwe klanten en soms een hogere prijs.",
+         "Koos je geen reclame meer nodig (eenheid vergeten)? Dan denk je dat het reclame vervangt. Een merk moet onderhouden worden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je lagere kwaliteit (andere stap)? Dan denk je aan het omgekeerde. Een merk staat voor kwaliteit. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk voordeel heeft een sterk merk voor de producent?",
+        "ctx": "Het product is de eerste P van de marketingmix. Het kernproduct is wat de klant in de kern koopt, zoals gezond ontbijt bij muesli. Daaromheen zitten de verpakking, het merk, de kwaliteit, garantie en service. Een merk is een naam, logo of teken waaraan klanten een product herkennen. Een sterk merk maakt het makkelijker om trouwe klanten te krijgen en een hogere prijs te vragen."
+       },
+       {
+        "v": "Waarom is een huismerk vaak goedkoper dan een A-merk?",
+        "o": [
+         "het is altijd slechter",
+         "de winkel krijgt het gratis",
+         "de overheid verlaagt de prijs",
+         "er zijn weinig reclamekosten"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 1,
+        "u": "De productlevenscyclus heeft vier fasen: introductie, groei, rijpheid en neergang. Lees de fase af aan het verloop van de omzet en pas de marketing daarop aan.",
+        "uo": [
+         "Koos je het is altijd slechter? Dan denk je aan kwaliteit. Het verschil zit vooral in de reclamekosten. Zo hoort het: de winkel hoeft geen dure campagne te betalen.",
+         "Koos je de winkel krijgt het gratis? Dan denk je dat het niets kost. Het wordt gemaakt en ingekocht. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de overheid verlaagt de prijs? Dan denk je aan subsidie. Het verschil zit in de reclamekosten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: de winkel hoeft geen dure campagne te betalen."
+        ],
+        "uh": "Waarom is een huismerk vaak goedkoper dan een A-merk?",
+        "ctx": "Een A-merk is een bekend merk van een fabrikant dat in veel winkels wordt verkocht, zoals Coca-Cola. Het kost meestal meer, omdat de fabrikant veel in reclame en kwaliteit steekt. Een huismerk (private label) is een merk van de winkel zelf, zoals het eigen merk van een supermarkt. Het is vaak goedkoper, omdat er weinig reclamekosten zijn."
+       },
+       {
+        "v": "Wie bepaalt het uiterlijk en de kwaliteit van een A-merk?",
+        "o": [
+         "de fabrikant",
+         "de supermarkt",
+         "de consument",
+         "de overheid"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 1,
+        "u": "De productlevenscyclus heeft vier fasen: introductie, groei, rijpheid en neergang. Lees de fase af aan het verloop van de omzet en pas de marketing daarop aan.",
+        "uo": [
+         "Klopt: het is het merk van de fabrikant, dus het antwoord is de fabrikant.",
+         "Koos je de supermarkt? Dan denk je aan het huismerk. Een A-merk is van de fabrikant. Zo hoort het: het is het merk van de fabrikant.",
+         "Koos je de consument? Dan denk je aan de wens. De fabrikant bepaalt het product. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de overheid? Dan denk je aan regelgeving. De fabrikant bepaalt het product. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wie bepaalt het uiterlijk en de kwaliteit van een A-merk?",
+        "ctx": "Een A-merk is een bekend merk van een fabrikant dat in veel winkels wordt verkocht, zoals Coca-Cola. Het kost meestal meer, omdat de fabrikant veel in reclame en kwaliteit steekt. Een huismerk (private label) is een merk van de winkel zelf, zoals het eigen merk van een supermarkt. Het is vaak goedkoper, omdat er weinig reclamekosten zijn."
+       },
+       {
+        "v": "Een winkel verkoopt alleen schoenen, maar in 200 modellen. Hoe is dit assortiment?",
+        "o": [
+         "breed en ondiep",
+         "breed en diep",
+         "smal en diep",
+         "smal en ondiep"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 2,
+        "u": "De productlevenscyclus heeft vier fasen: introductie, groei, rijpheid en neergang. Lees de fase af aan het verloop van de omzet en pas de marketing daarop aan.",
+        "uo": [
+         "Koos je breed en ondiep? Dan denk je aan veel groepen. Hier is één groep met veel modellen. Zo hoort het: één productgroep en veel varianten.",
+         "Koos je breed en diep? Dan denk je aan veel groepen. Hier is één groep met veel modellen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: één productgroep en veel varianten, dus het antwoord is smal en diep.",
+         "Koos je smal en ondiep? Dan denk je aan weinig varianten. Hier zijn er veel modellen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een winkel verkoopt alleen schoenen, maar in 200 modellen. Hoe is dit assortiment?",
+        "ctx": "Het assortiment is het geheel van producten dat een organisatie aanbiedt. De breedte is het aantal productgroepen, de diepte is het aantal varianten (soorten, maten, merken) binnen een productgroep. Een supermarkt heeft een breed en vrij diep assortiment, een speciaalzaak vaak een smal en diep assortiment."
+       },
+       {
+        "v": "Een kiosk verkoopt vier productgroepen met van elk twee soorten. Hoe is dit assortiment?",
+        "o": [
+         "smal en diep (verkeerde bewerking)",
+         "breed en ondiep",
+         "smal en ondiep (eenheid vergeten)",
+         "breed en diep (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 2,
+        "u": "De productlevenscyclus heeft vier fasen: introductie, groei, rijpheid en neergang. Lees de fase af aan het verloop van de omzet en pas de marketing daarop aan.",
+        "uo": [
+         "Koos je smal en diep (verkeerde bewerking)? Dan denk je aan weinig groepen. Hier zijn het er vier. Zo hoort het: veel groepen, weinig varianten.",
+         "Klopt: veel groepen, weinig varianten, dus het antwoord is breed en ondiep.",
+         "Koos je smal en ondiep (eenheid vergeten)? Dan denk je aan weinig groepen. Hier zijn het er vier. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je breed en diep (andere stap)? Dan denk je aan veel varianten. Hier zijn het er twee per groep. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een kiosk verkoopt vier productgroepen met van elk twee soorten. Hoe is dit assortiment?",
+        "ctx": "Het assortiment is het geheel van producten dat een organisatie aanbiedt. De breedte is het aantal productgroepen, de diepte is het aantal varianten (soorten, maten, merken) binnen een productgroep. Een supermarkt heeft een breed en vrij diep assortiment, een speciaalzaak vaak een smal en diep assortiment."
+       },
+       {
+        "v": "In welke fase zijn de kosten hoog en is de omzet nog laag?",
+        "o": [
+         "rijpheid (verkeerde bewerking)",
+         "groei (eenheid vergeten)",
+         "neergang (andere stap)",
+         "introductie"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 3,
+        "u": "De productlevenscyclus heeft vier fasen: introductie, groei, rijpheid en neergang. Lees de fase af aan het verloop van de omzet en pas de marketing daarop aan.",
+        "uo": [
+         "Koos je rijpheid (verkeerde bewerking)? Dan denk je aan een piek. In de introductie is de omzet laag. Zo hoort het: een nieuw product moet nog bekend worden.",
+         "Koos je groei (eenheid vergeten)? Dan denk je aan stijging. In de introductie is de omzet laag. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je neergang (andere stap)? Dan denk je aan daling. In de introductie is de omzet laag. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: een nieuw product moet nog bekend worden. Dit is de juiste stap in de som."
+        ],
+        "uh": "In welke fase zijn de kosten hoog en is de omzet nog laag?",
+        "ctx": "De productlevenscyclus beschrijft de omzet van een product van lancering tot verdwijnen en heeft vier fasen. Introductie: de omzet is nog laag en de kosten zijn hoog. Groei: de omzet stijgt snel. Rijpheid: de omzet is het hoogst en groeit niet meer. Neergang: de omzet daalt."
+       },
+       {
+        "v": "Welke fase volgt na de groeifase?",
+        "o": [
+         "rijpheid",
+         "introductie",
+         "neergang",
+         "lancering"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 3,
+        "u": "De productlevenscyclus heeft vier fasen: introductie, groei, rijpheid en neergang. Lees de fase af aan het verloop van de omzet en pas de marketing daarop aan.",
+        "uo": [
+         "Klopt: na de groei volgt de rijpheid, dus het antwoord is rijpheid.",
+         "Koos je introductie? Dan denk je aan het begin. Na de groei volgt de rijpheid. Zo hoort het: na de groei volgt de rijpheid.",
+         "Koos je neergang? Dan denk je aan een latere fase. Na de groei volgt de rijpheid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je lancering? Dan denk je aan het begin. Na de groei volgt de rijpheid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke fase volgt na de groeifase?",
+        "ctx": "De productlevenscyclus beschrijft de omzet van een product van lancering tot verdwijnen en heeft vier fasen. Introductie: de omzet is nog laag en de kosten zijn hoog. Groei: de omzet stijgt snel. Rijpheid: de omzet is het hoogst en groeit niet meer. Neergang: de omzet daalt."
+       },
+       {
+        "v": "Welke marketingdoelstelling past bij de introductiefase?",
+        "o": [
+         "zoveel mogelijk varianten schrappen",
+         "de prijs verhogen vanwege de piek",
+         "het product bekend maken",
+         "het product van de markt halen"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 4,
+        "u": "De productlevenscyclus heeft vier fasen: introductie, groei, rijpheid en neergang. Lees de fase af aan het verloop van de omzet en pas de marketing daarop aan.",
+        "uo": [
+         "Koos je zoveel mogelijk varianten schrappen? Dan denk je aan de neergang. In de introductie gaat het om bekendheid. Zo hoort het: nieuwe producten zijn nog onbekend.",
+         "Koos je de prijs verhogen vanwege de piek? Dan denk je aan de rijpheid. In de introductie gaat het om bekendheid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: nieuwe producten zijn nog onbekend, dus het antwoord is het product bekend maken.",
+         "Koos je het product van de markt halen? Dan denk je aan de neergang. In de introductie gaat het om bekendheid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke marketingdoelstelling past bij de introductiefase?",
+        "ctx": "De productlevenscyclus beschrijft de omzet van een product van lancering tot verdwijnen en heeft vier fasen. Introductie: de omzet is nog laag en de kosten zijn hoog. Groei: de omzet stijgt snel. Rijpheid: de omzet is het hoogst en groeit niet meer. Neergang: de omzet daalt."
+       },
+       {
+        "v": "In welke fase zit de energiedrank in jaar 2 (omzet van 1 naar 4 miljoen)?",
+        "o": [
+         "introductie",
+         "groei",
+         "rijpheid",
+         "neergang"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 3,
+        "u": "De productlevenscyclus heeft vier fasen: introductie, groei, rijpheid en neergang. Lees de fase af aan het verloop van de omzet en pas de marketing daarop aan.",
+        "uo": [
+         "Koos je introductie? Dan denk je aan de start. De omzet stijgt al snel. Zo hoort het: de omzet stijgt snel.",
+         "Klopt: de omzet stijgt snel, dus het antwoord is groei.",
+         "Koos je rijpheid? Dan denk je aan de piek. De omzet stijgt nog sterk. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je neergang? Dan denk je aan daling. De omzet stijgt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "In welke fase zit de energiedrank in jaar 2 (omzet van 1 naar 4 miljoen)?",
+        "ctx": "Een fabrikant van een nieuwe energiedrank volgt de omzet per jaar. In het eerste jaar is die 1 miljoen euro, in jaar 2 gaat het naar 4 miljoen, in jaar 3 naar 8 miljoen en in jaar 4 naar 10 miljoen. In jaar 5 blijft de omzet rond 10,5 miljoen en in jaar 6 zakt hij naar 8 miljoen en in jaar 7 naar 4 miljoen."
+       },
+       {
+        "v": "In welk jaar begint de neergang van de energiedrank?",
+        "o": [
+         "jaar 4 (verkeerde bewerking)",
+         "jaar 5 (eenheid vergeten)",
+         "jaar 7 (andere stap)",
+         "jaar 6"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 3,
+        "u": "De productlevenscyclus heeft vier fasen: introductie, groei, rijpheid en neergang. Lees de fase af aan het verloop van de omzet en pas de marketing daarop aan.",
+        "uo": [
+         "Koos je jaar 4 (verkeerde bewerking)? Dan neem je het jaar met 10. De omzet daalt pas in jaar 6. Zo hoort het: de omzet daalt van 10,5 naar 8 miljoen.",
+         "Koos je jaar 5 (eenheid vergeten)? Dan neem je de piek. De omzet daalt pas in jaar 6. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je jaar 7 (andere stap)? Dan neem je een later jaar. De omzet daalt al in jaar 6. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: de omzet daalt van 10,5 naar 8 miljoen, dus het antwoord is jaar 6."
+        ],
+        "uh": "In welk jaar begint de neergang van de energiedrank?",
+        "ctx": "Een fabrikant van een nieuwe energiedrank volgt de omzet per jaar. In het eerste jaar is die 1 miljoen euro, in jaar 2 gaat het naar 4 miljoen, in jaar 3 naar 8 miljoen en in jaar 4 naar 10 miljoen. In jaar 5 blijft de omzet rond 10,5 miljoen en in jaar 6 zakt hij naar 8 miljoen en in jaar 7 naar 4 miljoen."
+       },
+       {
+        "v": "Met hoeveel procent stijgt de omzet van jaar 1 (1 miljoen) naar jaar 2 (4 miljoen)?",
+        "o": [
+         "300%",
+         "400% (verkeerde bewerking)",
+         "75% (eenheid vergeten)",
+         "25% (andere stap)"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 3,
+        "u": "De productlevenscyclus heeft vier fasen: introductie, groei, rijpheid en neergang. Lees de fase af aan het verloop van de omzet en pas de marketing daarop aan.",
+        "uo": [
+         "Klopt: (4 − 1) : 1 × 100 = 300, dus het antwoord is 300%.",
+         "Koos je 400% (verkeerde bewerking)? Dan neem je het quotiënt zonder de stijging. De toename is 3 miljoen op 1. Zo hoort het: (4 − 1) : 1 × 100 = 300.",
+         "Koos je 75% (eenheid vergeten)? Dan deel je door 4. Deel de stijging door het beginbedrag. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 25% (andere stap)? Dan draai je de breuk om. Deel de stijging door het beginbedrag. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Met hoeveel procent stijgt de omzet van jaar 1 (1 miljoen) naar jaar 2 (4 miljoen)?",
+        "ctx": "Een fabrikant van een nieuwe energiedrank volgt de omzet per jaar. In het eerste jaar is die 1 miljoen euro, in jaar 2 gaat het naar 4 miljoen, in jaar 3 naar 8 miljoen en in jaar 4 naar 10 miljoen. In jaar 5 blijft de omzet rond 10,5 miljoen en in jaar 6 zakt hij naar 8 miljoen en in jaar 7 naar 4 miljoen."
+       },
+       {
+        "v": "In jaar 5 is de omzet 10,5 miljoen en de markt verzadigd. Welke maatregel past in de rijpheid?",
+        "o": [
+         "de prijs verlagen tot nul (verkeerde bewerking)",
+         "het product direct stoppen (eenheid vergeten)",
+         "nieuwe varianten en loyaliteit versterken",
+         "alleen bekendheid vergroten (andere stap)"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 4,
+        "u": "De productlevenscyclus heeft vier fasen: introductie, groei, rijpheid en neergang. Lees de fase af aan het verloop van de omzet en pas de marketing daarop aan.",
+        "uo": [
+         "Koos je de prijs verlagen tot nul (verkeerde bewerking)? Dan denk je aan een prijzenoorlog. In de rijpheid verdedig je de positie. Zo hoort het: je verdedigt de positie.",
+         "Koos je het product direct stoppen (eenheid vergeten)? Dan denk je aan de neergang. In de rijpheid verdedig je de positie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: je verdedigt de positie, dus het antwoord is nieuwe varianten en loyaliteit versterken.",
+         "Koos je alleen bekendheid vergroten (andere stap)? Dan denk je aan de introductie. In de rijpheid verdedig je de positie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "In jaar 5 is de omzet 10,5 miljoen en de markt verzadigd. Welke maatregel past in de rijpheid?",
+        "ctx": "Een fabrikant van een nieuwe energiedrank volgt de omzet per jaar. In het eerste jaar is die 1 miljoen euro, in jaar 2 gaat het naar 4 miljoen, in jaar 3 naar 8 miljoen en in jaar 4 naar 10 miljoen. In jaar 5 blijft de omzet rond 10,5 miljoen en in jaar 6 zakt hij naar 8 miljoen en in jaar 7 naar 4 miljoen."
+       },
+       {
+        "v": "Hoeveel artikelen heeft de supermarkt (5 productgroepen met gemiddeld 8 varianten)?",
+        "o": [
+         "13 (verkeerde bewerking)",
+         "40",
+         "3 (eenheid vergeten)",
+         "85 (andere stap)"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 2,
+        "u": "De productlevenscyclus heeft vier fasen: introductie, groei, rijpheid en neergang. Lees de fase af aan het verloop van de omzet en pas de marketing daarop aan.",
+        "uo": [
+         "Koos je 13 (verkeerde bewerking)? Dan tel je 5 en 8 op. Vermenigvuldig. Zo hoort het: 5 × 8 = 40.",
+         "Klopt: 5 × 8 = 40, dus het antwoord is 40. Dit is de juiste stap in de som.",
+         "Koos je 3 (eenheid vergeten)? Dan trek je af. Vermenigvuldig. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 85 (andere stap)? Dan zet je de cijfers naast elkaar. Vermenigvuldig. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel artikelen heeft de supermarkt (5 productgroepen met gemiddeld 8 varianten)?",
+        "ctx": "Een supermarkt verkoopt 5 productgroepen: brood, zuivel, groente, vlees en dranken. Per productgroep zijn er gemiddeld 8 varianten. Daarnaast heeft de supermarkt een huismerk voor brood en zuivel. De manager vraagt zich af of hij het assortiment breder of dieper moet maken."
+       },
+       {
+        "v": "De supermarkt voegt de productgroep schoonmaakmiddelen toe. Wat wordt groter?",
+        "o": [
+         "de diepte van het assortiment (verkeerde bewerking)",
+         "de omzet per variant (eenheid vergeten)",
+         "het aantal huismerken (andere stap)",
+         "de breedte van het assortiment"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 2,
+        "u": "De productlevenscyclus heeft vier fasen: introductie, groei, rijpheid en neergang. Lees de fase af aan het verloop van de omzet en pas de marketing daarop aan.",
+        "uo": [
+         "Koos je de diepte van het assortiment (verkeerde bewerking)? Dan denk je aan varianten. Er komt een groep bij. Zo hoort het: er komt een groep bij.",
+         "Koos je de omzet per variant (eenheid vergeten)? Dan denk je aan het resultaat. Er komt een groep bij. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je het aantal huismerken (andere stap)? Dan denk je aan de merken. Er komt een groep bij. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: er komt een groep bij, dus het antwoord is de breedte van het assortiment."
+        ],
+        "uh": "De supermarkt voegt de productgroep schoonmaakmiddelen toe. Wat wordt groter?",
+        "ctx": "Een supermarkt verkoopt 5 productgroepen: brood, zuivel, groente, vlees en dranken. Per productgroep zijn er gemiddeld 8 varianten. Daarnaast heeft de supermarkt een huismerk voor brood en zuivel. De manager vraagt zich af of hij het assortiment breder of dieper moet maken."
+       },
+       {
+        "v": "De supermarkt kiest voor meer soorten brood. Wat verandert er?",
+        "o": [
+         "de diepte van het assortiment",
+         "de breedte van het assortiment",
+         "het aantal productgroepen",
+         "de fase van de productlevenscyclus"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 2,
+        "u": "De productlevenscyclus heeft vier fasen: introductie, groei, rijpheid en neergang. Lees de fase af aan het verloop van de omzet en pas de marketing daarop aan.",
+        "uo": [
+         "Klopt: er komen varianten bij, dus het antwoord is de diepte van het assortiment.",
+         "Koos je de breedte van het assortiment? Dan denk je aan nieuwe groepen. Er komen varianten bij. Zo hoort het: er komen varianten bij.",
+         "Koos je het aantal productgroepen? Dan denk je aan de breedte. Er komen varianten bij. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de fase van de productlevenscyclus? Dan denk je aan de levenscyclus. Er komen varianten bij. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "De supermarkt kiest voor meer soorten brood. Wat verandert er?",
+        "ctx": "Een supermarkt verkoopt 5 productgroepen: brood, zuivel, groente, vlees en dranken. Per productgroep zijn er gemiddeld 8 varianten. Daarnaast heeft de supermarkt een huismerk voor brood en zuivel. De manager vraagt zich af of hij het assortiment breder of dieper moet maken."
+       },
+       {
+        "v": "Waarom laat een supermarkt een huismerk maken naast A-merken?",
+        "o": [
+         "om de fabrikant te helpen (verkeerde bewerking)",
+         "omdat A-merken verboden zijn (eenheid vergeten)",
+         "het geeft een goedkoper alternatief en meer winst per product",
+         "om minder keuze te bieden (andere stap)"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 1,
+        "u": "De productlevenscyclus heeft vier fasen: introductie, groei, rijpheid en neergang. Lees de fase af aan het verloop van de omzet en pas de marketing daarop aan.",
+        "uo": [
+         "Koos je om de fabrikant te helpen (verkeerde bewerking)? Dan denk je aan de leverancier. Het gaat om het eigen voordeel. Zo hoort het: de marge is vaak hoger.",
+         "Koos je omdat A-merken verboden zijn (eenheid vergeten)? Dan denk je aan wetgeving. Het is een keuze. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: de marge is vaak hoger, dus het antwoord is het geeft een goedkoper alternatief en meer winst per product.",
+         "Koos je om minder keuze te bieden (andere stap)? Dan denk je aan beperken. Het gaat om een alternatief. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom laat een supermarkt een huismerk maken naast A-merken?",
+        "ctx": "Een A-merk is een bekend merk van een fabrikant dat in veel winkels wordt verkocht, zoals Coca-Cola. Het kost meestal meer, omdat de fabrikant veel in reclame en kwaliteit steekt. Een huismerk (private label) is een merk van de winkel zelf, zoals het eigen merk van een supermarkt. Het is vaak goedkoper, omdat er weinig reclamekosten zijn."
+       },
+       {
+        "v": "Een jam wordt in een mooi potje met een bekende naam verkocht. Welke twee onderdelen horen bij het product?",
+        "o": [
+         "winkelprijs en korting",
+         "verpakking en merk",
+         "rek in de winkel en transport",
+         "advertentie en tv-spot"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 0,
+        "u": "De productlevenscyclus heeft vier fasen: introductie, groei, rijpheid en neergang. Lees de fase af aan het verloop van de omzet en pas de marketing daarop aan.",
+        "uo": [
+         "Koos je winkelprijs en korting? Dan denk je aan prijs. Verpakking en merk horen bij product. Zo hoort het: dit zijn productonderdelen.",
+         "Klopt: dit zijn productonderdelen, dus het antwoord is verpakking en merk.",
+         "Koos je rek in de winkel en transport? Dan denk je aan plaats. Verpakking en merk horen bij product. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je advertentie en tv-spot? Dan denk je aan promotie. Verpakking en merk horen bij product. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een jam wordt in een mooi potje met een bekende naam verkocht. Welke twee onderdelen horen bij het product?",
+        "ctx": "Het product is de eerste P van de marketingmix. Het kernproduct is wat de klant in de kern koopt, zoals gezond ontbijt bij muesli. Daaromheen zitten de verpakking, het merk, de kwaliteit, garantie en service. Een merk is een naam, logo of teken waaraan klanten een product herkennen. Een sterk merk maakt het makkelijker om trouwe klanten te krijgen en een hogere prijs te vragen."
+       },
+       {
+        "v": "In de neergangsfase daalt de omzet. Welke keuze past?",
+        "o": [
+         "een grote introductiecampagne (verkeerde bewerking)",
+         "de productie verdubbelen (eenheid vergeten)",
+         "het assortiment verbreden (andere stap)",
+         "stoppen met het product of kosten beperken"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 4,
+        "u": "De productlevenscyclus heeft vier fasen: introductie, groei, rijpheid en neergang. Lees de fase af aan het verloop van de omzet en pas de marketing daarop aan.",
+        "uo": [
+         "Koos je een grote introductiecampagne (verkeerde bewerking)? Dan denk je aan de introductie. In de neergang beperk je kosten. Zo hoort het: er is minder vraag.",
+         "Koos je de productie verdubbelen (eenheid vergeten)? Dan denk je aan groei. In de neergang beperk je kosten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je het assortiment verbreden (andere stap)? Dan denk je aan uitbreiding. In de neergang beperk je kosten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: er is minder vraag, dus het antwoord is stoppen met het product of kosten beperken."
+        ],
+        "uh": "In de neergangsfase daalt de omzet. Welke keuze past?",
+        "ctx": "De productlevenscyclus beschrijft de omzet van een product van lancering tot verdwijnen en heeft vier fasen. Introductie: de omzet is nog laag en de kosten zijn hoog. Groei: de omzet stijgt snel. Rijpheid: de omzet is het hoogst en groeit niet meer. Neergang: de omzet daalt."
+       }
+      ],
+      "oe": [
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een bakker verkoopt brood, gebak en koffie. Een klant koopt een taart omdat ze het merk kent en omdat de taart netjes verpakt is. De bakker wil de onderdelen van het product benoemen.",
+        "v": "Noem twee onderdelen van het uitgebreide product.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Merk (1p). Verpakking of service of garantie (1p). Het kernproduct is de basisbehoefte, het uitgebreide product komt erbovenop (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een supermarkt verkoopt zuivel van een bekende fabrikant en dezelfde soort zuivel onder haar eigen naam. Het eigen merk is goedkoper. Een klant vraagt hoe dat kan.",
+        "v": "Noem de twee merken en leg het prijsverschil uit.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "A-merk en huismerk (1p). Het A-merk heeft hoge reclamekosten (1p). Het huismerk heeft weinig reclamekosten (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een supermarkt heeft 5 productgroepen met gemiddeld 8 varianten per groep. Ze wil een nieuwe productgroep toevoegen en daarnaast meer soorten brood aanbieden.",
+        "v": "Welke twee dimensies van het assortiment veranderen en hoe?",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Nieuwe productgroep: breedte neemt toe (1p). Meer soorten brood: diepte neemt toe (1p). Aantal artikelen is breedte × diepte (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "De omzet van een product is in jaar 1 gelijk aan 1 miljoen, in jaar 2 4 miljoen, in jaar 3 8 miljoen, in jaar 4 10 miljoen, in jaar 5 10,5 miljoen en in jaar 6 8 miljoen euro. Een leerling bepaalt de fasen.",
+        "v": "Noem de fasen van jaar 1 tot en met jaar 6.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Jaar 1: introductie (1p). Jaar 2 en 3: groei (1p). Jaar 4 en 5: rijpheid, jaar 6: neergang (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een fabrikant van een tablet ziet dat de omzet de laatste twee jaar daalt. De concurrentie heeft een nieuw model gelanceerd. De directie twijfelt tussen een nieuwe reclamecampagne en stoppen.",
+        "v": "Leg uit welke fase dit is en welke maatregel past.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Neergangsfase (1p). Kosten beperken of stoppen is logisch (1p). Een nieuwe campagne voor een verouderd product heeft weinig effect (1p)."
+       }
+      ]
      }
     ]
    },

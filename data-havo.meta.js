@@ -4073,6 +4073,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "D3",
+      "lo": "be.D.3",
+      "gs": 2,
+      "naam": "Het product: merk, assortiment en de productlevenscyclus",
+      "beschrijving": "Je beschrijft de onderdelen van het product in de marketingmix, onderscheidt A-merk en huismerk, bepaalt breedte en diepte van een assortiment en herkent de fasen van de productlevenscyclus met passende marketingmaatregelen.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Product en merk",
+       "A-merk en huismerk",
+       "Assortiment: breedte en diepte",
+       "Fasen van de productlevenscyclus",
+       "Marketing per fase"
+      ],
+      "nSv": 26,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },
