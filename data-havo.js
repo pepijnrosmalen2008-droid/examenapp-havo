@@ -156833,6 +156833,667 @@ var VAKKEN = [
       ]
      },
      {
+      "id": "D5",
+      "lo": "be.D.5",
+      "gs": 2,
+      "naam": "Plaats: distributiekanalen en de bedrijfskolom",
+      "beschrijving": "Je beschrijft de bedrijfskolom, onderscheidt directe en indirecte distributie, kiest een distributiestrategie (intensief, selectief, exclusief) en berekent de prijsopbouw in een distributiekanaal.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Bedrijfskolom en distributiekanaal",
+       "Directe en indirecte distributie",
+       "Functies van de tussenhandel",
+       "Distributiestrategie",
+       "Prijsopbouw in het kanaal"
+      ],
+      "sam": "Plaats gaat over de weg van het product naar de klant. De bedrijfskolom loopt van producent via groothandel en detailhandel naar de consument. Bij directe distributie verkoopt de producent rechtstreeks, bij indirecte distributie via tussenschakels. De distributiestrategie is intensief (veel punten), selectief (beperkt) of exclusief (één per gebied). Elke schakel rekent een winstopslag.",
+      "begrippen": [
+       {
+        "t": "Plaats",
+        "d": "De derde P: hoe en waar het product bij de klant komt."
+       },
+       {
+        "t": "Distributiekanaal",
+        "d": "De route van producent naar consument."
+       },
+       {
+        "t": "Bedrijfskolom",
+        "d": "De opeenvolgende schakels van producent tot consument."
+       },
+       {
+        "t": "Directe distributie",
+        "d": "Rechtstreeks van producent aan de consument."
+       },
+       {
+        "t": "Indirecte distributie",
+        "d": "Via tussenschakels zoals groothandel en detailhandel."
+       },
+       {
+        "t": "Groothandel",
+        "d": "Koopt in bulk in en levert aan detaillisten."
+       },
+       {
+        "t": "Detailhandel",
+        "d": "Verkoopt aan de consument."
+       },
+       {
+        "t": "Bulkbreken",
+        "d": "Grote hoeveelheden opdelen in kleinere."
+       },
+       {
+        "t": "Intensieve distributie",
+        "d": "Zo veel mogelijk verkooppunten."
+       },
+       {
+        "t": "Selectieve distributie",
+        "d": "Een beperkt aantal geselecteerde verkooppunten."
+       },
+       {
+        "t": "Exclusieve distributie",
+        "d": "Eén verkooppunt per gebied."
+       },
+       {
+        "t": "Tussenhandel",
+        "d": "De schakels tussen producent en consument."
+       }
+      ],
+      "sv": [
+       {
+        "v": "Welke P van de marketingmix gaat over de weg van het product naar de klant?",
+        "o": [
+         "prijs",
+         "plaats",
+         "promotie",
+         "product"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 0,
+        "u": "Plaats gaat over de weg van het product van producent naar consument. Hoe meer schakels, hoe meer winstopslagen er in de prijs zitten.",
+        "uo": [
+         "Koos je prijs? Dan denk je aan het bedrag. De weg naar de klant is plaats. Zo hoort het: plaats is de distributie.",
+         "Klopt: plaats is de distributie, dus het antwoord is plaats.",
+         "Koos je promotie? Dan denk je aan reclame. De weg naar de klant is plaats. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je product? Dan denk je aan het aanbod. De weg naar de klant is plaats. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke P van de marketingmix gaat over de weg van het product naar de klant?"
+       },
+       {
+        "v": "Welke volgorde hoort bij een lange bedrijfskolom?",
+        "o": [
+         "consument, detailhandel, producent, groothandel (verkeerde bewerking)",
+         "producent, detailhandel, groothandel, consument (eenheid vergeten)",
+         "groothandel, producent, consument, detailhandel (andere stap)",
+         "producent, groothandel, detailhandel, consument"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 0,
+        "u": "Plaats gaat over de weg van het product van producent naar consument. Hoe meer schakels, hoe meer winstopslagen er in de prijs zitten.",
+        "uo": [
+         "Koos je consument, detailhandel, producent, groothandel (verkeerde bewerking)? Dan draai je de volgorde om. De producent staat vooraan. Zo hoort het: dit zijn de opeenvolgende schakels.",
+         "Koos je producent, detailhandel, groothandel, consument (eenheid vergeten)? Dan verwissel je de schakels. De groothandel komt vóór de detailhandel.",
+         "Koos je groothandel, producent, consument, detailhandel (andere stap)? Dan haal je de volgorde door elkaar. De producent staat vooraan.",
+         "Klopt: dit zijn de opeenvolgende schakels, dus het antwoord is producent, groothandel, detailhandel, consument."
+        ],
+        "uh": "Welke volgorde hoort bij een lange bedrijfskolom?"
+       },
+       {
+        "v": "Een fabrikant verkoopt via een eigen webshop aan consumenten. Welke distributie is dit?",
+        "o": [
+         "directe distributie",
+         "indirecte distributie",
+         "exclusieve distributie",
+         "selectieve distributie"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 1,
+        "u": "Plaats gaat over de weg van het product van producent naar consument. Hoe meer schakels, hoe meer winstopslagen er in de prijs zitten.",
+        "uo": [
+         "Klopt: er zijn geen tussenschakels, dus het antwoord is directe distributie.",
+         "Koos je indirecte distributie? Dan denk je aan tussenschakels. Een eigen webshop is direct. Zo hoort het: er zijn geen tussenschakels.",
+         "Koos je exclusieve distributie? Dan denk je aan een enkel verkooppunt. Een eigen webshop is direct. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je selectieve distributie? Dan denk je aan een beperkte keuze verkooppunten. Een eigen webshop is direct. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een fabrikant verkoopt via een eigen webshop aan consumenten. Welke distributie is dit?"
+       },
+       {
+        "v": "Een product gaat via een groothandel naar winkels. Welke distributie is dit?",
+        "o": [
+         "directe distributie",
+         "exclusieve distributie",
+         "indirecte distributie",
+         "intensieve distributie"
+        ],
+        "c": 2,
+        "d": 1,
+        "s": 1,
+        "u": "Plaats gaat over de weg van het product van producent naar consument. Hoe meer schakels, hoe meer winstopslagen er in de prijs zitten.",
+        "uo": [
+         "Koos je directe distributie? Dan denk je aan rechtstreeks. Een groothandel is een tussenschakel. Zo hoort het: er zit een tussenschakel tussen.",
+         "Koos je exclusieve distributie? Dan denk je aan één verkooppunt. Een groothandel is een tussenschakel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: er zit een tussenschakel tussen, dus het antwoord is indirecte distributie.",
+         "Koos je intensieve distributie? Dan denk je aan veel verkooppunten. Een groothandel is een tussenschakel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een product gaat via een groothandel naar winkels. Welke distributie is dit?"
+       },
+       {
+        "v": "Welke schakel koopt grote hoeveelheden in en levert kleinere hoeveelheden aan winkels?",
+        "o": [
+         "de detailhandel",
+         "de groothandel",
+         "de consument",
+         "de producent"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 2,
+        "u": "Plaats gaat over de weg van het product van producent naar consument. Hoe meer schakels, hoe meer winstopslagen er in de prijs zitten.",
+        "uo": [
+         "Koos je de detailhandel? Dan denk je aan de winkel. De groothandel levert aan winkels. Zo hoort het: dit heet bulkbreken.",
+         "Klopt: dit heet bulkbreken, dus het antwoord is de groothandel.",
+         "Koos je de consument? Dan denk je aan de koper. De groothandel levert aan winkels. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de producent? Dan denk je aan de fabrikant. De groothandel levert aan winkels. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke schakel koopt grote hoeveelheden in en levert kleinere hoeveelheden aan winkels?"
+       },
+       {
+        "v": "Welke strategie zet een product in zoveel mogelijk winkels?",
+        "o": [
+         "selectieve distributie (verkeerde bewerking)",
+         "exclusieve distributie (eenheid vergeten)",
+         "directe distributie (andere stap)",
+         "intensieve distributie"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 3,
+        "u": "Plaats gaat over de weg van het product van producent naar consument. Hoe meer schakels, hoe meer winstopslagen er in de prijs zitten.",
+        "uo": [
+         "Koos je selectieve distributie (verkeerde bewerking)? Dan denk je aan een beperkt aantal. Zo veel mogelijk is intensief. Zo hoort het: zo veel mogelijk verkooppunten.",
+         "Koos je exclusieve distributie (eenheid vergeten)? Dan denk je aan één punt per gebied. Zo veel mogelijk is intensief. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je directe distributie (andere stap)? Dan denk je aan rechtstreeks. Zo veel mogelijk is intensief. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: zo veel mogelijk verkooppunten, dus het antwoord is intensieve distributie."
+        ],
+        "uh": "Welke strategie zet een product in zoveel mogelijk winkels?"
+       },
+       {
+        "v": "Welke strategie heeft per gebied maar één verkooppunt?",
+        "o": [
+         "exclusieve distributie",
+         "intensieve distributie (verkeerde bewerking)",
+         "selectieve distributie (eenheid vergeten)",
+         "indirecte distributie (andere stap)"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 3,
+        "u": "Plaats gaat over de weg van het product van producent naar consument. Hoe meer schakels, hoe meer winstopslagen er in de prijs zitten.",
+        "uo": [
+         "Klopt: exclusief is één punt per gebied, dus het antwoord is exclusieve distributie.",
+         "Koos je intensieve distributie (verkeerde bewerking)? Dan denk je aan veel punten. Eén punt is exclusief. Zo hoort het: exclusief is één punt per gebied.",
+         "Koos je selectieve distributie (eenheid vergeten)? Dan denk je aan enkele punten. Eén punt is exclusief. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je indirecte distributie (andere stap)? Dan denk je aan tussenschakels. Eén punt is exclusief. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke strategie heeft per gebied maar één verkooppunt?"
+       },
+       {
+        "v": "Wat is de bedrijfskolom?",
+        "o": [
+         "de verzameling van alle winkels (verkeerde bewerking)",
+         "de totale omzet van de producent (eenheid vergeten)",
+         "de opeenvolgende schakels van producent tot consument",
+         "de verpakking van een product (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 0,
+        "u": "Plaats gaat over de weg van het product van producent naar consument. Hoe meer schakels, hoe meer winstopslagen er in de prijs zitten.",
+        "uo": [
+         "Koos je de verzameling van alle winkels (verkeerde bewerking)? Dan denk je aan de detailhandel. De kolom is de keten van schakels. Zo hoort het: de keten van schakels.",
+         "Koos je de totale omzet van de producent (eenheid vergeten)? Dan denk je aan cijfers. De kolom is de keten van schakels. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: de keten van schakels, dus het antwoord is de opeenvolgende schakels van producent tot consument.",
+         "Koos je de verpakking van een product (andere stap)? Dan denk je aan het product. De kolom is de keten van schakels. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat is de bedrijfskolom?",
+        "ctx": "Plaats is de derde P van de marketingmix. Het gaat om hoe en waar het product bij de klant komt. De bedrijfskolom is de rij van opeenvolgende schakels van grondstof tot consument: producent, groothandel, detailhandel en consument. Het distributiekanaal is de route die een product volgt van producent naar consument."
+       },
+       {
+        "v": "Welk financieel voordeel heeft directe distributie voor de producent?",
+        "o": [
+         "de producent hoeft geen transport te regelen (verkeerde bewerking)",
+         "er zijn geen tussenhandelsmarges en er is direct klantcontact",
+         "de producent heeft geen opslag nodig (eenheid vergeten)",
+         "de producent bereikt automatisch alle klanten (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 1,
+        "u": "Plaats gaat over de weg van het product van producent naar consument. Hoe meer schakels, hoe meer winstopslagen er in de prijs zitten.",
+        "uo": [
+         "Koos je de producent hoeft geen transport te regelen (verkeerde bewerking)? Dan denk je aan een nadeel. Bij direct regelt de producent het zelf.",
+         "Klopt: er zit geen tussenschakel tussen, dus het antwoord is er zijn geen tussenhandelsmarges en er is direct klantcontact.",
+         "Koos je de producent heeft geen opslag nodig (eenheid vergeten)? Dan denk je aan indirect. Bij direct regelt de producent het zelf. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de producent bereikt automatisch alle klanten (andere stap)? Dan denk je aan bereik. Bij direct moet je klanten zelf vinden."
+        ],
+        "uh": "Welk financieel voordeel heeft directe distributie voor de producent?",
+        "ctx": "Bij directe distributie verkoopt de producent rechtstreeks aan de consument, bijvoorbeeld via een eigen webshop of winkel. Bij indirecte distributie lopen er tussenschakels tussen, zoals een groothandel en een detailhandel. Direct heeft geen tussenhandelsmarges en geeft direct klantcontact, maar de producent moet zelf voor opslag en transport zorgen."
+       },
+       {
+        "v": "Waarvoor moet een producent bij directe verkoop zelf extra zorgen?",
+        "o": [
+         "de btw-heffing van de groothandel (verkeerde bewerking)",
+         "de winstopslag van de detailhandel (eenheid vergeten)",
+         "het assortiment van andere merken (andere stap)",
+         "opslag, verzending en klantenservice"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 1,
+        "u": "Plaats gaat over de weg van het product van producent naar consument. Hoe meer schakels, hoe meer winstopslagen er in de prijs zitten.",
+        "uo": [
+         "Koos je de btw-heffing van de groothandel (verkeerde bewerking)? Dan denk je aan een schakel die er niet is. Bij direct valt de groothandel weg.",
+         "Koos je de winstopslag van de detailhandel (eenheid vergeten)? Dan denk je aan een schakel die er niet is. Bij direct valt de detailhandel weg.",
+         "Koos je het assortiment van andere merken (andere stap)? Dan denk je aan een winkel. Bij direct verkoop je alleen je eigen producten.",
+         "Klopt: de tussenschakel valt weg, dus het antwoord is opslag, verzending en klantenservice."
+        ],
+        "uh": "Waarvoor moet een producent bij directe verkoop zelf extra zorgen?",
+        "ctx": "Bij directe distributie verkoopt de producent rechtstreeks aan de consument, bijvoorbeeld via een eigen webshop of winkel. Bij indirecte distributie lopen er tussenschakels tussen, zoals een groothandel en een detailhandel. Direct heeft geen tussenhandelsmarges en geeft direct klantcontact, maar de producent moet zelf voor opslag en transport zorgen."
+       },
+       {
+        "v": "Wat is bulkbreken?",
+        "o": [
+         "grote hoeveelheden opdelen in kleinere hoeveelheden voor winkels",
+         "producten verpakken voor de klant (verkeerde bewerking)",
+         "reclame maken voor het product (eenheid vergeten)",
+         "de prijs verlagen (andere stap)"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 2,
+        "u": "Plaats gaat over de weg van het product van producent naar consument. Hoe meer schakels, hoe meer winstopslagen er in de prijs zitten.",
+        "uo": [
+         "Klopt: dit doet de groothandel, dus het antwoord is grote hoeveelheden opdelen in kleinere hoeveelheden voor winkels.",
+         "Koos je producten verpakken voor de klant (verkeerde bewerking)? Dan denk je aan het product. Bulkbreken is opdelen. Zo hoort het: dit doet de groothandel.",
+         "Koos je reclame maken voor het product (eenheid vergeten)? Dan denk je aan promotie. Bulkbreken is opdelen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de prijs verlagen (andere stap)? Dan denk je aan de prijs. Bulkbreken is opdelen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat is bulkbreken?",
+        "ctx": "De groothandel koopt grote hoeveelheden in bij producenten, bewaart die en levert in kleinere hoeveelheden aan detaillisten (bulkbreken). De detailhandel verkoopt aan consumenten en zorgt voor een assortiment van verschillende producenten op een handige plek. Tussenhandel verlaagt het aantal contacten en de transportbewegingen."
+       },
+       {
+        "v": "Welk voordeel heeft de detailhandel voor de consument?",
+        "o": [
+         "de prijs is altijd lager (verkeerde bewerking)",
+         "alleen het merk van de fabrikant (eenheid vergeten)",
+         "er is een handig assortiment op één plek",
+         "geen tussenschakels meer (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 2,
+        "u": "Plaats gaat over de weg van het product van producent naar consument. Hoe meer schakels, hoe meer winstopslagen er in de prijs zitten.",
+        "uo": [
+         "Koos je de prijs is altijd lager (verkeerde bewerking)? Dan denk je aan de prijs. Het voordeel is het assortiment. Zo hoort het: je vindt meerdere producten bij elkaar.",
+         "Koos je alleen het merk van de fabrikant (eenheid vergeten)? Dan denk je aan één merk. Het voordeel is het assortiment. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: je vindt meerdere producten bij elkaar, dus het antwoord is er is een handig assortiment op één plek.",
+         "Koos je geen tussenschakels meer (andere stap)? Dan denk je aan direct. Het voordeel is het assortiment. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk voordeel heeft de detailhandel voor de consument?",
+        "ctx": "De groothandel koopt grote hoeveelheden in bij producenten, bewaart die en levert in kleinere hoeveelheden aan detaillisten (bulkbreken). De detailhandel verkoopt aan consumenten en zorgt voor een assortiment van verschillende producenten op een handige plek. Tussenhandel verlaagt het aantal contacten en de transportbewegingen."
+       },
+       {
+        "v": "Welke strategie past bij snoep en frisdrank?",
+        "o": [
+         "exclusieve distributie (verkeerde bewerking)",
+         "intensieve distributie",
+         "selectieve distributie (eenheid vergeten)",
+         "directe distributie (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 3,
+        "u": "Plaats gaat over de weg van het product van producent naar consument. Hoe meer schakels, hoe meer winstopslagen er in de prijs zitten.",
+        "uo": [
+         "Koos je exclusieve distributie (verkeerde bewerking)? Dan denk je aan luxe. Snoep verkoop je overal. Zo hoort het: je wilt overal beschikbaar zijn.",
+         "Klopt: je wilt overal beschikbaar zijn, dus het antwoord is intensieve distributie.",
+         "Koos je selectieve distributie (eenheid vergeten)? Dan denk je aan een beperkt aantal winkels. Snoep verkoop je overal. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je directe distributie (andere stap)? Dan denk je aan rechtstreeks. Snoep verkoop je overal. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke strategie past bij snoep en frisdrank?",
+        "ctx": "Bij intensieve distributie is een product op zo veel mogelijk verkooppunten te koop, zoals snoep en frisdrank. Bij selectieve distributie kiest de producent een beperkt aantal verkooppunten, bijvoorbeeld voor kleding of elektronica. Bij exclusieve distributie is er per gebied maar één verkooppunt, zoals bij luxe auto’s of dure horloges."
+       },
+       {
+        "v": "Welke strategie past bij een luxe auto die per gebied door één dealer wordt verkocht?",
+        "o": [
+         "intensieve distributie",
+         "selectieve distributie",
+         "indirecte distributie zonder strategie",
+         "exclusieve distributie"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 3,
+        "u": "Plaats gaat over de weg van het product van producent naar consument. Hoe meer schakels, hoe meer winstopslagen er in de prijs zitten.",
+        "uo": [
+         "Koos je intensieve distributie? Dan denk je aan overal. Eén dealer is exclusief. Zo hoort het: één dealer per gebied.",
+         "Koos je selectieve distributie? Dan denk je aan enkele winkels. Eén dealer is exclusief. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je indirecte distributie zonder strategie? Dan denk je dat er geen keuze is. Eén dealer is exclusief. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: één dealer per gebied, dus het antwoord is exclusieve distributie."
+        ],
+        "uh": "Welke strategie past bij een luxe auto die per gebied door één dealer wordt verkocht?",
+        "ctx": "Bij intensieve distributie is een product op zo veel mogelijk verkooppunten te koop, zoals snoep en frisdrank. Bij selectieve distributie kiest de producent een beperkt aantal verkooppunten, bijvoorbeeld voor kleding of elektronica. Bij exclusieve distributie is er per gebied maar één verkooppunt, zoals bij luxe auto’s of dure horloges."
+       },
+       {
+        "v": "Waarom kiest een merk voor kleding vaak selectieve distributie?",
+        "o": [
+         "het wil een beperkt aantal verkooppunten die bij het imago passen",
+         "omdat het overal verkocht moet worden (verkeerde bewerking)",
+         "omdat er maar één winkel is (eenheid vergeten)",
+         "omdat de prijs dan nul is (andere stap)"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 3,
+        "u": "Plaats gaat over de weg van het product van producent naar consument. Hoe meer schakels, hoe meer winstopslagen er in de prijs zitten.",
+        "uo": [
+         "Klopt: selectie beschermt het imago, dus het antwoord is het wil een beperkt aantal verkooppunten die bij het imago passen.",
+         "Koos je omdat het overal verkocht moet worden (verkeerde bewerking)? Dan denk je aan intensief. Selectief is beperkt. Zo hoort het: selectie beschermt het imago.",
+         "Koos je omdat er maar één winkel is (eenheid vergeten)? Dan denk je aan exclusief. Selectief is beperkt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat de prijs dan nul is (andere stap)? Dan denk je aan gratis. Selectief gaat om de verkooppunten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom kiest een merk voor kleding vaak selectieve distributie?",
+        "ctx": "Bij intensieve distributie is een product op zo veel mogelijk verkooppunten te koop, zoals snoep en frisdrank. Bij selectieve distributie kiest de producent een beperkt aantal verkooppunten, bijvoorbeeld voor kleding of elektronica. Bij exclusieve distributie is er per gebied maar één verkooppunt, zoals bij luxe auto’s of dure horloges."
+       },
+       {
+        "v": "Wat verstaan we onder een distributiekanaal?",
+        "o": [
+         "de lijst van alle klanten (verkeerde bewerking)",
+         "de prijs per product (eenheid vergeten)",
+         "de route van producent naar consument",
+         "het bedrijfsplan (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 0,
+        "u": "Plaats gaat over de weg van het product van producent naar consument. Hoe meer schakels, hoe meer winstopslagen er in de prijs zitten.",
+        "uo": [
+         "Koos je de lijst van alle klanten (verkeerde bewerking)? Dan denk je aan het klantenbestand. Het kanaal is de route. Zo hoort het: het pad dat het product volgt.",
+         "Koos je de prijs per product (eenheid vergeten)? Dan denk je aan een andere P. Het kanaal is de route. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: het pad dat het product volgt, dus het antwoord is de route van producent naar consument.",
+         "Koos je het bedrijfsplan (andere stap)? Dan denk je aan een document. Het kanaal is de route. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat verstaan we onder een distributiekanaal?",
+        "ctx": "Plaats is de derde P van de marketingmix. Het gaat om hoe en waar het product bij de klant komt. De bedrijfskolom is de rij van opeenvolgende schakels van grondstof tot consument: producent, groothandel, detailhandel en consument. Het distributiekanaal is de route die een product volgt van producent naar consument."
+       },
+       {
+        "v": "Bereken de prijs die de groothandel rekent (inkoop 10 euro, opslag 20%).",
+        "o": [
+         "2 euro",
+         "12 euro",
+         "30 euro",
+         "10,20 euro"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 4,
+        "u": "Plaats gaat over de weg van het product van producent naar consument. Hoe meer schakels, hoe meer winstopslagen er in de prijs zitten.",
+        "uo": [
+         "Koos je 2 euro? Dan neem je alleen de opslag. Tel de opslag bij de inkoopprijs op. Zo hoort het: 10 + 0,20 × 10 = 12.",
+         "Klopt: 10 + 0,20 × 10 = 12, dus het antwoord is 12 euro.",
+         "Koos je 30 euro? Dan tel je 20 bij 10 op. De opslag is 20% van 10. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 10,20 euro? Dan tel je 0,20 op. De opslag is 20% van 10. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bereken de prijs die de groothandel rekent (inkoop 10 euro, opslag 20%).",
+        "ctx": "Een fabrikant verkoopt een product voor 10 euro aan de groothandel. De groothandel rekent 20% winstopslag en verkoopt aan de detailhandel. De detailhandel rekent 50% winstopslag op zijn inkoopprijs. Daarna komt de btw erbij. Een webwinkel van de fabrikant verkoopt hetzelfde product rechtstreeks voor 14 euro excl. btw."
+       },
+       {
+        "v": "Bereken de prijs excl. btw van de detailhandel (inkoop 12 euro, opslag 50%).",
+        "o": [
+         "6 euro (verkeerde bewerking)",
+         "62 euro (eenheid vergeten)",
+         "15 euro (andere stap)",
+         "18 euro"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 4,
+        "u": "Plaats gaat over de weg van het product van producent naar consument. Hoe meer schakels, hoe meer winstopslagen er in de prijs zitten.",
+        "uo": [
+         "Koos je 6 euro (verkeerde bewerking)? Dan neem je alleen de opslag. Tel de opslag bij de inkoopprijs op. Zo hoort het: 12 + 0,50 × 12 = 18.",
+         "Koos je 62 euro (eenheid vergeten)? Dan tel je 50 bij 12 op. De opslag is 50% van 12. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 15 euro (andere stap)? Dan neem je 25% opslag. De opslag is 50% van 12. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 12 + 0,50 × 12 = 18, dus het antwoord is 18 euro."
+        ],
+        "uh": "Bereken de prijs excl. btw van de detailhandel (inkoop 12 euro, opslag 50%).",
+        "ctx": "Een fabrikant verkoopt een product voor 10 euro aan de groothandel. De groothandel rekent 20% winstopslag en verkoopt aan de detailhandel. De detailhandel rekent 50% winstopslag op zijn inkoopprijs. Daarna komt de btw erbij. Een webwinkel van de fabrikant verkoopt hetzelfde product rechtstreeks voor 14 euro excl. btw."
+       },
+       {
+        "v": "De webshop vraagt 14 euro excl. btw. Hoeveel goedkoper is dit dan de winkel van 18 euro?",
+        "o": [
+         "4 euro",
+         "32 euro",
+         "12 euro",
+         "2 euro"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 4,
+        "u": "Plaats gaat over de weg van het product van producent naar consument. Hoe meer schakels, hoe meer winstopslagen er in de prijs zitten.",
+        "uo": [
+         "Klopt: 18 − 14 = 4, dus het antwoord is 4 euro. Dit is de juiste stap in de som.",
+         "Koos je 32 euro? Dan tel je op. Trek 14 van 18 af. Zo hoort het: 18 − 14 = 4.",
+         "Koos je 12 euro? Dan neem je de prijs van de groothandel. Trek 14 van 18 af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 2 euro? Dan neem je de helft. Trek 14 van 18 af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "De webshop vraagt 14 euro excl. btw. Hoeveel goedkoper is dit dan de winkel van 18 euro?",
+        "ctx": "Een fabrikant verkoopt een product voor 10 euro aan de groothandel. De groothandel rekent 20% winstopslag en verkoopt aan de detailhandel. De detailhandel rekent 50% winstopslag op zijn inkoopprijs. Daarna komt de btw erbij. Een webwinkel van de fabrikant verkoopt hetzelfde product rechtstreeks voor 14 euro excl. btw."
+       },
+       {
+        "v": "Wat is de prijs voor de klant in de winkel als de prijs 18 euro excl. 21% btw is?",
+        "o": [
+         "18 euro (verkeerde bewerking)",
+         "3,78 euro (eenheid vergeten)",
+         "21,78 euro",
+         "39,78 euro (andere stap)"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 4,
+        "u": "Plaats gaat over de weg van het product van producent naar consument. Hoe meer schakels, hoe meer winstopslagen er in de prijs zitten.",
+        "uo": [
+         "Koos je 18 euro (verkeerde bewerking)? Dan vergeet je de btw. De klant betaalt incl. btw. Zo hoort het: 18 × 1,21 = 21,78.",
+         "Koos je 3,78 euro (eenheid vergeten)? Dan neem je alleen de btw. De klant betaalt de hele prijs. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 18 × 1,21 = 21,78, dus het antwoord is 21,78 euro.",
+         "Koos je 39,78 euro (andere stap)? Dan tel je 21,78 en 18 op. 18 × 1,21 = 21,78. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat is de prijs voor de klant in de winkel als de prijs 18 euro excl. 21% btw is?",
+        "ctx": "Een fabrikant verkoopt een product voor 10 euro aan de groothandel. De groothandel rekent 20% winstopslag en verkoopt aan de detailhandel. De detailhandel rekent 50% winstopslag op zijn inkoopprijs. Daarna komt de btw erbij. Een webwinkel van de fabrikant verkoopt hetzelfde product rechtstreeks voor 14 euro excl. btw."
+       },
+       {
+        "v": "Waarom is een webwinkel in dit voorbeeld goedkoper voor de consument?",
+        "o": [
+         "omdat de fabrikant minder kwaliteit levert (verkeerde bewerking)",
+         "er vallen twee tussenschakels met winstopslag weg",
+         "omdat de btw wegvalt (eenheid vergeten)",
+         "omdat de webshop geen kosten heeft (andere stap)"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 1,
+        "u": "Plaats gaat over de weg van het product van producent naar consument. Hoe meer schakels, hoe meer winstopslagen er in de prijs zitten.",
+        "uo": [
+         "Koos je omdat de fabrikant minder kwaliteit levert (verkeerde bewerking)? Dan denk je aan het product. Het verschil zit in de opslagen. Zo hoort het: minder opslagen.",
+         "Klopt: minder opslagen, dus het antwoord is er vallen twee tussenschakels met winstopslag weg.",
+         "Koos je omdat de btw wegvalt (eenheid vergeten)? Dan denk je aan belasting. De btw geldt ook bij een webshop. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat de webshop geen kosten heeft (andere stap)? Dan denk je dat webshops gratis zijn. Het gaat om de marges van de tussenschakels."
+        ],
+        "uh": "Waarom is een webwinkel in dit voorbeeld goedkoper voor de consument?",
+        "ctx": "Een fabrikant verkoopt een product voor 10 euro aan de groothandel. De groothandel rekent 20% winstopslag en verkoopt aan de detailhandel. De detailhandel rekent 50% winstopslag op zijn inkoopprijs. Daarna komt de btw erbij. Een webwinkel van de fabrikant verkoopt hetzelfde product rechtstreeks voor 14 euro excl. btw."
+       },
+       {
+        "v": "Hoeveel contacten zijn nodig als elk van 4 fabrikanten met elk van 5 ketens contact heeft?",
+        "o": [
+         "9 (verkeerde bewerking)",
+         "4 (eenheid vergeten)",
+         "45 (andere stap)",
+         "20"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 2,
+        "u": "Plaats gaat over de weg van het product van producent naar consument. Hoe meer schakels, hoe meer winstopslagen er in de prijs zitten.",
+        "uo": [
+         "Koos je 9 (verkeerde bewerking)? Dan tel je 4 en 5 op. Vermenigvuldig. Zo hoort het: 4 × 5 = 20.",
+         "Koos je 4 (eenheid vergeten)? Dan neem je alleen de fabrikanten. Vermenigvuldig met 5. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 45 (andere stap)? Dan zet je de cijfers naast elkaar. Vermenigvuldig. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 4 × 5 = 20, dus het antwoord is 20. Dit is de juiste stap in de som."
+        ],
+        "uh": "Hoeveel contacten zijn nodig als elk van 4 fabrikanten met elk van 5 ketens contact heeft?",
+        "ctx": "Vier fabrikanten van snacks willen hun producten in vijf supermarktketens verkopen. Elke fabrikant kan met elke keten apart onderhandelen. Ze overwegen een groothandel in te schakelen die alle vier de producten bundelt en aan de vijf ketens levert."
+       },
+       {
+        "v": "Hoeveel contacten zijn nodig als alle fabrikanten en ketens via één groothandel werken?",
+        "o": [
+         "9",
+         "20",
+         "1",
+         "5"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 2,
+        "u": "Plaats gaat over de weg van het product van producent naar consument. Hoe meer schakels, hoe meer winstopslagen er in de prijs zitten.",
+        "uo": [
+         "Klopt: 4 + 5 = 9, dus het antwoord is 9. Dit is de juiste stap in de som.",
+         "Koos je 20? Dan neem je de directe contacten. Tel 4 en 5 op. Zo hoort het: 4 + 5 = 9.",
+         "Koos je 1? Dan neem je alleen de groothandel. Tel 4 en 5 op. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 5? Dan neem je alleen de ketens. Tel 4 en 5 op. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel contacten zijn nodig als alle fabrikanten en ketens via één groothandel werken?",
+        "ctx": "Vier fabrikanten van snacks willen hun producten in vijf supermarktketens verkopen. Elke fabrikant kan met elke keten apart onderhandelen. Ze overwegen een groothandel in te schakelen die alle vier de producten bundelt en aan de vijf ketens levert."
+       },
+       {
+        "v": "Welk voordeel levert de groothandel in dit voorbeeld op?",
+        "o": [
+         "geen winst voor de fabrikanten (verkeerde bewerking)",
+         "het verdwijnen van de detailhandel (eenheid vergeten)",
+         "minder contacten en minder transportbewegingen",
+         "automatisch een lagere prijs (andere stap)"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 2,
+        "u": "Plaats gaat over de weg van het product van producent naar consument. Hoe meer schakels, hoe meer winstopslagen er in de prijs zitten.",
+        "uo": [
+         "Koos je geen winst voor de fabrikanten (verkeerde bewerking)? Dan denk je aan het verdienmodel. De groothandel bundelt. Zo hoort het: de groothandel bundelt.",
+         "Koos je het verdwijnen van de detailhandel (eenheid vergeten)? Dan denk je aan een schakel die verdwijnt. De groothandel bundelt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: de groothandel bundelt, dus het antwoord is minder contacten en minder transportbewegingen.",
+         "Koos je automatisch een lagere prijs (andere stap)? Dan denk je aan prijsvoordeel. De groothandel bundelt, maar rekent ook een opslag."
+        ],
+        "uh": "Welk voordeel levert de groothandel in dit voorbeeld op?",
+        "ctx": "Vier fabrikanten van snacks willen hun producten in vijf supermarktketens verkopen. Elke fabrikant kan met elke keten apart onderhandelen. Ze overwegen een groothandel in te schakelen die alle vier de producten bundelt en aan de vijf ketens levert."
+       },
+       {
+        "v": "Een exclusief horloge wordt in een grote discountketen verkocht. Wat is het risico?",
+        "o": [
+         "de omzet daalt altijd",
+         "het exclusieve imago raakt beschadigd",
+         "het horloge wordt duurder",
+         "er zijn geen kopers meer"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 3,
+        "u": "Plaats gaat over de weg van het product van producent naar consument. Hoe meer schakels, hoe meer winstopslagen er in de prijs zitten.",
+        "uo": [
+         "Koos je de omzet daalt altijd? Dan denk je aan cijfers. Het gaat om het imago. Zo hoort het: distributie past bij het imago.",
+         "Klopt: distributie past bij het imago, dus het antwoord is het exclusieve imago raakt beschadigd.",
+         "Koos je het horloge wordt duurder? Dan denk je aan de prijs. Het gaat om het imago. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je er zijn geen kopers meer? Dan denk je aan afzet. Het gaat om het imago. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een exclusief horloge wordt in een grote discountketen verkocht. Wat is het risico?",
+        "ctx": "Bij intensieve distributie is een product op zo veel mogelijk verkooppunten te koop, zoals snoep en frisdrank. Bij selectieve distributie kiest de producent een beperkt aantal verkooppunten, bijvoorbeeld voor kleding of elektronica. Bij exclusieve distributie is er per gebied maar één verkooppunt, zoals bij luxe auto’s of dure horloges."
+       },
+       {
+        "v": "Een bakker verkoopt zelf in zijn winkel en via een supermarkt. Welke distributie combineert hij?",
+        "o": [
+         "alleen direct",
+         "alleen indirect",
+         "alleen exclusief",
+         "direct en indirect"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 1,
+        "u": "Plaats gaat over de weg van het product van producent naar consument. Hoe meer schakels, hoe meer winstopslagen er in de prijs zitten.",
+        "uo": [
+         "Koos je alleen direct? Dan denk je aan één kanaal. Een supermarkt is een tussenschakel. Zo hoort het: eigen winkel is direct, supermarkt is indirect.",
+         "Koos je alleen indirect? Dan denk je aan één kanaal. Een eigen winkel is direct. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je alleen exclusief? Dan denk je aan één punt. Hij gebruikt twee kanalen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: eigen winkel is direct, supermarkt is indirect."
+        ],
+        "uh": "Een bakker verkoopt zelf in zijn winkel en via een supermarkt. Welke distributie combineert hij?",
+        "ctx": "Bij directe distributie verkoopt de producent rechtstreeks aan de consument, bijvoorbeeld via een eigen webshop of winkel. Bij indirecte distributie lopen er tussenschakels tussen, zoals een groothandel en een detailhandel. Direct heeft geen tussenhandelsmarges en geeft direct klantcontact, maar de producent moet zelf voor opslag en transport zorgen."
+       }
+      ],
+      "oe": [
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een fabrikant van frisdrank wil zijn product in alle supermarkten, benzinestations en kiosken verkopen. Een fabrikant van luxe horloges verkoopt per stad via één juwelier. De directeur vraagt zich af welke distributiestrategie bij welk product past.",
+        "v": "Welke distributiestrategie gebruikt elke fabrikant?",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Frisdrank: intensieve distributie (1p). Luxe horloges: exclusieve distributie (1p). Intensief is zo veel mogelijk verkooppunten, exclusief is één punt per gebied (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een fabrikant verkoopt een product voor 10 euro aan een groothandel. De groothandel rekent 20% opslag, de detailhandel 50% opslag op zijn inkoopprijs. Daarna komt 21% btw bovenop de prijs van de detailhandel.",
+        "v": "Bereken de prijs voor de klant.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Groothandel 10 + 2 = 12 euro (1p). Detailhandel 12 + 6 = 18 euro excl. btw (1p). Incl. btw 18 × 1,21 = 21,78 euro (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een fabrikant verkoopt via een eigen webshop rechtstreeks aan de consument voor 14 euro excl. btw. Een winkel verkoopt hetzelfde product via een groothandel voor 18 euro excl. btw. De klant vraagt hoe dat verschil komt.",
+        "v": "Leg het prijsverschil uit.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Bij de winkel zijn er twee tussenschakels (1p). Elke schakel rekent een winstopslag (1p). De webshop heeft geen tussenhandelsmarge, maar de fabrikant regelt zelf transport en opslag (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Vier fabrikanten van snacks willen verkopen aan vijf supermarktketens. Elke fabrikant onderhandelt met elke keten apart. Ze overwegen een groothandel in te schakelen die alle producten bundelt.",
+        "v": "Bereken het aantal contacten zonder en met groothandel.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Zonder groothandel 4 × 5 = 20 (1p). Met groothandel 4 + 5 = 9 (1p). De groothandel bundelt en verlaagt het aantal contacten (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een merk van kleding wil niet in alle winkels verkocht worden, maar kiest zijn verkooppunten zorgvuldig uit zodat ze bij het imago passen. Een leerling vraagt wat voor strategie dat is en waarom.",
+        "v": "Welke strategie is dit en waarom?",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Selectieve distributie (1p). Beperkt aantal verkooppunten (1p). Beschermt het imago en de kwaliteit (1p)."
+       }
+      ]
+     },
+     {
       "id": "D6",
       "lo": "be.D.6",
       "gs": 2,

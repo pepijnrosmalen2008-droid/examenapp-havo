@@ -4117,6 +4117,27 @@ var VAKKEN = [
       "hasSam": true
      },
      {
+      "id": "D5",
+      "lo": "be.D.5",
+      "gs": 2,
+      "naam": "Plaats: distributiekanalen en de bedrijfskolom",
+      "beschrijving": "Je beschrijft de bedrijfskolom, onderscheidt directe en indirecte distributie, kiest een distributiestrategie (intensief, selectief, exclusief) en berekent de prijsopbouw in een distributiekanaal.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Bedrijfskolom en distributiekanaal",
+       "Directe en indirecte distributie",
+       "Functies van de tussenhandel",
+       "Distributiestrategie",
+       "Prijsopbouw in het kanaal"
+      ],
+      "nSv": 26,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
+     },
+     {
       "id": "D6",
       "lo": "be.D.6",
       "gs": 2,
