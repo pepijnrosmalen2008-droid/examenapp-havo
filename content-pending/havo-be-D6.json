@@ -1,0 +1,640 @@
+{
+ "id": "D6",
+ "lo": "be.D.6",
+ "gs": 2,
+ "naam": "Promotie: reclame, sales promotion, public relations en personal selling",
+ "beschrijving": "Je onderscheidt de onderdelen van de promotiemix, beschrijft het AIDA-model, kiest een passend promotiemiddel en berekent een promotiebudget, een korting en het effect van een campagne.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Doelen van promotie",
+  "Onderdelen van de promotiemix",
+  "Het AIDA-model",
+  "Korting en promotiebudget berekenen",
+  "Effect van een campagne beoordelen"
+ ],
+ "sam": "Promotie is communicatie met de doelgroep met als doelen informeren, overtuigen en herinneren. De promotiemix bestaat uit reclame, sales promotion, public relations en personal selling. Het AIDA-model beschrijft de stappen Attention, Interest, Desire en Action. Het promotiebudget is vaak een percentage van de omzet; het effect van een campagne vergelijk je met de kosten.",
+ "begrippen": [
+  {
+   "t": "Promotie",
+   "d": "De vierde P: communicatie met de doelgroep."
+  },
+  {
+   "t": "Reclame",
+   "d": "Betaalde boodschap via media."
+  },
+  {
+   "t": "Sales promotion",
+   "d": "Acties op korte termijn, zoals korting."
+  },
+  {
+   "t": "Public relations",
+   "d": "Onbetaalde, redactionele aandacht en goede relaties."
+  },
+  {
+   "t": "Personal selling",
+   "d": "Persoonlijk verkoopgesprek."
+  },
+  {
+   "t": "Sponsoring",
+   "d": "Een organisatie of evenement steunen in ruil voor naamsbekendheid."
+  },
+  {
+   "t": "Direct marketing",
+   "d": "Rechtstreeks de klant benaderen, bijvoorbeeld per mail."
+  },
+  {
+   "t": "Promotiemix",
+   "d": "De combinatie van promotiemiddelen."
+  },
+  {
+   "t": "AIDA-model",
+   "d": "Attention, Interest, Desire, Action."
+  },
+  {
+   "t": "Promotiebudget",
+   "d": "Het bedrag voor promotie, vaak een percentage van de omzet."
+  },
+  {
+   "t": "Korting",
+   "d": "Een verlaging van de prijs."
+  },
+  {
+   "t": "Doelgroep",
+   "d": "Het segment waarop de promotie is gericht."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Welke P van de marketingmix gaat over communicatie met de klant?",
+   "o": [
+    "prijs (verkeerde bewerking)",
+    "promotie",
+    "plaats (eenheid vergeten)",
+    "product (andere stap)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Promotie bestaat uit reclame, sales promotion, public relations en personal selling. Reclame en sales promotion zijn betaald, public relations is onbetaalde publiciteit.",
+   "uo": [
+    "Koos je prijs (verkeerde bewerking)? Dan denk je aan het bedrag. Communicatie is promotie. Zo hoort het: promotie is communicatie.",
+    "Klopt: promotie is communicatie, dus het antwoord is promotie.",
+    "Koos je plaats (eenheid vergeten)? Dan denk je aan distributie. Communicatie is promotie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je product (andere stap)? Dan denk je aan het aanbod. Communicatie is promotie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke P van de marketingmix gaat over communicatie met de klant?"
+  },
+  {
+   "v": "Welke drie doelen kan promotie hebben?",
+   "o": [
+    "kopen, verkopen en ruilen (verkeerde bewerking)",
+    "produceren, opslaan en verzenden (eenheid vergeten)",
+    "plannen, organiseren en controleren (andere stap)",
+    "informeren, overtuigen en herinneren"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Promotie bestaat uit reclame, sales promotion, public relations en personal selling. Reclame en sales promotion zijn betaald, public relations is onbetaalde publiciteit.",
+   "uo": [
+    "Koos je kopen, verkopen en ruilen (verkeerde bewerking)? Dan denk je aan transacties. De doelen zijn informeren, overtuigen en herinneren. Zo hoort het: dit zijn de drie doelen.",
+    "Koos je produceren, opslaan en verzenden (eenheid vergeten)? Dan denk je aan logistiek. De doelen zijn informeren, overtuigen en herinneren.",
+    "Koos je plannen, organiseren en controleren (andere stap)? Dan denk je aan management. De doelen zijn informeren, overtuigen en herinneren.",
+    "Klopt: dit zijn de drie doelen, dus het antwoord is informeren, overtuigen en herinneren."
+   ],
+   "uh": "Welke drie doelen kan promotie hebben?"
+  },
+  {
+   "v": "Welk promotiemiddel is betaalde communicatie via media zoals tv en radio?",
+   "o": [
+    "reclame",
+    "public relations",
+    "personal selling",
+    "sales promotion"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Promotie bestaat uit reclame, sales promotion, public relations en personal selling. Reclame en sales promotion zijn betaald, public relations is onbetaalde publiciteit.",
+   "uo": [
+    "Klopt: reclame is betaald, dus het antwoord is reclame.",
+    "Koos je public relations? Dan denk je aan onbetaalde aandacht. Betaalde media is reclame. Zo hoort het: reclame is betaald.",
+    "Koos je personal selling? Dan denk je aan persoonlijk contact. Betaalde media is reclame. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je sales promotion? Dan denk je aan acties. Betaalde media is reclame. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk promotiemiddel is betaalde communicatie via media zoals tv en radio?"
+  },
+  {
+   "v": "Welk promotiemiddel gaat over onbetaalde aandacht in de media?",
+   "o": [
+    "reclame (verkeerde bewerking)",
+    "sales promotion (eenheid vergeten)",
+    "public relations",
+    "sponsoring (andere stap)"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 1,
+   "u": "Promotie bestaat uit reclame, sales promotion, public relations en personal selling. Reclame en sales promotion zijn betaald, public relations is onbetaalde publiciteit.",
+   "uo": [
+    "Koos je reclame (verkeerde bewerking)? Dan denk je aan betaalde media. Onbetaalde aandacht is PR. Zo hoort het: redactionele aandacht is niet betaald.",
+    "Koos je sales promotion (eenheid vergeten)? Dan denk je aan acties. Onbetaalde aandacht is PR. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: redactionele aandacht is niet betaald, dus het antwoord is public relations.",
+    "Koos je sponsoring (andere stap)? Dan denk je aan betaalde steun. Onbetaalde aandacht is PR. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk promotiemiddel gaat over onbetaalde aandacht in de media?"
+  },
+  {
+   "v": "Een winkelier geeft een klant persoonlijk advies en overtuigt hem. Welk middel is dit?",
+   "o": [
+    "reclame (verkeerde bewerking)",
+    "personal selling",
+    "public relations (eenheid vergeten)",
+    "sales promotion (andere stap)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 1,
+   "u": "Promotie bestaat uit reclame, sales promotion, public relations en personal selling. Reclame en sales promotion zijn betaald, public relations is onbetaalde publiciteit.",
+   "uo": [
+    "Koos je reclame (verkeerde bewerking)? Dan denk je aan massamedia. Een persoonlijk gesprek is personal selling. Zo hoort het: persoonlijk verkoopgesprek.",
+    "Klopt: persoonlijk verkoopgesprek, dus het antwoord is personal selling.",
+    "Koos je public relations (eenheid vergeten)? Dan denk je aan publiciteit. Een persoonlijk gesprek is personal selling. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je sales promotion (andere stap)? Dan denk je aan acties. Een persoonlijk gesprek is personal selling. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een winkelier geeft een klant persoonlijk advies en overtuigt hem. Welk middel is dit?"
+  },
+  {
+   "v": "Waar staan de letters AIDA voor?",
+   "o": [
+    "Advertising, Interest, Distribution, Action",
+    "Attention, Idea, Delivery, Advice",
+    "Analysis, Interest, Design, Action",
+    "Attention, Interest, Desire, Action"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 2,
+   "u": "Promotie bestaat uit reclame, sales promotion, public relations en personal selling. Reclame en sales promotion zijn betaald, public relations is onbetaalde publiciteit.",
+   "uo": [
+    "Koos je Advertising, Interest, Distribution, Action? Dan herken je alleen de I en de A van Interest en Action. Een advertentie of distributie zit niet in het model.",
+    "Koos je Attention, Idea, Delivery, Advice? Dan kloppen alleen de eerste letters. Het model volgt de klant: Attention, Interest, Desire, Action.",
+    "Koos je Analysis, Interest, Design, Action? Dan is de A en D anders. Het model beschrijft stappen van de klant, geen onderzoek en ontwerp.",
+    "Klopt: dit zijn de vier stappen, dus het antwoord is Attention, Interest, Desire, Action."
+   ],
+   "uh": "Waar staan de letters AIDA voor?"
+  },
+  {
+   "v": "Welke stap van AIDA is het laatst?",
+   "o": [
+    "Action: tot aankoop aanzetten",
+    "Attention: aandacht trekken (verkeerde bewerking)",
+    "Interest: interesse wekken (eenheid vergeten)",
+    "Desire: verlangen opwekken (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 2,
+   "u": "Promotie bestaat uit reclame, sales promotion, public relations en personal selling. Reclame en sales promotion zijn betaald, public relations is onbetaalde publiciteit.",
+   "uo": [
+    "Klopt: dit is de aankoop, dus het antwoord is Action: tot aankoop aanzetten.",
+    "Koos je Attention: aandacht trekken (verkeerde bewerking)? Dan dit is de eerste stap. De laatste is Action. Zo hoort het: dit is de aankoop.",
+    "Koos je Interest: interesse wekken (eenheid vergeten)? Dan dit is de tweede stap. De laatste is Action. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je Desire: verlangen opwekken (andere stap)? Dan dit is de derde stap. De laatste is Action. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke stap van AIDA is het laatst?"
+  },
+  {
+   "v": "Een supermarkt geeft een week 1+1 gratis op chips. Welk promotiemiddel is dit?",
+   "o": [
+    "reclame",
+    "public relations",
+    "sales promotion",
+    "personal selling"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 1,
+   "u": "Promotie bestaat uit reclame, sales promotion, public relations en personal selling. Reclame en sales promotion zijn betaald, public relations is onbetaalde publiciteit.",
+   "uo": [
+    "Koos je reclame? Dan denk je aan een advertentie. Een prijsactie is sales promotion. Zo hoort het: een actie op korte termijn.",
+    "Koos je public relations? Dan denk je aan onbetaalde aandacht. Een prijsactie is sales promotion. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: een actie op korte termijn, dus het antwoord is sales promotion.",
+    "Koos je personal selling? Dan denk je aan een persoonlijk gesprek. Een prijsactie is sales promotion. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een supermarkt geeft een week 1+1 gratis op chips. Welk promotiemiddel is dit?",
+   "ctx": "De promotiemix bestaat uit reclame (betaalde boodschap via media zoals tv, radio, social media en posters), sales promotion (acties op korte termijn, zoals korting, 1+1 gratis en proefmonsters), public relations (onbetaalde, redactionele aandacht via persberichten en goede relaties) en personal selling (een persoonlijk verkoopgesprek). Ook sponsoring en direct marketing horen erbij."
+  },
+  {
+   "v": "Een bedrijf stuurt een persbericht over een nieuwe fabriek en komt zo in de krant. Welk middel is dit?",
+   "o": [
+    "reclame (verkeerde bewerking)",
+    "public relations",
+    "sales promotion (eenheid vergeten)",
+    "personal selling (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Promotie bestaat uit reclame, sales promotion, public relations en personal selling. Reclame en sales promotion zijn betaald, public relations is onbetaalde publiciteit.",
+   "uo": [
+    "Koos je reclame (verkeerde bewerking)? Dan denk je aan een betaalde advertentie. Een persbericht is PR. Zo hoort het: onbetaalde publiciteit.",
+    "Klopt: onbetaalde publiciteit, dus het antwoord is public relations.",
+    "Koos je sales promotion (eenheid vergeten)? Dan denk je aan acties. Een persbericht is PR. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je personal selling (andere stap)? Dan denk je aan verkopers. Een persbericht is PR. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een bedrijf stuurt een persbericht over een nieuwe fabriek en komt zo in de krant. Welk middel is dit?",
+   "ctx": "De promotiemix bestaat uit reclame (betaalde boodschap via media zoals tv, radio, social media en posters), sales promotion (acties op korte termijn, zoals korting, 1+1 gratis en proefmonsters), public relations (onbetaalde, redactionele aandacht via persberichten en goede relaties) en personal selling (een persoonlijk verkoopgesprek). Ook sponsoring en direct marketing horen erbij."
+  },
+  {
+   "v": "Wat is een voordeel van personal selling?",
+   "o": [
+    "het bereikt de meeste mensen tegelijk (verkeerde bewerking)",
+    "het is het goedkoopste middel (eenheid vergeten)",
+    "het is altijd onbetaald (andere stap)",
+    "de verkoper kan inspelen op vragen en bezwaren van de klant"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Promotie bestaat uit reclame, sales promotion, public relations en personal selling. Reclame en sales promotion zijn betaald, public relations is onbetaalde publiciteit.",
+   "uo": [
+    "Koos je het bereikt de meeste mensen tegelijk (verkeerde bewerking)? Dan denk je aan reclame. Personal selling bereikt per keer één klant. Zo hoort het: persoonlijk contact.",
+    "Koos je het is het goedkoopste middel (eenheid vergeten)? Dan denk je aan prijs. Personal selling kost per contact veel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het is altijd onbetaald (andere stap)? Dan denk je aan PR. Personal selling kost tijd en geld. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: persoonlijk contact, dus het antwoord is de verkoper kan inspelen op vragen en bezwaren van de klant."
+   ],
+   "uh": "Wat is een voordeel van personal selling?",
+   "ctx": "De promotiemix bestaat uit reclame (betaalde boodschap via media zoals tv, radio, social media en posters), sales promotion (acties op korte termijn, zoals korting, 1+1 gratis en proefmonsters), public relations (onbetaalde, redactionele aandacht via persberichten en goede relaties) en personal selling (een persoonlijk verkoopgesprek). Ook sponsoring en direct marketing horen erbij."
+  },
+  {
+   "v": "Een nieuw product moet eerst bekend worden. Welk promotiedoel past?",
+   "o": [
+    "informeren",
+    "herinneren (verkeerde bewerking)",
+    "overtuigen (eenheid vergeten)",
+    "beperken (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 0,
+   "u": "Promotie bestaat uit reclame, sales promotion, public relations en personal selling. Reclame en sales promotion zijn betaald, public relations is onbetaalde publiciteit.",
+   "uo": [
+    "Klopt: een nieuw product is onbekend, dus het antwoord is informeren.",
+    "Koos je herinneren (verkeerde bewerking)? Dan denk je aan een bekend product. Bij een nieuw product past informeren. Zo hoort het: een nieuw product is onbekend.",
+    "Koos je overtuigen (eenheid vergeten)? Dan denk je aan twijfelaars. Bij een nieuw product past informeren. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je beperken (andere stap)? Dan denk je dat promotie moet afnemen. Bij een nieuw product past informeren. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een nieuw product moet eerst bekend worden. Welk promotiedoel past?",
+   "ctx": "Promotie is de vierde P van de marketingmix en gaat over communicatie met de doelgroep. De doelen zijn informeren (het product bekend maken), overtuigen (de klant laten kiezen) en herinneren (het product in beeld houden). Welk doel past, hangt af van de fase van het product en de doelgroep."
+  },
+  {
+   "v": "Een bekend merk wil dat klanten het blijven kopen. Welk promotiedoel past?",
+   "o": [
+    "informeren",
+    "een introductie",
+    "herinneren",
+    "stoppen met promotie"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Promotie bestaat uit reclame, sales promotion, public relations en personal selling. Reclame en sales promotion zijn betaald, public relations is onbetaalde publiciteit.",
+   "uo": [
+    "Koos je informeren? Dan denk je aan een nieuw product. Bij een bekend merk past herinneren. Zo hoort het: houd het product in beeld.",
+    "Koos je een introductie? Dan denk je aan een lancering. Bij een bekend merk past herinneren. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: houd het product in beeld, dus het antwoord is herinneren.",
+    "Koos je stoppen met promotie? Dan denk je dat een merk zonder promotie kan. Bij een bekend merk past herinneren. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een bekend merk wil dat klanten het blijven kopen. Welk promotiedoel past?",
+   "ctx": "Promotie is de vierde P van de marketingmix en gaat over communicatie met de doelgroep. De doelen zijn informeren (het product bekend maken), overtuigen (de klant laten kiezen) en herinneren (het product in beeld houden). Welk doel past, hangt af van de fase van het product en de doelgroep."
+  },
+  {
+   "v": "Een advertentie valt op en trekt de blik. Welke AIDA-stap is bereikt?",
+   "o": [
+    "Interest (verkeerde bewerking)",
+    "Attention",
+    "Desire (eenheid vergeten)",
+    "Action (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Promotie bestaat uit reclame, sales promotion, public relations en personal selling. Reclame en sales promotion zijn betaald, public relations is onbetaalde publiciteit.",
+   "uo": [
+    "Koos je Interest (verkeerde bewerking)? Dan denk je aan een tweede stap. Opvallen is Attention. Zo hoort het: aandacht is de eerste stap.",
+    "Klopt: aandacht is de eerste stap, dus het antwoord is Attention.",
+    "Koos je Desire (eenheid vergeten)? Dan denk je aan een derde stap. Opvallen is Attention. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je Action (andere stap)? Dan denk je aan de aankoop. Opvallen is Attention. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een advertentie valt op en trekt de blik. Welke AIDA-stap is bereikt?",
+   "ctx": "Het AIDA-model beschrijft de stappen van de klant: Attention (aandacht trekken), Interest (interesse wekken), Desire (verlangen opwekken) en Action (tot aankoop aanzetten). Een goede promotieboodschap leidt de klant langs deze vier stappen."
+  },
+  {
+   "v": "Een klant wil het product nu echt hebben. Welke AIDA-stap is bereikt?",
+   "o": [
+    "Attention",
+    "Interest",
+    "Action",
+    "Desire"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 2,
+   "u": "Promotie bestaat uit reclame, sales promotion, public relations en personal selling. Reclame en sales promotion zijn betaald, public relations is onbetaalde publiciteit.",
+   "uo": [
+    "Koos je Attention? Dan denk je aan de eerste stap. Willen hebben is Desire. Zo hoort het: verlangen is de derde stap.",
+    "Koos je Interest? Dan denk je aan de tweede stap. Willen hebben is Desire. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je Action? Dan denk je aan de aankoop. Willen hebben is Desire. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: verlangen is de derde stap, dus het antwoord is Desire."
+   ],
+   "uh": "Een klant wil het product nu echt hebben. Welke AIDA-stap is bereikt?",
+   "ctx": "Het AIDA-model beschrijft de stappen van de klant: Attention (aandacht trekken), Interest (interesse wekken), Desire (verlangen opwekken) en Action (tot aankoop aanzetten). Een goede promotieboodschap leidt de klant langs deze vier stappen."
+  },
+  {
+   "v": "Een korting van 20% op een prijs van 25 euro. Wat is de nieuwe prijs?",
+   "o": [
+    "20 euro",
+    "5 euro",
+    "30 euro",
+    "24,80 euro"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 3,
+   "u": "Promotie bestaat uit reclame, sales promotion, public relations en personal selling. Reclame en sales promotion zijn betaald, public relations is onbetaalde publiciteit.",
+   "uo": [
+    "Klopt: 25 × 0,80 = 20, dus het antwoord is 20 euro. Dit is de juiste stap in de som.",
+    "Koos je 5 euro? Dan neem je alleen de korting. Trek de korting van de prijs af. Zo hoort het: 25 × 0,80 = 20.",
+    "Koos je 30 euro? Dan tel je op. Trek de korting af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 24,80 euro? Dan trek je 0,20 af. 20% van 25 is 5. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een korting van 20% op een prijs van 25 euro. Wat is de nieuwe prijs?",
+   "ctx": "Een organisatie bepaalt vaak een promotiebudget als percentage van de omzet. Bij een verwachte omzet van 3 miljoen euro en 2% promotiebudget is dat 60 000 euro. Een korting van 20% op een prijs van 25 euro geeft 25 × 0,80 = 20 euro. Bij 1+1 gratis betaalt de klant voor twee stuks de prijs van één stuk, dus 50% korting per stuk."
+  },
+  {
+   "v": "Wat is een promotiebudget van 2% bij een verwachte omzet van 3 miljoen euro?",
+   "o": [
+    "6 000 euro",
+    "600 000 euro",
+    "60 000 euro",
+    "150 000 euro"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 3,
+   "u": "Promotie bestaat uit reclame, sales promotion, public relations en personal selling. Reclame en sales promotion zijn betaald, public relations is onbetaalde publiciteit.",
+   "uo": [
+    "Koos je 6 000 euro? Dan laat je een nul weg. 2% van 3 miljoen is 60 000. Zo hoort het: 0,02 × 3 000 000 = 60 000.",
+    "Koos je 600 000 euro? Dan voeg je een nul toe. 2% van 3 miljoen is 60 000. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 0,02 × 3 000 000 = 60 000, dus het antwoord is 60 000 euro.",
+    "Koos je 150 000 euro? Dan deel je door 2%. Neem 2% van de omzet. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat is een promotiebudget van 2% bij een verwachte omzet van 3 miljoen euro?",
+   "ctx": "Een organisatie bepaalt vaak een promotiebudget als percentage van de omzet. Bij een verwachte omzet van 3 miljoen euro en 2% promotiebudget is dat 60 000 euro. Een korting van 20% op een prijs van 25 euro geeft 25 × 0,80 = 20 euro. Bij 1+1 gratis betaalt de klant voor twee stuks de prijs van één stuk, dus 50% korting per stuk."
+  },
+  {
+   "v": "Hoeveel extra omzet geeft de openingsweek (140 000 tegenover normaal 100 000)?",
+   "o": [
+    "240 000 euro",
+    "40 000 euro",
+    "4 000 euro",
+    "140 000 euro"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Promotie bestaat uit reclame, sales promotion, public relations en personal selling. Reclame en sales promotion zijn betaald, public relations is onbetaalde publiciteit.",
+   "uo": [
+    "Koos je 240 000 euro? Dan tel je op. Trek de normale omzet af. Zo hoort het: 140 000 − 100 000 = 40 000.",
+    "Klopt: 140 000 − 100 000 = 40 000, dus het antwoord is 40 000 euro.",
+    "Koos je 4 000 euro? Dan laat je een nul weg. Het verschil is 40 000. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 140 000 euro? Dan neem je de totale omzet. Gevraagd is het extra. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel extra omzet geeft de openingsweek (140 000 tegenover normaal 100 000)?",
+   "ctx": "Een sportwinkel start een campagne met een advertentie in de krant, een persbericht over een nieuwe opening en 20% korting in de openingsweek. De winkel heeft een normale omzet van 100 000 euro per week. In de openingsweek (week 3) is dat 140 000, in week 4 is het 160 000 en in week 5 zakt de omzet naar 120 000 euro. Daarna is het weer 100 000 euro. De campagne kost 20 000 euro."
+  },
+  {
+   "v": "In welke week gaf de campagne de hoogste omzet?",
+   "o": [
+    "week 3 met 140 000 euro (verkeerde bewerking)",
+    "week 5 met 120 000 euro (eenheid vergeten)",
+    "week 2 met 100 000 euro (andere stap)",
+    "week 4 met 160 000 euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Promotie bestaat uit reclame, sales promotion, public relations en personal selling. Reclame en sales promotion zijn betaald, public relations is onbetaalde publiciteit.",
+   "uo": [
+    "Koos je week 3 met 140 000 euro (verkeerde bewerking)? Dan neem je de openingsweek. Week 4 heeft een hogere omzet. Zo hoort het: de omzet piekt in week 4.",
+    "Koos je week 5 met 120 000 euro (eenheid vergeten)? Dan neem je een week waarin de omzet al daalt. Week 4 is hoger. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je week 2 met 100 000 euro (andere stap)? Dan neem je de normale omzet. De campagne begon in week 3. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: de omzet piekt in week 4, dus het antwoord is week 4 met 160 000 euro."
+   ],
+   "uh": "In welke week gaf de campagne de hoogste omzet?",
+   "ctx": "Een sportwinkel start een campagne met een advertentie in de krant, een persbericht over een nieuwe opening en 20% korting in de openingsweek. De winkel heeft een normale omzet van 100 000 euro per week. In de openingsweek (week 3) is dat 140 000, in week 4 is het 160 000 en in week 5 zakt de omzet naar 120 000 euro. Daarna is het weer 100 000 euro. De campagne kost 20 000 euro."
+  },
+  {
+   "v": "Drie weken: 140 000, 160 000 en 120 000 (normaal 100 000). Hoeveel extra omzet in totaal?",
+   "o": [
+    "120 000 euro",
+    "420 000 euro (verkeerde bewerking)",
+    "60 000 euro (eenheid vergeten)",
+    "100 000 euro (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Promotie bestaat uit reclame, sales promotion, public relations en personal selling. Reclame en sales promotion zijn betaald, public relations is onbetaalde publiciteit.",
+   "uo": [
+    "Klopt: 40 000 + 60 000 + 20 000 = 120 000, dus het antwoord is 120 000 euro.",
+    "Koos je 420 000 euro (verkeerde bewerking)? Dan neem je de totale omzet. Trek de normale omzet af. Zo hoort het: 40 000 + 60 000 + 20 000 = 120 000.",
+    "Koos je 60 000 euro (eenheid vergeten)? Dan neem je alleen week 2. Tel alle weken op. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 100 000 euro (andere stap)? Dan neem je de normale omzet. Tel het extra op. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Drie weken: 140 000, 160 000 en 120 000 (normaal 100 000). Hoeveel extra omzet in totaal?",
+   "ctx": "Een sportwinkel start een campagne met een advertentie in de krant, een persbericht over een nieuwe opening en 20% korting in de openingsweek. De winkel heeft een normale omzet van 100 000 euro per week. In de openingsweek (week 3) is dat 140 000, in week 4 is het 160 000 en in week 5 zakt de omzet naar 120 000 euro. Daarna is het weer 100 000 euro. De campagne kost 20 000 euro."
+  },
+  {
+   "v": "De campagne kost 20 000 euro en geeft 120 000 euro extra omzet. Wat is de verhouding extra omzet : kosten?",
+   "o": [
+    "1 : 6",
+    "100 : 1",
+    "6 : 1",
+    "2 : 1"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Promotie bestaat uit reclame, sales promotion, public relations en personal selling. Reclame en sales promotion zijn betaald, public relations is onbetaalde publiciteit.",
+   "uo": [
+    "Koos je 1 : 6? Dan draai je de verhouding om. De omzet is groter dan de kosten. Zo hoort het: 120 000 : 20 000 = 6.",
+    "Koos je 100 : 1? Dan neem je de normale omzet. Deel de extra omzet door de kosten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 120 000 : 20 000 = 6, dus het antwoord is 6 : 1.",
+    "Koos je 2 : 1? Dan tel je verkeerd. Deel 120 000 door 20 000. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "De campagne kost 20 000 euro en geeft 120 000 euro extra omzet. Wat is de verhouding extra omzet : kosten?",
+   "ctx": "Een sportwinkel start een campagne met een advertentie in de krant, een persbericht over een nieuwe opening en 20% korting in de openingsweek. De winkel heeft een normale omzet van 100 000 euro per week. In de openingsweek (week 3) is dat 140 000, in week 4 is het 160 000 en in week 5 zakt de omzet naar 120 000 euro. Daarna is het weer 100 000 euro. De campagne kost 20 000 euro."
+  },
+  {
+   "v": "Het merk deelt op een festival gratis proefmonsters uit. Welk middel is dit?",
+   "o": [
+    "public relations",
+    "sales promotion",
+    "personal selling",
+    "reclame op tv"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "Promotie bestaat uit reclame, sales promotion, public relations en personal selling. Reclame en sales promotion zijn betaald, public relations is onbetaalde publiciteit.",
+   "uo": [
+    "Koos je public relations? Dan denk je aan persberichten. Proefmonsters zijn sales promotion. Zo hoort het: proefmonsters zijn een actie.",
+    "Klopt: proefmonsters zijn een actie, dus het antwoord is sales promotion.",
+    "Koos je personal selling? Dan denk je aan adviesgesprekken. Proefmonsters zijn sales promotion. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je reclame op tv? Dan denk je aan een betaalde advertentie. Proefmonsters zijn sales promotion. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Het merk deelt op een festival gratis proefmonsters uit. Welk middel is dit?",
+   "ctx": "Een kledingmerk wil jongeren bereiken. Het twijfelt tussen een advertentie op social media, een stand op een festival met proefmonsters, een persbericht over een duurzame collectie en persoonlijke adviesgesprekken in de winkel."
+  },
+  {
+   "v": "Waarom is het resultaat van het persbericht over de duurzame collectie onzeker?",
+   "o": [
+    "de pers moet de tekst altijd plaatsen (verkeerde bewerking)",
+    "het bericht is een betaalde advertentie (eenheid vergeten)",
+    "het merk bepaalt de inhoud van het artikel (andere stap)",
+    "de redactie beslist zelf of zij erover schrijft"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Promotie bestaat uit reclame, sales promotion, public relations en personal selling. Reclame en sales promotion zijn betaald, public relations is onbetaalde publiciteit.",
+   "uo": [
+    "Koos je de pers moet de tekst altijd plaatsen (verkeerde bewerking)? Dan denk je dat plaatsing verplicht is. De redactie beslist zelf. Zo hoort het: PR is onbetaald en niet te sturen.",
+    "Koos je het bericht is een betaalde advertentie (eenheid vergeten)? Dan denk je aan reclame. Een persbericht is onbetaalde PR. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het merk bepaalt de inhoud van het artikel (andere stap)? Dan denk je dat het merk de pen voert. De redactie bepaalt de inhoud.",
+    "Klopt: PR is onbetaald en niet te sturen, dus het antwoord is de redactie beslist zelf of zij erover schrijft."
+   ],
+   "uh": "Waarom is het resultaat van het persbericht over de duurzame collectie onzeker?",
+   "ctx": "Een kledingmerk wil jongeren bereiken. Het twijfelt tussen een advertentie op social media, een stand op een festival met proefmonsters, een persbericht over een duurzame collectie en persoonlijke adviesgesprekken in de winkel."
+  },
+  {
+   "v": "Waarom kiest het merk social media om jongeren te bereiken?",
+   "o": [
+    "jongeren zijn daar veel actief en worden efficiënt bereikt",
+    "omdat social media het goedkoopste is voor iedereen (verkeerde bewerking)",
+    "omdat PR nooit werkt (eenheid vergeten)",
+    "omdat de wet dat voorschrijft (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 1,
+   "u": "Promotie bestaat uit reclame, sales promotion, public relations en personal selling. Reclame en sales promotion zijn betaald, public relations is onbetaalde publiciteit.",
+   "uo": [
+    "Klopt: het medium past bij de doelgroep, dus het antwoord is jongeren zijn daar veel actief en worden efficiënt bereikt.",
+    "Koos je omdat social media het goedkoopste is voor iedereen (verkeerde bewerking)? Dan denk je aan een algemeen voordeel. Het gaat om de doelgroep.",
+    "Koos je omdat PR nooit werkt (eenheid vergeten)? Dan denk je dat PR nutteloos is. Het gaat om de doelgroep. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de wet dat voorschrijft (andere stap)? Dan denk je aan regelgeving. Het gaat om de doelgroep. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom kiest het merk social media om jongeren te bereiken?",
+   "ctx": "Een kledingmerk wil jongeren bereiken. Het twijfelt tussen een advertentie op social media, een stand op een festival met proefmonsters, een persbericht over een duurzame collectie en persoonlijke adviesgesprekken in de winkel."
+  },
+  {
+   "v": "Een advertentie met een duidelijke actieknop wil de klant direct laten kopen. Welke stap richt zich hierop?",
+   "o": [
+    "Attention",
+    "Interest",
+    "Action",
+    "Desire"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 2,
+   "u": "Promotie bestaat uit reclame, sales promotion, public relations en personal selling. Reclame en sales promotion zijn betaald, public relations is onbetaalde publiciteit.",
+   "uo": [
+    "Koos je Attention? Dan denk je aan opvallen. Een actieknop richt zich op Action. Zo hoort het: een oproep tot aankoop.",
+    "Koos je Interest? Dan denk je aan nieuwsgierigheid. Een actieknop richt zich op Action. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: een oproep tot aankoop, dus het antwoord is Action.",
+    "Koos je Desire? Dan denk je aan willen. Een actieknop richt zich op Action. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een advertentie met een duidelijke actieknop wil de klant direct laten kopen. Welke stap richt zich hierop?",
+   "ctx": "Het AIDA-model beschrijft de stappen van de klant: Attention (aandacht trekken), Interest (interesse wekken), Desire (verlangen opwekken) en Action (tot aankoop aanzetten). Een goede promotieboodschap leidt de klant langs deze vier stappen."
+  },
+  {
+   "v": "Bij 1+1 gratis betaal je voor twee stuks de prijs van één. Welke korting per stuk is dat?",
+   "o": [
+    "100%",
+    "50%",
+    "25%",
+    "10%"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Promotie bestaat uit reclame, sales promotion, public relations en personal selling. Reclame en sales promotion zijn betaald, public relations is onbetaalde publiciteit.",
+   "uo": [
+    "Koos je 100%? Dan denk je dat alles gratis is. Je betaalt voor één. Zo hoort het: je betaalt de helft per stuk.",
+    "Klopt: je betaalt de helft per stuk, dus het antwoord is 50%.",
+    "Koos je 25%? Dan denk je aan een kwart. Je betaalt de helft per stuk. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 10%? Dan denk je aan een kleine korting. Je betaalt de helft per stuk. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bij 1+1 gratis betaal je voor twee stuks de prijs van één. Welke korting per stuk is dat?",
+   "ctx": "Een organisatie bepaalt vaak een promotiebudget als percentage van de omzet. Bij een verwachte omzet van 3 miljoen euro en 2% promotiebudget is dat 60 000 euro. Een korting van 20% op een prijs van 25 euro geeft 25 × 0,80 = 20 euro. Bij 1+1 gratis betaalt de klant voor twee stuks de prijs van één stuk, dus 50% korting per stuk."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een sportwinkel geeft in de openingsweek 20% korting op alles, plaatst een advertentie in de krant en stuurt een persbericht naar de lokale pers. De eigenaar wil de middelen kunnen benoemen en de nieuwe prijs van schoenen die eerst 80 euro kostten weten.",
+   "v": "Noem de drie middelen en bereken de prijs na korting.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Sales promotion: korting (1p). Reclame: advertentie (1p). PR: persbericht (1p). Prijs 80 × 0,80 = 64 euro (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een bedrijf verwacht een omzet van 3 miljoen euro en wil 2% besteden aan promotie. Het verdeelt het budget over reclame, sales promotion en PR.",
+   "v": "Bereken het promotiebudget.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Promotiebudget is een percentage van de omzet (1p). 0,02 × 3 000 000 (1p). 60 000 euro (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een winkel heeft normaal 100 000 euro omzet per week. In de openingsweek is dat 140 000 euro, in de week daarna 160 000 euro en in de week erna 120 000 euro. De campagne kostte 20 000 euro. De directie wil het effect beoordelen.",
+   "v": "Bereken de extra omzet en de verhouding met de kosten.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Extra omzet 40 000 + 60 000 + 20 000 = 120 000 euro (1p). Kosten 20 000 euro (1p). Verhouding 6 : 1 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een nieuwe energiedrank is nog onbekend. De marketeer wil eerst aandacht trekken, daarna interesse wekken, dan het verlangen opwekken en uiteindelijk laten kopen.",
+   "v": "Noem het model en de vier stappen.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "AIDA-model (1p). Attention en Interest (1p). Desire en Action (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een kledingmerk richt zich op jongeren. Een medewerker stelt voor een advertentie op social media te plaatsen. Een ander wil proefmonsters op festivals uitdelen. De directeur wil de middelen indelen en een keuze onderbouwen.",
+   "v": "Deel beide middelen in en kies met een argument.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Social media is reclame (1p). Proefmonsters is sales promotion (1p). Argument: bereik van de doelgroep of effect op korte termijn (1p)."
+  }
+ ]
+}

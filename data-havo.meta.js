@@ -4115,6 +4115,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "D6",
+      "lo": "be.D.6",
+      "gs": 2,
+      "naam": "Promotie: reclame, sales promotion, public relations en personal selling",
+      "beschrijving": "Je onderscheidt de onderdelen van de promotiemix, beschrijft het AIDA-model, kiest een passend promotiemiddel en berekent een promotiebudget, een korting en het effect van een campagne.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Doelen van promotie",
+       "Onderdelen van de promotiemix",
+       "Het AIDA-model",
+       "Korting en promotiebudget berekenen",
+       "Effect van een campagne beoordelen"
+      ],
+      "nSv": 25,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },
