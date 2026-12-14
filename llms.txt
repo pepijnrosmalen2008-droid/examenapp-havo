@@ -5,7 +5,7 @@
 Volledige beschrijving (functies, inhoud per niveau, prijs, wat Slagio niet is): https://slagio.nl/llms-full.txt
 
 ## In het kort
-- 12 vakken havo, 16 vakken vwo, 12 vakken vmbo; 31.726 oefenvragen en 4.346 begrippen.
+- 12 vakken havo, 16 vakken vwo, 12 vakken vmbo; 31.752 oefenvragen en 4.346 begrippen.
 - Adaptief oefenen: na een fout een vraag over hetzelfde onderwerp, een niveau makkelijker; uitleg bij elk fout antwoord.
 - Foutenboek en herhalen met gespreide herhaling, beheersing per leerdoel, studieplan tot het examen.
 - Examens met klok, proefexamens in examenstijl met modelantwoord en puntenverdeling, archief met officiële oude examens.
@@ -164,6 +164,7 @@ Volledige beschrijving (functies, inhoud per niveau, prijs, wat Slagio niet is):
 - [Marketing en doelgroepen: marktgericht werken, segmenteren en marktaandeel (Bedrijfseconomie HAVO)](https://slagio.nl/leren/havo/bedrijfseconomie/marketing-en-doelgroepen-marktgericht-werken-segmenteren-en-marktaande.html): Je legt uit wat marketing is, onderscheidt product- en marktgericht werken, verdeelt een markt in segmenten, kiest een doelgroep en berekent het marktaandeel.
 - [Marktonderzoek: primair, secundair, kwalitatief en kwantitatief (Bedrijfseconomie HAVO)](https://slagio.nl/leren/havo/bedrijfseconomie/marktonderzoek-primair-secundair-kwalitatief-en-kwantitatief.html): Je legt uit waarom organisaties marktonderzoek doen, onderscheidt primair en secundair en kwalitatief en kwantitatief onderzoek, kiest een passende…
 - [Het product: merk, assortiment en de productlevenscyclus (Bedrijfseconomie HAVO)](https://slagio.nl/leren/havo/bedrijfseconomie/het-product-merk-assortiment-en-de-productlevenscyclus.html): Je beschrijft de onderdelen van het product in de marketingmix, onderscheidt A-merk en huismerk, bepaalt breedte en diepte van een assortiment en herkent de…
+- [De prijs: penetratie, afromen en prijsbepaling met winstopslag (Bedrijfseconomie HAVO)](https://slagio.nl/leren/havo/bedrijfseconomie/de-prijs-penetratie-afromen-en-prijsbepaling-met-winstopslag.html): Je beschrijft de prijsstrategieën penetratie en afromen, berekent een verkoopprijs met brutowinstopslag en btw en beoordeelt prijsbeslissingen in de…
 - [Woordbetekenis afleiden uit de context (Engels HAVO)](https://slagio.nl/leren/havo/engels/woordbetekenis-afleiden-uit-de-context.html): Je leert de betekenis van een onbekend Engels woord te vinden met aanwijzingen uit de zin eromheen: uitleg, voorbeelden, tegenstellingen en gevolgen. Je…
 - [Woorden bouwen met voor- en achtervoegsels (Engels HAVO)](https://slagio.nl/leren/havo/engels/woorden-bouwen-met-voor-en-achtervoegsels.html): Je herkent voorvoegsels en achtervoegsels in Engelse woorden, leidt daaruit de betekenis af en kiest de juiste woordsoort in een zin.
 - [Collocaties, uitdrukkingen en false friends (Engels HAVO)](https://slagio.nl/leren/havo/engels/collocaties-uitdrukkingen-en-false-friends.html): Je kent de vaste woordcombinaties van het Engels (make a plan, heavy rain), begrijpt uitdrukkingen als break the ice en trapt niet in woorden die op…

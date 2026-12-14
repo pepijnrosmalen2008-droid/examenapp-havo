@@ -156170,6 +156170,667 @@ var VAKKEN = [
         "u": "Neergangsfase (1p). Kosten beperken of stoppen is logisch (1p). Een nieuwe campagne voor een verouderd product heeft weinig effect (1p)."
        }
       ]
+     },
+     {
+      "id": "D4",
+      "lo": "be.D.4",
+      "gs": 2,
+      "naam": "De prijs: penetratie, afromen en prijsbepaling met winstopslag",
+      "beschrijving": "Je beschrijft de prijsstrategieën penetratie en afromen, berekent een verkoopprijs met brutowinstopslag en btw en beoordeelt prijsbeslissingen in de marketingmix.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Prijsstrategieën",
+       "Penetratie en afromen",
+       "Brutowinstopslag berekenen",
+       "Btw en verkoopprijs",
+       "Prijs en concurrentie of imago"
+      ],
+      "sam": "De prijs is de tweede P. Bij een penetratiestrategie start je laag voor marktaandeel, bij afromen hoog en verlaag je later. Verkoopprijs exclusief btw is inkoopprijs plus brutowinstopslag; incl. btw vermenigvuldig je met 1,21. De brutowinst dekt de overige kosten van de winkel, de btw gaat naar de Belastingdienst.",
+      "begrippen": [
+       {
+        "t": "Prijs",
+        "d": "De tweede P van de marketingmix: het bedrag dat de klant betaalt."
+       },
+       {
+        "t": "Penetratiestrategie",
+        "d": "Beginnen met een lage prijs om snel marktaandeel te winnen."
+       },
+       {
+        "t": "Afromingsstrategie",
+        "d": "Beginnen met een hoge prijs en die later verlagen."
+       },
+       {
+        "t": "Kostprijs",
+        "d": "De kosten van het product, bijvoorbeeld de inkoopprijs."
+       },
+       {
+        "t": "Inkoopprijs",
+        "d": "Het bedrag dat de winkel betaalt aan de leverancier."
+       },
+       {
+        "t": "Brutowinstopslag",
+        "d": "Percentage van de inkoopprijs dat erbij wordt opgeteld."
+       },
+       {
+        "t": "Brutowinst",
+        "d": "Verkoopprijs excl. btw min inkoopprijs."
+       },
+       {
+        "t": "Verkoopprijs excl. btw",
+        "d": "Inkoopprijs plus brutowinstopslag."
+       },
+       {
+        "t": "Btw",
+        "d": "Belasting over de omzet, vaak 21%."
+       },
+       {
+        "t": "Verkoopprijs incl. btw",
+        "d": "De prijs die de consument betaalt."
+       },
+       {
+        "t": "Introductieprijs",
+        "d": "De prijs waarmee een nieuw product start."
+       },
+       {
+        "t": "Prijsimago",
+        "d": "Het beeld dat klanten hebben van de prijs van een organisatie."
+       }
+      ],
+      "sv": [
+       {
+        "v": "Welke P van de marketingmix gaat over het bedrag dat de klant betaalt?",
+        "o": [
+         "product",
+         "prijs",
+         "plaats",
+         "promotie"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 0,
+        "u": "Bij penetratie begin je laag om marktaandeel te winnen, bij afromen begin je hoog en verlaag je later de prijs. De verkoopprijs exclusief btw is inkoopprijs plus brutowinstopslag; daarna komt de btw erbij.",
+        "uo": [
+         "Koos je product? Dan denk je aan het aanbod. Het bedrag is de prijs. Zo hoort het: de tweede P is de prijs.",
+         "Klopt: de tweede P is de prijs, dus het antwoord is prijs.",
+         "Koos je plaats? Dan denk je aan distributie. Het bedrag is de prijs. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je promotie? Dan denk je aan reclame. Het bedrag is de prijs. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke P van de marketingmix gaat over het bedrag dat de klant betaalt?"
+       },
+       {
+        "v": "Waarop baseert een organisatie de prijs onder andere?",
+        "o": [
+         "alleen de kleur van het product (verkeerde bewerking)",
+         "alleen het aantal winkels (eenheid vergeten)",
+         "alleen het aantal medewerkers (andere stap)",
+         "kosten, concurrentie en wat klanten willen betalen"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 0,
+        "u": "Bij penetratie begin je laag om marktaandeel te winnen, bij afromen begin je hoog en verlaag je later de prijs. De verkoopprijs exclusief btw is inkoopprijs plus brutowinstopslag; daarna komt de btw erbij.",
+        "uo": [
+         "Koos je alleen de kleur van het product (verkeerde bewerking)? Dan denk je aan het uiterlijk. De prijs hangt af van kosten, concurrentie en klant.",
+         "Koos je alleen het aantal winkels (eenheid vergeten)? Dan denk je aan plaats. De prijs hangt af van kosten, concurrentie en klant. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je alleen het aantal medewerkers (andere stap)? Dan denk je aan personeel. De prijs hangt af van kosten, concurrentie en klant.",
+         "Klopt: dit zijn de drie invalshoeken, dus het antwoord is kosten, concurrentie en wat klanten willen betalen."
+        ],
+        "uh": "Waarop baseert een organisatie de prijs onder andere?"
+       },
+       {
+        "v": "Welke strategie start met een lage prijs om marktaandeel te winnen?",
+        "o": [
+         "penetratiestrategie",
+         "afromingsstrategie (verkeerde bewerking)",
+         "prestigeprijs (eenheid vergeten)",
+         "kostprijsstrategie (andere stap)"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 1,
+        "u": "Bij penetratie begin je laag om marktaandeel te winnen, bij afromen begin je hoog en verlaag je later de prijs. De verkoopprijs exclusief btw is inkoopprijs plus brutowinstopslag; daarna komt de btw erbij.",
+        "uo": [
+         "Klopt: penetreren is de markt binnendringen met een lage prijs.",
+         "Koos je afromingsstrategie (verkeerde bewerking)? Dan denk je aan een hoge start. Een lage start is penetratie. Zo hoort het: penetreren is de markt binnendringen met een lage prijs.",
+         "Koos je prestigeprijs (eenheid vergeten)? Dan denk je aan een luxeprijs. Een lage start is penetratie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je kostprijsstrategie (andere stap)? Dan denk je aan de kosten. Een lage start is penetratie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke strategie start met een lage prijs om marktaandeel te winnen?"
+       },
+       {
+        "v": "Welke strategie start met een hoge prijs en verlaagt die later?",
+        "o": [
+         "penetratiestrategie",
+         "prijsonderscheid",
+         "afromingsstrategie",
+         "volgstrategie"
+        ],
+        "c": 2,
+        "d": 1,
+        "s": 1,
+        "u": "Bij penetratie begin je laag om marktaandeel te winnen, bij afromen begin je hoog en verlaag je later de prijs. De verkoopprijs exclusief btw is inkoopprijs plus brutowinstopslag; daarna komt de btw erbij.",
+        "uo": [
+         "Koos je penetratiestrategie? Dan denk je aan een lage start. Een hoge start is afromen. Zo hoort het: je schept eerst de room af.",
+         "Koos je prijsonderscheid? Dan denk je aan verschillende prijzen voor groepen. Een hoge start is afromen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: je schept eerst de room af, dus het antwoord is afromingsstrategie.",
+         "Koos je volgstrategie? Dan denk je aan de concurrent. Een hoge start is afromen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke strategie start met een hoge prijs en verlaagt die later?"
+       },
+       {
+        "v": "Hoe luidt de formule voor de verkoopprijs exclusief btw?",
+        "o": [
+         "inkoopprijs − brutowinstopslag (verkeerde bewerking)",
+         "inkoopprijs + brutowinstopslag",
+         "inkoopprijs × btw (eenheid vergeten)",
+         "brutowinstopslag : inkoopprijs (andere stap)"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 2,
+        "u": "Bij penetratie begin je laag om marktaandeel te winnen, bij afromen begin je hoog en verlaag je later de prijs. De verkoopprijs exclusief btw is inkoopprijs plus brutowinstopslag; daarna komt de btw erbij.",
+        "uo": [
+         "Koos je inkoopprijs − brutowinstopslag (verkeerde bewerking)? Dan trek je de opslag af. De opslag komt bovenop de inkoopprijs. Zo hoort het: je telt de opslag bij de inkoopprijs op.",
+         "Klopt: je telt de opslag bij de inkoopprijs op, dus het antwoord is inkoopprijs + brutowinstopslag.",
+         "Koos je inkoopprijs × btw (eenheid vergeten)? Dan vermenigvuldig je met btw. Eerst de opslag, daarna de btw. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je brutowinstopslag : inkoopprijs (andere stap)? Dan deel je. Je telt de opslag bij de inkoopprijs op. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe luidt de formule voor de verkoopprijs exclusief btw?"
+       },
+       {
+        "v": "Hoeveel procent btw geldt voor de meeste producten?",
+        "o": [
+         "9% (verkeerde bewerking)",
+         "6% (eenheid vergeten)",
+         "12% (andere stap)",
+         "21%"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 3,
+        "u": "Bij penetratie begin je laag om marktaandeel te winnen, bij afromen begin je hoog en verlaag je later de prijs. De verkoopprijs exclusief btw is inkoopprijs plus brutowinstopslag; daarna komt de btw erbij.",
+        "uo": [
+         "Koos je 9% (verkeerde bewerking)? Dan is dit het lage tarief. De meeste producten hebben 21%. Zo hoort het: het algemene tarief is 21%.",
+         "Koos je 6% (eenheid vergeten)? Dan is dit een verouderd tarief. De meeste producten hebben 21%. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 12% (andere stap)? Dan bestaa je niet. De meeste producten hebben 21%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: het algemene tarief is 21%, dus het antwoord is 21%."
+        ],
+        "uh": "Hoeveel procent btw geldt voor de meeste producten?"
+       },
+       {
+        "v": "Met welk getal vermenigvuldig je een prijs exclusief btw om de prijs inclusief 21% btw te krijgen?",
+        "o": [
+         "1,21",
+         "0,21 (verkeerde bewerking)",
+         "1,12 (eenheid vergeten)",
+         "21 (andere stap)"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 3,
+        "u": "Bij penetratie begin je laag om marktaandeel te winnen, bij afromen begin je hoog en verlaag je later de prijs. De verkoopprijs exclusief btw is inkoopprijs plus brutowinstopslag; daarna komt de btw erbij.",
+        "uo": [
+         "Klopt: 100% + 21% = 121%, dus het antwoord is 1,21. Dit is de juiste stap in de som.",
+         "Koos je 0,21 (verkeerde bewerking)? Dan krijg je alleen de btw. Gevraagd is de prijs inclusief btw. Zo hoort het: 100% + 21% = 121%.",
+         "Koos je 1,12 (eenheid vergeten)? Dan verwissel je de cijfers. Het is 1,21. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 21 (andere stap)? Dan neem je het percentage als getal. Gebruik 1,21. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Met welk getal vermenigvuldig je een prijs exclusief btw om de prijs inclusief 21% btw te krijgen?"
+       },
+       {
+        "v": "Waarom past afromen bij een nieuw, bijzonder product zonder concurrentie?",
+        "o": [
+         "omdat de productiekosten dalen (verkeerde bewerking)",
+         "omdat de concurrentie al een lage prijs heeft (eenheid vergeten)",
+         "sommige klanten willen veel betalen om het eerst te hebben",
+         "omdat klanten altijd het goedkoopste kopen (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 1,
+        "u": "Bij penetratie begin je laag om marktaandeel te winnen, bij afromen begin je hoog en verlaag je later de prijs. De verkoopprijs exclusief btw is inkoopprijs plus brutowinstopslag; daarna komt de btw erbij.",
+        "uo": [
+         "Koos je omdat de productiekosten dalen (verkeerde bewerking)? Dan denk je aan kosten. Het gaat om de betalingsbereidheid. Zo hoort het: de vroege kopers betalen een hoge prijs.",
+         "Koos je omdat de concurrentie al een lage prijs heeft (eenheid vergeten)? Dan denk je aan een markt met rivalen. Hier is geen concurrentie.",
+         "Klopt: de vroege kopers betalen een hoge prijs, dus het antwoord is sommige klanten willen veel betalen om het eerst te hebben.",
+         "Koos je omdat klanten altijd het goedkoopste kopen (andere stap)? Dan denk je aan prijsgevoelige klanten. Vroege kopers betalen meer."
+        ],
+        "uh": "Waarom past afromen bij een nieuw, bijzonder product zonder concurrentie?",
+        "ctx": "Bij een penetratiestrategie start de organisatie met een lage introductieprijs om snel veel klanten en marktaandeel te winnen. Later kan de prijs omhoog. Bij een afromingsstrategie start de organisatie met een hoge prijs voor klanten die veel willen betalen, en verlaagt de prijs later stap voor stap om andere groepen te bereiken. Afromen past bij een nieuw, bijzonder product met weinig concurrentie."
+       },
+       {
+        "v": "Wat is een risico van een penetratieprijs?",
+        "o": [
+         "het marktaandeel stijgt niet (verkeerde bewerking)",
+         "de winst per product is in het begin laag",
+         "de concurrent kan niet reageren (eenheid vergeten)",
+         "klanten vinden het te duur (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 1,
+        "u": "Bij penetratie begin je laag om marktaandeel te winnen, bij afromen begin je hoog en verlaag je later de prijs. De verkoopprijs exclusief btw is inkoopprijs plus brutowinstopslag; daarna komt de btw erbij.",
+        "uo": [
+         "Koos je het marktaandeel stijgt niet (verkeerde bewerking)? Dan denk je aan het omgekeerde. Penetratie wint juist marktaandeel. Zo hoort het: de prijs ligt dicht bij de kostprijs.",
+         "Klopt: de prijs ligt dicht bij de kostprijs, dus het antwoord is de winst per product is in het begin laag.",
+         "Koos je de concurrent kan niet reageren (eenheid vergeten)? Dan denk je dat er geen rivalen zijn. Concurrenten kunnen reageren. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je klanten vinden het te duur (andere stap)? Dan denk je aan een hoge prijs. Penetratie is juist laag. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat is een risico van een penetratieprijs?",
+        "ctx": "Bij een penetratiestrategie start de organisatie met een lage introductieprijs om snel veel klanten en marktaandeel te winnen. Later kan de prijs omhoog. Bij een afromingsstrategie start de organisatie met een hoge prijs voor klanten die veel willen betalen, en verlaagt de prijs later stap voor stap om andere groepen te bereiken. Afromen past bij een nieuw, bijzonder product met weinig concurrentie."
+       },
+       {
+        "v": "Een bedrijf wil met een nieuwe app in korte tijd veel gebruikers. Welke strategie past?",
+        "o": [
+         "afromingsstrategie",
+         "prestigeprijs",
+         "geen prijs vragen na een jaar",
+         "penetratiestrategie"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 1,
+        "u": "Bij penetratie begin je laag om marktaandeel te winnen, bij afromen begin je hoog en verlaag je later de prijs. De verkoopprijs exclusief btw is inkoopprijs plus brutowinstopslag; daarna komt de btw erbij.",
+        "uo": [
+         "Koos je afromingsstrategie? Dan denk je aan weinig kopers met hoge prijs. Veel gebruikers vraagt een lage prijs. Zo hoort het: veel klanten via een lage prijs.",
+         "Koos je prestigeprijs? Dan denk je aan exclusiviteit. Veel gebruikers vraagt een lage prijs. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je geen prijs vragen na een jaar? Dan denk je aan gratis blijven. Penetratie start laag. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: veel klanten via een lage prijs, dus het antwoord is penetratiestrategie."
+        ],
+        "uh": "Een bedrijf wil met een nieuwe app in korte tijd veel gebruikers. Welke strategie past?",
+        "ctx": "Bij een penetratiestrategie start de organisatie met een lage introductieprijs om snel veel klanten en marktaandeel te winnen. Later kan de prijs omhoog. Bij een afromingsstrategie start de organisatie met een hoge prijs voor klanten die veel willen betalen, en verlaagt de prijs later stap voor stap om andere groepen te bereiken. Afromen past bij een nieuw, bijzonder product met weinig concurrentie."
+       },
+       {
+        "v": "Een artikel wordt ingekocht voor 25 euro met 40% opslag. Wat is de verkoopprijs excl. btw?",
+        "o": [
+         "35 euro",
+         "10 euro (verkeerde bewerking)",
+         "65 euro (eenheid vergeten)",
+         "29 euro (andere stap)"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 2,
+        "u": "Bij penetratie begin je laag om marktaandeel te winnen, bij afromen begin je hoog en verlaag je later de prijs. De verkoopprijs exclusief btw is inkoopprijs plus brutowinstopslag; daarna komt de btw erbij.",
+        "uo": [
+         "Klopt: 25 + 0,40 × 25 = 35, dus het antwoord is 35 euro.",
+         "Koos je 10 euro (verkeerde bewerking)? Dan neem je alleen de opslag. Tel de opslag bij de inkoopprijs op. Zo hoort het: 25 + 0,40 × 25 = 35.",
+         "Koos je 65 euro (eenheid vergeten)? Dan tel je 40 bij 25 op. De opslag is 40% van 25. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 29 euro (andere stap)? Dan neem je 4 euro opslag. 40% van 25 is 10. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een artikel wordt ingekocht voor 25 euro met 40% opslag. Wat is de verkoopprijs excl. btw?",
+        "ctx": "Bij kostengerichte prijsbepaling bereken je de verkoopprijs vanuit de inkoopprijs. Verkoopprijs excl. btw = inkoopprijs + brutowinstopslag. De brutowinstopslag is een percentage van de inkoopprijs. Bij een inkoopprijs van 40 euro en een brutowinstopslag van 50% is de opslag 20 euro en de verkoopprijs exclusief btw 60 euro. Uit de brutowinst moeten de overige kosten van de winkel worden betaald."
+       },
+       {
+        "v": "Een winkel betaalt 80 euro en verkoopt voor 100 euro excl. btw. Welk opslagpercentage is dat?",
+        "o": [
+         "20%",
+         "125%",
+         "25%",
+         "80%"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 2,
+        "u": "Bij penetratie begin je laag om marktaandeel te winnen, bij afromen begin je hoog en verlaag je later de prijs. De verkoopprijs exclusief btw is inkoopprijs plus brutowinstopslag; daarna komt de btw erbij.",
+        "uo": [
+         "Koos je 20%? Dan deel je door de verkoopprijs. De opslag is een percentage van de inkoopprijs. Zo hoort het: 20 : 80 × 100 = 25.",
+         "Koos je 125%? Dan neem je de verkoopprijs als percentage van de inkoopprijs. Neem de winst : inkoop. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 20 : 80 × 100 = 25, dus het antwoord is 25%. Dit is de juiste stap in de som.",
+         "Koos je 80%? Dan neem je de inkoopprijs als percentage. Neem de winst : inkoop. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een winkel betaalt 80 euro en verkoopt voor 100 euro excl. btw. Welk opslagpercentage is dat?",
+        "ctx": "Bij kostengerichte prijsbepaling bereken je de verkoopprijs vanuit de inkoopprijs. Verkoopprijs excl. btw = inkoopprijs + brutowinstopslag. De brutowinstopslag is een percentage van de inkoopprijs. Bij een inkoopprijs van 40 euro en een brutowinstopslag van 50% is de opslag 20 euro en de verkoopprijs exclusief btw 60 euro. Uit de brutowinst moeten de overige kosten van de winkel worden betaald."
+       },
+       {
+        "v": "Een prijs excl. btw is 100 euro. Wat is de prijs incl. 21% btw?",
+        "o": [
+         "79 euro",
+         "121 euro",
+         "100,21 euro",
+         "210 euro"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 3,
+        "u": "Bij penetratie begin je laag om marktaandeel te winnen, bij afromen begin je hoog en verlaag je later de prijs. De verkoopprijs exclusief btw is inkoopprijs plus brutowinstopslag; daarna komt de btw erbij.",
+        "uo": [
+         "Koos je 79 euro? Dan trek je de btw af. De btw komt erbij. Zo hoort het: 100 × 1,21 = 121.",
+         "Klopt: 100 × 1,21 = 121, dus het antwoord is 121 euro.",
+         "Koos je 100,21 euro? Dan tel je 0,21 op. Neem 21% van 100. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 210 euro? Dan neem je 2,1 als factor. Gebruik 1,21. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een prijs excl. btw is 100 euro. Wat is de prijs incl. 21% btw?",
+        "ctx": "Op de meeste producten rekent een winkel 21% btw. De consument betaalt de prijs inclusief btw. Verkoopprijs incl. btw = verkoopprijs excl. btw × 1,21. Bij 60 euro excl. btw is de prijs inclusief btw 60 × 1,21 = 72,60 euro. De btw draagt de winkel af aan de Belastingdienst; zij is dus geen winst."
+       },
+       {
+        "v": "Waarom telt de btw die een winkel ontvangt niet mee als winst?",
+        "o": [
+         "de btw is altijd 0 euro (verkeerde bewerking)",
+         "de klant krijgt de btw terug (eenheid vergeten)",
+         "de btw hoort bij de inkoopprijs (andere stap)",
+         "de winkel draagt de btw af aan de Belastingdienst"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 3,
+        "u": "Bij penetratie begin je laag om marktaandeel te winnen, bij afromen begin je hoog en verlaag je later de prijs. De verkoopprijs exclusief btw is inkoopprijs plus brutowinstopslag; daarna komt de btw erbij.",
+        "uo": [
+         "Koos je de btw is altijd 0 euro (verkeerde bewerking)? Dan denk je aan nultarief. De winkel draagt de btw af. Zo hoort het: de btw is niet van de winkel.",
+         "Koos je de klant krijgt de btw terug (eenheid vergeten)? Dan denk je aan terugbetaling. De winkel draagt de btw af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de btw hoort bij de inkoopprijs (andere stap)? Dan denk je aan de inkoop. De winkel draagt de btw af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: de btw is niet van de winkel, dus het antwoord is de winkel draagt de btw af aan de Belastingdienst."
+        ],
+        "uh": "Waarom telt de btw die een winkel ontvangt niet mee als winst?",
+        "ctx": "Op de meeste producten rekent een winkel 21% btw. De consument betaalt de prijs inclusief btw. Verkoopprijs incl. btw = verkoopprijs excl. btw × 1,21. Bij 60 euro excl. btw is de prijs inclusief btw 60 × 1,21 = 72,60 euro. De btw draagt de winkel af aan de Belastingdienst; zij is dus geen winst."
+       },
+       {
+        "v": "Wat kan een hoge prijs bij een klant uitstralen?",
+        "o": [
+         "kwaliteit of exclusiviteit",
+         "altijd een lage kwaliteit (verkeerde bewerking)",
+         "een slecht imago (eenheid vergeten)",
+         "niets over het product (andere stap)"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 4,
+        "u": "Bij penetratie begin je laag om marktaandeel te winnen, bij afromen begin je hoog en verlaag je later de prijs. De verkoopprijs exclusief btw is inkoopprijs plus brutowinstopslag; daarna komt de btw erbij.",
+        "uo": [
+         "Klopt: een hoge prijs geeft een signaal, dus het antwoord is kwaliteit of exclusiviteit.",
+         "Koos je altijd een lage kwaliteit (verkeerde bewerking)? Dan denk je aan het omgekeerde. Een hoge prijs kan kwaliteit uitstralen. Zo hoort het: een hoge prijs geeft een signaal.",
+         "Koos je een slecht imago (eenheid vergeten)? Dan denk je aan een negatief signaal. Een hoge prijs kan kwaliteit uitstralen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je niets over het product (andere stap)? Dan denk je dat de prijs neutraal is. Prijs geeft een signaal. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat kan een hoge prijs bij een klant uitstralen?",
+        "ctx": "De prijs is de tweede P van de marketingmix. Een organisatie bepaalt de prijs op basis van haar kosten, de concurrentie en wat klanten willen betalen. De prijs beïnvloedt de omzet en de winst en geeft een signaal over de kwaliteit van het product. Bij een nieuw product kiest een organisatie vaak een penetratie- of afromingsstrategie."
+       },
+       {
+        "v": "Welke factor beïnvloedt de prijsbepaling naast kosten?",
+        "o": [
+         "de kleur van de winkel (verkeerde bewerking)",
+         "het aantal winkelkarren (eenheid vergeten)",
+         "de prijzen van concurrenten",
+         "de openingstijden alleen (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 4,
+        "u": "Bij penetratie begin je laag om marktaandeel te winnen, bij afromen begin je hoog en verlaag je later de prijs. De verkoopprijs exclusief btw is inkoopprijs plus brutowinstopslag; daarna komt de btw erbij.",
+        "uo": [
+         "Koos je de kleur van de winkel (verkeerde bewerking)? Dan denk je aan het uiterlijk. Prijzen van concurrenten bepalen mede de prijs. Zo hoort het: je kijkt naar de markt.",
+         "Koos je het aantal winkelkarren (eenheid vergeten)? Dan denk je aan de inrichting. Prijzen van concurrenten bepalen mede de prijs. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: je kijkt naar de markt, dus het antwoord is de prijzen van concurrenten.",
+         "Koos je de openingstijden alleen (andere stap)? Dan denk je aan service. Prijzen van concurrenten bepalen mede de prijs. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke factor beïnvloedt de prijsbepaling naast kosten?",
+        "ctx": "De prijs is de tweede P van de marketingmix. Een organisatie bepaalt de prijs op basis van haar kosten, de concurrentie en wat klanten willen betalen. De prijs beïnvloedt de omzet en de winst en geeft een signaal over de kwaliteit van het product. Bij een nieuw product kiest een organisatie vaak een penetratie- of afromingsstrategie."
+       },
+       {
+        "v": "Bereken de brutowinst per smartwatch (inkoop 80, verkoop 100 excl. btw).",
+        "o": [
+         "180 euro",
+         "20 euro",
+         "25 euro",
+         "121 euro"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 2,
+        "u": "Bij penetratie begin je laag om marktaandeel te winnen, bij afromen begin je hoog en verlaag je later de prijs. De verkoopprijs exclusief btw is inkoopprijs plus brutowinstopslag; daarna komt de btw erbij.",
+        "uo": [
+         "Koos je 180 euro? Dan tel je op. Trek de inkoopprijs af. Zo hoort het: 100 − 80 = 20.",
+         "Klopt: 100 − 80 = 20, dus het antwoord is 20 euro. Dit is de juiste stap in de som.",
+         "Koos je 25 euro? Dan neem je het opslagpercentage. De winst per stuk is een bedrag. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 121 euro? Dan neem je de prijs incl. btw. Trek de inkoopprijs van de prijs excl. btw af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bereken de brutowinst per smartwatch (inkoop 80, verkoop 100 excl. btw).",
+        "ctx": "Een elektronicawinkel verkoopt een nieuwe smartwatch. De winkel koopt hem in voor 80 euro en wil een verkoopprijs excl. btw van 100 euro. In de buurt verkoopt een concurrent een vergelijkbaar model voor 95 euro excl. btw. De winkel verwacht 500 stuks per jaar te verkopen en overweegt een introductieactie."
+       },
+       {
+        "v": "Bereken de totale brutowinst bij 500 smartwatches (20 euro per stuk).",
+        "o": [
+         "1 000 euro (verkeerde bewerking)",
+         "520 euro (eenheid vergeten)",
+         "50 000 euro (andere stap)",
+         "10 000 euro"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 2,
+        "u": "Bij penetratie begin je laag om marktaandeel te winnen, bij afromen begin je hoog en verlaag je later de prijs. De verkoopprijs exclusief btw is inkoopprijs plus brutowinstopslag; daarna komt de btw erbij.",
+        "uo": [
+         "Koos je 1 000 euro (verkeerde bewerking)? Dan vergeet je een nul. 500 × 20 = 10 000. Zo hoort het: 500 × 20 = 10 000.",
+         "Koos je 520 euro (eenheid vergeten)? Dan tel je op. Vermenigvuldig. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 50 000 euro (andere stap)? Dan neem je de omzet. Vermenigvuldig met de winst per stuk. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 500 × 20 = 10 000, dus het antwoord is 10 000 euro."
+        ],
+        "uh": "Bereken de totale brutowinst bij 500 smartwatches (20 euro per stuk).",
+        "ctx": "Een elektronicawinkel verkoopt een nieuwe smartwatch. De winkel koopt hem in voor 80 euro en wil een verkoopprijs excl. btw van 100 euro. In de buurt verkoopt een concurrent een vergelijkbaar model voor 95 euro excl. btw. De winkel verwacht 500 stuks per jaar te verkopen en overweegt een introductieactie."
+       },
+       {
+        "v": "Wat betaalt de klant voor de smartwatch van 100 euro excl. btw?",
+        "o": [
+         "121 euro",
+         "100 euro",
+         "79 euro",
+         "120,21 euro"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 3,
+        "u": "Bij penetratie begin je laag om marktaandeel te winnen, bij afromen begin je hoog en verlaag je later de prijs. De verkoopprijs exclusief btw is inkoopprijs plus brutowinstopslag; daarna komt de btw erbij.",
+        "uo": [
+         "Klopt: 100 × 1,21 = 121, dus het antwoord is 121 euro.",
+         "Koos je 100 euro? Dan vergeet je de btw. De klant betaalt incl. btw. Zo hoort het: 100 × 1,21 = 121.",
+         "Koos je 79 euro? Dan trek je de btw af. De btw komt erbij. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 120,21 euro? Dan tel je 21 cent bij 120 op. Gebruik 1,21. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat betaalt de klant voor de smartwatch van 100 euro excl. btw?",
+        "ctx": "Een elektronicawinkel verkoopt een nieuwe smartwatch. De winkel koopt hem in voor 80 euro en wil een verkoopprijs excl. btw van 100 euro. In de buurt verkoopt een concurrent een vergelijkbaar model voor 95 euro excl. btw. De winkel verwacht 500 stuks per jaar te verkopen en overweegt een introductieactie."
+       },
+       {
+        "v": "De concurrent vraagt 95 euro excl. btw. Wat is een logische reactie van de winkel?",
+        "o": [
+         "de prijs verdubbelen (verkeerde bewerking)",
+         "de inkoopprijs verhogen (eenheid vergeten)",
+         "de prijs aanpassen of extra waarde bieden",
+         "niets doen en niets onderzoeken (andere stap)"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 4,
+        "u": "Bij penetratie begin je laag om marktaandeel te winnen, bij afromen begin je hoog en verlaag je later de prijs. De verkoopprijs exclusief btw is inkoopprijs plus brutowinstopslag; daarna komt de btw erbij.",
+        "uo": [
+         "Koos je de prijs verdubbelen (verkeerde bewerking)? Dan denk je aan een hogere prijs. De concurrent is goedkoper. Zo hoort het: de concurrent is goedkoper.",
+         "Koos je de inkoopprijs verhogen (eenheid vergeten)? Dan denk je aan kosten. De concurrent is goedkoper. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: de concurrent is goedkoper, dus het antwoord is de prijs aanpassen of extra waarde bieden.",
+         "Koos je niets doen en niets onderzoeken (andere stap)? Dan denk je aan passiviteit. De concurrent is goedkoper. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "De concurrent vraagt 95 euro excl. btw. Wat is een logische reactie van de winkel?",
+        "ctx": "Een elektronicawinkel verkoopt een nieuwe smartwatch. De winkel koopt hem in voor 80 euro en wil een verkoopprijs excl. btw van 100 euro. In de buurt verkoopt een concurrent een vergelijkbaar model voor 95 euro excl. btw. De winkel verwacht 500 stuks per jaar te verkopen en overweegt een introductieactie."
+       },
+       {
+        "v": "Welke strategie past bij de sportbril met aflopende prijs van 200 naar 150 naar 100?",
+        "o": [
+         "penetratiestrategie",
+         "afromingsstrategie",
+         "kostprijsstrategie",
+         "volgstrategie"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 1,
+        "u": "Bij penetratie begin je laag om marktaandeel te winnen, bij afromen begin je hoog en verlaag je later de prijs. De verkoopprijs exclusief btw is inkoopprijs plus brutowinstopslag; daarna komt de btw erbij.",
+        "uo": [
+         "Koos je penetratiestrategie? Dan denk je aan een lage start. Hier start men hoog. Zo hoort het: hoog beginnen en stap voor stap verlagen.",
+         "Klopt: hoog beginnen en stap voor stap verlagen. Dit is de juiste stap in de som.",
+         "Koos je kostprijsstrategie? Dan denk je aan opslag. Hier start men hoog en daalt de prijs. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je volgstrategie? Dan denk je aan de concurrent. Hier start men hoog en daalt de prijs. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke strategie past bij de sportbril met aflopende prijs van 200 naar 150 naar 100?",
+        "ctx": "Een start-up brengt een nieuwe sportbril op de markt die veel nieuwe functies heeft en waar geen concurrent mee kan wedijveren. Zij overweegt de bril eerst voor 200 euro aan te bieden en de prijs na een jaar te verlagen naar 150 en later naar 100 euro. Een concurrent ziet zijn kans en komt met een goedkoper model van 120 euro."
+       },
+       {
+        "v": "Welke groep koopt de sportbril voor 200 euro?",
+        "o": [
+         "klanten die op de laagste prijs letten (verkeerde bewerking)",
+         "alle klanten tegelijk (eenheid vergeten)",
+         "de concurrent (andere stap)",
+         "klanten die veel willen betalen om hem als eerste te hebben"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 1,
+        "u": "Bij penetratie begin je laag om marktaandeel te winnen, bij afromen begin je hoog en verlaag je later de prijs. De verkoopprijs exclusief btw is inkoopprijs plus brutowinstopslag; daarna komt de btw erbij.",
+        "uo": [
+         "Koos je klanten die op de laagste prijs letten (verkeerde bewerking)? Dan denk je aan prijsgevoeligen. Die wachten op de lage prijs. Zo hoort het: dit zijn de vroege kopers.",
+         "Koos je alle klanten tegelijk (eenheid vergeten)? Dan denk je aan massa. Hier koopt eerst de topgroep. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de concurrent (andere stap)? Dan denk je aan een bedrijf. Het gaat om klanten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: dit zijn de vroege kopers, dus het antwoord is klanten die veel willen betalen om hem als eerste te hebben."
+        ],
+        "uh": "Welke groep koopt de sportbril voor 200 euro?",
+        "ctx": "Een start-up brengt een nieuwe sportbril op de markt die veel nieuwe functies heeft en waar geen concurrent mee kan wedijveren. Zij overweegt de bril eerst voor 200 euro aan te bieden en de prijs na een jaar te verlagen naar 150 en later naar 100 euro. Een concurrent ziet zijn kans en komt met een goedkoper model van 120 euro."
+       },
+       {
+        "v": "Een concurrent komt met een model van 120 euro. Wat is het gevolg voor de afromer?",
+        "o": [
+         "de afromer moet de prijs eerder verlagen",
+         "de afromer kan de prijs verhogen (verkeerde bewerking)",
+         "de afromer houdt het monopolie (eenheid vergeten)",
+         "er verandert niets voor de afromer (andere stap)"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 1,
+        "u": "Bij penetratie begin je laag om marktaandeel te winnen, bij afromen begin je hoog en verlaag je later de prijs. De verkoopprijs exclusief btw is inkoopprijs plus brutowinstopslag; daarna komt de btw erbij.",
+        "uo": [
+         "Klopt: de concurrent verkleint de ruimte voor een hoge prijs.",
+         "Koos je de afromer kan de prijs verhogen (verkeerde bewerking)? Dan denk je aan meer macht. Concurrentie vraagt een lagere prijs. Zo hoort het: de concurrent verkleint de ruimte voor een hoge prijs.",
+         "Koos je de afromer houdt het monopolie (eenheid vergeten)? Dan denk je aan geen rivalen. Er is nu een concurrent. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je er verandert niets voor de afromer (andere stap)? Dan denk je aan een geïsoleerde markt. De concurrent beïnvloedt de prijs. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een concurrent komt met een model van 120 euro. Wat is het gevolg voor de afromer?",
+        "ctx": "Een start-up brengt een nieuwe sportbril op de markt die veel nieuwe functies heeft en waar geen concurrent mee kan wedijveren. Zij overweegt de bril eerst voor 200 euro aan te bieden en de prijs na een jaar te verlagen naar 150 en later naar 100 euro. Een concurrent ziet zijn kans en komt met een goedkoper model van 120 euro."
+       },
+       {
+        "v": "Waarom moet de brutowinst meer zijn dan nul?",
+        "o": [
+         "omdat de btw anders niet klopt (verkeerde bewerking)",
+         "omdat de inkoopprijs anders stijgt (eenheid vergeten)",
+         "daaruit worden de overige kosten van de winkel betaald",
+         "omdat klanten dat verwachten (andere stap)"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 2,
+        "u": "Bij penetratie begin je laag om marktaandeel te winnen, bij afromen begin je hoog en verlaag je later de prijs. De verkoopprijs exclusief btw is inkoopprijs plus brutowinstopslag; daarna komt de btw erbij.",
+        "uo": [
+         "Koos je omdat de btw anders niet klopt (verkeerde bewerking)? Dan denk je aan belasting. De brutowinst dekt de kosten. Zo hoort het: brutowinst dekt huur, loon en overige kosten.",
+         "Koos je omdat de inkoopprijs anders stijgt (eenheid vergeten)? Dan denk je aan inkoop. De brutowinst dekt de kosten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: brutowinst dekt huur, loon en overige kosten.",
+         "Koos je omdat klanten dat verwachten (andere stap)? Dan denk je aan klanten. De brutowinst dekt de kosten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom moet de brutowinst meer zijn dan nul?",
+        "ctx": "Bij kostengerichte prijsbepaling bereken je de verkoopprijs vanuit de inkoopprijs. Verkoopprijs excl. btw = inkoopprijs + brutowinstopslag. De brutowinstopslag is een percentage van de inkoopprijs. Bij een inkoopprijs van 40 euro en een brutowinstopslag van 50% is de opslag 20 euro en de verkoopprijs exclusief btw 60 euro. Uit de brutowinst moeten de overige kosten van de winkel worden betaald."
+       },
+       {
+        "v": "Een winkel koopt in voor 40 euro en rekent 50% brutowinstopslag en 21% btw. Wat is de prijs voor de klant?",
+        "o": [
+         "60 euro",
+         "72,60 euro",
+         "84,70 euro",
+         "50,40 euro"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 3,
+        "u": "Bij penetratie begin je laag om marktaandeel te winnen, bij afromen begin je hoog en verlaag je later de prijs. De verkoopprijs exclusief btw is inkoopprijs plus brutowinstopslag; daarna komt de btw erbij.",
+        "uo": [
+         "Koos je 60 euro? Dan vergeet je de btw. De klant betaalt incl. btw. Zo hoort het: (40 + 20) × 1,21 = 72,60.",
+         "Klopt: (40 + 20) × 1,21 = 72,60, dus het antwoord is 72,60 euro.",
+         "Koos je 84,70 euro? Dan pas je de btw toe op 70. Eerst 40 + 20, daarna × 1,21. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 50,40 euro? Dan tel je 21% bij 40 op en vergeet de opslag. Eerst opslag, dan btw. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een winkel koopt in voor 40 euro en rekent 50% brutowinstopslag en 21% btw. Wat is de prijs voor de klant?",
+        "ctx": "Op de meeste producten rekent een winkel 21% btw. De consument betaalt de prijs inclusief btw. Verkoopprijs incl. btw = verkoopprijs excl. btw × 1,21. Bij 60 euro excl. btw is de prijs inclusief btw 60 × 1,21 = 72,60 euro. De btw draagt de winkel af aan de Belastingdienst; zij is dus geen winst."
+       },
+       {
+        "v": "Een bedrijf wil een product als luxe positioneren. Welke prijsaanpak past?",
+        "o": [
+         "de laagste prijs van de markt",
+         "elke maand korting geven",
+         "de prijs steeds verlagen",
+         "een hoge prijs die exclusiviteit uitstraalt"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 4,
+        "u": "Bij penetratie begin je laag om marktaandeel te winnen, bij afromen begin je hoog en verlaag je later de prijs. De verkoopprijs exclusief btw is inkoopprijs plus brutowinstopslag; daarna komt de btw erbij.",
+        "uo": [
+         "Koos je de laagste prijs van de markt? Dan denk je aan een lage prijs. Luxe vraagt een hoge prijs. Zo hoort het: prijs ondersteunt het imago.",
+         "Koos je elke maand korting geven? Dan denk je aan acties. Luxe vraagt een hoge prijs. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de prijs steeds verlagen? Dan denk je aan afromen zonder imago. Luxe vraagt een hoge prijs. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: prijs ondersteunt het imago, dus het antwoord is een hoge prijs die exclusiviteit uitstraalt."
+        ],
+        "uh": "Een bedrijf wil een product als luxe positioneren. Welke prijsaanpak past?",
+        "ctx": "Bij een penetratiestrategie start de organisatie met een lage introductieprijs om snel veel klanten en marktaandeel te winnen. Later kan de prijs omhoog. Bij een afromingsstrategie start de organisatie met een hoge prijs voor klanten die veel willen betalen, en verlaagt de prijs later stap voor stap om andere groepen te bereiken. Afromen past bij een nieuw, bijzonder product met weinig concurrentie."
+       }
+      ],
+      "oe": [
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een start-up brengt een nieuw koffieapparaat op de markt. Zij verkoopt het in het eerste jaar met veel korting om snel veel klanten te krijgen en wil de prijs later verhogen. De oprichter vraagt zich af welke strategie dit is en wat er met het marktaandeel gebeurt.",
+        "v": "Welke prijsstrategie is dit en wat is het doel?",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Penetratiestrategie (1p). Het doel is snel veel klanten en marktaandeel (1p). De prijs kan later omhoog (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een fabrikant van een nieuwe sportbril start met een prijs van 200 euro, verlaagt die na een jaar naar 150 en later naar 100 euro. Een concurrent komt met een model van 120 euro.",
+        "v": "Welke strategie volgt de fabrikant en wat verandert door de concurrent?",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Afromingsstrategie (1p). Vroege kopers betalen veel (1p). De concurrent dwingt tot een eerdere prijsverlaging (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een winkel koopt een jas in voor 40 euro en rekent 50% brutowinstopslag op de inkoopprijs. Daarna komt 21% btw bovenop de verkoopprijs. De eigenaar wil weten wat de klant uiteindelijk betaalt.",
+        "v": "Bereken de prijs die de klant betaalt.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Opslag 50% van 40 = 20 (1p). Excl. btw 60 euro (1p). Incl. btw 60 × 1,21 = 72,60 euro (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een winkel koopt een smartwatch in voor 80 euro en verkoopt hem voor 100 euro exclusief btw. Zij verwacht 500 stuks per jaar te verkopen en wil de winst per stuk en in totaal weten.",
+        "v": "Bereken de brutowinstopslag en de totale brutowinst.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Brutowinst 20 euro per stuk (1p). Opslag 20 : 80 × 100 = 25% (1p). Totaal 500 × 20 = 10 000 euro (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een modemerk verkoopt luxetassen voor 900 euro in exclusieve winkels. Een adviseur stelt voor de prijs te verlagen naar 300 euro om meer klanten te trekken en dus meer omzet te maken. De directie vreest voor het imago van het merk.",
+        "v": "Geef een argument waarom de directie bezwaar heeft.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "De prijs geeft een signaal over kwaliteit en exclusiviteit (1p). Een lage prijs schaadt het imago (1p). Het merk verliest zijn luxekarakter (1p)."
+       }
+      ]
      }
     ]
    },

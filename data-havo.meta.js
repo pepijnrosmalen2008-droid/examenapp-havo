@@ -4094,6 +4094,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "D4",
+      "lo": "be.D.4",
+      "gs": 2,
+      "naam": "De prijs: penetratie, afromen en prijsbepaling met winstopslag",
+      "beschrijving": "Je beschrijft de prijsstrategieën penetratie en afromen, berekent een verkoopprijs met brutowinstopslag en btw en beoordeelt prijsbeslissingen in de marketingmix.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Prijsstrategieën",
+       "Penetratie en afromen",
+       "Brutowinstopslag berekenen",
+       "Btw en verkoopprijs",
+       "Prijs en concurrentie of imago"
+      ],
+      "nSv": 26,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },
