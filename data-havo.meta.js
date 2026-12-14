@@ -3992,6 +3992,27 @@ var VAKKEN = [
       "hasSam": true
      },
      {
+      "id": "C6",
+      "lo": "be.C.6",
+      "gs": 2,
+      "naam": "Cao, arbeidsvoorwaarden en beloningsvormen",
+      "beschrijving": "Je legt uit wat een cao is en hoe die zich verhoudt tot de individuele arbeidsovereenkomst, onderscheidt primaire en secundaire arbeidsvoorwaarden en berekent loon bij verschillende beloningsvormen.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Cao en partijen",
+       "Cao en individuele arbeidsovereenkomst",
+       "Primaire en secundaire arbeidsvoorwaarden",
+       "Beloningsvormen berekenen",
+       "Beloning en motivatie"
+      ],
+      "nSv": 26,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
+     },
+     {
       "id": "C7",
       "lo": "be.C.7",
       "gs": 2,

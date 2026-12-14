@@ -151844,6 +151844,667 @@ var VAKKEN = [
       ]
      },
      {
+      "id": "C6",
+      "lo": "be.C.6",
+      "gs": 2,
+      "naam": "Cao, arbeidsvoorwaarden en beloningsvormen",
+      "beschrijving": "Je legt uit wat een cao is en hoe die zich verhoudt tot de individuele arbeidsovereenkomst, onderscheidt primaire en secundaire arbeidsvoorwaarden en berekent loon bij verschillende beloningsvormen.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Cao en partijen",
+       "Cao en individuele arbeidsovereenkomst",
+       "Primaire en secundaire arbeidsvoorwaarden",
+       "Beloningsvormen berekenen",
+       "Beloning en motivatie"
+      ],
+      "sam": "Een cao is een afspraak tussen een werkgeversorganisatie en een vakbond over de arbeidsvoorwaarden. Een algemeen verbindend verklaarde cao geldt voor de hele sector en carrièreperspectief hoort ook bij de arbeidsvoorwaarden. Het individuele contract mag niet slechter zijn dan de cao. Primaire arbeidsvoorwaarden zijn loon en werktijden, secundaire zijn extra’s zoals pensioen en scholing. Beloningsvormen zijn tijdloon, stukloon, provisie, winstdeling en aandelen.",
+      "begrippen": [
+       {
+        "t": "Cao",
+        "d": "Collectieve arbeidsovereenkomst tussen werkgevers en werknemersorganisaties."
+       },
+       {
+        "t": "Vakbond",
+        "d": "Organisatie die de belangen van werknemers behartigt."
+       },
+       {
+        "t": "Werkgeversorganisatie",
+        "d": "Organisatie van werkgevers die cao’s afsluit."
+       },
+       {
+        "t": "Arbeidsvoorwaarden",
+        "d": "Afspraken over loon, tijd en extra’s."
+       },
+       {
+        "t": "Primaire arbeidsvoorwaarden",
+        "d": "Afspraken over loon en werktijden."
+       },
+       {
+        "t": "Secundaire arbeidsvoorwaarden",
+        "d": "Extra’s zoals pensioen, auto en scholing."
+       },
+       {
+        "t": "Tijdloon",
+        "d": "Loon per uur, week of maand."
+       },
+       {
+        "t": "Stukloon",
+        "d": "Loon per geproduceerd stuk."
+       },
+       {
+        "t": "Provisie",
+        "d": "Percentage van de omzet voor een verkoper."
+       },
+       {
+        "t": "Winstdeling",
+        "d": "Deel van de winst voor het personeel."
+       },
+       {
+        "t": "Algemeen verbindend verklaard",
+        "d": "Cao die voor alle bedrijven in de sector geldt."
+       },
+       {
+        "t": "Carrièreperspectief",
+        "d": "Mogelijkheden voor groei in de organisatie."
+       }
+      ],
+      "sv": [
+       {
+        "v": "Wat betekent de afkorting cao?",
+        "o": [
+         "commerciële arbeidsoverleg (verkeerde bewerking)",
+         "collectieve arbeidsovereenkomst",
+         "centrale arbeidsorganisatie (eenheid vergeten)",
+         "collectieve arbeidsontwikkeling (andere stap)"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 0,
+        "u": "De cao is een collectieve afspraak tussen werkgevers en werknemers en gaat boven slechtere afspraken in een individueel contract. Bij de beloning is de vorm (tijdloon, stukloon, provisie) bepalend voor de berekening.",
+        "uo": [
+         "Koos je commerciële arbeidsoverleg (verkeerde bewerking)? Dan bestaa je niet. Cao is collectieve arbeidsovereenkomst. Zo hoort het: cao staat voor collectieve arbeidsovereenkomst.",
+         "Klopt: cao staat voor collectieve arbeidsovereenkomst.",
+         "Koos je centrale arbeidsorganisatie (eenheid vergeten)? Dan bestaa je niet. Cao is collectieve arbeidsovereenkomst. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je collectieve arbeidsontwikkeling (andere stap)? Dan bestaa je niet. Cao is collectieve arbeidsovereenkomst. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat betekent de afkorting cao?"
+       },
+       {
+        "v": "Welke partijen sluiten een cao?",
+        "o": [
+         "alleen de overheid (verkeerde bewerking)",
+         "alleen de werknemer en zijn baas (eenheid vergeten)",
+         "banken en verzekeraars (andere stap)",
+         "werkgevers(organisaties) en werknemersorganisaties"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 0,
+        "u": "De cao is een collectieve afspraak tussen werkgevers en werknemers en gaat boven slechtere afspraken in een individueel contract. Bij de beloning is de vorm (tijdloon, stukloon, provisie) bepalend voor de berekening.",
+        "uo": [
+         "Koos je alleen de overheid (verkeerde bewerking)? Dan denk je aan wetgeving. Een cao wordt onderhandeld tussen partijen. Zo hoort het: vakbonden en werkgevers onderhandelen.",
+         "Koos je alleen de werknemer en zijn baas (eenheid vergeten)? Dan denk je aan een individueel contract. Een cao is collectief. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je banken en verzekeraars (andere stap)? Dan denk je aan financiële partijen. Een cao is tussen werkgevers en vakbonden. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: vakbonden en werkgevers onderhandelen, dus het antwoord is werkgevers(organisaties) en werknemersorganisaties."
+        ],
+        "uh": "Welke partijen sluiten een cao?"
+       },
+       {
+        "v": "Welke arbeidsvoorwaarde is primair?",
+        "o": [
+         "loon",
+         "pensioen",
+         "auto van de zaak",
+         "scholing"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 2,
+        "u": "De cao is een collectieve afspraak tussen werkgevers en werknemers en gaat boven slechtere afspraken in een individueel contract. Bij de beloning is de vorm (tijdloon, stukloon, provisie) bepalend voor de berekening.",
+        "uo": [
+         "Klopt: loon en werktijd zijn de basis, dus het antwoord is loon.",
+         "Koos je pensioen? Dan is dit secundair. Loon en werktijd zijn primair. Zo hoort het: loon en werktijd zijn de basis.",
+         "Koos je auto van de zaak? Dan is dit secundair. Loon en werktijd zijn primair. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je scholing? Dan is dit secundair. Loon en werktijd zijn primair. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke arbeidsvoorwaarde is primair?"
+       },
+       {
+        "v": "Welke arbeidsvoorwaarde is secundair?",
+        "o": [
+         "uurloon (verkeerde bewerking)",
+         "maandloon (eenheid vergeten)",
+         "reiskostenvergoeding",
+         "werktijden (andere stap)"
+        ],
+        "c": 2,
+        "d": 1,
+        "s": 2,
+        "u": "De cao is een collectieve afspraak tussen werkgevers en werknemers en gaat boven slechtere afspraken in een individueel contract. Bij de beloning is de vorm (tijdloon, stukloon, provisie) bepalend voor de berekening.",
+        "uo": [
+         "Koos je uurloon (verkeerde bewerking)? Dan is dit primair. Een vergoeding is secundair. Zo hoort het: extra’s naast loon zijn secundair.",
+         "Koos je maandloon (eenheid vergeten)? Dan is dit primair. Een vergoeding is secundair. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: extra’s naast loon zijn secundair, dus het antwoord is reiskostenvergoeding.",
+         "Koos je werktijden (andere stap)? Dan is dit primair. Een vergoeding is secundair. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke arbeidsvoorwaarde is secundair?"
+       },
+       {
+        "v": "Welke beloningsvorm hoort bij betaling per geproduceerd stuk?",
+        "o": [
+         "tijdloon",
+         "stukloon",
+         "provisie",
+         "winstdeling"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 3,
+        "u": "De cao is een collectieve afspraak tussen werkgevers en werknemers en gaat boven slechtere afspraken in een individueel contract. Bij de beloning is de vorm (tijdloon, stukloon, provisie) bepalend voor de berekening.",
+        "uo": [
+         "Koos je tijdloon? Dan denk je aan uur of maand. Per stuk is stukloon. Zo hoort het: het loon hangt af van het aantal stuks.",
+         "Klopt: het loon hangt af van het aantal stuks, dus het antwoord is stukloon.",
+         "Koos je provisie? Dan denk je aan verkopen. Per stuk is stukloon. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je winstdeling? Dan denk je aan de winst. Per stuk is stukloon. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke beloningsvorm hoort bij betaling per geproduceerd stuk?"
+       },
+       {
+        "v": "Welke beloningsvorm is een percentage van de omzet voor een verkoper?",
+        "o": [
+         "stukloon",
+         "tijdloon",
+         "winstdeling",
+         "provisie"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 3,
+        "u": "De cao is een collectieve afspraak tussen werkgevers en werknemers en gaat boven slechtere afspraken in een individueel contract. Bij de beloning is de vorm (tijdloon, stukloon, provisie) bepalend voor de berekening.",
+        "uo": [
+         "Koos je stukloon? Dan denk je aan productie. Een percentage van de omzet is provisie. Zo hoort het: een verkoper ontvangt een percentage.",
+         "Koos je tijdloon? Dan denk je aan een vast bedrag per uur. Een percentage is provisie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je winstdeling? Dan denk je aan een deel van de winst. Een percentage van de omzet is provisie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: een verkoper ontvangt een percentage, dus het antwoord is provisie."
+        ],
+        "uh": "Welke beloningsvorm is een percentage van de omzet voor een verkoper?"
+       },
+       {
+        "v": "Welke beloningsvorm berekent loon per gewerkt uur?",
+        "o": [
+         "tijdloon",
+         "stukloon (verkeerde bewerking)",
+         "provisie (eenheid vergeten)",
+         "aandelen (andere stap)"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 3,
+        "u": "De cao is een collectieve afspraak tussen werkgevers en werknemers en gaat boven slechtere afspraken in een individueel contract. Bij de beloning is de vorm (tijdloon, stukloon, provisie) bepalend voor de berekening.",
+        "uo": [
+         "Klopt: tijd bepaalt het loon, dus het antwoord is tijdloon.",
+         "Koos je stukloon (verkeerde bewerking)? Dan denk je aan stuks. Per uur is tijdloon. Zo hoort het: tijd bepaalt het loon.",
+         "Koos je provisie (eenheid vergeten)? Dan denk je aan omzet. Per uur is tijdloon. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je aandelen (andere stap)? Dan denk je aan eigendom. Per uur is tijdloon. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke beloningsvorm berekent loon per gewerkt uur?"
+       },
+       {
+        "v": "Wie vertegenwoordigt de werknemers bij het afsluiten van een cao?",
+        "o": [
+         "de ondernemingsraad",
+         "de werkgeversorganisatie",
+         "de vakbond",
+         "de Belastingdienst"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 0,
+        "u": "De cao is een collectieve afspraak tussen werkgevers en werknemers en gaat boven slechtere afspraken in een individueel contract. Bij de beloning is de vorm (tijdloon, stukloon, provisie) bepalend voor de berekening.",
+        "uo": [
+         "Koos je de ondernemingsraad? Dan denk je aan het bedrijf. Bij de cao zit de vakbond aan tafel. Zo hoort het: de werknemersorganisatie onderhandelt.",
+         "Koos je de werkgeversorganisatie? Dan denk je aan de andere kant. De vakbond vertegenwoordigt werknemers. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: de werknemersorganisatie onderhandelt, dus het antwoord is de vakbond.",
+         "Koos je de Belastingdienst? Dan denk je aan belasting. De vakbond onderhandelt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wie vertegenwoordigt de werknemers bij het afsluiten van een cao?",
+        "ctx": "Een cao (collectieve arbeidsovereenkomst) is een schriftelijke overeenkomst tussen een of meer werkgevers of werkgeversorganisaties en een of meer werknemersorganisaties (vakbonden). Daarin staan arbeidsvoorwaarden zoals loon, werktijden, vakantiedagen en pensioen voor een hele sector of een bedrijf."
+       },
+       {
+        "v": "Welke onderwerpen komen vaak in een cao voor?",
+        "o": [
+         "alleen de bedrijfsstrategie (verkeerde bewerking)",
+         "loon, werktijden, vakantiedagen en pensioen",
+         "de verkoopprijzen (eenheid vergeten)",
+         "de kleur van het logo (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 0,
+        "u": "De cao is een collectieve afspraak tussen werkgevers en werknemers en gaat boven slechtere afspraken in een individueel contract. Bij de beloning is de vorm (tijdloon, stukloon, provisie) bepalend voor de berekening.",
+        "uo": [
+         "Koos je alleen de bedrijfsstrategie (verkeerde bewerking)? Dan denk je aan beleid. Een cao regelt arbeidsvoorwaarden. Zo hoort het: dit zijn arbeidsvoorwaarden.",
+         "Klopt: dit zijn arbeidsvoorwaarden, dus het antwoord is loon, werktijden, vakantiedagen en pensioen.",
+         "Koos je de verkoopprijzen (eenheid vergeten)? Dan denk je aan het product. Een cao regelt arbeidsvoorwaarden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de kleur van het logo (andere stap)? Dan denk je aan huisstijl. Een cao regelt arbeidsvoorwaarden. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke onderwerpen komen vaak in een cao voor?",
+        "ctx": "Een cao (collectieve arbeidsovereenkomst) is een schriftelijke overeenkomst tussen een of meer werkgevers of werkgeversorganisaties en een of meer werknemersorganisaties (vakbonden). Daarin staan arbeidsvoorwaarden zoals loon, werktijden, vakantiedagen en pensioen voor een hele sector of een bedrijf."
+       },
+       {
+        "v": "In de cao staat een minimumloon van 2 500 euro, maar jouw contract vermeldt 2 400. Wat ontvang je?",
+        "o": [
+         "2 400 euro (verkeerde bewerking)",
+         "2 450 euro (eenheid vergeten)",
+         "2 600 euro (andere stap)",
+         "2 500 euro"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 1,
+        "u": "De cao is een collectieve afspraak tussen werkgevers en werknemers en gaat boven slechtere afspraken in een individueel contract. Bij de beloning is de vorm (tijdloon, stukloon, provisie) bepalend voor de berekening.",
+        "uo": [
+         "Koos je 2 400 euro (verkeerde bewerking)? Dan denk je dat het contract voorgaat. Het mag niet slechter dan de cao. Zo hoort het: het contract mag niet slechter zijn dan de cao.",
+         "Koos je 2 450 euro (eenheid vergeten)? Dan neem je het gemiddelde. De cao geldt als de ondergrens. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 2 600 euro (andere stap)? Dan denk je aan een bonus. De cao geldt als de ondergrens. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: het contract mag niet slechter zijn dan de cao."
+        ],
+        "uh": "In de cao staat een minimumloon van 2 500 euro, maar jouw contract vermeldt 2 400. Wat ontvang je?",
+        "ctx": "Een individuele arbeidsovereenkomst mag niet slechter zijn voor de werknemer dan de cao die voor het bedrijf geldt. Is een afspraak in het contract gunstiger, dan geldt die. Is zij ongunstiger, dan geldt de cao. Bij een algemeen verbindend verklaarde cao geldt dit voor alle bedrijven in de sector."
+       },
+       {
+        "v": "Jouw contract geeft 2 700 euro, de cao schrijft 2 500 euro voor. Hoeveel krijg je?",
+        "o": [
+         "2 700 euro",
+         "2 500 euro (verkeerde bewerking)",
+         "2 600 euro (eenheid vergeten)",
+         "2 200 euro (andere stap)"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 1,
+        "u": "De cao is een collectieve afspraak tussen werkgevers en werknemers en gaat boven slechtere afspraken in een individueel contract. Bij de beloning is de vorm (tijdloon, stukloon, provisie) bepalend voor de berekening.",
+        "uo": [
+         "Klopt: een gunstiger afspraak geldt, dus het antwoord is 2 700 euro.",
+         "Koos je 2 500 euro (verkeerde bewerking)? Dan denk je dat de cao altijd geldt. Een gunstiger afspraak geldt. Zo hoort het: een gunstiger afspraak geldt.",
+         "Koos je 2 600 euro (eenheid vergeten)? Dan neem je het gemiddelde. Een gunstiger afspraak geldt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 2 200 euro (andere stap)? Dan denk je aan een lager bedrag. Een gunstiger afspraak geldt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Jouw contract geeft 2 700 euro, de cao schrijft 2 500 euro voor. Hoeveel krijg je?",
+        "ctx": "Een individuele arbeidsovereenkomst mag niet slechter zijn voor de werknemer dan de cao die voor het bedrijf geldt. Is een afspraak in het contract gunstiger, dan geldt die. Is zij ongunstiger, dan geldt de cao. Bij een algemeen verbindend verklaarde cao geldt dit voor alle bedrijven in de sector."
+       },
+       {
+        "v": "Waar hoort een pensioenregeling bij?",
+        "o": [
+         "primaire arbeidsvoorwaarden (verkeerde bewerking)",
+         "de beloningsvorm (eenheid vergeten)",
+         "secundaire arbeidsvoorwaarden",
+         "de cao-onderhandeling (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 2,
+        "u": "De cao is een collectieve afspraak tussen werkgevers en werknemers en gaat boven slechtere afspraken in een individueel contract. Bij de beloning is de vorm (tijdloon, stukloon, provisie) bepalend voor de berekening.",
+        "uo": [
+         "Koos je primaire arbeidsvoorwaarden (verkeerde bewerking)? Dan denk je aan loon. Pensioen is secundair. Zo hoort het: het is een extra naast het loon.",
+         "Koos je de beloningsvorm (eenheid vergeten)? Dan denk je aan stukloon. Pensioen is secundair. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: het is een extra naast het loon, dus het antwoord is secundaire arbeidsvoorwaarden.",
+         "Koos je de cao-onderhandeling (andere stap)? Dan denk je aan het proces. Pensioen is een arbeidsvoorwaarde. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waar hoort een pensioenregeling bij?",
+        "ctx": "Primaire arbeidsvoorwaarden zijn de afspraken over loon en werktijden. Secundaire arbeidsvoorwaarden zijn extra’s zoals pensioen, vakantiedagen, een auto van de zaak, reiskostenvergoeding en scholing. Ook carrièreperspectief hoort bij de arbeidsvoorwaarden."
+       },
+       {
+        "v": "Stukloon bedraagt 2,50 euro per product bij 1 800 producten. Hoeveel is het loon?",
+        "o": [
+         "450 euro",
+         "4 500 euro",
+         "1 802,50 euro",
+         "720 euro"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 3,
+        "u": "De cao is een collectieve afspraak tussen werkgevers en werknemers en gaat boven slechtere afspraken in een individueel contract. Bij de beloning is de vorm (tijdloon, stukloon, provisie) bepalend voor de berekening.",
+        "uo": [
+         "Koos je 450 euro? Dan zet je de komma verkeerd. 2,50 · 1 800 = 4 500. Zo hoort het: 2,50 · 1 800 = 4 500.",
+         "Klopt: 2,50 · 1 800 = 4 500, dus het antwoord is 4 500 euro.",
+         "Koos je 1 802,50 euro? Dan tel je op. Vermenigvuldig. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 720 euro? Dan deel je 1 800 door 2,50. Vermenigvuldig. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Stukloon bedraagt 2,50 euro per product bij 1 800 producten. Hoeveel is het loon?",
+        "ctx": "Bij tijdloon wordt het loon berekend per uur, week of maand. Bij stukloon hangt het loon af van het aantal geproduceerde stuks. Bij provisie krijgt de verkoper een percentage van de omzet. Bij winstdeling krijgt het personeel een deel van de winst en bij aandelen of opties wordt de werknemer mede-eigenaar."
+       },
+       {
+        "v": "Een verkoper boekt 60 000 euro omzet en ontvangt daarover 4%. Bereken zijn provisie.",
+        "o": [
+         "240 euro",
+         "24 000 euro",
+         "60 004 euro",
+         "2 400 euro"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 3,
+        "u": "De cao is een collectieve afspraak tussen werkgevers en werknemers en gaat boven slechtere afspraken in een individueel contract. Bij de beloning is de vorm (tijdloon, stukloon, provisie) bepalend voor de berekening.",
+        "uo": [
+         "Koos je 240 euro? Dan zet je de komma verkeerd. 4% van 60 000 is 2 400. Zo hoort het: 0,04 · 60 000 = 2 400.",
+         "Koos je 24 000 euro? Dan zet je de komma verkeerd. 4% van 60 000 is 2 400. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 60 004 euro? Dan tel je op. Neem 4% van de omzet. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 0,04 · 60 000 = 2 400, dus het antwoord is 2 400 euro."
+        ],
+        "uh": "Een verkoper boekt 60 000 euro omzet en ontvangt daarover 4%. Bereken zijn provisie.",
+        "ctx": "Bij tijdloon wordt het loon berekend per uur, week of maand. Bij stukloon hangt het loon af van het aantal geproduceerde stuks. Bij provisie krijgt de verkoper een percentage van de omzet. Bij winstdeling krijgt het personeel een deel van de winst en bij aandelen of opties wordt de werknemer mede-eigenaar."
+       },
+       {
+        "v": "Wat is winstdeling?",
+        "o": [
+         "een deel van de winst voor het personeel",
+         "een percentage van de omzet (verkeerde bewerking)",
+         "loon per stuk (eenheid vergeten)",
+         "een vast bedrag per uur (andere stap)"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 3,
+        "u": "De cao is een collectieve afspraak tussen werkgevers en werknemers en gaat boven slechtere afspraken in een individueel contract. Bij de beloning is de vorm (tijdloon, stukloon, provisie) bepalend voor de berekening.",
+        "uo": [
+         "Klopt: het personeel krijgt een deel van de winst. Dit is de juiste stap in de som.",
+         "Koos je een percentage van de omzet (verkeerde bewerking)? Dan denk je aan provisie. Winstdeling is een deel van de winst. Zo hoort het: het personeel krijgt een deel van de winst.",
+         "Koos je loon per stuk (eenheid vergeten)? Dan denk je aan stukloon. Winstdeling is een deel van de winst. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je een vast bedrag per uur (andere stap)? Dan denk je aan tijdloon. Winstdeling is een deel van de winst. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat is winstdeling?",
+        "ctx": "Bij tijdloon wordt het loon berekend per uur, week of maand. Bij stukloon hangt het loon af van het aantal geproduceerde stuks. Bij provisie krijgt de verkoper een percentage van de omzet. Bij winstdeling krijgt het personeel een deel van de winst en bij aandelen of opties wordt de werknemer mede-eigenaar."
+       },
+       {
+        "v": "Waarom stimuleert een bonus voor prestaties de inzet van werknemers?",
+        "o": [
+         "het verbetert de sfeer altijd",
+         "het verlaagt altijd de kosten",
+         "het stimuleert extra inzet",
+         "het maakt cao’s overbodig"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 4,
+        "u": "De cao is een collectieve afspraak tussen werkgevers en werknemers en gaat boven slechtere afspraken in een individueel contract. Bij de beloning is de vorm (tijdloon, stukloon, provisie) bepalend voor de berekening.",
+        "uo": [
+         "Koos je het verbetert de sfeer altijd? Dan denk je aan een voordeel. Het kan juist spanning geven. Zo hoort het: werknemers willen meer verdienen.",
+         "Koos je het verlaagt altijd de kosten? Dan denk je aan bezuiniging. Het kan duurder zijn. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: werknemers willen meer verdienen, dus het antwoord is het stimuleert extra inzet.",
+         "Koos je het maakt cao’s overbodig? Dan denk je aan collectieve afspraken. Die blijven. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom stimuleert een bonus voor prestaties de inzet van werknemers?",
+        "ctx": "Een goede beloning kan de motivatie verhogen. Geld motiveert op korte termijn, maar waardering, ontwikkeling en secundaire arbeidsvoorwaarden zorgen voor binding. Een prestatiegerichte beloning stimuleert extra inzet, maar kan de sfeer onder druk zetten."
+       },
+       {
+        "v": "Welk risico loopt een bedrijf als alleen prestaties worden beloond?",
+        "o": [
+         "de werknemer is niet gemotiveerd (verkeerde bewerking)",
+         "het kan de sfeer onder druk zetten",
+         "het loon valt weg (eenheid vergeten)",
+         "de cao verbiedt het (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 4,
+        "u": "De cao is een collectieve afspraak tussen werkgevers en werknemers en gaat boven slechtere afspraken in een individueel contract. Bij de beloning is de vorm (tijdloon, stukloon, provisie) bepalend voor de berekening.",
+        "uo": [
+         "Koos je de werknemer is niet gemotiveerd (verkeerde bewerking)? Dan denk je aan het omgekeerde. Prestatie stimuleert. Zo hoort het: collega’s concurreren dan.",
+         "Klopt: collega’s concurreren dan, dus het antwoord is het kan de sfeer onder druk zetten.",
+         "Koos je het loon valt weg (eenheid vergeten)? Dan denk je dat loon verdwijnt. Meestal blijft een basis. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de cao verbiedt het (andere stap)? Dan denk je aan een verbod. Veel cao’s regelen het. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk risico loopt een bedrijf als alleen prestaties worden beloond?",
+        "ctx": "Een goede beloning kan de motivatie verhogen. Geld motiveert op korte termijn, maar waardering, ontwikkeling en secundaire arbeidsvoorwaarden zorgen voor binding. Een prestatiegerichte beloning stimuleert extra inzet, maar kan de sfeer onder druk zetten."
+       },
+       {
+        "v": "De cao verhoogt het loon van 2 500 euro met 3%. Wat is het nieuwe loon?",
+        "o": [
+         "2 503 euro (verkeerde bewerking)",
+         "2 530 euro (eenheid vergeten)",
+         "2 750 euro (andere stap)",
+         "2 575 euro"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 1,
+        "u": "De cao is een collectieve afspraak tussen werkgevers en werknemers en gaat boven slechtere afspraken in een individueel contract. Bij de beloning is de vorm (tijdloon, stukloon, provisie) bepalend voor de berekening.",
+        "uo": [
+         "Koos je 2 503 euro (verkeerde bewerking)? Dan tel je 3 euro op. Neem 3% van 2 500: 75. Zo hoort het: 2 500 · 1,03 = 2 575.",
+         "Koos je 2 530 euro (eenheid vergeten)? Dan neem je 30 in plaats van 75. 3% van 2 500 is 75. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 2 750 euro (andere stap)? Dan neem je 10%. 3% van 2 500 is 75. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 2 500 · 1,03 = 2 575, dus het antwoord is 2 575 euro."
+        ],
+        "uh": "De cao verhoogt het loon van 2 500 euro met 3%. Wat is het nieuwe loon?",
+        "ctx": "Een medewerker verdient 2 500 euro per maand. De cao verhoogt de lonen met 3%. Daarnaast krijgt hij een reiskostenvergoeding en 25 vakantiedagen per jaar. Een collega in het magazijn wordt betaald per verpakte doos."
+       },
+       {
+        "v": "Hoeveel euro per jaar is de loonstijging bij 3% over 2 500 per maand (12 maanden)?",
+        "o": [
+         "900 euro",
+         "75 euro",
+         "90 euro",
+         "9 000 euro"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 1,
+        "u": "De cao is een collectieve afspraak tussen werkgevers en werknemers en gaat boven slechtere afspraken in een individueel contract. Bij de beloning is de vorm (tijdloon, stukloon, provisie) bepalend voor de berekening.",
+        "uo": [
+         "Klopt: 75 · 12 = 900, dus het antwoord is 900 euro. Dit is de juiste stap in de som.",
+         "Koos je 75 euro? Dan neem je maar één maand. Reken met 12 maanden. Zo hoort het: 75 · 12 = 900.",
+         "Koos je 90 euro? Dan vergeet je een nul. 75 · 12 = 900. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 9 000 euro? Dan voeg je een nul toe. 75 · 12 = 900. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel euro per jaar is de loonstijging bij 3% over 2 500 per maand (12 maanden)?",
+        "ctx": "Een medewerker verdient 2 500 euro per maand. De cao verhoogt de lonen met 3%. Daarnaast krijgt hij een reiskostenvergoeding en 25 vakantiedagen per jaar. Een collega in het magazijn wordt betaald per verpakte doos."
+       },
+       {
+        "v": "Welke twee zaken uit de casus zijn secundaire arbeidsvoorwaarden?",
+        "o": [
+         "het maandloon en de cao-verhoging (verkeerde bewerking)",
+         "het maandloon en vakantiedagen (eenheid vergeten)",
+         "reiskostenvergoeding en vakantiedagen",
+         "de cao-verhoging en het tijdloon (andere stap)"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 2,
+        "u": "De cao is een collectieve afspraak tussen werkgevers en werknemers en gaat boven slechtere afspraken in een individueel contract. Bij de beloning is de vorm (tijdloon, stukloon, provisie) bepalend voor de berekening.",
+        "uo": [
+         "Koos je het maandloon en de cao-verhoging (verkeerde bewerking)? Dan zijn die primair. Reiskosten en vakantiedagen zijn secundair. Zo hoort het: beide zijn extra’s.",
+         "Koos je het maandloon en vakantiedagen (eenheid vergeten)? Dan is het maandloon primair. Reiskosten en vakantiedagen zijn secundair. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: beide zijn extra’s, dus het antwoord is reiskostenvergoeding en vakantiedagen.",
+         "Koos je de cao-verhoging en het tijdloon (andere stap)? Dan zijn die primair. Reiskosten en vakantiedagen zijn secundair. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke twee zaken uit de casus zijn secundaire arbeidsvoorwaarden?",
+        "ctx": "Een medewerker verdient 2 500 euro per maand. De cao verhoogt de lonen met 3%. Daarnaast krijgt hij een reiskostenvergoeding en 25 vakantiedagen per jaar. Een collega in het magazijn wordt betaald per verpakte doos."
+       },
+       {
+        "v": "Een collega verpakt 400 dozen à 0,75 euro. Wat verdient hij?",
+        "o": [
+         "30 euro",
+         "300 euro",
+         "400,75 euro",
+         "533 euro"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 3,
+        "u": "De cao is een collectieve afspraak tussen werkgevers en werknemers en gaat boven slechtere afspraken in een individueel contract. Bij de beloning is de vorm (tijdloon, stukloon, provisie) bepalend voor de berekening.",
+        "uo": [
+         "Koos je 30 euro? Dan zet je de komma verkeerd. 400 · 0,75 = 300. Zo hoort het: 400 · 0,75 = 300.",
+         "Klopt: 400 · 0,75 = 300, dus het antwoord is 300 euro.",
+         "Koos je 400,75 euro? Dan tel je op. Vermenigvuldig. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 533 euro? Dan deel je 400 door 0,75. Vermenigvuldig. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een collega verpakt 400 dozen à 0,75 euro. Wat verdient hij?",
+        "ctx": "Een medewerker verdient 2 500 euro per maand. De cao verhoogt de lonen met 3%. Daarnaast krijgt hij een reiskostenvergoeding en 25 vakantiedagen per jaar. Een collega in het magazijn wordt betaald per verpakte doos."
+       },
+       {
+        "v": "Een verkoper heeft 1 800 vast plus 2% provisie op 50 000 omzet. Wat is het totaal?",
+        "o": [
+         "1 802 euro",
+         "1 900 euro",
+         "51 800 euro",
+         "2 800 euro"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 3,
+        "u": "De cao is een collectieve afspraak tussen werkgevers en werknemers en gaat boven slechtere afspraken in een individueel contract. Bij de beloning is de vorm (tijdloon, stukloon, provisie) bepalend voor de berekening.",
+        "uo": [
+         "Koos je 1 802 euro? Dan tel je 2 op. 2% van 50 000 is 1 000. Zo hoort het: 1 800 + 1 000 = 2 800.",
+         "Koos je 1 900 euro? Dan neem je 100. 2% van 50 000 is 1 000. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 51 800 euro? Dan tel je de omzet op. Neem 2% van de omzet. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 1 800 + 1 000 = 2 800, dus het antwoord is 2 800 euro."
+        ],
+        "uh": "Een verkoper heeft 1 800 vast plus 2% provisie op 50 000 omzet. Wat is het totaal?",
+        "ctx": "Bij tijdloon wordt het loon berekend per uur, week of maand. Bij stukloon hangt het loon af van het aantal geproduceerde stuks. Bij provisie krijgt de verkoper een percentage van de omzet. Bij winstdeling krijgt het personeel een deel van de winst en bij aandelen of opties wordt de werknemer mede-eigenaar."
+       },
+       {
+        "v": "Een bedrijf wil binding. Welke maatregel past het best?",
+        "o": [
+         "secundaire voorwaarden zoals pensioen en scholing",
+         "alleen het loon verhogen (verkeerde bewerking)",
+         "alleen stukloon invoeren (eenheid vergeten)",
+         "de cao opzeggen (andere stap)"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 4,
+        "u": "De cao is een collectieve afspraak tussen werkgevers en werknemers en gaat boven slechtere afspraken in een individueel contract. Bij de beloning is de vorm (tijdloon, stukloon, provisie) bepalend voor de berekening.",
+        "uo": [
+         "Klopt: dit bindt op lange termijn, dus het antwoord is secundaire voorwaarden zoals pensioen en scholing.",
+         "Koos je alleen het loon verhogen (verkeerde bewerking)? Dan denk je dat geld genoeg is. Binding vraagt meer. Zo hoort het: dit bindt op lange termijn.",
+         "Koos je alleen stukloon invoeren (eenheid vergeten)? Dan denk je aan prestatie. Binding vraagt meer. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de cao opzeggen (andere stap)? Dan denk je aan ruzie. Dat vermindert binding. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een bedrijf wil binding. Welke maatregel past het best?",
+        "ctx": "Een goede beloning kan de motivatie verhogen. Geld motiveert op korte termijn, maar waardering, ontwikkeling en secundaire arbeidsvoorwaarden zorgen voor binding. Een prestatiegerichte beloning stimuleert extra inzet, maar kan de sfeer onder druk zetten."
+       },
+       {
+        "v": "Waarom is een cao handig voor werkgevers?",
+        "o": [
+         "de werkgever kan alles bepalen (verkeerde bewerking)",
+         "de werkgever betaalt minder dan het minimumloon (eenheid vergeten)",
+         "er is een vaste regeling en minder onderhandelen per medewerker",
+         "er zijn geen werknemers meer nodig (andere stap)"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 1,
+        "u": "De cao is een collectieve afspraak tussen werkgevers en werknemers en gaat boven slechtere afspraken in een individueel contract. Bij de beloning is de vorm (tijdloon, stukloon, provisie) bepalend voor de berekening.",
+        "uo": [
+         "Koos je de werkgever kan alles bepalen (verkeerde bewerking)? Dan denk je dat het eenzijdig is. De cao is afgesproken. Zo hoort het: het scheelt tijd en voorkomt loonconcurrentie.",
+         "Koos je de werkgever betaalt minder dan het minimumloon (eenheid vergeten)? Dan is dit niet toegestaan. De cao is een ondergrens. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: het scheelt tijd en voorkomt loonconcurrentie.",
+         "Koos je er zijn geen werknemers meer nodig (andere stap)? Dan denk je aan automatisering. Het gaat om afspraken. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom is een cao handig voor werkgevers?",
+        "ctx": "Een individuele arbeidsovereenkomst mag niet slechter zijn voor de werknemer dan de cao die voor het bedrijf geldt. Is een afspraak in het contract gunstiger, dan geldt die. Is zij ongunstiger, dan geldt de cao. Bij een algemeen verbindend verklaarde cao geldt dit voor alle bedrijven in de sector."
+       },
+       {
+        "v": "Waarom is een cao handig voor werknemers?",
+        "o": [
+         "zij krijgen altijd meer dan de werkgever wil (verkeerde bewerking)",
+         "zij hebben samen meer onderhandelingsmacht en een ondergrens",
+         "zij hoeven niet meer te werken (eenheid vergeten)",
+         "zij kunnen niet worden ontslagen (andere stap)"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 0,
+        "u": "De cao is een collectieve afspraak tussen werkgevers en werknemers en gaat boven slechtere afspraken in een individueel contract. Bij de beloning is de vorm (tijdloon, stukloon, provisie) bepalend voor de berekening.",
+        "uo": [
+         "Koos je zij krijgen altijd meer dan de werkgever wil (verkeerde bewerking)? Dan denk je dat de uitkomst vaststaat. Het is onderhandeling. Zo hoort het: de vakbond onderhandelt voor allen.",
+         "Klopt: de vakbond onderhandelt voor allen, dus het antwoord is zij hebben samen meer onderhandelingsmacht en een ondergrens.",
+         "Koos je zij hoeven niet meer te werken (eenheid vergeten)? Dan denk je aan vrije tijd. Het gaat om afspraken. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je zij kunnen niet worden ontslagen (andere stap)? Dan denk je aan zekerheid. Ontslag blijft mogelijk. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom is een cao handig voor werknemers?",
+        "ctx": "Een cao (collectieve arbeidsovereenkomst) is een schriftelijke overeenkomst tussen een of meer werkgevers of werkgeversorganisaties en een of meer werknemersorganisaties (vakbonden). Daarin staan arbeidsvoorwaarden zoals loon, werktijden, vakantiedagen en pensioen voor een hele sector of een bedrijf."
+       },
+       {
+        "v": "Welke combinatie is een goede mix van beloning?",
+        "o": [
+         "alleen stukloon zonder basis (verkeerde bewerking)",
+         "alleen pensioen zonder loon (eenheid vergeten)",
+         "alleen winstdeling (andere stap)",
+         "een basisloon plus een prestatiebonus en secundaire voorwaarden"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 4,
+        "u": "De cao is een collectieve afspraak tussen werkgevers en werknemers en gaat boven slechtere afspraken in een individueel contract. Bij de beloning is de vorm (tijdloon, stukloon, provisie) bepalend voor de berekening.",
+        "uo": [
+         "Koos je alleen stukloon zonder basis (verkeerde bewerking)? Dan denk je aan prestatie. Er is dan weinig zekerheid. Zo hoort het: dit geeft zekerheid en een prikkel.",
+         "Koos je alleen pensioen zonder loon (eenheid vergeten)? Dan denk je aan secundair. Loon is de basis. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je alleen winstdeling (andere stap)? Dan denk je aan winst. Dit is onzeker. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: dit geeft zekerheid en een prikkel, dus het antwoord is een basisloon plus een prestatiebonus en secundaire voorwaarden."
+        ],
+        "uh": "Welke combinatie is een goede mix van beloning?",
+        "ctx": "Een goede beloning kan de motivatie verhogen. Geld motiveert op korte termijn, maar waardering, ontwikkeling en secundaire arbeidsvoorwaarden zorgen voor binding. Een prestatiegerichte beloning stimuleert extra inzet, maar kan de sfeer onder druk zetten."
+       }
+      ],
+      "oe": [
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een bedrijf valt onder een cao die voor een medewerker een loon van 2 500 euro per maand voorschrijft. Het individuele contract noemt 2 400 euro. De medewerker vraagt zich af welk loon geldt.",
+        "v": "Welk loon geldt? Leg uit.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Het contract mag niet slechter zijn dan de cao (1p). De cao geldt, dus 2 500 euro (1p). Gunstiger afspraken in het contract blijven gelden (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "De cao verhoogt het maandloon van 2 500 euro met 3%. De werkgever wil weten wat de maandelijkse en jaarlijkse extra loonkosten per medewerker zijn.",
+        "v": "Bereken de extra loonkosten per jaar per medewerker.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "3% van 2 500 is 75 per maand (1p). 75 · 12 (1p). Jaarlijks 900 euro (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een bedrijf biedt een medewerker loon, pensioen, een reiskostenvergoeding, scholing en een auto van de zaak aan. Een leerling moet de voorwaarden indelen naar primair en secundair.",
+        "v": "Noem een primaire en twee secundaire arbeidsvoorwaarden.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Primair: loon (1p). Secundair: twee van pensioen, reiskostenvergoeding, scholing, auto (2p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een verpakker verdient 0,75 euro per verpakte doos en maakt 400 dozen per week. Een verkoper krijgt een basisloon van 1 800 euro plus 2% provisie op 50 000 euro omzet.",
+        "v": "Bereken de beloning van beiden in die periode.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Verpakker 400 · 0,75 = 300 (1p). Provisie 2% van 50 000 = 1 000 (1p). Verkoper 1 800 + 1 000 = 2 800 (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een bedrijf wil de motivatie van het personeel verhogen met een beloning. De directeur twijfelt tussen stukloon en een vast loon met secundaire voorwaarden. Een leerling moet de voor- en nadelen benoemen.",
+        "v": "Geef een voordeel van stukloon en een voordeel van een vast loon met secundaire voorwaarden.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Stukloon: stimuleert extra inzet (1p). Vast loon met secundaire voorwaarden: zekerheid en binding (1p). Nadeel stukloon: onzeker inkomen of druk op sfeer (1p)."
+       }
+      ]
+     },
+     {
       "id": "C7",
       "lo": "be.C.7",
       "gs": 2,
