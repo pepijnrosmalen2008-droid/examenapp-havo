@@ -1,0 +1,661 @@
+{
+ "id": "D7",
+ "lo": "be.D.7",
+ "gs": 2,
+ "naam": "Marktvormen: volledige mededinging, oligopolie en monopolie",
+ "beschrijving": "Je herkent marktvormen aan het aantal aanbieders, de soort producten en de invloed op de prijs, en beoordeelt wat dat betekent voor prijs, omzet en concurrentie.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Kenmerken van marktvormen",
+  "Volledige mededinging",
+  "Monopolie en prijszetter",
+  "Oligopolie en kartel",
+  "Prijs, afzet en omzet"
+ ],
+ "sam": "Een marktvorm herken je aan het aantal aanbieders, de soort producten en de invloed op de prijs. Bij volledige mededinging is de aanbieder prijsnemer, bij een monopolie prijszetter en in een oligopolie zijn aanbieders van elkaar afhankelijk. Een kartel is verboden en de ACM houdt toezicht. Bij een hogere prijs daalt de afzet, de omzet is prijs maal afzet.",
+ "begrippen": [
+  {
+   "t": "Marktvorm",
+   "d": "De manier waarop een markt is ingericht."
+  },
+  {
+   "t": "Volledige mededinging",
+   "d": "Heel veel aanbieders met een gelijk product; aanbieders zijn prijsnemer."
+  },
+  {
+   "t": "Monopolie",
+   "d": "Eén aanbieder zonder alternatief."
+  },
+  {
+   "t": "Oligopolie",
+   "d": "Enkele grote aanbieders die van elkaar afhankelijk zijn."
+  },
+  {
+   "t": "Monopolistische concurrentie",
+   "d": "Veel aanbieders met bijna gelijke maar toch verschillende producten."
+  },
+  {
+   "t": "Prijsnemer",
+   "d": "Aanbieder die de marktprijs moet accepteren."
+  },
+  {
+   "t": "Prijszetter",
+   "d": "Aanbieder die de prijs zelf kan bepalen."
+  },
+  {
+   "t": "Kartel",
+   "d": "Verboden prijsafspraken tussen concurrenten."
+  },
+  {
+   "t": "ACM",
+   "d": "Autoriteit Consument en Markt, toezichthouder op concurrentie."
+  },
+  {
+   "t": "Homogeen product",
+   "d": "Een product dat bij alle aanbieders gelijk is."
+  },
+  {
+   "t": "Toetreding",
+   "d": "Het starten van een nieuw bedrijf in een markt."
+  },
+  {
+   "t": "Afzet",
+   "d": "Het aantal verkochte producten."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Hoeveel aanbieders zijn er bij een monopolie?",
+   "o": [
+    "twee",
+    "één",
+    "enkele",
+    "heel veel"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Kijk naar drie dingen: het aantal aanbieders, of de producten gelijk zijn en of de aanbieder de prijs kan bepalen. Prijsafspraken tussen concurrenten (kartel) zijn verboden.",
+   "uo": [
+    "Koos je twee? Dan denk je aan een duopolie. Bij een monopolie is er één aanbieder. Zo hoort het: mono betekent één.",
+    "Klopt: mono betekent één, dus het antwoord is één. Dit is de juiste stap in de som.",
+    "Koos je enkele? Dan denk je aan een oligopolie. Bij een monopolie is er één aanbieder. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je heel veel? Dan denk je aan volledige mededinging. Bij een monopolie is er één aanbieder. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel aanbieders zijn er bij een monopolie?"
+  },
+  {
+   "v": "Welke marktvorm heeft enkele grote aanbieders?",
+   "o": [
+    "monopolie",
+    "volledige mededinging",
+    "monopolistische concurrentie",
+    "oligopolie"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Kijk naar drie dingen: het aantal aanbieders, of de producten gelijk zijn en of de aanbieder de prijs kan bepalen. Prijsafspraken tussen concurrenten (kartel) zijn verboden.",
+   "uo": [
+    "Koos je monopolie? Dan denk je aan één aanbieder. Enkele grote aanbieders is een oligopolie. Zo hoort het: enkele grote aanbieders.",
+    "Koos je volledige mededinging? Dan denk je aan heel veel aanbieders. Enkele grote aanbieders is een oligopolie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je monopolistische concurrentie? Dan denk je aan veel aanbieders met bijna gelijke producten. Enkele grote aanbieders is een oligopolie.",
+    "Klopt: enkele grote aanbieders, dus het antwoord is oligopolie."
+   ],
+   "uh": "Welke marktvorm heeft enkele grote aanbieders?"
+  },
+  {
+   "v": "Wat is een kenmerk van volledige mededinging?",
+   "o": [
+    "heel veel aanbieders met een gelijk product",
+    "één aanbieder zonder alternatief (verkeerde bewerking)",
+    "enkele aanbieders die prijsafspraken maken (eenheid vergeten)",
+    "een aanbieder die de prijs zelf bepaalt (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Kijk naar drie dingen: het aantal aanbieders, of de producten gelijk zijn en of de aanbieder de prijs kan bepalen. Prijsafspraken tussen concurrenten (kartel) zijn verboden.",
+   "uo": [
+    "Klopt: veel aanbieders, gelijk product, dus het antwoord is heel veel aanbieders met een gelijk product.",
+    "Koos je één aanbieder zonder alternatief (verkeerde bewerking)? Dan denk je aan een monopolie. Bij volledige mededinging zijn er heel veel aanbieders.",
+    "Koos je enkele aanbieders die prijsafspraken maken (eenheid vergeten)? Dan denk je aan een kartel. Bij volledige mededinging zijn er heel veel aanbieders.",
+    "Koos je een aanbieder die de prijs zelf bepaalt (andere stap)? Dan denk je aan een prijszetter. Bij volledige mededinging is de aanbieder prijsnemer."
+   ],
+   "uh": "Wat is een kenmerk van volledige mededinging?"
+  },
+  {
+   "v": "Hoe heet een aanbieder die de marktprijs moet accepteren?",
+   "o": [
+    "prijszetter",
+    "monopolist",
+    "prijsnemer",
+    "kartelvormer"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 1,
+   "u": "Kijk naar drie dingen: het aantal aanbieders, of de producten gelijk zijn en of de aanbieder de prijs kan bepalen. Prijsafspraken tussen concurrenten (kartel) zijn verboden.",
+   "uo": [
+    "Koos je prijszetter? Dan denk je aan iemand die de prijs bepaalt. Wie de marktprijs accepteert is prijsnemer. Zo hoort het: hij heeft geen invloed op de prijs.",
+    "Koos je monopolist? Dan denk je aan één aanbieder. Wie de marktprijs accepteert is prijsnemer. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: hij heeft geen invloed op de prijs, dus het antwoord is prijsnemer.",
+    "Koos je kartelvormer? Dan denk je aan afspraken. Wie de marktprijs accepteert is prijsnemer. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe heet een aanbieder die de marktprijs moet accepteren?"
+  },
+  {
+   "v": "Hoe heet een aanbieder die de prijs zelf kan bepalen?",
+   "o": [
+    "prijsnemer",
+    "prijszetter",
+    "afnemer",
+    "tussenhandelaar"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 2,
+   "u": "Kijk naar drie dingen: het aantal aanbieders, of de producten gelijk zijn en of de aanbieder de prijs kan bepalen. Prijsafspraken tussen concurrenten (kartel) zijn verboden.",
+   "uo": [
+    "Koos je prijsnemer? Dan denk je aan accepteren. Wie de prijs zelf bepaalt is prijszetter. Zo hoort het: een monopolist is prijszetter.",
+    "Klopt: een monopolist is prijszetter, dus het antwoord is prijszetter.",
+    "Koos je afnemer? Dan denk je aan een koper. Wie de prijs zelf bepaalt is prijszetter. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je tussenhandelaar? Dan denk je aan distributie. Wie de prijs zelf bepaalt is prijszetter. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe heet een aanbieder die de prijs zelf kan bepalen?"
+  },
+  {
+   "v": "Hoe heten verboden prijsafspraken tussen concurrenten?",
+   "o": [
+    "monopolie",
+    "assortiment",
+    "fusie",
+    "kartel"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 3,
+   "u": "Kijk naar drie dingen: het aantal aanbieders, of de producten gelijk zijn en of de aanbieder de prijs kan bepalen. Prijsafspraken tussen concurrenten (kartel) zijn verboden.",
+   "uo": [
+    "Koos je monopolie? Dan denk je aan één aanbieder. Prijsafspraken tussen concurrenten is een kartel. Zo hoort het: een kartel is verboden.",
+    "Koos je assortiment? Dan denk je aan producten. Prijsafspraken tussen concurrenten is een kartel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je fusie? Dan denk je aan samengaan. Prijsafspraken tussen concurrenten is een kartel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: een kartel is verboden, dus het antwoord is kartel."
+   ],
+   "uh": "Hoe heten verboden prijsafspraken tussen concurrenten?"
+  },
+  {
+   "v": "Welke instantie houdt toezicht op kartels in Nederland?",
+   "o": [
+    "de ACM",
+    "het UWV",
+    "de Belastingdienst",
+    "de Kamer van Koophandel"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 3,
+   "u": "Kijk naar drie dingen: het aantal aanbieders, of de producten gelijk zijn en of de aanbieder de prijs kan bepalen. Prijsafspraken tussen concurrenten (kartel) zijn verboden.",
+   "uo": [
+    "Klopt: de Autoriteit Consument en Markt, dus het antwoord is de ACM.",
+    "Koos je het UWV? Dan denk je aan werk en uitkeringen. De ACM houdt toezicht. Zo hoort het: de Autoriteit Consument en Markt.",
+    "Koos je de Belastingdienst? Dan denk je aan belasting. De ACM houdt toezicht. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de Kamer van Koophandel? Dan denk je aan inschrijvingen. De ACM houdt toezicht. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke instantie houdt toezicht op kartels in Nederland?"
+  },
+  {
+   "v": "Welke van deze markten benadert volledige mededinging het best?",
+   "o": [
+    "een lokale waterleverancier",
+    "de markt voor energieleveranciers",
+    "de graanmarkt",
+    "de markt voor patenten van één bedrijf"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 1,
+   "u": "Kijk naar drie dingen: het aantal aanbieders, of de producten gelijk zijn en of de aanbieder de prijs kan bepalen. Prijsafspraken tussen concurrenten (kartel) zijn verboden.",
+   "uo": [
+    "Koos je een lokale waterleverancier? Dan is dit een monopolie. De graanmarkt heeft veel aanbieders. Zo hoort het: veel aanbieders, gelijk product.",
+    "Koos je de markt voor energieleveranciers? Dan is dit een oligopolie. De graanmarkt heeft veel aanbieders. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: veel aanbieders, gelijk product, dus het antwoord is de graanmarkt.",
+    "Koos je de markt voor patenten van één bedrijf? Dan is dit een monopolie. De graanmarkt heeft veel aanbieders. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke van deze markten benadert volledige mededinging het best?",
+   "ctx": "Bij volledige mededinging zijn er heel veel aanbieders en vragers, het product is gelijk (homogeen), iedereen is goed geïnformeerd en iedereen kan vrij toetreden. Een aanbieder is dan prijsnemer: hij moet de marktprijs accepteren. Een voorbeeld is de graanmarkt of de beurs."
+  },
+  {
+   "v": "Waarom is een boer op de graanmarkt prijsnemer?",
+   "o": [
+    "omdat hij het enige bedrijf is (verkeerde bewerking)",
+    "omdat er heel veel aanbieders zijn van een gelijk product",
+    "omdat de overheid de prijs vaststelt (eenheid vergeten)",
+    "omdat hij een kartel heeft gevormd (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Kijk naar drie dingen: het aantal aanbieders, of de producten gelijk zijn en of de aanbieder de prijs kan bepalen. Prijsafspraken tussen concurrenten (kartel) zijn verboden.",
+   "uo": [
+    "Koos je omdat hij het enige bedrijf is (verkeerde bewerking)? Dan denk je aan een monopolie. Hij is een van de velen. Zo hoort het: één boer heeft geen invloed.",
+    "Klopt: één boer heeft geen invloed, dus het antwoord is omdat er heel veel aanbieders zijn van een gelijk product.",
+    "Koos je omdat de overheid de prijs vaststelt (eenheid vergeten)? Dan denk je aan prijsregulering. Het ligt aan de marktvorm. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat hij een kartel heeft gevormd (andere stap)? Dan denk je aan afspraken. Het ligt aan de marktvorm. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is een boer op de graanmarkt prijsnemer?",
+   "ctx": "Bij volledige mededinging zijn er heel veel aanbieders en vragers, het product is gelijk (homogeen), iedereen is goed geïnformeerd en iedereen kan vrij toetreden. Een aanbieder is dan prijsnemer: hij moet de marktprijs accepteren. Een voorbeeld is de graanmarkt of de beurs."
+  },
+  {
+   "v": "Welk gevolg heeft een prijsverhoging voor een monopolist?",
+   "o": [
+    "de afzet stijgt altijd",
+    "er komt automatisch concurrentie bij",
+    "de overheid verlaagt de prijs direct",
+    "de afzet daalt"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 2,
+   "u": "Kijk naar drie dingen: het aantal aanbieders, of de producten gelijk zijn en of de aanbieder de prijs kan bepalen. Prijsafspraken tussen concurrenten (kartel) zijn verboden.",
+   "uo": [
+    "Koos je de afzet stijgt altijd? Dan denk je aan een omgekeerd effect. Een hogere prijs verlaagt de afzet. Zo hoort het: kopers kopen minder.",
+    "Koos je er komt automatisch concurrentie bij? Dan denk je aan toetreding. Het directe effect is minder afzet. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de overheid verlaagt de prijs direct? Dan denk je aan ingrijpen. Het directe effect is minder afzet. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: kopers kopen minder, dus het antwoord is de afzet daalt."
+   ],
+   "uh": "Welk gevolg heeft een prijsverhoging voor een monopolist?",
+   "ctx": "Bij een monopolie is er één aanbieder en zijn er geen goede alternatieven. De monopolist is prijszetter: hij kan de prijs zelf bepalen, maar als hij de prijs verhoogt, daalt de afzet. Voorbeelden zijn een lokale waterleverancier of een patenthouder. Om misbruik te voorkomen houdt de overheid toezicht."
+  },
+  {
+   "v": "Waarom houdt de overheid toezicht op monopolisten?",
+   "o": [
+    "om misbruik van de machtspositie te voorkomen",
+    "om de monopolist te helpen winst te maken (verkeerde bewerking)",
+    "omdat monopolisten verboden zijn (eenheid vergeten)",
+    "om het aantal aanbieders te verminderen (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Kijk naar drie dingen: het aantal aanbieders, of de producten gelijk zijn en of de aanbieder de prijs kan bepalen. Prijsafspraken tussen concurrenten (kartel) zijn verboden.",
+   "uo": [
+    "Klopt: een monopolist kan te veel vragen, dus het antwoord is om misbruik van de machtspositie te voorkomen.",
+    "Koos je om de monopolist te helpen winst te maken (verkeerde bewerking)? Dan denk je aan steun. Het gaat om bescherming van consumenten. Zo hoort het: een monopolist kan te veel vragen.",
+    "Koos je omdat monopolisten verboden zijn (eenheid vergeten)? Dan denk je aan een verbod. Monopolies mogen bestaan, maar onder toezicht. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je om het aantal aanbieders te verminderen (andere stap)? Dan denk je aan krimp. Het gaat om bescherming van consumenten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom houdt de overheid toezicht op monopolisten?",
+   "ctx": "Bij een monopolie is er één aanbieder en zijn er geen goede alternatieven. De monopolist is prijszetter: hij kan de prijs zelf bepalen, maar als hij de prijs verhoogt, daalt de afzet. Voorbeelden zijn een lokale waterleverancier of een patenthouder. Om misbruik te voorkomen houdt de overheid toezicht."
+  },
+  {
+   "v": "Waarom volgen aanbieders in een oligopolie elkaars prijs?",
+   "o": [
+    "omdat de overheid dit voorschrijft (verkeerde bewerking)",
+    "omdat ze het zelfde product hebben (eenheid vergeten)",
+    "omdat ze van elkaar afhankelijk zijn",
+    "omdat ze een monopolie willen (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 3,
+   "u": "Kijk naar drie dingen: het aantal aanbieders, of de producten gelijk zijn en of de aanbieder de prijs kan bepalen. Prijsafspraken tussen concurrenten (kartel) zijn verboden.",
+   "uo": [
+    "Koos je omdat de overheid dit voorschrijft (verkeerde bewerking)? Dan denk je aan een regel. De afhankelijkheid zit in de markt. Zo hoort het: de één reageert op de ander.",
+    "Koos je omdat ze het zelfde product hebben (eenheid vergeten)? Dan denk je aan homogeniteit. De afhankelijkheid zit in het kleine aantal.",
+    "Klopt: de één reageert op de ander, dus het antwoord is omdat ze van elkaar afhankelijk zijn.",
+    "Koos je omdat ze een monopolie willen (andere stap)? Dan denk je aan één aanbieder. De afhankelijkheid zit in het kleine aantal. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom volgen aanbieders in een oligopolie elkaars prijs?",
+   "ctx": "Bij een oligopolie zijn er enkele grote aanbieders, zoals de energiebedrijven, de supermarktketens of de telefoonaanbieders. Ze zijn van elkaar afhankelijk: verlaagt de één de prijs, dan volgen de anderen. Prijsafspraken tussen deze aanbieders heten een kartel en zijn verboden. De ACM (Autoriteit Consument en Markt) houdt hier toezicht op."
+  },
+  {
+   "v": "Waarom zijn kartels verboden?",
+   "o": [
+    "ze zijn te goedkoop voor consumenten (verkeerde bewerking)",
+    "ze beperken de concurrentie en benadelen consumenten",
+    "ze maken het product slechter (eenheid vergeten)",
+    "ze verhogen het aantal aanbieders (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Kijk naar drie dingen: het aantal aanbieders, of de producten gelijk zijn en of de aanbieder de prijs kan bepalen. Prijsafspraken tussen concurrenten (kartel) zijn verboden.",
+   "uo": [
+    "Koos je ze zijn te goedkoop voor consumenten (verkeerde bewerking)? Dan denk je aan voordeel. Een kartel maakt prijzen hoger. Zo hoort het: prijzen worden kunstmatig hoog.",
+    "Klopt: prijzen worden kunstmatig hoog, dus het antwoord is ze beperken de concurrentie en benadelen consumenten.",
+    "Koos je ze maken het product slechter (eenheid vergeten)? Dan denk je aan kwaliteit. Het gaat om de prijs. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze verhogen het aantal aanbieders (andere stap)? Dan denk je aan meer concurrentie. Een kartel beperkt concurrentie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom zijn kartels verboden?",
+   "ctx": "Bij een oligopolie zijn er enkele grote aanbieders, zoals de energiebedrijven, de supermarktketens of de telefoonaanbieders. Ze zijn van elkaar afhankelijk: verlaagt de één de prijs, dan volgen de anderen. Prijsafspraken tussen deze aanbieders heten een kartel en zijn verboden. De ACM (Autoriteit Consument en Markt) houdt hier toezicht op."
+  },
+  {
+   "v": "Welke marktvorm hoort bij kappers en restaurants?",
+   "o": [
+    "monopolie (verkeerde bewerking)",
+    "oligopolie (eenheid vergeten)",
+    "volledige mededinging (andere stap)",
+    "monopolistische concurrentie"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 4,
+   "u": "Kijk naar drie dingen: het aantal aanbieders, of de producten gelijk zijn en of de aanbieder de prijs kan bepalen. Prijsafspraken tussen concurrenten (kartel) zijn verboden.",
+   "uo": [
+    "Koos je monopolie (verkeerde bewerking)? Dan denk je aan één aanbieder. Er zijn veel kappers en restaurants. Zo hoort het: veel aanbieders met onderscheid.",
+    "Koos je oligopolie (eenheid vergeten)? Dan denk je aan enkele grote aanbieders. Er zijn veel kappers en restaurants. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je volledige mededinging (andere stap)? Dan denk je aan gelijke producten. Elke kapper of restaurant is een beetje anders. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: veel aanbieders met onderscheid, dus het antwoord is monopolistische concurrentie."
+   ],
+   "uh": "Welke marktvorm hoort bij kappers en restaurants?",
+   "ctx": "Bij monopolistische concurrentie zijn er veel aanbieders met producten die op elkaar lijken maar toch verschillen, bijvoorbeeld kappers, restaurants en kledingwinkels. Elke aanbieder heeft een beetje invloed op zijn eigen prijs door zijn eigen merk of locatie."
+  },
+  {
+   "v": "Welke drie dingen kijk je na om de marktvorm te bepalen?",
+   "o": [
+    "aantal aanbieders, soort product en invloed op de prijs",
+    "kleur, vorm en geur van het product (verkeerde bewerking)",
+    "omzet, winst en kosten (eenheid vergeten)",
+    "prijs, product en plaats (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 0,
+   "u": "Kijk naar drie dingen: het aantal aanbieders, of de producten gelijk zijn en of de aanbieder de prijs kan bepalen. Prijsafspraken tussen concurrenten (kartel) zijn verboden.",
+   "uo": [
+    "Klopt: dit zijn de kenmerken, dus het antwoord is aantal aanbieders, soort product en invloed op de prijs.",
+    "Koos je kleur, vorm en geur van het product (verkeerde bewerking)? Dan denk je aan het product. De marktvorm gaat over het aantal en de macht.",
+    "Koos je omzet, winst en kosten (eenheid vergeten)? Dan denk je aan cijfers van één bedrijf. De marktvorm gaat over het aantal en de macht.",
+    "Koos je prijs, product en plaats (andere stap)? Dan denk je aan de marketingmix. De marktvorm gaat over het aantal en de macht. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke drie dingen kijk je na om de marktvorm te bepalen?",
+   "ctx": "Een marktvorm beschrijft hoe een markt is ingericht. Je herkent haar aan het aantal aanbieders, de soort producten (gelijk of verschillend), de toetredingsmogelijkheden en de invloed van een aanbieder op de prijs. Er zijn vier marktvormen: volledige mededinging, monopolistische concurrentie, oligopolie en monopolie."
+  },
+  {
+   "v": "Waarom is een gelijk product nodig bij volledige mededinging?",
+   "o": [
+    "omdat elk bedrijf een eigen merk heeft (verkeerde bewerking)",
+    "omdat er maar één aanbieder is (eenheid vergeten)",
+    "kopers zien geen verschil en kiezen daardoor de laagste prijs",
+    "omdat de overheid de prijs vaststelt (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 1,
+   "u": "Kijk naar drie dingen: het aantal aanbieders, of de producten gelijk zijn en of de aanbieder de prijs kan bepalen. Prijsafspraken tussen concurrenten (kartel) zijn verboden.",
+   "uo": [
+    "Koos je omdat elk bedrijf een eigen merk heeft (verkeerde bewerking)? Dan denk je aan onderscheid. Bij volledige mededinging is het product gelijk.",
+    "Koos je omdat er maar één aanbieder is (eenheid vergeten)? Dan denk je aan een monopolie. Bij volledige mededinging zijn er veel aanbieders.",
+    "Klopt: bij een gelijk product telt alleen de prijs. Dit is de juiste stap in de som.",
+    "Koos je omdat de overheid de prijs vaststelt (andere stap)? Dan denk je aan regulering. Het gaat om de gelijkheid van het product. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is een gelijk product nodig bij volledige mededinging?",
+   "ctx": "Bij volledige mededinging zijn er heel veel aanbieders en vragers, het product is gelijk (homogeen), iedereen is goed geïnformeerd en iedereen kan vrij toetreden. Een aanbieder is dan prijsnemer: hij moet de marktprijs accepteren. Een voorbeeld is de graanmarkt of de beurs."
+  },
+  {
+   "v": "Welk voorbeeld past bij een monopolie?",
+   "o": [
+    "een straat met tien broodjeszaken (verkeerde bewerking)",
+    "een lokale waterleverancier zonder alternatief",
+    "de markt voor telefoonabonnementen (eenheid vergeten)",
+    "de graanmarkt (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Kijk naar drie dingen: het aantal aanbieders, of de producten gelijk zijn en of de aanbieder de prijs kan bepalen. Prijsafspraken tussen concurrenten (kartel) zijn verboden.",
+   "uo": [
+    "Koos je een straat met tien broodjeszaken (verkeerde bewerking)? Dan denk je aan veel aanbieders. Een monopolie heeft er één. Zo hoort het: er is één aanbieder.",
+    "Klopt: er is één aanbieder, dus het antwoord is een lokale waterleverancier zonder alternatief.",
+    "Koos je de markt voor telefoonabonnementen (eenheid vergeten)? Dan denk je aan enkele aanbieders. Een monopolie heeft er één. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de graanmarkt (andere stap)? Dan denk je aan veel aanbieders. Een monopolie heeft er één. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk voorbeeld past bij een monopolie?",
+   "ctx": "Bij een monopolie is er één aanbieder en zijn er geen goede alternatieven. De monopolist is prijszetter: hij kan de prijs zelf bepalen, maar als hij de prijs verhoogt, daalt de afzet. Voorbeelden zijn een lokale waterleverancier of een patenthouder. Om misbruik te voorkomen houdt de overheid toezicht."
+  },
+  {
+   "v": "Een monopolist verkoopt 1 000 stuks tegen 20 euro. Welke omzet is dat?",
+   "o": [
+    "1 020 euro",
+    "2 000 euro",
+    "200 000 euro",
+    "20 000 euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Kijk naar drie dingen: het aantal aanbieders, of de producten gelijk zijn en of de aanbieder de prijs kan bepalen. Prijsafspraken tussen concurrenten (kartel) zijn verboden.",
+   "uo": [
+    "Koos je 1 020 euro? Dan tel je op. Vermenigvuldig prijs en afzet. Zo hoort het: 20 × 1 000 = 20 000.",
+    "Koos je 2 000 euro? Dan laat je een nul weg. 20 × 1 000 = 20 000. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 200 000 euro? Dan voeg je een nul toe. 20 × 1 000 = 20 000. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 20 × 1 000 = 20 000, dus het antwoord is 20 000 euro."
+   ],
+   "uh": "Een monopolist verkoopt 1 000 stuks tegen 20 euro. Welke omzet is dat?",
+   "ctx": "Een monopolist verkoopt bij een prijs van 20 euro per stuk 1 000 stuks. Verhoogt hij de prijs naar 22 euro, dan daalt de afzet naar 900 stuks. Bij 24 euro is de afzet 800 stuks en bij 18 euro is de afzet 1 100 stuks. Hij wil zijn omzet maximaliseren."
+  },
+  {
+   "v": "Na een prijsverhoging naar 22 euro daalt de afzet tot 900 stuks. Hoe groot wordt de omzet?",
+   "o": [
+    "19 800 euro",
+    "20 000 euro",
+    "922 euro",
+    "198 000 euro"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Kijk naar drie dingen: het aantal aanbieders, of de producten gelijk zijn en of de aanbieder de prijs kan bepalen. Prijsafspraken tussen concurrenten (kartel) zijn verboden.",
+   "uo": [
+    "Klopt: 22 × 900 = 19 800, dus het antwoord is 19 800 euro.",
+    "Koos je 20 000 euro? Dan neem je de oude omzet. Reken 22 × 900. Zo hoort het: 22 × 900 = 19 800.",
+    "Koos je 922 euro? Dan tel je op. Vermenigvuldig prijs en afzet. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 198 000 euro? Dan voeg je een nul toe. 22 × 900 = 19 800. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Na een prijsverhoging naar 22 euro daalt de afzet tot 900 stuks. Hoe groot wordt de omzet?",
+   "ctx": "Een monopolist verkoopt bij een prijs van 20 euro per stuk 1 000 stuks. Verhoogt hij de prijs naar 22 euro, dan daalt de afzet naar 900 stuks. Bij 24 euro is de afzet 800 stuks en bij 18 euro is de afzet 1 100 stuks. Hij wil zijn omzet maximaliseren."
+  },
+  {
+   "v": "Bij 24 euro vraagt de markt nog maar 800 stuks. Wat is dan de omzet?",
+   "o": [
+    "19 800 euro (verkeerde bewerking)",
+    "824 euro (eenheid vergeten)",
+    "19 200 euro",
+    "1 920 euro (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Kijk naar drie dingen: het aantal aanbieders, of de producten gelijk zijn en of de aanbieder de prijs kan bepalen. Prijsafspraken tussen concurrenten (kartel) zijn verboden.",
+   "uo": [
+    "Koos je 19 800 euro (verkeerde bewerking)? Dan neem je de omzet van 22 euro. Reken 24 × 800. Zo hoort het: 24 × 800 = 19 200.",
+    "Koos je 824 euro (eenheid vergeten)? Dan tel je op. Vermenigvuldig prijs en afzet. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 24 × 800 = 19 200, dus het antwoord is 19 200 euro.",
+    "Koos je 1 920 euro (andere stap)? Dan laat je een nul weg. 24 × 800 = 19 200. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bij 24 euro vraagt de markt nog maar 800 stuks. Wat is dan de omzet?",
+   "ctx": "Een monopolist verkoopt bij een prijs van 20 euro per stuk 1 000 stuks. Verhoogt hij de prijs naar 22 euro, dan daalt de afzet naar 900 stuks. Bij 24 euro is de afzet 800 stuks en bij 18 euro is de afzet 1 100 stuks. Hij wil zijn omzet maximaliseren."
+  },
+  {
+   "v": "Welke prijs geeft de hoogste omzet in dit voorbeeld?",
+   "o": [
+    "18 euro (verkeerde bewerking)",
+    "20 euro",
+    "22 euro (eenheid vergeten)",
+    "24 euro (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Kijk naar drie dingen: het aantal aanbieders, of de producten gelijk zijn en of de aanbieder de prijs kan bepalen. Prijsafspraken tussen concurrenten (kartel) zijn verboden.",
+   "uo": [
+    "Koos je 18 euro (verkeerde bewerking)? Dan neem je de laagste prijs. Bij 18 euro is de omzet 19 800. Zo hoort het: bij 20 euro is de omzet 20 000, het hoogst.",
+    "Klopt: bij 20 euro is de omzet 20 000, het hoogst. Dit is de juiste stap in de som.",
+    "Koos je 22 euro (eenheid vergeten)? Dan neem je een hogere prijs. Bij 22 euro is de omzet 19 800. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 24 euro (andere stap)? Dan neem je de hoogste prijs. Bij 24 euro is de omzet 19 200. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke prijs geeft de hoogste omzet in dit voorbeeld?",
+   "ctx": "Een monopolist verkoopt bij een prijs van 20 euro per stuk 1 000 stuks. Verhoogt hij de prijs naar 22 euro, dan daalt de afzet naar 900 stuks. Bij 24 euro is de afzet 800 stuks en bij 18 euro is de afzet 1 100 stuks. Hij wil zijn omzet maximaliseren."
+  },
+  {
+   "v": "Drie supermarkten verhogen na overleg dezelfde dag hun prijzen met 5%. Wat is dit mogelijk?",
+   "o": [
+    "volledige mededinging",
+    "een monopolie",
+    "een normale prijsnemer",
+    "een kartel"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "Kijk naar drie dingen: het aantal aanbieders, of de producten gelijk zijn en of de aanbieder de prijs kan bepalen. Prijsafspraken tussen concurrenten (kartel) zijn verboden.",
+   "uo": [
+    "Koos je volledige mededinging? Dan denk je aan veel aanbieders. Afgesproken prijzen is een kartel. Zo hoort het: afgesproken prijzen is een kartel.",
+    "Koos je een monopolie? Dan denk je aan één aanbieder. Afgesproken prijzen is een kartel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een normale prijsnemer? Dan denk je aan een individuele aanbieder. Afgesproken prijzen is een kartel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: afgesproken prijzen is een kartel, dus het antwoord is een kartel."
+   ],
+   "uh": "Drie supermarkten verhogen na overleg dezelfde dag hun prijzen met 5%. Wat is dit mogelijk?",
+   "ctx": "Bij een oligopolie zijn er enkele grote aanbieders, zoals de energiebedrijven, de supermarktketens of de telefoonaanbieders. Ze zijn van elkaar afhankelijk: verlaagt de één de prijs, dan volgen de anderen. Prijsafspraken tussen deze aanbieders heten een kartel en zijn verboden. De ACM (Autoriteit Consument en Markt) houdt hier toezicht op."
+  },
+  {
+   "v": "Een gemeente heeft één waterleverancier zonder alternatief. Welke marktvorm is dit?",
+   "o": [
+    "monopolie",
+    "oligopolie",
+    "volledige mededinging",
+    "monopolistische concurrentie"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Kijk naar drie dingen: het aantal aanbieders, of de producten gelijk zijn en of de aanbieder de prijs kan bepalen. Prijsafspraken tussen concurrenten (kartel) zijn verboden.",
+   "uo": [
+    "Klopt: één aanbieder zonder alternatief, dus het antwoord is monopolie.",
+    "Koos je oligopolie? Dan denk je aan enkele aanbieders. Hier is er één. Zo hoort het: één aanbieder zonder alternatief.",
+    "Koos je volledige mededinging? Dan denk je aan veel aanbieders. Hier is er één. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je monopolistische concurrentie? Dan denk je aan veel aanbieders. Hier is er één. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een gemeente heeft één waterleverancier zonder alternatief. Welke marktvorm is dit?",
+   "ctx": "Bij een monopolie is er één aanbieder en zijn er geen goede alternatieven. De monopolist is prijszetter: hij kan de prijs zelf bepalen, maar als hij de prijs verhoogt, daalt de afzet. Voorbeelden zijn een lokale waterleverancier of een patenthouder. Om misbruik te voorkomen houdt de overheid toezicht."
+  },
+  {
+   "v": "Een graanboer vraagt 10% meer dan de marktprijs. Wat gebeurt er waarschijnlijk?",
+   "o": [
+    "hij verkoopt evenveel tegen een hogere prijs (verkeerde bewerking)",
+    "de overheid bepaalt de prijs (eenheid vergeten)",
+    "hij verkoopt niets, omdat kopers bij anderen kopen",
+    "alle boeren verhogen automatisch hun prijs (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 1,
+   "u": "Kijk naar drie dingen: het aantal aanbieders, of de producten gelijk zijn en of de aanbieder de prijs kan bepalen. Prijsafspraken tussen concurrenten (kartel) zijn verboden.",
+   "uo": [
+    "Koos je hij verkoopt evenveel tegen een hogere prijs (verkeerde bewerking)? Dan denk je dat hij macht heeft. Kopers kunnen elders kopen. Zo hoort het: bij volledige mededinging is hij prijsnemer.",
+    "Koos je de overheid bepaalt de prijs (eenheid vergeten)? Dan denk je aan regulering. Kopers kopen elders. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: bij volledige mededinging is hij prijsnemer. Dit is de juiste stap in de som.",
+    "Koos je alle boeren verhogen automatisch hun prijs (andere stap)? Dan denk je aan een afspraak. Elke boer is prijsnemer. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een graanboer vraagt 10% meer dan de marktprijs. Wat gebeurt er waarschijnlijk?",
+   "ctx": "Bij volledige mededinging zijn er heel veel aanbieders en vragers, het product is gelijk (homogeen), iedereen is goed geïnformeerd en iedereen kan vrij toetreden. Een aanbieder is dan prijsnemer: hij moet de marktprijs accepteren. Een voorbeeld is de graanmarkt of de beurs."
+  },
+  {
+   "v": "Een oligopolist verlaagt de prijs. Wat doen de concurrenten waarschijnlijk?",
+   "o": [
+    "ze verhogen hun prijs (verkeerde bewerking)",
+    "ze verlagen ook hun prijs",
+    "ze blijven altijd gelijk (eenheid vergeten)",
+    "ze stoppen met produceren (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Kijk naar drie dingen: het aantal aanbieders, of de producten gelijk zijn en of de aanbieder de prijs kan bepalen. Prijsafspraken tussen concurrenten (kartel) zijn verboden.",
+   "uo": [
+    "Koos je ze verhogen hun prijs (verkeerde bewerking)? Dan denk je aan het omgekeerde. Ze volgen de prijsverlaging. Zo hoort het: ze zijn afhankelijk van elkaar.",
+    "Klopt: ze zijn afhankelijk van elkaar, dus het antwoord is ze verlagen ook hun prijs.",
+    "Koos je ze blijven altijd gelijk (eenheid vergeten)? Dan denk je aan onverschilligheid. Ze reageren op elkaar. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze stoppen met produceren (andere stap)? Dan denk je aan stoppen. Ze reageren op elkaar. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een oligopolist verlaagt de prijs. Wat doen de concurrenten waarschijnlijk?",
+   "ctx": "Bij een oligopolie zijn er enkele grote aanbieders, zoals de energiebedrijven, de supermarktketens of de telefoonaanbieders. Ze zijn van elkaar afhankelijk: verlaagt de één de prijs, dan volgen de anderen. Prijsafspraken tussen deze aanbieders heten een kartel en zijn verboden. De ACM (Autoriteit Consument en Markt) houdt hier toezicht op."
+  },
+  {
+   "v": "Waarom is het belangrijk om de marktvorm te kennen bij het bepalen van de prijs?",
+   "o": [
+    "omdat de marktvorm de verpakking bepaalt (verkeerde bewerking)",
+    "omdat de marktvorm de btw bepaalt (eenheid vergeten)",
+    "omdat prijzen overal gelijk zijn (andere stap)",
+    "de ruimte om de prijs zelf te bepalen verschilt per marktvorm"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 0,
+   "u": "Kijk naar drie dingen: het aantal aanbieders, of de producten gelijk zijn en of de aanbieder de prijs kan bepalen. Prijsafspraken tussen concurrenten (kartel) zijn verboden.",
+   "uo": [
+    "Koos je omdat de marktvorm de verpakking bepaalt (verkeerde bewerking)? Dan denk je aan het product. De marktvorm bepaalt de prijsmacht. Zo hoort het: prijsnemer of prijszetter hangt van de marktvorm af.",
+    "Koos je omdat de marktvorm de btw bepaalt (eenheid vergeten)? Dan denk je aan belasting. De marktvorm bepaalt de prijsmacht. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat prijzen overal gelijk zijn (andere stap)? Dan denk je aan uniformiteit. De prijsmacht verschilt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: prijsnemer of prijszetter hangt van de marktvorm af."
+   ],
+   "uh": "Waarom is het belangrijk om de marktvorm te kennen bij het bepalen van de prijs?",
+   "ctx": "Een marktvorm beschrijft hoe een markt is ingericht. Je herkent haar aan het aantal aanbieders, de soort producten (gelijk of verschillend), de toetredingsmogelijkheden en de invloed van een aanbieder op de prijs. Er zijn vier marktvormen: volledige mededinging, monopolistische concurrentie, oligopolie en monopolie."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Op de graanmarkt zijn er heel veel boeren die allemaal hetzelfde graan verkopen. Een boer wil 10% boven de marktprijs vragen, omdat zijn graan wat droger is. Een medeleerling vraagt of dat lukt.",
+   "v": "Leg uit waarom dit waarschijnlijk niet lukt.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Volledige mededinging: veel aanbieders, gelijk product (1p). De boer is prijsnemer (1p). Kopers kunnen elders voor de marktprijs kopen (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "In een gemeente is er één waterleverancier zonder alternatief. De leverancier verhoogt de prijs. Een klant vraagt zich af welke marktvorm dit is en waarom de overheid toezicht houdt.",
+   "v": "Noem de marktvorm en leg het toezicht uit.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Monopolie (1p). Eén aanbieder is prijszetter (1p). De overheid voorkomt misbruik van de machtspositie (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een monopolist verkoopt bij 20 euro 1 000 stuks, bij 22 euro 900 stuks en bij 24 euro 800 stuks. De directie wil weten bij welke prijs de omzet het hoogst is.",
+   "v": "Bereken de omzet bij elke prijs.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "20 × 1 000 = 20 000 (1p). 22 × 900 = 19 800 (1p). 24 × 800 = 19 200 en 20 euro is het hoogst (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Drie energieleveranciers verhogen op dezelfde dag hun tarieven met 5% nadat hun directeuren elkaar hebben gesproken. De ACM onderzoekt de zaak. Een consument vraagt wat hier aan de hand is.",
+   "v": "Welke marktvorm is dit en waarom is het verboden?",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Oligopolie met een kartel (1p). Prijsafspraken beperken de concurrentie (1p). Consumenten betalen daardoor te veel (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "In een stad zijn veel kappers met een eigen sfeer, locatie en stijl. Elke kapper rekent een iets andere prijs en kan een beetje bepalen wat hij vraagt. Een leerling vraagt welke marktvorm dit is.",
+   "v": "Noem de marktvorm en twee kenmerken.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Monopolistische concurrentie (1p). Veel aanbieders (1p). Producten verschillen een beetje en geven een beetje prijsinvloed (1p)."
+  }
+ ]
+}

@@ -4136,6 +4136,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "D7",
+      "lo": "be.D.7",
+      "gs": 2,
+      "naam": "Marktvormen: volledige mededinging, oligopolie en monopolie",
+      "beschrijving": "Je herkent marktvormen aan het aantal aanbieders, de soort producten en de invloed op de prijs, en beoordeelt wat dat betekent voor prijs, omzet en concurrentie.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Kenmerken van marktvormen",
+       "Volledige mededinging",
+       "Monopolie en prijszetter",
+       "Oligopolie en kartel",
+       "Prijs, afzet en omzet"
+      ],
+      "nSv": 26,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },
