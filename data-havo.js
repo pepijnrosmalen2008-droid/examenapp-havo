@@ -163997,6 +163997,646 @@ var VAKKEN = [
         "u": "De eerste heeft een lagere solvabiliteit (1p). Het faillissementsrisico is groter (1p). De bank vraagt een hogere rente voor het hogere risico (1p)."
        }
       ]
+     },
+     {
+      "id": "E5",
+      "lo": "be.E.5",
+      "gs": 2,
+      "naam": "Financiële feiten verwerken: kasstelsel, periodetoerekening, balans en winst- en verliesrekening",
+      "beschrijving": "Je legt het verschil uit tussen het kasstelsel en het periodetoerekeningsstelsel, berekent kosten en opbrengsten uit uitgaven en ontvangsten en bepaalt de gevolgen van financiële feiten voor de balans en de winst- en verliesrekening.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Financiële feiten en hun gevolgen",
+       "Kasstelsel en periodetoerekeningsstelsel",
+       "Kosten en opbrengsten berekenen",
+       "Gevolgen voor de balans",
+       "Gevolgen voor de winst- en verliesrekening"
+      ],
+      "sam": "Een financieel feit raakt de balans en/of de winst- en verliesrekening. Het kasstelsel rekent met ontvangsten en uitgaven, het periodetoerekeningsstelsel met opbrengsten en kosten van de periode. Kosten = uitgaven − vooruit betaald + nog te betalen. Het resultaat is opbrengsten min kosten. De balans is in evenwicht: activa gelijk aan passiva.",
+      "begrippen": [
+       {
+        "t": "Financieel feit",
+        "d": "Een gebeurtenis die de financiële positie verandert."
+       },
+       {
+        "t": "Kasstelsel",
+        "d": "Uitgaven en ontvangsten in de periode van betaling."
+       },
+       {
+        "t": "Periodetoerekeningsstelsel",
+        "d": "Kosten en opbrengsten in de periode waarin ze horen."
+       },
+       {
+        "t": "Uitgaven",
+        "d": "Het geld dat uitgaat."
+       },
+       {
+        "t": "Kosten",
+        "d": "Het verbruik van middelen in een periode."
+       },
+       {
+        "t": "Ontvangsten",
+        "d": "Het geld dat binnenkomt."
+       },
+       {
+        "t": "Opbrengsten",
+        "d": "De waarde van wat in een periode is verkocht."
+       },
+       {
+        "t": "Vooruit betaald bedrag",
+        "d": "Betaald voor een volgende periode."
+       },
+       {
+        "t": "Nog te betalen bedrag",
+        "d": "Verbruikt maar nog niet betaald."
+       },
+       {
+        "t": "Balans",
+        "d": "Overzicht van bezittingen en hun financiering."
+       },
+       {
+        "t": "Winst- en verliesrekening",
+        "d": "Overzicht van opbrengsten en kosten."
+       },
+       {
+        "t": "Resultaat",
+        "d": "Opbrengsten min kosten."
+       }
+      ],
+      "sv": [
+       {
+        "v": "Welk van deze is een financieel feit?",
+        "o": [
+         "het kiezen van een kleur voor het logo",
+         "het aflossen van een lening",
+         "het schrijven van een vacature",
+         "het plannen van een vergadering"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 0,
+        "u": "Het kasstelsel kijkt naar wanneer het geld binnenkomt of uitgaat, het periodetoerekeningsstelsel naar wanneer de kosten en opbrengsten horen. Een financieel feit verandert minstens twee posten, zodat de balans in evenwicht blijft.",
+        "uo": [
+         "Koos je het kiezen van een kleur voor het logo? Dan richt je je op het uiterlijk van het bedrijf. Dat heeft geen gevolgen voor kas, schulden of resultaat.",
+         "Klopt: het verandert de financiële positie, dus het antwoord is het aflossen van een lening.",
+         "Koos je het schrijven van een vacature? Dan denk je aan personeelsbeleid. De tekst zelf verandert geen balansposten; pas het loon doet dat.",
+         "Koos je het plannen van een vergadering? Dan kijk je naar de organisatie van tijd. Er verandert niets aan bezittingen of schulden."
+        ],
+        "uh": "Welk van deze is een financieel feit?"
+       },
+       {
+        "v": "Welk stelsel kijkt naar het moment waarop geld binnenkomt of uitgaat?",
+        "o": [
+         "het periodetoerekeningsstelsel",
+         "het balansstelsel",
+         "het verliesstelsel",
+         "het kasstelsel"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 1,
+        "u": "Het kasstelsel kijkt naar wanneer het geld binnenkomt of uitgaat, het periodetoerekeningsstelsel naar wanneer de kosten en opbrengsten horen. Een financieel feit verandert minstens twee posten, zodat de balans in evenwicht blijft.",
+        "uo": [
+         "Koos je het periodetoerekeningsstelsel? Dan denk je aan toerekenen aan de periode. Geldstromen zijn het kasstelsel. Zo hoort het: kas betekent geldstromen.",
+         "Koos je het balansstelsel? Dan bestaa je niet. Geldstromen zijn het kasstelsel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je het verliesstelsel? Dan bestaa je niet. Geldstromen zijn het kasstelsel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: kas betekent geldstromen, dus het antwoord is het kasstelsel."
+        ],
+        "uh": "Welk stelsel kijkt naar het moment waarop geld binnenkomt of uitgaat?"
+       },
+       {
+        "v": "Welk stelsel rekent kosten en opbrengsten toe aan de periode waarin ze horen?",
+        "o": [
+         "het periodetoerekeningsstelsel",
+         "het kasstelsel (verkeerde bewerking)",
+         "het uitgavenstelsel (eenheid vergeten)",
+         "het ontvangstenstelsel (andere stap)"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 1,
+        "u": "Het kasstelsel kijkt naar wanneer het geld binnenkomt of uitgaat, het periodetoerekeningsstelsel naar wanneer de kosten en opbrengsten horen. Een financieel feit verandert minstens twee posten, zodat de balans in evenwicht blijft.",
+        "uo": [
+         "Klopt: toerekenen aan de periode, dus het antwoord is het periodetoerekeningsstelsel.",
+         "Koos je het kasstelsel (verkeerde bewerking)? Dan denk je aan geldstromen. Toerekenen is het periodetoerekeningsstelsel. Zo hoort het: toerekenen aan de periode.",
+         "Koos je het uitgavenstelsel (eenheid vergeten)? Dan bestaa je niet. Toerekenen is het periodetoerekeningsstelsel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je het ontvangstenstelsel (andere stap)? Dan bestaa je niet. Toerekenen is het periodetoerekeningsstelsel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk stelsel rekent kosten en opbrengsten toe aan de periode waarin ze horen?"
+       },
+       {
+        "v": "Welke formule geeft de kosten bij een bedrag dat nog betaald moet worden?",
+        "o": [
+         "kosten = uitgaven + vooruit betaald − nog te betalen (verkeerde bewerking)",
+         "kosten = ontvangsten − vooruit ontvangen (eenheid vergeten)",
+         "kosten = uitgaven − vooruit betaald + nog te betalen",
+         "kosten = uitgaven + ontvangsten (andere stap)"
+        ],
+        "c": 2,
+        "d": 1,
+        "s": 2,
+        "u": "Het kasstelsel kijkt naar wanneer het geld binnenkomt of uitgaat, het periodetoerekeningsstelsel naar wanneer de kosten en opbrengsten horen. Een financieel feit verandert minstens twee posten, zodat de balans in evenwicht blijft.",
+        "uo": [
+         "Koos je kosten = uitgaven + vooruit betaald − nog te betalen (verkeerde bewerking)? Dan draai je de tekens om. Vooruit betaald gaat eraf. Zo hoort het: aanpassen aan de periode.",
+         "Koos je kosten = ontvangsten − vooruit ontvangen (eenheid vergeten)? Dan neem je de opbrengsten. Het gaat om kosten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: aanpassen aan de periode, dus het antwoord is kosten = uitgaven − vooruit betaald + nog te betalen.",
+         "Koos je kosten = uitgaven + ontvangsten (andere stap)? Dan tel je op. Pas uitgaven aan voor de periode. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke formule geeft de kosten bij een bedrag dat nog betaald moet worden?"
+       },
+       {
+        "v": "Welke bezitting staat op de balans onder vlottende activa?",
+        "o": [
+         "eigen vermogen",
+         "voorraad",
+         "crediteuren",
+         "lang vreemd vermogen"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 3,
+        "u": "Het kasstelsel kijkt naar wanneer het geld binnenkomt of uitgaat, het periodetoerekeningsstelsel naar wanneer de kosten en opbrengsten horen. Een financieel feit verandert minstens twee posten, zodat de balans in evenwicht blijft.",
+        "uo": [
+         "Koos je eigen vermogen? Dan denk je aan de passiva. Vlottende activa zijn bezittingen. Zo hoort het: voorraad is snel om te zetten.",
+         "Klopt: voorraad is snel om te zetten, dus het antwoord is voorraad.",
+         "Koos je crediteuren? Dan denk je aan schulden. Vlottende activa zijn bezittingen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je lang vreemd vermogen? Dan denk je aan de passiva. Vlottende activa zijn bezittingen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke bezitting staat op de balans onder vlottende activa?"
+       },
+       {
+        "v": "Waaraan is het totaal van de activa gelijk?",
+        "o": [
+         "aan de omzet (verkeerde bewerking)",
+         "aan het resultaat (eenheid vergeten)",
+         "aan de uitgaven (andere stap)",
+         "aan het totaal van de passiva"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 3,
+        "u": "Het kasstelsel kijkt naar wanneer het geld binnenkomt of uitgaat, het periodetoerekeningsstelsel naar wanneer de kosten en opbrengsten horen. Een financieel feit verandert minstens twee posten, zodat de balans in evenwicht blijft.",
+        "uo": [
+         "Koos je aan de omzet (verkeerde bewerking)? Dan denk je aan de winst- en verliesrekening. Activa zijn gelijk aan passiva. Zo hoort het: de balans is in evenwicht.",
+         "Koos je aan het resultaat (eenheid vergeten)? Dan denk je aan de winst. Activa zijn gelijk aan passiva. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je aan de uitgaven (andere stap)? Dan denk je aan geldstromen. Activa zijn gelijk aan passiva. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: de balans is in evenwicht, dus het antwoord is aan het totaal van de passiva."
+        ],
+        "uh": "Waaraan is het totaal van de activa gelijk?"
+       },
+       {
+        "v": "Welk verschil geeft het resultaat?",
+        "o": [
+         "opbrengsten min kosten",
+         "ontvangsten min uitgaven",
+         "activa min passiva",
+         "omzet plus kosten"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 4,
+        "u": "Het kasstelsel kijkt naar wanneer het geld binnenkomt of uitgaat, het periodetoerekeningsstelsel naar wanneer de kosten en opbrengsten horen. Een financieel feit verandert minstens twee posten, zodat de balans in evenwicht blijft.",
+        "uo": [
+         "Klopt: op de winst- en verliesrekening, dus het antwoord is opbrengsten min kosten.",
+         "Koos je ontvangsten min uitgaven? Dan denk je aan het kasstelsel. Resultaat is opbrengsten min kosten. Zo hoort het: op de winst- en verliesrekening.",
+         "Koos je activa min passiva? Dan denk je aan de balans. Resultaat is opbrengsten min kosten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omzet plus kosten? Dan tel je op. Resultaat is opbrengsten min kosten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk verschil geeft het resultaat?"
+       },
+       {
+        "v": "Een lening wordt afgelost met geld van de bank. Welke posten veranderen?",
+        "o": [
+         "omzet en kosten stijgen (verkeerde bewerking)",
+         "voorraad en crediteuren stijgen (eenheid vergeten)",
+         "liquide middelen en lang vreemd vermogen dalen",
+         "eigen vermogen stijgt (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 0,
+        "u": "Het kasstelsel kijkt naar wanneer het geld binnenkomt of uitgaat, het periodetoerekeningsstelsel naar wanneer de kosten en opbrengsten horen. Een financieel feit verandert minstens twee posten, zodat de balans in evenwicht blijft.",
+        "uo": [
+         "Koos je omzet en kosten stijgen (verkeerde bewerking)? Dan denk je aan de winst- en verliesrekening. Aflossen raakt alleen de balans. Zo hoort het: beide dalen met het bedrag.",
+         "Koos je voorraad en crediteuren stijgen (eenheid vergeten)? Dan denk je aan inkoop. Aflossen raakt liquide middelen en lang VV. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: beide dalen met het bedrag, dus het antwoord is liquide middelen en lang vreemd vermogen dalen.",
+         "Koos je eigen vermogen stijgt (andere stap)? Dan denk je aan winst. Aflossen raakt liquide middelen en lang VV. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een lening wordt afgelost met geld van de bank. Welke posten veranderen?",
+        "ctx": "Een financieel feit is een gebeurtenis die de financiële positie van een onderneming verandert, zoals de inkoop en verkoop van goederen (contant of op rekening), het aflossen van een lening, het betalen van interest, afschrijving en privé-opnamen. Elk feit raakt de balans, de winst- en verliesrekening of beide."
+       },
+       {
+        "v": "Er wordt goederen ingekocht op rekening. Welke posten stijgen?",
+        "o": [
+         "liquide middelen en voorraad",
+         "voorraad en crediteuren",
+         "debiteuren en omzet",
+         "kosten en eigen vermogen"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 0,
+        "u": "Het kasstelsel kijkt naar wanneer het geld binnenkomt of uitgaat, het periodetoerekeningsstelsel naar wanneer de kosten en opbrengsten horen. Een financieel feit verandert minstens twee posten, zodat de balans in evenwicht blijft.",
+        "uo": [
+         "Koos je liquide middelen en voorraad? Dan denk je aan contante betaling. Op rekening is een schuld. Zo hoort het: je ontvangt goederen en krijgt een schuld.",
+         "Klopt: je ontvangt goederen en krijgt een schuld. Dit is de juiste stap in de som.",
+         "Koos je debiteuren en omzet? Dan denk je aan verkoop. Dit is inkoop. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je kosten en eigen vermogen? Dan denk je aan de winst- en verliesrekening. Inkoop raakt voorraad en crediteuren. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Er wordt goederen ingekocht op rekening. Welke posten stijgen?",
+        "ctx": "Een financieel feit is een gebeurtenis die de financiële positie van een onderneming verandert, zoals de inkoop en verkoop van goederen (contant of op rekening), het aflossen van een lening, het betalen van interest, afschrijving en privé-opnamen. Elk feit raakt de balans, de winst- en verliesrekening of beide."
+       },
+       {
+        "v": "Een verzekering van 6 000 euro voor volgend jaar wordt nu betaald. Wat is dit jaar de uitgave?",
+        "o": [
+         "0 euro",
+         "3 000 euro",
+         "12 000 euro",
+         "6 000 euro"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 1,
+        "u": "Het kasstelsel kijkt naar wanneer het geld binnenkomt of uitgaat, het periodetoerekeningsstelsel naar wanneer de kosten en opbrengsten horen. Een financieel feit verandert minstens twee posten, zodat de balans in evenwicht blijft.",
+        "uo": [
+         "Koos je 0 euro? Dan denk je aan periodetoerekening. Volgens kas is het dit jaar. Zo hoort het: het geld gaat dit jaar uit.",
+         "Koos je 3 000 euro? Dan neem je de helft. Volgens kas is het volledig dit jaar. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 12 000 euro? Dan verdubbel je. Volgens kas is het 6 000. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: het geld gaat dit jaar uit, dus het antwoord is 6 000 euro."
+        ],
+        "uh": "Een verzekering van 6 000 euro voor volgend jaar wordt nu betaald. Wat is dit jaar de uitgave?",
+        "ctx": "Bij het kasstelsel worden uitgaven en ontvangsten in de periode verwerkt waarin het geld uitgaat of binnenkomt. Bij het periodetoerekeningsstelsel worden kosten en opbrengsten toegerekend aan de periode waartoe ze behoren, ongeacht wanneer er betaald wordt. Het resultaat wordt op basis van het periodetoerekeningsstelsel berekend: opbrengsten min kosten."
+       },
+       {
+        "v": "Dezelfde verzekering van 6 000 euro hoort bij volgend jaar. Wat zijn de kosten dit jaar?",
+        "o": [
+         "0 euro",
+         "6 000 euro",
+         "3 000 euro",
+         "−6 000 euro"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 1,
+        "u": "Het kasstelsel kijkt naar wanneer het geld binnenkomt of uitgaat, het periodetoerekeningsstelsel naar wanneer de kosten en opbrengsten horen. Een financieel feit verandert minstens twee posten, zodat de balans in evenwicht blijft.",
+        "uo": [
+         "Klopt: de verzekering hoort bij volgend jaar, dus het antwoord is 0 euro.",
+         "Koos je 6 000 euro? Dan denk je aan de uitgave. Kosten horen bij het volgende jaar. Zo hoort het: de verzekering hoort bij volgend jaar.",
+         "Koos je 3 000 euro? Dan neem je de helft. Kosten horen volledig bij volgend jaar. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je −6 000 euro? Dan denk je aan een negatieve kost. Kosten zijn dit jaar nul. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Dezelfde verzekering van 6 000 euro hoort bij volgend jaar. Wat zijn de kosten dit jaar?",
+        "ctx": "Bij het kasstelsel worden uitgaven en ontvangsten in de periode verwerkt waarin het geld uitgaat of binnenkomt. Bij het periodetoerekeningsstelsel worden kosten en opbrengsten toegerekend aan de periode waartoe ze behoren, ongeacht wanneer er betaald wordt. Het resultaat wordt op basis van het periodetoerekeningsstelsel berekend: opbrengsten min kosten."
+       },
+       {
+        "v": "Uitgaven 20 000, waarvan 2 000 vooruit betaald. Hoeveel zijn de kosten?",
+        "o": [
+         "22 000 euro (verkeerde bewerking)",
+         "2 000 euro (eenheid vergeten)",
+         "18 000 euro",
+         "20 000 euro (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 2,
+        "u": "Het kasstelsel kijkt naar wanneer het geld binnenkomt of uitgaat, het periodetoerekeningsstelsel naar wanneer de kosten en opbrengsten horen. Een financieel feit verandert minstens twee posten, zodat de balans in evenwicht blijft.",
+        "uo": [
+         "Koos je 22 000 euro (verkeerde bewerking)? Dan tel je op. Trek het vooruit betaalde af. Zo hoort het: 20 000 − 2 000 = 18 000.",
+         "Koos je 2 000 euro (eenheid vergeten)? Dan neem je alleen het vooruit betaalde. Trek het af van de uitgaven. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 20 000 − 2 000 = 18 000, dus het antwoord is 18 000 euro.",
+         "Koos je 20 000 euro (andere stap)? Dan laat je de aanpassing weg. Trek het vooruit betaalde af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Uitgaven 20 000, waarvan 2 000 vooruit betaald. Hoeveel zijn de kosten?",
+        "ctx": "Uitgaven worden kosten in de periode waarin ze verbruikt worden. Kosten = uitgaven − vooruit betaalde bedragen + nog te betalen bedragen. Opbrengsten = ontvangsten − vooruit ontvangen bedragen + nog te ontvangen bedragen. Een vooruit betaald bedrag is betaald voor een volgende periode, een nog te betalen bedrag is verbruikt maar nog niet betaald."
+       },
+       {
+        "v": "Uitgaven 20 000, nog te betalen 1 500. Hoeveel zijn de kosten?",
+        "o": [
+         "18 500 euro (verkeerde bewerking)",
+         "21 500 euro",
+         "20 000 euro (eenheid vergeten)",
+         "1 500 euro (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 2,
+        "u": "Het kasstelsel kijkt naar wanneer het geld binnenkomt of uitgaat, het periodetoerekeningsstelsel naar wanneer de kosten en opbrengsten horen. Een financieel feit verandert minstens twee posten, zodat de balans in evenwicht blijft.",
+        "uo": [
+         "Koos je 18 500 euro (verkeerde bewerking)? Dan trek je het nog te betalen af. Tel het erbij. Zo hoort het: 20 000 + 1 500.",
+         "Klopt: 20 000 + 1 500, dus het antwoord is 21 500 euro.",
+         "Koos je 20 000 euro (eenheid vergeten)? Dan laat je de aanpassing weg. Tel het nog te betalen erbij. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 1 500 euro (andere stap)? Dan neem je alleen het nog te betalen. Tel het bij de uitgaven. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Uitgaven 20 000, nog te betalen 1 500. Hoeveel zijn de kosten?",
+        "ctx": "Uitgaven worden kosten in de periode waarin ze verbruikt worden. Kosten = uitgaven − vooruit betaalde bedragen + nog te betalen bedragen. Opbrengsten = ontvangsten − vooruit ontvangen bedragen + nog te ontvangen bedragen. Een vooruit betaald bedrag is betaald voor een volgende periode, een nog te betalen bedrag is verbruikt maar nog niet betaald."
+       },
+       {
+        "v": "Welke post staat aan de passiva van de balans?",
+        "o": [
+         "voorraad",
+         "debiteuren",
+         "liquide middelen",
+         "crediteuren"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 3,
+        "u": "Het kasstelsel kijkt naar wanneer het geld binnenkomt of uitgaat, het periodetoerekeningsstelsel naar wanneer de kosten en opbrengsten horen. Een financieel feit verandert minstens twee posten, zodat de balans in evenwicht blijft.",
+        "uo": [
+         "Koos je voorraad? Dan denk je aan de activa. Crediteuren zijn schulden. Zo hoort het: schulden staan rechts.",
+         "Koos je debiteuren? Dan denk je aan de activa. Crediteuren zijn schulden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je liquide middelen? Dan denk je aan de activa. Crediteuren zijn schulden. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: schulden staan rechts, dus het antwoord is crediteuren."
+        ],
+        "uh": "Welke post staat aan de passiva van de balans?",
+        "ctx": "De balans toont links de bezittingen (activa) en rechts hoe die gefinancierd zijn (passiva). Vaste activa en vlottende activa (voorraad, debiteuren, liquide middelen) staan links; eigen vermogen, lang vreemd vermogen en kort vreemd vermogen (crediteuren) staan rechts. Het totaal van links is gelijk aan het totaal van rechts."
+       },
+       {
+        "v": "Welke twee posten verandert een verkoop op rekening op de winst- en verliesrekening?",
+        "o": [
+         "omzet en kosten (inkoopwaarde)",
+         "liquide middelen en crediteuren",
+         "lang vreemd vermogen en eigen vermogen",
+         "alleen debiteuren"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 4,
+        "u": "Het kasstelsel kijkt naar wanneer het geld binnenkomt of uitgaat, het periodetoerekeningsstelsel naar wanneer de kosten en opbrengsten horen. Een financieel feit verandert minstens twee posten, zodat de balans in evenwicht blijft.",
+        "uo": [
+         "Klopt: beide worden geboekt, dus het antwoord is omzet en kosten (inkoopwaarde).",
+         "Koos je liquide middelen en crediteuren? Dan denk je aan de balans. Hier gaat het om omzet en kosten. Zo hoort het: beide worden geboekt.",
+         "Koos je lang vreemd vermogen en eigen vermogen? Dan denk je aan de balans. Hier gaat het om omzet en kosten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je alleen debiteuren? Dan denk je aan de balans. Hier gaat het om omzet en kosten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke twee posten verandert een verkoop op rekening op de winst- en verliesrekening?",
+        "ctx": "De winst- en verliesrekening toont opbrengsten (omzet) en kosten (inkoopwaarde van de omzet, afschrijving, interest, loon) over een periode. Het verschil is het resultaat. Een verkoop verhoogt omzet en inkoopwaarde van de omzet en wijzigt het resultaat; een aflossing raakt alleen de balans."
+       },
+       {
+        "v": "Waarom raakt afschrijving alleen de winst- en verliesrekening en de vaste activa?",
+        "o": [
+         "omdat er geld wordt uitgegeven (verkeerde bewerking)",
+         "omdat het de voorraad vermindert (eenheid vergeten)",
+         "afschrijving is een kostenpost zonder geldstroom",
+         "omdat het de omzet verhoogt (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 4,
+        "u": "Het kasstelsel kijkt naar wanneer het geld binnenkomt of uitgaat, het periodetoerekeningsstelsel naar wanneer de kosten en opbrengsten horen. Een financieel feit verandert minstens twee posten, zodat de balans in evenwicht blijft.",
+        "uo": [
+         "Koos je omdat er geld wordt uitgegeven (verkeerde bewerking)? Dan denk je aan een uitgave. Afschrijving is geen kasstroom. Zo hoort het: geen kas.",
+         "Koos je omdat het de voorraad vermindert (eenheid vergeten)? Dan denk je aan voorraad. Afschrijving gaat over vaste activa. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: geen kas, dus het antwoord is afschrijving is een kostenpost zonder geldstroom.",
+         "Koos je omdat het de omzet verhoogt (andere stap)? Dan denk je aan opbrengsten. Afschrijving is een kostenpost. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom raakt afschrijving alleen de winst- en verliesrekening en de vaste activa?",
+        "ctx": "De winst- en verliesrekening toont opbrengsten (omzet) en kosten (inkoopwaarde van de omzet, afschrijving, interest, loon) over een periode. Het verschil is het resultaat. Een verkoop verhoogt omzet en inkoopwaarde van de omzet en wijzigt het resultaat; een aflossing raakt alleen de balans."
+       },
+       {
+        "v": "Een klant betaalt pas volgend jaar de factuur van een verkoop van dit jaar. Wanneer is het opbrengst?",
+        "o": [
+         "volgend jaar, want dan komt het geld binnen (verkeerde bewerking)",
+         "dit jaar, volgens het periodetoerekeningsstelsel",
+         "half dit jaar en half volgend jaar (eenheid vergeten)",
+         "nooit, omdat de klant nog niet heeft betaald (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 1,
+        "u": "Het kasstelsel kijkt naar wanneer het geld binnenkomt of uitgaat, het periodetoerekeningsstelsel naar wanneer de kosten en opbrengsten horen. Een financieel feit verandert minstens twee posten, zodat de balans in evenwicht blijft.",
+        "uo": [
+         "Koos je volgend jaar, want dan komt het geld binnen (verkeerde bewerking)? Dan denk je aan het kasstelsel. Opbrengsten horen bij het jaar van verkoop.",
+         "Klopt: de verkoop hoort bij dit jaar, dus het antwoord is dit jaar, volgens het periodetoerekeningsstelsel.",
+         "Koos je half dit jaar en half volgend jaar (eenheid vergeten)? Dan verdeel je het bedrag. Het hoort volledig bij dit jaar. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je nooit, omdat de klant nog niet heeft betaald (andere stap)? Dan denk je dat opbrengst pas bij betaling bestaat. Opbrengst is gerealiseerd bij de verkoop."
+        ],
+        "uh": "Een klant betaalt pas volgend jaar de factuur van een verkoop van dit jaar. Wanneer is het opbrengst?",
+        "ctx": "Bij het kasstelsel worden uitgaven en ontvangsten in de periode verwerkt waarin het geld uitgaat of binnenkomt. Bij het periodetoerekeningsstelsel worden kosten en opbrengsten toegerekend aan de periode waartoe ze behoren, ongeacht wanneer er betaald wordt. Het resultaat wordt op basis van het periodetoerekeningsstelsel berekend: opbrengsten min kosten."
+       },
+       {
+        "v": "Bereken de kosten (uitgaven 50 000, vooruit betaald 4 000, nog te betalen 2 500).",
+        "o": [
+         "56 500 euro (verkeerde bewerking)",
+         "47 500 euro (eenheid vergeten)",
+         "50 000 euro (andere stap)",
+         "48 500 euro"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 2,
+        "u": "Het kasstelsel kijkt naar wanneer het geld binnenkomt of uitgaat, het periodetoerekeningsstelsel naar wanneer de kosten en opbrengsten horen. Een financieel feit verandert minstens twee posten, zodat de balans in evenwicht blijft.",
+        "uo": [
+         "Koos je 56 500 euro (verkeerde bewerking)? Dan tel je alles op. Trek het vooruit betaalde af. Zo hoort het: 50 000 − 4 000 + 2 500 = 48 500.",
+         "Koos je 47 500 euro (eenheid vergeten)? Dan trek je beide af. Tel het nog te betalen bij. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 50 000 euro (andere stap)? Dan laat je de aanpassingen weg. Pas de uitgaven aan. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 50 000 − 4 000 + 2 500 = 48 500, dus het antwoord is 48 500 euro."
+        ],
+        "uh": "Bereken de kosten (uitgaven 50 000, vooruit betaald 4 000, nog te betalen 2 500).",
+        "ctx": "Een kantoor betaalde dit jaar 50 000 euro uit aan kosten. Daarin zit 4 000 euro voor volgend jaar (vooruit betaald). Daarnaast is 2 500 euro aan energie van dit jaar nog niet betaald. De ontvangsten dit jaar waren 80 000 euro; daarin zit 3 000 euro voor werk volgend jaar en 5 000 euro van dit jaar is nog niet binnen."
+       },
+       {
+        "v": "Bereken de opbrengsten (ontvangsten 80 000, vooruit ontvangen 3 000, nog te ontvangen 5 000).",
+        "o": [
+         "82 000 euro",
+         "88 000 euro (verkeerde bewerking)",
+         "78 000 euro (eenheid vergeten)",
+         "80 000 euro (andere stap)"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 2,
+        "u": "Het kasstelsel kijkt naar wanneer het geld binnenkomt of uitgaat, het periodetoerekeningsstelsel naar wanneer de kosten en opbrengsten horen. Een financieel feit verandert minstens twee posten, zodat de balans in evenwicht blijft.",
+        "uo": [
+         "Klopt: 80 000 − 3 000 + 5 000 = 82 000, dus het antwoord is 82 000 euro.",
+         "Koos je 88 000 euro (verkeerde bewerking)? Dan tel je alles op. Trek het vooruit ontvangen af. Zo hoort het: 80 000 − 3 000 + 5 000 = 82 000.",
+         "Koos je 78 000 euro (eenheid vergeten)? Dan trek je beide af. Tel het nog te ontvangen erbij. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 80 000 euro (andere stap)? Dan laat je de aanpassingen weg. Pas de ontvangsten aan. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bereken de opbrengsten (ontvangsten 80 000, vooruit ontvangen 3 000, nog te ontvangen 5 000).",
+        "ctx": "Een kantoor betaalde dit jaar 50 000 euro uit aan kosten. Daarin zit 4 000 euro voor volgend jaar (vooruit betaald). Daarnaast is 2 500 euro aan energie van dit jaar nog niet betaald. De ontvangsten dit jaar waren 80 000 euro; daarin zit 3 000 euro voor werk volgend jaar en 5 000 euro van dit jaar is nog niet binnen."
+       },
+       {
+        "v": "Bereken het resultaat (opbrengsten 82 000, kosten 48 500).",
+        "o": [
+         "130 500 euro",
+         "30 000 euro",
+         "33 500 euro",
+         "34 500 euro"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 4,
+        "u": "Het kasstelsel kijkt naar wanneer het geld binnenkomt of uitgaat, het periodetoerekeningsstelsel naar wanneer de kosten en opbrengsten horen. Een financieel feit verandert minstens twee posten, zodat de balans in evenwicht blijft.",
+        "uo": [
+         "Koos je 130 500 euro? Dan tel je op. Trek de kosten af. Zo hoort het: 82 000 − 48 500 = 33 500.",
+         "Koos je 30 000 euro? Dan neem je ontvangsten min uitgaven. Neem opbrengsten min kosten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 82 000 − 48 500 = 33 500, dus het antwoord is 33 500 euro.",
+         "Koos je 34 500 euro? Dan reken je mis met de aanpassingen. 82 000 − 48 500 = 33 500. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bereken het resultaat (opbrengsten 82 000, kosten 48 500).",
+        "ctx": "Een kantoor betaalde dit jaar 50 000 euro uit aan kosten. Daarin zit 4 000 euro voor volgend jaar (vooruit betaald). Daarnaast is 2 500 euro aan energie van dit jaar nog niet betaald. De ontvangsten dit jaar waren 80 000 euro; daarin zit 3 000 euro voor werk volgend jaar en 5 000 euro van dit jaar is nog niet binnen."
+       },
+       {
+        "v": "Wat is het verschil tussen ontvangsten min uitgaven en het resultaat?",
+        "o": [
+         "ze zijn altijd gelijk (verkeerde bewerking)",
+         "kas telt geldstromen, het resultaat telt wat bij de periode hoort",
+         "het resultaat is altijd lager (eenheid vergeten)",
+         "het resultaat telt alleen de uitgaven (andere stap)"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 1,
+        "u": "Het kasstelsel kijkt naar wanneer het geld binnenkomt of uitgaat, het periodetoerekeningsstelsel naar wanneer de kosten en opbrengsten horen. Een financieel feit verandert minstens twee posten, zodat de balans in evenwicht blijft.",
+        "uo": [
+         "Koos je ze zijn altijd gelijk (verkeerde bewerking)? Dan denk je dat beide hetzelfde zijn. Ze verschillen door de aanpassingen. Zo hoort het: twee stelsels.",
+         "Klopt: twee stelsels, dus het antwoord is kas telt geldstromen, het resultaat telt wat bij de periode hoort.",
+         "Koos je het resultaat is altijd lager (eenheid vergeten)? Dan denk je aan een vast verband. Het hangt van de aanpassingen af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je het resultaat telt alleen de uitgaven (andere stap)? Dan denk je aan een deel. Het resultaat telt opbrengsten en kosten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat is het verschil tussen ontvangsten min uitgaven en het resultaat?",
+        "ctx": "Een kantoor betaalde dit jaar 50 000 euro uit aan kosten. Daarin zit 4 000 euro voor volgend jaar (vooruit betaald). Daarnaast is 2 500 euro aan energie van dit jaar nog niet betaald. De ontvangsten dit jaar waren 80 000 euro; daarin zit 3 000 euro voor werk volgend jaar en 5 000 euro van dit jaar is nog niet binnen."
+       },
+       {
+        "v": "Een verkoop op rekening van goederen met inkoopwaarde 600 voor 1 000. Welke balansposten veranderen?",
+        "o": [
+         "liquide middelen +1 000 (verkeerde bewerking)",
+         "crediteuren +1 000 (eenheid vergeten)",
+         "voorraad +600 (andere stap)",
+         "debiteuren +1 000 en voorraad −600"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 0,
+        "u": "Het kasstelsel kijkt naar wanneer het geld binnenkomt of uitgaat, het periodetoerekeningsstelsel naar wanneer de kosten en opbrengsten horen. Een financieel feit verandert minstens twee posten, zodat de balans in evenwicht blijft.",
+        "uo": [
+         "Koos je liquide middelen +1 000 (verkeerde bewerking)? Dan denk je aan contant. Op rekening stijgen debiteuren. Zo hoort het: de balans verandert op twee plekken.",
+         "Koos je crediteuren +1 000 (eenheid vergeten)? Dan denk je aan inkoop. Hier stijgen debiteuren. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je voorraad +600 (andere stap)? Dan denk je aan inkoop. Bij verkoop daalt de voorraad. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: de balans verandert op twee plekken, dus het antwoord is debiteuren +1 000 en voorraad −600."
+        ],
+        "uh": "Een verkoop op rekening van goederen met inkoopwaarde 600 voor 1 000. Welke balansposten veranderen?",
+        "ctx": "Een financieel feit is een gebeurtenis die de financiële positie van een onderneming verandert, zoals de inkoop en verkoop van goederen (contant of op rekening), het aflossen van een lening, het betalen van interest, afschrijving en privé-opnamen. Elk feit raakt de balans, de winst- en verliesrekening of beide."
+       },
+       {
+        "v": "Een verkoop op rekening van 1 000 met inkoopwaarde 600. Wat is het effect op het resultaat?",
+        "o": [
+         "het resultaat stijgt met 400",
+         "het resultaat stijgt met 1 000",
+         "het resultaat daalt met 600",
+         "er verandert niets"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 0,
+        "u": "Het kasstelsel kijkt naar wanneer het geld binnenkomt of uitgaat, het periodetoerekeningsstelsel naar wanneer de kosten en opbrengsten horen. Een financieel feit verandert minstens twee posten, zodat de balans in evenwicht blijft.",
+        "uo": [
+         "Klopt: 1 000 − 600, dus het antwoord is het resultaat stijgt met 400.",
+         "Koos je het resultaat stijgt met 1 000? Dan neem je de omzet. Trek de inkoopwaarde af. Zo hoort het: 1 000 − 600.",
+         "Koos je het resultaat daalt met 600? Dan neem je de kosten. Tel de omzet mee. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je er verandert niets? Dan denk je dat de balans alleen verandert. De W&V ook. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een verkoop op rekening van 1 000 met inkoopwaarde 600. Wat is het effect op het resultaat?",
+        "ctx": "Een financieel feit is een gebeurtenis die de financiële positie van een onderneming verandert, zoals de inkoop en verkoop van goederen (contant of op rekening), het aflossen van een lening, het betalen van interest, afschrijving en privé-opnamen. Elk feit raakt de balans, de winst- en verliesrekening of beide."
+       },
+       {
+        "v": "Activa 200 000, EV 80 000 en lang VV 90 000. Hoe groot is het kort vreemd vermogen?",
+        "o": [
+         "170 000 euro",
+         "120 000 euro",
+         "30 000 euro",
+         "0 euro"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 3,
+        "u": "Het kasstelsel kijkt naar wanneer het geld binnenkomt of uitgaat, het periodetoerekeningsstelsel naar wanneer de kosten en opbrengsten horen. Een financieel feit verandert minstens twee posten, zodat de balans in evenwicht blijft.",
+        "uo": [
+         "Koos je 170 000 euro? Dan tel je op. Trek EV en lang VV af. Zo hoort het: 200 000 − 80 000 − 90 000.",
+         "Koos je 120 000 euro? Dan trek je maar één post af. Trek beide af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 200 000 − 80 000 − 90 000, dus het antwoord is 30 000 euro.",
+         "Koos je 0 euro? Dan denk je dat er geen kort VV is. Het is 30 000. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Activa 200 000, EV 80 000 en lang VV 90 000. Hoe groot is het kort vreemd vermogen?",
+        "ctx": "De balans toont links de bezittingen (activa) en rechts hoe die gefinancierd zijn (passiva). Vaste activa en vlottende activa (voorraad, debiteuren, liquide middelen) staan links; eigen vermogen, lang vreemd vermogen en kort vreemd vermogen (crediteuren) staan rechts. Het totaal van links is gelijk aan het totaal van rechts."
+       },
+       {
+        "v": "Een bedrijf betaalt interest van 3 000 euro. Welke gevolgen heeft dat?",
+        "o": [
+         "lang vreemd vermogen −3 000 (verkeerde bewerking)",
+         "liquide middelen −3 000 en kosten +3 000",
+         "omzet +3 000 (eenheid vergeten)",
+         "voorraad −3 000 (andere stap)"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 4,
+        "u": "Het kasstelsel kijkt naar wanneer het geld binnenkomt of uitgaat, het periodetoerekeningsstelsel naar wanneer de kosten en opbrengsten horen. Een financieel feit verandert minstens twee posten, zodat de balans in evenwicht blijft.",
+        "uo": [
+         "Koos je lang vreemd vermogen −3 000 (verkeerde bewerking)? Dan denk je aan aflossing. Interest is een kostenpost. Zo hoort het: kas en resultaat.",
+         "Klopt: kas en resultaat, dus het antwoord is liquide middelen −3 000 en kosten +3 000.",
+         "Koos je omzet +3 000 (eenheid vergeten)? Dan denk je aan een opbrengst. Interest is een kostenpost. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je voorraad −3 000 (andere stap)? Dan denk je aan verkoop. Interest raakt kas en kosten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een bedrijf betaalt interest van 3 000 euro. Welke gevolgen heeft dat?",
+        "ctx": "De winst- en verliesrekening toont opbrengsten (omzet) en kosten (inkoopwaarde van de omzet, afschrijving, interest, loon) over een periode. Het verschil is het resultaat. Een verkoop verhoogt omzet en inkoopwaarde van de omzet en wijzigt het resultaat; een aflossing raakt alleen de balans."
+       }
+      ],
+      "oe": [
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een kantoor betaalde dit jaar 50 000 euro uit. Daarin zit 4 000 euro voor volgend jaar. Daarnaast is 2 500 euro aan energie van dit jaar nog niet betaald. De eigenaar wil de kosten van dit jaar weten.",
+        "v": "Bereken de kosten van dit jaar.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Vooruit betaald hoort bij volgend jaar: 50 000 − 4 000 (1p). Nog te betalen telt mee: + 2 500 (1p). Kosten 48 500 euro (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Het kantoor ontving dit jaar 80 000 euro, waarvan 3 000 euro voor werk volgend jaar. Daarnaast is 5 000 euro van dit jaar nog niet binnen. De kosten waren 48 500 euro.",
+        "v": "Bereken de opbrengsten en het resultaat.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Opbrengsten 80 000 − 3 000 + 5 000 = 82 000 (1p). Resultaat 82 000 − 48 500 (1p). 33 500 euro (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een onderneming verkoopt op rekening goederen voor 1 000 euro met een inkoopwaarde van 600 euro. De boekhouder vraagt zich af welke posten veranderen en wat het resultaat wordt.",
+        "v": "Noem de gevolgen voor de balans en het resultaat.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Debiteuren +1 000 en voorraad −600 (1p). Omzet 1 000 en kosten 600 (1p). Het resultaat stijgt met 400 (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een bedrijf betaalt in december 6 000 euro voor een verzekering voor het hele volgende jaar. Een medewerker zegt dat het kosten van dit jaar zijn omdat het geld uitgaat.",
+        "v": "Leg uit waarom dit niet klopt volgens het periodetoerekeningsstelsel.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Het is een uitgave dit jaar (1p). De kosten horen bij volgend jaar (1p). Het is een vooruit betaald bedrag (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een bedrijf lost een lening van 20 000 euro af uit zijn bankrekening. De directeur denkt dat dit de winst verlaagt.",
+        "v": "Leg uit wat de gevolgen zijn voor de balans en voor het resultaat.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Liquide middelen en lang vreemd vermogen dalen met 20 000 (1p). Aflossen is geen kostenpost (1p). Het resultaat verandert niet; alleen de interest is een kostenpost (1p)."
+       }
+      ]
      }
     ]
    },

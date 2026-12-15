@@ -4302,6 +4302,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "E5",
+      "lo": "be.E.5",
+      "gs": 2,
+      "naam": "Financiële feiten verwerken: kasstelsel, periodetoerekening, balans en winst- en verliesrekening",
+      "beschrijving": "Je legt het verschil uit tussen het kasstelsel en het periodetoerekeningsstelsel, berekent kosten en opbrengsten uit uitgaven en ontvangsten en bepaalt de gevolgen van financiële feiten voor de balans en de winst- en verliesrekening.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Financiële feiten en hun gevolgen",
+       "Kasstelsel en periodetoerekeningsstelsel",
+       "Kosten en opbrengsten berekenen",
+       "Gevolgen voor de balans",
+       "Gevolgen voor de winst- en verliesrekening"
+      ],
+      "nSv": 25,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },
