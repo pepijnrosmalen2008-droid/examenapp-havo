@@ -1,0 +1,661 @@
+{
+ "id": "E6",
+ "lo": "be.E.6",
+ "gs": 2,
+ "naam": "Liquiditeitsbegroting, exploitatiebegroting en geprognosticeerde eindbalans",
+ "beschrijving": "Je stelt een beginbalans, een exploitatiebegroting, een liquiditeitsbegroting en een geprognosticeerde eindbalans op en legt uit hoe deze overzichten samenhangen.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Beginbalans lezen",
+  "Exploitatiebegroting opstellen",
+  "Liquiditeitsbegroting opstellen",
+  "Geprognosticeerde eindbalans opstellen",
+  "Samenhang tussen de overzichten"
+ ],
+ "sam": "De beginbalans is het vertrekpunt. De exploitatiebegroting geeft het begrote resultaat (opbrengsten min kosten, inclusief afschrijving). De liquiditeitsbegroting geeft het eindsaldo aan liquide middelen (ontvangsten min uitgaven, zonder afschrijving maar met aflossing en privé). De geprognosticeerde eindbalans combineert die drie en is altijd in evenwicht.",
+ "begrippen": [
+  {
+   "t": "Beginbalans",
+   "d": "Overzicht van bezittingen en financiering aan het begin van de periode."
+  },
+  {
+   "t": "Exploitatiebegroting",
+   "d": "Begroting van opbrengsten en kosten met het begrote resultaat."
+  },
+  {
+   "t": "Liquiditeitsbegroting",
+   "d": "Begroting van ontvangsten en uitgaven in geld."
+  },
+  {
+   "t": "Geprognosticeerde eindbalans",
+   "d": "De verwachte balans aan het einde van de periode."
+  },
+  {
+   "t": "Begrote resultaat",
+   "d": "Begrote opbrengsten min begrote kosten."
+  },
+  {
+   "t": "Beginsaldo",
+   "d": "Het bedrag aan liquide middelen aan het begin."
+  },
+  {
+   "t": "Eindsaldo",
+   "d": "Het bedrag aan liquide middelen aan het einde."
+  },
+  {
+   "t": "Privé-opname",
+   "d": "Geld dat de eigenaar uit de zaak haalt."
+  },
+  {
+   "t": "Aflossing",
+   "d": "Terugbetaling van een lening; geen kostenpost."
+  },
+  {
+   "t": "Afschrijving",
+   "d": "Kostenpost zonder geldstroom."
+  },
+  {
+   "t": "Activa",
+   "d": "Bezittingen, links op de balans."
+  },
+  {
+   "t": "Passiva",
+   "d": "Financiering, rechts op de balans."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Wat toont een beginbalans?",
+   "o": [
+    "de opbrengsten en kosten van het jaar (verkeerde bewerking)",
+    "de bezittingen en de financiering aan het begin van de periode",
+    "de verwachte ontvangsten en uitgaven (eenheid vergeten)",
+    "alleen het eigen vermogen (andere stap)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "De exploitatiebegroting geeft het begrote resultaat, de liquiditeitsbegroting het begrote saldo aan liquide middelen en de geprognosticeerde eindbalans combineert beide met de beginbalans. Afschrijving staat wel in de exploitatiebegroting en niet in de liquiditeitsbegroting.",
+   "uo": [
+    "Koos je de opbrengsten en kosten van het jaar (verkeerde bewerking)? Dan denk je aan de winst- en verliesrekening. Een beginbalans toont bezittingen en financiering.",
+    "Klopt: een foto aan het begin, dus het antwoord is de bezittingen en de financiering aan het begin van de periode.",
+    "Koos je de verwachte ontvangsten en uitgaven (eenheid vergeten)? Dan denk je aan de liquiditeitsbegroting. Een beginbalans toont bezittingen en financiering.",
+    "Koos je alleen het eigen vermogen (andere stap)? Dan denk je aan een deel. Ook de bezittingen staan erop. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat toont een beginbalans?"
+  },
+  {
+   "v": "Wat geeft een exploitatiebegroting?",
+   "o": [
+    "het begrote saldo aan liquide middelen",
+    "de balans aan het einde",
+    "de schulden van het bedrijf",
+    "het begrote resultaat"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "De exploitatiebegroting geeft het begrote resultaat, de liquiditeitsbegroting het begrote saldo aan liquide middelen en de geprognosticeerde eindbalans combineert beide met de beginbalans. Afschrijving staat wel in de exploitatiebegroting en niet in de liquiditeitsbegroting.",
+   "uo": [
+    "Koos je het begrote saldo aan liquide middelen? Dan denk je aan de liquiditeitsbegroting. Exploitatiebegroting geeft het resultaat.",
+    "Koos je de balans aan het einde? Dan denk je aan de eindbalans. Exploitatiebegroting geeft het resultaat. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de schulden van het bedrijf? Dan denk je aan vreemd vermogen. Exploitatiebegroting geeft het resultaat. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: opbrengsten min kosten, dus het antwoord is het begrote resultaat."
+   ],
+   "uh": "Wat geeft een exploitatiebegroting?"
+  },
+  {
+   "v": "Wat geeft een liquiditeitsbegroting?",
+   "o": [
+    "de verwachte ontvangsten en uitgaven in geld",
+    "de verwachte kosten en opbrengsten (verkeerde bewerking)",
+    "de verwachte winst (eenheid vergeten)",
+    "de verwachte activa en passiva (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 2,
+   "u": "De exploitatiebegroting geeft het begrote resultaat, de liquiditeitsbegroting het begrote saldo aan liquide middelen en de geprognosticeerde eindbalans combineert beide met de beginbalans. Afschrijving staat wel in de exploitatiebegroting en niet in de liquiditeitsbegroting.",
+   "uo": [
+    "Klopt: het geldverloop, dus het antwoord is de verwachte ontvangsten en uitgaven in geld.",
+    "Koos je de verwachte kosten en opbrengsten (verkeerde bewerking)? Dan denk je aan de exploitatiebegroting. Liquiditeitsbegroting toont geld.",
+    "Koos je de verwachte winst (eenheid vergeten)? Dan denk je aan het resultaat. Liquiditeitsbegroting toont geld. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de verwachte activa en passiva (andere stap)? Dan denk je aan de balans. Liquiditeitsbegroting toont geld. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat geeft een liquiditeitsbegroting?"
+  },
+  {
+   "v": "Staat afschrijving in de liquiditeitsbegroting?",
+   "o": [
+    "ja, als uitgave",
+    "ja, als ontvangst",
+    "nee, het is geen uitgave",
+    "ja, maar alleen bij een lening"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 2,
+   "u": "De exploitatiebegroting geeft het begrote resultaat, de liquiditeitsbegroting het begrote saldo aan liquide middelen en de geprognosticeerde eindbalans combineert beide met de beginbalans. Afschrijving staat wel in de exploitatiebegroting en niet in de liquiditeitsbegroting.",
+   "uo": [
+    "Koos je ja, als uitgave? Dan denk je dat afschrijving geld kost. Het is geen geldstroom. Zo hoort het: geen geldstroom.",
+    "Koos je ja, als ontvangst? Dan denk je dat het geld oplevert. Het is geen geldstroom. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: geen geldstroom, dus het antwoord is nee, het is geen uitgave.",
+    "Koos je ja, maar alleen bij een lening? Dan denk je aan een uitzondering. Het is nooit een geldstroom. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Staat afschrijving in de liquiditeitsbegroting?"
+  },
+  {
+   "v": "Wat wordt het eigen vermogen op de eindbalans?",
+   "o": [
+    "beginvermogen − resultaat + privé-opnamen (verkeerde bewerking)",
+    "beginvermogen + resultaat − privé-opnamen",
+    "alleen het resultaat (eenheid vergeten)",
+    "beginvermogen + omzet (andere stap)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 3,
+   "u": "De exploitatiebegroting geeft het begrote resultaat, de liquiditeitsbegroting het begrote saldo aan liquide middelen en de geprognosticeerde eindbalans combineert beide met de beginbalans. Afschrijving staat wel in de exploitatiebegroting en niet in de liquiditeitsbegroting.",
+   "uo": [
+    "Koos je beginvermogen − resultaat + privé-opnamen (verkeerde bewerking)? Dan draai je de tekens om. Resultaat erbij, privé eraf. Zo hoort het: resultaat erbij, privé eraf.",
+    "Klopt: resultaat erbij, privé eraf, dus het antwoord is beginvermogen + resultaat − privé-opnamen.",
+    "Koos je alleen het resultaat (eenheid vergeten)? Dan vergeet je het beginvermogen. Begin plus resultaat min privé. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je beginvermogen + omzet (andere stap)? Dan tel je de omzet erbij. Het resultaat is het verschil. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat wordt het eigen vermogen op de eindbalans?"
+  },
+  {
+   "v": "Welke post op de balans volgt uit de liquiditeitsbegroting?",
+   "o": [
+    "de inventaris (verkeerde bewerking)",
+    "het eigen vermogen (eenheid vergeten)",
+    "de crediteuren (andere stap)",
+    "de liquide middelen"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 4,
+   "u": "De exploitatiebegroting geeft het begrote resultaat, de liquiditeitsbegroting het begrote saldo aan liquide middelen en de geprognosticeerde eindbalans combineert beide met de beginbalans. Afschrijving staat wel in de exploitatiebegroting en niet in de liquiditeitsbegroting.",
+   "uo": [
+    "Koos je de inventaris (verkeerde bewerking)? Dan denk je aan afschrijving. De liquide middelen volgen uit de begroting. Zo hoort het: het eindsaldo.",
+    "Koos je het eigen vermogen (eenheid vergeten)? Dan denk je aan het resultaat. De liquide middelen volgen uit de begroting. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de crediteuren (andere stap)? Dan denk je aan schulden. De liquide middelen volgen uit de begroting. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: het eindsaldo, dus het antwoord is de liquide middelen."
+   ],
+   "uh": "Welke post op de balans volgt uit de liquiditeitsbegroting?"
+  },
+  {
+   "v": "Hoe is een geprognosticeerde eindbalans altijd?",
+   "o": [
+    "links en rechts even groot",
+    "links groter dan rechts (verkeerde bewerking)",
+    "rechts groter dan links (eenheid vergeten)",
+    "afhankelijk van de winst (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 4,
+   "u": "De exploitatiebegroting geeft het begrote resultaat, de liquiditeitsbegroting het begrote saldo aan liquide middelen en de geprognosticeerde eindbalans combineert beide met de beginbalans. Afschrijving staat wel in de exploitatiebegroting en niet in de liquiditeitsbegroting.",
+   "uo": [
+    "Klopt: de balans is in evenwicht, dus het antwoord is links en rechts even groot.",
+    "Koos je links groter dan rechts (verkeerde bewerking)? Dan denk je aan een tekort rechts. De balans is in evenwicht. Zo hoort het: de balans is in evenwicht.",
+    "Koos je rechts groter dan links (eenheid vergeten)? Dan denk je aan een tekort links. De balans is in evenwicht. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je afhankelijk van de winst (andere stap)? Dan denk je dat winst dit bepaalt. Een balans is altijd in evenwicht. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe is een geprognosticeerde eindbalans altijd?"
+  },
+  {
+   "v": "Controleer de beginbalans: wat is het totaal aan de activa?",
+   "o": [
+    "55 000 euro (verkeerde bewerking)",
+    "75 000 euro (eenheid vergeten)",
+    "60 000 euro",
+    "35 000 euro (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "De exploitatiebegroting geeft het begrote resultaat, de liquiditeitsbegroting het begrote saldo aan liquide middelen en de geprognosticeerde eindbalans combineert beide met de beginbalans. Afschrijving staat wel in de exploitatiebegroting en niet in de liquiditeitsbegroting.",
+   "uo": [
+    "Koos je 55 000 euro (verkeerde bewerking)? Dan laat je de liquide middelen weg. Tel alle activa op. Zo hoort het: 40 000 + 15 000 + 5 000.",
+    "Koos je 75 000 euro (eenheid vergeten)? Dan tel je het vreemd vermogen erbij. Tel alleen de activa. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 40 000 + 15 000 + 5 000, dus het antwoord is 60 000 euro.",
+    "Koos je 35 000 euro (andere stap)? Dan neem je het eigen vermogen. Tel alle activa. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Controleer de beginbalans: wat is het totaal aan de activa?",
+   "ctx": "Een beginbalans toont de bezittingen en de financiering aan het begin van de periode. Een eenmanszaak heeft op 1 januari: inventaris 40 000, voorraad 15 000 en liquide middelen 5 000 (totaal 60 000) tegenover eigen vermogen 35 000, lening (lang vreemd vermogen) 20 000 en crediteuren 5 000 (totaal 60 000)."
+  },
+  {
+   "v": "Hoe groot is het vreemd vermogen op de beginbalans?",
+   "o": [
+    "20 000 euro (verkeerde bewerking)",
+    "25 000 euro",
+    "60 000 euro (eenheid vergeten)",
+    "35 000 euro (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "De exploitatiebegroting geeft het begrote resultaat, de liquiditeitsbegroting het begrote saldo aan liquide middelen en de geprognosticeerde eindbalans combineert beide met de beginbalans. Afschrijving staat wel in de exploitatiebegroting en niet in de liquiditeitsbegroting.",
+   "uo": [
+    "Koos je 20 000 euro (verkeerde bewerking)? Dan laat je de crediteuren weg. Tel de lening en crediteuren. Zo hoort het: 20 000 lening + 5 000 crediteuren.",
+    "Klopt: 20 000 lening + 5 000 crediteuren, dus het antwoord is 25 000 euro.",
+    "Koos je 60 000 euro (eenheid vergeten)? Dan neem je het totaal. Tel de lening en crediteuren. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 35 000 euro (andere stap)? Dan neem je het eigen vermogen. Tel de lening en crediteuren. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe groot is het vreemd vermogen op de beginbalans?",
+   "ctx": "Een beginbalans toont de bezittingen en de financiering aan het begin van de periode. Een eenmanszaak heeft op 1 januari: inventaris 40 000, voorraad 15 000 en liquide middelen 5 000 (totaal 60 000) tegenover eigen vermogen 35 000, lening (lang vreemd vermogen) 20 000 en crediteuren 5 000 (totaal 60 000)."
+  },
+  {
+   "v": "Bereken de totale kosten in de exploitatiebegroting.",
+   "o": [
+    "102 000 euro (verkeerde bewerking)",
+    "120 000 euro (eenheid vergeten)",
+    "122 000 euro (andere stap)",
+    "106 000 euro"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "De exploitatiebegroting geeft het begrote resultaat, de liquiditeitsbegroting het begrote saldo aan liquide middelen en de geprognosticeerde eindbalans combineert beide met de beginbalans. Afschrijving staat wel in de exploitatiebegroting en niet in de liquiditeitsbegroting.",
+   "uo": [
+    "Koos je 102 000 euro (verkeerde bewerking)? Dan laat je de afschrijving weg. Tel alle kosten. Zo hoort het: 70 000 + 25 000 + 6 000 + 1 000 + 4 000.",
+    "Koos je 120 000 euro (eenheid vergeten)? Dan neem je de omzet. Tel de kosten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 122 000 euro (andere stap)? Dan neem je de uitgaven in de liquiditeitsbegroting. Tel de kosten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 70 000 + 25 000 + 6 000 + 1 000 + 4 000, dus het antwoord is 106 000 euro."
+   ],
+   "uh": "Bereken de totale kosten in de exploitatiebegroting.",
+   "ctx": "De exploitatiebegroting is de begroting van opbrengsten en kosten en geeft het begrote resultaat. Bij een verwachte omzet van 120 000 euro en kosten van 70 000 (inkoopwaarde van de omzet), 25 000 (loon), 6 000 (huur), 1 000 (interest) en 4 000 (afschrijving) zijn de totale kosten 106 000 en het begrote resultaat 14 000 euro."
+  },
+  {
+   "v": "Bereken het begrote resultaat (omzet 120 000, kosten 106 000).",
+   "o": [
+    "14 000 euro",
+    "226 000 euro",
+    "2 000 euro",
+    "120 000 euro"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 1,
+   "u": "De exploitatiebegroting geeft het begrote resultaat, de liquiditeitsbegroting het begrote saldo aan liquide middelen en de geprognosticeerde eindbalans combineert beide met de beginbalans. Afschrijving staat wel in de exploitatiebegroting en niet in de liquiditeitsbegroting.",
+   "uo": [
+    "Klopt: 120 000 − 106 000, dus het antwoord is 14 000 euro.",
+    "Koos je 226 000 euro? Dan tel je op. Trek de kosten af. Zo hoort het: 120 000 − 106 000.",
+    "Koos je 2 000 euro? Dan neem je het verschil met de uitgaven. Neem omzet min kosten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 120 000 euro? Dan neem je alleen de omzet. Trek de kosten af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bereken het begrote resultaat (omzet 120 000, kosten 106 000).",
+   "ctx": "De exploitatiebegroting is de begroting van opbrengsten en kosten en geeft het begrote resultaat. Bij een verwachte omzet van 120 000 euro en kosten van 70 000 (inkoopwaarde van de omzet), 25 000 (loon), 6 000 (huur), 1 000 (interest) en 4 000 (afschrijving) zijn de totale kosten 106 000 en het begrote resultaat 14 000 euro."
+  },
+  {
+   "v": "Bereken de totale uitgaven in de liquiditeitsbegroting.",
+   "o": [
+    "106 000 euro (verkeerde bewerking)",
+    "117 000 euro (eenheid vergeten)",
+    "122 000 euro",
+    "126 000 euro (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "De exploitatiebegroting geeft het begrote resultaat, de liquiditeitsbegroting het begrote saldo aan liquide middelen en de geprognosticeerde eindbalans combineert beide met de beginbalans. Afschrijving staat wel in de exploitatiebegroting en niet in de liquiditeitsbegroting.",
+   "uo": [
+    "Koos je 106 000 euro (verkeerde bewerking)? Dan neem je de kosten. Tel aflossing en privé erbij, laat afschrijving weg. Zo hoort het: 70 000 + 25 000 + 6 000 + 1 000 + 5 000 + 15 000.",
+    "Koos je 117 000 euro (eenheid vergeten)? Dan laat je de aflossing weg. Tel alle geldstromen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 70 000 + 25 000 + 6 000 + 1 000 + 5 000 + 15 000.",
+    "Koos je 126 000 euro (andere stap)? Dan tel je de afschrijving erbij. Afschrijving is geen uitgave. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bereken de totale uitgaven in de liquiditeitsbegroting.",
+   "ctx": "De liquiditeitsbegroting geeft de verwachte ontvangsten en uitgaven in geld. Afschrijving is geen uitgave en staat er niet in. Wel staan er aflossing en privé-opnamen in, ook al zijn het geen kosten. Ontvangsten 120 000; uitgaven: inkoop 70 000, loon 25 000, huur 6 000, interest 1 000, aflossing 5 000 en privé-opname 15 000, samen 122 000. Het saldo is −2 000, het beginsaldo 5 000, dus het eindsaldo 3 000 euro."
+  },
+  {
+   "v": "Bereken het eindsaldo aan liquide middelen (beginsaldo 5 000, ontvangsten 120 000, uitgaven 122 000).",
+   "o": [
+    "7 000 euro",
+    "3 000 euro",
+    "−2 000 euro",
+    "13 000 euro"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "De exploitatiebegroting geeft het begrote resultaat, de liquiditeitsbegroting het begrote saldo aan liquide middelen en de geprognosticeerde eindbalans combineert beide met de beginbalans. Afschrijving staat wel in de exploitatiebegroting en niet in de liquiditeitsbegroting.",
+   "uo": [
+    "Koos je 7 000 euro? Dan trek je de uitgaven van de ontvangsten en tel erbij. Reken 5 000 + 120 000 − 122 000. Zo hoort het: 5 000 + 120 000 − 122 000.",
+    "Klopt: 5 000 + 120 000 − 122 000, dus het antwoord is 3 000 euro.",
+    "Koos je −2 000 euro? Dan neem je alleen het saldo. Tel het beginsaldo erbij. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 13 000 euro? Dan tel je alles op. Trek de uitgaven af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bereken het eindsaldo aan liquide middelen (beginsaldo 5 000, ontvangsten 120 000, uitgaven 122 000).",
+   "ctx": "De liquiditeitsbegroting geeft de verwachte ontvangsten en uitgaven in geld. Afschrijving is geen uitgave en staat er niet in. Wel staan er aflossing en privé-opnamen in, ook al zijn het geen kosten. Ontvangsten 120 000; uitgaven: inkoop 70 000, loon 25 000, huur 6 000, interest 1 000, aflossing 5 000 en privé-opname 15 000, samen 122 000. Het saldo is −2 000, het beginsaldo 5 000, dus het eindsaldo 3 000 euro."
+  },
+  {
+   "v": "Bereken de inventaris op de eindbalans (40 000 min 4 000 afschrijving).",
+   "o": [
+    "44 000 euro (verkeerde bewerking)",
+    "40 000 euro (eenheid vergeten)",
+    "4 000 euro (andere stap)",
+    "36 000 euro"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "De exploitatiebegroting geeft het begrote resultaat, de liquiditeitsbegroting het begrote saldo aan liquide middelen en de geprognosticeerde eindbalans combineert beide met de beginbalans. Afschrijving staat wel in de exploitatiebegroting en niet in de liquiditeitsbegroting.",
+   "uo": [
+    "Koos je 44 000 euro (verkeerde bewerking)? Dan tel je op. Trek de afschrijving af. Zo hoort het: 40 000 − 4 000.",
+    "Koos je 40 000 euro (eenheid vergeten)? Dan laat je de afschrijving weg. Trek die af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 4 000 euro (andere stap)? Dan neem je alleen de afschrijving. Trek die af van 40 000. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 40 000 − 4 000, dus het antwoord is 36 000 euro."
+   ],
+   "uh": "Bereken de inventaris op de eindbalans (40 000 min 4 000 afschrijving).",
+   "ctx": "De geprognosticeerde eindbalans toont de verwachte balans aan het einde van de periode. Inventaris: 40 000 − 4 000 afschrijving = 36 000. Voorraad 15 000 (gelijk gebleven). Liquide middelen 3 000 (uit de liquiditeitsbegroting). Eigen vermogen: 35 000 + 14 000 resultaat − 15 000 privé = 34 000. Lening: 20 000 − 5 000 = 15 000. Crediteuren 5 000. Het totaal is aan beide kanten 54 000."
+  },
+  {
+   "v": "Bereken het eigen vermogen op de eindbalans (35 000 + 14 000 − 15 000).",
+   "o": [
+    "34 000 euro",
+    "64 000 euro (verkeerde bewerking)",
+    "49 000 euro (eenheid vergeten)",
+    "14 000 euro (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 3,
+   "u": "De exploitatiebegroting geeft het begrote resultaat, de liquiditeitsbegroting het begrote saldo aan liquide middelen en de geprognosticeerde eindbalans combineert beide met de beginbalans. Afschrijving staat wel in de exploitatiebegroting en niet in de liquiditeitsbegroting.",
+   "uo": [
+    "Klopt: begin plus resultaat min privé, dus het antwoord is 34 000 euro.",
+    "Koos je 64 000 euro (verkeerde bewerking)? Dan tel je de privé-opname erbij. Trek die af. Zo hoort het: begin plus resultaat min privé.",
+    "Koos je 49 000 euro (eenheid vergeten)? Dan vergeet je de privé-opname af te trekken. Het eigen vermogen is 35 000 + 14 000 − 15 000. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 14 000 euro (andere stap)? Dan neem je alleen het resultaat. Tel het beginvermogen erbij. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bereken het eigen vermogen op de eindbalans (35 000 + 14 000 − 15 000).",
+   "ctx": "De geprognosticeerde eindbalans toont de verwachte balans aan het einde van de periode. Inventaris: 40 000 − 4 000 afschrijving = 36 000. Voorraad 15 000 (gelijk gebleven). Liquide middelen 3 000 (uit de liquiditeitsbegroting). Eigen vermogen: 35 000 + 14 000 resultaat − 15 000 privé = 34 000. Lening: 20 000 − 5 000 = 15 000. Crediteuren 5 000. Het totaal is aan beide kanten 54 000."
+  },
+  {
+   "v": "Waar komt het resultaat van de exploitatiebegroting uiteindelijk terecht?",
+   "o": [
+    "in de liquiditeitsbegroting als ontvangst",
+    "in de beginbalans",
+    "in het eigen vermogen op de eindbalans",
+    "bij de crediteuren"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "De exploitatiebegroting geeft het begrote resultaat, de liquiditeitsbegroting het begrote saldo aan liquide middelen en de geprognosticeerde eindbalans combineert beide met de beginbalans. Afschrijving staat wel in de exploitatiebegroting en niet in de liquiditeitsbegroting.",
+   "uo": [
+    "Koos je in de liquiditeitsbegroting als ontvangst? Dan denk je dat het geld is. Het resultaat is een bedrag in het EV.",
+    "Koos je in de beginbalans? Dan denk je aan het begin. Het komt op de eindbalans. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: resultaat vermeerdert het EV, dus het antwoord is in het eigen vermogen op de eindbalans.",
+    "Koos je bij de crediteuren? Dan denk je aan schulden. Het komt in het eigen vermogen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waar komt het resultaat van de exploitatiebegroting uiteindelijk terecht?",
+   "ctx": "De drie overzichten hangen samen via de beginbalans. Het resultaat uit de exploitatiebegroting verhoogt het eigen vermogen op de eindbalans, de afschrijving verlaagt de vaste activa en het eindsaldo uit de liquiditeitsbegroting wordt het bedrag aan liquide middelen. Als de eindbalans niet in evenwicht is, is ergens een fout gemaakt."
+  },
+  {
+   "v": "Eigen vermogen 34 000, lening 15 000 en crediteuren 5 000. Hoe groot zijn de passiva?",
+   "o": [
+    "74 000 euro (verkeerde bewerking)",
+    "54 000 euro",
+    "49 000 euro (eenheid vergeten)",
+    "60 000 euro (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 0,
+   "u": "De exploitatiebegroting geeft het begrote resultaat, de liquiditeitsbegroting het begrote saldo aan liquide middelen en de geprognosticeerde eindbalans combineert beide met de beginbalans. Afschrijving staat wel in de exploitatiebegroting en niet in de liquiditeitsbegroting.",
+   "uo": [
+    "Koos je 74 000 euro (verkeerde bewerking)? Dan tel je het totaal van de beginbalans erbij. Tel EV, lening en crediteuren. Zo hoort het: EV + lening + crediteuren.",
+    "Klopt: EV + lening + crediteuren, dus het antwoord is 54 000 euro.",
+    "Koos je 49 000 euro (eenheid vergeten)? Dan laat je de crediteuren weg. Tel alle passiva. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 60 000 euro (andere stap)? Dan neem je het totaal van de beginbalans. Tel de nieuwe bedragen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Eigen vermogen 34 000, lening 15 000 en crediteuren 5 000. Hoe groot zijn de passiva?",
+   "ctx": "De geprognosticeerde eindbalans toont de verwachte balans aan het einde van de periode. Inventaris: 40 000 − 4 000 afschrijving = 36 000. Voorraad 15 000 (gelijk gebleven). Liquide middelen 3 000 (uit de liquiditeitsbegroting). Eigen vermogen: 35 000 + 14 000 resultaat − 15 000 privé = 34 000. Lening: 20 000 − 5 000 = 15 000. Crediteuren 5 000. Het totaal is aan beide kanten 54 000."
+  },
+  {
+   "v": "Inventaris 36 000, voorraad 15 000 en liquide middelen 3 000. Hoe groot zijn de activa?",
+   "o": [
+    "60 000 euro (verkeerde bewerking)",
+    "51 000 euro (eenheid vergeten)",
+    "57 000 euro (andere stap)",
+    "54 000 euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 0,
+   "u": "De exploitatiebegroting geeft het begrote resultaat, de liquiditeitsbegroting het begrote saldo aan liquide middelen en de geprognosticeerde eindbalans combineert beide met de beginbalans. Afschrijving staat wel in de exploitatiebegroting en niet in de liquiditeitsbegroting.",
+   "uo": [
+    "Koos je 60 000 euro (verkeerde bewerking)? Dan neem je de beginbalans. Tel de nieuwe bedragen op. Zo hoort het: links = rechts.",
+    "Koos je 51 000 euro (eenheid vergeten)? Dan laat je de liquide middelen weg. Tel alle activa. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 57 000 euro (andere stap)? Dan tel je 4 000 afschrijving erbij. Gebruik de bedragen na afschrijving. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: links = rechts, dus het antwoord is 54 000 euro."
+   ],
+   "uh": "Inventaris 36 000, voorraad 15 000 en liquide middelen 3 000. Hoe groot zijn de activa?",
+   "ctx": "De geprognosticeerde eindbalans toont de verwachte balans aan het einde van de periode. Inventaris: 40 000 − 4 000 afschrijving = 36 000. Voorraad 15 000 (gelijk gebleven). Liquide middelen 3 000 (uit de liquiditeitsbegroting). Eigen vermogen: 35 000 + 14 000 resultaat − 15 000 privé = 34 000. Lening: 20 000 − 5 000 = 15 000. Crediteuren 5 000. Het totaal is aan beide kanten 54 000."
+  },
+  {
+   "v": "Het tuincentrum start met 5 000, ontvangt in kwartaal 1 30 000 en geeft 28 000 uit. Hoeveel heeft het daarna?",
+   "o": [
+    "7 000 euro",
+    "2 000 euro",
+    "3 000 euro",
+    "63 000 euro"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "De exploitatiebegroting geeft het begrote resultaat, de liquiditeitsbegroting het begrote saldo aan liquide middelen en de geprognosticeerde eindbalans combineert beide met de beginbalans. Afschrijving staat wel in de exploitatiebegroting en niet in de liquiditeitsbegroting.",
+   "uo": [
+    "Klopt: 5 000 + 30 000 − 28 000, dus het antwoord is 7 000 euro.",
+    "Koos je 2 000 euro? Dan laat je het beginsaldo weg. Tel 5 000 erbij. Zo hoort het: 5 000 + 30 000 − 28 000.",
+    "Koos je 3 000 euro? Dan trek je de uitgaven van het beginsaldo af. Reken 5 000 + 30 000 − 28 000. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 63 000 euro? Dan tel je alles op. Trek de uitgaven af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Het tuincentrum start met 5 000, ontvangt in kwartaal 1 30 000 en geeft 28 000 uit. Hoeveel heeft het daarna?",
+   "ctx": "Een tuincentrum verwacht per kwartaal 30 000 euro ontvangsten. De uitgaven zijn in kwartaal 1 28 000, in kwartaal 2 31 000, in kwartaal 3 31 000 en in kwartaal 4 32 000 euro. Het beginsaldo aan liquide middelen is 5 000 euro."
+  },
+  {
+   "v": "Met 7 000 begonnen: in kwartaal 2 komt 30 000 binnen en gaat 31 000 uit. Wat is dan het saldo?",
+   "o": [
+    "1 000 euro",
+    "8 000 euro",
+    "6 000 euro",
+    "68 000 euro"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 2,
+   "u": "De exploitatiebegroting geeft het begrote resultaat, de liquiditeitsbegroting het begrote saldo aan liquide middelen en de geprognosticeerde eindbalans combineert beide met de beginbalans. Afschrijving staat wel in de exploitatiebegroting en niet in de liquiditeitsbegroting.",
+   "uo": [
+    "Koos je 1 000 euro? Dan neem je het verschil zonder beginsaldo. Tel 7 000 erbij. Zo hoort het: 7 000 + 30 000 − 31 000.",
+    "Koos je 8 000 euro? Dan tel je het verschil van 1 000 bij 7 000. Het verschil is negatief. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 7 000 + 30 000 − 31 000, dus het antwoord is 6 000 euro.",
+    "Koos je 68 000 euro? Dan tel je alles op. Trek de uitgaven af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Met 7 000 begonnen: in kwartaal 2 komt 30 000 binnen en gaat 31 000 uit. Wat is dan het saldo?",
+   "ctx": "Een tuincentrum verwacht per kwartaal 30 000 euro ontvangsten. De uitgaven zijn in kwartaal 1 28 000, in kwartaal 2 31 000, in kwartaal 3 31 000 en in kwartaal 4 32 000 euro. Het beginsaldo aan liquide middelen is 5 000 euro."
+  },
+  {
+   "v": "Wat is het eindsaldo na kwartaal 4 (begin kwartaal 4: 5 000; ontvangsten 30 000, uitgaven 32 000)?",
+   "o": [
+    "7 000 euro",
+    "3 000 euro",
+    "−2 000 euro",
+    "67 000 euro"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 2,
+   "u": "De exploitatiebegroting geeft het begrote resultaat, de liquiditeitsbegroting het begrote saldo aan liquide middelen en de geprognosticeerde eindbalans combineert beide met de beginbalans. Afschrijving staat wel in de exploitatiebegroting en niet in de liquiditeitsbegroting.",
+   "uo": [
+    "Koos je 7 000 euro? Dan tel je het verschil erbij. Het verschil is negatief. Zo hoort het: 5 000 + 30 000 − 32 000.",
+    "Klopt: 5 000 + 30 000 − 32 000, dus het antwoord is 3 000 euro.",
+    "Koos je −2 000 euro? Dan laat je het beginsaldo weg. Tel 5 000 erbij. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 67 000 euro? Dan tel je alles op. Trek de uitgaven af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat is het eindsaldo na kwartaal 4 (begin kwartaal 4: 5 000; ontvangsten 30 000, uitgaven 32 000)?",
+   "ctx": "Een tuincentrum verwacht per kwartaal 30 000 euro ontvangsten. De uitgaven zijn in kwartaal 1 28 000, in kwartaal 2 31 000, in kwartaal 3 31 000 en in kwartaal 4 32 000 euro. Het beginsaldo aan liquide middelen is 5 000 euro."
+  },
+  {
+   "v": "Het tuincentrum heeft een kredietlimiet van 0 euro op de bankrekening. Welke uitkomst is een probleem?",
+   "o": [
+    "een positief saldo van 3 000 euro (verkeerde bewerking)",
+    "een saldo van precies nul (eenheid vergeten)",
+    "een hoge omzet (andere stap)",
+    "een negatief saldo aan liquide middelen"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "De exploitatiebegroting geeft het begrote resultaat, de liquiditeitsbegroting het begrote saldo aan liquide middelen en de geprognosticeerde eindbalans combineert beide met de beginbalans. Afschrijving staat wel in de exploitatiebegroting en niet in de liquiditeitsbegroting.",
+   "uo": [
+    "Koos je een positief saldo van 3 000 euro (verkeerde bewerking)? Dan denk je dat een positief saldo een probleem is. Dat is gunstig. Zo hoort het: dan is er geen geld.",
+    "Koos je een saldo van precies nul (eenheid vergeten)? Dan denk je aan een probleem. Nul is nog net haalbaar. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een hoge omzet (andere stap)? Dan denk je aan een voordeel. Het probleem is een negatief saldo. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: dan is er geen geld, dus het antwoord is een negatief saldo aan liquide middelen."
+   ],
+   "uh": "Het tuincentrum heeft een kredietlimiet van 0 euro op de bankrekening. Welke uitkomst is een probleem?",
+   "ctx": "Een tuincentrum verwacht per kwartaal 30 000 euro ontvangsten. De uitgaven zijn in kwartaal 1 28 000, in kwartaal 2 31 000, in kwartaal 3 31 000 en in kwartaal 4 32 000 euro. Het beginsaldo aan liquide middelen is 5 000 euro."
+  },
+  {
+   "v": "De eindbalans is links 54 000 en rechts 55 000. Wat betekent dat?",
+   "o": [
+    "er is een fout gemaakt",
+    "het verschil is de winst van het jaar",
+    "de bank heeft een fout gemaakt",
+    "de onderneming heeft te weinig liquide middelen"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "De exploitatiebegroting geeft het begrote resultaat, de liquiditeitsbegroting het begrote saldo aan liquide middelen en de geprognosticeerde eindbalans combineert beide met de beginbalans. Afschrijving staat wel in de exploitatiebegroting en niet in de liquiditeitsbegroting.",
+   "uo": [
+    "Klopt: een balans is altijd in evenwicht, dus het antwoord is er is een fout gemaakt.",
+    "Koos je het verschil is de winst van het jaar? Dan denk je dat winst het verschil verklaart. De winst zit al in het eigen vermogen en de balans blijft in evenwicht.",
+    "Koos je de bank heeft een fout gemaakt? Dan schuif je de schuld door. De balans van de onderneming zelf moet kloppen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de onderneming heeft te weinig liquide middelen? Dan verwar je een balansverschil met een geldtekort. De totalen links en rechts horen gelijk te zijn, ook als het geld op is."
+   ],
+   "uh": "De eindbalans is links 54 000 en rechts 55 000. Wat betekent dat?",
+   "ctx": "De drie overzichten hangen samen via de beginbalans. Het resultaat uit de exploitatiebegroting verhoogt het eigen vermogen op de eindbalans, de afschrijving verlaagt de vaste activa en het eindsaldo uit de liquiditeitsbegroting wordt het bedrag aan liquide middelen. Als de eindbalans niet in evenwicht is, is ergens een fout gemaakt."
+  },
+  {
+   "v": "De privé-opname stijgt met 5 000 euro. Welk effect heeft dat op de eindbalans?",
+   "o": [
+    "alleen het eigen vermogen daalt (verkeerde bewerking)",
+    "het resultaat daalt met 5 000 (eenheid vergeten)",
+    "het eigen vermogen en de liquide middelen dalen met 5 000",
+    "de lening stijgt met 5 000 (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "De exploitatiebegroting geeft het begrote resultaat, de liquiditeitsbegroting het begrote saldo aan liquide middelen en de geprognosticeerde eindbalans combineert beide met de beginbalans. Afschrijving staat wel in de exploitatiebegroting en niet in de liquiditeitsbegroting.",
+   "uo": [
+    "Koos je alleen het eigen vermogen daalt (verkeerde bewerking)? Dan denk je aan één post. De liquide middelen dalen ook. Zo hoort het: twee posten wijzigen.",
+    "Koos je het resultaat daalt met 5 000 (eenheid vergeten)? Dan denk je dat privé een kost is. Privé raakt het EV, niet het resultaat. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: twee posten wijzigen, dus het antwoord is het eigen vermogen en de liquide middelen dalen met 5 000.",
+    "Koos je de lening stijgt met 5 000 (andere stap)? Dan denk je aan lenen. Het geld verdwijnt uit de kas. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "De privé-opname stijgt met 5 000 euro. Welk effect heeft dat op de eindbalans?",
+   "ctx": "De drie overzichten hangen samen via de beginbalans. Het resultaat uit de exploitatiebegroting verhoogt het eigen vermogen op de eindbalans, de afschrijving verlaagt de vaste activa en het eindsaldo uit de liquiditeitsbegroting wordt het bedrag aan liquide middelen. Als de eindbalans niet in evenwicht is, is ergens een fout gemaakt."
+  },
+  {
+   "v": "De afschrijving stijgt van 4 000 naar 6 000 euro. Wat doet dat met het begrote resultaat?",
+   "o": [
+    "het stijgt met 2 000 euro",
+    "het daalt met 2 000 euro",
+    "het blijft gelijk",
+    "het daalt met 6 000 euro"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "De exploitatiebegroting geeft het begrote resultaat, de liquiditeitsbegroting het begrote saldo aan liquide middelen en de geprognosticeerde eindbalans combineert beide met de beginbalans. Afschrijving staat wel in de exploitatiebegroting en niet in de liquiditeitsbegroting.",
+   "uo": [
+    "Koos je het stijgt met 2 000 euro? Dan denk je aan een opbrengst. Afschrijving is een kost. Zo hoort het: meer kosten.",
+    "Klopt: meer kosten, dus het antwoord is het daalt met 2 000 euro.",
+    "Koos je het blijft gelijk? Dan denk je dat afschrijving geen kost is. Het is een kostenpost. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het daalt met 6 000 euro? Dan neem je de hele afschrijving. Het verschil is 2 000. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "De afschrijving stijgt van 4 000 naar 6 000 euro. Wat doet dat met het begrote resultaat?",
+   "ctx": "De exploitatiebegroting is de begroting van opbrengsten en kosten en geeft het begrote resultaat. Bij een verwachte omzet van 120 000 euro en kosten van 70 000 (inkoopwaarde van de omzet), 25 000 (loon), 6 000 (huur), 1 000 (interest) en 4 000 (afschrijving) zijn de totale kosten 106 000 en het begrote resultaat 14 000 euro."
+  },
+  {
+   "v": "De afschrijving stijgt van 4 000 naar 6 000 euro. Wat doet dat met het eindsaldo aan liquide middelen?",
+   "o": [
+    "het daalt met 2 000 euro (verkeerde bewerking)",
+    "het stijgt met 2 000 euro (eenheid vergeten)",
+    "het wordt nul (andere stap)",
+    "niets, het blijft 3 000 euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "De exploitatiebegroting geeft het begrote resultaat, de liquiditeitsbegroting het begrote saldo aan liquide middelen en de geprognosticeerde eindbalans combineert beide met de beginbalans. Afschrijving staat wel in de exploitatiebegroting en niet in de liquiditeitsbegroting.",
+   "uo": [
+    "Koos je het daalt met 2 000 euro (verkeerde bewerking)? Dan denk je dat afschrijving geld kost. Het is geen uitgave. Zo hoort het: afschrijving is geen uitgave.",
+    "Koos je het stijgt met 2 000 euro (eenheid vergeten)? Dan denk je aan een besparing. Afschrijving is geen geldstroom. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het wordt nul (andere stap)? Dan denk je aan een daling naar nul. Er verandert niets. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: afschrijving is geen uitgave, dus het antwoord is niets, het blijft 3 000 euro."
+   ],
+   "uh": "De afschrijving stijgt van 4 000 naar 6 000 euro. Wat doet dat met het eindsaldo aan liquide middelen?",
+   "ctx": "De liquiditeitsbegroting geeft de verwachte ontvangsten en uitgaven in geld. Afschrijving is geen uitgave en staat er niet in. Wel staan er aflossing en privé-opnamen in, ook al zijn het geen kosten. Ontvangsten 120 000; uitgaven: inkoop 70 000, loon 25 000, huur 6 000, interest 1 000, aflossing 5 000 en privé-opname 15 000, samen 122 000. Het saldo is −2 000, het beginsaldo 5 000, dus het eindsaldo 3 000 euro."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een eenmanszaak verwacht een omzet van 120 000 euro. De kosten zijn inkoopwaarde 70 000, loon 25 000, huur 6 000, interest 1 000 en afschrijving 4 000 euro. De eigenaar wil het begrote resultaat weten.",
+   "v": "Stel de exploitatiebegroting op en bereken het begrote resultaat.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Kosten 70 000 + 25 000 + 6 000 + 1 000 + 4 000 = 106 000 (1p). Resultaat 120 000 − 106 000 (1p). 14 000 euro (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Dezelfde eenmanszaak ontvangt 120 000 euro en heeft uitgaven aan inkoop 70 000, loon 25 000, huur 6 000, interest 1 000, aflossing 5 000 en privé-opname 15 000 euro. Het beginsaldo aan liquide middelen is 5 000 euro.",
+   "v": "Bereken het eindsaldo aan liquide middelen en leg uit waarom afschrijving ontbreekt.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Uitgaven 122 000 (1p). Eindsaldo 5 000 + 120 000 − 122 000 = 3 000 (1p). Afschrijving is geen uitgave van geld (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Na het jaar heeft de eenmanszaak inventaris 40 000 − 4 000, voorraad 15 000 en liquide middelen 3 000. Het eigen vermogen was 35 000, het resultaat 14 000 en de privé-opname 15 000. De lening was 20 000 en is 5 000 afgelost; crediteuren zijn 5 000.",
+   "v": "Stel de geprognosticeerde eindbalans op.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Activa 36 000 + 15 000 + 3 000 = 54 000 (1p). EV 35 000 + 14 000 − 15 000 = 34 000, lening 15 000, crediteuren 5 000 (1p). Passiva 54 000, dus in evenwicht (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een medewerker zegt dat de aflossing van 5 000 euro de kosten verhoogt en het resultaat verlaagt. De eigenaar twijfelt.",
+   "v": "Leg uit waarom dit niet klopt.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Aflossing is geen kostenpost (1p). Het verlaagt de liquide middelen en het lang vreemd vermogen (1p). Het resultaat verandert niet; alleen interest is een kost (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een tuincentrum begint het jaar met 5 000 euro liquide middelen. Per kwartaal ontvangt het 30 000 euro. De uitgaven zijn 28 000, 31 000, 31 000 en 32 000 euro. De bankier vraagt of het saldo ooit negatief wordt.",
+   "v": "Bereken het saldo per kwartaaleinde en beantwoord de vraag.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Kw 1: 7 000 (1p). Kw 2: 6 000 en kw 3: 5 000 (1p). Kw 4: 3 000, het saldo wordt niet negatief (1p)."
+  }
+ ]
+}

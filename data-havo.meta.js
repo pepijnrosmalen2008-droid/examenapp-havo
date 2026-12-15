@@ -4323,6 +4323,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "E6",
+      "lo": "be.E.6",
+      "gs": 2,
+      "naam": "Liquiditeitsbegroting, exploitatiebegroting en geprognosticeerde eindbalans",
+      "beschrijving": "Je stelt een beginbalans, een exploitatiebegroting, een liquiditeitsbegroting en een geprognosticeerde eindbalans op en legt uit hoe deze overzichten samenhangen.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Beginbalans lezen",
+       "Exploitatiebegroting opstellen",
+       "Liquiditeitsbegroting opstellen",
+       "Geprognosticeerde eindbalans opstellen",
+       "Samenhang tussen de overzichten"
+      ],
+      "nSv": 26,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },
