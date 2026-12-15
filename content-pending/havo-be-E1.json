@@ -1,0 +1,640 @@
+{
+ "id": "E1",
+ "lo": "be.E.1",
+ "gs": 2,
+ "naam": "Een investering beoordelen: terugverdientijd en netto contante waarde",
+ "beschrijving": "Je bepaalt welke gegevens bij een investering relevant zijn, berekent de netto kasstroom en de terugverdientijd en beoordeelt met de netto contante waarde of een investering economisch zinvol is.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Relevante gegevens bij een investering",
+  "Netto kasstroom en afschrijving",
+  "Terugverdientijd berekenen",
+  "Contante waarde en netto contante waarde",
+  "Een investeringsbeslissing nemen"
+ ],
+ "sam": "Een investering is een uitgave nu voor opbrengsten later. Je rekent met de netto kasstroom (ontvangsten min uitgaven), niet met afschrijving. De terugverdientijd is het investeringsbedrag gedeeld door de netto kasstroom per jaar. De contante waarde houdt rekening met rente: het bedrag gedeeld door (1 + i)ⁿ. Is de netto contante waarde groter dan nul, dan is de investering zinvol.",
+ "begrippen": [
+  {
+   "t": "Investering",
+   "d": "Een uitgave nu waarmee je in de toekomst opbrengsten verwacht."
+  },
+  {
+   "t": "Investeringsbedrag",
+   "d": "Het bedrag dat je nu uitgeeft."
+  },
+  {
+   "t": "Levensduur",
+   "d": "Het aantal jaren dat een investering opbrengsten oplevert."
+  },
+  {
+   "t": "Restwaarde",
+   "d": "De waarde van het bedrijfsmiddel aan het einde van de levensduur."
+  },
+  {
+   "t": "Kasstroom",
+   "d": "Het verschil tussen ontvangsten en uitgaven."
+  },
+  {
+   "t": "Netto kasstroom",
+   "d": "Ontvangsten min uitgaven per jaar."
+  },
+  {
+   "t": "Afschrijving",
+   "d": "De verdeling van de aanschafprijs over de levensduur; geen uitgave."
+  },
+  {
+   "t": "Terugverdientijd",
+   "d": "Het aantal jaren om het investeringsbedrag terug te verdienen."
+  },
+  {
+   "t": "Contante waarde",
+   "d": "Wat een toekomstig bedrag nu waard is."
+  },
+  {
+   "t": "Netto contante waarde",
+   "d": "De som van de contante waarden min het investeringsbedrag."
+  },
+  {
+   "t": "Investeringsselectie",
+   "d": "Het kiezen van de investering die het best past."
+  },
+  {
+   "t": "Tijdswaarde van geld",
+   "d": "Geld nu is meer waard dan geld later."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Een school koopt nu laptops die jarenlang worden gebruikt. Welk begrip past hierbij?",
+   "o": [
+    "financiering",
+    "investering",
+    "kasstroom",
+    "afschrijving"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Reken bij een investering met kasstromen (ontvangsten min uitgaven), niet met afschrijvingen. Een investering is zinvol als de terugverdientijd binnen de gewenste tijd valt en als de netto contante waarde groter is dan nul.",
+   "uo": [
+    "Koos je financiering? Dan denk je aan het aantrekken van geld. De aankoop zelf is een investering. Zo hoort het: een uitgave nu voor gebruik later.",
+    "Klopt: een uitgave nu voor gebruik later, dus het antwoord is investering.",
+    "Koos je kasstroom? Dan denk je aan ontvangsten en uitgaven per jaar. De aankoop voor later gebruik is een investering.",
+    "Koos je afschrijving? Dan denk je aan de kostenverdeling achteraf. De aankoop zelf is een investering. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een school koopt nu laptops die jarenlang worden gebruikt. Welk begrip past hierbij?"
+  },
+  {
+   "v": "Welk gegeven is relevant bij het beoordelen van een investering?",
+   "o": [
+    "de kleur van de machine (verkeerde bewerking)",
+    "de naam van de leverancier (eenheid vergeten)",
+    "het aantal winkels van de concurrent (andere stap)",
+    "het investeringsbedrag en de verwachte levensduur"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Reken bij een investering met kasstromen (ontvangsten min uitgaven), niet met afschrijvingen. Een investering is zinvol als de terugverdientijd binnen de gewenste tijd valt en als de netto contante waarde groter is dan nul.",
+   "uo": [
+    "Koos je de kleur van de machine (verkeerde bewerking)? Dan denk je aan het uiterlijk. Relevant zijn bedrag en levensduur. Zo hoort het: daar rekent een beoordeling mee.",
+    "Koos je de naam van de leverancier (eenheid vergeten)? Dan denk je aan de verkoper. Relevant zijn bedrag en levensduur. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het aantal winkels van de concurrent (andere stap)? Dan denk je aan de markt. Relevant zijn bedrag en levensduur. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: daar rekent een beoordeling mee, dus het antwoord is het investeringsbedrag en de verwachte levensduur."
+   ],
+   "uh": "Welk gegeven is relevant bij het beoordelen van een investering?"
+  },
+  {
+   "v": "Hoe bereken je de netto kasstroom per jaar?",
+   "o": [
+    "ontvangsten min uitgaven",
+    "opbrengsten plus afschrijving",
+    "uitgaven min ontvangsten",
+    "investeringsbedrag min levensduur"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Reken bij een investering met kasstromen (ontvangsten min uitgaven), niet met afschrijvingen. Een investering is zinvol als de terugverdientijd binnen de gewenste tijd valt en als de netto contante waarde groter is dan nul.",
+   "uo": [
+    "Klopt: dit is de kas die overblijft, dus het antwoord is ontvangsten min uitgaven.",
+    "Koos je opbrengsten plus afschrijving? Dan tel je afschrijving erbij. Neem ontvangsten min uitgaven. Zo hoort het: dit is de kas die overblijft.",
+    "Koos je uitgaven min ontvangsten? Dan draai je het verschil om. Neem ontvangsten min uitgaven. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je investeringsbedrag min levensduur? Dan deel je niet goed. Neem ontvangsten min uitgaven. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe bereken je de netto kasstroom per jaar?"
+  },
+  {
+   "v": "Welke formule geeft de terugverdientijd bij gelijke kasstromen?",
+   "o": [
+    "netto kasstroom per jaar : investeringsbedrag (verkeerde bewerking)",
+    "investeringsbedrag × netto kasstroom (eenheid vergeten)",
+    "investeringsbedrag : netto kasstroom per jaar",
+    "investeringsbedrag − netto kasstroom (andere stap)"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 2,
+   "u": "Reken bij een investering met kasstromen (ontvangsten min uitgaven), niet met afschrijvingen. Een investering is zinvol als de terugverdientijd binnen de gewenste tijd valt en als de netto contante waarde groter is dan nul.",
+   "uo": [
+    "Koos je netto kasstroom per jaar : investeringsbedrag (verkeerde bewerking)? Dan draai je de breuk om. Deel het investeringsbedrag door de kasstroom.",
+    "Koos je investeringsbedrag × netto kasstroom (eenheid vergeten)? Dan vermenigvuldig je. Deel het investeringsbedrag door de kasstroom. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: je deelt wat je uitgeeft door wat per jaar binnenkomt.",
+    "Koos je investeringsbedrag − netto kasstroom (andere stap)? Dan trek je af. Deel het investeringsbedrag door de kasstroom. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke formule geeft de terugverdientijd bij gelijke kasstromen?"
+  },
+  {
+   "v": "Welke terugverdientijd is gunstiger?",
+   "o": [
+    "een lange terugverdientijd",
+    "een korte terugverdientijd",
+    "een terugverdientijd van nul jaar bij een investering",
+    "de terugverdientijd maakt niet uit"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 2,
+   "u": "Reken bij een investering met kasstromen (ontvangsten min uitgaven), niet met afschrijvingen. Een investering is zinvol als de terugverdientijd binnen de gewenste tijd valt en als de netto contante waarde groter is dan nul.",
+   "uo": [
+    "Koos je een lange terugverdientijd? Dan denk je aan veel jaren. Korter is gunstiger. Zo hoort het: je krijgt je geld sneller terug.",
+    "Klopt: je krijgt je geld sneller terug, dus het antwoord is een korte terugverdientijd.",
+    "Koos je een terugverdientijd van nul jaar bij een investering? Dan is dit onmogelijk. Korter is gunstiger. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de terugverdientijd maakt niet uit? Dan denk je dat jaren niet tellen. Korter is gunstiger. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke terugverdientijd is gunstiger?"
+  },
+  {
+   "v": "Wanneer is een investering volgens de NCW zinvol?",
+   "o": [
+    "als de netto contante waarde kleiner is dan nul",
+    "als de afschrijving hoog is",
+    "als de levensduur precies 5 jaar is",
+    "als de netto contante waarde groter is dan nul"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 3,
+   "u": "Reken bij een investering met kasstromen (ontvangsten min uitgaven), niet met afschrijvingen. Een investering is zinvol als de terugverdientijd binnen de gewenste tijd valt en als de netto contante waarde groter is dan nul.",
+   "uo": [
+    "Koos je als de netto contante waarde kleiner is dan nul? Dan denk je aan een tekort. Zinvol is een NCW boven nul. Zo hoort het: dan is er een overschot na de rente-eis.",
+    "Koos je als de afschrijving hoog is? Dan denk je aan een kostenpost. Zinvol is een NCW boven nul. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je als de levensduur precies 5 jaar is? Dan denk je aan de duur. Zinvol is een NCW boven nul. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: dan is er een overschot na de rente-eis, dus het antwoord is als de netto contante waarde groter is dan nul."
+   ],
+   "uh": "Wanneer is een investering volgens de NCW zinvol?"
+  },
+  {
+   "v": "Hoort afschrijving bij de uitgaven in de netto kasstroom?",
+   "o": [
+    "nee, afschrijving is geen uitgave van geld in dat jaar",
+    "ja, afschrijving is altijd een uitgave (verkeerde bewerking)",
+    "ja, maar alleen de helft (eenheid vergeten)",
+    "alleen bij een machine (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Reken bij een investering met kasstromen (ontvangsten min uitgaven), niet met afschrijvingen. Een investering is zinvol als de terugverdientijd binnen de gewenste tijd valt en als de netto contante waarde groter is dan nul.",
+   "uo": [
+    "Klopt: de uitgave was al bij de aanschaf, dus het antwoord is nee, afschrijving is geen uitgave van geld in dat jaar.",
+    "Koos je ja, afschrijving is altijd een uitgave (verkeerde bewerking)? Dan denk je dat afschrijving geld kost. Het is een verdeling van de aanschafprijs.",
+    "Koos je ja, maar alleen de helft (eenheid vergeten)? Dan denk je aan een deel. Afschrijving telt niet mee. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je alleen bij een machine (andere stap)? Dan denk je aan een uitzondering. Afschrijving telt nooit mee. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoort afschrijving bij de uitgaven in de netto kasstroom?"
+  },
+  {
+   "v": "Welke gegeven hoort niet bij de relevante gegevens van een investering?",
+   "o": [
+    "de restwaarde aan het einde",
+    "de jaarlijkse opbrengsten",
+    "de naam van de directeur",
+    "de levensduur"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Reken bij een investering met kasstromen (ontvangsten min uitgaven), niet met afschrijvingen. Een investering is zinvol als de terugverdientijd binnen de gewenste tijd valt en als de netto contante waarde groter is dan nul.",
+   "uo": [
+    "Koos je de restwaarde aan het einde? Dan is dit wel relevant. De restwaarde telt mee. Zo hoort het: dit zegt niets over de opbrengsten.",
+    "Koos je de jaarlijkse opbrengsten? Dan is dit wel relevant. De opbrengsten tellen mee. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: dit zegt niets over de opbrengsten, dus het antwoord is de naam van de directeur.",
+    "Koos je de levensduur? Dan is dit wel relevant. De levensduur telt mee. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke gegeven hoort niet bij de relevante gegevens van een investering?",
+   "ctx": "Een investering is een uitgave nu waarmee je in de toekomst opbrengsten verwacht, zoals de aanschaf van een machine, een verbouwing of een opleiding. Voor het beoordelen zijn de volgende gegevens relevant: het investeringsbedrag, de verwachte levensduur, de restwaarde aan het einde en de jaarlijkse opbrengsten en uitgaven die de investering oplevert."
+  },
+  {
+   "v": "Een machine levert 30 000 euro op en kost 18 000 euro aan uitgaven. Wat is de netto kasstroom?",
+   "o": [
+    "48 000 euro (verkeerde bewerking)",
+    "12 000 euro",
+    "18 000 euro (eenheid vergeten)",
+    "30 000 euro (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Reken bij een investering met kasstromen (ontvangsten min uitgaven), niet met afschrijvingen. Een investering is zinvol als de terugverdientijd binnen de gewenste tijd valt en als de netto contante waarde groter is dan nul.",
+   "uo": [
+    "Koos je 48 000 euro (verkeerde bewerking)? Dan tel je op. Trek de uitgaven af. Zo hoort het: 30 000 − 18 000 = 12 000.",
+    "Klopt: 30 000 − 18 000 = 12 000, dus het antwoord is 12 000 euro.",
+    "Koos je 18 000 euro (eenheid vergeten)? Dan neem je de uitgaven. Trek ze af van de ontvangsten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 30 000 euro (andere stap)? Dan neem je alleen de ontvangsten. Trek de uitgaven af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een machine levert 30 000 euro op en kost 18 000 euro aan uitgaven. Wat is de netto kasstroom?",
+   "ctx": "Bij het beoordelen kijk je naar de netto kasstroom: de ontvangsten min de uitgaven per jaar. Afschrijving is de verdeling van de aanschafprijs over de levensduur en is zelf geen uitgave in dat jaar: er gaat geen geld uit de kas. Daarom neem je afschrijvingen niet mee in de netto kasstroom."
+  },
+  {
+   "v": "Waarom telt afschrijving niet mee in de netto kasstroom?",
+   "o": [
+    "omdat afschrijving altijd nul is (verkeerde bewerking)",
+    "omdat afschrijving een ontvangst is (eenheid vergeten)",
+    "omdat de belasting dat verbiedt (andere stap)",
+    "er gaat in dat jaar geen geld uit de kas"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Reken bij een investering met kasstromen (ontvangsten min uitgaven), niet met afschrijvingen. Een investering is zinvol als de terugverdientijd binnen de gewenste tijd valt en als de netto contante waarde groter is dan nul.",
+   "uo": [
+    "Koos je omdat afschrijving altijd nul is (verkeerde bewerking)? Dan denk je dat er geen afschrijving is. Er is wel afschrijving. Zo hoort het: het geld is al bij de aanschaf uitgegeven.",
+    "Koos je omdat afschrijving een ontvangst is (eenheid vergeten)? Dan denk je aan geld dat binnenkomt. Afschrijving is een boekhoudkundige kostenverdeling.",
+    "Koos je omdat de belasting dat verbiedt (andere stap)? Dan denk je aan regels. Het gaat om kasstromen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: het geld is al bij de aanschaf uitgegeven. Dit is de juiste stap in de som."
+   ],
+   "uh": "Waarom telt afschrijving niet mee in de netto kasstroom?",
+   "ctx": "Bij het beoordelen kijk je naar de netto kasstroom: de ontvangsten min de uitgaven per jaar. Afschrijving is de verdeling van de aanschafprijs over de levensduur en is zelf geen uitgave in dat jaar: er gaat geen geld uit de kas. Daarom neem je afschrijvingen niet mee in de netto kasstroom."
+  },
+  {
+   "v": "Investering 12 000 euro, netto kasstroom 3 000 per jaar. Wat is de terugverdientijd?",
+   "o": [
+    "4 jaar",
+    "0,25 jaar",
+    "9 000 jaar",
+    "36 jaar"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Reken bij een investering met kasstromen (ontvangsten min uitgaven), niet met afschrijvingen. Een investering is zinvol als de terugverdientijd binnen de gewenste tijd valt en als de netto contante waarde groter is dan nul.",
+   "uo": [
+    "Klopt: 12 000 : 3 000 = 4, dus het antwoord is 4 jaar.",
+    "Koos je 0,25 jaar? Dan draai je de breuk om. Deel de investering door de kasstroom. Zo hoort het: 12 000 : 3 000 = 4.",
+    "Koos je 9 000 jaar? Dan trek je af. Deel de investering door de kasstroom. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 36 jaar? Dan vermenigvuldig je. Deel de investering door de kasstroom. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Investering 12 000 euro, netto kasstroom 3 000 per jaar. Wat is de terugverdientijd?",
+   "ctx": "De terugverdientijd is het aantal jaren dat nodig is om het investeringsbedrag terug te verdienen. Bij gelijke jaarlijkse netto kasstromen is dat: terugverdientijd = investeringsbedrag : netto kasstroom per jaar. Een kortere terugverdientijd is gunstiger. Organisaties stellen vaak een maximale terugverdientijd."
+  },
+  {
+   "v": "Waarom stelt een organisatie vaak een maximale terugverdientijd?",
+   "o": [
+    "omdat de wet dat voorschrijft (verkeerde bewerking)",
+    "omdat de rente dan nul is (eenheid vergeten)",
+    "omdat een investering niet te lang risico mag lopen",
+    "omdat de afschrijving dan stopt (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Reken bij een investering met kasstromen (ontvangsten min uitgaven), niet met afschrijvingen. Een investering is zinvol als de terugverdientijd binnen de gewenste tijd valt en als de netto contante waarde groter is dan nul.",
+   "uo": [
+    "Koos je omdat de wet dat voorschrijft (verkeerde bewerking)? Dan denk je aan regelgeving. Het is een eigen eis. Zo hoort het: de toekomst is onzeker.",
+    "Koos je omdat de rente dan nul is (eenheid vergeten)? Dan denk je aan de rente. Het gaat om het risico. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: de toekomst is onzeker, dus het antwoord is omdat een investering niet te lang risico mag lopen.",
+    "Koos je omdat de afschrijving dan stopt (andere stap)? Dan denk je aan afschrijving. Het gaat om het risico. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom stelt een organisatie vaak een maximale terugverdientijd?",
+   "ctx": "De terugverdientijd is het aantal jaren dat nodig is om het investeringsbedrag terug te verdienen. Bij gelijke jaarlijkse netto kasstromen is dat: terugverdientijd = investeringsbedrag : netto kasstroom per jaar. Een kortere terugverdientijd is gunstiger. Organisaties stellen vaak een maximale terugverdientijd."
+  },
+  {
+   "v": "Wat is de contante waarde van 11 000 euro over 1 jaar bij 10% rente?",
+   "o": [
+    "12 100 euro (verkeerde bewerking)",
+    "10 000 euro",
+    "11 000 euro (eenheid vergeten)",
+    "9 000 euro (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Reken bij een investering met kasstromen (ontvangsten min uitgaven), niet met afschrijvingen. Een investering is zinvol als de terugverdientijd binnen de gewenste tijd valt en als de netto contante waarde groter is dan nul.",
+   "uo": [
+    "Koos je 12 100 euro (verkeerde bewerking)? Dan vermenigvuldig je met 1,10. Deel door 1,10. Zo hoort het: 11 000 : 1,10 = 10 000.",
+    "Klopt: 11 000 : 1,10 = 10 000, dus het antwoord is 10 000 euro.",
+    "Koos je 11 000 euro (eenheid vergeten)? Dan neem je het bedrag zonder rente. Deel door 1,10. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 9 000 euro (andere stap)? Dan trek je 10% van 10 000 af. Deel door 1,10. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat is de contante waarde van 11 000 euro over 1 jaar bij 10% rente?",
+   "ctx": "Geld dat je later ontvangt is minder waard dan geld dat je nu ontvangt, omdat je het nu kunt sparen of lenen tegen rente. De contante waarde van een bedrag is wat het nu waard is: contante waarde = bedrag : (1 + i)^n. Bij 10% rente en 1 jaar is 11 000 euro nu 10 000 euro waard, bij 2 jaar is 12 100 euro nu 10 000 euro waard. De netto contante waarde (NCW) is de som van de contante waarden van de kasstromen min het investeringsbedrag. Is de NCW groter dan nul, dan is de investering zinvol."
+  },
+  {
+   "v": "Je ontvangt over 2 jaar 12 100 euro. Wat is dat nu waard bij 10% rente?",
+   "o": [
+    "12 100 euro (verkeerde bewerking)",
+    "9 680 euro (eenheid vergeten)",
+    "11 000 euro (andere stap)",
+    "10 000 euro"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Reken bij een investering met kasstromen (ontvangsten min uitgaven), niet met afschrijvingen. Een investering is zinvol als de terugverdientijd binnen de gewenste tijd valt en als de netto contante waarde groter is dan nul.",
+   "uo": [
+    "Koos je 12 100 euro (verkeerde bewerking)? Dan neem je het bedrag zonder rente. Deel door 1,10². Zo hoort het: 12 100 : 1,21 = 10 000.",
+    "Koos je 9 680 euro (eenheid vergeten)? Dan deel je door 1,25. Deel door 1,21. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 11 000 euro (andere stap)? Dan deel je maar één keer. Het zijn twee jaar. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 12 100 : 1,21 = 10 000, dus het antwoord is 10 000 euro."
+   ],
+   "uh": "Je ontvangt over 2 jaar 12 100 euro. Wat is dat nu waard bij 10% rente?",
+   "ctx": "Geld dat je later ontvangt is minder waard dan geld dat je nu ontvangt, omdat je het nu kunt sparen of lenen tegen rente. De contante waarde van een bedrag is wat het nu waard is: contante waarde = bedrag : (1 + i)^n. Bij 10% rente en 1 jaar is 11 000 euro nu 10 000 euro waard, bij 2 jaar is 12 100 euro nu 10 000 euro waard. De netto contante waarde (NCW) is de som van de contante waarden van de kasstromen min het investeringsbedrag. Is de NCW groter dan nul, dan is de investering zinvol."
+  },
+  {
+   "v": "Waarom is geld dat je later ontvangt minder waard dan nu?",
+   "o": [
+    "je kunt het geld nu sparen of lenen tegen rente",
+    "omdat het geld vanzelf minder wordt (verkeerde bewerking)",
+    "omdat de belasting er van afgaat (eenheid vergeten)",
+    "omdat de investering mislukt (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 3,
+   "u": "Reken bij een investering met kasstromen (ontvangsten min uitgaven), niet met afschrijvingen. Een investering is zinvol als de terugverdientijd binnen de gewenste tijd valt en als de netto contante waarde groter is dan nul.",
+   "uo": [
+    "Klopt: tijdswaarde van geld, dus het antwoord is je kunt het geld nu sparen of lenen tegen rente.",
+    "Koos je omdat het geld vanzelf minder wordt (verkeerde bewerking)? Dan denk je aan verdwijnen. Het gaat om rente. Zo hoort het: tijdswaarde van geld.",
+    "Koos je omdat de belasting er van afgaat (eenheid vergeten)? Dan denk je aan belasting. Het gaat om rente. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de investering mislukt (andere stap)? Dan denk je aan risico. Het gaat om rente. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is geld dat je later ontvangt minder waard dan nu?",
+   "ctx": "Geld dat je later ontvangt is minder waard dan geld dat je nu ontvangt, omdat je het nu kunt sparen of lenen tegen rente. De contante waarde van een bedrag is wat het nu waard is: contante waarde = bedrag : (1 + i)^n. Bij 10% rente en 1 jaar is 11 000 euro nu 10 000 euro waard, bij 2 jaar is 12 100 euro nu 10 000 euro waard. De netto contante waarde (NCW) is de som van de contante waarden van de kasstromen min het investeringsbedrag. Is de NCW groter dan nul, dan is de investering zinvol."
+  },
+  {
+   "v": "Welke investering heeft de gunstigste terugverdientijd?",
+   "o": [
+    "10 000 euro met 2 000 kasstroom per jaar (verkeerde bewerking)",
+    "20 000 euro met 5 000 kasstroom per jaar (eenheid vergeten)",
+    "10 000 euro met 5 000 kasstroom per jaar",
+    "15 000 euro met 3 000 kasstroom per jaar (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Reken bij een investering met kasstromen (ontvangsten min uitgaven), niet met afschrijvingen. Een investering is zinvol als de terugverdientijd binnen de gewenste tijd valt en als de netto contante waarde groter is dan nul.",
+   "uo": [
+    "Koos je 10 000 euro met 2 000 kasstroom per jaar (verkeerde bewerking)? Dan is dit 5 jaar. 10 000 : 5 000 is korter. Zo hoort het: 2 jaar is het kortst.",
+    "Koos je 20 000 euro met 5 000 kasstroom per jaar (eenheid vergeten)? Dan is dit 4 jaar. 10 000 : 5 000 is korter. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 2 jaar is het kortst, dus het antwoord is 10 000 euro met 5 000 kasstroom per jaar.",
+    "Koos je 15 000 euro met 3 000 kasstroom per jaar (andere stap)? Dan is dit 5 jaar. 10 000 : 5 000 is korter. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke investering heeft de gunstigste terugverdientijd?",
+   "ctx": "De terugverdientijd is het aantal jaren dat nodig is om het investeringsbedrag terug te verdienen. Bij gelijke jaarlijkse netto kasstromen is dat: terugverdientijd = investeringsbedrag : netto kasstroom per jaar. Een kortere terugverdientijd is gunstiger. Organisaties stellen vaak een maximale terugverdientijd."
+  },
+  {
+   "v": "Bereken de terugverdientijd van de oven (60 000 euro, 20 000 kasstroom per jaar).",
+   "o": [
+    "4 jaar",
+    "3 jaar",
+    "0,33 jaar",
+    "40 000 jaar"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 2,
+   "u": "Reken bij een investering met kasstromen (ontvangsten min uitgaven), niet met afschrijvingen. Een investering is zinvol als de terugverdientijd binnen de gewenste tijd valt en als de netto contante waarde groter is dan nul.",
+   "uo": [
+    "Koos je 4 jaar? Dan neem je de levensduur. Deel de investering door de kasstroom. Zo hoort het: 60 000 : 20 000 = 3.",
+    "Klopt: 60 000 : 20 000 = 3, dus het antwoord is 3 jaar.",
+    "Koos je 0,33 jaar? Dan draai je de breuk om. Deel de investering door de kasstroom. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 40 000 jaar? Dan trek je af. Deel de investering door de kasstroom. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bereken de terugverdientijd van de oven (60 000 euro, 20 000 kasstroom per jaar).",
+   "ctx": "Een bakkerij overweegt een nieuwe oven van 60 000 euro. De oven gaat 4 jaar mee, heeft daarna geen restwaarde en levert elk jaar 20 000 euro netto kasstroom op. De directie rekent met een rente van 10% per jaar en wil de oven binnen 3,5 jaar terugverdienen."
+  },
+  {
+   "v": "De directie wil de oven binnen 3,5 jaar terugverdienen. Wat is de conclusie?",
+   "o": [
+    "de eis wordt niet gehaald, want 3 is groter (verkeerde bewerking)",
+    "de eis wordt niet gehaald, want de levensduur is 4 jaar (eenheid vergeten)",
+    "er is geen conclusie mogelijk (andere stap)",
+    "de eis wordt gehaald, want de terugverdientijd is 3 jaar"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Reken bij een investering met kasstromen (ontvangsten min uitgaven), niet met afschrijvingen. Een investering is zinvol als de terugverdientijd binnen de gewenste tijd valt en als de netto contante waarde groter is dan nul.",
+   "uo": [
+    "Koos je de eis wordt niet gehaald, want 3 is groter (verkeerde bewerking)? Dan denk je dat 3 meer is dan 3,5. 3 is kleiner. Zo hoort het: 3 jaar is korter dan 3,5 jaar.",
+    "Koos je de eis wordt niet gehaald, want de levensduur is 4 jaar (eenheid vergeten)? Dan neem je de levensduur. Vergelijk de terugverdientijd.",
+    "Koos je er is geen conclusie mogelijk (andere stap)? Dan denk je dat een berekening niet kan. De conclusie volgt uit 3 < 3,5. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 3 jaar is korter dan 3,5 jaar, dus het antwoord is de eis wordt gehaald, want de terugverdientijd is 3 jaar."
+   ],
+   "uh": "De directie wil de oven binnen 3,5 jaar terugverdienen. Wat is de conclusie?",
+   "ctx": "Een bakkerij overweegt een nieuwe oven van 60 000 euro. De oven gaat 4 jaar mee, heeft daarna geen restwaarde en levert elk jaar 20 000 euro netto kasstroom op. De directie rekent met een rente van 10% per jaar en wil de oven binnen 3,5 jaar terugverdienen."
+  },
+  {
+   "v": "Bereken de contante waarde van de kasstroom van 20 000 euro na 1 jaar bij 10% rente.",
+   "o": [
+    "18 182 euro",
+    "22 000 euro (verkeerde bewerking)",
+    "18 000 euro (eenheid vergeten)",
+    "20 000 euro (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "Reken bij een investering met kasstromen (ontvangsten min uitgaven), niet met afschrijvingen. Een investering is zinvol als de terugverdientijd binnen de gewenste tijd valt en als de netto contante waarde groter is dan nul.",
+   "uo": [
+    "Klopt: 20 000 : 1,10 ≈ 18 182, dus het antwoord is 18 182 euro.",
+    "Koos je 22 000 euro (verkeerde bewerking)? Dan vermenigvuldig je met 1,10. Deel door 1,10. Zo hoort het: 20 000 : 1,10 ≈ 18 182.",
+    "Koos je 18 000 euro (eenheid vergeten)? Dan trek je 10% af van 20 000. Deel door 1,10. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 20 000 euro (andere stap)? Dan neem je het bedrag zonder rente. Deel door 1,10. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bereken de contante waarde van de kasstroom van 20 000 euro na 1 jaar bij 10% rente.",
+   "ctx": "Een bakkerij overweegt een nieuwe oven van 60 000 euro. De oven gaat 4 jaar mee, heeft daarna geen restwaarde en levert elk jaar 20 000 euro netto kasstroom op. De directie rekent met een rente van 10% per jaar en wil de oven binnen 3,5 jaar terugverdienen."
+  },
+  {
+   "v": "De som van de contante waarden van de oven is 63 397 euro. Wat is de NCW?",
+   "o": [
+    "123 397 euro",
+    "63 397 euro",
+    "3 397 euro",
+    "−3 397 euro"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Reken bij een investering met kasstromen (ontvangsten min uitgaven), niet met afschrijvingen. Een investering is zinvol als de terugverdientijd binnen de gewenste tijd valt en als de netto contante waarde groter is dan nul.",
+   "uo": [
+    "Koos je 123 397 euro? Dan tel je op. Trek de investering af. Zo hoort het: 63 397 − 60 000 = 3 397.",
+    "Koos je 63 397 euro? Dan neem je alleen de contante waarden. Trek de investering af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 63 397 − 60 000 = 3 397, dus het antwoord is 3 397 euro.",
+    "Koos je −3 397 euro? Dan draai je het teken om. De contante waarde is hoger dan de investering. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "De som van de contante waarden van de oven is 63 397 euro. Wat is de NCW?",
+   "ctx": "Een bakkerij overweegt een nieuwe oven van 60 000 euro. De oven gaat 4 jaar mee, heeft daarna geen restwaarde en levert elk jaar 20 000 euro netto kasstroom op. De directie rekent met een rente van 10% per jaar en wil de oven binnen 3,5 jaar terugverdienen."
+  },
+  {
+   "v": "Wat zegt een NCW van 3 397 euro over de oven?",
+   "o": [
+    "de oven levert geen winst op (verkeerde bewerking)",
+    "de investering is economisch zinvol bij 10% rente",
+    "de oven moet worden afgeschreven (eenheid vergeten)",
+    "de rente is te hoog (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Reken bij een investering met kasstromen (ontvangsten min uitgaven), niet met afschrijvingen. Een investering is zinvol als de terugverdientijd binnen de gewenste tijd valt en als de netto contante waarde groter is dan nul.",
+   "uo": [
+    "Koos je de oven levert geen winst op (verkeerde bewerking)? Dan denk je aan een verlies. Een positieve NCW is gunstig. Zo hoort het: NCW > 0.",
+    "Klopt: NCW > 0, dus het antwoord is de investering is economisch zinvol bij 10% rente.",
+    "Koos je de oven moet worden afgeschreven (eenheid vergeten)? Dan denk je aan afschrijving. Een positieve NCW beoordeelt de investering. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de rente is te hoog (andere stap)? Dan denk je aan de rente. Een positieve NCW is gunstig. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat zegt een NCW van 3 397 euro over de oven?",
+   "ctx": "Een bakkerij overweegt een nieuwe oven van 60 000 euro. De oven gaat 4 jaar mee, heeft daarna geen restwaarde en levert elk jaar 20 000 euro netto kasstroom op. De directie rekent met een rente van 10% per jaar en wil de oven binnen 3,5 jaar terugverdienen."
+  },
+  {
+   "v": "Wat is de netto kasstroom van de foodtruck (30 000 ontvangsten, 18 000 uitgaven, 9 000 afschrijving)?",
+   "o": [
+    "3 000 euro (verkeerde bewerking)",
+    "21 000 euro (eenheid vergeten)",
+    "48 000 euro (andere stap)",
+    "12 000 euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Reken bij een investering met kasstromen (ontvangsten min uitgaven), niet met afschrijvingen. Een investering is zinvol als de terugverdientijd binnen de gewenste tijd valt en als de netto contante waarde groter is dan nul.",
+   "uo": [
+    "Koos je 3 000 euro (verkeerde bewerking)? Dan trek je ook de afschrijving af. Afschrijving is geen uitgave. Zo hoort het: 30 000 − 18 000 = 12 000.",
+    "Koos je 21 000 euro (eenheid vergeten)? Dan trek je alleen de afschrijving af. Trek de uitgaven af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 48 000 euro (andere stap)? Dan tel je alles op. Trek de uitgaven af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 30 000 − 18 000 = 12 000, dus het antwoord is 12 000 euro."
+   ],
+   "uh": "Wat is de netto kasstroom van de foodtruck (30 000 ontvangsten, 18 000 uitgaven, 9 000 afschrijving)?",
+   "ctx": "Een foodtruck kost 45 000 euro en gaat 5 jaar mee. De jaarlijkse ontvangsten zijn 30 000 euro en de jaarlijkse uitgaven aan inkoop en personeel zijn 18 000 euro. Daarnaast boekt de eigenaar elk jaar 9 000 euro afschrijving. Hij wil weten hoe snel hij zijn geld terugverdient."
+  },
+  {
+   "v": "Bereken de terugverdientijd van de foodtruck (45 000 euro).",
+   "o": [
+    "3,75 jaar",
+    "15 jaar (verkeerde bewerking)",
+    "1,5 jaar (eenheid vergeten)",
+    "5 jaar (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Reken bij een investering met kasstromen (ontvangsten min uitgaven), niet met afschrijvingen. Een investering is zinvol als de terugverdientijd binnen de gewenste tijd valt en als de netto contante waarde groter is dan nul.",
+   "uo": [
+    "Klopt: 45 000 : 12 000 = 3,75, dus het antwoord is 3,75 jaar.",
+    "Koos je 15 jaar (verkeerde bewerking)? Dan gebruik je 3 000 als kasstroom (na afschrijving). Neem 12 000. Zo hoort het: 45 000 : 12 000 = 3,75.",
+    "Koos je 1,5 jaar (eenheid vergeten)? Dan gebruik je 30 000 als kasstroom. Neem 12 000. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 5 jaar (andere stap)? Dan neem je de levensduur. Deel de investering door de kasstroom. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bereken de terugverdientijd van de foodtruck (45 000 euro).",
+   "ctx": "Een foodtruck kost 45 000 euro en gaat 5 jaar mee. De jaarlijkse ontvangsten zijn 30 000 euro en de jaarlijkse uitgaven aan inkoop en personeel zijn 18 000 euro. Daarnaast boekt de eigenaar elk jaar 9 000 euro afschrijving. Hij wil weten hoe snel hij zijn geld terugverdient."
+  },
+  {
+   "v": "De eigenaar wil binnen 4 jaar terugverdienen. Wat is de conclusie?",
+   "o": [
+    "de eis wordt niet gehaald, want 3,75 is groter dan 4 (verkeerde bewerking)",
+    "de eis wordt niet gehaald, want de levensduur is 5 jaar (eenheid vergeten)",
+    "de eis wordt gehaald, want 3,75 jaar is korter dan 4 jaar",
+    "de eis is onmogelijk te beoordelen (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Reken bij een investering met kasstromen (ontvangsten min uitgaven), niet met afschrijvingen. Een investering is zinvol als de terugverdientijd binnen de gewenste tijd valt en als de netto contante waarde groter is dan nul.",
+   "uo": [
+    "Koos je de eis wordt niet gehaald, want 3,75 is groter dan 4 (verkeerde bewerking)? Dan denk je dat 3,75 groter is. 3,75 is kleiner dan 4. Zo hoort het: 3,75 < 4.",
+    "Koos je de eis wordt niet gehaald, want de levensduur is 5 jaar (eenheid vergeten)? Dan neem je de levensduur. Vergelijk de terugverdientijd.",
+    "Klopt: 3,75 < 4, dus het antwoord is de eis wordt gehaald, want 3,75 jaar is korter dan 4 jaar.",
+    "Koos je de eis is onmogelijk te beoordelen (andere stap)? Dan denk je dat het niet kan. Vergelijk 3,75 met 4. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "De eigenaar wil binnen 4 jaar terugverdienen. Wat is de conclusie?",
+   "ctx": "Een foodtruck kost 45 000 euro en gaat 5 jaar mee. De jaarlijkse ontvangsten zijn 30 000 euro en de jaarlijkse uitgaven aan inkoop en personeel zijn 18 000 euro. Daarnaast boekt de eigenaar elk jaar 9 000 euro afschrijving. Hij wil weten hoe snel hij zijn geld terugverdient."
+  },
+  {
+   "v": "Een machine kost 50 000 euro en is na 5 jaar nog 5 000 euro waard. Hoe heet die 5 000 euro?",
+   "o": [
+    "aanschafwaarde",
+    "restwaarde",
+    "jaarlijkse afschrijving",
+    "jaarlijkse opbrengst"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 0,
+   "u": "Reken bij een investering met kasstromen (ontvangsten min uitgaven), niet met afschrijvingen. Een investering is zinvol als de terugverdientijd binnen de gewenste tijd valt en als de netto contante waarde groter is dan nul.",
+   "uo": [
+    "Koos je aanschafwaarde? Dan neem je het begin. De restwaarde is aan het einde. Zo hoort het: het is de waarde aan het eind.",
+    "Klopt: het is de waarde aan het eind, dus het antwoord is restwaarde.",
+    "Koos je jaarlijkse afschrijving? Dan neem je een jaarbedrag. De restwaarde is het eindbedrag. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je jaarlijkse opbrengst? Dan neem je de kasstroom. De restwaarde is het eindbedrag. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een machine kost 50 000 euro en is na 5 jaar nog 5 000 euro waard. Hoe heet die 5 000 euro?",
+   "ctx": "Een investering is een uitgave nu waarmee je in de toekomst opbrengsten verwacht, zoals de aanschaf van een machine, een verbouwing of een opleiding. Voor het beoordelen zijn de volgende gegevens relevant: het investeringsbedrag, de verwachte levensduur, de restwaarde aan het einde en de jaarlijkse opbrengsten en uitgaven die de investering oplevert."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een bakkerij overweegt een oven van 60 000 euro die 4 jaar meegaat en elk jaar 20 000 euro netto kasstroom oplevert. De directie wil de oven binnen 3,5 jaar terugverdienen en vraagt of dat lukt.",
+   "v": "Bereken de terugverdientijd en beoordeel de eis.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Terugverdientijd = investering : kasstroom (1p). 60 000 : 20 000 = 3 jaar (1p). 3 jaar is korter dan 3,5, dus de eis wordt gehaald (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een foodtruck kost 45 000 euro. De jaarlijkse ontvangsten zijn 30 000 euro, de uitgaven 18 000 euro en de afschrijving 9 000 euro. De eigenaar rekent met 3 000 euro kasstroom per jaar omdat hij de afschrijving aftrekt.",
+   "v": "Wat doet de eigenaar fout en wat is de juiste terugverdientijd?",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Afschrijving is geen uitgave van geld (1p). Netto kasstroom 30 000 − 18 000 = 12 000 (1p). Terugverdientijd 45 000 : 12 000 = 3,75 jaar (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een ondernemer ontvangt over een jaar 11 000 euro. De rente is 10% per jaar. Zijn zoon zegt dat 11 000 euro later evenveel waard is als 11 000 euro nu.",
+   "v": "Bereken de contante waarde en leg uit waarom de zoon ongelijk heeft.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Contante waarde 11 000 : 1,10 (1p) = 10 000 euro (1p). Geld nu kan rente opbrengen, dus later is minder waard (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een investering van 60 000 euro levert contante waarden op van samen 63 397 euro. Een andere investering van 60 000 euro levert samen 57 000 euro aan contante waarden op. De directie kiest er één.",
+   "v": "Bereken de NCW van beide en kies.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "NCW 1 = 63 397 − 60 000 = 3 397 (1p). NCW 2 = 57 000 − 60 000 = −3 000 (1p). Kies de eerste, want de NCW is positief (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een bedrijf koopt een machine van 50 000 euro die 5 jaar meegaat met een restwaarde van 5 000 euro. De boekhouder noemt 9 000 euro afschrijving per jaar. Een medewerker vraagt of dat een uitgave per jaar is.",
+   "v": "Bereken de jaarlijkse afschrijving en leg uit of het een uitgave is.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "(50 000 − 5 000) : 5 (1p) = 9 000 euro (1p). Geen uitgave in dat jaar: het geld is bij de aanschaf al uitgegeven (1p)."
+  }
+ ]
+}

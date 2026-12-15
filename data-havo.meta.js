@@ -4217,7 +4217,30 @@ var VAKKEN = [
     "nSv": 134,
     "nOe": 3,
     "nBeg": 30,
-    "hasSam": true
+    "hasSam": true,
+    "leerdoelen": [
+     {
+      "id": "E1",
+      "lo": "be.E.1",
+      "gs": 2,
+      "naam": "Een investering beoordelen: terugverdientijd en netto contante waarde",
+      "beschrijving": "Je bepaalt welke gegevens bij een investering relevant zijn, berekent de netto kasstroom en de terugverdientijd en beoordeelt met de netto contante waarde of een investering economisch zinvol is.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Relevante gegevens bij een investering",
+       "Netto kasstroom en afschrijving",
+       "Terugverdientijd berekenen",
+       "Contante waarde en netto contante waarde",
+       "Een investeringsbeslissing nemen"
+      ],
+      "nSv": 25,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
+     }
+    ]
    },
    {
     "id": "F",
