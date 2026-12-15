@@ -162696,6 +162696,667 @@ var VAKKEN = [
         "u": "Misleiding aan beleggers: AFM (1p). Bank in problemen: DNB (1p). ACM let op concurrentie en consumentenbescherming (1p)."
        }
       ]
+     },
+     {
+      "id": "E3",
+      "lo": "be.E.3",
+      "gs": 2,
+      "naam": "Aandelen en leningen: emissiekoers, beurskoers en vormen van vreemd vermogen",
+      "beschrijving": "Je legt het verschil uit tussen beurskoers en emissiekoers, noemt de invloed van het beursklimaat, onderscheidt hypothecaire lening, obligatielening, onderhandse lening, rekening-courantkrediet, leverancierskrediet en afnemerskrediet en beoordeelt hun voor- en nadelen.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Aandelen en dividend",
+       "Beurskoers en emissiekoers",
+       "Lang vreemd vermogen",
+       "Kort vreemd vermogen",
+       "Voor- en nadelen van financieringsvormen"
+      ],
+      "sam": "Een aandeel is eigen vermogen met dividend en stemrecht. De emissiekoers is de prijs van nieuwe aandelen, de beurskoers de koers van bestaande aandelen; bij een gunstig beursklimaat is de emissiekoers hoger. Lang vreemd vermogen: hypothecaire lening, obligatielening en onderhandse lening. Kort vreemd vermogen: rekening-courantkrediet, leverancierskrediet en afnemerskrediet.",
+      "begrippen": [
+       {
+        "t": "Aandeel",
+        "d": "Bewijs van eigendom in een nv of bv."
+       },
+       {
+        "t": "Dividend",
+        "d": "Het deel van de winst voor de aandeelhouder."
+       },
+       {
+        "t": "Emissiekoers",
+        "d": "De prijs van een nieuw aandeel bij uitgifte."
+       },
+       {
+        "t": "Beurskoers",
+        "d": "De koers van een bestaand aandeel op de beurs."
+       },
+       {
+        "t": "Beursklimaat",
+        "d": "De stemming op de beurs: optimistisch of pessimistisch."
+       },
+       {
+        "t": "Obligatie",
+        "d": "Een deel van een lening dat verhandeld kan worden."
+       },
+       {
+        "t": "Hypothecaire lening",
+        "d": "Lening met onroerend goed als onderpand."
+       },
+       {
+        "t": "Onderhandse lening",
+        "d": "Lening met één geldschieter, op maat afgesproken."
+       },
+       {
+        "t": "Rekening-courantkrediet",
+        "d": "Tot een limiet rood staan op de bankrekening."
+       },
+       {
+        "t": "Leverancierskrediet",
+        "d": "Betalingstermijn van de leverancier."
+       },
+       {
+        "t": "Afnemerskrediet",
+        "d": "Klanten betalen vooruit of doen een aanbetaling."
+       },
+       {
+        "t": "Onderpand",
+        "d": "Zekerheid voor de geldschieter."
+       }
+      ],
+      "sv": [
+       {
+        "v": "Wat krijgt een aandeelhouder van een nv als deel van de winst?",
+        "o": [
+         "rente",
+         "dividend",
+         "aflossing",
+         "provisie"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 0,
+        "u": "Een aandeel is eigen vermogen, een obligatie is een lening. Lang vreemd vermogen loopt langer dan een jaar (hypotheek, obligatie, onderhandse lening), kort vreemd vermogen korter (rekening-courant, leverancierskrediet, afnemerskrediet).",
+        "uo": [
+         "Koos je rente? Dan denk je aan een lening. Een aandeelhouder krijgt dividend. Zo hoort het: dividend is het winstaandeel.",
+         "Klopt: dividend is het winstaandeel, dus het antwoord is dividend.",
+         "Koos je aflossing? Dan denk je aan een lening. Een aandeelhouder krijgt dividend. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je provisie? Dan denk je aan een verkoper. Een aandeelhouder krijgt dividend. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat krijgt een aandeelhouder van een nv als deel van de winst?"
+       },
+       {
+        "v": "Hoe heet de koers waarvoor een nieuw aandeel bij uitgifte wordt verkocht?",
+        "o": [
+         "beurskoers",
+         "nominale koers",
+         "dividendkoers",
+         "emissiekoers"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 1,
+        "u": "Een aandeel is eigen vermogen, een obligatie is een lening. Lang vreemd vermogen loopt langer dan een jaar (hypotheek, obligatie, onderhandse lening), kort vreemd vermogen korter (rekening-courant, leverancierskrediet, afnemerskrediet).",
+        "uo": [
+         "Koos je beurskoers? Dan denk je aan de koers van bestaande aandelen. Bij uitgifte is het de emissiekoers. Zo hoort het: emissie is uitgifte.",
+         "Koos je nominale koers? Dan bestaa je in deze zin niet. Bij uitgifte is het de emissiekoers. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je dividendkoers? Dan bestaa je niet. Bij uitgifte is het de emissiekoers. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: emissie is uitgifte, dus het antwoord is emissiekoers."
+        ],
+        "uh": "Hoe heet de koers waarvoor een nieuw aandeel bij uitgifte wordt verkocht?"
+       },
+       {
+        "v": "Hoe heet de koers waarvoor een bestaand aandeel op de beurs wordt verhandeld?",
+        "o": [
+         "beurskoers",
+         "emissiekoers",
+         "aflossingskoers",
+         "kostprijs"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 1,
+        "u": "Een aandeel is eigen vermogen, een obligatie is een lening. Lang vreemd vermogen loopt langer dan een jaar (hypotheek, obligatie, onderhandse lening), kort vreemd vermogen korter (rekening-courant, leverancierskrediet, afnemerskrediet).",
+        "uo": [
+         "Klopt: de actuele koers op de beurs, dus het antwoord is beurskoers.",
+         "Koos je emissiekoers? Dan denk je aan nieuwe aandelen. Bestaande aandelen hebben een beurskoers. Zo hoort het: de actuele koers op de beurs.",
+         "Koos je aflossingskoers? Dan bestaa je niet. Bestaande aandelen hebben een beurskoers. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je kostprijs? Dan denk je aan de kosten. Bestaande aandelen hebben een beurskoers. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe heet de koers waarvoor een bestaand aandeel op de beurs wordt verhandeld?"
+       },
+       {
+        "v": "Welk onderpand hoort bij een hypothecaire lening?",
+        "o": [
+         "voorraad (verkeerde bewerking)",
+         "aandelen (eenheid vergeten)",
+         "onroerend goed",
+         "niets (andere stap)"
+        ],
+        "c": 2,
+        "d": 1,
+        "s": 2,
+        "u": "Een aandeel is eigen vermogen, een obligatie is een lening. Lang vreemd vermogen loopt langer dan een jaar (hypotheek, obligatie, onderhandse lening), kort vreemd vermogen korter (rekening-courant, leverancierskrediet, afnemerskrediet).",
+        "uo": [
+         "Koos je voorraad (verkeerde bewerking)? Dan denk je aan roerend goed. Bij een hypotheek is het onroerend goed. Zo hoort het: een huis of pand.",
+         "Koos je aandelen (eenheid vergeten)? Dan denk je aan effecten. Bij een hypotheek is het onroerend goed. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: een huis of pand, dus het antwoord is onroerend goed.",
+         "Koos je niets (andere stap)? Dan denk je dat er geen zekerheid is. Bij een hypotheek is dat onroerend goed. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk onderpand hoort bij een hypothecaire lening?"
+       },
+       {
+        "v": "Waarin is een obligatielening opgesplitst?",
+        "o": [
+         "aandelen met stemrecht (verkeerde bewerking)",
+         "kleine obligaties die op de beurs verhandeld kunnen worden",
+         "rekeningen-courant (eenheid vergeten)",
+         "hypotheken (andere stap)"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 2,
+        "u": "Een aandeel is eigen vermogen, een obligatie is een lening. Lang vreemd vermogen loopt langer dan een jaar (hypotheek, obligatie, onderhandse lening), kort vreemd vermogen korter (rekening-courant, leverancierskrediet, afnemerskrediet).",
+        "uo": [
+         "Koos je aandelen met stemrecht (verkeerde bewerking)? Dan denk je aan eigen vermogen. Een obligatielening bestaat uit obligaties. Zo hoort het: dit zijn de delen van de lening.",
+         "Klopt: dit zijn de delen van de lening, dus het antwoord is kleine obligaties die op de beurs verhandeld kunnen worden.",
+         "Koos je rekeningen-courant (eenheid vergeten)? Dan denk je aan krediet bij de bank. Een obligatielening bestaat uit obligaties. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je hypotheken (andere stap)? Dan denk je aan een lening met onderpand. Een obligatielening bestaat uit obligaties. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarin is een obligatielening opgesplitst?"
+       },
+       {
+        "v": "Een leverancier laat een klant pas na 30 dagen betalen. Welk krediet is dit?",
+        "o": [
+         "afnemerskrediet",
+         "rekening-courantkrediet",
+         "hypothecaire lening",
+         "leverancierskrediet"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 3,
+        "u": "Een aandeel is eigen vermogen, een obligatie is een lening. Lang vreemd vermogen loopt langer dan een jaar (hypotheek, obligatie, onderhandse lening), kort vreemd vermogen korter (rekening-courant, leverancierskrediet, afnemerskrediet).",
+        "uo": [
+         "Koos je afnemerskrediet? Dan denk je aan klanten die vooruit betalen. Hier wacht de leverancier op zijn geld. Zo hoort het: je betaalt later.",
+         "Koos je rekening-courantkrediet? Dan denk je aan de bank. Hier geeft de leverancier uitstel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je hypothecaire lening? Dan denk je aan een pand als zekerheid. Hier geeft de leverancier uitstel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: je betaalt later, dus het antwoord is leverancierskrediet."
+        ],
+        "uh": "Een leverancier laat een klant pas na 30 dagen betalen. Welk krediet is dit?"
+       },
+       {
+        "v": "Een klant betaalt 30% vooruit voordat de onderneming levert. Welk krediet is dit?",
+        "o": [
+         "afnemerskrediet",
+         "leverancierskrediet",
+         "rekening-courantkrediet",
+         "eigen vermogen"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 3,
+        "u": "Een aandeel is eigen vermogen, een obligatie is een lening. Lang vreemd vermogen loopt langer dan een jaar (hypotheek, obligatie, onderhandse lening), kort vreemd vermogen korter (rekening-courant, leverancierskrediet, afnemerskrediet).",
+        "uo": [
+         "Klopt: de klant financiert voor, dus het antwoord is afnemerskrediet.",
+         "Koos je leverancierskrediet? Dan denk je aan een betalingstermijn van de leverancier. Hier betaalt de klant vooruit. Zo hoort het: de klant financiert voor.",
+         "Koos je rekening-courantkrediet? Dan denk je aan de bank. Hier betaalt de klant vooruit. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je eigen vermogen? Dan denk je aan geld van de eigenaar. Hier betaalt de klant vooruit. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een klant betaalt 30% vooruit voordat de onderneming levert. Welk krediet is dit?"
+       },
+       {
+        "v": "Welk recht heeft een aandeelhouder naast dividend?",
+        "o": [
+         "het recht op aflossing (verkeerde bewerking)",
+         "het recht op vaste rente (eenheid vergeten)",
+         "stemrecht in de vergadering",
+         "het recht op onderpand (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 0,
+        "u": "Een aandeel is eigen vermogen, een obligatie is een lening. Lang vreemd vermogen loopt langer dan een jaar (hypotheek, obligatie, onderhandse lening), kort vreemd vermogen korter (rekening-courant, leverancierskrediet, afnemerskrediet).",
+        "uo": [
+         "Koos je het recht op aflossing (verkeerde bewerking)? Dan denk je aan een lening. Een aandeelhouder krijgt stemrecht. Zo hoort het: mede-eigenaar zijn.",
+         "Koos je het recht op vaste rente (eenheid vergeten)? Dan denk je aan een obligatie. Een aandeelhouder krijgt stemrecht. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: mede-eigenaar zijn, dus het antwoord is stemrecht in de vergadering.",
+         "Koos je het recht op onderpand (andere stap)? Dan denk je aan een hypotheek. Een aandeelhouder krijgt stemrecht. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk recht heeft een aandeelhouder naast dividend?",
+        "ctx": "Een aandeel is een bewijs van eigendom in een nv of bv. De aandeelhouder is mede-eigenaar, heeft stemrecht en krijgt een deel van de winst in de vorm van dividend. De uitgifte van aandelen levert eigen vermogen op zonder aflossing of rente. De onderneming bepaalt zelf of en hoeveel dividend wordt uitgekeerd."
+       },
+       {
+        "v": "Wat gebeurt er met de emissiekoers bij een gunstig beursklimaat?",
+        "o": [
+         "de emissiekoers moet omlaag (verkeerde bewerking)",
+         "de onderneming kan een hogere emissiekoers vragen",
+         "de emissiekoers wordt nul (eenheid vergeten)",
+         "de beurskoers wordt gelijk aan de nominale waarde (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 1,
+        "u": "Een aandeel is eigen vermogen, een obligatie is een lening. Lang vreemd vermogen loopt langer dan een jaar (hypotheek, obligatie, onderhandse lening), kort vreemd vermogen korter (rekening-courant, leverancierskrediet, afnemerskrediet).",
+        "uo": [
+         "Koos je de emissiekoers moet omlaag (verkeerde bewerking)? Dan denk je aan een slecht beursklimaat. Gunstig geeft hogere emissiekoers. Zo hoort het: beleggers zijn optimistisch.",
+         "Klopt: beleggers zijn optimistisch, dus het antwoord is de onderneming kan een hogere emissiekoers vragen.",
+         "Koos je de emissiekoers wordt nul (eenheid vergeten)? Dan denk je aan een daling. Gunstig geeft hogere emissiekoers. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de beurskoers wordt gelijk aan de nominale waarde (andere stap)? Dan denk je aan een vaste waarde. Gunstig geeft hogere emissiekoers."
+        ],
+        "uh": "Wat gebeurt er met de emissiekoers bij een gunstig beursklimaat?",
+        "ctx": "De beurskoers is de koers waarvoor een bestaand aandeel op een bepaald moment op de beurs wordt verhandeld. De emissiekoers is de prijs waarvoor een nieuw aandeel bij de uitgifte wordt verkocht. Bij een gunstig beursklimaat (optimistische beleggers, stijgende beurskoers, goede toekomstverwachting) kan de onderneming een hogere emissiekoers vragen. Bij een slecht beursklimaat moet zij de emissiekoers verlagen om beleggers te trekken."
+       },
+       {
+        "v": "Waarom stelt een nv de emissiekoers vaak iets lager dan de beurskoers?",
+        "o": [
+         "omdat de wet dat eist",
+         "omdat de nv zo meer opbrengt",
+         "omdat dividend dan stijgt",
+         "om beleggers te trekken"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 1,
+        "u": "Een aandeel is eigen vermogen, een obligatie is een lening. Lang vreemd vermogen loopt langer dan een jaar (hypotheek, obligatie, onderhandse lening), kort vreemd vermogen korter (rekening-courant, leverancierskrediet, afnemerskrediet).",
+        "uo": [
+         "Koos je omdat de wet dat eist? Dan denk je aan regelgeving. Het is een keuze. Zo hoort het: een lagere koers lokt kopers.",
+         "Koos je omdat de nv zo meer opbrengt? Dan denk je aan opbrengst. Een lagere koers brengt per aandeel minder op. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat dividend dan stijgt? Dan denk je aan dividend. Het gaat om aantrekkelijkheid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: een lagere koers lokt kopers, dus het antwoord is om beleggers te trekken."
+        ],
+        "uh": "Waarom stelt een nv de emissiekoers vaak iets lager dan de beurskoers?",
+        "ctx": "De beurskoers is de koers waarvoor een bestaand aandeel op een bepaald moment op de beurs wordt verhandeld. De emissiekoers is de prijs waarvoor een nieuw aandeel bij de uitgifte wordt verkocht. Bij een gunstig beursklimaat (optimistische beleggers, stijgende beurskoers, goede toekomstverwachting) kan de onderneming een hogere emissiekoers vragen. Bij een slecht beursklimaat moet zij de emissiekoers verlagen om beleggers te trekken."
+       },
+       {
+        "v": "Welke lange lening wordt rechtstreeks met één geldschieter afgesloten?",
+        "o": [
+         "onderhandse lening",
+         "obligatielening",
+         "rekening-courantkrediet",
+         "afnemerskrediet"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 2,
+        "u": "Een aandeel is eigen vermogen, een obligatie is een lening. Lang vreemd vermogen loopt langer dan een jaar (hypotheek, obligatie, onderhandse lening), kort vreemd vermogen korter (rekening-courant, leverancierskrediet, afnemerskrediet).",
+        "uo": [
+         "Klopt: zonder beurs, dus het antwoord is onderhandse lening.",
+         "Koos je obligatielening? Dan denk je aan veel beleggers. Onderhands is één geldschieter. Zo hoort het: zonder beurs.",
+         "Koos je rekening-courantkrediet? Dan denk je aan kort krediet. Onderhands is lang. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je afnemerskrediet? Dan denk je aan klanten. Onderhands is een lening met één partij. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke lange lening wordt rechtstreeks met één geldschieter afgesloten?",
+        "ctx": "Lang vreemd vermogen heeft een looptijd van meer dan een jaar. Bij een hypothecaire lening dient onroerend goed als onderpand. Een obligatielening wordt opgesplitst in kleine obligaties die op de beurs verhandeld kunnen worden: de nv betaalt jaarlijks een vaste rente en lost aan het einde af. Een onderhandse lening wordt rechtstreeks met één geldschieter overeengekomen, zonder beurs, en de voorwaarden zijn op maat."
+       },
+       {
+        "v": "Wat is een voordeel van een onderhandse lening?",
+        "o": [
+         "de lening is altijd goedkoper",
+         "de lening wordt op de beurs verhandeld",
+         "de voorwaarden zijn op maat",
+         "de lening hoeft nooit te worden afgelost"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 2,
+        "u": "Een aandeel is eigen vermogen, een obligatie is een lening. Lang vreemd vermogen loopt langer dan een jaar (hypotheek, obligatie, onderhandse lening), kort vreemd vermogen korter (rekening-courant, leverancierskrediet, afnemerskrediet).",
+        "uo": [
+         "Koos je de lening is altijd goedkoper? Dan denk je aan de prijs. Het voordeel is maatwerk. Zo hoort het: het is overleg met één partij.",
+         "Koos je de lening wordt op de beurs verhandeld? Dan denk je aan een obligatie. Onderhands is zonder beurs. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: het is overleg met één partij, dus het antwoord is de voorwaarden zijn op maat.",
+         "Koos je de lening hoeft nooit te worden afgelost? Dan denk je aan eigen vermogen. Een lening moet terug. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat is een voordeel van een onderhandse lening?",
+        "ctx": "Lang vreemd vermogen heeft een looptijd van meer dan een jaar. Bij een hypothecaire lening dient onroerend goed als onderpand. Een obligatielening wordt opgesplitst in kleine obligaties die op de beurs verhandeld kunnen worden: de nv betaalt jaarlijks een vaste rente en lost aan het einde af. Een onderhandse lening wordt rechtstreeks met één geldschieter overeengekomen, zonder beurs, en de voorwaarden zijn op maat."
+       },
+       {
+        "v": "Welk krediet geeft een onderneming een betalingstermijn voor een factuur?",
+        "o": [
+         "afnemerskrediet (verkeerde bewerking)",
+         "leverancierskrediet",
+         "hypothecaire lening (eenheid vergeten)",
+         "obligatielening (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 3,
+        "u": "Een aandeel is eigen vermogen, een obligatie is een lening. Lang vreemd vermogen loopt langer dan een jaar (hypotheek, obligatie, onderhandse lening), kort vreemd vermogen korter (rekening-courant, leverancierskrediet, afnemerskrediet).",
+        "uo": [
+         "Koos je afnemerskrediet (verkeerde bewerking)? Dan denk je aan klanten. Een termijn voor facturen is leverancierskrediet. Zo hoort het: de leverancier wacht met betaling.",
+         "Klopt: de leverancier wacht met betaling, dus het antwoord is leverancierskrediet.",
+         "Koos je hypothecaire lening (eenheid vergeten)? Dan denk je aan een pand. Een termijn voor facturen is leverancierskrediet. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je obligatielening (andere stap)? Dan denk je aan een lange lening. Een termijn voor facturen is leverancierskrediet. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk krediet geeft een onderneming een betalingstermijn voor een factuur?",
+        "ctx": "Kort vreemd vermogen heeft een looptijd van minder dan een jaar. Bij rekening-courantkrediet mag een onderneming tot een limiet rood staan op de bankrekening en betaalt zij rente over het opgenomen bedrag. Bij leverancierskrediet krijgt de onderneming een betalingstermijn van de leverancier. Bij afnemerskrediet betalen klanten vooruit of doen zij een aanbetaling, zodat de onderneming geld ontvangt voordat zij levert."
+       },
+       {
+        "v": "Welk nadeel heeft rekening-courantkrediet?",
+        "o": [
+         "er is een hypotheek nodig (verkeerde bewerking)",
+         "de looptijd is tien jaar (eenheid vergeten)",
+         "de onderneming moet aandelen uitgeven (andere stap)",
+         "de rente is vaak hoger dan bij andere leningen"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 3,
+        "u": "Een aandeel is eigen vermogen, een obligatie is een lening. Lang vreemd vermogen loopt langer dan een jaar (hypotheek, obligatie, onderhandse lening), kort vreemd vermogen korter (rekening-courant, leverancierskrediet, afnemerskrediet).",
+        "uo": [
+         "Koos je er is een hypotheek nodig (verkeerde bewerking)? Dan denk je aan onderpand. Rekening-courant heeft geen pand. Zo hoort het: je betaalt voor flexibiliteit.",
+         "Koos je de looptijd is tien jaar (eenheid vergeten)? Dan denk je aan lang krediet. Rekening-courant is kort. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de onderneming moet aandelen uitgeven (andere stap)? Dan denk je aan eigen vermogen. Rekening-courant is een lening. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: je betaalt voor flexibiliteit, dus het antwoord is de rente is vaak hoger dan bij andere leningen."
+        ],
+        "uh": "Welk nadeel heeft rekening-courantkrediet?",
+        "ctx": "Kort vreemd vermogen heeft een looptijd van minder dan een jaar. Bij rekening-courantkrediet mag een onderneming tot een limiet rood staan op de bankrekening en betaalt zij rente over het opgenomen bedrag. Bij leverancierskrediet krijgt de onderneming een betalingstermijn van de leverancier. Bij afnemerskrediet betalen klanten vooruit of doen zij een aanbetaling, zodat de onderneming geld ontvangt voordat zij levert."
+       },
+       {
+        "v": "Welke financiering past bij de koop van een bedrijfspand?",
+        "o": [
+         "een hypothecaire lening",
+         "een rekening-courantkrediet",
+         "afnemerskrediet",
+         "leverancierskrediet"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 4,
+        "u": "Een aandeel is eigen vermogen, een obligatie is een lening. Lang vreemd vermogen loopt langer dan een jaar (hypotheek, obligatie, onderhandse lening), kort vreemd vermogen korter (rekening-courant, leverancierskrediet, afnemerskrediet).",
+        "uo": [
+         "Klopt: pand als onderpand, dus het antwoord is een hypothecaire lening.",
+         "Koos je een rekening-courantkrediet? Dan denk je aan kort krediet. Een pand is lang en past bij een hypotheek. Zo hoort het: pand als onderpand.",
+         "Koos je afnemerskrediet? Dan denk je aan klanten. Een pand is lang en past bij een hypotheek. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je leverancierskrediet? Dan denk je aan een betalingstermijn. Een pand is lang en past bij een hypotheek. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke financiering past bij de koop van een bedrijfspand?",
+        "ctx": "Lang vreemd vermogen heeft een looptijd van meer dan een jaar. Bij een hypothecaire lening dient onroerend goed als onderpand. Een obligatielening wordt opgesplitst in kleine obligaties die op de beurs verhandeld kunnen worden: de nv betaalt jaarlijks een vaste rente en lost aan het einde af. Een onderhandse lening wordt rechtstreeks met één geldschieter overeengekomen, zonder beurs, en de voorwaarden zijn op maat."
+       },
+       {
+        "v": "Welke financiering levert eigen vermogen op zonder aflossing?",
+        "o": [
+         "een hypothecaire lening afsluiten",
+         "een rekening-courantkrediet nemen",
+         "nieuwe aandelen uitgeven",
+         "afnemerskrediet vragen"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 0,
+        "u": "Een aandeel is eigen vermogen, een obligatie is een lening. Lang vreemd vermogen loopt langer dan een jaar (hypotheek, obligatie, onderhandse lening), kort vreemd vermogen korter (rekening-courant, leverancierskrediet, afnemerskrediet).",
+        "uo": [
+         "Koos je een hypothecaire lening afsluiten? Dan is dit vreemd vermogen met aflossing. Aandelen geven eigen vermogen. Zo hoort het: aandelen worden niet afgelost.",
+         "Koos je een rekening-courantkrediet nemen? Dan is dit kort vreemd vermogen. Aandelen geven eigen vermogen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: aandelen worden niet afgelost, dus het antwoord is nieuwe aandelen uitgeven.",
+         "Koos je afnemerskrediet vragen? Dan is dit kort vreemd vermogen. Aandelen geven eigen vermogen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke financiering levert eigen vermogen op zonder aflossing?",
+        "ctx": "Een aandeel is een bewijs van eigendom in een nv of bv. De aandeelhouder is mede-eigenaar, heeft stemrecht en krijgt een deel van de winst in de vorm van dividend. De uitgifte van aandelen levert eigen vermogen op zonder aflossing of rente. De onderneming bepaalt zelf of en hoeveel dividend wordt uitgekeerd."
+       },
+       {
+        "v": "Hoeveel aandelen moet de nv uitgeven om 1 000 000 euro op te halen bij een emissiekoers van 5 euro?",
+        "o": [
+         "166 667",
+         "200 000",
+         "5 000 000",
+         "20 000"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 1,
+        "u": "Een aandeel is eigen vermogen, een obligatie is een lening. Lang vreemd vermogen loopt langer dan een jaar (hypotheek, obligatie, onderhandse lening), kort vreemd vermogen korter (rekening-courant, leverancierskrediet, afnemerskrediet).",
+        "uo": [
+         "Koos je 166 667? Dan deel je door de beurskoers van 6. Deel door de emissiekoers. Zo hoort het: 1 000 000 : 5 = 200 000.",
+         "Klopt: 1 000 000 : 5 = 200 000, dus het antwoord is 200 000.",
+         "Koos je 5 000 000? Dan vermenigvuldig je. Deel door de emissiekoers. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 20 000? Dan laat je een nul weg. 1 000 000 : 5 = 200 000. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel aandelen moet de nv uitgeven om 1 000 000 euro op te halen bij een emissiekoers van 5 euro?",
+        "ctx": "Een nv wil 1 000 000 euro ophalen. De beurskoers van het aandeel is 6 euro. Door de goede toekomstverwachting en het gunstige beursklimaat kiest de directie een emissiekoers van 5 euro. De nv overweegt ook een obligatielening van 2 000 000 euro in obligaties van 1 000 euro met 5% rente per jaar."
+       },
+       {
+        "v": "Waarom is de emissiekoers (5 euro) lager dan de beurskoers (6 euro)?",
+        "o": [
+         "de beurs verplicht dat (verkeerde bewerking)",
+         "de nv wil minder ophalen (eenheid vergeten)",
+         "de rente is verhoogd (andere stap)",
+         "de nv geeft een korting om kopers te trekken"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 1,
+        "u": "Een aandeel is eigen vermogen, een obligatie is een lening. Lang vreemd vermogen loopt langer dan een jaar (hypotheek, obligatie, onderhandse lening), kort vreemd vermogen korter (rekening-courant, leverancierskrediet, afnemerskrediet).",
+        "uo": [
+         "Koos je de beurs verplicht dat (verkeerde bewerking)? Dan denk je aan een regel. Het is een keuze van de nv. Zo hoort het: nieuwe aandelen moeten aantrekkelijk zijn.",
+         "Koos je de nv wil minder ophalen (eenheid vergeten)? Dan denk je aan het doelbedrag. Het gaat om aantrekkelijkheid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de rente is verhoogd (andere stap)? Dan denk je aan een lening. Het gaat om aandelen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: nieuwe aandelen moeten aantrekkelijk zijn. Dit is de juiste stap in de som."
+        ],
+        "uh": "Waarom is de emissiekoers (5 euro) lager dan de beurskoers (6 euro)?",
+        "ctx": "Een nv wil 1 000 000 euro ophalen. De beurskoers van het aandeel is 6 euro. Door de goede toekomstverwachting en het gunstige beursklimaat kiest de directie een emissiekoers van 5 euro. De nv overweegt ook een obligatielening van 2 000 000 euro in obligaties van 1 000 euro met 5% rente per jaar."
+       },
+       {
+        "v": "Hoeveel obligaties van 1 000 euro geeft de nv uit voor een lening van 2 000 000 euro?",
+        "o": [
+         "2 000",
+         "200",
+         "20 000",
+         "2 000 000"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 2,
+        "u": "Een aandeel is eigen vermogen, een obligatie is een lening. Lang vreemd vermogen loopt langer dan een jaar (hypotheek, obligatie, onderhandse lening), kort vreemd vermogen korter (rekening-courant, leverancierskrediet, afnemerskrediet).",
+        "uo": [
+         "Klopt: 2 000 000 : 1 000 = 2 000, dus het antwoord is 2 000.",
+         "Koos je 200? Dan laat je een nul weg. 2 000 000 : 1 000 = 2 000. Zo hoort het: 2 000 000 : 1 000 = 2 000.",
+         "Koos je 20 000? Dan voeg je een nul toe. 2 000 000 : 1 000 = 2 000. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 2 000 000? Dan neem je het totaal. Deel door 1 000. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel obligaties van 1 000 euro geeft de nv uit voor een lening van 2 000 000 euro?",
+        "ctx": "Een nv wil 1 000 000 euro ophalen. De beurskoers van het aandeel is 6 euro. Door de goede toekomstverwachting en het gunstige beursklimaat kiest de directie een emissiekoers van 5 euro. De nv overweegt ook een obligatielening van 2 000 000 euro in obligaties van 1 000 euro met 5% rente per jaar."
+       },
+       {
+        "v": "Hoeveel rente betaalt de nv per jaar over de obligatielening (2 000 000 euro, 5%)?",
+        "o": [
+         "10 000 euro",
+         "1 000 000 euro",
+         "100 000 euro",
+         "50 euro"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 2,
+        "u": "Een aandeel is eigen vermogen, een obligatie is een lening. Lang vreemd vermogen loopt langer dan een jaar (hypotheek, obligatie, onderhandse lening), kort vreemd vermogen korter (rekening-courant, leverancierskrediet, afnemerskrediet).",
+        "uo": [
+         "Koos je 10 000 euro? Dan laat je een nul weg. 5% van 2 miljoen is 100 000. Zo hoort het: 0,05 × 2 000 000 = 100 000.",
+         "Koos je 1 000 000 euro? Dan voeg je een nul toe. 5% van 2 miljoen is 100 000. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 0,05 × 2 000 000 = 100 000, dus het antwoord is 100 000 euro.",
+         "Koos je 50 euro? Dan neem je de rente per obligatie. Reken over het hele bedrag. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel rente betaalt de nv per jaar over de obligatielening (2 000 000 euro, 5%)?",
+        "ctx": "Een nv wil 1 000 000 euro ophalen. De beurskoers van het aandeel is 6 euro. Door de goede toekomstverwachting en het gunstige beursklimaat kiest de directie een emissiekoers van 5 euro. De nv overweegt ook een obligatielening van 2 000 000 euro in obligaties van 1 000 euro met 5% rente per jaar."
+       },
+       {
+        "v": "De factuur is 10 000 euro met 2% korting bij contante betaling. Hoeveel is de korting?",
+        "o": [
+         "20 euro",
+         "200 euro",
+         "2 000 euro",
+         "9 800 euro"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 3,
+        "u": "Een aandeel is eigen vermogen, een obligatie is een lening. Lang vreemd vermogen loopt langer dan een jaar (hypotheek, obligatie, onderhandse lening), kort vreemd vermogen korter (rekening-courant, leverancierskrediet, afnemerskrediet).",
+        "uo": [
+         "Koos je 20 euro? Dan laat je een nul weg. 2% van 10 000 is 200. Zo hoort het: 0,02 × 10 000 = 200.",
+         "Klopt: 0,02 × 10 000 = 200, dus het antwoord is 200 euro.",
+         "Koos je 2 000 euro? Dan voeg je een nul toe. 2% van 10 000 is 200. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 9 800 euro? Dan neem je het bedrag na korting. Gevraagd is de korting. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "De factuur is 10 000 euro met 2% korting bij contante betaling. Hoeveel is de korting?",
+        "ctx": "Een groothandel heeft een factuur van 10 000 euro van een leverancier met 30 dagen betalingstermijn en 2% korting bij contante betaling. Daarnaast gebruikt zij een rekening-courantkrediet waarbij gemiddeld 15 000 euro is opgenomen tegen 8% rente per jaar. De directie wil weten wat financieren kost."
+       },
+       {
+        "v": "De groothandel gebruikt 15 000 euro rekening-courant tegen 8% per jaar. Wat zijn de rentekosten per jaar?",
+        "o": [
+         "120 euro",
+         "12 000 euro",
+         "15 008 euro",
+         "1 200 euro"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 3,
+        "u": "Een aandeel is eigen vermogen, een obligatie is een lening. Lang vreemd vermogen loopt langer dan een jaar (hypotheek, obligatie, onderhandse lening), kort vreemd vermogen korter (rekening-courant, leverancierskrediet, afnemerskrediet).",
+        "uo": [
+         "Koos je 120 euro? Dan laat je een nul weg. 8% van 15 000 is 1 200. Zo hoort het: 0,08 × 15 000 = 1 200.",
+         "Koos je 12 000 euro? Dan voeg je een nul toe. 8% van 15 000 is 1 200. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 15 008 euro? Dan tel je 8 op. Neem 8% van 15 000. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 0,08 × 15 000 = 1 200, dus het antwoord is 1 200 euro."
+        ],
+        "uh": "De groothandel gebruikt 15 000 euro rekening-courant tegen 8% per jaar. Wat zijn de rentekosten per jaar?",
+        "ctx": "Een groothandel heeft een factuur van 10 000 euro van een leverancier met 30 dagen betalingstermijn en 2% korting bij contante betaling. Daarnaast gebruikt zij een rekening-courantkrediet waarbij gemiddeld 15 000 euro is opgenomen tegen 8% rente per jaar. De directie wil weten wat financieren kost."
+       },
+       {
+        "v": "Een bedrijf mist de korting van 2% door 30 dagen te wachten. Wat is het gevolg?",
+        "o": [
+         "het leverancierskrediet kost 200 euro aan gemiste korting",
+         "het leverancierskrediet is altijd gratis (verkeerde bewerking)",
+         "de leverancier betaalt rente (eenheid vergeten)",
+         "de factuur wordt hoger (andere stap)"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 4,
+        "u": "Een aandeel is eigen vermogen, een obligatie is een lening. Lang vreemd vermogen loopt langer dan een jaar (hypotheek, obligatie, onderhandse lening), kort vreemd vermogen korter (rekening-courant, leverancierskrediet, afnemerskrediet).",
+        "uo": [
+         "Klopt: krediet is niet altijd gratis, dus het antwoord is het leverancierskrediet kost 200 euro aan gemiste korting.",
+         "Koos je het leverancierskrediet is altijd gratis (verkeerde bewerking)? Dan denk je aan geen kosten. Je mist de korting. Zo hoort het: krediet is niet altijd gratis.",
+         "Koos je de leverancier betaalt rente (eenheid vergeten)? Dan denk je aan de leverancier. Het kost jou de korting. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de factuur wordt hoger (andere stap)? Dan denk je dat de prijs stijgt. Je mist alleen de korting. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een bedrijf mist de korting van 2% door 30 dagen te wachten. Wat is het gevolg?",
+        "ctx": "Een groothandel heeft een factuur van 10 000 euro van een leverancier met 30 dagen betalingstermijn en 2% korting bij contante betaling. Daarnaast gebruikt zij een rekening-courantkrediet waarbij gemiddeld 15 000 euro is opgenomen tegen 8% rente per jaar. De directie wil weten wat financieren kost."
+       },
+       {
+        "v": "Een nv wil veel beleggers bereiken met een lening die verhandeld kan worden. Welke vorm past?",
+        "o": [
+         "onderhandse lening",
+         "hypothecaire lening",
+         "obligatielening",
+         "afnemerskrediet"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 4,
+        "u": "Een aandeel is eigen vermogen, een obligatie is een lening. Lang vreemd vermogen loopt langer dan een jaar (hypotheek, obligatie, onderhandse lening), kort vreemd vermogen korter (rekening-courant, leverancierskrediet, afnemerskrediet).",
+        "uo": [
+         "Koos je onderhandse lening? Dan denk je aan één geldschieter. Veel beleggers zijn een obligatielening. Zo hoort het: obligaties worden op de beurs verhandeld.",
+         "Koos je hypothecaire lening? Dan denk je aan een pand. Veel beleggers zijn een obligatielening. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: obligaties worden op de beurs verhandeld. Dit is de juiste stap in de som.",
+         "Koos je afnemerskrediet? Dan denk je aan klanten. Veel beleggers zijn een obligatielening. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een nv wil veel beleggers bereiken met een lening die verhandeld kan worden. Welke vorm past?",
+        "ctx": "Lang vreemd vermogen heeft een looptijd van meer dan een jaar. Bij een hypothecaire lening dient onroerend goed als onderpand. Een obligatielening wordt opgesplitst in kleine obligaties die op de beurs verhandeld kunnen worden: de nv betaalt jaarlijks een vaste rente en lost aan het einde af. Een onderhandse lening wordt rechtstreeks met één geldschieter overeengekomen, zonder beurs, en de voorwaarden zijn op maat."
+       },
+       {
+        "v": "Welke financiering heeft het voordeel dat de onderneming geld krijgt voordat ze levert?",
+        "o": [
+         "leverancierskrediet",
+         "afnemerskrediet",
+         "rekening-courantkrediet",
+         "hypothecaire lening"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 4,
+        "u": "Een aandeel is eigen vermogen, een obligatie is een lening. Lang vreemd vermogen loopt langer dan een jaar (hypotheek, obligatie, onderhandse lening), kort vreemd vermogen korter (rekening-courant, leverancierskrediet, afnemerskrediet).",
+        "uo": [
+         "Koos je leverancierskrediet? Dan denk je aan een betalingstermijn. Voor het leveren is afnemerskrediet. Zo hoort het: de klant betaalt vooruit.",
+         "Klopt: de klant betaalt vooruit, dus het antwoord is afnemerskrediet.",
+         "Koos je rekening-courantkrediet? Dan denk je aan de bank. Voor het leveren is afnemerskrediet. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je hypothecaire lening? Dan denk je aan een pand. Voor het leveren is afnemerskrediet. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke financiering heeft het voordeel dat de onderneming geld krijgt voordat ze levert?",
+        "ctx": "Kort vreemd vermogen heeft een looptijd van minder dan een jaar. Bij rekening-courantkrediet mag een onderneming tot een limiet rood staan op de bankrekening en betaalt zij rente over het opgenomen bedrag. Bij leverancierskrediet krijgt de onderneming een betalingstermijn van de leverancier. Bij afnemerskrediet betalen klanten vooruit of doen zij een aanbetaling, zodat de onderneming geld ontvangt voordat zij levert."
+       },
+       {
+        "v": "Het beursklimaat verslechtert en de beurskoers daalt. Wat doet de nv met de emissiekoers?",
+        "o": [
+         "verhoogt hem om meer op te brengen",
+         "houdt hem gelijk, want hij is vast",
+         "stopt met uitgeven en verhoogt het dividend",
+         "verlaagt hem om beleggers te trekken"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 1,
+        "u": "Een aandeel is eigen vermogen, een obligatie is een lening. Lang vreemd vermogen loopt langer dan een jaar (hypotheek, obligatie, onderhandse lening), kort vreemd vermogen korter (rekening-courant, leverancierskrediet, afnemerskrediet).",
+        "uo": [
+         "Koos je verhoogt hem om meer op te brengen? Dan denk je aan een gunstig klimaat. Bij een slecht klimaat moet hij omlaag.",
+         "Koos je houdt hem gelijk, want hij is vast? Dan denk je dat hij vaststaat. Hij hangt van het klimaat af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je stopt met uitgeven en verhoogt het dividend? Dan denk je aan een andere oplossing. De emissiekoers wordt verlaagd.",
+         "Klopt: pessimisme vraagt een lagere koers, dus het antwoord is verlaagt hem om beleggers te trekken."
+        ],
+        "uh": "Het beursklimaat verslechtert en de beurskoers daalt. Wat doet de nv met de emissiekoers?",
+        "ctx": "De beurskoers is de koers waarvoor een bestaand aandeel op een bepaald moment op de beurs wordt verhandeld. De emissiekoers is de prijs waarvoor een nieuw aandeel bij de uitgifte wordt verkocht. Bij een gunstig beursklimaat (optimistische beleggers, stijgende beurskoers, goede toekomstverwachting) kan de onderneming een hogere emissiekoers vragen. Bij een slecht beursklimaat moet zij de emissiekoers verlagen om beleggers te trekken."
+       }
+      ],
+      "oe": [
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een nv wil 1 000 000 euro ophalen met nieuwe aandelen. De beurskoers is 6 euro en de directie kiest een emissiekoers van 5 euro vanwege het gunstige beursklimaat. Een aandeelhouder vraagt wat de nv doet en hoeveel aandelen dit nodig heeft.",
+        "v": "Bereken het aantal nieuwe aandelen en leg het koersverschil uit.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "1 000 000 : 5 = 200 000 aandelen (1p). Emissiekoers is de prijs bij uitgifte, beurskoers is de koers van bestaande aandelen (1p). Een lagere emissiekoers trekt beleggers (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een nv geeft obligaties van 1 000 euro uit voor een lening van 2 000 000 euro met 5% rente per jaar. De financieel directeur wil de jaarlijkse rentelast weten en het aantal obligaties.",
+        "v": "Bereken het aantal obligaties en de rente per jaar.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "2 000 000 : 1 000 = 2 000 obligaties (1p). 5% van 2 000 000 (1p). 100 000 euro per jaar (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een bedrijf koopt een bedrijfspand en zoekt een lening met het pand als zekerheid. Een collega raadt een rekening-courantkrediet aan. De directeur twijfelt.",
+        "v": "Welke lening past en waarom?",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Hypothecaire lening (1p). Onroerend goed is onderpand (1p). Rekening-courant is kort krediet en past niet bij een pand (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een groothandel krijgt een factuur van 10 000 euro met 30 dagen betalingstermijn en 2% korting bij contante betaling. De directie vraagt zich af wat er gebeurt als ze het krediet gebruikt.",
+        "v": "Bereken de gemiste korting en noem het soort krediet.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Leverancierskrediet (1p). 2% van 10 000 (1p). 200 euro gemiste korting (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een meubelmaker laat klanten 30% vooruit betalen. Daarnaast gebruikt hij een rekening-courant bij de bank. Een leerling vraagt hoe deze financieringen verschillen.",
+        "v": "Noem beide vormen en het verschil.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Afnemerskrediet: klant betaalt vooruit (1p). Rekening-courantkrediet: bank, limiet en rente (1p). Beide zijn kort vreemd vermogen (1p)."
+       }
+      ]
      }
     ]
    },

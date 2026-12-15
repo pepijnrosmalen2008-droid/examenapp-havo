@@ -4260,6 +4260,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "E3",
+      "lo": "be.E.3",
+      "gs": 2,
+      "naam": "Aandelen en leningen: emissiekoers, beurskoers en vormen van vreemd vermogen",
+      "beschrijving": "Je legt het verschil uit tussen beurskoers en emissiekoers, noemt de invloed van het beursklimaat, onderscheidt hypothecaire lening, obligatielening, onderhandse lening, rekening-courantkrediet, leverancierskrediet en afnemerskrediet en beoordeelt hun voor- en nadelen.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Aandelen en dividend",
+       "Beurskoers en emissiekoers",
+       "Lang vreemd vermogen",
+       "Kort vreemd vermogen",
+       "Voor- en nadelen van financieringsvormen"
+      ],
+      "nSv": 26,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },
