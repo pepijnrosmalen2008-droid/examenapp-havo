@@ -4281,6 +4281,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "E4",
+      "lo": "be.E.4",
+      "gs": 2,
+      "naam": "De risico’s van vreemd vermogen: solvabiliteit, rente en voorwaarden van vermogensverschaffers",
+      "beschrijving": "Je berekent de solvabiliteit en de liquiditeit, legt uit hoe de verhouding tussen eigen en vreemd vermogen het interestpercentage en het faillissementsrisico beïnvloedt en noemt de voorwaarden die vermogensverschaffers stellen.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Solvabiliteit berekenen",
+       "Verhouding eigen en vreemd vermogen en faillissementsrisico",
+       "Interestpercentage en risico",
+       "Liquiditeit en liquiditeitseis",
+       "Voorwaarden van vermogensverschaffers"
+      ],
+      "nSv": 25,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },

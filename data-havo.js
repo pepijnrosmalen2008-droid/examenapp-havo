@@ -163357,6 +163357,646 @@ var VAKKEN = [
         "u": "Afnemerskrediet: klant betaalt vooruit (1p). Rekening-courantkrediet: bank, limiet en rente (1p). Beide zijn kort vreemd vermogen (1p)."
        }
       ]
+     },
+     {
+      "id": "E4",
+      "lo": "be.E.4",
+      "gs": 2,
+      "naam": "De risico’s van vreemd vermogen: solvabiliteit, rente en voorwaarden van vermogensverschaffers",
+      "beschrijving": "Je berekent de solvabiliteit en de liquiditeit, legt uit hoe de verhouding tussen eigen en vreemd vermogen het interestpercentage en het faillissementsrisico beïnvloedt en noemt de voorwaarden die vermogensverschaffers stellen.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Solvabiliteit berekenen",
+       "Verhouding eigen en vreemd vermogen en faillissementsrisico",
+       "Interestpercentage en risico",
+       "Liquiditeit en liquiditeitseis",
+       "Voorwaarden van vermogensverschaffers"
+      ],
+      "sam": "De solvabiliteit is eigen vermogen gedeeld door totaal vermogen. Hoe minder eigen vermogen, hoe groter het faillissementsrisico en hoe hoger de rente. De current ratio (vlottende activa : kort vreemd vermogen) meet de liquiditeit. Aandeelhouders stellen een rendementseis, banken een solvabiliteitseis, een liquiditeitseis en onderpand.",
+      "begrippen": [
+       {
+        "t": "Solvabiliteit",
+        "d": "De mate waarin een onderneming haar schulden op lange termijn kan betalen."
+       },
+       {
+        "t": "Schuldratio",
+        "d": "Vreemd vermogen gedeeld door totaal vermogen."
+       },
+       {
+        "t": "Faillissementsrisico",
+        "d": "De kans dat een onderneming haar schulden niet meer kan betalen."
+       },
+       {
+        "t": "Interestpercentage",
+        "d": "De prijs van vreemd vermogen in procenten."
+       },
+       {
+        "t": "Liquiditeit",
+        "d": "De mate waarin een onderneming op korte termijn kan betalen."
+       },
+       {
+        "t": "Current ratio",
+        "d": "Vlottende activa gedeeld door kort vreemd vermogen."
+       },
+       {
+        "t": "Rendementseis",
+        "d": "Het minimale rendement dat een vermogensverschaffer wil."
+       },
+       {
+        "t": "Solvabiliteitseis",
+        "d": "De minimale solvabiliteit die een bank eist."
+       },
+       {
+        "t": "Liquiditeitseis",
+        "d": "De minimale liquiditeit die een bank eist."
+       },
+       {
+        "t": "Onderpand",
+        "d": "Zekerheid die de geldschieter mag verkopen bij wanbetaling."
+       },
+       {
+        "t": "Vlottende activa",
+        "d": "Bezittingen die snel in geld om te zetten zijn."
+       },
+       {
+        "t": "Buffer",
+        "d": "Eigen vermogen dat verliezen kan opvangen."
+       }
+      ],
+      "sv": [
+       {
+        "v": "Welke formule geeft de solvabiliteit?",
+        "o": [
+         "vreemd vermogen : eigen vermogen × 100% (verkeerde bewerking)",
+         "eigen vermogen : totaal vermogen × 100%",
+         "vlottende activa : kort vreemd vermogen (eenheid vergeten)",
+         "winst : eigen vermogen × 100% (andere stap)"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 0,
+        "u": "Hoe minder eigen vermogen, hoe lager de solvabiliteit, hoe groter het faillissementsrisico en hoe hoger de rente die geldschieters vragen. Vermogensverschaffers stellen eisen: rendement, solvabiliteit, liquiditeit en onderpand.",
+        "uo": [
+         "Koos je vreemd vermogen : eigen vermogen × 100% (verkeerde bewerking)? Dan draai je de verhouding om. Solvabiliteit is EV : TV. Zo hoort het: EV gedeeld door TV.",
+         "Klopt: EV gedeeld door TV, dus het antwoord is eigen vermogen : totaal vermogen × 100%.",
+         "Koos je vlottende activa : kort vreemd vermogen (eenheid vergeten)? Dan neem je de current ratio. Solvabiliteit is EV : TV. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je winst : eigen vermogen × 100% (andere stap)? Dan neem je de rentabiliteit. Solvabiliteit is EV : TV. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke formule geeft de solvabiliteit?"
+       },
+       {
+        "v": "Een onderneming heeft veel eigen vermogen. Wat zegt dat over de solvabiliteit?",
+        "o": [
+         "de solvabiliteit is laag (verkeerde bewerking)",
+         "de solvabiliteit is nul (eenheid vergeten)",
+         "er is geen verband (andere stap)",
+         "de solvabiliteit is hoog"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 0,
+        "u": "Hoe minder eigen vermogen, hoe lager de solvabiliteit, hoe groter het faillissementsrisico en hoe hoger de rente die geldschieters vragen. Vermogensverschaffers stellen eisen: rendement, solvabiliteit, liquiditeit en onderpand.",
+        "uo": [
+         "Koos je de solvabiliteit is laag (verkeerde bewerking)? Dan denk je aan weinig EV. Veel EV geeft hoge solvabiliteit. Zo hoort het: hoog EV geeft hoge solvabiliteit.",
+         "Koos je de solvabiliteit is nul (eenheid vergeten)? Dan denk je aan geen vermogen. Veel EV geeft hoge solvabiliteit. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je er is geen verband (andere stap)? Dan denk je dat EV niet telt. Veel EV geeft hoge solvabiliteit. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: hoog EV geeft hoge solvabiliteit, dus het antwoord is de solvabiliteit is hoog."
+        ],
+        "uh": "Een onderneming heeft veel eigen vermogen. Wat zegt dat over de solvabiliteit?"
+       },
+       {
+        "v": "Wanneer is het faillissementsrisico groter?",
+        "o": [
+         "bij weinig eigen vermogen en veel vreemd vermogen",
+         "bij veel eigen vermogen (verkeerde bewerking)",
+         "bij een hoge solvabiliteit (eenheid vergeten)",
+         "als er geen schulden zijn (andere stap)"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 1,
+        "u": "Hoe minder eigen vermogen, hoe lager de solvabiliteit, hoe groter het faillissementsrisico en hoe hoger de rente die geldschieters vragen. Vermogensverschaffers stellen eisen: rendement, solvabiliteit, liquiditeit en onderpand.",
+        "uo": [
+         "Klopt: schulden blijven betaald moeten worden, dus het antwoord is bij weinig eigen vermogen en veel vreemd vermogen.",
+         "Koos je bij veel eigen vermogen (verkeerde bewerking)? Dan denk je aan een buffer. Weinig EV is riskanter. Zo hoort het: schulden blijven betaald moeten worden.",
+         "Koos je bij een hoge solvabiliteit (eenheid vergeten)? Dan denk je aan een stevige buffer. Lage solvabiliteit is riskanter. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je als er geen schulden zijn (andere stap)? Dan denk je aan geen verplichtingen. Veel schulden is riskanter. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wanneer is het faillissementsrisico groter?"
+       },
+       {
+        "v": "Welke rente vraagt een bank bij een hogere solvabiliteit?",
+        "o": [
+         "een hogere rente",
+         "geen rente",
+         "een lagere rente",
+         "een rente van 100%"
+        ],
+        "c": 2,
+        "d": 1,
+        "s": 2,
+        "u": "Hoe minder eigen vermogen, hoe lager de solvabiliteit, hoe groter het faillissementsrisico en hoe hoger de rente die geldschieters vragen. Vermogensverschaffers stellen eisen: rendement, solvabiliteit, liquiditeit en onderpand.",
+        "uo": [
+         "Koos je een hogere rente? Dan denk je aan een laag EV. Hoge solvabiliteit geeft lagere rente. Zo hoort het: het risico is lager.",
+         "Koos je geen rente? Dan denk je aan gratis lenen. Een bank rekent altijd rente. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: het risico is lager, dus het antwoord is een lagere rente.",
+         "Koos je een rente van 100%? Dan denk je aan een extreem bedrag. Hoge solvabiliteit geeft lagere rente. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke rente vraagt een bank bij een hogere solvabiliteit?"
+       },
+       {
+        "v": "Welke formule geeft de current ratio?",
+        "o": [
+         "eigen vermogen : totaal vermogen (verkeerde bewerking)",
+         "vlottende activa : kort vreemd vermogen",
+         "kort vreemd vermogen : vlottende activa (eenheid vergeten)",
+         "vaste activa : eigen vermogen (andere stap)"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 3,
+        "u": "Hoe minder eigen vermogen, hoe lager de solvabiliteit, hoe groter het faillissementsrisico en hoe hoger de rente die geldschieters vragen. Vermogensverschaffers stellen eisen: rendement, solvabiliteit, liquiditeit en onderpand.",
+        "uo": [
+         "Koos je eigen vermogen : totaal vermogen (verkeerde bewerking)? Dan neem je de solvabiliteit. Current ratio is VA : kort VV. Zo hoort het: kort betalen uit kort bezit.",
+         "Klopt: kort betalen uit kort bezit, dus het antwoord is vlottende activa : kort vreemd vermogen.",
+         "Koos je kort vreemd vermogen : vlottende activa (eenheid vergeten)? Dan draai je de breuk om. Current ratio is VA : kort VV. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je vaste activa : eigen vermogen (andere stap)? Dan neem je lange termijn. Current ratio is VA : kort VV. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke formule geeft de current ratio?"
+       },
+       {
+        "v": "Welke eis stellen aandeelhouders aan een onderneming?",
+        "o": [
+         "een onderpandeis",
+         "een liquiditeitseis",
+         "een aflossingseis",
+         "een rendementseis"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 4,
+        "u": "Hoe minder eigen vermogen, hoe lager de solvabiliteit, hoe groter het faillissementsrisico en hoe hoger de rente die geldschieters vragen. Vermogensverschaffers stellen eisen: rendement, solvabiliteit, liquiditeit en onderpand.",
+        "uo": [
+         "Koos je een onderpandeis? Dan denk je aan banken. Aandeelhouders stellen een rendementseis. Zo hoort het: zij willen minimaal een bepaald rendement.",
+         "Koos je een liquiditeitseis? Dan denk je aan een bank. Aandeelhouders stellen een rendementseis. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je een aflossingseis? Dan denk je aan een lening. Aandeelhouders stellen een rendementseis. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: zij willen minimaal een bepaald rendement. Dit is de juiste stap in de som."
+        ],
+        "uh": "Welke eis stellen aandeelhouders aan een onderneming?"
+       },
+       {
+        "v": "Wat is onderpand?",
+        "o": [
+         "zekerheid die de geldschieter mag verkopen als de lening niet wordt terugbetaald",
+         "de rente over de lening (verkeerde bewerking)",
+         "het dividend voor aandeelhouders (eenheid vergeten)",
+         "de looptijd van de lening (andere stap)"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 4,
+        "u": "Hoe minder eigen vermogen, hoe lager de solvabiliteit, hoe groter het faillissementsrisico en hoe hoger de rente die geldschieters vragen. Vermogensverschaffers stellen eisen: rendement, solvabiliteit, liquiditeit en onderpand.",
+        "uo": [
+         "Klopt: een pand of voorraad, dus het antwoord is zekerheid die de geldschieter mag verkopen als de lening niet wordt terugbetaald.",
+         "Koos je de rente over de lening (verkeerde bewerking)? Dan denk je aan de vergoeding. Onderpand is zekerheid. Zo hoort het: een pand of voorraad.",
+         "Koos je het dividend voor aandeelhouders (eenheid vergeten)? Dan denk je aan eigen vermogen. Onderpand is zekerheid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de looptijd van de lening (andere stap)? Dan denk je aan de duur. Onderpand is zekerheid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat is onderpand?"
+       },
+       {
+        "v": "EV 80 000, VV 120 000. Wat is de solvabiliteit?",
+        "o": [
+         "60%",
+         "67%",
+         "40%",
+         "150%"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 0,
+        "u": "Hoe minder eigen vermogen, hoe lager de solvabiliteit, hoe groter het faillissementsrisico en hoe hoger de rente die geldschieters vragen. Vermogensverschaffers stellen eisen: rendement, solvabiliteit, liquiditeit en onderpand.",
+        "uo": [
+         "Koos je 60%? Dan neem je de schuldratio. Solvabiliteit is EV : TV. Zo hoort het: 80 000 : 200 000 × 100 = 40.",
+         "Koos je 67%? Dan deel je EV door VV. Deel door het totale vermogen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 80 000 : 200 000 × 100 = 40, dus het antwoord is 40%.",
+         "Koos je 150%? Dan deel je VV door EV. Deel EV door het totale vermogen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "EV 80 000, VV 120 000. Wat is de solvabiliteit?",
+        "ctx": "De solvabiliteit meet in hoeverre een onderneming haar schulden op lange termijn kan betalen. Solvabiliteit = eigen vermogen : totaal vermogen × 100%. Ook de schuldratio (vreemd vermogen : totaal vermogen × 100%) en de verhouding EV : VV geven de vermogensstructuur aan. Bij EV 80 000 en VV 120 000 is het totaal vermogen 200 000 en de solvabiliteit 40%."
+       },
+       {
+        "v": "Bij EV 80 000 en VV 120 000: welk deel van het vermogen is geleend?",
+        "o": [
+         "40%",
+         "60%",
+         "150%",
+         "67%"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 0,
+        "u": "Hoe minder eigen vermogen, hoe lager de solvabiliteit, hoe groter het faillissementsrisico en hoe hoger de rente die geldschieters vragen. Vermogensverschaffers stellen eisen: rendement, solvabiliteit, liquiditeit en onderpand.",
+        "uo": [
+         "Koos je 40%? Dan neem je de solvabiliteit. Schuldratio is VV : TV. Zo hoort het: 120 000 : 200 000 × 100 = 60.",
+         "Klopt: 120 000 : 200 000 × 100 = 60, dus het antwoord is 60%.",
+         "Koos je 150%? Dan deel je VV door EV. Deel door het totale vermogen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 67%? Dan deel je EV door VV. Deel VV door het totale vermogen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bij EV 80 000 en VV 120 000: welk deel van het vermogen is geleend?",
+        "ctx": "De solvabiliteit meet in hoeverre een onderneming haar schulden op lange termijn kan betalen. Solvabiliteit = eigen vermogen : totaal vermogen × 100%. Ook de schuldratio (vreemd vermogen : totaal vermogen × 100%) en de verhouding EV : VV geven de vermogensstructuur aan. Bij EV 80 000 en VV 120 000 is het totaal vermogen 200 000 en de solvabiliteit 40%."
+       },
+       {
+        "v": "Waarom is een onderneming met weinig eigen vermogen kwetsbaar bij verlies?",
+        "o": [
+         "omdat vreemd vermogen dan wegvalt (verkeerde bewerking)",
+         "omdat de rente dan stijgt naar nul (eenheid vergeten)",
+         "omdat eigen vermogen vanzelf stijgt (andere stap)",
+         "een verlies vermindert het kleine eigen vermogen snel"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 1,
+        "u": "Hoe minder eigen vermogen, hoe lager de solvabiliteit, hoe groter het faillissementsrisico en hoe hoger de rente die geldschieters vragen. Vermogensverschaffers stellen eisen: rendement, solvabiliteit, liquiditeit en onderpand.",
+        "uo": [
+         "Koos je omdat vreemd vermogen dan wegvalt (verkeerde bewerking)? Dan denk je dat schuld verdwijnt. Schulden blijven bestaan. Zo hoort het: er is weinig buffer.",
+         "Koos je omdat de rente dan stijgt naar nul (eenheid vergeten)? Dan denk je aan een daling. Het gaat om de buffer. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat eigen vermogen vanzelf stijgt (andere stap)? Dan denk je aan het omgekeerde. Verlies verlaagt het EV. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: er is weinig buffer, dus het antwoord is een verlies vermindert het kleine eigen vermogen snel."
+        ],
+        "uh": "Waarom is een onderneming met weinig eigen vermogen kwetsbaar bij verlies?",
+        "ctx": "Hoe meer vreemd vermogen een onderneming heeft, hoe lager de solvabiliteit. Rente en aflossing moeten worden betaald, ook als er weinig of geen winst is. Is het eigen vermogen klein, dan kan een verlies het eigen vermogen snel opslokken en wordt de onderneming insolvabel. Het faillissementsrisico is dan hoog."
+       },
+       {
+        "v": "Wat moet een onderneming ook bij verlies blijven betalen?",
+        "o": [
+         "rente en aflossing over vreemd vermogen",
+         "dividend aan aandeelhouders (verkeerde bewerking)",
+         "niets (eenheid vergeten)",
+         "alleen belasting (andere stap)"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 1,
+        "u": "Hoe minder eigen vermogen, hoe lager de solvabiliteit, hoe groter het faillissementsrisico en hoe hoger de rente die geldschieters vragen. Vermogensverschaffers stellen eisen: rendement, solvabiliteit, liquiditeit en onderpand.",
+        "uo": [
+         "Klopt: verplichtingen lopen door, dus het antwoord is rente en aflossing over vreemd vermogen.",
+         "Koos je dividend aan aandeelhouders (verkeerde bewerking)? Dan denk je aan eigen vermogen. Dividend is niet verplicht. Zo hoort het: verplichtingen lopen door.",
+         "Koos je niets (eenheid vergeten)? Dan denk je aan een pauze. Rente en aflossing blijven. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je alleen belasting (andere stap)? Dan denk je aan de fiscus. Het gaat om vreemd vermogen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat moet een onderneming ook bij verlies blijven betalen?",
+        "ctx": "Hoe meer vreemd vermogen een onderneming heeft, hoe lager de solvabiliteit. Rente en aflossing moeten worden betaald, ook als er weinig of geen winst is. Is het eigen vermogen klein, dan kan een verlies het eigen vermogen snel opslokken en wordt de onderneming insolvabel. Het faillissementsrisico is dan hoog."
+       },
+       {
+        "v": "Waarom vraagt een bank bij een lage solvabiliteit een hogere rente?",
+        "o": [
+         "omdat de bank dan meer wil verdienen aan de eigenaar",
+         "omdat de solvabiliteit de rente wettelijk bepaalt",
+         "het risico dat de lening niet terugkomt is groter",
+         "omdat het vreemd vermogen dan goedkoper is"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 2,
+        "u": "Hoe minder eigen vermogen, hoe lager de solvabiliteit, hoe groter het faillissementsrisico en hoe hoger de rente die geldschieters vragen. Vermogensverschaffers stellen eisen: rendement, solvabiliteit, liquiditeit en onderpand.",
+        "uo": [
+         "Koos je omdat de bank dan meer wil verdienen aan de eigenaar? Dan denk je aan eigen belang. Het gaat om risico. Zo hoort het: risico vraagt een vergoeding.",
+         "Koos je omdat de solvabiliteit de rente wettelijk bepaalt? Dan denk je aan een wet. Het gaat om risico. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: risico vraagt een vergoeding, dus het antwoord is het risico dat de lening niet terugkomt is groter.",
+         "Koos je omdat het vreemd vermogen dan goedkoper is? Dan denk je aan een prijsdaling. Het gaat om risico. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom vraagt een bank bij een lage solvabiliteit een hogere rente?",
+        "ctx": "Geldschieters willen een vergoeding voor risico. Bij een hoge solvabiliteit vragen ze een lagere rente, bij een lage solvabiliteit een hogere rente. Een onderneming met 60% eigen vermogen leent bijvoorbeeld tegen 4,5%, een onderneming met 20% eigen vermogen tegen 8%. De rente is dus afhankelijk van de verhouding tussen eigen en vreemd vermogen."
+       },
+       {
+        "v": "Vlottende activa 60 000 euro, kort vreemd vermogen 40 000 euro. Wat is de current ratio?",
+        "o": [
+         "0,67",
+         "1,5",
+         "20 000",
+         "100 000"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 3,
+        "u": "Hoe minder eigen vermogen, hoe lager de solvabiliteit, hoe groter het faillissementsrisico en hoe hoger de rente die geldschieters vragen. Vermogensverschaffers stellen eisen: rendement, solvabiliteit, liquiditeit en onderpand.",
+        "uo": [
+         "Koos je 0,67? Dan draai je de breuk om. Deel VA door kort VV. Zo hoort het: 60 000 : 40 000 = 1,5.",
+         "Klopt: 60 000 : 40 000 = 1,5, dus het antwoord is 1,5.",
+         "Koos je 20 000? Dan trek je af. Deel VA door kort VV. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 100 000? Dan tel je op. Deel VA door kort VV. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Vlottende activa 60 000 euro, kort vreemd vermogen 40 000 euro. Wat is de current ratio?",
+        "ctx": "De liquiditeit meet of een onderneming op korte termijn kan betalen. De current ratio is de vlottende activa gedeeld door het kort vreemd vermogen. Bij vlottende activa van 60 000 euro en kort vreemd vermogen van 40 000 euro is de current ratio 1,5. Is de current ratio kleiner dan 1, dan kan de onderneming niet alle kortlopende schulden uit haar vlottende activa betalen."
+       },
+       {
+        "v": "Wat betekent een current ratio kleiner dan 1?",
+        "o": [
+         "de onderneming heeft te veel eigen vermogen (verkeerde bewerking)",
+         "de onderneming heeft veel winst (eenheid vergeten)",
+         "de onderneming is zeker failliet (andere stap)",
+         "de onderneming kan niet alle kortlopende schulden uit vlottende activa betalen"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 3,
+        "u": "Hoe minder eigen vermogen, hoe lager de solvabiliteit, hoe groter het faillissementsrisico en hoe hoger de rente die geldschieters vragen. Vermogensverschaffers stellen eisen: rendement, solvabiliteit, liquiditeit en onderpand.",
+        "uo": [
+         "Koos je de onderneming heeft te veel eigen vermogen (verkeerde bewerking)? Dan denk je aan solvabiliteit. Current ratio gaat over korte termijn.",
+         "Koos je de onderneming heeft veel winst (eenheid vergeten)? Dan denk je aan rentabiliteit. Current ratio gaat over betalen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de onderneming is zeker failliet (andere stap)? Dan denk je aan zekerheid. Het is een risico. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: te weinig kort bezit, dus het antwoord is de onderneming kan niet alle kortlopende schulden uit vlottende activa betalen."
+        ],
+        "uh": "Wat betekent een current ratio kleiner dan 1?",
+        "ctx": "De liquiditeit meet of een onderneming op korte termijn kan betalen. De current ratio is de vlottende activa gedeeld door het kort vreemd vermogen. Bij vlottende activa van 60 000 euro en kort vreemd vermogen van 40 000 euro is de current ratio 1,5. Is de current ratio kleiner dan 1, dan kan de onderneming niet alle kortlopende schulden uit haar vlottende activa betalen."
+       },
+       {
+        "v": "Welke eis stelt een bank over het eigen vermogen?",
+        "o": [
+         "een minimale solvabiliteit",
+         "een maximaal dividend (verkeerde bewerking)",
+         "een rendement van 20% (eenheid vergeten)",
+         "een obligatielening (andere stap)"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 4,
+        "u": "Hoe minder eigen vermogen, hoe lager de solvabiliteit, hoe groter het faillissementsrisico en hoe hoger de rente die geldschieters vragen. Vermogensverschaffers stellen eisen: rendement, solvabiliteit, liquiditeit en onderpand.",
+        "uo": [
+         "Klopt: solvabiliteitseis, dus het antwoord is een minimale solvabiliteit.",
+         "Koos je een maximaal dividend (verkeerde bewerking)? Dan denk je aan aandeelhouders. De bank eist minimale solvabiliteit. Zo hoort het: solvabiliteitseis.",
+         "Koos je een rendement van 20% (eenheid vergeten)? Dan denk je aan een rendementseis. De bank eist minimale solvabiliteit. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je een obligatielening (andere stap)? Dan denk je aan een financieringsvorm. De bank eist minimale solvabiliteit. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke eis stelt een bank over het eigen vermogen?",
+        "ctx": "Vermogensverschaffers stellen voorwaarden. Aandeelhouders stellen een rendementseis: zij willen minimaal een bepaald rendement. Banken stellen een solvabiliteitseis (minimaal een percentage eigen vermogen), een liquiditeitseis (minimaal een current ratio) en vragen vaak onderpand, zoals een pand of voorraad, dat zij mogen verkopen als de lening niet wordt terugbetaald."
+       },
+       {
+        "v": "Waarom is een lage liquiditeit gevaarlijk voor een onderneming?",
+        "o": [
+         "de eigenaar krijgt geen dividend meer (verkeerde bewerking)",
+         "de solvabiliteit wordt automatisch nul (eenheid vergeten)",
+         "kortlopende schulden kunnen niet op tijd worden betaald",
+         "de rente op de lening daalt direct (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 3,
+        "u": "Hoe minder eigen vermogen, hoe lager de solvabiliteit, hoe groter het faillissementsrisico en hoe hoger de rente die geldschieters vragen. Vermogensverschaffers stellen eisen: rendement, solvabiliteit, liquiditeit en onderpand.",
+        "uo": [
+         "Koos je de eigenaar krijgt geen dividend meer (verkeerde bewerking)? Dan denk je aan eigen vermogen. Liquiditeit gaat over betalen. Zo hoort het: dan dreigt betalingsproblemen.",
+         "Koos je de solvabiliteit wordt automatisch nul (eenheid vergeten)? Dan denk je aan lange termijn. Liquiditeit gaat over betalen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: dan dreigt betalingsproblemen, dus het antwoord is kortlopende schulden kunnen niet op tijd worden betaald.",
+         "Koos je de rente op de lening daalt direct (andere stap)? Dan denk je aan een voordeel. Slechte liquiditeit is riskant. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom is een lage liquiditeit gevaarlijk voor een onderneming?",
+        "ctx": "De liquiditeit meet of een onderneming op korte termijn kan betalen. De current ratio is de vlottende activa gedeeld door het kort vreemd vermogen. Bij vlottende activa van 60 000 euro en kort vreemd vermogen van 40 000 euro is de current ratio 1,5. Is de current ratio kleiner dan 1, dan kan de onderneming niet alle kortlopende schulden uit haar vlottende activa betalen."
+       },
+       {
+        "v": "Bakkerij A werkt met 80 000 euro eigen en 120 000 euro vreemd vermogen. Hoe solvabel is ze?",
+        "o": [
+         "60%",
+         "40%",
+         "67%",
+         "150%"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 2,
+        "u": "Hoe minder eigen vermogen, hoe lager de solvabiliteit, hoe groter het faillissementsrisico en hoe hoger de rente die geldschieters vragen. Vermogensverschaffers stellen eisen: rendement, solvabiliteit, liquiditeit en onderpand.",
+        "uo": [
+         "Koos je 60%? Dan neem je VV. Neem EV gedeeld door TV. Zo hoort het: 80 000 : 200 000 × 100 = 40.",
+         "Klopt: 80 000 : 200 000 × 100 = 40, dus het antwoord is 40%.",
+         "Koos je 67%? Dan deel je EV door VV. Deel EV door TV. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 150%? Dan deel je VV door EV. Deel EV door TV. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bakkerij A werkt met 80 000 euro eigen en 120 000 euro vreemd vermogen. Hoe solvabel is ze?",
+        "ctx": "Bakkerij A heeft EV 80 000 en VV 120 000. Bakkerij B heeft EV 150 000 en VV 50 000. Beide hebben een totaal vermogen van 200 000 euro. De bank wil een lening verstrekken aan één van de twee en vraagt een rente die bij het risico past."
+       },
+       {
+        "v": "Hoeveel procent van het totale vermogen van bakkerij B (EV 150 000, VV 50 000) is eigen vermogen?",
+        "o": [
+         "25%",
+         "300%",
+         "50%",
+         "75%"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 2,
+        "u": "Hoe minder eigen vermogen, hoe lager de solvabiliteit, hoe groter het faillissementsrisico en hoe hoger de rente die geldschieters vragen. Vermogensverschaffers stellen eisen: rendement, solvabiliteit, liquiditeit en onderpand.",
+        "uo": [
+         "Koos je 25%? Dan neem je VV : TV. Neem EV : TV. Zo hoort het: 150 000 : 200 000 × 100 = 75.",
+         "Koos je 300%? Dan deel je EV door VV. Deel EV door TV. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 50%? Dan neem je 100 000 : 200 000. Neem EV : TV. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 150 000 : 200 000 × 100 = 75, dus het antwoord is 75%."
+        ],
+        "uh": "Hoeveel procent van het totale vermogen van bakkerij B (EV 150 000, VV 50 000) is eigen vermogen?",
+        "ctx": "Bakkerij A heeft EV 80 000 en VV 120 000. Bakkerij B heeft EV 150 000 en VV 50 000. Beide hebben een totaal vermogen van 200 000 euro. De bank wil een lening verstrekken aan één van de twee en vraagt een rente die bij het risico past."
+       },
+       {
+        "v": "Aan welke bakkerij vraagt de bank waarschijnlijk de laagste rente?",
+        "o": [
+         "bakkerij B, want de solvabiliteit is hoger",
+         "bakkerij A, want ze heeft meer vreemd vermogen",
+         "beide dezelfde, want het totaal is gelijk",
+         "bakkerij A, want zij is kleiner"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 2,
+        "u": "Hoe minder eigen vermogen, hoe lager de solvabiliteit, hoe groter het faillissementsrisico en hoe hoger de rente die geldschieters vragen. Vermogensverschaffers stellen eisen: rendement, solvabiliteit, liquiditeit en onderpand.",
+        "uo": [
+         "Klopt: lager risico, dus het antwoord is bakkerij B, want de solvabiliteit is hoger.",
+         "Koos je bakkerij A, want ze heeft meer vreemd vermogen? Dan denk je dat meer schuld goedkoper maakt. Meer schuld is riskanter.",
+         "Koos je beide dezelfde, want het totaal is gelijk? Dan denk je aan alleen het totaal. De verhouding telt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je bakkerij A, want zij is kleiner? Dan denk je aan grootte. De verhouding telt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Aan welke bakkerij vraagt de bank waarschijnlijk de laagste rente?",
+        "ctx": "Bakkerij A heeft EV 80 000 en VV 120 000. Bakkerij B heeft EV 150 000 en VV 50 000. Beide hebben een totaal vermogen van 200 000 euro. De bank wil een lening verstrekken aan één van de twee en vraagt een rente die bij het risico past."
+       },
+       {
+        "v": "Wat is bij een verlies van 60 000 euro het gevolg voor bakkerij A?",
+        "o": [
+         "het vreemd vermogen daalt (verkeerde bewerking)",
+         "de bakkerij heeft nu 140 000 euro eigen vermogen (eenheid vergeten)",
+         "het eigen vermogen daalt naar 20 000 euro en de solvabiliteit sterk",
+         "er verandert niets (andere stap)"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 1,
+        "u": "Hoe minder eigen vermogen, hoe lager de solvabiliteit, hoe groter het faillissementsrisico en hoe hoger de rente die geldschieters vragen. Vermogensverschaffers stellen eisen: rendement, solvabiliteit, liquiditeit en onderpand.",
+        "uo": [
+         "Koos je het vreemd vermogen daalt (verkeerde bewerking)? Dan denk je dat de schulden verdwijnen. Het EV neemt af. Zo hoort het: 80 000 − 60 000 = 20 000.",
+         "Koos je de bakkerij heeft nu 140 000 euro eigen vermogen (eenheid vergeten)? Dan tel je het verlies erbij. Een verlies verlaagt het EV. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 80 000 − 60 000 = 20 000, dus het antwoord is het eigen vermogen daalt naar 20 000 euro en de solvabiliteit sterk.",
+         "Koos je er verandert niets (andere stap)? Dan denk je dat verlies niet telt. Het EV daalt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat is bij een verlies van 60 000 euro het gevolg voor bakkerij A?",
+        "ctx": "Bakkerij A heeft EV 80 000 en VV 120 000. Bakkerij B heeft EV 150 000 en VV 50 000. Beide hebben een totaal vermogen van 200 000 euro. De bank wil een lening verstrekken aan één van de twee en vraagt een rente die bij het risico past."
+       },
+       {
+        "v": "Welke bakkerij kan een verlies van 60 000 euro beter opvangen?",
+        "o": [
+         "bakkerij A, die minder eigen vermogen heeft",
+         "bakkerij B, die een grotere buffer heeft",
+         "beide even goed",
+         "geen van beide"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 1,
+        "u": "Hoe minder eigen vermogen, hoe lager de solvabiliteit, hoe groter het faillissementsrisico en hoe hoger de rente die geldschieters vragen. Vermogensverschaffers stellen eisen: rendement, solvabiliteit, liquiditeit en onderpand.",
+        "uo": [
+         "Koos je bakkerij A, die minder eigen vermogen heeft? Dan denk je dat minder EV beter is. A houdt 20 000 over. Zo hoort het: 150 000 − 60 000 = 90 000.",
+         "Klopt: 150 000 − 60 000 = 90 000, dus het antwoord is bakkerij B, die een grotere buffer heeft.",
+         "Koos je beide even goed? Dan denk je dat EV niet telt. B heeft meer buffer. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je geen van beide? Dan denk je dat het niet kan. B houdt 90 000 over. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke bakkerij kan een verlies van 60 000 euro beter opvangen?",
+        "ctx": "Bakkerij A heeft EV 80 000 en VV 120 000. Bakkerij B heeft EV 150 000 en VV 50 000. Beide hebben een totaal vermogen van 200 000 euro. De bank wil een lening verstrekken aan één van de twee en vraagt een rente die bij het risico past."
+       },
+       {
+        "v": "Een bank eist dat de current ratio minimaal 1,2 is. Een onderneming heeft 1,5. Wat is het gevolg?",
+        "o": [
+         "de onderneming voldoet niet (verkeerde bewerking)",
+         "de bank vraagt automatisch een hogere rente (eenheid vergeten)",
+         "de onderneming moet aandelen uitgeven (andere stap)",
+         "de onderneming voldoet aan de liquiditeitseis"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 4,
+        "u": "Hoe minder eigen vermogen, hoe lager de solvabiliteit, hoe groter het faillissementsrisico en hoe hoger de rente die geldschieters vragen. Vermogensverschaffers stellen eisen: rendement, solvabiliteit, liquiditeit en onderpand.",
+        "uo": [
+         "Koos je de onderneming voldoet niet (verkeerde bewerking)? Dan denk je dat 1,5 kleiner is. 1,5 is groter dan 1,2. Zo hoort het: 1,5 > 1,2.",
+         "Koos je de bank vraagt automatisch een hogere rente (eenheid vergeten)? Dan denk je aan een straf. Er is geen overtreding. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de onderneming moet aandelen uitgeven (andere stap)? Dan denk je aan eigen vermogen. De eis wordt gehaald. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 1,5 > 1,2, dus het antwoord is de onderneming voldoet aan de liquiditeitseis."
+        ],
+        "uh": "Een bank eist dat de current ratio minimaal 1,2 is. Een onderneming heeft 1,5. Wat is het gevolg?",
+        "ctx": "Vermogensverschaffers stellen voorwaarden. Aandeelhouders stellen een rendementseis: zij willen minimaal een bepaald rendement. Banken stellen een solvabiliteitseis (minimaal een percentage eigen vermogen), een liquiditeitseis (minimaal een current ratio) en vragen vaak onderpand, zoals een pand of voorraad, dat zij mogen verkopen als de lening niet wordt terugbetaald."
+       },
+       {
+        "v": "Waarom vraagt een bank onderpand?",
+        "o": [
+         "om bij wanbetaling iets te kunnen verkopen",
+         "om de rente te verhogen (verkeerde bewerking)",
+         "om het eigen vermogen te vergroten (eenheid vergeten)",
+         "om de looptijd te verlengen (andere stap)"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 4,
+        "u": "Hoe minder eigen vermogen, hoe lager de solvabiliteit, hoe groter het faillissementsrisico en hoe hoger de rente die geldschieters vragen. Vermogensverschaffers stellen eisen: rendement, solvabiliteit, liquiditeit en onderpand.",
+        "uo": [
+         "Klopt: het verkleint het verlies, dus het antwoord is om bij wanbetaling iets te kunnen verkopen.",
+         "Koos je om de rente te verhogen (verkeerde bewerking)? Dan denk je aan de prijs. Onderpand is zekerheid. Zo hoort het: het verkleint het verlies.",
+         "Koos je om het eigen vermogen te vergroten (eenheid vergeten)? Dan denk je aan de balans. Onderpand is zekerheid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je om de looptijd te verlengen (andere stap)? Dan denk je aan de duur. Onderpand is zekerheid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom vraagt een bank onderpand?",
+        "ctx": "Vermogensverschaffers stellen voorwaarden. Aandeelhouders stellen een rendementseis: zij willen minimaal een bepaald rendement. Banken stellen een solvabiliteitseis (minimaal een percentage eigen vermogen), een liquiditeitseis (minimaal een current ratio) en vragen vaak onderpand, zoals een pand of voorraad, dat zij mogen verkopen als de lening niet wordt terugbetaald."
+       },
+       {
+        "v": "Een onderneming met 20% EV leent tegen 8%, een met 60% tegen 4,5%. Hoeveel verschilt de rente?",
+        "o": [
+         "12,5 procentpunt",
+         "40 procentpunt",
+         "3,5 procentpunt",
+         "1,8 procentpunt"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 2,
+        "u": "Hoe minder eigen vermogen, hoe lager de solvabiliteit, hoe groter het faillissementsrisico en hoe hoger de rente die geldschieters vragen. Vermogensverschaffers stellen eisen: rendement, solvabiliteit, liquiditeit en onderpand.",
+        "uo": [
+         "Koos je 12,5 procentpunt? Dan tel je op. Trek de rentes van elkaar af. Zo hoort het: 8 − 4,5 = 3,5.",
+         "Koos je 40 procentpunt? Dan trek je de solvabiliteit af. Trek de rentes af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 8 − 4,5 = 3,5, dus het antwoord is 3,5 procentpunt.",
+         "Koos je 1,8 procentpunt? Dan deel je. Trek de rentes af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een onderneming met 20% EV leent tegen 8%, een met 60% tegen 4,5%. Hoeveel verschilt de rente?",
+        "ctx": "Geldschieters willen een vergoeding voor risico. Bij een hoge solvabiliteit vragen ze een lagere rente, bij een lage solvabiliteit een hogere rente. Een onderneming met 60% eigen vermogen leent bijvoorbeeld tegen 4,5%, een onderneming met 20% eigen vermogen tegen 8%. De rente is dus afhankelijk van de verhouding tussen eigen en vreemd vermogen."
+       },
+       {
+        "v": "Welke maatregel verhoogt de solvabiliteit van een onderneming?",
+        "o": [
+         "een extra banklening nemen",
+         "nieuwe aandelen uitgeven",
+         "een extra dividend uitkeren",
+         "de voorraad verkopen en het geld uitlenen"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 0,
+        "u": "Hoe minder eigen vermogen, hoe lager de solvabiliteit, hoe groter het faillissementsrisico en hoe hoger de rente die geldschieters vragen. Vermogensverschaffers stellen eisen: rendement, solvabiliteit, liquiditeit en onderpand.",
+        "uo": [
+         "Koos je een extra banklening nemen? Dan neem je het vreemd vermogen toe. Dat verlaagt de solvabiliteit. Zo hoort het: het eigen vermogen stijgt.",
+         "Klopt: het eigen vermogen stijgt, dus het antwoord is nieuwe aandelen uitgeven.",
+         "Koos je een extra dividend uitkeren? Dan daal je het eigen vermogen. Dat verlaagt de solvabiliteit. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de voorraad verkopen en het geld uitlenen? Dan verander je het EV niet. De solvabiliteit blijft gelijk. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke maatregel verhoogt de solvabiliteit van een onderneming?",
+        "ctx": "De solvabiliteit meet in hoeverre een onderneming haar schulden op lange termijn kan betalen. Solvabiliteit = eigen vermogen : totaal vermogen × 100%. Ook de schuldratio (vreemd vermogen : totaal vermogen × 100%) en de verhouding EV : VV geven de vermogensstructuur aan. Bij EV 80 000 en VV 120 000 is het totaal vermogen 200 000 en de solvabiliteit 40%."
+       }
+      ],
+      "oe": [
+       {
+        "bron": "Examenstijl",
+        "ctx": "Bakkerij A heeft EV 80 000 en VV 120 000. Bakkerij B heeft EV 150 000 en VV 50 000. Beide hebben totaal vermogen 200 000 euro. De bank wil één van de twee een lening geven en vraagt een rente die bij het risico past.",
+        "v": "Bereken de solvabiliteit van beide en leg uit welke bakkerij een lagere rente krijgt.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "A: 80 000 : 200 000 × 100 = 40% (1p). B: 150 000 : 200 000 × 100 = 75% (1p). B heeft een hoger EV en lager faillissementsrisico en krijgt een lagere rente (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een bakkerij met EV 80 000 en VV 120 000 maakt een verlies van 60 000 euro. De eigenaar vraagt wat dit doet met de financiële positie en het risico op faillissement.",
+        "v": "Bereken het nieuwe eigen vermogen en de nieuwe solvabiliteit.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Nieuw EV 80 000 − 60 000 = 20 000 (1p). Totaal vermogen 140 000 (1p). Solvabiliteit 20 000 : 140 000 ≈ 14% (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een onderneming heeft vlottende activa van 60 000 euro en kort vreemd vermogen van 40 000 euro. De bank eist een current ratio van minimaal 1,2.",
+        "v": "Bereken de current ratio en beoordeel de eis.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Current ratio 60 000 : 40 000 (1p) = 1,5 (1p). 1,5 is hoger dan 1,2, dus de eis wordt gehaald (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een nv wil een lening van een bank. De bank vraagt een onderpand, een minimale solvabiliteit en een minimale current ratio. De aandeelhouders eisen op hun beurt een rendement van minimaal 8%.",
+        "v": "Noem de eisen van de bank en van de aandeelhouders.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Bank: onderpand en solvabiliteitseis en liquiditeitseis (2p). Aandeelhouders: rendementseis (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een onderneming met 20% eigen vermogen leent tegen 8% rente. Een andere onderneming met 60% eigen vermogen leent tegen 4,5%. Een leerling vraagt waarom de rente verschilt.",
+        "v": "Verklaar het renteverschil.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "De eerste heeft een lagere solvabiliteit (1p). Het faillissementsrisico is groter (1p). De bank vraagt een hogere rente voor het hogere risico (1p)."
+       }
+      ]
      }
     ]
    },
