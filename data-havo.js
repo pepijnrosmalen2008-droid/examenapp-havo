@@ -162056,6 +162056,646 @@ var VAKKEN = [
         "u": "(50 000 − 5 000) : 5 (1p) = 9 000 euro (1p). Geen uitgave in dat jaar: het geld is bij de aanschaf al uitgegeven (1p)."
        }
       ]
+     },
+     {
+      "id": "E2",
+      "lo": "be.E.2",
+      "gs": 2,
+      "naam": "Financieringsmogelijkheden en de vermogensmarkt",
+      "beschrijving": "Je onderscheidt eigen en vreemd vermogen, kiest financieringsmogelijkheden voor een startende eenmanszaak of vof en voor een bv of nv, legt de werking van de vermogensmarkt uit en noemt de rol van AFM, DNB en ACM.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Eigen en vreemd vermogen",
+       "Financiering van een startende onderneming",
+       "Financiering van een bv of nv",
+       "De vermogensmarkt",
+       "Toezichthouders: AFM, DNB en ACM"
+      ],
+      "sam": "Eigen vermogen is van de eigenaren, vreemd vermogen is geleend en brengt rente en aflossing mee. Een starter financiert met eigen middelen, bankleningen, crowdfunding of leningen van anderen, een bv of nv ook met aandelen en obligaties. De vermogensmarkt brengt vragers en aanbieders van geld samen, openbaar via de beurs of onderhands. AFM, DNB en ACM houden toezicht.",
+      "begrippen": [
+       {
+        "t": "Eigen vermogen",
+        "d": "Geld van de eigenaren zelf."
+       },
+       {
+        "t": "Vreemd vermogen",
+        "d": "Geleend geld dat met rente moet worden terugbetaald."
+       },
+       {
+        "t": "Lang vreemd vermogen",
+        "d": "Geleend geld met een looptijd van meer dan een jaar."
+       },
+       {
+        "t": "Kort vreemd vermogen",
+        "d": "Geleend geld met een looptijd van minder dan een jaar."
+       },
+       {
+        "t": "Crowdfunding",
+        "d": "Veel mensen leggen via een platform kleine bedragen in."
+       },
+       {
+        "t": "Aandeel",
+        "d": "Bewijs van eigendom in een bv of nv."
+       },
+       {
+        "t": "Obligatie",
+        "d": "Een lening die een nv uitgeeft."
+       },
+       {
+        "t": "Vermogensmarkt",
+        "d": "De markt waar vraag naar en aanbod van geld samenkomen."
+       },
+       {
+        "t": "Openbare vermogensmarkt",
+        "d": "De beurs: publieke handel in aandelen en obligaties."
+       },
+       {
+        "t": "Onderhandse vermogensmarkt",
+        "d": "Rechtstreekse afspraken zonder beurs."
+       },
+       {
+        "t": "AFM",
+        "d": "Autoriteit Financiële Markten: toezicht op gedrag en informatie."
+       },
+       {
+        "t": "DNB",
+        "d": "De Nederlandsche Bank: toezicht op banken en verzekeraars."
+       }
+      ],
+      "sv": [
+       {
+        "v": "Een eigenaar stopt 30 000 euro spaargeld in zijn zaak. Welk vermogen is dit?",
+        "o": [
+         "vreemd vermogen",
+         "eigen vermogen",
+         "kort vreemd vermogen",
+         "lang vreemd vermogen"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 0,
+        "u": "Eigen vermogen is van de eigenaren, vreemd vermogen van anderen en brengt rente en aflossing mee. De vermogensmarkt brengt vragers en aanbieders van vermogen bij elkaar, onder toezicht van AFM, DNB en ACM.",
+        "uo": [
+         "Koos je vreemd vermogen? Dan denk je aan geleend geld. Spaargeld van de eigenaar is eigen vermogen. Zo hoort het: het geld komt van de eigenaar zelf.",
+         "Klopt: het geld komt van de eigenaar zelf, dus het antwoord is eigen vermogen.",
+         "Koos je kort vreemd vermogen? Dan denk je aan een korte lening. Spaargeld van de eigenaar is eigen vermogen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je lang vreemd vermogen? Dan denk je aan een lange lening. Spaargeld van de eigenaar is eigen vermogen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een eigenaar stopt 30 000 euro spaargeld in zijn zaak. Welk vermogen is dit?"
+       },
+       {
+        "v": "De bank leent een ondernemer 50 000 euro. Welk vermogen is dit voor hem?",
+        "o": [
+         "eigen vermogen",
+         "reserves",
+         "aandelenkapitaal",
+         "vreemd vermogen"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 0,
+        "u": "Eigen vermogen is van de eigenaren, vreemd vermogen van anderen en brengt rente en aflossing mee. De vermogensmarkt brengt vragers en aanbieders van vermogen bij elkaar, onder toezicht van AFM, DNB en ACM.",
+        "uo": [
+         "Koos je eigen vermogen? Dan denk je aan geld van de eigenaar. Een banklening is vreemd vermogen. Zo hoort het: het geld is van de bank en moet terug.",
+         "Koos je reserves? Dan denk je aan ingehouden winst. Een banklening is vreemd vermogen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je aandelenkapitaal? Dan denk je aan het geld van aandeelhouders. Een banklening is vreemd vermogen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: het geld is van de bank en moet terug, dus het antwoord is vreemd vermogen."
+        ],
+        "uh": "De bank leent een ondernemer 50 000 euro. Welk vermogen is dit voor hem?"
+       },
+       {
+        "v": "Hoe lang is de looptijd van lang vreemd vermogen?",
+        "o": [
+         "meer dan een jaar",
+         "minder dan een jaar",
+         "precies een maand",
+         "er is geen looptijd"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 0,
+        "u": "Eigen vermogen is van de eigenaren, vreemd vermogen van anderen en brengt rente en aflossing mee. De vermogensmarkt brengt vragers en aanbieders van vermogen bij elkaar, onder toezicht van AFM, DNB en ACM.",
+        "uo": [
+         "Klopt: lang is meer dan een jaar, dus het antwoord is meer dan een jaar.",
+         "Koos je minder dan een jaar? Dan denk je aan kort vreemd vermogen. Lang is meer dan een jaar. Zo hoort het: lang is meer dan een jaar.",
+         "Koos je precies een maand? Dan neem je een te korte tijd. Lang is meer dan een jaar. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je er is geen looptijd? Dan denk je aan eigen vermogen. Lang vreemd vermogen heeft een looptijd. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe lang is de looptijd van lang vreemd vermogen?"
+       },
+       {
+        "v": "Welke financieringsmogelijkheid hoort bij een startende eenmanszaak?",
+        "o": [
+         "aandelen uitgeven aan het publiek op de beurs",
+         "obligaties op de beurs uitgeven",
+         "crowdfunding",
+         "winst uitkeren aan aandeelhouders"
+        ],
+        "c": 2,
+        "d": 1,
+        "s": 1,
+        "u": "Eigen vermogen is van de eigenaren, vreemd vermogen van anderen en brengt rente en aflossing mee. De vermogensmarkt brengt vragers en aanbieders van vermogen bij elkaar, onder toezicht van AFM, DNB en ACM.",
+        "uo": [
+         "Koos je aandelen uitgeven aan het publiek op de beurs? Dan denk je aan een nv. Een eenmanszaak heeft geen aandelen. Zo hoort het: veel mensen leggen kleine bedragen in.",
+         "Koos je obligaties op de beurs uitgeven? Dan denk je aan een nv. Een startende eenmanszaak heeft die route niet. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: veel mensen leggen kleine bedragen in, dus het antwoord is crowdfunding.",
+         "Koos je winst uitkeren aan aandeelhouders? Dan denk je aan een bv of nv. Een eenmanszaak heeft geen aandeelhouders. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke financieringsmogelijkheid hoort bij een startende eenmanszaak?"
+       },
+       {
+        "v": "Hoe heet de markt waar aandelen en obligaties publiek worden verhandeld?",
+        "o": [
+         "de onderhandse vermogensmarkt (verkeerde bewerking)",
+         "de openbare vermogensmarkt (beurs)",
+         "de arbeidsmarkt (eenheid vergeten)",
+         "de afzetmarkt (andere stap)"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 3,
+        "u": "Eigen vermogen is van de eigenaren, vreemd vermogen van anderen en brengt rente en aflossing mee. De vermogensmarkt brengt vragers en aanbieders van vermogen bij elkaar, onder toezicht van AFM, DNB en ACM.",
+        "uo": [
+         "Koos je de onderhandse vermogensmarkt (verkeerde bewerking)? Dan denk je aan rechtstreekse afspraken. Publiek is de beurs. Zo hoort het: de beurs.",
+         "Klopt: de beurs, dus het antwoord is de openbare vermogensmarkt (beurs).",
+         "Koos je de arbeidsmarkt (eenheid vergeten)? Dan denk je aan werk. De vermogensmarkt is voor geld. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de afzetmarkt (andere stap)? Dan denk je aan klanten. De vermogensmarkt is voor geld. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe heet de markt waar aandelen en obligaties publiek worden verhandeld?"
+       },
+       {
+        "v": "Welke toezichthouder bewaakt de financiële gezondheid van banken?",
+        "o": [
+         "AFM (verkeerde bewerking)",
+         "ACM (eenheid vergeten)",
+         "UWV (andere stap)",
+         "DNB"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 4,
+        "u": "Eigen vermogen is van de eigenaren, vreemd vermogen van anderen en brengt rente en aflossing mee. De vermogensmarkt brengt vragers en aanbieders van vermogen bij elkaar, onder toezicht van AFM, DNB en ACM.",
+        "uo": [
+         "Koos je AFM (verkeerde bewerking)? Dan denk je aan het gedrag van partijen. Banken worden door DNB bewaakt. Zo hoort het: De Nederlandsche Bank.",
+         "Koos je ACM (eenheid vergeten)? Dan denk je aan mededinging. Banken worden door DNB bewaakt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je UWV (andere stap)? Dan denk je aan uitkeringen. Banken worden door DNB bewaakt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: De Nederlandsche Bank, dus het antwoord is DNB."
+        ],
+        "uh": "Welke toezichthouder bewaakt de financiële gezondheid van banken?"
+       },
+       {
+        "v": "Welke toezichthouder let op eerlijke handel en informatie aan beleggers?",
+        "o": [
+         "AFM",
+         "DNB",
+         "ACM",
+         "de Belastingdienst"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 4,
+        "u": "Eigen vermogen is van de eigenaren, vreemd vermogen van anderen en brengt rente en aflossing mee. De vermogensmarkt brengt vragers en aanbieders van vermogen bij elkaar, onder toezicht van AFM, DNB en ACM.",
+        "uo": [
+         "Klopt: de Autoriteit Financiële Markten, dus het antwoord is AFM.",
+         "Koos je DNB? Dan denk je aan de gezondheid van banken. Gedrag en informatie is de AFM. Zo hoort het: de Autoriteit Financiële Markten.",
+         "Koos je ACM? Dan denk je aan concurrentie. Gedrag en informatie is de AFM. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de Belastingdienst? Dan denk je aan belasting. Gedrag en informatie is de AFM. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke toezichthouder let op eerlijke handel en informatie aan beleggers?"
+       },
+       {
+        "v": "Een lening die in 5 jaar wordt afgelost, is …",
+        "o": [
+         "eigen vermogen (verkeerde bewerking)",
+         "kort vreemd vermogen (eenheid vergeten)",
+         "lang vreemd vermogen",
+         "reserves (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 0,
+        "u": "Eigen vermogen is van de eigenaren, vreemd vermogen van anderen en brengt rente en aflossing mee. De vermogensmarkt brengt vragers en aanbieders van vermogen bij elkaar, onder toezicht van AFM, DNB en ACM.",
+        "uo": [
+         "Koos je eigen vermogen (verkeerde bewerking)? Dan denk je aan geld van de eigenaar. Een lening is vreemd vermogen. Zo hoort het: de looptijd is meer dan een jaar.",
+         "Koos je kort vreemd vermogen (eenheid vergeten)? Dan denk je aan een looptijd onder een jaar. Vijf jaar is lang. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: de looptijd is meer dan een jaar, dus het antwoord is lang vreemd vermogen.",
+         "Koos je reserves (andere stap)? Dan denk je aan ingehouden winst. Een lening is vreemd vermogen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een lening die in 5 jaar wordt afgelost, is …",
+        "ctx": "Een organisatie financiert haar bezittingen met eigen vermogen en vreemd vermogen. Eigen vermogen is geld van de eigenaren, zoals eigen inbreng of aandelenkapitaal, en kent geen vaste vergoeding. Vreemd vermogen is geleend van anderen en brengt rente en aflossing mee. Lang vreemd vermogen heeft een looptijd van meer dan een jaar, kort vreemd vermogen van minder dan een jaar."
+       },
+       {
+        "v": "Waarin verschilt vreemd vermogen van eigen vermogen?",
+        "o": [
+         "vreemd vermogen is altijd goedkoper (verkeerde bewerking)",
+         "vreemd vermogen brengt rente en aflossing mee",
+         "vreemd vermogen is van de eigenaar (eenheid vergeten)",
+         "vreemd vermogen heeft nooit een looptijd (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 0,
+        "u": "Eigen vermogen is van de eigenaren, vreemd vermogen van anderen en brengt rente en aflossing mee. De vermogensmarkt brengt vragers en aanbieders van vermogen bij elkaar, onder toezicht van AFM, DNB en ACM.",
+        "uo": [
+         "Koos je vreemd vermogen is altijd goedkoper (verkeerde bewerking)? Dan denk je aan de prijs. Het verschil zit in de verplichting. Zo hoort het: eigen vermogen niet.",
+         "Klopt: eigen vermogen niet, dus het antwoord is vreemd vermogen brengt rente en aflossing mee.",
+         "Koos je vreemd vermogen is van de eigenaar (eenheid vergeten)? Dan denk je aan eigen vermogen. Het is van anderen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je vreemd vermogen heeft nooit een looptijd (andere stap)? Dan denk je aan eigen vermogen. Vreemd vermogen loopt af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarin verschilt vreemd vermogen van eigen vermogen?",
+        "ctx": "Een organisatie financiert haar bezittingen met eigen vermogen en vreemd vermogen. Eigen vermogen is geld van de eigenaren, zoals eigen inbreng of aandelenkapitaal, en kent geen vaste vergoeding. Vreemd vermogen is geleend van anderen en brengt rente en aflossing mee. Lang vreemd vermogen heeft een looptijd van meer dan een jaar, kort vreemd vermogen van minder dan een jaar."
+       },
+       {
+        "v": "Waarom wil een bank dat een starter zelf geld inbrengt?",
+        "o": [
+         "omdat de bank geen rente wil rekenen (verkeerde bewerking)",
+         "omdat het wettelijk voorschrijft (eenheid vergeten)",
+         "omdat de bank de zaak wil overnemen (andere stap)",
+         "de eigenaar draagt dan ook zelf een deel van het risico"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 1,
+        "u": "Eigen vermogen is van de eigenaren, vreemd vermogen van anderen en brengt rente en aflossing mee. De vermogensmarkt brengt vragers en aanbieders van vermogen bij elkaar, onder toezicht van AFM, DNB en ACM.",
+        "uo": [
+         "Koos je omdat de bank geen rente wil rekenen (verkeerde bewerking)? Dan denk je aan gratis lenen. De bank rekent rente. Zo hoort het: de eigenaar is dan betrokken.",
+         "Koos je omdat het wettelijk voorschrijft (eenheid vergeten)? Dan denk je aan een wet. Het is een eis van de bank. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat de bank de zaak wil overnemen (andere stap)? Dan denk je aan overname. De bank wil zekerheid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: de eigenaar is dan betrokken, dus het antwoord is de eigenaar draagt dan ook zelf een deel van het risico."
+        ],
+        "uh": "Waarom wil een bank dat een starter zelf geld inbrengt?",
+        "ctx": "Een startende eenmanszaak of vof kan op vier manieren financieren: eigen middelen inbrengen (sparen of privévermogen), een lening via een bank, crowdfunding (veel mensen leggen via een platform kleine bedragen in) en een lening van overige vermogensverschaffers, zoals familie, vrienden of een investeerder. Banken eisen vaak een deel eigen middelen en zekerheden."
+       },
+       {
+        "v": "Wie leggen geld in bij crowdfunding?",
+        "o": [
+         "veel mensen die elk een klein bedrag geven",
+         "alleen de bank (verkeerde bewerking)",
+         "alleen de overheid (eenheid vergeten)",
+         "alleen de eigenaar (andere stap)"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 1,
+        "u": "Eigen vermogen is van de eigenaren, vreemd vermogen van anderen en brengt rente en aflossing mee. De vermogensmarkt brengt vragers en aanbieders van vermogen bij elkaar, onder toezicht van AFM, DNB en ACM.",
+        "uo": [
+         "Klopt: via een platform, dus het antwoord is veel mensen die elk een klein bedrag geven.",
+         "Koos je alleen de bank (verkeerde bewerking)? Dan denk je aan een lening. Crowdfunding is van veel mensen. Zo hoort het: via een platform.",
+         "Koos je alleen de overheid (eenheid vergeten)? Dan denk je aan subsidie. Crowdfunding is van veel mensen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je alleen de eigenaar (andere stap)? Dan denk je aan eigen middelen. Crowdfunding is van veel mensen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wie leggen geld in bij crowdfunding?",
+        "ctx": "Een startende eenmanszaak of vof kan op vier manieren financieren: eigen middelen inbrengen (sparen of privévermogen), een lening via een bank, crowdfunding (veel mensen leggen via een platform kleine bedragen in) en een lening van overige vermogensverschaffers, zoals familie, vrienden of een investeerder. Banken eisen vaak een deel eigen middelen en zekerheden."
+       },
+       {
+        "v": "Welke financiering hoort bij het eigen vermogen van een bv of nv?",
+        "o": [
+         "een bankhypotheek (verkeerde bewerking)",
+         "obligaties uitgeven (eenheid vergeten)",
+         "nieuwe aandelen uitgeven",
+         "een onderhandse lening (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 2,
+        "u": "Eigen vermogen is van de eigenaren, vreemd vermogen van anderen en brengt rente en aflossing mee. De vermogensmarkt brengt vragers en aanbieders van vermogen bij elkaar, onder toezicht van AFM, DNB en ACM.",
+        "uo": [
+         "Koos je een bankhypotheek (verkeerde bewerking)? Dan is dit vreemd vermogen. Aandelen geven eigen vermogen. Zo hoort het: aandelenkapitaal is eigen vermogen.",
+         "Koos je obligaties uitgeven (eenheid vergeten)? Dan is dit vreemd vermogen. Aandelen geven eigen vermogen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: aandelenkapitaal is eigen vermogen, dus het antwoord is nieuwe aandelen uitgeven.",
+         "Koos je een onderhandse lening (andere stap)? Dan is dit vreemd vermogen. Aandelen geven eigen vermogen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke financiering hoort bij het eigen vermogen van een bv of nv?",
+        "ctx": "Een bv of nv heeft meer mogelijkheden. Zij kan nieuwe aandelen uitgeven (eigen vermogen), winst inhouden, een bankhypotheek of onderhandse lening aangaan of obligaties uitgeven (vreemd vermogen). Een nv kan aandelen en obligaties op de beurs aanbieden, een bv geeft haar aandelen niet vrij aan het publiek uit."
+       },
+       {
+        "v": "Wat kan een nv wel en een bv niet?",
+        "o": [
+         "winst inhouden (verkeerde bewerking)",
+         "aandelen en obligaties op de beurs aanbieden",
+         "een lening aangaan (eenheid vergeten)",
+         "rechtspersoon zijn (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 2,
+        "u": "Eigen vermogen is van de eigenaren, vreemd vermogen van anderen en brengt rente en aflossing mee. De vermogensmarkt brengt vragers en aanbieders van vermogen bij elkaar, onder toezicht van AFM, DNB en ACM.",
+        "uo": [
+         "Koos je winst inhouden (verkeerde bewerking)? Dan kan een bv ook. De beurs is het verschil. Zo hoort het: een nv mag naar de beurs.",
+         "Klopt: een nv mag naar de beurs, dus het antwoord is aandelen en obligaties op de beurs aanbieden.",
+         "Koos je een lening aangaan (eenheid vergeten)? Dan kan een bv ook. De beurs is het verschil. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je rechtspersoon zijn (andere stap)? Dan zijn beiden. De beurs is het verschil. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat kan een nv wel en een bv niet?",
+        "ctx": "Een bv of nv heeft meer mogelijkheden. Zij kan nieuwe aandelen uitgeven (eigen vermogen), winst inhouden, een bankhypotheek of onderhandse lening aangaan of obligaties uitgeven (vreemd vermogen). Een nv kan aandelen en obligaties op de beurs aanbieden, een bv geeft haar aandelen niet vrij aan het publiek uit."
+       },
+       {
+        "v": "Wat is een onderhandse vermogensmarkt?",
+        "o": [
+         "aandelen verhandelen op de beurs (verkeerde bewerking)",
+         "goederen verhandelen (eenheid vergeten)",
+         "banen aanbieden (andere stap)",
+         "partijen maken rechtstreeks afspraken zonder beurs"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 3,
+        "u": "Eigen vermogen is van de eigenaren, vreemd vermogen van anderen en brengt rente en aflossing mee. De vermogensmarkt brengt vragers en aanbieders van vermogen bij elkaar, onder toezicht van AFM, DNB en ACM.",
+        "uo": [
+         "Koos je aandelen verhandelen op de beurs (verkeerde bewerking)? Dan denk je aan de openbare markt. Onderhands is zonder beurs. Zo hoort het: zoals een bank en een bedrijf.",
+         "Koos je goederen verhandelen (eenheid vergeten)? Dan denk je aan de goederenmarkt. Het gaat om vermogen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je banen aanbieden (andere stap)? Dan denk je aan de arbeidsmarkt. Het gaat om vermogen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: zoals een bank en een bedrijf, dus het antwoord is partijen maken rechtstreeks afspraken zonder beurs."
+        ],
+        "uh": "Wat is een onderhandse vermogensmarkt?",
+        "ctx": "De vermogensmarkt is de markt waar vragers en aanbieders van vermogen elkaar vinden. Bij de openbare vermogensmarkt, de beurs, worden aandelen en obligaties publiek verhandeld. Bij de onderhandse vermogensmarkt maken partijen rechtstreeks afspraken, bijvoorbeeld tussen een bank en een onderneming of via crowdfunding. De vermogensmarkt maakt het voor bedrijven mogelijk geld te vinden en voor spaarders en beleggers om te rendement te halen."
+       },
+       {
+        "v": "Welk belang heeft de vermogensmarkt voor een onderneming?",
+        "o": [
+         "de onderneming kan er geld vinden voor investeringen",
+         "de onderneming kan er klanten werven (verkeerde bewerking)",
+         "de onderneming kan er personeel vinden (eenheid vergeten)",
+         "de onderneming kan er grondstoffen inkopen (andere stap)"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 3,
+        "u": "Eigen vermogen is van de eigenaren, vreemd vermogen van anderen en brengt rente en aflossing mee. De vermogensmarkt brengt vragers en aanbieders van vermogen bij elkaar, onder toezicht van AFM, DNB en ACM.",
+        "uo": [
+         "Klopt: vragers en aanbieders ontmoeten elkaar, dus het antwoord is de onderneming kan er geld vinden voor investeringen.",
+         "Koos je de onderneming kan er klanten werven (verkeerde bewerking)? Dan denk je aan de afzetmarkt. De vermogensmarkt gaat over geld. Zo hoort het: vragers en aanbieders ontmoeten elkaar.",
+         "Koos je de onderneming kan er personeel vinden (eenheid vergeten)? Dan denk je aan de arbeidsmarkt. De vermogensmarkt gaat over geld. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de onderneming kan er grondstoffen inkopen (andere stap)? Dan denk je aan de inkoopmarkt. De vermogensmarkt gaat over geld. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk belang heeft de vermogensmarkt voor een onderneming?",
+        "ctx": "De vermogensmarkt is de markt waar vragers en aanbieders van vermogen elkaar vinden. Bij de openbare vermogensmarkt, de beurs, worden aandelen en obligaties publiek verhandeld. Bij de onderhandse vermogensmarkt maken partijen rechtstreeks afspraken, bijvoorbeeld tussen een bank en een onderneming of via crowdfunding. De vermogensmarkt maakt het voor bedrijven mogelijk geld te vinden en voor spaarders en beleggers om te rendement te halen."
+       },
+       {
+        "v": "Welke toezichthouder let op eerlijke concurrentie en consumentenbescherming?",
+        "o": [
+         "DNB (verkeerde bewerking)",
+         "AFM (eenheid vergeten)",
+         "ACM",
+         "UWV (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 4,
+        "u": "Eigen vermogen is van de eigenaren, vreemd vermogen van anderen en brengt rente en aflossing mee. De vermogensmarkt brengt vragers en aanbieders van vermogen bij elkaar, onder toezicht van AFM, DNB en ACM.",
+        "uo": [
+         "Koos je DNB (verkeerde bewerking)? Dan denk je aan de gezondheid van banken. Concurrentie is de ACM. Zo hoort het: de ACM let op de markt.",
+         "Koos je AFM (eenheid vergeten)? Dan denk je aan beleggers. Concurrentie is de ACM. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: de ACM let op de markt, dus het antwoord is ACM.",
+         "Koos je UWV (andere stap)? Dan denk je aan uitkeringen. Concurrentie is de ACM. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke toezichthouder let op eerlijke concurrentie en consumentenbescherming?",
+        "ctx": "De Autoriteit Financiële Markten (AFM) houdt toezicht op het gedrag van financiële partijen, zoals informatie aan beleggers en eerlijke handel. De Nederlandsche Bank (DNB) bewaakt de financiële gezondheid van banken en verzekeraars. De Autoriteit Consument & Markt (ACM) let op eerlijke concurrentie en op de bescherming van consumenten."
+       },
+       {
+        "v": "Hoeveel eigen en vreemd vermogen heeft de bakkerij in de casus?",
+        "o": [
+         "eigen 100 000 en vreemd 0 euro (verkeerde bewerking)",
+         "eigen 30 000 en vreemd 70 000 euro",
+         "eigen 80 000 en vreemd 20 000 euro (eenheid vergeten)",
+         "eigen 50 000 en vreemd 50 000 euro (andere stap)"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 1,
+        "u": "Eigen vermogen is van de eigenaren, vreemd vermogen van anderen en brengt rente en aflossing mee. De vermogensmarkt brengt vragers en aanbieders van vermogen bij elkaar, onder toezicht van AFM, DNB en ACM.",
+        "uo": [
+         "Koos je eigen 100 000 en vreemd 0 euro (verkeerde bewerking)? Dan denk je dat alles van de eigenaar is. De bank en de crowdfunders zijn anderen.",
+         "Klopt: crowdfunding telt hier als lening, dus het antwoord is eigen 30 000 en vreemd 70 000 euro.",
+         "Koos je eigen 80 000 en vreemd 20 000 euro (eenheid vergeten)? Dan tel je de bank bij het eigen vermogen. Een bank lening is vreemd vermogen.",
+         "Koos je eigen 50 000 en vreemd 50 000 euro (andere stap)? Dan verdeel je de helft. De inbreng is 30 000. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel eigen en vreemd vermogen heeft de bakkerij in de casus?",
+        "ctx": "Een startende bakkerij heeft 100 000 euro nodig. De eigenaar brengt 30 000 euro in, de bank leent 50 000 euro tegen 6% rente per jaar en via crowdfunding leent zij nog eens 20 000 euro van veel kleine geldschieters. De bank wil dat de eigenaar een groot deel zelf inbrengt."
+       },
+       {
+        "v": "Wat is het aandeel vreemd vermogen in de financiering van de bakkerij (70 000 van 100 000)?",
+        "o": [
+         "30% (verkeerde bewerking)",
+         "7% (eenheid vergeten)",
+         "50% (andere stap)",
+         "70%"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 1,
+        "u": "Eigen vermogen is van de eigenaren, vreemd vermogen van anderen en brengt rente en aflossing mee. De vermogensmarkt brengt vragers en aanbieders van vermogen bij elkaar, onder toezicht van AFM, DNB en ACM.",
+        "uo": [
+         "Koos je 30% (verkeerde bewerking)? Dan neem je het eigen vermogen. Het gaat om vreemd vermogen. Zo hoort het: 70 000 : 100 000 × 100 = 70.",
+         "Koos je 7% (eenheid vergeten)? Dan zet je de komma verkeerd. 70 000 : 100 000 is 0,70. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 50% (andere stap)? Dan neem je een half. Het is 70%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 70 000 : 100 000 × 100 = 70, dus het antwoord is 70%."
+        ],
+        "uh": "Wat is het aandeel vreemd vermogen in de financiering van de bakkerij (70 000 van 100 000)?",
+        "ctx": "Een startende bakkerij heeft 100 000 euro nodig. De eigenaar brengt 30 000 euro in, de bank leent 50 000 euro tegen 6% rente per jaar en via crowdfunding leent zij nog eens 20 000 euro van veel kleine geldschieters. De bank wil dat de eigenaar een groot deel zelf inbrengt."
+       },
+       {
+        "v": "Hoeveel rente betaalt de bakkerij per jaar over de banklening (50 000 euro, 6%)?",
+        "o": [
+         "3 000 euro",
+         "300 euro",
+         "30 000 euro",
+         "6 000 euro"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 1,
+        "u": "Eigen vermogen is van de eigenaren, vreemd vermogen van anderen en brengt rente en aflossing mee. De vermogensmarkt brengt vragers en aanbieders van vermogen bij elkaar, onder toezicht van AFM, DNB en ACM.",
+        "uo": [
+         "Klopt: 0,06 × 50 000 = 3 000, dus het antwoord is 3 000 euro.",
+         "Koos je 300 euro? Dan zet je de komma verkeerd. 6% van 50 000 is 3 000. Zo hoort het: 0,06 × 50 000 = 3 000.",
+         "Koos je 30 000 euro? Dan voeg je een nul toe. 6% van 50 000 is 3 000. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 6 000 euro? Dan neem je 12%. 6% van 50 000 is 3 000. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel rente betaalt de bakkerij per jaar over de banklening (50 000 euro, 6%)?",
+        "ctx": "Een startende bakkerij heeft 100 000 euro nodig. De eigenaar brengt 30 000 euro in, de bank leent 50 000 euro tegen 6% rente per jaar en via crowdfunding leent zij nog eens 20 000 euro van veel kleine geldschieters. De bank wil dat de eigenaar een groot deel zelf inbrengt."
+       },
+       {
+        "v": "Welk risico loopt de eigenaar bij vreemd vermogen?",
+        "o": [
+         "hij hoeft nooit iets terug te betalen (verkeerde bewerking)",
+         "hij verliest zijn eigen inbreng niet (eenheid vergeten)",
+         "hij moet rente en aflossing betalen, ook als er weinig winst is",
+         "hij moet de winst delen met de bank (andere stap)"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 1,
+        "u": "Eigen vermogen is van de eigenaren, vreemd vermogen van anderen en brengt rente en aflossing mee. De vermogensmarkt brengt vragers en aanbieders van vermogen bij elkaar, onder toezicht van AFM, DNB en ACM.",
+        "uo": [
+         "Koos je hij hoeft nooit iets terug te betalen (verkeerde bewerking)? Dan denk je aan eigen vermogen. Vreemd vermogen moet terug. Zo hoort het: verplichtingen lopen door.",
+         "Koos je hij verliest zijn eigen inbreng niet (eenheid vergeten)? Dan denk je aan zekerheid. Het risico zit in de verplichting. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: verplichtingen lopen door, dus het antwoord is hij moet rente en aflossing betalen, ook als er weinig winst is.",
+         "Koos je hij moet de winst delen met de bank (andere stap)? Dan denk je aan aandeelhouders. De bank krijgt rente, geen winstaandeel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk risico loopt de eigenaar bij vreemd vermogen?",
+        "ctx": "Een startende bakkerij heeft 100 000 euro nodig. De eigenaar brengt 30 000 euro in, de bank leent 50 000 euro tegen 6% rente per jaar en via crowdfunding leent zij nog eens 20 000 euro van veel kleine geldschieters. De bank wil dat de eigenaar een groot deel zelf inbrengt."
+       },
+       {
+        "v": "Een bv wil geld ophalen zonder rente of aflossing. Welke keuze past?",
+        "o": [
+         "een bankhypotheek afsluiten (verkeerde bewerking)",
+         "nieuwe aandelen uitgeven of winst inhouden",
+         "een lening bij een andere bv sluiten (eenheid vergeten)",
+         "leverancierskrediet gebruiken (andere stap)"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 2,
+        "u": "Eigen vermogen is van de eigenaren, vreemd vermogen van anderen en brengt rente en aflossing mee. De vermogensmarkt brengt vragers en aanbieders van vermogen bij elkaar, onder toezicht van AFM, DNB en ACM.",
+        "uo": [
+         "Koos je een bankhypotheek afsluiten (verkeerde bewerking)? Dan is dit vreemd vermogen met rente en aflossing. Dit past niet. Zo hoort het: dit is eigen vermogen.",
+         "Klopt: dit is eigen vermogen, dus het antwoord is nieuwe aandelen uitgeven of winst inhouden.",
+         "Koos je een lening bij een andere bv sluiten (eenheid vergeten)? Dan is dit vreemd vermogen met rente en aflossing. Dit past niet. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je leverancierskrediet gebruiken (andere stap)? Dan is dit kort vreemd vermogen. Dit past niet. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een bv wil geld ophalen zonder rente of aflossing. Welke keuze past?",
+        "ctx": "Een bv of nv heeft meer mogelijkheden. Zij kan nieuwe aandelen uitgeven (eigen vermogen), winst inhouden, een bankhypotheek of onderhandse lening aangaan of obligaties uitgeven (vreemd vermogen). Een nv kan aandelen en obligaties op de beurs aanbieden, een bv geeft haar aandelen niet vrij aan het publiek uit."
+       },
+       {
+        "v": "Een beursgenoteerde nv geeft obligaties uit. Wat wordt hiermee gefinancierd?",
+        "o": [
+         "aandelenkapitaal",
+         "reserves",
+         "alleen kort vreemd vermogen",
+         "lang vreemd vermogen"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 2,
+        "u": "Eigen vermogen is van de eigenaren, vreemd vermogen van anderen en brengt rente en aflossing mee. De vermogensmarkt brengt vragers en aanbieders van vermogen bij elkaar, onder toezicht van AFM, DNB en ACM.",
+        "uo": [
+         "Koos je aandelenkapitaal? Dan denk je aan aandelen. Een obligatie is geleend geld. Zo hoort het: een obligatie is een lening.",
+         "Koos je reserves? Dan denk je aan ingehouden winst. Een obligatie is geleend geld. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je alleen kort vreemd vermogen? Dan denk je aan krediet onder een jaar. Obligaties zijn lang. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: een obligatie is een lening, dus het antwoord is lang vreemd vermogen."
+        ],
+        "uh": "Een beursgenoteerde nv geeft obligaties uit. Wat wordt hiermee gefinancierd?",
+        "ctx": "Een bv of nv heeft meer mogelijkheden. Zij kan nieuwe aandelen uitgeven (eigen vermogen), winst inhouden, een bankhypotheek of onderhandse lening aangaan of obligaties uitgeven (vreemd vermogen). Een nv kan aandelen en obligaties op de beurs aanbieden, een bv geeft haar aandelen niet vrij aan het publiek uit."
+       },
+       {
+        "v": "Een spaarder koopt via de beurs aandelen van een nv. Welke markt is dat?",
+        "o": [
+         "de openbare vermogensmarkt",
+         "de onderhandse vermogensmarkt",
+         "de arbeidsmarkt",
+         "de afzetmarkt"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 3,
+        "u": "Eigen vermogen is van de eigenaren, vreemd vermogen van anderen en brengt rente en aflossing mee. De vermogensmarkt brengt vragers en aanbieders van vermogen bij elkaar, onder toezicht van AFM, DNB en ACM.",
+        "uo": [
+         "Klopt: de beurs, dus het antwoord is de openbare vermogensmarkt.",
+         "Koos je de onderhandse vermogensmarkt? Dan denk je aan rechtstreekse afspraken. De beurs is openbaar. Zo hoort het: de beurs.",
+         "Koos je de arbeidsmarkt? Dan denk je aan werk. Aandelen zijn vermogen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de afzetmarkt? Dan denk je aan producten. Aandelen zijn vermogen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een spaarder koopt via de beurs aandelen van een nv. Welke markt is dat?",
+        "ctx": "De vermogensmarkt is de markt waar vragers en aanbieders van vermogen elkaar vinden. Bij de openbare vermogensmarkt, de beurs, worden aandelen en obligaties publiek verhandeld. Bij de onderhandse vermogensmarkt maken partijen rechtstreeks afspraken, bijvoorbeeld tussen een bank en een onderneming of via crowdfunding. De vermogensmarkt maakt het voor bedrijven mogelijk geld te vinden en voor spaarders en beleggers om te rendement te halen."
+       },
+       {
+        "v": "Een bedrijf geeft misleidende informatie aan beleggers. Welke toezichthouder grijpt in?",
+        "o": [
+         "DNB",
+         "ACM",
+         "AFM",
+         "de ondernemingsraad"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 4,
+        "u": "Eigen vermogen is van de eigenaren, vreemd vermogen van anderen en brengt rente en aflossing mee. De vermogensmarkt brengt vragers en aanbieders van vermogen bij elkaar, onder toezicht van AFM, DNB en ACM.",
+        "uo": [
+         "Koos je DNB? Dan denk je aan de gezondheid van banken. Misleiding aan beleggers is AFM. Zo hoort het: gedrag en informatie.",
+         "Koos je ACM? Dan denk je aan concurrentie. Misleiding aan beleggers is AFM. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: gedrag en informatie, dus het antwoord is AFM.",
+         "Koos je de ondernemingsraad? Dan denk je aan het personeel. Misleiding aan beleggers is AFM. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een bedrijf geeft misleidende informatie aan beleggers. Welke toezichthouder grijpt in?",
+        "ctx": "De Autoriteit Financiële Markten (AFM) houdt toezicht op het gedrag van financiële partijen, zoals informatie aan beleggers en eerlijke handel. De Nederlandsche Bank (DNB) bewaakt de financiële gezondheid van banken en verzekeraars. De Autoriteit Consument & Markt (ACM) let op eerlijke concurrentie en op de bescherming van consumenten."
+       },
+       {
+        "v": "Een bank dreigt failliet te gaan en brengt spaargeld in gevaar. Welke toezichthouder is vooral betrokken?",
+        "o": [
+         "ACM",
+         "DNB",
+         "AFM",
+         "de Kamer van Koophandel"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 4,
+        "u": "Eigen vermogen is van de eigenaren, vreemd vermogen van anderen en brengt rente en aflossing mee. De vermogensmarkt brengt vragers en aanbieders van vermogen bij elkaar, onder toezicht van AFM, DNB en ACM.",
+        "uo": [
+         "Koos je ACM? Dan denk je aan concurrentie. Stabiliteit van banken is DNB. Zo hoort het: DNB bewaakt de financiële stabiliteit.",
+         "Klopt: DNB bewaakt de financiële stabiliteit, dus het antwoord is DNB.",
+         "Koos je AFM? Dan denk je aan beleggersinformatie. Stabiliteit van banken is DNB. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de Kamer van Koophandel? Dan denk je aan inschrijvingen. Stabiliteit van banken is DNB. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een bank dreigt failliet te gaan en brengt spaargeld in gevaar. Welke toezichthouder is vooral betrokken?",
+        "ctx": "De Autoriteit Financiële Markten (AFM) houdt toezicht op het gedrag van financiële partijen, zoals informatie aan beleggers en eerlijke handel. De Nederlandsche Bank (DNB) bewaakt de financiële gezondheid van banken en verzekeraars. De Autoriteit Consument & Markt (ACM) let op eerlijke concurrentie en op de bescherming van consumenten."
+       }
+      ],
+      "oe": [
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een startende bakkerij heeft 100 000 euro nodig. De eigenaar brengt zelf 30 000 euro in, de bank leent 50 000 euro en 20 000 euro wordt als lening via crowdfunding opgehaald. De bank wil weten hoeveel van de financiering uit vreemd vermogen bestaat.",
+        "v": "Bereken het aandeel vreemd vermogen in procenten.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Vreemd vermogen 50 000 + 20 000 = 70 000 (1p). 70 000 : 100 000 × 100 (1p). 70% (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "De bakkerij leent 50 000 euro bij de bank tegen 6% rente per jaar. De eigenaar wil weten wat dit per jaar kost en waarom de bank ook zekerheid van de eigenaar wil.",
+        "v": "Bereken de rente per jaar en noem een risico van vreemd vermogen.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "6% van 50 000 = 3 000 euro (1p). Rente en aflossing moeten betaald worden ook bij weinig winst (1p). De bank wil zekerheid vanwege het risico (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een nv wil 5 miljoen euro ophalen. De directie twijfelt tussen het uitgeven van nieuwe aandelen en het uitgeven van obligaties. Een aandeelhouder vraagt wat het verschil is voor de nv.",
+        "v": "Leg het verschil uit tussen aandelen en obligaties.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Aandelen zijn eigen vermogen zonder aflossing (1p). Obligaties zijn vreemd vermogen met rente en aflossing (1p). Aandelen geven de aandeelhouder zeggenschap en deel in de winst (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een ondernemer zoekt een lening. Hij kan naar de bank gaan of via een platform kleine bedragen ophalen bij veel mensen. De bank wil dat hij zelf ook geld inbrengt.",
+        "v": "Noem twee mogelijkheden voor een starter en een eis van de bank.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Lening bij een bank (1p). Crowdfunding (1p). De bank eist eigen inbreng of zekerheid (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een bedrijf geeft misleidende informatie aan beleggers en een bank komt in financiële problemen. Een leerling vraagt welke toezichthouders bij welke situatie horen.",
+        "v": "Noem de toezichthouder per situatie.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Misleiding aan beleggers: AFM (1p). Bank in problemen: DNB (1p). ACM let op concurrentie en consumentenbescherming (1p)."
+       }
+      ]
      }
     ]
    },

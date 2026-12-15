@@ -4239,6 +4239,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "E2",
+      "lo": "be.E.2",
+      "gs": 2,
+      "naam": "Financieringsmogelijkheden en de vermogensmarkt",
+      "beschrijving": "Je onderscheidt eigen en vreemd vermogen, kiest financieringsmogelijkheden voor een startende eenmanszaak of vof en voor een bv of nv, legt de werking van de vermogensmarkt uit en noemt de rol van AFM, DNB en ACM.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Eigen en vreemd vermogen",
+       "Financiering van een startende onderneming",
+       "Financiering van een bv of nv",
+       "De vermogensmarkt",
+       "Toezichthouders: AFM, DNB en ACM"
+      ],
+      "nSv": 25,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },
