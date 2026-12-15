@@ -4344,6 +4344,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "E7",
+      "lo": "be.E.7",
+      "gs": 2,
+      "naam": "Constante en variabele kosten, dekkingsbijdrage en break-even afzet en omzet",
+      "beschrijving": "Je onderscheidt constante en variabele kosten, berekent de dekkingsbijdrage per product, de break-even afzet en de break-even omzet, leest een break-evendiagram en rekent met de verkoopprijs inclusief en exclusief btw.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Constante en variabele kosten",
+       "Dekkingsbijdrage per product",
+       "Break-even afzet en omzet berekenen",
+       "Break-evendiagram lezen",
+       "Verkoopprijs en btw"
+      ],
+      "nSv": 25,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },

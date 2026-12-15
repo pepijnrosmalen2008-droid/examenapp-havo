@@ -1,0 +1,640 @@
+{
+ "id": "E7",
+ "lo": "be.E.7",
+ "gs": 2,
+ "naam": "Constante en variabele kosten, dekkingsbijdrage en break-even afzet en omzet",
+ "beschrijving": "Je onderscheidt constante en variabele kosten, berekent de dekkingsbijdrage per product, de break-even afzet en de break-even omzet, leest een break-evendiagram en rekent met de verkoopprijs inclusief en exclusief btw.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Constante en variabele kosten",
+  "Dekkingsbijdrage per product",
+  "Break-even afzet en omzet berekenen",
+  "Break-evendiagram lezen",
+  "Verkoopprijs en btw"
+ ],
+ "sam": "Constante kosten veranderen niet met de afzet, variabele kosten wel. De dekkingsbijdrage per product is de verkoopprijs excl. btw min de variabele kosten. De break-evenafzet is constante kosten gedeeld door de dekkingsbijdrage, de break-even omzet is break-evenafzet maal verkoopprijs. In het break-evendiagram snijden omzet en totale kosten elkaar in het break-evenpunt.",
+ "begrippen": [
+  {
+   "t": "Constante kosten",
+   "d": "Kosten die niet veranderen met de afzet."
+  },
+  {
+   "t": "Variabele kosten",
+   "d": "Kosten die veranderen met de afzet."
+  },
+  {
+   "t": "Proportioneel variabele kosten",
+   "d": "Variabele kosten die in verhouding met de afzet stijgen."
+  },
+  {
+   "t": "Totale kosten",
+   "d": "Constante plus variabele kosten."
+  },
+  {
+   "t": "Dekkingsbijdrage per product",
+   "d": "Verkoopprijs excl. btw min variabele kosten per product."
+  },
+  {
+   "t": "Break-evenafzet",
+   "d": "Afzet waarbij het resultaat nul is."
+  },
+  {
+   "t": "Break-even omzet",
+   "d": "De omzet bij de break-evenafzet."
+  },
+  {
+   "t": "Break-evenpunt",
+   "d": "Het snijpunt van omzet en totale kosten."
+  },
+  {
+   "t": "Omzet",
+   "d": "Afzet maal verkoopprijs excl. btw."
+  },
+  {
+   "t": "Btw",
+   "d": "Belasting over de omzet, vaak 21%."
+  },
+  {
+   "t": "Resultaat",
+   "d": "Omzet min totale kosten."
+  },
+  {
+   "t": "Afzet",
+   "d": "Het aantal verkochte producten."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Welke kosten zijn constant?",
+   "o": [
+    "inkoop van producten",
+    "huur van het pand",
+    "verpakking per product",
+    "provisie per verkocht product"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Break-evenafzet = constante kosten : dekkingsbijdrage per product. Break-even omzet = break-evenafzet × verkoopprijs (exclusief btw). Boven de break-evenafzet maak je winst, eronder verlies.",
+   "uo": [
+    "Koos je inkoop van producten? Dan denk je aan variabele kosten. De huur blijft gelijk. Zo hoort het: de huur is onafhankelijk van de afzet.",
+    "Klopt: de huur is onafhankelijk van de afzet, dus het antwoord is huur van het pand.",
+    "Koos je verpakking per product? Dan denk je aan variabele kosten. De huur blijft gelijk. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je provisie per verkocht product? Dan denk je aan variabele kosten. De huur blijft gelijk. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke kosten zijn constant?"
+  },
+  {
+   "v": "Welke kosten zijn proportioneel variabel?",
+   "o": [
+    "de afschrijving van de inventaris (verkeerde bewerking)",
+    "de huur van het pand (eenheid vergeten)",
+    "het vaste loon van de eigenaar (andere stap)",
+    "de inkoopkosten van de verkochte producten"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Break-evenafzet = constante kosten : dekkingsbijdrage per product. Break-even omzet = break-evenafzet × verkoopprijs (exclusief btw). Boven de break-evenafzet maak je winst, eronder verlies.",
+   "uo": [
+    "Koos je de afschrijving van de inventaris (verkeerde bewerking)? Dan denk je aan constante kosten. Afschrijving verandert niet met de afzet.",
+    "Koos je de huur van het pand (eenheid vergeten)? Dan denk je aan constante kosten. De huur verandert niet met de afzet. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het vaste loon van de eigenaar (andere stap)? Dan denk je aan constante kosten. Dat loon verandert niet met de afzet. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: ze groeien mee met de afzet, dus het antwoord is de inkoopkosten van de verkochte producten."
+   ],
+   "uh": "Welke kosten zijn proportioneel variabel?"
+  },
+  {
+   "v": "Welke formule geeft de dekkingsbijdrage per product?",
+   "o": [
+    "verkoopprijs excl. btw − variabele kosten per product",
+    "verkoopprijs − constante kosten (verkeerde bewerking)",
+    "verkoopprijs + variabele kosten (eenheid vergeten)",
+    "constante kosten : afzet (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Break-evenafzet = constante kosten : dekkingsbijdrage per product. Break-even omzet = break-evenafzet × verkoopprijs (exclusief btw). Boven de break-evenafzet maak je winst, eronder verlies.",
+   "uo": [
+    "Klopt: wat overblijft voor de constante kosten, dus het antwoord is verkoopprijs excl. btw − variabele kosten per product.",
+    "Koos je verkoopprijs − constante kosten (verkeerde bewerking)? Dan trek je de verkeerde kosten af. Trek de variabele kosten af. Zo hoort het: wat overblijft voor de constante kosten.",
+    "Koos je verkoopprijs + variabele kosten (eenheid vergeten)? Dan tel je op. Trek de variabele kosten af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je constante kosten : afzet (andere stap)? Dan deel je. Neem de prijs min de variabele kosten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke formule geeft de dekkingsbijdrage per product?"
+  },
+  {
+   "v": "Welke formule geeft de break-evenafzet?",
+   "o": [
+    "dekkingsbijdrage : constante kosten (verkeerde bewerking)",
+    "constante kosten × dekkingsbijdrage (eenheid vergeten)",
+    "constante kosten : dekkingsbijdrage per product",
+    "verkoopprijs : variabele kosten (andere stap)"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 2,
+   "u": "Break-evenafzet = constante kosten : dekkingsbijdrage per product. Break-even omzet = break-evenafzet × verkoopprijs (exclusief btw). Boven de break-evenafzet maak je winst, eronder verlies.",
+   "uo": [
+    "Koos je dekkingsbijdrage : constante kosten (verkeerde bewerking)? Dan draai je de breuk om. Deel constante kosten door de dekkingsbijdrage.",
+    "Koos je constante kosten × dekkingsbijdrage (eenheid vergeten)? Dan vermenigvuldig je. Deel constante kosten door de bijdrage. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: hoe vaak de bijdrage de constante kosten dekt.",
+    "Koos je verkoopprijs : variabele kosten (andere stap)? Dan deel je de prijs. Gebruik constante kosten en dekkingsbijdrage. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke formule geeft de break-evenafzet?"
+  },
+  {
+   "v": "Welke formule geeft de break-even omzet?",
+   "o": [
+    "break-evenafzet × variabele kosten",
+    "break-evenafzet × verkoopprijs",
+    "constante kosten × verkoopprijs",
+    "break-evenafzet : verkoopprijs"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 2,
+   "u": "Break-evenafzet = constante kosten : dekkingsbijdrage per product. Break-even omzet = break-evenafzet × verkoopprijs (exclusief btw). Boven de break-evenafzet maak je winst, eronder verlies.",
+   "uo": [
+    "Koos je break-evenafzet × variabele kosten? Dan neem je de kosten. Neem de verkoopprijs. Zo hoort het: de omzet bij de break-evenafzet.",
+    "Klopt: de omzet bij de break-evenafzet, dus het antwoord is break-evenafzet × verkoopprijs.",
+    "Koos je constante kosten × verkoopprijs? Dan vergeet je de deling. Neem de break-evenafzet. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je break-evenafzet : verkoopprijs? Dan deel je. Vermenigvuldig met de verkoopprijs. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke formule geeft de break-even omzet?"
+  },
+  {
+   "v": "Wat gebeurt er rechts van het break-evenpunt in het diagram?",
+   "o": [
+    "de omzet ligt onder de totale kosten (verkeerde bewerking)",
+    "de constante kosten zijn nul (eenheid vergeten)",
+    "er is geen omzet (andere stap)",
+    "de omzet ligt boven de totale kosten en er is winst"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 3,
+   "u": "Break-evenafzet = constante kosten : dekkingsbijdrage per product. Break-even omzet = break-evenafzet × verkoopprijs (exclusief btw). Boven de break-evenafzet maak je winst, eronder verlies.",
+   "uo": [
+    "Koos je de omzet ligt onder de totale kosten (verkeerde bewerking)? Dan denk je aan links van het punt. Rechts is winst. Zo hoort het: meer afzet dan nodig.",
+    "Koos je de constante kosten zijn nul (eenheid vergeten)? Dan denk je dat ze verdwijnen. Ze blijven gelijk. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je er is geen omzet (andere stap)? Dan denk je aan niets. Rechts is er juist winst. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: meer afzet dan nodig, dus het antwoord is de omzet ligt boven de totale kosten en er is winst."
+   ],
+   "uh": "Wat gebeurt er rechts van het break-evenpunt in het diagram?"
+  },
+  {
+   "v": "Met welk getal vermenigvuldig je een prijs excl. btw om de prijs incl. 21% btw te krijgen?",
+   "o": [
+    "1,21",
+    "0,21 (verkeerde bewerking)",
+    "1,12 (eenheid vergeten)",
+    "21 (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 4,
+   "u": "Break-evenafzet = constante kosten : dekkingsbijdrage per product. Break-even omzet = break-evenafzet × verkoopprijs (exclusief btw). Boven de break-evenafzet maak je winst, eronder verlies.",
+   "uo": [
+    "Klopt: 100% + 21% = 121%, dus het antwoord is 1,21. Dit is de juiste stap in de som.",
+    "Koos je 0,21 (verkeerde bewerking)? Dan krijg je alleen de btw. Gevraagd is de prijs inclusief btw. Zo hoort het: 100% + 21% = 121%.",
+    "Koos je 1,12 (eenheid vergeten)? Dan verwissel je de cijfers. Het is 1,21. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 21 (andere stap)? Dan neem je het percentage als getal. Gebruik 1,21. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Met welk getal vermenigvuldig je een prijs excl. btw om de prijs incl. 21% btw te krijgen?"
+  },
+  {
+   "v": "Waarom zijn afschrijvingskosten constant?",
+   "o": [
+    "omdat ze met de afzet meegroeien",
+    "omdat ze geld kosten",
+    "ze veranderen niet met de afzet",
+    "omdat ze btw bevatten"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Break-evenafzet = constante kosten : dekkingsbijdrage per product. Break-even omzet = break-evenafzet × verkoopprijs (exclusief btw). Boven de break-evenafzet maak je winst, eronder verlies.",
+   "uo": [
+    "Koos je omdat ze met de afzet meegroeien? Dan denk je aan variabele kosten. Afschrijving groeit niet mee. Zo hoort het: ze lopen door bij nulproductie.",
+    "Koos je omdat ze geld kosten? Dan denk je aan uitgaven. Het gaat om afhankelijkheid van afzet. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: ze lopen door bij nulproductie, dus het antwoord is ze veranderen niet met de afzet.",
+    "Koos je omdat ze btw bevatten? Dan denk je aan belasting. Het gaat om afhankelijkheid van afzet. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom zijn afschrijvingskosten constant?",
+   "ctx": "Constante kosten zijn kosten die niet veranderen met de afzet, zoals huur, afschrijving en vaste lonen. Variabele kosten veranderen mee met de afzet; bij proportioneel variabele kosten verdubbelen ze bij een verdubbeling van de afzet, zoals inkoopkosten en verpakking per product. De totale kosten zijn de som van constante en variabele kosten."
+  },
+  {
+   "v": "Variabele kosten per product zijn 20 euro. Hoeveel zijn ze bij 300 producten?",
+   "o": [
+    "320 euro",
+    "6 000 euro",
+    "600 euro",
+    "60 000 euro"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Break-evenafzet = constante kosten : dekkingsbijdrage per product. Break-even omzet = break-evenafzet × verkoopprijs (exclusief btw). Boven de break-evenafzet maak je winst, eronder verlies.",
+   "uo": [
+    "Koos je 320 euro? Dan tel je op. Vermenigvuldig. Zo hoort het: 20 × 300 = 6 000.",
+    "Klopt: 20 × 300 = 6 000, dus het antwoord is 6 000 euro.",
+    "Koos je 600 euro? Dan laat je een nul weg. 20 × 300 = 6 000. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 60 000 euro? Dan voeg je een nul toe. 20 × 300 = 6 000. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Variabele kosten per product zijn 20 euro. Hoeveel zijn ze bij 300 producten?",
+   "ctx": "Constante kosten zijn kosten die niet veranderen met de afzet, zoals huur, afschrijving en vaste lonen. Variabele kosten veranderen mee met de afzet; bij proportioneel variabele kosten verdubbelen ze bij een verdubbeling van de afzet, zoals inkoopkosten en verpakking per product. De totale kosten zijn de som van constante en variabele kosten."
+  },
+  {
+   "v": "Constante kosten 6 000 en variabele kosten 20 per product. Wat zijn de totale kosten bij 100 producten?",
+   "o": [
+    "2 000 euro",
+    "26 000 euro",
+    "6 020 euro",
+    "8 000 euro"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 0,
+   "u": "Break-evenafzet = constante kosten : dekkingsbijdrage per product. Break-even omzet = break-evenafzet × verkoopprijs (exclusief btw). Boven de break-evenafzet maak je winst, eronder verlies.",
+   "uo": [
+    "Koos je 2 000 euro? Dan neem je alleen de variabele kosten. Tel de constante kosten erbij. Zo hoort het: 6 000 + 20 × 100 = 8 000.",
+    "Koos je 26 000 euro? Dan vermenigvuldig je alles. Tel 6 000 bij 2 000 op. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 6 020 euro? Dan tel je 20 bij 6 000 op. Reken 20 × 100. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 6 000 + 20 × 100 = 8 000, dus het antwoord is 8 000 euro."
+   ],
+   "uh": "Constante kosten 6 000 en variabele kosten 20 per product. Wat zijn de totale kosten bij 100 producten?",
+   "ctx": "Constante kosten zijn kosten die niet veranderen met de afzet, zoals huur, afschrijving en vaste lonen. Variabele kosten veranderen mee met de afzet; bij proportioneel variabele kosten verdubbelen ze bij een verdubbeling van de afzet, zoals inkoopkosten en verpakking per product. De totale kosten zijn de som van constante en variabele kosten."
+  },
+  {
+   "v": "Bereken de dekkingsbijdrage (prijs 50 euro, variabele kosten 20 euro).",
+   "o": [
+    "30 euro",
+    "70 euro",
+    "2,5 euro",
+    "20 euro"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 1,
+   "u": "Break-evenafzet = constante kosten : dekkingsbijdrage per product. Break-even omzet = break-evenafzet × verkoopprijs (exclusief btw). Boven de break-evenafzet maak je winst, eronder verlies.",
+   "uo": [
+    "Klopt: 50 − 20 = 30, dus het antwoord is 30 euro. Dit is de juiste stap in de som.",
+    "Koos je 70 euro? Dan tel je op. Trek de variabele kosten af. Zo hoort het: 50 − 20 = 30.",
+    "Koos je 2,5 euro? Dan deel je. Trek de variabele kosten af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 20 euro? Dan neem je de variabele kosten. Trek ze af van de prijs. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bereken de dekkingsbijdrage (prijs 50 euro, variabele kosten 20 euro).",
+   "ctx": "De dekkingsbijdrage per product is de verkoopprijs (exclusief btw) min de variabele kosten per product. Zij dekt een deel van de constante kosten en is daarna winst. Bij een prijs van 50 euro en variabele kosten van 20 euro per behandeling is de dekkingsbijdrage 30 euro."
+  },
+  {
+   "v": "Bereken de break-evenafzet (constante kosten 6 000, dekkingsbijdrage 30).",
+   "o": [
+    "180 000 behandelingen",
+    "0,005 behandelingen",
+    "200 behandelingen",
+    "5 970 behandelingen"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Break-evenafzet = constante kosten : dekkingsbijdrage per product. Break-even omzet = break-evenafzet × verkoopprijs (exclusief btw). Boven de break-evenafzet maak je winst, eronder verlies.",
+   "uo": [
+    "Koos je 180 000 behandelingen? Dan vermenigvuldig je. Deel de constante kosten door de bijdrage. Zo hoort het: 6 000 : 30 = 200.",
+    "Koos je 0,005 behandelingen? Dan draai je de breuk om. Deel de constante kosten door de bijdrage. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 6 000 : 30 = 200, dus het antwoord is 200 behandelingen.",
+    "Koos je 5 970 behandelingen? Dan trek je af. Deel de constante kosten door de bijdrage. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bereken de break-evenafzet (constante kosten 6 000, dekkingsbijdrage 30).",
+   "ctx": "De break-evenafzet is de afzet waarbij de omzet precies gelijk is aan de totale kosten, dus het resultaat nul is: break-evenafzet = constante kosten : dekkingsbijdrage per product. De break-even omzet is de omzet bij die afzet: break-even omzet = break-evenafzet × verkoopprijs. Bij 6 000 euro constante kosten en een dekkingsbijdrage van 30 euro is de break-evenafzet 200 behandelingen en de break-even omzet 10 000 euro."
+  },
+  {
+   "v": "Bereken de break-even omzet (break-evenafzet 200, prijs 50 euro).",
+   "o": [
+    "250 euro (verkeerde bewerking)",
+    "10 000 euro",
+    "6 000 euro (eenheid vergeten)",
+    "4 000 euro (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Break-evenafzet = constante kosten : dekkingsbijdrage per product. Break-even omzet = break-evenafzet × verkoopprijs (exclusief btw). Boven de break-evenafzet maak je winst, eronder verlies.",
+   "uo": [
+    "Koos je 250 euro (verkeerde bewerking)? Dan tel je op. Vermenigvuldig. Zo hoort het: 200 × 50 = 10 000.",
+    "Klopt: 200 × 50 = 10 000, dus het antwoord is 10 000 euro.",
+    "Koos je 6 000 euro (eenheid vergeten)? Dan neem je de constante kosten. Vermenigvuldig afzet en prijs. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 4 000 euro (andere stap)? Dan neem je 200 × 20. Gebruik de verkoopprijs. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bereken de break-even omzet (break-evenafzet 200, prijs 50 euro).",
+   "ctx": "De break-evenafzet is de afzet waarbij de omzet precies gelijk is aan de totale kosten, dus het resultaat nul is: break-evenafzet = constante kosten : dekkingsbijdrage per product. De break-even omzet is de omzet bij die afzet: break-even omzet = break-evenafzet × verkoopprijs. Bij 6 000 euro constante kosten en een dekkingsbijdrage van 30 euro is de break-evenafzet 200 behandelingen en de break-even omzet 10 000 euro."
+  },
+  {
+   "v": "Waar begint de lijn van de totale kosten in een break-evendiagram?",
+   "o": [
+    "in de oorsprong (verkeerde bewerking)",
+    "bij de break-even omzet (eenheid vergeten)",
+    "bij nul kosten (andere stap)",
+    "bij de hoogte van de constante kosten"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Break-evenafzet = constante kosten : dekkingsbijdrage per product. Break-even omzet = break-evenafzet × verkoopprijs (exclusief btw). Boven de break-evenafzet maak je winst, eronder verlies.",
+   "uo": [
+    "Koos je in de oorsprong (verkeerde bewerking)? Dan denk je aan de omzetlijn. De kostenlijn begint bij de constante kosten. Zo hoort het: ook zonder afzet zijn er constante kosten.",
+    "Koos je bij de break-even omzet (eenheid vergeten)? Dan denk je aan het snijpunt. De kostenlijn begint bij de constante kosten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je bij nul kosten (andere stap)? Dan denk je dat er geen kosten zijn zonder afzet. Constante kosten lopen door. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: ook zonder afzet zijn er constante kosten. Dit is de juiste stap in de som."
+   ],
+   "uh": "Waar begint de lijn van de totale kosten in een break-evendiagram?",
+   "ctx": "In een break-evendiagram staan de afzet op de horizontale as en de bedragen op de verticale as. De lijn van de totale omzet begint in de oorsprong; de lijn van de totale kosten begint bij de constante kosten. Het snijpunt is het break-evenpunt. Rechts van het snijpunt ligt de omzet boven de kosten (winst), links eronder (verlies)."
+  },
+  {
+   "v": "Wat is de omzet per behandeling voor de salon (60,50 euro incl. 21% btw)?",
+   "o": [
+    "50 euro",
+    "60,50 euro",
+    "47,80 euro",
+    "12,71 euro"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "Break-evenafzet = constante kosten : dekkingsbijdrage per product. Break-even omzet = break-evenafzet × verkoopprijs (exclusief btw). Boven de break-evenafzet maak je winst, eronder verlies.",
+   "uo": [
+    "Klopt: 60,50 : 1,21 = 50, dus het antwoord is 50 euro.",
+    "Koos je 60,50 euro? Dan neem je de prijs incl. btw. De omzet is excl. btw. Zo hoort het: 60,50 : 1,21 = 50.",
+    "Koos je 47,80 euro? Dan trek je 21% af van 60,50. Deel door 1,21. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 12,71 euro? Dan neem je alleen de btw. De omzet is de prijs excl. btw. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat is de omzet per behandeling voor de salon (60,50 euro incl. 21% btw)?",
+   "ctx": "Een klant betaalt 60,50 euro voor een behandeling inclusief 21% btw. De salon draagt de btw af aan de Belastingdienst. De omzet van de salon is daarom de prijs exclusief btw."
+  },
+  {
+   "v": "Constante kosten 4 500 euro en 18 euro dekkingsbijdrage per brood. Hoeveel broden voor break-even?",
+   "o": [
+    "81 000 broden",
+    "4 482 broden",
+    "250 broden",
+    "0,004 broden"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Break-evenafzet = constante kosten : dekkingsbijdrage per product. Break-even omzet = break-evenafzet × verkoopprijs (exclusief btw). Boven de break-evenafzet maak je winst, eronder verlies.",
+   "uo": [
+    "Koos je 81 000 broden? Dan vermenigvuldig je. Deel de constante kosten door de bijdrage. Zo hoort het: 4 500 : 18 = 250.",
+    "Koos je 4 482 broden? Dan trek je de bijdrage af. Deel de constante kosten door de bijdrage. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 4 500 : 18 = 250, dus het antwoord is 250 broden.",
+    "Koos je 0,004 broden? Dan draai je de breuk om. Deel de constante kosten door de bijdrage. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Constante kosten 4 500 euro en 18 euro dekkingsbijdrage per brood. Hoeveel broden voor break-even?",
+   "ctx": "De break-evenafzet is de afzet waarbij de omzet precies gelijk is aan de totale kosten, dus het resultaat nul is: break-evenafzet = constante kosten : dekkingsbijdrage per product. De break-even omzet is de omzet bij die afzet: break-even omzet = break-evenafzet × verkoopprijs. Bij 6 000 euro constante kosten en een dekkingsbijdrage van 30 euro is de break-evenafzet 200 behandelingen en de break-even omzet 10 000 euro."
+  },
+  {
+   "v": "Bereken de dekkingsbijdrage per behandeling van de kapsalon.",
+   "o": [
+    "70 euro",
+    "30 euro",
+    "6 000 euro",
+    "20 euro"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 2,
+   "u": "Break-evenafzet = constante kosten : dekkingsbijdrage per product. Break-even omzet = break-evenafzet × verkoopprijs (exclusief btw). Boven de break-evenafzet maak je winst, eronder verlies.",
+   "uo": [
+    "Koos je 70 euro? Dan tel je op. Trek de variabele kosten af. Zo hoort het: 50 − 20.",
+    "Klopt: 50 − 20, dus het antwoord is 30 euro. Dit is de juiste stap in de som.",
+    "Koos je 6 000 euro? Dan neem je de constante kosten. Trek variabele kosten per product van de prijs af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 20 euro? Dan neem je de variabele kosten. Trek ze af van de prijs. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bereken de dekkingsbijdrage per behandeling van de kapsalon.",
+   "ctx": "Een kapsalon heeft constante kosten van 6 000 euro per maand (huur, afschrijving, vast loon). Een behandeling kost 50 euro exclusief btw en heeft 20 euro variabele kosten (producten en handdoeken). Per maand zijn er gemiddeld 260 behandelingen."
+  },
+  {
+   "v": "Bereken de break-evenafzet van de kapsalon per maand.",
+   "o": [
+    "120 behandelingen (verkeerde bewerking)",
+    "300 behandelingen (eenheid vergeten)",
+    "260 behandelingen (andere stap)",
+    "200 behandelingen"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Break-evenafzet = constante kosten : dekkingsbijdrage per product. Break-even omzet = break-evenafzet × verkoopprijs (exclusief btw). Boven de break-evenafzet maak je winst, eronder verlies.",
+   "uo": [
+    "Koos je 120 behandelingen (verkeerde bewerking)? Dan deel je door 50. Deel door de dekkingsbijdrage. Zo hoort het: 6 000 : 30.",
+    "Koos je 300 behandelingen (eenheid vergeten)? Dan deel je door 20. Deel door de dekkingsbijdrage. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 260 behandelingen (andere stap)? Dan neem je de werkelijke afzet. Bereken de break-evenafzet. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 6 000 : 30, dus het antwoord is 200 behandelingen."
+   ],
+   "uh": "Bereken de break-evenafzet van de kapsalon per maand.",
+   "ctx": "Een kapsalon heeft constante kosten van 6 000 euro per maand (huur, afschrijving, vast loon). Een behandeling kost 50 euro exclusief btw en heeft 20 euro variabele kosten (producten en handdoeken). Per maand zijn er gemiddeld 260 behandelingen."
+  },
+  {
+   "v": "Bereken het resultaat bij 260 behandelingen per maand.",
+   "o": [
+    "1 800 euro winst",
+    "7 800 euro winst",
+    "1 200 euro winst",
+    "1 800 euro verlies"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Break-evenafzet = constante kosten : dekkingsbijdrage per product. Break-even omzet = break-evenafzet × verkoopprijs (exclusief btw). Boven de break-evenafzet maak je winst, eronder verlies.",
+   "uo": [
+    "Klopt: 260 × 30 − 6 000 = 1 800, dus het antwoord is 1 800 euro winst.",
+    "Koos je 7 800 euro winst? Dan vergeet je de constante kosten. Trek 6 000 af. Zo hoort het: 260 × 30 − 6 000 = 1 800.",
+    "Koos je 1 200 euro winst? Dan reken je met 200. Gebruik 260 × 30. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 1 800 euro verlies? Dan denk je aan verlies. De omzet ligt boven de break-even. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bereken het resultaat bij 260 behandelingen per maand.",
+   "ctx": "Een kapsalon heeft constante kosten van 6 000 euro per maand (huur, afschrijving, vast loon). Een behandeling kost 50 euro exclusief btw en heeft 20 euro variabele kosten (producten en handdoeken). Per maand zijn er gemiddeld 260 behandelingen."
+  },
+  {
+   "v": "Bereken de break-even omzet van de kapsalon.",
+   "o": [
+    "13 000 euro (verkeerde bewerking)",
+    "6 000 euro (eenheid vergeten)",
+    "10 000 euro",
+    "4 000 euro (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Break-evenafzet = constante kosten : dekkingsbijdrage per product. Break-even omzet = break-evenafzet × verkoopprijs (exclusief btw). Boven de break-evenafzet maak je winst, eronder verlies.",
+   "uo": [
+    "Koos je 13 000 euro (verkeerde bewerking)? Dan neem je de omzet bij 260 behandelingen. Gebruik de break-evenafzet. Zo hoort het: 200 × 50.",
+    "Koos je 6 000 euro (eenheid vergeten)? Dan neem je de constante kosten. Vermenigvuldig afzet en prijs. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 200 × 50, dus het antwoord is 10 000 euro. Dit is de juiste stap in de som.",
+    "Koos je 4 000 euro (andere stap)? Dan neem je 200 × 20. Gebruik de verkoopprijs. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bereken de break-even omzet van de kapsalon.",
+   "ctx": "Een kapsalon heeft constante kosten van 6 000 euro per maand (huur, afschrijving, vast loon). Een behandeling kost 50 euro exclusief btw en heeft 20 euro variabele kosten (producten en handdoeken). Per maand zijn er gemiddeld 260 behandelingen."
+  },
+  {
+   "v": "Er zijn 150 behandelingen. Wat is het resultaat?",
+   "o": [
+    "1 500 euro winst (verkeerde bewerking)",
+    "−1 500 euro (verlies)",
+    "−6 000 euro (eenheid vergeten)",
+    "4 500 euro winst (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Break-evenafzet = constante kosten : dekkingsbijdrage per product. Break-even omzet = break-evenafzet × verkoopprijs (exclusief btw). Boven de break-evenafzet maak je winst, eronder verlies.",
+   "uo": [
+    "Koos je 1 500 euro winst (verkeerde bewerking)? Dan denk je aan winst. Onder de break-even is er verlies. Zo hoort het: 150 × 30 − 6 000 = −1 500.",
+    "Klopt: 150 × 30 − 6 000 = −1 500, dus het antwoord is −1 500 euro (verlies).",
+    "Koos je −6 000 euro (eenheid vergeten)? Dan neem je alleen de constante kosten. Tel de dekkingsbijdrage mee. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 4 500 euro winst (andere stap)? Dan neem je alleen 150 × 30. Trek de constante kosten af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Er zijn 150 behandelingen. Wat is het resultaat?",
+   "ctx": "Een kapsalon heeft constante kosten van 6 000 euro per maand (huur, afschrijving, vast loon). Een behandeling kost 50 euro exclusief btw en heeft 20 euro variabele kosten (producten en handdoeken). Per maand zijn er gemiddeld 260 behandelingen."
+  },
+  {
+   "v": "De variabele kosten stijgen naar 25 euro. Wat wordt de dekkingsbijdrage?",
+   "o": [
+    "30 euro (verkeerde bewerking)",
+    "75 euro (eenheid vergeten)",
+    "5 euro (andere stap)",
+    "25 euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Break-evenafzet = constante kosten : dekkingsbijdrage per product. Break-even omzet = break-evenafzet × verkoopprijs (exclusief btw). Boven de break-evenafzet maak je winst, eronder verlies.",
+   "uo": [
+    "Koos je 30 euro (verkeerde bewerking)? Dan neem je de oude bijdrage. Trek 25 af. Zo hoort het: 50 − 25.",
+    "Koos je 75 euro (eenheid vergeten)? Dan tel je op. Trek de kosten af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 5 euro (andere stap)? Dan neem je de stijging. Trek 25 van 50 af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 50 − 25, dus het antwoord is 25 euro. Dit is de juiste stap in de som."
+   ],
+   "uh": "De variabele kosten stijgen naar 25 euro. Wat wordt de dekkingsbijdrage?",
+   "ctx": "Een kapsalon heeft constante kosten van 6 000 euro per maand (huur, afschrijving, vast loon). Een behandeling kost 50 euro exclusief btw en heeft 20 euro variabele kosten (producten en handdoeken). Per maand zijn er gemiddeld 260 behandelingen."
+  },
+  {
+   "v": "Wat gebeurt er met de break-evenafzet als de variabele kosten stijgen naar 25 euro?",
+   "o": [
+    "ze stijgt naar 240 behandelingen",
+    "ze daalt (verkeerde bewerking)",
+    "ze blijft 200 (eenheid vergeten)",
+    "ze wordt 120 (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Break-evenafzet = constante kosten : dekkingsbijdrage per product. Break-even omzet = break-evenafzet × verkoopprijs (exclusief btw). Boven de break-evenafzet maak je winst, eronder verlies.",
+   "uo": [
+    "Klopt: 6 000 : 25 = 240, dus het antwoord is ze stijgt naar 240 behandelingen.",
+    "Koos je ze daalt (verkeerde bewerking)? Dan denk je aan een lagere bijdrage. Een lagere bijdrage geeft een hogere break-even. Zo hoort het: 6 000 : 25 = 240.",
+    "Koos je ze blijft 200 (eenheid vergeten)? Dan denk je dat de kosten niet tellen. De dekkingsbijdrage daalt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze wordt 120 (andere stap)? Dan deel je door 50. Gebruik de nieuwe bijdrage van 25. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat gebeurt er met de break-evenafzet als de variabele kosten stijgen naar 25 euro?",
+   "ctx": "Een kapsalon heeft constante kosten van 6 000 euro per maand (huur, afschrijving, vast loon). Een behandeling kost 50 euro exclusief btw en heeft 20 euro variabele kosten (producten en handdoeken). Per maand zijn er gemiddeld 260 behandelingen."
+  },
+  {
+   "v": "Een klant betaalt 121 euro incl. 21% btw. Hoeveel is de btw?",
+   "o": [
+    "25,41 euro",
+    "100 euro",
+    "21 euro",
+    "1,21 euro"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Break-evenafzet = constante kosten : dekkingsbijdrage per product. Break-even omzet = break-evenafzet × verkoopprijs (exclusief btw). Boven de break-evenafzet maak je winst, eronder verlies.",
+   "uo": [
+    "Koos je 25,41 euro? Dan neem je 21% van 121. De btw is 21% van de prijs excl. btw. Zo hoort het: 121 − 100.",
+    "Koos je 100 euro? Dan neem je de prijs excl. btw. Gevraagd is de btw. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 121 − 100, dus het antwoord is 21 euro. Dit is de juiste stap in de som.",
+    "Koos je 1,21 euro? Dan neem je de factor. De btw is een bedrag. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een klant betaalt 121 euro incl. 21% btw. Hoeveel is de btw?",
+   "ctx": "Een klant betaalt 60,50 euro voor een behandeling inclusief 21% btw. De salon draagt de btw af aan de Belastingdienst. De omzet van de salon is daarom de prijs exclusief btw."
+  },
+  {
+   "v": "De huur stijgt met 600 euro per maand. Wat gebeurt er met de break-evenafzet?",
+   "o": [
+    "ze daalt met 20 (verkeerde bewerking)",
+    "ze stijgt met 20 behandelingen",
+    "ze blijft gelijk (eenheid vergeten)",
+    "ze stijgt met 600 (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Break-evenafzet = constante kosten : dekkingsbijdrage per product. Break-even omzet = break-evenafzet × verkoopprijs (exclusief btw). Boven de break-evenafzet maak je winst, eronder verlies.",
+   "uo": [
+    "Koos je ze daalt met 20 (verkeerde bewerking)? Dan denk je aan lagere kosten. Meer constante kosten verhogen de break-even. Zo hoort het: 600 : 30 = 20.",
+    "Klopt: 600 : 30 = 20, dus het antwoord is ze stijgt met 20 behandelingen.",
+    "Koos je ze blijft gelijk (eenheid vergeten)? Dan denk je dat constante kosten niet tellen. Ze delen door 30. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze stijgt met 600 (andere stap)? Dan neem je het bedrag. Deel door 30. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "De huur stijgt met 600 euro per maand. Wat gebeurt er met de break-evenafzet?",
+   "ctx": "Een kapsalon heeft constante kosten van 6 000 euro per maand (huur, afschrijving, vast loon). Een behandeling kost 50 euro exclusief btw en heeft 20 euro variabele kosten (producten en handdoeken). Per maand zijn er gemiddeld 260 behandelingen."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een kapsalon heeft 6 000 euro constante kosten per maand. Een behandeling kost 50 euro exclusief btw en heeft 20 euro variabele kosten. De eigenaar wil weten hoeveel behandelingen nodig zijn om alle kosten te dekken.",
+   "v": "Bereken de dekkingsbijdrage en de break-evenafzet.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Dekkingsbijdrage 50 − 20 = 30 (1p). Break-evenafzet 6 000 : 30 (1p). 200 behandelingen (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Dezelfde kapsalon heeft een break-evenafzet van 200 behandelingen. De eigenaar wil de break-even omzet weten en het resultaat bij 260 behandelingen.",
+   "v": "Bereken de break-even omzet en het resultaat bij 260 behandelingen.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Break-even omzet 200 × 50 = 10 000 (1p). Resultaat 260 × 30 (1p) − 6 000 = 1 800 winst (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een klant betaalt 60,50 euro voor een behandeling inclusief 21% btw. De salon rekent met de prijs exclusief btw. Een medewerker vraagt hoeveel de salon werkelijk ontvangt en hoeveel de btw is.",
+   "v": "Bereken de prijs exclusief btw en het btw-bedrag.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Prijs excl. btw 60,50 : 1,21 (1p) = 50 euro (1p). Btw 60,50 − 50 = 10,50 euro (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "De variabele kosten stijgen van 20 naar 25 euro per behandeling. De prijs blijft 50 euro en de constante kosten blijven 6 000 euro. De eigenaar wil de gevolgen weten.",
+   "v": "Bereken de nieuwe dekkingsbijdrage en break-evenafzet.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Dekkingsbijdrage 50 − 25 = 25 (1p). Break-evenafzet 6 000 : 25 (1p). 240 behandelingen (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een diagram laat de omzetlijn en de lijn van de totale kosten zien. De kostenlijn begint bij 6 000 euro. Een leerling vraagt waarom de kostenlijn niet in de oorsprong begint en wat het snijpunt betekent.",
+   "v": "Leg beide uit.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Constante kosten lopen door zonder afzet (1p). Het snijpunt is het break-evenpunt (1p). Rechts ervan is er winst, links verlies (1p)."
+  }
+ ]
+}
