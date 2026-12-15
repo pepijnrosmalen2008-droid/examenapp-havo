@@ -1,0 +1,640 @@
+{
+ "id": "E8",
+ "lo": "be.E.8",
+ "gs": 2,
+ "naam": "Resultaat voor en na winstbelasting, btw en resultaatverdeling",
+ "beschrijving": "Je berekent het begrote en gerealiseerde resultaat voor en na winstbelasting, verklaart verschillen door prijs, hoeveelheid en kosten, berekent de te betalen btw en stelt de resultaatverdeling met dividend en reservering op.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Begroot en gerealiseerd resultaat",
+  "Winstbelasting en resultaat na belasting",
+  "Verschillen in resultaat verklaren",
+  "Resultaatverdeling: dividend en reservering",
+  "Btw: te betalen en te vorderen"
+ ],
+ "sam": "Het begrote resultaat wordt vooraf berekend, het gerealiseerde resultaat achteraf. Resultaat voor belasting is omzet min totale kosten; na vennootschapsbelasting (bv en nv) blijft het resultaat na belasting over. Dat wordt verdeeld in dividend en reservering, met dividendbelasting op het dividend. Een eenmanszaak of vof betaalt geen winstbelasting, de eigenaar betaalt inkomstenbelasting. De te betalen btw is ontvangen minus te vorderen btw.",
+ "begrippen": [
+  {
+   "t": "Begrote resultaat",
+   "d": "Het vooraf berekende resultaat."
+  },
+  {
+   "t": "Gerealiseerde resultaat",
+   "d": "Het achteraf berekende werkelijke resultaat."
+  },
+  {
+   "t": "Resultaat voor belasting",
+   "d": "Omzet min totale kosten."
+  },
+  {
+   "t": "Vennootschapsbelasting",
+   "d": "Winstbelasting voor bv en nv."
+  },
+  {
+   "t": "Inkomstenbelasting",
+   "d": "Belasting die de eigenaar van een eenmanszaak of vof betaalt."
+  },
+  {
+   "t": "Resultaat na belasting",
+   "d": "Resultaat voor belasting min winstbelasting."
+  },
+  {
+   "t": "Dividend",
+   "d": "Het uitgekeerde deel van de winst."
+  },
+  {
+   "t": "Dividendbelasting",
+   "d": "Belasting die op het dividend wordt ingehouden."
+  },
+  {
+   "t": "Winstreservering",
+   "d": "Het niet uitgekeerde deel van de winst."
+  },
+  {
+   "t": "Resultaatverdeling",
+   "d": "Verdeling van het resultaat in dividend en reservering."
+  },
+  {
+   "t": "Te betalen btw",
+   "d": "Ontvangen btw min te vorderen btw."
+  },
+  {
+   "t": "Te vorderen btw",
+   "d": "De btw die de onderneming bij inkoop betaalt en terugkrijgt."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Wanneer wordt het begrote resultaat berekend?",
+   "o": [
+    "achteraf, met werkelijke gegevens",
+    "vooraf, met verwachte gegevens",
+    "alleen aan het einde van het jaar",
+    "nooit, want het is onzeker"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Resultaat voor belasting minus winstbelasting is het resultaat na belasting. Dat wordt verdeeld in dividend en reservering. De btw die je afdraagt is geen kost en geen winst.",
+   "uo": [
+    "Koos je achteraf, met werkelijke gegevens? Dan denk je aan het gerealiseerde resultaat. Begroot is vooraf. Zo hoort het: begroten is vooruitkijken.",
+    "Klopt: begroten is vooruitkijken, dus het antwoord is vooraf, met verwachte gegevens.",
+    "Koos je alleen aan het einde van het jaar? Dan denk je aan de jaarrekening. Begroot is vooraf. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je nooit, want het is onzeker? Dan denk je dat een schatting niet kan. Een begroting is een berekening vooraf. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wanneer wordt het begrote resultaat berekend?"
+  },
+  {
+   "v": "Hoe bereken je het resultaat voor belasting?",
+   "o": [
+    "omzet plus totale kosten",
+    "omzet min btw",
+    "omzet min dividend",
+    "omzet min totale kosten"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Resultaat voor belasting minus winstbelasting is het resultaat na belasting. Dat wordt verdeeld in dividend en reservering. De btw die je afdraagt is geen kost en geen winst.",
+   "uo": [
+    "Koos je omzet plus totale kosten? Dan tel je op. Trek de kosten af. Zo hoort het: opbrengsten min kosten.",
+    "Koos je omzet min btw? Dan trek je de btw af. Trek de kosten af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omzet min dividend? Dan trek je het dividend af. Trek de kosten af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: opbrengsten min kosten, dus het antwoord is omzet min totale kosten."
+   ],
+   "uh": "Hoe bereken je het resultaat voor belasting?"
+  },
+  {
+   "v": "Welke winstbelasting betaalt een bv of nv?",
+   "o": [
+    "vennootschapsbelasting",
+    "inkomstenbelasting (verkeerde bewerking)",
+    "dividendbelasting (eenheid vergeten)",
+    "btw (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Resultaat voor belasting minus winstbelasting is het resultaat na belasting. Dat wordt verdeeld in dividend en reservering. De btw die je afdraagt is geen kost en geen winst.",
+   "uo": [
+    "Klopt: voor rechtspersonen, dus het antwoord is vennootschapsbelasting.",
+    "Koos je inkomstenbelasting (verkeerde bewerking)? Dan denk je aan natuurlijke personen. Een bv betaalt vennootschapsbelasting. Zo hoort het: voor rechtspersonen.",
+    "Koos je dividendbelasting (eenheid vergeten)? Dan denk je aan de uitkering. Een bv betaalt vennootschapsbelasting. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je btw (andere stap)? Dan denk je aan omzetbelasting. Een bv betaalt vennootschapsbelasting. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke winstbelasting betaalt een bv of nv?"
+  },
+  {
+   "v": "Wie betaalt inkomstenbelasting over de winst van een eenmanszaak?",
+   "o": [
+    "de onderneming (verkeerde bewerking)",
+    "de klanten (eenheid vergeten)",
+    "de eigenaar zelf",
+    "de leverancier (andere stap)"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 1,
+   "u": "Resultaat voor belasting minus winstbelasting is het resultaat na belasting. Dat wordt verdeeld in dividend en reservering. De btw die je afdraagt is geen kost en geen winst.",
+   "uo": [
+    "Koos je de onderneming (verkeerde bewerking)? Dan denk je aan een bv. Een eenmanszaak heeft geen eigen belasting. Zo hoort het: de eenmanszaak is geen rechtspersoon.",
+    "Koos je de klanten (eenheid vergeten)? Dan denk je aan de btw. De eigenaar betaalt inkomstenbelasting. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: de eenmanszaak is geen rechtspersoon, dus het antwoord is de eigenaar zelf.",
+    "Koos je de leverancier (andere stap)? Dan denk je aan inkoop. De eigenaar betaalt inkomstenbelasting. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wie betaalt inkomstenbelasting over de winst van een eenmanszaak?"
+  },
+  {
+   "v": "Wat gebeurt er met het deel van het resultaat na belasting dat niet wordt uitgekeerd?",
+   "o": [
+    "het gaat naar de Belastingdienst (verkeerde bewerking)",
+    "het wordt gereserveerd in de onderneming",
+    "het gaat naar de leveranciers (eenheid vergeten)",
+    "het verdwijnt (andere stap)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 3,
+   "u": "Resultaat voor belasting minus winstbelasting is het resultaat na belasting. Dat wordt verdeeld in dividend en reservering. De btw die je afdraagt is geen kost en geen winst.",
+   "uo": [
+    "Koos je het gaat naar de Belastingdienst (verkeerde bewerking)? Dan denk je aan belasting. Het resterende deel blijft in de onderneming. Zo hoort het: dit is winstreservering.",
+    "Klopt: dit is winstreservering, dus het antwoord is het wordt gereserveerd in de onderneming.",
+    "Koos je het gaat naar de leveranciers (eenheid vergeten)? Dan denk je aan betalen. Het resterende deel blijft in de onderneming. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het verdwijnt (andere stap)? Dan denk je dat het weg is. Het wordt gereserveerd. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat gebeurt er met het deel van het resultaat na belasting dat niet wordt uitgekeerd?"
+  },
+  {
+   "v": "Hoe heet het deel van de winst dat aan aandeelhouders wordt uitgekeerd?",
+   "o": [
+    "rente",
+    "aflossing",
+    "reserve",
+    "dividend"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 3,
+   "u": "Resultaat voor belasting minus winstbelasting is het resultaat na belasting. Dat wordt verdeeld in dividend en reservering. De btw die je afdraagt is geen kost en geen winst.",
+   "uo": [
+    "Koos je rente? Dan denk je aan een lening. Een aandeelhouder krijgt dividend. Zo hoort het: dividend is het winstaandeel.",
+    "Koos je aflossing? Dan denk je aan een lening. Een aandeelhouder krijgt dividend. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je reserve? Dan denk je aan ingehouden winst. Uitgekeerde winst is dividend. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: dividend is het winstaandeel, dus het antwoord is dividend."
+   ],
+   "uh": "Hoe heet het deel van de winst dat aan aandeelhouders wordt uitgekeerd?"
+  },
+  {
+   "v": "Hoe bereken je de te betalen btw aan de Belastingdienst?",
+   "o": [
+    "ontvangen btw min te vorderen btw",
+    "ontvangen btw plus te vorderen btw",
+    "omzet min inkoop",
+    "alleen de btw over de inkoop"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 4,
+   "u": "Resultaat voor belasting minus winstbelasting is het resultaat na belasting. Dat wordt verdeeld in dividend en reservering. De btw die je afdraagt is geen kost en geen winst.",
+   "uo": [
+    "Klopt: je verrekent btw op inkoop, dus het antwoord is ontvangen btw min te vorderen btw.",
+    "Koos je ontvangen btw plus te vorderen btw? Dan tel je op. Verreken de btw op inkoop. Zo hoort het: je verrekent btw op inkoop.",
+    "Koos je omzet min inkoop? Dan neem je het verschil van de bedragen. Reken met de btw. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je alleen de btw over de inkoop? Dan neem je een deel. Verreken met de ontvangen btw. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe bereken je de te betalen btw aan de Belastingdienst?"
+  },
+  {
+   "v": "Bereken het begrote resultaat (afzet 10 000, prijs 50, variabele kosten 20, constante kosten 220 000).",
+   "o": [
+    "300 000 euro",
+    "280 000 euro",
+    "80 000 euro",
+    "720 000 euro"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Resultaat voor belasting minus winstbelasting is het resultaat na belasting. Dat wordt verdeeld in dividend en reservering. De btw die je afdraagt is geen kost en geen winst.",
+   "uo": [
+    "Koos je 300 000 euro? Dan vergeet je de constante kosten. Trek 220 000 af. Zo hoort het: 500 000 − 200 000 − 220 000.",
+    "Koos je 280 000 euro? Dan trek je maar de variabele kosten af. Trek ook de constante kosten af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 500 000 − 200 000 − 220 000, dus het antwoord is 80 000 euro.",
+    "Koos je 720 000 euro? Dan tel je de kosten bij de omzet op. Trek de kosten af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bereken het begrote resultaat (afzet 10 000, prijs 50, variabele kosten 20, constante kosten 220 000).",
+   "ctx": "Het begrote resultaat wordt vooraf berekend met verwachte afzet, prijzen en kosten. Het gerealiseerde resultaat wordt achteraf berekend met de werkelijke afzet, prijzen en kosten. Het resultaat voor belasting is omzet min totale kosten. Bij een begrote afzet van 10 000 stuks, een prijs van 50 euro, variabele kosten van 20 euro per stuk en constante kosten van 220 000 euro is het begrote resultaat 500 000 − 200 000 − 220 000 = 80 000 euro."
+  },
+  {
+   "v": "Hoe groot is de omzet bij 10 000 stuks à 50 euro?",
+   "o": [
+    "50 000 euro",
+    "500 000 euro",
+    "10 050 euro",
+    "5 000 000 euro"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Resultaat voor belasting minus winstbelasting is het resultaat na belasting. Dat wordt verdeeld in dividend en reservering. De btw die je afdraagt is geen kost en geen winst.",
+   "uo": [
+    "Koos je 50 000 euro? Dan laat je een nul weg. 10 000 × 50 = 500 000. Zo hoort het: 10 000 × 50.",
+    "Klopt: 10 000 × 50, dus het antwoord is 500 000 euro.",
+    "Koos je 10 050 euro? Dan tel je op. Vermenigvuldig. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 5 000 000 euro? Dan voeg je een nul toe. 10 000 × 50 = 500 000. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe groot is de omzet bij 10 000 stuks à 50 euro?",
+   "ctx": "Het begrote resultaat wordt vooraf berekend met verwachte afzet, prijzen en kosten. Het gerealiseerde resultaat wordt achteraf berekend met de werkelijke afzet, prijzen en kosten. Het resultaat voor belasting is omzet min totale kosten. Bij een begrote afzet van 10 000 stuks, een prijs van 50 euro, variabele kosten van 20 euro per stuk en constante kosten van 220 000 euro is het begrote resultaat 500 000 − 200 000 − 220 000 = 80 000 euro."
+  },
+  {
+   "v": "Bereken de vennootschapsbelasting (25% van 80 000 euro).",
+   "o": [
+    "2 000 euro",
+    "60 000 euro",
+    "200 000 euro",
+    "20 000 euro"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Resultaat voor belasting minus winstbelasting is het resultaat na belasting. Dat wordt verdeeld in dividend en reservering. De btw die je afdraagt is geen kost en geen winst.",
+   "uo": [
+    "Koos je 2 000 euro? Dan laat je een nul weg. 25% van 80 000 is 20 000. Zo hoort het: 0,25 × 80 000.",
+    "Koos je 60 000 euro? Dan neem je het resultaat na belasting. Gevraagd is de belasting. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 200 000 euro? Dan neem je 250%. 25% van 80 000 is 20 000. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 0,25 × 80 000, dus het antwoord is 20 000 euro."
+   ],
+   "uh": "Bereken de vennootschapsbelasting (25% van 80 000 euro).",
+   "ctx": "Een bv of nv betaalt vennootschapsbelasting over het resultaat voor belasting; een eenmanszaak of vof betaalt geen winstbelasting als onderneming, de eigenaar(s) betalen inkomstenbelasting. Resultaat na belasting = resultaat voor belasting − winstbelasting. In dit voorbeeld is de vennootschapsbelasting 25% van het resultaat voor belasting."
+  },
+  {
+   "v": "Bereken het resultaat na belasting (80 000 − 20 000).",
+   "o": [
+    "60 000 euro",
+    "100 000 euro",
+    "20 000 euro",
+    "80 000 euro"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 1,
+   "u": "Resultaat voor belasting minus winstbelasting is het resultaat na belasting. Dat wordt verdeeld in dividend en reservering. De btw die je afdraagt is geen kost en geen winst.",
+   "uo": [
+    "Klopt: resultaat voor belasting min belasting, dus het antwoord is 60 000 euro.",
+    "Koos je 100 000 euro? Dan tel je op. Trek de belasting af. Zo hoort het: resultaat voor belasting min belasting.",
+    "Koos je 20 000 euro? Dan neem je de belasting. Trek die af van het resultaat. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 80 000 euro? Dan vergeet je de belasting. Trek die af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bereken het resultaat na belasting (80 000 − 20 000).",
+   "ctx": "Een bv of nv betaalt vennootschapsbelasting over het resultaat voor belasting; een eenmanszaak of vof betaalt geen winstbelasting als onderneming, de eigenaar(s) betalen inkomstenbelasting. Resultaat na belasting = resultaat voor belasting − winstbelasting. In dit voorbeeld is de vennootschapsbelasting 25% van het resultaat voor belasting."
+  },
+  {
+   "v": "Bereken het gerealiseerde resultaat (afzet 9 000, prijs 50, variabel 21, constant 220 000).",
+   "o": [
+    "80 000 euro",
+    "230 000 euro",
+    "41 000 euro",
+    "−39 000 euro"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Resultaat voor belasting minus winstbelasting is het resultaat na belasting. Dat wordt verdeeld in dividend en reservering. De btw die je afdraagt is geen kost en geen winst.",
+   "uo": [
+    "Koos je 80 000 euro? Dan neem je het begrote resultaat. Gebruik de werkelijke cijfers. Zo hoort het: 450 000 − 189 000 − 220 000.",
+    "Koos je 230 000 euro? Dan vergeet je de constante kosten. Trek 220 000 af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 450 000 − 189 000 − 220 000, dus het antwoord is 41 000 euro.",
+    "Koos je −39 000 euro? Dan neem je het verschil. Bereken het resultaat zelf. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bereken het gerealiseerde resultaat (afzet 9 000, prijs 50, variabel 21, constant 220 000).",
+   "ctx": "Het gerealiseerde resultaat kan afwijken van het begrote resultaat. Bij een afzet van 9 000 stuks, een prijs van 50 euro, variabele kosten van 21 euro per stuk en constante kosten van 220 000 euro is het gerealiseerde resultaat 450 000 − 189 000 − 220 000 = 41 000 euro. Het verschil is −39 000 euro: −30 000 door de lagere afzet (1 000 × 30 dekkingsbijdrage) en −9 000 door de hogere variabele kosten (9 000 × 1 euro)."
+  },
+  {
+   "v": "Welk deel van het resultaatverschil komt door de lagere afzet (1 000 stuks × 30 dekkingsbijdrage)?",
+   "o": [
+    "−9 000 euro (verkeerde bewerking)",
+    "−30 000 euro",
+    "−39 000 euro (eenheid vergeten)",
+    "+30 000 euro (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Resultaat voor belasting minus winstbelasting is het resultaat na belasting. Dat wordt verdeeld in dividend en reservering. De btw die je afdraagt is geen kost en geen winst.",
+   "uo": [
+    "Koos je −9 000 euro (verkeerde bewerking)? Dan neem je het kostenverschil. De afzet geeft 30 000. Zo hoort het: 1 000 × 30 = 30 000 lager.",
+    "Klopt: 1 000 × 30 = 30 000 lager, dus het antwoord is −30 000 euro.",
+    "Koos je −39 000 euro (eenheid vergeten)? Dan neem je het totaal. Gevraagd is alleen de afzet. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je +30 000 euro (andere stap)? Dan denk je aan een stijging. De afzet daalt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk deel van het resultaatverschil komt door de lagere afzet (1 000 stuks × 30 dekkingsbijdrage)?",
+   "ctx": "Het gerealiseerde resultaat kan afwijken van het begrote resultaat. Bij een afzet van 9 000 stuks, een prijs van 50 euro, variabele kosten van 21 euro per stuk en constante kosten van 220 000 euro is het gerealiseerde resultaat 450 000 − 189 000 − 220 000 = 41 000 euro. Het verschil is −39 000 euro: −30 000 door de lagere afzet (1 000 × 30 dekkingsbijdrage) en −9 000 door de hogere variabele kosten (9 000 × 1 euro)."
+  },
+  {
+   "v": "Een bv keert 40 000 euro dividend uit uit 60 000 na belasting. Hoeveel wordt gereserveerd?",
+   "o": [
+    "40 000 euro",
+    "100 000 euro",
+    "60 000 euro",
+    "20 000 euro"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Resultaat voor belasting minus winstbelasting is het resultaat na belasting. Dat wordt verdeeld in dividend en reservering. De btw die je afdraagt is geen kost en geen winst.",
+   "uo": [
+    "Koos je 40 000 euro? Dan neem je het dividend. Trek af van 60 000. Zo hoort het: 60 000 − 40 000.",
+    "Koos je 100 000 euro? Dan tel je op. Trek het dividend af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 60 000 euro? Dan neem je het totaal. Trek het dividend af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 60 000 − 40 000, dus het antwoord is 20 000 euro."
+   ],
+   "uh": "Een bv keert 40 000 euro dividend uit uit 60 000 na belasting. Hoeveel wordt gereserveerd?",
+   "ctx": "Het resultaat na belasting kan worden verdeeld: een deel wordt als dividend uitgekeerd aan de aandeelhouders en een deel wordt gereserveerd (ingehouden) in de onderneming. Over het dividend wordt dividendbelasting ingehouden; in dit voorbeeld 15%. De aandeelhouder ontvangt dus het dividend min dividendbelasting."
+  },
+  {
+   "v": "Dividendbelasting 15% over 40 000 euro. Hoeveel is dat?",
+   "o": [
+    "6 000 euro",
+    "600 euro",
+    "34 000 euro",
+    "60 000 euro"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 3,
+   "u": "Resultaat voor belasting minus winstbelasting is het resultaat na belasting. Dat wordt verdeeld in dividend en reservering. De btw die je afdraagt is geen kost en geen winst.",
+   "uo": [
+    "Klopt: 0,15 × 40 000, dus het antwoord is 6 000 euro.",
+    "Koos je 600 euro? Dan laat je een nul weg. 15% van 40 000 is 6 000. Zo hoort het: 0,15 × 40 000.",
+    "Koos je 34 000 euro? Dan neem je het netto dividend. Gevraagd is de belasting. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 60 000 euro? Dan neem je het resultaat. 15% van 40 000. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Dividendbelasting 15% over 40 000 euro. Hoeveel is dat?",
+   "ctx": "Het resultaat na belasting kan worden verdeeld: een deel wordt als dividend uitgekeerd aan de aandeelhouders en een deel wordt gereserveerd (ingehouden) in de onderneming. Over het dividend wordt dividendbelasting ingehouden; in dit voorbeeld 15%. De aandeelhouder ontvangt dus het dividend min dividendbelasting."
+  },
+  {
+   "v": "Waarom is de afgedragen btw geen kost voor de onderneming?",
+   "o": [
+    "omdat de klant het betaalt en de onderneming het houdt",
+    "omdat de btw nul is",
+    "de onderneming draagt het af voor de Belastingdienst",
+    "omdat de onderneming het terugkrijgt van de klant"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Resultaat voor belasting minus winstbelasting is het resultaat na belasting. Dat wordt verdeeld in dividend en reservering. De btw die je afdraagt is geen kost en geen winst.",
+   "uo": [
+    "Koos je omdat de klant het betaalt en de onderneming het houdt? Dan denk je dat het winst is. De onderneming draagt het af.",
+    "Koos je omdat de btw nul is? Dan denk je aan nultarief. De btw is 21%. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: btw is doorgeschoven, dus het antwoord is de onderneming draagt het af voor de Belastingdienst.",
+    "Koos je omdat de onderneming het terugkrijgt van de klant? Dan denk je aan een bonus. Het gaat naar de Belastingdienst."
+   ],
+   "uh": "Waarom is de afgedragen btw geen kost voor de onderneming?",
+   "ctx": "Op de omzet rekent een onderneming btw aan de klant (te betalen btw) en over inkopen betaalt zij btw aan leveranciers (te vorderen btw). De te betalen btw aan de Belastingdienst is de ontvangen btw min de te vorderen btw. Bij een omzet van 500 000 euro excl. btw en inkopen van 200 000 euro excl. btw is dat 21% × 500 000 − 21% × 200 000 = 63 000 euro."
+  },
+  {
+   "v": "Waarom betaalt een eenmanszaak zelf geen vennootschapsbelasting?",
+   "o": [
+    "omdat een eenmanszaak geen winst mag maken (verkeerde bewerking)",
+    "de eenmanszaak is geen rechtspersoon: de eigenaar wordt belast",
+    "omdat de klanten de belasting betalen (eenheid vergeten)",
+    "omdat de belasting al in de prijs zit (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Resultaat voor belasting minus winstbelasting is het resultaat na belasting. Dat wordt verdeeld in dividend en reservering. De btw die je afdraagt is geen kost en geen winst.",
+   "uo": [
+    "Koos je omdat een eenmanszaak geen winst mag maken (verkeerde bewerking)? Dan denk je aan een verbod. Een eenmanszaak maakt gewoon winst. Zo hoort het: alleen rechtspersonen betalen vpb.",
+    "Klopt: alleen rechtspersonen betalen vpb, dus het antwoord is de eenmanszaak is geen rechtspersoon: de eigenaar wordt belast.",
+    "Koos je omdat de klanten de belasting betalen (eenheid vergeten)? Dan denk je aan btw. De eigenaar betaalt inkomstenbelasting. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de belasting al in de prijs zit (andere stap)? Dan denk je aan btw. Het gaat om winstbelasting. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom betaalt een eenmanszaak zelf geen vennootschapsbelasting?",
+   "ctx": "Een bv of nv betaalt vennootschapsbelasting over het resultaat voor belasting; een eenmanszaak of vof betaalt geen winstbelasting als onderneming, de eigenaar(s) betalen inkomstenbelasting. Resultaat na belasting = resultaat voor belasting − winstbelasting. In dit voorbeeld is de vennootschapsbelasting 25% van het resultaat voor belasting."
+  },
+  {
+   "v": "Bereken het resultaat na belasting van de bv (80 000 voor belasting, 25% belasting).",
+   "o": [
+    "20 000 euro",
+    "100 000 euro",
+    "55 000 euro",
+    "60 000 euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "Resultaat voor belasting minus winstbelasting is het resultaat na belasting. Dat wordt verdeeld in dividend en reservering. De btw die je afdraagt is geen kost en geen winst.",
+   "uo": [
+    "Koos je 20 000 euro? Dan neem je de belasting. Trek die af van het resultaat. Zo hoort het: 80 000 − 20 000.",
+    "Koos je 100 000 euro? Dan tel je op. Trek de belasting af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 55 000 euro? Dan trek je 25 000 af. Neem 25% van 80 000. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 80 000 − 20 000, dus het antwoord is 60 000 euro."
+   ],
+   "uh": "Bereken het resultaat na belasting van de bv (80 000 voor belasting, 25% belasting).",
+   "ctx": "Een bv verwacht een resultaat voor belasting van 80 000 euro en betaalt 25% vennootschapsbelasting. Van het resultaat na belasting keert zij 40 000 euro dividend uit en reserveert zij de rest."
+  },
+  {
+   "v": "Hoeveel dividendbelasting (15%) wordt ingehouden op het uitgekeerde dividend van 40 000 euro?",
+   "o": [
+    "6 000 euro",
+    "600 euro",
+    "9 000 euro",
+    "34 000 euro"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "Resultaat voor belasting minus winstbelasting is het resultaat na belasting. Dat wordt verdeeld in dividend en reservering. De btw die je afdraagt is geen kost en geen winst.",
+   "uo": [
+    "Klopt: 0,15 × 40 000, dus het antwoord is 6 000 euro.",
+    "Koos je 600 euro? Dan laat je een nul weg. 15% van 40 000 is 6 000. Zo hoort het: 0,15 × 40 000.",
+    "Koos je 9 000 euro? Dan neem je 15% van 60 000. Het dividend is 40 000. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 34 000 euro? Dan neem je het netto dividend. Gevraagd is de belasting. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel dividendbelasting (15%) wordt ingehouden op het uitgekeerde dividend van 40 000 euro?",
+   "ctx": "Een bv verwacht een resultaat voor belasting van 80 000 euro en betaalt 25% vennootschapsbelasting. Van het resultaat na belasting keert zij 40 000 euro dividend uit en reserveert zij de rest."
+  },
+  {
+   "v": "Hoeveel dividend houdt een aandeelhouder netto over (40 000 min 6 000 dividendbelasting)?",
+   "o": [
+    "46 000 euro (verkeerde bewerking)",
+    "40 000 euro (eenheid vergeten)",
+    "34 000 euro",
+    "6 000 euro (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Resultaat voor belasting minus winstbelasting is het resultaat na belasting. Dat wordt verdeeld in dividend en reservering. De btw die je afdraagt is geen kost en geen winst.",
+   "uo": [
+    "Koos je 46 000 euro (verkeerde bewerking)? Dan tel je op. Trek de belasting af. Zo hoort het: 40 000 − 6 000.",
+    "Koos je 40 000 euro (eenheid vergeten)? Dan vergeet je de belasting. Trek die af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 40 000 − 6 000, dus het antwoord is 34 000 euro.",
+    "Koos je 6 000 euro (andere stap)? Dan neem je de belasting. Trek die af van het dividend. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel dividend houdt een aandeelhouder netto over (40 000 min 6 000 dividendbelasting)?",
+   "ctx": "Een bv verwacht een resultaat voor belasting van 80 000 euro en betaalt 25% vennootschapsbelasting. Van het resultaat na belasting keert zij 40 000 euro dividend uit en reserveert zij de rest."
+  },
+  {
+   "v": "Hoeveel euro wordt gereserveerd van het resultaat na belasting (60 000)?",
+   "o": [
+    "40 000 euro",
+    "20 000 euro",
+    "100 000 euro",
+    "60 000 euro"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Resultaat voor belasting minus winstbelasting is het resultaat na belasting. Dat wordt verdeeld in dividend en reservering. De btw die je afdraagt is geen kost en geen winst.",
+   "uo": [
+    "Koos je 40 000 euro? Dan neem je het dividend. Trek het af van 60 000. Zo hoort het: 60 000 − 40 000.",
+    "Klopt: 60 000 − 40 000, dus het antwoord is 20 000 euro.",
+    "Koos je 100 000 euro? Dan tel je op. Trek het dividend af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 60 000 euro? Dan neem je het totaal. Trek het dividend af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel euro wordt gereserveerd van het resultaat na belasting (60 000)?",
+   "ctx": "Een bv verwacht een resultaat voor belasting van 80 000 euro en betaalt 25% vennootschapsbelasting. Van het resultaat na belasting keert zij 40 000 euro dividend uit en reserveert zij de rest."
+  },
+  {
+   "v": "Welke oorzaak heeft het kostenverschil van −9 000 euro in het gerealiseerde resultaat?",
+   "o": [
+    "de afzet daalde met 1 000 stuks (verkeerde bewerking)",
+    "de prijs daalde (eenheid vergeten)",
+    "de constante kosten stegen (andere stap)",
+    "de variabele kosten stegen met 1 euro per stuk bij 9 000 stuks"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Resultaat voor belasting minus winstbelasting is het resultaat na belasting. Dat wordt verdeeld in dividend en reservering. De btw die je afdraagt is geen kost en geen winst.",
+   "uo": [
+    "Koos je de afzet daalde met 1 000 stuks (verkeerde bewerking)? Dan denk je aan het afzetverschil. Dat is −30 000. Zo hoort het: 9 000 × 1.",
+    "Koos je de prijs daalde (eenheid vergeten)? Dan neem je een prijsverlaging. De prijs bleef 50. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de constante kosten stegen (andere stap)? Dan denk je aan constante kosten. Die bleven 220 000. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 9 000 × 1, dus het antwoord is de variabele kosten stegen met 1 euro per stuk bij 9 000 stuks."
+   ],
+   "uh": "Welke oorzaak heeft het kostenverschil van −9 000 euro in het gerealiseerde resultaat?",
+   "ctx": "Het gerealiseerde resultaat kan afwijken van het begrote resultaat. Bij een afzet van 9 000 stuks, een prijs van 50 euro, variabele kosten van 21 euro per stuk en constante kosten van 220 000 euro is het gerealiseerde resultaat 450 000 − 189 000 − 220 000 = 41 000 euro. Het verschil is −39 000 euro: −30 000 door de lagere afzet (1 000 × 30 dekkingsbijdrage) en −9 000 door de hogere variabele kosten (9 000 × 1 euro)."
+  },
+  {
+   "v": "Bereken de te betalen btw (ontvangen btw 105 000, te vorderen btw 42 000).",
+   "o": [
+    "63 000 euro",
+    "147 000 euro",
+    "42 000 euro",
+    "105 000 euro"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Resultaat voor belasting minus winstbelasting is het resultaat na belasting. Dat wordt verdeeld in dividend en reservering. De btw die je afdraagt is geen kost en geen winst.",
+   "uo": [
+    "Klopt: 105 000 − 42 000, dus het antwoord is 63 000 euro.",
+    "Koos je 147 000 euro? Dan tel je op. Trek de te vorderen btw af. Zo hoort het: 105 000 − 42 000.",
+    "Koos je 42 000 euro? Dan neem je alleen de te vorderen btw. Trek die af van de ontvangen btw. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 105 000 euro? Dan vergeet je de verrekening. Trek de te vorderen btw af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bereken de te betalen btw (ontvangen btw 105 000, te vorderen btw 42 000).",
+   "ctx": "Op de omzet rekent een onderneming btw aan de klant (te betalen btw) en over inkopen betaalt zij btw aan leveranciers (te vorderen btw). De te betalen btw aan de Belastingdienst is de ontvangen btw min de te vorderen btw. Bij een omzet van 500 000 euro excl. btw en inkopen van 200 000 euro excl. btw is dat 21% × 500 000 − 21% × 200 000 = 63 000 euro."
+  },
+  {
+   "v": "Hoeveel btw ontvangt de onderneming over een omzet van 500 000 euro excl. btw (21%)?",
+   "o": [
+    "10 500 euro (verkeerde bewerking)",
+    "42 000 euro (eenheid vergeten)",
+    "105 000 euro",
+    "605 000 euro (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Resultaat voor belasting minus winstbelasting is het resultaat na belasting. Dat wordt verdeeld in dividend en reservering. De btw die je afdraagt is geen kost en geen winst.",
+   "uo": [
+    "Koos je 10 500 euro (verkeerde bewerking)? Dan laat je een nul weg. 21% van 500 000 is 105 000. Zo hoort het: 0,21 × 500 000.",
+    "Koos je 42 000 euro (eenheid vergeten)? Dan neem je de btw over de inkoop. Gebruik de omzet. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 0,21 × 500 000, dus het antwoord is 105 000 euro.",
+    "Koos je 605 000 euro (andere stap)? Dan neem je de omzet inclusief btw. Gevraagd is de btw. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel btw ontvangt de onderneming over een omzet van 500 000 euro excl. btw (21%)?",
+   "ctx": "Op de omzet rekent een onderneming btw aan de klant (te betalen btw) en over inkopen betaalt zij btw aan leveranciers (te vorderen btw). De te betalen btw aan de Belastingdienst is de ontvangen btw min de te vorderen btw. Bij een omzet van 500 000 euro excl. btw en inkopen van 200 000 euro excl. btw is dat 21% × 500 000 − 21% × 200 000 = 63 000 euro."
+  },
+  {
+   "v": "Een eenmanszaak maakt 80 000 euro resultaat. Welke winstbelasting betaalt de zaak zelf?",
+   "o": [
+    "25% vennootschapsbelasting (verkeerde bewerking)",
+    "geen vennootschapsbelasting; de eigenaar betaalt inkomstenbelasting",
+    "15% dividendbelasting (eenheid vergeten)",
+    "geen enkele belasting (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "Resultaat voor belasting minus winstbelasting is het resultaat na belasting. Dat wordt verdeeld in dividend en reservering. De btw die je afdraagt is geen kost en geen winst.",
+   "uo": [
+    "Koos je 25% vennootschapsbelasting (verkeerde bewerking)? Dan denk je aan een bv. Een eenmanszaak heeft geen eigen vpb. Zo hoort het: geen rechtspersoon.",
+    "Klopt: geen rechtspersoon, dus het antwoord is geen vennootschapsbelasting; de eigenaar betaalt inkomstenbelasting.",
+    "Koos je 15% dividendbelasting (eenheid vergeten)? Dan denk je aan aandeelhouders. Een eenmanszaak heeft geen dividend. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je geen enkele belasting (andere stap)? Dan denk je dat er nergens belasting is. De eigenaar betaalt inkomstenbelasting. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een eenmanszaak maakt 80 000 euro resultaat. Welke winstbelasting betaalt de zaak zelf?",
+   "ctx": "Een bv of nv betaalt vennootschapsbelasting over het resultaat voor belasting; een eenmanszaak of vof betaalt geen winstbelasting als onderneming, de eigenaar(s) betalen inkomstenbelasting. Resultaat na belasting = resultaat voor belasting − winstbelasting. In dit voorbeeld is de vennootschapsbelasting 25% van het resultaat voor belasting."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een bv verwacht 10 000 stuks af te zetten voor 50 euro per stuk. De variabele kosten zijn 20 euro per stuk en de constante kosten 220 000 euro. De vennootschapsbelasting is 25%.",
+   "v": "Bereken het begrote resultaat voor en na belasting.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Omzet 500 000, kosten 200 000 + 220 000 (1p). Resultaat voor belasting 80 000 (1p). Belasting 20 000, na belasting 60 000 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Achteraf blijkt de afzet 9 000 stuks, de prijs 50 euro, de variabele kosten 21 euro per stuk en de constante kosten 220 000 euro. De directie wil weten waarom het resultaat lager is dan begroot.",
+   "v": "Bereken het gerealiseerde resultaat en verklaar het verschil.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "450 000 − 189 000 − 220 000 = 41 000 (1p). Verschil −39 000 (1p). Afzet −30 000 en variabele kosten −9 000 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een bv heeft een resultaat na belasting van 60 000 euro. De aandeelhouders willen 40 000 euro dividend uitgekeerd zien en de rest in de onderneming houden. De dividendbelasting is 15%.",
+   "v": "Stel de resultaatverdeling op en bereken het netto dividend.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Dividend 40 000, reservering 20 000 (1p). Dividendbelasting 6 000 (1p). Netto dividend 34 000 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een onderneming verkoopt voor 500 000 euro excl. btw en koopt in voor 200 000 euro excl. btw. Het btw-tarief is 21%. De directeur denkt dat de ontvangen btw winst voor het bedrijf is.",
+   "v": "Bereken de te betalen btw en leg uit waarom het geen winst is.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Ontvangen btw 105 000 (1p). Te vorderen 42 000, te betalen 63 000 (1p). De onderneming draagt het af aan de Belastingdienst (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een eenmanszaak maakt 80 000 euro winst en een bv maakt dezelfde winst. De eigenaar van de eenmanszaak vraagt welke belasting wie betaalt.",
+   "v": "Leg het verschil in winstbelasting uit.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Eenmanszaak: de eigenaar betaalt inkomstenbelasting (1p). Bv: vennootschapsbelasting (1p). Bij de bv volgt daarna dividend met dividendbelasting (1p)."
+  }
+ ]
+}

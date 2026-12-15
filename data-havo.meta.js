@@ -4365,6 +4365,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "E8",
+      "lo": "be.E.8",
+      "gs": 2,
+      "naam": "Resultaat voor en na winstbelasting, btw en resultaatverdeling",
+      "beschrijving": "Je berekent het begrote en gerealiseerde resultaat voor en na winstbelasting, verklaart verschillen door prijs, hoeveelheid en kosten, berekent de te betalen btw en stelt de resultaatverdeling met dividend en reservering op.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Begroot en gerealiseerd resultaat",
+       "Winstbelasting en resultaat na belasting",
+       "Verschillen in resultaat verklaren",
+       "Resultaatverdeling: dividend en reservering",
+       "Btw: te betalen en te vorderen"
+      ],
+      "nSv": 25,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },
