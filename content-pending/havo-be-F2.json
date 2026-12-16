@@ -1,0 +1,640 @@
+{
+ "id": "F2",
+ "lo": "be.F.2",
+ "gs": 2,
+ "naam": "De balans lezen: vaste en vlottende activa, eigen en vreemd vermogen en afschrijving",
+ "beschrijving": "Je legt uit wat de posten op de balans inhouden, deelt posten in bij vaste activa, vlottende activa, eigen vermogen, lang en kort vreemd vermogen, berekent balanstotalen en rekent met afschrijving en boekwaarde.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Activa: vast en vlottend",
+  "Passiva: eigen en vreemd vermogen",
+  "Eigen vermogen per rechtsvorm",
+  "Balanstotalen en evenwicht",
+  "Afschrijving en boekwaarde"
+ ],
+ "sam": "Links op de balans staan de activa: vaste activa en vlottende activa (voorraad, debiteuren, liquide middelen). Rechts staan de passiva: eigen vermogen, lang vreemd vermogen en kort vreemd vermogen (crediteuren). De totalen zijn gelijk. Afschrijving verdeelt de aanschafwaarde over de levensduur; de boekwaarde is aanschafwaarde min de totale afschrijving.",
+ "begrippen": [
+  {
+   "t": "Balans",
+   "d": "Overzicht van bezittingen en financiering op één moment."
+  },
+  {
+   "t": "Activa",
+   "d": "De bezittingen, links op de balans."
+  },
+  {
+   "t": "Passiva",
+   "d": "De financiering, rechts op de balans."
+  },
+  {
+   "t": "Vaste activa",
+   "d": "Bezittingen die langer dan een jaar worden gebruikt."
+  },
+  {
+   "t": "Vlottende activa",
+   "d": "Bezittingen die snel in geld om te zetten zijn."
+  },
+  {
+   "t": "Debiteuren",
+   "d": "Klanten die nog moeten betalen."
+  },
+  {
+   "t": "Crediteuren",
+   "d": "Leveranciers die nog betaald moeten worden."
+  },
+  {
+   "t": "Liquide middelen",
+   "d": "Kas en bank."
+  },
+  {
+   "t": "Eigen vermogen",
+   "d": "Het vermogen van de eigenaren."
+  },
+  {
+   "t": "Lang vreemd vermogen",
+   "d": "Schulden met een looptijd van meer dan een jaar."
+  },
+  {
+   "t": "Kort vreemd vermogen",
+   "d": "Schulden met een looptijd korter dan een jaar."
+  },
+  {
+   "t": "Boekwaarde",
+   "d": "Aanschafwaarde min de totale afschrijving."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Welke post hoort bij de vaste activa?",
+   "o": [
+    "de voorraad",
+    "een bedrijfspand",
+    "de debiteuren",
+    "de liquide middelen"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Links op de balans staan de bezittingen (activa), rechts de financiering (passiva). Beide kanten zijn even groot. Afschrijving verlaagt de boekwaarde van vaste activa, het is geen uitgave.",
+   "uo": [
+    "Koos je de voorraad? Dan denk je aan vlottende activa. Een pand is een vast actief. Zo hoort het: het wordt langer dan een jaar gebruikt.",
+    "Klopt: het wordt langer dan een jaar gebruikt, dus het antwoord is een bedrijfspand.",
+    "Koos je de debiteuren? Dan denk je aan vlottende activa. Een pand is een vast actief. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de liquide middelen? Dan denk je aan vlottende activa. Een pand is een vast actief. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke post hoort bij de vaste activa?"
+  },
+  {
+   "v": "Welke post hoort bij de vlottende activa?",
+   "o": [
+    "de hypothecaire lening",
+    "het aandelenkapitaal",
+    "de inventaris",
+    "debiteuren"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Links op de balans staan de bezittingen (activa), rechts de financiering (passiva). Beide kanten zijn even groot. Afschrijving verlaagt de boekwaarde van vaste activa, het is geen uitgave.",
+   "uo": [
+    "Koos je de hypothecaire lening? Dan denk je aan lang vreemd vermogen. Debiteuren zijn vlottende activa. Zo hoort het: klanten die nog moeten betalen.",
+    "Koos je het aandelenkapitaal? Dan denk je aan eigen vermogen. Debiteuren zijn vlottende activa. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de inventaris? Dan denk je aan vaste activa. Debiteuren zijn vlottende activa. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: klanten die nog moeten betalen, dus het antwoord is debiteuren."
+   ],
+   "uh": "Welke post hoort bij de vlottende activa?"
+  },
+  {
+   "v": "Welke post is lang vreemd vermogen?",
+   "o": [
+    "een hypothecaire lening",
+    "crediteuren",
+    "een rekening-courantkrediet",
+    "de reserves"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Links op de balans staan de bezittingen (activa), rechts de financiering (passiva). Beide kanten zijn even groot. Afschrijving verlaagt de boekwaarde van vaste activa, het is geen uitgave.",
+   "uo": [
+    "Klopt: looptijd langer dan een jaar, dus het antwoord is een hypothecaire lening.",
+    "Koos je crediteuren? Dan denk je aan kort vreemd vermogen. Een hypotheek is lang. Zo hoort het: looptijd langer dan een jaar.",
+    "Koos je een rekening-courantkrediet? Dan denk je aan kort vreemd vermogen. Een hypotheek is lang. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de reserves? Dan denk je aan eigen vermogen. Een hypotheek is lang vreemd vermogen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke post is lang vreemd vermogen?"
+  },
+  {
+   "v": "Welke post is kort vreemd vermogen?",
+   "o": [
+    "de obligatielening",
+    "de voorraad",
+    "crediteuren",
+    "het aandelenkapitaal"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 1,
+   "u": "Links op de balans staan de bezittingen (activa), rechts de financiering (passiva). Beide kanten zijn even groot. Afschrijving verlaagt de boekwaarde van vaste activa, het is geen uitgave.",
+   "uo": [
+    "Koos je de obligatielening? Dan denk je aan lang vreemd vermogen. Crediteuren zijn kort. Zo hoort het: leveranciers die nog betaald moeten worden.",
+    "Koos je de voorraad? Dan denk je aan een bezitting. Crediteuren zijn schulden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: leveranciers die nog betaald moeten worden. Dit is de juiste stap in de som.",
+    "Koos je het aandelenkapitaal? Dan denk je aan eigen vermogen. Crediteuren zijn schulden. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke post is kort vreemd vermogen?"
+  },
+  {
+   "v": "Waaruit bestaat het eigen vermogen van een bv?",
+   "o": [
+    "hypotheek, obligaties en crediteuren",
+    "aandelenkapitaal, reserves en resultaat",
+    "voorraad, debiteuren en liquide middelen",
+    "omzet, kosten en winst"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 2,
+   "u": "Links op de balans staan de bezittingen (activa), rechts de financiering (passiva). Beide kanten zijn even groot. Afschrijving verlaagt de boekwaarde van vaste activa, het is geen uitgave.",
+   "uo": [
+    "Koos je hypotheek, obligaties en crediteuren? Dan denk je aan vreemd vermogen. Het eigen vermogen is van de eigenaren.",
+    "Klopt: het geld van de aandeelhouders, dus het antwoord is aandelenkapitaal, reserves en resultaat.",
+    "Koos je voorraad, debiteuren en liquide middelen? Dan denk je aan activa. Het eigen vermogen is van de eigenaren. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omzet, kosten en winst? Dan denk je aan de winst- en verliesrekening. Het eigen vermogen staat op de balans. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waaruit bestaat het eigen vermogen van een bv?"
+  },
+  {
+   "v": "De activa zijn 320 000 euro. Hoe groot zijn dan de passiva?",
+   "o": [
+    "160 000 euro (verkeerde bewerking)",
+    "640 000 euro (eenheid vergeten)",
+    "0 euro (andere stap)",
+    "320 000 euro"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 3,
+   "u": "Links op de balans staan de bezittingen (activa), rechts de financiering (passiva). Beide kanten zijn even groot. Afschrijving verlaagt de boekwaarde van vaste activa, het is geen uitgave.",
+   "uo": [
+    "Koos je 160 000 euro (verkeerde bewerking)? Dan denk je dat passiva de helft zijn. Beide kanten zijn even groot. Zo hoort het: beide kanten zijn even groot.",
+    "Koos je 640 000 euro (eenheid vergeten)? Dan tel je activa en passiva samen. Beide kanten zijn even groot. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 0 euro (andere stap)? Dan denk je dat passiva alleen schulden zijn. Het eigen vermogen telt ook mee. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: beide kanten zijn even groot, dus het antwoord is 320 000 euro."
+   ],
+   "uh": "De activa zijn 320 000 euro. Hoe groot zijn dan de passiva?"
+  },
+  {
+   "v": "Een oven van 100 000 euro is 40 000 euro afgeschreven. Hoe heet de 60 000 euro?",
+   "o": [
+    "boekwaarde",
+    "restwaarde",
+    "omzet",
+    "aanschafwaarde"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 4,
+   "u": "Links op de balans staan de bezittingen (activa), rechts de financiering (passiva). Beide kanten zijn even groot. Afschrijving verlaagt de boekwaarde van vaste activa, het is geen uitgave.",
+   "uo": [
+    "Klopt: de waarde op de balans, dus het antwoord is boekwaarde.",
+    "Koos je restwaarde? Dan denk je aan de waarde aan het einde van de levensduur. Dit is de waarde nu. Zo hoort het: de waarde op de balans.",
+    "Koos je omzet? Dan denk je aan verkopen. Dit is de waarde op de balans. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je aanschafwaarde? Dan denk je aan het bedrag bij aankoop. Dit is wat er overblijft na afschrijving. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een oven van 100 000 euro is 40 000 euro afgeschreven. Hoe heet de 60 000 euro?"
+  },
+  {
+   "v": "Waar staat een bedrag dat een klant nog moet betalen?",
+   "o": [
+    "bij de crediteuren (verkeerde bewerking)",
+    "bij de vaste activa (eenheid vergeten)",
+    "bij de debiteuren onder de vlottende activa",
+    "bij het eigen vermogen (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Links op de balans staan de bezittingen (activa), rechts de financiering (passiva). Beide kanten zijn even groot. Afschrijving verlaagt de boekwaarde van vaste activa, het is geen uitgave.",
+   "uo": [
+    "Koos je bij de crediteuren (verkeerde bewerking)? Dan denk je aan schulden van jou. Een klant die nog moet betalen is een debiteur. Zo hoort het: de klant is een schuldenaar.",
+    "Koos je bij de vaste activa (eenheid vergeten)? Dan denk je aan een pand. Een klant die nog moet betalen is een debiteur. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: de klant is een schuldenaar, dus het antwoord is bij de debiteuren onder de vlottende activa.",
+    "Koos je bij het eigen vermogen (andere stap)? Dan denk je aan geld van de eigenaar. Een klant die nog moet betalen is een debiteur. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waar staat een bedrag dat een klant nog moet betalen?",
+   "ctx": "Links op de balans staan de activa. Vaste activa zijn bezittingen die langer dan een jaar worden gebruikt, zoals een pand en inventaris. Vlottende activa zijn bezittingen die snel in geld worden omgezet: voorraad, debiteuren (klanten die nog moeten betalen), te vorderen btw, vooruit betaalde bedragen en liquide middelen (kas en bank)."
+  },
+  {
+   "v": "Waarom zijn liquide middelen vlottende activa?",
+   "o": [
+    "ze zijn langer dan een jaar in gebruik",
+    "ze zijn direct beschikbaar als geld",
+    "ze zijn geleend geld",
+    "ze zijn van de eigenaar"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Links op de balans staan de bezittingen (activa), rechts de financiering (passiva). Beide kanten zijn even groot. Afschrijving verlaagt de boekwaarde van vaste activa, het is geen uitgave.",
+   "uo": [
+    "Koos je ze zijn langer dan een jaar in gebruik? Dan denk je aan vaste activa. Liquide middelen zijn direct beschikbaar.",
+    "Klopt: kas en bank, dus het antwoord is ze zijn direct beschikbaar als geld.",
+    "Koos je ze zijn geleend geld? Dan denk je aan vreemd vermogen. Liquide middelen zijn een bezitting. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze zijn van de eigenaar? Dan denk je aan eigen vermogen. Liquide middelen zijn een bezitting. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom zijn liquide middelen vlottende activa?",
+   "ctx": "Links op de balans staan de activa. Vaste activa zijn bezittingen die langer dan een jaar worden gebruikt, zoals een pand en inventaris. Vlottende activa zijn bezittingen die snel in geld worden omgezet: voorraad, debiteuren (klanten die nog moeten betalen), te vorderen btw, vooruit betaalde bedragen en liquide middelen (kas en bank)."
+  },
+  {
+   "v": "Een bank leent een bakkerij 80 000 euro voor 10 jaar. Waar staat dit?",
+   "o": [
+    "bij het kort vreemd vermogen (verkeerde bewerking)",
+    "bij het eigen vermogen (eenheid vergeten)",
+    "bij de vaste activa (andere stap)",
+    "bij het lang vreemd vermogen"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Links op de balans staan de bezittingen (activa), rechts de financiering (passiva). Beide kanten zijn even groot. Afschrijving verlaagt de boekwaarde van vaste activa, het is geen uitgave.",
+   "uo": [
+    "Koos je bij het kort vreemd vermogen (verkeerde bewerking)? Dan denk je aan een korte lening. Tien jaar is lang. Zo hoort het: looptijd langer dan een jaar.",
+    "Koos je bij het eigen vermogen (eenheid vergeten)? Dan denk je aan geld van de eigenaar. Een lening is vreemd vermogen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je bij de vaste activa (andere stap)? Dan denk je aan een bezitting. Een lening is een schuld. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: looptijd langer dan een jaar, dus het antwoord is bij het lang vreemd vermogen."
+   ],
+   "uh": "Een bank leent een bakkerij 80 000 euro voor 10 jaar. Waar staat dit?",
+   "ctx": "Rechts staan de passiva. Het eigen vermogen is van de eigenaren. Lang vreemd vermogen heeft een looptijd van meer dan een jaar, zoals een hypothecaire lening, onderhandse lening of obligatielening. Kort vreemd vermogen is korter dan een jaar: crediteuren (leveranciers die nog betaald moeten worden), rekening-courantkrediet, te betalen btw en nog te betalen bedragen."
+  },
+  {
+   "v": "Een leverancier wacht 30 dagen op betaling. Waar staat dat bij de bakkerij?",
+   "o": [
+    "bij de crediteuren onder het kort vreemd vermogen",
+    "bij de debiteuren (verkeerde bewerking)",
+    "bij het lang vreemd vermogen (eenheid vergeten)",
+    "bij de voorraad (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 1,
+   "u": "Links op de balans staan de bezittingen (activa), rechts de financiering (passiva). Beide kanten zijn even groot. Afschrijving verlaagt de boekwaarde van vaste activa, het is geen uitgave.",
+   "uo": [
+    "Klopt: je bent hem nog geld schuldig, dus het antwoord is bij de crediteuren onder het kort vreemd vermogen.",
+    "Koos je bij de debiteuren (verkeerde bewerking)? Dan denk je aan klanten. De bakkerij is hier de schuldenaar. Zo hoort het: je bent hem nog geld schuldig.",
+    "Koos je bij het lang vreemd vermogen (eenheid vergeten)? Dan denk je aan een lange lening. Dertig dagen is kort. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je bij de voorraad (andere stap)? Dan denk je aan een bezitting. Het is een schuld. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een leverancier wacht 30 dagen op betaling. Waar staat dat bij de bakkerij?",
+   "ctx": "Rechts staan de passiva. Het eigen vermogen is van de eigenaren. Lang vreemd vermogen heeft een looptijd van meer dan een jaar, zoals een hypothecaire lening, onderhandse lening of obligatielening. Kort vreemd vermogen is korter dan een jaar: crediteuren (leveranciers die nog betaald moeten worden), rekening-courantkrediet, te betalen btw en nog te betalen bedragen."
+  },
+  {
+   "v": "Een bv maakt een resultaat van 32 000 euro. Wat gebeurt er met het eigen vermogen?",
+   "o": [
+    "het daalt met 32 000 euro",
+    "het blijft gelijk",
+    "het stijgt met 32 000 euro",
+    "de lening stijgt met 32 000 euro"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Links op de balans staan de bezittingen (activa), rechts de financiering (passiva). Beide kanten zijn even groot. Afschrijving verlaagt de boekwaarde van vaste activa, het is geen uitgave.",
+   "uo": [
+    "Koos je het daalt met 32 000 euro? Dan denk je aan een verlies. Winst verhoogt het eigen vermogen. Zo hoort het: het resultaat komt erbij.",
+    "Koos je het blijft gelijk? Dan denk je dat resultaat er niet toe doet. Het komt in het eigen vermogen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: het resultaat komt erbij, dus het antwoord is het stijgt met 32 000 euro.",
+    "Koos je de lening stijgt met 32 000 euro? Dan denk je aan vreemd vermogen. Winst verhoogt het eigen vermogen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een bv maakt een resultaat van 32 000 euro. Wat gebeurt er met het eigen vermogen?",
+   "ctx": "Het eigen vermogen heet bij een eenmanszaak gewoon eigen vermogen, bij een vof vermogen van de firmanten en bij een bv of nv bestaat het uit aandelenkapitaal, reserves en het resultaat. Het resultaat van het jaar verhoogt het eigen vermogen, een verlies verlaagt het."
+  },
+  {
+   "v": "Hoe heet het eigen vermogen bij een vof?",
+   "o": [
+    "aandelenkapitaal (verkeerde bewerking)",
+    "vermogen van de firmanten",
+    "reserves (eenheid vergeten)",
+    "crediteuren (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Links op de balans staan de bezittingen (activa), rechts de financiering (passiva). Beide kanten zijn even groot. Afschrijving verlaagt de boekwaarde van vaste activa, het is geen uitgave.",
+   "uo": [
+    "Koos je aandelenkapitaal (verkeerde bewerking)? Dan denk je aan een bv. Bij een vof is het het vermogen van de firmanten. Zo hoort het: de vennoten.",
+    "Klopt: de vennoten, dus het antwoord is vermogen van de firmanten.",
+    "Koos je reserves (eenheid vergeten)? Dan denk je aan een bv. Bij een vof is het het vermogen van de firmanten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je crediteuren (andere stap)? Dan denk je aan schulden. Bij een vof is het het vermogen van de firmanten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe heet het eigen vermogen bij een vof?",
+   "ctx": "Het eigen vermogen heet bij een eenmanszaak gewoon eigen vermogen, bij een vof vermogen van de firmanten en bij een bv of nv bestaat het uit aandelenkapitaal, reserves en het resultaat. Het resultaat van het jaar verhoogt het eigen vermogen, een verlies verlaagt het."
+  },
+  {
+   "v": "Bereken het totaal aan vlottende activa (voorraad 60 000, debiteuren 40 000, liquide middelen 20 000).",
+   "o": [
+    "320 000 euro (verkeerde bewerking)",
+    "100 000 euro (eenheid vergeten)",
+    "200 000 euro (andere stap)",
+    "120 000 euro"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Links op de balans staan de bezittingen (activa), rechts de financiering (passiva). Beide kanten zijn even groot. Afschrijving verlaagt de boekwaarde van vaste activa, het is geen uitgave.",
+   "uo": [
+    "Koos je 320 000 euro (verkeerde bewerking)? Dan neem je het balanstotaal. Tel alleen de vlottende activa. Zo hoort het: 60 000 + 40 000 + 20 000.",
+    "Koos je 100 000 euro (eenheid vergeten)? Dan laat je de liquide middelen weg. Tel alle drie op. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 200 000 euro (andere stap)? Dan neem je de vaste activa. Tel de vlottende activa. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 60 000 + 40 000 + 20 000, dus het antwoord is 120 000 euro."
+   ],
+   "uh": "Bereken het totaal aan vlottende activa (voorraad 60 000, debiteuren 40 000, liquide middelen 20 000).",
+   "ctx": "Bakkerij De Korenaar heeft op 31 december: vaste activa 200 000 euro; voorraad 60 000; debiteuren 40 000; liquide middelen 20 000. Aan de passiefzijde: eigen vermogen 160 000; hypothecaire lening 80 000; crediteuren 50 000; rekening-courantkrediet 30 000. De activa zijn 320 000 euro en de passiva ook 320 000 euro."
+  },
+  {
+   "v": "Bereken het kort vreemd vermogen (crediteuren 50 000, rekening-courant 30 000).",
+   "o": [
+    "80 000 euro",
+    "50 000 euro",
+    "160 000 euro",
+    "130 000 euro"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 3,
+   "u": "Links op de balans staan de bezittingen (activa), rechts de financiering (passiva). Beide kanten zijn even groot. Afschrijving verlaagt de boekwaarde van vaste activa, het is geen uitgave.",
+   "uo": [
+    "Klopt: 50 000 + 30 000, dus het antwoord is 80 000 euro.",
+    "Koos je 50 000 euro? Dan laat je het rekening-courantkrediet weg. Tel beide op. Zo hoort het: 50 000 + 30 000.",
+    "Koos je 160 000 euro? Dan neem je het eigen vermogen. Tel alleen de korte schulden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 130 000 euro? Dan tel je de hypotheek erbij. Die is lang. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bereken het kort vreemd vermogen (crediteuren 50 000, rekening-courant 30 000).",
+   "ctx": "Bakkerij De Korenaar heeft op 31 december: vaste activa 200 000 euro; voorraad 60 000; debiteuren 40 000; liquide middelen 20 000. Aan de passiefzijde: eigen vermogen 160 000; hypothecaire lening 80 000; crediteuren 50 000; rekening-courantkrediet 30 000. De activa zijn 320 000 euro en de passiva ook 320 000 euro."
+  },
+  {
+   "v": "Bereken de jaarlijkse afschrijving (100 000 euro, 5 jaar, restwaarde 0).",
+   "o": [
+    "500 000 euro",
+    "5 000 euro",
+    "20 000 euro",
+    "95 000 euro"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Links op de balans staan de bezittingen (activa), rechts de financiering (passiva). Beide kanten zijn even groot. Afschrijving verlaagt de boekwaarde van vaste activa, het is geen uitgave.",
+   "uo": [
+    "Koos je 500 000 euro? Dan vermenigvuldig je. Deel door 5. Zo hoort het: 100 000 : 5.",
+    "Koos je 5 000 euro? Dan deel je door 20. Deel door 5. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 100 000 : 5, dus het antwoord is 20 000 euro.",
+    "Koos je 95 000 euro? Dan trek je 5 af. Deel door 5. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bereken de jaarlijkse afschrijving (100 000 euro, 5 jaar, restwaarde 0).",
+   "ctx": "Afschrijving verdeelt de aanschafwaarde van een vast actief over de levensduur. Bij een oven van 100 000 euro met een levensduur van 5 jaar en geen restwaarde is de lineaire afschrijving 20 000 euro per jaar. De boekwaarde is de aanschafwaarde min de totale afschrijving tot nu toe: na 2 jaar is dat 100 000 − 40 000 = 60 000 euro."
+  },
+  {
+   "v": "Een ondernemer start een eenmanszaak met 30 000 euro eigen geld. Waar staat dat op de balans?",
+   "o": [
+    "bij het lang vreemd vermogen",
+    "bij het eigen vermogen",
+    "bij de vaste activa",
+    "bij de debiteuren"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Links op de balans staan de bezittingen (activa), rechts de financiering (passiva). Beide kanten zijn even groot. Afschrijving verlaagt de boekwaarde van vaste activa, het is geen uitgave.",
+   "uo": [
+    "Koos je bij het lang vreemd vermogen? Dan denk je aan een lening. Eigen geld is eigen vermogen. Zo hoort het: het is geld van de eigenaar.",
+    "Klopt: het is geld van de eigenaar, dus het antwoord is bij het eigen vermogen.",
+    "Koos je bij de vaste activa? Dan denk je aan een bezitting. Eigen geld staat rechts als eigen vermogen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je bij de debiteuren? Dan denk je aan klanten die nog moeten betalen. Eigen geld is eigen vermogen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een ondernemer start een eenmanszaak met 30 000 euro eigen geld. Waar staat dat op de balans?",
+   "ctx": "Het eigen vermogen heet bij een eenmanszaak gewoon eigen vermogen, bij een vof vermogen van de firmanten en bij een bv of nv bestaat het uit aandelenkapitaal, reserves en het resultaat. Het resultaat van het jaar verhoogt het eigen vermogen, een verlies verlaagt het."
+  },
+  {
+   "v": "Bereken het balanstotaal aan de activa (vaste activa 200 000 en vlottende activa 120 000).",
+   "o": [
+    "80 000 euro (verkeerde bewerking)",
+    "120 000 euro (eenheid vergeten)",
+    "200 000 euro (andere stap)",
+    "320 000 euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "Links op de balans staan de bezittingen (activa), rechts de financiering (passiva). Beide kanten zijn even groot. Afschrijving verlaagt de boekwaarde van vaste activa, het is geen uitgave.",
+   "uo": [
+    "Koos je 80 000 euro (verkeerde bewerking)? Dan trek je af. Tel op. Zo hoort het: 200 000 + 120 000.",
+    "Koos je 120 000 euro (eenheid vergeten)? Dan neem je alleen de vlottende activa. Tel de vaste erbij. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 200 000 euro (andere stap)? Dan neem je alleen de vaste activa. Tel de vlottende erbij. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 200 000 + 120 000, dus het antwoord is 320 000 euro."
+   ],
+   "uh": "Bereken het balanstotaal aan de activa (vaste activa 200 000 en vlottende activa 120 000).",
+   "ctx": "Bakkerij De Korenaar heeft op 31 december: vaste activa 200 000 euro; voorraad 60 000; debiteuren 40 000; liquide middelen 20 000. Aan de passiefzijde: eigen vermogen 160 000; hypothecaire lening 80 000; crediteuren 50 000; rekening-courantkrediet 30 000. De activa zijn 320 000 euro en de passiva ook 320 000 euro."
+  },
+  {
+   "v": "Bereken het balanstotaal aan de passiva (EV 160 000, lang VV 80 000, kort VV 80 000).",
+   "o": [
+    "320 000 euro",
+    "240 000 euro (verkeerde bewerking)",
+    "160 000 euro (eenheid vergeten)",
+    "80 000 euro (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "Links op de balans staan de bezittingen (activa), rechts de financiering (passiva). Beide kanten zijn even groot. Afschrijving verlaagt de boekwaarde van vaste activa, het is geen uitgave.",
+   "uo": [
+    "Klopt: 160 000 + 80 000 + 80 000, dus het antwoord is 320 000 euro.",
+    "Koos je 240 000 euro (verkeerde bewerking)? Dan laat je het kort vreemd vermogen weg. Tel alle drie op. Zo hoort het: 160 000 + 80 000 + 80 000.",
+    "Koos je 160 000 euro (eenheid vergeten)? Dan neem je alleen het eigen vermogen. Tel alles op. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 80 000 euro (andere stap)? Dan neem je één post. Tel alle drie op. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bereken het balanstotaal aan de passiva (EV 160 000, lang VV 80 000, kort VV 80 000).",
+   "ctx": "Bakkerij De Korenaar heeft op 31 december: vaste activa 200 000 euro; voorraad 60 000; debiteuren 40 000; liquide middelen 20 000. Aan de passiefzijde: eigen vermogen 160 000; hypothecaire lening 80 000; crediteuren 50 000; rekening-courantkrediet 30 000. De activa zijn 320 000 euro en de passiva ook 320 000 euro."
+  },
+  {
+   "v": "Bereken de boekwaarde van de oven na 2 jaar (100 000 euro, afschrijving 20 000 per jaar).",
+   "o": [
+    "80 000 euro",
+    "40 000 euro",
+    "60 000 euro",
+    "120 000 euro"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Links op de balans staan de bezittingen (activa), rechts de financiering (passiva). Beide kanten zijn even groot. Afschrijving verlaagt de boekwaarde van vaste activa, het is geen uitgave.",
+   "uo": [
+    "Koos je 80 000 euro? Dan trek je maar één jaar af. Trek twee jaar af. Zo hoort het: 100 000 − 40 000.",
+    "Koos je 40 000 euro? Dan neem je de afschrijving. Trek die af van de aanschafwaarde. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 100 000 − 40 000, dus het antwoord is 60 000 euro.",
+    "Koos je 120 000 euro? Dan tel je de afschrijving erbij. Trek die af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bereken de boekwaarde van de oven na 2 jaar (100 000 euro, afschrijving 20 000 per jaar).",
+   "ctx": "Afschrijving verdeelt de aanschafwaarde van een vast actief over de levensduur. Bij een oven van 100 000 euro met een levensduur van 5 jaar en geen restwaarde is de lineaire afschrijving 20 000 euro per jaar. De boekwaarde is de aanschafwaarde min de totale afschrijving tot nu toe: na 2 jaar is dat 100 000 − 40 000 = 60 000 euro."
+  },
+  {
+   "v": "Wat is de boekwaarde van de oven na 5 jaar?",
+   "o": [
+    "100 000 euro",
+    "0 euro",
+    "20 000 euro",
+    "5 000 euro"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Links op de balans staan de bezittingen (activa), rechts de financiering (passiva). Beide kanten zijn even groot. Afschrijving verlaagt de boekwaarde van vaste activa, het is geen uitgave.",
+   "uo": [
+    "Koos je 100 000 euro? Dan neem je de aanschafwaarde. Trek alle afschrijving af. Zo hoort het: 100 000 − 5 × 20 000.",
+    "Klopt: 100 000 − 5 × 20 000, dus het antwoord is 0 euro.",
+    "Koos je 20 000 euro? Dan neem je de afschrijving van één jaar. Trek vijf jaar af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 5 000 euro? Dan deel je door 20. Trek vijf jaar af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat is de boekwaarde van de oven na 5 jaar?",
+   "ctx": "Afschrijving verdeelt de aanschafwaarde van een vast actief over de levensduur. Bij een oven van 100 000 euro met een levensduur van 5 jaar en geen restwaarde is de lineaire afschrijving 20 000 euro per jaar. De boekwaarde is de aanschafwaarde min de totale afschrijving tot nu toe: na 2 jaar is dat 100 000 − 40 000 = 60 000 euro."
+  },
+  {
+   "v": "De bakkerij lost 20 000 euro van de lening af uit haar bank. Welke posten veranderen?",
+   "o": [
+    "voorraad en crediteuren stijgen (verkeerde bewerking)",
+    "eigen vermogen en debiteuren dalen (eenheid vergeten)",
+    "vaste activa en eigen vermogen stijgen (andere stap)",
+    "liquide middelen en lang vreemd vermogen dalen"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 0,
+   "u": "Links op de balans staan de bezittingen (activa), rechts de financiering (passiva). Beide kanten zijn even groot. Afschrijving verlaagt de boekwaarde van vaste activa, het is geen uitgave.",
+   "uo": [
+    "Koos je voorraad en crediteuren stijgen (verkeerde bewerking)? Dan denk je aan inkoop. Aflossen raakt liquide middelen en lang VV. Zo hoort het: beide dalen met 20 000.",
+    "Koos je eigen vermogen en debiteuren dalen (eenheid vergeten)? Dan denk je aan een verlies. Aflossen raakt liquide middelen en lang VV. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je vaste activa en eigen vermogen stijgen (andere stap)? Dan denk je aan een investering. Aflossen raakt liquide middelen en lang VV.",
+    "Klopt: beide dalen met 20 000, dus het antwoord is liquide middelen en lang vreemd vermogen dalen."
+   ],
+   "uh": "De bakkerij lost 20 000 euro van de lening af uit haar bank. Welke posten veranderen?",
+   "ctx": "De bakkerij betaalt een lening van 20 000 euro af van haar bankrekening en koopt voor 10 000 euro bakgrondstoffen op rekening in. De boekhouder vraagt zich af hoe de balans verandert."
+  },
+  {
+   "v": "De bakkerij koopt voor 10 000 euro grondstoffen op rekening in. Welke posten veranderen?",
+   "o": [
+    "voorraad en crediteuren stijgen",
+    "liquide middelen en voorraad (verkeerde bewerking)",
+    "debiteuren en omzet (eenheid vergeten)",
+    "eigen vermogen en kosten (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 0,
+   "u": "Links op de balans staan de bezittingen (activa), rechts de financiering (passiva). Beide kanten zijn even groot. Afschrijving verlaagt de boekwaarde van vaste activa, het is geen uitgave.",
+   "uo": [
+    "Klopt: je krijgt goederen en een schuld, dus het antwoord is voorraad en crediteuren stijgen.",
+    "Koos je liquide middelen en voorraad (verkeerde bewerking)? Dan denk je aan contant betalen. Op rekening ontstaat een schuld. Zo hoort het: je krijgt goederen en een schuld.",
+    "Koos je debiteuren en omzet (eenheid vergeten)? Dan denk je aan verkoop. Dit is inkoop. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je eigen vermogen en kosten (andere stap)? Dan denk je aan de winst- en verliesrekening. Inkoop raakt voorraad en crediteuren. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "De bakkerij koopt voor 10 000 euro grondstoffen op rekening in. Welke posten veranderen?",
+   "ctx": "De bakkerij betaalt een lening van 20 000 euro af van haar bankrekening en koopt voor 10 000 euro bakgrondstoffen op rekening in. De boekhouder vraagt zich af hoe de balans verandert."
+  },
+  {
+   "v": "Aflossing van 20 000 en inkoop op rekening van 10 000: wat wordt het balanstotaal van 320 000?",
+   "o": [
+    "330 000 euro (verkeerde bewerking)",
+    "300 000 euro (eenheid vergeten)",
+    "310 000 euro",
+    "320 000 euro (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Links op de balans staan de bezittingen (activa), rechts de financiering (passiva). Beide kanten zijn even groot. Afschrijving verlaagt de boekwaarde van vaste activa, het is geen uitgave.",
+   "uo": [
+    "Koos je 330 000 euro (verkeerde bewerking)? Dan tel je beide bedragen erbij. De aflossing verlaagt de liquide middelen. Zo hoort het: 320 000 − 20 000 + 10 000.",
+    "Koos je 300 000 euro (eenheid vergeten)? Dan trek je beide bedragen af. De inkoop verhoogt de voorraad. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 320 000 − 20 000 + 10 000, dus het antwoord is 310 000 euro.",
+    "Koos je 320 000 euro (andere stap)? Dan denk je dat er niets verandert. De totalen veranderen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Aflossing van 20 000 en inkoop op rekening van 10 000: wat wordt het balanstotaal van 320 000?",
+   "ctx": "De bakkerij betaalt een lening van 20 000 euro af van haar bankrekening en koopt voor 10 000 euro bakgrondstoffen op rekening in. De boekhouder vraagt zich af hoe de balans verandert."
+  },
+  {
+   "v": "Het eigen vermogen is 160 000 euro. De bv lijdt 30 000 euro verlies. Hoe groot wordt het eigen vermogen?",
+   "o": [
+    "190 000 euro (verkeerde bewerking)",
+    "130 000 euro",
+    "30 000 euro (eenheid vergeten)",
+    "160 000 euro (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 2,
+   "u": "Links op de balans staan de bezittingen (activa), rechts de financiering (passiva). Beide kanten zijn even groot. Afschrijving verlaagt de boekwaarde van vaste activa, het is geen uitgave.",
+   "uo": [
+    "Koos je 190 000 euro (verkeerde bewerking)? Dan tel je het verlies erbij. Een verlies verlaagt het eigen vermogen. Zo hoort het: 160 000 − 30 000.",
+    "Klopt: 160 000 − 30 000, dus het antwoord is 130 000 euro.",
+    "Koos je 30 000 euro (eenheid vergeten)? Dan neem je het verlies. Trek het af van het eigen vermogen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 160 000 euro (andere stap)? Dan denk je dat verlies het eigen vermogen niet raakt. Het eigen vermogen daalt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Het eigen vermogen is 160 000 euro. De bv lijdt 30 000 euro verlies. Hoe groot wordt het eigen vermogen?",
+   "ctx": "Het eigen vermogen heet bij een eenmanszaak gewoon eigen vermogen, bij een vof vermogen van de firmanten en bij een bv of nv bestaat het uit aandelenkapitaal, reserves en het resultaat. Het resultaat van het jaar verhoogt het eigen vermogen, een verlies verlaagt het."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Bakkerij De Korenaar heeft op 31 december vaste activa van 200 000 euro, voorraad 60 000, debiteuren 40 000 en liquide middelen 20 000. Het eigen vermogen is 160 000, de hypotheek 80 000, de crediteuren 50 000 en het rekening-courantkrediet 30 000. De bank vraagt een balans.",
+   "v": "Bereken het totaal van de activa en van de passiva en het totaal aan vlottende activa.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Activa 200 000 + 120 000 = 320 000 (1p). Passiva 160 000 + 80 000 + 80 000 = 320 000 (1p). Vlottende activa 120 000 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een bakkerij koopt een oven van 100 000 euro met een levensduur van 5 jaar en geen restwaarde. De boekhouder rekent met lineaire afschrijving en wil weten wat de oven na een aantal jaren nog waard is op de balans.",
+   "v": "Bereken de afschrijving per jaar en de boekwaarde na 3 jaar.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "100 000 : 5 = 20 000 (1p). Totaal 3 × 20 000 = 60 000 (1p). Boekwaarde 100 000 − 60 000 = 40 000 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "De bakkerij lost 20 000 euro van haar hypotheek af uit de bankrekening. Een medewerker denkt dat de winst daardoor daalt.",
+   "v": "Leg uit wat er met de balans gebeurt en waarom de winst niet verandert.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Liquide middelen dalen met 20 000 (1p). Lang vreemd vermogen daalt met 20 000 (1p). Aflossen is geen kost, dus het resultaat verandert niet (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een bv heeft aandelenkapitaal van 100 000 euro, reserves van 20 000 euro en een resultaat van 40 000 euro dit jaar. De bank vraagt naar de grootte en samenstelling van het eigen vermogen.",
+   "v": "Bereken het eigen vermogen en noem de drie onderdelen.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Aandelenkapitaal, reserves en resultaat (1p). Optellen 100 000 + 20 000 + 40 000 (1p). 160 000 euro (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling zegt dat debiteuren en crediteuren hetzelfde zijn omdat het beide met klanten en leveranciers te maken heeft en beide op de balans staan. De docent wil het verschil laten zien.",
+   "v": "Leg het verschil uit en zeg waar elke post staat.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Debiteuren zijn klanten die nog moeten betalen en staan bij de vlottende activa (1p). Crediteuren zijn leveranciers die nog betaald moeten worden en staan bij het kort vreemd vermogen (1p). De ene is een vordering, de andere een schuld (1p)."
+  }
+ ]
+}

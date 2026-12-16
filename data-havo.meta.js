@@ -4427,6 +4427,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "F2",
+      "lo": "be.F.2",
+      "gs": 2,
+      "naam": "De balans lezen: vaste en vlottende activa, eigen en vreemd vermogen en afschrijving",
+      "beschrijving": "Je legt uit wat de posten op de balans inhouden, deelt posten in bij vaste activa, vlottende activa, eigen vermogen, lang en kort vreemd vermogen, berekent balanstotalen en rekent met afschrijving en boekwaarde.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Activa: vast en vlottend",
+       "Passiva: eigen en vreemd vermogen",
+       "Eigen vermogen per rechtsvorm",
+       "Balanstotalen en evenwicht",
+       "Afschrijving en boekwaarde"
+      ],
+      "nSv": 25,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    }
