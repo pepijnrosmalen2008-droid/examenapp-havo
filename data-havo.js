@@ -168627,6 +168627,648 @@ var VAKKEN = [
       "t": "Eigen vermogen",
       "d": "het ingebrachte kapitaal plus de reserves op de passiefzijde"
      }
+    ],
+    "leerdoelen": [
+     {
+      "id": "F1",
+      "lo": "be.F.1",
+      "gs": 2,
+      "naam": "Het jaarverslag, de jaarrekening, de accountantsverklaring en de stakeholders",
+      "beschrijving": "Je beschrijft waaruit een jaarverslag en een jaarrekening bestaan, legt de rol van de externe accountant en de accountantsverklaring uit en bepaalt welke informatie verschillende stakeholders uit de jaarrekening halen.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Jaarverslag en jaarrekening",
+       "Balans en winst- en verliesrekening",
+       "De accountantsverklaring",
+       "Stakeholders en hun informatiebehoefte",
+       "De jaarrekening gebruiken voor een besluit"
+      ],
+      "sam": "Het jaarverslag bevat het bestuursverslag, de jaarrekening en de accountantsverklaring. De jaarrekening van een MKB-bedrijf bestaat uit de balans (momentopname) en de winst- en verliesrekening (periode). De externe accountant controleert of de jaarrekening een getrouw beeld geeft. Stakeholders zoals banken, investeerders, leveranciers en werknemers halen elk andere informatie uit de jaarrekening.",
+      "begrippen": [
+       {
+        "t": "Jaarverslag",
+        "d": "Bestuursverslag, jaarrekening en accountantsverklaring samen."
+       },
+       {
+        "t": "Jaarrekening",
+        "d": "De balans en de winst- en verliesrekening met toelichting."
+       },
+       {
+        "t": "Bestuursverslag",
+        "d": "Het verhaal van de directie over het jaar."
+       },
+       {
+        "t": "Balans",
+        "d": "Overzicht van bezittingen en financiering op één moment."
+       },
+       {
+        "t": "Winst- en verliesrekening",
+        "d": "Overzicht van opbrengsten en kosten over een periode."
+       },
+       {
+        "t": "Accountantsverklaring",
+        "d": "Het oordeel van de externe accountant over de jaarrekening."
+       },
+       {
+        "t": "Externe accountant",
+        "d": "Onafhankelijke controleur van de jaarrekening."
+       },
+       {
+        "t": "Stakeholders",
+        "d": "Groepen met een belang bij de organisatie."
+       },
+       {
+        "t": "Getrouw beeld",
+        "d": "De jaarrekening geeft de werkelijke financiële situatie weer."
+       },
+       {
+        "t": "Controleplicht",
+        "d": "De verplichting de jaarrekening door een accountant te laten controleren."
+       },
+       {
+        "t": "Belanghebbenden",
+        "d": "Ander woord voor stakeholders."
+       },
+       {
+        "t": "Balansdatum",
+        "d": "De dag waarop de balans is opgemaakt."
+       }
+      ],
+      "sv": [
+       {
+        "v": "Welke drie onderdelen bevat een jaarverslag?",
+        "o": [
+         "balans, kasstroom en begroting (verkeerde bewerking)",
+         "bestuursverslag, jaarrekening en accountantsverklaring",
+         "omzet, kosten en winst (eenheid vergeten)",
+         "offerte, factuur en bon (andere stap)"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 0,
+        "u": "Het jaarverslag bevat het bestuursverslag, de jaarrekening en de accountantsverklaring. De jaarrekening bestaat uit de balans en de winst- en verliesrekening. Elke stakeholder kijkt naar andere cijfers.",
+        "uo": [
+         "Koos je balans, kasstroom en begroting (verkeerde bewerking)? Dan noem je onderdelen van een jaarrekening of begroting. Het jaarverslag heeft bestuursverslag, jaarrekening en accountantsverklaring.",
+         "Klopt: dit zijn de onderdelen van het jaarverslag. Dit is de juiste stap in de som.",
+         "Koos je omzet, kosten en winst (eenheid vergeten)? Dan noem je posten uit de winst- en verliesrekening. Het jaarverslag heeft bestuursverslag, jaarrekening en accountantsverklaring.",
+         "Koos je offerte, factuur en bon (andere stap)? Dan noem je documenten uit de verkoop. Het jaarverslag heeft bestuursverslag, jaarrekening en accountantsverklaring."
+        ],
+        "uh": "Welke drie onderdelen bevat een jaarverslag?"
+       },
+       {
+        "v": "Waaruit bestaat de jaarrekening van een eenvoudig MKB-bedrijf?",
+        "o": [
+         "alleen de balans (verkeerde bewerking)",
+         "het bestuursverslag en de begroting (eenheid vergeten)",
+         "de omzet en de reclamekosten (andere stap)",
+         "de balans en de winst- en verliesrekening"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 1,
+        "u": "Het jaarverslag bevat het bestuursverslag, de jaarrekening en de accountantsverklaring. De jaarrekening bestaat uit de balans en de winst- en verliesrekening. Elke stakeholder kijkt naar andere cijfers.",
+        "uo": [
+         "Koos je alleen de balans (verkeerde bewerking)? Dan vergeet je de winst- en verliesrekening. De jaarrekening heeft beide. Zo hoort het: dit zijn de twee overzichten.",
+         "Koos je het bestuursverslag en de begroting (eenheid vergeten)? Dan neem je een verslag en een plan. De jaarrekening heeft balans en winst- en verliesrekening.",
+         "Koos je de omzet en de reclamekosten (andere stap)? Dan neem je losse posten. De jaarrekening heeft balans en winst- en verliesrekening.",
+         "Klopt: dit zijn de twee overzichten, dus het antwoord is de balans en de winst- en verliesrekening."
+        ],
+        "uh": "Waaruit bestaat de jaarrekening van een eenvoudig MKB-bedrijf?"
+       },
+       {
+        "v": "Wat toont de balans?",
+        "o": [
+         "de bezittingen en de financiering op één moment",
+         "de opbrengsten en kosten over een jaar (verkeerde bewerking)",
+         "de verwachte ontvangsten volgend jaar (eenheid vergeten)",
+         "de personeelssterkte (andere stap)"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 1,
+        "u": "Het jaarverslag bevat het bestuursverslag, de jaarrekening en de accountantsverklaring. De jaarrekening bestaat uit de balans en de winst- en verliesrekening. Elke stakeholder kijkt naar andere cijfers.",
+        "uo": [
+         "Klopt: een momentopname, dus het antwoord is de bezittingen en de financiering op één moment.",
+         "Koos je de opbrengsten en kosten over een jaar (verkeerde bewerking)? Dan denk je aan de winst- en verliesrekening. De balans is een momentopname.",
+         "Koos je de verwachte ontvangsten volgend jaar (eenheid vergeten)? Dan denk je aan een begroting. De balans toont het verleden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de personeelssterkte (andere stap)? Dan denk je aan niet-financiële informatie. De balans toont bezittingen en financiering."
+        ],
+        "uh": "Wat toont de balans?"
+       },
+       {
+        "v": "Wie voert de controle uit op de jaarrekening?",
+        "o": [
+         "de directeur van het bedrijf",
+         "de Belastingdienst",
+         "de externe accountant",
+         "de ondernemingsraad"
+        ],
+        "c": 2,
+        "d": 1,
+        "s": 2,
+        "u": "Het jaarverslag bevat het bestuursverslag, de jaarrekening en de accountantsverklaring. De jaarrekening bestaat uit de balans en de winst- en verliesrekening. Elke stakeholder kijkt naar andere cijfers.",
+        "uo": [
+         "Koos je de directeur van het bedrijf? Dan denk je aan de opstellers. De controle doet een externe accountant. Zo hoort het: onafhankelijk van de organisatie.",
+         "Koos je de Belastingdienst? Dan denk je aan belasting. De controle doet een externe accountant. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: onafhankelijk van de organisatie, dus het antwoord is de externe accountant.",
+         "Koos je de ondernemingsraad? Dan denk je aan het personeel. De controle doet een externe accountant. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wie voert de controle uit op de jaarrekening?"
+       },
+       {
+        "v": "Wat zegt een goedkeurende accountantsverklaring?",
+        "o": [
+         "het bedrijf maakt veel winst (verkeerde bewerking)",
+         "de jaarrekening geeft een getrouw beeld",
+         "het bedrijf kan nooit failliet gaan (eenheid vergeten)",
+         "de directie heeft goed gepresteerd (andere stap)"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 2,
+        "u": "Het jaarverslag bevat het bestuursverslag, de jaarrekening en de accountantsverklaring. De jaarrekening bestaat uit de balans en de winst- en verliesrekening. Elke stakeholder kijkt naar andere cijfers.",
+        "uo": [
+         "Koos je het bedrijf maakt veel winst (verkeerde bewerking)? Dan denk je aan het resultaat. De verklaring gaat over betrouwbaarheid. Zo hoort het: de cijfers zijn betrouwbaar.",
+         "Klopt: de cijfers zijn betrouwbaar, dus het antwoord is de jaarrekening geeft een getrouw beeld.",
+         "Koos je het bedrijf kan nooit failliet gaan (eenheid vergeten)? Dan denk je aan zekerheid. De verklaring gaat over betrouwbaarheid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de directie heeft goed gepresteerd (andere stap)? Dan denk je aan een beoordeling van het beleid. De verklaring gaat over de cijfers."
+        ],
+        "uh": "Wat zegt een goedkeurende accountantsverklaring?"
+       },
+       {
+        "v": "Wat zijn stakeholders?",
+        "o": [
+         "alleen de aandeelhouders (verkeerde bewerking)",
+         "de medewerkers van de afdeling financiën (eenheid vergeten)",
+         "de concurrenten van het bedrijf (andere stap)",
+         "groepen met een belang bij de organisatie"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 3,
+        "u": "Het jaarverslag bevat het bestuursverslag, de jaarrekening en de accountantsverklaring. De jaarrekening bestaat uit de balans en de winst- en verliesrekening. Elke stakeholder kijkt naar andere cijfers.",
+        "uo": [
+         "Koos je alleen de aandeelhouders (verkeerde bewerking)? Dan neem je maar één groep. Stakeholders zijn alle belanghebbenden. Zo hoort het: belanghebbenden.",
+         "Koos je de medewerkers van de afdeling financiën (eenheid vergeten)? Dan neem je een interne afdeling. Stakeholders hebben een belang bij de organisatie.",
+         "Koos je de concurrenten van het bedrijf (andere stap)? Dan denk je aan de markt. Stakeholders hebben een belang bij de organisatie zelf.",
+         "Klopt: belanghebbenden, dus het antwoord is groepen met een belang bij de organisatie."
+        ],
+        "uh": "Wat zijn stakeholders?"
+       },
+       {
+        "v": "Welke stakeholder kijkt vooral naar de rentabiliteit?",
+        "o": [
+         "een investeerder",
+         "een leverancier",
+         "de Belastingdienst",
+         "een klant"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 3,
+        "u": "Het jaarverslag bevat het bestuursverslag, de jaarrekening en de accountantsverklaring. De jaarrekening bestaat uit de balans en de winst- en verliesrekening. Elke stakeholder kijkt naar andere cijfers.",
+        "uo": [
+         "Klopt: hij wil rendement, dus het antwoord is een investeerder.",
+         "Koos je een leverancier? Dan denk je aan betaling. Een investeerder let op rendement. Zo hoort het: hij wil rendement.",
+         "Koos je de Belastingdienst? Dan denk je aan belasting. Een investeerder let op rendement. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je een klant? Dan denk je aan het product. Een investeerder let op rendement. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke stakeholder kijkt vooral naar de rentabiliteit?"
+       },
+       {
+        "v": "Waarin staat het verhaal van de directie over het afgelopen jaar?",
+        "o": [
+         "in de balans",
+         "in de accountantsverklaring",
+         "in het bestuursverslag",
+         "in de winst- en verliesrekening"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 0,
+        "u": "Het jaarverslag bevat het bestuursverslag, de jaarrekening en de accountantsverklaring. De jaarrekening bestaat uit de balans en de winst- en verliesrekening. Elke stakeholder kijkt naar andere cijfers.",
+        "uo": [
+         "Koos je in de balans? Dan denk je aan cijfers. Het verhaal staat in het bestuursverslag. Zo hoort het: dit is het verhalende deel.",
+         "Koos je in de accountantsverklaring? Dan denk je aan de controle. Het verhaal staat in het bestuursverslag. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: dit is het verhalende deel, dus het antwoord is in het bestuursverslag.",
+         "Koos je in de winst- en verliesrekening? Dan denk je aan cijfers. Het verhaal staat in het bestuursverslag. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarin staat het verhaal van de directie over het afgelopen jaar?",
+        "ctx": "Een organisatie legt verantwoording af in het jaarverslag. Dat bevat het bestuursverslag (het verhaal van de directie over het jaar en de verwachtingen), de jaarrekening (de cijfers) en de accountantsverklaring. De jaarrekening van een eenvoudige organisatie, zoals een MKB-bedrijf, bestaat uit de balans en de winst- en verliesrekening, met een toelichting."
+       },
+       {
+        "v": "Op 31 december staat de bankrekening op 20 000 euro. Welk overzicht toont dit?",
+        "o": [
+         "de winst- en verliesrekening",
+         "de balans",
+         "het bestuursverslag",
+         "de accountantsverklaring"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 1,
+        "u": "Het jaarverslag bevat het bestuursverslag, de jaarrekening en de accountantsverklaring. De jaarrekening bestaat uit de balans en de winst- en verliesrekening. Elke stakeholder kijkt naar andere cijfers.",
+        "uo": [
+         "Koos je de winst- en verliesrekening? Dan denk je aan een periode. Een saldo op een datum staat op de balans. Zo hoort het: een momentopname.",
+         "Klopt: een momentopname, dus het antwoord is de balans.",
+         "Koos je het bestuursverslag? Dan denk je aan tekst. Een saldo op een datum staat op de balans. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de accountantsverklaring? Dan denk je aan de controle. Een saldo op een datum staat op de balans. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Op 31 december staat de bankrekening op 20 000 euro. Welk overzicht toont dit?",
+        "ctx": "De balans toont op één moment, de balansdatum (bijvoorbeeld 31 december), de bezittingen (activa) en hoe die zijn gefinancierd (passiva). De winst- en verliesrekening toont over een periode de omzet en de kosten en daarmee het resultaat. De balans is een momentopname, de winst- en verliesrekening een periodeoverzicht."
+       },
+       {
+        "v": "Het resultaat over het hele jaar vind je in …",
+        "o": [
+         "de balans op 31 december (verkeerde bewerking)",
+         "de toelichting alleen (eenheid vergeten)",
+         "de accountantsverklaring (andere stap)",
+         "de winst- en verliesrekening"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 1,
+        "u": "Het jaarverslag bevat het bestuursverslag, de jaarrekening en de accountantsverklaring. De jaarrekening bestaat uit de balans en de winst- en verliesrekening. Elke stakeholder kijkt naar andere cijfers.",
+        "uo": [
+         "Koos je de balans op 31 december (verkeerde bewerking)? Dan denk je aan een moment. Het resultaat over een jaar staat in de winst- en verliesrekening.",
+         "Koos je de toelichting alleen (eenheid vergeten)? Dan denk je aan uitleg. Het resultaat staat in de winst- en verliesrekening. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de accountantsverklaring (andere stap)? Dan denk je aan de controle. Het resultaat staat in de winst- en verliesrekening. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: een periodeoverzicht, dus het antwoord is de winst- en verliesrekening."
+        ],
+        "uh": "Het resultaat over het hele jaar vind je in …",
+        "ctx": "De balans toont op één moment, de balansdatum (bijvoorbeeld 31 december), de bezittingen (activa) en hoe die zijn gefinancierd (passiva). De winst- en verliesrekening toont over een periode de omzet en de kosten en daarmee het resultaat. De balans is een momentopname, de winst- en verliesrekening een periodeoverzicht."
+       },
+       {
+        "v": "Wat controleert de accountant?",
+        "o": [
+         "of de jaarrekening een getrouw beeld geeft van de financiële positie",
+         "of het bedrijf winst heeft gemaakt (verkeerde bewerking)",
+         "of het personeel tevreden is (eenheid vergeten)",
+         "of de klanten tevreden zijn (andere stap)"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 2,
+        "u": "Het jaarverslag bevat het bestuursverslag, de jaarrekening en de accountantsverklaring. De jaarrekening bestaat uit de balans en de winst- en verliesrekening. Elke stakeholder kijkt naar andere cijfers.",
+        "uo": [
+         "Klopt: betrouwbaarheid van de cijfers, dus het antwoord is of de jaarrekening een getrouw beeld geeft van de financiële positie.",
+         "Koos je of het bedrijf winst heeft gemaakt (verkeerde bewerking)? Dan denk je aan het resultaat. Hij controleert de betrouwbaarheid. Zo hoort het: betrouwbaarheid van de cijfers.",
+         "Koos je of het personeel tevreden is (eenheid vergeten)? Dan denk je aan niet-financiële zaken. Hij controleert de cijfers. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je of de klanten tevreden zijn (andere stap)? Dan denk je aan niet-financiële zaken. Hij controleert de cijfers. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat controleert de accountant?",
+        "ctx": "Een externe accountant controleert of de jaarrekening een getrouw beeld geeft. Hij geeft een accountantsverklaring (controleverklaring) af. Een goedkeurende verklaring betekent dat de jaarrekening betrouwbaar is. Bij een verklaring met beperking of een afkeurende verklaring zijn er problemen. Niet elke organisatie hoeft een accountant in te schakelen: kleine bedrijven zijn vaak vrijgesteld van de controleplicht."
+       },
+       {
+        "v": "Waarom is een accountantsverklaring belangrijk voor een bank?",
+        "o": [
+         "de bank krijgt er korting door (verkeerde bewerking)",
+         "de bank hoeft dan geen rente te vragen (eenheid vergeten)",
+         "de bank kan erop vertrouwen dat de cijfers kloppen",
+         "de bank wordt dan eigenaar (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 2,
+        "u": "Het jaarverslag bevat het bestuursverslag, de jaarrekening en de accountantsverklaring. De jaarrekening bestaat uit de balans en de winst- en verliesrekening. Elke stakeholder kijkt naar andere cijfers.",
+        "uo": [
+         "Koos je de bank krijgt er korting door (verkeerde bewerking)? Dan denk je aan een voordeel. Het gaat om betrouwbaarheid. Zo hoort het: een externe controle geeft zekerheid.",
+         "Koos je de bank hoeft dan geen rente te vragen (eenheid vergeten)? Dan denk je aan rente. Het gaat om betrouwbaarheid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: een externe controle geeft zekerheid, dus het antwoord is de bank kan erop vertrouwen dat de cijfers kloppen.",
+         "Koos je de bank wordt dan eigenaar (andere stap)? Dan denk je aan overname. Het gaat om betrouwbaarheid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom is een accountantsverklaring belangrijk voor een bank?",
+        "ctx": "Een externe accountant controleert of de jaarrekening een getrouw beeld geeft. Hij geeft een accountantsverklaring (controleverklaring) af. Een goedkeurende verklaring betekent dat de jaarrekening betrouwbaar is. Bij een verklaring met beperking of een afkeurende verklaring zijn er problemen. Niet elke organisatie hoeft een accountant in te schakelen: kleine bedrijven zijn vaak vrijgesteld van de controleplicht."
+       },
+       {
+        "v": "Welke stakeholder let vooral op solvabiliteit en liquiditeit?",
+        "o": [
+         "een klant (verkeerde bewerking)",
+         "de bank die een lening overweegt",
+         "een concurrent (eenheid vergeten)",
+         "een toevallige voorbijganger (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 3,
+        "u": "Het jaarverslag bevat het bestuursverslag, de jaarrekening en de accountantsverklaring. De jaarrekening bestaat uit de balans en de winst- en verliesrekening. Elke stakeholder kijkt naar andere cijfers.",
+        "uo": [
+         "Koos je een klant (verkeerde bewerking)? Dan denk je aan het product. De bank let op terugbetaling. Zo hoort het: hij wil terugbetaling.",
+         "Klopt: hij wil terugbetaling, dus het antwoord is de bank die een lening overweegt.",
+         "Koos je een concurrent (eenheid vergeten)? Dan denk je aan de markt. De bank let op terugbetaling. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je een toevallige voorbijganger (andere stap)? Dan denk je aan niemand met belang. De bank let op terugbetaling. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke stakeholder let vooral op solvabiliteit en liquiditeit?",
+        "ctx": "Stakeholders (belanghebbenden) zijn groepen met een belang bij de organisatie. Een bank wil weten of een lening wordt terugbetaald en kijkt naar solvabiliteit en liquiditeit. Een investeerder of aandeelhouder let op rentabiliteit en dividend. Een leverancier let op de liquiditeit en of hij betaald wordt. Werknemers letten op de continuïteit en de werkgelegenheid."
+       },
+       {
+        "v": "Waarom let een leverancier op de liquiditeit van een klant?",
+        "o": [
+         "hij wil aandelen kopen",
+         "hij wil weten hoeveel winst de klant maakt voor belasting",
+         "hij wil de klant overnemen",
+         "hij wil weten of hij betaald wordt"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 3,
+        "u": "Het jaarverslag bevat het bestuursverslag, de jaarrekening en de accountantsverklaring. De jaarrekening bestaat uit de balans en de winst- en verliesrekening. Elke stakeholder kijkt naar andere cijfers.",
+        "uo": [
+         "Koos je hij wil aandelen kopen? Dan denk je aan een investeerder. Een leverancier wil betaald worden. Zo hoort het: kan de klant betalen.",
+         "Koos je hij wil weten hoeveel winst de klant maakt voor belasting? Dan denk je aan belasting. Een leverancier wil betaald worden.",
+         "Koos je hij wil de klant overnemen? Dan denk je aan overname. Een leverancier wil betaald worden. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: kan de klant betalen, dus het antwoord is hij wil weten of hij betaald wordt."
+        ],
+        "uh": "Waarom let een leverancier op de liquiditeit van een klant?",
+        "ctx": "Stakeholders (belanghebbenden) zijn groepen met een belang bij de organisatie. Een bank wil weten of een lening wordt terugbetaald en kijkt naar solvabiliteit en liquiditeit. Een investeerder of aandeelhouder let op rentabiliteit en dividend. Een leverancier let op de liquiditeit en of hij betaald wordt. Werknemers letten op de continuïteit en de werkgelegenheid."
+       },
+       {
+        "v": "Welke stakeholder let op de continuïteit en werkgelegenheid?",
+        "o": [
+         "werknemers",
+         "de bank",
+         "de leverancier",
+         "de investeerder"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 3,
+        "u": "Het jaarverslag bevat het bestuursverslag, de jaarrekening en de accountantsverklaring. De jaarrekening bestaat uit de balans en de winst- en verliesrekening. Elke stakeholder kijkt naar andere cijfers.",
+        "uo": [
+         "Klopt: hun baan hangt af van de organisatie, dus het antwoord is werknemers.",
+         "Koos je de bank? Dan denk je aan terugbetaling. Werknemers letten op hun baan. Zo hoort het: hun baan hangt af van de organisatie.",
+         "Koos je de leverancier? Dan denk je aan betaling. Werknemers letten op hun baan. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de investeerder? Dan denk je aan rendement. Werknemers letten op hun baan. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke stakeholder let op de continuïteit en werkgelegenheid?",
+        "ctx": "Stakeholders (belanghebbenden) zijn groepen met een belang bij de organisatie. Een bank wil weten of een lening wordt terugbetaald en kijkt naar solvabiliteit en liquiditeit. Een investeerder of aandeelhouder let op rentabiliteit en dividend. Een leverancier let op de liquiditeit en of hij betaald wordt. Werknemers letten op de continuïteit en de werkgelegenheid."
+       },
+       {
+        "v": "Waarom bevat het jaarverslag niet alleen cijfers?",
+        "o": [
+         "omdat cijfers niet belangrijk zijn (verkeerde bewerking)",
+         "omdat de wet alleen tekst eist (eenheid vergeten)",
+         "het bestuursverslag geeft uitleg en verwachtingen",
+         "omdat de accountant het schrijft (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 4,
+        "u": "Het jaarverslag bevat het bestuursverslag, de jaarrekening en de accountantsverklaring. De jaarrekening bestaat uit de balans en de winst- en verliesrekening. Elke stakeholder kijkt naar andere cijfers.",
+        "uo": [
+         "Koos je omdat cijfers niet belangrijk zijn (verkeerde bewerking)? Dan denk je dat cijfers er niet toe doen. Ze zijn de basis. Zo hoort het: cijfers en verhaal vullen elkaar aan.",
+         "Koos je omdat de wet alleen tekst eist (eenheid vergeten)? Dan denk je aan regels. Het jaarverslag combineert cijfers en tekst. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: cijfers en verhaal vullen elkaar aan, dus het antwoord is het bestuursverslag geeft uitleg en verwachtingen.",
+         "Koos je omdat de accountant het schrijft (andere stap)? Dan denk je aan de controle. Het bestuursverslag komt van de directie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom bevat het jaarverslag niet alleen cijfers?",
+        "ctx": "Een organisatie legt verantwoording af in het jaarverslag. Dat bevat het bestuursverslag (het verhaal van de directie over het jaar en de verwachtingen), de jaarrekening (de cijfers) en de accountantsverklaring. De jaarrekening van een eenvoudige organisatie, zoals een MKB-bedrijf, bestaat uit de balans en de winst- en verliesrekening, met een toelichting."
+       },
+       {
+        "v": "Welke cijfers bekijkt de bank bij een lening van 50 000 euro eerst?",
+        "o": [
+         "de reclamekosten",
+         "solvabiliteit en liquiditeit",
+         "de verpakking van het product",
+         "het aantal winkels van de buren"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 3,
+        "u": "Het jaarverslag bevat het bestuursverslag, de jaarrekening en de accountantsverklaring. De jaarrekening bestaat uit de balans en de winst- en verliesrekening. Elke stakeholder kijkt naar andere cijfers.",
+        "uo": [
+         "Koos je de reclamekosten? Dan denk je aan marketing. De bank let op terugbetaling. Zo hoort het: kan het geld terugkomen.",
+         "Klopt: kan het geld terugkomen, dus het antwoord is solvabiliteit en liquiditeit.",
+         "Koos je de verpakking van het product? Dan denk je aan het product. De bank let op terugbetaling. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je het aantal winkels van de buren? Dan denk je aan de markt. De bank let op terugbetaling. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke cijfers bekijkt de bank bij een lening van 50 000 euro eerst?",
+        "ctx": "De bv Bakkerij De Korenaar heeft een omzet van 800 000 euro, een resultaat van 32 000 euro en een eigen vermogen van 160 000 euro. De bank overweegt een lening van 50 000 euro. Een investeerder overweegt aandelen te kopen en een leverancier wil weten of hij op rekening mag leveren."
+       },
+       {
+        "v": "Welke cijfers bekijkt de investeerder vooral?",
+        "o": [
+         "alleen de liquiditeit (verkeerde bewerking)",
+         "alleen het aantal medewerkers (eenheid vergeten)",
+         "alleen de btw (andere stap)",
+         "rentabiliteit en het dividend"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 3,
+        "u": "Het jaarverslag bevat het bestuursverslag, de jaarrekening en de accountantsverklaring. De jaarrekening bestaat uit de balans en de winst- en verliesrekening. Elke stakeholder kijkt naar andere cijfers.",
+        "uo": [
+         "Koos je alleen de liquiditeit (verkeerde bewerking)? Dan denk je aan een leverancier. Een investeerder let op rendement. Zo hoort het: hij wil rendement.",
+         "Koos je alleen het aantal medewerkers (eenheid vergeten)? Dan denk je aan niet-financiële informatie. Een investeerder let op rendement. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je alleen de btw (andere stap)? Dan denk je aan belasting. Een investeerder let op rendement. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: hij wil rendement, dus het antwoord is rentabiliteit en het dividend."
+        ],
+        "uh": "Welke cijfers bekijkt de investeerder vooral?",
+        "ctx": "De bv Bakkerij De Korenaar heeft een omzet van 800 000 euro, een resultaat van 32 000 euro en een eigen vermogen van 160 000 euro. De bank overweegt een lening van 50 000 euro. Een investeerder overweegt aandelen te kopen en een leverancier wil weten of hij op rekening mag leveren."
+       },
+       {
+        "v": "Welke informatie heeft de leverancier nodig om op rekening te mogen leveren?",
+        "o": [
+         "de liquiditeit van de bakkerij",
+         "het dividend van de aandeelhouders",
+         "de verpakking van de producten",
+         "de reclamestrategie"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 3,
+        "u": "Het jaarverslag bevat het bestuursverslag, de jaarrekening en de accountantsverklaring. De jaarrekening bestaat uit de balans en de winst- en verliesrekening. Elke stakeholder kijkt naar andere cijfers.",
+        "uo": [
+         "Klopt: hij wil betaald worden, dus het antwoord is de liquiditeit van de bakkerij.",
+         "Koos je het dividend van de aandeelhouders? Dan denk je aan aandeelhouders. Een leverancier wil betaald worden. Zo hoort het: hij wil betaald worden.",
+         "Koos je de verpakking van de producten? Dan denk je aan het product. Een leverancier wil betaald worden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de reclamestrategie? Dan denk je aan marketing. Een leverancier wil betaald worden. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke informatie heeft de leverancier nodig om op rekening te mogen leveren?",
+        "ctx": "De bv Bakkerij De Korenaar heeft een omzet van 800 000 euro, een resultaat van 32 000 euro en een eigen vermogen van 160 000 euro. De bank overweegt een lening van 50 000 euro. Een investeerder overweegt aandelen te kopen en een leverancier wil weten of hij op rekening mag leveren."
+       },
+       {
+        "v": "Wat betekent een goedkeurende verklaring niet?",
+        "o": [
+         "dat de cijfers betrouwbaar zijn",
+         "dat de accountant de cijfers heeft gecontroleerd",
+         "dat het bedrijf veel winst maakt",
+         "dat de jaarrekening een getrouw beeld geeft"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 2,
+        "u": "Het jaarverslag bevat het bestuursverslag, de jaarrekening en de accountantsverklaring. De jaarrekening bestaat uit de balans en de winst- en verliesrekening. Elke stakeholder kijkt naar andere cijfers.",
+        "uo": [
+         "Koos je dat de cijfers betrouwbaar zijn? Dan is dit wel de betekenis. Een goedkeurende verklaring betekent dat. Zo hoort het: de verklaring gaat over betrouwbaarheid.",
+         "Koos je dat de accountant de cijfers heeft gecontroleerd? Dan is dit wel de betekenis. Een goedkeurende verklaring betekent dat.",
+         "Klopt: de verklaring gaat over betrouwbaarheid, dus het antwoord is dat het bedrijf veel winst maakt.",
+         "Koos je dat de jaarrekening een getrouw beeld geeft? Dan is dit wel de betekenis. Een goedkeurende verklaring betekent dat."
+        ],
+        "uh": "Wat betekent een goedkeurende verklaring niet?",
+        "ctx": "De accountant van een bv keurt de jaarrekening goed. Een jaar later vraagt een aandeelhouder of dat betekent dat de bv veel winst maakt. De accountant legt uit dat zijn verklaring alleen iets zegt over de betrouwbaarheid van de cijfers."
+       },
+       {
+        "v": "Waarom zegt de verklaring niets over de toekomst van de bv?",
+        "o": [
+         "omdat de accountant geen verstand van winst heeft (verkeerde bewerking)",
+         "ze beoordeelt alleen de cijfers over het afgelopen jaar",
+         "omdat de verklaring geheim is (eenheid vergeten)",
+         "omdat de toekomst niet bestaat (andere stap)"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 2,
+        "u": "Het jaarverslag bevat het bestuursverslag, de jaarrekening en de accountantsverklaring. De jaarrekening bestaat uit de balans en de winst- en verliesrekening. Elke stakeholder kijkt naar andere cijfers.",
+        "uo": [
+         "Koos je omdat de accountant geen verstand van winst heeft (verkeerde bewerking)? Dan denk je aan het kennisniveau. De controle gaat over het verleden.",
+         "Klopt: een controle kijkt terug, dus het antwoord is ze beoordeelt alleen de cijfers over het afgelopen jaar.",
+         "Koos je omdat de verklaring geheim is (eenheid vergeten)? Dan denk je aan geheimhouding. De controle gaat over het verleden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat de toekomst niet bestaat (andere stap)? Dan denk je aan een stelling. De controle gaat over het verleden. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom zegt de verklaring niets over de toekomst van de bv?",
+        "ctx": "De accountant van een bv keurt de jaarrekening goed. Een jaar later vraagt een aandeelhouder of dat betekent dat de bv veel winst maakt. De accountant legt uit dat zijn verklaring alleen iets zegt over de betrouwbaarheid van de cijfers."
+       },
+       {
+        "v": "Een bedrijf toont in de jaarrekening de omzet over het hele jaar. Waar staat dat?",
+        "o": [
+         "in de balans (verkeerde bewerking)",
+         "in het bestuursverslag alleen (eenheid vergeten)",
+         "in de accountantsverklaring (andere stap)",
+         "in de winst- en verliesrekening"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 1,
+        "u": "Het jaarverslag bevat het bestuursverslag, de jaarrekening en de accountantsverklaring. De jaarrekening bestaat uit de balans en de winst- en verliesrekening. Elke stakeholder kijkt naar andere cijfers.",
+        "uo": [
+         "Koos je in de balans (verkeerde bewerking)? Dan denk je aan een moment. Omzet over een jaar staat in de winst- en verliesrekening. Zo hoort het: een periodeoverzicht.",
+         "Koos je in het bestuursverslag alleen (eenheid vergeten)? Dan denk je aan tekst. De cijfers staan in de winst- en verliesrekening. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je in de accountantsverklaring (andere stap)? Dan denk je aan de controle. De cijfers staan in de winst- en verliesrekening. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: een periodeoverzicht, dus het antwoord is in de winst- en verliesrekening."
+        ],
+        "uh": "Een bedrijf toont in de jaarrekening de omzet over het hele jaar. Waar staat dat?",
+        "ctx": "De balans toont op één moment, de balansdatum (bijvoorbeeld 31 december), de bezittingen (activa) en hoe die zijn gefinancierd (passiva). De winst- en verliesrekening toont over een periode de omzet en de kosten en daarmee het resultaat. De balans is een momentopname, de winst- en verliesrekening een periodeoverzicht."
+       },
+       {
+        "v": "Een leverancier wil weten of een afnemer kan betalen. Welke twee documenten helpen hem?",
+        "o": [
+         "de jaarrekening en de accountantsverklaring",
+         "alleen de winkelfolder (verkeerde bewerking)",
+         "alleen het bestuursverslag zonder cijfers (eenheid vergeten)",
+         "de reclamecampagne (andere stap)"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 4,
+        "u": "Het jaarverslag bevat het bestuursverslag, de jaarrekening en de accountantsverklaring. De jaarrekening bestaat uit de balans en de winst- en verliesrekening. Elke stakeholder kijkt naar andere cijfers.",
+        "uo": [
+         "Klopt: cijfers en zekerheid, dus het antwoord is de jaarrekening en de accountantsverklaring.",
+         "Koos je alleen de winkelfolder (verkeerde bewerking)? Dan denk je aan promotie. Hij moet de cijfers zien. Zo hoort het: cijfers en zekerheid.",
+         "Koos je alleen het bestuursverslag zonder cijfers (eenheid vergeten)? Dan vergeet je de cijfers. Hij moet de jaarrekening zien. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de reclamecampagne (andere stap)? Dan denk je aan marketing. Hij moet de cijfers zien. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een leverancier wil weten of een afnemer kan betalen. Welke twee documenten helpen hem?",
+        "ctx": "De bv Bakkerij De Korenaar heeft een omzet van 800 000 euro, een resultaat van 32 000 euro en een eigen vermogen van 160 000 euro. De bank overweegt een lening van 50 000 euro. Een investeerder overweegt aandelen te kopen en een leverancier wil weten of hij op rekening mag leveren."
+       },
+       {
+        "v": "Waarom kijken verschillende stakeholders naar verschillende cijfers?",
+        "o": [
+         "omdat alleen de directie alle cijfers mag zien",
+         "omdat de cijfers voor elke groep anders zijn",
+         "ze hebben elk een ander belang",
+         "omdat de accountant dat bepaalt"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 4,
+        "u": "Het jaarverslag bevat het bestuursverslag, de jaarrekening en de accountantsverklaring. De jaarrekening bestaat uit de balans en de winst- en verliesrekening. Elke stakeholder kijkt naar andere cijfers.",
+        "uo": [
+         "Koos je omdat alleen de directie alle cijfers mag zien? Dan denk je dat de informatie verboden is voor anderen. Het jaarverslag is juist bedoeld voor belanghebbenden.",
+         "Koos je omdat de cijfers voor elke groep anders zijn? Dan denk je dat er verschillende versies bestaan. Er is één jaarrekening; alleen het belang verschilt.",
+         "Klopt: bank, investeerder en leverancier willen iets anders.",
+         "Koos je omdat de accountant dat bepaalt? Dan denk je dat de controleur bepaalt wie wat leest. Hij beoordeelt alleen de betrouwbaarheid."
+        ],
+        "uh": "Waarom kijken verschillende stakeholders naar verschillende cijfers?",
+        "ctx": "Stakeholders (belanghebbenden) zijn groepen met een belang bij de organisatie. Een bank wil weten of een lening wordt terugbetaald en kijkt naar solvabiliteit en liquiditeit. Een investeerder of aandeelhouder let op rentabiliteit en dividend. Een leverancier let op de liquiditeit en of hij betaald wordt. Werknemers letten op de continuïteit en de werkgelegenheid."
+       },
+       {
+        "v": "Een MKB-bedrijf publiceert alleen een balans. Wat ontbreekt er in de jaarrekening?",
+        "o": [
+         "het bestuursverslag (verkeerde bewerking)",
+         "de winst- en verliesrekening",
+         "de accountantsverklaring (eenheid vergeten)",
+         "niets, de balans is genoeg (andere stap)"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 0,
+        "u": "Het jaarverslag bevat het bestuursverslag, de jaarrekening en de accountantsverklaring. De jaarrekening bestaat uit de balans en de winst- en verliesrekening. Elke stakeholder kijkt naar andere cijfers.",
+        "uo": [
+         "Koos je het bestuursverslag (verkeerde bewerking)? Dan verwar je jaarverslag en jaarrekening: het bestuursverslag is geen onderdeel van de jaarrekening zelf. Er ontbreekt een overzicht van opbrengsten en kosten.",
+         "Klopt: een jaarrekening heeft beide, dus het antwoord is de winst- en verliesrekening.",
+         "Koos je de accountantsverklaring (eenheid vergeten)? Dan denk je dat de controleverklaring bij de cijfers hoort. Zij staat in het jaarverslag; de jaarrekening mist de winst- en verliesrekening.",
+         "Koos je niets, de balans is genoeg (andere stap)? Dan denk je dat de balans volstaat. Er hoort een winst- en verliesrekening bij. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een MKB-bedrijf publiceert alleen een balans. Wat ontbreekt er in de jaarrekening?",
+        "ctx": "Een organisatie legt verantwoording af in het jaarverslag. Dat bevat het bestuursverslag (het verhaal van de directie over het jaar en de verwachtingen), de jaarrekening (de cijfers) en de accountantsverklaring. De jaarrekening van een eenvoudige organisatie, zoals een MKB-bedrijf, bestaat uit de balans en de winst- en verliesrekening, met een toelichting."
+       }
+      ],
+      "oe": [
+       {
+        "bron": "Examenstijl",
+        "ctx": "De bv Bakkerij De Korenaar publiceert een jaarverslag. De eigenaar wil aan een nieuwe medewerker uitleggen waaruit dat bestaat en wat de jaarrekening is.",
+        "v": "Noem de onderdelen van het jaarverslag en van de jaarrekening.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Jaarverslag: bestuursverslag, jaarrekening en accountantsverklaring (1p). Jaarrekening: balans (1p) en winst- en verliesrekening (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "De accountant van Bakkerij De Korenaar geeft een goedkeurende verklaring af. Een aandeelhouder denkt dat dit betekent dat de bakkerij veel winst maakt.",
+        "v": "Leg uit wat de verklaring wel en niet zegt.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "De cijfers geven een getrouw beeld (1p). De verklaring zegt niets over de hoogte van de winst (1p). De accountant controleert de cijfers over het verleden (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een bank overweegt een lening van 50 000 euro aan Bakkerij De Korenaar. Een leverancier wil op rekening leveren en een investeerder overweegt aandelen te kopen.",
+        "v": "Noem per stakeholder welke cijfers hij vooral bekijkt.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Bank: solvabiliteit en liquiditeit (1p). Leverancier: liquiditeit (1p). Investeerder: rentabiliteit en dividend (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een medewerker zegt dat de balans en de winst- en verliesrekening hetzelfde laten zien. De eigenaar wil het verschil uitleggen.",
+        "v": "Leg het verschil uit.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "De balans toont bezittingen en financiering op één moment (1p). De winst- en verliesrekening toont opbrengsten en kosten over een periode (1p). Het resultaat staat in de winst- en verliesrekening (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een klein bedrijf hoeft zijn jaarrekening niet door een accountant te laten controleren. De bank wil toch betrouwbare cijfers voordat zij een lening verstrekt.",
+        "v": "Waarom wil de bank toch een controle en wat levert die op?",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "De bank wil zekerheid over de betrouwbaarheid (1p). Een accountant geeft een oordeel over een getrouw beeld (1p). Zo kan de bank beter besluiten over de lening (1p)."
+       }
+      ]
+     }
     ]
    }
   ]

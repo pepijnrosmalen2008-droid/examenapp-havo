@@ -4405,7 +4405,30 @@ var VAKKEN = [
     "nSv": 141,
     "nOe": 3,
     "nBeg": 29,
-    "hasSam": true
+    "hasSam": true,
+    "leerdoelen": [
+     {
+      "id": "F1",
+      "lo": "be.F.1",
+      "gs": 2,
+      "naam": "Het jaarverslag, de jaarrekening, de accountantsverklaring en de stakeholders",
+      "beschrijving": "Je beschrijft waaruit een jaarverslag en een jaarrekening bestaan, legt de rol van de externe accountant en de accountantsverklaring uit en bepaalt welke informatie verschillende stakeholders uit de jaarrekening halen.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Jaarverslag en jaarrekening",
+       "Balans en winst- en verliesrekening",
+       "De accountantsverklaring",
+       "Stakeholders en hun informatiebehoefte",
+       "De jaarrekening gebruiken voor een besluit"
+      ],
+      "nSv": 25,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
+     }
+    ]
    }
   ]
  },
