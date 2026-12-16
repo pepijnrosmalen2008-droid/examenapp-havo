@@ -169908,6 +169908,646 @@ var VAKKEN = [
         "u": "Debiteuren zijn klanten die nog moeten betalen en staan bij de vlottende activa (1p). Crediteuren zijn leveranciers die nog betaald moeten worden en staan bij het kort vreemd vermogen (1p). De ene is een vordering, de andere een schuld (1p)."
        }
       ]
+     },
+     {
+      "id": "F3",
+      "lo": "be.F.3",
+      "gs": 2,
+      "naam": "De winst- en verliesrekening lezen: omzet, inkoopwaarde, brutowinst en resultaat",
+      "beschrijving": "Je legt uit wat de posten op de winst- en verliesrekening inhouden, berekent brutowinst, resultaat voor en na belasting en percentages van de omzet en beoordeelt de ontwikkeling van het resultaat.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Posten op de winst- en verliesrekening",
+       "Brutowinst berekenen",
+       "Resultaat voor en na belasting",
+       "Percentages van de omzet",
+       "Het resultaat beoordelen"
+      ],
+      "sam": "De winst- en verliesrekening begint met de omzet. Omzet min inkoopwaarde van de omzet is de brutowinst. Brutowinst min overige kosten (personeel, afschrijving, interest) is het resultaat voor belasting, en na aftrek van winstbelasting blijft het resultaat na belasting over. Percentages bereken je ten opzichte van de omzet. Omzet stijgen zegt weinig als de kosten harder stijgen.",
+      "begrippen": [
+       {
+        "t": "Winst- en verliesrekening",
+        "d": "Overzicht van opbrengsten en kosten over een periode."
+       },
+       {
+        "t": "Omzet",
+        "d": "Afzet maal verkoopprijs excl. btw."
+       },
+       {
+        "t": "Inkoopwaarde van de omzet",
+        "d": "De inkoopprijs van de verkochte producten."
+       },
+       {
+        "t": "Brutowinst",
+        "d": "Omzet min inkoopwaarde van de omzet."
+       },
+       {
+        "t": "Brutowinstpercentage",
+        "d": "Brutowinst gedeeld door omzet maal 100%."
+       },
+       {
+        "t": "Overige kosten",
+        "d": "Kosten zoals personeel, afschrijving, huur en interest."
+       },
+       {
+        "t": "Resultaat voor belasting",
+        "d": "Brutowinst min overige kosten."
+       },
+       {
+        "t": "Winstbelasting",
+        "d": "Belasting over het resultaat voor belasting."
+       },
+       {
+        "t": "Resultaat na belasting",
+        "d": "Resultaat voor belasting min winstbelasting."
+       },
+       {
+        "t": "Omzetgroei",
+        "d": "Het verschil in omzet gedeeld door de oude omzet."
+       },
+       {
+        "t": "Afschrijving",
+        "d": "Kostenpost zonder geldstroom."
+       },
+       {
+        "t": "Interest",
+        "d": "De kosten van vreemd vermogen."
+       }
+      ],
+      "sv": [
+       {
+        "v": "Wat staat bovenaan de winst- en verliesrekening?",
+        "o": [
+         "het eigen vermogen",
+         "de omzet",
+         "de brutowinst",
+         "de belasting"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 0,
+        "u": "Omzet min inkoopwaarde van de omzet is de brutowinst. Brutowinst min de overige kosten is het resultaat voor belasting; daarvan gaat de winstbelasting af. Reken percentages altijd ten opzichte van de omzet.",
+        "uo": [
+         "Koos je het eigen vermogen? Dan denk je aan de balans. Bovenaan de winst- en verliesrekening staat de omzet. Zo hoort het: de rekening begint met de opbrengsten.",
+         "Klopt: de rekening begint met de opbrengsten, dus het antwoord is de omzet.",
+         "Koos je de brutowinst? Dan denk je aan een tussenuitkomst. Eerst komt de omzet. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de belasting? Dan denk je aan het einde. Bovenaan staat de omzet. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat staat bovenaan de winst- en verliesrekening?"
+       },
+       {
+        "v": "Hoe bereken je de omzet?",
+        "o": [
+         "afzet × inkoopprijs (verkeerde bewerking)",
+         "afzet + verkoopprijs (eenheid vergeten)",
+         "verkoopprijs incl. btw × afzet (andere stap)",
+         "afzet × verkoopprijs excl. btw"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 0,
+        "u": "Omzet min inkoopwaarde van de omzet is de brutowinst. Brutowinst min de overige kosten is het resultaat voor belasting; daarvan gaat de winstbelasting af. Reken percentages altijd ten opzichte van de omzet.",
+        "uo": [
+         "Koos je afzet × inkoopprijs (verkeerde bewerking)? Dan neem je de inkoop. De omzet is afzet maal verkoopprijs. Zo hoort het: aantal maal prijs.",
+         "Koos je afzet + verkoopprijs (eenheid vergeten)? Dan tel je op. De omzet is afzet maal verkoopprijs. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je verkoopprijs incl. btw × afzet (andere stap)? Dan neem je de prijs met btw. De omzet is exclusief btw. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: aantal maal prijs, dus het antwoord is afzet × verkoopprijs excl. btw."
+        ],
+        "uh": "Hoe bereken je de omzet?"
+       },
+       {
+        "v": "Hoe bereken je de brutowinst?",
+        "o": [
+         "omzet − inkoopwaarde van de omzet",
+         "omzet − alle kosten (verkeerde bewerking)",
+         "omzet + inkoopwaarde (eenheid vergeten)",
+         "inkoopwaarde − omzet (andere stap)"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 1,
+        "u": "Omzet min inkoopwaarde van de omzet is de brutowinst. Brutowinst min de overige kosten is het resultaat voor belasting; daarvan gaat de winstbelasting af. Reken percentages altijd ten opzichte van de omzet.",
+        "uo": [
+         "Klopt: verkoop min inkoop, dus het antwoord is omzet − inkoopwaarde van de omzet.",
+         "Koos je omzet − alle kosten (verkeerde bewerking)? Dan trek je alle kosten af. De brutowinst is omzet min inkoopwaarde. Zo hoort het: verkoop min inkoop.",
+         "Koos je omzet + inkoopwaarde (eenheid vergeten)? Dan tel je op. Trek de inkoopwaarde af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je inkoopwaarde − omzet (andere stap)? Dan draai je het verschil om. Omzet min inkoopwaarde. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe bereken je de brutowinst?"
+       },
+       {
+        "v": "Hoe bereken je het brutowinstpercentage?",
+        "o": [
+         "brutowinst : inkoopwaarde × 100%",
+         "omzet : brutowinst × 100%",
+         "brutowinst : omzet × 100%",
+         "inkoopwaarde : omzet × 100%"
+        ],
+        "c": 2,
+        "d": 1,
+        "s": 1,
+        "u": "Omzet min inkoopwaarde van de omzet is de brutowinst. Brutowinst min de overige kosten is het resultaat voor belasting; daarvan gaat de winstbelasting af. Reken percentages altijd ten opzichte van de omzet.",
+        "uo": [
+         "Koos je brutowinst : inkoopwaarde × 100%? Dan neem je de inkoopwaarde als basis. Gebruik de omzet. Zo hoort het: ten opzichte van de omzet.",
+         "Koos je omzet : brutowinst × 100%? Dan draai je de breuk om. Deel brutowinst door omzet. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: ten opzichte van de omzet, dus het antwoord is brutowinst : omzet × 100%.",
+         "Koos je inkoopwaarde : omzet × 100%? Dan neem je de inkoopwaarde als teller. Gebruik de brutowinst. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe bereken je het brutowinstpercentage?"
+       },
+       {
+        "v": "Hoe bereken je het resultaat voor belasting?",
+        "o": [
+         "omzet − winstbelasting (verkeerde bewerking)",
+         "brutowinst − overige kosten",
+         "brutowinst + overige kosten (eenheid vergeten)",
+         "omzet + brutowinst (andere stap)"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 2,
+        "u": "Omzet min inkoopwaarde van de omzet is de brutowinst. Brutowinst min de overige kosten is het resultaat voor belasting; daarvan gaat de winstbelasting af. Reken percentages altijd ten opzichte van de omzet.",
+        "uo": [
+         "Koos je omzet − winstbelasting (verkeerde bewerking)? Dan vergeet je de kosten. Trek alle kosten van de brutowinst af. Zo hoort het: de kosten gaan er af.",
+         "Klopt: de kosten gaan er af, dus het antwoord is brutowinst − overige kosten.",
+         "Koos je brutowinst + overige kosten (eenheid vergeten)? Dan tel je op. Trek de kosten af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omzet + brutowinst (andere stap)? Dan tel je op. Trek de kosten van de brutowinst af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe bereken je het resultaat voor belasting?"
+       },
+       {
+        "v": "Een bv heeft 40 000 resultaat voor belasting en betaalt 8 000 belasting. Hoeveel houdt zij over?",
+        "o": [
+         "48 000 euro (verkeerde bewerking)",
+         "8 000 euro (eenheid vergeten)",
+         "40 000 euro (andere stap)",
+         "32 000 euro"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 2,
+        "u": "Omzet min inkoopwaarde van de omzet is de brutowinst. Brutowinst min de overige kosten is het resultaat voor belasting; daarvan gaat de winstbelasting af. Reken percentages altijd ten opzichte van de omzet.",
+        "uo": [
+         "Koos je 48 000 euro (verkeerde bewerking)? Dan tel je de belasting erbij. Trek die af. Zo hoort het: 40 000 − 8 000.",
+         "Koos je 8 000 euro (eenheid vergeten)? Dan neem je de belasting. Trek die af van het resultaat. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 40 000 euro (andere stap)? Dan vergeet je de belasting. Trek 8 000 af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 40 000 − 8 000, dus het antwoord is 32 000 euro."
+        ],
+        "uh": "Een bv heeft 40 000 resultaat voor belasting en betaalt 8 000 belasting. Hoeveel houdt zij over?"
+       },
+       {
+        "v": "Waarom zegt alleen de omzet weinig over het succes van een bedrijf?",
+        "o": [
+         "de kosten kunnen harder stijgen dan de omzet",
+         "omdat omzet altijd gelijk is aan winst (verkeerde bewerking)",
+         "omdat omzet niet kan stijgen (eenheid vergeten)",
+         "omdat omzet geen geld is (andere stap)"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 4,
+        "u": "Omzet min inkoopwaarde van de omzet is de brutowinst. Brutowinst min de overige kosten is het resultaat voor belasting; daarvan gaat de winstbelasting af. Reken percentages altijd ten opzichte van de omzet.",
+        "uo": [
+         "Klopt: het resultaat is wat overblijft, dus het antwoord is de kosten kunnen harder stijgen dan de omzet.",
+         "Koos je omdat omzet altijd gelijk is aan winst (verkeerde bewerking)? Dan denk je dat omzet winst is. Het resultaat is wat overblijft. Zo hoort het: het resultaat is wat overblijft.",
+         "Koos je omdat omzet niet kan stijgen (eenheid vergeten)? Dan denk je dat omzet vastligt. Omzet kan stijgen of dalen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat omzet geen geld is (andere stap)? Dan denk je dat omzet nutteloos is. Omzet is de basis voor het resultaat. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom zegt alleen de omzet weinig over het succes van een bedrijf?"
+       },
+       {
+        "v": "Welke post hoort bij de overige kosten op de winst- en verliesrekening?",
+        "o": [
+         "de omzet (verkeerde bewerking)",
+         "de debiteuren (eenheid vergeten)",
+         "afschrijving op de oven",
+         "het aandelenkapitaal (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 0,
+        "u": "Omzet min inkoopwaarde van de omzet is de brutowinst. Brutowinst min de overige kosten is het resultaat voor belasting; daarvan gaat de winstbelasting af. Reken percentages altijd ten opzichte van de omzet.",
+        "uo": [
+         "Koos je de omzet (verkeerde bewerking)? Dan denk je aan opbrengsten. Afschrijving is een kost. Zo hoort het: het is een kostenpost.",
+         "Koos je de debiteuren (eenheid vergeten)? Dan denk je aan de balans. Afschrijving is een kost. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: het is een kostenpost, dus het antwoord is afschrijving op de oven.",
+         "Koos je het aandelenkapitaal (andere stap)? Dan denk je aan de balans. Afschrijving is een kost. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke post hoort bij de overige kosten op de winst- en verliesrekening?",
+        "ctx": "De winst- en verliesrekening toont over een periode de opbrengsten en kosten. De omzet is de waarde van de verkochte producten (afzet maal verkoopprijs, exclusief btw). De inkoopwaarde van de omzet is de inkoopprijs van de verkochte producten. De overige kosten zijn bijvoorbeeld personeelskosten, afschrijving, huur en interest."
+       },
+       {
+        "v": "Staat de aflossing van een lening op de winst- en verliesrekening?",
+        "o": [
+         "ja, als personeelskost (verkeerde bewerking)",
+         "nee, aflossing is geen kost",
+         "ja, als afschrijving (eenheid vergeten)",
+         "ja, als omzet (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 0,
+        "u": "Omzet min inkoopwaarde van de omzet is de brutowinst. Brutowinst min de overige kosten is het resultaat voor belasting; daarvan gaat de winstbelasting af. Reken percentages altijd ten opzichte van de omzet.",
+        "uo": [
+         "Koos je ja, als personeelskost (verkeerde bewerking)? Dan denk je aan personeel. Aflossing is geen kost. Zo hoort het: alleen de interest is een kost.",
+         "Klopt: alleen de interest is een kost, dus het antwoord is nee, aflossing is geen kost.",
+         "Koos je ja, als afschrijving (eenheid vergeten)? Dan denk je aan vaste activa. Aflossing is geen kost. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je ja, als omzet (andere stap)? Dan denk je aan opbrengsten. Aflossing is geen kost. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Staat de aflossing van een lening op de winst- en verliesrekening?",
+        "ctx": "De winst- en verliesrekening toont over een periode de opbrengsten en kosten. De omzet is de waarde van de verkochte producten (afzet maal verkoopprijs, exclusief btw). De inkoopwaarde van de omzet is de inkoopprijs van de verkochte producten. De overige kosten zijn bijvoorbeeld personeelskosten, afschrijving, huur en interest."
+       },
+       {
+        "v": "Bereken de brutowinst (omzet 800 000, inkoopwaarde 480 000).",
+        "o": [
+         "1 280 000 euro",
+         "480 000 euro",
+         "40 000 euro",
+         "320 000 euro"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 1,
+        "u": "Omzet min inkoopwaarde van de omzet is de brutowinst. Brutowinst min de overige kosten is het resultaat voor belasting; daarvan gaat de winstbelasting af. Reken percentages altijd ten opzichte van de omzet.",
+        "uo": [
+         "Koos je 1 280 000 euro? Dan tel je op. Trek de inkoopwaarde af. Zo hoort het: 800 000 − 480 000.",
+         "Koos je 480 000 euro? Dan neem je de inkoopwaarde. Trek die af van de omzet. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 40 000 euro? Dan neem je het resultaat. De brutowinst is omzet min inkoopwaarde. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 800 000 − 480 000, dus het antwoord is 320 000 euro."
+        ],
+        "uh": "Bereken de brutowinst (omzet 800 000, inkoopwaarde 480 000).",
+        "ctx": "Brutowinst = omzet − inkoopwaarde van de omzet. Voor Bakkerij De Korenaar is dat 800 000 − 480 000 = 320 000 euro. Het brutowinstpercentage is brutowinst : omzet × 100%, hier 320 000 : 800 000 × 100 = 40%."
+       },
+       {
+        "v": "Bereken het brutowinstpercentage (320 000 van 800 000).",
+        "o": [
+         "40%",
+         "60%",
+         "250%",
+         "4%"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 1,
+        "u": "Omzet min inkoopwaarde van de omzet is de brutowinst. Brutowinst min de overige kosten is het resultaat voor belasting; daarvan gaat de winstbelasting af. Reken percentages altijd ten opzichte van de omzet.",
+        "uo": [
+         "Klopt: 320 000 : 800 000 × 100, dus het antwoord is 40%.",
+         "Koos je 60%? Dan neem je de inkoopwaarde van de omzet. Neem de brutowinst. Zo hoort het: 320 000 : 800 000 × 100.",
+         "Koos je 250%? Dan draai je de breuk om. Deel brutowinst door omzet. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 4%? Dan neem je het nettopercentage. Gebruik de brutowinst. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bereken het brutowinstpercentage (320 000 van 800 000).",
+        "ctx": "Brutowinst = omzet − inkoopwaarde van de omzet. Voor Bakkerij De Korenaar is dat 800 000 − 480 000 = 320 000 euro. Het brutowinstpercentage is brutowinst : omzet × 100%, hier 320 000 : 800 000 × 100 = 40%."
+       },
+       {
+        "v": "Bereken de totale overige kosten (180 000 + 40 000 + 52 000 + 8 000).",
+        "o": [
+         "272 000 euro (verkeerde bewerking)",
+         "320 000 euro (eenheid vergeten)",
+         "280 000 euro",
+         "40 000 euro (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 2,
+        "u": "Omzet min inkoopwaarde van de omzet is de brutowinst. Brutowinst min de overige kosten is het resultaat voor belasting; daarvan gaat de winstbelasting af. Reken percentages altijd ten opzichte van de omzet.",
+        "uo": [
+         "Koos je 272 000 euro (verkeerde bewerking)? Dan laat je de interest weg. Tel alle vier op. Zo hoort het: alles optellen.",
+         "Koos je 320 000 euro (eenheid vergeten)? Dan neem je de brutowinst. Tel de kosten op. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: alles optellen, dus het antwoord is 280 000 euro.",
+         "Koos je 40 000 euro (andere stap)? Dan neem je het resultaat. Tel de kosten op. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bereken de totale overige kosten (180 000 + 40 000 + 52 000 + 8 000).",
+        "ctx": "Het resultaat voor belasting is de brutowinst min alle overige kosten: 320 000 − (180 000 personeel + 40 000 afschrijving + 52 000 overige kosten + 8 000 interest) = 40 000 euro. De winstbelasting (in dit voorbeeld 20%) is 8 000 euro. Het resultaat na belasting is 32 000 euro."
+       },
+       {
+        "v": "Bereken het resultaat voor belasting (brutowinst 320 000, overige kosten 280 000).",
+        "o": [
+         "600 000 euro",
+         "40 000 euro",
+         "32 000 euro",
+         "8 000 euro"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 2,
+        "u": "Omzet min inkoopwaarde van de omzet is de brutowinst. Brutowinst min de overige kosten is het resultaat voor belasting; daarvan gaat de winstbelasting af. Reken percentages altijd ten opzichte van de omzet.",
+        "uo": [
+         "Koos je 600 000 euro? Dan tel je op. Trek de kosten af. Zo hoort het: 320 000 − 280 000.",
+         "Klopt: 320 000 − 280 000, dus het antwoord is 40 000 euro.",
+         "Koos je 32 000 euro? Dan neem je het resultaat na belasting. Gevraagd is voor belasting. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 8 000 euro? Dan neem je de belasting. Gevraagd is het resultaat. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bereken het resultaat voor belasting (brutowinst 320 000, overige kosten 280 000).",
+        "ctx": "Het resultaat voor belasting is de brutowinst min alle overige kosten: 320 000 − (180 000 personeel + 40 000 afschrijving + 52 000 overige kosten + 8 000 interest) = 40 000 euro. De winstbelasting (in dit voorbeeld 20%) is 8 000 euro. Het resultaat na belasting is 32 000 euro."
+       },
+       {
+        "v": "Bereken de winstbelasting (20% van 40 000 euro).",
+        "o": [
+         "800 euro",
+         "32 000 euro",
+         "80 000 euro",
+         "8 000 euro"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 2,
+        "u": "Omzet min inkoopwaarde van de omzet is de brutowinst. Brutowinst min de overige kosten is het resultaat voor belasting; daarvan gaat de winstbelasting af. Reken percentages altijd ten opzichte van de omzet.",
+        "uo": [
+         "Koos je 800 euro? Dan laat je een nul weg. 20% van 40 000 is 8 000. Zo hoort het: 0,20 × 40 000.",
+         "Koos je 32 000 euro? Dan neem je het resultaat na belasting. Gevraagd is de belasting. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 80 000 euro? Dan neem je 200%. 20% van 40 000 is 8 000. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 0,20 × 40 000, dus het antwoord is 8 000 euro."
+        ],
+        "uh": "Bereken de winstbelasting (20% van 40 000 euro).",
+        "ctx": "Het resultaat voor belasting is de brutowinst min alle overige kosten: 320 000 − (180 000 personeel + 40 000 afschrijving + 52 000 overige kosten + 8 000 interest) = 40 000 euro. De winstbelasting (in dit voorbeeld 20%) is 8 000 euro. Het resultaat na belasting is 32 000 euro."
+       },
+       {
+        "v": "Bereken het resultaat na belasting als percentage van de omzet (32 000 van 800 000).",
+        "o": [
+         "4%",
+         "25%",
+         "40%",
+         "0,4%"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 3,
+        "u": "Omzet min inkoopwaarde van de omzet is de brutowinst. Brutowinst min de overige kosten is het resultaat voor belasting; daarvan gaat de winstbelasting af. Reken percentages altijd ten opzichte van de omzet.",
+        "uo": [
+         "Klopt: 32 000 : 800 000 × 100, dus het antwoord is 4%.",
+         "Koos je 25%? Dan draai je de breuk om. Deel resultaat door omzet. Zo hoort het: 32 000 : 800 000 × 100.",
+         "Koos je 40%? Dan neem je het brutowinstpercentage. Neem het resultaat na belasting. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 0,4%? Dan zet je de komma verkeerd. 32 000 : 800 000 is 0,04. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bereken het resultaat na belasting als percentage van de omzet (32 000 van 800 000).",
+        "ctx": "Percentages ten opzichte van de omzet maken jaren en bedrijven vergelijkbaar. Het resultaat na belasting als percentage van de omzet is hier 32 000 : 800 000 × 100 = 4%. De omzetgroei bereken je als verschil gedeeld door de oude omzet: van 750 000 naar 825 000 is 75 000 : 750 000 × 100 = 10%."
+       },
+       {
+        "v": "Bereken de omzetgroei van 750 000 naar 825 000.",
+        "o": [
+         "9,1%",
+         "75 000%",
+         "10%",
+         "1,1%"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 3,
+        "u": "Omzet min inkoopwaarde van de omzet is de brutowinst. Brutowinst min de overige kosten is het resultaat voor belasting; daarvan gaat de winstbelasting af. Reken percentages altijd ten opzichte van de omzet.",
+        "uo": [
+         "Koos je 9,1%? Dan deel je door de nieuwe omzet. Deel door de oude omzet. Zo hoort het: 75 000 : 750 000 × 100.",
+         "Koos je 75 000%? Dan neem je het verschil als percentage. Deel door de oude omzet. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 75 000 : 750 000 × 100, dus het antwoord is 10%.",
+         "Koos je 1,1%? Dan zet je de komma verkeerd. 75 000 : 750 000 is 0,10. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bereken de omzetgroei van 750 000 naar 825 000.",
+        "ctx": "Percentages ten opzichte van de omzet maken jaren en bedrijven vergelijkbaar. Het resultaat na belasting als percentage van de omzet is hier 32 000 : 800 000 × 100 = 4%. De omzetgroei bereken je als verschil gedeeld door de oude omzet: van 750 000 naar 825 000 is 75 000 : 750 000 × 100 = 10%."
+       },
+       {
+        "v": "Waarom staat de btw niet in de omzet op de winst- en verliesrekening?",
+        "o": [
+         "omdat btw altijd nul is (verkeerde bewerking)",
+         "de omzet is exclusief btw omdat de btw wordt afgedragen",
+         "omdat de btw bij de kosten staat (eenheid vergeten)",
+         "omdat de klant de btw terugkrijgt (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 0,
+        "u": "Omzet min inkoopwaarde van de omzet is de brutowinst. Brutowinst min de overige kosten is het resultaat voor belasting; daarvan gaat de winstbelasting af. Reken percentages altijd ten opzichte van de omzet.",
+        "uo": [
+         "Koos je omdat btw altijd nul is (verkeerde bewerking)? Dan denk je aan een nultarief. De btw is 21% maar wordt afgedragen. Zo hoort het: de btw is geen opbrengst.",
+         "Klopt: de btw is geen opbrengst, dus het antwoord is de omzet is exclusief btw omdat de btw wordt afgedragen.",
+         "Koos je omdat de btw bij de kosten staat (eenheid vergeten)? Dan denk je dat btw een kost is. De btw is geen kost en geen opbrengst. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat de klant de btw terugkrijgt (andere stap)? Dan denk je aan een terugbetaling aan de klant. De onderneming draagt de btw af."
+        ],
+        "uh": "Waarom staat de btw niet in de omzet op de winst- en verliesrekening?",
+        "ctx": "De winst- en verliesrekening toont over een periode de opbrengsten en kosten. De omzet is de waarde van de verkochte producten (afzet maal verkoopprijs, exclusief btw). De inkoopwaarde van de omzet is de inkoopprijs van de verkochte producten. De overige kosten zijn bijvoorbeeld personeelskosten, afschrijving, huur en interest."
+       },
+       {
+        "v": "De omzet daalt van 800 000 naar 720 000. Hoeveel procent is de omzetdaling?",
+        "o": [
+         "11,1%",
+         "80%",
+         "1%",
+         "10%"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 3,
+        "u": "Omzet min inkoopwaarde van de omzet is de brutowinst. Brutowinst min de overige kosten is het resultaat voor belasting; daarvan gaat de winstbelasting af. Reken percentages altijd ten opzichte van de omzet.",
+        "uo": [
+         "Koos je 11,1%? Dan deel je door de nieuwe omzet. Deel door de oude omzet. Zo hoort het: 80 000 : 800 000 × 100.",
+         "Koos je 80%? Dan neem je het verschil als percentage. Deel door de oude omzet. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 1%? Dan zet je de komma verkeerd. 80 000 : 800 000 is 0,10. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 80 000 : 800 000 × 100, dus het antwoord is 10%."
+        ],
+        "uh": "De omzet daalt van 800 000 naar 720 000. Hoeveel procent is de omzetdaling?",
+        "ctx": "Percentages ten opzichte van de omzet maken jaren en bedrijven vergelijkbaar. Het resultaat na belasting als percentage van de omzet is hier 32 000 : 800 000 × 100 = 4%. De omzetgroei bereken je als verschil gedeeld door de oude omzet: van 750 000 naar 825 000 is 75 000 : 750 000 × 100 = 10%."
+       },
+       {
+        "v": "Bereken de brutowinst van de bakkerij in de casus.",
+        "o": [
+         "320 000 euro",
+         "800 000 euro (verkeerde bewerking)",
+         "280 000 euro (eenheid vergeten)",
+         "40 000 euro (andere stap)"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 1,
+        "u": "Omzet min inkoopwaarde van de omzet is de brutowinst. Brutowinst min de overige kosten is het resultaat voor belasting; daarvan gaat de winstbelasting af. Reken percentages altijd ten opzichte van de omzet.",
+        "uo": [
+         "Klopt: 800 000 − 480 000, dus het antwoord is 320 000 euro.",
+         "Koos je 800 000 euro (verkeerde bewerking)? Dan neem je de omzet. Trek de inkoopwaarde af. Zo hoort het: 800 000 − 480 000.",
+         "Koos je 280 000 euro (eenheid vergeten)? Dan neem je de overige kosten. Trek de inkoopwaarde van de omzet af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 40 000 euro (andere stap)? Dan neem je het resultaat. Gevraagd is de brutowinst. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bereken de brutowinst van de bakkerij in de casus.",
+        "ctx": "Bakkerij De Korenaar heeft de volgende winst- en verliesrekening: omzet 800 000 euro; inkoopwaarde van de omzet 480 000; personeelskosten 180 000; afschrijving 40 000; overige kosten 52 000; interest 8 000. De winstbelasting is 20% van het resultaat voor belasting."
+       },
+       {
+        "v": "Bereken het resultaat na belasting van de bakkerij in de casus.",
+        "o": [
+         "40 000 euro (verkeerde bewerking)",
+         "8 000 euro (eenheid vergeten)",
+         "32 000 euro",
+         "48 000 euro (andere stap)"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 2,
+        "u": "Omzet min inkoopwaarde van de omzet is de brutowinst. Brutowinst min de overige kosten is het resultaat voor belasting; daarvan gaat de winstbelasting af. Reken percentages altijd ten opzichte van de omzet.",
+        "uo": [
+         "Koos je 40 000 euro (verkeerde bewerking)? Dan vergeet je de belasting. Trek 8 000 af. Zo hoort het: 40 000 − 8 000.",
+         "Koos je 8 000 euro (eenheid vergeten)? Dan neem je de belasting. Trek die af van het resultaat. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 40 000 − 8 000, dus het antwoord is 32 000 euro.",
+         "Koos je 48 000 euro (andere stap)? Dan tel je de belasting erbij. Trek die af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bereken het resultaat na belasting van de bakkerij in de casus.",
+        "ctx": "Bakkerij De Korenaar heeft de volgende winst- en verliesrekening: omzet 800 000 euro; inkoopwaarde van de omzet 480 000; personeelskosten 180 000; afschrijving 40 000; overige kosten 52 000; interest 8 000. De winstbelasting is 20% van het resultaat voor belasting."
+       },
+       {
+        "v": "De omzet stijgt met 10%, maar de personeelskosten stijgen met 30%. Wat is mogelijk?",
+        "o": [
+         "het resultaat stijgt altijd mee (verkeerde bewerking)",
+         "het resultaat daalt ondanks de hogere omzet",
+         "het resultaat blijft precies gelijk (eenheid vergeten)",
+         "het brutowinstpercentage stijgt altijd (andere stap)"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 4,
+        "u": "Omzet min inkoopwaarde van de omzet is de brutowinst. Brutowinst min de overige kosten is het resultaat voor belasting; daarvan gaat de winstbelasting af. Reken percentages altijd ten opzichte van de omzet.",
+        "uo": [
+         "Koos je het resultaat stijgt altijd mee (verkeerde bewerking)? Dan denk je dat omzet en resultaat gelijk lopen. Kosten kunnen harder stijgen.",
+         "Klopt: kosten stijgen harder, dus het antwoord is het resultaat daalt ondanks de hogere omzet.",
+         "Koos je het resultaat blijft precies gelijk (eenheid vergeten)? Dan denk je aan evenwicht. Kosten kunnen harder stijgen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je het brutowinstpercentage stijgt altijd (andere stap)? Dan denk je aan een voordeel. Het hangt van de inkoop af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "De omzet stijgt met 10%, maar de personeelskosten stijgen met 30%. Wat is mogelijk?",
+        "ctx": "Een hoge omzet betekent niet automatisch een hoog resultaat. De omzet kan stijgen terwijl de kosten harder stijgen. De bank en investeerders kijken naar het resultaat, de ontwikkeling over meerdere jaren en de verhouding tot de omzet. Een eenmalige meevaller of tegenvaller kan het resultaat van één jaar vertekenen."
+       },
+       {
+        "v": "Waarom kijkt een bank naar meerdere jaren resultaat en niet alleen naar het laatste jaar?",
+        "o": [
+         "omdat de bank een boete krijgt bij één jaar (verkeerde bewerking)",
+         "omdat het laatste jaar altijd het beste is (eenheid vergeten)",
+         "omdat de accountant dat bepaalt (andere stap)",
+         "een eenmalige meevaller of tegenvaller kan één jaar vertekenen"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 4,
+        "u": "Omzet min inkoopwaarde van de omzet is de brutowinst. Brutowinst min de overige kosten is het resultaat voor belasting; daarvan gaat de winstbelasting af. Reken percentages altijd ten opzichte van de omzet.",
+        "uo": [
+         "Koos je omdat de bank een boete krijgt bij één jaar (verkeerde bewerking)? Dan denk je aan regelgeving. Het gaat om betrouwbaarheid van de trend.",
+         "Koos je omdat het laatste jaar altijd het beste is (eenheid vergeten)? Dan denk je dat het laatste jaar beter is. Het kan een uitschieter zijn.",
+         "Koos je omdat de accountant dat bepaalt (andere stap)? Dan denk je aan de controle. Het gaat om de trend. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: de trend telt, dus het antwoord is een eenmalige meevaller of tegenvaller kan één jaar vertekenen."
+        ],
+        "uh": "Waarom kijkt een bank naar meerdere jaren resultaat en niet alleen naar het laatste jaar?",
+        "ctx": "Een hoge omzet betekent niet automatisch een hoog resultaat. De omzet kan stijgen terwijl de kosten harder stijgen. De bank en investeerders kijken naar het resultaat, de ontwikkeling over meerdere jaren en de verhouding tot de omzet. Een eenmalige meevaller of tegenvaller kan het resultaat van één jaar vertekenen."
+       },
+       {
+        "v": "Bij welke omzet is het resultaat voor belasting nul (brutowinstpercentage 40%, overige kosten 280 000)?",
+        "o": [
+         "700 000 euro",
+         "280 000 euro (verkeerde bewerking)",
+         "800 000 euro (eenheid vergeten)",
+         "112 000 euro (andere stap)"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 4,
+        "u": "Omzet min inkoopwaarde van de omzet is de brutowinst. Brutowinst min de overige kosten is het resultaat voor belasting; daarvan gaat de winstbelasting af. Reken percentages altijd ten opzichte van de omzet.",
+        "uo": [
+         "Klopt: 280 000 : 0,40 = 700 000, dus het antwoord is 700 000 euro.",
+         "Koos je 280 000 euro (verkeerde bewerking)? Dan neem je de kosten. Deel door het brutowinstpercentage. Zo hoort het: 280 000 : 0,40 = 700 000.",
+         "Koos je 800 000 euro (eenheid vergeten)? Dan neem je de huidige omzet. Het resultaat is dan 40 000. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 112 000 euro (andere stap)? Dan vermenigvuldig je met 0,40. Deel door 0,40. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bij welke omzet is het resultaat voor belasting nul (brutowinstpercentage 40%, overige kosten 280 000)?",
+        "ctx": "Bakkerij De Korenaar heeft de volgende winst- en verliesrekening: omzet 800 000 euro; inkoopwaarde van de omzet 480 000; personeelskosten 180 000; afschrijving 40 000; overige kosten 52 000; interest 8 000. De winstbelasting is 20% van het resultaat voor belasting."
+       },
+       {
+        "v": "Bij een omzet van 900 000 en 40% brutowinst: hoe groot is het resultaat voor belasting?",
+        "o": [
+         "360 000 euro",
+         "40 000 euro",
+         "80 000 euro",
+         "620 000 euro"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 4,
+        "u": "Omzet min inkoopwaarde van de omzet is de brutowinst. Brutowinst min de overige kosten is het resultaat voor belasting; daarvan gaat de winstbelasting af. Reken percentages altijd ten opzichte van de omzet.",
+        "uo": [
+         "Koos je 360 000 euro? Dan neem je de brutowinst. Trek de overige kosten af. Zo hoort het: 0,40 × 900 000 − 280 000 = 80 000.",
+         "Koos je 40 000 euro? Dan neem je het resultaat bij 800 000. Reken met 900 000. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 0,40 × 900 000 − 280 000 = 80 000, dus het antwoord is 80 000 euro.",
+         "Koos je 620 000 euro? Dan trek je 280 000 van 900 000 af. Neem eerst de brutowinst. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bij een omzet van 900 000 en 40% brutowinst: hoe groot is het resultaat voor belasting?",
+        "ctx": "Bakkerij De Korenaar heeft de volgende winst- en verliesrekening: omzet 800 000 euro; inkoopwaarde van de omzet 480 000; personeelskosten 180 000; afschrijving 40 000; overige kosten 52 000; interest 8 000. De winstbelasting is 20% van het resultaat voor belasting."
+       },
+       {
+        "v": "Welke post uit de casus is geen uitgave van geld in dat jaar?",
+        "o": [
+         "personeelskosten van 180 000 euro",
+         "afschrijving van 40 000 euro",
+         "interest van 8 000 euro",
+         "inkoopwaarde van 480 000 euro"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 0,
+        "u": "Omzet min inkoopwaarde van de omzet is de brutowinst. Brutowinst min de overige kosten is het resultaat voor belasting; daarvan gaat de winstbelasting af. Reken percentages altijd ten opzichte van de omzet.",
+        "uo": [
+         "Koos je personeelskosten van 180 000 euro? Dan is dit wel een uitgave. Afschrijving is geen kasstroom. Zo hoort het: afschrijving is geen kasstroom.",
+         "Klopt: afschrijving is geen kasstroom, dus het antwoord is afschrijving van 40 000 euro.",
+         "Koos je interest van 8 000 euro? Dan is dit wel een uitgave. Afschrijving is geen kasstroom. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je inkoopwaarde van 480 000 euro? Dan is dit wel een uitgave. Afschrijving is geen kasstroom. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke post uit de casus is geen uitgave van geld in dat jaar?",
+        "ctx": "Bakkerij De Korenaar heeft de volgende winst- en verliesrekening: omzet 800 000 euro; inkoopwaarde van de omzet 480 000; personeelskosten 180 000; afschrijving 40 000; overige kosten 52 000; interest 8 000. De winstbelasting is 20% van het resultaat voor belasting."
+       }
+      ],
+      "oe": [
+       {
+        "bron": "Examenstijl",
+        "ctx": "Bakkerij De Korenaar heeft een omzet van 800 000 euro en een inkoopwaarde van de omzet van 480 000 euro. De overige kosten zijn 280 000 euro. De winstbelasting is 20%. De eigenaar wil het resultaat kennen.",
+        "v": "Bereken de brutowinst, het resultaat voor belasting en het resultaat na belasting.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Brutowinst 320 000 (1p). Resultaat voor belasting 40 000 (1p). Na belasting 40 000 − 8 000 = 32 000 (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "De bakkerij wil weten welk deel van de omzet als brutowinst overblijft en hoeveel er na belasting overblijft van elke euro omzet. Omzet 800 000, brutowinst 320 000, resultaat na belasting 32 000.",
+        "v": "Bereken beide percentages.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Brutowinstpercentage 320 000 : 800 000 × 100 = 40% (1p). Resultaat na belasting : omzet = 32 000 : 800 000 (1p). 4% (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "De omzet van de bakkerij steeg van 750 000 naar 825 000 euro. De personeelskosten stegen echter van 150 000 naar 195 000 euro. De eigenaar vraagt zich af of dit goed nieuws is.",
+        "v": "Bereken de omzetgroei en de stijging van de personeelskosten in procenten.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Omzetgroei 75 000 : 750 000 = 10% (1p). Kostenstijging 45 000 : 150 000 (1p). 30%, de kosten stijgen harder dan de omzet (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een leerling zegt dat de afschrijving van 40 000 euro de kas van de bakkerij met 40 000 euro doet dalen. De docent wil het verschil tussen kosten en uitgaven laten zien.",
+        "v": "Leg uit waarom dit niet klopt.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Afschrijving is een kostenpost op de winst- en verliesrekening (1p). Het geld is bij de aanschaf al uitgegeven (1p). Er gaat dat jaar geen geld uit de kas (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een bank bekijkt de winst- en verliesrekening van drie jaren. In het tweede jaar was er een grote eenmalige tegenvaller. De directeur vraagt of de bank daar rekening mee houdt.",
+        "v": "Waarom kijkt de bank naar meerdere jaren?",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Een eenmalige tegenvaller vertekent één jaar (1p). Een trend over meerdere jaren is betrouwbaarder (1p). De bank beoordeelt zo de toekomst van de bakkerij beter (1p)."
+       }
+      ]
      }
     ]
    }

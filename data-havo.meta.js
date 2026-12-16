@@ -4448,6 +4448,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "F3",
+      "lo": "be.F.3",
+      "gs": 2,
+      "naam": "De winst- en verliesrekening lezen: omzet, inkoopwaarde, brutowinst en resultaat",
+      "beschrijving": "Je legt uit wat de posten op de winst- en verliesrekening inhouden, berekent brutowinst, resultaat voor en na belasting en percentages van de omzet en beoordeelt de ontwikkeling van het resultaat.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Posten op de winst- en verliesrekening",
+       "Brutowinst berekenen",
+       "Resultaat voor en na belasting",
+       "Percentages van de omzet",
+       "Het resultaat beoordelen"
+      ],
+      "nSv": 25,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    }
