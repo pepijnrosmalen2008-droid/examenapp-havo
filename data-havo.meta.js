@@ -4511,6 +4511,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "F6",
+      "lo": "be.F.6",
+      "gs": 2,
+      "naam": "Rentabiliteit beoordelen: RTV, REV en IVV en de hefboomwerking",
+      "beschrijving": "Je berekent de rentabiliteit van het totale vermogen, van het eigen vermogen en de interest op het vreemd vermogen, legt de hefboomwerking uit en beoordeelt of lenen het rendement voor de eigenaar verhoogt.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "RTV berekenen",
+       "REV berekenen",
+       "IVV berekenen",
+       "Hefboomwerking",
+       "Rentabiliteit beoordelen"
+      ],
+      "nSv": 25,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    }

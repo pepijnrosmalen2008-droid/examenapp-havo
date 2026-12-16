@@ -171828,6 +171828,646 @@ var VAKKEN = [
         "u": "120 000 : 160 000 × 100 (1p) = 75% (1p). De solvabiliteit is gedaald en het risico is toegenomen (1p)."
        }
       ]
+     },
+     {
+      "id": "F6",
+      "lo": "be.F.6",
+      "gs": 2,
+      "naam": "Rentabiliteit beoordelen: RTV, REV en IVV en de hefboomwerking",
+      "beschrijving": "Je berekent de rentabiliteit van het totale vermogen, van het eigen vermogen en de interest op het vreemd vermogen, legt de hefboomwerking uit en beoordeelt of lenen het rendement voor de eigenaar verhoogt.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "RTV berekenen",
+       "REV berekenen",
+       "IVV berekenen",
+       "Hefboomwerking",
+       "Rentabiliteit beoordelen"
+      ],
+      "sam": "De RTV is (resultaat + interest) gedeeld door het gemiddeld totaal vermogen, de REV is het resultaat gedeeld door het gemiddeld eigen vermogen en de IVV is de interest gedeeld door het gemiddeld vreemd vermogen. Is de RTV groter dan de IVV, dan is de hefboomwerking positief en is de REV hoger dan de RTV. Is de RTV kleiner dan de IVV, dan is de hefboom negatief.",
+      "begrippen": [
+       {
+        "t": "Rentabiliteit",
+        "d": "Het rendement op het vermogen."
+       },
+       {
+        "t": "Rentabiliteit totaal vermogen (RTV)",
+        "d": "(resultaat + interest) : gemiddeld totaal vermogen."
+       },
+       {
+        "t": "Rentabiliteit eigen vermogen (REV)",
+        "d": "Resultaat : gemiddeld eigen vermogen."
+       },
+       {
+        "t": "Interest vreemd vermogen (IVV)",
+        "d": "Interestkosten : gemiddeld vreemd vermogen."
+       },
+       {
+        "t": "Hefboomwerking",
+        "d": "Het effect van vreemd vermogen op de REV."
+       },
+       {
+        "t": "Positieve hefboom",
+        "d": "De RTV is groter dan de IVV: lenen verhoogt de REV."
+       },
+       {
+        "t": "Negatieve hefboom",
+        "d": "De RTV is kleiner dan de IVV: lenen verlaagt de REV."
+       },
+       {
+        "t": "Interestkosten",
+        "d": "De kosten van vreemd vermogen."
+       },
+       {
+        "t": "Gemiddeld vermogen",
+        "d": "Het gemiddelde van het begin- en eindvermogen."
+       },
+       {
+        "t": "Rendement",
+        "d": "Opbrengst in procenten van het vermogen."
+       },
+       {
+        "t": "Resultaat",
+        "d": "Opbrengsten min kosten."
+       },
+       {
+        "t": "Aandeelhouder",
+        "d": "Eigenaar van aandelen in een bv of nv."
+       }
+      ],
+      "sv": [
+       {
+        "v": "Welke formule geeft de RTV?",
+        "o": [
+         "resultaat : gemiddeld eigen vermogen × 100% (verkeerde bewerking)",
+         "(resultaat + interestkosten) : gemiddeld totaal vermogen × 100%",
+         "interestkosten : gemiddeld vreemd vermogen × 100% (eenheid vergeten)",
+         "resultaat : omzet × 100% (andere stap)"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 0,
+        "u": "RTV = (resultaat + interestkosten) : gemiddeld totaal vermogen × 100%. REV = resultaat : gemiddeld eigen vermogen × 100%. IVV = interestkosten : gemiddeld vreemd vermogen × 100%. Is RTV groter dan IVV, dan verhoogt lenen het REV.",
+        "uo": [
+         "Koos je resultaat : gemiddeld eigen vermogen × 100% (verkeerde bewerking)? Dan neem je de REV. De RTV gebruikt het totaal vermogen. Zo hoort het: rendement op alle vermogen.",
+         "Klopt: rendement op alle vermogen, dus het antwoord is (resultaat + interestkosten) : gemiddeld totaal vermogen × 100%.",
+         "Koos je interestkosten : gemiddeld vreemd vermogen × 100% (eenheid vergeten)? Dan neem je de IVV. De RTV gebruikt resultaat plus interest.",
+         "Koos je resultaat : omzet × 100% (andere stap)? Dan neem je de omzetmarge. De RTV gebruikt het totaal vermogen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke formule geeft de RTV?"
+       },
+       {
+        "v": "Welke formule geeft de REV?",
+        "o": [
+         "(resultaat + interest) : gemiddeld totaal vermogen × 100%",
+         "interestkosten : gemiddeld vreemd vermogen × 100%",
+         "eigen vermogen : vreemd vermogen × 100%",
+         "resultaat : gemiddeld eigen vermogen × 100%"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 1,
+        "u": "RTV = (resultaat + interestkosten) : gemiddeld totaal vermogen × 100%. REV = resultaat : gemiddeld eigen vermogen × 100%. IVV = interestkosten : gemiddeld vreemd vermogen × 100%. Is RTV groter dan IVV, dan verhoogt lenen het REV.",
+        "uo": [
+         "Koos je (resultaat + interest) : gemiddeld totaal vermogen × 100%? Dan neem je de RTV. De REV gebruikt het eigen vermogen.",
+         "Koos je interestkosten : gemiddeld vreemd vermogen × 100%? Dan neem je de IVV. De REV gebruikt het resultaat. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je eigen vermogen : vreemd vermogen × 100%? Dan neem je de solvabiliteit. De REV gebruikt het resultaat. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: rendement voor de eigenaren, dus het antwoord is resultaat : gemiddeld eigen vermogen × 100%."
+        ],
+        "uh": "Welke formule geeft de REV?"
+       },
+       {
+        "v": "Welke formule geeft de IVV?",
+        "o": [
+         "interestkosten : gemiddeld vreemd vermogen × 100%",
+         "interestkosten : gemiddeld eigen vermogen × 100% (verkeerde bewerking)",
+         "resultaat : gemiddeld vreemd vermogen × 100% (eenheid vergeten)",
+         "vreemd vermogen : totaal vermogen × 100% (andere stap)"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 2,
+        "u": "RTV = (resultaat + interestkosten) : gemiddeld totaal vermogen × 100%. REV = resultaat : gemiddeld eigen vermogen × 100%. IVV = interestkosten : gemiddeld vreemd vermogen × 100%. Is RTV groter dan IVV, dan verhoogt lenen het REV.",
+        "uo": [
+         "Klopt: wat leent kost, dus het antwoord is interestkosten : gemiddeld vreemd vermogen × 100%.",
+         "Koos je interestkosten : gemiddeld eigen vermogen × 100% (verkeerde bewerking)? Dan gebruik je het eigen vermogen. De IVV hoort bij het vreemd vermogen.",
+         "Koos je resultaat : gemiddeld vreemd vermogen × 100% (eenheid vergeten)? Dan gebruik je het resultaat. De IVV gebruikt de interestkosten.",
+         "Koos je vreemd vermogen : totaal vermogen × 100% (andere stap)? Dan neem je VV/TV. De IVV is een interestpercentage. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke formule geeft de IVV?"
+       },
+       {
+        "v": "Wanneer is de hefboomwerking positief?",
+        "o": [
+         "als de RTV kleiner is dan de IVV",
+         "als de solvabiliteit hoog is",
+         "als de RTV groter is dan de IVV",
+         "als er geen vreemd vermogen is"
+        ],
+        "c": 2,
+        "d": 1,
+        "s": 3,
+        "u": "RTV = (resultaat + interestkosten) : gemiddeld totaal vermogen × 100%. REV = resultaat : gemiddeld eigen vermogen × 100%. IVV = interestkosten : gemiddeld vreemd vermogen × 100%. Is RTV groter dan IVV, dan verhoogt lenen het REV.",
+        "uo": [
+         "Koos je als de RTV kleiner is dan de IVV? Dan denk je aan het omgekeerde. Dan is hij negatief. Zo hoort het: lenen levert meer op dan het kost.",
+         "Koos je als de solvabiliteit hoog is? Dan denk je aan de lange termijn. De hefboom vergelijkt RTV en IVV. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: lenen levert meer op dan het kost, dus het antwoord is als de RTV groter is dan de IVV.",
+         "Koos je als er geen vreemd vermogen is? Dan denk je dat er dan geen effect is. Het gaat om RTV tegenover IVV. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wanneer is de hefboomwerking positief?"
+       },
+       {
+        "v": "Wat gebeurt er met de REV bij een positieve hefboomwerking?",
+        "o": [
+         "de REV is lager dan de RTV",
+         "de REV is hoger dan de RTV",
+         "de REV is gelijk aan de IVV",
+         "de REV is altijd 0%"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 3,
+        "u": "RTV = (resultaat + interestkosten) : gemiddeld totaal vermogen × 100%. REV = resultaat : gemiddeld eigen vermogen × 100%. IVV = interestkosten : gemiddeld vreemd vermogen × 100%. Is RTV groter dan IVV, dan verhoogt lenen het REV.",
+        "uo": [
+         "Koos je de REV is lager dan de RTV? Dan denk je aan een negatieve hefboom. Bij positief is de REV hoger. Zo hoort het: de eigenaar profiteert.",
+         "Klopt: de eigenaar profiteert, dus het antwoord is de REV is hoger dan de RTV.",
+         "Koos je de REV is gelijk aan de IVV? Dan neem je een rente. De REV is een rendement voor de eigenaar. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de REV is altijd 0%? Dan denk je dat er geen rendement is. De REV is hoger dan de RTV. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat gebeurt er met de REV bij een positieve hefboomwerking?"
+       },
+       {
+        "v": "Welke stakeholder let vooral op de REV?",
+        "o": [
+         "de leverancier (verkeerde bewerking)",
+         "de werknemer (eenheid vergeten)",
+         "de Belastingdienst (andere stap)",
+         "de aandeelhouder of eigenaar"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 4,
+        "u": "RTV = (resultaat + interestkosten) : gemiddeld totaal vermogen × 100%. REV = resultaat : gemiddeld eigen vermogen × 100%. IVV = interestkosten : gemiddeld vreemd vermogen × 100%. Is RTV groter dan IVV, dan verhoogt lenen het REV.",
+        "uo": [
+         "Koos je de leverancier (verkeerde bewerking)? Dan denk je aan betaling. De eigenaar let op het rendement. Zo hoort het: het rendement op zijn geld.",
+         "Koos je de werknemer (eenheid vergeten)? Dan denk je aan baanzekerheid. De eigenaar let op het rendement. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de Belastingdienst (andere stap)? Dan denk je aan belasting. De eigenaar let op het rendement. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: het rendement op zijn geld, dus het antwoord is de aandeelhouder of eigenaar."
+        ],
+        "uh": "Welke stakeholder let vooral op de REV?"
+       },
+       {
+        "v": "Wat vertelt de RTV over de onderneming?",
+        "o": [
+         "hoeveel rendement al het vermogen oplevert",
+         "hoeveel winst de eigenaar mee naar huis neemt",
+         "hoe duur het geleende geld is",
+         "hoe snel schulden betaald worden"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 4,
+        "u": "RTV = (resultaat + interestkosten) : gemiddeld totaal vermogen × 100%. REV = resultaat : gemiddeld eigen vermogen × 100%. IVV = interestkosten : gemiddeld vreemd vermogen × 100%. Is RTV groter dan IVV, dan verhoogt lenen het REV.",
+        "uo": [
+         "Klopt: totaal vermogen, dus het antwoord is hoeveel rendement al het vermogen oplevert.",
+         "Koos je hoeveel winst de eigenaar mee naar huis neemt? Dan denk je aan de REV. De RTV gaat over al het vermogen. Zo hoort het: totaal vermogen.",
+         "Koos je hoe duur het geleende geld is? Dan denk je aan de IVV. De RTV gaat over al het vermogen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je hoe snel schulden betaald worden? Dan denk je aan liquiditeit. De RTV gaat over rendement. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat vertelt de RTV over de onderneming?"
+       },
+       {
+        "v": "Bereken de RTV (resultaat 40 000, interest 8 000, gemiddeld TV 320 000).",
+        "o": [
+         "12,5%",
+         "25%",
+         "15%",
+         "1,5%"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 0,
+        "u": "RTV = (resultaat + interestkosten) : gemiddeld totaal vermogen × 100%. REV = resultaat : gemiddeld eigen vermogen × 100%. IVV = interestkosten : gemiddeld vreemd vermogen × 100%. Is RTV groter dan IVV, dan verhoogt lenen het REV.",
+        "uo": [
+         "Koos je 12,5%? Dan laat je de interest weg. Tel de interest bij het resultaat. Zo hoort het: 48 000 : 320 000 × 100.",
+         "Koos je 25%? Dan deel je door het eigen vermogen. Deel door het totaal vermogen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 48 000 : 320 000 × 100, dus het antwoord is 15%.",
+         "Koos je 1,5%? Dan zet je de komma verkeerd. 48 000 : 320 000 is 0,15. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bereken de RTV (resultaat 40 000, interest 8 000, gemiddeld TV 320 000).",
+        "ctx": "Rentabiliteit is het rendement op het vermogen: hoeveel resultaat levert het vermogen op? De rentabiliteit van het totale vermogen (RTV) = (resultaat + interestkosten) : gemiddeld totaal vermogen × 100%. Het resultaat is het resultaat zoals in de opgave genoemd; hier rekenen we met het resultaat voor belasting. Bij een resultaat van 40 000, interest van 8 000 en gemiddeld TV van 320 000 euro is de RTV (40 000 + 8 000) : 320 000 × 100 = 15%."
+       },
+       {
+        "v": "Waarom tel je bij de RTV de interest bij het resultaat op?",
+        "o": [
+         "omdat interest winst is (verkeerde bewerking)",
+         "het rendement op al het vermogen is het resultaat vóór de vergoeding aan geldschieters",
+         "omdat de wet dat voorschrijft (eenheid vergeten)",
+         "omdat de interest dan nul is (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 0,
+        "u": "RTV = (resultaat + interestkosten) : gemiddeld totaal vermogen × 100%. REV = resultaat : gemiddeld eigen vermogen × 100%. IVV = interestkosten : gemiddeld vreemd vermogen × 100%. Is RTV groter dan IVV, dan verhoogt lenen het REV.",
+        "uo": [
+         "Koos je omdat interest winst is (verkeerde bewerking)? Dan denk je dat interest opbrengst is. Interest is een kost die je hier terugtelt. Zo hoort het: alle vermogensverschaffers.",
+         "Klopt: alle vermogensverschaffers, dus het antwoord is het rendement op al het vermogen is het resultaat vóór de vergoeding aan geldschieters.",
+         "Koos je omdat de wet dat voorschrijft (eenheid vergeten)? Dan denk je aan regelgeving. Het gaat om het rendement op alle vermogen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat de interest dan nul is (andere stap)? Dan denk je aan verdwijnen. Je telt de interest erbij. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom tel je bij de RTV de interest bij het resultaat op?",
+        "ctx": "Rentabiliteit is het rendement op het vermogen: hoeveel resultaat levert het vermogen op? De rentabiliteit van het totale vermogen (RTV) = (resultaat + interestkosten) : gemiddeld totaal vermogen × 100%. Het resultaat is het resultaat zoals in de opgave genoemd; hier rekenen we met het resultaat voor belasting. Bij een resultaat van 40 000, interest van 8 000 en gemiddeld TV van 320 000 euro is de RTV (40 000 + 8 000) : 320 000 × 100 = 15%."
+       },
+       {
+        "v": "Bereken de REV (resultaat 40 000, gemiddeld EV 160 000).",
+        "o": [
+         "12,5%",
+         "15%",
+         "250%",
+         "25%"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 1,
+        "u": "RTV = (resultaat + interestkosten) : gemiddeld totaal vermogen × 100%. REV = resultaat : gemiddeld eigen vermogen × 100%. IVV = interestkosten : gemiddeld vreemd vermogen × 100%. Is RTV groter dan IVV, dan verhoogt lenen het REV.",
+        "uo": [
+         "Koos je 12,5%? Dan deel je door het totaal vermogen. Deel door het EV. Zo hoort het: 40 000 : 160 000 × 100.",
+         "Koos je 15%? Dan neem je de RTV. Deel het resultaat door het EV. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 250%? Dan draai je de breuk om. Deel het resultaat door het EV. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 40 000 : 160 000 × 100, dus het antwoord is 25%."
+        ],
+        "uh": "Bereken de REV (resultaat 40 000, gemiddeld EV 160 000).",
+        "ctx": "De rentabiliteit van het eigen vermogen (REV) = resultaat : gemiddeld eigen vermogen × 100%. Bij een resultaat van 40 000 euro en een gemiddeld EV van 160 000 euro is de REV 25%. Dit is het rendement voor de eigenaren."
+       },
+       {
+        "v": "Bereken de IVV (interest 8 000, gemiddeld VV 160 000).",
+        "o": [
+         "5%",
+         "2,5%",
+         "20%",
+         "0,5%"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 2,
+        "u": "RTV = (resultaat + interestkosten) : gemiddeld totaal vermogen × 100%. REV = resultaat : gemiddeld eigen vermogen × 100%. IVV = interestkosten : gemiddeld vreemd vermogen × 100%. Is RTV groter dan IVV, dan verhoogt lenen het REV.",
+        "uo": [
+         "Klopt: 8 000 : 160 000 × 100, dus het antwoord is 5%.",
+         "Koos je 2,5%? Dan deel je door het totaal vermogen. Deel door het VV. Zo hoort het: 8 000 : 160 000 × 100.",
+         "Koos je 20%? Dan draai je de breuk om. Deel de interest door het VV. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 0,5%? Dan zet je de komma verkeerd. 8 000 : 160 000 is 0,05. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bereken de IVV (interest 8 000, gemiddeld VV 160 000).",
+        "ctx": "De interest op het vreemd vermogen (IVV) = interestkosten : gemiddeld vreemd vermogen × 100%. Bij interestkosten van 8 000 euro en een gemiddeld VV van 160 000 euro is de IVV 5%. Dit is wat het geleende geld kost."
+       },
+       {
+        "v": "Een bedrijf leent tegen 5% en behaalt 15% op het totaal vermogen. Wat is het effect van het geleende geld?",
+        "o": [
+         "de eigenaar verliest rendement (verkeerde bewerking)",
+         "er is geen effect (eenheid vergeten)",
+         "de eigenaar houdt extra rendement over",
+         "de rente stijgt automatisch (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 3,
+        "u": "RTV = (resultaat + interestkosten) : gemiddeld totaal vermogen × 100%. REV = resultaat : gemiddeld eigen vermogen × 100%. IVV = interestkosten : gemiddeld vreemd vermogen × 100%. Is RTV groter dan IVV, dan verhoogt lenen het REV.",
+        "uo": [
+         "Koos je de eigenaar verliest rendement (verkeerde bewerking)? Dan denk je aan een lagere RTV. Hier is de RTV hoger dan de rente. Zo hoort het: positieve hefboom.",
+         "Koos je er is geen effect (eenheid vergeten)? Dan denk je dat lenen neutraal is. 15% tegenover 5% geeft een verschil. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: positieve hefboom, dus het antwoord is de eigenaar houdt extra rendement over.",
+         "Koos je de rente stijgt automatisch (andere stap)? Dan denk je aan een verandering van de IVV. De IVV is gegeven. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een bedrijf leent tegen 5% en behaalt 15% op het totaal vermogen. Wat is het effect van het geleende geld?",
+        "ctx": "De hefboomwerking: leen je tegen een lagere interest dan het rendement dat het geld oplevert, dan blijft er na betaling van de interest iets over voor de eigenaar. Is de RTV groter dan de IVV (15% tegen 5%), dan is de hefboomwerking positief en is de REV hoger dan de RTV: 25% tegen 15%. Is de RTV kleiner dan de IVV, dan is de hefboomwerking negatief en daalt de REV onder de RTV."
+       },
+       {
+        "v": "RTV is 4% en IVV is 5%. Hoe is de hefboomwerking?",
+        "o": [
+         "positief",
+         "negatief",
+         "nul",
+         "even groot"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 3,
+        "u": "RTV = (resultaat + interestkosten) : gemiddeld totaal vermogen × 100%. REV = resultaat : gemiddeld eigen vermogen × 100%. IVV = interestkosten : gemiddeld vreemd vermogen × 100%. Is RTV groter dan IVV, dan verhoogt lenen het REV.",
+        "uo": [
+         "Koos je positief? Dan denk je aan een hogere RTV. Hier is de RTV lager. Zo hoort het: de RTV is kleiner.",
+         "Klopt: de RTV is kleiner, dus het antwoord is negatief.",
+         "Koos je nul? Dan denk je dat er geen effect is. 4% is kleiner dan 5%. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je even groot? Dan denk je dat beide gelijk zijn. 4% is kleiner dan 5%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "RTV is 4% en IVV is 5%. Hoe is de hefboomwerking?",
+        "ctx": "De hefboomwerking: leen je tegen een lagere interest dan het rendement dat het geld oplevert, dan blijft er na betaling van de interest iets over voor de eigenaar. Is de RTV groter dan de IVV (15% tegen 5%), dan is de hefboomwerking positief en is de REV hoger dan de RTV: 25% tegen 15%. Is de RTV kleiner dan de IVV, dan is de hefboomwerking negatief en daalt de REV onder de RTV."
+       },
+       {
+        "v": "Wat betekent een negatieve hefboomwerking voor de eigenaar?",
+        "o": [
+         "lenen levert extra rendement op (verkeerde bewerking)",
+         "de REV stijgt (eenheid vergeten)",
+         "de eigenaar profiteert van een lage rente (andere stap)",
+         "lenen kost meer dan het opbrengt en de REV daalt"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 4,
+        "u": "RTV = (resultaat + interestkosten) : gemiddeld totaal vermogen × 100%. REV = resultaat : gemiddeld eigen vermogen × 100%. IVV = interestkosten : gemiddeld vreemd vermogen × 100%. Is RTV groter dan IVV, dan verhoogt lenen het REV.",
+        "uo": [
+         "Koos je lenen levert extra rendement op (verkeerde bewerking)? Dan denk je aan positief. Hier is lenen duur. Zo hoort het: verlies op geleend geld.",
+         "Koos je de REV stijgt (eenheid vergeten)? Dan denk je aan positief. Hier daalt de REV. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de eigenaar profiteert van een lage rente (andere stap)? Dan denk je dat rente voordeel is. De IVV is hoger dan de RTV. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: verlies op geleend geld, dus het antwoord is lenen kost meer dan het opbrengt en de REV daalt."
+        ],
+        "uh": "Wat betekent een negatieve hefboomwerking voor de eigenaar?",
+        "ctx": "De hefboomwerking: leen je tegen een lagere interest dan het rendement dat het geld oplevert, dan blijft er na betaling van de interest iets over voor de eigenaar. Is de RTV groter dan de IVV (15% tegen 5%), dan is de hefboomwerking positief en is de REV hoger dan de RTV: 25% tegen 15%. Is de RTV kleiner dan de IVV, dan is de hefboomwerking negatief en daalt de REV onder de RTV."
+       },
+       {
+        "v": "Waarom is een positieve hefboom aantrekkelijk voor aandeelhouders?",
+        "o": [
+         "de REV wordt hoger dan de RTV",
+         "omdat het EV vanzelf stijgt (verkeerde bewerking)",
+         "omdat de IVV daalt (eenheid vergeten)",
+         "omdat de omzet stijgt (andere stap)"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 4,
+        "u": "RTV = (resultaat + interestkosten) : gemiddeld totaal vermogen × 100%. REV = resultaat : gemiddeld eigen vermogen × 100%. IVV = interestkosten : gemiddeld vreemd vermogen × 100%. Is RTV groter dan IVV, dan verhoogt lenen het REV.",
+        "uo": [
+         "Klopt: extra rendement door lenen, dus het antwoord is de REV wordt hoger dan de RTV.",
+         "Koos je omdat het EV vanzelf stijgt (verkeerde bewerking)? Dan denk je aan nieuwe aandelen. De REV stijgt door lenen. Zo hoort het: extra rendement door lenen.",
+         "Koos je omdat de IVV daalt (eenheid vergeten)? Dan denk je aan de rente. De REV stijgt door lenen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat de omzet stijgt (andere stap)? Dan denk je aan afzet. Het gaat om rendement. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom is een positieve hefboom aantrekkelijk voor aandeelhouders?",
+        "ctx": "De hefboomwerking: leen je tegen een lagere interest dan het rendement dat het geld oplevert, dan blijft er na betaling van de interest iets over voor de eigenaar. Is de RTV groter dan de IVV (15% tegen 5%), dan is de hefboomwerking positief en is de REV hoger dan de RTV: 25% tegen 15%. Is de RTV kleiner dan de IVV, dan is de hefboomwerking negatief en daalt de REV onder de RTV."
+       },
+       {
+        "v": "Een bedrijf heeft een REV van 25% en spaart tegen 3%. Wat is voor de eigenaar gunstiger?",
+        "o": [
+         "het geld sparen (verkeerde bewerking)",
+         "het maakt niet uit (eenheid vergeten)",
+         "het geld in het bedrijf laten",
+         "alles lenen en sparen (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 1,
+        "u": "RTV = (resultaat + interestkosten) : gemiddeld totaal vermogen × 100%. REV = resultaat : gemiddeld eigen vermogen × 100%. IVV = interestkosten : gemiddeld vreemd vermogen × 100%. Is RTV groter dan IVV, dan verhoogt lenen het REV.",
+        "uo": [
+         "Koos je het geld sparen (verkeerde bewerking)? Dan denk je dat 3% beter is. 25% is veel hoger. Zo hoort het: 25% is hoger dan 3%.",
+         "Koos je het maakt niet uit (eenheid vergeten)? Dan denk je dat beide gelijk zijn. 25% is hoger. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 25% is hoger dan 3%, dus het antwoord is het geld in het bedrijf laten.",
+         "Koos je alles lenen en sparen (andere stap)? Dan denk je dat lenen vanzelf wint. Vergelijk 25% met 3%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een bedrijf heeft een REV van 25% en spaart tegen 3%. Wat is voor de eigenaar gunstiger?",
+        "ctx": "De rentabiliteit van het eigen vermogen (REV) = resultaat : gemiddeld eigen vermogen × 100%. Bij een resultaat van 40 000 euro en een gemiddeld EV van 160 000 euro is de REV 25%. Dit is het rendement voor de eigenaren."
+       },
+       {
+        "v": "Bereken het resultaat voor interest na de extra lening (15% van TV 400 000).",
+        "o": [
+         "48 000 euro (verkeerde bewerking)",
+         "60 000 euro",
+         "40 000 euro (eenheid vergeten)",
+         "36 000 euro (andere stap)"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 3,
+        "u": "RTV = (resultaat + interestkosten) : gemiddeld totaal vermogen × 100%. REV = resultaat : gemiddeld eigen vermogen × 100%. IVV = interestkosten : gemiddeld vreemd vermogen × 100%. Is RTV groter dan IVV, dan verhoogt lenen het REV.",
+        "uo": [
+         "Koos je 48 000 euro (verkeerde bewerking)? Dan neem je de oude waarde. Het TV is 400 000. Zo hoort het: 0,15 × 400 000.",
+         "Klopt: 0,15 × 400 000, dus het antwoord is 60 000 euro.",
+         "Koos je 40 000 euro (eenheid vergeten)? Dan neem je het oude resultaat. Reken met 400 000. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 36 000 euro (andere stap)? Dan neem je 15% van 240 000. Gebruik het totaal vermogen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bereken het resultaat voor interest na de extra lening (15% van TV 400 000).",
+        "ctx": "Bakkerij De Korenaar overweegt 80 000 euro extra te lenen tegen 5% en dit te investeren in een tweede oven die hetzelfde rendement op het totale vermogen oplevert als nu (RTV 15%). Het eigen vermogen blijft 160 000 euro en het vreemd vermogen stijgt van 160 000 naar 240 000 euro."
+       },
+       {
+        "v": "Bereken de nieuwe interestkosten (5% van VV 240 000).",
+        "o": [
+         "8 000 euro",
+         "4 000 euro",
+         "120 000 euro",
+         "12 000 euro"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 3,
+        "u": "RTV = (resultaat + interestkosten) : gemiddeld totaal vermogen × 100%. REV = resultaat : gemiddeld eigen vermogen × 100%. IVV = interestkosten : gemiddeld vreemd vermogen × 100%. Is RTV groter dan IVV, dan verhoogt lenen het REV.",
+        "uo": [
+         "Koos je 8 000 euro? Dan neem je de oude waarde. Het VV is 240 000. Zo hoort het: 0,05 × 240 000.",
+         "Koos je 4 000 euro? Dan neem je de interest over de nieuwe lening. Gebruik het totale VV. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 120 000 euro? Dan neem je 50%. Gebruik 5%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 0,05 × 240 000, dus het antwoord is 12 000 euro."
+        ],
+        "uh": "Bereken de nieuwe interestkosten (5% van VV 240 000).",
+        "ctx": "Bakkerij De Korenaar overweegt 80 000 euro extra te lenen tegen 5% en dit te investeren in een tweede oven die hetzelfde rendement op het totale vermogen oplevert als nu (RTV 15%). Het eigen vermogen blijft 160 000 euro en het vreemd vermogen stijgt van 160 000 naar 240 000 euro."
+       },
+       {
+        "v": "Bereken het resultaat na interest (60 000 − 12 000).",
+        "o": [
+         "48 000 euro",
+         "72 000 euro (verkeerde bewerking)",
+         "60 000 euro (eenheid vergeten)",
+         "12 000 euro (andere stap)"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 3,
+        "u": "RTV = (resultaat + interestkosten) : gemiddeld totaal vermogen × 100%. REV = resultaat : gemiddeld eigen vermogen × 100%. IVV = interestkosten : gemiddeld vreemd vermogen × 100%. Is RTV groter dan IVV, dan verhoogt lenen het REV.",
+        "uo": [
+         "Klopt: 60 000 − 12 000, dus het antwoord is 48 000 euro.",
+         "Koos je 72 000 euro (verkeerde bewerking)? Dan tel je de interest erbij. Trek die af. Zo hoort het: 60 000 − 12 000.",
+         "Koos je 60 000 euro (eenheid vergeten)? Dan vergeet je de interest. Trek die af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 12 000 euro (andere stap)? Dan neem je de interest. Trek die af van 60 000. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bereken het resultaat na interest (60 000 − 12 000).",
+        "ctx": "Bakkerij De Korenaar overweegt 80 000 euro extra te lenen tegen 5% en dit te investeren in een tweede oven die hetzelfde rendement op het totale vermogen oplevert als nu (RTV 15%). Het eigen vermogen blijft 160 000 euro en het vreemd vermogen stijgt van 160 000 naar 240 000 euro."
+       },
+       {
+        "v": "Bereken de REV na de lening (resultaat 48 000, EV 160 000).",
+        "o": [
+         "25% (verkeerde bewerking)",
+         "20% (eenheid vergeten)",
+         "30%",
+         "12% (andere stap)"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 3,
+        "u": "RTV = (resultaat + interestkosten) : gemiddeld totaal vermogen × 100%. REV = resultaat : gemiddeld eigen vermogen × 100%. IVV = interestkosten : gemiddeld vreemd vermogen × 100%. Is RTV groter dan IVV, dan verhoogt lenen het REV.",
+        "uo": [
+         "Koos je 25% (verkeerde bewerking)? Dan neem je de oude REV. Het resultaat is nu hoger. Zo hoort het: 48 000 : 160 000 × 100.",
+         "Koos je 20% (eenheid vergeten)? Dan deel je door 240 000. Deel door het EV. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 48 000 : 160 000 × 100, dus het antwoord is 30%.",
+         "Koos je 12% (andere stap)? Dan deel je door 400 000. Deel door het EV. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bereken de REV na de lening (resultaat 48 000, EV 160 000).",
+        "ctx": "Bakkerij De Korenaar overweegt 80 000 euro extra te lenen tegen 5% en dit te investeren in een tweede oven die hetzelfde rendement op het totale vermogen oplevert als nu (RTV 15%). Het eigen vermogen blijft 160 000 euro en het vreemd vermogen stijgt van 160 000 naar 240 000 euro."
+       },
+       {
+        "v": "Waarom stijgt de REV door de lening van 25% naar 30%?",
+        "o": [
+         "omdat het EV is gestegen (verkeerde bewerking)",
+         "het geleende geld levert 15%, de rente is maar 5%",
+         "omdat de omzet is gestegen (eenheid vergeten)",
+         "omdat de belasting daalt (andere stap)"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 4,
+        "u": "RTV = (resultaat + interestkosten) : gemiddeld totaal vermogen × 100%. REV = resultaat : gemiddeld eigen vermogen × 100%. IVV = interestkosten : gemiddeld vreemd vermogen × 100%. Is RTV groter dan IVV, dan verhoogt lenen het REV.",
+        "uo": [
+         "Koos je omdat het EV is gestegen (verkeerde bewerking)? Dan denk je dat het EV groeide. Het EV bleef 160 000. Zo hoort het: het verschil is voor de eigenaar.",
+         "Klopt: het verschil is voor de eigenaar, dus het antwoord is het geleende geld levert 15%, de rente is maar 5%.",
+         "Koos je omdat de omzet is gestegen (eenheid vergeten)? Dan denk je aan afzet. Het gaat om rendement en rente. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat de belasting daalt (andere stap)? Dan denk je aan belasting. Het verschil tussen 15% en 5% telt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom stijgt de REV door de lening van 25% naar 30%?",
+        "ctx": "Bakkerij De Korenaar overweegt 80 000 euro extra te lenen tegen 5% en dit te investeren in een tweede oven die hetzelfde rendement op het totale vermogen oplevert als nu (RTV 15%). Het eigen vermogen blijft 160 000 euro en het vreemd vermogen stijgt van 160 000 naar 240 000 euro."
+       },
+       {
+        "v": "Bereken de REV van de tweede bakkerij (resultaat voor interest 12 800, interest 8 000, EV 160 000).",
+        "o": [
+         "4% (verkeerde bewerking)",
+         "8% (eenheid vergeten)",
+         "5% (andere stap)",
+         "3%"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 4,
+        "u": "RTV = (resultaat + interestkosten) : gemiddeld totaal vermogen × 100%. REV = resultaat : gemiddeld eigen vermogen × 100%. IVV = interestkosten : gemiddeld vreemd vermogen × 100%. Is RTV groter dan IVV, dan verhoogt lenen het REV.",
+        "uo": [
+         "Koos je 4% (verkeerde bewerking)? Dan neem je de RTV. De REV is resultaat na interest gedeeld door EV. Zo hoort het: 4 800 : 160 000 × 100.",
+         "Koos je 8% (eenheid vergeten)? Dan deel je 12 800 door 160 000. Trek de interest eerst af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 5% (andere stap)? Dan neem je de IVV. De REV is resultaat gedeeld door EV. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 4 800 : 160 000 × 100, dus het antwoord is 3%."
+        ],
+        "uh": "Bereken de REV van de tweede bakkerij (resultaat voor interest 12 800, interest 8 000, EV 160 000).",
+        "ctx": "Een tweede bakkerij heeft EV 160 000, VV 160 000 en een slecht jaar. De RTV is slechts 4% terwijl de IVV 5% is. De bank maakt zich zorgen en vraagt wat dit betekent voor de eigenaren."
+       },
+       {
+        "v": "Wat betekent het voor de eigenaren van de tweede bakkerij dat de REV lager is dan de RTV?",
+        "o": [
+         "de hefboomwerking is negatief",
+         "de hefboomwerking is positief",
+         "de solvabiliteit is hoog",
+         "de bakkerij heeft geen schulden"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 4,
+        "u": "RTV = (resultaat + interestkosten) : gemiddeld totaal vermogen × 100%. REV = resultaat : gemiddeld eigen vermogen × 100%. IVV = interestkosten : gemiddeld vreemd vermogen × 100%. Is RTV groter dan IVV, dan verhoogt lenen het REV.",
+        "uo": [
+         "Klopt: lenen kost meer dan het oplevert, dus het antwoord is de hefboomwerking is negatief.",
+         "Koos je de hefboomwerking is positief? Dan denk je aan een hogere REV. Hier is de REV lager. Zo hoort het: lenen kost meer dan het oplevert.",
+         "Koos je de solvabiliteit is hoog? Dan denk je aan de lange termijn. De REV tegenover RTV gaat over de hefboom. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de bakkerij heeft geen schulden? Dan denk je dat schulden ontbreken. Er is vreemd vermogen met 5% rente. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat betekent het voor de eigenaren van de tweede bakkerij dat de REV lager is dan de RTV?",
+        "ctx": "Een tweede bakkerij heeft EV 160 000, VV 160 000 en een slecht jaar. De RTV is slechts 4% terwijl de IVV 5% is. De bank maakt zich zorgen en vraagt wat dit betekent voor de eigenaren."
+       },
+       {
+        "v": "De IVV is 5% en de RTV 4%. Welke conclusie past?",
+        "o": [
+         "extra lenen levert extra rendement op",
+         "de bank vraagt geen rente",
+         "het is niet lonend om extra te lenen",
+         "de REV is gelijk aan de IVV"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 2,
+        "u": "RTV = (resultaat + interestkosten) : gemiddeld totaal vermogen × 100%. REV = resultaat : gemiddeld eigen vermogen × 100%. IVV = interestkosten : gemiddeld vreemd vermogen × 100%. Is RTV groter dan IVV, dan verhoogt lenen het REV.",
+        "uo": [
+         "Koos je extra lenen levert extra rendement op? Dan denk je aan een hogere RTV. Hier is de RTV lager dan de IVV. Zo hoort het: lenen kost meer dan het oplevert.",
+         "Koos je de bank vraagt geen rente? Dan denk je aan gratis. De IVV is 5%. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: lenen kost meer dan het oplevert, dus het antwoord is het is niet lonend om extra te lenen.",
+         "Koos je de REV is gelijk aan de IVV? Dan neem je een toevallige gelijkheid. De REV is 3%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "De IVV is 5% en de RTV 4%. Welke conclusie past?",
+        "ctx": "Een tweede bakkerij heeft EV 160 000, VV 160 000 en een slecht jaar. De RTV is slechts 4% terwijl de IVV 5% is. De bank maakt zich zorgen en vraagt wat dit betekent voor de eigenaren."
+       },
+       {
+        "v": "Waarom zijn aandeelhouders meer geïnteresseerd in de REV dan in de RTV?",
+        "o": [
+         "omdat de REV altijd hoger is (verkeerde bewerking)",
+         "de REV zegt wat hun eigen geld oplevert",
+         "omdat de RTV geen rendement meet (eenheid vergeten)",
+         "omdat de wet dat verplicht (andere stap)"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 1,
+        "u": "RTV = (resultaat + interestkosten) : gemiddeld totaal vermogen × 100%. REV = resultaat : gemiddeld eigen vermogen × 100%. IVV = interestkosten : gemiddeld vreemd vermogen × 100%. Is RTV groter dan IVV, dan verhoogt lenen het REV.",
+        "uo": [
+         "Koos je omdat de REV altijd hoger is (verkeerde bewerking)? Dan denk je dat de REV altijd hoger is. Dat hangt van de hefboom af. Zo hoort het: eigen vermogen.",
+         "Klopt: eigen vermogen, dus het antwoord is de REV zegt wat hun eigen geld oplevert.",
+         "Koos je omdat de RTV geen rendement meet (eenheid vergeten)? Dan denk je dat de RTV niets zegt. De RTV gaat over al het vermogen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat de wet dat verplicht (andere stap)? Dan denk je aan regelgeving. Het gaat om hun eigen geld. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom zijn aandeelhouders meer geïnteresseerd in de REV dan in de RTV?",
+        "ctx": "De rentabiliteit van het eigen vermogen (REV) = resultaat : gemiddeld eigen vermogen × 100%. Bij een resultaat van 40 000 euro en een gemiddeld EV van 160 000 euro is de REV 25%. Dit is het rendement voor de eigenaren."
+       }
+      ],
+      "oe": [
+       {
+        "bron": "Examenstijl",
+        "ctx": "Bakkerij De Korenaar heeft een resultaat voor belasting van 40 000 euro en interestkosten van 8 000 euro. Het gemiddelde totale vermogen is 320 000 euro, het gemiddelde eigen vermogen 160 000 euro en het gemiddelde vreemd vermogen 160 000 euro.",
+        "v": "Bereken de RTV, de REV en de IVV.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "RTV (40 000 + 8 000) : 320 000 = 15% (1p). REV 40 000 : 160 000 = 25% (1p). IVV 8 000 : 160 000 = 5% (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "De bakkerij heeft RTV 15% en IVV 5% en een REV van 25%. De directeur vraagt zich af waarom de REV hoger is dan de RTV, terwijl hij geen extra winst heeft gemaakt.",
+        "v": "Leg uit waarom de REV hoger is dan de RTV.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "De RTV is groter dan de IVV (1p). De hefboomwerking is positief (1p). Het verschil tussen rendement en rente komt ten goede aan de eigenaar (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "De bakkerij leent 80 000 euro extra tegen 5% en investeert dit in een tweede oven tegen een RTV van 15%. Het EV blijft 160 000 euro en het VV stijgt naar 240 000 euro.",
+        "v": "Bereken de nieuwe REV.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Resultaat voor interest 15% van 400 000 = 60 000 (1p). Interest 5% van 240 000 = 12 000, resultaat 48 000 (1p). REV 48 000 : 160 000 = 30% (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een bakkerij heeft RTV 4% en IVV 5% bij EV 160 000 en VV 160 000. De eigenaar denkt dat lenen altijd gunstig is voor zijn rendement, omdat hij met geleend geld meer kan doen.",
+        "v": "Leg uit waarom dit hier niet klopt.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "De RTV is kleiner dan de IVV (1p). Het geleende geld kost meer dan het oplevert (1p). De hefboomwerking is negatief en de REV daalt (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een investeerder overweegt aandelen in de bakkerij te kopen. Hij vergelijkt de RTV en de REV met het rendement van een spaarrekening van 3% en wil weten welk getal voor hem telt.",
+        "v": "Welke rentabiliteit is voor hem het meest relevant en waarom?",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "De REV (1p). Die geeft het rendement op het eigen vermogen van de eigenaren (1p). Hij vergelijkt dit met 3% als alternatief (1p)."
+       }
+      ]
      }
     ]
    }
