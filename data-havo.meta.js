@@ -4532,6 +4532,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "F7",
+      "lo": "be.F.7",
+      "gs": 2,
+      "naam": "Twee jaarrekeningen vergelijken en een advies geven vanuit een stakeholder",
+      "beschrijving": "Je vergelijkt de kengetallen van twee opeenvolgende jaren, beschrijft de ontwikkeling van liquiditeit, solvabiliteit en rentabiliteit en geeft een onderbouwd advies vanuit het perspectief van een bank, een investeerder of een leverancier.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Kengetallen van twee jaren berekenen",
+       "Ontwikkeling van de liquiditeit",
+       "Ontwikkeling van solvabiliteit en rentabiliteit",
+       "Een advies voor de bank",
+       "Een advies voor de investeerder en de leverancier"
+      ],
+      "nSv": 25,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    }

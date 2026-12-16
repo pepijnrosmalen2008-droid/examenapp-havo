@@ -172468,6 +172468,646 @@ var VAKKEN = [
         "u": "De REV (1p). Die geeft het rendement op het eigen vermogen van de eigenaren (1p). Hij vergelijkt dit met 3% als alternatief (1p)."
        }
       ]
+     },
+     {
+      "id": "F7",
+      "lo": "be.F.7",
+      "gs": 2,
+      "naam": "Twee jaarrekeningen vergelijken en een advies geven vanuit een stakeholder",
+      "beschrijving": "Je vergelijkt de kengetallen van twee opeenvolgende jaren, beschrijft de ontwikkeling van liquiditeit, solvabiliteit en rentabiliteit en geeft een onderbouwd advies vanuit het perspectief van een bank, een investeerder of een leverancier.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Kengetallen van twee jaren berekenen",
+       "Ontwikkeling van de liquiditeit",
+       "Ontwikkeling van solvabiliteit en rentabiliteit",
+       "Een advies voor de bank",
+       "Een advies voor de investeerder en de leverancier"
+      ],
+      "sam": "Bij het vergelijken van twee jaren bereken je dezelfde kengetallen voor beide jaren. De current ratio steeg van 1,25 naar 1,5 maar de quick ratio bleef 0,75, de solvabiliteit bleef 100% en de rentabiliteit steeg. Een advies voor een stakeholder bevat een conclusie met een argument op basis van cijfers. De bank let op solvabiliteit en liquiditeit, de investeerder op de REV en de leverancier op liquiditeit.",
+      "begrippen": [
+       {
+        "t": "Kengetal",
+        "d": "Een berekend getal om een onderneming te beoordelen."
+       },
+       {
+        "t": "Current ratio",
+        "d": "Vlottende activa gedeeld door kort vreemd vermogen."
+       },
+       {
+        "t": "Quick ratio",
+        "d": "Vlottende activa min voorraden gedeeld door kort vreemd vermogen."
+       },
+       {
+        "t": "Solvabiliteit",
+        "d": "EV/VV of VV/TV."
+       },
+       {
+        "t": "Rentabiliteit totaal vermogen (RTV)",
+        "d": "(resultaat + interest) : totaal vermogen."
+       },
+       {
+        "t": "Rentabiliteit eigen vermogen (REV)",
+        "d": "Resultaat : eigen vermogen."
+       },
+       {
+        "t": "Interest vreemd vermogen (IVV)",
+        "d": "Interestkosten : vreemd vermogen."
+       },
+       {
+        "t": "Stakeholder",
+        "d": "Groep met een belang bij de organisatie."
+       },
+       {
+        "t": "Procentpunt",
+        "d": "Het verschil tussen twee percentages."
+       },
+       {
+        "t": "Advies",
+        "d": "Een conclusie met argumenten voor een stakeholder."
+       },
+       {
+        "t": "Ontwikkeling",
+        "d": "De verandering van een kengetal over de jaren."
+       },
+       {
+        "t": "Hefboomwerking",
+        "d": "Het effect van vreemd vermogen op de REV."
+       }
+      ],
+      "sv": [
+       {
+        "v": "Wat doe je als eerste bij het vergelijken van twee jaarrekeningen?",
+        "o": [
+         "alleen het laatste jaar bekijken (verkeerde bewerking)",
+         "dezelfde kengetallen voor beide jaren berekenen",
+         "alleen de omzet vergelijken (eenheid vergeten)",
+         "meteen een advies geven (andere stap)"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 0,
+        "u": "Bereken dezelfde kengetallen voor beide jaren, beschrijf per kengetal of het beter of slechter werd en trek daarna een conclusie vanuit het belang van de stakeholder. Een advies bevat altijd een argument met cijfers.",
+        "uo": [
+         "Koos je alleen het laatste jaar bekijken (verkeerde bewerking)? Dan mis je de ontwikkeling. Bereken beide jaren. Zo hoort het: alleen gelijke maten zijn vergelijkbaar.",
+         "Klopt: alleen gelijke maten zijn vergelijkbaar, dus het antwoord is dezelfde kengetallen voor beide jaren berekenen.",
+         "Koos je alleen de omzet vergelijken (eenheid vergeten)? Dan mis je de kengetallen. Bereken ze voor beide jaren. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je meteen een advies geven (andere stap)? Dan sla je de berekening over. Eerst rekenen, dan concluderen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat doe je als eerste bij het vergelijken van twee jaarrekeningen?"
+       },
+       {
+        "v": "Waarom vergelijk je twee jaren en kijk je niet alleen naar één jaar?",
+        "o": [
+         "omdat de wet twee jaren eist (verkeerde bewerking)",
+         "omdat één jaar altijd fout is (eenheid vergeten)",
+         "omdat de accountant dat vraagt (andere stap)",
+         "je ziet de ontwikkeling en de trend"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 0,
+        "u": "Bereken dezelfde kengetallen voor beide jaren, beschrijf per kengetal of het beter of slechter werd en trek daarna een conclusie vanuit het belang van de stakeholder. Een advies bevat altijd een argument met cijfers.",
+        "uo": [
+         "Koos je omdat de wet twee jaren eist (verkeerde bewerking)? Dan denk je aan regelgeving. Het gaat om de trend. Zo hoort het: verbetering of verslechtering.",
+         "Koos je omdat één jaar altijd fout is (eenheid vergeten)? Dan denk je dat één jaar onbetrouwbaar is. Een trend geeft meer inzicht. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat de accountant dat vraagt (andere stap)? Dan denk je aan de controle. Het gaat om de trend. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: verbetering of verslechtering, dus het antwoord is je ziet de ontwikkeling en de trend."
+        ],
+        "uh": "Waarom vergelijk je twee jaren en kijk je niet alleen naar één jaar?"
+       },
+       {
+        "v": "Welke ratio meet de liquiditeit zonder de voorraad mee te tellen?",
+        "o": [
+         "de quick ratio",
+         "de current ratio",
+         "EV/VV",
+         "de REV"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 1,
+        "u": "Bereken dezelfde kengetallen voor beide jaren, beschrijf per kengetal of het beter of slechter werd en trek daarna een conclusie vanuit het belang van de stakeholder. Een advies bevat altijd een argument met cijfers.",
+        "uo": [
+         "Klopt: voorraad valt weg, dus het antwoord is de quick ratio.",
+         "Koos je de current ratio? Dan tel je de voorraad wel mee. Zonder voorraad is het de quick ratio. Zo hoort het: voorraad valt weg.",
+         "Koos je EV/VV? Dan is een solvabiliteitsmaat. Zonder voorraad is het de quick ratio. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de REV? Dan is een rentabiliteitsmaat. Zonder voorraad is het de quick ratio. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke ratio meet de liquiditeit zonder de voorraad mee te tellen?"
+       },
+       {
+        "v": "Welke maat laat zien hoeveel rendement het eigen vermogen oplevert?",
+        "o": [
+         "de RTV",
+         "de IVV",
+         "de REV",
+         "de current ratio"
+        ],
+        "c": 2,
+        "d": 1,
+        "s": 2,
+        "u": "Bereken dezelfde kengetallen voor beide jaren, beschrijf per kengetal of het beter of slechter werd en trek daarna een conclusie vanuit het belang van de stakeholder. Een advies bevat altijd een argument met cijfers.",
+        "uo": [
+         "Koos je de RTV? Dan neem je al het vermogen. Het eigen vermogen is de REV. Zo hoort het: rendement voor de eigenaar.",
+         "Koos je de IVV? Dan is de rente op vreemd vermogen. Het eigen vermogen is de REV. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: rendement voor de eigenaar, dus het antwoord is de REV.",
+         "Koos je de current ratio? Dan is een liquiditeitsmaat. Het eigen vermogen is de REV. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke maat laat zien hoeveel rendement het eigen vermogen oplevert?"
+       },
+       {
+        "v": "Welke stakeholder kijkt vooral naar solvabiliteit en liquiditeit bij een lening?",
+        "o": [
+         "de klant",
+         "de bank",
+         "de concurrent",
+         "de overheid"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 3,
+        "u": "Bereken dezelfde kengetallen voor beide jaren, beschrijf per kengetal of het beter of slechter werd en trek daarna een conclusie vanuit het belang van de stakeholder. Een advies bevat altijd een argument met cijfers.",
+        "uo": [
+         "Koos je de klant? Dan denk je aan het product. De bank kijkt naar terugbetaling. Zo hoort het: zij wil terugbetaling.",
+         "Klopt: zij wil terugbetaling, dus het antwoord is de bank.",
+         "Koos je de concurrent? Dan denk je aan de markt. De bank kijkt naar terugbetaling. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de overheid? Dan denk je aan belasting. De bank kijkt naar terugbetaling. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke stakeholder kijkt vooral naar solvabiliteit en liquiditeit bij een lening?"
+       },
+       {
+        "v": "Welke maat is voor een investeerder het belangrijkst?",
+        "o": [
+         "de current ratio",
+         "de quick ratio",
+         "het werkkapitaal",
+         "de REV"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 4,
+        "u": "Bereken dezelfde kengetallen voor beide jaren, beschrijf per kengetal of het beter of slechter werd en trek daarna een conclusie vanuit het belang van de stakeholder. Een advies bevat altijd een argument met cijfers.",
+        "uo": [
+         "Koos je de current ratio? Dan is een liquiditeitsmaat. Voor een investeerder telt de REV. Zo hoort het: rendement op zijn geld.",
+         "Koos je de quick ratio? Dan is een liquiditeitsmaat. Voor een investeerder telt de REV. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je het werkkapitaal? Dan is een bedrag. Voor een investeerder telt de REV. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: rendement op zijn geld, dus het antwoord is de REV."
+        ],
+        "uh": "Welke maat is voor een investeerder het belangrijkst?"
+       },
+       {
+        "v": "Wat hoort bij een goed advies?",
+        "o": [
+         "een conclusie met een argument op basis van cijfers",
+         "alleen een mening zonder cijfers",
+         "alleen de berekeningen zonder conclusie",
+         "een lange tekst over de geschiedenis van het bedrijf"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 4,
+        "u": "Bereken dezelfde kengetallen voor beide jaren, beschrijf per kengetal of het beter of slechter werd en trek daarna een conclusie vanuit het belang van de stakeholder. Een advies bevat altijd een argument met cijfers.",
+        "uo": [
+         "Klopt: onderbouwen met kengetallen, dus het antwoord is een conclusie met een argument op basis van cijfers.",
+         "Koos je alleen een mening zonder cijfers? Dan vergeet je de onderbouwing. Gebruik cijfers. Zo hoort het: onderbouwen met kengetallen.",
+         "Koos je alleen de berekeningen zonder conclusie? Dan vergeet je de conclusie. Trek een conclusie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je een lange tekst over de geschiedenis van het bedrijf? Dan dwaal je af. Gebruik kengetallen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat hoort bij een goed advies?"
+       },
+       {
+        "v": "Bereken het vlottende vermogen in jaar 1 (voorraad 40 000, debiteuren 30 000, liquide 30 000).",
+        "o": [
+         "70 000 euro (verkeerde bewerking)",
+         "280 000 euro (eenheid vergeten)",
+         "100 000 euro",
+         "60 000 euro (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 0,
+        "u": "Bereken dezelfde kengetallen voor beide jaren, beschrijf per kengetal of het beter of slechter werd en trek daarna een conclusie vanuit het belang van de stakeholder. Een advies bevat altijd een argument met cijfers.",
+        "uo": [
+         "Koos je 70 000 euro (verkeerde bewerking)? Dan laat je de voorraad weg. Tel alles op. Zo hoort het: 40 000 + 30 000 + 30 000.",
+         "Koos je 280 000 euro (eenheid vergeten)? Dan neem je het totaal. Tel alleen de vlottende activa. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 40 000 + 30 000 + 30 000, dus het antwoord is 100 000 euro.",
+         "Koos je 60 000 euro (andere stap)? Dan neem je maar een deel. Tel alle drie op. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bereken het vlottende vermogen in jaar 1 (voorraad 40 000, debiteuren 30 000, liquide 30 000).",
+        "ctx": "Bakkerij De Korenaar heeft in jaar 1 vaste activa van 180 000 euro, voorraad 40 000, debiteuren 30 000 en liquide middelen 30 000. Het eigen vermogen is 140 000, het lang vreemd vermogen 60 000 en het kort vreemd vermogen 80 000 euro. Het resultaat is 28 000 euro en de interest 7 000 euro."
+       },
+       {
+        "v": "Bereken de current ratio van jaar 1 (VA 100 000, kort VV 80 000).",
+        "o": [
+         "0,8",
+         "1,25",
+         "0,75",
+         "20 000"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 0,
+        "u": "Bereken dezelfde kengetallen voor beide jaren, beschrijf per kengetal of het beter of slechter werd en trek daarna een conclusie vanuit het belang van de stakeholder. Een advies bevat altijd een argument met cijfers.",
+        "uo": [
+         "Koos je 0,8? Dan draai je de breuk om. Deel VA door kort VV. Zo hoort het: 100 000 : 80 000.",
+         "Klopt: 100 000 : 80 000, dus het antwoord is 1,25. Dit is de juiste stap in de som.",
+         "Koos je 0,75? Dan neem je de quick ratio. Hier is het de current ratio. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 20 000? Dan trek je af. Dat is het werkkapitaal. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bereken de current ratio van jaar 1 (VA 100 000, kort VV 80 000).",
+        "ctx": "Bakkerij De Korenaar heeft in jaar 1 vaste activa van 180 000 euro, voorraad 40 000, debiteuren 30 000 en liquide middelen 30 000. Het eigen vermogen is 140 000, het lang vreemd vermogen 60 000 en het kort vreemd vermogen 80 000 euro. Het resultaat is 28 000 euro en de interest 7 000 euro."
+       },
+       {
+        "v": "Bereken de current ratio van jaar 2 (VA 120 000, kort VV 80 000).",
+        "o": [
+         "0,67",
+         "0,75",
+         "40 000",
+         "1,5"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 1,
+        "u": "Bereken dezelfde kengetallen voor beide jaren, beschrijf per kengetal of het beter of slechter werd en trek daarna een conclusie vanuit het belang van de stakeholder. Een advies bevat altijd een argument met cijfers.",
+        "uo": [
+         "Koos je 0,67? Dan draai je de breuk om. Deel VA door kort VV. Zo hoort het: 120 000 : 80 000.",
+         "Koos je 0,75? Dan neem je de quick ratio. Hier is het de current ratio. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 40 000? Dan trek je af. Dat is het werkkapitaal. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 120 000 : 80 000, dus het antwoord is 1,5. Dit is de juiste stap in de som."
+        ],
+        "uh": "Bereken de current ratio van jaar 2 (VA 120 000, kort VV 80 000).",
+        "ctx": "In jaar 2 heeft de bakkerij vaste activa van 200 000 euro, voorraad 60 000, debiteuren 40 000 en liquide middelen 20 000. Het eigen vermogen is 160 000, het lang vreemd vermogen 80 000 en het kort vreemd vermogen 80 000 euro. Het resultaat is 40 000 euro en de interest 8 000 euro. Voor de eenvoud rekenen we met het vermogen aan het einde van het jaar."
+       },
+       {
+        "v": "Waarom blijft de quick ratio 0,75 terwijl de current ratio stijgt?",
+        "o": [
+         "de stijging zit in de voorraad",
+         "omdat de liquide middelen zijn gestegen",
+         "omdat het kort vreemd vermogen is gedaald",
+         "omdat de current ratio fout is berekend"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 1,
+        "u": "Bereken dezelfde kengetallen voor beide jaren, beschrijf per kengetal of het beter of slechter werd en trek daarna een conclusie vanuit het belang van de stakeholder. Een advies bevat altijd een argument met cijfers.",
+        "uo": [
+         "Klopt: voorraad telt niet mee bij de quick ratio. Dit is de juiste stap in de som.",
+         "Koos je omdat de liquide middelen zijn gestegen? Dan denk je aan geld. De liquide middelen daalden. Zo hoort het: voorraad telt niet mee bij de quick ratio.",
+         "Koos je omdat het kort vreemd vermogen is gedaald? Dan denk je aan schulden. Het kort VV bleef 80 000. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat de current ratio fout is berekend? Dan denk je aan een fout. Beide kloppen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom blijft de quick ratio 0,75 terwijl de current ratio stijgt?",
+        "ctx": "De current ratio steeg van 1,25 naar 1,5. De quick ratio bleef 0,75: de voorraad steeg van 40 000 naar 60 000 euro en de liquide middelen daalden van 30 000 naar 20 000 euro. De liquiditeit lijkt beter, maar de verbetering zit in de voorraad en niet in geld."
+       },
+       {
+        "v": "Bereken de REV in jaar 2 (resultaat 40 000, EV 160 000).",
+        "o": [
+         "20%",
+         "15%",
+         "25%",
+         "12,5%"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 2,
+        "u": "Bereken dezelfde kengetallen voor beide jaren, beschrijf per kengetal of het beter of slechter werd en trek daarna een conclusie vanuit het belang van de stakeholder. Een advies bevat altijd een argument met cijfers.",
+        "uo": [
+         "Koos je 20%? Dan neem je de REV van jaar 1. Gebruik de cijfers van jaar 2. Zo hoort het: 40 000 : 160 000 × 100.",
+         "Koos je 15%? Dan neem je de RTV. Gebruik het resultaat en het EV. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 40 000 : 160 000 × 100, dus het antwoord is 25%.",
+         "Koos je 12,5%? Dan deel je door het totaal vermogen. Deel door het EV. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bereken de REV in jaar 2 (resultaat 40 000, EV 160 000).",
+        "ctx": "De solvabiliteit bleef gelijk op 100%. De RTV steeg van 12,5% naar 15% en de REV van 20% naar 25%. De IVV bleef 5%. De hefboomwerking is positief in beide jaren: de RTV is groter dan de IVV. De omzet steeg van 640 000 naar 800 000 euro, een groei van 25%."
+       },
+       {
+        "v": "Bereken de RTV in jaar 1 ((28 000 + 7 000) : 280 000).",
+        "o": [
+         "10% (verkeerde bewerking)",
+         "12,5%",
+         "25% (eenheid vergeten)",
+         "1,25% (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 2,
+        "u": "Bereken dezelfde kengetallen voor beide jaren, beschrijf per kengetal of het beter of slechter werd en trek daarna een conclusie vanuit het belang van de stakeholder. Een advies bevat altijd een argument met cijfers.",
+        "uo": [
+         "Koos je 10% (verkeerde bewerking)? Dan laat je de interest weg. Tel de interest bij het resultaat. Zo hoort het: 35 000 : 280 000 × 100.",
+         "Klopt: 35 000 : 280 000 × 100, dus het antwoord is 12,5%.",
+         "Koos je 25% (eenheid vergeten)? Dan deel je door het eigen vermogen. Deel door het totaal vermogen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 1,25% (andere stap)? Dan zet je de komma verkeerd. 35 000 : 280 000 is 0,125. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bereken de RTV in jaar 1 ((28 000 + 7 000) : 280 000).",
+        "ctx": "De solvabiliteit bleef gelijk op 100%. De RTV steeg van 12,5% naar 15% en de REV van 20% naar 25%. De IVV bleef 5%. De hefboomwerking is positief in beide jaren: de RTV is groter dan de IVV. De omzet steeg van 640 000 naar 800 000 euro, een groei van 25%."
+       },
+       {
+        "v": "Hoeveel procent steeg de omzet van 640 000 naar 800 000?",
+        "o": [
+         "20%",
+         "160%",
+         "2,5%",
+         "25%"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 2,
+        "u": "Bereken dezelfde kengetallen voor beide jaren, beschrijf per kengetal of het beter of slechter werd en trek daarna een conclusie vanuit het belang van de stakeholder. Een advies bevat altijd een argument met cijfers.",
+        "uo": [
+         "Koos je 20%? Dan deel je door de nieuwe omzet. Deel door de oude omzet. Zo hoort het: 160 000 : 640 000 × 100.",
+         "Koos je 160%? Dan neem je het verschil als percentage. Deel door de oude omzet. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 2,5%? Dan zet je de komma verkeerd. 160 000 : 640 000 is 0,25. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 160 000 : 640 000 × 100, dus het antwoord is 25%."
+        ],
+        "uh": "Hoeveel procent steeg de omzet van 640 000 naar 800 000?",
+        "ctx": "De solvabiliteit bleef gelijk op 100%. De RTV steeg van 12,5% naar 15% en de REV van 20% naar 25%. De IVV bleef 5%. De hefboomwerking is positief in beide jaren: de RTV is groter dan de IVV. De omzet steeg van 640 000 naar 800 000 euro, een groei van 25%."
+       },
+       {
+        "v": "Wat zegt de stijging van de REV van 20% naar 25%?",
+        "o": [
+         "het rendement voor de eigenaar is gestegen",
+         "het rendement voor de eigenaar is gedaald (verkeerde bewerking)",
+         "de solvabiliteit is gestegen (eenheid vergeten)",
+         "de liquiditeit is verslechterd (andere stap)"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 3,
+        "u": "Bereken dezelfde kengetallen voor beide jaren, beschrijf per kengetal of het beter of slechter werd en trek daarna een conclusie vanuit het belang van de stakeholder. Een advies bevat altijd een argument met cijfers.",
+        "uo": [
+         "Klopt: beter rendement, dus het antwoord is het rendement voor de eigenaar is gestegen.",
+         "Koos je het rendement voor de eigenaar is gedaald (verkeerde bewerking)? Dan denk je aan het omgekeerde. 25% is hoger dan 20%. Zo hoort het: beter rendement.",
+         "Koos je de solvabiliteit is gestegen (eenheid vergeten)? Dan denk je aan de lange termijn. De REV is een rendement. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de liquiditeit is verslechterd (andere stap)? Dan denk je aan de korte termijn. De REV is een rendement. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat zegt de stijging van de REV van 20% naar 25%?",
+        "ctx": "De solvabiliteit bleef gelijk op 100%. De RTV steeg van 12,5% naar 15% en de REV van 20% naar 25%. De IVV bleef 5%. De hefboomwerking is positief in beide jaren: de RTV is groter dan de IVV. De omzet steeg van 640 000 naar 800 000 euro, een groei van 25%."
+       },
+       {
+        "v": "Welke stakeholder wil vooral weten of hij betaald wordt?",
+        "o": [
+         "de investeerder",
+         "de werknemer",
+         "de leverancier",
+         "de belasting"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 4,
+        "u": "Bereken dezelfde kengetallen voor beide jaren, beschrijf per kengetal of het beter of slechter werd en trek daarna een conclusie vanuit het belang van de stakeholder. Een advies bevat altijd een argument met cijfers.",
+        "uo": [
+         "Koos je de investeerder? Dan denk je aan rendement. De leverancier wil betaald worden. Zo hoort het: kan de klant betalen.",
+         "Koos je de werknemer? Dan denk je aan baanzekerheid. De leverancier wil betaald worden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: kan de klant betalen, dus het antwoord is de leverancier.",
+         "Koos je de belasting? Dan denk je aan de fiscus. De leverancier wil betaald worden. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke stakeholder wil vooral weten of hij betaald wordt?",
+        "ctx": "Drie stakeholders kijken naar dezelfde jaarrekening. De bank overweegt een lening van 50 000 euro, een investeerder overweegt aandelen te kopen en een leverancier wil weten of hij op rekening mag blijven leveren."
+       },
+       {
+        "v": "Bereken de verandering van de RTV van jaar 1 (12,5%) naar jaar 2 (15%).",
+        "o": [
+         "2,5% gestegen (verkeerde bewerking)",
+         "2,5 procentpunt gestegen",
+         "20% gestegen (eenheid vergeten)",
+         "2,5 procentpunt gedaald (andere stap)"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 3,
+        "u": "Bereken dezelfde kengetallen voor beide jaren, beschrijf per kengetal of het beter of slechter werd en trek daarna een conclusie vanuit het belang van de stakeholder. Een advies bevat altijd een argument met cijfers.",
+        "uo": [
+         "Koos je 2,5% gestegen (verkeerde bewerking)? Dan noem je het geen procentpunt. Het verschil is 2,5 procentpunt. Zo hoort het: 15 − 12,5.",
+         "Klopt: 15 − 12,5, dus het antwoord is 2,5 procentpunt gestegen.",
+         "Koos je 20% gestegen (eenheid vergeten)? Dan neem je de relatieve stijging. Gevraagd is het verschil in procentpunt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 2,5 procentpunt gedaald (andere stap)? Dan denk je aan een daling. 15% is hoger dan 12,5%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bereken de verandering van de RTV van jaar 1 (12,5%) naar jaar 2 (15%).",
+        "ctx": "Kengetallen jaar 1: current ratio 100 000 : 80 000 = 1,25; quick ratio 60 000 : 80 000 = 0,75; solvabiliteit EV/VV 140 000 : 140 000 = 100%; RTV (28 000 + 7 000) : 280 000 = 12,5%; REV 28 000 : 140 000 = 20%; IVV 7 000 : 140 000 = 5%. Kengetallen jaar 2: current ratio 1,5; quick ratio 0,75; EV/VV 100%; RTV (40 000 + 8 000) : 320 000 = 15%; REV 25%; IVV 5%."
+       },
+       {
+        "v": "De IVV is beide jaren 5% en de RTV is hoger. Wat is de hefboomwerking?",
+        "o": [
+         "negatief in beide jaren",
+         "positief in jaar 1, negatief in jaar 2",
+         "nul",
+         "positief in beide jaren"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 3,
+        "u": "Bereken dezelfde kengetallen voor beide jaren, beschrijf per kengetal of het beter of slechter werd en trek daarna een conclusie vanuit het belang van de stakeholder. Een advies bevat altijd een argument met cijfers.",
+        "uo": [
+         "Koos je negatief in beide jaren? Dan denk je aan RTV kleiner dan IVV. Hier is de RTV groter. Zo hoort het: RTV groter dan IVV.",
+         "Koos je positief in jaar 1, negatief in jaar 2? Dan denk je dat het omslaat. De RTV is in beide jaren groter. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je nul? Dan denk je aan geen effect. De RTV is groter dan de IVV. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: RTV groter dan IVV, dus het antwoord is positief in beide jaren."
+        ],
+        "uh": "De IVV is beide jaren 5% en de RTV is hoger. Wat is de hefboomwerking?",
+        "ctx": "De solvabiliteit bleef gelijk op 100%. De RTV steeg van 12,5% naar 15% en de REV van 20% naar 25%. De IVV bleef 5%. De hefboomwerking is positief in beide jaren: de RTV is groter dan de IVV. De omzet steeg van 640 000 naar 800 000 euro, een groei van 25%."
+       },
+       {
+        "v": "De bank overweegt 50 000 euro te lenen. Welke conclusie past bij de cijfers?",
+        "o": [
+         "verstrekken, want de solvabiliteit is 100% en de current ratio is gestegen",
+         "weigeren, want de omzet is gestegen (verkeerde bewerking)",
+         "weigeren, want de REV is gestegen (eenheid vergeten)",
+         "verstrekken zonder te rekenen (andere stap)"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 4,
+        "u": "Bereken dezelfde kengetallen voor beide jaren, beschrijf per kengetal of het beter of slechter werd en trek daarna een conclusie vanuit het belang van de stakeholder. Een advies bevat altijd een argument met cijfers.",
+        "uo": [
+         "Klopt: zekerheid en verbetering, dus het antwoord is verstrekken, want de solvabiliteit is 100% en de current ratio is gestegen.",
+         "Koos je weigeren, want de omzet is gestegen (verkeerde bewerking)? Dan denk je dat groei slecht is. De bank let op solvabiliteit en liquiditeit.",
+         "Koos je weigeren, want de REV is gestegen (eenheid vergeten)? Dan denk je dat een hogere REV slecht is. De bank let op terugbetaling. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je verstrekken zonder te rekenen (andere stap)? Dan vergeet je de onderbouwing. Gebruik de kengetallen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "De bank overweegt 50 000 euro te lenen. Welke conclusie past bij de cijfers?",
+        "ctx": "Drie stakeholders kijken naar dezelfde jaarrekening. De bank overweegt een lening van 50 000 euro, een investeerder overweegt aandelen te kopen en een leverancier wil weten of hij op rekening mag blijven leveren."
+       },
+       {
+        "v": "Welk punt van zorg moet de bank toch noemen?",
+        "o": [
+         "de solvabiliteit is gedaald (verkeerde bewerking)",
+         "de RTV is gedaald (eenheid vergeten)",
+         "de quick ratio is onder 1 en de liquide middelen zijn gedaald",
+         "de IVV is gestegen (andere stap)"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 4,
+        "u": "Bereken dezelfde kengetallen voor beide jaren, beschrijf per kengetal of het beter of slechter werd en trek daarna een conclusie vanuit het belang van de stakeholder. Een advies bevat altijd een argument met cijfers.",
+        "uo": [
+         "Koos je de solvabiliteit is gedaald (verkeerde bewerking)? Dan denk je aan een daling. De solvabiliteit bleef 100%. Zo hoort het: de voorraad groeit.",
+         "Koos je de RTV is gedaald (eenheid vergeten)? Dan denk je aan een daling. De RTV steeg. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: de voorraad groeit, dus het antwoord is de quick ratio is onder 1 en de liquide middelen zijn gedaald.",
+         "Koos je de IVV is gestegen (andere stap)? Dan denk je aan duurder lenen. De IVV bleef 5%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk punt van zorg moet de bank toch noemen?",
+        "ctx": "Drie stakeholders kijken naar dezelfde jaarrekening. De bank overweegt een lening van 50 000 euro, een investeerder overweegt aandelen te kopen en een leverancier wil weten of hij op rekening mag blijven leveren."
+       },
+       {
+        "v": "De investeerder vergelijkt de REV van 25% met een spaarrente van 3%. Wat is zijn conclusie?",
+        "o": [
+         "sparen is beter",
+         "aandelen kopen lijkt aantrekkelijk",
+         "het maakt niet uit",
+         "geen oordeel mogelijk zonder winstbelasting"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 4,
+        "u": "Bereken dezelfde kengetallen voor beide jaren, beschrijf per kengetal of het beter of slechter werd en trek daarna een conclusie vanuit het belang van de stakeholder. Een advies bevat altijd een argument met cijfers.",
+        "uo": [
+         "Koos je sparen is beter? Dan denk je dat 3% beter is. 25% is veel hoger. Zo hoort het: 25% is veel hoger.",
+         "Klopt: 25% is veel hoger, dus het antwoord is aandelen kopen lijkt aantrekkelijk.",
+         "Koos je het maakt niet uit? Dan denk je dat beide gelijk zijn. 25% is veel hoger. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je geen oordeel mogelijk zonder winstbelasting? Dan denk je dat dit alles blokkeert. Vergelijk eerst de percentages."
+        ],
+        "uh": "De investeerder vergelijkt de REV van 25% met een spaarrente van 3%. Wat is zijn conclusie?",
+        "ctx": "Drie stakeholders kijken naar dezelfde jaarrekening. De bank overweegt een lening van 50 000 euro, een investeerder overweegt aandelen te kopen en een leverancier wil weten of hij op rekening mag blijven leveren."
+       },
+       {
+        "v": "Waarom is de leverancier voorzichtiger dan de investeerder?",
+        "o": [
+         "omdat de leverancier de winst wil delen (verkeerde bewerking)",
+         "omdat de REV is gedaald (eenheid vergeten)",
+         "omdat de omzet is gedaald (andere stap)",
+         "de liquide middelen zijn gedaald en de quick ratio blijft onder 1"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 4,
+        "u": "Bereken dezelfde kengetallen voor beide jaren, beschrijf per kengetal of het beter of slechter werd en trek daarna een conclusie vanuit het belang van de stakeholder. Een advies bevat altijd een argument met cijfers.",
+        "uo": [
+         "Koos je omdat de leverancier de winst wil delen (verkeerde bewerking)? Dan denk je aan een investeerder. Hij wil betaald worden. Zo hoort het: hij let op betaling.",
+         "Koos je omdat de REV is gedaald (eenheid vergeten)? Dan denk je aan een daling. De REV steeg. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat de omzet is gedaald (andere stap)? Dan denk je aan een daling. De omzet steeg. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: hij let op betaling, dus het antwoord is de liquide middelen zijn gedaald en de quick ratio blijft onder 1."
+        ],
+        "uh": "Waarom is de leverancier voorzichtiger dan de investeerder?",
+        "ctx": "Drie stakeholders kijken naar dezelfde jaarrekening. De bank overweegt een lening van 50 000 euro, een investeerder overweegt aandelen te kopen en een leverancier wil weten of hij op rekening mag blijven leveren."
+       },
+       {
+        "v": "Welke maatregel verbetert de quick ratio van de bakkerij?",
+        "o": [
+         "debiteuren sneller laten betalen of voorraad terugbrengen",
+         "nog meer voorraad inkopen (verkeerde bewerking)",
+         "nieuwe aandelen uitgeven (eenheid vergeten)",
+         "de omzet verlagen (andere stap)"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 1,
+        "u": "Bereken dezelfde kengetallen voor beide jaren, beschrijf per kengetal of het beter of slechter werd en trek daarna een conclusie vanuit het belang van de stakeholder. Een advies bevat altijd een argument met cijfers.",
+        "uo": [
+         "Klopt: meer geld in plaats van voorraad, dus het antwoord is debiteuren sneller laten betalen of voorraad terugbrengen.",
+         "Koos je nog meer voorraad inkopen (verkeerde bewerking)? Dan laat je de voorraad groeien. Dan verbetert de quick ratio niet. Zo hoort het: meer geld in plaats van voorraad.",
+         "Koos je nieuwe aandelen uitgeven (eenheid vergeten)? Dan verhoog je het eigen vermogen en niet de snelle middelen. De quick ratio gaat over liquide middelen en debiteuren.",
+         "Koos je de omzet verlagen (andere stap)? Dan denk je aan krimp. Dat lost de liquiditeit niet op. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke maatregel verbetert de quick ratio van de bakkerij?",
+        "ctx": "De current ratio steeg van 1,25 naar 1,5. De quick ratio bleef 0,75: de voorraad steeg van 40 000 naar 60 000 euro en de liquide middelen daalden van 30 000 naar 20 000 euro. De liquiditeit lijkt beter, maar de verbetering zit in de voorraad en niet in geld."
+       },
+       {
+        "v": "Waarom gebruik je hier het vermogen aan het einde van het jaar?",
+        "o": [
+         "omdat het gemiddelde altijd verkeerd is (verkeerde bewerking)",
+         "omdat de wet dat eist (eenheid vergeten)",
+         "voor de eenvoud, want het gemiddelde is niet gegeven",
+         "omdat het beginvermogen nul is (andere stap)"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 0,
+        "u": "Bereken dezelfde kengetallen voor beide jaren, beschrijf per kengetal of het beter of slechter werd en trek daarna een conclusie vanuit het belang van de stakeholder. Een advies bevat altijd een argument met cijfers.",
+        "uo": [
+         "Koos je omdat het gemiddelde altijd verkeerd is (verkeerde bewerking)? Dan denk je dat het gemiddelde fout is. Het is hier niet gegeven. Zo hoort het: vereenvoudiging.",
+         "Koos je omdat de wet dat eist (eenheid vergeten)? Dan denk je aan regelgeving. Het is een vereenvoudiging. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: vereenvoudiging, dus het antwoord is voor de eenvoud, want het gemiddelde is niet gegeven.",
+         "Koos je omdat het beginvermogen nul is (andere stap)? Dan denk je aan een startbedrag. Het gaat om een vereenvoudiging. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom gebruik je hier het vermogen aan het einde van het jaar?",
+        "ctx": "In jaar 2 heeft de bakkerij vaste activa van 200 000 euro, voorraad 60 000, debiteuren 40 000 en liquide middelen 20 000. Het eigen vermogen is 160 000, het lang vreemd vermogen 80 000 en het kort vreemd vermogen 80 000 euro. Het resultaat is 40 000 euro en de interest 8 000 euro. Voor de eenvoud rekenen we met het vermogen aan het einde van het jaar."
+       },
+       {
+        "v": "Welke maat is voor de eigenaar belangrijker: RTV of REV?",
+        "o": [
+         "de RTV, want die is altijd hoger (verkeerde bewerking)",
+         "de REV, want die gaat over zijn eigen geld",
+         "geen van beide (eenheid vergeten)",
+         "de IVV, want die gaat over zijn geld (andere stap)"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 3,
+        "u": "Bereken dezelfde kengetallen voor beide jaren, beschrijf per kengetal of het beter of slechter werd en trek daarna een conclusie vanuit het belang van de stakeholder. Een advies bevat altijd een argument met cijfers.",
+        "uo": [
+         "Koos je de RTV, want die is altijd hoger (verkeerde bewerking)? Dan denk je aan een groter getal. De REV is hier hoger. Zo hoort het: eigen vermogen.",
+         "Klopt: eigen vermogen, dus het antwoord is de REV, want die gaat over zijn eigen geld.",
+         "Koos je geen van beide (eenheid vergeten)? Dan denk je dat rendement er niet toe doet. De REV telt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de IVV, want die gaat over zijn geld (andere stap)? Dan denk je aan de kosten van geleend geld. De REV gaat over zijn eigen geld."
+        ],
+        "uh": "Welke maat is voor de eigenaar belangrijker: RTV of REV?",
+        "ctx": "De solvabiliteit bleef gelijk op 100%. De RTV steeg van 12,5% naar 15% en de REV van 20% naar 25%. De IVV bleef 5%. De hefboomwerking is positief in beide jaren: de RTV is groter dan de IVV. De omzet steeg van 640 000 naar 800 000 euro, een groei van 25%."
+       }
+      ],
+      "oe": [
+       {
+        "bron": "Examenstijl",
+        "ctx": "Bakkerij De Korenaar heeft in jaar 1 vlottende activa van 100 000 euro (voorraad 40 000) en kort vreemd vermogen van 80 000 euro. In jaar 2 zijn de vlottende activa 120 000 euro (voorraad 60 000) en het kort vreemd vermogen 80 000 euro.",
+        "v": "Bereken de current ratio en de quick ratio van beide jaren.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Jaar 1: current 1,25 en quick (100 000 − 40 000) : 80 000 = 0,75 (1p). Jaar 2: current 1,5 (1p). Jaar 2: quick (120 000 − 60 000) : 80 000 = 0,75 (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "De current ratio stijgt van 1,25 naar 1,5, maar de quick ratio blijft 0,75. De liquide middelen dalen van 30 000 naar 20 000 euro. De directeur zegt dat de liquiditeit duidelijk is verbeterd.",
+        "v": "Beoordeel zijn uitspraak.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "De current ratio is gestegen (1p). De verbetering zit in de voorraad en niet in geld (1p). De quick ratio is gelijk en de liquide middelen zijn gedaald, dus de uitspraak is te rooskleurig (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "De REV van de bakkerij steeg van 20% naar 25% en de RTV van 12,5% naar 15%. De IVV bleef 5%. De solvabiliteit EV/VV bleef 100%. De eigenaar vraagt of dit goed nieuws is.",
+        "v": "Beoordeel de rentabiliteit en de hefboomwerking.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "RTV en REV zijn gestegen (1p). De RTV is groter dan de IVV, dus de hefboomwerking is positief (1p). Goed nieuws voor de eigenaar; de solvabiliteit is gelijk gebleven (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een bank overweegt de bakkerij 50 000 euro te lenen. De solvabiliteit is 100%, de current ratio 1,5 en de quick ratio 0,75. De bankier vraagt zijn adviseur om een oordeel.",
+        "v": "Geef een advies en noem een aandachtspunt.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Verstrekken: solvabiliteit en current ratio zijn goed (1p). Aandachtspunt: de quick ratio is onder 1 en de liquide middelen dalen (1p). Mogelijk met onderpand of voorwaarden (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een investeerder en een leverancier kijken naar dezelfde jaarrekening. De investeerder let op de REV van 25%, de leverancier op de liquiditeit. Een leerling vraagt waarom beide een ander advies geven.",
+        "v": "Leg het verschil in advies uit.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "De investeerder let op rendement en de REV is hoog (1p). De leverancier let op betaling en ziet een quick ratio onder 1 (1p). Elk kijkt naar zijn eigen belang (1p)."
+       }
+      ]
      }
     ]
    }
