@@ -4553,6 +4553,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "F8",
+      "lo": "be.F.8",
+      "gs": 2,
+      "naam": "Financiële en niet-financiële informatie en de voor- en nadelen van kengetallen",
+      "beschrijving": "Je onderscheidt financiële en niet-financiële informatie, berekent niet-financiële kengetallen zoals verzuim, verloop en leveringsbetrouwbaarheid, legt uit waarom het management beide nodig heeft en noemt voor- en nadelen van kengetallen.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Financiële en niet-financiële informatie",
+       "Niet-financiële kengetallen berekenen",
+       "Belang voor het management",
+       "Voor- en nadelen van kengetallen",
+       "Informatie gebruiken voor een besluit"
+      ],
+      "nSv": 25,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    }

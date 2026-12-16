@@ -1,0 +1,640 @@
+{
+ "id": "F8",
+ "lo": "be.F.8",
+ "gs": 2,
+ "naam": "Financiële en niet-financiële informatie en de voor- en nadelen van kengetallen",
+ "beschrijving": "Je onderscheidt financiële en niet-financiële informatie, berekent niet-financiële kengetallen zoals verzuim, verloop en leveringsbetrouwbaarheid, legt uit waarom het management beide nodig heeft en noemt voor- en nadelen van kengetallen.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Financiële en niet-financiële informatie",
+  "Niet-financiële kengetallen berekenen",
+  "Belang voor het management",
+  "Voor- en nadelen van kengetallen",
+  "Informatie gebruiken voor een besluit"
+ ],
+ "sam": "Financiële informatie is in geld uitgedrukt, niet-financiële informatie niet, zoals ziekteverzuim, personeelsverloop, klanttevredenheid en leveringsbetrouwbaarheid. Het management heeft beide nodig: niet-financiële cijfers waarschuwen vaak eerder. Kengetallen vergelijken snel, maar zeggen niets over de reden, zijn een momentopname en hangen af van de branche.",
+ "begrippen": [
+  {
+   "t": "Financiële informatie",
+   "d": "Informatie in geld uitgedrukt."
+  },
+  {
+   "t": "Niet-financiële informatie",
+   "d": "Informatie niet in geld uitgedrukt."
+  },
+  {
+   "t": "Personeelsverloop",
+   "d": "Vertrokken werknemers gedeeld door gemiddeld bestand."
+  },
+  {
+   "t": "Ziekteverzuim",
+   "d": "Ziekteuren gedeeld door te werken uren."
+  },
+  {
+   "t": "Klanttevredenheid",
+   "d": "De mate waarin klanten tevreden zijn."
+  },
+  {
+   "t": "Imago",
+   "d": "Het beeld dat anderen van de organisatie hebben."
+  },
+  {
+   "t": "Leveringsbetrouwbaarheid",
+   "d": "Tijdig geleverde orders gedeeld door totaal aantal orders."
+  },
+  {
+   "t": "Leveringstermijn",
+   "d": "De tijd tussen bestelling en levering."
+  },
+  {
+   "t": "Dataveiligheid",
+   "d": "De bescherming van gegevens."
+  },
+  {
+   "t": "Innovatiekracht",
+   "d": "Het vermogen om nieuwe producten en werkwijzen te bedenken."
+  },
+  {
+   "t": "Kengetal",
+   "d": "Een berekend getal om een organisatie te beoordelen."
+  },
+  {
+   "t": "Management",
+   "d": "De leiding die de organisatie bestuurt."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Welke informatie is financieel?",
+   "o": [
+    "de klanttevredenheid",
+    "de omzet in euro’s",
+    "het personeelsverloop",
+    "de leveringsbetrouwbaarheid"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Financiële informatie is in geld uitgedrukt, niet-financiële informatie niet. Het management heeft beide nodig om de organisatie te besturen: cijfers in euro’s vertellen wat er is gebeurd, niet-financiële cijfers vertellen vaak waarom en wat er komt.",
+   "uo": [
+    "Koos je de klanttevredenheid? Dan is dit niet-financieel. Omzet is in geld uitgedrukt. Zo hoort het: het is uitgedrukt in geld.",
+    "Klopt: het is uitgedrukt in geld, dus het antwoord is de omzet in euro’s.",
+    "Koos je het personeelsverloop? Dan is dit niet-financieel. Omzet is in geld uitgedrukt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de leveringsbetrouwbaarheid? Dan is dit niet-financieel. Omzet is in geld uitgedrukt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke informatie is financieel?"
+  },
+  {
+   "v": "Welke informatie is niet-financieel?",
+   "o": [
+    "het resultaat na belasting",
+    "de brutowinst",
+    "de interest",
+    "het ziekteverzuim"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Financiële informatie is in geld uitgedrukt, niet-financiële informatie niet. Het management heeft beide nodig om de organisatie te besturen: cijfers in euro’s vertellen wat er is gebeurd, niet-financiële cijfers vertellen vaak waarom en wat er komt.",
+   "uo": [
+    "Koos je het resultaat na belasting? Dan is dit financieel. Het ziekteverzuim is niet in geld. Zo hoort het: niet in geld uitgedrukt.",
+    "Koos je de brutowinst? Dan is dit financieel. Het ziekteverzuim is niet in geld. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de interest? Dan is dit financieel. Het ziekteverzuim is niet in geld. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: niet in geld uitgedrukt, dus het antwoord is het ziekteverzuim."
+   ],
+   "uh": "Welke informatie is niet-financieel?"
+  },
+  {
+   "v": "Welk voorbeeld hoort bij niet-financiële informatie?",
+   "o": [
+    "de leveringsbetrouwbaarheid",
+    "de afschrijving (verkeerde bewerking)",
+    "de debiteuren (eenheid vergeten)",
+    "het eigen vermogen (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 0,
+   "u": "Financiële informatie is in geld uitgedrukt, niet-financiële informatie niet. Het management heeft beide nodig om de organisatie te besturen: cijfers in euro’s vertellen wat er is gebeurd, niet-financiële cijfers vertellen vaak waarom en wat er komt.",
+   "uo": [
+    "Klopt: tijdig leveren, dus het antwoord is de leveringsbetrouwbaarheid.",
+    "Koos je de afschrijving (verkeerde bewerking)? Dan is dit financieel. Leveringsbetrouwbaarheid is niet in geld. Zo hoort het: tijdig leveren.",
+    "Koos je de debiteuren (eenheid vergeten)? Dan is dit financieel. Leveringsbetrouwbaarheid is niet in geld. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het eigen vermogen (andere stap)? Dan is dit financieel. Leveringsbetrouwbaarheid is niet in geld. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk voorbeeld hoort bij niet-financiële informatie?"
+  },
+  {
+   "v": "Hoe bereken je het ziekteverzuim?",
+   "o": [
+    "te werken uren : ziekteuren × 100%",
+    "ziekteuren × te werken uren",
+    "ziekteuren : te werken uren × 100%",
+    "vertrokken werknemers : personeelsbestand"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 1,
+   "u": "Financiële informatie is in geld uitgedrukt, niet-financiële informatie niet. Het management heeft beide nodig om de organisatie te besturen: cijfers in euro’s vertellen wat er is gebeurd, niet-financiële cijfers vertellen vaak waarom en wat er komt.",
+   "uo": [
+    "Koos je te werken uren : ziekteuren × 100%? Dan draai je de breuk om. Deel de ziekteuren door de te werken uren. Zo hoort het: verzuim als percentage.",
+    "Koos je ziekteuren × te werken uren? Dan vermenigvuldig je. Deel ze. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: verzuim als percentage, dus het antwoord is ziekteuren : te werken uren × 100%.",
+    "Koos je vertrokken werknemers : personeelsbestand? Dan neem je het verloop. Verzuim gaat over uren. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe bereken je het ziekteverzuim?"
+  },
+  {
+   "v": "Hoe bereken je het personeelsverloop?",
+   "o": [
+    "ziekteuren : te werken uren × 100% (verkeerde bewerking)",
+    "vertrokken werknemers : gemiddeld personeelsbestand × 100%",
+    "nieuwe werknemers : totale omzet (eenheid vergeten)",
+    "personeelsbestand : vertrokken werknemers (andere stap)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 1,
+   "u": "Financiële informatie is in geld uitgedrukt, niet-financiële informatie niet. Het management heeft beide nodig om de organisatie te besturen: cijfers in euro’s vertellen wat er is gebeurd, niet-financiële cijfers vertellen vaak waarom en wat er komt.",
+   "uo": [
+    "Koos je ziekteuren : te werken uren × 100% (verkeerde bewerking)? Dan neem je het verzuim. Verloop gaat over vertrek. Zo hoort het: vertrek als percentage.",
+    "Klopt: vertrek als percentage, dus het antwoord is vertrokken werknemers : gemiddeld personeelsbestand × 100%.",
+    "Koos je nieuwe werknemers : totale omzet (eenheid vergeten)? Dan neem je een verkeerde breuk. Verloop gaat over vertrek. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je personeelsbestand : vertrokken werknemers (andere stap)? Dan draai je de breuk om. Deel de vertrokken werknemers door het bestand."
+   ],
+   "uh": "Hoe bereken je het personeelsverloop?"
+  },
+  {
+   "v": "Waarom heeft het management ook niet-financiële informatie nodig?",
+   "o": [
+    "omdat financiële informatie niet bestaat (verkeerde bewerking)",
+    "omdat de wet dat voorschrijft (eenheid vergeten)",
+    "omdat niet-financiële informatie goedkoper is (andere stap)",
+    "omdat zij vaak eerder waarschuwt voor problemen"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 2,
+   "u": "Financiële informatie is in geld uitgedrukt, niet-financiële informatie niet. Het management heeft beide nodig om de organisatie te besturen: cijfers in euro’s vertellen wat er is gebeurd, niet-financiële cijfers vertellen vaak waarom en wat er komt.",
+   "uo": [
+    "Koos je omdat financiële informatie niet bestaat (verkeerde bewerking)? Dan denk je dat financiële cijfers ontbreken. Ze zijn er wel. Zo hoort het: kwaliteit komt later in de cijfers.",
+    "Koos je omdat de wet dat voorschrijft (eenheid vergeten)? Dan denk je aan regelgeving. Het gaat om sturing. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat niet-financiële informatie goedkoper is (andere stap)? Dan denk je aan prijs. Het gaat om sturing. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: kwaliteit komt later in de cijfers, dus het antwoord is omdat zij vaak eerder waarschuwt voor problemen."
+   ],
+   "uh": "Waarom heeft het management ook niet-financiële informatie nodig?"
+  },
+  {
+   "v": "Wat is een voordeel van kengetallen?",
+   "o": [
+    "ze maken vergelijken van bedrijven en jaren snel mogelijk",
+    "ze verklaren altijd waarom iets gebeurt (verkeerde bewerking)",
+    "ze zijn altijd gelijk in elke branche (eenheid vergeten)",
+    "ze voorspellen de toekomst zeker (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 3,
+   "u": "Financiële informatie is in geld uitgedrukt, niet-financiële informatie niet. Het management heeft beide nodig om de organisatie te besturen: cijfers in euro’s vertellen wat er is gebeurd, niet-financiële cijfers vertellen vaak waarom en wat er komt.",
+   "uo": [
+    "Klopt: vergelijking, dus het antwoord is ze maken vergelijken van bedrijven en jaren snel mogelijk.",
+    "Koos je ze verklaren altijd waarom iets gebeurt (verkeerde bewerking)? Dan denk je dat ze alles uitleggen. Ze tonen het wat, niet het waarom.",
+    "Koos je ze zijn altijd gelijk in elke branche (eenheid vergeten)? Dan denk je dat er één norm is. Wat gebruikelijk is verschilt per branche.",
+    "Koos je ze voorspellen de toekomst zeker (andere stap)? Dan denk je aan zekerheid. Ze tonen het verleden. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat is een voordeel van kengetallen?"
+  },
+  {
+   "v": "Welke informatie hoort bij imago?",
+   "o": [
+    "financiële informatie",
+    "de balans",
+    "niet-financiële informatie",
+    "de winst- en verliesrekening"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Financiële informatie is in geld uitgedrukt, niet-financiële informatie niet. Het management heeft beide nodig om de organisatie te besturen: cijfers in euro’s vertellen wat er is gebeurd, niet-financiële cijfers vertellen vaak waarom en wat er komt.",
+   "uo": [
+    "Koos je financiële informatie? Dan denk je dat imago in euro’s staat. Imago is niet-financieel. Zo hoort het: het is niet in geld uitgedrukt.",
+    "Koos je de balans? Dan denk je aan een overzicht met bedragen. Imago is niet-financieel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: het is niet in geld uitgedrukt, dus het antwoord is niet-financiële informatie.",
+    "Koos je de winst- en verliesrekening? Dan denk je aan een overzicht met bedragen. Imago is niet-financieel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke informatie hoort bij imago?",
+   "ctx": "Financiële informatie is uitgedrukt in geld, zoals omzet, resultaat en kosten. Niet-financiële informatie is niet in geld uitgedrukt, zoals personeelsverloop, ziekteverzuim, klanttevredenheid, imago, leveringstermijn, leveringsbetrouwbaarheid, dataveiligheid, werkgelegenheid, diversiteit en inclusie en innovatiekracht."
+  },
+  {
+   "v": "Bereken het ziekteverzuim bij 3 800 ziekteuren en 76 000 te werken uren.",
+   "o": [
+    "50%",
+    "5%",
+    "20%",
+    "0,5%"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Financiële informatie is in geld uitgedrukt, niet-financiële informatie niet. Het management heeft beide nodig om de organisatie te besturen: cijfers in euro’s vertellen wat er is gebeurd, niet-financiële cijfers vertellen vaak waarom en wat er komt.",
+   "uo": [
+    "Koos je 50%? Dan zet je de komma verkeerd. 3 800 : 76 000 is 0,05. Zo hoort het: 3 800 : 76 000 × 100.",
+    "Klopt: 3 800 : 76 000 × 100, dus het antwoord is 5%.",
+    "Koos je 20%? Dan draai je de breuk om. Deel de ziekteuren door de te werken uren. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 0,5%? Dan zet je de komma verkeerd. 3 800 : 76 000 is 0,05. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bereken het ziekteverzuim bij 3 800 ziekteuren en 76 000 te werken uren.",
+   "ctx": "Voorbeelden van berekeningen: het ziekteverzuim = ziekteuren : te werken uren × 100%; bij 3 800 van 76 000 uur is dat 5%. Het personeelsverloop = vertrokken werknemers : gemiddeld personeelsbestand × 100%; bij 12 van 80 is dat 15%. De leveringsbetrouwbaarheid = tijdig geleverde orders : totaal aantal orders × 100%; bij 940 van 1 000 orders is dat 94%."
+  },
+  {
+   "v": "Bereken het personeelsverloop bij 12 vertrokken van gemiddeld 80 werknemers.",
+   "o": [
+    "12%",
+    "1,5%",
+    "6,7%",
+    "15%"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Financiële informatie is in geld uitgedrukt, niet-financiële informatie niet. Het management heeft beide nodig om de organisatie te besturen: cijfers in euro’s vertellen wat er is gebeurd, niet-financiële cijfers vertellen vaak waarom en wat er komt.",
+   "uo": [
+    "Koos je 12%? Dan neem je het aantal als percentage. Deel door het bestand. Zo hoort het: 12 : 80 × 100.",
+    "Koos je 1,5%? Dan zet je de komma verkeerd. 12 : 80 is 0,15. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 6,7%? Dan deel je 80 door 12. Deel de vertrokken werknemers door het bestand. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 12 : 80 × 100, dus het antwoord is 15%. Dit is de juiste stap in de som."
+   ],
+   "uh": "Bereken het personeelsverloop bij 12 vertrokken van gemiddeld 80 werknemers.",
+   "ctx": "Voorbeelden van berekeningen: het ziekteverzuim = ziekteuren : te werken uren × 100%; bij 3 800 van 76 000 uur is dat 5%. Het personeelsverloop = vertrokken werknemers : gemiddeld personeelsbestand × 100%; bij 12 van 80 is dat 15%. De leveringsbetrouwbaarheid = tijdig geleverde orders : totaal aantal orders × 100%; bij 940 van 1 000 orders is dat 94%."
+  },
+  {
+   "v": "Bereken de leveringsbetrouwbaarheid bij 940 tijdige orders van 1 000.",
+   "o": [
+    "94%",
+    "6%",
+    "9,4%",
+    "106%"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 1,
+   "u": "Financiële informatie is in geld uitgedrukt, niet-financiële informatie niet. Het management heeft beide nodig om de organisatie te besturen: cijfers in euro’s vertellen wat er is gebeurd, niet-financiële cijfers vertellen vaak waarom en wat er komt.",
+   "uo": [
+    "Klopt: 940 : 1 000 × 100, dus het antwoord is 94%. Dit is de juiste stap in de som.",
+    "Koos je 6%? Dan neem je het aandeel te late orders. Gevraagd zijn de tijdige orders. Zo hoort het: 940 : 1 000 × 100.",
+    "Koos je 9,4%? Dan zet je de komma verkeerd. 940 : 1 000 is 0,94. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 106%? Dan deel je 1 000 door 940. Deel de tijdige orders door het totaal. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bereken de leveringsbetrouwbaarheid bij 940 tijdige orders van 1 000.",
+   "ctx": "Voorbeelden van berekeningen: het ziekteverzuim = ziekteuren : te werken uren × 100%; bij 3 800 van 76 000 uur is dat 5%. Het personeelsverloop = vertrokken werknemers : gemiddeld personeelsbestand × 100%; bij 12 van 80 is dat 15%. De leveringsbetrouwbaarheid = tijdig geleverde orders : totaal aantal orders × 100%; bij 940 van 1 000 orders is dat 94%."
+  },
+  {
+   "v": "Waarom kan een dalende klanttevredenheid een waarschuwing zijn?",
+   "o": [
+    "omdat tevredenheid dalende kosten betekent",
+    "omdat de winst al is gedaald",
+    "later kan de omzet dalen",
+    "omdat tevredenheid in euro’s wordt gemeten"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Financiële informatie is in geld uitgedrukt, niet-financiële informatie niet. Het management heeft beide nodig om de organisatie te besturen: cijfers in euro’s vertellen wat er is gebeurd, niet-financiële cijfers vertellen vaak waarom en wat er komt.",
+   "uo": [
+    "Koos je omdat tevredenheid dalende kosten betekent? Dan denk je aan een voordeel. Ontevreden klanten kopen minder. Zo hoort het: klanten kopen minder als ze ontevreden zijn.",
+    "Koos je omdat de winst al is gedaald? Dan denk je dat het resultaat al is gedaald. Tevredenheid waarschuwt eerder. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: klanten kopen minder als ze ontevreden zijn. Dit is de juiste stap in de som.",
+    "Koos je omdat tevredenheid in euro’s wordt gemeten? Dan denk je dat het financieel is. Het is niet-financieel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom kan een dalende klanttevredenheid een waarschuwing zijn?",
+   "ctx": "Het management bestuurt de organisatie en heeft daarvoor financiële én niet-financiële informatie nodig. Financiële cijfers tonen het resultaat van beslissingen. Niet-financiële cijfers waarschuwen vaak eerder: een dalende klanttevredenheid of een stijgend verloop kan later leiden tot een lagere omzet en hogere kosten."
+  },
+  {
+   "v": "Welk nadeel hebben kengetallen die op de balans zijn gebaseerd?",
+   "o": [
+    "de balans bevat geen getallen",
+    "de balans is een momentopname",
+    "de balans toont de toekomst",
+    "de balans is nooit gecontroleerd"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Financiële informatie is in geld uitgedrukt, niet-financiële informatie niet. Het management heeft beide nodig om de organisatie te besturen: cijfers in euro’s vertellen wat er is gebeurd, niet-financiële cijfers vertellen vaak waarom en wat er komt.",
+   "uo": [
+    "Koos je de balans bevat geen getallen? Dan denk je dat er geen cijfers staan. Er staan bedragen op de balans. Zo hoort het: de rest van het jaar kan anders zijn.",
+    "Klopt: de rest van het jaar kan anders zijn, dus het antwoord is de balans is een momentopname.",
+    "Koos je de balans toont de toekomst? Dan denk je aan een prognose. De balans toont één moment in het verleden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de balans is nooit gecontroleerd? Dan denk je dat controle ontbreekt. Het gaat om de momentopname. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk nadeel hebben kengetallen die op de balans zijn gebaseerd?",
+   "ctx": "Kengetallen hebben voordelen: ze vergelijken bedrijven en jaren snel, zijn objectief te berekenen en tonen een ontwikkeling. Er zijn ook nadelen: de balans is een momentopname die kan afwijken van de rest van het jaar, definities kunnen verschillen, een kengetal zegt niets over kwaliteit of de reden en wat gebruikelijk is verschilt per branche. Cijfers uit het verleden voorspellen de toekomst niet zeker."
+  },
+  {
+   "v": "Waarom zijn kengetallen van verschillende branches lastig te vergelijken?",
+   "o": [
+    "omdat ze in een andere valuta staan (verkeerde bewerking)",
+    "omdat ze niet berekend kunnen worden (eenheid vergeten)",
+    "omdat ze altijd gelijk zijn (andere stap)",
+    "wat gebruikelijk is verschilt per branche"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Financiële informatie is in geld uitgedrukt, niet-financiële informatie niet. Het management heeft beide nodig om de organisatie te besturen: cijfers in euro’s vertellen wat er is gebeurd, niet-financiële cijfers vertellen vaak waarom en wat er komt.",
+   "uo": [
+    "Koos je omdat ze in een andere valuta staan (verkeerde bewerking)? Dan denk je aan valuta. Het gaat om de norm per sector. Zo hoort het: elke sector heeft eigen normen.",
+    "Koos je omdat ze niet berekend kunnen worden (eenheid vergeten)? Dan denk je dat berekening onmogelijk is. Het gaat om de norm per sector.",
+    "Koos je omdat ze altijd gelijk zijn (andere stap)? Dan denk je aan uniformiteit. De norm verschilt per sector. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: elke sector heeft eigen normen, dus het antwoord is wat gebruikelijk is verschilt per branche."
+   ],
+   "uh": "Waarom zijn kengetallen van verschillende branches lastig te vergelijken?",
+   "ctx": "Kengetallen hebben voordelen: ze vergelijken bedrijven en jaren snel, zijn objectief te berekenen en tonen een ontwikkeling. Er zijn ook nadelen: de balans is een momentopname die kan afwijken van de rest van het jaar, definities kunnen verschillen, een kengetal zegt niets over kwaliteit of de reden en wat gebruikelijk is verschilt per branche. Cijfers uit het verleden voorspellen de toekomst niet zeker."
+  },
+  {
+   "v": "Welke aanvulling geeft de omzet niet over de gezondheid van een bedrijf?",
+   "o": [
+    "de tevredenheid van klanten en personeel",
+    "de hoogte van de interest (verkeerde bewerking)",
+    "de brutowinst (eenheid vergeten)",
+    "de omzet van vorig jaar (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "Financiële informatie is in geld uitgedrukt, niet-financiële informatie niet. Het management heeft beide nodig om de organisatie te besturen: cijfers in euro’s vertellen wat er is gebeurd, niet-financiële cijfers vertellen vaak waarom en wat er komt.",
+   "uo": [
+    "Klopt: de reden achter de cijfers, dus het antwoord is de tevredenheid van klanten en personeel.",
+    "Koos je de hoogte van de interest (verkeerde bewerking)? Dan is dit financieel. Het gaat om niet-financiële zaken. Zo hoort het: de reden achter de cijfers.",
+    "Koos je de brutowinst (eenheid vergeten)? Dan is dit financieel. Het gaat om niet-financiële zaken. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de omzet van vorig jaar (andere stap)? Dan is dit financieel. Het gaat om niet-financiële zaken. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke aanvulling geeft de omzet niet over de gezondheid van een bedrijf?",
+   "ctx": "Het management bestuurt de organisatie en heeft daarvoor financiële én niet-financiële informatie nodig. Financiële cijfers tonen het resultaat van beslissingen. Niet-financiële cijfers waarschuwen vaak eerder: een dalende klanttevredenheid of een stijgend verloop kan later leiden tot een lagere omzet en hogere kosten."
+  },
+  {
+   "v": "Welke niet-financiële maat waarschuwt voor hogere kosten voor werven en inwerken?",
+   "o": [
+    "een stijgende omzet (verkeerde bewerking)",
+    "een stijgende brutowinst (eenheid vergeten)",
+    "een stijgend personeelsverloop",
+    "een stijgende interest (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Financiële informatie is in geld uitgedrukt, niet-financiële informatie niet. Het management heeft beide nodig om de organisatie te besturen: cijfers in euro’s vertellen wat er is gebeurd, niet-financiële cijfers vertellen vaak waarom en wat er komt.",
+   "uo": [
+    "Koos je een stijgende omzet (verkeerde bewerking)? Dan is een financiële maat. Verloop waarschuwt voor werving en inwerken. Zo hoort het: vertrek kost geld.",
+    "Koos je een stijgende brutowinst (eenheid vergeten)? Dan is een financiële maat. Verloop waarschuwt voor werving en inwerken. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: vertrek kost geld, dus het antwoord is een stijgend personeelsverloop.",
+    "Koos je een stijgende interest (andere stap)? Dan is een financiële maat. Verloop waarschuwt voor werving en inwerken. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke niet-financiële maat waarschuwt voor hogere kosten voor werven en inwerken?",
+   "ctx": "Het management bestuurt de organisatie en heeft daarvoor financiële én niet-financiële informatie nodig. Financiële cijfers tonen het resultaat van beslissingen. Niet-financiële cijfers waarschuwen vaak eerder: een dalende klanttevredenheid of een stijgend verloop kan later leiden tot een lagere omzet en hogere kosten."
+  },
+  {
+   "v": "Wat valt op bij de groothandel: de omzet groeit, maar de leveringsbetrouwbaarheid …",
+   "o": [
+    "stijgt mee, wat goed nieuws is (verkeerde bewerking)",
+    "daalt, wat later de omzet kan schaden",
+    "blijft gelijk (eenheid vergeten)",
+    "is niet te meten (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 2,
+   "u": "Financiële informatie is in geld uitgedrukt, niet-financiële informatie niet. Het management heeft beide nodig om de organisatie te besturen: cijfers in euro’s vertellen wat er is gebeurd, niet-financiële cijfers vertellen vaak waarom en wat er komt.",
+   "uo": [
+    "Koos je stijgt mee, wat goed nieuws is (verkeerde bewerking)? Dan denk je aan een stijging. De betrouwbaarheid daalt van 96% naar 88%. Zo hoort het: groei gaat ten koste van kwaliteit.",
+    "Klopt: groei gaat ten koste van kwaliteit, dus het antwoord is daalt, wat later de omzet kan schaden.",
+    "Koos je blijft gelijk (eenheid vergeten)? Dan denk je aan stilstand. Ze daalt van 96% naar 88%. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je is niet te meten (andere stap)? Dan denk je dat het onmogelijk is. Het is een percentage. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat valt op bij de groothandel: de omzet groeit, maar de leveringsbetrouwbaarheid …",
+   "ctx": "Een groothandel groeit: de omzet steeg in vier jaar van 2 miljoen naar 3 miljoen euro. In dezelfde periode daalde de leveringsbetrouwbaarheid van 96% naar 94%, 91% en 88%. Ook steeg het personeelsverloop van 8% naar 15% en daalde de klanttevredenheid van 8,2 naar 7,1."
+  },
+  {
+   "v": "De omzet steeg van 2 naar 3 miljoen euro. Hoeveel procent is dat?",
+   "o": [
+    "33%",
+    "150%",
+    "1,5%",
+    "50%"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Financiële informatie is in geld uitgedrukt, niet-financiële informatie niet. Het management heeft beide nodig om de organisatie te besturen: cijfers in euro’s vertellen wat er is gebeurd, niet-financiële cijfers vertellen vaak waarom en wat er komt.",
+   "uo": [
+    "Koos je 33%? Dan deel je door de nieuwe omzet. Deel door de oude omzet. Zo hoort het: 1 : 2 × 100.",
+    "Koos je 150%? Dan neem je de nieuwe omzet als percentage. Deel het verschil door de oude omzet. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 1,5%? Dan zet je de komma verkeerd. 1 : 2 is 0,5. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 1 : 2 × 100, dus het antwoord is 50%. Dit is de juiste stap in de som."
+   ],
+   "uh": "De omzet steeg van 2 naar 3 miljoen euro. Hoeveel procent is dat?",
+   "ctx": "Een groothandel groeit: de omzet steeg in vier jaar van 2 miljoen naar 3 miljoen euro. In dezelfde periode daalde de leveringsbetrouwbaarheid van 96% naar 94%, 91% en 88%. Ook steeg het personeelsverloop van 8% naar 15% en daalde de klanttevredenheid van 8,2 naar 7,1."
+  },
+  {
+   "v": "Welke mogelijke oorzaak past bij een stijgend verloop en een dalende leveringsbetrouwbaarheid?",
+   "o": [
+    "te veel werkdruk bij snelle groei",
+    "te weinig omzet (verkeerde bewerking)",
+    "te hoge solvabiliteit (eenheid vergeten)",
+    "te lage belasting (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Financiële informatie is in geld uitgedrukt, niet-financiële informatie niet. Het management heeft beide nodig om de organisatie te besturen: cijfers in euro’s vertellen wat er is gebeurd, niet-financiële cijfers vertellen vaak waarom en wat er komt.",
+   "uo": [
+    "Klopt: groei zonder personeel, dus het antwoord is te veel werkdruk bij snelle groei.",
+    "Koos je te weinig omzet (verkeerde bewerking)? Dan denk je aan krimp. De omzet groeit. Zo hoort het: groei zonder personeel.",
+    "Koos je te hoge solvabiliteit (eenheid vergeten)? Dan denk je aan financiering. Het gaat om werkdruk. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je te lage belasting (andere stap)? Dan denk je aan de fiscus. Het gaat om werkdruk. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke mogelijke oorzaak past bij een stijgend verloop en een dalende leveringsbetrouwbaarheid?",
+   "ctx": "Een groothandel groeit: de omzet steeg in vier jaar van 2 miljoen naar 3 miljoen euro. In dezelfde periode daalde de leveringsbetrouwbaarheid van 96% naar 94%, 91% en 88%. Ook steeg het personeelsverloop van 8% naar 15% en daalde de klanttevredenheid van 8,2 naar 7,1."
+  },
+  {
+   "v": "Welk advies past voor de bestuursvergadering?",
+   "o": [
+    "alleen de omzet bespreken (verkeerde bewerking)",
+    "de niet-financiële cijfers weglaten (eenheid vergeten)",
+    "beide soorten cijfers bespreken en de oorzaak van de daling onderzoeken",
+    "alleen het verloop bespreken (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Financiële informatie is in geld uitgedrukt, niet-financiële informatie niet. Het management heeft beide nodig om de organisatie te besturen: cijfers in euro’s vertellen wat er is gebeurd, niet-financiële cijfers vertellen vaak waarom en wat er komt.",
+   "uo": [
+    "Koos je alleen de omzet bespreken (verkeerde bewerking)? Dan denk je dat omzet genoeg zegt. Ook de kwaliteit telt. Zo hoort het: groei is niet het hele verhaal.",
+    "Koos je de niet-financiële cijfers weglaten (eenheid vergeten)? Dan denk je dat ze er niet toe doen. Ze waarschuwen eerder. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: groei is niet het hele verhaal, dus het antwoord is beide soorten cijfers bespreken en de oorzaak van de daling onderzoeken.",
+    "Koos je alleen het verloop bespreken (andere stap)? Dan neem je een deel. Beide soorten cijfers zijn nodig. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk advies past voor de bestuursvergadering?",
+   "ctx": "De directeur van de groothandel vindt de groei fantastisch. De commercieel manager is minder blij en wil de niet-financiële cijfers erbij betrekken voor een bestuursvergadering."
+  },
+  {
+   "v": "Waarom is de directeur te optimistisch als hij alleen naar de omzet kijkt?",
+   "o": [
+    "omdat omzet niet bestaat (verkeerde bewerking)",
+    "de kwaliteit van service en personeel daalt mogelijk",
+    "omdat omzet in euro’s staat (eenheid vergeten)",
+    "omdat de omzet altijd daalt (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Financiële informatie is in geld uitgedrukt, niet-financiële informatie niet. Het management heeft beide nodig om de organisatie te besturen: cijfers in euro’s vertellen wat er is gebeurd, niet-financiële cijfers vertellen vaak waarom en wat er komt.",
+   "uo": [
+    "Koos je omdat omzet niet bestaat (verkeerde bewerking)? Dan denk je dat omzet ontbreekt. Omzet bestaat. Zo hoort het: de omzet vertelt niet alles.",
+    "Klopt: de omzet vertelt niet alles, dus het antwoord is de kwaliteit van service en personeel daalt mogelijk.",
+    "Koos je omdat omzet in euro’s staat (eenheid vergeten)? Dan denk je dat euro’s fout zijn. Het gaat om wat ontbreekt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de omzet altijd daalt (andere stap)? Dan denk je aan een vaste daling. De omzet stijgt hier. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is de directeur te optimistisch als hij alleen naar de omzet kijkt?",
+   "ctx": "De directeur van de groothandel vindt de groei fantastisch. De commercieel manager is minder blij en wil de niet-financiële cijfers erbij betrekken voor een bestuursvergadering."
+  },
+  {
+   "v": "Een bedrijf vergelijkt zijn current ratio met die van een bedrijf in een andere branche. Wat is het risico?",
+   "o": [
+    "geen risico, want alle ratio’s zijn gelijk (verkeerde bewerking)",
+    "het risico is dat de ratio niet berekend kan worden (eenheid vergeten)",
+    "het risico is dat het bedrijf failliet gaat (andere stap)",
+    "de uitkomst zegt weinig omdat de normen verschillen"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "Financiële informatie is in geld uitgedrukt, niet-financiële informatie niet. Het management heeft beide nodig om de organisatie te besturen: cijfers in euro’s vertellen wat er is gebeurd, niet-financiële cijfers vertellen vaak waarom en wat er komt.",
+   "uo": [
+    "Koos je geen risico, want alle ratio’s zijn gelijk (verkeerde bewerking)? Dan denk je dat er één norm is. De norm verschilt per branche. Zo hoort het: branche telt.",
+    "Koos je het risico is dat de ratio niet berekend kan worden (eenheid vergeten)? Dan denk je dat berekenen niet kan. Het gaat om de vergelijking.",
+    "Koos je het risico is dat het bedrijf failliet gaat (andere stap)? Dan denk je aan een gevolg. Het gaat om een onjuiste vergelijking.",
+    "Klopt: branche telt, dus het antwoord is de uitkomst zegt weinig omdat de normen verschillen."
+   ],
+   "uh": "Een bedrijf vergelijkt zijn current ratio met die van een bedrijf in een andere branche. Wat is het risico?",
+   "ctx": "Kengetallen hebben voordelen: ze vergelijken bedrijven en jaren snel, zijn objectief te berekenen en tonen een ontwikkeling. Er zijn ook nadelen: de balans is een momentopname die kan afwijken van de rest van het jaar, definities kunnen verschillen, een kengetal zegt niets over kwaliteit of de reden en wat gebruikelijk is verschilt per branche. Cijfers uit het verleden voorspellen de toekomst niet zeker."
+  },
+  {
+   "v": "Welke twee kengetallen zijn alleen niet-financieel?",
+   "o": [
+    "klanttevredenheid en leveringstermijn",
+    "omzet en klanttevredenheid (verkeerde bewerking)",
+    "verloop en winst (eenheid vergeten)",
+    "interest en leveringstermijn (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 0,
+   "u": "Financiële informatie is in geld uitgedrukt, niet-financiële informatie niet. Het management heeft beide nodig om de organisatie te besturen: cijfers in euro’s vertellen wat er is gebeurd, niet-financiële cijfers vertellen vaak waarom en wat er komt.",
+   "uo": [
+    "Klopt: geen geld, dus het antwoord is klanttevredenheid en leveringstermijn.",
+    "Koos je omzet en klanttevredenheid (verkeerde bewerking)? Dan tel je de omzet mee. Omzet is financieel. Zo hoort het: geen geld.",
+    "Koos je verloop en winst (eenheid vergeten)? Dan tel je de winst mee. Winst is financieel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je interest en leveringstermijn (andere stap)? Dan tel je interest mee. Interest is financieel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke twee kengetallen zijn alleen niet-financieel?",
+   "ctx": "Financiële informatie is uitgedrukt in geld, zoals omzet, resultaat en kosten. Niet-financiële informatie is niet in geld uitgedrukt, zoals personeelsverloop, ziekteverzuim, klanttevredenheid, imago, leveringstermijn, leveringsbetrouwbaarheid, dataveiligheid, werkgelegenheid, diversiteit en inclusie en innovatiekracht."
+  },
+  {
+   "v": "Een bedrijf met 120 werknemers ziet er in een jaar 18 vertrekken. Hoeveel is het verloop?",
+   "o": [
+    "18%",
+    "6,7%",
+    "15%",
+    "1,5%"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 1,
+   "u": "Financiële informatie is in geld uitgedrukt, niet-financiële informatie niet. Het management heeft beide nodig om de organisatie te besturen: cijfers in euro’s vertellen wat er is gebeurd, niet-financiële cijfers vertellen vaak waarom en wat er komt.",
+   "uo": [
+    "Koos je 18%? Dan neem je het aantal als percentage. Deel door het bestand. Zo hoort het: 18 : 120 × 100.",
+    "Koos je 6,7%? Dan deel je 120 door 18. Deel de vertrokken werknemers door het bestand. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 18 : 120 × 100, dus het antwoord is 15%. Dit is de juiste stap in de som.",
+    "Koos je 1,5%? Dan zet je de komma verkeerd. 18 : 120 is 0,15. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een bedrijf met 120 werknemers ziet er in een jaar 18 vertrekken. Hoeveel is het verloop?",
+   "ctx": "Voorbeelden van berekeningen: het ziekteverzuim = ziekteuren : te werken uren × 100%; bij 3 800 van 76 000 uur is dat 5%. Het personeelsverloop = vertrokken werknemers : gemiddeld personeelsbestand × 100%; bij 12 van 80 is dat 15%. De leveringsbetrouwbaarheid = tijdig geleverde orders : totaal aantal orders × 100%; bij 940 van 1 000 orders is dat 94%."
+  },
+  {
+   "v": "Het verloop stijgt van 8% naar 15%. Welk financieel gevolg verwacht je?",
+   "o": [
+    "lagere personeelskosten zonder gevolg (verkeerde bewerking)",
+    "hogere kosten voor werven, selecteren en inwerken",
+    "een hogere klanttevredenheid (eenheid vergeten)",
+    "minder kosten voor opleiding (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Financiële informatie is in geld uitgedrukt, niet-financiële informatie niet. Het management heeft beide nodig om de organisatie te besturen: cijfers in euro’s vertellen wat er is gebeurd, niet-financiële cijfers vertellen vaak waarom en wat er komt.",
+   "uo": [
+    "Koos je lagere personeelskosten zonder gevolg (verkeerde bewerking)? Dan denk je dat vertrek geld bespaart. Nieuwe mensen kosten tijd en geld.",
+    "Klopt: meer vertrek, meer kosten, dus het antwoord is hogere kosten voor werven, selecteren en inwerken.",
+    "Koos je een hogere klanttevredenheid (eenheid vergeten)? Dan denk je aan een voordeel. Meer vertrek geeft meestal onrust. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je minder kosten voor opleiding (andere stap)? Dan denk je aan een besparing. Nieuwe medewerkers moeten ingewerkt worden. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Het verloop stijgt van 8% naar 15%. Welk financieel gevolg verwacht je?",
+   "ctx": "Een groothandel groeit: de omzet steeg in vier jaar van 2 miljoen naar 3 miljoen euro. In dezelfde periode daalde de leveringsbetrouwbaarheid van 96% naar 94%, 91% en 88%. Ook steeg het personeelsverloop van 8% naar 15% en daalde de klanttevredenheid van 8,2 naar 7,1."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een groothandel krijgt 1 000 orders. Daarvan worden 940 op tijd geleverd. Daarnaast verzuimen werknemers 3 800 van de 76 000 te werken uren en vertrekken 12 van de gemiddeld 80 medewerkers.",
+   "v": "Bereken de leveringsbetrouwbaarheid, het ziekteverzuim en het personeelsverloop.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Leveringsbetrouwbaarheid 940 : 1 000 = 94% (1p). Ziekteverzuim 3 800 : 76 000 = 5% (1p). Verloop 12 : 80 = 15% (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een directeur zegt dat de omzet het enige is wat telt omdat dat in geld is uitgedrukt. De commercieel manager wil ook klanttevredenheid en verloop bekijken.",
+   "v": "Leg uit waarom het management beide soorten informatie nodig heeft.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Financiële informatie toont het resultaat (1p). Niet-financiële informatie waarschuwt eerder (1p). Een dalende tevredenheid kan later de omzet schaden (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een groothandel groeit van 2 naar 3 miljoen euro omzet, maar de leveringsbetrouwbaarheid daalt van 96% naar 88% en het verloop stijgt van 8% naar 15%.",
+   "v": "Bereken de omzetgroei en beoordeel de ontwikkeling.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Groei 1 : 2 = 50% (1p). Betrouwbaarheid en verloop verslechteren (1p). Groei gaat ten koste van kwaliteit en personeel (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een bank vergelijkt de current ratio van een bakkerij met die van een softwarebedrijf en concludeert dat de bakkerij slechter presteert. De bakkerij heeft veel voorraad.",
+   "v": "Noem twee nadelen van kengetallen die hier spelen.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Normen verschillen per branche (1p). Kengetallen zeggen niets over de reden achter het getal (1p). Een momentopname kan afwijken van het jaar (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een bedrijf publiceert alleen financiële cijfers in zijn jaarverslag. Een investeerder wil ook weten hoe tevreden klanten en medewerkers zijn.",
+   "v": "Noem drie voorbeelden van niet-financiële informatie.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Klanttevredenheid (1p). Personeelsverloop of ziekteverzuim (1p). Leveringsbetrouwbaarheid, imago of innovatiekracht (1p)."
+  }
+ ]
+}
