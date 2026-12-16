@@ -170548,6 +170548,646 @@ var VAKKEN = [
         "u": "Een eenmalige tegenvaller vertekent één jaar (1p). Een trend over meerdere jaren is betrouwbaarder (1p). De bank beoordeelt zo de toekomst van de bakkerij beter (1p)."
        }
       ]
+     },
+     {
+      "id": "F4",
+      "lo": "be.F.4",
+      "gs": 2,
+      "naam": "Liquiditeit beoordelen: current ratio, quick ratio en werkkapitaal",
+      "beschrijving": "Je berekent de current ratio, de quick ratio en het werkkapitaal uit een balans, legt uit wat ze zeggen over het kunnen betalen op korte termijn en beoordeelt het effect van transacties op de liquiditeit.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Liquiditeit en kort vreemd vermogen",
+       "Current ratio berekenen",
+       "Quick ratio berekenen",
+       "Werkkapitaal",
+       "Liquiditeit beoordelen en verbeteren"
+      ],
+      "sam": "Liquiditeit is het vermogen om op korte termijn te betalen. De current ratio is vlottende activa gedeeld door kort vreemd vermogen, de quick ratio laat de voorraden buiten beschouwing en het werkkapitaal is vlottende activa min kort vreemd vermogen. Een ratio onder 1 of een negatief werkkapitaal wijst op een betalingsprobleem. Transacties kunnen de ratio’s verbeteren of verslechteren.",
+      "begrippen": [
+       {
+        "t": "Liquiditeit",
+        "d": "Het vermogen om op korte termijn te betalen."
+       },
+       {
+        "t": "Current ratio",
+        "d": "Vlottende activa gedeeld door kort vreemd vermogen."
+       },
+       {
+        "t": "Quick ratio",
+        "d": "Vlottende activa min voorraden gedeeld door kort vreemd vermogen."
+       },
+       {
+        "t": "Werkkapitaal",
+        "d": "Vlottende activa min kort vreemd vermogen."
+       },
+       {
+        "t": "Vlottende activa",
+        "d": "Bezittingen die snel in geld om te zetten zijn."
+       },
+       {
+        "t": "Kort vreemd vermogen",
+        "d": "Schulden die binnen een jaar betaald moeten worden."
+       },
+       {
+        "t": "Voorraden",
+        "d": "Producten die nog verkocht moeten worden."
+       },
+       {
+        "t": "Debiteuren",
+        "d": "Klanten die nog moeten betalen."
+       },
+       {
+        "t": "Crediteuren",
+        "d": "Leveranciers die nog betaald moeten worden."
+       },
+       {
+        "t": "Liquide middelen",
+        "d": "Kas en bank."
+       },
+       {
+        "t": "Betalingsprobleem",
+        "d": "Onvoldoende middelen om schulden te betalen."
+       },
+       {
+        "t": "Kengetal",
+        "d": "Een berekend getal om de onderneming te beoordelen."
+       }
+      ],
+      "sv": [
+       {
+        "v": "Wat meet de liquiditeit van een onderneming?",
+        "o": [
+         "of zij veel winst maakt (verkeerde bewerking)",
+         "of zij op korte termijn kan betalen",
+         "of zij veel eigen vermogen heeft (eenheid vergeten)",
+         "of zij veel klanten heeft (andere stap)"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 0,
+        "u": "Current ratio = vlottende activa : kort vreemd vermogen. Quick ratio = (vlottende activa − voorraden) : kort vreemd vermogen. De quick ratio is strenger omdat voorraad niet direct in geld om te zetten is.",
+        "uo": [
+         "Koos je of zij veel winst maakt (verkeerde bewerking)? Dan denk je aan rentabiliteit. Liquiditeit gaat over betalen op korte termijn. Zo hoort het: kortlopende schulden.",
+         "Klopt: kortlopende schulden, dus het antwoord is of zij op korte termijn kan betalen.",
+         "Koos je of zij veel eigen vermogen heeft (eenheid vergeten)? Dan denk je aan solvabiliteit. Liquiditeit gaat over betalen op korte termijn.",
+         "Koos je of zij veel klanten heeft (andere stap)? Dan denk je aan afzet. Liquiditeit gaat over betalen op korte termijn. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat meet de liquiditeit van een onderneming?"
+       },
+       {
+        "v": "Welke formule geeft de current ratio?",
+        "o": [
+         "kort vreemd vermogen : vlottende activa (verkeerde bewerking)",
+         "eigen vermogen : vreemd vermogen (eenheid vergeten)",
+         "vaste activa : lang vreemd vermogen (andere stap)",
+         "vlottende activa : kort vreemd vermogen"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 1,
+        "u": "Current ratio = vlottende activa : kort vreemd vermogen. Quick ratio = (vlottende activa − voorraden) : kort vreemd vermogen. De quick ratio is strenger omdat voorraad niet direct in geld om te zetten is.",
+        "uo": [
+         "Koos je kort vreemd vermogen : vlottende activa (verkeerde bewerking)? Dan draai je de breuk om. Deel de vlottende activa door het kort VV. Zo hoort het: kort bezit tegenover korte schuld.",
+         "Koos je eigen vermogen : vreemd vermogen (eenheid vergeten)? Dan neem je de solvabiliteit. De current ratio gaat over de korte termijn. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je vaste activa : lang vreemd vermogen (andere stap)? Dan neem je de lange termijn. De current ratio gebruikt vlottende activa en kort VV.",
+         "Klopt: kort bezit tegenover korte schuld, dus het antwoord is vlottende activa : kort vreemd vermogen."
+        ],
+        "uh": "Welke formule geeft de current ratio?"
+       },
+       {
+        "v": "Welke formule geeft de quick ratio?",
+        "o": [
+         "(vlottende activa − voorraden) : kort vreemd vermogen",
+         "vlottende activa : kort vreemd vermogen (verkeerde bewerking)",
+         "voorraden : kort vreemd vermogen (eenheid vergeten)",
+         "(vlottende activa + voorraden) : kort vreemd vermogen (andere stap)"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 2,
+        "u": "Current ratio = vlottende activa : kort vreemd vermogen. Quick ratio = (vlottende activa − voorraden) : kort vreemd vermogen. De quick ratio is strenger omdat voorraad niet direct in geld om te zetten is.",
+        "uo": [
+         "Klopt: zonder de voorraad, dus het antwoord is (vlottende activa − voorraden) : kort vreemd vermogen.",
+         "Koos je vlottende activa : kort vreemd vermogen (verkeerde bewerking)? Dan neem je de current ratio. De quick ratio trekt de voorraad af. Zo hoort het: zonder de voorraad.",
+         "Koos je voorraden : kort vreemd vermogen (eenheid vergeten)? Dan neem je alleen de voorraad. Trek de voorraad af van de vlottende activa.",
+         "Koos je (vlottende activa + voorraden) : kort vreemd vermogen (andere stap)? Dan tel je de voorraad erbij. Trek die af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke formule geeft de quick ratio?"
+       },
+       {
+        "v": "Waarom is de quick ratio strenger dan de current ratio?",
+        "o": [
+         "omdat de quick ratio de schulden verdubbelt (verkeerde bewerking)",
+         "omdat de quick ratio de winst meetelt (eenheid vergeten)",
+         "voorraad is niet direct in geld om te zetten",
+         "omdat de quick ratio vaste activa meetelt (andere stap)"
+        ],
+        "c": 2,
+        "d": 1,
+        "s": 2,
+        "u": "Current ratio = vlottende activa : kort vreemd vermogen. Quick ratio = (vlottende activa − voorraden) : kort vreemd vermogen. De quick ratio is strenger omdat voorraad niet direct in geld om te zetten is.",
+        "uo": [
+         "Koos je omdat de quick ratio de schulden verdubbelt (verkeerde bewerking)? Dan denk je dat schulden groter worden. De voorraad valt weg. Zo hoort het: de voorraad telt niet mee.",
+         "Koos je omdat de quick ratio de winst meetelt (eenheid vergeten)? Dan denk je aan resultaat. De voorraad valt weg. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: de voorraad telt niet mee, dus het antwoord is voorraad is niet direct in geld om te zetten.",
+         "Koos je omdat de quick ratio vaste activa meetelt (andere stap)? Dan denk je aan lange termijn. De voorraad valt weg. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom is de quick ratio strenger dan de current ratio?"
+       },
+       {
+        "v": "Hoe bereken je het werkkapitaal?",
+        "o": [
+         "vlottende activa + kort vreemd vermogen (verkeerde bewerking)",
+         "vlottende activa − kort vreemd vermogen",
+         "eigen vermogen − vreemd vermogen (eenheid vergeten)",
+         "omzet − kosten (andere stap)"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 3,
+        "u": "Current ratio = vlottende activa : kort vreemd vermogen. Quick ratio = (vlottende activa − voorraden) : kort vreemd vermogen. De quick ratio is strenger omdat voorraad niet direct in geld om te zetten is.",
+        "uo": [
+         "Koos je vlottende activa + kort vreemd vermogen (verkeerde bewerking)? Dan tel je op. Trek het kort VV af. Zo hoort het: wat overblijft na de korte schulden.",
+         "Klopt: wat overblijft na de korte schulden, dus het antwoord is vlottende activa − kort vreemd vermogen.",
+         "Koos je eigen vermogen − vreemd vermogen (eenheid vergeten)? Dan neem je de solvabiliteit. Werkkapitaal gaat over de korte termijn. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omzet − kosten (andere stap)? Dan neem je het resultaat. Werkkapitaal is VA min kort VV. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe bereken je het werkkapitaal?"
+       },
+       {
+        "v": "Welke stakeholder let sterk op de liquiditeit van een afnemer?",
+        "o": [
+         "de investeerder",
+         "de belastingdienst",
+         "de klant",
+         "de leverancier"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 0,
+        "u": "Current ratio = vlottende activa : kort vreemd vermogen. Quick ratio = (vlottende activa − voorraden) : kort vreemd vermogen. De quick ratio is strenger omdat voorraad niet direct in geld om te zetten is.",
+        "uo": [
+         "Koos je de investeerder? Dan denk je aan rendement. De leverancier let op betaling. Zo hoort het: hij wil betaald worden.",
+         "Koos je de belastingdienst? Dan denk je aan belasting. De leverancier let op betaling. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de klant? Dan denk je aan het product. De leverancier let op betaling. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: hij wil betaald worden, dus het antwoord is de leverancier."
+        ],
+        "uh": "Welke stakeholder let sterk op de liquiditeit van een afnemer?"
+       },
+       {
+        "v": "Wat betekent een negatief werkkapitaal?",
+        "o": [
+         "mogelijk een betalingsprobleem op korte termijn",
+         "een hoge winst (verkeerde bewerking)",
+         "een hoge solvabiliteit (eenheid vergeten)",
+         "veel voorraad (andere stap)"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 4,
+        "u": "Current ratio = vlottende activa : kort vreemd vermogen. Quick ratio = (vlottende activa − voorraden) : kort vreemd vermogen. De quick ratio is strenger omdat voorraad niet direct in geld om te zetten is.",
+        "uo": [
+         "Klopt: de korte schulden zijn groter, dus het antwoord is mogelijk een betalingsprobleem op korte termijn.",
+         "Koos je een hoge winst (verkeerde bewerking)? Dan denk je aan rentabiliteit. Negatief werkkapitaal wijst op een tekort aan vlottende activa.",
+         "Koos je een hoge solvabiliteit (eenheid vergeten)? Dan denk je aan eigen vermogen. Werkkapitaal gaat over de korte termijn. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je veel voorraad (andere stap)? Dan denk je dat voorraad dit oplost. Het werkkapitaal is negatief. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat betekent een negatief werkkapitaal?"
+       },
+       {
+        "v": "Welke post telt mee bij de vlottende activa voor de liquiditeit?",
+        "o": [
+         "de hypotheek",
+         "het pand",
+         "debiteuren",
+         "het aandelenkapitaal"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 0,
+        "u": "Current ratio = vlottende activa : kort vreemd vermogen. Quick ratio = (vlottende activa − voorraden) : kort vreemd vermogen. De quick ratio is strenger omdat voorraad niet direct in geld om te zetten is.",
+        "uo": [
+         "Koos je de hypotheek? Dan denk je aan lang vreemd vermogen. Debiteuren zijn vlottende activa. Zo hoort het: klanten betalen snel.",
+         "Koos je het pand? Dan denk je aan vaste activa. Debiteuren zijn vlottende activa. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: klanten betalen snel, dus het antwoord is debiteuren.",
+         "Koos je het aandelenkapitaal? Dan denk je aan eigen vermogen. Debiteuren zijn vlottende activa. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke post telt mee bij de vlottende activa voor de liquiditeit?",
+        "ctx": "Liquiditeit is het vermogen van een onderneming om op korte termijn haar schulden te betalen. De bank en leveranciers kijken daarnaar. Daarvoor vergelijk je de vlottende activa (bezittingen die snel in geld zijn om te zetten) met het kort vreemd vermogen (schulden die binnen een jaar betaald moeten worden)."
+       },
+       {
+        "v": "Welke post telt mee bij het kort vreemd vermogen?",
+        "o": [
+         "de obligatielening",
+         "crediteuren",
+         "de reserves",
+         "de voorraad"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 0,
+        "u": "Current ratio = vlottende activa : kort vreemd vermogen. Quick ratio = (vlottende activa − voorraden) : kort vreemd vermogen. De quick ratio is strenger omdat voorraad niet direct in geld om te zetten is.",
+        "uo": [
+         "Koos je de obligatielening? Dan denk je aan lang vreemd vermogen. Crediteuren zijn kort. Zo hoort het: leveranciers moeten betaald worden.",
+         "Klopt: leveranciers moeten betaald worden, dus het antwoord is crediteuren.",
+         "Koos je de reserves? Dan denk je aan eigen vermogen. Crediteuren zijn schulden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de voorraad? Dan denk je aan een bezitting. Crediteuren zijn schulden. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke post telt mee bij het kort vreemd vermogen?",
+        "ctx": "Liquiditeit is het vermogen van een onderneming om op korte termijn haar schulden te betalen. De bank en leveranciers kijken daarnaar. Daarvoor vergelijk je de vlottende activa (bezittingen die snel in geld zijn om te zetten) met het kort vreemd vermogen (schulden die binnen een jaar betaald moeten worden)."
+       },
+       {
+        "v": "Bereken de current ratio (vlottende activa 120 000, kort vreemd vermogen 80 000).",
+        "o": [
+         "0,67",
+         "40 000",
+         "200 000",
+         "1,5"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 1,
+        "u": "Current ratio = vlottende activa : kort vreemd vermogen. Quick ratio = (vlottende activa − voorraden) : kort vreemd vermogen. De quick ratio is strenger omdat voorraad niet direct in geld om te zetten is.",
+        "uo": [
+         "Koos je 0,67? Dan draai je de breuk om. Deel VA door kort VV. Zo hoort het: 120 000 : 80 000.",
+         "Koos je 40 000? Dan trek je af. Dat is het werkkapitaal, niet de ratio. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 200 000? Dan tel je op. Deel VA door kort VV. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 120 000 : 80 000, dus het antwoord is 1,5. Dit is de juiste stap in de som."
+        ],
+        "uh": "Bereken de current ratio (vlottende activa 120 000, kort vreemd vermogen 80 000).",
+        "ctx": "De current ratio = vlottende activa : kort vreemd vermogen. Bij vlottende activa van 120 000 euro en kort vreemd vermogen van 80 000 euro is de current ratio 1,5. Een current ratio onder 1 betekent dat de vlottende activa kleiner zijn dan de korte schulden."
+       },
+       {
+        "v": "Wat zegt een current ratio van 0,8?",
+        "o": [
+         "de vlottende activa zijn kleiner dan de korte schulden",
+         "de vlottende activa zijn groter dan de korte schulden (verkeerde bewerking)",
+         "er is geen kort vreemd vermogen (eenheid vergeten)",
+         "de onderneming maakt verlies (andere stap)"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 1,
+        "u": "Current ratio = vlottende activa : kort vreemd vermogen. Quick ratio = (vlottende activa − voorraden) : kort vreemd vermogen. De quick ratio is strenger omdat voorraad niet direct in geld om te zetten is.",
+        "uo": [
+         "Klopt: minder dan 1, dus het antwoord is de vlottende activa zijn kleiner dan de korte schulden.",
+         "Koos je de vlottende activa zijn groter dan de korte schulden (verkeerde bewerking)? Dan denk je aan een ratio boven 1. Onder 1 zijn de schulden groter.",
+         "Koos je er is geen kort vreemd vermogen (eenheid vergeten)? Dan denk je aan nul. Er zijn korte schulden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de onderneming maakt verlies (andere stap)? Dan denk je aan het resultaat. De ratio gaat over betalen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat zegt een current ratio van 0,8?",
+        "ctx": "De current ratio = vlottende activa : kort vreemd vermogen. Bij vlottende activa van 120 000 euro en kort vreemd vermogen van 80 000 euro is de current ratio 1,5. Een current ratio onder 1 betekent dat de vlottende activa kleiner zijn dan de korte schulden."
+       },
+       {
+        "v": "Bereken de quick ratio (vlottende activa 120 000, voorraad 60 000, kort VV 80 000).",
+        "o": [
+         "1,5 (verkeerde bewerking)",
+         "1,33 (eenheid vergeten)",
+         "0,75",
+         "0,5 (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 2,
+        "u": "Current ratio = vlottende activa : kort vreemd vermogen. Quick ratio = (vlottende activa − voorraden) : kort vreemd vermogen. De quick ratio is strenger omdat voorraad niet direct in geld om te zetten is.",
+        "uo": [
+         "Koos je 1,5 (verkeerde bewerking)? Dan neem je de current ratio. Trek eerst de voorraad af. Zo hoort het: (120 000 − 60 000) : 80 000.",
+         "Koos je 1,33 (eenheid vergeten)? Dan deel je door 60 000. Deel door het kort VV. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: (120 000 − 60 000) : 80 000, dus het antwoord is 0,75.",
+         "Koos je 0,5 (andere stap)? Dan deel je 40 000 door 80 000. Trek 60 000 af van 120 000. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bereken de quick ratio (vlottende activa 120 000, voorraad 60 000, kort VV 80 000).",
+        "ctx": "De quick ratio = (vlottende activa − voorraden) : kort vreemd vermogen. Voorraad is niet direct in geld om te zetten, daarom is de quick ratio strenger. Bij vlottende activa van 120 000, voorraad van 60 000 en kort vreemd vermogen van 80 000 euro is de quick ratio (120 000 − 60 000) : 80 000 = 0,75."
+       },
+       {
+        "v": "De quick ratio is lager dan de current ratio. Wat betekent dat?",
+        "o": [
+         "de onderneming heeft geen voorraad (verkeerde bewerking)",
+         "een groot deel van de vlottende activa bestaat uit voorraad",
+         "de onderneming heeft geen schulden (eenheid vergeten)",
+         "de onderneming heeft veel winst (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 2,
+        "u": "Current ratio = vlottende activa : kort vreemd vermogen. Quick ratio = (vlottende activa − voorraden) : kort vreemd vermogen. De quick ratio is strenger omdat voorraad niet direct in geld om te zetten is.",
+        "uo": [
+         "Koos je de onderneming heeft geen voorraad (verkeerde bewerking)? Dan denk je dat de voorraad nul is. Dan zijn de ratio’s gelijk. Zo hoort het: de voorraad is groot.",
+         "Klopt: de voorraad is groot, dus het antwoord is een groot deel van de vlottende activa bestaat uit voorraad.",
+         "Koos je de onderneming heeft geen schulden (eenheid vergeten)? Dan denk je aan nul schulden. Er is kort VV. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de onderneming heeft veel winst (andere stap)? Dan denk je aan het resultaat. Het verschil komt door de voorraad. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "De quick ratio is lager dan de current ratio. Wat betekent dat?",
+        "ctx": "De quick ratio = (vlottende activa − voorraden) : kort vreemd vermogen. Voorraad is niet direct in geld om te zetten, daarom is de quick ratio strenger. Bij vlottende activa van 120 000, voorraad van 60 000 en kort vreemd vermogen van 80 000 euro is de quick ratio (120 000 − 60 000) : 80 000 = 0,75."
+       },
+       {
+        "v": "Bereken het werkkapitaal (vlottende activa 120 000, kort VV 80 000).",
+        "o": [
+         "200 000 euro",
+         "1,5 euro",
+         "80 000 euro",
+         "40 000 euro"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 3,
+        "u": "Current ratio = vlottende activa : kort vreemd vermogen. Quick ratio = (vlottende activa − voorraden) : kort vreemd vermogen. De quick ratio is strenger omdat voorraad niet direct in geld om te zetten is.",
+        "uo": [
+         "Koos je 200 000 euro? Dan tel je op. Trek het kort VV af. Zo hoort het: 120 000 − 80 000.",
+         "Koos je 1,5 euro? Dan neem je de current ratio. Werkkapitaal is een bedrag. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 80 000 euro? Dan neem je het kort VV. Trek het af van de vlottende activa. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 120 000 − 80 000, dus het antwoord is 40 000 euro."
+        ],
+        "uh": "Bereken het werkkapitaal (vlottende activa 120 000, kort VV 80 000).",
+        "ctx": "Het werkkapitaal is de vlottende activa min het kort vreemd vermogen. Bij 120 000 − 80 000 is dat 40 000 euro. Een positief werkkapitaal betekent dat de vlottende activa de korte schulden dekken; een negatief werkkapitaal betekent een mogelijk betalingsprobleem."
+       },
+       {
+        "v": "Wat is een voordeel van een positief werkkapitaal?",
+        "o": [
+         "de korte schulden zijn gedekt door vlottende activa",
+         "de eigenaar krijgt dividend (verkeerde bewerking)",
+         "de belasting is lager (eenheid vergeten)",
+         "de voorraad is nul (andere stap)"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 4,
+        "u": "Current ratio = vlottende activa : kort vreemd vermogen. Quick ratio = (vlottende activa − voorraden) : kort vreemd vermogen. De quick ratio is strenger omdat voorraad niet direct in geld om te zetten is.",
+        "uo": [
+         "Klopt: betalen is mogelijk, dus het antwoord is de korte schulden zijn gedekt door vlottende activa.",
+         "Koos je de eigenaar krijgt dividend (verkeerde bewerking)? Dan denk je aan winstuitkering. Werkkapitaal gaat over betalen. Zo hoort het: betalen is mogelijk.",
+         "Koos je de belasting is lager (eenheid vergeten)? Dan denk je aan belasting. Werkkapitaal gaat over betalen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de voorraad is nul (andere stap)? Dan denk je dat voorraad verdwijnt. Het gaat om dekking van schulden. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat is een voordeel van een positief werkkapitaal?",
+        "ctx": "Het werkkapitaal is de vlottende activa min het kort vreemd vermogen. Bij 120 000 − 80 000 is dat 40 000 euro. Een positief werkkapitaal betekent dat de vlottende activa de korte schulden dekken; een negatief werkkapitaal betekent een mogelijk betalingsprobleem."
+       },
+       {
+        "v": "Welk effect heeft een lening op de bank die lang loopt op het werkkapitaal?",
+        "o": [
+         "het werkkapitaal daalt",
+         "het werkkapitaal blijft gelijk",
+         "het werkkapitaal stijgt",
+         "het werkkapitaal wordt negatief"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 4,
+        "u": "Current ratio = vlottende activa : kort vreemd vermogen. Quick ratio = (vlottende activa − voorraden) : kort vreemd vermogen. De quick ratio is strenger omdat voorraad niet direct in geld om te zetten is.",
+        "uo": [
+         "Koos je het werkkapitaal daalt? Dan denk je aan een schuld die kort is. Een lange lening vergroot de vlottende activa.",
+         "Koos je het werkkapitaal blijft gelijk? Dan denk je dat lang geld niet telt. De liquide middelen stijgen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: de liquide middelen nemen toe, dus het antwoord is het werkkapitaal stijgt.",
+         "Koos je het werkkapitaal wordt negatief? Dan denk je aan een tekort. De liquide middelen stijgen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk effect heeft een lening op de bank die lang loopt op het werkkapitaal?",
+        "ctx": "Het werkkapitaal is de vlottende activa min het kort vreemd vermogen. Bij 120 000 − 80 000 is dat 40 000 euro. Een positief werkkapitaal betekent dat de vlottende activa de korte schulden dekken; een negatief werkkapitaal betekent een mogelijk betalingsprobleem."
+       },
+       {
+        "v": "Bereken de vlottende activa van de bakkerij (60 000 + 40 000 + 20 000).",
+        "o": [
+         "100 000 euro (verkeerde bewerking)",
+         "120 000 euro",
+         "60 000 euro (eenheid vergeten)",
+         "200 000 euro (andere stap)"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 1,
+        "u": "Current ratio = vlottende activa : kort vreemd vermogen. Quick ratio = (vlottende activa − voorraden) : kort vreemd vermogen. De quick ratio is strenger omdat voorraad niet direct in geld om te zetten is.",
+        "uo": [
+         "Koos je 100 000 euro (verkeerde bewerking)? Dan laat je de liquide middelen weg. Tel alle drie op. Zo hoort het: alle vlottende posten.",
+         "Klopt: alle vlottende posten, dus het antwoord is 120 000 euro.",
+         "Koos je 60 000 euro (eenheid vergeten)? Dan neem je alleen de voorraad. Tel alle drie op. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 200 000 euro (andere stap)? Dan tel je de vaste activa erbij. Neem alleen vlottende activa. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bereken de vlottende activa van de bakkerij (60 000 + 40 000 + 20 000).",
+        "ctx": "Bakkerij De Korenaar heeft de volgende balans: voorraad 60 000 euro, debiteuren 40 000 euro, liquide middelen 20 000 euro, crediteuren 50 000 euro en rekening-courantkrediet 30 000 euro. De hypotheek en vaste activa tellen niet mee voor de liquiditeit."
+       },
+       {
+        "v": "Bereken het kort vreemd vermogen van de bakkerij (50 000 + 30 000).",
+        "o": [
+         "50 000 euro",
+         "130 000 euro",
+         "30 000 euro",
+         "80 000 euro"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 1,
+        "u": "Current ratio = vlottende activa : kort vreemd vermogen. Quick ratio = (vlottende activa − voorraden) : kort vreemd vermogen. De quick ratio is strenger omdat voorraad niet direct in geld om te zetten is.",
+        "uo": [
+         "Koos je 50 000 euro? Dan laat je het rekening-courantkrediet weg. Tel beide op. Zo hoort het: crediteuren en rekening-courant.",
+         "Koos je 130 000 euro? Dan tel je de hypotheek erbij. Die is lang. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 30 000 euro? Dan neem je maar één post. Tel beide op. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: crediteuren en rekening-courant, dus het antwoord is 80 000 euro."
+        ],
+        "uh": "Bereken het kort vreemd vermogen van de bakkerij (50 000 + 30 000).",
+        "ctx": "Bakkerij De Korenaar heeft de volgende balans: voorraad 60 000 euro, debiteuren 40 000 euro, liquide middelen 20 000 euro, crediteuren 50 000 euro en rekening-courantkrediet 30 000 euro. De hypotheek en vaste activa tellen niet mee voor de liquiditeit."
+       },
+       {
+        "v": "Bereken de quick ratio van de bakkerij.",
+        "o": [
+         "0,75",
+         "1,5 (verkeerde bewerking)",
+         "0,5 (eenheid vergeten)",
+         "1,33 (andere stap)"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 2,
+        "u": "Current ratio = vlottende activa : kort vreemd vermogen. Quick ratio = (vlottende activa − voorraden) : kort vreemd vermogen. De quick ratio is strenger omdat voorraad niet direct in geld om te zetten is.",
+        "uo": [
+         "Klopt: (120 000 − 60 000) : 80 000, dus het antwoord is 0,75.",
+         "Koos je 1,5 (verkeerde bewerking)? Dan neem je de current ratio. Trek de voorraad af. Zo hoort het: (120 000 − 60 000) : 80 000.",
+         "Koos je 0,5 (eenheid vergeten)? Dan deel je 40 000 door 80 000. Trek 60 000 af van 120 000. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 1,33 (andere stap)? Dan deel je 120 000 door 90 000. Gebruik het kort VV van 80 000. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bereken de quick ratio van de bakkerij.",
+        "ctx": "Bakkerij De Korenaar heeft de volgende balans: voorraad 60 000 euro, debiteuren 40 000 euro, liquide middelen 20 000 euro, crediteuren 50 000 euro en rekening-courantkrediet 30 000 euro. De hypotheek en vaste activa tellen niet mee voor de liquiditeit."
+       },
+       {
+        "v": "Na contante betaling van 20 000 euro aan crediteuren: hoe groot is de current ratio?",
+        "o": [
+         "1,2 (verkeerde bewerking)",
+         "1,5 (eenheid vergeten)",
+         "1,67",
+         "2 (andere stap)"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 4,
+        "u": "Current ratio = vlottende activa : kort vreemd vermogen. Quick ratio = (vlottende activa − voorraden) : kort vreemd vermogen. De quick ratio is strenger omdat voorraad niet direct in geld om te zetten is.",
+        "uo": [
+         "Koos je 1,2 (verkeerde bewerking)? Dan denk je dat betalen de ratio verlaagt. Beide kanten dalen en de ratio stijgt. Zo hoort het: 100 000 : 60 000 = 1,67.",
+         "Koos je 1,5 (eenheid vergeten)? Dan denk je dat er niets verandert. VA en kort VV dalen allebei. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 100 000 : 60 000 = 1,67, dus het antwoord is 1,67.",
+         "Koos je 2 (andere stap)? Dan reken je met 120 000 : 60 000. De vlottende activa dalen ook. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Na contante betaling van 20 000 euro aan crediteuren: hoe groot is de current ratio?",
+        "ctx": "De bakkerij overweegt drie maatregelen: 20 000 euro aan crediteuren contant betalen, voorraad ter waarde van 20 000 euro op rekening verkopen (tegen inkoopprijs) of een lange lening van 30 000 euro aangaan en op de bank zetten."
+       },
+       {
+        "v": "Hoe groot is dan de quick ratio, nu de voorraad van 60 000 euro blijft?",
+        "o": [
+         "1,0 (verkeerde bewerking)",
+         "0,67",
+         "0,75 (eenheid vergeten)",
+         "1,5 (andere stap)"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 4,
+        "u": "Current ratio = vlottende activa : kort vreemd vermogen. Quick ratio = (vlottende activa − voorraden) : kort vreemd vermogen. De quick ratio is strenger omdat voorraad niet direct in geld om te zetten is.",
+        "uo": [
+         "Koos je 1,0 (verkeerde bewerking)? Dan denk je dat hij mee stijgt. De liquide middelen dalen. Zo hoort het: (100 000 − 60 000) : 60 000.",
+         "Klopt: (100 000 − 60 000) : 60 000, dus het antwoord is 0,67.",
+         "Koos je 0,75 (eenheid vergeten)? Dan denk je dat er niets verandert. VA daalt en kort VV daalt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 1,5 (andere stap)? Dan neem je de current ratio. Trek de voorraad af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe groot is dan de quick ratio, nu de voorraad van 60 000 euro blijft?",
+        "ctx": "De bakkerij overweegt drie maatregelen: 20 000 euro aan crediteuren contant betalen, voorraad ter waarde van 20 000 euro op rekening verkopen (tegen inkoopprijs) of een lange lening van 30 000 euro aangaan en op de bank zetten."
+       },
+       {
+        "v": "Voorraad van 20 000 euro wordt op rekening verkocht tegen inkoopprijs. Wat gebeurt er met de quick ratio?",
+        "o": [
+         "hij daalt naar 0,5 (verkeerde bewerking)",
+         "hij blijft 0,75 (eenheid vergeten)",
+         "hij stijgt naar 1,5 (andere stap)",
+         "hij stijgt naar 1,0"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 4,
+        "u": "Current ratio = vlottende activa : kort vreemd vermogen. Quick ratio = (vlottende activa − voorraden) : kort vreemd vermogen. De quick ratio is strenger omdat voorraad niet direct in geld om te zetten is.",
+        "uo": [
+         "Koos je hij daalt naar 0,5 (verkeerde bewerking)? Dan denk je dat de voorraad nodig is. Debiteuren tellen mee. Zo hoort het: (120 000 − 40 000) : 80 000.",
+         "Koos je hij blijft 0,75 (eenheid vergeten)? Dan denk je dat er niets verandert. De voorraad wordt debiteuren. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je hij stijgt naar 1,5 (andere stap)? Dan neem je de current ratio. Trek de voorraad af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: (120 000 − 40 000) : 80 000, dus het antwoord is hij stijgt naar 1,0."
+        ],
+        "uh": "Voorraad van 20 000 euro wordt op rekening verkocht tegen inkoopprijs. Wat gebeurt er met de quick ratio?",
+        "ctx": "De bakkerij overweegt drie maatregelen: 20 000 euro aan crediteuren contant betalen, voorraad ter waarde van 20 000 euro op rekening verkopen (tegen inkoopprijs) of een lange lening van 30 000 euro aangaan en op de bank zetten."
+       },
+       {
+        "v": "Een lange lening van 30 000 euro wordt op de bank gezet. Wat gebeurt er met de current ratio?",
+        "o": [
+         "hij stijgt naar 1,875",
+         "hij daalt naar 1,2 (verkeerde bewerking)",
+         "hij blijft 1,5 (eenheid vergeten)",
+         "hij stijgt naar 2,0 (andere stap)"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 4,
+        "u": "Current ratio = vlottende activa : kort vreemd vermogen. Quick ratio = (vlottende activa − voorraden) : kort vreemd vermogen. De quick ratio is strenger omdat voorraad niet direct in geld om te zetten is.",
+        "uo": [
+         "Klopt: 150 000 : 80 000, dus het antwoord is hij stijgt naar 1,875.",
+         "Koos je hij daalt naar 1,2 (verkeerde bewerking)? Dan denk je dat een lening de ratio verlaagt. De liquide middelen stijgen. Zo hoort het: 150 000 : 80 000.",
+         "Koos je hij blijft 1,5 (eenheid vergeten)? Dan denk je dat lang geld niet telt. De liquide middelen stijgen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je hij stijgt naar 2,0 (andere stap)? Dan reken je met 160 000. De vlottende activa worden 150 000. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een lange lening van 30 000 euro wordt op de bank gezet. Wat gebeurt er met de current ratio?",
+        "ctx": "De bakkerij overweegt drie maatregelen: 20 000 euro aan crediteuren contant betalen, voorraad ter waarde van 20 000 euro op rekening verkopen (tegen inkoopprijs) of een lange lening van 30 000 euro aangaan en op de bank zetten."
+       },
+       {
+        "v": "Bereken het werkkapitaal na de lening van 30 000 euro.",
+        "o": [
+         "40 000 euro",
+         "10 000 euro",
+         "70 000 euro",
+         "150 000 euro"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 3,
+        "u": "Current ratio = vlottende activa : kort vreemd vermogen. Quick ratio = (vlottende activa − voorraden) : kort vreemd vermogen. De quick ratio is strenger omdat voorraad niet direct in geld om te zetten is.",
+        "uo": [
+         "Koos je 40 000 euro? Dan neem je het oude werkkapitaal. Tel de lening erbij. Zo hoort het: 150 000 − 80 000.",
+         "Koos je 10 000 euro? Dan trek je de lening af. De liquide middelen stijgen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 150 000 − 80 000, dus het antwoord is 70 000 euro.",
+         "Koos je 150 000 euro? Dan neem je de vlottende activa. Trek het kort VV af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bereken het werkkapitaal na de lening van 30 000 euro.",
+        "ctx": "Het werkkapitaal is de vlottende activa min het kort vreemd vermogen. Bij 120 000 − 80 000 is dat 40 000 euro. Een positief werkkapitaal betekent dat de vlottende activa de korte schulden dekken; een negatief werkkapitaal betekent een mogelijk betalingsprobleem."
+       },
+       {
+        "v": "Een bank wil binnen één jaar terugbetaald worden. Welke ratio is hierbij het meest relevant?",
+        "o": [
+         "de rentabiliteit",
+         "de liquiditeit",
+         "de solvabiliteit alleen",
+         "de omzetgroei"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 0,
+        "u": "Current ratio = vlottende activa : kort vreemd vermogen. Quick ratio = (vlottende activa − voorraden) : kort vreemd vermogen. De quick ratio is strenger omdat voorraad niet direct in geld om te zetten is.",
+        "uo": [
+         "Koos je de rentabiliteit? Dan denk je aan rendement. De bank let op betalen op korte termijn. Zo hoort het: korte termijn.",
+         "Klopt: korte termijn, dus het antwoord is de liquiditeit.",
+         "Koos je de solvabiliteit alleen? Dan denk je aan de lange termijn. Een jaar is korte termijn. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de omzetgroei? Dan denk je aan afzet. De bank let op betalen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een bank wil binnen één jaar terugbetaald worden. Welke ratio is hierbij het meest relevant?",
+        "ctx": "Liquiditeit is het vermogen van een onderneming om op korte termijn haar schulden te betalen. De bank en leveranciers kijken daarnaar. Daarvoor vergelijk je de vlottende activa (bezittingen die snel in geld zijn om te zetten) met het kort vreemd vermogen (schulden die binnen een jaar betaald moeten worden)."
+       }
+      ],
+      "oe": [
+       {
+        "bron": "Examenstijl",
+        "ctx": "Bakkerij De Korenaar heeft voorraad 60 000 euro, debiteuren 40 000 euro, liquide middelen 20 000 euro, crediteuren 50 000 euro en rekening-courantkrediet 30 000 euro. De bank vraagt naar de liquiditeit.",
+        "v": "Bereken de current ratio en de quick ratio.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Vlottende activa 120 000, kort VV 80 000 (1p). Current ratio 1,5 (1p). Quick ratio (120 000 − 60 000) : 80 000 = 0,75 (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "De quick ratio van de bakkerij is 0,75 terwijl de current ratio 1,5 is. De eigenaar vraagt wat dit verschil betekent en welke ratio de bank strenger vindt.",
+        "v": "Leg het verschil uit.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "De voorraad telt niet mee bij de quick ratio (1p). Voorraad is niet direct in geld om te zetten (1p). De quick ratio is strenger (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "De bakkerij betaalt 20 000 euro van haar crediteuren contant. Daarvoor gebruikt zij liquide middelen. Vlottende activa waren 120 000 en kort VV 80 000. De eigenaar denkt dat betalen van schulden de liquiditeit verslechtert.",
+        "v": "Bereken de nieuwe current ratio en leg uit waarom hij verandert.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Vlottende activa 100 000, kort VV 60 000 (1p). Current ratio 1,67 (1p). Beide dalen met 20 000 maar kort VV relatief meer (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een leverancier twijfelt of hij de bakkerij op rekening mag laten kopen. Hij vraagt naar het werkkapitaal van de bakkerij en wat dat zegt over betalen.",
+        "v": "Bereken het werkkapitaal en leg uit wat het zegt.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "120 000 − 80 000 = 40 000 (1p). Positief werkkapitaal (1p). De korte schulden zijn gedekt door vlottende activa (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "De bakkerij verkoopt voorraad ter waarde van 20 000 euro op rekening tegen inkoopprijs. De eigenaar denkt dat de liquiditeit dan niet verandert.",
+        "v": "Bereken de nieuwe quick ratio en reageer op zijn stelling.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Voorraad 40 000, debiteuren 60 000 (1p). Quick ratio (120 000 − 40 000) : 80 000 = 1,0 (1p). De quick ratio stijgt omdat debiteuren wel meetellen (1p)."
+       }
+      ]
      }
     ]
    }

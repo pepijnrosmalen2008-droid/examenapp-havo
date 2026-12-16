@@ -4469,6 +4469,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "F4",
+      "lo": "be.F.4",
+      "gs": 2,
+      "naam": "Liquiditeit beoordelen: current ratio, quick ratio en werkkapitaal",
+      "beschrijving": "Je berekent de current ratio, de quick ratio en het werkkapitaal uit een balans, legt uit wat ze zeggen over het kunnen betalen op korte termijn en beoordeelt het effect van transacties op de liquiditeit.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Liquiditeit en kort vreemd vermogen",
+       "Current ratio berekenen",
+       "Quick ratio berekenen",
+       "Werkkapitaal",
+       "Liquiditeit beoordelen en verbeteren"
+      ],
+      "nSv": 25,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    }
