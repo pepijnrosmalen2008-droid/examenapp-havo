@@ -171188,6 +171188,646 @@ var VAKKEN = [
         "u": "Voorraad 40 000, debiteuren 60 000 (1p). Quick ratio (120 000 − 40 000) : 80 000 = 1,0 (1p). De quick ratio stijgt omdat debiteuren wel meetellen (1p)."
        }
       ]
+     },
+     {
+      "id": "F5",
+      "lo": "be.F.5",
+      "gs": 2,
+      "naam": "Solvabiliteit beoordelen: EV/VV en VV/TV uit de jaarrekening",
+      "beschrijving": "Je berekent de solvabiliteit als EV/VV of als VV/TV uit een balans, beoordeelt wat een hoge of lage waarde betekent voor banken en andere stakeholders en bepaalt het effect van een lening, een verlies of nieuwe aandelen.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Vreemd vermogen en totaal vermogen uit de balans halen",
+       "Solvabiliteit als EV/VV",
+       "Solvabiliteit als VV/TV",
+       "Effect van transacties op de solvabiliteit",
+       "Solvabiliteit beoordelen en vergelijken"
+      ],
+      "sam": "Vreemd vermogen is lang plus kort vreemd vermogen en totaal vermogen is EV plus VV. De solvabiliteit is EV gedeeld door VV, of VV gedeeld door TV. Een hogere EV/VV of een lagere VV/TV betekent een kleiner faillissementsrisico. Een extra lening of verlies verlaagt de solvabiliteit, nieuwe aandelen verhogen haar. Een bank beoordeelt de solvabiliteit voor een lening.",
+      "begrippen": [
+       {
+        "t": "Solvabiliteit",
+        "d": "Het vermogen om op lange termijn aan verplichtingen te voldoen."
+       },
+       {
+        "t": "EV/VV",
+        "d": "Eigen vermogen gedeeld door vreemd vermogen maal 100%."
+       },
+       {
+        "t": "VV/TV",
+        "d": "Vreemd vermogen gedeeld door totaal vermogen maal 100%."
+       },
+       {
+        "t": "Eigen vermogen",
+        "d": "Het vermogen van de eigenaren."
+       },
+       {
+        "t": "Vreemd vermogen",
+        "d": "Lang plus kort vreemd vermogen."
+       },
+       {
+        "t": "Totaal vermogen",
+        "d": "Eigen vermogen plus vreemd vermogen."
+       },
+       {
+        "t": "Faillissementsrisico",
+        "d": "De kans dat de onderneming haar schulden niet kan betalen."
+       },
+       {
+        "t": "Buffer",
+        "d": "Eigen vermogen dat verliezen kan opvangen."
+       },
+       {
+        "t": "Onderpand",
+        "d": "Zekerheid voor de geldschieter."
+       },
+       {
+        "t": "Branche",
+        "d": "De sector waarin een bedrijf actief is."
+       },
+       {
+        "t": "Kengetal",
+        "d": "Een berekend getal om een onderneming te beoordelen."
+       },
+       {
+        "t": "Aandeel",
+        "d": "Bewijs van eigendom in een bv of nv."
+       }
+      ],
+      "sv": [
+       {
+        "v": "Hoe bereken je het vreemd vermogen uit een balans?",
+        "o": [
+         "alleen het lang vreemd vermogen (verkeerde bewerking)",
+         "lang vreemd vermogen plus kort vreemd vermogen",
+         "eigen vermogen plus lang vreemd vermogen (eenheid vergeten)",
+         "vlottende activa min kort vreemd vermogen (andere stap)"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 0,
+        "u": "Vreemd vermogen is lang plus kort vreemd vermogen. Solvabiliteit = EV : VV × 100% of VV : TV × 100%. Een hogere EV/VV of een lagere VV/TV betekent een hogere solvabiliteit en een kleiner faillissementsrisico.",
+        "uo": [
+         "Koos je alleen het lang vreemd vermogen (verkeerde bewerking)? Dan vergeet je de korte schulden. Tel lang en kort samen. Zo hoort het: alle schulden samen.",
+         "Klopt: alle schulden samen, dus het antwoord is lang vreemd vermogen plus kort vreemd vermogen.",
+         "Koos je eigen vermogen plus lang vreemd vermogen (eenheid vergeten)? Dan tel je EV erbij. Vreemd vermogen zijn alleen schulden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je vlottende activa min kort vreemd vermogen (andere stap)? Dan neem je het werkkapitaal. Tel lang en kort VV op. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe bereken je het vreemd vermogen uit een balans?"
+       },
+       {
+        "v": "Hoe bereken je het totaal vermogen?",
+        "o": [
+         "eigen vermogen min vreemd vermogen",
+         "vlottende activa plus vaste activa min EV",
+         "alleen het eigen vermogen",
+         "eigen vermogen plus vreemd vermogen"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 0,
+        "u": "Vreemd vermogen is lang plus kort vreemd vermogen. Solvabiliteit = EV : VV × 100% of VV : TV × 100%. Een hogere EV/VV of een lagere VV/TV betekent een hogere solvabiliteit en een kleiner faillissementsrisico.",
+        "uo": [
+         "Koos je eigen vermogen min vreemd vermogen? Dan trek je af. Tel EV en VV op. Zo hoort het: links is gelijk aan rechts.",
+         "Koos je vlottende activa plus vaste activa min EV? Dan neem je een omweg. Totaal vermogen is EV plus VV. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je alleen het eigen vermogen? Dan vergeet je de schulden. Tel EV en VV op. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: links is gelijk aan rechts, dus het antwoord is eigen vermogen plus vreemd vermogen."
+        ],
+        "uh": "Hoe bereken je het totaal vermogen?"
+       },
+       {
+        "v": "Welke formule geeft de solvabiliteit als EV/VV?",
+        "o": [
+         "eigen vermogen : vreemd vermogen × 100%",
+         "vreemd vermogen : eigen vermogen × 100% (verkeerde bewerking)",
+         "eigen vermogen : totaal vermogen × 100% (eenheid vergeten)",
+         "vlottende activa : kort vreemd vermogen (andere stap)"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 1,
+        "u": "Vreemd vermogen is lang plus kort vreemd vermogen. Solvabiliteit = EV : VV × 100% of VV : TV × 100%. Een hogere EV/VV of een lagere VV/TV betekent een hogere solvabiliteit en een kleiner faillissementsrisico.",
+        "uo": [
+         "Klopt: EV gedeeld door VV, dus het antwoord is eigen vermogen : vreemd vermogen × 100%.",
+         "Koos je vreemd vermogen : eigen vermogen × 100% (verkeerde bewerking)? Dan draai je de breuk om. Deel EV door VV. Zo hoort het: EV gedeeld door VV.",
+         "Koos je eigen vermogen : totaal vermogen × 100% (eenheid vergeten)? Dan neem je een andere maat. Hier is het EV : VV. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je vlottende activa : kort vreemd vermogen (andere stap)? Dan neem je de current ratio. Solvabiliteit gebruikt EV en VV. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke formule geeft de solvabiliteit als EV/VV?"
+       },
+       {
+        "v": "Welke maat deelt het geleende deel door het hele vermogen?",
+        "o": [
+         "EV/VV",
+         "de current ratio",
+         "VV/TV",
+         "het werkkapitaal"
+        ],
+        "c": 2,
+        "d": 1,
+        "s": 2,
+        "u": "Vreemd vermogen is lang plus kort vreemd vermogen. Solvabiliteit = EV : VV × 100% of VV : TV × 100%. Een hogere EV/VV of een lagere VV/TV betekent een hogere solvabiliteit en een kleiner faillissementsrisico.",
+        "uo": [
+         "Koos je EV/VV? Dan deel je EV door VV. Het geleende deel gedeeld door het geheel is VV/TV. Zo hoort het: vreemd vermogen gedeeld door totaal vermogen.",
+         "Koos je de current ratio? Dan gebruik je vlottende activa en kort VV. Het geleende deel gedeeld door het geheel is VV/TV.",
+         "Klopt: vreemd vermogen gedeeld door totaal vermogen.",
+         "Koos je het werkkapitaal? Dan is een bedrag en geen verhouding. Het geleende deel gedeeld door het geheel is VV/TV. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke maat deelt het geleende deel door het hele vermogen?"
+       },
+       {
+        "v": "Wat betekent een hoge EV/VV?",
+        "o": [
+         "een hoog faillissementsrisico (verkeerde bewerking)",
+         "een grote buffer en een lager faillissementsrisico",
+         "veel kort vreemd vermogen (eenheid vergeten)",
+         "veel voorraad (andere stap)"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 1,
+        "u": "Vreemd vermogen is lang plus kort vreemd vermogen. Solvabiliteit = EV : VV × 100% of VV : TV × 100%. Een hogere EV/VV of een lagere VV/TV betekent een hogere solvabiliteit en een kleiner faillissementsrisico.",
+        "uo": [
+         "Koos je een hoog faillissementsrisico (verkeerde bewerking)? Dan denk je aan een lage EV/VV. Een hoge waarde is gunstig. Zo hoort het: veel eigen geld.",
+         "Klopt: veel eigen geld, dus het antwoord is een grote buffer en een lager faillissementsrisico.",
+         "Koos je veel kort vreemd vermogen (eenheid vergeten)? Dan denk je aan een schuldenlast. Een hoge EV/VV is gunstig. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je veel voorraad (andere stap)? Dan denk je aan een bezitting. Een hoge EV/VV gaat over vermogen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat betekent een hoge EV/VV?"
+       },
+       {
+        "v": "Een bank ziet een VV/TV van 85%. Wat concludeert zij?",
+        "o": [
+         "de solvabiliteit is hoog en het risico laag (verkeerde bewerking)",
+         "de onderneming maakt veel winst (eenheid vergeten)",
+         "de liquiditeit is goed (andere stap)",
+         "de solvabiliteit is laag en het risico hoog"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 2,
+        "u": "Vreemd vermogen is lang plus kort vreemd vermogen. Solvabiliteit = EV : VV × 100% of VV : TV × 100%. Een hogere EV/VV of een lagere VV/TV betekent een hogere solvabiliteit en een kleiner faillissementsrisico.",
+        "uo": [
+         "Koos je de solvabiliteit is hoog en het risico laag (verkeerde bewerking)? Dan denk je aan een lage VV/TV. 85% geleend is ongunstig. Zo hoort het: bijna alles is geleend.",
+         "Koos je de onderneming maakt veel winst (eenheid vergeten)? Dan denk je aan rentabiliteit. VV/TV zegt iets over schulden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de liquiditeit is goed (andere stap)? Dan denk je aan korte termijn. VV/TV gaat over de lange termijn. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: bijna alles is geleend, dus het antwoord is de solvabiliteit is laag en het risico hoog."
+        ],
+        "uh": "Een bank ziet een VV/TV van 85%. Wat concludeert zij?"
+       },
+       {
+        "v": "Welke stakeholder kijkt vooral naar de solvabiliteit?",
+        "o": [
+         "de bank die een lening overweegt",
+         "de klant (verkeerde bewerking)",
+         "de concurrent (eenheid vergeten)",
+         "de belasting (andere stap)"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 4,
+        "u": "Vreemd vermogen is lang plus kort vreemd vermogen. Solvabiliteit = EV : VV × 100% of VV : TV × 100%. Een hogere EV/VV of een lagere VV/TV betekent een hogere solvabiliteit en een kleiner faillissementsrisico.",
+        "uo": [
+         "Klopt: zij wil terugbetaling, dus het antwoord is de bank die een lening overweegt.",
+         "Koos je de klant (verkeerde bewerking)? Dan denk je aan het product. De bank kijkt naar solvabiliteit. Zo hoort het: zij wil terugbetaling.",
+         "Koos je de concurrent (eenheid vergeten)? Dan denk je aan de markt. De bank kijkt naar solvabiliteit. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de belasting (andere stap)? Dan denk je aan de fiscus. De bank kijkt naar solvabiliteit. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke stakeholder kijkt vooral naar de solvabiliteit?"
+       },
+       {
+        "v": "Bereken het vreemd vermogen (lang VV 80 000, kort VV 80 000).",
+        "o": [
+         "80 000 euro (verkeerde bewerking)",
+         "240 000 euro (eenheid vergeten)",
+         "160 000 euro",
+         "320 000 euro (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 0,
+        "u": "Vreemd vermogen is lang plus kort vreemd vermogen. Solvabiliteit = EV : VV × 100% of VV : TV × 100%. Een hogere EV/VV of een lagere VV/TV betekent een hogere solvabiliteit en een kleiner faillissementsrisico.",
+        "uo": [
+         "Koos je 80 000 euro (verkeerde bewerking)? Dan neem je maar één post. Tel lang en kort op. Zo hoort het: 80 000 + 80 000.",
+         "Koos je 240 000 euro (eenheid vergeten)? Dan tel je het eigen vermogen erbij. Tel alleen de schulden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 80 000 + 80 000, dus het antwoord is 160 000 euro.",
+         "Koos je 320 000 euro (andere stap)? Dan neem je het totaal vermogen. Tel alleen de schulden. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bereken het vreemd vermogen (lang VV 80 000, kort VV 80 000).",
+        "ctx": "De solvabiliteit laat zien in hoeverre een onderneming op lange termijn aan haar verplichtingen kan voldoen. Voor de berekening haal je uit de balans het eigen vermogen (EV), het vreemd vermogen (VV, dat is lang plus kort vreemd vermogen) en het totaal vermogen (TV = EV + VV). Bij EV 160 000, lang VV 80 000 en kort VV 80 000 is VV 160 000 en TV 320 000 euro."
+       },
+       {
+        "v": "Bereken het totaal vermogen (EV 160 000, VV 160 000).",
+        "o": [
+         "0 euro (verkeerde bewerking)",
+         "320 000 euro",
+         "160 000 euro (eenheid vergeten)",
+         "480 000 euro (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 0,
+        "u": "Vreemd vermogen is lang plus kort vreemd vermogen. Solvabiliteit = EV : VV × 100% of VV : TV × 100%. Een hogere EV/VV of een lagere VV/TV betekent een hogere solvabiliteit en een kleiner faillissementsrisico.",
+        "uo": [
+         "Koos je 0 euro (verkeerde bewerking)? Dan trek je af. Tel EV en VV op. Zo hoort het: 160 000 + 160 000.",
+         "Klopt: 160 000 + 160 000, dus het antwoord is 320 000 euro.",
+         "Koos je 160 000 euro (eenheid vergeten)? Dan neem je één post. Tel beide op. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 480 000 euro (andere stap)? Dan tel je drie posten. Tel EV en VV. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bereken het totaal vermogen (EV 160 000, VV 160 000).",
+        "ctx": "De solvabiliteit laat zien in hoeverre een onderneming op lange termijn aan haar verplichtingen kan voldoen. Voor de berekening haal je uit de balans het eigen vermogen (EV), het vreemd vermogen (VV, dat is lang plus kort vreemd vermogen) en het totaal vermogen (TV = EV + VV). Bij EV 160 000, lang VV 80 000 en kort VV 80 000 is VV 160 000 en TV 320 000 euro."
+       },
+       {
+        "v": "Bereken de solvabiliteit (EV : VV) bij EV 160 000 en VV 160 000.",
+        "o": [
+         "50% (verkeerde bewerking)",
+         "200% (eenheid vergeten)",
+         "1% (andere stap)",
+         "100%"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 1,
+        "u": "Vreemd vermogen is lang plus kort vreemd vermogen. Solvabiliteit = EV : VV × 100% of VV : TV × 100%. Een hogere EV/VV of een lagere VV/TV betekent een hogere solvabiliteit en een kleiner faillissementsrisico.",
+        "uo": [
+         "Koos je 50% (verkeerde bewerking)? Dan neem je VV : TV. Deel EV door VV. Zo hoort het: 160 000 : 160 000 × 100.",
+         "Koos je 200% (eenheid vergeten)? Dan deel je TV door EV. Deel EV door VV. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 1% (andere stap)? Dan laat je het procent weg. Maal 100. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 160 000 : 160 000 × 100, dus het antwoord is 100%."
+        ],
+        "uh": "Bereken de solvabiliteit (EV : VV) bij EV 160 000 en VV 160 000.",
+        "ctx": "De eerste maat is solvabiliteit = EV : VV × 100%. Bij EV 160 000 en VV 160 000 is dat 100%. Een hogere uitkomst betekent meer eigen vermogen ten opzichte van de schulden en dus een grotere buffer."
+       },
+       {
+        "v": "Bereken de solvabiliteit (EV : VV) van bakkerij B (EV 60 000, VV 240 000).",
+        "o": [
+         "25%",
+         "80%",
+         "400%",
+         "20%"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 1,
+        "u": "Vreemd vermogen is lang plus kort vreemd vermogen. Solvabiliteit = EV : VV × 100% of VV : TV × 100%. Een hogere EV/VV of een lagere VV/TV betekent een hogere solvabiliteit en een kleiner faillissementsrisico.",
+        "uo": [
+         "Klopt: 60 000 : 240 000 × 100, dus het antwoord is 25%.",
+         "Koos je 80%? Dan neem je VV : TV. Deel EV door VV. Zo hoort het: 60 000 : 240 000 × 100.",
+         "Koos je 400%? Dan draai je de breuk om. Deel EV door VV. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 20%? Dan deel je EV door TV. Deel EV door VV. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bereken de solvabiliteit (EV : VV) van bakkerij B (EV 60 000, VV 240 000).",
+        "ctx": "De eerste maat is solvabiliteit = EV : VV × 100%. Bij EV 160 000 en VV 160 000 is dat 100%. Een hogere uitkomst betekent meer eigen vermogen ten opzichte van de schulden en dus een grotere buffer."
+       },
+       {
+        "v": "Bereken VV : TV bij VV 160 000 en TV 320 000.",
+        "o": [
+         "100%",
+         "200%",
+         "50%",
+         "5%"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 2,
+        "u": "Vreemd vermogen is lang plus kort vreemd vermogen. Solvabiliteit = EV : VV × 100% of VV : TV × 100%. Een hogere EV/VV of een lagere VV/TV betekent een hogere solvabiliteit en een kleiner faillissementsrisico.",
+        "uo": [
+         "Koos je 100%? Dan neem je EV : VV. Hier is het VV : TV. Zo hoort het: 160 000 : 320 000 × 100.",
+         "Koos je 200%? Dan draai je de breuk om. Deel VV door TV. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 160 000 : 320 000 × 100, dus het antwoord is 50%.",
+         "Koos je 5%? Dan zet je de komma verkeerd. 160 000 : 320 000 is 0,5. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bereken VV : TV bij VV 160 000 en TV 320 000.",
+        "ctx": "De tweede maat is solvabiliteit = VV : TV × 100%. Bij VV 160 000 en TV 320 000 is dat 50%: de helft van het vermogen is geleend. Een lagere uitkomst betekent een hogere solvabiliteit, een hogere uitkomst een lagere solvabiliteit."
+       },
+       {
+        "v": "Bereken VV : TV van bakkerij B (VV 240 000, EV 60 000).",
+        "o": [
+         "25%",
+         "80%",
+         "400%",
+         "20%"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 2,
+        "u": "Vreemd vermogen is lang plus kort vreemd vermogen. Solvabiliteit = EV : VV × 100% of VV : TV × 100%. Een hogere EV/VV of een lagere VV/TV betekent een hogere solvabiliteit en een kleiner faillissementsrisico.",
+        "uo": [
+         "Koos je 25%? Dan neem je EV : VV. Hier is het VV : TV. Zo hoort het: 240 000 : 300 000 × 100.",
+         "Klopt: 240 000 : 300 000 × 100, dus het antwoord is 80%.",
+         "Koos je 400%? Dan deel je VV door EV. Deel VV door TV. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 20%? Dan neem je EV : TV. Hier is het VV : TV. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bereken VV : TV van bakkerij B (VV 240 000, EV 60 000).",
+        "ctx": "De tweede maat is solvabiliteit = VV : TV × 100%. Bij VV 160 000 en TV 320 000 is dat 50%: de helft van het vermogen is geleend. Een lagere uitkomst betekent een hogere solvabiliteit, een hogere uitkomst een lagere solvabiliteit."
+       },
+       {
+        "v": "Wat gebeurt er met EV/VV bij een extra banklening die op de bank blijft staan?",
+        "o": [
+         "hij stijgt",
+         "hij blijft gelijk",
+         "hij wordt nul",
+         "hij daalt"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 3,
+        "u": "Vreemd vermogen is lang plus kort vreemd vermogen. Solvabiliteit = EV : VV × 100% of VV : TV × 100%. Een hogere EV/VV of een lagere VV/TV betekent een hogere solvabiliteit en een kleiner faillissementsrisico.",
+        "uo": [
+         "Koos je hij stijgt? Dan denk je dat een lening goed is voor EV. VV stijgt, EV blijft gelijk. Zo hoort het: VV stijgt, EV gelijk.",
+         "Koos je hij blijft gelijk? Dan denk je dat een lening niets uitmaakt. VV stijgt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je hij wordt nul? Dan denk je aan een extreme daling. De uitkomst blijft positief. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: VV stijgt, EV gelijk, dus het antwoord is hij daalt."
+        ],
+        "uh": "Wat gebeurt er met EV/VV bij een extra banklening die op de bank blijft staan?",
+        "ctx": "Transacties veranderen de solvabiliteit. Neemt de bakkerij 40 000 euro extra bij de bank op en zet dat op de bankrekening, dan stijgt VV naar 200 000 en daalt EV/VV naar 80%. Een verlies van 40 000 euro verlaagt het EV naar 120 000 en EV/VV naar 75%. Geeft zij voor 40 000 euro nieuwe aandelen uit, dan stijgt het EV naar 200 000 en EV/VV naar 125%."
+       },
+       {
+        "v": "Waarom vraagt een bank bij lage solvabiliteit vaak onderpand?",
+        "o": [
+         "het risico dat de lening niet terugkomt is groter",
+         "omdat de wet dat voorschrijft (verkeerde bewerking)",
+         "omdat de onderneming veel eigen vermogen heeft (eenheid vergeten)",
+         "omdat de rente dan nul is (andere stap)"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 4,
+        "u": "Vreemd vermogen is lang plus kort vreemd vermogen. Solvabiliteit = EV : VV × 100% of VV : TV × 100%. Een hogere EV/VV of een lagere VV/TV betekent een hogere solvabiliteit en een kleiner faillissementsrisico.",
+        "uo": [
+         "Klopt: extra zekerheid, dus het antwoord is het risico dat de lening niet terugkomt is groter.",
+         "Koos je omdat de wet dat voorschrijft (verkeerde bewerking)? Dan denk je aan regels. Het is een keuze van de bank. Zo hoort het: extra zekerheid.",
+         "Koos je omdat de onderneming veel eigen vermogen heeft (eenheid vergeten)? Dan denk je aan het omgekeerde. Het eigen vermogen is dan juist laag.",
+         "Koos je omdat de rente dan nul is (andere stap)? Dan denk je aan gratis lenen. De bank wil zekerheid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom vraagt een bank bij lage solvabiliteit vaak onderpand?",
+        "ctx": "Een bank bekijkt de solvabiliteit voordat zij een lening verstrekt. Een lage solvabiliteit betekent een hoger faillissementsrisico; de bank vraagt dan een hogere rente of onderpand, of weigert. Vergelijk de uitkomst met eerdere jaren en met bedrijven in dezelfde branche, want wat gebruikelijk is verschilt per sector."
+       },
+       {
+        "v": "Waarom wil een bank de solvabiliteit weten voordat zij een lening geeft?",
+        "o": [
+         "om de omzet van het bedrijf te verhogen (verkeerde bewerking)",
+         "om de belasting te berekenen (eenheid vergeten)",
+         "om het faillissementsrisico te beoordelen",
+         "om de voorraad te tellen (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 4,
+        "u": "Vreemd vermogen is lang plus kort vreemd vermogen. Solvabiliteit = EV : VV × 100% of VV : TV × 100%. Een hogere EV/VV of een lagere VV/TV betekent een hogere solvabiliteit en een kleiner faillissementsrisico.",
+        "uo": [
+         "Koos je om de omzet van het bedrijf te verhogen (verkeerde bewerking)? Dan denk je aan marketing. Een bank let op terugbetaling. Zo hoort het: terugbetaling is de vraag.",
+         "Koos je om de belasting te berekenen (eenheid vergeten)? Dan denk je aan de fiscus. Een bank let op terugbetaling. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: terugbetaling is de vraag, dus het antwoord is om het faillissementsrisico te beoordelen.",
+         "Koos je om de voorraad te tellen (andere stap)? Dan denk je aan logistiek. Een bank let op terugbetaling. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom wil een bank de solvabiliteit weten voordat zij een lening geeft?",
+        "ctx": "Een bank bekijkt de solvabiliteit voordat zij een lening verstrekt. Een lage solvabiliteit betekent een hoger faillissementsrisico; de bank vraagt dan een hogere rente of onderpand, of weigert. Vergelijk de uitkomst met eerdere jaren en met bedrijven in dezelfde branche, want wat gebruikelijk is verschilt per sector."
+       },
+       {
+        "v": "Bereken EV/VV na een extra lening van 40 000 euro (EV 160 000, VV 200 000).",
+        "o": [
+         "100%",
+         "80%",
+         "125%",
+         "50%"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 3,
+        "u": "Vreemd vermogen is lang plus kort vreemd vermogen. Solvabiliteit = EV : VV × 100% of VV : TV × 100%. Een hogere EV/VV of een lagere VV/TV betekent een hogere solvabiliteit en een kleiner faillissementsrisico.",
+        "uo": [
+         "Koos je 100%? Dan neem je de oude waarde. VV is gestegen. Zo hoort het: 160 000 : 200 000 × 100.",
+         "Klopt: 160 000 : 200 000 × 100, dus het antwoord is 80%.",
+         "Koos je 125%? Dan deel je VV door EV. Deel EV door VV. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 50%? Dan neem je VV : TV. Hier is het EV : VV. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bereken EV/VV na een extra lening van 40 000 euro (EV 160 000, VV 200 000).",
+        "ctx": "Transacties veranderen de solvabiliteit. Neemt de bakkerij 40 000 euro extra bij de bank op en zet dat op de bankrekening, dan stijgt VV naar 200 000 en daalt EV/VV naar 80%. Een verlies van 40 000 euro verlaagt het EV naar 120 000 en EV/VV naar 75%. Geeft zij voor 40 000 euro nieuwe aandelen uit, dan stijgt het EV naar 200 000 en EV/VV naar 125%."
+       },
+       {
+        "v": "Bereken EV/VV na een verlies van 40 000 euro (EV 120 000, VV 160 000).",
+        "o": [
+         "100%",
+         "133%",
+         "25%",
+         "75%"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 3,
+        "u": "Vreemd vermogen is lang plus kort vreemd vermogen. Solvabiliteit = EV : VV × 100% of VV : TV × 100%. Een hogere EV/VV of een lagere VV/TV betekent een hogere solvabiliteit en een kleiner faillissementsrisico.",
+        "uo": [
+         "Koos je 100%? Dan neem je de oude waarde. Het EV is gedaald. Zo hoort het: 120 000 : 160 000 × 100.",
+         "Koos je 133%? Dan deel je VV door EV. Deel EV door VV. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 25%? Dan neem je een andere maat. EV/VV is hier 75%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 120 000 : 160 000 × 100, dus het antwoord is 75%."
+        ],
+        "uh": "Bereken EV/VV na een verlies van 40 000 euro (EV 120 000, VV 160 000).",
+        "ctx": "Transacties veranderen de solvabiliteit. Neemt de bakkerij 40 000 euro extra bij de bank op en zet dat op de bankrekening, dan stijgt VV naar 200 000 en daalt EV/VV naar 80%. Een verlies van 40 000 euro verlaagt het EV naar 120 000 en EV/VV naar 75%. Geeft zij voor 40 000 euro nieuwe aandelen uit, dan stijgt het EV naar 200 000 en EV/VV naar 125%."
+       },
+       {
+        "v": "Bereken EV/VV na uitgifte van nieuwe aandelen voor 40 000 euro (EV 200 000, VV 160 000).",
+        "o": [
+         "125%",
+         "100%",
+         "80%",
+         "62,5%"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 3,
+        "u": "Vreemd vermogen is lang plus kort vreemd vermogen. Solvabiliteit = EV : VV × 100% of VV : TV × 100%. Een hogere EV/VV of een lagere VV/TV betekent een hogere solvabiliteit en een kleiner faillissementsrisico.",
+        "uo": [
+         "Klopt: 200 000 : 160 000 × 100, dus het antwoord is 125%.",
+         "Koos je 100%? Dan neem je de oude waarde. Het EV is gestegen. Zo hoort het: 200 000 : 160 000 × 100.",
+         "Koos je 80%? Dan deel je VV door EV. Deel EV door VV. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 62,5%? Dan neem je EV : TV. Hier is het EV : VV. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bereken EV/VV na uitgifte van nieuwe aandelen voor 40 000 euro (EV 200 000, VV 160 000).",
+        "ctx": "Transacties veranderen de solvabiliteit. Neemt de bakkerij 40 000 euro extra bij de bank op en zet dat op de bankrekening, dan stijgt VV naar 200 000 en daalt EV/VV naar 80%. Een verlies van 40 000 euro verlaagt het EV naar 120 000 en EV/VV naar 75%. Geeft zij voor 40 000 euro nieuwe aandelen uit, dan stijgt het EV naar 200 000 en EV/VV naar 125%."
+       },
+       {
+        "v": "Welke maatregel verhoogt de solvabiliteit het meest?",
+        "o": [
+         "een extra banklening nemen",
+         "meer dividend uitkeren",
+         "nieuwe aandelen uitgeven",
+         "de voorraad verkopen"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 3,
+        "u": "Vreemd vermogen is lang plus kort vreemd vermogen. Solvabiliteit = EV : VV × 100% of VV : TV × 100%. Een hogere EV/VV of een lagere VV/TV betekent een hogere solvabiliteit en een kleiner faillissementsrisico.",
+        "uo": [
+         "Koos je een extra banklening nemen? Dan laat je VV stijgen. Dat verlaagt de solvabiliteit. Zo hoort het: het EV stijgt.",
+         "Koos je meer dividend uitkeren? Dan laat je het EV dalen. Dat verlaagt de solvabiliteit. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: het EV stijgt, dus het antwoord is nieuwe aandelen uitgeven.",
+         "Koos je de voorraad verkopen? Dan verander je EV en VV niet. De solvabiliteit blijft gelijk. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke maatregel verhoogt de solvabiliteit het meest?",
+        "ctx": "Transacties veranderen de solvabiliteit. Neemt de bakkerij 40 000 euro extra bij de bank op en zet dat op de bankrekening, dan stijgt VV naar 200 000 en daalt EV/VV naar 80%. Een verlies van 40 000 euro verlaagt het EV naar 120 000 en EV/VV naar 75%. Geeft zij voor 40 000 euro nieuwe aandelen uit, dan stijgt het EV naar 200 000 en EV/VV naar 125%."
+       },
+       {
+        "v": "Aan welke bakkerij leent de bank liever 30 000 euro?",
+        "o": [
+         "bakkerij B, want zij heeft meer vreemd vermogen",
+         "bakkerij A, want de solvabiliteit is hoger",
+         "beide even graag, want ze vragen evenveel",
+         "bakkerij B, want zij is kleiner"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 4,
+        "u": "Vreemd vermogen is lang plus kort vreemd vermogen. Solvabiliteit = EV : VV × 100% of VV : TV × 100%. Een hogere EV/VV of een lagere VV/TV betekent een hogere solvabiliteit en een kleiner faillissementsrisico.",
+        "uo": [
+         "Koos je bakkerij B, want zij heeft meer vreemd vermogen? Dan denk je dat meer schuld beter is. Meer schuld is riskanter.",
+         "Klopt: EV/VV 100% tegenover 25%, dus het antwoord is bakkerij A, want de solvabiliteit is hoger.",
+         "Koos je beide even graag, want ze vragen evenveel? Dan denk je alleen aan het bedrag. De solvabiliteit verschilt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je bakkerij B, want zij is kleiner? Dan denk je aan grootte. De solvabiliteit is bepalend. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Aan welke bakkerij leent de bank liever 30 000 euro?",
+        "ctx": "Bakkerij A heeft EV 160 000 en VV 160 000. Bakkerij B heeft EV 60 000 en VV 240 000. Beide bakkerijen vragen een lening van 30 000 euro bij dezelfde bank."
+       },
+       {
+        "v": "Bakkerij B vraagt toch de lening. Welke reactie van de bank past?",
+        "o": [
+         "de lening direct goedkeuren zonder voorwaarden",
+         "de rente verlagen",
+         "geld schenken",
+         "een hogere rente of onderpand vragen"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 4,
+        "u": "Vreemd vermogen is lang plus kort vreemd vermogen. Solvabiliteit = EV : VV × 100% of VV : TV × 100%. Een hogere EV/VV of een lagere VV/TV betekent een hogere solvabiliteit en een kleiner faillissementsrisico.",
+        "uo": [
+         "Koos je de lening direct goedkeuren zonder voorwaarden? Dan denk je dat solvabiliteit niet telt. Het risico is groter.",
+         "Koos je de rente verlagen? Dan denk je aan een beloning. Een hoger risico vraagt een hogere rente. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je geld schenken? Dan denk je aan een gift. Een bank wil terugbetaling. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: meer risico, meer zekerheid, dus het antwoord is een hogere rente of onderpand vragen."
+        ],
+        "uh": "Bakkerij B vraagt toch de lening. Welke reactie van de bank past?",
+        "ctx": "Bakkerij A heeft EV 160 000 en VV 160 000. Bakkerij B heeft EV 60 000 en VV 240 000. Beide bakkerijen vragen een lening van 30 000 euro bij dezelfde bank."
+       },
+       {
+        "v": "Hoeveel eigen vermogen heeft bakkerij B in verhouding tot haar schulden?",
+        "o": [
+         "een kwart: EV/VV is 25%",
+         "de helft: EV/VV is 50% (verkeerde bewerking)",
+         "driekwart: EV/VV is 75% (eenheid vergeten)",
+         "evenveel: EV/VV is 100% (andere stap)"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 1,
+        "u": "Vreemd vermogen is lang plus kort vreemd vermogen. Solvabiliteit = EV : VV × 100% of VV : TV × 100%. Een hogere EV/VV of een lagere VV/TV betekent een hogere solvabiliteit en een kleiner faillissementsrisico.",
+        "uo": [
+         "Klopt: 60 000 : 240 000, dus het antwoord is een kwart: EV/VV is 25%.",
+         "Koos je de helft: EV/VV is 50% (verkeerde bewerking)? Dan neem je een verkeerde breuk. 60 000 : 240 000 is een kwart. Zo hoort het: 60 000 : 240 000.",
+         "Koos je driekwart: EV/VV is 75% (eenheid vergeten)? Dan neem je VV : TV. Hier is het EV : VV. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je evenveel: EV/VV is 100% (andere stap)? Dan neem je bakkerij A. B heeft minder EV. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel eigen vermogen heeft bakkerij B in verhouding tot haar schulden?",
+        "ctx": "Bakkerij A heeft EV 160 000 en VV 160 000. Bakkerij B heeft EV 60 000 en VV 240 000. Beide bakkerijen vragen een lening van 30 000 euro bij dezelfde bank."
+       },
+       {
+        "v": "Welk deel van het vermogen van bakkerij A is geleend (VV/TV)?",
+        "o": [
+         "100%",
+         "25%",
+         "50%",
+         "80%"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 2,
+        "u": "Vreemd vermogen is lang plus kort vreemd vermogen. Solvabiliteit = EV : VV × 100% of VV : TV × 100%. Een hogere EV/VV of een lagere VV/TV betekent een hogere solvabiliteit en een kleiner faillissementsrisico.",
+        "uo": [
+         "Koos je 100%? Dan neem je EV : VV. Hier is het VV : TV. Zo hoort het: 160 000 : 320 000.",
+         "Koos je 25%? Dan neem je bakkerij B. Het gaat om bakkerij A. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 160 000 : 320 000, dus het antwoord is 50%. Dit is de juiste stap in de som.",
+         "Koos je 80%? Dan neem je bakkerij B. Het gaat om bakkerij A. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk deel van het vermogen van bakkerij A is geleend (VV/TV)?",
+        "ctx": "Bakkerij A heeft EV 160 000 en VV 160 000. Bakkerij B heeft EV 60 000 en VV 240 000. Beide bakkerijen vragen een lening van 30 000 euro bij dezelfde bank."
+       },
+       {
+        "v": "Waarom vergelijk je de solvabiliteit met eerdere jaren en de branche?",
+        "o": [
+         "omdat de solvabiliteit altijd 100% moet zijn",
+         "een waarde zegt meer in vergelijking dan los",
+         "omdat de accountant dat verplicht",
+         "omdat de solvabiliteit dan automatisch stijgt"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 4,
+        "u": "Vreemd vermogen is lang plus kort vreemd vermogen. Solvabiliteit = EV : VV × 100% of VV : TV × 100%. Een hogere EV/VV of een lagere VV/TV betekent een hogere solvabiliteit en een kleiner faillissementsrisico.",
+        "uo": [
+         "Koos je omdat de solvabiliteit altijd 100% moet zijn? Dan denk je dat er één vaste norm is. Wat gebruikelijk is verschilt per sector.",
+         "Klopt: de trend en norm tellen, dus het antwoord is een waarde zegt meer in vergelijking dan los.",
+         "Koos je omdat de accountant dat verplicht? Dan denk je aan regelgeving. Het gaat om beoordeling. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat de solvabiliteit dan automatisch stijgt? Dan denk je dat vergelijken het getal verandert. Het helpt alleen beoordelen."
+        ],
+        "uh": "Waarom vergelijk je de solvabiliteit met eerdere jaren en de branche?",
+        "ctx": "Een bank bekijkt de solvabiliteit voordat zij een lening verstrekt. Een lage solvabiliteit betekent een hoger faillissementsrisico; de bank vraagt dan een hogere rente of onderpand, of weigert. Vergelijk de uitkomst met eerdere jaren en met bedrijven in dezelfde branche, want wat gebruikelijk is verschilt per sector."
+       }
+      ],
+      "oe": [
+       {
+        "bron": "Examenstijl",
+        "ctx": "Bakkerij De Korenaar heeft EV 160 000, lang vreemd vermogen 80 000 en kort vreemd vermogen 80 000. De bank wil de solvabiliteit weten en vraagt hoe dit zich verhoudt tot het totaal vermogen.",
+        "v": "Bereken EV/VV en VV/TV.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "VV 160 000 en TV 320 000 (1p). EV/VV 160 000 : 160 000 = 100% (1p). VV/TV 160 000 : 320 000 = 50% (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "De bakkerij neemt 40 000 euro extra lening op en laat dat bedrag op de bank staan. Het EV blijft 160 000 euro en het VV was 160 000 euro. De directeur denkt dat de solvabiliteit hierdoor beter wordt.",
+        "v": "Bereken de nieuwe EV/VV en leg uit of de directeur gelijk heeft.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "VV 200 000 (1p). EV/VV 160 000 : 200 000 = 80% (1p). Hij heeft ongelijk: de solvabiliteit daalt (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "De bakkerij overweegt voor 40 000 euro nieuwe aandelen uit te geven. Het EV is dan 200 000 euro en het VV blijft 160 000 euro. De bank wil weten wat dit met de solvabiliteit doet.",
+        "v": "Bereken EV/VV en beoordeel het effect.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "EV/VV 200 000 : 160 000 = 125% (1p). Hoger dan 100% (1p). De solvabiliteit stijgt en het faillissementsrisico daalt (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Bakkerij A heeft EV 160 000 en VV 160 000 en bakkerij B heeft EV 60 000 en VV 240 000. Beide vragen dezelfde lening van 30 000 euro aan de bank.",
+        "v": "Beoordeel welke bakkerij de bank liever kiest en waarom.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "EV/VV van A is 100%, van B 25% (1p). A heeft een grotere buffer (1p). B heeft een hoger faillissementsrisico en de bank vraagt meer rente of onderpand (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "De bakkerij lijdt een verlies van 40 000 euro. Het EV daalt daardoor van 160 000 naar 120 000 euro en het VV blijft 160 000 euro. De eigenaar vraagt wat dit voor de bank betekent.",
+        "v": "Bereken de nieuwe EV/VV en geef de conclusie.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "120 000 : 160 000 × 100 (1p) = 75% (1p). De solvabiliteit is gedaald en het risico is toegenomen (1p)."
+       }
+      ]
      }
     ]
    }

@@ -4490,6 +4490,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "F5",
+      "lo": "be.F.5",
+      "gs": 2,
+      "naam": "Solvabiliteit beoordelen: EV/VV en VV/TV uit de jaarrekening",
+      "beschrijving": "Je berekent de solvabiliteit als EV/VV of als VV/TV uit een balans, beoordeelt wat een hoge of lage waarde betekent voor banken en andere stakeholders en bepaalt het effect van een lening, een verlies of nieuwe aandelen.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Vreemd vermogen en totaal vermogen uit de balans halen",
+       "Solvabiliteit als EV/VV",
+       "Solvabiliteit als VV/TV",
+       "Effect van transacties op de solvabiliteit",
+       "Solvabiliteit beoordelen en vergelijken"
+      ],
+      "nSv": 25,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    }
