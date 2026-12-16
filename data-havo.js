@@ -163374,15 +163374,15 @@ var VAKKEN = [
        "Liquiditeit en liquiditeitseis",
        "Voorwaarden van vermogensverschaffers"
       ],
-      "sam": "De solvabiliteit is eigen vermogen gedeeld door totaal vermogen. Hoe minder eigen vermogen, hoe groter het faillissementsrisico en hoe hoger de rente. De current ratio (vlottende activa : kort vreemd vermogen) meet de liquiditeit. Aandeelhouders stellen een rendementseis, banken een solvabiliteitseis, een liquiditeitseis en onderpand.",
+      "sam": "De solvabiliteit is eigen vermogen gedeeld door vreemd vermogen (EV/VV) of vreemd vermogen gedeeld door totaal vermogen (VV/TV). Hoe minder eigen vermogen, hoe lager de solvabiliteit, hoe groter het faillissementsrisico en hoe hoger de rente. De current ratio (vlottende activa : kort vreemd vermogen) meet de liquiditeit. Aandeelhouders stellen een rendementseis, banken een solvabiliteitseis, een liquiditeitseis en onderpand.",
       "begrippen": [
        {
         "t": "Solvabiliteit",
         "d": "De mate waarin een onderneming haar schulden op lange termijn kan betalen."
        },
        {
-        "t": "Schuldratio",
-        "d": "Vreemd vermogen gedeeld door totaal vermogen."
+        "t": "VV/TV",
+        "d": "Vreemd vermogen gedeeld door totaal vermogen; hoe hoger, hoe lager de solvabiliteit."
        },
        {
         "t": "Faillissementsrisico",
@@ -163430,7 +163430,7 @@ var VAKKEN = [
         "v": "Welke formule geeft de solvabiliteit?",
         "o": [
          "vreemd vermogen : eigen vermogen × 100% (verkeerde bewerking)",
-         "eigen vermogen : totaal vermogen × 100%",
+         "eigen vermogen : vreemd vermogen × 100%",
          "vlottende activa : kort vreemd vermogen (eenheid vergeten)",
          "winst : eigen vermogen × 100% (andere stap)"
         ],
@@ -163439,10 +163439,10 @@ var VAKKEN = [
         "s": 0,
         "u": "Hoe minder eigen vermogen, hoe lager de solvabiliteit, hoe groter het faillissementsrisico en hoe hoger de rente die geldschieters vragen. Vermogensverschaffers stellen eisen: rendement, solvabiliteit, liquiditeit en onderpand.",
         "uo": [
-         "Koos je vreemd vermogen : eigen vermogen × 100% (verkeerde bewerking)? Dan draai je de verhouding om. Solvabiliteit is EV : TV. Zo hoort het: EV gedeeld door TV.",
-         "Klopt: EV gedeeld door TV, dus het antwoord is eigen vermogen : totaal vermogen × 100%.",
-         "Koos je vlottende activa : kort vreemd vermogen (eenheid vergeten)? Dan neem je de current ratio. Solvabiliteit is EV : TV. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
-         "Koos je winst : eigen vermogen × 100% (andere stap)? Dan neem je de rentabiliteit. Solvabiliteit is EV : TV. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+         "Koos je vreemd vermogen : eigen vermogen × 100% (verkeerde bewerking)? Dan draai je de verhouding om. Solvabiliteit is EV : VV. Zo hoort het: EV gedeeld door VV.",
+         "Klopt: EV gedeeld door VV, dus het antwoord is eigen vermogen : vreemd vermogen × 100%.",
+         "Koos je vlottende activa : kort vreemd vermogen (eenheid vergeten)? Dan neem je de current ratio. Solvabiliteit is EV : VV. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je winst : eigen vermogen × 100% (andere stap)? Dan neem je de rentabiliteit. Solvabiliteit is EV : VV. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
         ],
         "uh": "Welke formule geeft de solvabiliteit?"
        },
@@ -163509,7 +163509,7 @@ var VAKKEN = [
        {
         "v": "Welke formule geeft de current ratio?",
         "o": [
-         "eigen vermogen : totaal vermogen (verkeerde bewerking)",
+         "eigen vermogen : vreemd vermogen (verkeerde bewerking)",
          "vlottende activa : kort vreemd vermogen",
          "kort vreemd vermogen : vlottende activa (eenheid vergeten)",
          "vaste activa : eigen vermogen (andere stap)"
@@ -163519,7 +163519,7 @@ var VAKKEN = [
         "s": 3,
         "u": "Hoe minder eigen vermogen, hoe lager de solvabiliteit, hoe groter het faillissementsrisico en hoe hoger de rente die geldschieters vragen. Vermogensverschaffers stellen eisen: rendement, solvabiliteit, liquiditeit en onderpand.",
         "uo": [
-         "Koos je eigen vermogen : totaal vermogen (verkeerde bewerking)? Dan neem je de solvabiliteit. Current ratio is VA : kort VV. Zo hoort het: kort betalen uit kort bezit.",
+         "Koos je eigen vermogen : vreemd vermogen (verkeerde bewerking)? Dan neem je de solvabiliteit. Current ratio is VA : kort VV. Zo hoort het: kort betalen uit kort bezit.",
          "Klopt: kort betalen uit kort bezit, dus het antwoord is vlottende activa : kort vreemd vermogen.",
          "Koos je kort vreemd vermogen : vlottende activa (eenheid vergeten)? Dan draai je de breuk om. Current ratio is VA : kort VV. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
          "Koos je vaste activa : eigen vermogen (andere stap)? Dan neem je lange termijn. Current ratio is VA : kort VV. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
@@ -163567,46 +163567,46 @@ var VAKKEN = [
         "uh": "Wat is onderpand?"
        },
        {
-        "v": "EV 80 000, VV 120 000. Wat is de solvabiliteit?",
+        "v": "EV 40 000 en VV 160 000. Hoe groot is de solvabiliteit (EV : VV)?",
         "o": [
-         "60%",
-         "67%",
-         "40%",
-         "150%"
+         "20%",
+         "400%",
+         "25%",
+         "80%"
         ],
         "c": 2,
         "d": 2,
         "s": 0,
         "u": "Hoe minder eigen vermogen, hoe lager de solvabiliteit, hoe groter het faillissementsrisico en hoe hoger de rente die geldschieters vragen. Vermogensverschaffers stellen eisen: rendement, solvabiliteit, liquiditeit en onderpand.",
         "uo": [
-         "Koos je 60%? Dan neem je de schuldratio. Solvabiliteit is EV : TV. Zo hoort het: 80 000 : 200 000 × 100 = 40.",
-         "Koos je 67%? Dan deel je EV door VV. Deel door het totale vermogen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
-         "Klopt: 80 000 : 200 000 × 100 = 40, dus het antwoord is 40%.",
-         "Koos je 150%? Dan deel je VV door EV. Deel EV door het totale vermogen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+         "Koos je 20%? Dan deel je EV door het totale vermogen. Deel door het vreemd vermogen. Zo hoort het: 40 000 : 160 000 × 100 = 25.",
+         "Koos je 400%? Dan deel je VV door EV. Deel EV door VV. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 40 000 : 160 000 × 100 = 25, dus het antwoord is 25%.",
+         "Koos je 80%? Dan neem je VV : TV. Solvabiliteit is hier EV : VV. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
         ],
-        "uh": "EV 80 000, VV 120 000. Wat is de solvabiliteit?",
-        "ctx": "De solvabiliteit meet in hoeverre een onderneming haar schulden op lange termijn kan betalen. Solvabiliteit = eigen vermogen : totaal vermogen × 100%. Ook de schuldratio (vreemd vermogen : totaal vermogen × 100%) en de verhouding EV : VV geven de vermogensstructuur aan. Bij EV 80 000 en VV 120 000 is het totaal vermogen 200 000 en de solvabiliteit 40%."
+        "uh": "EV 40 000 en VV 160 000. Hoe groot is de solvabiliteit (EV : VV)?",
+        "ctx": "De solvabiliteit meet in hoeverre een onderneming haar schulden op lange termijn kan betalen. Solvabiliteit = eigen vermogen : vreemd vermogen × 100% (EV/VV) of vreemd vermogen : totaal vermogen × 100% (VV/TV). Een hoge EV/VV of een lage VV/TV betekent een hoge solvabiliteit. Bij EV 40 000 en VV 160 000 is het totaal vermogen 200 000, de EV/VV 25% en de VV/TV 80%."
        },
        {
-        "v": "Bij EV 80 000 en VV 120 000: welk deel van het vermogen is geleend?",
+        "v": "Bij EV 40 000 en VV 160 000: welk deel van het totale vermogen is geleend (VV : TV)?",
         "o": [
-         "40%",
-         "60%",
-         "150%",
-         "67%"
+         "20%",
+         "80%",
+         "25%",
+         "400%"
         ],
         "c": 1,
         "d": 2,
         "s": 0,
         "u": "Hoe minder eigen vermogen, hoe lager de solvabiliteit, hoe groter het faillissementsrisico en hoe hoger de rente die geldschieters vragen. Vermogensverschaffers stellen eisen: rendement, solvabiliteit, liquiditeit en onderpand.",
         "uo": [
-         "Koos je 40%? Dan neem je de solvabiliteit. Schuldratio is VV : TV. Zo hoort het: 120 000 : 200 000 × 100 = 60.",
-         "Klopt: 120 000 : 200 000 × 100 = 60, dus het antwoord is 60%.",
-         "Koos je 150%? Dan deel je VV door EV. Deel door het totale vermogen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
-         "Koos je 67%? Dan deel je EV door VV. Deel VV door het totale vermogen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+         "Koos je 20%? Dan neem je het aandeel eigen vermogen. Neem VV : TV. Zo hoort het: 160 000 : 200 000 × 100 = 80.",
+         "Klopt: 160 000 : 200 000 × 100 = 80, dus het antwoord is 80%.",
+         "Koos je 25%? Dan deel je EV door VV. Deel VV door het totale vermogen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 400%? Dan deel je VV door EV. Deel VV door het totale vermogen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
         ],
-        "uh": "Bij EV 80 000 en VV 120 000: welk deel van het vermogen is geleend?",
-        "ctx": "De solvabiliteit meet in hoeverre een onderneming haar schulden op lange termijn kan betalen. Solvabiliteit = eigen vermogen : totaal vermogen × 100%. Ook de schuldratio (vreemd vermogen : totaal vermogen × 100%) en de verhouding EV : VV geven de vermogensstructuur aan. Bij EV 80 000 en VV 120 000 is het totaal vermogen 200 000 en de solvabiliteit 40%."
+        "uh": "Bij EV 40 000 en VV 160 000: welk deel van het totale vermogen is geleend (VV : TV)?",
+        "ctx": "De solvabiliteit meet in hoeverre een onderneming haar schulden op lange termijn kan betalen. Solvabiliteit = eigen vermogen : vreemd vermogen × 100% (EV/VV) of vreemd vermogen : totaal vermogen × 100% (VV/TV). Een hoge EV/VV of een lage VV/TV betekent een hoge solvabiliteit. Bij EV 40 000 en VV 160 000 is het totaal vermogen 200 000, de EV/VV 25% en de VV/TV 80%."
        },
        {
         "v": "Waarom is een onderneming met weinig eigen vermogen kwetsbaar bij verlies?",
@@ -163669,7 +163669,7 @@ var VAKKEN = [
          "Koos je omdat het vreemd vermogen dan goedkoper is? Dan denk je aan een prijsdaling. Het gaat om risico. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
         ],
         "uh": "Waarom vraagt een bank bij een lage solvabiliteit een hogere rente?",
-        "ctx": "Geldschieters willen een vergoeding voor risico. Bij een hoge solvabiliteit vragen ze een lagere rente, bij een lage solvabiliteit een hogere rente. Een onderneming met 60% eigen vermogen leent bijvoorbeeld tegen 4,5%, een onderneming met 20% eigen vermogen tegen 8%. De rente is dus afhankelijk van de verhouding tussen eigen en vreemd vermogen."
+        "ctx": "Geldschieters willen een vergoeding voor risico. Bij een hoge solvabiliteit vragen ze een lagere rente, bij een lage solvabiliteit een hogere rente. Een onderneming waarvan 40% van het totale vermogen geleend is (VV/TV 40%) leent bijvoorbeeld tegen 4,5%, een onderneming met een VV/TV van 80% tegen 8%. De rente is dus afhankelijk van de verhouding tussen eigen en vreemd vermogen."
        },
        {
         "v": "Vlottende activa 60 000 euro, kort vreemd vermogen 40 000 euro. Wat is de current ratio?",
@@ -163756,46 +163756,46 @@ var VAKKEN = [
         "ctx": "De liquiditeit meet of een onderneming op korte termijn kan betalen. De current ratio is de vlottende activa gedeeld door het kort vreemd vermogen. Bij vlottende activa van 60 000 euro en kort vreemd vermogen van 40 000 euro is de current ratio 1,5. Is de current ratio kleiner dan 1, dan kan de onderneming niet alle kortlopende schulden uit haar vlottende activa betalen."
        },
        {
-        "v": "Bakkerij A werkt met 80 000 euro eigen en 120 000 euro vreemd vermogen. Hoe solvabel is ze?",
+        "v": "Bakkerij A werkt met 40 000 euro eigen en 160 000 euro vreemd vermogen. Hoe solvabel is ze?",
         "o": [
-         "60%",
-         "40%",
-         "67%",
-         "150%"
+         "80%",
+         "25%",
+         "20%",
+         "400%"
         ],
         "c": 1,
         "d": 3,
         "s": 2,
         "u": "Hoe minder eigen vermogen, hoe lager de solvabiliteit, hoe groter het faillissementsrisico en hoe hoger de rente die geldschieters vragen. Vermogensverschaffers stellen eisen: rendement, solvabiliteit, liquiditeit en onderpand.",
         "uo": [
-         "Koos je 60%? Dan neem je VV. Neem EV gedeeld door TV. Zo hoort het: 80 000 : 200 000 × 100 = 40.",
-         "Klopt: 80 000 : 200 000 × 100 = 40, dus het antwoord is 40%.",
-         "Koos je 67%? Dan deel je EV door VV. Deel EV door TV. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
-         "Koos je 150%? Dan deel je VV door EV. Deel EV door TV. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+         "Koos je 80%? Dan neem je VV : TV. Neem EV : VV. Zo hoort het: 40 000 : 160 000 × 100 = 25.",
+         "Klopt: 40 000 : 160 000 × 100 = 25, dus het antwoord is 25%.",
+         "Koos je 20%? Dan deel je EV door het totale vermogen. Deel EV door VV. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 400%? Dan deel je VV door EV. Deel EV door VV. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
         ],
-        "uh": "Bakkerij A werkt met 80 000 euro eigen en 120 000 euro vreemd vermogen. Hoe solvabel is ze?",
-        "ctx": "Bakkerij A heeft EV 80 000 en VV 120 000. Bakkerij B heeft EV 150 000 en VV 50 000. Beide hebben een totaal vermogen van 200 000 euro. De bank wil een lening verstrekken aan één van de twee en vraagt een rente die bij het risico past."
+        "uh": "Bakkerij A werkt met 40 000 euro eigen en 160 000 euro vreemd vermogen. Hoe solvabel is ze?",
+        "ctx": "Bakkerij A heeft EV 40 000 en VV 160 000. Bakkerij B heeft EV 120 000 en VV 80 000. Beide hebben een totaal vermogen van 200 000 euro. De bank wil een lening verstrekken aan één van de twee en vraagt een rente die bij het risico past."
        },
        {
-        "v": "Hoeveel procent van het totale vermogen van bakkerij B (EV 150 000, VV 50 000) is eigen vermogen?",
+        "v": "Bereken de solvabiliteit (EV : VV) van bakkerij B met EV 120 000 en VV 80 000.",
         "o": [
-         "25%",
-         "300%",
-         "50%",
-         "75%"
+         "40% (verkeerde bewerking)",
+         "67% (eenheid vergeten)",
+         "60% (andere stap)",
+         "150%"
         ],
         "c": 3,
         "d": 3,
         "s": 2,
         "u": "Hoe minder eigen vermogen, hoe lager de solvabiliteit, hoe groter het faillissementsrisico en hoe hoger de rente die geldschieters vragen. Vermogensverschaffers stellen eisen: rendement, solvabiliteit, liquiditeit en onderpand.",
         "uo": [
-         "Koos je 25%? Dan neem je VV : TV. Neem EV : TV. Zo hoort het: 150 000 : 200 000 × 100 = 75.",
-         "Koos je 300%? Dan deel je EV door VV. Deel EV door TV. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
-         "Koos je 50%? Dan neem je 100 000 : 200 000. Neem EV : TV. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
-         "Klopt: 150 000 : 200 000 × 100 = 75, dus het antwoord is 75%."
+         "Koos je 40% (verkeerde bewerking)? Dan neem je VV : TV. Neem EV : VV. Zo hoort het: 120 000 : 80 000 × 100 = 150.",
+         "Koos je 67% (eenheid vergeten)? Dan deel je VV door EV. Deel EV door VV. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 60% (andere stap)? Dan neem je EV : TV. Neem EV : VV. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 120 000 : 80 000 × 100 = 150, dus het antwoord is 150%."
         ],
-        "uh": "Hoeveel procent van het totale vermogen van bakkerij B (EV 150 000, VV 50 000) is eigen vermogen?",
-        "ctx": "Bakkerij A heeft EV 80 000 en VV 120 000. Bakkerij B heeft EV 150 000 en VV 50 000. Beide hebben een totaal vermogen van 200 000 euro. De bank wil een lening verstrekken aan één van de twee en vraagt een rente die bij het risico past."
+        "uh": "Bereken de solvabiliteit (EV : VV) van bakkerij B met EV 120 000 en VV 80 000.",
+        "ctx": "Bakkerij A heeft EV 40 000 en VV 160 000. Bakkerij B heeft EV 120 000 en VV 80 000. Beide hebben een totaal vermogen van 200 000 euro. De bank wil een lening verstrekken aan één van de twee en vraagt een rente die bij het risico past."
        },
        {
         "v": "Aan welke bakkerij vraagt de bank waarschijnlijk de laagste rente?",
@@ -163816,14 +163816,14 @@ var VAKKEN = [
          "Koos je bakkerij A, want zij is kleiner? Dan denk je aan grootte. De verhouding telt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
         ],
         "uh": "Aan welke bakkerij vraagt de bank waarschijnlijk de laagste rente?",
-        "ctx": "Bakkerij A heeft EV 80 000 en VV 120 000. Bakkerij B heeft EV 150 000 en VV 50 000. Beide hebben een totaal vermogen van 200 000 euro. De bank wil een lening verstrekken aan één van de twee en vraagt een rente die bij het risico past."
+        "ctx": "Bakkerij A heeft EV 40 000 en VV 160 000. Bakkerij B heeft EV 120 000 en VV 80 000. Beide hebben een totaal vermogen van 200 000 euro. De bank wil een lening verstrekken aan één van de twee en vraagt een rente die bij het risico past."
        },
        {
-        "v": "Wat is bij een verlies van 60 000 euro het gevolg voor bakkerij A?",
+        "v": "Bakkerij A lijdt 30 000 euro verlies. Wat gebeurt er met haar eigen vermogen?",
         "o": [
          "het vreemd vermogen daalt (verkeerde bewerking)",
-         "de bakkerij heeft nu 140 000 euro eigen vermogen (eenheid vergeten)",
-         "het eigen vermogen daalt naar 20 000 euro en de solvabiliteit sterk",
+         "het eigen vermogen stijgt naar 70 000 euro (eenheid vergeten)",
+         "het daalt naar 10 000 euro en de solvabiliteit daalt sterk",
          "er verandert niets (andere stap)"
         ],
         "c": 2,
@@ -163831,16 +163831,16 @@ var VAKKEN = [
         "s": 1,
         "u": "Hoe minder eigen vermogen, hoe lager de solvabiliteit, hoe groter het faillissementsrisico en hoe hoger de rente die geldschieters vragen. Vermogensverschaffers stellen eisen: rendement, solvabiliteit, liquiditeit en onderpand.",
         "uo": [
-         "Koos je het vreemd vermogen daalt (verkeerde bewerking)? Dan denk je dat de schulden verdwijnen. Het EV neemt af. Zo hoort het: 80 000 − 60 000 = 20 000.",
-         "Koos je de bakkerij heeft nu 140 000 euro eigen vermogen (eenheid vergeten)? Dan tel je het verlies erbij. Een verlies verlaagt het EV. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
-         "Klopt: 80 000 − 60 000 = 20 000, dus het antwoord is het eigen vermogen daalt naar 20 000 euro en de solvabiliteit sterk.",
+         "Koos je het vreemd vermogen daalt (verkeerde bewerking)? Dan denk je dat de schulden verdwijnen. Het EV neemt af. Zo hoort het: 40 000 − 30 000 = 10 000.",
+         "Koos je het eigen vermogen stijgt naar 70 000 euro (eenheid vergeten)? Dan tel je het verlies erbij. Een verlies verlaagt het EV. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 40 000 − 30 000 = 10 000, dus het antwoord is het daalt naar 10 000 euro en de solvabiliteit daalt sterk.",
          "Koos je er verandert niets (andere stap)? Dan denk je dat verlies niet telt. Het EV daalt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
         ],
-        "uh": "Wat is bij een verlies van 60 000 euro het gevolg voor bakkerij A?",
-        "ctx": "Bakkerij A heeft EV 80 000 en VV 120 000. Bakkerij B heeft EV 150 000 en VV 50 000. Beide hebben een totaal vermogen van 200 000 euro. De bank wil een lening verstrekken aan één van de twee en vraagt een rente die bij het risico past."
+        "uh": "Bakkerij A lijdt 30 000 euro verlies. Wat gebeurt er met haar eigen vermogen?",
+        "ctx": "Bakkerij A heeft EV 40 000 en VV 160 000. Bakkerij B heeft EV 120 000 en VV 80 000. Beide hebben een totaal vermogen van 200 000 euro. De bank wil een lening verstrekken aan één van de twee en vraagt een rente die bij het risico past."
        },
        {
-        "v": "Welke bakkerij kan een verlies van 60 000 euro beter opvangen?",
+        "v": "Welke bakkerij kan een verlies van 30 000 euro beter opvangen?",
         "o": [
          "bakkerij A, die minder eigen vermogen heeft",
          "bakkerij B, die een grotere buffer heeft",
@@ -163852,13 +163852,13 @@ var VAKKEN = [
         "s": 1,
         "u": "Hoe minder eigen vermogen, hoe lager de solvabiliteit, hoe groter het faillissementsrisico en hoe hoger de rente die geldschieters vragen. Vermogensverschaffers stellen eisen: rendement, solvabiliteit, liquiditeit en onderpand.",
         "uo": [
-         "Koos je bakkerij A, die minder eigen vermogen heeft? Dan denk je dat minder EV beter is. A houdt 20 000 over. Zo hoort het: 150 000 − 60 000 = 90 000.",
-         "Klopt: 150 000 − 60 000 = 90 000, dus het antwoord is bakkerij B, die een grotere buffer heeft.",
+         "Koos je bakkerij A, die minder eigen vermogen heeft? Dan denk je dat minder EV beter is. A houdt maar 10 000 over. Zo hoort het: 120 000 − 30 000 = 90 000.",
+         "Klopt: 120 000 − 30 000 = 90 000, dus het antwoord is bakkerij B, die een grotere buffer heeft.",
          "Koos je beide even goed? Dan denk je dat EV niet telt. B heeft meer buffer. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
          "Koos je geen van beide? Dan denk je dat het niet kan. B houdt 90 000 over. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
         ],
-        "uh": "Welke bakkerij kan een verlies van 60 000 euro beter opvangen?",
-        "ctx": "Bakkerij A heeft EV 80 000 en VV 120 000. Bakkerij B heeft EV 150 000 en VV 50 000. Beide hebben een totaal vermogen van 200 000 euro. De bank wil een lening verstrekken aan één van de twee en vraagt een rente die bij het risico past."
+        "uh": "Welke bakkerij kan een verlies van 30 000 euro beter opvangen?",
+        "ctx": "Bakkerij A heeft EV 40 000 en VV 160 000. Bakkerij B heeft EV 120 000 en VV 80 000. Beide hebben een totaal vermogen van 200 000 euro. De bank wil een lening verstrekken aan één van de twee en vraagt een rente die bij het risico past."
        },
        {
         "v": "Een bank eist dat de current ratio minimaal 1,2 is. Een onderneming heeft 1,5. Wat is het gevolg?",
@@ -163903,7 +163903,7 @@ var VAKKEN = [
         "ctx": "Vermogensverschaffers stellen voorwaarden. Aandeelhouders stellen een rendementseis: zij willen minimaal een bepaald rendement. Banken stellen een solvabiliteitseis (minimaal een percentage eigen vermogen), een liquiditeitseis (minimaal een current ratio) en vragen vaak onderpand, zoals een pand of voorraad, dat zij mogen verkopen als de lening niet wordt terugbetaald."
        },
        {
-        "v": "Een onderneming met 20% EV leent tegen 8%, een met 60% tegen 4,5%. Hoeveel verschilt de rente?",
+        "v": "Een onderneming met VV/TV 80% leent tegen 8%, een met VV/TV 40% tegen 4,5%. Hoeveel verschilt de rente?",
         "o": [
          "12,5 procentpunt",
          "40 procentpunt",
@@ -163916,12 +163916,12 @@ var VAKKEN = [
         "u": "Hoe minder eigen vermogen, hoe lager de solvabiliteit, hoe groter het faillissementsrisico en hoe hoger de rente die geldschieters vragen. Vermogensverschaffers stellen eisen: rendement, solvabiliteit, liquiditeit en onderpand.",
         "uo": [
          "Koos je 12,5 procentpunt? Dan tel je op. Trek de rentes van elkaar af. Zo hoort het: 8 − 4,5 = 3,5.",
-         "Koos je 40 procentpunt? Dan trek je de solvabiliteit af. Trek de rentes af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 40 procentpunt? Dan trek je de verhoudingen af. Trek de rentes af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
          "Klopt: 8 − 4,5 = 3,5, dus het antwoord is 3,5 procentpunt.",
          "Koos je 1,8 procentpunt? Dan deel je. Trek de rentes af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
         ],
-        "uh": "Een onderneming met 20% EV leent tegen 8%, een met 60% tegen 4,5%. Hoeveel verschilt de rente?",
-        "ctx": "Geldschieters willen een vergoeding voor risico. Bij een hoge solvabiliteit vragen ze een lagere rente, bij een lage solvabiliteit een hogere rente. Een onderneming met 60% eigen vermogen leent bijvoorbeeld tegen 4,5%, een onderneming met 20% eigen vermogen tegen 8%. De rente is dus afhankelijk van de verhouding tussen eigen en vreemd vermogen."
+        "uh": "Een onderneming met VV/TV 80% leent tegen 8%, een met VV/TV 40% tegen 4,5%. Hoeveel verschilt de rente?",
+        "ctx": "Geldschieters willen een vergoeding voor risico. Bij een hoge solvabiliteit vragen ze een lagere rente, bij een lage solvabiliteit een hogere rente. Een onderneming waarvan 40% van het totale vermogen geleend is (VV/TV 40%) leent bijvoorbeeld tegen 4,5%, een onderneming met een VV/TV van 80% tegen 8%. De rente is dus afhankelijk van de verhouding tussen eigen en vreemd vermogen."
        },
        {
         "v": "Welke maatregel verhoogt de solvabiliteit van een onderneming?",
@@ -163942,29 +163942,29 @@ var VAKKEN = [
          "Koos je de voorraad verkopen en het geld uitlenen? Dan verander je het EV niet. De solvabiliteit blijft gelijk. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
         ],
         "uh": "Welke maatregel verhoogt de solvabiliteit van een onderneming?",
-        "ctx": "De solvabiliteit meet in hoeverre een onderneming haar schulden op lange termijn kan betalen. Solvabiliteit = eigen vermogen : totaal vermogen × 100%. Ook de schuldratio (vreemd vermogen : totaal vermogen × 100%) en de verhouding EV : VV geven de vermogensstructuur aan. Bij EV 80 000 en VV 120 000 is het totaal vermogen 200 000 en de solvabiliteit 40%."
+        "ctx": "De solvabiliteit meet in hoeverre een onderneming haar schulden op lange termijn kan betalen. Solvabiliteit = eigen vermogen : vreemd vermogen × 100% (EV/VV) of vreemd vermogen : totaal vermogen × 100% (VV/TV). Een hoge EV/VV of een lage VV/TV betekent een hoge solvabiliteit. Bij EV 40 000 en VV 160 000 is het totaal vermogen 200 000, de EV/VV 25% en de VV/TV 80%."
        }
       ],
       "oe": [
        {
         "bron": "Examenstijl",
-        "ctx": "Bakkerij A heeft EV 80 000 en VV 120 000. Bakkerij B heeft EV 150 000 en VV 50 000. Beide hebben totaal vermogen 200 000 euro. De bank wil één van de twee een lening geven en vraagt een rente die bij het risico past.",
-        "v": "Bereken de solvabiliteit van beide en leg uit welke bakkerij een lagere rente krijgt.",
+        "ctx": "Bakkerij A heeft EV 40 000 en VV 160 000. Bakkerij B heeft EV 120 000 en VV 80 000. Beide hebben totaal vermogen 200 000 euro. De bank wil één van de twee een lening geven en vraagt een rente die bij het risico past.",
+        "v": "Bereken de solvabiliteit (EV : VV) van beide en leg uit welke bakkerij een lagere rente krijgt.",
         "o": [
          ""
         ],
         "c": 0,
-        "u": "A: 80 000 : 200 000 × 100 = 40% (1p). B: 150 000 : 200 000 × 100 = 75% (1p). B heeft een hoger EV en lager faillissementsrisico en krijgt een lagere rente (1p)."
+        "u": "A: 40 000 : 160 000 × 100 = 25% (1p). B: 120 000 : 80 000 × 100 = 150% (1p). B heeft meer eigen vermogen en een lager faillissementsrisico en krijgt een lagere rente (1p)."
        },
        {
         "bron": "Examenstijl",
-        "ctx": "Een bakkerij met EV 80 000 en VV 120 000 maakt een verlies van 60 000 euro. De eigenaar vraagt wat dit doet met de financiële positie en het risico op faillissement.",
-        "v": "Bereken het nieuwe eigen vermogen en de nieuwe solvabiliteit.",
+        "ctx": "Een bakkerij met EV 40 000 en VV 160 000 lijdt een verlies van 30 000 euro. De eigenaar vraagt wat dit doet met de financiële positie en het risico op faillissement.",
+        "v": "Bereken het nieuwe eigen vermogen en de nieuwe solvabiliteit (EV : VV).",
         "o": [
          ""
         ],
         "c": 0,
-        "u": "Nieuw EV 80 000 − 60 000 = 20 000 (1p). Totaal vermogen 140 000 (1p). Solvabiliteit 20 000 : 140 000 ≈ 14% (1p)."
+        "u": "Nieuw EV 40 000 − 30 000 = 10 000 (1p). Solvabiliteit 10 000 : 160 000 × 100 (1p). 6,25% ≈ 6%, dus het risico stijgt sterk (1p)."
        },
        {
         "bron": "Examenstijl",
@@ -163988,7 +163988,7 @@ var VAKKEN = [
        },
        {
         "bron": "Examenstijl",
-        "ctx": "Een onderneming met 20% eigen vermogen leent tegen 8% rente. Een andere onderneming met 60% eigen vermogen leent tegen 4,5%. Een leerling vraagt waarom de rente verschilt.",
+        "ctx": "Een onderneming waarvan 80% van het totale vermogen geleend is (VV/TV 80%) leent tegen 8% rente. Een andere onderneming met VV/TV 40% leent tegen 4,5%. Een leerling vraagt waarom de rente verschilt.",
         "v": "Verklaar het renteverschil.",
         "o": [
          ""
