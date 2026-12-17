@@ -237831,6 +237831,646 @@ var VAKKEN = [
         "u": "Loon en huur staan vast (1p). De winst is een restbedrag en kan negatief zijn (1p). De ondernemer draagt het risico (1p)."
        }
       ]
+     },
+     {
+      "id": "B4",
+      "lo": "ec.B.4",
+      "gs": 2,
+      "naam": "Private en collectieve goederen en het free-riderprobleem",
+      "beschrijving": "Je onderscheidt vrije en economische goederen, past uitsluitbaarheid en rivaliteit toe op private en collectieve goederen en legt uit waarom het free-riderprobleem de overheid aan het werk zet.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Vrije en economische goederen",
+       "Private goederen",
+       "Collectieve goederen",
+       "Het free-riderprobleem",
+       "Bekostiging door de overheid"
+      ],
+      "sam": "Een vrij goed is niet schaars; een economisch goed wel. Een privaat goed is uitsluitbaar en rivaliserend, een collectief goed niet-uitsluitbaar en niet-rivaliserend. Bij collectieve goederen liften mensen mee (free-riders), waardoor de markt ze niet aanbiedt. De overheid betaalt ze daarom uit belastingen.",
+      "begrippen": [
+       {
+        "t": "Vrij goed",
+        "d": "Niet schaars en zonder prijs, zoals buitenlucht."
+       },
+       {
+        "t": "Economisch goed",
+        "d": "Wel schaars en met een prijs."
+       },
+       {
+        "t": "Privaat goed",
+        "d": "Uitsluitbaar en rivaliserend, zoals brood of een fiets."
+       },
+       {
+        "t": "Collectief goed",
+        "d": "Niet-uitsluitbaar en niet-rivaliserend, zoals een dijk."
+       },
+       {
+        "t": "Uitsluitbaarheid",
+        "d": "Niet-betalers kunnen van gebruik worden uitgesloten."
+       },
+       {
+        "t": "Rivaliteit",
+        "d": "Gebruik door de een beperkt het gebruik door een ander."
+       },
+       {
+        "t": "Niet-uitsluitbaar",
+        "d": "Niemand kan van het gebruik worden uitgesloten."
+       },
+       {
+        "t": "Niet-rivaliserend",
+        "d": "Gebruik door de een gaat niet ten koste van een ander."
+       },
+       {
+        "t": "Free-rider",
+        "d": "Iemand die profiteert zonder te betalen."
+       },
+       {
+        "t": "Free-riderprobleem",
+        "d": "Door meeliften betaalt niemand vrijwillig."
+       },
+       {
+        "t": "Belasting",
+        "d": "Verplichte bijdrage waarmee de overheid collectieve goederen betaalt."
+       },
+       {
+        "t": "Collectieve voorziening",
+        "d": "Collectief goed dat de overheid levert."
+       }
+      ],
+      "sv": [
+       {
+        "v": "Een goed is niet schaars en heeft geen prijs. Welk soort goed is dit?",
+        "o": [
+         "een economisch goed",
+         "een vrij goed",
+         "een collectief goed",
+         "een privaat goed"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 0,
+        "u": "Een privaat goed is uitsluitbaar en rivaliserend. Een collectief goed is niet-uitsluitbaar en niet-rivaliserend, daardoor liften mensen mee en betaalt de overheid het uit belastingen.",
+        "uo": [
+         "Koos je een economisch goed? Dan is dit een goed dat wel schaars is. Een goed zonder schaarste en prijs is vrij. Zo hoort het: niet schaars is vrij.",
+         "Klopt: niet schaars is vrij, dus het antwoord is een vrij goed.",
+         "Koos je een collectief goed? Dan gaa je het over uitsluitbaarheid en rivaliteit. Zonder schaarste en prijs is het vrij.",
+         "Koos je een privaat goed? Dan gaa je het over uitsluitbaar en rivaliserend. Zonder schaarste en prijs is het vrij. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een goed is niet schaars en heeft geen prijs. Welk soort goed is dit?"
+       },
+       {
+        "v": "Een fiets kost geld en is schaars. Welk soort goed is dit?",
+        "o": [
+         "een vrij goed (verkeerde bewerking)",
+         "een gratis goed (eenheid vergeten)",
+         "een overbodig goed (andere stap)",
+         "een economisch goed"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 0,
+        "u": "Een privaat goed is uitsluitbaar en rivaliserend. Een collectief goed is niet-uitsluitbaar en niet-rivaliserend, daardoor liften mensen mee en betaalt de overheid het uit belastingen.",
+        "uo": [
+         "Koos je een vrij goed (verkeerde bewerking)? Dan is dit een goed zonder prijs. Een fiets is schaars en dus economisch. Zo hoort het: schaars en een prijs.",
+         "Koos je een gratis goed (eenheid vergeten)? Dan is dit een goed zonder schaarste. Een fiets is schaars en dus economisch. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je een overbodig goed (andere stap)? Dan is dit geen economisch begrip. Een fiets is schaars en dus economisch. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: schaars en een prijs, dus het antwoord is een economisch goed."
+        ],
+        "uh": "Een fiets kost geld en is schaars. Welk soort goed is dit?"
+       },
+       {
+        "v": "Een brood in de bakkerij kan alleen gebruikt worden door wie betaalt. Wat is dit kenmerk?",
+        "o": [
+         "uitsluitbaar",
+         "niet-uitsluitbaar",
+         "niet-rivaliserend",
+         "collectief"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 1,
+        "u": "Een privaat goed is uitsluitbaar en rivaliserend. Een collectief goed is niet-uitsluitbaar en niet-rivaliserend, daardoor liften mensen mee en betaalt de overheid het uit belastingen.",
+        "uo": [
+         "Klopt: niet-betalers kunnen worden uitgesloten, dus het antwoord is uitsluitbaar.",
+         "Koos je niet-uitsluitbaar? Dan zou iedereen het kunnen gebruiken. Bij brood wordt een niet-betaler uitgesloten, dus uitsluitbaar.",
+         "Koos je niet-rivaliserend? Dan zou gebruik door de een niets afdoen aan de ander. Wie betaalt moet brood ophalen, dus uitsluitbaar.",
+         "Koos je collectief? Dan is dat een soort goed. Het gaat om het kenmerk: wie niet betaalt wordt uitgesloten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een brood in de bakkerij kan alleen gebruikt worden door wie betaalt. Wat is dit kenmerk?"
+       },
+       {
+        "v": "Wat betekent dat een goed rivaliserend is?",
+        "o": [
+         "niemand kan worden uitgesloten van het gebruik (verkeerde bewerking)",
+         "het goed is gratis te krijgen (eenheid vergeten)",
+         "gebruik door de een beperkt het gebruik door een ander",
+         "het goed wordt door de overheid betaald (andere stap)"
+        ],
+        "c": 2,
+        "d": 1,
+        "s": 1,
+        "u": "Een privaat goed is uitsluitbaar en rivaliserend. Een collectief goed is niet-uitsluitbaar en niet-rivaliserend, daardoor liften mensen mee en betaalt de overheid het uit belastingen.",
+        "uo": [
+         "Koos je niemand kan worden uitgesloten van het gebruik (verkeerde bewerking)? Dan is dat de omschrijving van niet-uitsluitbaar. Rivaliserend gaat over de gevolgen van gebruik voor anderen.",
+         "Koos je het goed is gratis te krijgen (eenheid vergeten)? Dan is dat geen kenmerk van rivaliteit. Rivaliserend betekent dat gebruik door de een het gebruik door een ander beperkt.",
+         "Klopt: een ander kan het niet meer gebruiken, dus het antwoord is gebruik door de een beperkt het gebruik door een ander.",
+         "Koos je het goed wordt door de overheid betaald (andere stap)? Dan is dat de bekostiging. Rivaliserend gaat om het gebruik door elkaar."
+        ],
+        "uh": "Wat betekent dat een goed rivaliserend is?"
+       },
+       {
+        "v": "Een dijk beschermt alle huizen in de polder. Welk soort goed is dit?",
+        "o": [
+         "een privaat goed (verkeerde bewerking)",
+         "een collectief goed",
+         "een vrij goed (eenheid vergeten)",
+         "een gemengd goed (andere stap)"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 2,
+        "u": "Een privaat goed is uitsluitbaar en rivaliserend. Een collectief goed is niet-uitsluitbaar en niet-rivaliserend, daardoor liften mensen mee en betaalt de overheid het uit belastingen.",
+        "uo": [
+         "Koos je een privaat goed (verkeerde bewerking)? Dan zou je de bescherming kunnen weigeren aan niet-betalers. Bij een dijk kan dat niet, dus collectief.",
+         "Klopt: niemand uit te sluiten, dus het antwoord is een collectief goed.",
+         "Koos je een vrij goed (eenheid vergeten)? Dan is dit een goed zonder schaarste. Een dijk kost veel geld en is dus een economisch, collectief goed.",
+         "Koos je een gemengd goed (andere stap)? Dan bestaa je dat niet als hoofdvorm. Een dijk is niet-uitsluitbaar en niet-rivaliserend: collectief."
+        ],
+        "uh": "Een dijk beschermt alle huizen in de polder. Welk soort goed is dit?"
+       },
+       {
+        "v": "Iemand profiteert van een collectief goed zonder ervoor te betalen. Hoe heet hij?",
+        "o": [
+         "ondernemer",
+         "consument",
+         "belastingbetaler",
+         "free-rider"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 3,
+        "u": "Een privaat goed is uitsluitbaar en rivaliserend. Een collectief goed is niet-uitsluitbaar en niet-rivaliserend, daardoor liften mensen mee en betaalt de overheid het uit belastingen.",
+        "uo": [
+         "Koos je ondernemer? Dan is dat iemand die produceert en risico draagt. Wie meeprofiteert zonder te betalen is een free-rider.",
+         "Koos je consument? Dan is dat iedereen die koopt. Wie meeprofiteert zonder te betalen is een free-rider. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je belastingbetaler? Dan betaal je iemand juist mee. Wie meeprofiteert zonder te betalen is een free-rider. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: meelifter, dus het antwoord is free-rider. Dit is de juiste stap in de som."
+        ],
+        "uh": "Iemand profiteert van een collectief goed zonder ervoor te betalen. Hoe heet hij?"
+       },
+       {
+        "v": "Waaruit betaalt de overheid collectieve goederen zoals een dijk?",
+        "o": [
+         "uit belastingen",
+         "uit vrijwillige giften",
+         "uit de winst van bedrijven",
+         "uit de verkoop van de dijk"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 4,
+        "u": "Een privaat goed is uitsluitbaar en rivaliserend. Een collectief goed is niet-uitsluitbaar en niet-rivaliserend, daardoor liften mensen mee en betaalt de overheid het uit belastingen.",
+        "uo": [
+         "Klopt: verplichte bijdragen, dus het antwoord is uit belastingen.",
+         "Koos je uit vrijwillige giften? Dan zijn die onzeker. De overheid betaalt uit verplichte belastingen. Zo hoort het: verplichte bijdragen.",
+         "Koos je uit de winst van bedrijven? Dan is dat geen vast inkomen van de overheid. De overheid betaalt uit belastingen.",
+         "Koos je uit de verkoop van de dijk? Dan verkoop je de overheid een dijk niet. De overheid betaalt uit belastingen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waaruit betaalt de overheid collectieve goederen zoals een dijk?"
+       },
+       {
+        "v": "Een vissersdorp heeft een zeereddingsboot. Is dat een vrij of een economisch goed?",
+        "o": [
+         "een vrij goed (verkeerde bewerking)",
+         "geen van beide (eenheid vergeten)",
+         "een economisch goed",
+         "een gratis goed (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 0,
+        "u": "Een privaat goed is uitsluitbaar en rivaliserend. Een collectief goed is niet-uitsluitbaar en niet-rivaliserend, daardoor liften mensen mee en betaalt de overheid het uit belastingen.",
+        "uo": [
+         "Koos je een vrij goed (verkeerde bewerking)? Dan dacht je dat het gratis is voor de gebruiker. Een boot is schaars en kost geld, dus economisch.",
+         "Koos je geen van beide (eenheid vergeten)? Dan zijn er alleen deze twee soorten. De boot is schaars en dus economisch. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: het kost geld, dus het antwoord is een economisch goed.",
+         "Koos je een gratis goed (andere stap)? Dan is dit niet hetzelfde als vrij. De boot kost de maatschappij geld en is dus economisch. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een vissersdorp heeft een zeereddingsboot. Is dat een vrij of een economisch goed?",
+        "ctx": "Een vrij goed is niet schaars en heeft geen prijs, zoals de buitenlucht. Een economisch goed is wel schaars en kost iets, zoals brood of een fiets. Economische goederen zijn private of collectieve goederen."
+       },
+       {
+        "v": "Waarom is de lucht boven een bos meestal een vrij goed?",
+        "o": [
+         "de overheid betaalt de lucht (verkeerde bewerking)",
+         "er is genoeg van voor iedereen",
+         "de lucht is niet nuttig (eenheid vergeten)",
+         "niemand kan de lucht kopen (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 0,
+        "u": "Een privaat goed is uitsluitbaar en rivaliserend. Een collectief goed is niet-uitsluitbaar en niet-rivaliserend, daardoor liften mensen mee en betaalt de overheid het uit belastingen.",
+        "uo": [
+         "Koos je de overheid betaalt de lucht (verkeerde bewerking)? Dan doe je de overheid dat niet. Er is gewoon genoeg lucht, dus geen schaarste. Zo hoort het: geen schaarste.",
+         "Klopt: geen schaarste, dus het antwoord is er is genoeg van voor iedereen.",
+         "Koos je de lucht is niet nuttig (eenheid vergeten)? Dan is de lucht juist nuttig. Er is genoeg van, dus geen schaarste. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je niemand kan de lucht kopen (andere stap)? Dan is dat het gevolg, niet de reden. De reden is dat er genoeg van is. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom is de lucht boven een bos meestal een vrij goed?",
+        "ctx": "Een vrij goed is niet schaars en heeft geen prijs, zoals de buitenlucht. Een economisch goed is wel schaars en kost iets, zoals brood of een fiets. Economische goederen zijn private of collectieve goederen."
+       },
+       {
+        "v": "In een bioscoop zit een bezoeker op stoel 12. Waarom is die stoel rivaliserend?",
+        "o": [
+         "de stoel is gratis (verkeerde bewerking)",
+         "niemand wordt uitgesloten (eenheid vergeten)",
+         "de overheid betaalt de stoel (andere stap)",
+         "een ander kan er dan niet meer op zitten"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 1,
+        "u": "Een privaat goed is uitsluitbaar en rivaliserend. Een collectief goed is niet-uitsluitbaar en niet-rivaliserend, daardoor liften mensen mee en betaalt de overheid het uit belastingen.",
+        "uo": [
+         "Koos je de stoel is gratis (verkeerde bewerking)? Dan is dat een kwestie van prijs. Rivaliserend gaat over gebruik door een ander. Zo hoort het: de stoel is bezet.",
+         "Koos je niemand wordt uitgesloten (eenheid vergeten)? Dan is dat niet-uitsluitbaar. De stoel is rivaliserend omdat één persoon hem bezet.",
+         "Koos je de overheid betaalt de stoel (andere stap)? Dan is dat bekostiging. De stoel is rivaliserend omdat één persoon hem bezet. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: de stoel is bezet, dus het antwoord is een ander kan er dan niet meer op zitten."
+        ],
+        "uh": "In een bioscoop zit een bezoeker op stoel 12. Waarom is die stoel rivaliserend?",
+        "ctx": "Een privaat goed is uitsluitbaar: wie niet betaalt, kan worden uitgesloten van het gebruik. Het is ook rivaliserend: als de een het gebruikt, kan een ander het niet meer gebruiken. Voorbeelden zijn een brood, een fiets en een bioscoopstoel."
+       },
+       {
+        "v": "Welk van de volgende goederen is een privaat goed?",
+        "o": [
+         "een kaartje voor de bioscoop",
+         "de straatverlichting (verkeerde bewerking)",
+         "een dijk (eenheid vergeten)",
+         "een vuurtoren (andere stap)"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 1,
+        "u": "Een privaat goed is uitsluitbaar en rivaliserend. Een collectief goed is niet-uitsluitbaar en niet-rivaliserend, daardoor liften mensen mee en betaalt de overheid het uit belastingen.",
+        "uo": [
+         "Klopt: uitsluitbaar en rivaliserend, dus het antwoord is een kaartje voor de bioscoop.",
+         "Koos je de straatverlichting (verkeerde bewerking)? Dan gaa je het om een collectief goed. Straatverlichting kun je niemand onthouden. Zo hoort het: uitsluitbaar en rivaliserend.",
+         "Koos je een dijk (eenheid vergeten)? Dan gaa je het om een collectief goed. Een dijk beschermt iedereen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je een vuurtoren (andere stap)? Dan gaa je het om een collectief goed. Een vuurtoren dient alle schepen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk van de volgende goederen is een privaat goed?",
+        "ctx": "Een privaat goed is uitsluitbaar: wie niet betaalt, kan worden uitgesloten van het gebruik. Het is ook rivaliserend: als de een het gebruikt, kan een ander het niet meer gebruiken. Voorbeelden zijn een brood, een fiets en een bioscoopstoel."
+       },
+       {
+        "v": "Waarom is openbare straatverlichting niet-rivaliserend?",
+        "o": [
+         "omdat niemand het gebruikt (verkeerde bewerking)",
+         "omdat het gratis is (eenheid vergeten)",
+         "het licht voor de een neemt niets weg voor een ander",
+         "omdat de overheid het betaalt (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 2,
+        "u": "Een privaat goed is uitsluitbaar en rivaliserend. Een collectief goed is niet-uitsluitbaar en niet-rivaliserend, daardoor liften mensen mee en betaalt de overheid het uit belastingen.",
+        "uo": [
+         "Koos je omdat niemand het gebruikt (verkeerde bewerking)? Dan gebruiken veel mensen het. Het is niet-rivaliserend omdat gebruik anderen niets afneemt.",
+         "Koos je omdat het gratis is (eenheid vergeten)? Dan is dat de prijs. Niet-rivaliserend gaat om het gebruik door anderen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: iedereen kan het gebruiken, dus het antwoord is het licht voor de een neemt niets weg voor een ander.",
+         "Koos je omdat de overheid het betaalt (andere stap)? Dan is dat de bekostiging. Niet-rivaliserend gaat om het gebruik door anderen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom is openbare straatverlichting niet-rivaliserend?",
+        "ctx": "Een collectief goed is niet-uitsluitbaar: je kunt niemand uitsluiten van het gebruik, ook niet wie niet betaalt. Het is ook niet-rivaliserend: het gebruik door de een gaat niet ten koste van een ander. Voorbeelden zijn een dijk, openbare straatverlichting en een vuurtoren."
+       },
+       {
+        "v": "Waarom kun je bij een vuurtoren niet-betalende schepen niet uitsluiten?",
+        "o": [
+         "omdat een vuurtoren gratis is (verkeerde bewerking)",
+         "het licht is voor alle schepen in de buurt te zien",
+         "omdat schepen niet betalen (eenheid vergeten)",
+         "omdat de vuurtoren vrij is (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 2,
+        "u": "Een privaat goed is uitsluitbaar en rivaliserend. Een collectief goed is niet-uitsluitbaar en niet-rivaliserend, daardoor liften mensen mee en betaalt de overheid het uit belastingen.",
+        "uo": [
+         "Koos je omdat een vuurtoren gratis is (verkeerde bewerking)? Dan komt dat doordat je geen schepen kunt weren. De kosten worden niet aan de gebruiker doorberekend.",
+         "Klopt: niet-uitsluitbaar, dus het antwoord is het licht is voor alle schepen in de buurt te zien.",
+         "Koos je omdat schepen niet betalen (eenheid vergeten)? Dan is dat het gevolg. Je kunt ze niet uitsluiten, dus betalen ze niet. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat de vuurtoren vrij is (andere stap)? Dan is het een economisch goed dat wel geld kost. Het licht is niet te beperken. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom kun je bij een vuurtoren niet-betalende schepen niet uitsluiten?",
+        "ctx": "Een collectief goed is niet-uitsluitbaar: je kunt niemand uitsluiten van het gebruik, ook niet wie niet betaalt. Het is ook niet-rivaliserend: het gebruik door de een gaat niet ten koste van een ander. Voorbeelden zijn een dijk, openbare straatverlichting en een vuurtoren."
+       },
+       {
+        "v": "Een buurman betaalt niet mee aan de dijk, maar wordt wel beschermd. Welk probleem is dit?",
+        "o": [
+         "het schaarsteprobleem",
+         "het rivaliteitsprobleem",
+         "het uitsluitingsprobleem",
+         "het free-riderprobleem"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 3,
+        "u": "Een privaat goed is uitsluitbaar en rivaliserend. Een collectief goed is niet-uitsluitbaar en niet-rivaliserend, daardoor liften mensen mee en betaalt de overheid het uit belastingen.",
+        "uo": [
+         "Koos je het schaarsteprobleem? Dan gaa je het over te weinig middelen. Hier profiteert iemand zonder te betalen. Zo hoort het: meeliften.",
+         "Koos je het rivaliteitsprobleem? Dan gaa je het over gebruik dat anderen beperkt. Hier profiteert iemand zonder te betalen.",
+         "Koos je het uitsluitingsprobleem? Dan kun je mensen juist niet uitsluiten. Hier profiteert iemand zonder te betalen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: meeliften, dus het antwoord is het free-riderprobleem."
+        ],
+        "uh": "Een buurman betaalt niet mee aan de dijk, maar wordt wel beschermd. Welk probleem is dit?",
+        "ctx": "Bij een collectief goed kan iemand profiteren zonder te betalen: een free-rider (meelifter). Omdat bijna iedereen zo redeneert, betaalt niemand vrijwillig en biedt de markt het goed niet aan. Dat heet het free-riderprobleem."
+       },
+       {
+        "v": "Waarom biedt de markt zelf geen collectieve goederen aan?",
+        "o": [
+         "er is geen prijs te vragen omdat mensen meeliften",
+         "omdat het te goedkoop is (verkeerde bewerking)",
+         "omdat niemand het wil hebben (eenheid vergeten)",
+         "omdat het verboden is (andere stap)"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 3,
+        "u": "Een privaat goed is uitsluitbaar en rivaliserend. Een collectief goed is niet-uitsluitbaar en niet-rivaliserend, daardoor liften mensen mee en betaalt de overheid het uit belastingen.",
+        "uo": [
+         "Klopt: geen inkomsten, dus het antwoord is er is geen prijs te vragen omdat mensen meeliften.",
+         "Koos je omdat het te goedkoop is (verkeerde bewerking)? Dan is het juist duur. Aanbieders krijgen hun kosten niet terug door meeliften. Zo hoort het: geen inkomsten.",
+         "Koos je omdat niemand het wil hebben (eenheid vergeten)? Dan willen mensen het wel. Ze betalen er alleen niet voor. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat het verboden is (andere stap)? Dan is het niet verboden. De markt levert het niet omdat de kosten niet terugkomen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom biedt de markt zelf geen collectieve goederen aan?",
+        "ctx": "Bij een collectief goed kan iemand profiteren zonder te betalen: een free-rider (meelifter). Omdat bijna iedereen zo redeneert, betaalt niemand vrijwillig en biedt de markt het goed niet aan. Dat heet het free-riderprobleem."
+       },
+       {
+        "v": "Waarom lost belasting het free-riderprobleem op?",
+        "o": [
+         "omdat belasting vrijwillig is (verkeerde bewerking)",
+         "omdat de overheid winst maakt (eenheid vergeten)",
+         "betalen is verplicht, dus niemand kan meeliften",
+         "omdat belasting de prijs verlaagt (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 4,
+        "u": "Een privaat goed is uitsluitbaar en rivaliserend. Een collectief goed is niet-uitsluitbaar en niet-rivaliserend, daardoor liften mensen mee en betaalt de overheid het uit belastingen.",
+        "uo": [
+         "Koos je omdat belasting vrijwillig is (verkeerde bewerking)? Dan is belasting juist verplicht. Daardoor kan niemand meeliften. Zo hoort het: verplichte bijdrage.",
+         "Koos je omdat de overheid winst maakt (eenheid vergeten)? Dan is dat geen doel van belasting. Het gaat om verplichte bekostiging. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: verplichte bijdrage, dus het antwoord is betalen is verplicht, dus niemand kan meeliften.",
+         "Koos je omdat belasting de prijs verlaagt (andere stap)? Dan heef je belasting daar geen invloed op. Het gaat om verplichte bekostiging."
+        ],
+        "uh": "Waarom lost belasting het free-riderprobleem op?",
+        "ctx": "De overheid lost het free-riderprobleem op door het collectieve goed zelf te laten maken en het te betalen uit belastingen. Belasting is verplicht, dus iedereen draagt bij en niemand kan meeliften."
+       },
+       {
+        "v": "Waarom is de dijk van Havenstad een collectief goed?",
+        "o": [
+         "omdat de dijk gratis is (verkeerde bewerking)",
+         "niemand kan van de bescherming worden uitgesloten en ze is niet-rivaliserend",
+         "omdat de dijk privé is (eenheid vergeten)",
+         "omdat de dijk schaars is (andere stap)"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 2,
+        "u": "Een privaat goed is uitsluitbaar en rivaliserend. Een collectief goed is niet-uitsluitbaar en niet-rivaliserend, daardoor liften mensen mee en betaalt de overheid het uit belastingen.",
+        "uo": [
+         "Koos je omdat de dijk gratis is (verkeerde bewerking)? Dan is de dijk duur. Het gaat om uitsluitbaarheid en rivaliteit. Zo hoort het: beide kenmerken.",
+         "Klopt: beide kenmerken, dus het antwoord is niemand kan van de bescherming worden uitgesloten en ze is niet-rivaliserend.",
+         "Koos je omdat de dijk privé is (eenheid vergeten)? Dan kan de dijk niet privé zijn. Hij beschermt alle huizen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat de dijk schaars is (andere stap)? Dan is schaarste bij alle economische goederen. Het collectieve zit in de kenmerken."
+        ],
+        "uh": "Waarom is de dijk van Havenstad een collectief goed?",
+        "ctx": "Gemeente Havenstad overweegt een dijk langs de rivier. De dijk beschermt alle huizen in de polder. Een bouwbedrijf wil de dijk niet zelf betalen, omdat het niet kan bepalen wie de dijk mag gebruiken. De bewoners zouden profiteren, ook als ze niets betalen."
+       },
+       {
+        "v": "Waarom wil het bouwbedrijf de dijk niet zelf betalen?",
+        "o": [
+         "omdat bouwen onmogelijk is (verkeerde bewerking)",
+         "omdat de dijk een vrij goed is (eenheid vergeten)",
+         "omdat niemand de dijk wil (andere stap)",
+         "bewoners profiteren ook zonder te betalen"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 3,
+        "u": "Een privaat goed is uitsluitbaar en rivaliserend. Een collectief goed is niet-uitsluitbaar en niet-rivaliserend, daardoor liften mensen mee en betaalt de overheid het uit belastingen.",
+        "uo": [
+         "Koos je omdat bouwen onmogelijk is (verkeerde bewerking)? Dan is het wel mogelijk. De kosten komen niet terug. Zo hoort het: meeliften.",
+         "Koos je omdat de dijk een vrij goed is (eenheid vergeten)? Dan is het een economisch goed. De kosten komen niet terug. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat niemand de dijk wil (andere stap)? Dan willen bewoners hem wel. Ze willen alleen niet betalen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: meeliften, dus het antwoord is bewoners profiteren ook zonder te betalen."
+        ],
+        "uh": "Waarom wil het bouwbedrijf de dijk niet zelf betalen?",
+        "ctx": "Gemeente Havenstad overweegt een dijk langs de rivier. De dijk beschermt alle huizen in de polder. Een bouwbedrijf wil de dijk niet zelf betalen, omdat het niet kan bepalen wie de dijk mag gebruiken. De bewoners zouden profiteren, ook als ze niets betalen."
+       },
+       {
+        "v": "Hoe kan gemeente Havenstad de dijk toch laten bouwen?",
+        "o": [
+         "met belastinggeld van alle bewoners",
+         "met vrijwillige giften van bewoners",
+         "door de dijk te verkopen aan bewoners",
+         "door de bouw te verbieden"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 4,
+        "u": "Een privaat goed is uitsluitbaar en rivaliserend. Een collectief goed is niet-uitsluitbaar en niet-rivaliserend, daardoor liften mensen mee en betaalt de overheid het uit belastingen.",
+        "uo": [
+         "Klopt: verplicht, dus het antwoord is met belastinggeld van alle bewoners.",
+         "Koos je met vrijwillige giften van bewoners? Dan blijf je het free-riderprobleem. Verplichte belasting lost dat op. Zo hoort het: verplicht.",
+         "Koos je door de dijk te verkopen aan bewoners? Dan kun je niet afdwingen dat iedereen betaalt. Belasting lost dat op. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je door de bouw te verbieden? Dan kom je er geen dijk. Belasting lost het financieringsprobleem op. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe kan gemeente Havenstad de dijk toch laten bouwen?",
+        "ctx": "Gemeente Havenstad overweegt een dijk langs de rivier. De dijk beschermt alle huizen in de polder. Een bouwbedrijf wil de dijk niet zelf betalen, omdat het niet kan bepalen wie de dijk mag gebruiken. De bewoners zouden profiteren, ook als ze niets betalen."
+       },
+       {
+        "v": "Zwembad De Duik laat alleen bezoekers met een kaartje toe. Welk soort goed is dit zwembad?",
+        "o": [
+         "een collectief goed (verkeerde bewerking)",
+         "een vrij goed (eenheid vergeten)",
+         "een privaat goed, want betalende bezoekers kunnen worden gescheiden van niet-betalers",
+         "een gemeenschappelijk goed (andere stap)"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 1,
+        "u": "Een privaat goed is uitsluitbaar en rivaliserend. Een collectief goed is niet-uitsluitbaar en niet-rivaliserend, daardoor liften mensen mee en betaalt de overheid het uit belastingen.",
+        "uo": [
+         "Koos je een collectief goed (verkeerde bewerking)? Dan kan iedereen het gebruiken. Een zwembad met een kaartje sluit niet-betalers uit. Zo hoort het: uitsluitbaar.",
+         "Koos je een vrij goed (eenheid vergeten)? Dan is het niet gratis. Een zwembad is schaars en kost geld. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: uitsluitbaar, dus het antwoord is een privaat goed, want betalende bezoekers kunnen worden gescheiden van niet-betalers.",
+         "Koos je een gemeenschappelijk goed (andere stap)? Dan bestaa je dat als begrip niet. Een kaartje maakt het uitsluitbaar. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Zwembad De Duik laat alleen bezoekers met een kaartje toe. Welk soort goed is dit zwembad?",
+        "ctx": "Een privaat goed is uitsluitbaar: wie niet betaalt, kan worden uitgesloten van het gebruik. Het is ook rivaliserend: als de een het gebruikt, kan een ander het niet meer gebruiken. Voorbeelden zijn een brood, een fiets en een bioscoopstoel."
+       },
+       {
+        "v": "Duizend bewoners worden door dezelfde dijk beschermd. Waarom is hij toch niet-rivaliserend?",
+        "o": [
+         "omdat de dijk druk is (verkeerde bewerking)",
+         "de bescherming voor de een gaat niet ten koste van een ander",
+         "omdat de dijk gratis is (eenheid vergeten)",
+         "omdat niemand de dijk bezit (andere stap)"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 2,
+        "u": "Een privaat goed is uitsluitbaar en rivaliserend. Een collectief goed is niet-uitsluitbaar en niet-rivaliserend, daardoor liften mensen mee en betaalt de overheid het uit belastingen.",
+        "uo": [
+         "Koos je omdat de dijk druk is (verkeerde bewerking)? Dan is druk geen kenmerk. Gebruik door anderen neemt niets af. Zo hoort het: blijft hetzelfde.",
+         "Klopt: blijft hetzelfde, dus het antwoord is de bescherming voor de een gaat niet ten koste van een ander.",
+         "Koos je omdat de dijk gratis is (eenheid vergeten)? Dan is dat de prijs. Niet-rivaliserend gaat om gebruik. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat niemand de dijk bezit (andere stap)? Dan is dat eigendom. Niet-rivaliserend gaat om gebruik. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Duizend bewoners worden door dezelfde dijk beschermd. Waarom is hij toch niet-rivaliserend?",
+        "ctx": "Een collectief goed is niet-uitsluitbaar: je kunt niemand uitsluiten van het gebruik, ook niet wie niet betaalt. Het is ook niet-rivaliserend: het gebruik door de een gaat niet ten koste van een ander. Voorbeelden zijn een dijk, openbare straatverlichting en een vuurtoren."
+       },
+       {
+        "v": "Een boer pompt water uit een bron die snel uitgeput raakt. Waarom is dit water een economisch goed?",
+        "o": [
+         "omdat water altijd een vrij goed is (verkeerde bewerking)",
+         "omdat de boer het niet gebruikt (eenheid vergeten)",
+         "omdat water collectief is (andere stap)",
+         "het is schaars en kost iets om te winnen"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 0,
+        "u": "Een privaat goed is uitsluitbaar en rivaliserend. Een collectief goed is niet-uitsluitbaar en niet-rivaliserend, daardoor liften mensen mee en betaalt de overheid het uit belastingen.",
+        "uo": [
+         "Koos je omdat water altijd een vrij goed is (verkeerde bewerking)? Dan is dat niet waar. Bij schaarste is water een economisch goed. Zo hoort het: schaars.",
+         "Koos je omdat de boer het niet gebruikt (eenheid vergeten)? Dan gebruik je hij het juist. Het is schaars en kost iets. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat water collectief is (andere stap)? Dan gaa je het om schaarste. Het water is schaars. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: schaars, dus het antwoord is het is schaars en kost iets om te winnen."
+        ],
+        "uh": "Een boer pompt water uit een bron die snel uitgeput raakt. Waarom is dit water een economisch goed?",
+        "ctx": "Een vrij goed is niet schaars en heeft geen prijs, zoals de buitenlucht. Een economisch goed is wel schaars en kost iets, zoals brood of een fiets. Economische goederen zijn private of collectieve goederen."
+       },
+       {
+        "v": "Veel inwoners denken: ‘als de anderen betalen, profiteer ik toch mee’. Welk probleem veroorzaakt dit?",
+        "o": [
+         "het free-riderprobleem",
+         "het schaarsteprobleem",
+         "het externe-effectenprobleem",
+         "het rivaliteitsprobleem"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 3,
+        "u": "Een privaat goed is uitsluitbaar en rivaliserend. Een collectief goed is niet-uitsluitbaar en niet-rivaliserend, daardoor liften mensen mee en betaalt de overheid het uit belastingen.",
+        "uo": [
+         "Klopt: meelifters, dus het antwoord is het free-riderprobleem.",
+         "Koos je het schaarsteprobleem? Dan gaa je het over te weinig middelen. Hier profiteert iemand zonder te betalen. Zo hoort het: meelifters.",
+         "Koos je het externe-effectenprobleem? Dan gaa je het over kosten voor derden. Hier profiteert iemand zonder te betalen.",
+         "Koos je het rivaliteitsprobleem? Dan gaa je het over gebruik. Hier profiteert iemand zonder te betalen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Veel inwoners denken: ‘als de anderen betalen, profiteer ik toch mee’. Welk probleem veroorzaakt dit?",
+        "ctx": "Bij een collectief goed kan iemand profiteren zonder te betalen: een free-rider (meelifter). Omdat bijna iedereen zo redeneert, betaalt niemand vrijwillig en biedt de markt het goed niet aan. Dat heet het free-riderprobleem."
+       },
+       {
+        "v": "Waarom is belasting verplicht bij collectieve goederen?",
+        "o": [
+         "omdat de overheid dat leuk vindt",
+         "omdat de markt te veel betaalt",
+         "omdat vrijwillige betalingen te weinig opleveren door free-riders",
+         "omdat belasting winst oplevert"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 4,
+        "u": "Een privaat goed is uitsluitbaar en rivaliserend. Een collectief goed is niet-uitsluitbaar en niet-rivaliserend, daardoor liften mensen mee en betaalt de overheid het uit belastingen.",
+        "uo": [
+         "Koos je omdat de overheid dat leuk vindt? Dan is dat geen economische reden. Het gaat om free-riders. Zo hoort het: free-riders.",
+         "Koos je omdat de markt te veel betaalt? Dan betaal je de markt te weinig. Het gaat om free-riders. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: free-riders, dus het antwoord is omdat vrijwillige betalingen te weinig opleveren door free-riders.",
+         "Koos je omdat belasting winst oplevert? Dan is winst niet het doel. Het gaat om free-riders. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom is belasting verplicht bij collectieve goederen?",
+        "ctx": "De overheid lost het free-riderprobleem op door het collectieve goed zelf te laten maken en het te betalen uit belastingen. Belasting is verplicht, dus iedereen draagt bij en niemand kan meeliften."
+       },
+       {
+        "v": "Een openbaar stadspark is voor iedereen vrij toegankelijk en drukte hindert niemand. Welk soort goed is dit?",
+        "o": [
+         "een privaat goed",
+         "een collectief goed",
+         "een vrij goed",
+         "een rivaliserend goed"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 2,
+        "u": "Een privaat goed is uitsluitbaar en rivaliserend. Een collectief goed is niet-uitsluitbaar en niet-rivaliserend, daardoor liften mensen mee en betaalt de overheid het uit belastingen.",
+        "uo": [
+         "Koos je een privaat goed? Dan zou je bezoekers kunnen weren en zou iemands gebruik anderen beperken. Bij een openbaar park gebeurt dat niet, dus collectief.",
+         "Klopt: niet-uitsluitbaar en niet-rivaliserend, dus het antwoord is een collectief goed.",
+         "Koos je een vrij goed? Dan zou het niet schaars zijn en niets kosten. Een park kost aanleg en onderhoud, dus het is een economisch, collectief goed.",
+         "Koos je een rivaliserend goed? Dan zou gebruik door de een anderen beperken. In een rustig park is dat niet zo, dus niet-rivaliserend."
+        ],
+        "uh": "Een openbaar stadspark is voor iedereen vrij toegankelijk en drukte hindert niemand. Welk soort goed is dit?",
+        "ctx": "Een collectief goed is niet-uitsluitbaar: je kunt niemand uitsluiten van het gebruik, ook niet wie niet betaalt. Het is ook niet-rivaliserend: het gebruik door de een gaat niet ten koste van een ander. Voorbeelden zijn een dijk, openbare straatverlichting en een vuurtoren."
+       }
+      ],
+      "oe": [
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een dorp bouwt een dijk die alle huizen beschermt. Een bewoner zegt dat hij niets wil betalen, omdat de dijk er toch komt en hij erdoor wordt beschermd.",
+        "v": "Leg uit waarom de dijk een collectief goed is.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Niemand kan worden uitgesloten van de bescherming (1p). Gebruik door de een gaat niet ten koste van een ander (1p). Dus niet-uitsluitbaar en niet-rivaliserend (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een zwembad laat alleen mensen met een kaartje toe. Er mogen per uur 100 bezoekers in en een extra bezoeker neemt ruimte in.",
+        "v": "Leg uit waarom het zwembad een privaat goed is.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Niet-betalers kunnen worden uitgesloten (1p). Een extra bezoeker beperkt het gebruik van anderen (1p). Dus uitsluitbaar en rivaliserend (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een bewoner redeneert dat een dijk er toch wel komt als de anderen betalen, en betaalt daarom niet mee. Veel buren denken hetzelfde en niemand betaalt vrijwillig.",
+        "v": "Leg uit wat een free-rider is en welk probleem hierdoor ontstaat.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Een free-rider profiteert zonder te betalen (1p). Als bijna iedereen zo redeneert, betaalt niemand (1p). Daardoor biedt de markt het goed niet aan: het free-riderprobleem (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "De gemeente wil een dijk laten bouwen en vraagt alle bewoners om belasting te betalen. Een bewoner zegt dat dit oneerlijk is, omdat hij liever zelf kiest.",
+        "v": "Leg uit waarom de overheid dit via belasting regelt en niet vrijwillig.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Vrijwillige bijdragen leveren door meeliften te weinig op (1p). Belasting is verplicht (1p). Daardoor kan niemand meeliften en wordt het goed bekostigd (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Buitenlucht is gratis en niet schaars. Een dijk is dat niet: hij kost veel geld om te bouwen. Een leerling vraagt wat het verschil is tussen een vrij goed en een economisch goed.",
+        "v": "Leg het verschil uit tussen een vrij en een economisch goed met deze twee voorbeelden.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Een vrij goed is niet schaars en heeft geen prijs, zoals lucht (1p). Een economisch goed is wel schaars en kost iets (1p). De dijk is een economisch goed (1p)."
+       }
+      ]
      }
     ]
    },

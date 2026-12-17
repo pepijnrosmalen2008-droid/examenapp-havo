@@ -5992,6 +5992,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "B4",
+      "lo": "ec.B.4",
+      "gs": 2,
+      "naam": "Private en collectieve goederen en het free-riderprobleem",
+      "beschrijving": "Je onderscheidt vrije en economische goederen, past uitsluitbaarheid en rivaliteit toe op private en collectieve goederen en legt uit waarom het free-riderprobleem de overheid aan het werk zet.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Vrije en economische goederen",
+       "Private goederen",
+       "Collectieve goederen",
+       "Het free-riderprobleem",
+       "Bekostiging door de overheid"
+      ],
+      "nSv": 25,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },
