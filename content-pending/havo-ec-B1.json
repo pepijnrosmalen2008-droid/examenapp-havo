@@ -1,0 +1,640 @@
+{
+ "id": "B1",
+ "lo": "ec.B.1",
+ "gs": 2,
+ "naam": "Schaarste: onbeperkte behoeften, beperkte middelen en de noodzaak om te kiezen",
+ "beschrijving": "Je legt uit waarom schaarste ontstaat uit onbeperkte behoeften en beperkte middelen, onderscheidt behoeften, middelen en goederen en past het begrip toe op keuzes van consumenten, bedrijven en overheid.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Behoeften",
+  "Middelen",
+  "Schaarste",
+  "Vrije en economische goederen",
+  "Keuzes maken"
+ ],
+ "sam": "Behoeften zijn onbeperkt en middelen zijn beperkt; daardoor ontstaat schaarste en moet iedereen kiezen. Schaarste gaat over de verhouding tussen behoeften en middelen, niet over de prijs. Een vrij goed is niet schaars en heeft geen prijs, een economisch goed is schaars en heeft een prijs. Consumenten, bedrijven en de overheid moeten allemaal keuzes maken.",
+ "begrippen": [
+  {
+   "t": "Behoeften",
+   "d": "Wensen om iets te hebben of te doen."
+  },
+  {
+   "t": "Primaire behoeften",
+   "d": "Behoeften die nodig zijn om te leven."
+  },
+  {
+   "t": "Secundaire behoeften",
+   "d": "Wensen die boven de basisbehoeften uitgaan."
+  },
+  {
+   "t": "Middelen",
+   "d": "Tijd, geld, grondstoffen, arbeid en machines waarmee je behoeften vervult."
+  },
+  {
+   "t": "Schaarste",
+   "d": "De behoeften zijn groter dan de beschikbare middelen."
+  },
+  {
+   "t": "Keuze",
+   "d": "Kiezen wat je wel en niet vervult."
+  },
+  {
+   "t": "Vrij goed",
+   "d": "Een goed dat niet schaars is en geen prijs heeft."
+  },
+  {
+   "t": "Economisch goed",
+   "d": "Een goed dat schaars is en een prijs heeft."
+  },
+  {
+   "t": "Goederen",
+   "d": "Producten en diensten die behoeften vervullen."
+  },
+  {
+   "t": "Consument",
+   "d": "Iemand die goederen gebruikt."
+  },
+  {
+   "t": "Budget",
+   "d": "Het bedrag dat je kunt besteden."
+  },
+  {
+   "t": "Overheid",
+   "d": "Het bestuur dat collectieve middelen verdeelt."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Welke omschrijving past bij behoeften?",
+   "o": [
+    "de middelen waarmee je iets kunt kopen",
+    "wensen om iets te hebben of te doen",
+    "de prijzen van producten",
+    "goederen die je al bezit"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Schaarste betekent niet dat iets zeldzaam of duur is, maar dat er te weinig middelen zijn om alle behoeften te vervullen. Daarom moet iedereen kiezen.",
+   "uo": [
+    "Koos je de middelen waarmee je iets kunt kopen? Dan denk je aan middelen. Behoeften zijn wensen. Zo hoort het: een gevoel van gebrek.",
+    "Klopt: een gevoel van gebrek, dus het antwoord is wensen om iets te hebben of te doen.",
+    "Koos je de prijzen van producten? Dan denk je aan de markt. Behoeften zijn wensen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je goederen die je al bezit? Dan denk je aan bezit. Behoeften zijn wensen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke omschrijving past bij behoeften?"
+  },
+  {
+   "v": "Welke behoefte is primair?",
+   "o": [
+    "een nieuwe telefoon",
+    "een weekendje weg",
+    "een merkjas",
+    "eten en onderdak"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Schaarste betekent niet dat iets zeldzaam of duur is, maar dat er te weinig middelen zijn om alle behoeften te vervullen. Daarom moet iedereen kiezen.",
+   "uo": [
+    "Koos je een nieuwe telefoon? Dan is dit secundair. Primair is nodig om te leven. Zo hoort het: nodig om te leven.",
+    "Koos je een weekendje weg? Dan is dit secundair. Primair is nodig om te leven. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een merkjas? Dan is dit secundair. Primair is nodig om te leven. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: nodig om te leven, dus het antwoord is eten en onderdak."
+   ],
+   "uh": "Welke behoefte is primair?"
+  },
+  {
+   "v": "Welke van deze zijn middelen?",
+   "o": [
+    "tijd, geld en grondstoffen",
+    "honger, dorst en slaap (verkeerde bewerking)",
+    "wensen en dromen (eenheid vergeten)",
+    "prijzen en winst (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Schaarste betekent niet dat iets zeldzaam of duur is, maar dat er te weinig middelen zijn om alle behoeften te vervullen. Daarom moet iedereen kiezen.",
+   "uo": [
+    "Klopt: daarmee vervul je behoeften, dus het antwoord is tijd, geld en grondstoffen.",
+    "Koos je honger, dorst en slaap (verkeerde bewerking)? Dan noem je behoeften. Middelen zijn tijd, geld en grondstoffen. Zo hoort het: daarmee vervul je behoeften.",
+    "Koos je wensen en dromen (eenheid vergeten)? Dan noem je behoeften. Middelen zijn tijd, geld en grondstoffen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je prijzen en winst (andere stap)? Dan noem je markttermen. Middelen zijn tijd, geld en grondstoffen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke van deze zijn middelen?"
+  },
+  {
+   "v": "Wanneer is er sprake van schaarste?",
+   "o": [
+    "als een product duur is (verkeerde bewerking)",
+    "als een product zeldzaam is (eenheid vergeten)",
+    "als de behoeften groter zijn dan de beschikbare middelen",
+    "als iemand weinig geld heeft (andere stap)"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 2,
+   "u": "Schaarste betekent niet dat iets zeldzaam of duur is, maar dat er te weinig middelen zijn om alle behoeften te vervullen. Daarom moet iedereen kiezen.",
+   "uo": [
+    "Koos je als een product duur is (verkeerde bewerking)? Dan denk je dat schaarste prijs is. Schaarste gaat over behoeften en middelen. Zo hoort het: te weinig voor alles.",
+    "Koos je als een product zeldzaam is (eenheid vergeten)? Dan denk je aan zeldzaamheid. Schaarste is een verhouding tot behoeften. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: te weinig voor alles, dus het antwoord is als de behoeften groter zijn dan de beschikbare middelen.",
+    "Koos je als iemand weinig geld heeft (andere stap)? Dan denk je aan één persoon. Schaarste geldt voor iedereen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wanneer is er sprake van schaarste?"
+  },
+  {
+   "v": "Frisse lucht in een bos is gratis en altijd genoeg. Welk goed is dit?",
+   "o": [
+    "een economisch goed",
+    "een vrij goed",
+    "een collectief goed dat de overheid levert",
+    "een luxegoed"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 3,
+   "u": "Schaarste betekent niet dat iets zeldzaam of duur is, maar dat er te weinig middelen zijn om alle behoeften te vervullen. Daarom moet iedereen kiezen.",
+   "uo": [
+    "Koos je een economisch goed? Dan denk je aan een schaars goed met prijs. Lucht in een bos is vrij. Zo hoort het: niet schaars en zonder prijs.",
+    "Klopt: niet schaars en zonder prijs, dus het antwoord is een vrij goed.",
+    "Koos je een collectief goed dat de overheid levert? Dan denk je aan een publiek goed. Dit goed is niet schaars. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een luxegoed? Dan denk je aan een dure aankoop. Dit goed kost niets. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Frisse lucht in een bos is gratis en altijd genoeg. Welk goed is dit?"
+  },
+  {
+   "v": "Brood kost geld en is niet onbeperkt beschikbaar. Welk goed is dit?",
+   "o": [
+    "een vrij goed (verkeerde bewerking)",
+    "een gratis goed (eenheid vergeten)",
+    "een overschotgoed (andere stap)",
+    "een economisch goed"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 3,
+   "u": "Schaarste betekent niet dat iets zeldzaam of duur is, maar dat er te weinig middelen zijn om alle behoeften te vervullen. Daarom moet iedereen kiezen.",
+   "uo": [
+    "Koos je een vrij goed (verkeerde bewerking)? Dan denk je aan een goed zonder prijs. Brood is schaars en kost geld. Zo hoort het: schaars en met prijs.",
+    "Koos je een gratis goed (eenheid vergeten)? Dan denk je aan weggeven. Brood heeft een prijs. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een overschotgoed (andere stap)? Dan denk je aan te veel. Brood is schaars. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: schaars en met prijs, dus het antwoord is een economisch goed."
+   ],
+   "uh": "Brood kost geld en is niet onbeperkt beschikbaar. Welk goed is dit?"
+  },
+  {
+   "v": "Wat dwingt schaarste tot?",
+   "o": [
+    "het maken van keuzes",
+    "het verlagen van alle prijzen",
+    "het stoppen met werken",
+    "het afschaffen van behoeften"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 4,
+   "u": "Schaarste betekent niet dat iets zeldzaam of duur is, maar dat er te weinig middelen zijn om alle behoeften te vervullen. Daarom moet iedereen kiezen.",
+   "uo": [
+    "Klopt: je kunt niet alles, dus het antwoord is het maken van keuzes.",
+    "Koos je het verlagen van alle prijzen? Dan denk je aan een prijseffect. Schaarste dwingt tot kiezen. Zo hoort het: je kunt niet alles.",
+    "Koos je het stoppen met werken? Dan denk je aan een gevolg. Schaarste dwingt tot kiezen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het afschaffen van behoeften? Dan denk je dat behoeften verdwijnen. Schaarste dwingt tot kiezen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat dwingt schaarste tot?"
+  },
+  {
+   "v": "Waarom zijn behoeften in beginsel onbeperkt?",
+   "o": [
+    "omdat middelen onbeperkt zijn (verkeerde bewerking)",
+    "omdat prijzen steeds stijgen (eenheid vergeten)",
+    "na een vervulde wens komt er vaak een nieuwe",
+    "omdat de overheid het bepaalt (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Schaarste betekent niet dat iets zeldzaam of duur is, maar dat er te weinig middelen zijn om alle behoeften te vervullen. Daarom moet iedereen kiezen.",
+   "uo": [
+    "Koos je omdat middelen onbeperkt zijn (verkeerde bewerking)? Dan denk je aan middelen. Behoeften groeien telkens. Zo hoort het: wensen groeien.",
+    "Koos je omdat prijzen steeds stijgen (eenheid vergeten)? Dan denk je aan prijzen. Behoeften groeien telkens. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: wensen groeien, dus het antwoord is na een vervulde wens komt er vaak een nieuwe.",
+    "Koos je omdat de overheid het bepaalt (andere stap)? Dan denk je aan beleid. Behoeften groeien telkens. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom zijn behoeften in beginsel onbeperkt?",
+   "ctx": "Behoeften zijn wensen om iets te hebben of te doen, zoals eten, kleding, een telefoon of een vakantie. Primaire behoeften zijn nodig om te leven. Secundaire behoeften zijn wensen die daarbovenop komen. Behoeften zijn in beginsel onbeperkt: als de ene wens is vervuld, komt er vaak een nieuwe voor in de plaats."
+  },
+  {
+   "v": "Waarom zijn middelen beperkt?",
+   "o": [
+    "omdat behoeften beperkt zijn (verkeerde bewerking)",
+    "er is maar een beperkte hoeveelheid tijd, geld en grondstoffen",
+    "omdat de prijs ze beperkt (eenheid vergeten)",
+    "omdat de overheid ze beperkt (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Schaarste betekent niet dat iets zeldzaam of duur is, maar dat er te weinig middelen zijn om alle behoeften te vervullen. Daarom moet iedereen kiezen.",
+   "uo": [
+    "Koos je omdat behoeften beperkt zijn (verkeerde bewerking)? Dan denk je aan behoeften. Middelen zijn beperkt. Zo hoort het: een dag heeft 24 uur.",
+    "Klopt: een dag heeft 24 uur, dus het antwoord is er is maar een beperkte hoeveelheid tijd, geld en grondstoffen.",
+    "Koos je omdat de prijs ze beperkt (eenheid vergeten)? Dan denk je aan prijzen. Middelen zijn zelf beperkt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de overheid ze beperkt (andere stap)? Dan denk je aan beleid. Middelen zijn zelf beperkt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom zijn middelen beperkt?",
+   "ctx": "Middelen zijn de dingen waarmee behoeften vervuld kunnen worden: geld, tijd, grondstoffen, arbeid en machines. Middelen zijn beperkt. Een dag heeft 24 uur, een budget is niet oneindig en de aarde heeft een beperkte voorraad grondstoffen."
+  },
+  {
+   "v": "Iets goedkoops is tóch schaars. Wanneer is dat zo?",
+   "o": [
+    "nooit, want schaars betekent duur (verkeerde bewerking)",
+    "als de prijs stijgt (eenheid vergeten)",
+    "als het van de overheid is (andere stap)",
+    "als er te weinig van is voor iedereen die het wil"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 2,
+   "u": "Schaarste betekent niet dat iets zeldzaam of duur is, maar dat er te weinig middelen zijn om alle behoeften te vervullen. Daarom moet iedereen kiezen.",
+   "uo": [
+    "Koos je nooit, want schaars betekent duur (verkeerde bewerking)? Dan denk je dat schaars duur is. Schaarste gaat over te weinig tegenover behoefte.",
+    "Koos je als de prijs stijgt (eenheid vergeten)? Dan denk je aan prijs. Schaarste is te weinig tegenover vraag. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je als het van de overheid is (andere stap)? Dan denk je aan eigendom. Schaarste gaat over de hoeveelheid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: schaarste is verhouding, dus het antwoord is als er te weinig van is voor iedereen die het wil."
+   ],
+   "uh": "Iets goedkoops is tóch schaars. Wanneer is dat zo?",
+   "ctx": "Schaarste ontstaat doordat de behoeften groter zijn dan de beschikbare middelen. Daardoor kun je niet alles tegelijk krijgen en moet je kiezen. Schaarste hangt dus af van de verhouding tussen behoeften en middelen, niet van de prijs. Ook een goedkoop product is schaars als er te weinig van is voor iedereen die het wil."
+  },
+  {
+   "v": "Wat gebeurt er met de schaarste als behoeften groeien bij gelijke middelen?",
+   "o": [
+    "de schaarste neemt toe",
+    "de schaarste neemt af",
+    "de schaarste blijft gelijk",
+    "de schaarste verdwijnt"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Schaarste betekent niet dat iets zeldzaam of duur is, maar dat er te weinig middelen zijn om alle behoeften te vervullen. Daarom moet iedereen kiezen.",
+   "uo": [
+    "Klopt: groter gat, dus het antwoord is de schaarste neemt toe.",
+    "Koos je de schaarste neemt af? Dan denk je aan het omgekeerde. Meer behoeften vergroot het tekort. Zo hoort het: groter gat.",
+    "Koos je de schaarste blijft gelijk? Dan denk je dat behoeften er niet toe doen. Het gat groeit. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de schaarste verdwijnt? Dan denk je aan een oplossing. Het gat groeit. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat gebeurt er met de schaarste als behoeften groeien bij gelijke middelen?",
+   "ctx": "Schaarste ontstaat doordat de behoeften groter zijn dan de beschikbare middelen. Daardoor kun je niet alles tegelijk krijgen en moet je kiezen. Schaarste hangt dus af van de verhouding tussen behoeften en middelen, niet van de prijs. Ook een goedkoop product is schaars als er te weinig van is voor iedereen die het wil."
+  },
+  {
+   "v": "Welk goed is op een gewone dag een vrij goed?",
+   "o": [
+    "brood",
+    "een fiets",
+    "lucht",
+    "flessenwater"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 3,
+   "u": "Schaarste betekent niet dat iets zeldzaam of duur is, maar dat er te weinig middelen zijn om alle behoeften te vervullen. Daarom moet iedereen kiezen.",
+   "uo": [
+    "Koos je brood? Dan is dit een economisch goed. Lucht is vrij. Zo hoort het: niet schaars.",
+    "Koos je een fiets? Dan is dit een economisch goed. Lucht is vrij. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: niet schaars, dus het antwoord is lucht. Dit is de juiste stap in de som.",
+    "Koos je flessenwater? Dan is dit een economisch goed. Lucht is vrij. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk goed is op een gewone dag een vrij goed?",
+   "ctx": "Een vrij goed is niet schaars en kost niets, zoals lucht op een gewone dag. Een economisch goed is schaars en heeft een prijs, zoals brood of een fiets. Een goed kan van vrij naar economisch veranderen: schone lucht in een vervuilde stad is dat soms wel."
+  },
+  {
+   "v": "Waarom is een fiets een economisch goed?",
+   "o": [
+    "omdat hij gratis is (verkeerde bewerking)",
+    "hij is schaars en heeft een prijs",
+    "omdat de overheid hem levert (eenheid vergeten)",
+    "omdat hij nooit op raakt (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Schaarste betekent niet dat iets zeldzaam of duur is, maar dat er te weinig middelen zijn om alle behoeften te vervullen. Daarom moet iedereen kiezen.",
+   "uo": [
+    "Koos je omdat hij gratis is (verkeerde bewerking)? Dan denk je aan een vrij goed. Een fiets is schaars. Zo hoort het: productie kost middelen.",
+    "Klopt: productie kost middelen, dus het antwoord is hij is schaars en heeft een prijs.",
+    "Koos je omdat de overheid hem levert (eenheid vergeten)? Dan denk je aan eigendom. Een fiets is schaars. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat hij nooit op raakt (andere stap)? Dan denk je aan oneindig. Een fiets is schaars. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is een fiets een economisch goed?",
+   "ctx": "Een vrij goed is niet schaars en kost niets, zoals lucht op een gewone dag. Een economisch goed is schaars en heeft een prijs, zoals brood of een fiets. Een goed kan van vrij naar economisch veranderen: schone lucht in een vervuilde stad is dat soms wel."
+  },
+  {
+   "v": "Een fabriek heeft beperkte machines en grondstoffen. Waarover kiest zij door schaarste?",
+   "o": [
+    "hoe hoog de behoeften zijn (verkeerde bewerking)",
+    "welke wetten gelden (eenheid vergeten)",
+    "hoeveel belasting de overheid int (andere stap)",
+    "wat en hoeveel het produceert met beperkte middelen"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 4,
+   "u": "Schaarste betekent niet dat iets zeldzaam of duur is, maar dat er te weinig middelen zijn om alle behoeften te vervullen. Daarom moet iedereen kiezen.",
+   "uo": [
+    "Koos je hoe hoog de behoeften zijn (verkeerde bewerking)? Dan denk je aan consumenten. Een bedrijf kiest productie. Zo hoort het: productie kost middelen.",
+    "Koos je welke wetten gelden (eenheid vergeten)? Dan denk je aan de overheid. Een bedrijf kiest productie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je hoeveel belasting de overheid int (andere stap)? Dan denk je aan de overheid. Een bedrijf kiest productie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: productie kost middelen, dus het antwoord is wat en hoeveel het produceert met beperkte middelen."
+   ],
+   "uh": "Een fabriek heeft beperkte machines en grondstoffen. Waarover kiest zij door schaarste?",
+   "ctx": "Consumenten kiezen hoe ze hun geld en tijd besteden, bedrijven kiezen wat ze produceren en met welke middelen, en de overheid kiest hoe ze belastinggeld verdeelt. Door schaarste is elke keuze tegelijk een afwijzing van iets anders."
+  },
+  {
+   "v": "Het kabinet heeft een beperkt budget voor zorg en onderwijs. Welke keuze volgt?",
+   "o": [
+    "hoeveel belastinggeld naar elk onderwerp gaat",
+    "welke producten bedrijven maken (verkeerde bewerking)",
+    "wat consumenten kopen (eenheid vergeten)",
+    "hoe hoog de winst is (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "Schaarste betekent niet dat iets zeldzaam of duur is, maar dat er te weinig middelen zijn om alle behoeften te vervullen. Daarom moet iedereen kiezen.",
+   "uo": [
+    "Klopt: kiezen tussen onderwijs en zorg, dus het antwoord is hoeveel belastinggeld naar elk onderwerp gaat.",
+    "Koos je welke producten bedrijven maken (verkeerde bewerking)? Dan denk je aan bedrijven. De overheid verdeelt middelen. Zo hoort het: kiezen tussen onderwijs en zorg.",
+    "Koos je wat consumenten kopen (eenheid vergeten)? Dan denk je aan consumenten. De overheid verdeelt middelen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je hoe hoog de winst is (andere stap)? Dan denk je aan bedrijven. De overheid verdeelt middelen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Het kabinet heeft een beperkt budget voor zorg en onderwijs. Welke keuze volgt?",
+   "ctx": "Consumenten kiezen hoe ze hun geld en tijd besteden, bedrijven kiezen wat ze produceren en met welke middelen, en de overheid kiest hoe ze belastinggeld verdeelt. Door schaarste is elke keuze tegelijk een afwijzing van iets anders."
+  },
+  {
+   "v": "Waarom is elke keuze ook het afwijzen van iets anders?",
+   "o": [
+    "omdat de prijs dat bepaalt (verkeerde bewerking)",
+    "omdat je niets kunt weigeren (eenheid vergeten)",
+    "omdat je niet alles tegelijk kunt hebben",
+    "omdat de overheid dat verbiedt (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Schaarste betekent niet dat iets zeldzaam of duur is, maar dat er te weinig middelen zijn om alle behoeften te vervullen. Daarom moet iedereen kiezen.",
+   "uo": [
+    "Koos je omdat de prijs dat bepaalt (verkeerde bewerking)? Dan denk je aan prijzen. Het komt door beperkte middelen. Zo hoort het: middelen zijn beperkt.",
+    "Koos je omdat je niets kunt weigeren (eenheid vergeten)? Dan denk je dat afwijzen onmogelijk is. Je kiest en laat iets liggen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: middelen zijn beperkt, dus het antwoord is omdat je niet alles tegelijk kunt hebben.",
+    "Koos je omdat de overheid dat verbiedt (andere stap)? Dan denk je aan regels. Het komt door schaarste. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is elke keuze ook het afwijzen van iets anders?",
+   "ctx": "Consumenten kiezen hoe ze hun geld en tijd besteden, bedrijven kiezen wat ze produceren en met welke middelen, en de overheid kiest hoe ze belastinggeld verdeelt. Door schaarste is elke keuze tegelijk een afwijzing van iets anders."
+  },
+  {
+   "v": "Sanne wil meer doen dan er uren in de week zitten. Wat is haar tijd?",
+   "o": [
+    "nee, want een week heeft veel uren (verkeerde bewerking)",
+    "schaars, want haar wensen zijn groter dan haar uren",
+    "nee, want tijd kost geen geld (eenheid vergeten)",
+    "alleen als ze meer verdient (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 2,
+   "u": "Schaarste betekent niet dat iets zeldzaam of duur is, maar dat er te weinig middelen zijn om alle behoeften te vervullen. Daarom moet iedereen kiezen.",
+   "uo": [
+    "Koos je nee, want een week heeft veel uren (verkeerde bewerking)? Dan denk je dat veel uren genoeg is. Haar wensen zijn groter. Zo hoort het: te veel wensen voor de tijd.",
+    "Klopt: te veel wensen voor de tijd, dus het antwoord is schaars, want haar wensen zijn groter dan haar uren.",
+    "Koos je nee, want tijd kost geen geld (eenheid vergeten)? Dan denk je dat gratis niet schaars is. Haar tijd is beperkt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je alleen als ze meer verdient (andere stap)? Dan denk je aan geld. Haar tijd is schaars. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Sanne wil meer doen dan er uren in de week zitten. Wat is haar tijd?",
+   "ctx": "Sanne is student. Ze heeft per week 168 uur, 120 euro uitgavenbudget en veel wensen: uitgaan, sporten, studeren, een bijbaan, een nieuwe jas en een weekendje weg. Ze kan niet alles doen."
+  },
+  {
+   "v": "Waarmee moet Sanne haar wensen vervullen?",
+   "o": [
+    "uitgaan en sporten (verkeerde bewerking)",
+    "haar wensen zoals een jas en een weekendje weg (eenheid vergeten)",
+    "studeren en een bijbaan (andere stap)",
+    "met beperkte tijd en een beperkt uitgavenbudget"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Schaarste betekent niet dat iets zeldzaam of duur is, maar dat er te weinig middelen zijn om alle behoeften te vervullen. Daarom moet iedereen kiezen.",
+   "uo": [
+    "Koos je uitgaan en sporten (verkeerde bewerking)? Dan noem je behoeften. Middelen zijn tijd en budget. Zo hoort het: 168 uur en 120 euro.",
+    "Koos je haar wensen zoals een jas en een weekendje weg (eenheid vergeten)? Dan noem je wensen. Middelen zijn tijd en budget. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je studeren en een bijbaan (andere stap)? Dan noem je activiteiten. Middelen zijn tijd en budget. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 168 uur en 120 euro, dus het antwoord is met beperkte tijd en een beperkt uitgavenbudget."
+   ],
+   "uh": "Waarmee moet Sanne haar wensen vervullen?",
+   "ctx": "Sanne is student. Ze heeft per week 168 uur, 120 euro uitgavenbudget en veel wensen: uitgaan, sporten, studeren, een bijbaan, een nieuwe jas en een weekendje weg. Ze kan niet alles doen."
+  },
+  {
+   "v": "Wat zijn in het verhaal van Sanne haar behoeften?",
+   "o": [
+    "haar wensen zoals een jas en een weekendje weg",
+    "168 uur en 120 euro (verkeerde bewerking)",
+    "haar tijd en haar inkomen (eenheid vergeten)",
+    "de prijs van de jas en het weekend (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 0,
+   "u": "Schaarste betekent niet dat iets zeldzaam of duur is, maar dat er te weinig middelen zijn om alle behoeften te vervullen. Daarom moet iedereen kiezen.",
+   "uo": [
+    "Klopt: wensen, dus het antwoord is haar wensen zoals een jas en een weekendje weg.",
+    "Koos je 168 uur en 120 euro (verkeerde bewerking)? Dan noem je middelen. Behoeften zijn wensen. Zo hoort het: wensen.",
+    "Koos je haar tijd en haar inkomen (eenheid vergeten)? Dan noem je middelen. Behoeften zijn wensen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de prijs van de jas en het weekend (andere stap)? Dan noem je prijzen. Behoeften zijn wensen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat zijn in het verhaal van Sanne haar behoeften?",
+   "ctx": "Sanne is student. Ze heeft per week 168 uur, 120 euro uitgavenbudget en veel wensen: uitgaan, sporten, studeren, een bijbaan, een nieuwe jas en een weekendje weg. Ze kan niet alles doen."
+  },
+  {
+   "v": "Welke conclusie past bij Sanne?",
+   "o": [
+    "ze kan alles doen als ze zuinig is (verkeerde bewerking)",
+    "ze hoeft niet te kiezen (eenheid vergeten)",
+    "ze moet kiezen welke wensen ze vervult",
+    "ze moet haar behoeften afschaffen (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Schaarste betekent niet dat iets zeldzaam of duur is, maar dat er te weinig middelen zijn om alle behoeften te vervullen. Daarom moet iedereen kiezen.",
+   "uo": [
+    "Koos je ze kan alles doen als ze zuinig is (verkeerde bewerking)? Dan denk je dat zuinigheid schaarste oplost. Ze kan niet alles. Zo hoort het: schaarste dwingt tot kiezen.",
+    "Koos je ze hoeft niet te kiezen (eenheid vergeten)? Dan denk je dat er geen schaarste is. Ze moet kiezen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: schaarste dwingt tot kiezen, dus het antwoord is ze moet kiezen welke wensen ze vervult.",
+    "Koos je ze moet haar behoeften afschaffen (andere stap)? Dan denk je aan een extreme oplossing. Ze moet kiezen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke conclusie past bij Sanne?",
+   "ctx": "Sanne is student. Ze heeft per week 168 uur, 120 euro uitgavenbudget en veel wensen: uitgaan, sporten, studeren, een bijbaan, een nieuwe jas en een weekendje weg. Ze kan niet alles doen."
+  },
+  {
+   "v": "Een bakker heeft 50 broden en 80 klanten die er een willen. Wat is dit?",
+   "o": [
+    "geen schaarste, want brood is goedkoop (verkeerde bewerking)",
+    "schaarste: de behoefte is groter dan het aanbod",
+    "een vrij goed (eenheid vergeten)",
+    "overschot (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 2,
+   "u": "Schaarste betekent niet dat iets zeldzaam of duur is, maar dat er te weinig middelen zijn om alle behoeften te vervullen. Daarom moet iedereen kiezen.",
+   "uo": [
+    "Koos je geen schaarste, want brood is goedkoop (verkeerde bewerking)? Dan denk je dat goedkoop niet schaars is. Er is te weinig. Zo hoort het: 80 > 50.",
+    "Klopt: 80 > 50, dus het antwoord is schaarste: de behoefte is groter dan het aanbod.",
+    "Koos je een vrij goed (eenheid vergeten)? Dan denk je aan een goed zonder prijs. Er is te weinig brood. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je overschot (andere stap)? Dan denk je aan meer aanbod. Er zijn meer klanten dan broden. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een bakker heeft 50 broden en 80 klanten die er een willen. Wat is dit?",
+   "ctx": "Schaarste ontstaat doordat de behoeften groter zijn dan de beschikbare middelen. Daardoor kun je niet alles tegelijk krijgen en moet je kiezen. Schaarste hangt dus af van de verhouding tussen behoeften en middelen, niet van de prijs. Ook een goedkoop product is schaars als er te weinig van is voor iedereen die het wil."
+  },
+  {
+   "v": "In een vervuilde stad moet schone lucht via een filter worden gemaakt. Wat is dit goed?",
+   "o": [
+    "een vrij goed (verkeerde bewerking)",
+    "een overschot (eenheid vergeten)",
+    "geen goed (andere stap)",
+    "een economisch goed"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "Schaarste betekent niet dat iets zeldzaam of duur is, maar dat er te weinig middelen zijn om alle behoeften te vervullen. Daarom moet iedereen kiezen.",
+   "uo": [
+    "Koos je een vrij goed (verkeerde bewerking)? Dan denk je aan gewone lucht. Hier is het schaars en kost het geld. Zo hoort het: het is schaars en kost iets.",
+    "Koos je een overschot (eenheid vergeten)? Dan denk je aan teveel. Het is schaars. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je geen goed (andere stap)? Dan denk je dat lucht geen goed is. Het is een economisch goed. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: het is schaars en kost iets, dus het antwoord is een economisch goed."
+   ],
+   "uh": "In een vervuilde stad moet schone lucht via een filter worden gemaakt. Wat is dit goed?",
+   "ctx": "Een vrij goed is niet schaars en kost niets, zoals lucht op een gewone dag. Een economisch goed is schaars en heeft een prijs, zoals brood of een fiets. Een goed kan van vrij naar economisch veranderen: schone lucht in een vervuilde stad is dat soms wel."
+  },
+  {
+   "v": "Een gemeente heeft 1 miljoen euro voor een zwembad of een bibliotheek. Wat is het gevolg van schaarste?",
+   "o": [
+    "de gemeente moet kiezen en laat het andere (voorlopig) liggen",
+    "de gemeente kan beide bouwen",
+    "de gemeente hoeft niet te kiezen",
+    "de gemeente verhoogt de behoeften"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Schaarste betekent niet dat iets zeldzaam of duur is, maar dat er te weinig middelen zijn om alle behoeften te vervullen. Daarom moet iedereen kiezen.",
+   "uo": [
+    "Klopt: een keuze betekent afwijzen, dus het antwoord is de gemeente moet kiezen en laat het andere (voorlopig) liggen.",
+    "Koos je de gemeente kan beide bouwen? Dan denk je dat het budget genoeg is. Het budget is beperkt. Zo hoort het: een keuze betekent afwijzen.",
+    "Koos je de gemeente hoeft niet te kiezen? Dan denk je dat er geen schaarste is. Ze moet kiezen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de gemeente verhoogt de behoeften? Dan denk je aan een verkeerde oplossing. Ze moet kiezen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een gemeente heeft 1 miljoen euro voor een zwembad of een bibliotheek. Wat is het gevolg van schaarste?",
+   "ctx": "Consumenten kiezen hoe ze hun geld en tijd besteden, bedrijven kiezen wat ze produceren en met welke middelen, en de overheid kiest hoe ze belastinggeld verdeelt. Door schaarste is elke keuze tegelijk een afwijzing van iets anders."
+  },
+  {
+   "v": "Een jongere spaart voor een scooter en wil daarna een auto. Wat illustreert dit?",
+   "o": [
+    "middelen zijn onbeperkt",
+    "goederen zijn vrij",
+    "behoeften zijn onbeperkt: na de ene komt de andere",
+    "schaarste is verdwenen"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 0,
+   "u": "Schaarste betekent niet dat iets zeldzaam of duur is, maar dat er te weinig middelen zijn om alle behoeften te vervullen. Daarom moet iedereen kiezen.",
+   "uo": [
+    "Koos je middelen zijn onbeperkt? Dan denk je dat middelen groeien. Het gaat om nieuwe wensen. Zo hoort het: nieuwe wensen.",
+    "Koos je goederen zijn vrij? Dan denk je dat scooters gratis zijn. Het gaat om nieuwe wensen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: nieuwe wensen, dus het antwoord is behoeften zijn onbeperkt: na de ene komt de andere.",
+    "Koos je schaarste is verdwenen? Dan denk je dat schaarste weg is. Nieuwe wensen houden haar in stand. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een jongere spaart voor een scooter en wil daarna een auto. Wat illustreert dit?",
+   "ctx": "Behoeften zijn wensen om iets te hebben of te doen, zoals eten, kleding, een telefoon of een vakantie. Primaire behoeften zijn nodig om te leven. Secundaire behoeften zijn wensen die daarbovenop komen. Behoeften zijn in beginsel onbeperkt: als de ene wens is vervuld, komt er vaak een nieuwe voor in de plaats."
+  },
+  {
+   "v": "Een boer heeft 10 hectare grond. Waarom is dat een beperkt middel?",
+   "o": [
+    "omdat grond altijd duur is",
+    "er is niet meer grond beschikbaar",
+    "omdat de boer niet wil werken",
+    "omdat grond een vrij goed is"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "Schaarste betekent niet dat iets zeldzaam of duur is, maar dat er te weinig middelen zijn om alle behoeften te vervullen. Daarom moet iedereen kiezen.",
+   "uo": [
+    "Koos je omdat grond altijd duur is? Dan denk je aan prijs. Het gaat om de beperkte hoeveelheid. Zo hoort het: beperkte hoeveelheid.",
+    "Klopt: beperkte hoeveelheid, dus het antwoord is er is niet meer grond beschikbaar.",
+    "Koos je omdat de boer niet wil werken? Dan denk je aan wil. Het gaat om de hoeveelheid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat grond een vrij goed is? Dan denk je aan gratis. Grond is schaars. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een boer heeft 10 hectare grond. Waarom is dat een beperkt middel?",
+   "ctx": "Middelen zijn de dingen waarmee behoeften vervuld kunnen worden: geld, tijd, grondstoffen, arbeid en machines. Middelen zijn beperkt. Een dag heeft 24 uur, een budget is niet oneindig en de aarde heeft een beperkte voorraad grondstoffen."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Sanne heeft 168 uur per week en 120 euro uitgavenbudget. Ze wil uitgaan, sporten, studeren, een bijbaan, een nieuwe jas kopen en een weekend weg. Haar vriendin zegt dat ze dan maar zuiniger moet zijn en dat schaarste daarmee verdwijnt.",
+   "v": "Leg uit waarom Sanne niet alles kan en welke twee begrippen hierbij horen.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Behoeften zijn groter dan haar middelen (1p). Begrippen: behoeften en middelen (1p). Ze moet kiezen vanwege schaarste (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een bakker heeft 50 broden en 80 klanten willen er één. De bakker vraagt zich af of brood schaars is, ook al kost een brood maar 2 euro en is het in elke winkel te koop.",
+   "v": "Leg uit of brood hier schaars is.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Schaarste gaat over behoeften tegenover middelen (1p). Er zijn 50 broden voor 80 klanten (1p). Brood is schaars ondanks de lage prijs (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een gemeente heeft 1 miljoen euro. Ze overweegt een zwembad of een bibliotheek. Beide kosten 1 miljoen euro. Een raadslid vindt dat ze beide moet bouwen.",
+   "v": "Leg uit waarom de gemeente moet kiezen.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "De middelen zijn beperkt (1p). Beide wensen samen zijn groter dan het budget (1p). Door schaarste moet de gemeente kiezen (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Lucht in een gewone straat is gratis, maar in een stad met vieze lucht installeren bedrijven dure filters om schone lucht te maken. Een leerling vraagt of lucht een vrij goed of een economisch goed is.",
+   "v": "Leg uit hoe lucht van een vrij goed een economisch goed kan worden.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Een vrij goed is niet schaars (1p). Als schone lucht schaars wordt en iets kost, is het een economisch goed (1p). Schaarste en prijs bepalen het verschil (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een jongere heeft eindelijk een scooter, maar wil nu een auto. Een vriend zegt dat zijn behoeften dan toch zijn vervuld.",
+   "v": "Leg uit waarom behoeften onbeperkt zijn.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Na een vervulde wens komt een nieuwe (1p). Behoeften groeien met de middelen (1p). Daardoor blijft schaarste bestaan (1p)."
+  }
+ ]
+}

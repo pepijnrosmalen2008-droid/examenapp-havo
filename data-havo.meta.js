@@ -5928,7 +5928,30 @@ var VAKKEN = [
     "nSv": 159,
     "nOe": 7,
     "nBeg": 35,
-    "hasSam": true
+    "hasSam": true,
+    "leerdoelen": [
+     {
+      "id": "B1",
+      "lo": "ec.B.1",
+      "gs": 2,
+      "naam": "Schaarste: onbeperkte behoeften, beperkte middelen en de noodzaak om te kiezen",
+      "beschrijving": "Je legt uit waarom schaarste ontstaat uit onbeperkte behoeften en beperkte middelen, onderscheidt behoeften, middelen en goederen en past het begrip toe op keuzes van consumenten, bedrijven en overheid.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Behoeften",
+       "Middelen",
+       "Schaarste",
+       "Vrije en economische goederen",
+       "Keuzes maken"
+      ],
+      "nSv": 25,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
+     }
+    ]
    },
    {
     "id": "C",
