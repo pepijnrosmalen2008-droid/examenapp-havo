@@ -117,6 +117,17 @@
    "verwacht": 95,
    "laag": 65,
    "hoog": 140,
+   "uitkomst": 137,
+   "raak": true,
+   "afwijking": 42
+  },
+  {
+   "gedaan": "2026-12-17",
+   "voor": "2026-12-24",
+   "metriek": "betrokken dagbezoeken per week",
+   "verwacht": 120,
+   "laag": 80,
+   "hoog": 170,
    "uitkomst": null,
    "raak": null
   }
@@ -196,13 +207,23 @@
   },
   {
    "gestart": "2026-12-10",
-   "status": "loopt",
-   "resultaat": "",
+   "status": "gestopt",
+   "resultaat": "Niet uitgevoerd: via_deellink 0 in 10 tot 16 december (derde week zonder deellink-binnenkomsten).",
    "titel": "Meet of een toets-oproep leerlingen binnenhaalt",
    "hypothese": "De leerling die een toets plande en daarna 23 quizzen deed, gebruikte de planner als reden om te oefenen; een oproep om een toets te plannen haalt meer van dat gebruik binnen dan een algemene link.",
    "actie": "Zet in een bericht of de Instagram-bio de vraag 'Heb je een toets? Plan hem in Slagio (30 seconden)' met de link https://slagio.nl/havo?ref=toets. Meld mij de datum.",
    "meting": "Events via_deellink met ref=toets, en daarna doel_gemaakt op dat apparaat; mijn eigen telling per dag.",
    "doel": "Minstens 3 apparaten via ref=toets binnen 7 dagen, waarvan minstens 1 die een doel maakt."
+  },
+  {
+   "gestart": "2026-12-17",
+   "status": "loopt",
+   "resultaat": "",
+   "titel": "Volg de zes leerlingen die een toets planden",
+   "hypothese": "Wie een toets of examen plant, komt binnen een week terug om te oefenen; dat is het gedrag waar de planner voor bedoeld is.",
+   "actie": "Geen actie nodig van jou. Ik tel volgende week voor deze 6 apparaten (f3c9e2eb, 8ba76fb8, 67dd7475, 533ca516, beec593a, 503cab3f) of ze na 17 december nog een bewuste actie doen.",
+   "meting": "Aantal van de 6 apparaten met minstens één bewuste actie tussen 17 en 23 december; dagen tussen het plannen en de volgende actie.",
+   "doel": "Minstens 3 van de 6 komen terug met een actie."
   }
  ],
  "backlog": [
