@@ -5950,6 +5950,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "B2",
+      "lo": "ec.B.2",
+      "gs": 2,
+      "naam": "Opportuniteitskosten: wat een keuze je kost",
+      "beschrijving": "Je legt uit wat opportuniteitskosten zijn, bepaalt bij een keuze het beste opgegeven alternatief, berekent opportuniteitskosten in geld, tijd en producten en gebruikt ze om een keuze te beoordelen.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Wat opportuniteitskosten zijn",
+       "Het beste alternatief bepalen",
+       "Opportuniteitskosten in geld en tijd",
+       "Opportuniteitskosten bij productie",
+       "Een keuze beoordelen"
+      ],
+      "nSv": 25,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },

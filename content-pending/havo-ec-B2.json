@@ -1,0 +1,640 @@
+{
+ "id": "B2",
+ "lo": "ec.B.2",
+ "gs": 2,
+ "naam": "Opportuniteitskosten: wat een keuze je kost",
+ "beschrijving": "Je legt uit wat opportuniteitskosten zijn, bepaalt bij een keuze het beste opgegeven alternatief, berekent opportuniteitskosten in geld, tijd en producten en gebruikt ze om een keuze te beoordelen.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Wat opportuniteitskosten zijn",
+  "Het beste alternatief bepalen",
+  "Opportuniteitskosten in geld en tijd",
+  "Opportuniteitskosten bij productie",
+  "Een keuze beoordelen"
+ ],
+ "sam": "Opportuniteitskosten zijn de waarde van het beste alternatief dat je opgeeft. Alleen het beste alternatief telt, niet de som van alle alternatieven. Ze kunnen in geld, tijd of producten worden uitgedrukt. Een keuze is economisch verstandig als de opbrengst hoger is dan de opportuniteitskosten.",
+ "begrippen": [
+  {
+   "t": "Opportuniteitskosten",
+   "d": "De waarde van het beste alternatief dat je opgeeft."
+  },
+  {
+   "t": "Alternatief",
+   "d": "Een andere mogelijkheid waaruit je kunt kiezen."
+  },
+  {
+   "t": "Keuze",
+   "d": "Kiezen wat je wel en niet doet."
+  },
+  {
+   "t": "Gemist salaris",
+   "d": "Het loon dat je misloopt door te studeren."
+  },
+  {
+   "t": "Economische kosten",
+   "d": "Betaalde kosten plus opportuniteitskosten."
+  },
+  {
+   "t": "Collegegeld",
+   "d": "Het bedrag dat je betaalt voor onderwijs."
+  },
+  {
+   "t": "Opbrengst",
+   "d": "Wat een keuze oplevert."
+  },
+  {
+   "t": "Schaarste",
+   "d": "Behoeften zijn groter dan middelen."
+  },
+  {
+   "t": "Productie",
+   "d": "Het maken van goederen."
+  },
+  {
+   "t": "Graan",
+   "d": "Landbouwproduct, hier als voorbeeld."
+  },
+  {
+   "t": "Aardappelen",
+   "d": "Landbouwproduct, hier als voorbeeld."
+  },
+  {
+   "t": "Beste alternatief",
+   "d": "Het waardevolste alternatief dat je niet kiest."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Wat zijn opportuniteitskosten?",
+   "o": [
+    "het bedrag dat je werkelijk betaalt (verkeerde bewerking)",
+    "de waarde van het beste alternatief dat je opgeeft",
+    "de waarde van alle alternatieven samen (eenheid vergeten)",
+    "de kosten van het goedkoopste alternatief (andere stap)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Opportuniteitskosten zijn de waarde van het beste alternatief dat je opgeeft, niet van alle alternatieven samen. Ze bestaan ook als je niets betaalt.",
+   "uo": [
+    "Koos je het bedrag dat je werkelijk betaalt (verkeerde bewerking)? Dan denk je aan de prijs. Opportuniteitskosten zijn het opgegeven alternatief.",
+    "Klopt: wat je laat liggen, dus het antwoord is de waarde van het beste alternatief dat je opgeeft.",
+    "Koos je de waarde van alle alternatieven samen (eenheid vergeten)? Dan tel je alles op. Alleen het beste alternatief telt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de kosten van het goedkoopste alternatief (andere stap)? Dan kies je het verkeerde alternatief. Het beste alternatief telt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat zijn opportuniteitskosten?"
+  },
+  {
+   "v": "Wanneer maak je opportuniteitskosten?",
+   "o": [
+    "alleen als je geld uitgeeft (verkeerde bewerking)",
+    "alleen als je iets duurs koopt (eenheid vergeten)",
+    "alleen bedrijven maken ze (andere stap)",
+    "bij elke keuze waarbij je iets anders laat liggen"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Opportuniteitskosten zijn de waarde van het beste alternatief dat je opgeeft, niet van alle alternatieven samen. Ze bestaan ook als je niets betaalt.",
+   "uo": [
+    "Koos je alleen als je geld uitgeeft (verkeerde bewerking)? Dan denk je dat het om geld gaat. Ook tijd is schaars. Zo hoort het: door schaarste.",
+    "Koos je alleen als je iets duurs koopt (eenheid vergeten)? Dan denk je aan prijs. Elke keuze heeft opportuniteitskosten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je alleen bedrijven maken ze (andere stap)? Dan denk je aan bedrijven. Ook consumenten kiezen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: door schaarste, dus het antwoord is bij elke keuze waarbij je iets anders laat liggen."
+   ],
+   "uh": "Wanneer maak je opportuniteitskosten?"
+  },
+  {
+   "v": "Welk alternatief telt mee bij de opportuniteitskosten?",
+   "o": [
+    "het beste alternatief dat je niet kiest",
+    "het goedkoopste alternatief (verkeerde bewerking)",
+    "alle alternatieven (eenheid vergeten)",
+    "het alternatief dat je kiest (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Opportuniteitskosten zijn de waarde van het beste alternatief dat je opgeeft, niet van alle alternatieven samen. Ze bestaan ook als je niets betaalt.",
+   "uo": [
+    "Klopt: het waardevolste dat je mist, dus het antwoord is het beste alternatief dat je niet kiest.",
+    "Koos je het goedkoopste alternatief (verkeerde bewerking)? Dan kies je het verkeerde. Het beste alternatief telt. Zo hoort het: het waardevolste dat je mist.",
+    "Koos je alle alternatieven (eenheid vergeten)? Dan tel je alles. Alleen het beste telt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het alternatief dat je kiest (andere stap)? Dan kies je het gekozen alternatief. Het gaat om wat je mist. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk alternatief telt mee bij de opportuniteitskosten?"
+  },
+  {
+   "v": "Hoe heten de kosten van een gemist salaris bij het volgen van een studie?",
+   "o": [
+    "collegegeld (verkeerde bewerking)",
+    "winst (eenheid vergeten)",
+    "opportuniteitskosten",
+    "afschrijving (andere stap)"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 2,
+   "u": "Opportuniteitskosten zijn de waarde van het beste alternatief dat je opgeeft, niet van alle alternatieven samen. Ze bestaan ook als je niets betaalt.",
+   "uo": [
+    "Koos je collegegeld (verkeerde bewerking)? Dan is dit een betaling. Het gemiste salaris is opportuniteitskosten. Zo hoort het: gemiste kans.",
+    "Koos je winst (eenheid vergeten)? Dan denk je aan een opbrengst. Het gemiste salaris is opportuniteitskosten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: gemiste kans, dus het antwoord is opportuniteitskosten.",
+    "Koos je afschrijving (andere stap)? Dan denk je aan machines. Het gemiste salaris is opportuniteitskosten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe heten de kosten van een gemist salaris bij het volgen van een studie?"
+  },
+  {
+   "v": "Een boer kiest voor graan in plaats van aardappelen. Wat zijn de opportuniteitskosten?",
+   "o": [
+    "de graanoogst (verkeerde bewerking)",
+    "de aardappelen die hij laat liggen",
+    "de prijs van de grond (eenheid vergeten)",
+    "het zaad dat hij koopt (andere stap)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 3,
+   "u": "Opportuniteitskosten zijn de waarde van het beste alternatief dat je opgeeft, niet van alle alternatieven samen. Ze bestaan ook als je niets betaalt.",
+   "uo": [
+    "Koos je de graanoogst (verkeerde bewerking)? Dan neem je het gekozen product. De opportuniteitskosten zijn wat hij opgeeft. Zo hoort het: wat hij opgeeft.",
+    "Klopt: wat hij opgeeft, dus het antwoord is de aardappelen die hij laat liggen.",
+    "Koos je de prijs van de grond (eenheid vergeten)? Dan denk je aan aanschaf. De opportuniteitskosten zijn wat hij opgeeft. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het zaad dat hij koopt (andere stap)? Dan denk je aan een uitgave. De opportuniteitskosten zijn wat hij opgeeft. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een boer kiest voor graan in plaats van aardappelen. Wat zijn de opportuniteitskosten?"
+  },
+  {
+   "v": "Wanneer is een keuze economisch verstandig?",
+   "o": [
+    "als de keuze het goedkoopst is (verkeerde bewerking)",
+    "als je niets betaalt (eenheid vergeten)",
+    "als alle anderen dezelfde keuze maken (andere stap)",
+    "als de opbrengst hoger is dan de opportuniteitskosten"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 4,
+   "u": "Opportuniteitskosten zijn de waarde van het beste alternatief dat je opgeeft, niet van alle alternatieven samen. Ze bestaan ook als je niets betaalt.",
+   "uo": [
+    "Koos je als de keuze het goedkoopst is (verkeerde bewerking)? Dan denk je aan prijs. Vergelijk opbrengst met opportuniteitskosten. Zo hoort het: meer dan je opgeeft.",
+    "Koos je als je niets betaalt (eenheid vergeten)? Dan denk je aan gratis. Vergelijk opbrengst met opportuniteitskosten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je als alle anderen dezelfde keuze maken (andere stap)? Dan denk je aan volgen. Vergelijk opbrengst met opportuniteitskosten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: meer dan je opgeeft, dus het antwoord is als de opbrengst hoger is dan de opportuniteitskosten."
+   ],
+   "uh": "Wanneer is een keuze economisch verstandig?"
+  },
+  {
+   "v": "Is een gratis kaartje voor een concert echt gratis?",
+   "o": [
+    "nee, het kost tijd die je anders kon gebruiken",
+    "ja, want je betaalt niets (verkeerde bewerking)",
+    "ja, want tijd is een vrij goed (eenheid vergeten)",
+    "nee, want je moet belasting betalen (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 0,
+   "u": "Opportuniteitskosten zijn de waarde van het beste alternatief dat je opgeeft, niet van alle alternatieven samen. Ze bestaan ook als je niets betaalt.",
+   "uo": [
+    "Klopt: opportuniteitskosten, dus het antwoord is nee, het kost tijd die je anders kon gebruiken.",
+    "Koos je ja, want je betaalt niets (verkeerde bewerking)? Dan denk je dat geld de enige kost is. Ook tijd kost iets. Zo hoort het: opportuniteitskosten.",
+    "Koos je ja, want tijd is een vrij goed (eenheid vergeten)? Dan denk je dat tijd gratis is. Tijd is schaars. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je nee, want je moet belasting betalen (andere stap)? Dan denk je aan belasting. Het gaat om de gemiste kans. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Is een gratis kaartje voor een concert echt gratis?"
+  },
+  {
+   "v": "Bijbaan 48 euro, oppassen 40 euro, klussen 20 euro. Je kiest oppassen. Wat zijn de opportuniteitskosten?",
+   "o": [
+    "68 euro (verkeerde bewerking)",
+    "20 euro (eenheid vergeten)",
+    "48 euro",
+    "40 euro (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 1,
+   "u": "Opportuniteitskosten zijn de waarde van het beste alternatief dat je opgeeft, niet van alle alternatieven samen. Ze bestaan ook als je niets betaalt.",
+   "uo": [
+    "Koos je 68 euro (verkeerde bewerking)? Dan tel je beide opgegeven opties op. Alleen de beste telt. Zo hoort het: de beste niet gekozen optie.",
+    "Koos je 20 euro (eenheid vergeten)? Dan neem je de slechtste optie. De beste opgegeven optie telt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: de beste niet gekozen optie, dus het antwoord is 48 euro.",
+    "Koos je 40 euro (andere stap)? Dan neem je de gekozen optie. Neem wat je opgeeft. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bijbaan 48 euro, oppassen 40 euro, klussen 20 euro. Je kiest oppassen. Wat zijn de opportuniteitskosten?",
+   "ctx": "Bij meerdere alternatieven tellen de opportuniteitskosten alleen het beste alternatief dat je niet kiest. Heb je de keuze uit een bijbaan van 48 euro, oppassen van 40 euro of klussen thuis van 20 euro en kies je oppassen, dan zijn de opportuniteitskosten 48 euro (de bijbaan), niet 48 + 20."
+  },
+  {
+   "v": "Je kiest nu de bijbaan in plaats van oppassen of klussen. Welke waarde geef je op?",
+   "o": [
+    "48 euro (verkeerde bewerking)",
+    "40 euro",
+    "60 euro (eenheid vergeten)",
+    "0 euro (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Opportuniteitskosten zijn de waarde van het beste alternatief dat je opgeeft, niet van alle alternatieven samen. Ze bestaan ook als je niets betaalt.",
+   "uo": [
+    "Koos je 48 euro (verkeerde bewerking)? Dan neem je de gekozen optie. Neem de beste opgegeven optie. Zo hoort het: de beste opgegeven optie is oppassen.",
+    "Klopt: de beste opgegeven optie is oppassen, dus het antwoord is 40 euro.",
+    "Koos je 60 euro (eenheid vergeten)? Dan tel je beide op. Alleen de beste opgegeven optie telt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 0 euro (andere stap)? Dan denk je dat er niets wordt opgegeven. Je geeft oppassen op. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Je kiest nu de bijbaan in plaats van oppassen of klussen. Welke waarde geef je op?",
+   "ctx": "Bij meerdere alternatieven tellen de opportuniteitskosten alleen het beste alternatief dat je niet kiest. Heb je de keuze uit een bijbaan van 48 euro, oppassen van 40 euro of klussen thuis van 20 euro en kies je oppassen, dan zijn de opportuniteitskosten 48 euro (de bijbaan), niet 48 + 20."
+  },
+  {
+   "v": "Bereken de economische kosten van een studiejaar (2 500 collegegeld, 20 000 gemist salaris).",
+   "o": [
+    "2 500 euro (verkeerde bewerking)",
+    "17 500 euro (eenheid vergeten)",
+    "20 000 euro (andere stap)",
+    "22 500 euro"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 2,
+   "u": "Opportuniteitskosten zijn de waarde van het beste alternatief dat je opgeeft, niet van alle alternatieven samen. Ze bestaan ook als je niets betaalt.",
+   "uo": [
+    "Koos je 2 500 euro (verkeerde bewerking)? Dan neem je alleen het collegegeld. Tel het gemiste salaris erbij. Zo hoort het: 2 500 + 20 000.",
+    "Koos je 17 500 euro (eenheid vergeten)? Dan trek je af. Tel op. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 20 000 euro (andere stap)? Dan neem je alleen het salaris. Tel het collegegeld erbij. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 2 500 + 20 000, dus het antwoord is 22 500 euro."
+   ],
+   "uh": "Bereken de economische kosten van een studiejaar (2 500 collegegeld, 20 000 gemist salaris).",
+   "ctx": "Opportuniteitskosten kunnen in geld, tijd of producten worden uitgedrukt. Wie een jaar studeert in plaats van werkt, betaalt 2 500 euro collegegeld en mist 20 000 euro salaris. De economische kosten zijn dan 2 500 + 20 000 = 22 500 euro. Het gemiste salaris zijn de opportuniteitskosten."
+  },
+  {
+   "v": "Wat zijn de opportuniteitskosten van het studiejaar?",
+   "o": [
+    "20 000 euro, het gemiste salaris",
+    "2 500 euro, het collegegeld (verkeerde bewerking)",
+    "22 500 euro (eenheid vergeten)",
+    "0 euro (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Opportuniteitskosten zijn de waarde van het beste alternatief dat je opgeeft, niet van alle alternatieven samen. Ze bestaan ook als je niets betaalt.",
+   "uo": [
+    "Klopt: wat je opgeeft, dus het antwoord is 20 000 euro, het gemiste salaris.",
+    "Koos je 2 500 euro, het collegegeld (verkeerde bewerking)? Dan neem je een betaling. De opportuniteitskosten zijn het gemiste salaris. Zo hoort het: wat je opgeeft.",
+    "Koos je 22 500 euro (eenheid vergeten)? Dan tel je alles op. Opportuniteitskosten zijn het gemiste salaris. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 0 euro (andere stap)? Dan denk je dat er niets wordt opgegeven. Het salaris wordt gemist. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat zijn de opportuniteitskosten van het studiejaar?",
+   "ctx": "Opportuniteitskosten kunnen in geld, tijd of producten worden uitgedrukt. Wie een jaar studeert in plaats van werkt, betaalt 2 500 euro collegegeld en mist 20 000 euro salaris. De economische kosten zijn dan 2 500 + 20 000 = 22 500 euro. Het gemiste salaris zijn de opportuniteitskosten."
+  },
+  {
+   "v": "Een boer kan 100 ton graan of 60 ton aardappelen telen. Wat kost 1 ton graan aan aardappelen?",
+   "o": [
+    "1,67 ton",
+    "40 ton",
+    "0,6 ton",
+    "160 ton"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 3,
+   "u": "Opportuniteitskosten zijn de waarde van het beste alternatief dat je opgeeft, niet van alle alternatieven samen. Ze bestaan ook als je niets betaalt.",
+   "uo": [
+    "Koos je 1,67 ton? Dan draai je de verhouding om. 60 : 100 = 0,6. Zo hoort het: 60 : 100.",
+    "Koos je 40 ton? Dan trek je af. Deel 60 door 100. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 60 : 100, dus het antwoord is 0,6 ton. Dit is de juiste stap in de som.",
+    "Koos je 160 ton? Dan tel je op. Deel 60 door 100. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een boer kan 100 ton graan of 60 ton aardappelen telen. Wat kost 1 ton graan aan aardappelen?",
+   "ctx": "Een boer kan op al zijn land 100 ton graan of 60 ton aardappelen telen. Kiest hij voor 1 ton graan, dan laat hij 0,6 ton aardappelen liggen. De opportuniteitskosten van 1 ton graan zijn dus 0,6 ton aardappelen. Omgekeerd kost 1 ton aardappelen 100 : 60 ≈ 1,67 ton graan."
+  },
+  {
+   "v": "Wat kost 1 ton aardappelen aan graan?",
+   "o": [
+    "0,6 ton (verkeerde bewerking)",
+    "ongeveer 1,67 ton",
+    "40 ton (eenheid vergeten)",
+    "160 ton (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Opportuniteitskosten zijn de waarde van het beste alternatief dat je opgeeft, niet van alle alternatieven samen. Ze bestaan ook als je niets betaalt.",
+   "uo": [
+    "Koos je 0,6 ton (verkeerde bewerking)? Dan draai je de verhouding om. 100 : 60 ≈ 1,67. Zo hoort het: 100 : 60.",
+    "Klopt: 100 : 60, dus het antwoord is ongeveer 1,67 ton.",
+    "Koos je 40 ton (eenheid vergeten)? Dan trek je af. Deel 100 door 60. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 160 ton (andere stap)? Dan tel je op. Deel 100 door 60. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat kost 1 ton aardappelen aan graan?",
+   "ctx": "Een boer kan op al zijn land 100 ton graan of 60 ton aardappelen telen. Kiest hij voor 1 ton graan, dan laat hij 0,6 ton aardappelen liggen. De opportuniteitskosten van 1 ton graan zijn dus 0,6 ton aardappelen. Omgekeerd kost 1 ton aardappelen 100 : 60 ≈ 1,67 ton graan."
+  },
+  {
+   "v": "Een optie levert 40 euro op, het beste alternatief is 48 euro. Wat geldt?",
+   "o": [
+    "de optie is verstandig omdat ze iets oplevert",
+    "de optie is verstandig omdat ze gratis is",
+    "er zijn geen opportuniteitskosten",
+    "de optie is niet verstandig"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 4,
+   "u": "Opportuniteitskosten zijn de waarde van het beste alternatief dat je opgeeft, niet van alle alternatieven samen. Ze bestaan ook als je niets betaalt.",
+   "uo": [
+    "Koos je de optie is verstandig omdat ze iets oplevert? Dan denk je dat opbrengst genoeg is. Vergelijk met 48. Zo hoort het: 40 < 48.",
+    "Koos je de optie is verstandig omdat ze gratis is? Dan denk je aan geld. Vergelijk opbrengst en alternatief. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je er zijn geen opportuniteitskosten? Dan denk je dat ze ontbreken. Ze zijn 48. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 40 < 48, dus het antwoord is de optie is niet verstandig."
+   ],
+   "uh": "Een optie levert 40 euro op, het beste alternatief is 48 euro. Wat geldt?",
+   "ctx": "Gebruik opportuniteitskosten om een keuze te beoordelen: kies de optie waarvan de opbrengst hoger is dan de opportuniteitskosten. Een optie die 40 euro oplevert maar een alternatief van 48 euro opgeeft, is geen goede keuze, ook al levert ze iets op."
+  },
+  {
+   "v": "Je verdient 60 euro en geeft een alternatief van 48 euro op. Wat is je netto voordeel?",
+   "o": [
+    "12 euro winst",
+    "60 euro winst",
+    "12 euro verlies",
+    "108 euro winst"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "Opportuniteitskosten zijn de waarde van het beste alternatief dat je opgeeft, niet van alle alternatieven samen. Ze bestaan ook als je niets betaalt.",
+   "uo": [
+    "Klopt: 60 − 48, dus het antwoord is 12 euro winst. Dit is de juiste stap in de som.",
+    "Koos je 60 euro winst? Dan vergeet je het opgegeven alternatief. Trek 48 af. Zo hoort het: 60 − 48.",
+    "Koos je 12 euro verlies? Dan denk je dat je verliest. 60 is meer dan 48. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 108 euro winst? Dan tel je beide op. Trek 48 af van 60. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Je verdient 60 euro en geeft een alternatief van 48 euro op. Wat is je netto voordeel?",
+   "ctx": "Gebruik opportuniteitskosten om een keuze te beoordelen: kies de optie waarvan de opbrengst hoger is dan de opportuniteitskosten. Een optie die 40 euro oplevert maar een alternatief van 48 euro opgeeft, is geen goede keuze, ook al levert ze iets op."
+  },
+  {
+   "v": "Welke alternatieven geeft Jesse op als hij het verhuizen kiest?",
+   "o": [
+    "het verhuizen zelf (verkeerde bewerking)",
+    "alleen het klussen (eenheid vergeten)",
+    "werken voor 12 euro per uur en klussen",
+    "niets (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 1,
+   "u": "Opportuniteitskosten zijn de waarde van het beste alternatief dat je opgeeft, niet van alle alternatieven samen. Ze bestaan ook als je niets betaalt.",
+   "uo": [
+    "Koos je het verhuizen zelf (verkeerde bewerking)? Dan neem je de optie die hij juist kiest. Een opgegeven alternatief is een andere optie die hij laat liggen.",
+    "Koos je alleen het klussen (eenheid vergeten)? Dan vergeet je de bijbaan. Hij geeft beide op. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: de twee andere opties, dus het antwoord is werken voor 12 euro per uur en klussen.",
+    "Koos je niets (andere stap)? Dan denk je dat er niets wordt opgegeven. Hij geeft de andere opties op. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke alternatieven geeft Jesse op als hij het verhuizen kiest?",
+   "ctx": "Jesse heeft een vrije zaterdag van 8 uur. Hij kan werken als bijbaan voor 12 euro per uur, een vriend helpen verhuizen voor 60 euro in totaal of thuis klussen waarmee hij 30 euro bespaart. Hij kiest voor het verhuizen."
+  },
+  {
+   "v": "Bereken de opbrengst van de bijbaan van Jesse (8 uur × 12 euro).",
+   "o": [
+    "20 euro",
+    "96 euro",
+    "60 euro",
+    "9,6 euro"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "Opportuniteitskosten zijn de waarde van het beste alternatief dat je opgeeft, niet van alle alternatieven samen. Ze bestaan ook als je niets betaalt.",
+   "uo": [
+    "Koos je 20 euro? Dan tel je uren en uurloon op (8 + 12). Een uurloon maal het aantal uren geeft de opbrengst: vermenigvuldig.",
+    "Klopt: 8 × 12, dus het antwoord is 96 euro. Dit is de juiste stap in de som.",
+    "Koos je 60 euro? Dan neem je het verhuizen. Reken de bijbaan. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 9,6 euro? Dan zet je de komma verkeerd. 8 × 12 = 96. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bereken de opbrengst van de bijbaan van Jesse (8 uur × 12 euro).",
+   "ctx": "Jesse heeft een vrije zaterdag van 8 uur. Hij kan werken als bijbaan voor 12 euro per uur, een vriend helpen verhuizen voor 60 euro in totaal of thuis klussen waarmee hij 30 euro bespaart. Hij kiest voor het verhuizen."
+  },
+  {
+   "v": "Wat zijn de opportuniteitskosten als Jesse het verhuizen kiest?",
+   "o": [
+    "60 euro (verkeerde bewerking)",
+    "30 euro (eenheid vergeten)",
+    "126 euro (andere stap)",
+    "96 euro, de bijbaan"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Opportuniteitskosten zijn de waarde van het beste alternatief dat je opgeeft, niet van alle alternatieven samen. Ze bestaan ook als je niets betaalt.",
+   "uo": [
+    "Koos je 60 euro (verkeerde bewerking)? Dan neem je de gekozen optie. De opportuniteitskosten zijn de bijbaan. Zo hoort het: de beste opgegeven optie.",
+    "Koos je 30 euro (eenheid vergeten)? Dan neem je het klussen. De bijbaan is beter. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 126 euro (andere stap)? Dan tel je beide op. Alleen de beste telt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: de beste opgegeven optie, dus het antwoord is 96 euro, de bijbaan."
+   ],
+   "uh": "Wat zijn de opportuniteitskosten als Jesse het verhuizen kiest?",
+   "ctx": "Jesse heeft een vrije zaterdag van 8 uur. Hij kan werken als bijbaan voor 12 euro per uur, een vriend helpen verhuizen voor 60 euro in totaal of thuis klussen waarmee hij 30 euro bespaart. Hij kiest voor het verhuizen."
+  },
+  {
+   "v": "Is het verhuizen voor Jesse een verstandige keuze?",
+   "o": [
+    "nee, want 60 euro is minder dan de 96 euro van de bijbaan",
+    "ja, want 60 euro is meer dan 30 euro (verkeerde bewerking)",
+    "ja, want je moet vrienden helpen (eenheid vergeten)",
+    "nee, want klussen levert meer op (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Opportuniteitskosten zijn de waarde van het beste alternatief dat je opgeeft, niet van alle alternatieven samen. Ze bestaan ook als je niets betaalt.",
+   "uo": [
+    "Klopt: 60 < 96, dus het antwoord is nee, want 60 euro is minder dan de 96 euro van de bijbaan.",
+    "Koos je ja, want 60 euro is meer dan 30 euro (verkeerde bewerking)? Dan vergelijk je met het verkeerde alternatief. Het beste is de bijbaan van 96.",
+    "Koos je ja, want je moet vrienden helpen (eenheid vergeten)? Dan denk je aan gunsten. Vergelijk in euro’s. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je nee, want klussen levert meer op (andere stap)? Dan denk je aan 30 euro. De bijbaan is beter. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Is het verhuizen voor Jesse een verstandige keuze?",
+   "ctx": "Jesse heeft een vrije zaterdag van 8 uur. Hij kan werken als bijbaan voor 12 euro per uur, een vriend helpen verhuizen voor 60 euro in totaal of thuis klussen waarmee hij 30 euro bespaart. Hij kiest voor het verhuizen."
+  },
+  {
+   "v": "Welke omstandigheid kan de keuze toch verklaren?",
+   "o": [
+    "Jesse maakt geen keuze (verkeerde bewerking)",
+    "de bijbaan is gratis (eenheid vergeten)",
+    "Jesse waardeert het helpen van zijn vriend hoger dan 36 euro",
+    "het verhuizen kost niets (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Opportuniteitskosten zijn de waarde van het beste alternatief dat je opgeeft, niet van alle alternatieven samen. Ze bestaan ook als je niets betaalt.",
+   "uo": [
+    "Koos je Jesse maakt geen keuze (verkeerde bewerking)? Dan denk je dat er geen keuze is. Hij kiest. Zo hoort het: niet alles is in geld.",
+    "Koos je de bijbaan is gratis (eenheid vergeten)? Dan denk je dat 96 euro niets is. De bijbaan levert 96. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: niet alles is in geld, dus het antwoord is Jesse waardeert het helpen van zijn vriend hoger dan 36 euro.",
+    "Koos je het verhuizen kost niets (andere stap)? Dan denk je aan een gratis optie. Het verhuizen kost tijd. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke omstandigheid kan de keuze toch verklaren?",
+   "ctx": "Jesse heeft een vrije zaterdag van 8 uur. Hij kan werken als bijbaan voor 12 euro per uur, een vriend helpen verhuizen voor 60 euro in totaal of thuis klussen waarmee hij 30 euro bespaart. Hij kiest voor het verhuizen."
+  },
+  {
+   "v": "De boer teelt 40 ton graan. Hoeveel aardappelen kan hij dan op de rest van het land telen (60 − 0,6 × 40)?",
+   "o": [
+    "24 ton",
+    "36 ton",
+    "60 ton",
+    "100 ton"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Opportuniteitskosten zijn de waarde van het beste alternatief dat je opgeeft, niet van alle alternatieven samen. Ze bestaan ook als je niets betaalt.",
+   "uo": [
+    "Koos je 24 ton? Dan neem je de opgegeven aardappelen. Trek 24 af van 60. Zo hoort het: 60 − 24.",
+    "Klopt: 60 − 24, dus het antwoord is 36 ton. Dit is de juiste stap in de som.",
+    "Koos je 60 ton? Dan vergeet je de keuze. Trek 24 af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 100 ton? Dan neem je alleen het graan. Gevraagd zijn de aardappelen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "De boer teelt 40 ton graan. Hoeveel aardappelen kan hij dan op de rest van het land telen (60 − 0,6 × 40)?",
+   "ctx": "Een boer kan op al zijn land 100 ton graan of 60 ton aardappelen telen. Kiest hij voor 1 ton graan, dan laat hij 0,6 ton aardappelen liggen. De opportuniteitskosten van 1 ton graan zijn dus 0,6 ton aardappelen. Omgekeerd kost 1 ton aardappelen 100 : 60 ≈ 1,67 ton graan."
+  },
+  {
+   "v": "De boer wil 20 ton graan méér telen. Hoeveel aardappelen geeft hij op?",
+   "o": [
+    "20 ton",
+    "33 ton",
+    "1,2 ton",
+    "12 ton"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "Opportuniteitskosten zijn de waarde van het beste alternatief dat je opgeeft, niet van alle alternatieven samen. Ze bestaan ook als je niets betaalt.",
+   "uo": [
+    "Koos je 20 ton? Dan neem je de graanuitbreiding. Vermenigvuldig met 0,6. Zo hoort het: 20 × 0,6.",
+    "Koos je 33 ton? Dan neem je 20 × 1,67. Gebruik 0,6. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 1,2 ton? Dan zet je de komma verkeerd. 20 × 0,6 = 12. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 20 × 0,6, dus het antwoord is 12 ton. Dit is de juiste stap in de som."
+   ],
+   "uh": "De boer wil 20 ton graan méér telen. Hoeveel aardappelen geeft hij op?",
+   "ctx": "Een boer kan op al zijn land 100 ton graan of 60 ton aardappelen telen. Kiest hij voor 1 ton graan, dan laat hij 0,6 ton aardappelen liggen. De opportuniteitskosten van 1 ton graan zijn dus 0,6 ton aardappelen. Omgekeerd kost 1 ton aardappelen 100 : 60 ≈ 1,67 ton graan."
+  },
+  {
+   "v": "Studeren kost 22 500 euro, maar levert later 10 000 euro extra per jaar. Waarom kan het verstandig zijn?",
+   "o": [
+    "de toekomstige opbrengst is hoger dan de opportuniteitskosten",
+    "omdat studeren gratis is",
+    "omdat het salaris geen opportuniteitskosten is",
+    "omdat alle studenten rijk worden"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Opportuniteitskosten zijn de waarde van het beste alternatief dat je opgeeft, niet van alle alternatieven samen. Ze bestaan ook als je niets betaalt.",
+   "uo": [
+    "Klopt: op termijn meer, dus het antwoord is de toekomstige opbrengst is hoger dan de opportuniteitskosten.",
+    "Koos je omdat studeren gratis is? Dan denk je aan gratis. Het kost 22 500 euro. Zo hoort het: op termijn meer.",
+    "Koos je omdat het salaris geen opportuniteitskosten is? Dan denk je dat het niet telt. Het gemiste salaris is opportuniteitskosten.",
+    "Koos je omdat alle studenten rijk worden? Dan denk je aan zekerheid. Het gaat om verwachte opbrengsten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Studeren kost 22 500 euro, maar levert later 10 000 euro extra per jaar. Waarom kan het verstandig zijn?",
+   "ctx": "Opportuniteitskosten kunnen in geld, tijd of producten worden uitgedrukt. Wie een jaar studeert in plaats van werkt, betaalt 2 500 euro collegegeld en mist 20 000 euro salaris. De economische kosten zijn dan 2 500 + 20 000 = 22 500 euro. Het gemiste salaris zijn de opportuniteitskosten."
+  },
+  {
+   "v": "Een café is gratis te bezoeken op vrijdagavond. Welke kosten heeft het toch?",
+   "o": [
+    "geen kosten",
+    "alleen de entree",
+    "de opportuniteitskosten van de avond die je anders besteedt",
+    "belastingkosten"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 0,
+   "u": "Opportuniteitskosten zijn de waarde van het beste alternatief dat je opgeeft, niet van alle alternatieven samen. Ze bestaan ook als je niets betaalt.",
+   "uo": [
+    "Koos je geen kosten? Dan denk je dat gratis kosteloos is. Je geeft iets anders op. Zo hoort het: tijd is schaars.",
+    "Koos je alleen de entree? Dan denk je aan een betaling. Het café is gratis. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: tijd is schaars, dus het antwoord is de opportuniteitskosten van de avond die je anders besteedt.",
+    "Koos je belastingkosten? Dan denk je aan belasting. Het gaat om de gemiste avond. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een café is gratis te bezoeken op vrijdagavond. Welke kosten heeft het toch?",
+   "ctx": "Elke keuze heeft opportuniteitskosten: de waarde van het beste alternatief dat je opgeeft. Kies je voor het ene, dan laat je het andere liggen. Gratis is een keuze daarom zelden echt gratis: ook als je geen geld betaalt, kost het tijd of een gemiste kans."
+  },
+  {
+   "v": "Een machine verhuren levert 100 000 euro, zelf gebruiken 90 000 winst. Wat is slim?",
+   "o": [
+    "zelf gebruiken, want 90 000 is winst",
+    "verhuren, want de opportuniteitskosten van zelf gebruiken zijn 100 000",
+    "het maakt niet uit",
+    "niets doen"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Opportuniteitskosten zijn de waarde van het beste alternatief dat je opgeeft, niet van alle alternatieven samen. Ze bestaan ook als je niets betaalt.",
+   "uo": [
+    "Koos je zelf gebruiken, want 90 000 is winst? Dan vergelijk je niet met het alternatief. Verhuren levert 100 000. Zo hoort het: 100 000 > 90 000.",
+    "Klopt: 100 000 > 90 000, dus het antwoord is verhuren, want de opportuniteitskosten van zelf gebruiken zijn 100 000.",
+    "Koos je het maakt niet uit? Dan denk je dat beide gelijk zijn. 100 000 is meer. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je niets doen? Dan denk je dat dit beter is. Verhuren levert 100 000. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een machine verhuren levert 100 000 euro, zelf gebruiken 90 000 winst. Wat is slim?",
+   "ctx": "Gebruik opportuniteitskosten om een keuze te beoordelen: kies de optie waarvan de opbrengst hoger is dan de opportuniteitskosten. Een optie die 40 euro oplevert maar een alternatief van 48 euro opgeeft, is geen goede keuze, ook al levert ze iets op."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Jesse heeft een vrije zaterdag van 8 uur. Hij kan werken voor 12 euro per uur, een vriend helpen verhuizen voor 60 euro in totaal of thuis klussen waarmee hij 30 euro bespaart. Hij kiest voor het verhuizen en zijn vriend zegt dat hij dus 60 euro verdient.",
+   "v": "Bereken de opportuniteitskosten en beoordeel de keuze in geld.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Bijbaan 8 × 12 = 96 euro (1p). Opportuniteitskosten zijn de bijbaan, 96 euro (1p). 60 < 96, dus in geld niet verstandig (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een boer kan op al zijn land 100 ton graan of 60 ton aardappelen telen. Hij overweegt 40 ton graan te telen en de rest van het land voor aardappelen te gebruiken.",
+   "v": "Bereken de opportuniteitskosten van 1 ton graan en de hoeveelheid aardappelen.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "1 ton graan kost 60 : 100 = 0,6 ton aardappelen (1p). 40 ton graan kost 24 ton aardappelen (1p). Aardappelen 60 − 24 = 36 ton (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een student betaalt 2 500 euro collegegeld en geeft 20 000 euro salaris op door een jaar te studeren. Zijn ouders zeggen dat studeren 2 500 euro kost.",
+   "v": "Leg uit waarom de kosten hoger zijn en bereken ze.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Het gemiste salaris is opportuniteitskosten (1p). Economische kosten 2 500 + 20 000 (1p). 22 500 euro (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een bijbaan levert 48 euro, oppassen 40 euro en klussen 20 euro. Een leerling kiest oppassen en zegt dat de opportuniteitskosten 68 euro zijn.",
+   "v": "Leg uit wat de opportuniteitskosten zijn.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Alleen het beste opgegeven alternatief telt (1p). Dat is de bijbaan (1p). Opportuniteitskosten 48 euro (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een bedrijf kan een machine voor 100 000 euro per jaar verhuren of zelf gebruiken voor 90 000 euro winst. De directeur wil de machine zelf gebruiken omdat hij dan geen huur ontvangt.",
+   "v": "Beoordeel zijn keuze met opportuniteitskosten.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "De opportuniteitskosten van zelf gebruiken zijn 100 000 (1p). De opbrengst is 90 000 (1p). Verhuren is beter (1p)."
+  }
+ ]
+}
