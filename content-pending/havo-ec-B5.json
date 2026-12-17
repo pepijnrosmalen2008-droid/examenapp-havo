@@ -1,0 +1,640 @@
+{
+ "id": "B5",
+ "lo": "ec.B.5",
+ "gs": 2,
+ "naam": "Budget en keuzes: een beperkt budget verdelen over alternatieven",
+ "beschrijving": "Je rekent met een budget en een begroting, bepaalt hoeveel je van een product kunt kopen, werkt met een budgetlijn en beoordeelt een tekort of overschot.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Budget en begroting",
+  "Hoeveel kun je kopen",
+  "De budgetlijn",
+  "Tekort en overschot",
+  "Keuzes binnen het budget"
+ ],
+ "sam": "Een budget is het bedrag dat je kunt besteden; een begroting zet inkomsten tegenover uitgaven. Het aantal producten is budget : prijs. De budgetlijn toont alle combinaties die precies het budget kosten. Een overschot betekent inkomsten hoger dan uitgaven, een tekort het omgekeerde. Een beperkt budget dwingt tot keuzes.",
+ "begrippen": [
+  {
+   "t": "Budget",
+   "d": "Het bedrag dat je in een periode kunt besteden."
+  },
+  {
+   "t": "Begroting",
+   "d": "Overzicht van verwachte inkomsten en uitgaven."
+  },
+  {
+   "t": "Vaste uitgaven",
+   "d": "Uitgaven die elke periode even hoog zijn."
+  },
+  {
+   "t": "Variabele uitgaven",
+   "d": "Uitgaven die per periode wisselen."
+  },
+  {
+   "t": "Inkomsten",
+   "d": "Het geld dat je in een periode ontvangt."
+  },
+  {
+   "t": "Uitgaven",
+   "d": "Het geld dat je in een periode betaalt."
+  },
+  {
+   "t": "Overschot",
+   "d": "Inkomsten zijn hoger dan de uitgaven."
+  },
+  {
+   "t": "Tekort",
+   "d": "Uitgaven zijn hoger dan de inkomsten."
+  },
+  {
+   "t": "Budgetlijn",
+   "d": "Alle combinaties van twee producten die precies het budget kosten."
+  },
+  {
+   "t": "Saldo",
+   "d": "Inkomsten min uitgaven."
+  },
+  {
+   "t": "Sparen",
+   "d": "Een deel van je inkomsten niet uitgeven."
+  },
+  {
+   "t": "Lenen",
+   "d": "Geld krijgen dat je later moet terugbetalen."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Hoe heet het bedrag dat je in een periode kunt besteden?",
+   "o": [
+    "begroting",
+    "budget",
+    "omzet",
+    "winst"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Aantal = budget : prijs. Een budgetlijn toont alle combinaties van twee producten die precies je budget kosten. Een begroting zet inkomsten tegenover uitgaven.",
+   "uo": [
+    "Koos je begroting? Dan is dit het overzicht van inkomsten en uitgaven. Het bedrag zelf heet budget. Zo hoort het: je mag dit uitgeven.",
+    "Klopt: je mag dit uitgeven, dus het antwoord is budget.",
+    "Koos je omzet? Dan is dit de opbrengst van verkochte producten. Het bedrag dat je kunt besteden heet budget. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je winst? Dan is dit wat een bedrijf overhoudt. Het bedrag dat je kunt besteden heet budget. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe heet het bedrag dat je in een periode kunt besteden?"
+  },
+  {
+   "v": "Hoe heet een overzicht van de verwachte inkomsten en uitgaven?",
+   "o": [
+    "budget (verkeerde bewerking)",
+    "balans (eenheid vergeten)",
+    "prijs (andere stap)",
+    "begroting"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Aantal = budget : prijs. Een budgetlijn toont alle combinaties van twee producten die precies je budget kosten. Een begroting zet inkomsten tegenover uitgaven.",
+   "uo": [
+    "Koos je budget (verkeerde bewerking)? Dan is dit het bedrag dat je kunt besteden. Het overzicht heet begroting. Zo hoort het: plan voor inkomsten en uitgaven.",
+    "Koos je balans (eenheid vergeten)? Dan is dit een overzicht van bezittingen en schulden. Het overzicht van verwachte inkomsten en uitgaven is de begroting.",
+    "Koos je prijs (andere stap)? Dan is dit het bedrag dat je voor één product betaalt. Een overzicht heet begroting. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: plan voor inkomsten en uitgaven, dus het antwoord is begroting."
+   ],
+   "uh": "Hoe heet een overzicht van de verwachte inkomsten en uitgaven?"
+  },
+  {
+   "v": "Welke uitgave is een vaste uitgave voor een student?",
+   "o": [
+    "de huur van de kamer",
+    "een avondje uitgaan (verkeerde bewerking)",
+    "boodschappen (eenheid vergeten)",
+    "een nieuwe jas (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 0,
+   "u": "Aantal = budget : prijs. Een budgetlijn toont alle combinaties van twee producten die precies je budget kosten. Een begroting zet inkomsten tegenover uitgaven.",
+   "uo": [
+    "Klopt: elke maand gelijk, dus het antwoord is de huur van de kamer.",
+    "Koos je een avondje uitgaan (verkeerde bewerking)? Dan verschil je dit per maand. De huur is elke maand gelijk. Zo hoort het: elke maand gelijk.",
+    "Koos je boodschappen (eenheid vergeten)? Dan wisselen die per maand. De huur is elke maand gelijk. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een nieuwe jas (andere stap)? Dan is dit een eenmalige koop. De huur is elke maand gelijk. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke uitgave is een vaste uitgave voor een student?"
+  },
+  {
+   "v": "Hoe bereken je hoeveel stuks je van één product kunt kopen?",
+   "o": [
+    "budget keer de prijs",
+    "prijs gedeeld door het budget",
+    "budget gedeeld door de prijs",
+    "budget min de prijs"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 1,
+   "u": "Aantal = budget : prijs. Een budgetlijn toont alle combinaties van twee producten die precies je budget kosten. Een begroting zet inkomsten tegenover uitgaven.",
+   "uo": [
+    "Koos je budget keer de prijs? Dan geef je dat een veel te groot getal. Je moet delen. Zo hoort het: budget : prijs.",
+    "Koos je prijs gedeeld door het budget? Dan draai je de deling om. Het is budget : prijs. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: budget : prijs, dus het antwoord is budget gedeeld door de prijs.",
+    "Koos je budget min de prijs? Dan geef je dat geen aantal. Je moet delen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe bereken je hoeveel stuks je van één product kunt kopen?"
+  },
+  {
+   "v": "Wat laat een budgetlijn zien?",
+   "o": [
+    "de prijs van één product in de tijd (verkeerde bewerking)",
+    "alle combinaties van twee producten die precies het budget kosten",
+    "hoeveel je spaart (eenheid vergeten)",
+    "de winst van een bedrijf (andere stap)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 2,
+   "u": "Aantal = budget : prijs. Een budgetlijn toont alle combinaties van twee producten die precies je budget kosten. Een begroting zet inkomsten tegenover uitgaven.",
+   "uo": [
+    "Koos je de prijs van één product in de tijd (verkeerde bewerking)? Dan is dat een prijsontwikkeling. Een budgetlijn toont combinaties. Zo hoort het: voor twee producten.",
+    "Klopt: voor twee producten, dus het antwoord is alle combinaties van twee producten die precies het budget kosten.",
+    "Koos je hoeveel je spaart (eenheid vergeten)? Dan gaa je het om sparen. Een budgetlijn toont combinaties van twee producten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de winst van een bedrijf (andere stap)? Dan is dat het resultaat van een bedrijf. Een budgetlijn toont combinaties. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat laat een budgetlijn zien?"
+  },
+  {
+   "v": "Wanneer is er een tekort op de begroting?",
+   "o": [
+    "als de inkomsten hoger zijn dan de uitgaven",
+    "als de inkomsten gelijk zijn aan de uitgaven",
+    "als je spaart",
+    "als de uitgaven hoger zijn dan de inkomsten"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 3,
+   "u": "Aantal = budget : prijs. Een budgetlijn toont alle combinaties van twee producten die precies je budget kosten. Een begroting zet inkomsten tegenover uitgaven.",
+   "uo": [
+    "Koos je als de inkomsten hoger zijn dan de uitgaven? Dan is dat een overschot. Een tekort is uitgaven > inkomsten. Zo hoort het: uitgaven > inkomsten.",
+    "Koos je als de inkomsten gelijk zijn aan de uitgaven? Dan is dat in evenwicht. Een tekort is uitgaven > inkomsten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je als je spaart? Dan kan dat bij een overschot. Een tekort is uitgaven > inkomsten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: uitgaven > inkomsten, dus het antwoord is als de uitgaven hoger zijn dan de inkomsten."
+   ],
+   "uh": "Wanneer is er een tekort op de begroting?"
+  },
+  {
+   "v": "Wat betekent een beperkt budget voor je keuzes?",
+   "o": [
+    "meer van het ene product betekent minder van het andere",
+    "je kunt alles kopen (verkeerde bewerking)",
+    "producten worden goedkoper (eenheid vergeten)",
+    "je hoeft niet te kiezen (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 4,
+   "u": "Aantal = budget : prijs. Een budgetlijn toont alle combinaties van twee producten die precies je budget kosten. Een begroting zet inkomsten tegenover uitgaven.",
+   "uo": [
+    "Klopt: keuzes dwingen af te zien, dus het antwoord is meer van het ene product betekent minder van het andere.",
+    "Koos je je kunt alles kopen (verkeerde bewerking)? Dan heb je dan geen budget. Een beperkt budget dwingt tot kiezen. Zo hoort het: keuzes dwingen af te zien.",
+    "Koos je producten worden goedkoper (eenheid vergeten)? Dan heef je het budget geen invloed op prijzen. Je moet kiezen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je je hoeft niet te kiezen (andere stap)? Dan moet je juist kiezen. Meer van het ene betekent minder van het andere. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat betekent een beperkt budget voor je keuzes?"
+  },
+  {
+   "v": "Student Sanne betaalt elke maand 400 euro huur. Welk type uitgave is dit?",
+   "o": [
+    "een variabele uitgave",
+    "een eenmalige uitgave",
+    "een vaste uitgave",
+    "een inkomen"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Aantal = budget : prijs. Een budgetlijn toont alle combinaties van twee producten die precies je budget kosten. Een begroting zet inkomsten tegenover uitgaven.",
+   "uo": [
+    "Koos je een variabele uitgave? Dan wissel je de uitgave. De huur is elke maand gelijk. Zo hoort het: elke maand gelijk.",
+    "Koos je een eenmalige uitgave? Dan is dat een uitgave die maar één keer voorkomt. De huur komt elke maand terug. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: elke maand gelijk, dus het antwoord is een vaste uitgave.",
+    "Koos je een inkomen? Dan is huur geen inkomen. Het is een uitgave. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Student Sanne betaalt elke maand 400 euro huur. Welk type uitgave is dit?",
+   "ctx": "Een budget is het bedrag dat je in een periode kunt besteden. Een begroting is een overzicht van de verwachte inkomsten en uitgaven in die periode. Vaste uitgaven zijn elke periode even hoog, zoals huur. Variabele uitgaven wisselen, zoals boodschappen en uitgaan."
+  },
+  {
+   "v": "Je hebt 60 euro. Een bioscoopkaartje kost 12 euro. Hoeveel kaartjes kun je kopen?",
+   "o": [
+    "6",
+    "5",
+    "48",
+    "720"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Aantal = budget : prijs. Een budgetlijn toont alle combinaties van twee producten die precies je budget kosten. Een begroting zet inkomsten tegenover uitgaven.",
+   "uo": [
+    "Koos je 6? Dan deel je door 10. Deel 60 door 12. Zo hoort het: 60 : 12 = 5.",
+    "Klopt: 60 : 12 = 5, dus het antwoord is 5. Dit is de juiste stap in de som.",
+    "Koos je 48? Dan trek je 12 van 60 af. Deel 60 door 12. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 720? Dan vermenigvuldig je. Deel 60 door 12. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Je hebt 60 euro. Een bioscoopkaartje kost 12 euro. Hoeveel kaartjes kun je kopen?",
+   "ctx": "Het aantal producten dat je met een budget kunt kopen, is budget gedeeld door prijs. Met 60 euro koop je bij een prijs van 12 euro vijf bioscoopkaartjes (60 : 12 = 5), of bij een prijs van 6 euro tien pizza’s (60 : 6 = 10)."
+  },
+  {
+   "v": "Een bakker heeft per week 48 euro voor zakken meel van 8 euro. Hoeveel zakken koopt hij maximaal?",
+   "o": [
+    "8",
+    "40",
+    "384",
+    "6"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Aantal = budget : prijs. Een budgetlijn toont alle combinaties van twee producten die precies je budget kosten. Een begroting zet inkomsten tegenover uitgaven.",
+   "uo": [
+    "Koos je 8? Dan neem je de prijs van één zak. Deel 48 door 8. Zo hoort het: 48 : 8 = 6.",
+    "Koos je 40? Dan trek je de prijs af van het budget. Deel 48 door 8. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 384? Dan vermenigvuldig je. Deel 48 door 8. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 48 : 8 = 6, dus het antwoord is 6. Dit is de juiste stap in de som."
+   ],
+   "uh": "Een bakker heeft per week 48 euro voor zakken meel van 8 euro. Hoeveel zakken koopt hij maximaal?",
+   "ctx": "Het aantal producten dat je met een budget kunt kopen, is budget gedeeld door prijs. Met 60 euro koop je bij een prijs van 12 euro vijf bioscoopkaartjes (60 : 12 = 5), of bij een prijs van 6 euro tien pizza’s (60 : 6 = 10)."
+  },
+  {
+   "v": "Wat gebeurt er met het aantal dat je kunt kopen als de prijs stijgt en het budget gelijk blijft?",
+   "o": [
+    "het aantal daalt",
+    "het aantal stijgt",
+    "het aantal blijft gelijk",
+    "het budget stijgt mee"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 1,
+   "u": "Aantal = budget : prijs. Een budgetlijn toont alle combinaties van twee producten die precies je budget kosten. Een begroting zet inkomsten tegenover uitgaven.",
+   "uo": [
+    "Klopt: budget : hogere prijs is kleiner, dus het antwoord is het aantal daalt.",
+    "Koos je het aantal stijgt? Dan neem je aan dat duurder meer oplevert. Bij een hogere prijs koop je minder. Zo hoort het: budget : hogere prijs is kleiner.",
+    "Koos je het aantal blijft gelijk? Dan denk je dat de prijs niet telt. Bij een hogere prijs koop je minder. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het budget stijgt mee? Dan verander je het budget niet. Bij een hogere prijs koop je minder. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat gebeurt er met het aantal dat je kunt kopen als de prijs stijgt en het budget gelijk blijft?",
+   "ctx": "Het aantal producten dat je met een budget kunt kopen, is budget gedeeld door prijs. Met 60 euro koop je bij een prijs van 12 euro vijf bioscoopkaartjes (60 : 12 = 5), of bij een prijs van 6 euro tien pizza’s (60 : 6 = 10)."
+  },
+  {
+   "v": "Met 60 euro koop je 2 kaartjes van 12 euro en 6 pizza’s van 6 euro. Waar ligt deze combinatie?",
+   "o": [
+    "onder de budgetlijn",
+    "boven de budgetlijn",
+    "op de budgetlijn",
+    "niet te bepalen"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Aantal = budget : prijs. Een budgetlijn toont alle combinaties van twee producten die precies je budget kosten. Een begroting zet inkomsten tegenover uitgaven.",
+   "uo": [
+    "Koos je onder de budgetlijn? Dan zou je dan minder dan 60 euro uitgeven. Hier is het precies 60 euro. Zo hoort het: 24 + 36 = 60.",
+    "Koos je boven de budgetlijn? Dan zou je dan meer dan 60 euro uitgeven. Hier is het precies 60 euro. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 24 + 36 = 60, dus het antwoord is op de budgetlijn.",
+    "Koos je niet te bepalen? Dan kun je het wel uitrekenen. Het kost precies 60 euro. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Met 60 euro koop je 2 kaartjes van 12 euro en 6 pizza’s van 6 euro. Waar ligt deze combinatie?",
+   "ctx": "De budgetlijn laat alle combinaties van twee producten zien die precies het budget kosten. Met 60 euro en prijzen van 12 euro per kaartje en 6 euro per pizza liggen twee uiterste punten vast: 5 kaartjes en 0 pizza’s, of 0 kaartjes en 10 pizza’s. Elke combinatie op de lijn, zoals 2 kaartjes en 6 pizza’s (24 + 36 = 60), kost precies het budget."
+  },
+  {
+   "v": "Met 60 euro koop je 4 kaartjes van 12 euro en 4 pizza’s van 6 euro. Is dit mogelijk?",
+   "o": [
+    "ja, het kost precies 60 euro (verkeerde bewerking)",
+    "nee, het kost 72 euro en dat is boven de budgetlijn",
+    "ja, het kost 48 euro (eenheid vergeten)",
+    "ja, want de prijzen zijn laag (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Aantal = budget : prijs. Een budgetlijn toont alle combinaties van twee producten die precies je budget kosten. Een begroting zet inkomsten tegenover uitgaven.",
+   "uo": [
+    "Koos je ja, het kost precies 60 euro (verkeerde bewerking)? Dan tel je niet goed op. 48 + 24 = 72. Zo hoort het: 48 + 24 = 72.",
+    "Klopt: 48 + 24 = 72, dus het antwoord is nee, het kost 72 euro en dat is boven de budgetlijn.",
+    "Koos je ja, het kost 48 euro (eenheid vergeten)? Dan tel je alleen de kaartjes. Tel ook de pizza’s. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ja, want de prijzen zijn laag (andere stap)? Dan hang je het niet af van de prijzen. 72 is meer dan het budget. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Met 60 euro koop je 4 kaartjes van 12 euro en 4 pizza’s van 6 euro. Is dit mogelijk?",
+   "ctx": "De budgetlijn laat alle combinaties van twee producten zien die precies het budget kosten. Met 60 euro en prijzen van 12 euro per kaartje en 6 euro per pizza liggen twee uiterste punten vast: 5 kaartjes en 0 pizza’s, of 0 kaartjes en 10 pizza’s. Elke combinatie op de lijn, zoals 2 kaartjes en 6 pizza’s (24 + 36 = 60), kost precies het budget."
+  },
+  {
+   "v": "Sanne heeft 900 euro inkomsten en 850 euro uitgaven per maand. Wat is het saldo?",
+   "o": [
+    "een tekort van 50 euro",
+    "een overschot van 1 750 euro",
+    "een overschot van 900 euro",
+    "een overschot van 50 euro"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Aantal = budget : prijs. Een budgetlijn toont alle combinaties van twee producten die precies je budget kosten. Een begroting zet inkomsten tegenover uitgaven.",
+   "uo": [
+    "Koos je een tekort van 50 euro? Dan draai je het om. Haar inkomsten zijn hoger dan haar uitgaven. Zo hoort het: 900 − 850.",
+    "Koos je een overschot van 1 750 euro? Dan tel je de bedragen op. Trek de uitgaven af van de inkomsten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een overschot van 900 euro? Dan neem je de inkomsten. Trek de uitgaven ervan af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 900 − 850, dus het antwoord is een overschot van 50 euro."
+   ],
+   "uh": "Sanne heeft 900 euro inkomsten en 850 euro uitgaven per maand. Wat is het saldo?",
+   "ctx": "Student Sanne ontvangt 600 euro loon en 300 euro studiefinanciering per maand. Haar vaste uitgaven zijn 650 euro (huur, abonnementen, verzekering). Haar variabele uitgaven zijn 200 euro (boodschappen, uitgaan)."
+  },
+  {
+   "v": "Een gezin geeft 2 400 euro uit bij 2 200 euro inkomsten. Wat ontstaat er?",
+   "o": [
+    "een tekort van 200 euro",
+    "een overschot van 200 euro",
+    "een tekort van 4 600 euro",
+    "evenwicht"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 3,
+   "u": "Aantal = budget : prijs. Een budgetlijn toont alle combinaties van twee producten die precies je budget kosten. Een begroting zet inkomsten tegenover uitgaven.",
+   "uo": [
+    "Klopt: uitgaven zijn hoger, dus het antwoord is een tekort van 200 euro.",
+    "Koos je een overschot van 200 euro? Dan draai je het om. De uitgaven zijn hoger dan de inkomsten. Zo hoort het: uitgaven zijn hoger.",
+    "Koos je een tekort van 4 600 euro? Dan tel je de bedragen op. Trek ze van elkaar af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je evenwicht? Dan zijn de bedragen gelijk. Hier zijn de uitgaven hoger. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een gezin geeft 2 400 euro uit bij 2 200 euro inkomsten. Wat ontstaat er?",
+   "ctx": "Een overschot ontstaat als de inkomsten hoger zijn dan de uitgaven. Een tekort ontstaat als de uitgaven hoger zijn dan de inkomsten. Een tekort moet worden gedekt door te sparen, te lenen of minder uit te geven."
+  },
+  {
+   "v": "Je hebt 60 euro en kiest voor extra bioscoopkaartjes. Wat betekent dat voor je pizza’s?",
+   "o": [
+    "je kunt evenveel pizza’s kopen",
+    "je kunt meer pizza’s kopen",
+    "je kunt minder pizza’s kopen",
+    "de pizza’s worden duurder"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Aantal = budget : prijs. Een budgetlijn toont alle combinaties van twee producten die precies je budget kosten. Een begroting zet inkomsten tegenover uitgaven.",
+   "uo": [
+    "Koos je je kunt evenveel pizza’s kopen? Dan is dat alleen zo als je budget stijgt. Het budget is beperkt. Zo hoort het: budget is beperkt.",
+    "Koos je je kunt meer pizza’s kopen? Dan zou je dan extra geld hebben. Het budget is beperkt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: budget is beperkt, dus het antwoord is je kunt minder pizza’s kopen.",
+    "Koos je de pizza’s worden duurder? Dan verander je de prijs niet door jouw keuze. Je kunt er minder kopen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Je hebt 60 euro en kiest voor extra bioscoopkaartjes. Wat betekent dat voor je pizza’s?",
+   "ctx": "Een budget is het bedrag dat je in een periode kunt besteden. Een begroting is een overzicht van de verwachte inkomsten en uitgaven in die periode. Vaste uitgaven zijn elke periode even hoog, zoals huur. Variabele uitgaven wisselen, zoals boodschappen en uitgaan."
+  },
+  {
+   "v": "Welke twee punten liggen op de budgetlijn bij 60 euro, kaartjes van 12 en pizza’s van 6?",
+   "o": [
+    "5 kaartjes en 10 pizza’s (verkeerde bewerking)",
+    "5 kaartjes en 0 pizza’s, of 0 kaartjes en 10 pizza’s",
+    "12 kaartjes en 6 pizza’s (eenheid vergeten)",
+    "60 kaartjes en 60 pizza’s (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 2,
+   "u": "Aantal = budget : prijs. Een budgetlijn toont alle combinaties van twee producten die precies je budget kosten. Een begroting zet inkomsten tegenover uitgaven.",
+   "uo": [
+    "Koos je 5 kaartjes en 10 pizza’s (verkeerde bewerking)? Dan zou dat 120 euro kosten. De uiterste punten kosten elk 60 euro. Zo hoort het: uiterste punten.",
+    "Klopt: uiterste punten, dus het antwoord is 5 kaartjes en 0 pizza’s, of 0 kaartjes en 10 pizza’s.",
+    "Koos je 12 kaartjes en 6 pizza’s (eenheid vergeten)? Dan neem je de prijzen als aantallen. Deel het budget door elke prijs. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 60 kaartjes en 60 pizza’s (andere stap)? Dan neem je het budget als aantal. Deel het budget door elke prijs. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke twee punten liggen op de budgetlijn bij 60 euro, kaartjes van 12 en pizza’s van 6?",
+   "ctx": "De budgetlijn laat alle combinaties van twee producten zien die precies het budget kosten. Met 60 euro en prijzen van 12 euro per kaartje en 6 euro per pizza liggen twee uiterste punten vast: 5 kaartjes en 0 pizza’s, of 0 kaartjes en 10 pizza’s. Elke combinatie op de lijn, zoals 2 kaartjes en 6 pizza’s (24 + 36 = 60), kost precies het budget."
+  },
+  {
+   "v": "Welke combinatie ligt precies op de budgetlijn van 60 euro (kaartje 12, pizza 6)?",
+   "o": [
+    "3 kaartjes en 6 pizza’s (verkeerde bewerking)",
+    "1 kaartje en 4 pizza’s (eenheid vergeten)",
+    "4 kaartjes en 4 pizza’s (andere stap)",
+    "3 kaartjes en 4 pizza’s"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Aantal = budget : prijs. Een budgetlijn toont alle combinaties van twee producten die precies je budget kosten. Een begroting zet inkomsten tegenover uitgaven.",
+   "uo": [
+    "Koos je 3 kaartjes en 6 pizza’s (verkeerde bewerking)? Dan kos je dat 72 euro. 36 + 36 = 72. Zo hoort het: 36 + 24 = 60.",
+    "Koos je 1 kaartje en 4 pizza’s (eenheid vergeten)? Dan kos je dat 36 euro. 12 + 24 = 36. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 4 kaartjes en 4 pizza’s (andere stap)? Dan kos je dat 72 euro. 48 + 24 = 72. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 36 + 24 = 60, dus het antwoord is 3 kaartjes en 4 pizza’s."
+   ],
+   "uh": "Welke combinatie ligt precies op de budgetlijn van 60 euro (kaartje 12, pizza 6)?",
+   "ctx": "De budgetlijn laat alle combinaties van twee producten zien die precies het budget kosten. Met 60 euro en prijzen van 12 euro per kaartje en 6 euro per pizza liggen twee uiterste punten vast: 5 kaartjes en 0 pizza’s, of 0 kaartjes en 10 pizza’s. Elke combinatie op de lijn, zoals 2 kaartjes en 6 pizza’s (24 + 36 = 60), kost precies het budget."
+  },
+  {
+   "v": "Sanne wil 100 euro per maand extra uitgeven aan uitgaan. Wat gebeurt er met haar saldo van 50 euro?",
+   "o": [
+    "er ontstaat een tekort van 50 euro",
+    "het saldo blijft 50 euro (verkeerde bewerking)",
+    "het saldo wordt 150 euro (eenheid vergeten)",
+    "het saldo wordt 100 euro (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "Aantal = budget : prijs. Een budgetlijn toont alle combinaties van twee producten die precies je budget kosten. Een begroting zet inkomsten tegenover uitgaven.",
+   "uo": [
+    "Klopt: 50 − 100 = −50, dus het antwoord is er ontstaat een tekort van 50 euro.",
+    "Koos je het saldo blijft 50 euro (verkeerde bewerking)? Dan verander je het saldo niet. De extra uitgave verlaagt het saldo. Zo hoort het: 50 − 100 = −50.",
+    "Koos je het saldo wordt 150 euro (eenheid vergeten)? Dan tel je de uitgave erbij. Een uitgave verlaagt het saldo. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het saldo wordt 100 euro (andere stap)? Dan neem je alleen de extra uitgave. Trek die af van het saldo. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Sanne wil 100 euro per maand extra uitgeven aan uitgaan. Wat gebeurt er met haar saldo van 50 euro?",
+   "ctx": "Student Sanne ontvangt 600 euro loon en 300 euro studiefinanciering per maand. Haar vaste uitgaven zijn 650 euro (huur, abonnementen, verzekering). Haar variabele uitgaven zijn 200 euro (boodschappen, uitgaan)."
+  },
+  {
+   "v": "Welke maatregel verkleint een tekort op haar begroting?",
+   "o": [
+    "meer variabele uitgaven (verkeerde bewerking)",
+    "een hogere huur (eenheid vergeten)",
+    "minder variabele uitgaven",
+    "een extra abonnement (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Aantal = budget : prijs. Een budgetlijn toont alle combinaties van twee producten die precies je budget kosten. Een begroting zet inkomsten tegenover uitgaven.",
+   "uo": [
+    "Koos je meer variabele uitgaven (verkeerde bewerking)? Dan vergroo je dit het tekort. Minder uitgeven verkleint het. Zo hoort het: minder uitgeven.",
+    "Koos je een hogere huur (eenheid vergeten)? Dan vergroo je dit het tekort. Minder uitgeven verkleint het. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: minder uitgeven, dus het antwoord is minder variabele uitgaven.",
+    "Koos je een extra abonnement (andere stap)? Dan vergroo je dit het tekort. Minder uitgeven verkleint het. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke maatregel verkleint een tekort op haar begroting?",
+   "ctx": "Student Sanne ontvangt 600 euro loon en 300 euro studiefinanciering per maand. Haar vaste uitgaven zijn 650 euro (huur, abonnementen, verzekering). Haar variabele uitgaven zijn 200 euro (boodschappen, uitgaan)."
+  },
+  {
+   "v": "Een klas heeft 150 euro voor leesboeken van 25 euro per stuk. Hoeveel boeken kan de klas kopen?",
+   "o": [
+    "5",
+    "6",
+    "125",
+    "3 750"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "Aantal = budget : prijs. Een budgetlijn toont alle combinaties van twee producten die precies je budget kosten. Een begroting zet inkomsten tegenover uitgaven.",
+   "uo": [
+    "Koos je 5? Dan rond je af naar beneden of reken je fout. 150 : 25 = 6. Zo hoort het: 150 : 25 = 6.",
+    "Klopt: 150 : 25 = 6, dus het antwoord is 6. Dit is de juiste stap in de som.",
+    "Koos je 125? Dan trek je de prijs af van het budget. Deel 150 door 25. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 3 750? Dan vermenigvuldig je. Deel 150 door 25. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een klas heeft 150 euro voor leesboeken van 25 euro per stuk. Hoeveel boeken kan de klas kopen?",
+   "ctx": "Het aantal producten dat je met een budget kunt kopen, is budget gedeeld door prijs. Met 60 euro koop je bij een prijs van 12 euro vijf bioscoopkaartjes (60 : 12 = 5), of bij een prijs van 6 euro tien pizza’s (60 : 6 = 10)."
+  },
+  {
+   "v": "Sanne’s inkomsten zijn 600 euro loon en 300 euro studiefinanciering. Hoeveel is dat in totaal?",
+   "o": [
+    "300 euro",
+    "600 euro",
+    "1 250 euro",
+    "900 euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 0,
+   "u": "Aantal = budget : prijs. Een budgetlijn toont alle combinaties van twee producten die precies je budget kosten. Een begroting zet inkomsten tegenover uitgaven.",
+   "uo": [
+    "Koos je 300 euro? Dan neem je alleen de studiefinanciering. Tel het loon erbij. Zo hoort het: 600 + 300.",
+    "Koos je 600 euro? Dan neem je alleen het loon. Tel de studiefinanciering erbij. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 1 250 euro? Dan tel je de vaste uitgaven erbij. Tel alleen de inkomsten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 600 + 300, dus het antwoord is 900 euro. Dit is de juiste stap in de som."
+   ],
+   "uh": "Sanne’s inkomsten zijn 600 euro loon en 300 euro studiefinanciering. Hoeveel is dat in totaal?",
+   "ctx": "Student Sanne ontvangt 600 euro loon en 300 euro studiefinanciering per maand. Haar vaste uitgaven zijn 650 euro (huur, abonnementen, verzekering). Haar variabele uitgaven zijn 200 euro (boodschappen, uitgaan)."
+  },
+  {
+   "v": "Bij een tekort besluit iemand een lening te nemen. Waarom lost dit het probleem tijdelijk op?",
+   "o": [
+    "de uitgaven worden betaald met geleend geld",
+    "omdat de uitgaven dan dalen (verkeerde bewerking)",
+    "omdat de inkomsten stijgen (eenheid vergeten)",
+    "omdat het tekort verdwijnt (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Aantal = budget : prijs. Een budgetlijn toont alle combinaties van twee producten die precies je budget kosten. Een begroting zet inkomsten tegenover uitgaven.",
+   "uo": [
+    "Klopt: lening = geld erbij, dus het antwoord is de uitgaven worden betaald met geleend geld.",
+    "Koos je omdat de uitgaven dan dalen (verkeerde bewerking)? Dan dalen de uitgaven niet. Het geleende geld wordt uitgegeven. Zo hoort het: lening = geld erbij.",
+    "Koos je omdat de inkomsten stijgen (eenheid vergeten)? Dan is een lening geen inkomen maar schuld. Het geleende geld dekt het tekort. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat het tekort verdwijnt (andere stap)? Dan verdwijn je het tekort niet. Het wordt tijdelijk gedekt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bij een tekort besluit iemand een lening te nemen. Waarom lost dit het probleem tijdelijk op?",
+   "ctx": "Een overschot ontstaat als de inkomsten hoger zijn dan de uitgaven. Een tekort ontstaat als de uitgaven hoger zijn dan de inkomsten. Een tekort moet worden gedekt door te sparen, te lenen of minder uit te geven."
+  },
+  {
+   "v": "Een student kiest op de budgetlijn voor 5 kaartjes en 0 pizza’s. Wat betekent dit voor haar keuze?",
+   "o": [
+    "ze heeft geen budgetprobleem (verkeerde bewerking)",
+    "ze koopt een slechte combinatie (eenheid vergeten)",
+    "ze geeft pizza’s op voor kaartjes",
+    "ze spaart geld (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Aantal = budget : prijs. Een budgetlijn toont alle combinaties van twee producten die precies je budget kosten. Een begroting zet inkomsten tegenover uitgaven.",
+   "uo": [
+    "Koos je ze heeft geen budgetprobleem (verkeerde bewerking)? Dan blijf je het budget beperkt. Ze geeft pizza’s op. Zo hoort het: afweging.",
+    "Koos je ze koopt een slechte combinatie (eenheid vergeten)? Dan is het geen slechte keuze op zich. Ze maakt een afweging. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: afweging, dus het antwoord is ze geeft pizza’s op voor kaartjes.",
+    "Koos je ze spaart geld (andere stap)? Dan geef je ze het hele budget uit. Ze maakt een afweging. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een student kiest op de budgetlijn voor 5 kaartjes en 0 pizza’s. Wat betekent dit voor haar keuze?",
+   "ctx": "De budgetlijn laat alle combinaties van twee producten zien die precies het budget kosten. Met 60 euro en prijzen van 12 euro per kaartje en 6 euro per pizza liggen twee uiterste punten vast: 5 kaartjes en 0 pizza’s, of 0 kaartjes en 10 pizza’s. Elke combinatie op de lijn, zoals 2 kaartjes en 6 pizza’s (24 + 36 = 60), kost precies het budget."
+  },
+  {
+   "v": "Hoe kun je een tekort van 200 euro per maand dekken?",
+   "o": [
+    "de prijzen verhogen",
+    "sparen, lenen of minder uitgeven",
+    "het budget verhogen zonder inkomen",
+    "de begroting verbranden"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Aantal = budget : prijs. Een budgetlijn toont alle combinaties van twee producten die precies je budget kosten. Een begroting zet inkomsten tegenover uitgaven.",
+   "uo": [
+    "Koos je de prijzen verhogen? Dan heb je daar als consument geen invloed op. Je kunt sparen, lenen of minder uitgeven. Zo hoort het: geld erbij of eraf.",
+    "Klopt: geld erbij of eraf, dus het antwoord is sparen, lenen of minder uitgeven.",
+    "Koos je het budget verhogen zonder inkomen? Dan kan dat niet. Je kunt sparen, lenen of minder uitgeven. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de begroting verbranden? Dan los je dat niets op. Je kunt sparen, lenen of minder uitgeven. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe kun je een tekort van 200 euro per maand dekken?",
+   "ctx": "Een overschot ontstaat als de inkomsten hoger zijn dan de uitgaven. Een tekort ontstaat als de uitgaven hoger zijn dan de inkomsten. Een tekort moet worden gedekt door te sparen, te lenen of minder uit te geven."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Student Sanne heeft 60 euro om uit te geven aan bioscoopkaartjes van 12 euro en pizza’s van 6 euro. Ze wil precies haar budget besteden en vraagt haar vriend hoeveel ze van elk product maximaal zou kunnen kopen, voordat ze een combinatie kiest.",
+   "v": "Bereken hoeveel kaartjes of hoeveel pizza’s ze maximaal kan kopen.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Kaartjes 60 : 12 = 5 (1p). Pizza’s 60 : 6 = 10 (1p). Dat zijn de uiterste punten van de budgetlijn (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Student Sanne ontvangt 600 euro loon en 300 euro studiefinanciering. Haar vaste uitgaven zijn 650 euro en haar variabele uitgaven 200 euro per maand.",
+   "v": "Bereken het saldo van haar begroting en zeg of er een tekort of overschot is.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Inkomsten 600 + 300 = 900 (1p). Uitgaven 650 + 200 = 850 (1p). Overschot van 50 euro (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een gezin begroot 2 200 euro inkomsten en 2 400 euro uitgaven per maand. De ouders kijken samen naar de begroting en vragen zich af wat er moet gebeuren, omdat de uitgaven al een paar maanden zo hoog zijn.",
+   "v": "Bereken het saldo en noem twee manieren om dit op te lossen.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Saldo 2 200 − 2 400 = −200, dus tekort van 200 euro (1p). Bijvoorbeeld minder uitgeven (1p) en sparen of lenen (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Sanne kiest voor 2 kaartjes en 6 pizza’s. Haar vriend kiest voor 3 kaartjes en 4 pizza’s. Beiden hebben 60 euro, een kaartje kost 12 euro en een pizza 6 euro. Ze beweren allebei dat hun combinatie precies past.",
+   "v": "Laat met een berekening zien dat beide combinaties op de budgetlijn liggen.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "2 × 12 + 6 × 6 = 24 + 36 = 60 (1p). 3 × 12 + 4 × 6 = 36 + 24 = 60 (1p). Beide kosten precies het budget (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Sanne ziet dat meer kaartjes betekent dat ze minder pizza’s kan kopen. Een vriendin vraagt waarom dat zo is, omdat ze denkt dat je gewoon van alles evenveel kunt kopen als je maar slim winkelt.",
+   "v": "Leg uit waarom een beperkt budget tot keuzes dwingt.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Het budget is beperkt (1p). Elke euro kan maar één keer worden uitgegeven (1p). Meer van het ene betekent minder van het andere (1p)."
+  }
+ ]
+}

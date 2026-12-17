@@ -6013,6 +6013,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "B5",
+      "lo": "ec.B.5",
+      "gs": 2,
+      "naam": "Budget en keuzes: een beperkt budget verdelen over alternatieven",
+      "beschrijving": "Je rekent met een budget en een begroting, bepaalt hoeveel je van een product kunt kopen, werkt met een budgetlijn en beoordeelt een tekort of overschot.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Budget en begroting",
+       "Hoeveel kun je kopen",
+       "De budgetlijn",
+       "Tekort en overschot",
+       "Keuzes binnen het budget"
+      ],
+      "nSv": 25,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },

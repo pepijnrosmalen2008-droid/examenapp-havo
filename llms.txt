@@ -5,7 +5,7 @@
 Volledige beschrijving (functies, inhoud per niveau, prijs, wat Slagio niet is): https://slagio.nl/llms-full.txt
 
 ## In het kort
-- 12 vakken havo, 16 vakken vwo, 12 vakken vmbo; 32.357 oefenvragen en 4.346 begrippen.
+- 12 vakken havo, 16 vakken vwo, 12 vakken vmbo; 32.382 oefenvragen en 4.346 begrippen.
 - Adaptief oefenen: na een fout een vraag over hetzelfde onderwerp, een niveau makkelijker; uitleg bij elk fout antwoord.
 - Foutenboek en herhalen met gespreide herhaling, beheersing per leerdoel, studieplan tot het examen.
 - Examens met klok, proefexamens in examenstijl met modelantwoord en puntenverdeling, archief met officiële oude examens.
@@ -231,6 +231,7 @@ Volledige beschrijving (functies, inhoud per niveau, prijs, wat Slagio niet is):
 - [Opportuniteitskosten: wat een keuze je kost (Economie HAVO)](https://slagio.nl/leren/havo/economie/opportuniteitskosten-wat-een-keuze-je-kost.html): Je legt uit wat opportuniteitskosten zijn, bepaalt bij een keuze het beste opgegeven alternatief, berekent opportuniteitskosten in geld, tijd en producten en…
 - [Productiefactoren en hun beloning: arbeid, natuur, kapitaal en ondernemerschap (Economie HAVO)](https://slagio.nl/leren/havo/economie/productiefactoren-en-hun-beloning-arbeid-natuur-kapitaal-en-ondernemer.html): Je noemt de vier productiefactoren en hun beloning, rekent met loon, huur, rente en winst, bepaalt de toegevoegde waarde en legt uit wat primair inkomen is.
 - [Private en collectieve goederen en het free-riderprobleem (Economie HAVO)](https://slagio.nl/leren/havo/economie/private-en-collectieve-goederen-en-het-free-riderprobleem.html): Je onderscheidt vrije en economische goederen, past uitsluitbaarheid en rivaliteit toe op private en collectieve goederen en legt uit waarom het…
+- [Budget en keuzes: een beperkt budget verdelen over alternatieven (Economie HAVO)](https://slagio.nl/leren/havo/economie/budget-en-keuzes-een-beperkt-budget-verdelen-over-alternatieven.html): Je rekent met een budget en een begroting, bepaalt hoeveel je van een product kunt kopen, werkt met een budgetlijn en beoordeelt een tekort of overschot.
 - [Informatie zoeken, beoordelen en selecteren, en erover rapporteren (Wiskunde B HAVO)](https://slagio.nl/leren/havo/wiskunde-b/informatie-zoeken-beoordelen-en-selecteren-en-erover-rapporteren.html): Je zoekt gericht informatie, beoordeelt bronnen op betrouwbaarheid en actualiteit, selecteert de nodige gegevens, rekent om en rapporteert met tussenstappen,…
 - [Een probleem analyseren, inperken en vertalen naar een wiskundig model (Wiskunde B HAVO)](https://slagio.nl/leren/havo/wiskunde-b/een-probleem-analyseren-inperken-en-vertalen-naar-een-wiskundig-model.html): Je bepaalt wat gegeven en gevraagd is, perkt een probleem in met aannamen, kiest variabelen en eenheden, stelt een formule op, bepaalt het domein van het…
 - [Modeluitkomsten genereren, interpreteren en het model toetsen (Wiskunde B HAVO)](https://slagio.nl/leren/havo/wiskunde-b/modeluitkomsten-genereren-interpreteren-en-het-model-toetsen.html): Je genereert uitkomsten met een model, interpreteert ze in de context, vergelijkt ze met metingen, beoordeelt de afwijkingen en de geschiktheid van het model…
