@@ -5971,6 +5971,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "B3",
+      "lo": "ec.B.3",
+      "gs": 2,
+      "naam": "Productiefactoren en hun beloning: arbeid, natuur, kapitaal en ondernemerschap",
+      "beschrijving": "Je noemt de vier productiefactoren en hun beloning, rekent met loon, huur, rente en winst, bepaalt de toegevoegde waarde en legt uit wat primair inkomen is.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "De vier productiefactoren",
+       "De beloning van de productiefactoren",
+       "Winst berekenen",
+       "Toegevoegde waarde",
+       "Primair inkomen"
+      ],
+      "nSv": 25,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },

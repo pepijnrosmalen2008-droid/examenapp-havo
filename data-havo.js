@@ -237191,6 +237191,646 @@ var VAKKEN = [
         "u": "De opportuniteitskosten van zelf gebruiken zijn 100 000 (1p). De opbrengst is 90 000 (1p). Verhuren is beter (1p)."
        }
       ]
+     },
+     {
+      "id": "B3",
+      "lo": "ec.B.3",
+      "gs": 2,
+      "naam": "Productiefactoren en hun beloning: arbeid, natuur, kapitaal en ondernemerschap",
+      "beschrijving": "Je noemt de vier productiefactoren en hun beloning, rekent met loon, huur, rente en winst, bepaalt de toegevoegde waarde en legt uit wat primair inkomen is.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "De vier productiefactoren",
+       "De beloning van de productiefactoren",
+       "Winst berekenen",
+       "Toegevoegde waarde",
+       "Primair inkomen"
+      ],
+      "sam": "De vier productiefactoren zijn arbeid (loon), natuur (huur of pacht), kapitaal (rente) en ondernemerschap (winst). De winst is wat overblijft na alle kosten. De toegevoegde waarde (omzet min inkopen) is gelijk aan de som van de beloningen. Het inkomen uit productiefactoren heet primair inkomen; een uitkering is een overdrachtsinkomen.",
+      "begrippen": [
+       {
+        "t": "Productiefactoren",
+        "d": "Arbeid, natuur, kapitaal en ondernemerschap."
+       },
+       {
+        "t": "Arbeid",
+        "d": "Het werk van mensen."
+       },
+       {
+        "t": "Natuur",
+        "d": "Bodem, grondstoffen, water en ruimte."
+       },
+       {
+        "t": "Kapitaal",
+        "d": "Gemaakte productiemiddelen zoals machines en gebouwen."
+       },
+       {
+        "t": "Ondernemerschap",
+        "d": "Het organiseren van de productie en het dragen van risico."
+       },
+       {
+        "t": "Loon",
+        "d": "De beloning voor arbeid."
+       },
+       {
+        "t": "Huur of pacht",
+        "d": "De beloning voor natuur."
+       },
+       {
+        "t": "Rente",
+        "d": "De beloning voor kapitaal."
+       },
+       {
+        "t": "Winst",
+        "d": "De beloning voor ondernemerschap: wat overblijft."
+       },
+       {
+        "t": "Toegevoegde waarde",
+        "d": "Omzet min inkopen bij andere bedrijven."
+       },
+       {
+        "t": "Primair inkomen",
+        "d": "Inkomen uit het beschikbaar stellen van productiefactoren."
+       },
+       {
+        "t": "Overdrachtsinkomen",
+        "d": "Inkomen zonder productie, zoals een uitkering."
+       }
+      ],
+      "sv": [
+       {
+        "v": "Welke vier productiefactoren zijn er?",
+        "o": [
+         "arbeid, geld, grond en winst (verkeerde bewerking)",
+         "arbeid, natuur, kapitaal en ondernemerschap",
+         "vraag, aanbod, prijs en markt (eenheid vergeten)",
+         "loon, huur, rente en winst (andere stap)"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 0,
+        "u": "Productiefactoren zijn arbeid, natuur, kapitaal en ondernemerschap. Hun beloning is loon, huur of pacht, rente en winst. Samen vormen ze de toegevoegde waarde en het primair inkomen.",
+        "uo": [
+         "Koos je arbeid, geld, grond en winst (verkeerde bewerking)? Dan noem je een resultaat (winst) en geld. De factoren zijn arbeid, natuur, kapitaal en ondernemerschap.",
+         "Klopt: dit zijn ze alle vier, dus het antwoord is arbeid, natuur, kapitaal en ondernemerschap.",
+         "Koos je vraag, aanbod, prijs en markt (eenheid vergeten)? Dan noem je markttermen. De factoren zijn arbeid, natuur, kapitaal en ondernemerschap.",
+         "Koos je loon, huur, rente en winst (andere stap)? Dan noem je de beloningen. De factoren zijn arbeid, natuur, kapitaal en ondernemerschap."
+        ],
+        "uh": "Welke vier productiefactoren zijn er?"
+       },
+       {
+        "v": "Welke productiefactor is het werk van mensen?",
+        "o": [
+         "natuur",
+         "kapitaal",
+         "ondernemerschap",
+         "arbeid"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 0,
+        "u": "Productiefactoren zijn arbeid, natuur, kapitaal en ondernemerschap. Hun beloning is loon, huur of pacht, rente en winst. Samen vormen ze de toegevoegde waarde en het primair inkomen.",
+        "uo": [
+         "Koos je natuur? Dan denk je aan bodem en grondstoffen. Het werk van mensen is arbeid. Zo hoort het: mensen werken.",
+         "Koos je kapitaal? Dan denk je aan machines. Het werk van mensen is arbeid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je ondernemerschap? Dan denk je aan organiseren en risico. Het werk van mensen is arbeid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: mensen werken, dus het antwoord is arbeid. Dit is de juiste stap in de som."
+        ],
+        "uh": "Welke productiefactor is het werk van mensen?"
+       },
+       {
+        "v": "Welke van deze dingen is kapitaal in de zin van een productiefactor?",
+        "o": [
+         "machines, gebouwen en gereedschap",
+         "het geld op de bankrekening (verkeerde bewerking)",
+         "de grond van de boer (eenheid vergeten)",
+         "de werknemers (andere stap)"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 0,
+        "u": "Productiefactoren zijn arbeid, natuur, kapitaal en ondernemerschap. Hun beloning is loon, huur of pacht, rente en winst. Samen vormen ze de toegevoegde waarde en het primair inkomen.",
+        "uo": [
+         "Klopt: al gemaakte productiemiddelen, dus het antwoord is machines, gebouwen en gereedschap.",
+         "Koos je het geld op de bankrekening (verkeerde bewerking)? Dan denk je aan geld. Kapitaal zijn productiemiddelen. Zo hoort het: al gemaakte productiemiddelen.",
+         "Koos je de grond van de boer (eenheid vergeten)? Dan denk je aan natuur. Kapitaal zijn gemaakte middelen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de werknemers (andere stap)? Dan denk je aan arbeid. Kapitaal zijn machines en gebouwen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke van deze dingen is kapitaal in de zin van een productiefactor?"
+       },
+       {
+        "v": "Een kassière krijgt elke maand 2 000 euro voor haar werk. Welke beloning is dit?",
+        "o": [
+         "rente",
+         "winst",
+         "loon",
+         "huur"
+        ],
+        "c": 2,
+        "d": 1,
+        "s": 1,
+        "u": "Productiefactoren zijn arbeid, natuur, kapitaal en ondernemerschap. Hun beloning is loon, huur of pacht, rente en winst. Samen vormen ze de toegevoegde waarde en het primair inkomen.",
+        "uo": [
+         "Koos je rente? Dan is dit de beloning voor kapitaal. Arbeid krijgt loon. Zo hoort het: mensen krijgen loon.",
+         "Koos je winst? Dan is dit de beloning voor ondernemerschap. Arbeid krijgt loon. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: mensen krijgen loon, dus het antwoord is loon.",
+         "Koos je huur? Dan is dit de beloning voor natuur. Arbeid krijgt loon. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een kassière krijgt elke maand 2 000 euro voor haar werk. Welke beloning is dit?"
+       },
+       {
+        "v": "Een bank ontvangt elk jaar 5 000 euro voor een lening aan een bakker. Welke beloning is dit?",
+        "o": [
+         "loon",
+         "rente",
+         "huur of pacht",
+         "winst"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 1,
+        "u": "Productiefactoren zijn arbeid, natuur, kapitaal en ondernemerschap. Hun beloning is loon, huur of pacht, rente en winst. Samen vormen ze de toegevoegde waarde en het primair inkomen.",
+        "uo": [
+         "Koos je loon? Dan is dit de beloning voor arbeid. Kapitaal krijgt rente. Zo hoort het: kapitaal levert rente op.",
+         "Klopt: kapitaal levert rente op, dus het antwoord is rente.",
+         "Koos je huur of pacht? Dan is dit de beloning voor natuur. Kapitaal krijgt rente. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je winst? Dan is dit de beloning voor ondernemerschap. Kapitaal krijgt rente. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een bank ontvangt elk jaar 5 000 euro voor een lening aan een bakker. Welke beloning is dit?"
+       },
+       {
+        "v": "Een ondernemer houdt na alle kosten 30 000 euro over. Welke beloning is dit?",
+        "o": [
+         "loon (verkeerde bewerking)",
+         "rente (eenheid vergeten)",
+         "huur (andere stap)",
+         "winst"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 1,
+        "u": "Productiefactoren zijn arbeid, natuur, kapitaal en ondernemerschap. Hun beloning is loon, huur of pacht, rente en winst. Samen vormen ze de toegevoegde waarde en het primair inkomen.",
+        "uo": [
+         "Koos je loon (verkeerde bewerking)? Dan is dit de beloning voor arbeid. De ondernemer krijgt winst. Zo hoort het: wat overblijft na alle kosten.",
+         "Koos je rente (eenheid vergeten)? Dan is dit de beloning voor kapitaal. De ondernemer krijgt winst. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je huur (andere stap)? Dan is dit de beloning voor natuur. De ondernemer krijgt winst. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: wat overblijft na alle kosten, dus het antwoord is winst."
+        ],
+        "uh": "Een ondernemer houdt na alle kosten 30 000 euro over. Welke beloning is dit?"
+       },
+       {
+        "v": "Hoe heet het inkomen uit het beschikbaar stellen van productiefactoren?",
+        "o": [
+         "primair inkomen",
+         "overdrachtsinkomen",
+         "secundair inkomen",
+         "belastinginkomen"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 4,
+        "u": "Productiefactoren zijn arbeid, natuur, kapitaal en ondernemerschap. Hun beloning is loon, huur of pacht, rente en winst. Samen vormen ze de toegevoegde waarde en het primair inkomen.",
+        "uo": [
+         "Klopt: loon, huur, rente en winst, dus het antwoord is primair inkomen.",
+         "Koos je overdrachtsinkomen? Dan is dit een uitkering. Het inkomen uit productiefactoren is primair. Zo hoort het: loon, huur, rente en winst.",
+         "Koos je secundair inkomen? Dan is dit inkomen na herverdeling. Het inkomen uit productiefactoren is primair. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je belastinginkomen? Dan is dit inkomen van de overheid. Het inkomen uit productiefactoren is primair. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe heet het inkomen uit het beschikbaar stellen van productiefactoren?"
+       },
+       {
+        "v": "Een boer bezit 10 hectare weiland. Welke productiefactor is dit?",
+        "o": [
+         "kapitaal",
+         "arbeid",
+         "natuur",
+         "ondernemerschap"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 0,
+        "u": "Productiefactoren zijn arbeid, natuur, kapitaal en ondernemerschap. Hun beloning is loon, huur of pacht, rente en winst. Samen vormen ze de toegevoegde waarde en het primair inkomen.",
+        "uo": [
+         "Koos je kapitaal? Dan denk je aan een machine. Weiland is natuur. Zo hoort het: grond is natuur.",
+         "Koos je arbeid? Dan denk je aan werk. Weiland is natuur. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: grond is natuur, dus het antwoord is natuur. Dit is de juiste stap in de som.",
+         "Koos je ondernemerschap? Dan denk je aan organiseren. Weiland is natuur. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een boer bezit 10 hectare weiland. Welke productiefactor is dit?",
+        "ctx": "Productiefactoren zijn de middelen die nodig zijn om goederen te produceren. Arbeid is het werk van mensen. Natuur is de bodem, grondstoffen, water en ruimte. Kapitaal zijn de productiemiddelen die al gemaakt zijn, zoals machines, gebouwen en gereedschap (niet het geld zelf). Ondernemerschap is het organiseren van de productie en het nemen van het risico."
+       },
+       {
+        "v": "Een bakker koopt een nieuwe oven. Welke productiefactor wordt uitgebreid?",
+        "o": [
+         "natuur",
+         "kapitaal",
+         "arbeid",
+         "ondernemerschap"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 0,
+        "u": "Productiefactoren zijn arbeid, natuur, kapitaal en ondernemerschap. Hun beloning is loon, huur of pacht, rente en winst. Samen vormen ze de toegevoegde waarde en het primair inkomen.",
+        "uo": [
+         "Koos je natuur? Dan denk je aan grond. Een oven is kapitaal. Zo hoort het: een oven is een productiemiddel.",
+         "Klopt: een oven is een productiemiddel, dus het antwoord is kapitaal.",
+         "Koos je arbeid? Dan denk je aan werk. Een oven is kapitaal. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je ondernemerschap? Dan denk je aan organiseren. Een oven is kapitaal. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een bakker koopt een nieuwe oven. Welke productiefactor wordt uitgebreid?",
+        "ctx": "Productiefactoren zijn de middelen die nodig zijn om goederen te produceren. Arbeid is het werk van mensen. Natuur is de bodem, grondstoffen, water en ruimte. Kapitaal zijn de productiemiddelen die al gemaakt zijn, zoals machines, gebouwen en gereedschap (niet het geld zelf). Ondernemerschap is het organiseren van de productie en het nemen van het risico."
+       },
+       {
+        "v": "Wie neemt het risico van de onderneming?",
+        "o": [
+         "de werknemer (verkeerde bewerking)",
+         "de verhuurder (eenheid vergeten)",
+         "de bank (andere stap)",
+         "de ondernemer"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 0,
+        "u": "Productiefactoren zijn arbeid, natuur, kapitaal en ondernemerschap. Hun beloning is loon, huur of pacht, rente en winst. Samen vormen ze de toegevoegde waarde en het primair inkomen.",
+        "uo": [
+         "Koos je de werknemer (verkeerde bewerking)? Dan denk je aan loon. Het risico draagt de ondernemer. Zo hoort het: het risico hoort bij het ondernemerschap.",
+         "Koos je de verhuurder (eenheid vergeten)? Dan denk je aan huur. Het risico draagt de ondernemer. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de bank (andere stap)? Dan denk je aan rente. Het risico draagt de ondernemer. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: het risico hoort bij het ondernemerschap. Dit is de juiste stap in de som."
+        ],
+        "uh": "Wie neemt het risico van de onderneming?",
+        "ctx": "Productiefactoren zijn de middelen die nodig zijn om goederen te produceren. Arbeid is het werk van mensen. Natuur is de bodem, grondstoffen, water en ruimte. Kapitaal zijn de productiemiddelen die al gemaakt zijn, zoals machines, gebouwen en gereedschap (niet het geld zelf). Ondernemerschap is het organiseren van de productie en het nemen van het risico."
+       },
+       {
+        "v": "Welke beloning krijgt een verhuurder van een stuk grond?",
+        "o": [
+         "huur of pacht",
+         "loon (verkeerde bewerking)",
+         "winst (eenheid vergeten)",
+         "rente (andere stap)"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 1,
+        "u": "Productiefactoren zijn arbeid, natuur, kapitaal en ondernemerschap. Hun beloning is loon, huur of pacht, rente en winst. Samen vormen ze de toegevoegde waarde en het primair inkomen.",
+        "uo": [
+         "Klopt: natuur krijgt huur, dus het antwoord is huur of pacht.",
+         "Koos je loon (verkeerde bewerking)? Dan is dit voor arbeid. Grond krijgt huur of pacht. Zo hoort het: natuur krijgt huur.",
+         "Koos je winst (eenheid vergeten)? Dan is dit voor de ondernemer. Grond krijgt huur of pacht. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je rente (andere stap)? Dan is dit voor kapitaal. Grond krijgt huur of pacht. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke beloning krijgt een verhuurder van een stuk grond?",
+        "ctx": "Elke productiefactor krijgt een beloning. Arbeid krijgt loon, natuur krijgt huur of pacht, kapitaal krijgt rente en ondernemerschap krijgt winst. Die beloningen zijn voor de bezitter van de factor een inkomen en voor het bedrijf kosten, behalve de winst: dat is wat overblijft."
+       },
+       {
+        "v": "Welke omschrijving past bij winst?",
+        "o": [
+         "een kostenpost die vooraf vaststaat (verkeerde bewerking)",
+         "het loon van de werknemers (eenheid vergeten)",
+         "wat overblijft na betaling van alle andere kosten",
+         "de rente over een lening (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 1,
+        "u": "Productiefactoren zijn arbeid, natuur, kapitaal en ondernemerschap. Hun beloning is loon, huur of pacht, rente en winst. Samen vormen ze de toegevoegde waarde en het primair inkomen.",
+        "uo": [
+         "Koos je een kostenpost die vooraf vaststaat (verkeerde bewerking)? Dan denk je aan loon of huur. Winst is wat overblijft. Zo hoort het: restbedrag.",
+         "Koos je het loon van de werknemers (eenheid vergeten)? Dan denk je aan arbeid. Winst is wat overblijft. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: restbedrag, dus het antwoord is wat overblijft na betaling van alle andere kosten.",
+         "Koos je de rente over een lening (andere stap)? Dan denk je aan kapitaal. Winst is wat overblijft. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke omschrijving past bij winst?",
+        "ctx": "Elke productiefactor krijgt een beloning. Arbeid krijgt loon, natuur krijgt huur of pacht, kapitaal krijgt rente en ondernemerschap krijgt winst. Die beloningen zijn voor de bezitter van de factor een inkomen en voor het bedrijf kosten, behalve de winst: dat is wat overblijft."
+       },
+       {
+        "v": "Omzet 300 000, kosten 250 000. Wat is de winst?",
+        "o": [
+         "550 000 euro",
+         "50 000 euro",
+         "250 000 euro",
+         "300 000 euro"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 2,
+        "u": "Productiefactoren zijn arbeid, natuur, kapitaal en ondernemerschap. Hun beloning is loon, huur of pacht, rente en winst. Samen vormen ze de toegevoegde waarde en het primair inkomen.",
+        "uo": [
+         "Koos je 550 000 euro? Dan tel je op. Trek de kosten af. Zo hoort het: 300 000 − 250 000.",
+         "Klopt: 300 000 − 250 000, dus het antwoord is 50 000 euro.",
+         "Koos je 250 000 euro? Dan neem je de kosten. Trek ze af van de omzet. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 300 000 euro? Dan neem je de omzet. Trek de kosten af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Omzet 300 000, kosten 250 000. Wat is de winst?",
+        "ctx": "Winst = omzet − alle kosten. Voor een bakkerij met een omzet van 300 000 euro en kosten van 120 000 euro loon, 24 000 euro huur, 16 000 euro rente en 90 000 euro inkopen is de winst 300 000 − (120 000 + 24 000 + 16 000 + 90 000) = 50 000 euro. Een ondernemer die verlies maakt, ontvangt een negatieve beloning."
+       },
+       {
+        "v": "Bereken de toegevoegde waarde (omzet 300 000, inkopen 90 000).",
+        "o": [
+         "390 000 euro (verkeerde bewerking)",
+         "90 000 euro (eenheid vergeten)",
+         "300 000 euro (andere stap)",
+         "210 000 euro"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 3,
+        "u": "Productiefactoren zijn arbeid, natuur, kapitaal en ondernemerschap. Hun beloning is loon, huur of pacht, rente en winst. Samen vormen ze de toegevoegde waarde en het primair inkomen.",
+        "uo": [
+         "Koos je 390 000 euro (verkeerde bewerking)? Dan tel je op. Trek de inkopen af. Zo hoort het: 300 000 − 90 000.",
+         "Koos je 90 000 euro (eenheid vergeten)? Dan neem je de inkopen. Trek ze af van de omzet. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 300 000 euro (andere stap)? Dan neem je de omzet. Trek de inkopen af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 300 000 − 90 000, dus het antwoord is 210 000 euro."
+        ],
+        "uh": "Bereken de toegevoegde waarde (omzet 300 000, inkopen 90 000).",
+        "ctx": "De toegevoegde waarde is de omzet min de inkopen bij andere bedrijven: 300 000 − 90 000 = 210 000 euro. Dat bedrag is precies de som van de beloningen van de productiefactoren: 120 000 + 24 000 + 16 000 + 50 000 = 210 000 euro. De toegevoegde waarde laat zien wat een bedrijf zelf toevoegt aan het product."
+       },
+       {
+        "v": "Welk inkomen is een primair inkomen?",
+        "o": [
+         "het loon van een werknemer",
+         "een bijstandsuitkering (verkeerde bewerking)",
+         "een kinderbijslag (eenheid vergeten)",
+         "een studiebeurs (andere stap)"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 4,
+        "u": "Productiefactoren zijn arbeid, natuur, kapitaal en ondernemerschap. Hun beloning is loon, huur of pacht, rente en winst. Samen vormen ze de toegevoegde waarde en het primair inkomen.",
+        "uo": [
+         "Klopt: inkomen uit arbeid, dus het antwoord is het loon van een werknemer.",
+         "Koos je een bijstandsuitkering (verkeerde bewerking)? Dan is dit een overdrachtsinkomen. Loon is primair. Zo hoort het: inkomen uit arbeid.",
+         "Koos je een kinderbijslag (eenheid vergeten)? Dan is dit een overdrachtsinkomen. Loon is primair. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je een studiebeurs (andere stap)? Dan is dit een overdrachtsinkomen. Loon is primair. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk inkomen is een primair inkomen?",
+        "ctx": "Het inkomen dat mensen ontvangen voor het ter beschikking stellen van productiefactoren heet primair inkomen: loon, huur of pacht, rente en winst. Een uitkering is een overdrachtsinkomen en valt niet onder het primair inkomen."
+       },
+       {
+        "v": "Een bakkerij betaalt 24 000 euro per jaar voor de grond. Voor wie is dat een inkomen?",
+        "o": [
+         "voor de bakkers (verkeerde bewerking)",
+         "voor de ondernemer (eenheid vergeten)",
+         "voor de eigenaar van de grond",
+         "voor de bank (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 1,
+        "u": "Productiefactoren zijn arbeid, natuur, kapitaal en ondernemerschap. Hun beloning is loon, huur of pacht, rente en winst. Samen vormen ze de toegevoegde waarde en het primair inkomen.",
+        "uo": [
+         "Koos je voor de bakkers (verkeerde bewerking)? Dan denk je aan arbeid. De huur gaat naar de eigenaar van de grond. Zo hoort het: huur is een inkomen voor de verhuurder.",
+         "Koos je voor de ondernemer (eenheid vergeten)? Dan denk je aan winst. De huur gaat naar de eigenaar van de grond. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: huur is een inkomen voor de verhuurder, dus het antwoord is voor de eigenaar van de grond.",
+         "Koos je voor de bank (andere stap)? Dan denk je aan rente. De huur gaat naar de eigenaar van de grond. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een bakkerij betaalt 24 000 euro per jaar voor de grond. Voor wie is dat een inkomen?",
+        "ctx": "Elke productiefactor krijgt een beloning. Arbeid krijgt loon, natuur krijgt huur of pacht, kapitaal krijgt rente en ondernemerschap krijgt winst. Die beloningen zijn voor de bezitter van de factor een inkomen en voor het bedrijf kosten, behalve de winst: dat is wat overblijft."
+       },
+       {
+        "v": "Bereken de winst van de bakkerij (omzet 300 000; loon 120 000, huur 24 000, rente 16 000, inkopen 90 000).",
+        "o": [
+         "300 000 euro",
+         "50 000 euro",
+         "90 000 euro",
+         "160 000 euro"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 2,
+        "u": "Productiefactoren zijn arbeid, natuur, kapitaal en ondernemerschap. Hun beloning is loon, huur of pacht, rente en winst. Samen vormen ze de toegevoegde waarde en het primair inkomen.",
+        "uo": [
+         "Koos je 300 000 euro? Dan neem je de omzet. Trek alle kosten af. Zo hoort het: 300 000 − 250 000.",
+         "Klopt: 300 000 − 250 000, dus het antwoord is 50 000 euro.",
+         "Koos je 90 000 euro? Dan neem je de inkopen. Trek alle kosten af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 160 000 euro? Dan trek je alleen de inkopen en het loon af. Trek alle kosten af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bereken de winst van de bakkerij (omzet 300 000; loon 120 000, huur 24 000, rente 16 000, inkopen 90 000).",
+        "ctx": "Winst = omzet − alle kosten. Voor een bakkerij met een omzet van 300 000 euro en kosten van 120 000 euro loon, 24 000 euro huur, 16 000 euro rente en 90 000 euro inkopen is de winst 300 000 − (120 000 + 24 000 + 16 000 + 90 000) = 50 000 euro. Een ondernemer die verlies maakt, ontvangt een negatieve beloning."
+       },
+       {
+        "v": "Bereken de som van de beloningen (loon 120 000, huur 24 000, rente 16 000, winst 50 000).",
+        "o": [
+         "160 000 euro (verkeerde bewerking)",
+         "250 000 euro (eenheid vergeten)",
+         "300 000 euro (andere stap)",
+         "210 000 euro"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 3,
+        "u": "Productiefactoren zijn arbeid, natuur, kapitaal en ondernemerschap. Hun beloning is loon, huur of pacht, rente en winst. Samen vormen ze de toegevoegde waarde en het primair inkomen.",
+        "uo": [
+         "Koos je 160 000 euro (verkeerde bewerking)? Dan laat je de winst weg. Tel alle vier op. Zo hoort het: alles optellen.",
+         "Koos je 250 000 euro (eenheid vergeten)? Dan tel je de inkopen erbij. Tel alleen de beloningen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 300 000 euro (andere stap)? Dan neem je de omzet. Tel de beloningen op. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: alles optellen, dus het antwoord is 210 000 euro."
+        ],
+        "uh": "Bereken de som van de beloningen (loon 120 000, huur 24 000, rente 16 000, winst 50 000).",
+        "ctx": "De toegevoegde waarde is de omzet min de inkopen bij andere bedrijven: 300 000 − 90 000 = 210 000 euro. Dat bedrag is precies de som van de beloningen van de productiefactoren: 120 000 + 24 000 + 16 000 + 50 000 = 210 000 euro. De toegevoegde waarde laat zien wat een bedrijf zelf toevoegt aan het product."
+       },
+       {
+        "v": "Hoe verhouden de toegevoegde waarde van 210 000 en de som van de beloningen zich?",
+        "o": [
+         "ze zijn gelijk",
+         "de toegevoegde waarde is groter",
+         "de toegevoegde waarde is kleiner",
+         "ze hebben niets met elkaar te maken"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 3,
+        "u": "Productiefactoren zijn arbeid, natuur, kapitaal en ondernemerschap. Hun beloning is loon, huur of pacht, rente en winst. Samen vormen ze de toegevoegde waarde en het primair inkomen.",
+        "uo": [
+         "Klopt: toegevoegde waarde = beloningen, dus het antwoord is ze zijn gelijk.",
+         "Koos je de toegevoegde waarde is groter? Dan denk je dat er een verschil is. Beide zijn 210 000. Zo hoort het: toegevoegde waarde = beloningen.",
+         "Koos je de toegevoegde waarde is kleiner? Dan denk je dat er een verschil is. Beide zijn 210 000. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je ze hebben niets met elkaar te maken? Dan denk je dat ze los staan. De toegevoegde waarde wordt verdeeld in beloningen."
+        ],
+        "uh": "Hoe verhouden de toegevoegde waarde van 210 000 en de som van de beloningen zich?",
+        "ctx": "De toegevoegde waarde is de omzet min de inkopen bij andere bedrijven: 300 000 − 90 000 = 210 000 euro. Dat bedrag is precies de som van de beloningen van de productiefactoren: 120 000 + 24 000 + 16 000 + 50 000 = 210 000 euro. De toegevoegde waarde laat zien wat een bedrijf zelf toevoegt aan het product."
+       },
+       {
+        "v": "Welke productiefactor vertegenwoordigen de twee bakkers van De Gouden Korst?",
+        "o": [
+         "kapitaal",
+         "ondernemerschap",
+         "arbeid",
+         "natuur"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 0,
+        "u": "Productiefactoren zijn arbeid, natuur, kapitaal en ondernemerschap. Hun beloning is loon, huur of pacht, rente en winst. Samen vormen ze de toegevoegde waarde en het primair inkomen.",
+        "uo": [
+         "Koos je kapitaal? Dan denk je aan de oven. Bakkers zijn arbeid. Zo hoort het: mensen die werken.",
+         "Koos je ondernemerschap? Dan denk je aan de eigenaar. Bakkers zijn arbeid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: mensen die werken, dus het antwoord is arbeid.",
+         "Koos je natuur? Dan denk je aan grond. Bakkers zijn arbeid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke productiefactor vertegenwoordigen de twee bakkers van De Gouden Korst?",
+        "ctx": "Bakkerij De Gouden Korst heeft een oven en een winkelpand gehuurd, twee bakkers in dienst en een eigenaar die alles organiseert en het risico draagt. Ze koopt meel en boter in bij leveranciers."
+       },
+       {
+        "v": "Welke productiefactor vertegenwoordigt de eigenaar die alles organiseert?",
+        "o": [
+         "arbeid (verkeerde bewerking)",
+         "ondernemerschap",
+         "kapitaal (eenheid vergeten)",
+         "natuur (andere stap)"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 0,
+        "u": "Productiefactoren zijn arbeid, natuur, kapitaal en ondernemerschap. Hun beloning is loon, huur of pacht, rente en winst. Samen vormen ze de toegevoegde waarde en het primair inkomen.",
+        "uo": [
+         "Koos je arbeid (verkeerde bewerking)? Dan denk je aan een bakker. De eigenaar organiseert en draagt het risico. Zo hoort het: organiseren en risico.",
+         "Klopt: organiseren en risico, dus het antwoord is ondernemerschap.",
+         "Koos je kapitaal (eenheid vergeten)? Dan denk je aan de oven. De eigenaar organiseert en draagt het risico. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je natuur (andere stap)? Dan denk je aan grond. De eigenaar organiseert en draagt het risico. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke productiefactor vertegenwoordigt de eigenaar die alles organiseert?",
+        "ctx": "Bakkerij De Gouden Korst heeft een oven en een winkelpand gehuurd, twee bakkers in dienst en een eigenaar die alles organiseert en het risico draagt. Ze koopt meel en boter in bij leveranciers."
+       },
+       {
+        "v": "Welke beloning krijgt de eigenaar van het pand dat De Gouden Korst huurt?",
+        "o": [
+         "loon",
+         "winst",
+         "rente",
+         "huur"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 1,
+        "u": "Productiefactoren zijn arbeid, natuur, kapitaal en ondernemerschap. Hun beloning is loon, huur of pacht, rente en winst. Samen vormen ze de toegevoegde waarde en het primair inkomen.",
+        "uo": [
+         "Koos je loon? Dan denk je aan de bakkers. Het pand krijgt huur. Zo hoort het: natuur krijgt huur.",
+         "Koos je winst? Dan denk je aan de ondernemer. Het pand krijgt huur. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je rente? Dan denk je aan de oven. Het pand krijgt huur. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: natuur krijgt huur, dus het antwoord is huur."
+        ],
+        "uh": "Welke beloning krijgt de eigenaar van het pand dat De Gouden Korst huurt?",
+        "ctx": "Bakkerij De Gouden Korst heeft een oven en een winkelpand gehuurd, twee bakkers in dienst en een eigenaar die alles organiseert en het risico draagt. Ze koopt meel en boter in bij leveranciers."
+       },
+       {
+        "v": "Een leraar krijgt een salaris van 3 000 euro en een uitkering voor zijn kind. Welk deel is primair inkomen?",
+        "o": [
+         "het salaris",
+         "de uitkering",
+         "beide",
+         "geen van beide"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 4,
+        "u": "Productiefactoren zijn arbeid, natuur, kapitaal en ondernemerschap. Hun beloning is loon, huur of pacht, rente en winst. Samen vormen ze de toegevoegde waarde en het primair inkomen.",
+        "uo": [
+         "Klopt: arbeid levert primair inkomen, dus het antwoord is het salaris.",
+         "Koos je de uitkering? Dan is dit een overdrachtsinkomen. Het salaris is primair. Zo hoort het: arbeid levert primair inkomen.",
+         "Koos je beide? Dan denk je dat een uitkering ook primair is. Alleen het salaris telt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je geen van beide? Dan denk je dat primair niets is. Het salaris is primair. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een leraar krijgt een salaris van 3 000 euro en een uitkering voor zijn kind. Welk deel is primair inkomen?",
+        "ctx": "Het inkomen dat mensen ontvangen voor het ter beschikking stellen van productiefactoren heet primair inkomen: loon, huur of pacht, rente en winst. Een uitkering is een overdrachtsinkomen en valt niet onder het primair inkomen."
+       },
+       {
+        "v": "Een bedrijf heeft omzet 200 000 en kosten 250 000. Wat is de winst?",
+        "o": [
+         "50 000 euro winst (verkeerde bewerking)",
+         "250 000 euro (eenheid vergeten)",
+         "−50 000 euro (verlies)",
+         "0 euro (andere stap)"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 2,
+        "u": "Productiefactoren zijn arbeid, natuur, kapitaal en ondernemerschap. Hun beloning is loon, huur of pacht, rente en winst. Samen vormen ze de toegevoegde waarde en het primair inkomen.",
+        "uo": [
+         "Koos je 50 000 euro winst (verkeerde bewerking)? Dan denk je aan winst. De kosten zijn hoger dan de omzet. Zo hoort het: 200 − 250.",
+         "Koos je 250 000 euro (eenheid vergeten)? Dan neem je de kosten. Trek ze af van de omzet. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 200 − 250, dus het antwoord is −50 000 euro (verlies).",
+         "Koos je 0 euro (andere stap)? Dan denk je dat er niets is. De kosten zijn hoger. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een bedrijf heeft omzet 200 000 en kosten 250 000. Wat is de winst?",
+        "ctx": "Winst = omzet − alle kosten. Voor een bakkerij met een omzet van 300 000 euro en kosten van 120 000 euro loon, 24 000 euro huur, 16 000 euro rente en 90 000 euro inkopen is de winst 300 000 − (120 000 + 24 000 + 16 000 + 90 000) = 50 000 euro. Een ondernemer die verlies maakt, ontvangt een negatieve beloning."
+       },
+       {
+        "v": "Waarom is winst geen vaste beloning zoals loon?",
+        "o": [
+         "omdat winst nooit wordt betaald (verkeerde bewerking)",
+         "het is wat overblijft en kan ook negatief zijn",
+         "omdat de overheid winst bepaalt (eenheid vergeten)",
+         "omdat winst altijd gelijk is (andere stap)"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 1,
+        "u": "Productiefactoren zijn arbeid, natuur, kapitaal en ondernemerschap. Hun beloning is loon, huur of pacht, rente en winst. Samen vormen ze de toegevoegde waarde en het primair inkomen.",
+        "uo": [
+         "Koos je omdat winst nooit wordt betaald (verkeerde bewerking)? Dan denk je dat winst niet bestaat. Winst is wat overblijft. Zo hoort het: risico van de ondernemer.",
+         "Klopt: risico van de ondernemer, dus het antwoord is het is wat overblijft en kan ook negatief zijn.",
+         "Koos je omdat de overheid winst bepaalt (eenheid vergeten)? Dan denk je aan beleid. Winst is een restbedrag. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat winst altijd gelijk is (andere stap)? Dan denk je aan een vast bedrag. Winst varieert. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom is winst geen vaste beloning zoals loon?",
+        "ctx": "Elke productiefactor krijgt een beloning. Arbeid krijgt loon, natuur krijgt huur of pacht, kapitaal krijgt rente en ondernemerschap krijgt winst. Die beloningen zijn voor de bezitter van de factor een inkomen en voor het bedrijf kosten, behalve de winst: dat is wat overblijft."
+       }
+      ],
+      "oe": [
+       {
+        "bron": "Examenstijl",
+        "ctx": "Bakkerij De Gouden Korst heeft twee bakkers in dienst, huurt een winkelpand, bezit een oven en wordt geleid door de eigenaar. De directeur wil elk onderdeel als productiefactor benoemen.",
+        "v": "Noem de productiefactor en de beloning van bakkers, pand, oven en eigenaar.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Bakkers: arbeid, loon (1p). Pand: natuur, huur (1p). Oven: kapitaal, rente en eigenaar: ondernemerschap, winst (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "De bakkerij heeft een omzet van 300 000 euro. De kosten zijn loon 120 000, huur 24 000, rente 16 000 en inkopen 90 000 euro. De eigenaar vraagt hoeveel winst hij overhoudt.",
+        "v": "Bereken de winst.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Totale kosten 120 000 + 24 000 + 16 000 + 90 000 = 250 000 (1p). Winst 300 000 − 250 000 (1p). 50 000 euro (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Dezelfde bakkerij koopt voor 90 000 euro meel en boter in bij andere bedrijven. De omzet is 300 000 euro. Een leerling vraagt wat de bakkerij zelf toevoegt.",
+        "v": "Bereken de toegevoegde waarde en laat zien dat die de som van de beloningen is.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Toegevoegde waarde 300 000 − 90 000 = 210 000 (1p). Som van beloningen 120 000 + 24 000 + 16 000 + 50 000 (1p). Ook 210 000 (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een leraar ontvangt 3 000 euro salaris en zijn buurman 800 euro bijstand. Een leerling vraagt wie primair inkomen heeft.",
+        "v": "Leg uit wie primair inkomen ontvangt en waarom.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Het salaris is inkomen uit arbeid (1p). Dat is primair inkomen (1p). De bijstand is een overdrachtsinkomen, geen primair inkomen (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een ondernemer maakt dit jaar een verlies van 20 000 euro. Zijn werknemers krijgen wel hun loon en de verhuurder zijn huur. Een medewerker vraagt hoe dat kan.",
+        "v": "Leg uit wie het risico draagt en waarom.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Loon en huur staan vast (1p). De winst is een restbedrag en kan negatief zijn (1p). De ondernemer draagt het risico (1p)."
+       }
+      ]
      }
     ]
    },
