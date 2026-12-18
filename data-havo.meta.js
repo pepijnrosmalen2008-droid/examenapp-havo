@@ -6097,6 +6097,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "C3",
+      "lo": "ec.C.3",
+      "gs": 2,
+      "naam": "Marktmechanisme: het marktevenwicht berekenen en laten verschuiven",
+      "beschrijving": "Je rekent met het marktmodel Qv = aP + b en Qa = cP + d, bepaalt de evenwichtsprijs en de evenwichtshoeveelheid, beoordeelt een overschot of tekort en legt uit hoe een verandering van vraag of aanbod een nieuw evenwicht geeft.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Het marktmodel",
+       "Evenwichtsprijs en evenwichtshoeveelheid",
+       "Overschot en tekort",
+       "Het prijsmechanisme",
+       "Een nieuw marktevenwicht"
+      ],
+      "nSv": 25,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },

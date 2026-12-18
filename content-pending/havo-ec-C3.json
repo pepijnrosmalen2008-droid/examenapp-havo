@@ -1,0 +1,640 @@
+{
+ "id": "C3",
+ "lo": "ec.C.3",
+ "gs": 2,
+ "naam": "Marktmechanisme: het marktevenwicht berekenen en laten verschuiven",
+ "beschrijving": "Je rekent met het marktmodel Qv = aP + b en Qa = cP + d, bepaalt de evenwichtsprijs en de evenwichtshoeveelheid, beoordeelt een overschot of tekort en legt uit hoe een verandering van vraag of aanbod een nieuw evenwicht geeft.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Het marktmodel",
+  "Evenwichtsprijs en evenwichtshoeveelheid",
+  "Overschot en tekort",
+  "Het prijsmechanisme",
+  "Een nieuw marktevenwicht"
+ ],
+ "sam": "In het marktmodel is Qv = aP + b met a < 0 en Qa = cP + d met c > 0. Het marktevenwicht ligt waar Qv = Qa: je lost P op en vult die in om Q te vinden. Bij een prijs boven het evenwicht is er een aanbodoverschot, eronder een tekort. Het marktmechanisme laat de prijs naar het evenwicht bewegen. Een verschuiving van vraag of aanbod geeft een nieuw evenwicht.",
+ "begrippen": [
+  {
+   "t": "Marktmodel",
+   "d": "Qv = aP + b en Qa = cP + d met a < 0 en c > 0."
+  },
+  {
+   "t": "Gevraagde hoeveelheid",
+   "d": "Qv: wat consumenten bij een prijs willen kopen."
+  },
+  {
+   "t": "Aangeboden hoeveelheid",
+   "d": "Qa: wat producenten bij een prijs willen verkopen."
+  },
+  {
+   "t": "Marktevenwicht",
+   "d": "Situatie waarin Qv = Qa."
+  },
+  {
+   "t": "Evenwichtsprijs",
+   "d": "De prijs waarbij Qv = Qa."
+  },
+  {
+   "t": "Evenwichtshoeveelheid",
+   "d": "De hoeveelheid bij de evenwichtsprijs."
+  },
+  {
+   "t": "Aanbodoverschot",
+   "d": "Bij een prijs boven het evenwicht is Qa groter dan Qv."
+  },
+  {
+   "t": "Tekort",
+   "d": "Bij een prijs onder het evenwicht is Qv groter dan Qa."
+  },
+  {
+   "t": "Marktmechanisme",
+   "d": "De prijs beweegt via overschot of tekort naar het evenwicht."
+  },
+  {
+   "t": "Volkomen concurrentie",
+   "d": "Markt met veel kleine aanbieders die de prijs nemen."
+  },
+  {
+   "t": "Prijsnemer",
+   "d": "Een producent die de marktprijs moet accepteren."
+  },
+  {
+   "t": "Nieuw evenwicht",
+   "d": "Het evenwicht na een verschuiving van vraag of aanbod."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Welk teken heeft de coëfficiënt a in Qv = aP + b?",
+   "o": [
+    "positief",
+    "negatief",
+    "nul",
+    "het hangt van de prijs af"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Evenwicht: Qv = Qa. Stel de twee formules aan elkaar gelijk, los P op en vul P in om Q te vinden. Bij een prijs boven het evenwicht is er een aanbodoverschot, eronder een tekort.",
+   "uo": [
+    "Koos je positief? Dan zou een hogere prijs meer vraag geven. Bij de vraag is a negatief. Zo hoort het: hogere prijs, minder vraag.",
+    "Klopt: hogere prijs, minder vraag, dus het antwoord is negatief.",
+    "Koos je nul? Dan zou de vraag niet reageren op de prijs. Bij de vraag is a negatief. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het hangt van de prijs af? Dan is a een constante. Bij de vraag is a altijd negatief. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk teken heeft de coëfficiënt a in Qv = aP + b?"
+  },
+  {
+   "v": "Welke letter staat in het marktmodel voor de marktprijs?",
+   "o": [
+    "Q (verkeerde bewerking)",
+    "a (eenheid vergeten)",
+    "d (andere stap)",
+    "P"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Evenwicht: Qv = Qa. Stel de twee formules aan elkaar gelijk, los P op en vul P in om Q te vinden. Bij een prijs boven het evenwicht is er een aanbodoverschot, eronder een tekort.",
+   "uo": [
+    "Koos je Q (verkeerde bewerking)? Dan staa je Q voor een hoeveelheid. De prijs is P. Zo hoort het: prijs.",
+    "Koos je a (eenheid vergeten)? Dan is a een coëfficiënt. De prijs is P. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je d (andere stap)? Dan is d een constante. De prijs is P. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: prijs, dus het antwoord is P. Dit is de juiste stap in de som."
+   ],
+   "uh": "Welke letter staat in het marktmodel voor de marktprijs?"
+  },
+  {
+   "v": "Welke voorwaarde geldt in het marktevenwicht?",
+   "o": [
+    "Qv = Qa",
+    "Qv > Qa (verkeerde bewerking)",
+    "Qv < Qa (eenheid vergeten)",
+    "P = 0 (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Evenwicht: Qv = Qa. Stel de twee formules aan elkaar gelijk, los P op en vul P in om Q te vinden. Bij een prijs boven het evenwicht is er een aanbodoverschot, eronder een tekort.",
+   "uo": [
+    "Klopt: vraag gelijk aan aanbod, dus het antwoord is Qv = Qa.",
+    "Koos je Qv > Qa (verkeerde bewerking)? Dan is dat een tekort. In evenwicht is Qv gelijk aan Qa. Zo hoort het: vraag gelijk aan aanbod.",
+    "Koos je Qv < Qa (eenheid vergeten)? Dan is dat een overschot. In evenwicht is Qv gelijk aan Qa. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je P = 0 (andere stap)? Dan is de prijs niet nul. In evenwicht is Qv gelijk aan Qa. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke voorwaarde geldt in het marktevenwicht?"
+  },
+  {
+   "v": "Een bakker houdt elke dag onverkochte broden over bij de huidige prijs. Welke situatie is dit?",
+   "o": [
+    "een tekort (verkeerde bewerking)",
+    "marktevenwicht (eenheid vergeten)",
+    "een aanbodoverschot",
+    "een vraagstijging (andere stap)"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 2,
+   "u": "Evenwicht: Qv = Qa. Stel de twee formules aan elkaar gelijk, los P op en vul P in om Q te vinden. Bij een prijs boven het evenwicht is er een aanbodoverschot, eronder een tekort.",
+   "uo": [
+    "Koos je een tekort (verkeerde bewerking)? Dan zou er meer vraag zijn dan aanbod. Onverkochte broden betekenen te veel aanbod. Zo hoort het: meer aanbod dan vraag.",
+    "Koos je marktevenwicht (eenheid vergeten)? Dan zou alles verkocht worden. Onverkochte broden betekenen te veel aanbod. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: meer aanbod dan vraag, dus het antwoord is een aanbodoverschot.",
+    "Koos je een vraagstijging (andere stap)? Dan gaa je het om een verschuiving. Het gaat om een verschil bij één prijs. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een bakker houdt elke dag onverkochte broden over bij de huidige prijs. Welke situatie is dit?"
+  },
+  {
+   "v": "In een winkel is bij de huidige prijs alles uitverkocht en staan klanten te wachten. Welke situatie is dit?",
+   "o": [
+    "een aanbodoverschot",
+    "een tekort",
+    "marktevenwicht",
+    "een aanbodstijging"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 2,
+   "u": "Evenwicht: Qv = Qa. Stel de twee formules aan elkaar gelijk, los P op en vul P in om Q te vinden. Bij een prijs boven het evenwicht is er een aanbodoverschot, eronder een tekort.",
+   "uo": [
+    "Koos je een aanbodoverschot? Dan zouden er onverkochte producten zijn. Uitverkocht en wachtende klanten betekent een tekort.",
+    "Klopt: meer vraag dan aanbod, dus het antwoord is een tekort.",
+    "Koos je marktevenwicht? Dan zou het aanbod precies passen. Wachtende klanten betekenen een tekort. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een aanbodstijging? Dan gaa je het om een verschuiving. Het gaat om een verschil bij één prijs. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "In een winkel is bij de huidige prijs alles uitverkocht en staan klanten te wachten. Welke situatie is dit?"
+  },
+  {
+   "v": "Wat gebeurt er met de prijs bij een aanbodoverschot?",
+   "o": [
+    "de prijs stijgt",
+    "de prijs blijft gelijk",
+    "de prijs wordt nul",
+    "de prijs daalt"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 3,
+   "u": "Evenwicht: Qv = Qa. Stel de twee formules aan elkaar gelijk, los P op en vul P in om Q te vinden. Bij een prijs boven het evenwicht is er een aanbodoverschot, eronder een tekort.",
+   "uo": [
+    "Koos je de prijs stijgt? Dan gebeur je dat bij een tekort. Bij een overschot willen producenten voorraad kwijt. Zo hoort het: producenten willen verkopen.",
+    "Koos je de prijs blijft gelijk? Dan denk je dat het mechanisme niet werkt. Bij een overschot daalt de prijs. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de prijs wordt nul? Dan daal je de prijs alleen tot het evenwicht. Bij evenwicht is er geen overschot meer. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: producenten willen verkopen, dus het antwoord is de prijs daalt."
+   ],
+   "uh": "Wat gebeurt er met de prijs bij een aanbodoverschot?"
+  },
+  {
+   "v": "De vraag stijgt, het aanbod blijft gelijk. Wat gebeurt er met de evenwichtsprijs?",
+   "o": [
+    "die stijgt",
+    "die daalt",
+    "die blijft gelijk",
+    "die wordt nul"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 4,
+   "u": "Evenwicht: Qv = Qa. Stel de twee formules aan elkaar gelijk, los P op en vul P in om Q te vinden. Bij een prijs boven het evenwicht is er een aanbodoverschot, eronder een tekort.",
+   "uo": [
+    "Klopt: vraaglijn naar rechts, dus het antwoord is die stijgt.",
+    "Koos je die daalt? Dan zou dat bij een stijgend aanbod zijn. Meer vraag geeft een hogere prijs. Zo hoort het: vraaglijn naar rechts.",
+    "Koos je die blijft gelijk? Dan denk je dat de vraag de prijs niet beïnvloedt. Meer vraag geeft een hogere prijs. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je die wordt nul? Dan word je de prijs niet nul. Meer vraag geeft een hogere prijs. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "De vraag stijgt, het aanbod blijft gelijk. Wat gebeurt er met de evenwichtsprijs?"
+  },
+  {
+   "v": "Waarom geldt in het marktmodel a < 0?",
+   "o": [
+    "een hogere prijs geeft een hogere gevraagde hoeveelheid (verkeerde bewerking)",
+    "de aangeboden hoeveelheid daalt (eenheid vergeten)",
+    "een hogere prijs geeft een lagere gevraagde hoeveelheid",
+    "de prijs is altijd negatief (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Evenwicht: Qv = Qa. Stel de twee formules aan elkaar gelijk, los P op en vul P in om Q te vinden. Bij een prijs boven het evenwicht is er een aanbodoverschot, eronder een tekort.",
+   "uo": [
+    "Koos je een hogere prijs geeft een hogere gevraagde hoeveelheid (verkeerde bewerking)? Dan is dat het omgekeerde. De vraag daalt bij een hogere prijs.",
+    "Koos je de aangeboden hoeveelheid daalt (eenheid vergeten)? Dan gaa je het over aanbod. Het model gebruikt a voor de vraag. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: wet van de vraag, dus het antwoord is een hogere prijs geeft een lagere gevraagde hoeveelheid.",
+    "Koos je de prijs is altijd negatief (andere stap)? Dan is de prijs nooit negatief. Het gaat om de helling van de vraag. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom geldt in het marktmodel a < 0?",
+   "ctx": "In het marktmodel is de gevraagde hoeveelheid Qv = aP + b met a < 0 (een hogere prijs geeft minder vraag) en de aangeboden hoeveelheid Qa = cP + d met c > 0 (een hogere prijs geeft meer aanbod). P is de marktprijs. Het marktevenwicht ligt waar Qv = Qa. Het model geldt op een markt van volledige mededinging (volkomen concurrentie)."
+  },
+  {
+   "v": "Welke vergelijking hoort bij het collectieve aanbod?",
+   "o": [
+    "Qv = aP + b met a < 0 (verkeerde bewerking)",
+    "Qa = cP + d met c > 0",
+    "Qa = cP + d met c < 0 (eenheid vergeten)",
+    "Qv = Qa met a > 0 (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Evenwicht: Qv = Qa. Stel de twee formules aan elkaar gelijk, los P op en vul P in om Q te vinden. Bij een prijs boven het evenwicht is er een aanbodoverschot, eronder een tekort.",
+   "uo": [
+    "Koos je Qv = aP + b met a < 0 (verkeerde bewerking)? Dan hoor je deze formule bij de vraag. Het aanbod is Qa = cP + d. Zo hoort het: aanbod stijgt met de prijs.",
+    "Klopt: aanbod stijgt met de prijs, dus het antwoord is Qa = cP + d met c > 0.",
+    "Koos je Qa = cP + d met c < 0 (eenheid vergeten)? Dan zou het aanbod dalen bij hogere prijs. Bij aanbod is c positief. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je Qv = Qa met a > 0 (andere stap)? Dan is Qv = Qa de evenwichtsvoorwaarde en a negatief. Het aanbod is Qa = cP + d. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke vergelijking hoort bij het collectieve aanbod?",
+   "ctx": "In het marktmodel is de gevraagde hoeveelheid Qv = aP + b met a < 0 (een hogere prijs geeft minder vraag) en de aangeboden hoeveelheid Qa = cP + d met c > 0 (een hogere prijs geeft meer aanbod). P is de marktprijs. Het marktevenwicht ligt waar Qv = Qa. Het model geldt op een markt van volledige mededinging (volkomen concurrentie)."
+  },
+  {
+   "v": "Qv = −10P + 120 en Qa = 20P − 60. Wat is de evenwichtsprijs?",
+   "o": [
+    "60 euro",
+    "2 euro",
+    "10 euro",
+    "6 euro"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Evenwicht: Qv = Qa. Stel de twee formules aan elkaar gelijk, los P op en vul P in om Q te vinden. Bij een prijs boven het evenwicht is er een aanbodoverschot, eronder een tekort.",
+   "uo": [
+    "Koos je 60 euro? Dan neem je de hoeveelheid als prijs. Los 180 = 30P op: P = 6. Zo hoort het: −10P + 120 = 20P − 60.",
+    "Koos je 2 euro? Dan trek je de getallen verkeerd af. Los 180 = 30P op: P = 6. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 10 euro? Dan neem je de coëfficiënt van de vraag. Los 180 = 30P op: P = 6. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: −10P + 120 = 20P − 60, dus het antwoord is 6 euro."
+   ],
+   "uh": "Qv = −10P + 120 en Qa = 20P − 60. Wat is de evenwichtsprijs?",
+   "ctx": "Voorbeeld: Qv = −10P + 120 en Qa = 20P − 60, met P in euro en Q in stuks. Evenwicht: −10P + 120 = 20P − 60, dus 180 = 30P en P = 6. Dan is Qv = −10 · 6 + 120 = 60 en Qa = 20 · 6 − 60 = 60. De evenwichtsprijs is 6 euro en de evenwichtshoeveelheid 60 stuks."
+  },
+  {
+   "v": "Wat is de evenwichtshoeveelheid bij P = 6 (Qv = −10P + 120)?",
+   "o": [
+    "60 stuks",
+    "120 stuks",
+    "180 stuks",
+    "6 stuks"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 1,
+   "u": "Evenwicht: Qv = Qa. Stel de twee formules aan elkaar gelijk, los P op en vul P in om Q te vinden. Bij een prijs boven het evenwicht is er een aanbodoverschot, eronder een tekort.",
+   "uo": [
+    "Klopt: −60 + 120, dus het antwoord is 60 stuks. Dit is de juiste stap in de som.",
+    "Koos je 120 stuks? Dan vergeet je het deel −10P. Vul P = 6 in: −60 + 120 = 60. Zo hoort het: −60 + 120.",
+    "Koos je 180 stuks? Dan tel je de getallen op. Vul P = 6 in: −60 + 120 = 60. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 6 stuks? Dan neem je de prijs als hoeveelheid. Vul P = 6 in: −60 + 120 = 60. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat is de evenwichtshoeveelheid bij P = 6 (Qv = −10P + 120)?",
+   "ctx": "Voorbeeld: Qv = −10P + 120 en Qa = 20P − 60, met P in euro en Q in stuks. Evenwicht: −10P + 120 = 20P − 60, dus 180 = 30P en P = 6. Dan is Qv = −10 · 6 + 120 = 60 en Qa = 20 · 6 − 60 = 60. De evenwichtsprijs is 6 euro en de evenwichtshoeveelheid 60 stuks."
+  },
+  {
+   "v": "Bij 8 euro is Qv = 40 en Qa = 100. Wat is er aan de hand?",
+   "o": [
+    "een tekort van 60 stuks",
+    "een aanbodoverschot van 40 stuks",
+    "een aanbodoverschot van 60 stuks",
+    "een aanbodoverschot van 140 stuks"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Evenwicht: Qv = Qa. Stel de twee formules aan elkaar gelijk, los P op en vul P in om Q te vinden. Bij een prijs boven het evenwicht is er een aanbodoverschot, eronder een tekort.",
+   "uo": [
+    "Koos je een tekort van 60 stuks? Dan is dat andersom. Het aanbod is groter dan de vraag. Zo hoort het: 100 − 40.",
+    "Koos je een aanbodoverschot van 40 stuks? Dan neem je alleen de vraag als overschot. Trek Qv van Qa af: 100 − 40 = 60.",
+    "Klopt: 100 − 40, dus het antwoord is een aanbodoverschot van 60 stuks.",
+    "Koos je een aanbodoverschot van 140 stuks? Dan tel je de hoeveelheden op. Trek ze van elkaar af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bij 8 euro is Qv = 40 en Qa = 100. Wat is er aan de hand?",
+   "ctx": "Bij een prijs boven de evenwichtsprijs is het aanbod groter dan de vraag: een aanbodoverschot. Bij 8 euro is Qv = 40 en Qa = 100, dus een overschot van 60 stuks. Bij een prijs onder de evenwichtsprijs is de vraag groter dan het aanbod: een tekort. Bij 4 euro is Qv = 80 en Qa = 20, dus een tekort van 60 stuks."
+  },
+  {
+   "v": "Qv is 80 en Qa is 20 bij de huidige prijs. In welke richting beweegt de prijs?",
+   "o": [
+    "omlaag, naar het evenwicht (verkeerde bewerking)",
+    "omhoog, naar het evenwicht",
+    "de prijs blijft gelijk (eenheid vergeten)",
+    "de prijs wordt nul (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Evenwicht: Qv = Qa. Stel de twee formules aan elkaar gelijk, los P op en vul P in om Q te vinden. Bij een prijs boven het evenwicht is er een aanbodoverschot, eronder een tekort.",
+   "uo": [
+    "Koos je omlaag, naar het evenwicht (verkeerde bewerking)? Dan zou dat bij een overschot zijn. Hier is Qv groter dan Qa. Zo hoort het: tekort.",
+    "Klopt: tekort, dus het antwoord is omhoog, naar het evenwicht.",
+    "Koos je de prijs blijft gelijk (eenheid vergeten)? Dan denk je dat het mechanisme niet werkt. Bij een tekort stijgt de prijs. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de prijs wordt nul (andere stap)? Dan daal je de prijs niet naar nul. Bij een tekort stijgt de prijs. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Qv is 80 en Qa is 20 bij de huidige prijs. In welke richting beweegt de prijs?",
+   "ctx": "Bij een prijs boven de evenwichtsprijs is het aanbod groter dan de vraag: een aanbodoverschot. Bij 8 euro is Qv = 40 en Qa = 100, dus een overschot van 60 stuks. Bij een prijs onder de evenwichtsprijs is de vraag groter dan het aanbod: een tekort. Bij 4 euro is Qv = 80 en Qa = 20, dus een tekort van 60 stuks."
+  },
+  {
+   "v": "Bij welke prijs houdt de druk op de prijs op?",
+   "o": [
+    "bij elke prijs boven het evenwicht",
+    "bij de laagste prijs",
+    "bij een prijs van nul",
+    "bij de evenwichtsprijs"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Evenwicht: Qv = Qa. Stel de twee formules aan elkaar gelijk, los P op en vul P in om Q te vinden. Bij een prijs boven het evenwicht is er een aanbodoverschot, eronder een tekort.",
+   "uo": [
+    "Koos je bij elke prijs boven het evenwicht? Dan denk je dat een hogere prijs rust geeft, maar dan blijft er aanbod onverkocht en daalt de prijs.",
+    "Koos je bij de laagste prijs? Dan denk je dat een lage prijs rust geeft, maar dan is er vraag die niet bediend wordt en stijgt de prijs.",
+    "Koos je bij een prijs van nul? Dan is er dan geen aanbod. Alleen bij evenwicht stopt de druk. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: geen overschot, geen tekort, dus het antwoord is bij de evenwichtsprijs."
+   ],
+   "uh": "Bij welke prijs houdt de druk op de prijs op?",
+   "ctx": "Bij een aanbodoverschot willen producenten hun voorraad kwijt en verlagen ze de prijs. Bij een tekort bieden consumenten tegen elkaar op en stijgt de prijs. Zo beweegt de prijs naar het evenwicht: dit is het marktmechanisme (prijsmechanisme)."
+  },
+  {
+   "v": "De vraag stijgt (Qv = −10P + 150). Wat gebeurt er met P en Q in het nieuwe evenwicht?",
+   "o": [
+    "P en Q stijgen beide",
+    "P stijgt en Q daalt (verkeerde bewerking)",
+    "P daalt en Q stijgt (eenheid vergeten)",
+    "P en Q dalen beide (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "Evenwicht: Qv = Qa. Stel de twee formules aan elkaar gelijk, los P op en vul P in om Q te vinden. Bij een prijs boven het evenwicht is er een aanbodoverschot, eronder een tekort.",
+   "uo": [
+    "Klopt: P = 7, Q = 80, dus het antwoord is P en Q stijgen beide.",
+    "Koos je P stijgt en Q daalt (verkeerde bewerking)? Dan zou dat bij dalend aanbod zijn. Bij meer vraag stijgen P en Q. Zo hoort het: P = 7, Q = 80.",
+    "Koos je P daalt en Q stijgt (eenheid vergeten)? Dan zou dat bij stijgend aanbod zijn. Bij meer vraag stijgen P en Q. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je P en Q dalen beide (andere stap)? Dan zou dat bij dalende vraag zijn. Bij meer vraag stijgen P en Q. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "De vraag stijgt (Qv = −10P + 150). Wat gebeurt er met P en Q in het nieuwe evenwicht?",
+   "ctx": "Stijgt de vraag, bijvoorbeeld door een hoger inkomen (nu Qv = −10P + 150), dan schuift de vraaglijn naar rechts en ontstaat een nieuw evenwicht: P = 7 en Q = 80. Stijgt het aanbod, bijvoorbeeld door een nieuwe techniek (nu Qa = 20P − 30), dan schuift de aanbodlijn naar rechts en is het nieuwe evenwicht P = 5 en Q = 70."
+  },
+  {
+   "v": "Het aanbod stijgt (Qa = 20P − 30). Wat gebeurt er met P en Q in het nieuwe evenwicht?",
+   "o": [
+    "P en Q stijgen beide",
+    "P stijgt en Q daalt",
+    "P daalt en Q stijgt",
+    "P en Q dalen beide"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Evenwicht: Qv = Qa. Stel de twee formules aan elkaar gelijk, los P op en vul P in om Q te vinden. Bij een prijs boven het evenwicht is er een aanbodoverschot, eronder een tekort.",
+   "uo": [
+    "Koos je P en Q stijgen beide? Dan is dat bij meer vraag. Bij meer aanbod daalt P. Zo hoort het: P = 5, Q = 70.",
+    "Koos je P stijgt en Q daalt? Dan is dat bij minder aanbod. Bij meer aanbod daalt P en stijgt Q. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: P = 5, Q = 70, dus het antwoord is P daalt en Q stijgt.",
+    "Koos je P en Q dalen beide? Dan daal je Q bij minder vraag. Bij meer aanbod stijgt Q. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Het aanbod stijgt (Qa = 20P − 30). Wat gebeurt er met P en Q in het nieuwe evenwicht?",
+   "ctx": "Stijgt de vraag, bijvoorbeeld door een hoger inkomen (nu Qv = −10P + 150), dan schuift de vraaglijn naar rechts en ontstaat een nieuw evenwicht: P = 7 en Q = 80. Stijgt het aanbod, bijvoorbeeld door een nieuwe techniek (nu Qa = 20P − 30), dan schuift de aanbodlijn naar rechts en is het nieuwe evenwicht P = 5 en Q = 70."
+  },
+  {
+   "v": "Waarom stel je Qv gelijk aan Qa om de evenwichtsprijs te vinden?",
+   "o": [
+    "omdat de prijs dan nul is (verkeerde bewerking)",
+    "in evenwicht is de gevraagde gelijk aan de aangeboden hoeveelheid",
+    "omdat producenten dat willen (eenheid vergeten)",
+    "omdat de overheid dat voorschrijft (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Evenwicht: Qv = Qa. Stel de twee formules aan elkaar gelijk, los P op en vul P in om Q te vinden. Bij een prijs boven het evenwicht is er een aanbodoverschot, eronder een tekort.",
+   "uo": [
+    "Koos je omdat de prijs dan nul is (verkeerde bewerking)? Dan is de prijs niet nul. In evenwicht is vraag gelijk aan aanbod. Zo hoort het: Qv = Qa.",
+    "Klopt: Qv = Qa, dus het antwoord is in evenwicht is de gevraagde gelijk aan de aangeboden hoeveelheid.",
+    "Koos je omdat producenten dat willen (eenheid vergeten)? Dan bepaal je niet de wens. Evenwicht betekent gelijke hoeveelheden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de overheid dat voorschrijft (andere stap)? Dan schrijf je de overheid dat niet voor. Evenwicht is een eigenschap van de markt."
+   ],
+   "uh": "Waarom stel je Qv gelijk aan Qa om de evenwichtsprijs te vinden?",
+   "ctx": "Voorbeeld: Qv = −10P + 120 en Qa = 20P − 60, met P in euro en Q in stuks. Evenwicht: −10P + 120 = 20P − 60, dus 180 = 30P en P = 6. Dan is Qv = −10 · 6 + 120 = 60 en Qa = 20 · 6 − 60 = 60. De evenwichtsprijs is 6 euro en de evenwichtshoeveelheid 60 stuks."
+  },
+  {
+   "v": "Bereken de evenwichtsprijs.",
+   "o": [
+    "6 euro",
+    "120 euro",
+    "15 euro",
+    "8 euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Evenwicht: Qv = Qa. Stel de twee formules aan elkaar gelijk, los P op en vul P in om Q te vinden. Bij een prijs boven het evenwicht is er een aanbodoverschot, eronder een tekort.",
+   "uo": [
+    "Koos je 6 euro? Dan vergeet je de coëfficiënt. Los 120 = 15P op: P = 8. Zo hoort het: −5P + 90 = 10P − 30, dus 120 = 15P.",
+    "Koos je 120 euro? Dan neem je het getal links. Deel 120 door 15. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 15 euro? Dan neem je de coëfficiënt van het aanbod. Los 120 = 15P op: P = 8. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: −5P + 90 = 10P − 30, dus 120 = 15P, dus het antwoord is 8 euro."
+   ],
+   "uh": "Bereken de evenwichtsprijs.",
+   "ctx": "Een andere markt heeft de vraag Qv = −5P + 90 en het aanbod Qa = 10P − 30, met P in euro en Q in stuks. Een leerling wil weten bij welke prijs en hoeveelheid deze markt in evenwicht is."
+  },
+  {
+   "v": "Bereken de evenwichtshoeveelheid.",
+   "o": [
+    "50 stuks",
+    "130 stuks",
+    "90 stuks",
+    "8 stuks"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 1,
+   "u": "Evenwicht: Qv = Qa. Stel de twee formules aan elkaar gelijk, los P op en vul P in om Q te vinden. Bij een prijs boven het evenwicht is er een aanbodoverschot, eronder een tekort.",
+   "uo": [
+    "Klopt: −40 + 90, dus het antwoord is 50 stuks. Dit is de juiste stap in de som.",
+    "Koos je 130 stuks? Dan vul je een verkeerde prijs in. Gebruik P = 8: −40 + 90 = 50. Zo hoort het: −40 + 90.",
+    "Koos je 90 stuks? Dan vergeet je het deel −5P. Vul P = 8 in. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 8 stuks? Dan neem je de prijs als hoeveelheid. Vul P = 8 in. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bereken de evenwichtshoeveelheid.",
+   "ctx": "Een andere markt heeft de vraag Qv = −5P + 90 en het aanbod Qa = 10P − 30, met P in euro en Q in stuks. Een leerling wil weten bij welke prijs en hoeveelheid deze markt in evenwicht is."
+  },
+  {
+   "v": "Hoe groot is het overschot of tekort bij een prijs van 7 euro?",
+   "o": [
+    "een tekort van 30 stuks",
+    "een aanbodoverschot van 130 stuks",
+    "een aanbodoverschot van 30 stuks",
+    "geen overschot of tekort"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 2,
+   "u": "Evenwicht: Qv = Qa. Stel de twee formules aan elkaar gelijk, los P op en vul P in om Q te vinden. Bij een prijs boven het evenwicht is er een aanbodoverschot, eronder een tekort.",
+   "uo": [
+    "Koos je een tekort van 30 stuks? Dan is dat andersom. Het aanbod 80 is groter dan de vraag 50. Zo hoort het: Qv = 50, Qa = 80.",
+    "Koos je een aanbodoverschot van 130 stuks? Dan tel je de hoeveelheden op. Trek ze van elkaar af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: Qv = 50, Qa = 80, dus het antwoord is een aanbodoverschot van 30 stuks.",
+    "Koos je geen overschot of tekort? Dan is 7 euro niet de evenwichtsprijs. De evenwichtsprijs is 6 euro. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe groot is het overschot of tekort bij een prijs van 7 euro?",
+   "ctx": "Een markt met volkomen concurrentie heeft de vraag Qv = −10P + 120 en het aanbod Qa = 20P − 60, met P in euro en Q in stuks. De evenwichtsprijs is 6 euro en de evenwichtshoeveelheid 60 stuks."
+  },
+  {
+   "v": "Bij welke prijs is het tekort precies 30 stuks?",
+   "o": [
+    "7 euro (verkeerde bewerking)",
+    "5 euro",
+    "6 euro (eenheid vergeten)",
+    "3 euro (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 2,
+   "u": "Evenwicht: Qv = Qa. Stel de twee formules aan elkaar gelijk, los P op en vul P in om Q te vinden. Bij een prijs boven het evenwicht is er een aanbodoverschot, eronder een tekort.",
+   "uo": [
+    "Koos je 7 euro (verkeerde bewerking)? Dan is er dan een overschot van 30 stuks. Bij een tekort is de prijs lager dan 6 euro. Zo hoort het: Qv − Qa = 180 − 30P = 30.",
+    "Klopt: Qv − Qa = 180 − 30P = 30, dus het antwoord is 5 euro.",
+    "Koos je 6 euro (eenheid vergeten)? Dan is 6 euro de evenwichtsprijs. Daar is het tekort nul. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 3 euro (andere stap)? Dan is het tekort dan 90 stuks. Zoek de prijs waarbij Qv − Qa = 30. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bij welke prijs is het tekort precies 30 stuks?",
+   "ctx": "Een markt met volkomen concurrentie heeft de vraag Qv = −10P + 120 en het aanbod Qa = 20P − 60, met P in euro en Q in stuks. De evenwichtsprijs is 6 euro en de evenwichtshoeveelheid 60 stuks."
+  },
+  {
+   "v": "Bij 8 euro is er een aanbodoverschot. Wat doen producenten en wat is het gevolg?",
+   "o": [
+    "ze verhogen de prijs en de prijs beweegt naar het evenwicht (verkeerde bewerking)",
+    "ze laten de prijs gelijk en niets verandert (eenheid vergeten)",
+    "ze stoppen met produceren en de prijs stijgt (andere stap)",
+    "ze verlagen de prijs en de prijs beweegt naar het evenwicht"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "Evenwicht: Qv = Qa. Stel de twee formules aan elkaar gelijk, los P op en vul P in om Q te vinden. Bij een prijs boven het evenwicht is er een aanbodoverschot, eronder een tekort.",
+   "uo": [
+    "Koos je ze verhogen de prijs en de prijs beweegt naar het evenwicht (verkeerde bewerking)? Dan zouden ze dan nog meer overschot krijgen. Producenten verlagen de prijs.",
+    "Koos je ze laten de prijs gelijk en niets verandert (eenheid vergeten)? Dan blijven ze met voorraad zitten. Producenten verlagen de prijs.",
+    "Koos je ze stoppen met produceren en de prijs stijgt (andere stap)? Dan is dat niet wat bij een overschot gebeurt. Ze verlagen de prijs.",
+    "Klopt: overschot kwijt, dus het antwoord is ze verlagen de prijs en de prijs beweegt naar het evenwicht."
+   ],
+   "uh": "Bij 8 euro is er een aanbodoverschot. Wat doen producenten en wat is het gevolg?",
+   "ctx": "Bij een aanbodoverschot willen producenten hun voorraad kwijt en verlagen ze de prijs. Bij een tekort bieden consumenten tegen elkaar op en stijgt de prijs. Zo beweegt de prijs naar het evenwicht: dit is het marktmechanisme (prijsmechanisme)."
+  },
+  {
+   "v": "Het aanbod stijgt. Hoe verandert de aanbodlijn, en wat gebeurt er met de evenwichtsprijs?",
+   "o": [
+    "ze schuift naar rechts en de prijs daalt",
+    "ze schuift naar links en de prijs stijgt",
+    "ze schuift naar rechts en de prijs stijgt",
+    "ze blijft liggen en de prijs daalt"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Evenwicht: Qv = Qa. Stel de twee formules aan elkaar gelijk, los P op en vul P in om Q te vinden. Bij een prijs boven het evenwicht is er een aanbodoverschot, eronder een tekort.",
+   "uo": [
+    "Klopt: meer aanbod, lagere prijs, dus het antwoord is ze schuift naar rechts en de prijs daalt.",
+    "Koos je ze schuift naar links en de prijs stijgt? Dan daal je het aanbod dan. Hier stijgt het aanbod. Zo hoort het: meer aanbod, lagere prijs.",
+    "Koos je ze schuift naar rechts en de prijs stijgt? Dan stijg je de prijs bij meer vraag. Bij meer aanbod daalt de prijs.",
+    "Koos je ze blijft liggen en de prijs daalt? Dan blijf je ze niet liggen bij een aanbodstijging. De lijn schuift naar rechts."
+   ],
+   "uh": "Het aanbod stijgt. Hoe verandert de aanbodlijn, en wat gebeurt er met de evenwichtsprijs?",
+   "ctx": "Stijgt de vraag, bijvoorbeeld door een hoger inkomen (nu Qv = −10P + 150), dan schuift de vraaglijn naar rechts en ontstaat een nieuw evenwicht: P = 7 en Q = 80. Stijgt het aanbod, bijvoorbeeld door een nieuwe techniek (nu Qa = 20P − 30), dan schuift de aanbodlijn naar rechts en is het nieuwe evenwicht P = 5 en Q = 70."
+  },
+  {
+   "v": "De vraag daalt en het aanbod blijft gelijk. Wat gebeurt er met de evenwichtshoeveelheid?",
+   "o": [
+    "die stijgt",
+    "die blijft gelijk",
+    "die daalt",
+    "die wordt nul"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Evenwicht: Qv = Qa. Stel de twee formules aan elkaar gelijk, los P op en vul P in om Q te vinden. Bij een prijs boven het evenwicht is er een aanbodoverschot, eronder een tekort.",
+   "uo": [
+    "Koos je die stijgt? Dan zou dat bij meer vraag zijn. Hier daalt de vraag. Zo hoort het: vraaglijn naar links.",
+    "Koos je die blijft gelijk? Dan denk je dat vraag niets uitmaakt. De hoeveelheid daalt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: vraaglijn naar links, dus het antwoord is die daalt.",
+    "Koos je die wordt nul? Dan word je ze niet nul. De hoeveelheid daalt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "De vraag daalt en het aanbod blijft gelijk. Wat gebeurt er met de evenwichtshoeveelheid?",
+   "ctx": "Stijgt de vraag, bijvoorbeeld door een hoger inkomen (nu Qv = −10P + 150), dan schuift de vraaglijn naar rechts en ontstaat een nieuw evenwicht: P = 7 en Q = 80. Stijgt het aanbod, bijvoorbeeld door een nieuwe techniek (nu Qa = 20P − 30), dan schuift de aanbodlijn naar rechts en is het nieuwe evenwicht P = 5 en Q = 70."
+  },
+  {
+   "v": "Voor welke marktvorm geldt het model met één marktprijs P?",
+   "o": [
+    "monopolie",
+    "volkomen concurrentie",
+    "oligopolie",
+    "monopolistische concurrentie"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 0,
+   "u": "Evenwicht: Qv = Qa. Stel de twee formules aan elkaar gelijk, los P op en vul P in om Q te vinden. Bij een prijs boven het evenwicht is er een aanbodoverschot, eronder een tekort.",
+   "uo": [
+    "Koos je monopolie? Dan kies je één aanbieder zelf de prijs. Het model past bij volkomen concurrentie. Zo hoort het: prijsnemers.",
+    "Klopt: prijsnemers, dus het antwoord is volkomen concurrentie.",
+    "Koos je oligopolie? Dan spelen weinig grote aanbieders een rol. Het model past bij volkomen concurrentie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je monopolistische concurrentie? Dan verschillen de producten van elkaar. Het model past bij volkomen concurrentie."
+   ],
+   "uh": "Voor welke marktvorm geldt het model met één marktprijs P?",
+   "ctx": "In het marktmodel is de gevraagde hoeveelheid Qv = aP + b met a < 0 (een hogere prijs geeft minder vraag) en de aangeboden hoeveelheid Qa = cP + d met c > 0 (een hogere prijs geeft meer aanbod). P is de marktprijs. Het marktevenwicht ligt waar Qv = Qa. Het model geldt op een markt van volledige mededinging (volkomen concurrentie)."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Voor een markt geldt Qv = −10P + 120 en Qa = 20P − 60, met P in euro en Q in stuks. Een leerling wil weten bij welke prijs en hoeveelheid de markt in evenwicht is.",
+   "v": "Bereken de evenwichtsprijs en de evenwichtshoeveelheid.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Qv = Qa: −10P + 120 = 20P − 60 (1p). P = 6 (1p). Q = −10 · 6 + 120 = 60 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Op dezelfde markt (Qv = −10P + 120, Qa = 20P − 60) vraagt een producent 8 euro per stuk. Een medewerker vraagt wat er dan gebeurt met de verkoop en wat de producent het beste kan doen.",
+   "v": "Bereken het overschot of tekort bij 8 euro en leg uit wat er met de prijs gebeurt.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Qv = 40 en Qa = 100 (1p). Aanbodoverschot van 60 stuks (1p). De prijs daalt naar het evenwicht (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Op deze markt is de prijs 4 euro. Een student ziet dat veel producten uitverkocht zijn. Hij vraagt wat dat voor de prijs betekent en welke kant de prijs op beweegt.",
+   "v": "Bereken het overschot of tekort bij 4 euro en leg uit wat er met de prijs gebeurt.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Qv = 80 en Qa = 20 (1p). Tekort van 60 stuks (1p). Consumenten bieden op, dus de prijs stijgt (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Door een hoger inkomen verandert de vraag in Qv = −10P + 150. Het aanbod blijft Qa = 20P − 60. Een leerling vraagt wat er met het evenwicht gebeurt en tekent de nieuwe vraaglijn.",
+   "v": "Bereken het nieuwe evenwicht en leg uit wat er met de vraaglijn is gebeurd.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "−10P + 150 = 20P − 60 geeft P = 7 (1p). Q = 80 (1p). De vraaglijn schuift naar rechts en P en Q stijgen (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Door een nieuwe techniek verandert het aanbod in Qa = 20P − 30. De vraag blijft Qv = −10P + 120. Een journalist vraagt wat er met de prijs en de verkochte hoeveelheid gebeurt.",
+   "v": "Bereken het nieuwe evenwicht en leg uit hoe de prijs en hoeveelheid veranderen.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "−10P + 120 = 20P − 30 geeft P = 5 (1p). Q = 70 (1p). De aanbodlijn schuift naar rechts, P daalt en Q stijgt (1p)."
+  }
+ ]
+}
