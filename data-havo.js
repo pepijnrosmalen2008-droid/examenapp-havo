@@ -244557,6 +244557,646 @@ var VAKKEN = [
         "u": "Marktaandeel 50 : 200 × 100% (1p) = 25% (1p). Een groot aandeel geeft meer marktmacht (1p)."
        }
       ]
+     },
+     {
+      "id": "C5",
+      "lo": "ec.C.5",
+      "gs": 2,
+      "naam": "Kostenstructuur en opbrengsten: constante en variabele kosten, MK, MO en GTK",
+      "beschrijving": "Je rekent met afzet, omzet, constante, variabele en totale kosten, gemiddelde en marginale kosten en opbrengsten, en je herkent proportioneel, progressief en degressief variabele kosten.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Afzet en opbrengsten",
+       "Constante en variabele kosten",
+       "Gemiddelde kosten",
+       "Marginale kosten en het verloop",
+       "Break-even en resultaat"
+      ],
+      "sam": "De omzet is TO = P · q en de totale kosten zijn TK = CK + VK. De gemiddelde totale kosten zijn GTK = TK : q. De marginale kosten zijn de extra totale kosten van één stuk meer. Is MK constant, dan zijn de variabele kosten proportioneel, stijgt MK dan zijn ze progressief en daalt MK dan zijn ze degressief. Bij TO = TK is het bedrijf break-even.",
+      "begrippen": [
+       {
+        "t": "Afzet",
+        "d": "Het aantal verkochte stuks (q of Q)."
+       },
+       {
+        "t": "Omzet (TO)",
+        "d": "Totale opbrengst: verkoopprijs maal afzet."
+       },
+       {
+        "t": "Gemiddelde opbrengst (GO)",
+        "d": "Omzet gedeeld door de afzet, gelijk aan de prijs."
+       },
+       {
+        "t": "Marginale opbrengst (MO)",
+        "d": "Extra omzet door één stuk meer te verkopen."
+       },
+       {
+        "t": "Constante kosten (CK)",
+        "d": "Kosten die niet met de afzet veranderen."
+       },
+       {
+        "t": "Variabele kosten (VK)",
+        "d": "Kosten die met de afzet veranderen."
+       },
+       {
+        "t": "Totale kosten (TK)",
+        "d": "Constante plus variabele kosten."
+       },
+       {
+        "t": "Gemiddelde totale kosten (GTK)",
+        "d": "Totale kosten gedeeld door de afzet."
+       },
+       {
+        "t": "Marginale kosten (MK)",
+        "d": "Extra totale kosten door één stuk meer te produceren."
+       },
+       {
+        "t": "Proportioneel",
+        "d": "Elk extra stuk kost evenveel extra; MK is constant."
+       },
+       {
+        "t": "Progressief",
+        "d": "Elk extra stuk kost meer; MK stijgt."
+       },
+       {
+        "t": "Degressief",
+        "d": "Elk extra stuk kost minder; MK daalt."
+       }
+      ],
+      "sv": [
+       {
+        "v": "Een bedrijf telt hoeveel stuks het deze maand heeft verkocht. Welk begrip is dit?",
+        "o": [
+         "de omzet (verkeerde bewerking)",
+         "de afzet",
+         "de winst (eenheid vergeten)",
+         "de prijs (andere stap)"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 0,
+        "u": "TO = P · q. TK = CK + VK. GTK = TK : q. MK is de extra kosten van één stuk meer. Is MK constant, dan zijn de variabele kosten proportioneel; stijgt MK, dan progressief; daalt MK, dan degressief.",
+        "uo": [
+         "Koos je de omzet (verkeerde bewerking)? Dan is de omzet een bedrag in euro. Het aantal verkochte stuks is de afzet. Zo hoort het: q of Q.",
+         "Klopt: q of Q, dus het antwoord is de afzet. Dit is de juiste stap in de som.",
+         "Koos je de winst (eenheid vergeten)? Dan is winst een bedrag in euro. Het aantal verkochte stuks is de afzet. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de prijs (andere stap)? Dan is de prijs het bedrag per stuk. Het aantal verkochte stuks is de afzet. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een bedrijf telt hoeveel stuks het deze maand heeft verkocht. Welk begrip is dit?"
+       },
+       {
+        "v": "Een winkelier wil zijn omzet uitrekenen. Wat doet hij met de prijs en de afzet?",
+        "o": [
+         "hij deelt ze op elkaar",
+         "hij trekt de afzet van de prijs af",
+         "hij telt ze op",
+         "hij vermenigvuldigt ze"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 0,
+        "u": "TO = P · q. TK = CK + VK. GTK = TK : q. MK is de extra kosten van één stuk meer. Is MK constant, dan zijn de variabele kosten proportioneel; stijgt MK, dan progressief; daalt MK, dan degressief.",
+        "uo": [
+         "Koos je hij deelt ze op elkaar? Dan deel je. De omzet is prijs maal afzet. Zo hoort het: TO = P · q.",
+         "Koos je hij trekt de afzet van de prijs af? Dan is dat geen opbrengst. De omzet is prijs maal afzet. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je hij telt ze op? Dan is een optelling van euro en stuks onzinnig. De omzet is prijs maal afzet. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: TO = P · q, dus het antwoord is hij vermenigvuldigt ze."
+        ],
+        "uh": "Een winkelier wil zijn omzet uitrekenen. Wat doet hij met de prijs en de afzet?"
+       },
+       {
+        "v": "Een bakkerij betaalt elke maand 800 euro huur, ook als hij niets bakt. Welk soort kosten zijn dit?",
+        "o": [
+         "constante kosten",
+         "variabele kosten",
+         "marginale kosten",
+         "gemiddelde opbrengst"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 1,
+        "u": "TO = P · q. TK = CK + VK. GTK = TK : q. MK is de extra kosten van één stuk meer. Is MK constant, dan zijn de variabele kosten proportioneel; stijgt MK, dan progressief; daalt MK, dan degressief.",
+        "uo": [
+         "Klopt: vast, onafhankelijk van afzet, dus het antwoord is constante kosten.",
+         "Koos je variabele kosten? Dan veranderen die met de afzet. De huur is elke maand gelijk. Zo hoort het: vast, onafhankelijk van afzet.",
+         "Koos je marginale kosten? Dan zijn dat de extra kosten van één stuk. De huur blijft gelijk. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je gemiddelde opbrengst? Dan is dat de prijs per stuk. De huur is een kostenpost. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een bakkerij betaalt elke maand 800 euro huur, ook als hij niets bakt. Welk soort kosten zijn dit?"
+       },
+       {
+        "v": "Een bakkerij betaalt per brood 2 euro voor meel. Welk soort kosten zijn dit?",
+        "o": [
+         "constante kosten (verkeerde bewerking)",
+         "de omzet (eenheid vergeten)",
+         "variabele kosten",
+         "de winst (andere stap)"
+        ],
+        "c": 2,
+        "d": 1,
+        "s": 1,
+        "u": "TO = P · q. TK = CK + VK. GTK = TK : q. MK is de extra kosten van één stuk meer. Is MK constant, dan zijn de variabele kosten proportioneel; stijgt MK, dan progressief; daalt MK, dan degressief.",
+        "uo": [
+         "Koos je constante kosten (verkeerde bewerking)? Dan blijven die gelijk. Het meel stijgt met het aantal broden. Zo hoort het: stijgen met de afzet.",
+         "Koos je de omzet (eenheid vergeten)? Dan is de omzet wat de bakkerij ontvangt. Meel is een kostenpost. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: stijgen met de afzet, dus het antwoord is variabele kosten.",
+         "Koos je de winst (andere stap)? Dan is winst wat overblijft. Meel is een kostenpost. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een bakkerij betaalt per brood 2 euro voor meel. Welk soort kosten zijn dit?"
+       },
+       {
+        "v": "Hoe bereken je de gemiddelde totale kosten (GTK)?",
+        "o": [
+         "totale kosten maal de afzet (verkeerde bewerking)",
+         "totale kosten gedeeld door de afzet",
+         "afzet gedeeld door de totale kosten (eenheid vergeten)",
+         "omzet gedeeld door de afzet (andere stap)"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 2,
+        "u": "TO = P · q. TK = CK + VK. GTK = TK : q. MK is de extra kosten van één stuk meer. Is MK constant, dan zijn de variabele kosten proportioneel; stijgt MK, dan progressief; daalt MK, dan degressief.",
+        "uo": [
+         "Koos je totale kosten maal de afzet (verkeerde bewerking)? Dan vermenigvuldig je. De GTK is TK : q. Zo hoort het: TK : q.",
+         "Klopt: TK : q, dus het antwoord is totale kosten gedeeld door de afzet.",
+         "Koos je afzet gedeeld door de totale kosten (eenheid vergeten)? Dan draai je de deling om. De GTK is TK : q. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omzet gedeeld door de afzet (andere stap)? Dan is dat de prijs. De GTK is TK : q. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe bereken je de gemiddelde totale kosten (GTK)?"
+       },
+       {
+        "v": "Een fabriek wil weten wat het kost om precies één stuk extra te maken. Welk begrip is dit?",
+        "o": [
+         "de totale kosten gedeeld door de afzet (verkeerde bewerking)",
+         "de constante kosten (eenheid vergeten)",
+         "de extra omzet van één stuk (andere stap)",
+         "de extra kosten van één stuk meer produceren"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 3,
+        "u": "TO = P · q. TK = CK + VK. GTK = TK : q. MK is de extra kosten van één stuk meer. Is MK constant, dan zijn de variabele kosten proportioneel; stijgt MK, dan progressief; daalt MK, dan degressief.",
+        "uo": [
+         "Koos je de totale kosten gedeeld door de afzet (verkeerde bewerking)? Dan is dat de GTK. MK gaat over één extra stuk. Zo hoort het: extra kosten van het laatste stuk.",
+         "Koos je de constante kosten (eenheid vergeten)? Dan zijn dat vaste kosten. MK gaat over één extra stuk. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de extra omzet van één stuk (andere stap)? Dan is dat de MO. MK gaat over kosten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: extra kosten van het laatste stuk, dus het antwoord is de extra kosten van één stuk meer produceren."
+        ],
+        "uh": "Een fabriek wil weten wat het kost om precies één stuk extra te maken. Welk begrip is dit?"
+       },
+       {
+        "v": "Elk extra stuk kost evenveel extra om te maken. Hoe noem je de variabele kosten?",
+        "o": [
+         "proportioneel",
+         "progressief (verkeerde bewerking)",
+         "degressief (eenheid vergeten)",
+         "constant (andere stap)"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 3,
+        "u": "TO = P · q. TK = CK + VK. GTK = TK : q. MK is de extra kosten van één stuk meer. Is MK constant, dan zijn de variabele kosten proportioneel; stijgt MK, dan progressief; daalt MK, dan degressief.",
+        "uo": [
+         "Klopt: MK is constant, dus het antwoord is proportioneel.",
+         "Koos je progressief (verkeerde bewerking)? Dan kos je elk extra stuk dan meer. Hier kost het evenveel. Zo hoort het: MK is constant.",
+         "Koos je degressief (eenheid vergeten)? Dan kos je elk extra stuk dan minder. Hier kost het evenveel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je constant (andere stap)? Dan zijn constante kosten vast. De variabele kosten zijn hier proportioneel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Elk extra stuk kost evenveel extra om te maken. Hoe noem je de variabele kosten?"
+       },
+       {
+        "v": "Een bedrijf verkoopt 50 stuks voor 8 euro per stuk. Wat is de omzet?",
+        "o": [
+         "58 euro",
+         "6,25 euro",
+         "400 euro",
+         "42 euro"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 0,
+        "u": "TO = P · q. TK = CK + VK. GTK = TK : q. MK is de extra kosten van één stuk meer. Is MK constant, dan zijn de variabele kosten proportioneel; stijgt MK, dan progressief; daalt MK, dan degressief.",
+        "uo": [
+         "Koos je 58 euro? Dan tel je de getallen op. Vermenigvuldig prijs en afzet. Zo hoort het: 8 · 50.",
+         "Koos je 6,25 euro? Dan deel je. Vermenigvuldig prijs en afzet. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 8 · 50, dus het antwoord is 400 euro. Dit is de juiste stap in de som.",
+         "Koos je 42 euro? Dan trek je de getallen af. Vermenigvuldig prijs en afzet. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een bedrijf verkoopt 50 stuks voor 8 euro per stuk. Wat is de omzet?",
+        "ctx": "De afzet (q of Q) is het aantal verkochte stuks. De omzet of totale opbrengst (TO) is de verkoopprijs maal de afzet: TO = P · q. De verkoopprijs P is gelijk aan de gemiddelde opbrengst (GO = TO : q). De marginale opbrengst (MO) is de extra omzet van één stuk meer verkocht. Bij een vaste verkoopprijs is MO gelijk aan P."
+       },
+       {
+        "v": "Waarom is de marginale opbrengst gelijk aan de prijs bij een vaste verkoopprijs?",
+        "o": [
+         "omdat de kosten vast zijn (verkeerde bewerking)",
+         "elk extra stuk levert precies de prijs op",
+         "omdat de afzet constant is (eenheid vergeten)",
+         "omdat de winst nul is (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 0,
+        "u": "TO = P · q. TK = CK + VK. GTK = TK : q. MK is de extra kosten van één stuk meer. Is MK constant, dan zijn de variabele kosten proportioneel; stijgt MK, dan progressief; daalt MK, dan degressief.",
+        "uo": [
+         "Koos je omdat de kosten vast zijn (verkeerde bewerking)? Dan gaa je het om opbrengst. Elk stuk levert de prijs op. Zo hoort het: MO = P.",
+         "Klopt: MO = P, dus het antwoord is elk extra stuk levert precies de prijs op.",
+         "Koos je omdat de afzet constant is (eenheid vergeten)? Dan verander je de afzet juist. Elk extra stuk levert de prijs op. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat de winst nul is (andere stap)? Dan is dat niet de reden. Elk extra stuk levert de prijs op. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom is de marginale opbrengst gelijk aan de prijs bij een vaste verkoopprijs?",
+        "ctx": "De afzet (q of Q) is het aantal verkochte stuks. De omzet of totale opbrengst (TO) is de verkoopprijs maal de afzet: TO = P · q. De verkoopprijs P is gelijk aan de gemiddelde opbrengst (GO = TO : q). De marginale opbrengst (MO) is de extra omzet van één stuk meer verkocht. Bij een vaste verkoopprijs is MO gelijk aan P."
+       },
+       {
+        "v": "De constante kosten zijn 100 euro en de variabele kosten bij 20 stuks 100 euro. Wat zijn de totale kosten?",
+        "o": [
+         "100 euro",
+         "5 euro",
+         "2 000 euro",
+         "200 euro"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 1,
+        "u": "TO = P · q. TK = CK + VK. GTK = TK : q. MK is de extra kosten van één stuk meer. Is MK constant, dan zijn de variabele kosten proportioneel; stijgt MK, dan progressief; daalt MK, dan degressief.",
+        "uo": [
+         "Koos je 100 euro? Dan neem je maar één onderdeel. Tel CK en VK op. Zo hoort het: 100 + 100.",
+         "Koos je 5 euro? Dan deel je de variabele kosten door de afzet. Tel CK en VK op. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 2 000 euro? Dan vermenigvuldig je. Tel CK en VK op. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 100 + 100, dus het antwoord is 200 euro. Dit is de juiste stap in de som."
+        ],
+        "uh": "De constante kosten zijn 100 euro en de variabele kosten bij 20 stuks 100 euro. Wat zijn de totale kosten?",
+        "ctx": "De constante kosten (CK) hangen niet af van de afzet, zoals huur. De variabele kosten (VK) veranderen met de afzet, zoals grondstoffen. De totale kosten zijn TK = CK + VK. De gemiddelde constante kosten zijn GCK = CK : q, de gemiddelde variabele kosten GVK = VK : q en de gemiddelde totale kosten GTK = TK : q = GCK + GVK."
+       },
+       {
+        "v": "De totale kosten zijn 200 euro bij 20 stuks. Wat zijn de gemiddelde totale kosten?",
+        "o": [
+         "10 euro",
+         "4 000 euro",
+         "180 euro",
+         "220 euro"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 2,
+        "u": "TO = P · q. TK = CK + VK. GTK = TK : q. MK is de extra kosten van één stuk meer. Is MK constant, dan zijn de variabele kosten proportioneel; stijgt MK, dan progressief; daalt MK, dan degressief.",
+        "uo": [
+         "Klopt: 200 : 20, dus het antwoord is 10 euro. Dit is de juiste stap in de som.",
+         "Koos je 4 000 euro? Dan vermenigvuldig je. De GTK is TK : q. Zo hoort het: 200 : 20.",
+         "Koos je 180 euro? Dan trek je de afzet af. De GTK is TK : q. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 220 euro? Dan tel je de afzet erbij op. De GTK is TK : q. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "De totale kosten zijn 200 euro bij 20 stuks. Wat zijn de gemiddelde totale kosten?",
+        "ctx": "De constante kosten (CK) hangen niet af van de afzet, zoals huur. De variabele kosten (VK) veranderen met de afzet, zoals grondstoffen. De totale kosten zijn TK = CK + VK. De gemiddelde constante kosten zijn GCK = CK : q, de gemiddelde variabele kosten GVK = VK : q en de gemiddelde totale kosten GTK = TK : q = GCK + GVK."
+       },
+       {
+        "v": "Wat gebeurt er met de gemiddelde constante kosten als de afzet toeneemt?",
+        "o": [
+         "ze stijgen",
+         "ze blijven gelijk",
+         "ze dalen",
+         "ze worden nul"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 2,
+        "u": "TO = P · q. TK = CK + VK. GTK = TK : q. MK is de extra kosten van één stuk meer. Is MK constant, dan zijn de variabele kosten proportioneel; stijgt MK, dan progressief; daalt MK, dan degressief.",
+        "uo": [
+         "Koos je ze stijgen? Dan zou de teller groter worden. De constante kosten blijven gelijk en worden over meer stuks verdeeld.",
+         "Koos je ze blijven gelijk? Dan blijven de totale constante kosten gelijk. De gemiddelde per stuk dalen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: CK : q, dus het antwoord is ze dalen. Dit is de juiste stap in de som.",
+         "Koos je ze worden nul? Dan worden ze alleen kleiner. Ze worden nooit helemaal nul. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat gebeurt er met de gemiddelde constante kosten als de afzet toeneemt?",
+        "ctx": "De constante kosten (CK) hangen niet af van de afzet, zoals huur. De variabele kosten (VK) veranderen met de afzet, zoals grondstoffen. De totale kosten zijn TK = CK + VK. De gemiddelde constante kosten zijn GCK = CK : q, de gemiddelde variabele kosten GVK = VK : q en de gemiddelde totale kosten GTK = TK : q = GCK + GVK."
+       },
+       {
+        "v": "De totale kosten stijgen van 200 naar 205 euro als je 1 stuk meer maakt. Wat zijn de marginale kosten?",
+        "o": [
+         "205 euro",
+         "5 euro",
+         "200 euro",
+         "1 euro"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 3,
+        "u": "TO = P · q. TK = CK + VK. GTK = TK : q. MK is de extra kosten van één stuk meer. Is MK constant, dan zijn de variabele kosten proportioneel; stijgt MK, dan progressief; daalt MK, dan degressief.",
+        "uo": [
+         "Koos je 205 euro? Dan neem je de nieuwe totale kosten. MK is het verschil. Zo hoort het: 205 − 200.",
+         "Klopt: 205 − 200, dus het antwoord is 5 euro. Dit is de juiste stap in de som.",
+         "Koos je 200 euro? Dan neem je de oude totale kosten. MK is het verschil. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 1 euro? Dan neem je de extra afzet. MK is de extra kosten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "De totale kosten stijgen van 200 naar 205 euro als je 1 stuk meer maakt. Wat zijn de marginale kosten?",
+        "ctx": "De marginale kosten (MK) zijn de extra totale kosten van één stuk meer produceren: MK = ΔTK : Δq. Zijn de variabele kosten proportioneel (elk stuk kost evenveel extra), dan is MK constant. Zijn ze progressief (elk extra stuk kost meer), dan stijgt MK. Zijn ze degressief (elk extra stuk kost minder), dan daalt MK."
+       },
+       {
+        "v": "De MK zijn 4, 6, 8 en 10 euro. Hoe noem je de variabele kosten?",
+        "o": [
+         "proportioneel",
+         "degressief",
+         "constant",
+         "progressief"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 3,
+        "u": "TO = P · q. TK = CK + VK. GTK = TK : q. MK is de extra kosten van één stuk meer. Is MK constant, dan zijn de variabele kosten proportioneel; stijgt MK, dan progressief; daalt MK, dan degressief.",
+        "uo": [
+         "Koos je proportioneel? Dan is MK dan constant. Hier stijgt MK. Zo hoort het: MK stijgt.",
+         "Koos je degressief? Dan daal je MK dan. Hier stijgt MK. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je constant? Dan zijn dat vaste kosten. Hier stijgt MK. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: MK stijgt, dus het antwoord is progressief. Dit is de juiste stap in de som."
+        ],
+        "uh": "De MK zijn 4, 6, 8 en 10 euro. Hoe noem je de variabele kosten?",
+        "ctx": "Een fabriek heeft constante kosten van 100 euro. De totale variabele kosten zijn bij 1 stuk 4 euro, bij 2 stuks 10 euro, bij 3 stuks 18 euro en bij 4 stuks 28 euro. Elk extra stuk kost dus meer: de variabele kosten zijn progressief."
+       },
+       {
+        "v": "De MK zijn 6, 5, 4 en 3 euro. Hoe noem je de variabele kosten?",
+        "o": [
+         "degressief",
+         "progressief",
+         "proportioneel",
+         "constant"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 3,
+        "u": "TO = P · q. TK = CK + VK. GTK = TK : q. MK is de extra kosten van één stuk meer. Is MK constant, dan zijn de variabele kosten proportioneel; stijgt MK, dan progressief; daalt MK, dan degressief.",
+        "uo": [
+         "Klopt: MK daalt, dus het antwoord is degressief. Dit is de juiste stap in de som.",
+         "Koos je progressief? Dan stijg je MK dan. Hier daalt MK. Zo hoort het: MK daalt.",
+         "Koos je proportioneel? Dan is MK dan constant. Hier daalt MK. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je constant? Dan zijn dat vaste kosten. Hier daalt MK. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "De MK zijn 6, 5, 4 en 3 euro. Hoe noem je de variabele kosten?",
+        "ctx": "De marginale kosten (MK) zijn de extra totale kosten van één stuk meer produceren: MK = ΔTK : Δq. Zijn de variabele kosten proportioneel (elk stuk kost evenveel extra), dan is MK constant. Zijn ze progressief (elk extra stuk kost meer), dan stijgt MK. Zijn ze degressief (elk extra stuk kost minder), dan daalt MK."
+       },
+       {
+        "v": "Welke formule geldt voor de gemiddelde totale kosten?",
+        "o": [
+         "GTK = GCK − GVK (verkeerde bewerking)",
+         "GTK = TK · q (eenheid vergeten)",
+         "GTK = GCK + GVK",
+         "GTK = MK (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 1,
+        "u": "TO = P · q. TK = CK + VK. GTK = TK : q. MK is de extra kosten van één stuk meer. Is MK constant, dan zijn de variabele kosten proportioneel; stijgt MK, dan progressief; daalt MK, dan degressief.",
+        "uo": [
+         "Koos je GTK = GCK − GVK (verkeerde bewerking)? Dan trek je ze af. De GTK is de som. Zo hoort het: som van twee gemiddelden.",
+         "Koos je GTK = TK · q (eenheid vergeten)? Dan vermenigvuldig je. De GTK is TK : q. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: som van twee gemiddelden, dus het antwoord is GTK = GCK + GVK.",
+         "Koos je GTK = MK (andere stap)? Dan is MK iets anders. De GTK is GCK + GVK. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke formule geldt voor de gemiddelde totale kosten?",
+        "ctx": "De constante kosten (CK) hangen niet af van de afzet, zoals huur. De variabele kosten (VK) veranderen met de afzet, zoals grondstoffen. De totale kosten zijn TK = CK + VK. De gemiddelde constante kosten zijn GCK = CK : q, de gemiddelde variabele kosten GVK = VK : q en de gemiddelde totale kosten GTK = TK : q = GCK + GVK."
+       },
+       {
+        "v": "Hoeveel euro ontvangt De Korst als alle 30 broden worden verkocht?",
+        "o": [
+         "150 euro (verkeerde bewerking)",
+         "300 euro",
+         "250 euro (eenheid vergeten)",
+         "40 euro (andere stap)"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 0,
+        "u": "TO = P · q. TK = CK + VK. GTK = TK : q. MK is de extra kosten van één stuk meer. Is MK constant, dan zijn de variabele kosten proportioneel; stijgt MK, dan progressief; daalt MK, dan degressief.",
+        "uo": [
+         "Koos je 150 euro (verkeerde bewerking)? Dan neem je de variabele kosten van 30 broden. De omzet is prijs maal afzet. Zo hoort het: 10 · 30.",
+         "Klopt: 10 · 30, dus het antwoord is 300 euro. Dit is de juiste stap in de som.",
+         "Koos je 250 euro (eenheid vergeten)? Dan neem je de totale kosten. De omzet is prijs maal afzet. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 40 euro (andere stap)? Dan tel je de getallen op. De omzet is prijs maal afzet. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel euro ontvangt De Korst als alle 30 broden worden verkocht?",
+        "ctx": "Bakkerij De Korst maakt broden. De constante kosten zijn 100 euro per dag, de variabele kosten 5 euro per brood (proportioneel) en de verkoopprijs is 10 euro per brood. De bakkerij is prijsnemer."
+       },
+       {
+        "v": "Hoe groot zijn de totale kosten van 30 gebakken broden?",
+        "o": [
+         "150 euro (verkeerde bewerking)",
+         "300 euro (eenheid vergeten)",
+         "105 euro (andere stap)",
+         "250 euro"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 1,
+        "u": "TO = P · q. TK = CK + VK. GTK = TK : q. MK is de extra kosten van één stuk meer. Is MK constant, dan zijn de variabele kosten proportioneel; stijgt MK, dan progressief; daalt MK, dan degressief.",
+        "uo": [
+         "Koos je 150 euro (verkeerde bewerking)? Dan laat je de constante kosten weg. TK = CK + VK. Zo hoort het: 100 + 5 · 30.",
+         "Koos je 300 euro (eenheid vergeten)? Dan neem je de omzet. TK = CK + VK. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 105 euro (andere stap)? Dan vermenigvuldig je niet met de afzet. VK = 5 · 30. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 100 + 5 · 30, dus het antwoord is 250 euro. Dit is de juiste stap in de som."
+        ],
+        "uh": "Hoe groot zijn de totale kosten van 30 gebakken broden?",
+        "ctx": "Bakkerij De Korst maakt broden. De constante kosten zijn 100 euro per dag, de variabele kosten 5 euro per brood (proportioneel) en de verkoopprijs is 10 euro per brood. De bakkerij is prijsnemer."
+       },
+       {
+        "v": "Hoe hoog zijn de kosten per brood gemiddeld bij 40 gebakken broden?",
+        "o": [
+         "7,50 euro",
+         "300 euro (verkeerde bewerking)",
+         "10 euro (eenheid vergeten)",
+         "5 euro (andere stap)"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 2,
+        "u": "TO = P · q. TK = CK + VK. GTK = TK : q. MK is de extra kosten van één stuk meer. Is MK constant, dan zijn de variabele kosten proportioneel; stijgt MK, dan progressief; daalt MK, dan degressief.",
+        "uo": [
+         "Klopt: 300 : 40, dus het antwoord is 7,50 euro. Dit is de juiste stap in de som.",
+         "Koos je 300 euro (verkeerde bewerking)? Dan neem je de totale kosten. Deel door de afzet. Zo hoort het: 300 : 40.",
+         "Koos je 10 euro (eenheid vergeten)? Dan neem je de GTK bij 20 broden (200 : 20). Bij 40 broden zijn de totale kosten 300. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 5 euro (andere stap)? Dan neem je alleen de GVK. Tel de GCK erbij op. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe hoog zijn de kosten per brood gemiddeld bij 40 gebakken broden?",
+        "ctx": "Bakkerij De Korst maakt broden. De constante kosten zijn 100 euro per dag, de variabele kosten 5 euro per brood (proportioneel) en de verkoopprijs is 10 euro per brood. De bakkerij is prijsnemer."
+       },
+       {
+        "v": "Elk extra brood dat De Korst verkoopt: wat levert dat extra aan omzet op?",
+        "o": [
+         "5 euro",
+         "100 euro",
+         "10 euro",
+         "15 euro"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 3,
+        "u": "TO = P · q. TK = CK + VK. GTK = TK : q. MK is de extra kosten van één stuk meer. Is MK constant, dan zijn de variabele kosten proportioneel; stijgt MK, dan progressief; daalt MK, dan degressief.",
+        "uo": [
+         "Koos je 5 euro? Dan is dat de MK. De MO is gelijk aan de prijs. Zo hoort het: MO = P.",
+         "Koos je 100 euro? Dan zijn dat de constante kosten. De MO is gelijk aan de prijs. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: MO = P, dus het antwoord is 10 euro. Dit is de juiste stap in de som.",
+         "Koos je 15 euro? Dan tel je kosten en prijs op. De MO is gelijk aan de prijs. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Elk extra brood dat De Korst verkoopt: wat levert dat extra aan omzet op?",
+        "ctx": "Bakkerij De Korst maakt broden. De constante kosten zijn 100 euro per dag, de variabele kosten 5 euro per brood (proportioneel) en de verkoopprijs is 10 euro per brood. De bakkerij is prijsnemer."
+       },
+       {
+        "v": "Hoeveel extra kosten brengt het bakken van één brood meer met zich mee?",
+        "o": [
+         "10 euro",
+         "5 euro",
+         "100 euro",
+         "15 euro"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 3,
+        "u": "TO = P · q. TK = CK + VK. GTK = TK : q. MK is de extra kosten van één stuk meer. Is MK constant, dan zijn de variabele kosten proportioneel; stijgt MK, dan progressief; daalt MK, dan degressief.",
+        "uo": [
+         "Koos je 10 euro? Dan is dat de prijs. De MK is 5. Zo hoort het: elk brood kost 5 extra.",
+         "Klopt: elk brood kost 5 extra, dus het antwoord is 5 euro.",
+         "Koos je 100 euro? Dan zijn dat de constante kosten. De MK is 5. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 15 euro? Dan tel je CK en VK. De MK is 5. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel extra kosten brengt het bakken van één brood meer met zich mee?",
+        "ctx": "Bakkerij De Korst maakt broden. De constante kosten zijn 100 euro per dag, de variabele kosten 5 euro per brood (proportioneel) en de verkoopprijs is 10 euro per brood. De bakkerij is prijsnemer."
+       },
+       {
+        "v": "Bij welke afzet is De Korst break-even?",
+        "o": [
+         "10 broden",
+         "100 broden",
+         "50 broden",
+         "20 broden"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 4,
+        "u": "TO = P · q. TK = CK + VK. GTK = TK : q. MK is de extra kosten van één stuk meer. Is MK constant, dan zijn de variabele kosten proportioneel; stijgt MK, dan progressief; daalt MK, dan degressief.",
+        "uo": [
+         "Koos je 10 broden? Dan is TO = 100 en TK = 150. Bij 20 broden is TO = TK. Zo hoort het: 10q = 100 + 5q.",
+         "Koos je 100 broden? Dan neem je het getal van de CK. Los 10q = 100 + 5q op. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 50 broden? Dan is de omzet dan 500 en TK 350. Bij 20 broden is TO = TK. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 10q = 100 + 5q, dus het antwoord is 20 broden."
+        ],
+        "uh": "Bij welke afzet is De Korst break-even?",
+        "ctx": "Bakkerij De Korst maakt broden. De constante kosten zijn 100 euro per dag, de variabele kosten 5 euro per brood (proportioneel) en de verkoopprijs is 10 euro per brood. De bakkerij is prijsnemer."
+       },
+       {
+        "v": "Hoe groot is de winst van De Korst bij 30 broden?",
+        "o": [
+         "50 euro",
+         "300 euro",
+         "250 euro",
+         "0 euro"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 4,
+        "u": "TO = P · q. TK = CK + VK. GTK = TK : q. MK is de extra kosten van één stuk meer. Is MK constant, dan zijn de variabele kosten proportioneel; stijgt MK, dan progressief; daalt MK, dan degressief.",
+        "uo": [
+         "Klopt: 300 − 250, dus het antwoord is 50 euro. Dit is de juiste stap in de som.",
+         "Koos je 300 euro? Dan neem je de omzet. Trek de totale kosten af. Zo hoort het: 300 − 250.",
+         "Koos je 250 euro? Dan neem je de totale kosten. Trek ze af van de omzet. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 0 euro? Dan is dat het break-evenpunt van 20. Bij 30 is er winst. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe groot is de winst van De Korst bij 30 broden?",
+        "ctx": "Bakkerij De Korst maakt broden. De constante kosten zijn 100 euro per dag, de variabele kosten 5 euro per brood (proportioneel) en de verkoopprijs is 10 euro per brood. De bakkerij is prijsnemer."
+       },
+       {
+        "v": "Hoe verloopt de GTK als De Korst meer broden bakt?",
+        "o": [
+         "de GTK stijgt (verkeerde bewerking)",
+         "de GTK blijft gelijk (eenheid vergeten)",
+         "de GTK daalt door lagere GCK",
+         "de GTK wordt nul (andere stap)"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 2,
+        "u": "TO = P · q. TK = CK + VK. GTK = TK : q. MK is de extra kosten van één stuk meer. Is MK constant, dan zijn de variabele kosten proportioneel; stijgt MK, dan progressief; daalt MK, dan degressief.",
+        "uo": [
+         "Koos je de GTK stijgt (verkeerde bewerking)? Dan zou de GCK stijgen. De GCK daalt bij meer afzet. Zo hoort het: kosten per stuk dalen.",
+         "Koos je de GTK blijft gelijk (eenheid vergeten)? Dan blijf je de GVK gelijk. De GCK daalt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: kosten per stuk dalen, dus het antwoord is de GTK daalt door lagere GCK.",
+         "Koos je de GTK wordt nul (andere stap)? Dan blijf je de GVK 5. De GTK blijft boven 5. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe verloopt de GTK als De Korst meer broden bakt?",
+        "ctx": "Bakkerij De Korst maakt broden. De constante kosten zijn 100 euro per dag, de variabele kosten 5 euro per brood (proportioneel) en de verkoopprijs is 10 euro per brood. De bakkerij is prijsnemer."
+       },
+       {
+        "v": "Wat gebeurt er met het resultaat als De Korst minder dan 20 broden bakt?",
+        "o": [
+         "er ontstaat winst",
+         "er ontstaat verlies",
+         "het resultaat blijft nul",
+         "de MK stijgt"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 4,
+        "u": "TO = P · q. TK = CK + VK. GTK = TK : q. MK is de extra kosten van één stuk meer. Is MK constant, dan zijn de variabele kosten proportioneel; stijgt MK, dan progressief; daalt MK, dan degressief.",
+        "uo": [
+         "Koos je er ontstaat winst? Dan zou de omzet hoger zijn. Onder 20 is de omzet lager dan de kosten. Zo hoort het: TO < TK.",
+         "Klopt: TO < TK, dus het antwoord is er ontstaat verlies.",
+         "Koos je het resultaat blijft nul? Dan is dat alleen bij 20. Eronder is er verlies. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de MK stijgt? Dan verander je MK niet. Het resultaat wordt negatief. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat gebeurt er met het resultaat als De Korst minder dan 20 broden bakt?",
+        "ctx": "Bakkerij De Korst maakt broden. De constante kosten zijn 100 euro per dag, de variabele kosten 5 euro per brood (proportioneel) en de verkoopprijs is 10 euro per brood. De bakkerij is prijsnemer."
+       }
+      ],
+      "oe": [
+       {
+        "bron": "Examenstijl",
+        "ctx": "Bakkerij De Korst heeft constante kosten van 100 euro per dag, variabele kosten van 5 euro per brood en een verkoopprijs van 10 euro. De bakker wil weten hoeveel hij verdient als hij 30 broden verkoopt.",
+        "v": "Bereken de omzet, de totale kosten en de winst bij 30 broden.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Omzet 10 · 30 = 300 (1p). Totale kosten 100 + 5 · 30 = 250 (1p). Winst 300 − 250 = 50 (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Dezelfde bakkerij (CK 100 euro, VK 5 euro per brood, prijs 10 euro) wil weten bij welke afzet ze precies break-even is, omdat een eigenaar niet te veel risico wil nemen.",
+        "v": "Bereken de break-even afzet.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Break-even is TO = TK (1p). 10q = 100 + 5q (1p). q = 20 broden (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Bij een afzet van 40 broden zijn de totale kosten van De Korst 300 euro. Een medewerker vergelijkt dit met de situatie bij 20 broden, waar de totale kosten 200 euro waren.",
+        "v": "Bereken de GTK bij 20 en bij 40 broden en leg uit waarom die daalt.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "GTK bij 20 is 10 en bij 40 is 7,50 (1p). De constante kosten worden over meer broden verdeeld (1p). De GCK daalt, dus de GTK daalt (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een fabriek heeft variabele kosten van 4 euro bij 1 stuk, 10 euro bij 2 stuks, 18 euro bij 3 stuks en 28 euro bij 4 stuks. Een leerling wil weten welk type variabele kosten dit is.",
+        "v": "Bereken de MK en benoem het type variabele kosten.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "MK is 4, 6, 8 en 10 (1p). MK stijgt (1p). De variabele kosten zijn progressief (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een winkelier verkoopt een product voor 12 euro per stuk en blijft elke dag dezelfde prijs vragen. Een leerling vraagt wat de marginale opbrengst en gemiddelde opbrengst zijn.",
+        "v": "Leg uit hoe groot MO en GO zijn bij een vaste prijs.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Elk extra stuk levert 12 euro op, dus MO = 12 (1p). GO is omzet : afzet = 12 (1p). MO en GO zijn gelijk aan de prijs (1p)."
+       }
+      ]
      }
     ]
    },

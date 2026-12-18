@@ -6139,6 +6139,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "C5",
+      "lo": "ec.C.5",
+      "gs": 2,
+      "naam": "Kostenstructuur en opbrengsten: constante en variabele kosten, MK, MO en GTK",
+      "beschrijving": "Je rekent met afzet, omzet, constante, variabele en totale kosten, gemiddelde en marginale kosten en opbrengsten, en je herkent proportioneel, progressief en degressief variabele kosten.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Afzet en opbrengsten",
+       "Constante en variabele kosten",
+       "Gemiddelde kosten",
+       "Marginale kosten en het verloop",
+       "Break-even en resultaat"
+      ],
+      "nSv": 25,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },
