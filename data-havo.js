@@ -241975,6 +241975,669 @@ var VAKKEN = [
       "t": "Arbeidsmarktinstituties",
       "d": "vakbonden, cao’s, ondernemingsraden en het minimumloon; beschermen werknemers maar kunnen de markt ook beperken"
      }
+    ],
+    "leerdoelen": [
+     {
+      "id": "C1",
+      "lo": "ec.C.1",
+      "gs": 2,
+      "naam": "Marktvraag: de vraaglijn en wat haar laat verschuiven",
+      "beschrijving": "Je legt uit wat de vraaglijn laat zien, onderscheidt een beweging langs de vraaglijn van een verschuiving van de vraaglijn en bepaalt welke oorzaken de vraag laten stijgen of dalen.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "De vraaglijn en de wet van de vraag",
+       "Verschuiving langs de vraaglijn",
+       "Verschuiving van de vraaglijn",
+       "Substituten en complementen",
+       "Inkomen, behoeften en aantal vragers"
+      ],
+      "sam": "De vraaglijn laat zien hoeveel consumenten bij elke prijs willen kopen en daalt volgens de wet van de vraag. Verandert de prijs van het product zelf, dan beweeg je langs de lijn. Verandert het inkomen, de behoefte, de prijs van een substituut of complement of het aantal vragers, dan schuift de hele lijn.",
+      "begrippen": [
+       {
+        "t": "Vraaglijn",
+        "d": "Lijn die laat zien hoeveel consumenten bij elke prijs willen kopen."
+       },
+       {
+        "t": "Collectieve vraag",
+        "d": "De vraag van alle consumenten samen."
+       },
+       {
+        "t": "Gevraagde hoeveelheid",
+        "d": "Het aantal stuks dat consumenten bij een prijs willen kopen."
+       },
+       {
+        "t": "Wet van de vraag",
+        "d": "Hoe hoger de prijs, hoe lager de gevraagde hoeveelheid."
+       },
+       {
+        "t": "Beweging langs de vraaglijn",
+        "d": "Verandering van de gevraagde hoeveelheid door een prijsverandering van het product zelf."
+       },
+       {
+        "t": "Verschuiving van de vraaglijn",
+        "d": "De hele lijn schuift door een andere oorzaak dan de eigen prijs."
+       },
+       {
+        "t": "Substituut",
+        "d": "Een goed dat een ander goed kan vervangen."
+       },
+       {
+        "t": "Complement",
+        "d": "Een goed dat je samen met een ander goed gebruikt."
+       },
+       {
+        "t": "Inkomen",
+        "d": "Wat consumenten kunnen besteden."
+       },
+       {
+        "t": "Behoefte",
+        "d": "De wens om een product te hebben."
+       },
+       {
+        "t": "Aantal vragers",
+        "d": "Het aantal consumenten op de markt."
+       },
+       {
+        "t": "Marktvraag",
+        "d": "De vraag naar een product op de hele markt."
+       }
+      ],
+      "sv": [
+       {
+        "v": "Welke samenhang laat een vraaglijn zien?",
+        "o": [
+         "tussen de prijs en de aangeboden hoeveelheid",
+         "tussen de prijs en de gevraagde hoeveelheid",
+         "tussen het inkomen en de winst",
+         "tussen de kosten en de opbrengst"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 0,
+        "u": "Verandert de prijs van het product zelf, dan beweeg je langs de vraaglijn. Verandert iets anders (inkomen, behoeften, prijs van een ander product, aantal vragers), dan schuift de hele vraaglijn.",
+        "uo": [
+         "Koos je tussen de prijs en de aangeboden hoeveelheid? Dan laat je dat de aanbodlijn zien. De vraaglijn gaat over de gevraagde hoeveelheid.",
+         "Klopt: prijs en hoeveelheid, dus het antwoord is tussen de prijs en de gevraagde hoeveelheid.",
+         "Koos je tussen het inkomen en de winst? Dan zijn dat geen onderdelen van de vraaglijn. De vraaglijn koppelt prijs en gevraagde hoeveelheid.",
+         "Koos je tussen de kosten en de opbrengst? Dan gaa je dat over een producent. De vraaglijn koppelt prijs en gevraagde hoeveelheid."
+        ],
+        "uh": "Welke samenhang laat een vraaglijn zien?"
+       },
+       {
+        "v": "Een product wordt duurder. Wat gebeurt er volgens de wet van de vraag met de gevraagde hoeveelheid?",
+        "o": [
+         "die stijgt",
+         "die blijft gelijk",
+         "die verdubbelt",
+         "die daalt"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 0,
+        "u": "Verandert de prijs van het product zelf, dan beweeg je langs de vraaglijn. Verandert iets anders (inkomen, behoeften, prijs van een ander product, aantal vragers), dan schuift de hele vraaglijn.",
+        "uo": [
+         "Koos je die stijgt? Dan denk je aan een prestigeproduct. De wet van de vraag zegt dat een hogere prijs de gevraagde hoeveelheid verlaagt.",
+         "Koos je die blijft gelijk? Dan denk je dat de prijs er niet toe doet. Bij een hogere prijs wordt minder gevraagd. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je die verdubbelt? Dan is dat een willekeurige verandering. Bij een hogere prijs wordt minder gevraagd. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: hogere prijs, minder vraag, dus het antwoord is die daalt."
+        ],
+        "uh": "Een product wordt duurder. Wat gebeurt er volgens de wet van de vraag met de gevraagde hoeveelheid?"
+       },
+       {
+        "v": "De prijs van pizza’s stijgt en de vraag daalt. Wat is er gebeurd met de vraaglijn?",
+        "o": [
+         "niets, er is langs de vraaglijn bewogen",
+         "de vraaglijn is naar rechts geschoven (verkeerde bewerking)",
+         "de vraaglijn is naar links geschoven (eenheid vergeten)",
+         "de vraaglijn is gedraaid (andere stap)"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 1,
+        "u": "Verandert de prijs van het product zelf, dan beweeg je langs de vraaglijn. Verandert iets anders (inkomen, behoeften, prijs van een ander product, aantal vragers), dan schuift de hele vraaglijn.",
+        "uo": [
+         "Klopt: prijs veranderde zelf, dus het antwoord is niets, er is langs de vraaglijn bewogen.",
+         "Koos je de vraaglijn is naar rechts geschoven (verkeerde bewerking)? Dan is dat bij een grotere vraag door een andere oorzaak. Hier veranderde de eigen prijs, dus beweging langs de lijn.",
+         "Koos je de vraaglijn is naar links geschoven (eenheid vergeten)? Dan is dat bij een kleinere vraag door een andere oorzaak. Hier veranderde de eigen prijs.",
+         "Koos je de vraaglijn is gedraaid (andere stap)? Dan draai je de lijn niet vanzelf. Een eigen prijsverandering geeft een beweging langs de lijn."
+        ],
+        "uh": "De prijs van pizza’s stijgt en de vraag daalt. Wat is er gebeurd met de vraaglijn?"
+       },
+       {
+        "v": "Wanneer schuift de vraaglijn naar rechts?",
+        "o": [
+         "als de prijs van het product stijgt (verkeerde bewerking)",
+         "als de vraag bij elke prijs afneemt (eenheid vergeten)",
+         "als de vraag bij elke prijs toeneemt",
+         "als de aangeboden hoeveelheid stijgt (andere stap)"
+        ],
+        "c": 2,
+        "d": 1,
+        "s": 2,
+        "u": "Verandert de prijs van het product zelf, dan beweeg je langs de vraaglijn. Verandert iets anders (inkomen, behoeften, prijs van een ander product, aantal vragers), dan schuift de hele vraaglijn.",
+        "uo": [
+         "Koos je als de prijs van het product stijgt (verkeerde bewerking)? Dan beweeg je dan langs de lijn. De lijn schuift bij een andere oorzaak. Zo hoort het: meer vraag bij elke prijs.",
+         "Koos je als de vraag bij elke prijs afneemt (eenheid vergeten)? Dan schuif je ze dan naar links. Rechts betekent meer vraag. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: meer vraag bij elke prijs, dus het antwoord is als de vraag bij elke prijs toeneemt.",
+         "Koos je als de aangeboden hoeveelheid stijgt (andere stap)? Dan gaa je het over het aanbod. De vraaglijn gaat over de vragers. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wanneer schuift de vraaglijn naar rechts?"
+       },
+       {
+        "v": "Hoe heet een goed dat een ander goed kan vervangen?",
+        "o": [
+         "een complement",
+         "een substituut",
+         "een collectief goed",
+         "een inferieur goed"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 3,
+        "u": "Verandert de prijs van het product zelf, dan beweeg je langs de vraaglijn. Verandert iets anders (inkomen, behoeften, prijs van een ander product, aantal vragers), dan schuift de hele vraaglijn.",
+        "uo": [
+         "Koos je een complement? Dan word je dit samen met een ander goed gebruikt. Een goed dat vervangt is een substituut. Zo hoort het: vervangend goed.",
+         "Klopt: vervangend goed, dus het antwoord is een substituut.",
+         "Koos je een collectief goed? Dan gaa je het over uitsluiten en rivaliteit. Een goed dat vervangt is een substituut. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je een inferieur goed? Dan gaa je dat over inkomen. Een goed dat vervangt is een substituut. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe heet een goed dat een ander goed kan vervangen?"
+       },
+       {
+        "v": "Hoe heet een goed dat je samen met een ander goed gebruikt?",
+        "o": [
+         "een substituut (verkeerde bewerking)",
+         "een vrij goed (eenheid vergeten)",
+         "een luxegoed (andere stap)",
+         "een complement"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 3,
+        "u": "Verandert de prijs van het product zelf, dan beweeg je langs de vraaglijn. Verandert iets anders (inkomen, behoeften, prijs van een ander product, aantal vragers), dan schuift de hele vraaglijn.",
+        "uo": [
+         "Koos je een substituut (verkeerde bewerking)? Dan vervang je dat een ander goed. Een goed dat je samen gebruikt is een complement. Zo hoort het: hoort erbij.",
+         "Koos je een vrij goed (eenheid vergeten)? Dan gaa je het over schaarste. Een goed dat je samen gebruikt is een complement. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je een luxegoed (andere stap)? Dan gaa je dat over inkomen. Een goed dat je samen gebruikt is een complement. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: hoort erbij, dus het antwoord is een complement."
+        ],
+        "uh": "Hoe heet een goed dat je samen met een ander goed gebruikt?"
+       },
+       {
+        "v": "Het aantal inwoners van een stad groeit. Wat gebeurt er met de vraaglijn naar brood?",
+        "o": [
+         "ze schuift naar rechts",
+         "ze schuift naar links",
+         "ze blijft liggen",
+         "er is een beweging langs de lijn"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 4,
+        "u": "Verandert de prijs van het product zelf, dan beweeg je langs de vraaglijn. Verandert iets anders (inkomen, behoeften, prijs van een ander product, aantal vragers), dan schuift de hele vraaglijn.",
+        "uo": [
+         "Klopt: meer vragers, dus het antwoord is ze schuift naar rechts.",
+         "Koos je ze schuift naar links? Dan zou de vraag dan dalen. Meer vragers geeft meer vraag. Zo hoort het: meer vragers.",
+         "Koos je ze blijft liggen? Dan denk je dat het aantal vragers niet telt. Meer vragers schuift de lijn. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je er is een beweging langs de lijn? Dan verander je dan de prijs. Hier verandert het aantal vragers. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Het aantal inwoners van een stad groeit. Wat gebeurt er met de vraaglijn naar brood?"
+       },
+       {
+        "v": "Waarom daalt een vraaglijn van links boven naar rechts onder?",
+        "o": [
+         "bij een hogere prijs wordt meer gevraagd (verkeerde bewerking)",
+         "omdat producenten minder aanbieden (eenheid vergeten)",
+         "bij een hogere prijs wordt minder gevraagd",
+         "omdat het inkomen daalt (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 0,
+        "u": "Verandert de prijs van het product zelf, dan beweeg je langs de vraaglijn. Verandert iets anders (inkomen, behoeften, prijs van een ander product, aantal vragers), dan schuift de hele vraaglijn.",
+        "uo": [
+         "Koos je bij een hogere prijs wordt meer gevraagd (verkeerde bewerking)? Dan is dat het omgekeerde. Hoe hoger de prijs, hoe lager de gevraagde hoeveelheid.",
+         "Koos je omdat producenten minder aanbieden (eenheid vergeten)? Dan gaa je het over het aanbod. De vraaglijn toont wat consumenten kopen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: wet van de vraag, dus het antwoord is bij een hogere prijs wordt minder gevraagd.",
+         "Koos je omdat het inkomen daalt (andere stap)? Dan is dat een andere oorzaak, die de lijn laat schuiven. De daling volgt uit de wet van de vraag."
+        ],
+        "uh": "Waarom daalt een vraaglijn van links boven naar rechts onder?",
+        "ctx": "De collectieve vraag is de optelling van de vraag van alle consumenten naar een product. De vraaglijn laat zien hoeveel stuks consumenten bij elke prijs willen kopen. Hoe hoger de prijs, hoe lager de gevraagde hoeveelheid: de lijn daalt van links boven naar rechts onder (wet van de vraag)."
+       },
+       {
+        "v": "De collectieve vraag is de optelling van de vraag van alle consumenten. Wat betekent dit voor de vraaglijn?",
+        "o": [
+         "de lijn laat zien wat één consument koopt (verkeerde bewerking)",
+         "de lijn laat zien wat alle vragers samen kopen",
+         "de lijn laat zien wat producenten maken (eenheid vergeten)",
+         "de lijn laat zien wat de overheid koopt (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 0,
+        "u": "Verandert de prijs van het product zelf, dan beweeg je langs de vraaglijn. Verandert iets anders (inkomen, behoeften, prijs van een ander product, aantal vragers), dan schuift de hele vraaglijn.",
+        "uo": [
+         "Koos je de lijn laat zien wat één consument koopt (verkeerde bewerking)? Dan gaa je het om de individuele vraag. De collectieve vraag telt alle vragers op.",
+         "Klopt: markt, niet één persoon, dus het antwoord is de lijn laat zien wat alle vragers samen kopen.",
+         "Koos je de lijn laat zien wat producenten maken (eenheid vergeten)? Dan gaa je het over aanbod. De collectieve vraag telt vragers op. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de lijn laat zien wat de overheid koopt (andere stap)? Dan gaa je het alleen om de overheid. Alle vragers samen zijn de collectieve vraag."
+        ],
+        "uh": "De collectieve vraag is de optelling van de vraag van alle consumenten. Wat betekent dit voor de vraaglijn?",
+        "ctx": "De collectieve vraag is de optelling van de vraag van alle consumenten naar een product. De vraaglijn laat zien hoeveel stuks consumenten bij elke prijs willen kopen. Hoe hoger de prijs, hoe lager de gevraagde hoeveelheid: de lijn daalt van links boven naar rechts onder (wet van de vraag)."
+       },
+       {
+        "v": "De prijs stijgt van 4 naar 6 euro en de gevraagde hoeveelheid daalt van 60 naar 40. Wat is dit?",
+        "o": [
+         "een verschuiving van de vraaglijn",
+         "een verschuiving van de aanbodlijn",
+         "een draaiing van de vraaglijn",
+         "een beweging langs de vraaglijn"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 1,
+        "u": "Verandert de prijs van het product zelf, dan beweeg je langs de vraaglijn. Verandert iets anders (inkomen, behoeften, prijs van een ander product, aantal vragers), dan schuift de hele vraaglijn.",
+        "uo": [
+         "Koos je een verschuiving van de vraaglijn? Dan verander je dan iets anders dan de prijs. Hier veranderde de prijs van het product zelf.",
+         "Koos je een verschuiving van de aanbodlijn? Dan gaa je het over aanbod. Dit is de vraag. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je een draaiing van de vraaglijn? Dan is die niet aan de orde. Een prijsverandering geeft een beweging langs de lijn.",
+         "Klopt: eigen prijs veranderde, dus het antwoord is een beweging langs de vraaglijn."
+        ],
+        "uh": "De prijs stijgt van 4 naar 6 euro en de gevraagde hoeveelheid daalt van 60 naar 40. Wat is dit?",
+        "ctx": "Verandert de prijs van het product zelf, dan verandert de gevraagde hoeveelheid en beweeg je langs dezelfde vraaglijn. Bij een prijsstijging van 4 naar 6 euro daalt de gevraagde hoeveelheid van 60 naar 40 stuks. De vraaglijn zelf blijft liggen."
+       },
+       {
+        "v": "De vraag is bij elke prijs kleiner geworden. Wat is er gebeurd met de vraaglijn?",
+        "o": [
+         "ze is naar links geschoven",
+         "ze is naar rechts geschoven",
+         "er is langs de lijn bewogen",
+         "ze is steiler geworden"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 2,
+        "u": "Verandert de prijs van het product zelf, dan beweeg je langs de vraaglijn. Verandert iets anders (inkomen, behoeften, prijs van een ander product, aantal vragers), dan schuift de hele vraaglijn.",
+        "uo": [
+         "Klopt: minder vraag bij elke prijs, dus het antwoord is ze is naar links geschoven.",
+         "Koos je ze is naar rechts geschoven? Dan zou de vraag groter zijn geworden. Kleinere vraag schuift de lijn naar links.",
+         "Koos je er is langs de lijn bewogen? Dan veranderde dan de eigen prijs. Hier verandert de vraag bij elke prijs. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je ze is steiler geworden? Dan is die vorm niet de uitkomst. De hele lijn schuift naar links. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "De vraag is bij elke prijs kleiner geworden. Wat is er gebeurd met de vraaglijn?",
+        "ctx": "Verandert iets anders dan de prijs van het product zelf, dan schuift de hele vraaglijn. Schuift de lijn naar rechts, dan is de vraag bij elke prijs groter geworden. Schuift ze naar links, dan is de vraag bij elke prijs kleiner geworden."
+       },
+       {
+        "v": "Koffie wordt duurder. Wat gebeurt er met de vraag naar thee, een substituut?",
+        "o": [
+         "de vraaglijn van thee schuift naar links",
+         "er is een beweging langs de vraaglijn van thee",
+         "de vraaglijn van thee schuift naar rechts",
+         "er verandert niets"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 3,
+        "u": "Verandert de prijs van het product zelf, dan beweeg je langs de vraaglijn. Verandert iets anders (inkomen, behoeften, prijs van een ander product, aantal vragers), dan schuift de hele vraaglijn.",
+        "uo": [
+         "Koos je de vraaglijn van thee schuift naar links? Dan zou de vraag naar thee dalen. Substituten worden meer gekocht als de ander duurder wordt.",
+         "Koos je er is een beweging langs de vraaglijn van thee? Dan verander je dan de eigen prijs van thee. Hier verandert de prijs van koffie.",
+         "Klopt: mensen stappen over, dus het antwoord is de vraaglijn van thee schuift naar rechts.",
+         "Koos je er verandert niets? Dan denk je dat producten los staan. Thee en koffie vervangen elkaar. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Koffie wordt duurder. Wat gebeurt er met de vraag naar thee, een substituut?",
+        "ctx": "Substituten zijn goederen die elkaar kunnen vervangen, zoals thee en koffie. Wordt koffie duurder, dan kiezen mensen vaker voor thee: de vraaglijn van thee schuift naar rechts. Complementen worden samen gebruikt, zoals auto’s en benzine. Wordt benzine duurder, dan wordt er minder auto gereden en minder gekocht: de vraag naar auto’s daalt."
+       },
+       {
+        "v": "Benzine wordt duurder. Wat gebeurt er met de vraag naar auto’s, een complement?",
+        "o": [
+         "de vraaglijn van auto’s schuift naar rechts",
+         "de vraaglijn van auto’s schuift naar links",
+         "er is een beweging langs de vraaglijn van auto’s",
+         "de vraag naar auto’s blijft gelijk"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 3,
+        "u": "Verandert de prijs van het product zelf, dan beweeg je langs de vraaglijn. Verandert iets anders (inkomen, behoeften, prijs van een ander product, aantal vragers), dan schuift de hele vraaglijn.",
+        "uo": [
+         "Koos je de vraaglijn van auto’s schuift naar rechts? Dan zou de vraag stijgen. Bij een complement daalt de vraag als het andere goed duurder wordt.",
+         "Klopt: minder rijden, minder auto’s, dus het antwoord is de vraaglijn van auto’s schuift naar links.",
+         "Koos je er is een beweging langs de vraaglijn van auto’s? Dan verander je dan de eigen prijs. Hier verandert de prijs van benzine.",
+         "Koos je de vraag naar auto’s blijft gelijk? Dan denk je dat ze los staan. Auto’s en benzine horen bij elkaar. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Benzine wordt duurder. Wat gebeurt er met de vraag naar auto’s, een complement?",
+        "ctx": "Substituten zijn goederen die elkaar kunnen vervangen, zoals thee en koffie. Wordt koffie duurder, dan kiezen mensen vaker voor thee: de vraaglijn van thee schuift naar rechts. Complementen worden samen gebruikt, zoals auto’s en benzine. Wordt benzine duurder, dan wordt er minder auto gereden en minder gekocht: de vraag naar auto’s daalt."
+       },
+       {
+        "v": "Het inkomen van consumenten stijgt. Wat gebeurt er met de vraaglijn van de meeste goederen?",
+        "o": [
+         "ze schuift naar links",
+         "er is een beweging langs de lijn",
+         "ze blijft liggen",
+         "ze schuift naar rechts"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 4,
+        "u": "Verandert de prijs van het product zelf, dan beweeg je langs de vraaglijn. Verandert iets anders (inkomen, behoeften, prijs van een ander product, aantal vragers), dan schuift de hele vraaglijn.",
+        "uo": [
+         "Koos je ze schuift naar links? Dan zou de vraag dalen. Met meer inkomen wordt meer gekocht. Zo hoort het: meer te besteden.",
+         "Koos je er is een beweging langs de lijn? Dan verander je dan de eigen prijs. Hier verandert het inkomen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je ze blijft liggen? Dan denk je dat inkomen niet uitmaakt. Meer inkomen schuift de lijn. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: meer te besteden, dus het antwoord is ze schuift naar rechts."
+        ],
+        "uh": "Het inkomen van consumenten stijgt. Wat gebeurt er met de vraaglijn van de meeste goederen?",
+        "ctx": "Stijgt het inkomen van consumenten, dan kunnen ze meer kopen en schuift de vraaglijn van de meeste goederen naar rechts. Groeit de behoefte (door mode, weer of reclame), of neemt het aantal vragers toe, dan schuift de vraaglijn ook naar rechts. Een daling van een van deze factoren schuift de lijn naar links."
+       },
+       {
+        "v": "Een reclamecampagne maakt een product populairder. Welke verandering is dit?",
+        "o": [
+         "de behoefte groeit en de vraaglijn schuift naar rechts",
+         "de prijs verandert en er is een beweging langs de lijn (verkeerde bewerking)",
+         "het aanbod stijgt (eenheid vergeten)",
+         "de vraaglijn schuift naar links (andere stap)"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 4,
+        "u": "Verandert de prijs van het product zelf, dan beweeg je langs de vraaglijn. Verandert iets anders (inkomen, behoeften, prijs van een ander product, aantal vragers), dan schuift de hele vraaglijn.",
+        "uo": [
+         "Klopt: meer vraag bij elke prijs, dus het antwoord is de behoefte groeit en de vraaglijn schuift naar rechts.",
+         "Koos je de prijs verandert en er is een beweging langs de lijn (verkeerde bewerking)? Dan verander je de prijs niet. De behoefte groeit. Zo hoort het: meer vraag bij elke prijs.",
+         "Koos je het aanbod stijgt (eenheid vergeten)? Dan gaa je het over producenten. De vraag stijgt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de vraaglijn schuift naar links (andere stap)? Dan zou de vraag dalen. Door reclame groeit de behoefte. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een reclamecampagne maakt een product populairder. Welke verandering is dit?",
+        "ctx": "Stijgt het inkomen van consumenten, dan kunnen ze meer kopen en schuift de vraaglijn van de meeste goederen naar rechts. Groeit de behoefte (door mode, weer of reclame), of neemt het aantal vragers toe, dan schuift de vraaglijn ook naar rechts. Een daling van een van deze factoren schuift de lijn naar links."
+       },
+       {
+        "v": "Welke vraaglijn hoort bij de wet van de vraag?",
+        "o": [
+         "een stijgende lijn (verkeerde bewerking)",
+         "een horizontale lijn (eenheid vergeten)",
+         "een dalende lijn van links boven naar rechts onder",
+         "een verticale lijn (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 0,
+        "u": "Verandert de prijs van het product zelf, dan beweeg je langs de vraaglijn. Verandert iets anders (inkomen, behoeften, prijs van een ander product, aantal vragers), dan schuift de hele vraaglijn.",
+        "uo": [
+         "Koos je een stijgende lijn (verkeerde bewerking)? Dan zou bij hogere prijs meer worden gevraagd. De wet van de vraag zegt het omgekeerde. Zo hoort het: prijs omhoog, hoeveelheid omlaag.",
+         "Koos je een horizontale lijn (eenheid vergeten)? Dan zou de vraag niet reageren op de prijs. Dat is niet de wet van de vraag. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: prijs omhoog, hoeveelheid omlaag, dus het antwoord is een dalende lijn van links boven naar rechts onder.",
+         "Koos je een verticale lijn (andere stap)? Dan zou de prijs er niet toe doen. De wet van de vraag zegt dat de gevraagde hoeveelheid daalt."
+        ],
+        "uh": "Welke vraaglijn hoort bij de wet van de vraag?",
+        "ctx": "De collectieve vraag is de optelling van de vraag van alle consumenten naar een product. De vraaglijn laat zien hoeveel stuks consumenten bij elke prijs willen kopen. Hoe hoger de prijs, hoe lager de gevraagde hoeveelheid: de lijn daalt van links boven naar rechts onder (wet van de vraag)."
+       },
+       {
+        "v": "Wat gebeurt er met de vraaglijn zelf als de prijs van het product stijgt?",
+        "o": [
+         "de lijn schuift naar rechts (verkeerde bewerking)",
+         "niets, de lijn blijft liggen",
+         "de lijn wordt steiler (eenheid vergeten)",
+         "de lijn verdwijnt (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 1,
+        "u": "Verandert de prijs van het product zelf, dan beweeg je langs de vraaglijn. Verandert iets anders (inkomen, behoeften, prijs van een ander product, aantal vragers), dan schuift de hele vraaglijn.",
+        "uo": [
+         "Koos je de lijn schuift naar rechts (verkeerde bewerking)? Dan denk je dat de vraag bij elke prijs groter wordt. Een eigen prijsstijging beweegt je langs de lijn.",
+         "Klopt: je beweegt erlangs, dus het antwoord is niets, de lijn blijft liggen.",
+         "Koos je de lijn wordt steiler (eenheid vergeten)? Dan denk je dat een prijsverandering de helling van de lijn verandert. De lijn blijft precies liggen en je beweegt erlangs.",
+         "Koos je de lijn verdwijnt (andere stap)? Dan verdwijn je ze niet. Ze blijft de hele vraag bij alle prijzen tonen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat gebeurt er met de vraaglijn zelf als de prijs van het product stijgt?",
+        "ctx": "Verandert de prijs van het product zelf, dan verandert de gevraagde hoeveelheid en beweeg je langs dezelfde vraaglijn. Bij een prijsstijging van 4 naar 6 euro daalt de gevraagde hoeveelheid van 60 naar 40 stuks. De vraaglijn zelf blijft liggen."
+       },
+       {
+        "v": "Op een warme dag verkoopt de ijssalon bij elke prijs 20 stuks meer. Wat is er gebeurd?",
+        "o": [
+         "er is langs de vraaglijn bewogen (verkeerde bewerking)",
+         "de vraaglijn is naar links geschoven (eenheid vergeten)",
+         "het aanbod is gestegen (andere stap)",
+         "de vraaglijn is naar rechts geschoven"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 2,
+        "u": "Verandert de prijs van het product zelf, dan beweeg je langs de vraaglijn. Verandert iets anders (inkomen, behoeften, prijs van een ander product, aantal vragers), dan schuift de hele vraaglijn.",
+        "uo": [
+         "Koos je er is langs de vraaglijn bewogen (verkeerde bewerking)? Dan veranderde dan de prijs. Hier verandert het weer, een andere oorzaak. Zo hoort het: meer behoefte door het weer.",
+         "Koos je de vraaglijn is naar links geschoven (eenheid vergeten)? Dan zou de vraag kleiner zijn. Hier is hij groter. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je het aanbod is gestegen (andere stap)? Dan gaa je het over de vraag. De vraag is groter geworden. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: meer behoefte door het weer, dus het antwoord is de vraaglijn is naar rechts geschoven."
+        ],
+        "uh": "Op een warme dag verkoopt de ijssalon bij elke prijs 20 stuks meer. Wat is er gebeurd?",
+        "ctx": "Ijssalon De Poolster verkoopt bij 2 euro per bolletje 80 stuks per dag. Bij 4 euro zijn dat 60, bij 6 euro 40 en bij 8 euro 20. Op een warme zomerdag is de vraag bij elke prijs 20 stuks hoger: 100, 80, 60 en 40."
+       },
+       {
+        "v": "Hoeveel bolletjes verkoopt de salon bij 4 euro op een warme dag?",
+        "o": [
+         "80",
+         "60",
+         "100",
+         "40"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 2,
+        "u": "Verandert de prijs van het product zelf, dan beweeg je langs de vraaglijn. Verandert iets anders (inkomen, behoeften, prijs van een ander product, aantal vragers), dan schuift de hele vraaglijn.",
+        "uo": [
+         "Klopt: 60 + 20, dus het antwoord is 80. Dit is de juiste stap in de som.",
+         "Koos je 60? Dan is dat de verkoop op een gewone dag. Op een warme dag komt er 20 bij. Zo hoort het: 60 + 20.",
+         "Koos je 100? Dan hoor je dat bij 2 euro op een warme dag. Bij 4 euro is het 80. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 40? Dan is dat de verkoop bij 6 euro op een gewone dag. Kijk naar 4 euro op een warme dag. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel bolletjes verkoopt de salon bij 4 euro op een warme dag?",
+        "ctx": "Ijssalon De Poolster verkoopt bij 2 euro per bolletje 80 stuks per dag. Bij 4 euro zijn dat 60, bij 6 euro 40 en bij 8 euro 20. Op een warme zomerdag is de vraag bij elke prijs 20 stuks hoger: 100, 80, 60 en 40."
+       },
+       {
+        "v": "De salon verhoogt de prijs op een gewone dag van 4 naar 6 euro. Hoeveel bolletjes verkoopt hij minder?",
+        "o": [
+         "40 (verkeerde bewerking)",
+         "60 (eenheid vergeten)",
+         "20",
+         "2 (andere stap)"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 1,
+        "u": "Verandert de prijs van het product zelf, dan beweeg je langs de vraaglijn. Verandert iets anders (inkomen, behoeften, prijs van een ander product, aantal vragers), dan schuift de hele vraaglijn.",
+        "uo": [
+         "Koos je 40 (verkeerde bewerking)? Dan verwar je de nieuwe hoeveelheid met de daling. De daling is 60 − 40. Zo hoort het: 60 − 40.",
+         "Koos je 60 (eenheid vergeten)? Dan is dat de oude hoeveelheid. Trek de nieuwe hoeveelheid ervan af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 60 − 40, dus het antwoord is 20. Dit is de juiste stap in de som.",
+         "Koos je 2 (andere stap)? Dan is dat het prijsverschil in euro. Het gaat om de hoeveelheid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "De salon verhoogt de prijs op een gewone dag van 4 naar 6 euro. Hoeveel bolletjes verkoopt hij minder?",
+        "ctx": "Ijssalon De Poolster verkoopt bij 2 euro per bolletje 80 stuks per dag. Bij 4 euro zijn dat 60, bij 6 euro 40 en bij 8 euro 20. Op een warme zomerdag is de vraag bij elke prijs 20 stuks hoger: 100, 80, 60 en 40."
+       },
+       {
+        "v": "De prijs van smartphones daalt. Wat gebeurt er met de vraag naar hoesjes, een complement?",
+        "o": [
+         "de vraaglijn van hoesjes schuift naar links",
+         "de vraaglijn van hoesjes schuift naar rechts",
+         "er is een beweging langs de vraaglijn van hoesjes",
+         "de vraag naar hoesjes verandert niet"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 3,
+        "u": "Verandert de prijs van het product zelf, dan beweeg je langs de vraaglijn. Verandert iets anders (inkomen, behoeften, prijs van een ander product, aantal vragers), dan schuift de hele vraaglijn.",
+        "uo": [
+         "Koos je de vraaglijn van hoesjes schuift naar links? Dan denk je dat een goedkopere smartphone de vraag naar hoesjes verlaagt. Bij complementen stijgt de vraag mee.",
+         "Klopt: meer toestellen, meer hoesjes, dus het antwoord is de vraaglijn van hoesjes schuift naar rechts.",
+         "Koos je er is een beweging langs de vraaglijn van hoesjes? Dan verander je dan de prijs van hoesjes. Hier verandert de prijs van smartphones.",
+         "Koos je de vraag naar hoesjes verandert niet? Dan denk je dat ze los staan. Hoesjes horen bij smartphones. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "De prijs van smartphones daalt. Wat gebeurt er met de vraag naar hoesjes, een complement?",
+        "ctx": "De prijs van smartphones daalt sterk. Mensen kopen er veel meer. Smartphones en hoesjes worden samen gebruikt: een hoesje past bij een toestel en wordt niet los gebruikt."
+       },
+       {
+        "v": "Op een warme dag koopt men bij 4 euro 80 bolletjes. Bij welke prijs koopt men op die dag 60 stuks?",
+        "o": [
+         "4 euro (verkeerde bewerking)",
+         "8 euro (eenheid vergeten)",
+         "2 euro (andere stap)",
+         "6 euro"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 1,
+        "u": "Verandert de prijs van het product zelf, dan beweeg je langs de vraaglijn. Verandert iets anders (inkomen, behoeften, prijs van een ander product, aantal vragers), dan schuift de hele vraaglijn.",
+        "uo": [
+         "Koos je 4 euro (verkeerde bewerking)? Dan is dat de prijs bij 80 stuks. Voor 60 stuks is de prijs hoger. Zo hoort het: op de verschoven lijn.",
+         "Koos je 8 euro (eenheid vergeten)? Dan hoor je bij 40 stuks op een warme dag. Zoek 60 stuks in de rij 100, 80, 60 en 40. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 2 euro (andere stap)? Dan hoor je bij 100 stuks op een warme dag. Zoek 60 stuks in de rij 100, 80, 60 en 40. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: op de verschoven lijn, dus het antwoord is 6 euro."
+        ],
+        "uh": "Op een warme dag koopt men bij 4 euro 80 bolletjes. Bij welke prijs koopt men op die dag 60 stuks?",
+        "ctx": "Ijssalon De Poolster verkoopt bij 2 euro per bolletje 80 stuks per dag. Bij 4 euro zijn dat 60, bij 6 euro 40 en bij 8 euro 20. Op een warme zomerdag is de vraag bij elke prijs 20 stuks hoger: 100, 80, 60 en 40."
+       },
+       {
+        "v": "Welke betekenis heeft de eenheid op de horizontale as van een vraaglijn?",
+        "o": [
+         "de gevraagde hoeveelheid in stuks",
+         "de prijs in euro (verkeerde bewerking)",
+         "de winst in euro (eenheid vergeten)",
+         "de tijd in dagen (andere stap)"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 0,
+        "u": "Verandert de prijs van het product zelf, dan beweeg je langs de vraaglijn. Verandert iets anders (inkomen, behoeften, prijs van een ander product, aantal vragers), dan schuift de hele vraaglijn.",
+        "uo": [
+         "Klopt: hoeveel gekocht wordt, dus het antwoord is de gevraagde hoeveelheid in stuks.",
+         "Koos je de prijs in euro (verkeerde bewerking)? Dan staa je de prijs op de verticale as. Horizontaal staat de hoeveelheid. Zo hoort het: hoeveel gekocht wordt.",
+         "Koos je de winst in euro (eenheid vergeten)? Dan is winst geen onderdeel van de vraaglijn. Horizontaal staat de gevraagde hoeveelheid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de tijd in dagen (andere stap)? Dan is tijd niet de as van een vraaglijn. Horizontaal staat de gevraagde hoeveelheid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke betekenis heeft de eenheid op de horizontale as van een vraaglijn?",
+        "ctx": "De collectieve vraag is de optelling van de vraag van alle consumenten naar een product. De vraaglijn laat zien hoeveel stuks consumenten bij elke prijs willen kopen. Hoe hoger de prijs, hoe lager de gevraagde hoeveelheid: de lijn daalt van links boven naar rechts onder (wet van de vraag)."
+       },
+       {
+        "v": "Een school krijgt veel meer leerlingen en kantine-broodjes worden vaker gekocht. Welke oorzaak is dit?",
+        "o": [
+         "een hogere prijs",
+         "een lager inkomen",
+         "een groter aantal vragers",
+         "een substituut wordt goedkoper"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 4,
+        "u": "Verandert de prijs van het product zelf, dan beweeg je langs de vraaglijn. Verandert iets anders (inkomen, behoeften, prijs van een ander product, aantal vragers), dan schuift de hele vraaglijn.",
+        "uo": [
+         "Koos je een hogere prijs? Dan zou de vraag dalen. Hier stijgt de vraag door meer leerlingen. Zo hoort het: meer leerlingen.",
+         "Koos je een lager inkomen? Dan zou de vraag dalen. Hier stijgt de vraag. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: meer leerlingen, dus het antwoord is een groter aantal vragers.",
+         "Koos je een substituut wordt goedkoper? Dan zou de vraag naar broodjes dalen. Hier groeit het aantal vragers. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een school krijgt veel meer leerlingen en kantine-broodjes worden vaker gekocht. Welke oorzaak is dit?",
+        "ctx": "Stijgt het inkomen van consumenten, dan kunnen ze meer kopen en schuift de vraaglijn van de meeste goederen naar rechts. Groeit de behoefte (door mode, weer of reclame), of neemt het aantal vragers toe, dan schuift de vraaglijn ook naar rechts. Een daling van een van deze factoren schuift de lijn naar links."
+       },
+       {
+        "v": "Welk paar goederen zijn complementen?",
+        "o": [
+         "thee en koffie (verkeerde bewerking)",
+         "printers en inkt",
+         "bus en trein (eenheid vergeten)",
+         "appels en peren (andere stap)"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 3,
+        "u": "Verandert de prijs van het product zelf, dan beweeg je langs de vraaglijn. Verandert iets anders (inkomen, behoeften, prijs van een ander product, aantal vragers), dan schuift de hele vraaglijn.",
+        "uo": [
+         "Koos je thee en koffie (verkeerde bewerking)? Dan zijn dat substituten. Complementen gebruik je samen. Zo hoort het: worden samen gebruikt.",
+         "Klopt: worden samen gebruikt, dus het antwoord is printers en inkt.",
+         "Koos je bus en trein (eenheid vergeten)? Dan zijn dat substituten. Complementen gebruik je samen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je appels en peren (andere stap)? Dan zijn dat substituten. Complementen gebruik je samen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk paar goederen zijn complementen?",
+        "ctx": "Substituten zijn goederen die elkaar kunnen vervangen, zoals thee en koffie. Wordt koffie duurder, dan kiezen mensen vaker voor thee: de vraaglijn van thee schuift naar rechts. Complementen worden samen gebruikt, zoals auto’s en benzine. Wordt benzine duurder, dan wordt er minder auto gereden en minder gekocht: de vraag naar auto’s daalt."
+       },
+       {
+        "v": "Waarom schuift de vraaglijn naar links als het inkomen daalt?",
+        "o": [
+         "omdat de prijs stijgt (verkeerde bewerking)",
+         "omdat het aanbod daalt (eenheid vergeten)",
+         "omdat het product beter wordt (andere stap)",
+         "consumenten kopen bij elke prijs minder"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 4,
+        "u": "Verandert de prijs van het product zelf, dan beweeg je langs de vraaglijn. Verandert iets anders (inkomen, behoeften, prijs van een ander product, aantal vragers), dan schuift de hele vraaglijn.",
+        "uo": [
+         "Koos je omdat de prijs stijgt (verkeerde bewerking)? Dan verander je de prijs niet. Het inkomen daalt. Zo hoort het: minder te besteden.",
+         "Koos je omdat het aanbod daalt (eenheid vergeten)? Dan gaa je het over de vraag. Door het lagere inkomen wordt minder gekocht. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat het product beter wordt (andere stap)? Dan is dat een andere oorzaak. Het inkomen daalt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: minder te besteden, dus het antwoord is consumenten kopen bij elke prijs minder."
+        ],
+        "uh": "Waarom schuift de vraaglijn naar links als het inkomen daalt?",
+        "ctx": "Stijgt het inkomen van consumenten, dan kunnen ze meer kopen en schuift de vraaglijn van de meeste goederen naar rechts. Groeit de behoefte (door mode, weer of reclame), of neemt het aantal vragers toe, dan schuift de vraaglijn ook naar rechts. Een daling van een van deze factoren schuift de lijn naar links."
+       }
+      ],
+      "oe": [
+       {
+        "bron": "Examenstijl",
+        "ctx": "Ijssalon De Poolster verkoopt bij 4 euro per bolletje 60 stuks per dag. Op een warme dag verkoopt hij bij elke prijs 20 stuks meer. Een medewerker vraagt of dat een beweging langs of een verschuiving van de vraaglijn is.",
+        "v": "Leg uit of dit een beweging langs of een verschuiving van de vraaglijn is.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Het weer verandert, niet de prijs (1p). Dat is een andere oorzaak dan de eigen prijs (1p). Dus de vraaglijn schuift naar rechts (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "De prijs van een bolletje ijs gaat van 4 naar 6 euro. De gevraagde hoeveelheid daalt van 60 naar 40 stuks per dag. Een leerling vraagt wat er met de vraaglijn gebeurt.",
+        "v": "Leg uit wat er gebeurt met de vraaglijn en met de gevraagde hoeveelheid.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "De prijs van het product zelf stijgt (1p). Er is een beweging langs de vraaglijn (1p). De vraaglijn zelf blijft liggen (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Koffie wordt duurder en thee blijft even duur. Supermarkten merken dat ze meer thee verkopen. Een manager vraagt wat dit zegt over de twee producten.",
+        "v": "Leg uit waarom de vraag naar thee stijgt en welk soort goederen thee en koffie zijn.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Koffie en thee zijn substituten (1p). Koffie wordt duurder, dus consumenten kiezen vaker voor thee (1p). De vraaglijn van thee schuift naar rechts (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Benzine wordt duurder. Autodealers merken dat de verkoop van nieuwe auto’s daalt, ook al zijn de prijzen van auto’s niet veranderd. Een journalist vraagt hoe dat komt.",
+        "v": "Leg uit waarom de vraag naar auto’s daalt.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Auto’s en benzine zijn complementen (1p). Duurdere benzine maakt autorijden duurder, dus minder vraag naar auto’s (1p). De vraaglijn van auto’s schuift naar links (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een stad groeit snel en het inkomen van de inwoners stijgt. Een bakker merkt dat hij bij elke prijs meer brood verkoopt. Een leerling vraagt welke factoren hierbij een rol spelen.",
+        "v": "Noem twee oorzaken die de vraaglijn naar brood naar rechts laten schuiven.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Meer vragers door de groei van de stad (1p). Een hoger inkomen van de inwoners (1p). Beide laten de vraaglijn naar rechts schuiven (1p)."
+       }
+      ]
+     }
     ]
    },
    {

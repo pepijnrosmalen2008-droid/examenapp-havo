@@ -6054,7 +6054,30 @@ var VAKKEN = [
     "nSv": 189,
     "nOe": 22,
     "nBeg": 41,
-    "hasSam": true
+    "hasSam": true,
+    "leerdoelen": [
+     {
+      "id": "C1",
+      "lo": "ec.C.1",
+      "gs": 2,
+      "naam": "Marktvraag: de vraaglijn en wat haar laat verschuiven",
+      "beschrijving": "Je legt uit wat de vraaglijn laat zien, onderscheidt een beweging langs de vraaglijn van een verschuiving van de vraaglijn en bepaalt welke oorzaken de vraag laten stijgen of dalen.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "De vraaglijn en de wet van de vraag",
+       "Verschuiving langs de vraaglijn",
+       "Verschuiving van de vraaglijn",
+       "Substituten en complementen",
+       "Inkomen, behoeften en aantal vragers"
+      ],
+      "nSv": 26,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
+     }
+    ]
    },
    {
     "id": "D",
