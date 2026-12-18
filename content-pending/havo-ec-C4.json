@@ -1,0 +1,640 @@
+{
+ "id": "C4",
+ "lo": "ec.C.4",
+ "gs": 2,
+ "naam": "Marktvormen: marktkenmerken en de vier marktvormen",
+ "beschrijving": "Je beschrijft een markt met kenmerken als het aantal aanbieders, homogeen of heterogeen, toetredingsbarrières en transparantie, rekent met marktaandeel en deelt markten in als volkomen concurrentie, monopolistische concurrentie, oligopolie of monopolie.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Marktkenmerken",
+  "Volkomen concurrentie",
+  "Monopolistische concurrentie",
+  "Oligopolie en duopolie",
+  "Monopolie, marktmacht en prijszetters"
+ ],
+ "sam": "Een markt beschrijf je met het aantal aanbieders, homogeen of heterogeen, toetredingsbarrières, transparantie, marktaandeel en marktmacht. Volkomen concurrentie heeft veel aanbieders met een homogeen product (prijsnemers). Monopolistische concurrentie heeft veel aanbieders met heterogene producten. Een oligopolie heeft weinig grote aanbieders (twee is een duopolie). Een monopolie heeft één aanbieder en veel marktmacht.",
+ "begrippen": [
+  {
+   "t": "Marktvorm",
+   "d": "Indeling van een markt op basis van marktkenmerken."
+  },
+  {
+   "t": "Homogeen goed",
+   "d": "Product dat bij alle aanbieders gelijk is."
+  },
+  {
+   "t": "Heterogeen goed",
+   "d": "Product dat per aanbieder verschilt."
+  },
+  {
+   "t": "Toetredingsbarrières",
+   "d": "Hindernissen voor nieuwe aanbieders."
+  },
+  {
+   "t": "Transparantie",
+   "d": "Kopers en verkopers kennen prijzen en kwaliteit."
+  },
+  {
+   "t": "Marktaandeel",
+   "d": "Omzet van de aanbieder gedeeld door de marktomzet, maal 100%."
+  },
+  {
+   "t": "Marktmacht",
+   "d": "De mogelijkheid van een aanbieder om de prijs te beïnvloeden."
+  },
+  {
+   "t": "Volkomen concurrentie",
+   "d": "Veel aanbieders, homogeen product, vrije toetreding en transparantie."
+  },
+  {
+   "t": "Monopolistische concurrentie",
+   "d": "Veel aanbieders met heterogene producten."
+  },
+  {
+   "t": "Oligopolie",
+   "d": "Weinig grote aanbieders die elkaar beïnvloeden."
+  },
+  {
+   "t": "Duopolie",
+   "d": "Een oligopolie met twee aanbieders."
+  },
+  {
+   "t": "Monopolie",
+   "d": "Eén aanbieder met hoge toetredingsbarrières."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Welke eigenschap hoort bij een homogeen goed?",
+   "o": [
+    "de producten verschillen per aanbieder (verkeerde bewerking)",
+    "de producten van alle aanbieders zijn gelijk",
+    "er is maar één aanbieder (eenheid vergeten)",
+    "het product is duur (andere stap)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Kijk bij een marktvorm eerst naar het aantal aanbieders, dan naar homogeen of heterogeen en naar toetredingsbarrières. Een prijsnemer accepteert de marktprijs, een prijszetter bepaalt zelf (beperkt) de prijs.",
+   "uo": [
+    "Koos je de producten verschillen per aanbieder (verkeerde bewerking)? Dan is dat een heterogeen goed. Bij een homogeen goed zijn ze gelijk. Zo hoort het: geen verschil tussen aanbieders.",
+    "Klopt: geen verschil tussen aanbieders, dus het antwoord is de producten van alle aanbieders zijn gelijk.",
+    "Koos je er is maar één aanbieder (eenheid vergeten)? Dan gaa je het om het aantal aanbieders. Homogeen gaat over gelijkheid van het product.",
+    "Koos je het product is duur (andere stap)? Dan is de prijs geen kenmerk van homogeniteit. Homogeen betekent gelijk. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke eigenschap hoort bij een homogeen goed?"
+  },
+  {
+   "v": "Wat zijn toetredingsbarrières?",
+   "o": [
+    "hindernissen voor kopers om te kopen (verkeerde bewerking)",
+    "de prijs die de overheid voorschrijft (eenheid vergeten)",
+    "de kosten van productie (andere stap)",
+    "hindernissen voor nieuwe aanbieders om de markt te betreden"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Kijk bij een marktvorm eerst naar het aantal aanbieders, dan naar homogeen of heterogeen en naar toetredingsbarrières. Een prijsnemer accepteert de marktprijs, een prijszetter bepaalt zelf (beperkt) de prijs.",
+   "uo": [
+    "Koos je hindernissen voor kopers om te kopen (verkeerde bewerking)? Dan gaan toetredingsbarrières over aanbieders. Kopers worden niet tegengehouden.",
+    "Koos je de prijs die de overheid voorschrijft (eenheid vergeten)? Dan is dat een prijsmaatregel. Toetredingsbarrières houden nieuwe aanbieders tegen.",
+    "Koos je de kosten van productie (andere stap)? Dan zijn dat productiekosten. Een barrière is een hindernis voor nieuwkomers. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: nieuwkomers houden buiten, dus het antwoord is hindernissen voor nieuwe aanbieders om de markt te betreden."
+   ],
+   "uh": "Wat zijn toetredingsbarrières?"
+  },
+  {
+   "v": "Hoe bereken je het marktaandeel van een aanbieder?",
+   "o": [
+    "omzet van de aanbieder gedeeld door de totale marktomzet",
+    "de totale marktomzet gedeeld door de omzet van de aanbieder",
+    "de omzet van de aanbieder min de totale marktomzet",
+    "de winst gedeeld door de omzet"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 0,
+   "u": "Kijk bij een marktvorm eerst naar het aantal aanbieders, dan naar homogeen of heterogeen en naar toetredingsbarrières. Een prijsnemer accepteert de marktprijs, een prijszetter bepaalt zelf (beperkt) de prijs.",
+   "uo": [
+    "Klopt: deel van het geheel, dus het antwoord is omzet van de aanbieder gedeeld door de totale marktomzet.",
+    "Koos je de totale marktomzet gedeeld door de omzet van de aanbieder? Dan draai je de deling om. Het marktaandeel is omzet : marktomzet.",
+    "Koos je de omzet van de aanbieder min de totale marktomzet? Dan trek je de bedragen van elkaar af. Je moet delen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de winst gedeeld door de omzet? Dan is dat een winstmarge. Het marktaandeel gaat over omzet. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe bereken je het marktaandeel van een aanbieder?"
+  },
+  {
+   "v": "Hoeveel aanbieders heeft een markt van volkomen concurrentie?",
+   "o": [
+    "één aanbieder",
+    "twee aanbieders",
+    "veel aanbieders",
+    "weinig grote aanbieders"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 1,
+   "u": "Kijk bij een marktvorm eerst naar het aantal aanbieders, dan naar homogeen of heterogeen en naar toetredingsbarrières. Een prijsnemer accepteert de marktprijs, een prijszetter bepaalt zelf (beperkt) de prijs.",
+   "uo": [
+    "Koos je één aanbieder? Dan is dat een monopolie. Volkomen concurrentie heeft veel aanbieders. Zo hoort het: geen invloed op de prijs.",
+    "Koos je twee aanbieders? Dan is dat een duopolie. Volkomen concurrentie heeft veel aanbieders. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: geen invloed op de prijs, dus het antwoord is veel aanbieders.",
+    "Koos je weinig grote aanbieders? Dan is dat een oligopolie. Volkomen concurrentie heeft veel aanbieders. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel aanbieders heeft een markt van volkomen concurrentie?"
+  },
+  {
+   "v": "Hoeveel aanbieders heeft een monopolie?",
+   "o": [
+    "veel aanbieders",
+    "één aanbieder",
+    "twee aanbieders",
+    "weinig grote aanbieders"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 4,
+   "u": "Kijk bij een marktvorm eerst naar het aantal aanbieders, dan naar homogeen of heterogeen en naar toetredingsbarrières. Een prijsnemer accepteert de marktprijs, een prijszetter bepaalt zelf (beperkt) de prijs.",
+   "uo": [
+    "Koos je veel aanbieders? Dan is dat volkomen concurrentie. Een monopolie heeft één aanbieder. Zo hoort het: geen concurrent.",
+    "Klopt: geen concurrent, dus het antwoord is één aanbieder.",
+    "Koos je twee aanbieders? Dan is dat een duopolie. Een monopolie heeft één aanbieder. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je weinig grote aanbieders? Dan is dat een oligopolie. Een monopolie heeft één aanbieder. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel aanbieders heeft een monopolie?"
+  },
+  {
+   "v": "Hoe heet een markt met precies twee grote aanbieders?",
+   "o": [
+    "een monopolie",
+    "een oligopolie met één aanbieder",
+    "volkomen concurrentie",
+    "een duopolie"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 3,
+   "u": "Kijk bij een marktvorm eerst naar het aantal aanbieders, dan naar homogeen of heterogeen en naar toetredingsbarrières. Een prijsnemer accepteert de marktprijs, een prijszetter bepaalt zelf (beperkt) de prijs.",
+   "uo": [
+    "Koos je een monopolie? Dan heef je een monopolie één aanbieder. Twee aanbieders is een duopolie. Zo hoort het: twee aanbieders.",
+    "Koos je een oligopolie met één aanbieder? Dan kan een oligopolie niet één aanbieder hebben. Twee aanbieders is een duopolie.",
+    "Koos je volkomen concurrentie? Dan zijn er dan veel aanbieders. Twee aanbieders is een duopolie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: twee aanbieders, dus het antwoord is een duopolie."
+   ],
+   "uh": "Hoe heet een markt met precies twee grote aanbieders?"
+  },
+  {
+   "v": "Een aanbieder op een markt van volkomen concurrentie accepteert de marktprijs. Hoe heet hij?",
+   "o": [
+    "prijsnemer",
+    "prijszetter",
+    "prijsmaker",
+    "monopolist"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Kijk bij een marktvorm eerst naar het aantal aanbieders, dan naar homogeen of heterogeen en naar toetredingsbarrières. Een prijsnemer accepteert de marktprijs, een prijszetter bepaalt zelf (beperkt) de prijs.",
+   "uo": [
+    "Klopt: prijs ligt vast voor hem, dus het antwoord is prijsnemer.",
+    "Koos je prijszetter? Dan bepaal je een prijszetter zelf de prijs. Hier accepteert hij de marktprijs. Zo hoort het: prijs ligt vast voor hem.",
+    "Koos je prijsmaker? Dan bestaa je deze term niet. Wie de marktprijs accepteert is prijsnemer. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je monopolist? Dan is dat de enige aanbieder. Wie de marktprijs accepteert is prijsnemer. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een aanbieder op een markt van volkomen concurrentie accepteert de marktprijs. Hoe heet hij?"
+  },
+  {
+   "v": "Waarom heeft een boer op de graanmarkt geen marktmacht?",
+   "o": [
+    "zijn graan is uniek in smaak (verkeerde bewerking)",
+    "er is maar één boer (eenheid vergeten)",
+    "zijn graan is gelijk aan dat van vele andere boeren",
+    "de overheid verbiedt prijzen (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 1,
+   "u": "Kijk bij een marktvorm eerst naar het aantal aanbieders, dan naar homogeen of heterogeen en naar toetredingsbarrières. Een prijsnemer accepteert de marktprijs, een prijszetter bepaalt zelf (beperkt) de prijs.",
+   "uo": [
+    "Koos je zijn graan is uniek in smaak (verkeerde bewerking)? Dan zou hij dan een beetje marktmacht hebben. Graan is een homogeen product. Zo hoort het: homogeen en veel aanbieders.",
+    "Koos je er is maar één boer (eenheid vergeten)? Dan zou hij dan marktmacht hebben. Er zijn veel boeren. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: homogeen en veel aanbieders, dus het antwoord is zijn graan is gelijk aan dat van vele andere boeren.",
+    "Koos je de overheid verbiedt prijzen (andere stap)? Dan is dat geen verklaring. Hij heeft geen marktmacht door veel gelijke aanbieders."
+   ],
+   "uh": "Waarom heeft een boer op de graanmarkt geen marktmacht?",
+   "ctx": "Op een markt van volkomen concurrentie (volledige mededinging) zijn er veel aanbieders en veel vragers, is het product homogeen, is de markt transparant en kan iedereen vrij toetreden. Geen enkele aanbieder heeft marktmacht: hij is prijsnemer en past alleen zijn hoeveelheid aan (hoeveelheidsaanpasser). Een voorbeeld is de graanmarkt."
+  },
+  {
+   "v": "Een kapper onderscheidt zich door een eigen stijl. Welke marktvorm past hierbij?",
+   "o": [
+    "volkomen concurrentie (verkeerde bewerking)",
+    "monopolistische concurrentie",
+    "monopolie (eenheid vergeten)",
+    "oligopolie (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Kijk bij een marktvorm eerst naar het aantal aanbieders, dan naar homogeen of heterogeen en naar toetredingsbarrières. Een prijsnemer accepteert de marktprijs, een prijszetter bepaalt zelf (beperkt) de prijs.",
+   "uo": [
+    "Koos je volkomen concurrentie (verkeerde bewerking)? Dan zijn de producten dan gelijk. Een eigen stijl maakt het product heterogeen. Zo hoort het: heterogeen, veel aanbieders.",
+    "Klopt: heterogeen, veel aanbieders, dus het antwoord is monopolistische concurrentie.",
+    "Koos je monopolie (eenheid vergeten)? Dan zou er één kapper zijn. Er zijn veel kappers. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je oligopolie (andere stap)? Dan zouden er weinig aanbieders zijn. Er zijn veel kappers. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een kapper onderscheidt zich door een eigen stijl. Welke marktvorm past hierbij?",
+   "ctx": "Op een markt met monopolistische concurrentie zijn er veel aanbieders, maar hun producten zijn heterogeen: ze verschillen door merk, uiterlijk of service. Toetreding is relatief gemakkelijk. Elke aanbieder heeft een klein beetje marktmacht door zijn eigen product en is beperkt prijszetter. Voorbeelden zijn kappers en restaurants."
+  },
+  {
+   "v": "Waarom is een restaurant met een eigen menu beperkt prijszetter?",
+   "o": [
+    "er zijn nauwelijks andere restaurants (verkeerde bewerking)",
+    "de prijs ligt vast door de overheid (eenheid vergeten)",
+    "hij is prijsnemer (andere stap)",
+    "zijn gerecht verschilt van dat van anderen"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 2,
+   "u": "Kijk bij een marktvorm eerst naar het aantal aanbieders, dan naar homogeen of heterogeen en naar toetredingsbarrières. Een prijsnemer accepteert de marktprijs, een prijszetter bepaalt zelf (beperkt) de prijs.",
+   "uo": [
+    "Koos je er zijn nauwelijks andere restaurants (verkeerde bewerking)? Dan zijn er juist veel. De marktmacht komt uit het eigen product. Zo hoort het: heterogeen product.",
+    "Koos je de prijs ligt vast door de overheid (eenheid vergeten)? Dan is dat niet zo. De eigen invulling geeft beperkte prijsmacht. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je hij is prijsnemer (andere stap)? Dan accepteer je een prijsnemer de marktprijs. Hier is het product anders. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: heterogeen product, dus het antwoord is zijn gerecht verschilt van dat van anderen."
+   ],
+   "uh": "Waarom is een restaurant met een eigen menu beperkt prijszetter?",
+   "ctx": "Op een markt met monopolistische concurrentie zijn er veel aanbieders, maar hun producten zijn heterogeen: ze verschillen door merk, uiterlijk of service. Toetreding is relatief gemakkelijk. Elke aanbieder heeft een klein beetje marktmacht door zijn eigen product en is beperkt prijszetter. Voorbeelden zijn kappers en restaurants."
+  },
+  {
+   "v": "Drie supermarktketens hebben samen het grootste deel van de markt. Welke marktvorm past hierbij?",
+   "o": [
+    "oligopolie",
+    "monopolie",
+    "volkomen concurrentie",
+    "monopolistische concurrentie"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 3,
+   "u": "Kijk bij een marktvorm eerst naar het aantal aanbieders, dan naar homogeen of heterogeen en naar toetredingsbarrières. Een prijsnemer accepteert de marktprijs, een prijszetter bepaalt zelf (beperkt) de prijs.",
+   "uo": [
+    "Klopt: weinig grote aanbieders, dus het antwoord is oligopolie.",
+    "Koos je monopolie? Dan zou er één aanbieder zijn. Hier zijn er drie. Zo hoort het: weinig grote aanbieders.",
+    "Koos je volkomen concurrentie? Dan zouden er veel kleine aanbieders zijn. Hier zijn er weinig grote. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je monopolistische concurrentie? Dan zijn er veel kleine aanbieders. Hier zijn er weinig grote. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Drie supermarktketens hebben samen het grootste deel van de markt. Welke marktvorm past hierbij?",
+   "ctx": "Een oligopolie is een markt met weinig grote aanbieders die elkaar in de gaten houden; bij twee aanbieders heet het een duopolie. De producten kunnen homogeen of heterogeen zijn. Er zijn toetredingsbarrières, zoals hoge investeringen of schaalvoordelen, en de aanbieders hebben een groot marktaandeel en dus marktmacht: ze zijn prijszetter, maar hun beslissingen hangen af van die van de concurrenten."
+  },
+  {
+   "v": "Waarom let een aanbieder in een oligopolie op de beslissingen van concurrenten?",
+   "o": [
+    "er is geen concurrentie (verkeerde bewerking)",
+    "de overheid bepaalt alles (eenheid vergeten)",
+    "er zijn weinig aanbieders en hun keuzes beïnvloeden elkaar",
+    "de producten zijn altijd gelijk (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 3,
+   "u": "Kijk bij een marktvorm eerst naar het aantal aanbieders, dan naar homogeen of heterogeen en naar toetredingsbarrières. Een prijsnemer accepteert de marktprijs, een prijszetter bepaalt zelf (beperkt) de prijs.",
+   "uo": [
+    "Koos je er is geen concurrentie (verkeerde bewerking)? Dan zijn er wel concurrenten. Ze zijn weinig en grote spelers. Zo hoort het: afhankelijk van elkaar.",
+    "Koos je de overheid bepaalt alles (eenheid vergeten)? Dan bepaal je de overheid niet alles. Aanbieders beïnvloeden elkaar. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: afhankelijk van elkaar, dus het antwoord is er zijn weinig aanbieders en hun keuzes beïnvloeden elkaar.",
+    "Koos je de producten zijn altijd gelijk (andere stap)? Dan kunnen de producten ook verschillen. Het draait om het kleine aantal aanbieders."
+   ],
+   "uh": "Waarom let een aanbieder in een oligopolie op de beslissingen van concurrenten?",
+   "ctx": "Een oligopolie is een markt met weinig grote aanbieders die elkaar in de gaten houden; bij twee aanbieders heet het een duopolie. De producten kunnen homogeen of heterogeen zijn. Er zijn toetredingsbarrières, zoals hoge investeringen of schaalvoordelen, en de aanbieders hebben een groot marktaandeel en dus marktmacht: ze zijn prijszetter, maar hun beslissingen hangen af van die van de concurrenten."
+  },
+  {
+   "v": "Waarom heeft een regionaal drinkwaterbedrijf veel marktmacht?",
+   "o": [
+    "er zijn veel concurrenten (verkeerde bewerking)",
+    "er is geen concurrent en toetreding is moeilijk",
+    "het product is heterogeen (eenheid vergeten)",
+    "de prijs ligt vast door de markt (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 4,
+   "u": "Kijk bij een marktvorm eerst naar het aantal aanbieders, dan naar homogeen of heterogeen en naar toetredingsbarrières. Een prijsnemer accepteert de marktprijs, een prijszetter bepaalt zelf (beperkt) de prijs.",
+   "uo": [
+    "Koos je er zijn veel concurrenten (verkeerde bewerking)? Dan is dat volkomen concurrentie. Een monopolie heeft geen concurrenten. Zo hoort het: één aanbieder.",
+    "Klopt: één aanbieder, dus het antwoord is er is geen concurrent en toetreding is moeilijk.",
+    "Koos je het product is heterogeen (eenheid vergeten)? Dan is dat bij monopolistische concurrentie. Een monopolist heeft geen goede substituten.",
+    "Koos je de prijs ligt vast door de markt (andere stap)? Dan is dat voor een prijsnemer. Een monopolist is prijszetter. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom heeft een regionaal drinkwaterbedrijf veel marktmacht?",
+   "ctx": "Een monopolie is een markt met één aanbieder. Er is geen directe concurrent, het product heeft geen goede substituten en er zijn grote toetredingsbarrières, zoals wettelijke beperkingen of zeer hoge kosten. De monopolist heeft veel marktmacht en is prijszetter. Een voorbeeld is een regionaal drinkwaterbedrijf."
+  },
+  {
+   "v": "Wat is een toetredingsbarrière bij een monopolie?",
+   "o": [
+    "een groot aantal aanbieders (verkeerde bewerking)",
+    "een lage prijs (eenheid vergeten)",
+    "een homogeen product (andere stap)",
+    "een zeer hoge investering of een wettelijke beperking"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 4,
+   "u": "Kijk bij een marktvorm eerst naar het aantal aanbieders, dan naar homogeen of heterogeen en naar toetredingsbarrières. Een prijsnemer accepteert de marktprijs, een prijszetter bepaalt zelf (beperkt) de prijs.",
+   "uo": [
+    "Koos je een groot aantal aanbieders (verkeerde bewerking)? Dan is dat een kenmerk van volkomen concurrentie. Een barrière houdt nieuwkomers buiten.",
+    "Koos je een lage prijs (eenheid vergeten)? Dan is dat geen barrière. Een barrière is een hindernis voor toetreding. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een homogeen product (andere stap)? Dan is dat een eigenschap van het product. Een barrière gaat over toetreding. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: houdt nieuwkomers buiten, dus het antwoord is een zeer hoge investering of een wettelijke beperking."
+   ],
+   "uh": "Wat is een toetredingsbarrière bij een monopolie?",
+   "ctx": "Een monopolie is een markt met één aanbieder. Er is geen directe concurrent, het product heeft geen goede substituten en er zijn grote toetredingsbarrières, zoals wettelijke beperkingen of zeer hoge kosten. De monopolist heeft veel marktmacht en is prijszetter. Een voorbeeld is een regionaal drinkwaterbedrijf."
+  },
+  {
+   "v": "Een bedrijf heeft 30 miljoen euro omzet op een markt van 120 miljoen euro. Wat is het marktaandeel?",
+   "o": [
+    "25%",
+    "4% (verkeerde bewerking)",
+    "90% (eenheid vergeten)",
+    "30% (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 0,
+   "u": "Kijk bij een marktvorm eerst naar het aantal aanbieders, dan naar homogeen of heterogeen en naar toetredingsbarrières. Een prijsnemer accepteert de marktprijs, een prijszetter bepaalt zelf (beperkt) de prijs.",
+   "uo": [
+    "Klopt: 30 : 120, dus het antwoord is 25%. Dit is de juiste stap in de som.",
+    "Koos je 4% (verkeerde bewerking)? Dan deel je 120 door 30 en neem je de uitkomst als procent. Deel 30 door 120. Zo hoort het: 30 : 120.",
+    "Koos je 90% (eenheid vergeten)? Dan trek je de bedragen af. Deel 30 door 120. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 30% (andere stap)? Dan neem je het omzetbedrag als procent. Deel 30 door 120. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een bedrijf heeft 30 miljoen euro omzet op een markt van 120 miljoen euro. Wat is het marktaandeel?",
+   "ctx": "Een markt beschrijf je met kenmerken: het aantal vragers en aanbieders, of het product homogeen (gelijk) of heterogeen (verschillend) is, toetredingsbarrières (hindernissen voor nieuwe aanbieders), transparantie (weten kopers en verkopers de prijzen en kwaliteit) en het marktaandeel van een aanbieder. Marktaandeel = omzet van de aanbieder gedeeld door de totale marktomzet, maal 100%."
+  },
+  {
+   "v": "Wat gebeurt er als een prijsnemer zijn prijs boven de marktprijs zet?",
+   "o": [
+    "hij verkoopt evenveel",
+    "hij verkoopt meer",
+    "hij verkoopt niets meer",
+    "de marktprijs stijgt mee"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 1,
+   "u": "Kijk bij een marktvorm eerst naar het aantal aanbieders, dan naar homogeen of heterogeen en naar toetredingsbarrières. Een prijsnemer accepteert de marktprijs, een prijszetter bepaalt zelf (beperkt) de prijs.",
+   "uo": [
+    "Koos je hij verkoopt evenveel? Dan is dat niet zo. Kopers gaan naar andere aanbieders. Zo hoort het: kopers kiezen een gelijke aanbieder.",
+    "Koos je hij verkoopt meer? Dan is dat niet zo. Kopers gaan naar goedkopere aanbieders. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: kopers kiezen een gelijke aanbieder, dus het antwoord is hij verkoopt niets meer.",
+    "Koos je de marktprijs stijgt mee? Dan is dat niet zo. De marktprijs wordt door de hele markt bepaald. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat gebeurt er als een prijsnemer zijn prijs boven de marktprijs zet?",
+   "ctx": "Op een markt van volkomen concurrentie (volledige mededinging) zijn er veel aanbieders en veel vragers, is het product homogeen, is de markt transparant en kan iedereen vrij toetreden. Geen enkele aanbieder heeft marktmacht: hij is prijsnemer en past alleen zijn hoeveelheid aan (hoeveelheidsaanpasser). Een voorbeeld is de graanmarkt."
+  },
+  {
+   "v": "Welke combinatie van kenmerken hoort bij volkomen concurrentie?",
+   "o": [
+    "weinig aanbieders, heterogeen product, hoge barrières (verkeerde bewerking)",
+    "veel aanbieders, homogeen product, vrije toetreding en transparantie",
+    "één aanbieder, uniek product, hoge barrières (eenheid vergeten)",
+    "veel aanbieders, heterogeen product, lichte barrières (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "Kijk bij een marktvorm eerst naar het aantal aanbieders, dan naar homogeen of heterogeen en naar toetredingsbarrières. Een prijsnemer accepteert de marktprijs, een prijszetter bepaalt zelf (beperkt) de prijs.",
+   "uo": [
+    "Koos je weinig aanbieders, heterogeen product, hoge barrières (verkeerde bewerking)? Dan is dat een oligopolie. Volkomen concurrentie heeft veel aanbieders.",
+    "Klopt: alle vier, dus het antwoord is veel aanbieders, homogeen product, vrije toetreding en transparantie.",
+    "Koos je één aanbieder, uniek product, hoge barrières (eenheid vergeten)? Dan is dat een monopolie. Volkomen concurrentie heeft veel aanbieders.",
+    "Koos je veel aanbieders, heterogeen product, lichte barrières (andere stap)? Dan is dat monopolistische concurrentie. Bij volkomen concurrentie is het product homogeen."
+   ],
+   "uh": "Welke combinatie van kenmerken hoort bij volkomen concurrentie?",
+   "ctx": "Op een markt van volkomen concurrentie (volledige mededinging) zijn er veel aanbieders en veel vragers, is het product homogeen, is de markt transparant en kan iedereen vrij toetreden. Geen enkele aanbieder heeft marktmacht: hij is prijsnemer en past alleen zijn hoeveelheid aan (hoeveelheidsaanpasser). Een voorbeeld is de graanmarkt."
+  },
+  {
+   "v": "Waarom is een boekhandel met eigen sfeer minder prijsnemer dan een graanboer?",
+   "o": [
+    "omdat er maar één boekhandel is (verkeerde bewerking)",
+    "omdat de prijs door de overheid wordt bepaald (eenheid vergeten)",
+    "omdat hij geen concurrenten heeft (andere stap)",
+    "zijn product is heterogeen, dus hij heeft een beetje marktmacht"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Kijk bij een marktvorm eerst naar het aantal aanbieders, dan naar homogeen of heterogeen en naar toetredingsbarrières. Een prijsnemer accepteert de marktprijs, een prijszetter bepaalt zelf (beperkt) de prijs.",
+   "uo": [
+    "Koos je omdat er maar één boekhandel is (verkeerde bewerking)? Dan zijn er veel boekhandels. Het product verschilt. Zo hoort het: eigen product, eigen klanten.",
+    "Koos je omdat de prijs door de overheid wordt bepaald (eenheid vergeten)? Dan is dat niet zo. Het eigen product geeft beperkte marktmacht.",
+    "Koos je omdat hij geen concurrenten heeft (andere stap)? Dan heef je hij wel concurrenten. Hij kan alleen een beetje zelf prijzen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: eigen product, eigen klanten, dus het antwoord is zijn product is heterogeen, dus hij heeft een beetje marktmacht."
+   ],
+   "uh": "Waarom is een boekhandel met eigen sfeer minder prijsnemer dan een graanboer?",
+   "ctx": "Op een markt met monopolistische concurrentie zijn er veel aanbieders, maar hun producten zijn heterogeen: ze verschillen door merk, uiterlijk of service. Toetreding is relatief gemakkelijk. Elke aanbieder heeft een klein beetje marktmacht door zijn eigen product en is beperkt prijszetter. Voorbeelden zijn kappers en restaurants."
+  },
+  {
+   "v": "Twee bedrijven delen een markt. Beide kiezen hun prijs met de ander in gedachten. Welke marktvorm is dit?",
+   "o": [
+    "een duopolie",
+    "een monopolie",
+    "volkomen concurrentie",
+    "monopolistische concurrentie"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "Kijk bij een marktvorm eerst naar het aantal aanbieders, dan naar homogeen of heterogeen en naar toetredingsbarrières. Een prijsnemer accepteert de marktprijs, een prijszetter bepaalt zelf (beperkt) de prijs.",
+   "uo": [
+    "Klopt: twee aanbieders, dus het antwoord is een duopolie.",
+    "Koos je een monopolie? Dan zou er één aanbieder zijn. Hier zijn er twee. Zo hoort het: twee aanbieders.",
+    "Koos je volkomen concurrentie? Dan zijn er dan veel aanbieders. Hier zijn er twee. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je monopolistische concurrentie? Dan zijn er dan veel aanbieders met heterogene producten. Hier zijn er twee. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Twee bedrijven delen een markt. Beide kiezen hun prijs met de ander in gedachten. Welke marktvorm is dit?",
+   "ctx": "Een oligopolie is een markt met weinig grote aanbieders die elkaar in de gaten houden; bij twee aanbieders heet het een duopolie. De producten kunnen homogeen of heterogeen zijn. Er zijn toetredingsbarrières, zoals hoge investeringen of schaalvoordelen, en de aanbieders hebben een groot marktaandeel en dus marktmacht: ze zijn prijszetter, maar hun beslissingen hangen af van die van de concurrenten."
+  },
+  {
+   "v": "Waarom is een monopolist een prijszetter?",
+   "o": [
+    "omdat hij homogeen verkoopt (verkeerde bewerking)",
+    "omdat de markt transparant is (eenheid vergeten)",
+    "hij is de enige aanbieder en bepaalt zelf de prijs",
+    "omdat er veel concurrenten zijn (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Kijk bij een marktvorm eerst naar het aantal aanbieders, dan naar homogeen of heterogeen en naar toetredingsbarrières. Een prijsnemer accepteert de marktprijs, een prijszetter bepaalt zelf (beperkt) de prijs.",
+   "uo": [
+    "Koos je omdat hij homogeen verkoopt (verkeerde bewerking)? Dan is dat geen reden. Hij bepaalt de prijs omdat hij de enige is. Zo hoort het: geen concurrent.",
+    "Koos je omdat de markt transparant is (eenheid vergeten)? Dan is dat geen reden. Hij is de enige aanbieder. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: geen concurrent, dus het antwoord is hij is de enige aanbieder en bepaalt zelf de prijs.",
+    "Koos je omdat er veel concurrenten zijn (andere stap)? Dan zijn er geen concurrenten. Hij is de enige. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is een monopolist een prijszetter?",
+   "ctx": "Een monopolie is een markt met één aanbieder. Er is geen directe concurrent, het product heeft geen goede substituten en er zijn grote toetredingsbarrières, zoals wettelijke beperkingen of zeer hoge kosten. De monopolist heeft veel marktmacht en is prijszetter. Een voorbeeld is een regionaal drinkwaterbedrijf."
+  },
+  {
+   "v": "Drie aanbieders hebben samen 90% van de markt. Welke marktvorm past het best?",
+   "o": [
+    "monopolie",
+    "oligopolie",
+    "volkomen concurrentie",
+    "monopolistische concurrentie"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 0,
+   "u": "Kijk bij een marktvorm eerst naar het aantal aanbieders, dan naar homogeen of heterogeen en naar toetredingsbarrières. Een prijsnemer accepteert de marktprijs, een prijszetter bepaalt zelf (beperkt) de prijs.",
+   "uo": [
+    "Koos je monopolie? Dan zou één aanbieder alles hebben. Hier zijn er drie grote. Zo hoort het: drie grote spelers.",
+    "Klopt: drie grote spelers, dus het antwoord is oligopolie.",
+    "Koos je volkomen concurrentie? Dan zouden er veel kleine aanbieders zijn. Hier zijn er drie grote. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je monopolistische concurrentie? Dan zouden alle aanbieders klein zijn. Hier zijn er drie grote. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Drie aanbieders hebben samen 90% van de markt. Welke marktvorm past het best?",
+   "ctx": "Een markt beschrijf je met kenmerken: het aantal vragers en aanbieders, of het product homogeen (gelijk) of heterogeen (verschillend) is, toetredingsbarrières (hindernissen voor nieuwe aanbieders), transparantie (weten kopers en verkopers de prijzen en kwaliteit) en het marktaandeel van een aanbieder. Marktaandeel = omzet van de aanbieder gedeeld door de totale marktomzet, maal 100%."
+  },
+  {
+   "v": "Waarom daalt de prijs op een markt van volkomen concurrentie als er hoge winsten zijn?",
+   "o": [
+    "de overheid verlaagt de prijs (verkeerde bewerking)",
+    "bestaande aanbieders stoppen (eenheid vergeten)",
+    "de vraag daalt (andere stap)",
+    "nieuwe aanbieders treden toe en het aanbod stijgt"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Kijk bij een marktvorm eerst naar het aantal aanbieders, dan naar homogeen of heterogeen en naar toetredingsbarrières. Een prijsnemer accepteert de marktprijs, een prijszetter bepaalt zelf (beperkt) de prijs.",
+   "uo": [
+    "Koos je de overheid verlaagt de prijs (verkeerde bewerking)? Dan is dat niet het mechanisme. Vrije toetreding verhoogt het aanbod. Zo hoort het: vrije toetreding.",
+    "Koos je bestaande aanbieders stoppen (eenheid vergeten)? Dan is dat niet zo bij hoge winsten. Nieuwe aanbieders komen erbij. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de vraag daalt (andere stap)? Dan daal je de vraag niet vanzelf. Het aanbod stijgt door toetreding. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: vrije toetreding, dus het antwoord is nieuwe aanbieders treden toe en het aanbod stijgt."
+   ],
+   "uh": "Waarom daalt de prijs op een markt van volkomen concurrentie als er hoge winsten zijn?",
+   "ctx": "Op een markt van volkomen concurrentie (volledige mededinging) zijn er veel aanbieders en veel vragers, is het product homogeen, is de markt transparant en kan iedereen vrij toetreden. Geen enkele aanbieder heeft marktmacht: hij is prijsnemer en past alleen zijn hoeveelheid aan (hoeveelheidsaanpasser). Een voorbeeld is de graanmarkt."
+  },
+  {
+   "v": "Waarom volgt de andere keten de prijsverlaging meteen?",
+   "o": [
+    "de aanbieders zijn van elkaar afhankelijk",
+    "omdat de prijs door de overheid wordt bepaald",
+    "omdat het product heterogeen is",
+    "omdat er veel concurrenten zijn"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "Kijk bij een marktvorm eerst naar het aantal aanbieders, dan naar homogeen of heterogeen en naar toetredingsbarrières. Een prijsnemer accepteert de marktprijs, een prijszetter bepaalt zelf (beperkt) de prijs.",
+   "uo": [
+    "Klopt: duopolie, dus het antwoord is de aanbieders zijn van elkaar afhankelijk.",
+    "Koos je omdat de prijs door de overheid wordt bepaald? Dan is dat niet zo. Het gaat om de afhankelijkheid van twee aanbieders.",
+    "Koos je omdat het product heterogeen is? Dan zou dat geen reden zijn voor meteen volgen. Het gaat om twee aanbieders die elkaar beïnvloeden.",
+    "Koos je omdat er veel concurrenten zijn? Dan zijn er maar twee. De ander reageert omdat de prijs van de één hem direct raakt."
+   ],
+   "uh": "Waarom volgt de andere keten de prijsverlaging meteen?",
+   "ctx": "Op een regionale markt voor benzine hebben twee tankstationketens samen bijna alle pompen. Als de ene keten de prijs met 5 cent verlaagt, volgt de andere dezelfde dag. Beide ketens hebben hoge investeringen gedaan in pompen en tankwagens."
+  },
+  {
+   "v": "Hoeveel procent van de markt hebben A en B samen?",
+   "o": [
+    "25%",
+    "15%",
+    "40%",
+    "160%"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 0,
+   "u": "Kijk bij een marktvorm eerst naar het aantal aanbieders, dan naar homogeen of heterogeen en naar toetredingsbarrières. Een prijsnemer accepteert de marktprijs, een prijszetter bepaalt zelf (beperkt) de prijs.",
+   "uo": [
+    "Koos je 25%? Dan neem je alleen bedrijf A. Tel de omzetten bij elkaar op: 160 : 400. Zo hoort het: 160 : 400.",
+    "Koos je 15%? Dan neem je alleen bedrijf B. Tel de omzetten bij elkaar op: 160 : 400. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 160 : 400, dus het antwoord is 40%. Dit is de juiste stap in de som.",
+    "Koos je 160%? Dan neem je de omzet in miljoen als procent. Deel 160 door 400. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel procent van de markt hebben A en B samen?",
+   "ctx": "Op een markt van 400 miljoen euro heeft bedrijf A een omzet van 100 miljoen en bedrijf B een omzet van 60 miljoen. De rest van de markt is verdeeld over honderden kleine aanbieders."
+  },
+  {
+   "v": "Welke twee kenmerken horen bij een monopolie?",
+   "o": [
+    "veel aanbieders en lage barrières (verkeerde bewerking)",
+    "één aanbieder en hoge toetredingsbarrières",
+    "weinig aanbieders en transparantie (eenheid vergeten)",
+    "veel aanbieders en heterogene producten (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Kijk bij een marktvorm eerst naar het aantal aanbieders, dan naar homogeen of heterogeen en naar toetredingsbarrières. Een prijsnemer accepteert de marktprijs, een prijszetter bepaalt zelf (beperkt) de prijs.",
+   "uo": [
+    "Koos je veel aanbieders en lage barrières (verkeerde bewerking)? Dan is dat volkomen concurrentie. Een monopolie heeft één aanbieder. Zo hoort het: geen concurrentie.",
+    "Klopt: geen concurrentie, dus het antwoord is één aanbieder en hoge toetredingsbarrières.",
+    "Koos je weinig aanbieders en transparantie (eenheid vergeten)? Dan is dat meer een oligopolie. Een monopolie heeft één aanbieder. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je veel aanbieders en heterogene producten (andere stap)? Dan is dat monopolistische concurrentie. Een monopolie heeft één aanbieder."
+   ],
+   "uh": "Welke twee kenmerken horen bij een monopolie?",
+   "ctx": "Een monopolie is een markt met één aanbieder. Er is geen directe concurrent, het product heeft geen goede substituten en er zijn grote toetredingsbarrières, zoals wettelijke beperkingen of zeer hoge kosten. De monopolist heeft veel marktmacht en is prijszetter. Een voorbeeld is een regionaal drinkwaterbedrijf."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Op de graanmarkt verkopen duizenden boeren hetzelfde graan en kopers kennen de prijs. Boer Jansen wil weten of hij zijn prijs zelf kan verhogen en hoe zijn markt heet.",
+   "v": "Leg uit welke marktvorm dit is en of Jansen prijsnemer of prijszetter is.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Veel aanbieders, homogeen en transparant: volkomen concurrentie (1p). Jansen heeft geen marktmacht (1p). Hij is prijsnemer (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "In een stad zijn veel kappers, maar elke kapper heeft een eigen stijl en sfeer. Een eigenaar wil weten waarom hij zijn prijs een beetje anders mag stellen dan de rest.",
+   "v": "Leg uit welke marktvorm dit is en waarom de kapper beperkt prijszetter is.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Veel aanbieders met heterogene producten: monopolistische concurrentie (1p). De eigen stijl geeft een beetje marktmacht (1p). Daardoor is hij beperkt prijszetter (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Op de markt voor supermarkten hebben drie ketens samen bijna het hele marktaandeel. Als de ene keten de prijzen verlaagt, reageren de anderen meteen. Een leerling vraagt welke marktvorm dit is.",
+   "v": "Leg uit welke marktvorm dit is en waarom de aanbieders elkaar beïnvloeden.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Weinig grote aanbieders: oligopolie (1p). De aanbieders zijn afhankelijk van elkaar (1p). De beslissingen van de een beïnvloeden de ander (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "In een regio is er één drinkwaterbedrijf. Een ander bedrijf kan de markt niet op, omdat het leidingnet enorm duur is en de wet beperkingen stelt. Een journalist vraagt hoe deze markt heet.",
+   "v": "Leg uit welke marktvorm dit is en wat de toetredingsbarrières zijn.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Eén aanbieder: monopolie (1p). Hoge kosten van het leidingnet zijn een barrière (1p). Wettelijke beperkingen zijn een tweede barrière (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Bedrijf A heeft op een markt van 200 miljoen euro een omzet van 50 miljoen euro. Een manager vraagt of dit veel marktaandeel is en wat het over de marktmacht zegt.",
+   "v": "Bereken het marktaandeel en leg uit wat dit zegt over de marktmacht.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Marktaandeel 50 : 200 × 100% (1p) = 25% (1p). Een groot aandeel geeft meer marktmacht (1p)."
+  }
+ ]
+}

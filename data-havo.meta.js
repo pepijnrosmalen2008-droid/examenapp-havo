@@ -6118,6 +6118,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "C4",
+      "lo": "ec.C.4",
+      "gs": 2,
+      "naam": "Marktvormen: marktkenmerken en de vier marktvormen",
+      "beschrijving": "Je beschrijft een markt met kenmerken als het aantal aanbieders, homogeen of heterogeen, toetredingsbarrières en transparantie, rekent met marktaandeel en deelt markten in als volkomen concurrentie, monopolistische concurrentie, oligopolie of monopolie.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Marktkenmerken",
+       "Volkomen concurrentie",
+       "Monopolistische concurrentie",
+       "Oligopolie en duopolie",
+       "Monopolie, marktmacht en prijszetters"
+      ],
+      "nSv": 25,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },
