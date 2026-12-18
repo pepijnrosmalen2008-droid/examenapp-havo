@@ -242637,6 +242637,646 @@ var VAKKEN = [
         "u": "Meer vragers door de groei van de stad (1p). Een hoger inkomen van de inwoners (1p). Beide laten de vraaglijn naar rechts schuiven (1p)."
        }
       ]
+     },
+     {
+      "id": "C2",
+      "lo": "ec.C.2",
+      "gs": 2,
+      "naam": "Marktaanbod: de aanbodlijn en wat haar laat verschuiven",
+      "beschrijving": "Je legt uit wat de aanbodlijn laat zien, onderscheidt een beweging langs de aanbodlijn van een verschuiving van de aanbodlijn en bepaalt hoe kosten, techniek, natuur en het aantal aanbieders het aanbod veranderen.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "De aanbodlijn",
+       "Verschuiving langs de aanbodlijn",
+       "Verschuiving van de aanbodlijn",
+       "Kosten en technologie",
+       "Natuur en aantal aanbieders"
+      ],
+      "sam": "Het marktaanbod is het collectieve aanbod van alle producenten. De aanbodlijn laat zien hoeveel producenten bij elke prijs willen aanbieden en stijgt. Verandert de prijs van het product zelf, dan beweeg je langs de lijn. Veranderen de prijzen van productiefactoren (en dus de productiekosten), de technologische ontwikkeling, de natuurlijke omstandigheden (zoals een misoogst) of het aantal aanbieders, dan schuift de hele lijn.",
+      "begrippen": [
+       {
+        "t": "Aanbodlijn",
+        "d": "Lijn die laat zien hoeveel producenten bij elke prijs willen verkopen."
+       },
+       {
+        "t": "Collectief aanbod",
+        "d": "Het aanbod van alle producenten samen."
+       },
+       {
+        "t": "Aangeboden hoeveelheid",
+        "d": "Het aantal stuks dat producenten bij een prijs willen verkopen."
+       },
+       {
+        "t": "Beweging langs de aanbodlijn",
+        "d": "Verandering van de aangeboden hoeveelheid door een prijsverandering van het product zelf."
+       },
+       {
+        "t": "Verschuiving van de aanbodlijn",
+        "d": "De hele lijn schuift door een andere oorzaak dan de eigen prijs."
+       },
+       {
+        "t": "Prijzen van productiefactoren",
+        "d": "Kosten van arbeid, grondstoffen en kapitaal, zoals loon en rente."
+       },
+       {
+        "t": "Technologische ontwikkeling",
+        "d": "Nieuwe technieken die productie goedkoper of sneller maken."
+       },
+       {
+        "t": "Natuurlijke omstandigheden",
+        "d": "Weer en oogst, vooral van belang in de landbouw."
+       },
+       {
+        "t": "Aantal aanbieders",
+        "d": "Het aantal producenten op de markt."
+       },
+       {
+        "t": "Productiekosten",
+        "d": "Alle kosten om een product te maken."
+       },
+       {
+        "t": "Marktaanbod",
+        "d": "Het aanbod van een product op de hele markt."
+       },
+       {
+        "t": "Misoogst",
+        "d": "Een slechte oogst door droogte, vorst of ziekte."
+       }
+      ],
+      "sv": [
+       {
+        "v": "Welke samenhang laat een aanbodlijn zien?",
+        "o": [
+         "tussen de prijs en de gevraagde hoeveelheid (verkeerde bewerking)",
+         "tussen de prijs en de aangeboden hoeveelheid",
+         "tussen het inkomen en de behoefte (eenheid vergeten)",
+         "tussen de loonkosten en de winst (andere stap)"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 0,
+        "u": "Verandert de prijs van het product zelf, dan beweeg je langs de aanbodlijn. Veranderen de prijzen van productiefactoren, de techniek, de natuur of het aantal aanbieders, dan schuift de hele lijn.",
+        "uo": [
+         "Koos je tussen de prijs en de gevraagde hoeveelheid (verkeerde bewerking)? Dan laat je dat de vraaglijn zien. De aanbodlijn gaat over de aangeboden hoeveelheid.",
+         "Klopt: prijs en aanbod, dus het antwoord is tussen de prijs en de aangeboden hoeveelheid.",
+         "Koos je tussen het inkomen en de behoefte (eenheid vergeten)? Dan zijn dat oorzaken van de vraag. De aanbodlijn koppelt prijs en aangeboden hoeveelheid.",
+         "Koos je tussen de loonkosten en de winst (andere stap)? Dan is dat een kostenrekening. De aanbodlijn koppelt prijs en aangeboden hoeveelheid."
+        ],
+        "uh": "Welke samenhang laat een aanbodlijn zien?"
+       },
+       {
+        "v": "De prijs van een product stijgt. Wat gebeurt er met de aangeboden hoeveelheid?",
+        "o": [
+         "die daalt",
+         "die blijft gelijk",
+         "die halveert",
+         "die stijgt"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 0,
+        "u": "Verandert de prijs van het product zelf, dan beweeg je langs de aanbodlijn. Veranderen de prijzen van productiefactoren, de techniek, de natuur of het aantal aanbieders, dan schuift de hele lijn.",
+        "uo": [
+         "Koos je die daalt? Dan denk je aan de vraag. Bij een hogere prijs bieden producenten meer aan. Zo hoort het: meer opbrengst per stuk.",
+         "Koos je die blijft gelijk? Dan denk je dat de prijs er niet toe doet. Bij een hogere prijs bieden producenten meer aan.",
+         "Koos je die halveert? Dan is dat een willekeurige verandering. Bij een hogere prijs bieden producenten meer aan. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: meer opbrengst per stuk, dus het antwoord is die stijgt."
+        ],
+        "uh": "De prijs van een product stijgt. Wat gebeurt er met de aangeboden hoeveelheid?"
+       },
+       {
+        "v": "De prijs van een boek stijgt en het aanbod stijgt. Wat is er gebeurd met de aanbodlijn?",
+        "o": [
+         "niets, er is langs de aanbodlijn bewogen",
+         "de aanbodlijn is naar rechts geschoven (verkeerde bewerking)",
+         "de aanbodlijn is naar links geschoven (eenheid vergeten)",
+         "de aanbodlijn is gedraaid (andere stap)"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 1,
+        "u": "Verandert de prijs van het product zelf, dan beweeg je langs de aanbodlijn. Veranderen de prijzen van productiefactoren, de techniek, de natuur of het aantal aanbieders, dan schuift de hele lijn.",
+        "uo": [
+         "Klopt: eigen prijs veranderde, dus het antwoord is niets, er is langs de aanbodlijn bewogen.",
+         "Koos je de aanbodlijn is naar rechts geschoven (verkeerde bewerking)? Dan is dat bij een andere oorzaak. Hier veranderde de eigen prijs, dus beweging langs de lijn.",
+         "Koos je de aanbodlijn is naar links geschoven (eenheid vergeten)? Dan is dat bij een andere oorzaak. Hier veranderde de eigen prijs. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de aanbodlijn is gedraaid (andere stap)? Dan draai je de lijn niet vanzelf. Een eigen prijsverandering geeft een beweging langs de lijn."
+        ],
+        "uh": "De prijs van een boek stijgt en het aanbod stijgt. Wat is er gebeurd met de aanbodlijn?"
+       },
+       {
+        "v": "Wanneer schuift de aanbodlijn naar rechts?",
+        "o": [
+         "als de prijs van het product stijgt (verkeerde bewerking)",
+         "als het aanbod bij elke prijs afneemt (eenheid vergeten)",
+         "als het aanbod bij elke prijs toeneemt",
+         "als de vraag stijgt (andere stap)"
+        ],
+        "c": 2,
+        "d": 1,
+        "s": 2,
+        "u": "Verandert de prijs van het product zelf, dan beweeg je langs de aanbodlijn. Veranderen de prijzen van productiefactoren, de techniek, de natuur of het aantal aanbieders, dan schuift de hele lijn.",
+        "uo": [
+         "Koos je als de prijs van het product stijgt (verkeerde bewerking)? Dan beweeg je dan langs de lijn. De lijn schuift bij een andere oorzaak. Zo hoort het: meer aanbod bij elke prijs.",
+         "Koos je als het aanbod bij elke prijs afneemt (eenheid vergeten)? Dan schuif je ze dan naar links. Rechts betekent meer aanbod. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: meer aanbod bij elke prijs, dus het antwoord is als het aanbod bij elke prijs toeneemt.",
+         "Koos je als de vraag stijgt (andere stap)? Dan gaa je het om de vraag. De aanbodlijn gaat over producenten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wanneer schuift de aanbodlijn naar rechts?"
+       },
+       {
+        "v": "Lonen en grondstoffen worden duurder. Wat gebeurt er met de aanbodlijn?",
+        "o": [
+         "ze schuift naar rechts",
+         "ze schuift naar links",
+         "er is een beweging langs de lijn",
+         "ze blijft liggen"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 3,
+        "u": "Verandert de prijs van het product zelf, dan beweeg je langs de aanbodlijn. Veranderen de prijzen van productiefactoren, de techniek, de natuur of het aantal aanbieders, dan schuift de hele lijn.",
+        "uo": [
+         "Koos je ze schuift naar rechts? Dan zou het aanbod bij elke prijs groter worden. Duurdere productie verlaagt het aanbod.",
+         "Klopt: hogere kosten, minder aanbod, dus het antwoord is ze schuift naar links.",
+         "Koos je er is een beweging langs de lijn? Dan verander je dan de eigen prijs. Hier veranderen de kosten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je ze blijft liggen? Dan denk je dat kosten er niet toe doen. Hogere kosten schuiven de lijn. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Lonen en grondstoffen worden duurder. Wat gebeurt er met de aanbodlijn?"
+       },
+       {
+        "v": "Een nieuwe technologie maakt een product goedkoper om te produceren. Wat gebeurt er met de aanbodlijn?",
+        "o": [
+         "ze schuift naar links",
+         "er is een beweging langs de lijn",
+         "ze blijft liggen",
+         "ze schuift naar rechts"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 3,
+        "u": "Verandert de prijs van het product zelf, dan beweeg je langs de aanbodlijn. Veranderen de prijzen van productiefactoren, de techniek, de natuur of het aantal aanbieders, dan schuift de hele lijn.",
+        "uo": [
+         "Koos je ze schuift naar links? Dan zou het aanbod dalen. Goedkoper produceren vergroot het aanbod. Zo hoort het: lagere kosten, meer aanbod.",
+         "Koos je er is een beweging langs de lijn? Dan verander je dan de eigen prijs. Hier verandert de techniek. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je ze blijft liggen? Dan denk je dat techniek niet telt. Technologie schuift de lijn. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: lagere kosten, meer aanbod, dus het antwoord is ze schuift naar rechts."
+        ],
+        "uh": "Een nieuwe technologie maakt een product goedkoper om te produceren. Wat gebeurt er met de aanbodlijn?"
+       },
+       {
+        "v": "Een misoogst door droogte treft de boeren. Wat gebeurt er met de aanbodlijn van graan?",
+        "o": [
+         "ze schuift naar links",
+         "ze schuift naar rechts",
+         "er is een beweging langs de lijn",
+         "ze blijft liggen"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 4,
+        "u": "Verandert de prijs van het product zelf, dan beweeg je langs de aanbodlijn. Veranderen de prijzen van productiefactoren, de techniek, de natuur of het aantal aanbieders, dan schuift de hele lijn.",
+        "uo": [
+         "Klopt: minder oogst, dus het antwoord is ze schuift naar links.",
+         "Koos je ze schuift naar rechts? Dan zou het aanbod stijgen. Een misoogst verkleint het aanbod. Zo hoort het: minder oogst.",
+         "Koos je er is een beweging langs de lijn? Dan verander je dan de eigen prijs. Hier verandert het weer. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je ze blijft liggen? Dan denk je dat de natuur geen invloed heeft. Een misoogst schuift de lijn. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een misoogst door droogte treft de boeren. Wat gebeurt er met de aanbodlijn van graan?"
+       },
+       {
+        "v": "Waarom stijgt een aanbodlijn van links onder naar rechts boven?",
+        "o": [
+         "bij een hogere prijs willen producenten minder aanbieden",
+         "omdat consumenten meer kopen",
+         "bij een hogere prijs willen producenten meer aanbieden",
+         "omdat de kosten dalen"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 0,
+        "u": "Verandert de prijs van het product zelf, dan beweeg je langs de aanbodlijn. Veranderen de prijzen van productiefactoren, de techniek, de natuur of het aantal aanbieders, dan schuift de hele lijn.",
+        "uo": [
+         "Koos je bij een hogere prijs willen producenten minder aanbieden? Dan is dat het omgekeerde. Hoe hoger de prijs, hoe groter de aangeboden hoeveelheid.",
+         "Koos je omdat consumenten meer kopen? Dan gaa je het over de vraag. De aanbodlijn toont wat producenten verkopen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: hogere prijs, meer aanbod, dus het antwoord is bij een hogere prijs willen producenten meer aanbieden.",
+         "Koos je omdat de kosten dalen? Dan is dat een andere oorzaak, die de lijn laat schuiven. De stijging volgt uit de prijs."
+        ],
+        "uh": "Waarom stijgt een aanbodlijn van links onder naar rechts boven?",
+        "ctx": "Het collectieve aanbod is de optelling van het aanbod van alle producenten. De aanbodlijn laat zien hoeveel stuks producenten bij elke prijs willen verkopen. Bij een hogere prijs willen ze meer aanbieden, dus de lijn stijgt van links onder naar rechts boven."
+       },
+       {
+        "v": "Het collectieve aanbod is de optelling van het aanbod van alle producenten. Wat betekent dit voor de lijn?",
+        "o": [
+         "de lijn toont het aanbod van één bedrijf (verkeerde bewerking)",
+         "de lijn toont het aanbod van alle producenten samen",
+         "de lijn toont wat consumenten kopen (eenheid vergeten)",
+         "de lijn toont het aanbod van de overheid (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 0,
+        "u": "Verandert de prijs van het product zelf, dan beweeg je langs de aanbodlijn. Veranderen de prijzen van productiefactoren, de techniek, de natuur of het aantal aanbieders, dan schuift de hele lijn.",
+        "uo": [
+         "Koos je de lijn toont het aanbod van één bedrijf (verkeerde bewerking)? Dan gaa je het om individueel aanbod. Het collectieve aanbod telt alle producenten op.",
+         "Klopt: markt, niet één bedrijf, dus het antwoord is de lijn toont het aanbod van alle producenten samen.",
+         "Koos je de lijn toont wat consumenten kopen (eenheid vergeten)? Dan is dat de vraag. Het collectieve aanbod telt producenten op. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de lijn toont het aanbod van de overheid (andere stap)? Dan tel je dat alleen de overheid. Alle producenten samen zijn het collectieve aanbod."
+        ],
+        "uh": "Het collectieve aanbod is de optelling van het aanbod van alle producenten. Wat betekent dit voor de lijn?",
+        "ctx": "Het collectieve aanbod is de optelling van het aanbod van alle producenten. De aanbodlijn laat zien hoeveel stuks producenten bij elke prijs willen verkopen. Bij een hogere prijs willen ze meer aanbieden, dus de lijn stijgt van links onder naar rechts boven."
+       },
+       {
+        "v": "De prijs stijgt van 4 naar 6 euro en het aanbod stijgt van 40 naar 60 dozen. Wat is dit?",
+        "o": [
+         "een verschuiving van de aanbodlijn",
+         "een verschuiving van de vraaglijn",
+         "een draaiing van de aanbodlijn",
+         "een beweging langs de aanbodlijn"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 1,
+        "u": "Verandert de prijs van het product zelf, dan beweeg je langs de aanbodlijn. Veranderen de prijzen van productiefactoren, de techniek, de natuur of het aantal aanbieders, dan schuift de hele lijn.",
+        "uo": [
+         "Koos je een verschuiving van de aanbodlijn? Dan verander je dan iets anders dan de prijs. Hier veranderde de prijs van het product zelf.",
+         "Koos je een verschuiving van de vraaglijn? Dan gaa je het over de vraag. Dit is het aanbod. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je een draaiing van de aanbodlijn? Dan is die niet aan de orde. Een prijsverandering geeft een beweging langs de lijn.",
+         "Klopt: eigen prijs veranderde, dus het antwoord is een beweging langs de aanbodlijn."
+        ],
+        "uh": "De prijs stijgt van 4 naar 6 euro en het aanbod stijgt van 40 naar 60 dozen. Wat is dit?",
+        "ctx": "Verandert de prijs van het product zelf, dan verandert de aangeboden hoeveelheid en beweeg je langs dezelfde aanbodlijn. Bij een prijsstijging van 4 naar 6 euro stijgt het aanbod van 40 naar 60 dozen. De aanbodlijn zelf blijft liggen."
+       },
+       {
+        "v": "Producenten bieden bij elke prijs minder aan. Wat is er gebeurd met de aanbodlijn?",
+        "o": [
+         "ze is naar links geschoven",
+         "ze is naar rechts geschoven",
+         "er is langs de lijn bewogen",
+         "ze is steiler geworden"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 2,
+        "u": "Verandert de prijs van het product zelf, dan beweeg je langs de aanbodlijn. Veranderen de prijzen van productiefactoren, de techniek, de natuur of het aantal aanbieders, dan schuift de hele lijn.",
+        "uo": [
+         "Klopt: minder aanbod bij elke prijs, dus het antwoord is ze is naar links geschoven.",
+         "Koos je ze is naar rechts geschoven? Dan zou het aanbod groter zijn geworden. Minder aanbod schuift de lijn naar links.",
+         "Koos je er is langs de lijn bewogen? Dan veranderde dan de eigen prijs. Hier verandert het aanbod bij elke prijs. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je ze is steiler geworden? Dan is die vorm niet de uitkomst. De hele lijn schuift naar links. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Producenten bieden bij elke prijs minder aan. Wat is er gebeurd met de aanbodlijn?",
+        "ctx": "Verandert iets anders dan de prijs van het product zelf, dan schuift de hele aanbodlijn. Schuift ze naar rechts, dan bieden producenten bij elke prijs meer aan. Schuift ze naar links, dan bieden ze bij elke prijs minder aan. Oorzaken zijn de prijzen van productiefactoren, technologische ontwikkeling, natuurlijke omstandigheden en het aantal aanbieders."
+       },
+       {
+        "v": "De lonen in een bakkerij stijgen sterk. Wat gebeurt er met de aanbodlijn van brood?",
+        "o": [
+         "ze schuift naar rechts",
+         "er is een beweging langs de lijn",
+         "ze schuift naar links",
+         "ze blijft liggen"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 3,
+        "u": "Verandert de prijs van het product zelf, dan beweeg je langs de aanbodlijn. Veranderen de prijzen van productiefactoren, de techniek, de natuur of het aantal aanbieders, dan schuift de hele lijn.",
+        "uo": [
+         "Koos je ze schuift naar rechts? Dan zou de bakker bij elke prijs meer aanbieden. Hogere lonen verhogen de kosten. Zo hoort het: kosten stijgen.",
+         "Koos je er is een beweging langs de lijn? Dan verander je dan de eigen prijs van brood. Hier verandert het loon. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: kosten stijgen, dus het antwoord is ze schuift naar links.",
+         "Koos je ze blijft liggen? Dan denk je dat het loon er niet toe doet. Hogere kosten schuiven de lijn. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "De lonen in een bakkerij stijgen sterk. Wat gebeurt er met de aanbodlijn van brood?",
+        "ctx": "Stijgen de prijzen van productiefactoren, zoals lonen of grondstoffen, dan worden de kosten hoger en bieden producenten bij elke prijs minder aan: de lijn schuift naar links. Een nieuwe technologie maakt productie goedkoper of sneller: de lijn schuift naar rechts."
+       },
+       {
+        "v": "Een fabriek koopt een robot waarmee hij sneller produceert. Welke oorzaak is dit?",
+        "o": [
+         "hogere prijzen van productiefactoren (verkeerde bewerking)",
+         "technologische ontwikkeling en de lijn schuift naar rechts",
+         "natuurlijke omstandigheden (eenheid vergeten)",
+         "een beweging langs de lijn (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 3,
+        "u": "Verandert de prijs van het product zelf, dan beweeg je langs de aanbodlijn. Veranderen de prijzen van productiefactoren, de techniek, de natuur of het aantal aanbieders, dan schuift de hele lijn.",
+        "uo": [
+         "Koos je hogere prijzen van productiefactoren (verkeerde bewerking)? Dan zou de lijn naar links schuiven. Een robot verlaagt de kosten. Zo hoort het: sneller en goedkoper.",
+         "Klopt: sneller en goedkoper, dus het antwoord is technologische ontwikkeling en de lijn schuift naar rechts.",
+         "Koos je natuurlijke omstandigheden (eenheid vergeten)? Dan is het weer niet aan de orde. Het gaat om een robot. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je een beweging langs de lijn (andere stap)? Dan verander je dan de eigen prijs. Hier verandert de techniek. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een fabriek koopt een robot waarmee hij sneller produceert. Welke oorzaak is dit?",
+        "ctx": "Stijgen de prijzen van productiefactoren, zoals lonen of grondstoffen, dan worden de kosten hoger en bieden producenten bij elke prijs minder aan: de lijn schuift naar links. Een nieuwe technologie maakt productie goedkoper of sneller: de lijn schuift naar rechts."
+       },
+       {
+        "v": "Door een goede oogst is er veel fruit. Wat gebeurt er met de aanbodlijn van fruit?",
+        "o": [
+         "ze schuift naar links",
+         "er is een beweging langs de lijn",
+         "ze blijft liggen",
+         "ze schuift naar rechts"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 4,
+        "u": "Verandert de prijs van het product zelf, dan beweeg je langs de aanbodlijn. Veranderen de prijzen van productiefactoren, de techniek, de natuur of het aantal aanbieders, dan schuift de hele lijn.",
+        "uo": [
+         "Koos je ze schuift naar links? Dan zou het aanbod dalen. Een goede oogst vergroot het aanbod. Zo hoort het: meer oogst.",
+         "Koos je er is een beweging langs de lijn? Dan verander je dan de eigen prijs. Hier verandert de oogst. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je ze blijft liggen? Dan denk je dat het weer niet telt. Een goede oogst schuift de lijn. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: meer oogst, dus het antwoord is ze schuift naar rechts."
+        ],
+        "uh": "Door een goede oogst is er veel fruit. Wat gebeurt er met de aanbodlijn van fruit?",
+        "ctx": "Natuurlijke omstandigheden spelen vooral in de landbouw. Een goede oogst vergroot het aanbod en schuift de lijn naar rechts, een misoogst door droogte of vorst schuift de lijn naar links. Komen er meer aanbieders op de markt, dan schuift de lijn naar rechts; stoppen er aanbieders, dan schuift ze naar links."
+       },
+       {
+        "v": "Er komen veel nieuwe bedrijven op een markt. Wat gebeurt er met het collectieve aanbod?",
+        "o": [
+         "de aanbodlijn schuift naar rechts",
+         "de aanbodlijn schuift naar links (verkeerde bewerking)",
+         "er is een beweging langs de lijn (eenheid vergeten)",
+         "de vraaglijn schuift (andere stap)"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 4,
+        "u": "Verandert de prijs van het product zelf, dan beweeg je langs de aanbodlijn. Veranderen de prijzen van productiefactoren, de techniek, de natuur of het aantal aanbieders, dan schuift de hele lijn.",
+        "uo": [
+         "Klopt: meer aanbieders, dus het antwoord is de aanbodlijn schuift naar rechts.",
+         "Koos je de aanbodlijn schuift naar links (verkeerde bewerking)? Dan zou het aanbod dalen. Meer aanbieders vergroten het aanbod. Zo hoort het: meer aanbieders.",
+         "Koos je er is een beweging langs de lijn (eenheid vergeten)? Dan verander je dan de eigen prijs. Hier verandert het aantal aanbieders. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de vraaglijn schuift (andere stap)? Dan gaa je het over de vraag. Meer aanbieders veranderen het aanbod. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Er komen veel nieuwe bedrijven op een markt. Wat gebeurt er met het collectieve aanbod?",
+        "ctx": "Natuurlijke omstandigheden spelen vooral in de landbouw. Een goede oogst vergroot het aanbod en schuift de lijn naar rechts, een misoogst door droogte of vorst schuift de lijn naar links. Komen er meer aanbieders op de markt, dan schuift de lijn naar rechts; stoppen er aanbieders, dan schuift ze naar links."
+       },
+       {
+        "v": "Welke aanbodlijn hoort bij een producent die meer verkoopt als de prijs stijgt?",
+        "o": [
+         "een dalende lijn (verkeerde bewerking)",
+         "een horizontale lijn (eenheid vergeten)",
+         "een stijgende lijn van links onder naar rechts boven",
+         "een verticale lijn (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 0,
+        "u": "Verandert de prijs van het product zelf, dan beweeg je langs de aanbodlijn. Veranderen de prijzen van productiefactoren, de techniek, de natuur of het aantal aanbieders, dan schuift de hele lijn.",
+        "uo": [
+         "Koos je een dalende lijn (verkeerde bewerking)? Dan zou bij hogere prijs minder worden aangeboden. Dat is een vraaglijn. Zo hoort het: prijs omhoog, aanbod omhoog.",
+         "Koos je een horizontale lijn (eenheid vergeten)? Dan zou het aanbod niet reageren op de prijs. Dat past niet bij meer verkopen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: prijs omhoog, aanbod omhoog, dus het antwoord is een stijgende lijn van links onder naar rechts boven.",
+         "Koos je een verticale lijn (andere stap)? Dan zou de prijs er niet toe doen. Hier stijgt het aanbod met de prijs. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke aanbodlijn hoort bij een producent die meer verkoopt als de prijs stijgt?",
+        "ctx": "Het collectieve aanbod is de optelling van het aanbod van alle producenten. De aanbodlijn laat zien hoeveel stuks producenten bij elke prijs willen verkopen. Bij een hogere prijs willen ze meer aanbieden, dus de lijn stijgt van links onder naar rechts boven."
+       },
+       {
+        "v": "Wat gebeurt er met de aanbodlijn zelf als de prijs van het product daalt?",
+        "o": [
+         "de lijn schuift naar rechts (verkeerde bewerking)",
+         "niets, de lijn blijft liggen",
+         "de lijn wordt vlakker (eenheid vergeten)",
+         "de lijn verdwijnt (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 1,
+        "u": "Verandert de prijs van het product zelf, dan beweeg je langs de aanbodlijn. Veranderen de prijzen van productiefactoren, de techniek, de natuur of het aantal aanbieders, dan schuift de hele lijn.",
+        "uo": [
+         "Koos je de lijn schuift naar rechts (verkeerde bewerking)? Dan denk je dat het aanbod bij elke prijs groter wordt. Een eigen prijsdaling beweegt je langs de lijn.",
+         "Klopt: je beweegt erlangs, dus het antwoord is niets, de lijn blijft liggen.",
+         "Koos je de lijn wordt vlakker (eenheid vergeten)? Dan denk je dat de helling verandert. De lijn blijft liggen en je beweegt erlangs. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de lijn verdwijnt (andere stap)? Dan verdwijn je ze niet. Ze blijft het aanbod bij alle prijzen tonen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat gebeurt er met de aanbodlijn zelf als de prijs van het product daalt?",
+        "ctx": "Verandert de prijs van het product zelf, dan verandert de aangeboden hoeveelheid en beweeg je langs dezelfde aanbodlijn. Bij een prijsstijging van 4 naar 6 euro stijgt het aanbod van 40 naar 60 dozen. De aanbodlijn zelf blijft liggen."
+       },
+       {
+        "v": "Van Dijk koopt een sorteermachine en biedt bij elke prijs 20 dozen meer aan. Wat is er gebeurd?",
+        "o": [
+         "er is langs de aanbodlijn bewogen (verkeerde bewerking)",
+         "de aanbodlijn is naar links geschoven (eenheid vergeten)",
+         "de vraag is gestegen (andere stap)",
+         "de aanbodlijn is naar rechts geschoven"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 2,
+        "u": "Verandert de prijs van het product zelf, dan beweeg je langs de aanbodlijn. Veranderen de prijzen van productiefactoren, de techniek, de natuur of het aantal aanbieders, dan schuift de hele lijn.",
+        "uo": [
+         "Koos je er is langs de aanbodlijn bewogen (verkeerde bewerking)? Dan veranderde dan de prijs. Hier verandert de techniek, een andere oorzaak.",
+         "Koos je de aanbodlijn is naar links geschoven (eenheid vergeten)? Dan zou het aanbod kleiner zijn. Hier is het groter. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de vraag is gestegen (andere stap)? Dan gaa je het over de vraag. Het aanbod is groter geworden. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: techniek is een andere oorzaak, dus het antwoord is de aanbodlijn is naar rechts geschoven."
+        ],
+        "uh": "Van Dijk koopt een sorteermachine en biedt bij elke prijs 20 dozen meer aan. Wat is er gebeurd?",
+        "ctx": "Aardbeienkweker Van Dijk verkoopt bij 2 euro per doos 20 dozen, bij 4 euro 40, bij 6 euro 60 en bij 8 euro 80. Met een nieuwe sorteermachine kan hij bij elke prijs 20 dozen meer aanbieden: 40, 60, 80 en 100."
+       },
+       {
+        "v": "Hoeveel dozen biedt Van Dijk met de machine bij 6 euro aan?",
+        "o": [
+         "80",
+         "60",
+         "100",
+         "40"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 2,
+        "u": "Verandert de prijs van het product zelf, dan beweeg je langs de aanbodlijn. Veranderen de prijzen van productiefactoren, de techniek, de natuur of het aantal aanbieders, dan schuift de hele lijn.",
+        "uo": [
+         "Klopt: 60 + 20, dus het antwoord is 80. Dit is de juiste stap in de som.",
+         "Koos je 60? Dan is dat het aanbod zonder machine. Met de machine komt er 20 bij. Zo hoort het: 60 + 20.",
+         "Koos je 100? Dan hoor je dat bij 8 euro met de machine. Bij 6 euro is het 80. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 40? Dan is dat het aanbod bij 4 euro zonder machine. Kijk naar 6 euro met de machine. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel dozen biedt Van Dijk met de machine bij 6 euro aan?",
+        "ctx": "Aardbeienkweker Van Dijk verkoopt bij 2 euro per doos 20 dozen, bij 4 euro 40, bij 6 euro 60 en bij 8 euro 80. Met een nieuwe sorteermachine kan hij bij elke prijs 20 dozen meer aanbieden: 40, 60, 80 en 100."
+       },
+       {
+        "v": "Zonder machine stijgt de prijs van 4 naar 8 euro. Hoeveel dozen meer biedt Van Dijk aan?",
+        "o": [
+         "20 (verkeerde bewerking)",
+         "80 (eenheid vergeten)",
+         "40",
+         "4 (andere stap)"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 1,
+        "u": "Verandert de prijs van het product zelf, dan beweeg je langs de aanbodlijn. Veranderen de prijzen van productiefactoren, de techniek, de natuur of het aantal aanbieders, dan schuift de hele lijn.",
+        "uo": [
+         "Koos je 20 (verkeerde bewerking)? Dan is dat het verschil bij 2 euro. Trek de hoeveelheid bij 4 euro af van die bij 8 euro. Zo hoort het: 80 − 40.",
+         "Koos je 80 (eenheid vergeten)? Dan is dat de nieuwe hoeveelheid. Trek de oude hoeveelheid ervan af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 80 − 40, dus het antwoord is 40. Dit is de juiste stap in de som.",
+         "Koos je 4 (andere stap)? Dan is dat het prijsverschil in euro. Het gaat om de hoeveelheid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Zonder machine stijgt de prijs van 4 naar 8 euro. Hoeveel dozen meer biedt Van Dijk aan?",
+        "ctx": "Aardbeienkweker Van Dijk verkoopt bij 2 euro per doos 20 dozen, bij 4 euro 40, bij 6 euro 60 en bij 8 euro 80. Met een nieuwe sorteermachine kan hij bij elke prijs 20 dozen meer aanbieden: 40, 60, 80 en 100."
+       },
+       {
+        "v": "Welke oorzaak veroorzaakt de verschuiving van zijn aanbodlijn en in welke richting?",
+        "o": [
+         "technologische ontwikkeling, naar links",
+         "hogere prijzen van productiefactoren, naar links",
+         "hogere prijzen van productiefactoren, naar rechts",
+         "natuurlijke omstandigheden, naar rechts"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 3,
+        "u": "Verandert de prijs van het product zelf, dan beweeg je langs de aanbodlijn. Veranderen de prijzen van productiefactoren, de techniek, de natuur of het aantal aanbieders, dan schuift de hele lijn.",
+        "uo": [
+         "Koos je technologische ontwikkeling, naar links? Dan zou techniek de lijn naar rechts schuiven. Hier gaat het om lonen.",
+         "Klopt: kosten omhoog, dus het antwoord is hogere prijzen van productiefactoren, naar links.",
+         "Koos je hogere prijzen van productiefactoren, naar rechts? Dan zou het aanbod groter worden. Hogere kosten verkleinen het aanbod.",
+         "Koos je natuurlijke omstandigheden, naar rechts? Dan is het weer niet aan de orde. Het gaat om lonen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke oorzaak veroorzaakt de verschuiving van zijn aanbodlijn en in welke richting?",
+        "ctx": "De lonen in de aardbeienteelt stijgen. Door de hogere loonkosten kan Van Dijk bij elke prijs 20 dozen minder aanbieden dan voorheen: bij 4 euro nog 20, bij 6 euro 40 en bij 8 euro 60."
+       },
+       {
+        "v": "Door vorst mislukt de oogst bij de meeste telers. Welk effect heeft dit op de markt?",
+        "o": [
+         "de vraaglijn schuift naar links",
+         "er is een beweging langs de aanbodlijn",
+         "de aanbodlijn schuift naar rechts",
+         "de aanbodlijn schuift naar links"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 4,
+        "u": "Verandert de prijs van het product zelf, dan beweeg je langs de aanbodlijn. Veranderen de prijzen van productiefactoren, de techniek, de natuur of het aantal aanbieders, dan schuift de hele lijn.",
+        "uo": [
+         "Koos je de vraaglijn schuift naar links? Dan verander je de vraag niet door vorst. Het aanbod daalt. Zo hoort het: lagere oogst.",
+         "Koos je er is een beweging langs de aanbodlijn? Dan verander je dan de eigen prijs. Hier verandert de natuur. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de aanbodlijn schuift naar rechts? Dan zou het aanbod stijgen. Door vorst daalt het. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: lagere oogst, dus het antwoord is de aanbodlijn schuift naar links."
+        ],
+        "uh": "Door vorst mislukt de oogst bij de meeste telers. Welk effect heeft dit op de markt?",
+        "ctx": "Natuurlijke omstandigheden spelen vooral in de landbouw. Een goede oogst vergroot het aanbod en schuift de lijn naar rechts, een misoogst door droogte of vorst schuift de lijn naar links. Komen er meer aanbieders op de markt, dan schuift de lijn naar rechts; stoppen er aanbieders, dan schuift ze naar links."
+       },
+       {
+        "v": "Welke twee gebeurtenissen laten de aanbodlijn naar rechts schuiven?",
+        "o": [
+         "een nieuwe, goedkopere technologie en dalende grondstofprijzen",
+         "een nieuwe technologie en stijgende lonen (verkeerde bewerking)",
+         "stijgende lonen en stijgende grondstofprijzen (eenheid vergeten)",
+         "een misoogst en stoppende aanbieders (andere stap)"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 3,
+        "u": "Verandert de prijs van het product zelf, dan beweeg je langs de aanbodlijn. Veranderen de prijzen van productiefactoren, de techniek, de natuur of het aantal aanbieders, dan schuift de hele lijn.",
+        "uo": [
+         "Klopt: lagere kosten, dus het antwoord is een nieuwe, goedkopere technologie en dalende grondstofprijzen.",
+         "Koos je een nieuwe technologie en stijgende lonen (verkeerde bewerking)? Dan schuif je stijgende lonen de lijn naar links. Alleen dalende kosten schuiven rechts.",
+         "Koos je stijgende lonen en stijgende grondstofprijzen (eenheid vergeten)? Dan schuiven beide de lijn naar links. Rechts vraagt lagere kosten.",
+         "Koos je een misoogst en stoppende aanbieders (andere stap)? Dan schuiven beide de lijn naar links. Rechts vraagt meer aanbod. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke twee gebeurtenissen laten de aanbodlijn naar rechts schuiven?",
+        "ctx": "Stijgen de prijzen van productiefactoren, zoals lonen of grondstoffen, dan worden de kosten hoger en bieden producenten bij elke prijs minder aan: de lijn schuift naar links. Een nieuwe technologie maakt productie goedkoper of sneller: de lijn schuift naar rechts."
+       },
+       {
+        "v": "Waarom schuift de aanbodlijn naar links als aanbieders de markt verlaten?",
+        "o": [
+         "omdat de prijs stijgt (verkeerde bewerking)",
+         "omdat de vraag stijgt (eenheid vergeten)",
+         "er is bij elke prijs minder aanbod in totaal",
+         "omdat de techniek verbetert (andere stap)"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 4,
+        "u": "Verandert de prijs van het product zelf, dan beweeg je langs de aanbodlijn. Veranderen de prijzen van productiefactoren, de techniek, de natuur of het aantal aanbieders, dan schuift de hele lijn.",
+        "uo": [
+         "Koos je omdat de prijs stijgt (verkeerde bewerking)? Dan verander je de prijs niet. Het aantal aanbieders daalt. Zo hoort het: minder producenten.",
+         "Koos je omdat de vraag stijgt (eenheid vergeten)? Dan gaa je het om het aanbod. Het collectieve aanbod daalt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: minder producenten, dus het antwoord is er is bij elke prijs minder aanbod in totaal.",
+         "Koos je omdat de techniek verbetert (andere stap)? Dan is dat een andere oorzaak. Hier stoppen aanbieders. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom schuift de aanbodlijn naar links als aanbieders de markt verlaten?",
+        "ctx": "Natuurlijke omstandigheden spelen vooral in de landbouw. Een goede oogst vergroot het aanbod en schuift de lijn naar rechts, een misoogst door droogte of vorst schuift de lijn naar links. Komen er meer aanbieders op de markt, dan schuift de lijn naar rechts; stoppen er aanbieders, dan schuift ze naar links."
+       },
+       {
+        "v": "Waarom ligt het aanbod bij een hogere prijs hoger terwijl de kosten gelijk blijven?",
+        "o": [
+         "omdat de vraag daalt (verkeerde bewerking)",
+         "producenten verdienen meer per stuk en bieden meer aan",
+         "omdat de aanbodlijn verschuift (eenheid vergeten)",
+         "omdat de overheid dat bepaalt (andere stap)"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 0,
+        "u": "Verandert de prijs van het product zelf, dan beweeg je langs de aanbodlijn. Veranderen de prijzen van productiefactoren, de techniek, de natuur of het aantal aanbieders, dan schuift de hele lijn.",
+        "uo": [
+         "Koos je omdat de vraag daalt (verkeerde bewerking)? Dan daal je de vraag bij hogere prijs, maar dat verklaart het aanbod niet. Producenten verdienen meer per stuk.",
+         "Klopt: hogere marge, dus het antwoord is producenten verdienen meer per stuk en bieden meer aan.",
+         "Koos je omdat de aanbodlijn verschuift (eenheid vergeten)? Dan verschuif je de lijn niet bij een eigen prijsverandering. Je beweegt langs de lijn.",
+         "Koos je omdat de overheid dat bepaalt (andere stap)? Dan bepaal je de overheid dat niet. Producenten reageren op de prijs. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom ligt het aanbod bij een hogere prijs hoger terwijl de kosten gelijk blijven?",
+        "ctx": "Het collectieve aanbod is de optelling van het aanbod van alle producenten. De aanbodlijn laat zien hoeveel stuks producenten bij elke prijs willen verkopen. Bij een hogere prijs willen ze meer aanbieden, dus de lijn stijgt van links onder naar rechts boven."
+       }
+      ],
+      "oe": [
+       {
+        "bron": "Examenstijl",
+        "ctx": "Aardbeienkweker Van Dijk verkoopt bij 4 euro per doos 40 dozen. Hij koopt een nieuwe sorteermachine en kan bij elke prijs 20 dozen meer aanbieden. Een medewerker vraagt of dit een beweging langs of een verschuiving van de aanbodlijn is.",
+        "v": "Leg uit of dit een beweging langs of een verschuiving van de aanbodlijn is.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "De techniek verandert, niet de prijs (1p). Dat is een andere oorzaak dan de eigen prijs (1p). De aanbodlijn schuift naar rechts (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "De prijs van een doos aardbeien gaat van 4 naar 6 euro. Het aanbod van Van Dijk stijgt van 40 naar 60 dozen. Een leerling vraagt wat er met de aanbodlijn gebeurt.",
+        "v": "Leg uit wat er gebeurt met de aanbodlijn en met de aangeboden hoeveelheid.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "De prijs van het product zelf stijgt (1p). Er is een beweging langs de aanbodlijn (1p). De aanbodlijn zelf blijft liggen (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "De lonen van plukkers stijgen en de grondstoffen worden duurder. Een teler zegt dat hij bij dezelfde prijs minder wil aanbieden. Een journalist vraagt hoe dat in de aanbodlijn zichtbaar wordt.",
+        "v": "Leg uit hoe stijgende kosten de aanbodlijn veranderen.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Productiefactoren worden duurder, dus de kosten stijgen (1p). Bij elke prijs wordt minder aangeboden (1p). De aanbodlijn schuift naar links (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Door een droge zomer mislukt de oogst van veel telers. Er komt veel minder fruit op de markt. Een journalist vraagt wat dit voor de aanbodlijn betekent.",
+        "v": "Leg uit welke oorzaak dit is en hoe de aanbodlijn verandert.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Natuurlijke omstandigheden zijn de oorzaak (1p). Er wordt bij elke prijs minder aangeboden (1p). De aanbodlijn schuift naar links (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Op de markt voor biologische groenten komen veel nieuwe boeren bij. De prijs van de groenten verandert niet. Een leerling vraagt welk effect het toenemende aantal aanbieders heeft.",
+        "v": "Leg uit hoe het toenemende aantal aanbieders de aanbodlijn beïnvloedt.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Het collectieve aanbod is de optelling van alle aanbieders (1p). Meer aanbieders geven bij elke prijs meer aanbod (1p). De aanbodlijn schuift naar rechts (1p)."
+       }
+      ]
      }
     ]
    },

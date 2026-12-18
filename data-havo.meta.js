@@ -6076,6 +6076,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "C2",
+      "lo": "ec.C.2",
+      "gs": 2,
+      "naam": "Marktaanbod: de aanbodlijn en wat haar laat verschuiven",
+      "beschrijving": "Je legt uit wat de aanbodlijn laat zien, onderscheidt een beweging langs de aanbodlijn van een verschuiving van de aanbodlijn en bepaalt hoe kosten, techniek, natuur en het aantal aanbieders het aanbod veranderen.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "De aanbodlijn",
+       "Verschuiving langs de aanbodlijn",
+       "Verschuiving van de aanbodlijn",
+       "Kosten en technologie",
+       "Natuur en aantal aanbieders"
+      ],
+      "nSv": 25,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },
