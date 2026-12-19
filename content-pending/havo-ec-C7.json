@@ -1,0 +1,640 @@
+{
+ "id": "C7",
+ "lo": "ec.C.7",
+ "gs": 2,
+ "naam": "Producentengedrag: doelstellingen, winstmaximalisatie en prijsdiscriminatie",
+ "beschrijving": "Je legt uit welke doelen een producent kan hebben, bepaalt met MO en MK of met totale opbrengsten en kosten welke afzet de winst maximaal maakt, en begrijpt prijsdiscriminatie en producentensurplus.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Doelstellingen van een producent",
+  "Winstmaximalisatie bij volkomen concurrentie",
+  "Winstmaximalisatie bij een monopolie",
+  "Prijsdiscriminatie",
+  "Producentensurplus en toetreding"
+ ],
+ "sam": "Een producent kan maximale winst, maximale opbrengst, marktaandeel, kostendekking of continuïteit nastreven. De winst is maximaal waar MO = MK, of waar TO − TK het grootst is. Bij volkomen concurrentie is MO gelijk aan de prijs, bij een monopolie ligt MO onder de vraaglijn. Een monopolist kan prijsdiscrimineren om consumentensurplus af te romen. Het producentensurplus is marktprijs min de minimale aanbiedprijs.",
+ "begrippen": [
+  {
+   "t": "Winstmaximalisatie",
+   "d": "Het doel om de winst zo groot mogelijk te maken."
+  },
+  {
+   "t": "Kostendekking",
+   "d": "Het doel om precies de kosten terug te verdienen (break-even)."
+  },
+  {
+   "t": "Continuïteit",
+   "d": "Het doel om te blijven bestaan."
+  },
+  {
+   "t": "Marktaandeel",
+   "d": "Het deel van de markt dat een aanbieder bedient."
+  },
+  {
+   "t": "Integrale benadering",
+   "d": "Kies de afzet met het grootste verschil TO − TK."
+  },
+  {
+   "t": "Marginale benadering",
+   "d": "Kies de afzet waar MO = MK."
+  },
+  {
+   "t": "Marginale opbrengst (MO)",
+   "d": "Extra omzet van één stuk meer."
+  },
+  {
+   "t": "Marginale kosten (MK)",
+   "d": "Extra kosten van één stuk meer."
+  },
+  {
+   "t": "Prijsdiscriminatie",
+   "d": "Verschillende prijzen voor verschillende groepen, zelfde product."
+  },
+  {
+   "t": "Producentensurplus",
+   "d": "Marktprijs min de minimale aanbiedprijs."
+  },
+  {
+   "t": "Productdifferentiatie",
+   "d": "Het product anders maken dan dat van de concurrent."
+  },
+  {
+   "t": "Break-even afzet",
+   "d": "Afzet waarbij TO = TK."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Een bedrijf wil zo veel mogelijk geld overhouden. Welk doel is dit?",
+   "o": [
+    "maximale omzet (verkeerde bewerking)",
+    "maximale winst",
+    "kostendekking (eenheid vergeten)",
+    "continuïteit (andere stap)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "De winst is maximaal bij de afzet waar MO gelijk is aan MK (of waar het verschil TO − TK het grootst is). Bij volkomen concurrentie is MO = P, bij een monopolie ligt MO onder de vraaglijn.",
+   "uo": [
+    "Koos je maximale omzet (verkeerde bewerking)? Dan is dat een doel dat alleen op opbrengst let. Hier gaat het om wat overblijft. Zo hoort het: winst = opbrengst − kosten.",
+    "Klopt: winst = opbrengst − kosten, dus het antwoord is maximale winst.",
+    "Koos je kostendekking (eenheid vergeten)? Dan is het doel alleen de kosten terug te verdienen. Hier gaat het om zoveel mogelijk. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je continuïteit (andere stap)? Dan gaa je het om blijven bestaan. Hier gaat het om zoveel mogelijk overhouden. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een bedrijf wil zo veel mogelijk geld overhouden. Welk doel is dit?"
+  },
+  {
+   "v": "Een bedrijf wil precies zijn kosten terugverdienen. Welk doel is dit?",
+   "o": [
+    "maximale winst (verkeerde bewerking)",
+    "marktaandeel (eenheid vergeten)",
+    "maximale omzet (andere stap)",
+    "kostendekking (break-even)"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "De winst is maximaal bij de afzet waar MO gelijk is aan MK (of waar het verschil TO − TK het grootst is). Bij volkomen concurrentie is MO = P, bij een monopolie ligt MO onder de vraaglijn.",
+   "uo": [
+    "Koos je maximale winst (verkeerde bewerking)? Dan zou het meer dan de kosten willen. Hier gaat het om precies de kosten. Zo hoort het: TO = TK.",
+    "Koos je marktaandeel (eenheid vergeten)? Dan gaa je het om het aandeel in de markt. Hier gaat het om de kosten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je maximale omzet (andere stap)? Dan wil het zoveel mogelijk verkopen. Hier gaat het om de kosten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: TO = TK, dus het antwoord is kostendekking (break-even)."
+   ],
+   "uh": "Een bedrijf wil precies zijn kosten terugverdienen. Welk doel is dit?"
+  },
+  {
+   "v": "Bij welke voorwaarde is de winst maximaal volgens de marginale benadering?",
+   "o": [
+    "MO is gelijk aan MK",
+    "MO is groter dan MK",
+    "MO is kleiner dan MK",
+    "MK is nul"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "De winst is maximaal bij de afzet waar MO gelijk is aan MK (of waar het verschil TO − TK het grootst is). Bij volkomen concurrentie is MO = P, bij een monopolie ligt MO onder de vraaglijn.",
+   "uo": [
+    "Klopt: laatste stuk dekt zijn kosten, dus het antwoord is MO is gelijk aan MK.",
+    "Koos je MO is groter dan MK? Dan kun je dan nog meer winst maken door meer te produceren. De winst is maximaal bij gelijkheid.",
+    "Koos je MO is kleiner dan MK? Dan maak je dan al verlies op het laatste stuk. De winst is maximaal bij gelijkheid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je MK is nul? Dan zijn de kosten dan nul. De winst is maximaal bij MO = MK. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bij welke voorwaarde is de winst maximaal volgens de marginale benadering?"
+  },
+  {
+   "v": "Bij volkomen concurrentie is de marginale opbrengst gelijk aan...",
+   "o": [
+    "de marginale kosten",
+    "de omzet",
+    "de marktprijs",
+    "nul"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 1,
+   "u": "De winst is maximaal bij de afzet waar MO gelijk is aan MK (of waar het verschil TO − TK het grootst is). Bij volkomen concurrentie is MO = P, bij een monopolie ligt MO onder de vraaglijn.",
+   "uo": [
+    "Koos je de marginale kosten? Dan is dat de voorwaarde voor maximale winst. MO is gelijk aan de prijs. Zo hoort het: prijsnemer.",
+    "Koos je de omzet? Dan is dat het totaal. MO is de extra omzet per stuk, gelijk aan de prijs. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: prijsnemer, dus het antwoord is de marktprijs.",
+    "Koos je nul? Dan is MO alleen nul bij maximale omzet van een monopolist. Hier is ze gelijk aan de prijs. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bij volkomen concurrentie is de marginale opbrengst gelijk aan..."
+  },
+  {
+   "v": "Een monopolist ziet de hele vraaglijn en bepaalt zelf zijn prijs. Hoe heet hij?",
+   "o": [
+    "prijsnemer",
+    "prijszetter",
+    "hoeveelheidsaanpasser",
+    "consument"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 2,
+   "u": "De winst is maximaal bij de afzet waar MO gelijk is aan MK (of waar het verschil TO − TK het grootst is). Bij volkomen concurrentie is MO = P, bij een monopolie ligt MO onder de vraaglijn.",
+   "uo": [
+    "Koos je prijsnemer? Dan accepteer je een prijsnemer de marktprijs. Een monopolist bepaalt zelf de prijs. Zo hoort het: kiest de prijs.",
+    "Klopt: kiest de prijs, dus het antwoord is prijszetter.",
+    "Koos je hoeveelheidsaanpasser? Dan pas je die alleen de hoeveelheid aan bij een gegeven prijs. Een monopolist kiest de prijs.",
+    "Koos je consument? Dan is dat een koper. Hier gaat het om een aanbieder. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een monopolist ziet de hele vraaglijn en bepaalt zelf zijn prijs. Hoe heet hij?"
+  },
+  {
+   "v": "Een bioscoop vraagt aan studenten een lagere prijs dan aan volwassenen. Hoe heet dit?",
+   "o": [
+    "productdifferentiatie",
+    "prijsnemen",
+    "kostendekking",
+    "prijsdiscriminatie"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 3,
+   "u": "De winst is maximaal bij de afzet waar MO gelijk is aan MK (of waar het verschil TO − TK het grootst is). Bij volkomen concurrentie is MO = P, bij een monopolie ligt MO onder de vraaglijn.",
+   "uo": [
+    "Koos je productdifferentiatie? Dan maak je een producent het product anders. Hier is het product gelijk en de prijs verschillend.",
+    "Koos je prijsnemen? Dan accepteer je hij de marktprijs. Hier stelt hij verschillende prijzen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je kostendekking? Dan gaa je het om het doel break-even. Hier gaat het om verschillende prijzen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: verschillende prijzen, zelfde product, dus het antwoord is prijsdiscriminatie."
+   ],
+   "uh": "Een bioscoop vraagt aan studenten een lagere prijs dan aan volwassenen. Hoe heet dit?"
+  },
+  {
+   "v": "Hoe bereken je het producentensurplus per stuk?",
+   "o": [
+    "marktprijs min de minimale aanbiedprijs",
+    "minimale aanbiedprijs min marktprijs",
+    "marktprijs plus de minimale aanbiedprijs",
+    "marktprijs min de betalingsbereidheid"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 4,
+   "u": "De winst is maximaal bij de afzet waar MO gelijk is aan MK (of waar het verschil TO − TK het grootst is). Bij volkomen concurrentie is MO = P, bij een monopolie ligt MO onder de vraaglijn.",
+   "uo": [
+    "Klopt: verschil, dus het antwoord is marktprijs min de minimale aanbiedprijs.",
+    "Koos je minimale aanbiedprijs min marktprijs? Dan draai je de aftrekking om. Het surplus is marktprijs min aanbiedprijs.",
+    "Koos je marktprijs plus de minimale aanbiedprijs? Dan tel je op. Het surplus is het verschil. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je marktprijs min de betalingsbereidheid? Dan is dat het consumentenverschil. Het producentensurplus gaat om de aanbiedprijs."
+   ],
+   "uh": "Hoe bereken je het producentensurplus per stuk?"
+  },
+  {
+   "v": "Een jong bedrijf wil vooral zoveel mogelijk klanten winnen, ook al verdient het weinig. Welk doel is dit?",
+   "o": [
+    "maximale winst",
+    "continuïteit",
+    "marktaandeel",
+    "kostendekking"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "De winst is maximaal bij de afzet waar MO gelijk is aan MK (of waar het verschil TO − TK het grootst is). Bij volkomen concurrentie is MO = P, bij een monopolie ligt MO onder de vraaglijn.",
+   "uo": [
+    "Koos je maximale winst? Dan zou het op de winst letten. Hier gaat het om het aantal klanten. Zo hoort het: groot aandeel in de markt.",
+    "Koos je continuïteit? Dan gaa je het om blijven bestaan. Hier gaat het om klanten winnen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: groot aandeel in de markt, dus het antwoord is marktaandeel.",
+    "Koos je kostendekking? Dan gaa je het om break-even. Hier gaat het om marktaandeel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een jong bedrijf wil vooral zoveel mogelijk klanten winnen, ook al verdient het weinig. Welk doel is dit?",
+   "ctx": "Een producent kan verschillende doelen hebben: maximale winst, maximale opbrengst (omzet), marktaandeel, kostendekking (break-even) en continuïteit (blijven bestaan). Het doel bepaalt welke prijs en afzet hij kiest."
+  },
+  {
+   "v": "Een bedrijf verkoopt soms met verlies om te overleven tot betere tijden. Welk doel past hierbij?",
+   "o": [
+    "maximale winst",
+    "continuïteit",
+    "maximale omzet",
+    "marktaandeel"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "De winst is maximaal bij de afzet waar MO gelijk is aan MK (of waar het verschil TO − TK het grootst is). Bij volkomen concurrentie is MO = P, bij een monopolie ligt MO onder de vraaglijn.",
+   "uo": [
+    "Koos je maximale winst? Dan zou het verlies vermijden. Hier gaat het om overleven. Zo hoort het: blijven bestaan.",
+    "Klopt: blijven bestaan, dus het antwoord is continuïteit.",
+    "Koos je maximale omzet? Dan gaa je het om de omzet. Hier gaat het om overleven. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je marktaandeel? Dan gaa je het om het aandeel. Hier gaat het om overleven. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een bedrijf verkoopt soms met verlies om te overleven tot betere tijden. Welk doel past hierbij?",
+   "ctx": "Een producent kan verschillende doelen hebben: maximale winst, maximale opbrengst (omzet), marktaandeel, kostendekking (break-even) en continuïteit (blijven bestaan). Het doel bepaalt welke prijs en afzet hij kiest."
+  },
+  {
+   "v": "Waarom is de winst bij integrale benadering maximaal waar TO − TK het grootst is?",
+   "o": [
+    "omdat de kosten dan nul zijn (verkeerde bewerking)",
+    "omdat de omzet dan het grootst is (eenheid vergeten)",
+    "omdat MO dan nul is (andere stap)",
+    "dat is per definitie de grootste winst"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "De winst is maximaal bij de afzet waar MO gelijk is aan MK (of waar het verschil TO − TK het grootst is). Bij volkomen concurrentie is MO = P, bij een monopolie ligt MO onder de vraaglijn.",
+   "uo": [
+    "Koos je omdat de kosten dan nul zijn (verkeerde bewerking)? Dan zijn de kosten niet nul. De winst is het verschil. Zo hoort het: winst = TO − TK.",
+    "Koos je omdat de omzet dan het grootst is (eenheid vergeten)? Dan is dat de maximale omzet. De winst is het grootste verschil. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat MO dan nul is (andere stap)? Dan is MO dan nul bij maximale omzet. De winst is het grootste verschil. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: winst = TO − TK, dus het antwoord is dat is per definitie de grootste winst."
+   ],
+   "uh": "Waarom is de winst bij integrale benadering maximaal waar TO − TK het grootst is?",
+   "ctx": "Integrale benadering: de producent kiest de afzet waar het verschil tussen de totale opbrengst (TO) en de totale kosten (TK) het grootst is. Marginale benadering: hij breidt de afzet uit zolang de marginale opbrengst (MO) groter is dan de marginale kosten (MK) en stopt waar MO = MK. Dan is de winst maximaal."
+  },
+  {
+   "v": "Bij P = 11 en MK 4, 6, 8, 10 en 12: hoeveel stuks maakt de producent?",
+   "o": [
+    "4",
+    "5 (verkeerde bewerking)",
+    "3 (eenheid vergeten)",
+    "2 (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 1,
+   "u": "De winst is maximaal bij de afzet waar MO gelijk is aan MK (of waar het verschil TO − TK het grootst is). Bij volkomen concurrentie is MO = P, bij een monopolie ligt MO onder de vraaglijn.",
+   "uo": [
+    "Klopt: MK(4)=10 < 11, dus het antwoord is 4. Dit is de juiste stap in de som.",
+    "Koos je 5 (verkeerde bewerking)? Dan is het vijfde stuk duurder dan het opbrengt. MK(5) = 12 is groter dan 11. Zo hoort het: MK(4)=10 < 11.",
+    "Koos je 3 (eenheid vergeten)? Dan laat je het vierde stuk onbenut. Het vierde stuk kost 10 en levert 11. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 2 (andere stap)? Dan stop je hij te vroeg. Zolang MK kleiner is dan MO breidt hij uit. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bij P = 11 en MK 4, 6, 8, 10 en 12: hoeveel stuks maakt de producent?",
+   "ctx": "Op een markt van volkomen concurrentie is de producent prijsnemer: de marktprijs is gelijk aan de marginale opbrengst (MO = P). Bij P = 11 euro en MK van 4, 6, 8, 10 en 12 euro voor het eerste tot en met het vijfde stuk is de winst maximaal bij 4 stuks: het vierde stuk kost 10 en levert 11, het vijfde kost 12 en levert 11."
+  },
+  {
+   "v": "Waarom ligt de marginale opbrengst van een monopolist onder de prijs?",
+   "o": [
+    "omdat de kosten stijgen (verkeerde bewerking)",
+    "omdat hij prijsnemer is (eenheid vergeten)",
+    "een prijsverlaging geldt voor alle stuks",
+    "omdat de overheid ingrijpt (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "De winst is maximaal bij de afzet waar MO gelijk is aan MK (of waar het verschil TO − TK het grootst is). Bij volkomen concurrentie is MO = P, bij een monopolie ligt MO onder de vraaglijn.",
+   "uo": [
+    "Koos je omdat de kosten stijgen (verkeerde bewerking)? Dan gaa je het om de opbrengst. De prijsverlaging geldt voor alle stuks. Zo hoort het: prijs daalt voor alle verkopen.",
+    "Koos je omdat hij prijsnemer is (eenheid vergeten)? Dan is hij prijszetter. De prijsverlaging geldt voor alle stuks. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: prijs daalt voor alle verkopen, dus het antwoord is een prijsverlaging geldt voor alle stuks.",
+    "Koos je omdat de overheid ingrijpt (andere stap)? Dan speel je de overheid geen rol. De prijsverlaging geldt voor alle stuks. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom ligt de marginale opbrengst van een monopolist onder de prijs?",
+   "ctx": "Een monopolist ziet de hele vraaglijn en is prijszetter. Als hij de prijs verlaagt om meer te verkopen, daalt de prijs voor alle stuks, dus MO ligt onder de prijs. Hij kiest de afzet waar MO = MK, en rekent daarna de prijs af op de vraaglijn. Bij vraag P = 12 − q, MO = 12 − 2q en MK = 4 is dat q = 4 en P = 8."
+  },
+  {
+   "v": "Bij vraag P = 12 − q en MO = 12 − 2q, MK = 4: bij welke afzet is MO = MK?",
+   "o": [
+    "q = 8 (verkeerde bewerking)",
+    "q = 4",
+    "q = 2 (eenheid vergeten)",
+    "q = 6 (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "De winst is maximaal bij de afzet waar MO gelijk is aan MK (of waar het verschil TO − TK het grootst is). Bij volkomen concurrentie is MO = P, bij een monopolie ligt MO onder de vraaglijn.",
+   "uo": [
+    "Koos je q = 8 (verkeerde bewerking)? Dan neem je de afzet waar de prijs gelijk is aan MK. Los 12 − 2q = 4 op. Zo hoort het: 12 − 2q = 4.",
+    "Klopt: 12 − 2q = 4, dus het antwoord is q = 4. Dit is de juiste stap in de som.",
+    "Koos je q = 2 (eenheid vergeten)? Dan reken je 12 − 2q = 8. Los 12 − 2q = 4 op: q = 4. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je q = 6 (andere stap)? Dan is MO daar nul. Los 12 − 2q = 4 op. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bij vraag P = 12 − q en MO = 12 − 2q, MK = 4: bij welke afzet is MO = MK?",
+   "ctx": "Een monopolist ziet de hele vraaglijn en is prijszetter. Als hij de prijs verlaagt om meer te verkopen, daalt de prijs voor alle stuks, dus MO ligt onder de prijs. Hij kiest de afzet waar MO = MK, en rekent daarna de prijs af op de vraaglijn. Bij vraag P = 12 − q, MO = 12 − 2q en MK = 4 is dat q = 4 en P = 8."
+  },
+  {
+   "v": "Waarom kan een monopolist met prijsdiscriminatie meer winst maken?",
+   "o": [
+    "omdat de kosten dalen (verkeerde bewerking)",
+    "omdat de vraag stijgt (eenheid vergeten)",
+    "omdat de overheid subsidieert (andere stap)",
+    "hij schept een deel van het consumentensurplus af"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "De winst is maximaal bij de afzet waar MO gelijk is aan MK (of waar het verschil TO − TK het grootst is). Bij volkomen concurrentie is MO = P, bij een monopolie ligt MO onder de vraaglijn.",
+   "uo": [
+    "Koos je omdat de kosten dalen (verkeerde bewerking)? Dan veranderen de kosten niet. Hij pakt meer van het surplus. Zo hoort het: verschillende betalingsbereidheid.",
+    "Koos je omdat de vraag stijgt (eenheid vergeten)? Dan verander je de vraag niet. Hij pakt meer van het surplus. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de overheid subsidieert (andere stap)? Dan is dat niet het mechanisme. Hij pakt meer van het surplus. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: verschillende betalingsbereidheid, dus het antwoord is hij schept een deel van het consumentensurplus af."
+   ],
+   "uh": "Waarom kan een monopolist met prijsdiscriminatie meer winst maken?",
+   "ctx": "Bij prijsdiscriminatie vraagt een monopolist verschillende prijzen aan groepen met een verschillende betalingsbereidheid, voor hetzelfde product. Zo rooft hij een deel van het consumentensurplus af en kan hij meer winst maken. Voorbeelden zijn studentenkorting in de bioscoop en hogere prijzen in het weekend."
+  },
+  {
+   "v": "De minimale aanbiedprijs is 4 euro en de marktprijs 7 euro. Wat is het producentensurplus?",
+   "o": [
+    "3 euro",
+    "11 euro",
+    "4 euro",
+    "7 euro"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "De winst is maximaal bij de afzet waar MO gelijk is aan MK (of waar het verschil TO − TK het grootst is). Bij volkomen concurrentie is MO = P, bij een monopolie ligt MO onder de vraaglijn.",
+   "uo": [
+    "Klopt: 7 − 4, dus het antwoord is 3 euro. Dit is de juiste stap in de som.",
+    "Koos je 11 euro? Dan tel je de bedragen op. Trek de aanbiedprijs af. Zo hoort het: 7 − 4.",
+    "Koos je 4 euro? Dan neem je de aanbiedprijs. Trek die af van de marktprijs. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 7 euro? Dan neem je de marktprijs. Trek de aanbiedprijs ervan af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "De minimale aanbiedprijs is 4 euro en de marktprijs 7 euro. Wat is het producentensurplus?",
+   "ctx": "Het producentensurplus is het verschil tussen de marktprijs en de minimale prijs waartegen de producent wil aanbieden. Wil een producent een stuk minimaal voor 4 euro aanbieden en verkoopt hij het voor 7 euro, dan is zijn producentensurplus 3 euro. In een grafiek is het de driehoek tussen de marktprijs en de aanbodlijn."
+  },
+  {
+   "v": "Waarom ligt het producentensurplus hoger als de marktprijs stijgt bij gelijke aanbiedprijs?",
+   "o": [
+    "omdat de kosten dalen (verkeerde bewerking)",
+    "omdat de vraag daalt (eenheid vergeten)",
+    "het verschil met de minimale aanbiedprijs wordt groter",
+    "omdat de aanbieder stopt (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "De winst is maximaal bij de afzet waar MO gelijk is aan MK (of waar het verschil TO − TK het grootst is). Bij volkomen concurrentie is MO = P, bij een monopolie ligt MO onder de vraaglijn.",
+   "uo": [
+    "Koos je omdat de kosten dalen (verkeerde bewerking)? Dan veranderen de kosten niet. Het verschil met de aanbiedprijs wordt groter. Zo hoort het: prijs − aanbiedprijs.",
+    "Koos je omdat de vraag daalt (eenheid vergeten)? Dan daal je de vraag niet noodzakelijk. Het gaat om het verschil met de aanbiedprijs. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: prijs − aanbiedprijs, dus het antwoord is het verschil met de minimale aanbiedprijs wordt groter.",
+    "Koos je omdat de aanbieder stopt (andere stap)? Dan stop je hij niet. Het surplus wordt groter. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom ligt het producentensurplus hoger als de marktprijs stijgt bij gelijke aanbiedprijs?",
+   "ctx": "Het producentensurplus is het verschil tussen de marktprijs en de minimale prijs waartegen de producent wil aanbieden. Wil een producent een stuk minimaal voor 4 euro aanbieden en verkoopt hij het voor 7 euro, dan is zijn producentensurplus 3 euro. In een grafiek is het de driehoek tussen de marktprijs en de aanbodlijn."
+  },
+  {
+   "v": "Wat gebeurt er met de winst als de producent doorgaat met produceren terwijl MK groter is dan MO?",
+   "o": [
+    "de winst stijgt",
+    "de winst daalt",
+    "de winst blijft gelijk",
+    "de winst wordt maximaal"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "De winst is maximaal bij de afzet waar MO gelijk is aan MK (of waar het verschil TO − TK het grootst is). Bij volkomen concurrentie is MO = P, bij een monopolie ligt MO onder de vraaglijn.",
+   "uo": [
+    "Koos je de winst stijgt? Dan zou het stuk meer opbrengen dan het kost. Hier kost het meer. Zo hoort het: extra stuk kost meer dan het levert.",
+    "Klopt: extra stuk kost meer dan het levert, dus het antwoord is de winst daalt.",
+    "Koos je de winst blijft gelijk? Dan verander je de winst met elk stuk. Hier daalt ze. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de winst wordt maximaal? Dan is de winst maximaal bij MO = MK. Daarna daalt ze. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat gebeurt er met de winst als de producent doorgaat met produceren terwijl MK groter is dan MO?",
+   "ctx": "Integrale benadering: de producent kiest de afzet waar het verschil tussen de totale opbrengst (TO) en de totale kosten (TK) het grootst is. Marginale benadering: hij breidt de afzet uit zolang de marginale opbrengst (MO) groter is dan de marginale kosten (MK) en stopt waar MO = MK. Dan is de winst maximaal."
+  },
+  {
+   "v": "Bereken de winst bij 4 stuks (TO = 44, TK = 5 + 4 + 6 + 8 + 10).",
+   "o": [
+    "44 euro (verkeerde bewerking)",
+    "10 euro (eenheid vergeten)",
+    "33 euro (andere stap)",
+    "11 euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "De winst is maximaal bij de afzet waar MO gelijk is aan MK (of waar het verschil TO − TK het grootst is). Bij volkomen concurrentie is MO = P, bij een monopolie ligt MO onder de vraaglijn.",
+   "uo": [
+    "Koos je 44 euro (verkeerde bewerking)? Dan neem je de omzet. Trek de totale kosten van 33 af. Zo hoort het: 44 − 33.",
+    "Koos je 10 euro (eenheid vergeten)? Dan is dat de winst bij 5 stuks. Bij 4 stuks is TK = 33. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 33 euro (andere stap)? Dan neem je de totale kosten. Trek ze af van de omzet. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 44 − 33, dus het antwoord is 11 euro. Dit is de juiste stap in de som."
+   ],
+   "uh": "Bereken de winst bij 4 stuks (TO = 44, TK = 5 + 4 + 6 + 8 + 10).",
+   "ctx": "Een producent op een markt van volkomen concurrentie verkoopt tegen een marktprijs van 11 euro. De constante kosten zijn 5 euro. De marginale kosten zijn 4, 6, 8, 10 en 12 euro voor het eerste tot en met het vijfde stuk."
+  },
+  {
+   "v": "Bij welke afzet is de winst maximaal?",
+   "o": [
+    "4 stuks",
+    "5 stuks (verkeerde bewerking)",
+    "3 stuks (eenheid vergeten)",
+    "2 stuks (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 1,
+   "u": "De winst is maximaal bij de afzet waar MO gelijk is aan MK (of waar het verschil TO − TK het grootst is). Bij volkomen concurrentie is MO = P, bij een monopolie ligt MO onder de vraaglijn.",
+   "uo": [
+    "Klopt: MK(4)=10 < MO=11, MK(5)=12 > 11, dus het antwoord is 4 stuks.",
+    "Koos je 5 stuks (verkeerde bewerking)? Dan is het vijfde stuk niet winstgevend. MK is 12 en MO is 11. Zo hoort het: MK(4)=10 < MO=11, MK(5)=12 > 11.",
+    "Koos je 3 stuks (eenheid vergeten)? Dan laat je een winstgevend stuk liggen. MK(4)=10 is kleiner dan MO=11. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 2 stuks (andere stap)? Dan stop je hij veel te vroeg. Zolang MK kleiner is dan MO breidt hij uit. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bij welke afzet is de winst maximaal?",
+   "ctx": "Een producent op een markt van volkomen concurrentie verkoopt tegen een marktprijs van 11 euro. De constante kosten zijn 5 euro. De marginale kosten zijn 4, 6, 8, 10 en 12 euro voor het eerste tot en met het vijfde stuk."
+  },
+  {
+   "v": "Bij welke afzet is de winst van de monopolist maximaal?",
+   "o": [
+    "5 stuks (verkeerde bewerking)",
+    "3 stuks (eenheid vergeten)",
+    "4 stuks",
+    "1 stuk (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 2,
+   "u": "De winst is maximaal bij de afzet waar MO gelijk is aan MK (of waar het verschil TO − TK het grootst is). Bij volkomen concurrentie is MO = P, bij een monopolie ligt MO onder de vraaglijn.",
+   "uo": [
+    "Koos je 5 stuks (verkeerde bewerking)? Dan is MO daar kleiner dan MK. Het vijfde stuk kost 3 en levert 2. Zo hoort het: MO(4)=4 > MK=3, MO(5)=2 < 3.",
+    "Koos je 3 stuks (eenheid vergeten)? Dan laat je hij een winstgevend stuk liggen. MO(4) = 4 is groter dan MK = 3. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: MO(4)=4 > MK=3, MO(5)=2 < 3, dus het antwoord is 4 stuks.",
+    "Koos je 1 stuk (andere stap)? Dan is de prijs dan het hoogst. Maar MO is nog groter dan MK, dus uitbreiden loont. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bij welke afzet is de winst van de monopolist maximaal?",
+   "ctx": "Een monopolist heeft constante kosten van 6 euro en marginale kosten van 3 euro per stuk. De prijs die hij kan vragen is 10 euro bij 1 stuk, 9 bij 2, 8 bij 3, 7 bij 4 en 6 bij 5 stuks. De marginale opbrengst is 10, 8, 6, 4 en 2 euro."
+  },
+  {
+   "v": "Welke prijs vraagt de monopolist bij de winstmaximale afzet?",
+   "o": [
+    "4 euro",
+    "7 euro",
+    "3 euro",
+    "10 euro"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 2,
+   "u": "De winst is maximaal bij de afzet waar MO gelijk is aan MK (of waar het verschil TO − TK het grootst is). Bij volkomen concurrentie is MO = P, bij een monopolie ligt MO onder de vraaglijn.",
+   "uo": [
+    "Koos je 4 euro? Dan neem je de MO bij 4 stuks. De prijs lees je af op de vraaglijn. Zo hoort het: op de vraaglijn bij 4 stuks.",
+    "Klopt: op de vraaglijn bij 4 stuks, dus het antwoord is 7 euro.",
+    "Koos je 3 euro? Dan neem je de MK. De prijs lees je af op de vraaglijn. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 10 euro? Dan is dat de prijs bij 1 stuk. Bij 4 stuks is de prijs 7. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke prijs vraagt de monopolist bij de winstmaximale afzet?",
+   "ctx": "Een monopolist heeft constante kosten van 6 euro en marginale kosten van 3 euro per stuk. De prijs die hij kan vragen is 10 euro bij 1 stuk, 9 bij 2, 8 bij 3, 7 bij 4 en 6 bij 5 stuks. De marginale opbrengst is 10, 8, 6, 4 en 2 euro."
+  },
+  {
+   "v": "Bereken de maximale winst van de monopolist.",
+   "o": [
+    "28 euro (verkeerde bewerking)",
+    "18 euro (eenheid vergeten)",
+    "7 euro (andere stap)",
+    "10 euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "De winst is maximaal bij de afzet waar MO gelijk is aan MK (of waar het verschil TO − TK het grootst is). Bij volkomen concurrentie is MO = P, bij een monopolie ligt MO onder de vraaglijn.",
+   "uo": [
+    "Koos je 28 euro (verkeerde bewerking)? Dan neem je de omzet. Trek de totale kosten af. Zo hoort het: 28 − 18.",
+    "Koos je 18 euro (eenheid vergeten)? Dan neem je de totale kosten. Trek ze af van de omzet. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 7 euro (andere stap)? Dan neem je de prijs. De winst is TO − TK. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 28 − 18, dus het antwoord is 10 euro. Dit is de juiste stap in de som."
+   ],
+   "uh": "Bereken de maximale winst van de monopolist.",
+   "ctx": "Een monopolist heeft constante kosten van 6 euro en marginale kosten van 3 euro per stuk. De prijs die hij kan vragen is 10 euro bij 1 stuk, 9 bij 2, 8 bij 3, 7 bij 4 en 6 bij 5 stuks. De marginale opbrengst is 10, 8, 6, 4 en 2 euro."
+  },
+  {
+   "v": "Waarom werkt prijsdiscriminatie alleen als groepen niet kunnen doorverkopen?",
+   "o": [
+    "anders koopt de goedkope groep en verkoopt door aan de dure",
+    "omdat de prijs dan stijgt (verkeerde bewerking)",
+    "omdat de kosten dan dalen (eenheid vergeten)",
+    "omdat de overheid het verbiedt (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "De winst is maximaal bij de afzet waar MO gelijk is aan MK (of waar het verschil TO − TK het grootst is). Bij volkomen concurrentie is MO = P, bij een monopolie ligt MO onder de vraaglijn.",
+   "uo": [
+    "Klopt: arbitrage, dus het antwoord is anders koopt de goedkope groep en verkoopt door aan de dure.",
+    "Koos je omdat de prijs dan stijgt (verkeerde bewerking)? Dan is dat geen reden. De goedkope groep zou doorverkopen. Zo hoort het: arbitrage.",
+    "Koos je omdat de kosten dan dalen (eenheid vergeten)? Dan veranderen de kosten niet. Het gaat om doorverkoop. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de overheid het verbiedt (andere stap)? Dan is dat niet de economische reden. Het gaat om doorverkoop. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom werkt prijsdiscriminatie alleen als groepen niet kunnen doorverkopen?",
+   "ctx": "Bij prijsdiscriminatie vraagt een monopolist verschillende prijzen aan groepen met een verschillende betalingsbereidheid, voor hetzelfde product. Zo rooft hij een deel van het consumentensurplus af en kan hij meer winst maken. Voorbeelden zijn studentenkorting in de bioscoop en hogere prijzen in het weekend."
+  },
+  {
+   "v": "Waarom toetreedt een producent tot een markt als de verwachte winst positief is?",
+   "o": [
+    "omdat de prijs dan nul is (verkeerde bewerking)",
+    "omdat de markt een monopolie is (eenheid vergeten)",
+    "hij verwacht meer op te brengen dan het kost",
+    "omdat de overheid dat dwingt (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "De winst is maximaal bij de afzet waar MO gelijk is aan MK (of waar het verschil TO − TK het grootst is). Bij volkomen concurrentie is MO = P, bij een monopolie ligt MO onder de vraaglijn.",
+   "uo": [
+    "Koos je omdat de prijs dan nul is (verkeerde bewerking)? Dan is de prijs niet nul. Hij verwacht winst. Zo hoort het: toetredingsmotief.",
+    "Koos je omdat de markt een monopolie is (eenheid vergeten)? Dan is dat niet de reden. Hij verwacht winst. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: toetredingsmotief, dus het antwoord is hij verwacht meer op te brengen dan het kost.",
+    "Koos je omdat de overheid dat dwingt (andere stap)? Dan dwing je niemand. Hij verwacht winst. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom toetreedt een producent tot een markt als de verwachte winst positief is?",
+   "ctx": "Het producentensurplus is het verschil tussen de marktprijs en de minimale prijs waartegen de producent wil aanbieden. Wil een producent een stuk minimaal voor 4 euro aanbieden en verkoopt hij het voor 7 euro, dan is zijn producentensurplus 3 euro. In een grafiek is het de driehoek tussen de marktprijs en de aanbodlijn."
+  },
+  {
+   "v": "Een bedrijf met als doel maximale omzet verkoopt tot MO nul is. Waarom is de winst dan niet maximaal?",
+   "o": [
+    "omdat de omzet te laag is (verkeerde bewerking)",
+    "de laatste stuks kosten meer dan ze opleveren",
+    "omdat de kosten nul zijn (eenheid vergeten)",
+    "omdat de prijs te hoog is (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 0,
+   "u": "De winst is maximaal bij de afzet waar MO gelijk is aan MK (of waar het verschil TO − TK het grootst is). Bij volkomen concurrentie is MO = P, bij een monopolie ligt MO onder de vraaglijn.",
+   "uo": [
+    "Koos je omdat de omzet te laag is (verkeerde bewerking)? Dan is de omzet juist maximaal. De winst letten op kosten. Zo hoort het: MK > MO = 0.",
+    "Klopt: MK > MO = 0, dus het antwoord is de laatste stuks kosten meer dan ze opleveren.",
+    "Koos je omdat de kosten nul zijn (eenheid vergeten)? Dan zijn de kosten niet nul. De laatste stuks kosten meer dan ze opleveren. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de prijs te hoog is (andere stap)? Dan is dat niet de oorzaak. Het gaat om MK bij MO nul. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een bedrijf met als doel maximale omzet verkoopt tot MO nul is. Waarom is de winst dan niet maximaal?",
+   "ctx": "Een producent kan verschillende doelen hebben: maximale winst, maximale opbrengst (omzet), marktaandeel, kostendekking (break-even) en continuïteit (blijven bestaan). Het doel bepaalt welke prijs en afzet hij kiest."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een producent op een markt van volkomen concurrentie verkoopt tegen 11 euro. De marginale kosten zijn 4, 6, 8, 10 en 12 euro voor het eerste tot en met vijfde stuk. De producent wil weten hoeveel stuks hij moet maken om zijn winst zo groot mogelijk te maken.",
+   "v": "Bepaal de winstmaximale afzet en leg uit waarom.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Hij breidt uit zolang MK kleiner is dan MO (1p). MO is 11 en MK(4) is 10, MK(5) is 12 (1p). De winstmaximale afzet is 4 stuks (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een monopolist heeft marginale kosten van 4 euro en een vraaglijn P = 12 − q met MO = 12 − 2q. De eigenaar overweegt zijn productie te verhogen en wil weten welke afzet en prijs bij de maximale winst horen.",
+   "v": "Bepaal de winstmaximale afzet en de prijs.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "MO = MK geeft 12 − 2q = 4 (1p). Dat geeft afzet q = 4 (1p). De prijs lees je af op de vraaglijn: P = 12 − 4 = 8 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een bioscoop vraagt volwassenen 10 euro en studenten 6 euro voor dezelfde film. Een medewerker vraagt waarom de eigenaar dat doet, terwijl het toch dezelfde film en dezelfde zaal is.",
+   "v": "Leg uit waarom prijsdiscriminatie winst oplevert.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Groepen verschillen in betalingsbereidheid (1p). De eigenaar rooft een deel van het consumentensurplus af (1p). Hij verkoopt meer en verdient meer (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een jong bedrijf wil snel groot worden en verkoopt bewust tegen lage prijzen, ook al is de winst klein. Een investeerder vraagt welk doel het bedrijf nastreeft en of dat financieel verstandig is op de lange termijn.",
+   "v": "Leg uit welk doel dit is en waarom de winst niet maximaal is.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Het doel is marktaandeel (1p). Lage prijzen trekken veel klanten (1p). Daardoor is de winst niet maximaal (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een producent wil een product minimaal voor 4 euro aanbieden en verkoopt het voor 7 euro. Een leerling vraagt wat het voordeel van de producent is.",
+   "v": "Bereken het producentensurplus en leg uit wat het is.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Surplus 7 − 4 = 3 euro (1p). Het verschil tussen marktprijs en de minimale aanbiedprijs (1p). Het is een voordeel van de producent (1p)."
+  }
+ ]
+}

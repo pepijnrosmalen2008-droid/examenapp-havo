@@ -6181,6 +6181,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "C7",
+      "lo": "ec.C.7",
+      "gs": 2,
+      "naam": "Producentengedrag: doelstellingen, winstmaximalisatie en prijsdiscriminatie",
+      "beschrijving": "Je legt uit welke doelen een producent kan hebben, bepaalt met MO en MK of met totale opbrengsten en kosten welke afzet de winst maximaal maakt, en begrijpt prijsdiscriminatie en producentensurplus.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Doelstellingen van een producent",
+       "Winstmaximalisatie bij volkomen concurrentie",
+       "Winstmaximalisatie bij een monopolie",
+       "Prijsdiscriminatie",
+       "Producentensurplus en toetreding"
+      ],
+      "nSv": 25,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },
