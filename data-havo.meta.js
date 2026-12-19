@@ -6160,6 +6160,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "C6",
+      "lo": "ec.C.6",
+      "gs": 2,
+      "naam": "Consumentengedrag: betalingsbereidheid, elasticiteit en consumentensurplus",
+      "beschrijving": "Je legt uit wat betalingsbereidheid en consumentensurplus zijn, berekent en beoordeelt de prijselasticiteit van de vraag en onderscheidt luxe, noodzakelijke en inferieure goederen met de inkomenselasticiteit.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Betalingsbereidheid en consumentensurplus",
+       "Prijselasticiteit van de vraag",
+       "Elastische en inelastische vraag",
+       "Inkomenselasticiteit en soorten goederen",
+       "Substituten en complementen"
+      ],
+      "nSv": 26,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },

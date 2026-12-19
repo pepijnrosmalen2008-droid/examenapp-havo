@@ -1,0 +1,661 @@
+{
+ "id": "C6",
+ "lo": "ec.C.6",
+ "gs": 2,
+ "naam": "Consumentengedrag: betalingsbereidheid, elasticiteit en consumentensurplus",
+ "beschrijving": "Je legt uit wat betalingsbereidheid en consumentensurplus zijn, berekent en beoordeelt de prijselasticiteit van de vraag en onderscheidt luxe, noodzakelijke en inferieure goederen met de inkomenselasticiteit.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Betalingsbereidheid en consumentensurplus",
+  "Prijselasticiteit van de vraag",
+  "Elastische en inelastische vraag",
+  "Inkomenselasticiteit en soorten goederen",
+  "Substituten en complementen"
+ ],
+ "sam": "De betalingsbereidheid is wat een consument maximaal wil betalen; het consumentensurplus is bereidheid min prijs. De prijselasticiteit is Ev = %ΔQ : %ΔP: elastisch bij |Ev| > 1, inelastisch bij |Ev| < 1. Elastische vraag geeft bij een prijsstijging minder omzet, inelastische meer. Bij de inkomenselasticiteit zijn luxegoederen > 1, noodzakelijke goederen tussen 0 en 1 en inferieure goederen negatief. Substituten en complementen verschillen in het teken van de kruislingse elasticiteit.",
+ "begrippen": [
+  {
+   "t": "Betalingsbereidheid",
+   "d": "Het maximale bedrag dat een consument wil betalen."
+  },
+  {
+   "t": "Consumentensurplus",
+   "d": "Betalingsbereidheid min de betaalde prijs."
+  },
+  {
+   "t": "Prijselasticiteit van de vraag",
+   "d": "Ev = %ΔQ : %ΔP."
+  },
+  {
+   "t": "Elastische vraag",
+   "d": "|Ev| groter dan 1: sterke reactie op de prijs."
+  },
+  {
+   "t": "Inelastische vraag",
+   "d": "|Ev| kleiner dan 1: zwakke reactie op de prijs."
+  },
+  {
+   "t": "Eenheidselastisch",
+   "d": "|Ev| gelijk aan 1."
+  },
+  {
+   "t": "Inkomenselasticiteit",
+   "d": "Reactie van de vraag op een inkomensverandering."
+  },
+  {
+   "t": "Luxegoed",
+   "d": "Inkomenselasticiteit groter dan 1."
+  },
+  {
+   "t": "Noodzakelijk goed",
+   "d": "Inkomenselasticiteit tussen 0 en 1."
+  },
+  {
+   "t": "Inferieur goed",
+   "d": "Negatieve inkomenselasticiteit."
+  },
+  {
+   "t": "Substituut",
+   "d": "Goed dat een ander goed vervangt; kruislingse elasticiteit positief."
+  },
+  {
+   "t": "Complement",
+   "d": "Goed dat je samen met een ander gebruikt; kruislingse elasticiteit negatief."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Wat is de betalingsbereidheid van een consument?",
+   "o": [
+    "de prijs die hij werkelijk betaalt (verkeerde bewerking)",
+    "het maximale bedrag dat hij voor het goed wil betalen",
+    "het minimale bedrag dat hij wil betalen (eenheid vergeten)",
+    "het bedrag dat hij overhoudt (andere stap)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Ev = procentuele verandering van de hoeveelheid : procentuele verandering van de prijs. Is |Ev| groter dan 1, dan is de vraag elastisch; kleiner dan 1, dan inelastisch. Het consumentensurplus is de betalingsbereidheid min de betaalde prijs.",
+   "uo": [
+    "Koos je de prijs die hij werkelijk betaalt (verkeerde bewerking)? Dan is dat de marktprijs. Betalingsbereidheid is het maximum. Zo hoort het: bovengrens van de prijs.",
+    "Klopt: bovengrens van de prijs, dus het antwoord is het maximale bedrag dat hij voor het goed wil betalen.",
+    "Koos je het minimale bedrag dat hij wil betalen (eenheid vergeten)? Dan is dat de ondergrens. Betalingsbereidheid is het maximum. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het bedrag dat hij overhoudt (andere stap)? Dan is dat het consumentensurplus. Betalingsbereidheid is het maximum. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat is de betalingsbereidheid van een consument?"
+  },
+  {
+   "v": "Hoe bereken je het consumentensurplus van één consument?",
+   "o": [
+    "betaalde prijs min betalingsbereidheid",
+    "betalingsbereidheid plus betaalde prijs",
+    "betaalde prijs gedeeld door de betalingsbereidheid",
+    "betalingsbereidheid min betaalde prijs"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Ev = procentuele verandering van de hoeveelheid : procentuele verandering van de prijs. Is |Ev| groter dan 1, dan is de vraag elastisch; kleiner dan 1, dan inelastisch. Het consumentensurplus is de betalingsbereidheid min de betaalde prijs.",
+   "uo": [
+    "Koos je betaalde prijs min betalingsbereidheid? Dan draai je de aftrekking om. Het surplus is bereidheid min prijs. Zo hoort het: verschil.",
+    "Koos je betalingsbereidheid plus betaalde prijs? Dan tel je op. Het surplus is het verschil. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je betaalde prijs gedeeld door de betalingsbereidheid? Dan deel je. Het surplus is het verschil. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: verschil, dus het antwoord is betalingsbereidheid min betaalde prijs."
+   ],
+   "uh": "Hoe bereken je het consumentensurplus van één consument?"
+  },
+  {
+   "v": "Welk teken heeft de prijselasticiteit van de vraag meestal?",
+   "o": [
+    "negatief",
+    "positief",
+    "nul",
+    "het hangt van de prijs af"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Ev = procentuele verandering van de hoeveelheid : procentuele verandering van de prijs. Is |Ev| groter dan 1, dan is de vraag elastisch; kleiner dan 1, dan inelastisch. Het consumentensurplus is de betalingsbereidheid min de betaalde prijs.",
+   "uo": [
+    "Klopt: prijs omhoog, vraag omlaag, dus het antwoord is negatief.",
+    "Koos je positief? Dan zou een hogere prijs meer vraag geven. Volgens de wet van de vraag is Ev negatief. Zo hoort het: prijs omhoog, vraag omlaag.",
+    "Koos je nul? Dan zou de vraag niet reageren. Volgens de wet van de vraag is Ev negatief. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het hangt van de prijs af? Dan is het teken vast bij gewone goederen. Ev is negatief. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk teken heeft de prijselasticiteit van de vraag meestal?"
+  },
+  {
+   "v": "Een vraag reageert procentueel sterker dan de prijs. Hoe noem je deze vraag?",
+   "o": [
+    "inelastisch",
+    "eenheidselastisch",
+    "elastisch",
+    "volkomen onelastisch"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 2,
+   "u": "Ev = procentuele verandering van de hoeveelheid : procentuele verandering van de prijs. Is |Ev| groter dan 1, dan is de vraag elastisch; kleiner dan 1, dan inelastisch. Het consumentensurplus is de betalingsbereidheid min de betaalde prijs.",
+   "uo": [
+    "Koos je inelastisch? Dan reageer je de vraag dan zwakker. Hier reageert ze sterker. Zo hoort het: |Ev| > 1.",
+    "Koos je eenheidselastisch? Dan is de reactie dan even groot. Hier is ze groter. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: |Ev| > 1, dus het antwoord is elastisch. Dit is de juiste stap in de som.",
+    "Koos je volkomen onelastisch? Dan is er dan helemaal geen reactie. Hier is er een sterke reactie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een vraag reageert procentueel sterker dan de prijs. Hoe noem je deze vraag?"
+  },
+  {
+   "v": "Een goed met een inkomenselasticiteit groter dan 1 is een...",
+   "o": [
+    "noodzakelijk goed",
+    "luxegoed",
+    "inferieur goed",
+    "collectief goed"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 3,
+   "u": "Ev = procentuele verandering van de hoeveelheid : procentuele verandering van de prijs. Is |Ev| groter dan 1, dan is de vraag elastisch; kleiner dan 1, dan inelastisch. Het consumentensurplus is de betalingsbereidheid min de betaalde prijs.",
+   "uo": [
+    "Koos je noodzakelijk goed? Dan lig je die tussen 0 en 1. Boven 1 is het een luxegoed. Zo hoort het: vraag stijgt sterker dan inkomen.",
+    "Klopt: vraag stijgt sterker dan inkomen, dus het antwoord is luxegoed.",
+    "Koos je inferieur goed? Dan is die negatief. Boven 1 is het een luxegoed. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je collectief goed? Dan gaa je dat over uitsluiten en rivaliteit. Boven 1 is het een luxegoed. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een goed met een inkomenselasticiteit groter dan 1 is een..."
+  },
+  {
+   "v": "Bij meer inkomen koopt men minder van een goed. Welk soort goed is dit?",
+   "o": [
+    "een luxegoed",
+    "een noodzakelijk goed",
+    "een complement",
+    "een inferieur goed"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 3,
+   "u": "Ev = procentuele verandering van de hoeveelheid : procentuele verandering van de prijs. Is |Ev| groter dan 1, dan is de vraag elastisch; kleiner dan 1, dan inelastisch. Het consumentensurplus is de betalingsbereidheid min de betaalde prijs.",
+   "uo": [
+    "Koos je een luxegoed? Dan koop je men dan meer. Hier daalt de vraag. Zo hoort het: negatieve inkomenselasticiteit.",
+    "Koos je een noodzakelijk goed? Dan stijg je de vraag nog wel iets. Hier daalt ze. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een complement? Dan gaa je het om een ander goed. Hier gaat het om het inkomen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: negatieve inkomenselasticiteit, dus het antwoord is een inferieur goed."
+   ],
+   "uh": "Bij meer inkomen koopt men minder van een goed. Welk soort goed is dit?"
+  },
+  {
+   "v": "Wordt het ene goed duurder en stijgt de vraag naar het andere? Dan zijn het...",
+   "o": [
+    "substituten",
+    "complementen",
+    "luxegoederen",
+    "collectieve goederen"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 4,
+   "u": "Ev = procentuele verandering van de hoeveelheid : procentuele verandering van de prijs. Is |Ev| groter dan 1, dan is de vraag elastisch; kleiner dan 1, dan inelastisch. Het consumentensurplus is de betalingsbereidheid min de betaalde prijs.",
+   "uo": [
+    "Klopt: positieve kruislingse elasticiteit, dus het antwoord is substituten.",
+    "Koos je complementen? Dan daal je de vraag dan. Hier stijgt ze. Zo hoort het: positieve kruislingse elasticiteit.",
+    "Koos je luxegoederen? Dan gaa je het over het inkomen. Hier gaat het om prijzen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je collectieve goederen? Dan gaa je het om uitsluiten. Hier gaat het om vervanging. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wordt het ene goed duurder en stijgt de vraag naar het andere? Dan zijn het..."
+  },
+  {
+   "v": "Lisa wil maximaal 50 euro betalen en betaalt 35. Wat is haar consumentensurplus?",
+   "o": [
+    "85 euro (verkeerde bewerking)",
+    "35 euro (eenheid vergeten)",
+    "15 euro",
+    "50 euro (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Ev = procentuele verandering van de hoeveelheid : procentuele verandering van de prijs. Is |Ev| groter dan 1, dan is de vraag elastisch; kleiner dan 1, dan inelastisch. Het consumentensurplus is de betalingsbereidheid min de betaalde prijs.",
+   "uo": [
+    "Koos je 85 euro (verkeerde bewerking)? Dan tel je de bedragen op. Trek de prijs af van de bereidheid. Zo hoort het: 50 − 35.",
+    "Koos je 35 euro (eenheid vergeten)? Dan neem je de prijs. Trek die af van de bereidheid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 50 − 35, dus het antwoord is 15 euro. Dit is de juiste stap in de som.",
+    "Koos je 50 euro (andere stap)? Dan neem je de bereidheid. Trek de prijs ervan af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Lisa wil maximaal 50 euro betalen en betaalt 35. Wat is haar consumentensurplus?",
+   "ctx": "De betalingsbereidheid is het maximale bedrag dat een consument voor een goed wil betalen. Het consumentensurplus is het verschil tussen de betalingsbereidheid en de prijs die hij werkelijk betaalt. Lisa wil maximaal 50 euro betalen voor sneakers en betaalt 35 euro: haar consumentensurplus is 15 euro."
+  },
+  {
+   "v": "Wat gebeurt er met het consumentensurplus als de prijs daalt?",
+   "o": [
+    "het daalt",
+    "het stijgt",
+    "het blijft gelijk",
+    "het wordt nul"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Ev = procentuele verandering van de hoeveelheid : procentuele verandering van de prijs. Is |Ev| groter dan 1, dan is de vraag elastisch; kleiner dan 1, dan inelastisch. Het consumentensurplus is de betalingsbereidheid min de betaalde prijs.",
+   "uo": [
+    "Koos je het daalt? Dan denk je dat een lagere prijs minder voordeel geeft. De driehoek wordt groter. Zo hoort het: de driehoek wordt groter.",
+    "Klopt: de driehoek wordt groter, dus het antwoord is het stijgt.",
+    "Koos je het blijft gelijk? Dan denk je dat de prijs niet telt. De driehoek wordt groter. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het wordt nul? Dan word je het niet nul. Het stijgt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat gebeurt er met het consumentensurplus als de prijs daalt?",
+   "ctx": "Het consumentensurplus is in een grafiek de driehoek tussen de vraaglijn en de marktprijs. Daalt de prijs, dan wordt de driehoek groter en stijgt het consumentensurplus. Neemt de betalingsbereidheid toe (de vraaglijn schuift naar boven of rechts), dan stijgt het surplus ook."
+  },
+  {
+   "v": "De prijs stijgt met 20% en de vraag daalt met 40%. Wat is Ev?",
+   "o": [
+    "−0,5",
+    "2",
+    "−20",
+    "−2"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Ev = procentuele verandering van de hoeveelheid : procentuele verandering van de prijs. Is |Ev| groter dan 1, dan is de vraag elastisch; kleiner dan 1, dan inelastisch. Het consumentensurplus is de betalingsbereidheid min de betaalde prijs.",
+   "uo": [
+    "Koos je −0,5? Dan deel je de percentages andersom. Ev = %ΔQ : %ΔP. Zo hoort het: −40 : 20.",
+    "Koos je 2? Dan vergeet je het minteken. De vraag daalt, dus Ev is negatief. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je −20? Dan trek je de percentages van elkaar af. Je moet delen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: −40 : 20, dus het antwoord is −2. Dit is de juiste stap in de som."
+   ],
+   "uh": "De prijs stijgt met 20% en de vraag daalt met 40%. Wat is Ev?",
+   "ctx": "De prijselasticiteit van de vraag (Ev) laat zien hoe sterk de gevraagde hoeveelheid reageert op een prijsverandering: Ev = procentuele verandering van de gevraagde hoeveelheid : procentuele verandering van de prijs. Bij de wet van de vraag is Ev negatief. Stijgt de prijs van 10 naar 12 euro (+20%) en daalt de vraag van 100 naar 60 stuks (−40%), dan is Ev = −40 : 20 = −2."
+  },
+  {
+   "v": "Een koffiehuis verhoogt de prijs met 25% en verkoopt 10% minder koppen. Hoe groot is Ev?",
+   "o": [
+    "−0,4",
+    "−2,5 (verkeerde bewerking)",
+    "−15 (eenheid vergeten)",
+    "0,4 (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 1,
+   "u": "Ev = procentuele verandering van de hoeveelheid : procentuele verandering van de prijs. Is |Ev| groter dan 1, dan is de vraag elastisch; kleiner dan 1, dan inelastisch. Het consumentensurplus is de betalingsbereidheid min de betaalde prijs.",
+   "uo": [
+    "Klopt: −10 : 25, dus het antwoord is −0,4. Dit is de juiste stap in de som.",
+    "Koos je −2,5 (verkeerde bewerking)? Dan deel je de percentages andersom. Ev = %ΔQ : %ΔP. Zo hoort het: −10 : 25.",
+    "Koos je −15 (eenheid vergeten)? Dan trek je ze van elkaar af. Je moet delen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 0,4 (andere stap)? Dan vergeet je het minteken. De vraag daalt, dus Ev is negatief. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een koffiehuis verhoogt de prijs met 25% en verkoopt 10% minder koppen. Hoe groot is Ev?",
+   "ctx": "De prijselasticiteit van de vraag (Ev) laat zien hoe sterk de gevraagde hoeveelheid reageert op een prijsverandering: Ev = procentuele verandering van de gevraagde hoeveelheid : procentuele verandering van de prijs. Bij de wet van de vraag is Ev negatief. Stijgt de prijs van 10 naar 12 euro (+20%) en daalt de vraag van 100 naar 60 stuks (−40%), dan is Ev = −40 : 20 = −2."
+  },
+  {
+   "v": "Ev = −0,4. Welke vraag is dit?",
+   "o": [
+    "elastisch",
+    "eenheidselastisch",
+    "inelastisch",
+    "negatief elastisch"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Ev = procentuele verandering van de hoeveelheid : procentuele verandering van de prijs. Is |Ev| groter dan 1, dan is de vraag elastisch; kleiner dan 1, dan inelastisch. Het consumentensurplus is de betalingsbereidheid min de betaalde prijs.",
+   "uo": [
+    "Koos je elastisch? Dan zou |Ev| groter zijn dan 1. Hier is het 0,4. Zo hoort het: |Ev| < 1.",
+    "Koos je eenheidselastisch? Dan zou |Ev| gelijk zijn aan 1. Hier is het 0,4. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: |Ev| < 1, dus het antwoord is inelastisch. Dit is de juiste stap in de som.",
+    "Koos je negatief elastisch? Dan bestaa je dat als vorm niet. |Ev| < 1 is inelastisch. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Ev = −0,4. Welke vraag is dit?",
+   "ctx": "Is |Ev| groter dan 1, dan is de vraag elastisch: de hoeveelheid verandert procentueel sterker dan de prijs. Is |Ev| kleiner dan 1, dan is de vraag inelastisch: de hoeveelheid verandert procentueel minder dan de prijs. Bij |Ev| = 1 is de vraag eenheidselastisch. Bij een elastische vraag daalt de omzet bij een prijsstijging, bij een inelastische vraag stijgt de omzet."
+  },
+  {
+   "v": "Wat gebeurt er met de omzet bij een prijsstijging als de vraag inelastisch is?",
+   "o": [
+    "de omzet daalt",
+    "de omzet stijgt",
+    "de omzet blijft gelijk",
+    "de omzet wordt nul"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Ev = procentuele verandering van de hoeveelheid : procentuele verandering van de prijs. Is |Ev| groter dan 1, dan is de vraag elastisch; kleiner dan 1, dan inelastisch. Het consumentensurplus is de betalingsbereidheid min de betaalde prijs.",
+   "uo": [
+    "Koos je de omzet daalt? Dan gebeur je dat bij elastische vraag. Bij inelastisch stijgt de omzet. Zo hoort het: weinig vraagverlies.",
+    "Klopt: weinig vraagverlies, dus het antwoord is de omzet stijgt.",
+    "Koos je de omzet blijft gelijk? Dan is dat bij eenheidselastische vraag. Bij inelastisch stijgt de omzet. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de omzet wordt nul? Dan word je de omzet niet nul. Hij stijgt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat gebeurt er met de omzet bij een prijsstijging als de vraag inelastisch is?",
+   "ctx": "Is |Ev| groter dan 1, dan is de vraag elastisch: de hoeveelheid verandert procentueel sterker dan de prijs. Is |Ev| kleiner dan 1, dan is de vraag inelastisch: de hoeveelheid verandert procentueel minder dan de prijs. Bij |Ev| = 1 is de vraag eenheidselastisch. Bij een elastische vraag daalt de omzet bij een prijsstijging, bij een inelastische vraag stijgt de omzet."
+  },
+  {
+   "v": "Brood is een noodzakelijk goed. Wat is zijn inkomenselasticiteit?",
+   "o": [
+    "groter dan 1 (verkeerde bewerking)",
+    "kleiner dan 0 (eenheid vergeten)",
+    "precies 0 (andere stap)",
+    "tussen 0 en 1"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Ev = procentuele verandering van de hoeveelheid : procentuele verandering van de prijs. Is |Ev| groter dan 1, dan is de vraag elastisch; kleiner dan 1, dan inelastisch. Het consumentensurplus is de betalingsbereidheid min de betaalde prijs.",
+   "uo": [
+    "Koos je groter dan 1 (verkeerde bewerking)? Dan is dat een luxegoed. Een noodzakelijk goed ligt tussen 0 en 1. Zo hoort het: vraag stijgt minder dan inkomen.",
+    "Koos je kleiner dan 0 (eenheid vergeten)? Dan is dat een inferieur goed. Een noodzakelijk goed ligt tussen 0 en 1. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je precies 0 (andere stap)? Dan zou de vraag niet reageren. Ze reageert zwak positief. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: vraag stijgt minder dan inkomen, dus het antwoord is tussen 0 en 1."
+   ],
+   "uh": "Brood is een noodzakelijk goed. Wat is zijn inkomenselasticiteit?",
+   "ctx": "De inkomenselasticiteit laat zien hoe de vraag reageert op een inkomensverandering. Bij een luxegoed is ze groter dan 1: de vraag stijgt procentueel sterker dan het inkomen. Bij een noodzakelijk (primair) goed ligt ze tussen 0 en 1. Bij een inferieur goed is ze negatief: bij meer inkomen koopt men er minder van. Normale goederen hebben een positieve inkomenselasticiteit."
+  },
+  {
+   "v": "Wordt koffie duurder, wat gebeurt er dan met de vraag naar suiker (een complement)?",
+   "o": [
+    "die daalt",
+    "die stijgt",
+    "die blijft gelijk",
+    "die verdwijnt"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "Ev = procentuele verandering van de hoeveelheid : procentuele verandering van de prijs. Is |Ev| groter dan 1, dan is de vraag elastisch; kleiner dan 1, dan inelastisch. Het consumentensurplus is de betalingsbereidheid min de betaalde prijs.",
+   "uo": [
+    "Klopt: kruislingse elasticiteit negatief, dus het antwoord is die daalt.",
+    "Koos je die stijgt? Dan is dat bij substituten. Bij complementen daalt de vraag. Zo hoort het: kruislingse elasticiteit negatief.",
+    "Koos je die blijft gelijk? Dan denk je dat ze los staan. Koffie en suiker horen bij elkaar. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je die verdwijnt? Dan verdwijn je de vraag niet helemaal. Ze daalt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wordt koffie duurder, wat gebeurt er dan met de vraag naar suiker (een complement)?",
+   "ctx": "Bij kruislingse elasticiteit gaat het om de vraag naar het ene goed bij een prijsverandering van een ander goed. Bij substituten is ze positief: wordt cola duurder, dan stijgt de vraag naar Pepsi. Bij complementen is ze negatief: wordt koffie duurder, dan daalt de vraag naar suiker."
+  },
+  {
+   "v": "Cola wordt duurder. Wat gebeurt er met de vraag naar Pepsi?",
+   "o": [
+    "die daalt",
+    "die blijft gelijk",
+    "die stijgt",
+    "die verdwijnt"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Ev = procentuele verandering van de hoeveelheid : procentuele verandering van de prijs. Is |Ev| groter dan 1, dan is de vraag elastisch; kleiner dan 1, dan inelastisch. Het consumentensurplus is de betalingsbereidheid min de betaalde prijs.",
+   "uo": [
+    "Koos je die daalt? Dan is dat bij complementen. Bij substituten stijgt de vraag. Zo hoort het: substituut.",
+    "Koos je die blijft gelijk? Dan denk je dat ze los staan. Cola en Pepsi vervangen elkaar. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: substituut, dus het antwoord is die stijgt. Dit is de juiste stap in de som.",
+    "Koos je die verdwijnt? Dan verdwijn je ze niet. Ze stijgt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Cola wordt duurder. Wat gebeurt er met de vraag naar Pepsi?",
+   "ctx": "Bij kruislingse elasticiteit gaat het om de vraag naar het ene goed bij een prijsverandering van een ander goed. Bij substituten is ze positief: wordt cola duurder, dan stijgt de vraag naar Pepsi. Bij complementen is ze negatief: wordt koffie duurder, dan daalt de vraag naar suiker."
+  },
+  {
+   "v": "Waarom stijgt de vraag naar een luxegoed sterker dan het inkomen?",
+   "o": [
+    "de prijselasticiteit is negatief (verkeerde bewerking)",
+    "de inkomenselasticiteit is groter dan 1",
+    "het is een inferieur goed (eenheid vergeten)",
+    "het goed is collectief (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Ev = procentuele verandering van de hoeveelheid : procentuele verandering van de prijs. Is |Ev| groter dan 1, dan is de vraag elastisch; kleiner dan 1, dan inelastisch. Het consumentensurplus is de betalingsbereidheid min de betaalde prijs.",
+   "uo": [
+    "Koos je de prijselasticiteit is negatief (verkeerde bewerking)? Dan gaa je het over de prijs. Hier gaat het om het inkomen. Zo hoort het: |Ei| > 1.",
+    "Klopt: |Ei| > 1, dus het antwoord is de inkomenselasticiteit is groter dan 1.",
+    "Koos je het is een inferieur goed (eenheid vergeten)? Dan daal je de vraag dan. Luxe stijgt sterker. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het goed is collectief (andere stap)? Dan gaa je het over uitsluiten. Hier gaat het om het inkomen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom stijgt de vraag naar een luxegoed sterker dan het inkomen?",
+   "ctx": "De inkomenselasticiteit laat zien hoe de vraag reageert op een inkomensverandering. Bij een luxegoed is ze groter dan 1: de vraag stijgt procentueel sterker dan het inkomen. Bij een noodzakelijk (primair) goed ligt ze tussen 0 en 1. Bij een inferieur goed is ze negatief: bij meer inkomen koopt men er minder van. Normale goederen hebben een positieve inkomenselasticiteit."
+  },
+  {
+   "v": "Bereken de prijselasticiteit van de vraag voor de bioscoop.",
+   "o": [
+    "−0,5",
+    "−20",
+    "2",
+    "−2"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Ev = procentuele verandering van de hoeveelheid : procentuele verandering van de prijs. Is |Ev| groter dan 1, dan is de vraag elastisch; kleiner dan 1, dan inelastisch. Het consumentensurplus is de betalingsbereidheid min de betaalde prijs.",
+   "uo": [
+    "Koos je −0,5? Dan deel je andersom. Ev = %ΔQ : %ΔP. Zo hoort het: −40 : 20.",
+    "Koos je −20? Dan trek je af. Je moet delen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 2? Dan vergeet je het minteken. De vraag daalt, dus Ev is negatief. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: −40 : 20, dus het antwoord is −2. Dit is de juiste stap in de som."
+   ],
+   "uh": "Bereken de prijselasticiteit van de vraag voor de bioscoop.",
+   "ctx": "Een bioscoop verhoogt de prijs van een kaartje van 10 naar 12 euro (+20%). De verkoop daalt van 100 naar 60 kaartjes per avond (−40%). Een concurrent verhoogt tegelijk zijn prijs niet."
+  },
+  {
+   "v": "Welk soort vraag is dit en wat gebeurde er met de omzet?",
+   "o": [
+    "elastisch; de omzet daalde",
+    "elastisch; de omzet steeg",
+    "inelastisch; de omzet steeg",
+    "inelastisch; de omzet daalde"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Ev = procentuele verandering van de hoeveelheid : procentuele verandering van de prijs. Is |Ev| groter dan 1, dan is de vraag elastisch; kleiner dan 1, dan inelastisch. Het consumentensurplus is de betalingsbereidheid min de betaalde prijs.",
+   "uo": [
+    "Klopt: |Ev| = 2, omzet 1 000 naar 720, dus het antwoord is elastisch; de omzet daalde.",
+    "Koos je elastisch; de omzet steeg? Dan steeg de omzet dan. Bij elastische vraag daalt de omzet bij een hogere prijs. Zo hoort het: |Ev| = 2, omzet 1 000 naar 720.",
+    "Koos je inelastisch; de omzet steeg? Dan is |Ev| groter dan 1. De vraag is elastisch. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je inelastisch; de omzet daalde? Dan is |Ev| groter dan 1. De vraag is elastisch. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk soort vraag is dit en wat gebeurde er met de omzet?",
+   "ctx": "Een bioscoop verhoogt de prijs van een kaartje van 10 naar 12 euro (+20%). De verkoop daalt van 100 naar 60 kaartjes per avond (−40%). Een concurrent verhoogt tegelijk zijn prijs niet."
+  },
+  {
+   "v": "Bereken de omzet voor en na de prijsverhoging.",
+   "o": [
+    "van 1 000 naar 1 200 euro",
+    "van 720 naar 1 000 euro",
+    "van 1 000 naar 720 euro",
+    "van 100 naar 60 euro"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 1,
+   "u": "Ev = procentuele verandering van de hoeveelheid : procentuele verandering van de prijs. Is |Ev| groter dan 1, dan is de vraag elastisch; kleiner dan 1, dan inelastisch. Het consumentensurplus is de betalingsbereidheid min de betaalde prijs.",
+   "uo": [
+    "Koos je van 1 000 naar 1 200 euro? Dan vergeet je dat de afzet daalt. Bereken 12 · 60. Zo hoort het: 10 · 100 en 12 · 60.",
+    "Koos je van 720 naar 1 000 euro? Dan draai je de volgorde om. Voor: 10 · 100; na: 12 · 60. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 10 · 100 en 12 · 60, dus het antwoord is van 1 000 naar 720 euro.",
+    "Koos je van 100 naar 60 euro? Dan neem je de afzet als omzet. Vermenigvuldig met de prijs. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bereken de omzet voor en na de prijsverhoging.",
+   "ctx": "Een bioscoop verhoogt de prijs van een kaartje van 10 naar 12 euro (+20%). De verkoop daalt van 100 naar 60 kaartjes per avond (−40%). Een concurrent verhoogt tegelijk zijn prijs niet."
+  },
+  {
+   "v": "Waarom stijgt het consumentensurplus als de betalingsbereidheid toeneemt?",
+   "o": [
+    "omdat de prijs stijgt (verkeerde bewerking)",
+    "de vraaglijn schuift en het verschil met de prijs wordt groter",
+    "omdat het aanbod stijgt (eenheid vergeten)",
+    "omdat de winst stijgt (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 0,
+   "u": "Ev = procentuele verandering van de hoeveelheid : procentuele verandering van de prijs. Is |Ev| groter dan 1, dan is de vraag elastisch; kleiner dan 1, dan inelastisch. Het consumentensurplus is de betalingsbereidheid min de betaalde prijs.",
+   "uo": [
+    "Koos je omdat de prijs stijgt (verkeerde bewerking)? Dan verander je de prijs niet door bereidheid. Het verschil met de prijs wordt groter. Zo hoort het: driehoek wordt groter.",
+    "Klopt: driehoek wordt groter, dus het antwoord is de vraaglijn schuift en het verschil met de prijs wordt groter.",
+    "Koos je omdat het aanbod stijgt (eenheid vergeten)? Dan gaa je het over het aanbod. Het gaat om de vraaglijn. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de winst stijgt (andere stap)? Dan is winst een producentenbegrip. Het gaat om consumenten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom stijgt het consumentensurplus als de betalingsbereidheid toeneemt?",
+   "ctx": "Het consumentensurplus is in een grafiek de driehoek tussen de vraaglijn en de marktprijs. Daalt de prijs, dan wordt de driehoek groter en stijgt het consumentensurplus. Neemt de betalingsbereidheid toe (de vraaglijn schuift naar boven of rechts), dan stijgt het surplus ook."
+  },
+  {
+   "v": "Een koffiehuis heeft een inelastische vraag. Wat is slim bij kostenstijging?",
+   "o": [
+    "de prijs verlagen",
+    "de prijs gelijk houden en minder serveren",
+    "stoppen met verkopen",
+    "de prijs verhogen"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Ev = procentuele verandering van de hoeveelheid : procentuele verandering van de prijs. Is |Ev| groter dan 1, dan is de vraag elastisch; kleiner dan 1, dan inelastisch. Het consumentensurplus is de betalingsbereidheid min de betaalde prijs.",
+   "uo": [
+    "Koos je de prijs verlagen? Dan daal je de omzet dan. Bij inelastische vraag stijgt de omzet bij een hogere prijs. Zo hoort het: weinig vraagverlies.",
+    "Koos je de prijs gelijk houden en minder serveren? Dan is dat niet nodig. Een hogere prijs levert meer op. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je stoppen met verkopen? Dan is dat te rigoureus. Een hogere prijs levert meer op. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: weinig vraagverlies, dus het antwoord is de prijs verhogen."
+   ],
+   "uh": "Een koffiehuis heeft een inelastische vraag. Wat is slim bij kostenstijging?",
+   "ctx": "Is |Ev| groter dan 1, dan is de vraag elastisch: de hoeveelheid verandert procentueel sterker dan de prijs. Is |Ev| kleiner dan 1, dan is de vraag inelastisch: de hoeveelheid verandert procentueel minder dan de prijs. Bij |Ev| = 1 is de vraag eenheidselastisch. Bij een elastische vraag daalt de omzet bij een prijsstijging, bij een inelastische vraag stijgt de omzet."
+  },
+  {
+   "v": "Bij een recessie daalt het inkomen. Welk goed wordt dan juist méér gekocht?",
+   "o": [
+    "een inferieur goed",
+    "een goed met een elastische vraag",
+    "een noodzakelijk goed",
+    "een complement"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "Ev = procentuele verandering van de hoeveelheid : procentuele verandering van de prijs. Is |Ev| groter dan 1, dan is de vraag elastisch; kleiner dan 1, dan inelastisch. Het consumentensurplus is de betalingsbereidheid min de betaalde prijs.",
+   "uo": [
+    "Klopt: negatieve Ei, dus het antwoord is een inferieur goed.",
+    "Koos je een goed met een elastische vraag? Dan gaa je het om de prijs, niet om het inkomen. Een inferieur goed stijgt bij een lager inkomen.",
+    "Koos je een noodzakelijk goed? Dan daal je de vraag iets. Een inferieur goed stijgt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een complement? Dan gaa je het over een ander goed. Het gaat om het inkomen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bij een recessie daalt het inkomen. Welk goed wordt dan juist méér gekocht?",
+   "ctx": "De inkomenselasticiteit laat zien hoe de vraag reageert op een inkomensverandering. Bij een luxegoed is ze groter dan 1: de vraag stijgt procentueel sterker dan het inkomen. Bij een noodzakelijk (primair) goed ligt ze tussen 0 en 1. Bij een inferieur goed is ze negatief: bij meer inkomen koopt men er minder van. Normale goederen hebben een positieve inkomenselasticiteit."
+  },
+  {
+   "v": "Hoeveel stijgt het consumentensurplus van deze klant door de actie?",
+   "o": [
+    "met 4 euro",
+    "met 5 euro",
+    "met 1 euro",
+    "het surplus daalt met 1 euro"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 0,
+   "u": "Ev = procentuele verandering van de hoeveelheid : procentuele verandering van de prijs. Is |Ev| groter dan 1, dan is de vraag elastisch; kleiner dan 1, dan inelastisch. Het consumentensurplus is de betalingsbereidheid min de betaalde prijs.",
+   "uo": [
+    "Koos je met 4 euro? Dan neem je het nieuwe surplus. Het gaat om de stijging: 4 − 3. Zo hoort het: van 3 naar 4 euro.",
+    "Koos je met 5 euro? Dan neem je de nieuwe prijs. Het gaat om de stijging van het surplus. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: van 3 naar 4 euro, dus het antwoord is met 1 euro.",
+    "Koos je het surplus daalt met 1 euro? Dan denk je dat een lagere prijs minder voordeel geeft. Het surplus stijgt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel stijgt het consumentensurplus van deze klant door de actie?",
+   "ctx": "Een klant wil maximaal 9 euro betalen voor een broodje. In de kantine kost het broodje eerst 6 euro. Na een actie kost het nog maar 5 euro. Er is genoeg voorraad."
+  },
+  {
+   "v": "Met hoeveel procent stijgt de vraag ongeveer bij deze prijsverlaging?",
+   "o": [
+    "met 5% (verkeerde bewerking)",
+    "met 20%",
+    "met 10% (eenheid vergeten)",
+    "met 2% (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "Ev = procentuele verandering van de hoeveelheid : procentuele verandering van de prijs. Is |Ev| groter dan 1, dan is de vraag elastisch; kleiner dan 1, dan inelastisch. Het consumentensurplus is de betalingsbereidheid min de betaalde prijs.",
+   "uo": [
+    "Koos je met 5% (verkeerde bewerking)? Dan deel je de percentages in plaats van te vermenigvuldigen. %ΔQ = Ev · %ΔP. Zo hoort het: −2 · −10%.",
+    "Klopt: −2 · −10%, dus het antwoord is met 20%. Dit is de juiste stap in de som.",
+    "Koos je met 10% (eenheid vergeten)? Dan denk je dat de vraag even sterk reageert. Bij Ev = −2 reageert ze tweemaal zo sterk. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je met 2% (andere stap)? Dan neem je de elasticiteit als procent. Vermenigvuldig met de prijsverandering. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Met hoeveel procent stijgt de vraag ongeveer bij deze prijsverlaging?",
+   "ctx": "Een webshop weet dat de prijselasticiteit van de vraag naar zijn product −2 is. De eigenaar overweegt de prijs met 10% te verlagen om meer te verkopen."
+  },
+  {
+   "v": "Autobusbedrijven verhogen hun prijs. Wat gebeurt er met de vraag naar treinen als substituut?",
+   "o": [
+    "die daalt",
+    "die blijft gelijk",
+    "die verdwijnt",
+    "die stijgt"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Ev = procentuele verandering van de hoeveelheid : procentuele verandering van de prijs. Is |Ev| groter dan 1, dan is de vraag elastisch; kleiner dan 1, dan inelastisch. Het consumentensurplus is de betalingsbereidheid min de betaalde prijs.",
+   "uo": [
+    "Koos je die daalt? Dan is dat bij complementen. Bij substituten stijgt de vraag. Zo hoort het: positieve kruislingse elasticiteit.",
+    "Koos je die blijft gelijk? Dan denk je dat ze los staan. Bus en trein vervangen elkaar. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je die verdwijnt? Dan verdwijn je ze niet. Ze stijgt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: positieve kruislingse elasticiteit, dus het antwoord is die stijgt."
+   ],
+   "uh": "Autobusbedrijven verhogen hun prijs. Wat gebeurt er met de vraag naar treinen als substituut?",
+   "ctx": "Bij kruislingse elasticiteit gaat het om de vraag naar het ene goed bij een prijsverandering van een ander goed. Bij substituten is ze positief: wordt cola duurder, dan stijgt de vraag naar Pepsi. Bij complementen is ze negatief: wordt koffie duurder, dan daalt de vraag naar suiker."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een bioscoop verhoogt de prijs van een kaartje van 10 naar 12 euro. De verkoop daalt van 100 naar 60 kaartjes per avond. De eigenaar wil weten hoe gevoelig zijn klanten voor de prijs zijn en wat het voor de omzet betekent.",
+   "v": "Bereken de prijselasticiteit en leg uit wat dit zegt over de vraag.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Prijs +20%, hoeveelheid −40% (1p). Ev = −40 : 20 = −2 (1p). |Ev| > 1: de vraag is elastisch (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Dezelfde bioscoop verhoogde de prijs van 10 naar 12 euro, met een afzet van 100 naar 60 kaartjes. Een medewerker vraagt of de verhoging een goed idee was.",
+   "v": "Bereken de omzet voor en na de verhoging en leg uit waarom de omzet zo verandert.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Omzet voor 10 · 100 = 1 000 (1p). Omzet na 12 · 60 = 720 (1p). De vraag is elastisch, dus bij een hogere prijs daalt de omzet (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een koffiehuis verhoogt de prijs van een kop koffie met 25%. De vraag daalt met 10%. De eigenaar wil weten wat dit betekent voor zijn omzet.",
+   "v": "Bereken de prijselasticiteit en leg uit wat er met de omzet gebeurt.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Ev = −10 : 25 = −0,4 (1p). |Ev| < 1: de vraag is inelastisch (1p). Bij een prijsstijging stijgt de omzet (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een student bezoekt een restaurant. Hij wil maximaal 30 euro betalen voor een menu en betaalt 24 euro. Een medestudent bedenkt dat een korting zijn voordeel kan vergroten.",
+   "v": "Bereken het consumentensurplus en leg uit wat er met het surplus gebeurt bij een prijsdaling.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Surplus 30 − 24 = 6 euro (1p). Bij een lagere prijs is het verschil met de betalingsbereidheid groter (1p). Het consumentensurplus stijgt (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Bij een recessie daalt het inkomen van gezinnen. Supermarkten merken dat de verkoop van goedkope huismerken stijgt, terwijl de verkoop van dure merken daalt.",
+   "v": "Leg uit welk soort goed een huismerk is en wat zijn inkomenselasticiteit is.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Meer verkoop bij lager inkomen (1p). Dat is een inferieur goed (1p). De inkomenselasticiteit is negatief (1p)."
+  }
+ ]
+}
