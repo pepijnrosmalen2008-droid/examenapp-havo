@@ -246498,6 +246498,646 @@ var VAKKEN = [
         "u": "Surplus 7 − 4 = 3 euro (1p). Het verschil tussen marktprijs en de minimale aanbiedprijs (1p). Het is een voordeel van de producent (1p)."
        }
       ]
+     },
+     {
+      "id": "C8",
+      "lo": "ec.C.8",
+      "gs": 2,
+      "naam": "Marktfalen en overheidsingrijpen: externe effecten, prijsmaatregelen, belasting en subsidie",
+      "beschrijving": "Je herkent situaties van marktfalen, legt uit waarom de overheid ingrijpt en bepaalt het effect van een maximumprijs, minimumprijs, belasting, subsidie en quotum op prijs, hoeveelheid en welvaart.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Marktfalen en externe effecten",
+       "Collectieve goederen en marktmacht",
+       "Maximumprijs en minimumprijs",
+       "Belasting, subsidie en quotum",
+       "Toezicht en welvaart"
+      ],
+      "sam": "Marktfalen ontstaat bij externe effecten, marktmacht, collectieve goederen en te veel of te weinig productie. De overheid grijpt in met een maximumprijs (tekort), minimumprijs (overschot), kostprijsverhogende belasting, kostprijsverlagende subsidie of quotum. De ACM verbiedt kartels, de AFM houdt toezicht op financiële markten. Welvaart is de som van consumentensurplus en producentensurplus.",
+      "begrippen": [
+       {
+        "t": "Marktfalen",
+        "d": "De markt leidt niet tot een maatschappelijk gewenste uitkomst."
+       },
+       {
+        "t": "Negatief extern effect",
+        "d": "Nadeel voor derden dat niet in de prijs zit."
+       },
+       {
+        "t": "Positief extern effect",
+        "d": "Voordeel voor derden dat niet in de prijs zit."
+       },
+       {
+        "t": "Quasi-collectief goed",
+        "d": "Goed dat de markt kan leveren maar de overheid ook organiseert."
+       },
+       {
+        "t": "Marktmacht",
+        "d": "Invloed van een aanbieder op de prijs."
+       },
+       {
+        "t": "Maximumprijs",
+        "d": "Prijsplafond onder het evenwicht: geeft een tekort."
+       },
+       {
+        "t": "Minimumprijs",
+        "d": "Prijsbodem boven het evenwicht: geeft een overschot."
+       },
+       {
+        "t": "Accijns (belasting)",
+        "d": "Kostprijsverhogende belasting: aanbodlijn naar links."
+       },
+       {
+        "t": "Subsidie",
+        "d": "Kostprijsverlagende bijdrage: aanbodlijn naar rechts."
+       },
+       {
+        "t": "Quotum",
+        "d": "Maximale hoeveelheid die de overheid toestaat."
+       },
+       {
+        "t": "ACM",
+        "d": "Autoriteit Consument en Markt: verbiedt kartels."
+       },
+       {
+        "t": "Welvaart",
+        "d": "Hier de som van consumentensurplus en producentensurplus."
+       }
+      ],
+      "sv": [
+       {
+        "v": "Een fabriek vervuilt de lucht en de omwonenden betalen daar niet voor. Welk effect is dit?",
+        "o": [
+         "een positief extern effect (verkeerde bewerking)",
+         "een negatief extern effect",
+         "een collectief goed (eenheid vergeten)",
+         "een subsidie (andere stap)"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 0,
+        "u": "Een maximumprijs onder het evenwicht geeft een tekort, een minimumprijs boven het evenwicht een overschot. Een belasting schuift de aanbodlijn naar links (prijs omhoog, hoeveelheid omlaag), een subsidie naar rechts.",
+        "uo": [
+         "Koos je een positief extern effect (verkeerde bewerking)? Dan zou het een voordeel voor derden zijn. Vervuiling is een nadeel. Zo hoort het: nadeel voor derden.",
+         "Klopt: nadeel voor derden, dus het antwoord is een negatief extern effect.",
+         "Koos je een collectief goed (eenheid vergeten)? Dan gaa je het over uitsluiten en rivaliteit. Vervuiling is een extern effect. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je een subsidie (andere stap)? Dan is dat een overheidsmaatregel. Vervuiling is een extern effect. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een fabriek vervuilt de lucht en de omwonenden betalen daar niet voor. Welk effect is dit?"
+       },
+       {
+        "v": "Een goed opgeleide buurman verbetert de wijk voor iedereen. Welk effect is dit?",
+        "o": [
+         "een negatief extern effect (verkeerde bewerking)",
+         "marktmacht (eenheid vergeten)",
+         "een tekort (andere stap)",
+         "een positief extern effect"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 0,
+        "u": "Een maximumprijs onder het evenwicht geeft een tekort, een minimumprijs boven het evenwicht een overschot. Een belasting schuift de aanbodlijn naar links (prijs omhoog, hoeveelheid omlaag), een subsidie naar rechts.",
+        "uo": [
+         "Koos je een negatief extern effect (verkeerde bewerking)? Dan zou het een nadeel zijn. Hier is het een voordeel. Zo hoort het: voordeel voor derden.",
+         "Koos je marktmacht (eenheid vergeten)? Dan gaa je het om invloed op de prijs. Hier gaat het om voordeel voor derden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je een tekort (andere stap)? Dan is dat een prijsgevolg. Hier gaat het om derden. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: voordeel voor derden, dus het antwoord is een positief extern effect."
+        ],
+        "uh": "Een goed opgeleide buurman verbetert de wijk voor iedereen. Welk effect is dit?"
+       },
+       {
+        "v": "Wat is een kartel?",
+        "o": [
+         "afspraken tussen aanbieders om de concurrentie te beperken",
+         "een grote klant (verkeerde bewerking)",
+         "een belasting op winst (eenheid vergeten)",
+         "een prijsplafond (andere stap)"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 1,
+        "u": "Een maximumprijs onder het evenwicht geeft een tekort, een minimumprijs boven het evenwicht een overschot. Een belasting schuift de aanbodlijn naar links (prijs omhoog, hoeveelheid omlaag), een subsidie naar rechts.",
+        "uo": [
+         "Klopt: verboden door de ACM, dus het antwoord is afspraken tussen aanbieders om de concurrentie te beperken.",
+         "Koos je een grote klant (verkeerde bewerking)? Dan is dat een koper. Een kartel is een afspraak tussen aanbieders. Zo hoort het: verboden door de ACM.",
+         "Koos je een belasting op winst (eenheid vergeten)? Dan is dat een heffing. Een kartel is een afspraak tussen aanbieders. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je een prijsplafond (andere stap)? Dan is dat een maximumprijs. Een kartel is een afspraak tussen aanbieders. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat is een kartel?"
+       },
+       {
+        "v": "Een prijsplafond dat onder de evenwichtsprijs ligt, heet een...",
+        "o": [
+         "minimumprijs (verkeerde bewerking)",
+         "accijns (eenheid vergeten)",
+         "maximumprijs",
+         "quotum (andere stap)"
+        ],
+        "c": 2,
+        "d": 1,
+        "s": 2,
+        "u": "Een maximumprijs onder het evenwicht geeft een tekort, een minimumprijs boven het evenwicht een overschot. Een belasting schuift de aanbodlijn naar links (prijs omhoog, hoeveelheid omlaag), een subsidie naar rechts.",
+        "uo": [
+         "Koos je minimumprijs (verkeerde bewerking)? Dan is dat een prijsbodem. Een prijsplafond is een maximumprijs. Zo hoort het: plafond.",
+         "Koos je accijns (eenheid vergeten)? Dan is dat een belasting. Een prijsplafond is een maximumprijs. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: plafond, dus het antwoord is maximumprijs. Dit is de juiste stap in de som.",
+         "Koos je quotum (andere stap)? Dan begrens je dat de hoeveelheid. Een prijsplafond is een maximumprijs. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een prijsplafond dat onder de evenwichtsprijs ligt, heet een..."
+       },
+       {
+        "v": "Een prijsbodem die boven de evenwichtsprijs ligt, heet een...",
+        "o": [
+         "maximumprijs (verkeerde bewerking)",
+         "minimumprijs",
+         "subsidie (eenheid vergeten)",
+         "kartel (andere stap)"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 2,
+        "u": "Een maximumprijs onder het evenwicht geeft een tekort, een minimumprijs boven het evenwicht een overschot. Een belasting schuift de aanbodlijn naar links (prijs omhoog, hoeveelheid omlaag), een subsidie naar rechts.",
+        "uo": [
+         "Koos je maximumprijs (verkeerde bewerking)? Dan is dat een prijsplafond. Een prijsbodem is een minimumprijs. Zo hoort het: bodem.",
+         "Klopt: bodem, dus het antwoord is minimumprijs. Dit is de juiste stap in de som.",
+         "Koos je subsidie (eenheid vergeten)? Dan is dat een bijdrage aan producenten. Een prijsbodem is een minimumprijs. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je kartel (andere stap)? Dan is dat een afspraak tussen aanbieders. Een prijsbodem is een minimumprijs. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een prijsbodem die boven de evenwichtsprijs ligt, heet een..."
+       },
+       {
+        "v": "Wat doet een kostprijsverhogende belasting met de aanbodlijn?",
+        "o": [
+         "ze schuift naar rechts",
+         "ze blijft liggen",
+         "ze draait",
+         "ze schuift naar links"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 3,
+        "u": "Een maximumprijs onder het evenwicht geeft een tekort, een minimumprijs boven het evenwicht een overschot. Een belasting schuift de aanbodlijn naar links (prijs omhoog, hoeveelheid omlaag), een subsidie naar rechts.",
+        "uo": [
+         "Koos je ze schuift naar rechts? Dan gebeur je dat bij een subsidie. Een belasting verhoogt de kosten. Zo hoort het: duurdere productie, minder aanbod.",
+         "Koos je ze blijft liggen? Dan denk je dat kosten er niet toe doen. Een belasting schuift de lijn. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je ze draait? Dan draai je de lijn niet vanzelf. Ze schuift naar links. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: duurdere productie, minder aanbod, dus het antwoord is ze schuift naar links."
+        ],
+        "uh": "Wat doet een kostprijsverhogende belasting met de aanbodlijn?"
+       },
+       {
+        "v": "Welke toezichthouder verbiedt kartels en grijpt in bij misbruik van marktmacht?",
+        "o": [
+         "de ACM",
+         "de AFM",
+         "de Belastingdienst",
+         "de rechter alleen"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 4,
+        "u": "Een maximumprijs onder het evenwicht geeft een tekort, een minimumprijs boven het evenwicht een overschot. Een belasting schuift de aanbodlijn naar links (prijs omhoog, hoeveelheid omlaag), een subsidie naar rechts.",
+        "uo": [
+         "Klopt: Autoriteit Consument en Markt, dus het antwoord is de ACM.",
+         "Koos je de AFM? Dan houd je die toezicht op financiële markten. Kartels vallen onder de ACM. Zo hoort het: Autoriteit Consument en Markt.",
+         "Koos je de Belastingdienst? Dan int die belasting. Kartels vallen onder de ACM. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de rechter alleen? Dan speel je die wel een rol, maar het toezicht ligt bij de ACM. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke toezichthouder verbiedt kartels en grijpt in bij misbruik van marktmacht?"
+       },
+       {
+        "v": "Een fabriek vervuilt een rivier en betaalt niet voor de schade. Waarom produceert ze te veel?",
+        "o": [
+         "omdat de prijs te hoog is (verkeerde bewerking)",
+         "omdat er te weinig vraag is (eenheid vergeten)",
+         "de producent houdt geen rekening met de kosten voor derden",
+         "omdat de overheid subsidieert (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 0,
+        "u": "Een maximumprijs onder het evenwicht geeft een tekort, een minimumprijs boven het evenwicht een overschot. Een belasting schuift de aanbodlijn naar links (prijs omhoog, hoeveelheid omlaag), een subsidie naar rechts.",
+        "uo": [
+         "Koos je omdat de prijs te hoog is (verkeerde bewerking)? Dan is de prijs juist te laag voor de maatschappelijke kosten. De kosten voor derden ontbreken.",
+         "Koos je omdat er te weinig vraag is (eenheid vergeten)? Dan is dat niet de reden. De kosten voor derden zitten niet in de prijs. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: niet in de prijs, dus het antwoord is de producent houdt geen rekening met de kosten voor derden.",
+         "Koos je omdat de overheid subsidieert (andere stap)? Dan is dat geen oorzaak. De kosten voor derden zitten niet in de prijs. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een fabriek vervuilt een rivier en betaalt niet voor de schade. Waarom produceert ze te veel?",
+        "ctx": "Marktfalen is een situatie waarin de markt zelf niet tot een maatschappelijk gewenste uitkomst leidt. Een negatief extern effect (zoals vervuiling) treft derden zonder dat dit in de prijs zit, waardoor er te veel wordt geproduceerd. Een positief extern effect (zoals onderwijs) geeft derden voordeel, waardoor er te weinig wordt geproduceerd."
+       },
+       {
+        "v": "Onderwijs helpt de hele samenleving vooruit. Waarom levert de markt er te weinig van?",
+        "o": [
+         "omdat de kosten te hoog zijn (verkeerde bewerking)",
+         "de voordelen voor derden zitten niet in de prijs",
+         "omdat de prijs te hoog is (eenheid vergeten)",
+         "omdat de vraag te groot is (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 0,
+        "u": "Een maximumprijs onder het evenwicht geeft een tekort, een minimumprijs boven het evenwicht een overschot. Een belasting schuift de aanbodlijn naar links (prijs omhoog, hoeveelheid omlaag), een subsidie naar rechts.",
+        "uo": [
+         "Koos je omdat de kosten te hoog zijn (verkeerde bewerking)? Dan is dat niet de reden. De voordelen voor derden ontbreken in de prijs. Zo hoort het: producent krijgt de baten niet.",
+         "Klopt: producent krijgt de baten niet, dus het antwoord is de voordelen voor derden zitten niet in de prijs.",
+         "Koos je omdat de prijs te hoog is (eenheid vergeten)? Dan is dat niet de reden. De voordelen voor derden ontbreken in de prijs. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat de vraag te groot is (andere stap)? Dan is dat niet de reden. De voordelen voor derden ontbreken in de prijs. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Onderwijs helpt de hele samenleving vooruit. Waarom levert de markt er te weinig van?",
+        "ctx": "Marktfalen is een situatie waarin de markt zelf niet tot een maatschappelijk gewenste uitkomst leidt. Een negatief extern effect (zoals vervuiling) treft derden zonder dat dit in de prijs zit, waardoor er te veel wordt geproduceerd. Een positief extern effect (zoals onderwijs) geeft derden voordeel, waardoor er te weinig wordt geproduceerd."
+       },
+       {
+        "v": "Waarom organiseert de overheid collectieve goederen zoals dijken?",
+        "o": [
+         "omdat dijken te goedkoop zijn (verkeerde bewerking)",
+         "omdat niemand dijken wil (eenheid vergeten)",
+         "omdat dijken privé zijn (andere stap)",
+         "de markt levert ze niet door het free-riderprobleem"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 1,
+        "u": "Een maximumprijs onder het evenwicht geeft een tekort, een minimumprijs boven het evenwicht een overschot. Een belasting schuift de aanbodlijn naar links (prijs omhoog, hoeveelheid omlaag), een subsidie naar rechts.",
+        "uo": [
+         "Koos je omdat dijken te goedkoop zijn (verkeerde bewerking)? Dan zijn ze juist duur. De markt levert ze niet. Zo hoort het: meeliften.",
+         "Koos je omdat niemand dijken wil (eenheid vergeten)? Dan willen mensen ze wel. Ze betalen er niet vrijwillig voor. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat dijken privé zijn (andere stap)? Dan zijn ze collectief. De markt levert ze niet. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: meeliften, dus het antwoord is de markt levert ze niet door het free-riderprobleem."
+        ],
+        "uh": "Waarom organiseert de overheid collectieve goederen zoals dijken?",
+        "ctx": "Bij collectieve goederen (dijken, openbare verlichting) levert de markt niets door het free-riderprobleem, dus organiseert de overheid ze. Bij quasi-collectieve goederen (onderwijs) zou de markt het kunnen leveren, maar de overheid doet het ook. Marktmacht kan leiden tot een te hoge prijs en te lage hoeveelheid; de overheid grijpt in bij misbruik."
+       },
+       {
+        "v": "De maximumprijs ligt onder het evenwicht. Wat ontstaat er?",
+        "o": [
+         "een tekort",
+         "een overschot",
+         "evenwicht",
+         "een hogere prijs"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 2,
+        "u": "Een maximumprijs onder het evenwicht geeft een tekort, een minimumprijs boven het evenwicht een overschot. Een belasting schuift de aanbodlijn naar links (prijs omhoog, hoeveelheid omlaag), een subsidie naar rechts.",
+        "uo": [
+         "Klopt: vraag > aanbod, dus het antwoord is een tekort.",
+         "Koos je een overschot? Dan is dat bij een minimumprijs. Bij een plafond onder het evenwicht ontstaat een tekort. Zo hoort het: vraag > aanbod.",
+         "Koos je evenwicht? Dan blijf je het evenwicht niet. Er ontstaat een tekort. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je een hogere prijs? Dan is de prijs juist begrensd. Er ontstaat een tekort. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "De maximumprijs ligt onder het evenwicht. Wat ontstaat er?",
+        "ctx": "Op een markt geldt Qv = −10P + 120 en Qa = 20P − 60 (P in euro, Q in stuks). Het evenwicht ligt bij 6 euro en 60 stuks. Een maximumprijs is een prijsplafond: ligt hij onder het evenwicht, dan is de vraag groter dan het aanbod en ontstaat een tekort. Een minimumprijs is een prijsbodem: ligt hij boven het evenwicht, dan is het aanbod groter dan de vraag en ontstaat een overschot."
+       },
+       {
+        "v": "De minimumprijs ligt boven het evenwicht. Wat ontstaat er?",
+        "o": [
+         "een tekort",
+         "evenwicht",
+         "een overschot",
+         "een lagere prijs"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 2,
+        "u": "Een maximumprijs onder het evenwicht geeft een tekort, een minimumprijs boven het evenwicht een overschot. Een belasting schuift de aanbodlijn naar links (prijs omhoog, hoeveelheid omlaag), een subsidie naar rechts.",
+        "uo": [
+         "Koos je een tekort? Dan is dat bij een maximumprijs. Bij een bodem boven het evenwicht ontstaat een overschot. Zo hoort het: aanbod > vraag.",
+         "Koos je evenwicht? Dan blijf je het evenwicht niet. Er ontstaat een overschot. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: aanbod > vraag, dus het antwoord is een overschot.",
+         "Koos je een lagere prijs? Dan is de prijs juist hoger. Er ontstaat een overschot. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "De minimumprijs ligt boven het evenwicht. Wat ontstaat er?",
+        "ctx": "Op een markt geldt Qv = −10P + 120 en Qa = 20P − 60 (P in euro, Q in stuks). Het evenwicht ligt bij 6 euro en 60 stuks. Een maximumprijs is een prijsplafond: ligt hij onder het evenwicht, dan is de vraag groter dan het aanbod en ontstaat een tekort. Een minimumprijs is een prijsbodem: ligt hij boven het evenwicht, dan is het aanbod groter dan de vraag en ontstaat een overschot."
+       },
+       {
+        "v": "Wat gebeurt er met prijs en hoeveelheid bij een subsidie voor producenten?",
+        "o": [
+         "de prijs stijgt en de hoeveelheid daalt",
+         "de prijs daalt en de hoeveelheid stijgt",
+         "de prijs stijgt en de hoeveelheid stijgt",
+         "prijs en hoeveelheid blijven gelijk"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 3,
+        "u": "Een maximumprijs onder het evenwicht geeft een tekort, een minimumprijs boven het evenwicht een overschot. Een belasting schuift de aanbodlijn naar links (prijs omhoog, hoeveelheid omlaag), een subsidie naar rechts.",
+        "uo": [
+         "Koos je de prijs stijgt en de hoeveelheid daalt? Dan gebeur je dat bij een belasting. Een subsidie verlaagt de kosten.",
+         "Klopt: aanbodlijn rechts, dus het antwoord is de prijs daalt en de hoeveelheid stijgt.",
+         "Koos je de prijs stijgt en de hoeveelheid stijgt? Dan is dat niet de uitkomst. De prijs daalt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je prijs en hoeveelheid blijven gelijk? Dan denk je dat een subsidie niets doet. De aanbodlijn schuift. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat gebeurt er met prijs en hoeveelheid bij een subsidie voor producenten?",
+        "ctx": "Een kostprijsverhogende belasting (zoals accijns) verhoogt de kosten van de producent: de aanbodlijn schuift naar links (omhoog). De prijs stijgt en de hoeveelheid daalt. Een kostprijsverlagende subsidie verlaagt de kosten: de aanbodlijn schuift naar rechts, de prijs daalt en de hoeveelheid stijgt. Bij een productiequotum bepaalt de overheid de maximale hoeveelheid."
+       },
+       {
+        "v": "Wat gebeurt er met prijs en hoeveelheid bij een kostprijsverhogende belasting?",
+        "o": [
+         "de prijs daalt en de hoeveelheid stijgt (verkeerde bewerking)",
+         "de prijs daalt en de hoeveelheid daalt (eenheid vergeten)",
+         "prijs en hoeveelheid blijven gelijk (andere stap)",
+         "de prijs stijgt en de hoeveelheid daalt"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 3,
+        "u": "Een maximumprijs onder het evenwicht geeft een tekort, een minimumprijs boven het evenwicht een overschot. Een belasting schuift de aanbodlijn naar links (prijs omhoog, hoeveelheid omlaag), een subsidie naar rechts.",
+        "uo": [
+         "Koos je de prijs daalt en de hoeveelheid stijgt (verkeerde bewerking)? Dan gebeur je dat bij een subsidie. Een belasting verhoogt de kosten.",
+         "Koos je de prijs daalt en de hoeveelheid daalt (eenheid vergeten)? Dan is de prijs niet lager. Een belasting verhoogt de prijs. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je prijs en hoeveelheid blijven gelijk (andere stap)? Dan denk je dat een belasting niets doet. De aanbodlijn schuift. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: aanbodlijn links, dus het antwoord is de prijs stijgt en de hoeveelheid daalt."
+        ],
+        "uh": "Wat gebeurt er met prijs en hoeveelheid bij een kostprijsverhogende belasting?",
+        "ctx": "Een kostprijsverhogende belasting (zoals accijns) verhoogt de kosten van de producent: de aanbodlijn schuift naar links (omhoog). De prijs stijgt en de hoeveelheid daalt. Een kostprijsverlagende subsidie verlaagt de kosten: de aanbodlijn schuift naar rechts, de prijs daalt en de hoeveelheid stijgt. Bij een productiequotum bepaalt de overheid de maximale hoeveelheid."
+       },
+       {
+        "v": "Hoe wordt welvaart in dit model beperkt aangeduid?",
+        "o": [
+         "consumentensurplus plus producentensurplus",
+         "alleen het consumentensurplus (verkeerde bewerking)",
+         "de omzet van alle bedrijven (eenheid vergeten)",
+         "het aantal producten (andere stap)"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 4,
+        "u": "Een maximumprijs onder het evenwicht geeft een tekort, een minimumprijs boven het evenwicht een overschot. Een belasting schuift de aanbodlijn naar links (prijs omhoog, hoeveelheid omlaag), een subsidie naar rechts.",
+        "uo": [
+         "Klopt: totaal surplus, dus het antwoord is consumentensurplus plus producentensurplus.",
+         "Koos je alleen het consumentensurplus (verkeerde bewerking)? Dan vergeet je de producenten. Welvaart is de som van beide. Zo hoort het: totaal surplus.",
+         "Koos je de omzet van alle bedrijven (eenheid vergeten)? Dan is omzet geen welvaart. Het gaat om de surplussen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je het aantal producten (andere stap)? Dan is dat niet de maat. Het gaat om de surplussen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe wordt welvaart in dit model beperkt aangeduid?",
+        "ctx": "De overheid houdt toezicht op de markt. De Autoriteit Consument en Markt (ACM) verbiedt kartels en grijpt in bij misbruik van marktmacht. De Autoriteit Financiële Markten (AFM) houdt toezicht op de financiële markten. De welvaart wordt beperkt aangeduid door de som van het consumentensurplus en het producentensurplus."
+       },
+       {
+        "v": "Wie houdt toezicht op banken en beleggingen?",
+        "o": [
+         "de ACM",
+         "de gemeente",
+         "de AFM",
+         "de belastingdienst"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 4,
+        "u": "Een maximumprijs onder het evenwicht geeft een tekort, een minimumprijs boven het evenwicht een overschot. Een belasting schuift de aanbodlijn naar links (prijs omhoog, hoeveelheid omlaag), een subsidie naar rechts.",
+        "uo": [
+         "Koos je de ACM? Dan verbied je die kartels. De AFM houdt toezicht op financiële markten. Zo hoort het: financiële markten.",
+         "Koos je de gemeente? Dan is dat niet de toezichthouder. De AFM is het. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: financiële markten, dus het antwoord is de AFM.",
+         "Koos je de belastingdienst? Dan int die belasting. De AFM houdt toezicht op financiële markten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wie houdt toezicht op banken en beleggingen?",
+        "ctx": "De overheid houdt toezicht op de markt. De Autoriteit Consument en Markt (ACM) verbiedt kartels en grijpt in bij misbruik van marktmacht. De Autoriteit Financiële Markten (AFM) houdt toezicht op de financiële markten. De welvaart wordt beperkt aangeduid door de som van het consumentensurplus en het producentensurplus."
+       },
+       {
+        "v": "Winkels mogen niet meer dan 4 euro vragen. Wat zie je op de markt?",
+        "o": [
+         "er is een overschot van 60 stuks",
+         "er is een tekort van 60 stuks",
+         "er is evenwicht bij 4 euro",
+         "het aanbod stijgt tot 80"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 2,
+        "u": "Een maximumprijs onder het evenwicht geeft een tekort, een minimumprijs boven het evenwicht een overschot. Een belasting schuift de aanbodlijn naar links (prijs omhoog, hoeveelheid omlaag), een subsidie naar rechts.",
+        "uo": [
+         "Koos je er is een overschot van 60 stuks? Dan is dat bij een minimumprijs. Hier is Qv groter dan Qa. Zo hoort het: Qv = 80, Qa = 20.",
+         "Klopt: Qv = 80, Qa = 20, dus het antwoord is er is een tekort van 60 stuks.",
+         "Koos je er is evenwicht bij 4 euro? Dan is het evenwicht bij 6 euro. Bij 4 euro is Qv 80 en Qa 20. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je het aanbod stijgt tot 80? Dan stijg je het aanbod niet door het plafond. Het aanbod is 20. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Winkels mogen niet meer dan 4 euro vragen. Wat zie je op de markt?",
+        "ctx": "Op een markt geldt Qv = −10P + 120 en Qa = 20P − 60, met P in euro en Q in stuks. Het evenwicht ligt bij 6 euro en 60 stuks. De overheid overweegt een prijsmaatregel."
+       },
+       {
+        "v": "Producenten krijgen een gegarandeerde prijs van 8 euro. Wat zie je op de markt?",
+        "o": [
+         "er is een tekort van 60 stuks (verkeerde bewerking)",
+         "er is evenwicht bij 8 euro (eenheid vergeten)",
+         "de vraag stijgt tot 100 (andere stap)",
+         "er is een overschot van 60 stuks"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 2,
+        "u": "Een maximumprijs onder het evenwicht geeft een tekort, een minimumprijs boven het evenwicht een overschot. Een belasting schuift de aanbodlijn naar links (prijs omhoog, hoeveelheid omlaag), een subsidie naar rechts.",
+        "uo": [
+         "Koos je er is een tekort van 60 stuks (verkeerde bewerking)? Dan is dat bij een maximumprijs. Hier is Qa groter dan Qv. Zo hoort het: Qv = 40, Qa = 100.",
+         "Koos je er is evenwicht bij 8 euro (eenheid vergeten)? Dan is het evenwicht bij 6 euro. Bij 8 euro is Qv 40 en Qa 100. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de vraag stijgt tot 100 (andere stap)? Dan stijg je de vraag niet door de bodem. De vraag is 40. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: Qv = 40, Qa = 100, dus het antwoord is er is een overschot van 60 stuks."
+        ],
+        "uh": "Producenten krijgen een gegarandeerde prijs van 8 euro. Wat zie je op de markt?",
+        "ctx": "Op een markt geldt Qv = −10P + 120 en Qa = 20P − 60, met P in euro en Q in stuks. Het evenwicht ligt bij 6 euro en 60 stuks. De overheid overweegt een prijsmaatregel."
+       },
+       {
+        "v": "Wat is het nieuwe evenwicht na deze belasting?",
+        "o": [
+         "8 euro en 40 stuks",
+         "6 euro en 60 stuks (verkeerde bewerking)",
+         "4 euro en 80 stuks (eenheid vergeten)",
+         "9 euro en 30 stuks (andere stap)"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 3,
+        "u": "Een maximumprijs onder het evenwicht geeft een tekort, een minimumprijs boven het evenwicht een overschot. Een belasting schuift de aanbodlijn naar links (prijs omhoog, hoeveelheid omlaag), een subsidie naar rechts.",
+        "uo": [
+         "Klopt: −10P + 120 = 20P − 120, dus het antwoord is 8 euro en 40 stuks.",
+         "Koos je 6 euro en 60 stuks (verkeerde bewerking)? Dan is dat het oude evenwicht. Los −10P + 120 = 20P − 120 op. Zo hoort het: −10P + 120 = 20P − 120.",
+         "Koos je 4 euro en 80 stuks (eenheid vergeten)? Dan is dat het evenwicht bij een subsidie. Bij een belasting stijgt de prijs. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 9 euro en 30 stuks (andere stap)? Dan reken je het niet goed op. Los 240 = 30P op: P = 8. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat is het nieuwe evenwicht na deze belasting?",
+        "ctx": "Op dezelfde markt (Qv = −10P + 120) legt de overheid een belasting van 3 euro per stuk op. Het nieuwe aanbod is Qa = 20P − 120. Het oude evenwicht lag bij 6 euro en 60 stuks."
+       },
+       {
+        "v": "Welk nieuw evenwicht ontstaat door deze steun?",
+        "o": [
+         "6 euro en 60 stuks (verkeerde bewerking)",
+         "8 euro en 40 stuks (eenheid vergeten)",
+         "4 euro en 80 stuks",
+         "3 euro en 90 stuks (andere stap)"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 3,
+        "u": "Een maximumprijs onder het evenwicht geeft een tekort, een minimumprijs boven het evenwicht een overschot. Een belasting schuift de aanbodlijn naar links (prijs omhoog, hoeveelheid omlaag), een subsidie naar rechts.",
+        "uo": [
+         "Koos je 6 euro en 60 stuks (verkeerde bewerking)? Dan is dat het oude evenwicht. Los −10P + 120 = 20P op. Zo hoort het: −10P + 120 = 20P.",
+         "Koos je 8 euro en 40 stuks (eenheid vergeten)? Dan is dat het evenwicht bij een belasting. Bij een subsidie daalt de prijs. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: −10P + 120 = 20P, dus het antwoord is 4 euro en 80 stuks.",
+         "Koos je 3 euro en 90 stuks (andere stap)? Dan reken je het niet goed op. Los 120 = 30P op: P = 4. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk nieuw evenwicht ontstaat door deze steun?",
+        "ctx": "Op dezelfde markt (Qv = −10P + 120) krijgen producenten een subsidie van 3 euro per stuk. Het nieuwe aanbod is Qa = 20P. Het oude evenwicht lag bij 6 euro en 60 stuks."
+       },
+       {
+        "v": "De overheid legt een quotum van 40 stuks op. Welke prijs ontstaat (Qv = −10P + 120)?",
+        "o": [
+         "6 euro",
+         "8 euro",
+         "4 euro",
+         "10 euro"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 3,
+        "u": "Een maximumprijs onder het evenwicht geeft een tekort, een minimumprijs boven het evenwicht een overschot. Een belasting schuift de aanbodlijn naar links (prijs omhoog, hoeveelheid omlaag), een subsidie naar rechts.",
+        "uo": [
+         "Koos je 6 euro? Dan is dat de prijs bij 60 stuks. Bij 40 stuks is de prijs hoger. Zo hoort het: 40 = −10P + 120.",
+         "Klopt: 40 = −10P + 120, dus het antwoord is 8 euro. Dit is de juiste stap in de som.",
+         "Koos je 4 euro? Dan is dat de prijs bij 80 stuks. Bij 40 stuks is de prijs hoger. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 10 euro? Dan is dat de prijs bij 20 stuks. Bij 40 stuks is de prijs 8. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "De overheid legt een quotum van 40 stuks op. Welke prijs ontstaat (Qv = −10P + 120)?",
+        "ctx": "Op een markt geldt Qv = −10P + 120 en Qa = 20P − 60, met P in euro en Q in stuks. Het evenwicht ligt bij 6 euro en 60 stuks. De overheid overweegt een prijsmaatregel."
+       },
+       {
+        "v": "Een gemeente subsidieert vaccinaties, omdat ze ook derden beschermen. Welke reden past hierbij?",
+        "o": [
+         "een negatief extern effect (verkeerde bewerking)",
+         "misbruik van marktmacht (eenheid vergeten)",
+         "een collectief goed (andere stap)",
+         "een positief extern effect"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 0,
+        "u": "Een maximumprijs onder het evenwicht geeft een tekort, een minimumprijs boven het evenwicht een overschot. Een belasting schuift de aanbodlijn naar links (prijs omhoog, hoeveelheid omlaag), een subsidie naar rechts.",
+        "uo": [
+         "Koos je een negatief extern effect (verkeerde bewerking)? Dan zou het een nadeel voor derden zijn. Hier beschermt het derden. Zo hoort het: te weinig vaccinaties zonder subsidie.",
+         "Koos je misbruik van marktmacht (eenheid vergeten)? Dan gaa je het om invloed op de prijs. Hier gaat het om derden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je een collectief goed (andere stap)? Dan is een vaccinatie wel uitsluitbaar. Hier gaat het om een extern effect. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: te weinig vaccinaties zonder subsidie, dus het antwoord is een positief extern effect."
+        ],
+        "uh": "Een gemeente subsidieert vaccinaties, omdat ze ook derden beschermen. Welke reden past hierbij?",
+        "ctx": "Marktfalen is een situatie waarin de markt zelf niet tot een maatschappelijk gewenste uitkomst leidt. Een negatief extern effect (zoals vervuiling) treft derden zonder dat dit in de prijs zit, waardoor er te veel wordt geproduceerd. Een positief extern effect (zoals onderwijs) geeft derden voordeel, waardoor er te weinig wordt geproduceerd."
+       },
+       {
+        "v": "Een monopolist verhoogt zijn prijs sterk. Waarom grijpt de ACM in?",
+        "o": [
+         "misbruik van marktmacht",
+         "een extern effect (verkeerde bewerking)",
+         "een collectief goed (eenheid vergeten)",
+         "een tekort aan vraag (andere stap)"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 1,
+        "u": "Een maximumprijs onder het evenwicht geeft een tekort, een minimumprijs boven het evenwicht een overschot. Een belasting schuift de aanbodlijn naar links (prijs omhoog, hoeveelheid omlaag), een subsidie naar rechts.",
+        "uo": [
+         "Klopt: te hoge prijs, te lage hoeveelheid, dus het antwoord is misbruik van marktmacht.",
+         "Koos je een extern effect (verkeerde bewerking)? Dan gaa je het om derden. Hier gaat het om marktmacht. Zo hoort het: te hoge prijs, te lage hoeveelheid.",
+         "Koos je een collectief goed (eenheid vergeten)? Dan gaa je het om free-riders. Hier gaat het om marktmacht. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je een tekort aan vraag (andere stap)? Dan is dat geen reden. De ACM let op marktmacht. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een monopolist verhoogt zijn prijs sterk. Waarom grijpt de ACM in?",
+        "ctx": "Bij collectieve goederen (dijken, openbare verlichting) levert de markt niets door het free-riderprobleem, dus organiseert de overheid ze. Bij quasi-collectieve goederen (onderwijs) zou de markt het kunnen leveren, maar de overheid doet het ook. Marktmacht kan leiden tot een te hoge prijs en te lage hoeveelheid; de overheid grijpt in bij misbruik."
+       },
+       {
+        "v": "Waarom daalt de welvaart bij een maximumprijs onder het evenwicht (Harberger-driehoek)?",
+        "o": [
+         "omdat de prijs stijgt (verkeerde bewerking)",
+         "omdat de producenten meer verdienen (eenheid vergeten)",
+         "het totale surplus wordt kleiner doordat er minder wordt verhandeld",
+         "omdat de vraag daalt (andere stap)"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 4,
+        "u": "Een maximumprijs onder het evenwicht geeft een tekort, een minimumprijs boven het evenwicht een overschot. Een belasting schuift de aanbodlijn naar links (prijs omhoog, hoeveelheid omlaag), een subsidie naar rechts.",
+        "uo": [
+         "Koos je omdat de prijs stijgt (verkeerde bewerking)? Dan is de prijs juist lager. Het totaal surplus daalt door minder handel. Zo hoort het: welvaartsverlies.",
+         "Koos je omdat de producenten meer verdienen (eenheid vergeten)? Dan is dat niet zo. Er wordt minder verhandeld. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: welvaartsverlies, dus het antwoord is het totale surplus wordt kleiner doordat er minder wordt verhandeld.",
+         "Koos je omdat de vraag daalt (andere stap)? Dan is dat niet de oorzaak. Er wordt minder verhandeld. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom daalt de welvaart bij een maximumprijs onder het evenwicht (Harberger-driehoek)?",
+        "ctx": "De overheid houdt toezicht op de markt. De Autoriteit Consument en Markt (ACM) verbiedt kartels en grijpt in bij misbruik van marktmacht. De Autoriteit Financiële Markten (AFM) houdt toezicht op de financiële markten. De welvaart wordt beperkt aangeduid door de som van het consumentensurplus en het producentensurplus."
+       },
+       {
+        "v": "Wie draagt bij een belasting van 3 euro het grootste deel als de consumentenprijs met 2 euro stijgt?",
+        "o": [
+         "de producent draagt alles",
+         "de consument draagt 2 euro, de producent 1 euro",
+         "de consument draagt alles",
+         "de overheid draagt alles"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 3,
+        "u": "Een maximumprijs onder het evenwicht geeft een tekort, een minimumprijs boven het evenwicht een overschot. Een belasting schuift de aanbodlijn naar links (prijs omhoog, hoeveelheid omlaag), een subsidie naar rechts.",
+        "uo": [
+         "Koos je de producent draagt alles? Dan is de prijs gestegen. De consument draagt 2 euro. Zo hoort het: prijsstijging 2 van de 3.",
+         "Klopt: prijsstijging 2 van de 3, dus het antwoord is de consument draagt 2 euro, de producent 1 euro.",
+         "Koos je de consument draagt alles? Dan is de prijs maar 2 gestegen. De producent draagt 1 euro. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de overheid draagt alles? Dan ontvang je de overheid de belasting. Consument en producent dragen haar. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wie draagt bij een belasting van 3 euro het grootste deel als de consumentenprijs met 2 euro stijgt?",
+        "ctx": "Een kostprijsverhogende belasting (zoals accijns) verhoogt de kosten van de producent: de aanbodlijn schuift naar links (omhoog). De prijs stijgt en de hoeveelheid daalt. Een kostprijsverlagende subsidie verlaagt de kosten: de aanbodlijn schuift naar rechts, de prijs daalt en de hoeveelheid stijgt. Bij een productiequotum bepaalt de overheid de maximale hoeveelheid."
+       }
+      ],
+      "oe": [
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een fabriek vervuilt de rivier en de omwonenden hebben last van de stank en de hoge kosten voor zuiver water. De kosten zitten niet in de prijs van het product. De gemeente overweegt in te grijpen.",
+        "v": "Leg uit welk effect dit is en waarom de markt dan te veel produceert.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Negatief extern effect (1p). De kosten voor derden zitten niet in de prijs (1p). De producent houdt er geen rekening mee, dus er wordt te veel geproduceerd (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Op een markt geldt Qv = −10P + 120 en Qa = 20P − 60. De overheid wil de prijs laag houden en stelt een maximumprijs van 4 euro in. Een medewerker vraagt wat dit voor de markt betekent.",
+        "v": "Bereken wat er op de markt gebeurt bij deze maximumprijs.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Qv = 80 en Qa = 20 (1p). Er is een tekort van 60 stuks (1p). De maximumprijs ligt onder de evenwichtsprijs (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "De overheid legt een belasting van 3 euro per stuk op een product. Het aanbod verandert van Qa = 20P − 60 in Qa = 20P − 120 terwijl Qv = −10P + 120. Een leerling vraagt wat er met prijs en hoeveelheid gebeurt.",
+        "v": "Bereken het nieuwe evenwicht en leg uit hoe de aanbodlijn verandert.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "De aanbodlijn schuift naar links (1p). −10P + 120 = 20P − 120 geeft P = 8 (1p). Q = 40: prijs stijgt, hoeveelheid daalt (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Twee grote bedrijven op een markt maken afspraken over hun prijzen, zodat de consument meer betaalt. Een journalist vraagt hoe de overheid dit aanpakt en waarom.",
+        "v": "Leg uit hoe de overheid ingrijpt en waarom.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Het is een kartel (1p). De ACM verbiedt kartels (1p). Het beperkt de concurrentie en schaadt de consument (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een gemeente organiseert zelf de dijken, terwijl niemand vrijwillig mee wil betalen. Een bewoner vraagt waarom de markt dat niet doet.",
+        "v": "Leg uit waarom de overheid collectieve goederen organiseert.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Collectieve goederen zijn niet-uitsluitbaar (1p). Er is een free-riderprobleem (1p). De markt levert ze niet, dus de overheid organiseert ze uit belasting (1p)."
+       }
+      ]
      }
     ]
    },

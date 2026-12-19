@@ -6202,6 +6202,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "C8",
+      "lo": "ec.C.8",
+      "gs": 2,
+      "naam": "Marktfalen en overheidsingrijpen: externe effecten, prijsmaatregelen, belasting en subsidie",
+      "beschrijving": "Je herkent situaties van marktfalen, legt uit waarom de overheid ingrijpt en bepaalt het effect van een maximumprijs, minimumprijs, belasting, subsidie en quotum op prijs, hoeveelheid en welvaart.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Marktfalen en externe effecten",
+       "Collectieve goederen en marktmacht",
+       "Maximumprijs en minimumprijs",
+       "Belasting, subsidie en quotum",
+       "Toezicht en welvaart"
+      ],
+      "nSv": 25,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },
