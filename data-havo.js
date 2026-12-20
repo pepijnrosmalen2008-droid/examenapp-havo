@@ -252155,6 +252155,646 @@ var VAKKEN = [
         "u": "Je consumeert nu minder (1p). Je kunt later meer consumeren (1p). Sparen voor pensioen verschuift consumptie naar later (1p)."
        }
       ]
+     },
+     {
+      "id": "D4",
+      "lo": "ec.D.4",
+      "gs": 2,
+      "naam": "Speltheorie: opbrengstenmatrix, dominante strategie, gevangenendilemma en ultimatumspel",
+      "beschrijving": "Je leest een opbrengstenmatrix van een spel met twee spelers, vindt dominante strategieën en evenwichten, herkent een gevangenendilemma, beoordeelt het effect van herhalen en voorspelt de uitkomst van een ultimatumspel.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Spelers, acties en opbrengsten",
+       "Dominante strategie en evenwicht",
+       "Het gevangenendilemma",
+       "Meerdere evenwichten en herhalen",
+       "Het ultimatumspel"
+      ],
+      "sam": "In een simultaan spel kiezen twee spelers tegelijk uit acties met opbrengsten in een opbrengstenmatrix. Een dominante strategie is altijd de beste keuze; een evenwicht is een combinatie waarbij niemand wil veranderen. In een gevangenendilemma kiezen beiden hun dominante strategie en komen ze slechter uit dan bij samenwerken. Een spel kan meerdere evenwichten hebben. Eén keer herhalen verandert het dilemma niet. In het ultimatumspel doet A een bod en accepteert of weigert B.",
+      "begrippen": [
+       {
+        "t": "Simultaan spel",
+        "d": "Spelers kiezen tegelijk."
+       },
+       {
+        "t": "Sequentieel spel",
+        "d": "Spelers kiezen na elkaar."
+       },
+       {
+        "t": "Opbrengstenmatrix",
+        "d": "Tabel met de opbrengsten van elke combinatie van acties."
+       },
+       {
+        "t": "Dominante strategie",
+        "d": "Een actie die altijd het beste is, wat de ander ook kiest."
+       },
+       {
+        "t": "Evenwicht",
+        "d": "Combinatie van keuzes waarbij niemand wil veranderen."
+       },
+       {
+        "t": "Gevangenendilemma",
+        "d": "Beide spelers kiezen dominant en komen slechter uit dan bij samenwerken."
+       },
+       {
+        "t": "Complete informatie",
+        "d": "Spelers kennen alle acties en opbrengsten."
+       },
+       {
+        "t": "Herhaald spel",
+        "d": "Een spel dat meerdere keren wordt gespeeld."
+       },
+       {
+        "t": "Ultimatumspel",
+        "d": "A doet een bod, B accepteert of weigert."
+       },
+       {
+        "t": "Spelboom",
+        "d": "Schema van een sequentieel spel."
+       },
+       {
+        "t": "Coördinatiespel",
+        "d": "Spel met meerdere evenwichten."
+       },
+       {
+        "t": "Sociale norm",
+        "d": "Gedragsregel die opbrengsten beïnvloedt, zoals eerlijkheid."
+       }
+      ],
+      "sv": [
+       {
+        "v": "In een simultaan spel kiezen beide spelers tegelijk. Wat betekent dat?",
+        "o": [
+         "ze kiezen na elkaar (verkeerde bewerking)",
+         "ze kennen de keuze van de ander niet",
+         "ze kennen de keuze van de ander (eenheid vergeten)",
+         "ze werken samen (andere stap)"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 0,
+        "u": "Zoek per speler eerst de beste keuze bij elke keuze van de ander. Is dezelfde actie altijd het beste, dan is dat een dominante strategie. In een gevangenendilemma kiezen beide spelers dominant en is de uitkomst slechter dan samenwerken.",
+        "uo": [
+         "Koos je ze kiezen na elkaar (verkeerde bewerking)? Dan is dat een sequentieel spel. Simultaan betekent tegelijk. Zo hoort het: tegelijk, zonder voorkennis.",
+         "Klopt: tegelijk, zonder voorkennis, dus het antwoord is ze kennen de keuze van de ander niet.",
+         "Koos je ze kennen de keuze van de ander (eenheid vergeten)? Dan zou dat een sequentieel spel zijn. Bij simultaan weet je dat niet. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je ze werken samen (andere stap)? Dan is dat geen kenmerk van simultaan. Simultaan betekent tegelijk kiezen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "In een simultaan spel kiezen beide spelers tegelijk. Wat betekent dat?"
+       },
+       {
+        "v": "Waarin staan de opbrengsten van een spel met twee spelers samengevat?",
+        "o": [
+         "in een prijslijst (verkeerde bewerking)",
+         "in een belastingtabel (eenheid vergeten)",
+         "in een balans (andere stap)",
+         "in een opbrengstenmatrix"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 0,
+        "u": "Zoek per speler eerst de beste keuze bij elke keuze van de ander. Is dezelfde actie altijd het beste, dan is dat een dominante strategie. In een gevangenendilemma kiezen beide spelers dominant en is de uitkomst slechter dan samenwerken.",
+        "uo": [
+         "Koos je in een prijslijst (verkeerde bewerking)? Dan is dat geen spelbegrip. De opbrengsten staan in een matrix. Zo hoort het: tabel met acties.",
+         "Koos je in een belastingtabel (eenheid vergeten)? Dan is dat geen spelbegrip. De opbrengsten staan in een matrix. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je in een balans (andere stap)? Dan is dat een overzicht van een bedrijf. De opbrengsten staan in een matrix. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: tabel met acties, dus het antwoord is in een opbrengstenmatrix."
+        ],
+        "uh": "Waarin staan de opbrengsten van een spel met twee spelers samengevat?"
+       },
+       {
+        "v": "Een actie is voor een speler altijd het beste, wat de ander ook doet. Hoe heet dit?",
+        "o": [
+         "een dominante strategie",
+         "een evenwicht (verkeerde bewerking)",
+         "een gevangenendilemma (eenheid vergeten)",
+         "een sequentieel spel (andere stap)"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 1,
+        "u": "Zoek per speler eerst de beste keuze bij elke keuze van de ander. Is dezelfde actie altijd het beste, dan is dat een dominante strategie. In een gevangenendilemma kiezen beide spelers dominant en is de uitkomst slechter dan samenwerken.",
+        "uo": [
+         "Klopt: altijd beste keuze, dus het antwoord is een dominante strategie.",
+         "Koos je een evenwicht (verkeerde bewerking)? Dan is dat een combinatie waarbij niemand wil veranderen. Altijd het beste is dominant. Zo hoort het: altijd beste keuze.",
+         "Koos je een gevangenendilemma (eenheid vergeten)? Dan is dat een situatie met twee dominante strategieën. Altijd het beste is dominant. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je een sequentieel spel (andere stap)? Dan is dat een spel na elkaar. Altijd het beste is dominant. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een actie is voor een speler altijd het beste, wat de ander ook doet. Hoe heet dit?"
+       },
+       {
+        "v": "Wanneer is er sprake van een gevangenendilemma?",
+        "o": [
+         "beide spelers werken samen en komen beter uit (verkeerde bewerking)",
+         "er is maar één speler (eenheid vergeten)",
+         "beide spelers kiezen hun dominante strategie en komen slechter uit dan bij samenwerken",
+         "de spelers kiezen na elkaar (andere stap)"
+        ],
+        "c": 2,
+        "d": 1,
+        "s": 2,
+        "u": "Zoek per speler eerst de beste keuze bij elke keuze van de ander. Is dezelfde actie altijd het beste, dan is dat een dominante strategie. In een gevangenendilemma kiezen beide spelers dominant en is de uitkomst slechter dan samenwerken.",
+        "uo": [
+         "Koos je beide spelers werken samen en komen beter uit (verkeerde bewerking)? Dan is dat geen dilemma. Bij een dilemma verslechtert het individuele gedrag de uitkomst.",
+         "Koos je er is maar één speler (eenheid vergeten)? Dan is dat geen spel. Een dilemma vraagt twee spelers. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: individueel slecht, samen slecht, dus het antwoord is beide spelers kiezen hun dominante strategie en komen slechter uit dan bij samenwerken.",
+         "Koos je de spelers kiezen na elkaar (andere stap)? Dan is dat een sequentieel spel. Hier gaat het om dominante keuzes. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wanneer is er sprake van een gevangenendilemma?"
+       },
+       {
+        "v": "Heeft elk spel precies één evenwicht?",
+        "o": [
+         "ja, altijd precies één (verkeerde bewerking)",
+         "nee, sommige spelen hebben meerdere evenwichten",
+         "ja, maar het kan nul zijn (eenheid vergeten)",
+         "nee, nooit een evenwicht (andere stap)"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 3,
+        "u": "Zoek per speler eerst de beste keuze bij elke keuze van de ander. Is dezelfde actie altijd het beste, dan is dat een dominante strategie. In een gevangenendilemma kiezen beide spelers dominant en is de uitkomst slechter dan samenwerken.",
+        "uo": [
+         "Koos je ja, altijd precies één (verkeerde bewerking)? Dan is dat niet zo. Sommige spelen hebben er meer. Zo hoort het: coördinatiespel.",
+         "Klopt: coördinatiespel, dus het antwoord is nee, sommige spelen hebben meerdere evenwichten.",
+         "Koos je ja, maar het kan nul zijn (eenheid vergeten)? Dan is het niet altijd nul. Sommige spelen hebben meer dan één. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je nee, nooit een evenwicht (andere stap)? Dan is dat niet zo. Er is minstens één evenwicht. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Heeft elk spel precies één evenwicht?"
+       },
+       {
+        "v": "In een ultimatumspel kiest speler A eerst. Hoe noem je dit soort spel?",
+        "o": [
+         "een simultaan spel (verkeerde bewerking)",
+         "een herhaald spel (eenheid vergeten)",
+         "een coördinatiespel (andere stap)",
+         "een sequentieel spel"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 4,
+        "u": "Zoek per speler eerst de beste keuze bij elke keuze van de ander. Is dezelfde actie altijd het beste, dan is dat een dominante strategie. In een gevangenendilemma kiezen beide spelers dominant en is de uitkomst slechter dan samenwerken.",
+        "uo": [
+         "Koos je een simultaan spel (verkeerde bewerking)? Dan kiezen beide spelers tegelijk. Hier kiezen ze na elkaar. Zo hoort het: na elkaar.",
+         "Koos je een herhaald spel (eenheid vergeten)? Dan word je het meerdere keren gespeeld. Hier gaat het om de volgorde. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je een coördinatiespel (andere stap)? Dan is dat een spel met evenwichten. Hier gaat het om de volgorde. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: na elkaar, dus het antwoord is een sequentieel spel."
+        ],
+        "uh": "In een ultimatumspel kiest speler A eerst. Hoe noem je dit soort spel?"
+       },
+       {
+        "v": "Wat krijgen beide spelers als B een bod in het ultimatumspel weigert?",
+        "o": [
+         "niets",
+         "het bod",
+         "de helft",
+         "A krijgt alles"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 4,
+        "u": "Zoek per speler eerst de beste keuze bij elke keuze van de ander. Is dezelfde actie altijd het beste, dan is dat een dominante strategie. In een gevangenendilemma kiezen beide spelers dominant en is de uitkomst slechter dan samenwerken.",
+        "uo": [
+         "Klopt: weigeren = 0 voor beiden, dus het antwoord is niets.",
+         "Koos je het bod? Dan krijg je B dat bij accepteren. Bij weigeren is het niets. Zo hoort het: weigeren = 0 voor beiden.",
+         "Koos je de helft? Dan is dat een eerlijke verdeling. Bij weigeren is het niets. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je A krijgt alles? Dan is dat niet zo. Beiden krijgen niets. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat krijgen beide spelers als B een bod in het ultimatumspel weigert?"
+       },
+       {
+        "v": "Wat is complete informatie in een spel?",
+        "o": [
+         "de spelers kennen de keuze van de ander (verkeerde bewerking)",
+         "de spelers werken samen (eenheid vergeten)",
+         "de spelers kennen alle acties en opbrengsten",
+         "de spelers weten wie wint (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 0,
+        "u": "Zoek per speler eerst de beste keuze bij elke keuze van de ander. Is dezelfde actie altijd het beste, dan is dat een dominante strategie. In een gevangenendilemma kiezen beide spelers dominant en is de uitkomst slechter dan samenwerken.",
+        "uo": [
+         "Koos je de spelers kennen de keuze van de ander (verkeerde bewerking)? Dan kennen ze die niet bij simultaan. Complete informatie gaat over acties en opbrengsten.",
+         "Koos je de spelers werken samen (eenheid vergeten)? Dan is dat geen informatie. Het gaat om kennis van de regels. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: niets verborgen, dus het antwoord is de spelers kennen alle acties en opbrengsten.",
+         "Koos je de spelers weten wie wint (andere stap)? Dan weten ze dat niet vooraf. Ze kennen acties en opbrengsten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat is complete informatie in een spel?",
+        "ctx": "In een simultaan spel kiezen twee spelers tegelijk een actie, zonder de keuze van de ander te kennen. De opbrengsten staan in een opbrengstenmatrix als (opbrengst speler A, opbrengst speler B). Beide spelers kennen alle acties en opbrengsten (complete informatie) en willen hun eigen opbrengst maximaliseren."
+       },
+       {
+        "v": "Als B zwijgt, welke keuze is voor A het beste (opbrengst bekennen 0, zwijgen −1)?",
+        "o": [
+         "zwijgen",
+         "bekennen",
+         "het maakt niet uit",
+         "geen van beide"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 1,
+        "u": "Zoek per speler eerst de beste keuze bij elke keuze van de ander. Is dezelfde actie altijd het beste, dan is dat een dominante strategie. In een gevangenendilemma kiezen beide spelers dominant en is de uitkomst slechter dan samenwerken.",
+        "uo": [
+         "Koos je zwijgen? Dan lever je −1 op. Bekennen levert 0 op. Zo hoort het: 0 is hoger dan −1.",
+         "Klopt: 0 is hoger dan −1, dus het antwoord is bekennen.",
+         "Koos je het maakt niet uit? Dan is er wel verschil. 0 is hoger dan −1. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je geen van beide? Dan is er een beste keuze. Bekennen levert 0 op. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Als B zwijgt, welke keuze is voor A het beste (opbrengst bekennen 0, zwijgen −1)?",
+        "ctx": "Twee verdachten kiezen zwijgen of bekennen. Opbrengsten (A, B): zwijgen/zwijgen (−1, −1); A zwijgt en B bekent (−5, 0); A bekent en B zwijgt (0, −5); beiden bekennen (−3, −3). Een hoger getal is beter."
+       },
+       {
+        "v": "Waarom bekent A ook als B bekent (bekennen −3, zwijgen −5)?",
+        "o": [
+         "zwijgen levert hem dan meer op (verkeerde bewerking)",
+         "hij wil dat B bekent (eenheid vergeten)",
+         "hij weet dat B zwijgt (andere stap)",
+         "zwijgen levert hem dan slechts −5 op, bekennen −3"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 1,
+        "u": "Zoek per speler eerst de beste keuze bij elke keuze van de ander. Is dezelfde actie altijd het beste, dan is dat een dominante strategie. In een gevangenendilemma kiezen beide spelers dominant en is de uitkomst slechter dan samenwerken.",
+        "uo": [
+         "Koos je zwijgen levert hem dan meer op (verkeerde bewerking)? Dan lever je zwijgen juist minder op. Het geeft −5 tegenover −3. Zo hoort het: −3 > −5.",
+         "Koos je hij wil dat B bekent (eenheid vergeten)? Dan speel je dat geen rol bij zijn eigen opbrengst. −3 is hoger dan −5. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je hij weet dat B zwijgt (andere stap)? Dan beken je B in dit geval. Voor A is −3 beter dan −5. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: −3 > −5, dus het antwoord is zwijgen levert hem dan slechts −5 op, bekennen −3."
+        ],
+        "uh": "Waarom bekent A ook als B bekent (bekennen −3, zwijgen −5)?",
+        "ctx": "Twee verdachten kiezen zwijgen of bekennen. Opbrengsten (A, B): zwijgen/zwijgen (−1, −1); A zwijgt en B bekent (−5, 0); A bekent en B zwijgt (0, −5); beiden bekennen (−3, −3). Een hoger getal is beter."
+       },
+       {
+        "v": "Wat is de uitkomst als beide spelers hun dominante strategie kiezen?",
+        "o": [
+         "(−3, −3)",
+         "(−1, −1) (verkeerde bewerking)",
+         "(0, −5) (eenheid vergeten)",
+         "(−5, 0) (andere stap)"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 2,
+        "u": "Zoek per speler eerst de beste keuze bij elke keuze van de ander. Is dezelfde actie altijd het beste, dan is dat een dominante strategie. In een gevangenendilemma kiezen beide spelers dominant en is de uitkomst slechter dan samenwerken.",
+        "uo": [
+         "Klopt: beiden bekennen, dus het antwoord is (−3, −3).",
+         "Koos je (−1, −1) (verkeerde bewerking)? Dan is dat beiden zwijgen. De dominante strategie is bekennen. Zo hoort het: beiden bekennen.",
+         "Koos je (0, −5) (eenheid vergeten)? Dan is dat een uitkomst waar maar één bekent. Beiden kiezen bekennen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je (−5, 0) (andere stap)? Dan is dat een uitkomst waar maar één bekent. Beiden kiezen bekennen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat is de uitkomst als beide spelers hun dominante strategie kiezen?",
+        "ctx": "Twee verdachten kiezen zwijgen of bekennen. Opbrengsten (A, B): zwijgen/zwijgen (−1, −1); A zwijgt en B bekent (−5, 0); A bekent en B zwijgt (0, −5); beiden bekennen (−3, −3). Een hoger getal is beter."
+       },
+       {
+        "v": "Waarom is het evenwicht in het gevangenendilemma niet optimaal?",
+        "o": [
+         "omdat er geen dominante strategie is (verkeerde bewerking)",
+         "omdat de spelers niet rationeel zijn (eenheid vergeten)",
+         "beiden zouden beter af zijn als ze samenwerkten",
+         "omdat één speler wint (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 2,
+        "u": "Zoek per speler eerst de beste keuze bij elke keuze van de ander. Is dezelfde actie altijd het beste, dan is dat een dominante strategie. In een gevangenendilemma kiezen beide spelers dominant en is de uitkomst slechter dan samenwerken.",
+        "uo": [
+         "Koos je omdat er geen dominante strategie is (verkeerde bewerking)? Dan is die er wel. Het evenwicht is toch slechter dan samenwerken. Zo hoort het: (−1, −1) is beter.",
+         "Koos je omdat de spelers niet rationeel zijn (eenheid vergeten)? Dan zijn ze juist rationeel. Dat veroorzaakt het dilemma. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: (−1, −1) is beter, dus het antwoord is beiden zouden beter af zijn als ze samenwerkten.",
+         "Koos je omdat één speler wint (andere stap)? Dan verliezen beide spelers. Samenwerken is beter voor beiden. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom is het evenwicht in het gevangenendilemma niet optimaal?",
+        "ctx": "In een gevangenendilemma hebben beide spelers een dominante strategie (bekennen), maar de uitkomst waarbij beide die kiezen (−3, −3) is slechter voor beiden dan wanneer ze beide zwijgen (−1, −1). Individueel rationeel gedrag leidt dus tot een collectief slechter resultaat."
+       },
+       {
+        "v": "Hoeveel evenwichten heeft dit spel?",
+        "o": [
+         "één (verkeerde bewerking)",
+         "twee",
+         "nul (eenheid vergeten)",
+         "vier (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 3,
+        "u": "Zoek per speler eerst de beste keuze bij elke keuze van de ander. Is dezelfde actie altijd het beste, dan is dat een dominante strategie. In een gevangenendilemma kiezen beide spelers dominant en is de uitkomst slechter dan samenwerken.",
+        "uo": [
+         "Koos je één (verkeerde bewerking)? Dan denk je dat er maar één is. Beide standaard 1 en beide standaard 2 zijn evenwichten. Zo hoort het: beide 1 of beide 2.",
+         "Klopt: beide 1 of beide 2, dus het antwoord is twee.",
+         "Koos je nul (eenheid vergeten)? Dan is er altijd minstens één. Hier zijn het er twee. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je vier (andere stap)? Dan zijn niet alle combinaties evenwichten. Alleen gelijke keuzes. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel evenwichten heeft dit spel?",
+        "ctx": "Twee bedrijven kiezen standaard 1 of 2. Opbrengsten (A, B): beide standaard 1: (3, 2); beide standaard 2: (2, 3); verschillende standaarden: (0, 0). Er is geen dominante strategie."
+       },
+       {
+        "v": "Waarom heeft het spel met twee evenwichten geen vaste voorspelling?",
+        "o": [
+         "omdat er een dominante strategie is (verkeerde bewerking)",
+         "omdat er geen opbrengsten zijn (eenheid vergeten)",
+         "omdat het spel sequentieel is (andere stap)",
+         "A en B hebben een verschillende voorkeur voor een evenwicht"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 3,
+        "u": "Zoek per speler eerst de beste keuze bij elke keuze van de ander. Is dezelfde actie altijd het beste, dan is dat een dominante strategie. In een gevangenendilemma kiezen beide spelers dominant en is de uitkomst slechter dan samenwerken.",
+        "uo": [
+         "Koos je omdat er een dominante strategie is (verkeerde bewerking)? Dan is die er niet. Er zijn twee evenwichten. Zo hoort het: wie wint?.",
+         "Koos je omdat er geen opbrengsten zijn (eenheid vergeten)? Dan zijn er wel opbrengsten. De voorkeuren verschillen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat het spel sequentieel is (andere stap)? Dan is het simultaan. De voorkeuren verschillen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: wie wint?, dus het antwoord is A en B hebben een verschillende voorkeur voor een evenwicht."
+        ],
+        "uh": "Waarom heeft het spel met twee evenwichten geen vaste voorspelling?",
+        "ctx": "Een spel met meer dan één evenwicht heeft geen vaste voorspelling: beide kiezen standaard 1 of beide standaard 2 zijn evenwichten, maar A heeft een voorkeur voor het eerste en B voor het tweede. Wordt een gevangenendilemma twee keer gespeeld, dan weet iedereen dat er in de laatste ronde geen reden is om samen te werken; dan geldt dat ook voor de eerste ronde."
+       },
+       {
+        "v": "Welke spelers en volgorde heeft het ultimatumspel?",
+        "o": [
+         "A doet een bod, daarna accepteert of weigert B",
+         "beiden kiezen tegelijk (verkeerde bewerking)",
+         "B doet een bod en A accepteert (eenheid vergeten)",
+         "er is maar één speler (andere stap)"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 4,
+        "u": "Zoek per speler eerst de beste keuze bij elke keuze van de ander. Is dezelfde actie altijd het beste, dan is dat een dominante strategie. In een gevangenendilemma kiezen beide spelers dominant en is de uitkomst slechter dan samenwerken.",
+        "uo": [
+         "Klopt: sequentieel, dus het antwoord is A doet een bod, daarna accepteert of weigert B.",
+         "Koos je beiden kiezen tegelijk (verkeerde bewerking)? Dan is dat simultaan. Hier kiest A eerst. Zo hoort het: sequentieel.",
+         "Koos je B doet een bod en A accepteert (eenheid vergeten)? Dan is dat omgekeerd. A doet het bod. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je er is maar één speler (andere stap)? Dan is dat geen spel. Er zijn twee spelers. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke spelers en volgorde heeft het ultimatumspel?",
+        "ctx": "In een ultimatumspel doet speler A een bod om 10 euro te verdelen. Speler B accepteert (dan krijgen ze het bod) of weigert (dan krijgen beiden niets). De spelers kiezen na elkaar (sequentieel) en het spel wordt één keer gespeeld."
+       },
+       {
+        "v": "A biedt B 1 euro van de 10. Wat is voor B rationeel?",
+        "o": [
+         "weigeren, want het is oneerlijk (verkeerde bewerking)",
+         "onderhandelen over meer (eenheid vergeten)",
+         "accepteren, want 1 euro is meer dan niets",
+         "het maakt niet uit (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 4,
+        "u": "Zoek per speler eerst de beste keuze bij elke keuze van de ander. Is dezelfde actie altijd het beste, dan is dat een dominante strategie. In een gevangenendilemma kiezen beide spelers dominant en is de uitkomst slechter dan samenwerken.",
+        "uo": [
+         "Koos je weigeren, want het is oneerlijk (verkeerde bewerking)? Dan is dat niet rationeel in dit model. Bij weigeren krijgt B niets. Zo hoort het: 1 > 0.",
+         "Koos je onderhandelen over meer (eenheid vergeten)? Dan kan dat niet in een eenmalig ultimatumspel. B accepteert of weigert. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 1 > 0, dus het antwoord is accepteren, want 1 euro is meer dan niets.",
+         "Koos je het maakt niet uit (andere stap)? Dan is er verschil. 1 is meer dan 0. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "A biedt B 1 euro van de 10. Wat is voor B rationeel?",
+        "ctx": "In een ultimatumspel doet speler A een bod om 10 euro te verdelen. Speler B accepteert (dan krijgen ze het bod) of weigert (dan krijgen beiden niets). De spelers kiezen na elkaar (sequentieel) en het spel wordt één keer gespeeld."
+       },
+       {
+        "v": "Waarom is het in een gevangenendilemma belangrijk dat de spelers tegelijk kiezen?",
+        "o": [
+         "omdat ze elkaar kunnen overleggen",
+         "ze kunnen niet op elkaar reageren",
+         "omdat de uitkomst vooraf vaststaat",
+         "omdat er maar één speler is"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 0,
+        "u": "Zoek per speler eerst de beste keuze bij elke keuze van de ander. Is dezelfde actie altijd het beste, dan is dat een dominante strategie. In een gevangenendilemma kiezen beide spelers dominant en is de uitkomst slechter dan samenwerken.",
+        "uo": [
+         "Koos je omdat ze elkaar kunnen overleggen? Dan kunnen ze dat niet. Ze kiezen tegelijk. Zo hoort het: simultaan.",
+         "Klopt: simultaan, dus het antwoord is ze kunnen niet op elkaar reageren.",
+         "Koos je omdat de uitkomst vooraf vaststaat? Dan staa je die niet vast. Ze kiezen tegelijk. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat er maar één speler is? Dan zijn er twee spelers. Ze kiezen tegelijk. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom is het in een gevangenendilemma belangrijk dat de spelers tegelijk kiezen?",
+        "ctx": "In een simultaan spel kiezen twee spelers tegelijk een actie, zonder de keuze van de ander te kennen. De opbrengsten staan in een opbrengstenmatrix als (opbrengst speler A, opbrengst speler B). Beide spelers kennen alle acties en opbrengsten (complete informatie) en willen hun eigen opbrengst maximaliseren."
+       },
+       {
+        "v": "Heeft speler B een dominante strategie in dit spel?",
+        "o": [
+         "ja, zwijgen",
+         "nee",
+         "alleen als A zwijgt",
+         "ja, bekennen"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 1,
+        "u": "Zoek per speler eerst de beste keuze bij elke keuze van de ander. Is dezelfde actie altijd het beste, dan is dat een dominante strategie. In een gevangenendilemma kiezen beide spelers dominant en is de uitkomst slechter dan samenwerken.",
+        "uo": [
+         "Koos je ja, zwijgen? Dan lever je zwijgen soms minder op. Bekennen is altijd beter. Zo hoort het: altijd beste.",
+         "Koos je nee? Dan heef je B er een. Bekennen is altijd beter. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je alleen als A zwijgt? Dan is bekennen ook goed als A bekent. Het is altijd beter. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: altijd beste, dus het antwoord is ja, bekennen."
+        ],
+        "uh": "Heeft speler B een dominante strategie in dit spel?",
+        "ctx": "Twee verdachten kiezen zwijgen of bekennen. Opbrengsten (A, B): zwijgen/zwijgen (−1, −1); A zwijgt en B bekent (−5, 0); A bekent en B zwijgt (0, −5); beiden bekennen (−3, −3). Een hoger getal is beter."
+       },
+       {
+        "v": "Hoeveel verliezen de spelers samen, vergeleken met samen zwijgen, door beiden te bekennen?",
+        "o": [
+         "4 punten",
+         "2 punten (verkeerde bewerking)",
+         "6 punten (eenheid vergeten)",
+         "0 punten (andere stap)"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 2,
+        "u": "Zoek per speler eerst de beste keuze bij elke keuze van de ander. Is dezelfde actie altijd het beste, dan is dat een dominante strategie. In een gevangenendilemma kiezen beide spelers dominant en is de uitkomst slechter dan samenwerken.",
+        "uo": [
+         "Klopt: −6 tegenover −2, dus het antwoord is 4 punten.",
+         "Koos je 2 punten (verkeerde bewerking)? Dan neem je het verschil van één speler. Tel beide spelers. Zo hoort het: −6 tegenover −2.",
+         "Koos je 6 punten (eenheid vergeten)? Dan neem je de uitkomst bij bekennen. Vergelijk met zwijgen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 0 punten (andere stap)? Dan denk je dat er geen verschil is. Beiden komen slechter uit. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel verliezen de spelers samen, vergeleken met samen zwijgen, door beiden te bekennen?",
+        "ctx": "Twee verdachten kiezen zwijgen of bekennen. Opbrengsten (A, B): zwijgen/zwijgen (−1, −1); A zwijgt en B bekent (−5, 0); A bekent en B zwijgt (0, −5); beiden bekennen (−3, −3). Een hoger getal is beter."
+       },
+       {
+        "v": "A kiest standaard 1. Wat kiest B als hij zijn eigen opbrengst wil maximaliseren?",
+        "o": [
+         "standaard 2",
+         "het maakt niet uit",
+         "standaard 1",
+         "geen standaard"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 3,
+        "u": "Zoek per speler eerst de beste keuze bij elke keuze van de ander. Is dezelfde actie altijd het beste, dan is dat een dominante strategie. In een gevangenendilemma kiezen beide spelers dominant en is de uitkomst slechter dan samenwerken.",
+        "uo": [
+         "Koos je standaard 2? Dan lever je dat (0, 0) op. B krijgt dan 0. Zo hoort het: 2 is meer dan 0.",
+         "Koos je het maakt niet uit? Dan is er verschil. Bij standaard 1 krijgt B 2. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 2 is meer dan 0, dus het antwoord is standaard 1.",
+         "Koos je geen standaard? Dan is dat geen optie. B krijgt 2 bij standaard 1. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "A kiest standaard 1. Wat kiest B als hij zijn eigen opbrengst wil maximaliseren?",
+        "ctx": "Twee bedrijven kiezen standaard 1 of 2. Opbrengsten (A, B): beide standaard 1: (3, 2); beide standaard 2: (2, 3); verschillende standaarden: (0, 0). Er is geen dominante strategie."
+       },
+       {
+        "v": "Een gevangenendilemma wordt twee keer gespeeld en iedereen weet dat. Wat verwacht je in de tweede ronde?",
+        "o": [
+         "beiden zwijgen (verkeerde bewerking)",
+         "beiden kiezen de dominante strategie",
+         "één zwijgt en één bekent (eenheid vergeten)",
+         "beiden kiezen willekeurig (andere stap)"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 3,
+        "u": "Zoek per speler eerst de beste keuze bij elke keuze van de ander. Is dezelfde actie altijd het beste, dan is dat een dominante strategie. In een gevangenendilemma kiezen beide spelers dominant en is de uitkomst slechter dan samenwerken.",
+        "uo": [
+         "Koos je beiden zwijgen (verkeerde bewerking)? Dan geen reden meer om te zwijgen. In de laatste ronde is bekennen dominant. Zo hoort het: geen reden tot samenwerken.",
+         "Klopt: geen reden tot samenwerken, dus het antwoord is beiden kiezen de dominante strategie.",
+         "Koos je één zwijgt en één bekent (eenheid vergeten)? Dan is dat niet nodig. Beiden bekennen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je beiden kiezen willekeurig (andere stap)? Dan is dat niet rationeel. Bekennen is dominant. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een gevangenendilemma wordt twee keer gespeeld en iedereen weet dat. Wat verwacht je in de tweede ronde?",
+        "ctx": "Een spel met meer dan één evenwicht heeft geen vaste voorspelling: beide kiezen standaard 1 of beide standaard 2 zijn evenwichten, maar A heeft een voorkeur voor het eerste en B voor het tweede. Wordt een gevangenendilemma twee keer gespeeld, dan weet iedereen dat er in de laatste ronde geen reden is om samen te werken; dan geldt dat ook voor de eerste ronde."
+       },
+       {
+        "v": "Wat verwacht je dan in de eerste ronde, door terug te redeneren?",
+        "o": [
+         "beiden zwijgen om te vertrouwen",
+         "één zwijgt",
+         "niemand kiest iets",
+         "ook daar kiezen beiden de dominante strategie"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 3,
+        "u": "Zoek per speler eerst de beste keuze bij elke keuze van de ander. Is dezelfde actie altijd het beste, dan is dat een dominante strategie. In een gevangenendilemma kiezen beide spelers dominant en is de uitkomst slechter dan samenwerken.",
+        "uo": [
+         "Koos je beiden zwijgen om te vertrouwen? Dan verander je de tweede ronde dat niet. Daardoor bekennen ze ook nu. Zo hoort het: tweede ronde vaststaat.",
+         "Koos je één zwijgt? Dan is dat niet rationeel. Beiden bekennen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je niemand kiest iets? Dan moe je iedereen kiezen. Beiden bekennen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: tweede ronde vaststaat, dus het antwoord is ook daar kiezen beiden de dominante strategie."
+        ],
+        "uh": "Wat verwacht je dan in de eerste ronde, door terug te redeneren?",
+        "ctx": "Een spel met meer dan één evenwicht heeft geen vaste voorspelling: beide kiezen standaard 1 of beide standaard 2 zijn evenwichten, maar A heeft een voorkeur voor het eerste en B voor het tweede. Wordt een gevangenendilemma twee keer gespeeld, dan weet iedereen dat er in de laatste ronde geen reden is om samen te werken; dan geldt dat ook voor de eerste ronde."
+       },
+       {
+        "v": "A biedt 9 voor zichzelf en 1 voor B. Wat is de uitkomst als B rationeel kiest?",
+        "o": [
+         "A krijgt 9 en B krijgt 1",
+         "A krijgt 5 en B krijgt 5",
+         "beiden krijgen niets",
+         "A krijgt 1 en B krijgt 9"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 4,
+        "u": "Zoek per speler eerst de beste keuze bij elke keuze van de ander. Is dezelfde actie altijd het beste, dan is dat een dominante strategie. In een gevangenendilemma kiezen beide spelers dominant en is de uitkomst slechter dan samenwerken.",
+        "uo": [
+         "Klopt: B accepteert 1 > 0, dus het antwoord is A krijgt 9 en B krijgt 1.",
+         "Koos je A krijgt 5 en B krijgt 5? Dan is dat een eerlijke verdeling. B accepteert 1. Zo hoort het: B accepteert 1 > 0.",
+         "Koos je beiden krijgen niets? Dan gebeur je dat bij weigeren. Weigeren geeft B 0, accepteren 1. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je A krijgt 1 en B krijgt 9? Dan is dat het omgekeerde bod. A biedt 9 voor zichzelf. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "A biedt 9 voor zichzelf en 1 voor B. Wat is de uitkomst als B rationeel kiest?",
+        "ctx": "In een ultimatumspel doet speler A een bod om 10 euro te verdelen. Speler B accepteert (dan krijgen ze het bod) of weigert (dan krijgen beiden niets). De spelers kiezen na elkaar (sequentieel) en het spel wordt één keer gespeeld."
+       },
+       {
+        "v": "In experimenten weigeren mensen vaak een bod van 1 van de 10 euro. Welke verklaring past?",
+        "o": [
+         "mensen kunnen niet rekenen",
+         "1 euro is meer dan niets en dus aantrekkelijk",
+         "sociale normen over eerlijkheid beïnvloeden de opbrengsten",
+         "A kan het bod niet veranderen"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 4,
+        "u": "Zoek per speler eerst de beste keuze bij elke keuze van de ander. Is dezelfde actie altijd het beste, dan is dat een dominante strategie. In een gevangenendilemma kiezen beide spelers dominant en is de uitkomst slechter dan samenwerken.",
+        "uo": [
+         "Koos je mensen kunnen niet rekenen? Dan is dat niet de verklaring. Eerlijkheid speelt een rol. Zo hoort het: niet alleen geld.",
+         "Koos je 1 euro is meer dan niets en dus aantrekkelijk? Dan is dat het rationele model. Mensen weigeren toch. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: niet alleen geld, dus het antwoord is sociale normen over eerlijkheid beïnvloeden de opbrengsten.",
+         "Koos je A kan het bod niet veranderen? Dan is dat niet de reden. Het gaat om eerlijkheidsnormen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "In experimenten weigeren mensen vaak een bod van 1 van de 10 euro. Welke verklaring past?",
+        "ctx": "In een ultimatumspel doet speler A een bod om 10 euro te verdelen. Speler B accepteert (dan krijgen ze het bod) of weigert (dan krijgen beiden niets). De spelers kiezen na elkaar (sequentieel) en het spel wordt één keer gespeeld."
+       },
+       {
+        "v": "Waarom botsen individueel en collectief belang in een gevangenendilemma?",
+        "o": [
+         "omdat beiden altijd samenwerken",
+         "individueel rationeel gedrag geeft beiden een slechter resultaat",
+         "omdat er geen evenwicht is",
+         "omdat de overheid ingrijpt"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 2,
+        "u": "Zoek per speler eerst de beste keuze bij elke keuze van de ander. Is dezelfde actie altijd het beste, dan is dat een dominante strategie. In een gevangenendilemma kiezen beide spelers dominant en is de uitkomst slechter dan samenwerken.",
+        "uo": [
+         "Koos je omdat beiden altijd samenwerken? Dan is dat niet zo. Ze kiezen dominant. Zo hoort het: dilemma.",
+         "Klopt: dilemma, dus het antwoord is individueel rationeel gedrag geeft beiden een slechter resultaat.",
+         "Koos je omdat er geen evenwicht is? Dan is er wel een evenwicht. Het is alleen slecht. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat de overheid ingrijpt? Dan is dat niet de reden. Het is een eigenschap van het spel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom botsen individueel en collectief belang in een gevangenendilemma?",
+        "ctx": "In een gevangenendilemma hebben beide spelers een dominante strategie (bekennen), maar de uitkomst waarbij beide die kiezen (−3, −3) is slechter voor beiden dan wanneer ze beide zwijgen (−1, −1). Individueel rationeel gedrag leidt dus tot een collectief slechter resultaat."
+       }
+      ],
+      "oe": [
+       {
+        "bron": "Examenstijl",
+        "ctx": "Twee verdachten kiezen zwijgen of bekennen. Opbrengsten (A, B): beiden zwijgen (−1, −1); A zwijgt, B bekent (−5, 0); A bekent, B zwijgt (0, −5); beiden bekennen (−3, −3). Ze kunnen niet overleggen en willen allebei zo min mogelijk straf, dus ze kijken naar hun eigen opbrengst.",
+        "v": "Bepaal of er een dominante strategie is en wat de uitkomst is.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Bekennen is voor A en B altijd beter (1p). Beiden hebben een dominante strategie (1p). De uitkomst is (−3, −3) (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "In dezelfde situatie zouden beide verdachten beter af zijn als ze zwijgen. Een journalist vraagt waarom ze dit toch niet doen, terwijl beiden er duidelijk op vooruit zouden gaan.",
+        "v": "Leg uit waarom dit een gevangenendilemma is.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Beiden hebben een dominante strategie (1p). Het evenwicht (−3, −3) is slechter dan (−1, −1) (1p). Individueel rationeel gedrag geeft een collectief slechter resultaat (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Twee bedrijven kiezen standaard 1 of 2. Opbrengsten (A, B): beide 1 (3, 2); beide 2 (2, 3); verschillend (0, 0). Een consultant vraagt of er een dominante strategie is en wat de bedrijven het beste kunnen doen.",
+        "v": "Leg uit hoeveel evenwichten dit spel heeft en wie welk evenwicht verkiest.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Er zijn twee evenwichten: beide 1 en beide 2 (1p). A verkiest beide 1 (1p). B verkiest beide 2 (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een gevangenendilemma wordt twee keer gespeeld en iedereen weet dat. Een leerling denkt dat de spelers daardoor wel gaan samenwerken, omdat ze elkaar na de eerste ronde kunnen straffen.",
+        "v": "Leg uit wat er in de laatste en in de eerste ronde gebeurt.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "In de laatste ronde is bekennen dominant (1p). Daardoor weet iedereen dat in de eerste ronde (1p). Beiden bekennen in beide rondes (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "In een ultimatumspel verdeelt A 10 euro. A biedt 9 voor zichzelf en 1 voor B. B kan accepteren of weigeren; bij weigeren krijgen beiden niets.",
+        "v": "Leg uit wat B rationeel doet en wat de uitkomst is.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Bij accepteren krijgt B 1, bij weigeren 0 (1p). B accepteert (1p). De uitkomst is (9, 1) (1p)."
+       }
+      ]
      }
     ]
    },

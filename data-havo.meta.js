@@ -6328,6 +6328,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "D4",
+      "lo": "ec.D.4",
+      "gs": 2,
+      "naam": "Speltheorie: opbrengstenmatrix, dominante strategie, gevangenendilemma en ultimatumspel",
+      "beschrijving": "Je leest een opbrengstenmatrix van een spel met twee spelers, vindt dominante strategieën en evenwichten, herkent een gevangenendilemma, beoordeelt het effect van herhalen en voorspelt de uitkomst van een ultimatumspel.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Spelers, acties en opbrengsten",
+       "Dominante strategie en evenwicht",
+       "Het gevangenendilemma",
+       "Meerdere evenwichten en herhalen",
+       "Het ultimatumspel"
+      ],
+      "nSv": 25,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },
