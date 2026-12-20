@@ -1,0 +1,640 @@
+{
+ "id": "D2",
+ "lo": "ec.D.2",
+ "gs": 2,
+ "naam": "De overheid ruilt over de tijd: ontvangsten, uitgaven, tekort en schuld",
+ "beschrijving": "Je onderscheidt de ontvangsten en uitgaven van de overheid per jaar van de overheidsschuld op een moment, rekent met het saldo en legt uit waarom een tekort uitgestelde belastingheffing is.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Overheidsontvangsten",
+  "Overheidsuitgaven",
+  "Saldo en overheidsschuld",
+  "Een tekort als uitgestelde belasting",
+  "Gevolgen voor de economie"
+ ],
+ "sam": "De overheid ontvangt directe en indirecte belastingen, sociale premies en niet-belastingontvangsten, en geeft geld uit aan consumptie, overdrachten, subsidies en investeringen. Het saldo is ontvangsten min uitgaven over een jaar; de overheidsschuld is een stand op een moment. Een tekort laat de schuld stijgen en is uitgestelde belastingheffing. In een recessie kan een tekort de bestedingen steunen.",
+ "begrippen": [
+  {
+   "t": "Directe belasting",
+   "d": "Belasting op inkomen of winst."
+  },
+  {
+   "t": "Indirecte belasting",
+   "d": "Belasting op uitgaven of producten, zoals btw en accijns."
+  },
+  {
+   "t": "Sociale premies",
+   "d": "Bijdragen voor sociale zekerheid en pensioen."
+  },
+  {
+   "t": "Niet-belastingontvangsten",
+   "d": "Ontvangsten zoals dividend uit staatsdeelnemingen."
+  },
+  {
+   "t": "Overheidsconsumptie",
+   "d": "Betaalde diensten, zoals salarissen van ambtenaren."
+  },
+  {
+   "t": "Overdrachtsuitgaven",
+   "d": "Uitkeringen zonder tegenprestatie."
+  },
+  {
+   "t": "Subsidies",
+   "d": "Steun aan bedrijven of burgers."
+  },
+  {
+   "t": "Overheidsinvesteringen",
+   "d": "Uitgaven met langdurig nut, zoals wegen."
+  },
+  {
+   "t": "Overheidssaldo",
+   "d": "Ontvangsten min uitgaven in een jaar."
+  },
+  {
+   "t": "Overheidstekort",
+   "d": "Uitgaven zijn hoger dan de ontvangsten."
+  },
+  {
+   "t": "Overheidsschuld",
+   "d": "Het totaal aan leningen op een moment."
+  },
+  {
+   "t": "Uitgestelde belastingheffing",
+   "d": "Een tekort wordt later uit belasting terugbetaald."
+  }
+ ],
+ "sv": [
+  {
+   "v": "De overheid ontvangt inkomstenbelasting. Welk type ontvangst is dit?",
+   "o": [
+    "een indirecte belasting",
+    "een directe belasting",
+    "een sociale premie",
+    "een niet-belastingontvangst"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Ontvangsten en uitgaven gaan over een jaar, de schuld over een moment. Een tekort laat de schuld stijgen, een overschot laat haar dalen. Een tekort is uitgestelde belastingheffing.",
+   "uo": [
+    "Koos je een indirecte belasting? Dan word je die geheven op uitgaven of producten. Inkomstenbelasting is op inkomen. Zo hoort het: op inkomen.",
+    "Klopt: op inkomen, dus het antwoord is een directe belasting.",
+    "Koos je een sociale premie? Dan is dat een bijdrage voor sociale zekerheid. Inkomstenbelasting is een belasting. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een niet-belastingontvangst? Dan is dat bijvoorbeeld dividend. Inkomstenbelasting is een belasting. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "De overheid ontvangt inkomstenbelasting. Welk type ontvangst is dit?"
+  },
+  {
+   "v": "De overheid ontvangt btw op een product. Welk type ontvangst is dit?",
+   "o": [
+    "een directe belasting",
+    "een sociale premie",
+    "een niet-belastingontvangst",
+    "een indirecte belasting"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Ontvangsten en uitgaven gaan over een jaar, de schuld over een moment. Een tekort laat de schuld stijgen, een overschot laat haar dalen. Een tekort is uitgestelde belastingheffing.",
+   "uo": [
+    "Koos je een directe belasting? Dan word je die geheven op inkomen of winst. Btw is op het product. Zo hoort het: op uitgaven.",
+    "Koos je een sociale premie? Dan is dat voor sociale zekerheid. Btw is een belasting. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een niet-belastingontvangst? Dan is dat bijvoorbeeld dividend. Btw is een belasting. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: op uitgaven, dus het antwoord is een indirecte belasting."
+   ],
+   "uh": "De overheid ontvangt btw op een product. Welk type ontvangst is dit?"
+  },
+  {
+   "v": "Een overheid betaalt de salarissen van leraren. Welk soort uitgave is dit?",
+   "o": [
+    "overheidsconsumptie",
+    "een overdrachtsuitgave",
+    "een subsidie",
+    "een overheidsinvestering"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Ontvangsten en uitgaven gaan over een jaar, de schuld over een moment. Een tekort laat de schuld stijgen, een overschot laat haar dalen. Een tekort is uitgestelde belastingheffing.",
+   "uo": [
+    "Klopt: betaalde diensten, dus het antwoord is overheidsconsumptie.",
+    "Koos je een overdrachtsuitgave? Dan is dat een uitkering zonder tegenprestatie. Een salaris is een betaling voor werk.",
+    "Koos je een subsidie? Dan is dat steun. Een salaris is overheidsconsumptie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een overheidsinvestering? Dan is dat een langdurige aanschaf. Een salaris is consumptie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een overheid betaalt de salarissen van leraren. Welk soort uitgave is dit?"
+  },
+  {
+   "v": "Een overheid betaalt een bijstandsuitkering. Welk soort uitgave is dit?",
+   "o": [
+    "overheidsconsumptie (verkeerde bewerking)",
+    "een subsidie (eenheid vergeten)",
+    "een overdrachtsuitgave",
+    "een investering (andere stap)"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 1,
+   "u": "Ontvangsten en uitgaven gaan over een jaar, de schuld over een moment. Een tekort laat de schuld stijgen, een overschot laat haar dalen. Een tekort is uitgestelde belastingheffing.",
+   "uo": [
+    "Koos je overheidsconsumptie (verkeerde bewerking)? Dan is dat een betaling voor werk. Een uitkering is een overdracht. Zo hoort het: geen tegenprestatie.",
+    "Koos je een subsidie (eenheid vergeten)? Dan is dat steun aan producenten. Een uitkering is een overdracht. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: geen tegenprestatie, dus het antwoord is een overdrachtsuitgave.",
+    "Koos je een investering (andere stap)? Dan is dat een langdurige aanschaf. Een uitkering is een overdracht. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een overheid betaalt een bijstandsuitkering. Welk soort uitgave is dit?"
+  },
+  {
+   "v": "Hoe bereken je het overheidssaldo?",
+   "o": [
+    "uitgaven min ontvangsten",
+    "ontvangsten min uitgaven",
+    "ontvangsten plus uitgaven",
+    "schuld min ontvangsten"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 2,
+   "u": "Ontvangsten en uitgaven gaan over een jaar, de schuld over een moment. Een tekort laat de schuld stijgen, een overschot laat haar dalen. Een tekort is uitgestelde belastingheffing.",
+   "uo": [
+    "Koos je uitgaven min ontvangsten? Dan draai je de aftrekking om. Het saldo is ontvangsten min uitgaven. Zo hoort het: verschil.",
+    "Klopt: verschil, dus het antwoord is ontvangsten min uitgaven.",
+    "Koos je ontvangsten plus uitgaven? Dan tel je op. Het saldo is het verschil. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je schuld min ontvangsten? Dan is dat geen saldo. Het saldo is ontvangsten min uitgaven. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe bereken je het overheidssaldo?"
+  },
+  {
+   "v": "Waarom is een overheidstekort uitgestelde belastingheffing?",
+   "o": [
+    "omdat het tekort belasting verlaagt voor altijd (verkeerde bewerking)",
+    "omdat de overheid niets betaalt (eenheid vergeten)",
+    "omdat de rente nul is (andere stap)",
+    "de uitgaven van nu worden later uit belasting terugbetaald"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 3,
+   "u": "Ontvangsten en uitgaven gaan over een jaar, de schuld over een moment. Een tekort laat de schuld stijgen, een overschot laat haar dalen. Een tekort is uitgestelde belastingheffing.",
+   "uo": [
+    "Koos je omdat het tekort belasting verlaagt voor altijd (verkeerde bewerking)? Dan is dat niet zo. De schuld moet later worden terugbetaald.",
+    "Koos je omdat de overheid niets betaalt (eenheid vergeten)? Dan betaal je de overheid wel. Het gebeurt via een lening. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de rente nul is (andere stap)? Dan is er rente. De schuld wordt later terugbetaald uit belasting. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: schuld afbetalen, dus het antwoord is de uitgaven van nu worden later uit belasting terugbetaald."
+   ],
+   "uh": "Waarom is een overheidstekort uitgestelde belastingheffing?"
+  },
+  {
+   "v": "Wat gebeurt er met de overheidsschuld bij een tekort?",
+   "o": [
+    "die stijgt",
+    "die daalt",
+    "die blijft gelijk",
+    "die verdwijnt"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 2,
+   "u": "Ontvangsten en uitgaven gaan over een jaar, de schuld over een moment. Een tekort laat de schuld stijgen, een overschot laat haar dalen. Een tekort is uitgestelde belastingheffing.",
+   "uo": [
+    "Klopt: lenen, dus het antwoord is die stijgt. Dit is de juiste stap in de som.",
+    "Koos je die daalt? Dan gebeur je dat bij een overschot. Bij een tekort stijgt ze. Zo hoort het: lenen.",
+    "Koos je die blijft gelijk? Dan denk je dat het tekort geen gevolg heeft. De schuld stijgt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je die verdwijnt? Dan verdwijn je ze niet. Ze stijgt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat gebeurt er met de overheidsschuld bij een tekort?"
+  },
+  {
+   "v": "Een overheid ontvangt dividend van een staatsbank. Welk type ontvangst is dit?",
+   "o": [
+    "een directe belasting (verkeerde bewerking)",
+    "een indirecte belasting (eenheid vergeten)",
+    "een niet-belastingontvangst",
+    "een sociale premie (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Ontvangsten en uitgaven gaan over een jaar, de schuld over een moment. Een tekort laat de schuld stijgen, een overschot laat haar dalen. Een tekort is uitgestelde belastingheffing.",
+   "uo": [
+    "Koos je een directe belasting (verkeerde bewerking)? Dan is dat een belasting op inkomen. Dividend uit een deelneming is geen belasting. Zo hoort het: dividend.",
+    "Koos je een indirecte belasting (eenheid vergeten)? Dan is dat een belasting op uitgaven. Dividend is geen belasting. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: dividend, dus het antwoord is een niet-belastingontvangst.",
+    "Koos je een sociale premie (andere stap)? Dan is dat een bijdrage voor sociale zekerheid. Dividend is geen premie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een overheid ontvangt dividend van een staatsbank. Welk type ontvangst is dit?",
+   "ctx": "De overheid ontvangt directe belastingen (inkomstenbelasting, winstbelasting), indirecte belastingen (btw, accijns), sociale premies (voor pensioen en werkloosheid) en niet-belastingontvangsten zoals dividend uit staatsdeelnemingen. Directe belastingen worden geheven op inkomen of winst, indirecte op de uitgaven of het product."
+  },
+  {
+   "v": "Waarom is accijns een indirecte belasting?",
+   "o": [
+    "omdat ze op het inkomen wordt geheven (verkeerde bewerking)",
+    "ze wordt geheven op een product en niet op het inkomen",
+    "omdat ze door bedrijven wordt betaald uit winst (eenheid vergeten)",
+    "omdat ze vrijwillig is (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Ontvangsten en uitgaven gaan over een jaar, de schuld over een moment. Een tekort laat de schuld stijgen, een overschot laat haar dalen. Een tekort is uitgestelde belastingheffing.",
+   "uo": [
+    "Koos je omdat ze op het inkomen wordt geheven (verkeerde bewerking)? Dan is dat een directe belasting. Accijns is op een product. Zo hoort het: prijs van het product.",
+    "Klopt: prijs van het product, dus het antwoord is ze wordt geheven op een product en niet op het inkomen.",
+    "Koos je omdat ze door bedrijven wordt betaald uit winst (eenheid vergeten)? Dan is dat winstbelasting. Accijns is op een product. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat ze vrijwillig is (andere stap)? Dan is belasting verplicht. Accijns is op een product. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is accijns een indirecte belasting?",
+   "ctx": "De overheid ontvangt directe belastingen (inkomstenbelasting, winstbelasting), indirecte belastingen (btw, accijns), sociale premies (voor pensioen en werkloosheid) en niet-belastingontvangsten zoals dividend uit staatsdeelnemingen. Directe belastingen worden geheven op inkomen of winst, indirecte op de uitgaven of het product."
+  },
+  {
+   "v": "Wat is een overheidsinvestering?",
+   "o": [
+    "een uitkering aan werklozen (verkeerde bewerking)",
+    "het salaris van ambtenaren (eenheid vergeten)",
+    "een belastingverlaging (andere stap)",
+    "een uitgave die langdurig nut geeft, zoals een weg"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Ontvangsten en uitgaven gaan over een jaar, de schuld over een moment. Een tekort laat de schuld stijgen, een overschot laat haar dalen. Een tekort is uitgestelde belastingheffing.",
+   "uo": [
+    "Koos je een uitkering aan werklozen (verkeerde bewerking)? Dan is dat een overdracht. Een investering geeft langdurig nut. Zo hoort het: duurzaam.",
+    "Koos je het salaris van ambtenaren (eenheid vergeten)? Dan is dat consumptie. Een investering geeft langdurig nut. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een belastingverlaging (andere stap)? Dan is dat geen uitgave. Een investering geeft langdurig nut. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: duurzaam, dus het antwoord is een uitgave die langdurig nut geeft, zoals een weg."
+   ],
+   "uh": "Wat is een overheidsinvestering?",
+   "ctx": "De overheid geeft geld uit aan overheidsconsumptie (salarissen van ambtenaren, leraren en politie), overdrachtsuitgaven (uitkeringen, toeslagen, zonder dat er een tegenprestatie is), subsidies (steun aan bedrijven of burgers) en overheidsinvesteringen (wegen, scholen, dijken die langdurig nut geven)."
+  },
+  {
+   "v": "Welke uitgave is een subsidie?",
+   "o": [
+    "een bijdrage aan bedrijven die zonnepanelen plaatsen",
+    "de bouw van een snelweg (verkeerde bewerking)",
+    "een kinderbijslag (eenheid vergeten)",
+    "het loon van de politie (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 1,
+   "u": "Ontvangsten en uitgaven gaan over een jaar, de schuld over een moment. Een tekort laat de schuld stijgen, een overschot laat haar dalen. Een tekort is uitgestelde belastingheffing.",
+   "uo": [
+    "Klopt: steun voor producenten, dus het antwoord is een bijdrage aan bedrijven die zonnepanelen plaatsen.",
+    "Koos je de bouw van een snelweg (verkeerde bewerking)? Dan is dat een investering. Een subsidie is steun. Zo hoort het: steun voor producenten.",
+    "Koos je een kinderbijslag (eenheid vergeten)? Dan is dat een overdracht aan gezinnen. Een subsidie is steun aan bedrijven of burgers voor een doel.",
+    "Koos je het loon van de politie (andere stap)? Dan is dat consumptie. Een subsidie is steun. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke uitgave is een subsidie?",
+   "ctx": "De overheid geeft geld uit aan overheidsconsumptie (salarissen van ambtenaren, leraren en politie), overdrachtsuitgaven (uitkeringen, toeslagen, zonder dat er een tegenprestatie is), subsidies (steun aan bedrijven of burgers) en overheidsinvesteringen (wegen, scholen, dijken die langdurig nut geven)."
+  },
+  {
+   "v": "De overheid ontvangt 300 en geeft 320 uit. Wat is het saldo?",
+   "o": [
+    "20 (een overschot)",
+    "620",
+    "−20 (een tekort)",
+    "300"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Ontvangsten en uitgaven gaan over een jaar, de schuld over een moment. Een tekort laat de schuld stijgen, een overschot laat haar dalen. Een tekort is uitgestelde belastingheffing.",
+   "uo": [
+    "Koos je 20 (een overschot)? Dan draai je het om. De uitgaven zijn hoger. Zo hoort het: 300 − 320.",
+    "Koos je 620? Dan tel je de bedragen op. Trek de uitgaven af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 300 − 320, dus het antwoord is −20 (een tekort).",
+    "Koos je 300? Dan neem je de ontvangsten. Trek de uitgaven ervan af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "De overheid ontvangt 300 en geeft 320 uit. Wat is het saldo?",
+   "ctx": "Het overheidssaldo is de ontvangsten min de uitgaven in een jaar. Is het negatief, dan is er een tekort; is het positief, dan een overschot. De overheidsschuld is het totaal aan leningen op een bepaald moment. Een tekort laat de schuld stijgen met het bedrag van het tekort; een overschot laat haar dalen."
+  },
+  {
+   "v": "Waarom verandert de overheidsschuld niet door elke uitgave maar door het saldo?",
+   "o": [
+    "omdat de schuld alleen door rente verandert (verkeerde bewerking)",
+    "de schuld verandert met het verschil tussen ontvangsten en uitgaven",
+    "omdat uitgaven niet meetellen (eenheid vergeten)",
+    "omdat de schuld constant is (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Ontvangsten en uitgaven gaan over een jaar, de schuld over een moment. Een tekort laat de schuld stijgen, een overschot laat haar dalen. Een tekort is uitgestelde belastingheffing.",
+   "uo": [
+    "Koos je omdat de schuld alleen door rente verandert (verkeerde bewerking)? Dan is dat niet zo. Het saldo bepaalt de verandering. Zo hoort het: stand vs stroom.",
+    "Klopt: stand vs stroom, dus het antwoord is de schuld verandert met het verschil tussen ontvangsten en uitgaven.",
+    "Koos je omdat uitgaven niet meetellen (eenheid vergeten)? Dan tellen ze mee. Het saldo is ontvangsten min uitgaven. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de schuld constant is (andere stap)? Dan is dat niet zo. Ze verandert met het saldo. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom verandert de overheidsschuld niet door elke uitgave maar door het saldo?",
+   "ctx": "Het overheidssaldo is de ontvangsten min de uitgaven in een jaar. Is het negatief, dan is er een tekort; is het positief, dan een overschot. De overheidsschuld is het totaal aan leningen op een bepaald moment. Een tekort laat de schuld stijgen met het bedrag van het tekort; een overschot laat haar dalen."
+  },
+  {
+   "v": "De overheid heeft een overschot van 10. Wat gebeurt er met de schuld?",
+   "o": [
+    "de schuld stijgt met 10",
+    "de schuld blijft gelijk",
+    "de schuld verdwijnt",
+    "de schuld daalt met 10"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 2,
+   "u": "Ontvangsten en uitgaven gaan over een jaar, de schuld over een moment. Een tekort laat de schuld stijgen, een overschot laat haar dalen. Een tekort is uitgestelde belastingheffing.",
+   "uo": [
+    "Koos je de schuld stijgt met 10? Dan gebeur je dat bij een tekort. Een overschot laat de schuld dalen. Zo hoort het: aflossen.",
+    "Koos je de schuld blijft gelijk? Dan denk je dat een overschot niets doet. Ze daalt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de schuld verdwijnt? Dan verdwijn je ze niet in één keer. Ze daalt met het overschot. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: aflossen, dus het antwoord is de schuld daalt met 10."
+   ],
+   "uh": "De overheid heeft een overschot van 10. Wat gebeurt er met de schuld?",
+   "ctx": "Het overheidssaldo is de ontvangsten min de uitgaven in een jaar. Is het negatief, dan is er een tekort; is het positief, dan een overschot. De overheidsschuld is het totaal aan leningen op een bepaald moment. Een tekort laat de schuld stijgen met het bedrag van het tekort; een overschot laat haar dalen."
+  },
+  {
+   "v": "Wie betaalt uiteindelijk een deel van een tekort van nu?",
+   "o": [
+    "toekomstige belastingbetalers",
+    "alleen de huidige belastingbetalers",
+    "niemand",
+    "buitenlandse overheden"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 3,
+   "u": "Ontvangsten en uitgaven gaan over een jaar, de schuld over een moment. Een tekort laat de schuld stijgen, een overschot laat haar dalen. Een tekort is uitgestelde belastingheffing.",
+   "uo": [
+    "Klopt: schuld met rente, dus het antwoord is toekomstige belastingbetalers.",
+    "Koos je alleen de huidige belastingbetalers? Dan betalen die het niet meer. Het tekort wordt uitgesteld. Zo hoort het: schuld met rente.",
+    "Koos je niemand? Dan betaal je niemand het niet. Het wordt later terugbetaald. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je buitenlandse overheden? Dan is dat niet het uitgangspunt. De schuld wordt uit toekomstige belasting betaald. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wie betaalt uiteindelijk een deel van een tekort van nu?",
+   "ctx": "De overheid kan een tekort financieren door te lenen. Dat is uitgestelde belastingheffing: de uitgaven van nu worden betaald uit de belastingen van later, doordat de schuld met rente moet worden terugbetaald. Een tekort is dus een ruil over de tijd tussen huidige en toekomstige belastingbetalers."
+  },
+  {
+   "v": "Wat doen lagere belastingen en hogere uitkeringen in een recessie met de bestedingen?",
+   "o": [
+    "ze verlagen de bestedingen",
+    "ze laten de bestedingen gelijk",
+    "ze steunen de bestedingen",
+    "ze maken de economie kleiner"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Ontvangsten en uitgaven gaan over een jaar, de schuld over een moment. Een tekort laat de schuld stijgen, een overschot laat haar dalen. Een tekort is uitgestelde belastingheffing.",
+   "uo": [
+    "Koos je ze verlagen de bestedingen? Dan is dat niet het effect. Ze steunen de bestedingen. Zo hoort het: automatisch.",
+    "Koos je ze laten de bestedingen gelijk? Dan denk je dat niets gebeurt. Ze steunen de bestedingen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: automatisch, dus het antwoord is ze steunen de bestedingen.",
+    "Koos je ze maken de economie kleiner? Dan is dat niet het doel. Ze steunen de bestedingen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat doen lagere belastingen en hogere uitkeringen in een recessie met de bestedingen?",
+   "ctx": "Een tekort in een recessie kan de economie steunen: lagere belastingontvangsten en hogere uitkeringen houden de bestedingen op peil. Overheidsinvesteringen, bijvoorbeeld in wegen en scholen, kunnen de economische groei bevorderen. Een zeer hoge schuld brengt hoge rentelasten met zich mee en laat minder ruimte voor andere uitgaven."
+  },
+  {
+   "v": "Waarom is een zeer hoge schuld een nadeel voor de overheid?",
+   "o": [
+    "omdat schulden altijd verboden zijn (verkeerde bewerking)",
+    "hoge rentelasten laten minder ruimte voor andere uitgaven",
+    "omdat de belasting dan daalt (eenheid vergeten)",
+    "omdat de inflatie nul wordt (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 4,
+   "u": "Ontvangsten en uitgaven gaan over een jaar, de schuld over een moment. Een tekort laat de schuld stijgen, een overschot laat haar dalen. Een tekort is uitgestelde belastingheffing.",
+   "uo": [
+    "Koos je omdat schulden altijd verboden zijn (verkeerde bewerking)? Dan zijn ze niet verboden. Rentelasten zijn het nadeel. Zo hoort het: rente betalen.",
+    "Klopt: rente betalen, dus het antwoord is hoge rentelasten laten minder ruimte voor andere uitgaven.",
+    "Koos je omdat de belasting dan daalt (eenheid vergeten)? Dan daal je de belasting niet door schuld. Rentelasten zijn het nadeel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de inflatie nul wordt (andere stap)? Dan is dat geen gevolg. Rentelasten zijn het nadeel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is een zeer hoge schuld een nadeel voor de overheid?",
+   "ctx": "Een tekort in een recessie kan de economie steunen: lagere belastingontvangsten en hogere uitkeringen houden de bestedingen op peil. Overheidsinvesteringen, bijvoorbeeld in wegen en scholen, kunnen de economische groei bevorderen. Een zeer hoge schuld brengt hoge rentelasten met zich mee en laat minder ruimte voor andere uitgaven."
+  },
+  {
+   "v": "Hoeveel ontvangt Zuiderland in totaal aan belastingen, premies en dividend?",
+   "o": [
+    "320 miljard (verkeerde bewerking)",
+    "290 miljard (eenheid vergeten)",
+    "190 miljard (andere stap)",
+    "300 miljard"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Ontvangsten en uitgaven gaan over een jaar, de schuld over een moment. Een tekort laat de schuld stijgen, een overschot laat haar dalen. Een tekort is uitgestelde belastingheffing.",
+   "uo": [
+    "Koos je 320 miljard (verkeerde bewerking)? Dan neem je de uitgaven. Tel alleen de ontvangsten op. Zo hoort het: 100 + 90 + 100 + 10.",
+    "Koos je 290 miljard (eenheid vergeten)? Dan laat je de niet-belastingontvangsten weg. Tel alle vier op. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 190 miljard (andere stap)? Dan tel je alleen de belastingen. Tel alle vier de ontvangsten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 100 + 90 + 100 + 10, dus het antwoord is 300 miljard."
+   ],
+   "uh": "Hoeveel ontvangt Zuiderland in totaal aan belastingen, premies en dividend?",
+   "ctx": "Land Zuiderland heeft over een jaar de volgende begroting (in miljarden euro). Ontvangsten: directe belastingen 100, indirecte belastingen 90, sociale premies 100 en niet-belastingontvangsten 10. Uitgaven: consumptie 120, overdrachten 130, subsidies 20 en investeringen 50. De schuld aan het begin van het jaar is 400."
+  },
+  {
+   "v": "Tel de vier uitgavenposten van Zuiderland op. Hoeveel is dat?",
+   "o": [
+    "320 miljard",
+    "300 miljard (verkeerde bewerking)",
+    "270 miljard (eenheid vergeten)",
+    "250 miljard (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Ontvangsten en uitgaven gaan over een jaar, de schuld over een moment. Een tekort laat de schuld stijgen, een overschot laat haar dalen. Een tekort is uitgestelde belastingheffing.",
+   "uo": [
+    "Klopt: 120 + 130 + 20 + 50, dus het antwoord is 320 miljard.",
+    "Koos je 300 miljard (verkeerde bewerking)? Dan neem je de ontvangsten. Tel alleen de uitgaven op. Zo hoort het: 120 + 130 + 20 + 50.",
+    "Koos je 270 miljard (eenheid vergeten)? Dan laat je de investeringen weg. Tel alle vier op. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 250 miljard (andere stap)? Dan laat je de subsidies en investeringen weg. Tel alle vier op. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Tel de vier uitgavenposten van Zuiderland op. Hoeveel is dat?",
+   "ctx": "Land Zuiderland heeft over een jaar de volgende begroting (in miljarden euro). Ontvangsten: directe belastingen 100, indirecte belastingen 90, sociale premies 100 en niet-belastingontvangsten 10. Uitgaven: consumptie 120, overdrachten 130, subsidies 20 en investeringen 50. De schuld aan het begin van het jaar is 400."
+  },
+  {
+   "v": "Hoe groot is de schuld aan het eind van het jaar?",
+   "o": [
+    "380 miljard (verkeerde bewerking)",
+    "400 miljard (eenheid vergeten)",
+    "420 miljard",
+    "320 miljard (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 2,
+   "u": "Ontvangsten en uitgaven gaan over een jaar, de schuld over een moment. Een tekort laat de schuld stijgen, een overschot laat haar dalen. Een tekort is uitgestelde belastingheffing.",
+   "uo": [
+    "Koos je 380 miljard (verkeerde bewerking)? Dan trek je het tekort af. Een tekort laat de schuld stijgen. Zo hoort het: 400 + 20.",
+    "Koos je 400 miljard (eenheid vergeten)? Dan denk je dat de schuld niet verandert. Ze stijgt met het tekort. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 400 + 20, dus het antwoord is 420 miljard. Dit is de juiste stap in de som.",
+    "Koos je 320 miljard (andere stap)? Dan neem je de uitgaven. Tel het tekort bij de schuld op. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe groot is de schuld aan het eind van het jaar?",
+   "ctx": "Land Zuiderland heeft over een jaar de volgende begroting (in miljarden euro). Ontvangsten: directe belastingen 100, indirecte belastingen 90, sociale premies 100 en niet-belastingontvangsten 10. Uitgaven: consumptie 120, overdrachten 130, subsidies 20 en investeringen 50. De schuld aan het begin van het jaar is 400."
+  },
+  {
+   "v": "Welk onderdeel van de uitgaven is een overdrachtsuitgave?",
+   "o": [
+    "120 miljard aan salarissen (verkeerde bewerking)",
+    "130 miljard aan uitkeringen en toeslagen",
+    "50 miljard aan wegen en scholen (eenheid vergeten)",
+    "20 miljard aan steun aan bedrijven (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "Ontvangsten en uitgaven gaan over een jaar, de schuld over een moment. Een tekort laat de schuld stijgen, een overschot laat haar dalen. Een tekort is uitgestelde belastingheffing.",
+   "uo": [
+    "Koos je 120 miljard aan salarissen (verkeerde bewerking)? Dan is dat consumptie. Overdrachten zijn uitkeringen. Zo hoort het: zonder tegenprestatie.",
+    "Klopt: zonder tegenprestatie, dus het antwoord is 130 miljard aan uitkeringen en toeslagen.",
+    "Koos je 50 miljard aan wegen en scholen (eenheid vergeten)? Dan is dat investeringen. Overdrachten zijn uitkeringen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 20 miljard aan steun aan bedrijven (andere stap)? Dan is dat subsidie. Overdrachten zijn uitkeringen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk onderdeel van de uitgaven is een overdrachtsuitgave?",
+   "ctx": "Land Zuiderland heeft over een jaar de volgende begroting (in miljarden euro). Ontvangsten: directe belastingen 100, indirecte belastingen 90, sociale premies 100 en niet-belastingontvangsten 10. Uitgaven: consumptie 120, overdrachten 130, subsidies 20 en investeringen 50. De schuld aan het begin van het jaar is 400."
+  },
+  {
+   "v": "Waarom is lenen door de overheid een ruil over de tijd?",
+   "o": [
+    "omdat de overheid niets uitgeeft (verkeerde bewerking)",
+    "omdat de rente nul is (eenheid vergeten)",
+    "omdat belasting vrijwillig is (andere stap)",
+    "consumptie nu wordt betaald met belasting van later"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "Ontvangsten en uitgaven gaan over een jaar, de schuld over een moment. Een tekort laat de schuld stijgen, een overschot laat haar dalen. Een tekort is uitgestelde belastingheffing.",
+   "uo": [
+    "Koos je omdat de overheid niets uitgeeft (verkeerde bewerking)? Dan geef je de overheid wel uit. Het gaat om betalen later. Zo hoort het: tijd.",
+    "Koos je omdat de rente nul is (eenheid vergeten)? Dan is er rente. Het gaat om betalen later. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat belasting vrijwillig is (andere stap)? Dan is belasting verplicht. Het gaat om betalen later. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: tijd, dus het antwoord is consumptie nu wordt betaald met belasting van later."
+   ],
+   "uh": "Waarom is lenen door de overheid een ruil over de tijd?",
+   "ctx": "De overheid kan een tekort financieren door te lenen. Dat is uitgestelde belastingheffing: de uitgaven van nu worden betaald uit de belastingen van later, doordat de schuld met rente moet worden terugbetaald. Een tekort is dus een ruil over de tijd tussen huidige en toekomstige belastingbetalers."
+  },
+  {
+   "v": "Wat gebeurt er met de ontvangsten uit directe belasting als het inkomen stijgt?",
+   "o": [
+    "ze stijgen",
+    "ze dalen",
+    "ze blijven gelijk",
+    "ze worden indirect"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 0,
+   "u": "Ontvangsten en uitgaven gaan over een jaar, de schuld over een moment. Een tekort laat de schuld stijgen, een overschot laat haar dalen. Een tekort is uitgestelde belastingheffing.",
+   "uo": [
+    "Klopt: inkomen is de grondslag, dus het antwoord is ze stijgen.",
+    "Koos je ze dalen? Dan is dat niet zo bij hoger inkomen. De ontvangsten stijgen. Zo hoort het: inkomen is de grondslag.",
+    "Koos je ze blijven gelijk? Dan denk je dat inkomen niet telt. De ontvangsten stijgen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze worden indirect? Dan is het type niet veranderd. De ontvangsten stijgen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat gebeurt er met de ontvangsten uit directe belasting als het inkomen stijgt?",
+   "ctx": "De overheid ontvangt directe belastingen (inkomstenbelasting, winstbelasting), indirecte belastingen (btw, accijns), sociale premies (voor pensioen en werkloosheid) en niet-belastingontvangsten zoals dividend uit staatsdeelnemingen. Directe belastingen worden geheven op inkomen of winst, indirecte op de uitgaven of het product."
+  },
+  {
+   "v": "Waarom kan een overheidsinvestering in een weg de economie versterken?",
+   "o": [
+    "omdat de weg gratis is (verkeerde bewerking)",
+    "omdat de weg consumptie is (eenheid vergeten)",
+    "ze geeft langdurig nut en bevordert productie",
+    "omdat de uitgave klein is (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Ontvangsten en uitgaven gaan over een jaar, de schuld over een moment. Een tekort laat de schuld stijgen, een overschot laat haar dalen. Een tekort is uitgestelde belastingheffing.",
+   "uo": [
+    "Koos je omdat de weg gratis is (verkeerde bewerking)? Dan is dat niet de reden. Ze geeft langdurig nut. Zo hoort het: duurzaam.",
+    "Koos je omdat de weg consumptie is (eenheid vergeten)? Dan is dat geen consumptie. Ze geeft langdurig nut. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: duurzaam, dus het antwoord is ze geeft langdurig nut en bevordert productie.",
+    "Koos je omdat de uitgave klein is (andere stap)? Dan is dat niet de reden. Ze geeft langdurig nut. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom kan een overheidsinvestering in een weg de economie versterken?",
+   "ctx": "Een tekort in een recessie kan de economie steunen: lagere belastingontvangsten en hogere uitkeringen houden de bestedingen op peil. Overheidsinvesteringen, bijvoorbeeld in wegen en scholen, kunnen de economische groei bevorderen. Een zeer hoge schuld brengt hoge rentelasten met zich mee en laat minder ruimte voor andere uitgaven."
+  },
+  {
+   "v": "Een overheid heeft in vijf jaar elk jaar een tekort. Wat gebeurt er met de schuld?",
+   "o": [
+    "ze daalt elk jaar (verkeerde bewerking)",
+    "ze stijgt elk jaar",
+    "ze blijft gelijk (eenheid vergeten)",
+    "ze verdwijnt (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Ontvangsten en uitgaven gaan over een jaar, de schuld over een moment. Een tekort laat de schuld stijgen, een overschot laat haar dalen. Een tekort is uitgestelde belastingheffing.",
+   "uo": [
+    "Koos je ze daalt elk jaar (verkeerde bewerking)? Dan is dat bij overschotten. Tekorten laten haar stijgen. Zo hoort het: tekort telt op.",
+    "Klopt: tekort telt op, dus het antwoord is ze stijgt elk jaar.",
+    "Koos je ze blijft gelijk (eenheid vergeten)? Dan denk je dat tekorten niet tellen. Ze stijgt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze verdwijnt (andere stap)? Dan verdwijn je ze niet. Ze stijgt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een overheid heeft in vijf jaar elk jaar een tekort. Wat gebeurt er met de schuld?",
+   "ctx": "De overheid kan een tekort financieren door te lenen. Dat is uitgestelde belastingheffing: de uitgaven van nu worden betaald uit de belastingen van later, doordat de schuld met rente moet worden terugbetaald. Een tekort is dus een ruil over de tijd tussen huidige en toekomstige belastingbetalers."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Land Zuiderland heeft ontvangsten van 300 miljard euro (directe belastingen 100, indirecte belastingen 90, sociale premies 100, niet-belastingontvangsten 10) en uitgaven van 320 miljard euro. De schuld aan het begin van het jaar is 400 miljard euro.",
+   "v": "Bereken het saldo en de schuld aan het eind van het jaar.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Saldo 300 − 320 = −20 miljard (1p). Er is een tekort (1p). Schuld 400 + 20 = 420 miljard (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een overheid ontvangt inkomstenbelasting, btw, dividend van een staatsbedrijf en pensioenpremies. Een leerling wil weten welk type ontvangst elk is en tekent daarvoor een schema met twee kolommen.",
+   "v": "Benoem het type ontvangst van elk van deze vier.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Inkomstenbelasting is een directe belasting (1p). Btw is een indirecte belasting (1p). Dividend is niet-belasting en pensioenpremie is een sociale premie (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "De overheid betaalt leraren, een bijstandsuitkering, subsidie voor zonnepanelen en de aanleg van een nieuwe weg. Een journalist vraagt welk soort uitgave elk is en wil weten welke ervan een tegenprestatie heeft en welke niet.",
+   "v": "Benoem het soort uitgave van elk van deze vier.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Leraren: overheidsconsumptie (1p). Bijstand: overdrachtsuitgave en zonnepanelen: subsidie (1p). Weg: overheidsinvestering (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een regering besluit een tekort te laten ontstaan om scholen te bouwen. Een burger zegt dat dit onze kinderen later zal opzadelen met belasting, terwijl de regering zegt dat scholen een goede investering zijn.",
+   "v": "Leg uit waarom een tekort uitgestelde belastingheffing is.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Het tekort wordt gefinancierd met een lening (1p). De schuld moet later met rente worden terugbetaald (1p). Dat gebeurt uit toekomstige belastingen (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "In een recessie dalen de belastingontvangsten en stijgen de uitkeringen. De overheid heeft daardoor een tekort. Een leerling vraagt of dat altijd slecht is en of de overheid het tekort niet snel moet wegwerken.",
+   "v": "Leg uit wat een tekort in een recessie doet met de economie en met de schuld.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "De bestedingen worden ondersteund (1p). De schuld stijgt (1p). Hoge schuld geeft hoge rentelasten (1p)."
+  }
+ ]
+}

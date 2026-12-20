@@ -6286,6 +6286,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "D2",
+      "lo": "ec.D.2",
+      "gs": 2,
+      "naam": "De overheid ruilt over de tijd: ontvangsten, uitgaven, tekort en schuld",
+      "beschrijving": "Je onderscheidt de ontvangsten en uitgaven van de overheid per jaar van de overheidsschuld op een moment, rekent met het saldo en legt uit waarom een tekort uitgestelde belastingheffing is.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Overheidsontvangsten",
+       "Overheidsuitgaven",
+       "Saldo en overheidsschuld",
+       "Een tekort als uitgestelde belasting",
+       "Gevolgen voor de economie"
+      ],
+      "nSv": 25,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },
