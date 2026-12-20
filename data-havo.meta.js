@@ -6307,6 +6307,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "D3",
+      "lo": "ec.D.3",
+      "gs": 2,
+      "naam": "Pensioenen: omslagstelsel en kapitaaldekkingsstelsel",
+      "beschrijving": "Je legt het verschil uit tussen het omslagstelsel en het kapitaaldekkingsstelsel, rekent met de premie per werkende en de uitkering, en beoordeelt de dilemma’s bij vergrijzing, rendement en de overgang van het ene naar het andere stelsel.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Waarom pensioen?",
+       "Het omslagstelsel",
+       "Het kapitaaldekkingsstelsel",
+       "Vergrijzing en rendement",
+       "Dilemma’s bij de keuze"
+      ],
+      "nSv": 25,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },

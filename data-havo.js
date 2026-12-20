@@ -251515,6 +251515,646 @@ var VAKKEN = [
         "u": "De bestedingen worden ondersteund (1p). De schuld stijgt (1p). Hoge schuld geeft hoge rentelasten (1p)."
        }
       ]
+     },
+     {
+      "id": "D3",
+      "lo": "ec.D.3",
+      "gs": 2,
+      "naam": "Pensioenen: omslagstelsel en kapitaaldekkingsstelsel",
+      "beschrijving": "Je legt het verschil uit tussen het omslagstelsel en het kapitaaldekkingsstelsel, rekent met de premie per werkende en de uitkering, en beoordeelt de dilemma’s bij vergrijzing, rendement en de overgang van het ene naar het andere stelsel.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Waarom pensioen?",
+       "Het omslagstelsel",
+       "Het kapitaaldekkingsstelsel",
+       "Vergrijzing en rendement",
+       "Dilemma’s bij de keuze"
+      ],
+      "sam": "Pensioen is ruil over de tijd. In het omslagstelsel betalen werkenden direct de uitkeringen (de AOW); vergrijzing verhoogt de premie per werkende. In het kapitaaldekkingsstelsel spaart elke deelnemer een eigen vermogen dat wordt belegd; het pensioen hangt af van het rendement. Bij de overgang van omslag naar kapitaaldekking betaalt de middengeneratie een dubbele last.",
+      "begrippen": [
+       {
+        "t": "Pensioen",
+        "d": "Inkomen na het werkzame leven."
+       },
+       {
+        "t": "Omslagstelsel",
+        "d": "Werkenden betalen met premies direct de uitkeringen van gepensioneerden."
+       },
+       {
+        "t": "Kapitaaldekkingsstelsel",
+        "d": "Iedereen spaart een eigen vermogen voor zijn pensioen."
+       },
+       {
+        "t": "Vergrijzing",
+        "d": "Er komen meer ouderen per werkende."
+       },
+       {
+        "t": "Pensioenpremie",
+        "d": "Bijdrage van werkenden voor pensioen."
+       },
+       {
+        "t": "Rendement",
+        "d": "Opbrengst van beleggingen."
+       },
+       {
+        "t": "Solidariteit tussen generaties",
+        "d": "Jonge werkenden betalen voor ouderen."
+       },
+       {
+        "t": "AOW (Algemene Ouderdomswet)",
+        "d": "Pensioen van de overheid volgens het omslagstelsel."
+       },
+       {
+        "t": "Pensioenfonds",
+        "d": "Organisatie die pensioengeld belegt."
+       },
+       {
+        "t": "Dubbele last",
+        "d": "Bij de overgang betaalt een generatie twee keer."
+       },
+       {
+        "t": "Uitkering",
+        "d": "Het bedrag dat een gepensioneerde ontvangt."
+       },
+       {
+        "t": "Beleggen",
+        "d": "Geld inzetten om rendement te krijgen."
+       }
+      ],
+      "sv": [
+       {
+        "v": "Waarom sparen mensen voor hun pensioen?",
+        "o": [
+         "om meer belasting te betalen (verkeerde bewerking)",
+         "om na het werkzame leven te kunnen consumeren",
+         "om te kunnen lenen (eenheid vergeten)",
+         "omdat de overheid het verbiedt te werken (andere stap)"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 0,
+        "u": "Omslagstelsel: werkenden betalen met hun premie direct de uitkeringen van gepensioneerden. Kapitaaldekking: je spaart zelf een vermogen op en betaalt daaruit je pensioen. Vergrijzing treft het omslagstelsel, het rendement het kapitaaldekkingsstelsel.",
+        "uo": [
+         "Koos je om meer belasting te betalen (verkeerde bewerking)? Dan is dat geen doel. Pensioen is inkomen voor later. Zo hoort het: ruil over de tijd.",
+         "Klopt: ruil over de tijd, dus het antwoord is om na het werkzame leven te kunnen consumeren.",
+         "Koos je om te kunnen lenen (eenheid vergeten)? Dan is lenen het omgekeerde. Pensioen is sparen voor later. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat de overheid het verbiedt te werken (andere stap)? Dan is dat niet zo. Mensen sparen voor het moment dat ze stoppen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom sparen mensen voor hun pensioen?"
+       },
+       {
+        "v": "In welk stelsel betalen werkenden direct de uitkeringen van gepensioneerden?",
+        "o": [
+         "het kapitaaldekkingsstelsel",
+         "het belastingstelsel",
+         "het uitkeringsstelsel",
+         "het omslagstelsel"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 1,
+        "u": "Omslagstelsel: werkenden betalen met hun premie direct de uitkeringen van gepensioneerden. Kapitaaldekking: je spaart zelf een vermogen op en betaalt daaruit je pensioen. Vergrijzing treft het omslagstelsel, het rendement het kapitaaldekkingsstelsel.",
+        "uo": [
+         "Koos je het kapitaaldekkingsstelsel? Dan spaar je elke deelnemer eigen vermogen. In het omslagstelsel betalen werkenden direct.",
+         "Koos je het belastingstelsel? Dan is dat een ander begrip. Hier gaat het om pensioenstelsels. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je het uitkeringsstelsel? Dan bestaa je dit niet als pensioenstelsel. Het omslagstelsel is het juiste begrip. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: premie wordt omgeslagen, dus het antwoord is het omslagstelsel."
+        ],
+        "uh": "In welk stelsel betalen werkenden direct de uitkeringen van gepensioneerden?"
+       },
+       {
+        "v": "In welk stelsel bouwt elke deelnemer een eigen vermogen op voor zijn pensioen?",
+        "o": [
+         "het kapitaaldekkingsstelsel",
+         "het omslagstelsel (verkeerde bewerking)",
+         "het belastingstelsel (eenheid vergeten)",
+         "het sociale stelsel (andere stap)"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 2,
+        "u": "Omslagstelsel: werkenden betalen met hun premie direct de uitkeringen van gepensioneerden. Kapitaaldekking: je spaart zelf een vermogen op en betaalt daaruit je pensioen. Vergrijzing treft het omslagstelsel, het rendement het kapitaaldekkingsstelsel.",
+        "uo": [
+         "Klopt: eigen vermogen, dus het antwoord is het kapitaaldekkingsstelsel.",
+         "Koos je het omslagstelsel (verkeerde bewerking)? Dan betaal je de actieve generatie direct de uitkeringen. Hier bouwt iedereen zelf op. Zo hoort het: eigen vermogen.",
+         "Koos je het belastingstelsel (eenheid vergeten)? Dan is dat een ander begrip. Hier gaat het om pensioenstelsels. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je het sociale stelsel (andere stap)? Dan is dat een bredere term. Het kapitaaldekkingsstelsel is het juiste begrip. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "In welk stelsel bouwt elke deelnemer een eigen vermogen op voor zijn pensioen?"
+       },
+       {
+        "v": "Welk pensioen in Nederland is een voorbeeld van een omslagstelsel?",
+        "o": [
+         "een pensioen van een bedrijfspensioenfonds",
+         "een eigen spaarrekening",
+         "de AOW",
+         "een kinderbijslag"
+        ],
+        "c": 2,
+        "d": 1,
+        "s": 1,
+        "u": "Omslagstelsel: werkenden betalen met hun premie direct de uitkeringen van gepensioneerden. Kapitaaldekking: je spaart zelf een vermogen op en betaalt daaruit je pensioen. Vergrijzing treft het omslagstelsel, het rendement het kapitaaldekkingsstelsel.",
+        "uo": [
+         "Koos je een pensioen van een bedrijfspensioenfonds? Dan is dat meestal kapitaaldekking. De AOW is omslag. Zo hoort het: werkenden betalen mee.",
+         "Koos je een eigen spaarrekening? Dan is dat eigen sparen. De AOW is omslag. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: werkenden betalen mee, dus het antwoord is de AOW.",
+         "Koos je een kinderbijslag? Dan is dat geen pensioen. De AOW is omslag. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk pensioen in Nederland is een voorbeeld van een omslagstelsel?"
+       },
+       {
+        "v": "Er komen meer 65-plussers en niet meer werkenden. Wat gebeurt er met het aantal werkenden per gepensioneerde?",
+        "o": [
+         "dat aantal stijgt",
+         "dat aantal daalt",
+         "dat aantal blijft gelijk",
+         "dat aantal verdwijnt"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 3,
+        "u": "Omslagstelsel: werkenden betalen met hun premie direct de uitkeringen van gepensioneerden. Kapitaaldekking: je spaart zelf een vermogen op en betaalt daaruit je pensioen. Vergrijzing treft het omslagstelsel, het rendement het kapitaaldekkingsstelsel.",
+        "uo": [
+         "Koos je dat aantal stijgt? Dan zou dat bij meer werkenden zijn. Bij vergrijzing daalt het. Zo hoort het: vergrijzing.",
+         "Klopt: vergrijzing, dus het antwoord is dat aantal daalt.",
+         "Koos je dat aantal blijft gelijk? Dan denk je dat meer ouderen niets uitmaken. Het aantal per gepensioneerde daalt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je dat aantal verdwijnt? Dan verdwijn je het niet. Het daalt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Er komen meer 65-plussers en niet meer werkenden. Wat gebeurt er met het aantal werkenden per gepensioneerde?"
+       },
+       {
+        "v": "Waarvan is kapitaaldekking afhankelijk?",
+        "o": [
+         "van het aantal werkenden per gepensioneerde (verkeerde bewerking)",
+         "van de belastingontvangsten (eenheid vergeten)",
+         "van de inflatie alleen (andere stap)",
+         "van het rendement op het opgebouwde vermogen"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 4,
+        "u": "Omslagstelsel: werkenden betalen met hun premie direct de uitkeringen van gepensioneerden. Kapitaaldekking: je spaart zelf een vermogen op en betaalt daaruit je pensioen. Vergrijzing treft het omslagstelsel, het rendement het kapitaaldekkingsstelsel.",
+        "uo": [
+         "Koos je van het aantal werkenden per gepensioneerde (verkeerde bewerking)? Dan is dat het omslagstelsel. Kapitaaldekking hangt van rendement af.",
+         "Koos je van de belastingontvangsten (eenheid vergeten)? Dan is dat niet het mechanisme. Het gaat om rendement. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je van de inflatie alleen (andere stap)? Dan is dat niet de enige factor. Rendement is de kern. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: beleggen, dus het antwoord is van het rendement op het opgebouwde vermogen."
+        ],
+        "uh": "Waarvan is kapitaaldekking afhankelijk?"
+       },
+       {
+        "v": "Jonge werkenden betalen mee aan het pensioen van hun grootouders. Welk begrip past hierbij?",
+        "o": [
+         "solidariteit tussen generaties",
+         "ieder voor zich (verkeerde bewerking)",
+         "rendement (eenheid vergeten)",
+         "een extern effect (andere stap)"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 0,
+        "u": "Omslagstelsel: werkenden betalen met hun premie direct de uitkeringen van gepensioneerden. Kapitaaldekking: je spaart zelf een vermogen op en betaalt daaruit je pensioen. Vergrijzing treft het omslagstelsel, het rendement het kapitaaldekkingsstelsel.",
+        "uo": [
+         "Klopt: jong betaalt oud, dus het antwoord is solidariteit tussen generaties.",
+         "Koos je ieder voor zich (verkeerde bewerking)? Dan spaar je ieder dan alleen voor zichzelf. Hier betalen jongeren voor ouderen. Zo hoort het: jong betaalt oud.",
+         "Koos je rendement (eenheid vergeten)? Dan is dat de opbrengst van beleggen. Hier gaat het om betalen voor een andere generatie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je een extern effect (andere stap)? Dan is dat een effect op derden. Hier betalen jongeren voor ouderen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Jonge werkenden betalen mee aan het pensioen van hun grootouders. Welk begrip past hierbij?"
+       },
+       {
+        "v": "Waarom wordt in het omslagstelsel geen vermogen opgebouwd?",
+        "o": [
+         "omdat het verboden is",
+         "omdat er geen premie is",
+         "de premie wordt direct uitgekeerd",
+         "omdat gepensioneerden niets ontvangen"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 1,
+        "u": "Omslagstelsel: werkenden betalen met hun premie direct de uitkeringen van gepensioneerden. Kapitaaldekking: je spaart zelf een vermogen op en betaalt daaruit je pensioen. Vergrijzing treft het omslagstelsel, het rendement het kapitaaldekkingsstelsel.",
+        "uo": [
+         "Koos je omdat het verboden is? Dan is het niet verboden. De premie gaat direct naar de uitkeringen. Zo hoort het: omgeslagen.",
+         "Koos je omdat er geen premie is? Dan is er wel premie. Die wordt direct uitgekeerd. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: omgeslagen, dus het antwoord is de premie wordt direct uitgekeerd.",
+         "Koos je omdat gepensioneerden niets ontvangen? Dan ontvangen ze wel. De premie wordt direct uitgekeerd. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom wordt in het omslagstelsel geen vermogen opgebouwd?",
+        "ctx": "In het omslagstelsel betalen de werkenden van nu met hun premie direct de uitkeringen van de gepensioneerden van nu. Er wordt geen vermogen opgebouwd; de premie wordt omgeslagen over de uitkeringen. De AOW is een voorbeeld. Het stelsel berust op solidariteit tussen generaties en is gevoelig voor het aantal werkenden per gepensioneerde."
+       },
+       {
+        "v": "Wat gebeurt er met het pensioen in kapitaaldekking als het rendement laag is?",
+        "o": [
+         "het pensioen stijgt (verkeerde bewerking)",
+         "het opgebouwde vermogen groeit minder, dus het pensioen kan lager uitvallen",
+         "de premie van werkenden stijgt automatisch (eenheid vergeten)",
+         "niets verandert (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 2,
+        "u": "Omslagstelsel: werkenden betalen met hun premie direct de uitkeringen van gepensioneerden. Kapitaaldekking: je spaart zelf een vermogen op en betaalt daaruit je pensioen. Vergrijzing treft het omslagstelsel, het rendement het kapitaaldekkingsstelsel.",
+        "uo": [
+         "Koos je het pensioen stijgt (verkeerde bewerking)? Dan is dat bij een hoog rendement. Bij laag rendement groeit het vermogen minder. Zo hoort het: rendementsrisico.",
+         "Klopt: rendementsrisico, dus het antwoord is het opgebouwde vermogen groeit minder, dus het pensioen kan lager uitvallen.",
+         "Koos je de premie van werkenden stijgt automatisch (eenheid vergeten)? Dan is dat omslag. Hier groeit het vermogen minder. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je niets verandert (andere stap)? Dan denk je dat rendement niet telt. Het vermogen groeit minder. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat gebeurt er met het pensioen in kapitaaldekking als het rendement laag is?",
+        "ctx": "In het kapitaaldekkingsstelsel spaart elke deelnemer een eigen vermogen bij een pensioenfonds, dat belegd wordt. Het pensioen wordt later betaald uit dit vermogen en het rendement. Het stelsel is niet afhankelijk van de verhouding tussen werkenden en gepensioneerden, maar wel van het rendement en de rente. Veel aanvullende pensioenen zijn zo ingericht."
+       },
+       {
+        "v": "Wat gebeurt er in het omslagstelsel als het aantal werkenden per gepensioneerde daalt?",
+        "o": [
+         "de premie kan omlaag (verkeerde bewerking)",
+         "er verandert niets (eenheid vergeten)",
+         "het vermogen stijgt (andere stap)",
+         "de premie moet omhoog of de uitkering omlaag"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 3,
+        "u": "Omslagstelsel: werkenden betalen met hun premie direct de uitkeringen van gepensioneerden. Kapitaaldekking: je spaart zelf een vermogen op en betaalt daaruit je pensioen. Vergrijzing treft het omslagstelsel, het rendement het kapitaaldekkingsstelsel.",
+        "uo": [
+         "Koos je de premie kan omlaag (verkeerde bewerking)? Dan is dat bij meer werkenden. Bij minder werkenden gaat de druk omhoog. Zo hoort het: minder werkenden per ouderen.",
+         "Koos je er verandert niets (eenheid vergeten)? Dan denk je dat de verhouding niet telt. De druk gaat omhoog. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je het vermogen stijgt (andere stap)? Dan word je er geen vermogen opgebouwd. De premie moet omhoog of de uitkering omlaag. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: minder werkenden per ouderen, dus het antwoord is de premie moet omhoog of de uitkering omlaag."
+        ],
+        "uh": "Wat gebeurt er in het omslagstelsel als het aantal werkenden per gepensioneerde daalt?",
+        "ctx": "Door vergrijzing komen er meer gepensioneerden per werkende. In het omslagstelsel moeten werkenden dan een hogere premie betalen of moeten de uitkeringen omlaag. Bij 4 werkenden per gepensioneerde en een uitkering van 1 200 euro is de premie per werkende 300 euro; bij 2 werkenden per gepensioneerde is dat 600 euro. Bij kapitaaldekking is een laag rendement het risico."
+       },
+       {
+        "v": "Welk stelsel is gevoelig voor vergrijzing?",
+        "o": [
+         "het omslagstelsel",
+         "het kapitaaldekkingsstelsel",
+         "beide even sterk",
+         "geen van beide"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 3,
+        "u": "Omslagstelsel: werkenden betalen met hun premie direct de uitkeringen van gepensioneerden. Kapitaaldekking: je spaart zelf een vermogen op en betaalt daaruit je pensioen. Vergrijzing treft het omslagstelsel, het rendement het kapitaaldekkingsstelsel.",
+        "uo": [
+         "Klopt: verhouding werkenden/ouderen, dus het antwoord is het omslagstelsel.",
+         "Koos je het kapitaaldekkingsstelsel? Dan is dat gevoelig voor rendement. Het omslagstelsel voor vergrijzing. Zo hoort het: verhouding werkenden/ouderen.",
+         "Koos je beide even sterk? Dan is dat niet zo. Het omslagstelsel is gevoelig voor vergrijzing. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je geen van beide? Dan is dat niet zo. Het omslagstelsel is gevoelig voor vergrijzing. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk stelsel is gevoelig voor vergrijzing?",
+        "ctx": "Door vergrijzing komen er meer gepensioneerden per werkende. In het omslagstelsel moeten werkenden dan een hogere premie betalen of moeten de uitkeringen omlaag. Bij 4 werkenden per gepensioneerde en een uitkering van 1 200 euro is de premie per werkende 300 euro; bij 2 werkenden per gepensioneerde is dat 600 euro. Bij kapitaaldekking is een laag rendement het risico."
+       },
+       {
+        "v": "Welk voordeel heeft het omslagstelsel?",
+        "o": [
+         "het is onafhankelijk van vergrijzing (verkeerde bewerking)",
+         "het geeft altijd een hoger pensioen (eenheid vergeten)",
+         "het is eenvoudig en solidair tussen generaties",
+         "het kent geen risico (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 4,
+        "u": "Omslagstelsel: werkenden betalen met hun premie direct de uitkeringen van gepensioneerden. Kapitaaldekking: je spaart zelf een vermogen op en betaalt daaruit je pensioen. Vergrijzing treft het omslagstelsel, het rendement het kapitaaldekkingsstelsel.",
+        "uo": [
+         "Koos je het is onafhankelijk van vergrijzing (verkeerde bewerking)? Dan is dat een voordeel van kapitaaldekking. Het omslagstelsel is eenvoudig en solidair.",
+         "Koos je het geeft altijd een hoger pensioen (eenheid vergeten)? Dan is dat niet zo. Het is eenvoudig en solidair. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: geen vermogen nodig, dus het antwoord is het is eenvoudig en solidair tussen generaties.",
+         "Koos je het kent geen risico (andere stap)? Dan ken je het wel risico. Het is eenvoudig en solidair. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk voordeel heeft het omslagstelsel?",
+        "ctx": "Bij de keuze zijn dilemma’s: het omslagstelsel is eenvoudig en solidair, maar kwetsbaar voor vergrijzing. Kapitaaldekking is beter bestand tegen vergrijzing, maar loopt risico op beleggingen en geeft ongelijkheid tussen deelnemers. Bij de overgang van omslag naar kapitaaldekking betaalt de middengeneratie dubbel: voor de huidige gepensioneerden en voor haar eigen pensioen."
+       },
+       {
+        "v": "Welk nadeel heeft kapitaaldekking?",
+        "o": [
+         "de premie moet omhoog bij vergrijzing (verkeerde bewerking)",
+         "het pensioen hangt af van rendement en beleggingsrisico",
+         "er is geen opgebouwd vermogen (eenheid vergeten)",
+         "het is te solidair (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 4,
+        "u": "Omslagstelsel: werkenden betalen met hun premie direct de uitkeringen van gepensioneerden. Kapitaaldekking: je spaart zelf een vermogen op en betaalt daaruit je pensioen. Vergrijzing treft het omslagstelsel, het rendement het kapitaaldekkingsstelsel.",
+        "uo": [
+         "Koos je de premie moet omhoog bij vergrijzing (verkeerde bewerking)? Dan is dat een nadeel van omslag. Kapitaaldekking heeft rendementsrisico.",
+         "Klopt: risico, dus het antwoord is het pensioen hangt af van rendement en beleggingsrisico.",
+         "Koos je er is geen opgebouwd vermogen (eenheid vergeten)? Dan is dat juist bij omslag. Kapitaaldekking bouwt vermogen op. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je het is te solidair (andere stap)? Dan is dat niet zo. Het risico is beleggen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk nadeel heeft kapitaaldekking?",
+        "ctx": "Bij de keuze zijn dilemma’s: het omslagstelsel is eenvoudig en solidair, maar kwetsbaar voor vergrijzing. Kapitaaldekking is beter bestand tegen vergrijzing, maar loopt risico op beleggingen en geeft ongelijkheid tussen deelnemers. Bij de overgang van omslag naar kapitaaldekking betaalt de middengeneratie dubbel: voor de huidige gepensioneerden en voor haar eigen pensioen."
+       },
+       {
+        "v": "Bij 4 werkenden per gepensioneerde en 1 200 euro uitkering is de premie 300. Wat gebeurt er bij 6 werkenden?",
+        "o": [
+         "de premie stijgt",
+         "de premie blijft 300",
+         "de uitkering daalt automatisch",
+         "de premie per werkende daalt"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 3,
+        "u": "Omslagstelsel: werkenden betalen met hun premie direct de uitkeringen van gepensioneerden. Kapitaaldekking: je spaart zelf een vermogen op en betaalt daaruit je pensioen. Vergrijzing treft het omslagstelsel, het rendement het kapitaaldekkingsstelsel.",
+        "uo": [
+         "Koos je de premie stijgt? Dan gebeur je dat bij minder werkenden. Bij meer werkenden daalt ze. Zo hoort het: 1 200 : 6 = 200.",
+         "Koos je de premie blijft 300? Dan denk je dat het aantal werkenden niet telt. Ze daalt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de uitkering daalt automatisch? Dan is dat niet zo. De premie daalt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 1 200 : 6 = 200, dus het antwoord is de premie per werkende daalt."
+        ],
+        "uh": "Bij 4 werkenden per gepensioneerde en 1 200 euro uitkering is de premie 300. Wat gebeurt er bij 6 werkenden?",
+        "ctx": "Door vergrijzing komen er meer gepensioneerden per werkende. In het omslagstelsel moeten werkenden dan een hogere premie betalen of moeten de uitkeringen omlaag. Bij 4 werkenden per gepensioneerde en een uitkering van 1 200 euro is de premie per werkende 300 euro; bij 2 werkenden per gepensioneerde is dat 600 euro. Bij kapitaaldekking is een laag rendement het risico."
+       },
+       {
+        "v": "Een werknemer zegt: ‘mijn pensioen is mijn spaargeld voor later.’ Klopt dat voor het omslagstelsel?",
+        "o": [
+         "nee, in het omslagstelsel is er geen eigen opgebouwd vermogen",
+         "ja, elke premie wordt apart gespaard (verkeerde bewerking)",
+         "ja, de overheid belegt de premie (eenheid vergeten)",
+         "nee, want er is geen pensioen (andere stap)"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 0,
+        "u": "Omslagstelsel: werkenden betalen met hun premie direct de uitkeringen van gepensioneerden. Kapitaaldekking: je spaart zelf een vermogen op en betaalt daaruit je pensioen. Vergrijzing treft het omslagstelsel, het rendement het kapitaaldekkingsstelsel.",
+        "uo": [
+         "Klopt: omgeslagen, dus het antwoord is nee, in het omslagstelsel is er geen eigen opgebouwd vermogen.",
+         "Koos je ja, elke premie wordt apart gespaard (verkeerde bewerking)? Dan is dat kapitaaldekking. In het omslagstelsel wordt de premie direct uitgekeerd.",
+         "Koos je ja, de overheid belegt de premie (eenheid vergeten)? Dan is dat niet zo. De premie wordt direct uitgekeerd. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je nee, want er is geen pensioen (andere stap)? Dan is er wel pensioen. Maar geen eigen opgebouwd vermogen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een werknemer zegt: ‘mijn pensioen is mijn spaargeld voor later.’ Klopt dat voor het omslagstelsel?",
+        "ctx": "Pensioen is inkomen na het werkzame leven. Mensen sparen daar tijdens hun werkende leven voor, omdat ze later minder of niet meer werken. Dit is ruil over de tijd: nu minder consumeren om later te kunnen consumeren. Er zijn twee manieren om het te financieren: het omslagstelsel en het kapitaaldekkingsstelsel."
+       },
+       {
+        "v": "Waarom is pensioenopbouw een ruil over de tijd?",
+        "o": [
+         "omdat je later minder wilt consumeren (verkeerde bewerking)",
+         "omdat de overheid dat bepaalt (eenheid vergeten)",
+         "je consumeert nu minder om later meer te kunnen consumeren",
+         "omdat je geld leent (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 0,
+        "u": "Omslagstelsel: werkenden betalen met hun premie direct de uitkeringen van gepensioneerden. Kapitaaldekking: je spaart zelf een vermogen op en betaalt daaruit je pensioen. Vergrijzing treft het omslagstelsel, het rendement het kapitaaldekkingsstelsel.",
+        "uo": [
+         "Koos je omdat je later minder wilt consumeren (verkeerde bewerking)? Dan is dat niet het doel. Je stelt consumptie uit. Zo hoort het: tijd.",
+         "Koos je omdat de overheid dat bepaalt (eenheid vergeten)? Dan is dat niet de reden. Het gaat om uitstel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: tijd, dus het antwoord is je consumeert nu minder om later meer te kunnen consumeren.",
+         "Koos je omdat je geld leent (andere stap)? Dan is dat lenen. Pensioen is sparen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom is pensioenopbouw een ruil over de tijd?",
+        "ctx": "Pensioen is inkomen na het werkzame leven. Mensen sparen daar tijdens hun werkende leven voor, omdat ze later minder of niet meer werken. Dit is ruil over de tijd: nu minder consumeren om later te kunnen consumeren. Er zijn twee manieren om het te financieren: het omslagstelsel en het kapitaaldekkingsstelsel."
+       },
+       {
+        "v": "Waarom betekent het omslagstelsel solidariteit tussen generaties?",
+        "o": [
+         "omdat iedereen voor zichzelf spaart (verkeerde bewerking)",
+         "de werkende generatie betaalt voor de gepensioneerde generatie",
+         "omdat de rente hoog is (eenheid vergeten)",
+         "omdat er geen premie is (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 1,
+        "u": "Omslagstelsel: werkenden betalen met hun premie direct de uitkeringen van gepensioneerden. Kapitaaldekking: je spaart zelf een vermogen op en betaalt daaruit je pensioen. Vergrijzing treft het omslagstelsel, het rendement het kapitaaldekkingsstelsel.",
+        "uo": [
+         "Koos je omdat iedereen voor zichzelf spaart (verkeerde bewerking)? Dan is dat kapitaaldekking. Hier betaalt jong voor oud. Zo hoort het: jong betaalt oud.",
+         "Klopt: jong betaalt oud, dus het antwoord is de werkende generatie betaalt voor de gepensioneerde generatie.",
+         "Koos je omdat de rente hoog is (eenheid vergeten)? Dan is dat niet de reden. Jong betaalt voor oud. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat er geen premie is (andere stap)? Dan is er premie. Jong betaalt voor oud. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom betekent het omslagstelsel solidariteit tussen generaties?",
+        "ctx": "In het omslagstelsel betalen de werkenden van nu met hun premie direct de uitkeringen van de gepensioneerden van nu. Er wordt geen vermogen opgebouwd; de premie wordt omgeslagen over de uitkeringen. De AOW is een voorbeeld. Het stelsel berust op solidariteit tussen generaties en is gevoelig voor het aantal werkenden per gepensioneerde."
+       },
+       {
+        "v": "Bereken de premie per werkende per maand.",
+        "o": [
+         "4 800 euro",
+         "1 200 euro",
+         "1 196 euro",
+         "300 euro"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 3,
+        "u": "Omslagstelsel: werkenden betalen met hun premie direct de uitkeringen van gepensioneerden. Kapitaaldekking: je spaart zelf een vermogen op en betaalt daaruit je pensioen. Vergrijzing treft het omslagstelsel, het rendement het kapitaaldekkingsstelsel.",
+        "uo": [
+         "Koos je 4 800 euro? Dan vermenigvuldig je. Deel de uitkering door het aantal werkenden. Zo hoort het: 1 200 : 4.",
+         "Koos je 1 200 euro? Dan neem je de uitkering. Deel die door het aantal werkenden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 1 196 euro? Dan trek je af. Je moet delen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 1 200 : 4, dus het antwoord is 300 euro. Dit is de juiste stap in de som."
+        ],
+        "uh": "Bereken de premie per werkende per maand.",
+        "ctx": "Een land heeft 4 werkenden per gepensioneerde. Elke gepensioneerde ontvangt 1 200 euro per maand. Het pensioen wordt betaald volgens het omslagstelsel, zonder opgebouwd vermogen."
+       },
+       {
+        "v": "Het aantal werkenden per gepensioneerde daalt naar 2. Hoe groot is de premie per werkende (uitkering 1 200)?",
+        "o": [
+         "600 euro",
+         "300 euro",
+         "2 400 euro",
+         "1 200 euro"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 3,
+        "u": "Omslagstelsel: werkenden betalen met hun premie direct de uitkeringen van gepensioneerden. Kapitaaldekking: je spaart zelf een vermogen op en betaalt daaruit je pensioen. Vergrijzing treft het omslagstelsel, het rendement het kapitaaldekkingsstelsel.",
+        "uo": [
+         "Klopt: 1 200 : 2, dus het antwoord is 600 euro. Dit is de juiste stap in de som.",
+         "Koos je 300 euro? Dan is dat de premie bij 4 werkenden. Bij 2 werkenden is ze hoger. Zo hoort het: 1 200 : 2.",
+         "Koos je 2 400 euro? Dan vermenigvuldig je. Deel de uitkering door 2. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 1 200 euro? Dan neem je de uitkering. Deel door het aantal werkenden. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Het aantal werkenden per gepensioneerde daalt naar 2. Hoe groot is de premie per werkende (uitkering 1 200)?",
+        "ctx": "Een land heeft 4 werkenden per gepensioneerde. Elke gepensioneerde ontvangt 1 200 euro per maand. Het pensioen wordt betaald volgens het omslagstelsel, zonder opgebouwd vermogen."
+       },
+       {
+        "v": "Wat is het gevolg als het aantal werkenden per gepensioneerde daalt van 4 naar 2?",
+        "o": [
+         "de premie per werkende halveert (verkeerde bewerking)",
+         "de premie blijft gelijk (eenheid vergeten)",
+         "de premie per werkende verdubbelt",
+         "de uitkering stijgt vanzelf (andere stap)"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 3,
+        "u": "Omslagstelsel: werkenden betalen met hun premie direct de uitkeringen van gepensioneerden. Kapitaaldekking: je spaart zelf een vermogen op en betaalt daaruit je pensioen. Vergrijzing treft het omslagstelsel, het rendement het kapitaaldekkingsstelsel.",
+        "uo": [
+         "Koos je de premie per werkende halveert (verkeerde bewerking)? Dan is dat bij meer werkenden. Bij minder werkenden stijgt ze. Zo hoort het: 300 naar 600.",
+         "Koos je de premie blijft gelijk (eenheid vergeten)? Dan denk je dat de verhouding niet telt. Ze verdubbelt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 300 naar 600, dus het antwoord is de premie per werkende verdubbelt.",
+         "Koos je de uitkering stijgt vanzelf (andere stap)? Dan is dat niet zo. De premie stijgt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat is het gevolg als het aantal werkenden per gepensioneerde daalt van 4 naar 2?",
+        "ctx": "Een land heeft 4 werkenden per gepensioneerde. Elke gepensioneerde ontvangt 1 200 euro per maand. Het pensioen wordt betaald volgens het omslagstelsel, zonder opgebouwd vermogen."
+       },
+       {
+        "v": "Hoeveel maanden kan hij dit uitkeren?",
+        "o": [
+         "24 maanden",
+         "240 maanden",
+         "540 maanden",
+         "1 500 maanden"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 2,
+        "u": "Omslagstelsel: werkenden betalen met hun premie direct de uitkeringen van gepensioneerden. Kapitaaldekking: je spaart zelf een vermogen op en betaalt daaruit je pensioen. Vergrijzing treft het omslagstelsel, het rendement het kapitaaldekkingsstelsel.",
+        "uo": [
+         "Koos je 24 maanden? Dan verschuif je de komma. Deel 360 000 door 1 500. Zo hoort het: 360 000 : 1 500.",
+         "Klopt: 360 000 : 1 500, dus het antwoord is 240 maanden.",
+         "Koos je 540 maanden? Dan vermenigvuldig je. Deel 360 000 door 1 500. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 1 500 maanden? Dan neem je de uitkering. Deel het vermogen door de uitkering. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel maanden kan hij dit uitkeren?",
+        "ctx": "Een deelnemer heeft 360 000 euro vermogen opgebouwd bij zijn pensioenfonds. Hij wil per maand 1 500 euro ontvangen en verwacht verder geen rendement."
+       },
+       {
+        "v": "Waarom betaalt de middengeneratie dubbel bij de overgang van omslag naar kapitaaldekking?",
+        "o": [
+         "omdat de belasting stijgt (verkeerde bewerking)",
+         "omdat de rente daalt (eenheid vergeten)",
+         "omdat gepensioneerden stoppen (andere stap)",
+         "ze betaalt de huidige uitkeringen en spaart voor haar eigen pensioen"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 4,
+        "u": "Omslagstelsel: werkenden betalen met hun premie direct de uitkeringen van gepensioneerden. Kapitaaldekking: je spaart zelf een vermogen op en betaalt daaruit je pensioen. Vergrijzing treft het omslagstelsel, het rendement het kapitaaldekkingsstelsel.",
+        "uo": [
+         "Koos je omdat de belasting stijgt (verkeerde bewerking)? Dan is dat niet de reden. Ze betaalt twee dingen tegelijk. Zo hoort het: dubbele last.",
+         "Koos je omdat de rente daalt (eenheid vergeten)? Dan is dat niet de reden. Ze betaalt twee dingen tegelijk. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat gepensioneerden stoppen (andere stap)? Dan stoppen ze niet. Ze moeten nog steeds worden betaald. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: dubbele last, dus het antwoord is ze betaalt de huidige uitkeringen en spaart voor haar eigen pensioen."
+        ],
+        "uh": "Waarom betaalt de middengeneratie dubbel bij de overgang van omslag naar kapitaaldekking?",
+        "ctx": "Bij de keuze zijn dilemma’s: het omslagstelsel is eenvoudig en solidair, maar kwetsbaar voor vergrijzing. Kapitaaldekking is beter bestand tegen vergrijzing, maar loopt risico op beleggingen en geeft ongelijkheid tussen deelnemers. Bij de overgang van omslag naar kapitaaldekking betaalt de middengeneratie dubbel: voor de huidige gepensioneerden en voor haar eigen pensioen."
+       },
+       {
+        "v": "Waarom is kapitaaldekking minder gevoelig voor vergrijzing?",
+        "o": [
+         "de uitkering komt uit het eigen opgebouwde vermogen",
+         "omdat er geen uitkeringen zijn (verkeerde bewerking)",
+         "omdat de overheid betaalt (eenheid vergeten)",
+         "omdat de premie vastligt (andere stap)"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 4,
+        "u": "Omslagstelsel: werkenden betalen met hun premie direct de uitkeringen van gepensioneerden. Kapitaaldekking: je spaart zelf een vermogen op en betaalt daaruit je pensioen. Vergrijzing treft het omslagstelsel, het rendement het kapitaaldekkingsstelsel.",
+        "uo": [
+         "Klopt: onafhankelijk van werkenden, dus het antwoord is de uitkering komt uit het eigen opgebouwde vermogen.",
+         "Koos je omdat er geen uitkeringen zijn (verkeerde bewerking)? Dan zijn er wel uitkeringen. Ze komen uit eigen vermogen. Zo hoort het: onafhankelijk van werkenden.",
+         "Koos je omdat de overheid betaalt (eenheid vergeten)? Dan is dat niet zo. Het eigen vermogen betaalt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat de premie vastligt (andere stap)? Dan is dat niet de reden. Het eigen vermogen betaalt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom is kapitaaldekking minder gevoelig voor vergrijzing?",
+        "ctx": "Bij de keuze zijn dilemma’s: het omslagstelsel is eenvoudig en solidair, maar kwetsbaar voor vergrijzing. Kapitaaldekking is beter bestand tegen vergrijzing, maar loopt risico op beleggingen en geeft ongelijkheid tussen deelnemers. Bij de overgang van omslag naar kapitaaldekking betaalt de middengeneratie dubbel: voor de huidige gepensioneerden en voor haar eigen pensioen."
+       },
+       {
+        "v": "Een pensioenfonds belegt in aandelen en de beurs daalt sterk. Welk risico wordt zichtbaar?",
+        "o": [
+         "de premie van werkenden stijgt direct (verkeerde bewerking)",
+         "het aantal werkenden daalt (eenheid vergeten)",
+         "het opgebouwde vermogen daalt, dus het pensioen kan lager uitvallen",
+         "er ontstaat geen risico (andere stap)"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 2,
+        "u": "Omslagstelsel: werkenden betalen met hun premie direct de uitkeringen van gepensioneerden. Kapitaaldekking: je spaart zelf een vermogen op en betaalt daaruit je pensioen. Vergrijzing treft het omslagstelsel, het rendement het kapitaaldekkingsstelsel.",
+        "uo": [
+         "Koos je de premie van werkenden stijgt direct (verkeerde bewerking)? Dan is dat het omslagstelsel. Bij kapitaaldekking daalt het vermogen. Zo hoort het: rendementsrisico.",
+         "Koos je het aantal werkenden daalt (eenheid vergeten)? Dan is dat vergrijzing. Hier daalt het vermogen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: rendementsrisico, dus het antwoord is het opgebouwde vermogen daalt, dus het pensioen kan lager uitvallen.",
+         "Koos je er ontstaat geen risico (andere stap)? Dan denk je dat beleggen veilig is. Het vermogen daalt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een pensioenfonds belegt in aandelen en de beurs daalt sterk. Welk risico wordt zichtbaar?",
+        "ctx": "In het kapitaaldekkingsstelsel spaart elke deelnemer een eigen vermogen bij een pensioenfonds, dat belegd wordt. Het pensioen wordt later betaald uit dit vermogen en het rendement. Het stelsel is niet afhankelijk van de verhouding tussen werkenden en gepensioneerden, maar wel van het rendement en de rente. Veel aanvullende pensioenen zijn zo ingericht."
+       },
+       {
+        "v": "Een gezin zegt: ‘wij sparen voor later in plaats van nu te consumeren.’ Welk begrip past hierbij?",
+        "o": [
+         "een prijsmaatregel",
+         "ruil over de tijd",
+         "een extern effect",
+         "een monopolie"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 0,
+        "u": "Omslagstelsel: werkenden betalen met hun premie direct de uitkeringen van gepensioneerden. Kapitaaldekking: je spaart zelf een vermogen op en betaalt daaruit je pensioen. Vergrijzing treft het omslagstelsel, het rendement het kapitaaldekkingsstelsel.",
+        "uo": [
+         "Koos je een prijsmaatregel? Dan is dat een ingreep. Hier gaat het om sparen voor later. Zo hoort het: nu minder, later meer.",
+         "Klopt: nu minder, later meer, dus het antwoord is ruil over de tijd.",
+         "Koos je een extern effect? Dan is dat voor derden. Hier gaat het om tijd. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je een monopolie? Dan is dat een marktvorm. Hier gaat het om tijd. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een gezin zegt: ‘wij sparen voor later in plaats van nu te consumeren.’ Welk begrip past hierbij?",
+        "ctx": "Pensioen is inkomen na het werkzame leven. Mensen sparen daar tijdens hun werkende leven voor, omdat ze later minder of niet meer werken. Dit is ruil over de tijd: nu minder consumeren om later te kunnen consumeren. Er zijn twee manieren om het te financieren: het omslagstelsel en het kapitaaldekkingsstelsel."
+       }
+      ],
+      "oe": [
+       {
+        "bron": "Examenstijl",
+        "ctx": "In een land betalen 4 werkenden per gepensioneerde mee aan het pensioen. Elke gepensioneerde krijgt 1 200 euro per maand. Het pensioen wordt betaald uit de premie van de werkenden van dat moment.",
+        "v": "Bereken de premie per werkende en leg uit welk stelsel dit is.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Premie 1 200 : 4 = 300 euro (1p). Werkenden betalen direct de uitkeringen (1p). Dit is het omslagstelsel (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "In het omslagstelsel van dit land daalt het aantal werkenden per gepensioneerde door vergrijzing van 4 naar 2. De uitkering van 1 200 euro blijft gelijk. Een vakbond vraagt wat er met de premie gebeurt.",
+        "v": "Bereken de nieuwe premie per werkende en leg uit wat dit betekent.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Premie 1 200 : 2 = 600 euro (1p). De premie verdubbelt (1p). Vergrijzing treft het omslagstelsel (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een pensioenfonds belegt de premies van zijn deelnemers. Een deelnemer heeft 360 000 euro opgebouwd en wil weten hoe lang hij 1 500 euro per maand kan ontvangen.",
+        "v": "Bereken de duur van de uitkering en leg uit van welke factor het pensioen afhangt.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Duur 360 000 : 1 500 = 240 maanden (1p). Dit is kapitaaldekking (1p). Het pensioen hangt af van het rendement (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een regering wil van het omslagstelsel overstappen op kapitaaldekking. Een economist waarschuwt dat de generatie die nu werkt een zware last krijgt.",
+        "v": "Leg uit waarom de overgang een dubbele last geeft.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "De huidige gepensioneerden moeten nog worden betaald (1p). De werkenden sparen voor hun eigen pensioen (1p). Daardoor betaalt de middengeneratie dubbel (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een jonge werknemer vraagt waarom hij pensioenpremie moet betalen terwijl hij pas over veertig jaar met pensioen gaat. Zijn collega zegt dat het gaat om ruil over de tijd.",
+        "v": "Leg uit waarom pensioenopbouw ruil over de tijd is.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Je consumeert nu minder (1p). Je kunt later meer consumeren (1p). Sparen voor pensioen verschuift consumptie naar later (1p)."
+       }
+      ]
      }
     ]
    },
