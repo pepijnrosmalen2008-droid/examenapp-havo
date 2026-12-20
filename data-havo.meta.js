@@ -6264,7 +6264,30 @@ var VAKKEN = [
     "nSv": 163,
     "nOe": 16,
     "nBeg": 39,
-    "hasSam": true
+    "hasSam": true,
+    "leerdoelen": [
+     {
+      "id": "D1",
+      "lo": "ec.D.1",
+      "gs": 2,
+      "naam": "Gezinnen ruilen over de tijd: sparen, lenen, rente en inflatie",
+      "beschrijving": "Je legt het verschil uit tussen inkomsten en uitgaven per periode en vermogen en schulden op een moment, beschrijft sparen en lenen in levensfasen en bepaalt hoe rente, inflatie en vertrouwen die keuzes beïnvloeden.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Inkomsten en uitgaven, vermogen en schulden",
+       "Sparen en lenen in levensfasen",
+       "Rente en tijdsvoorkeur",
+       "Inflatie, conjunctuur en vertrouwen",
+       "Consumptie en productie nu en later"
+      ],
+      "nSv": 25,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
+     }
+    ]
    },
    {
     "id": "E",

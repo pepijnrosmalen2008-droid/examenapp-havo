@@ -1,0 +1,640 @@
+{
+ "id": "D1",
+ "lo": "ec.D.1",
+ "gs": 2,
+ "naam": "Gezinnen ruilen over de tijd: sparen, lenen, rente en inflatie",
+ "beschrijving": "Je legt het verschil uit tussen inkomsten en uitgaven per periode en vermogen en schulden op een moment, beschrijft sparen en lenen in levensfasen en bepaalt hoe rente, inflatie en vertrouwen die keuzes beïnvloeden.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Inkomsten en uitgaven, vermogen en schulden",
+  "Sparen en lenen in levensfasen",
+  "Rente en tijdsvoorkeur",
+  "Inflatie, conjunctuur en vertrouwen",
+  "Consumptie en productie nu en later"
+ ],
+ "sam": "Inkomsten en uitgaven gelden per periode, vermogen en schulden op een moment. Een overschot betekent sparen, een tekort lenen of interen. Gezinnen lenen jong, sparen op middelbare leeftijd en interen na pensionering. Rente is de prijs van ruilen over de tijd; de reële rente is de nominale rente min de inflatie. Bij een recessie en weinig vertrouwen sparen gezinnen meer. Sparen legt beslag op consumptie en productie later, lenen op consumptie en productie nu.",
+ "begrippen": [
+  {
+   "t": "Inkomsten",
+   "d": "Wat een gezin in een periode ontvangt."
+  },
+  {
+   "t": "Uitgaven",
+   "d": "Wat een gezin in een periode betaalt."
+  },
+  {
+   "t": "Vermogen",
+   "d": "Bezittingen minus schulden op een moment."
+  },
+  {
+   "t": "Schuld",
+   "d": "Bedrag dat je op een moment verschuldigd bent."
+  },
+  {
+   "t": "Sparen",
+   "d": "Een deel van het inkomen niet uitgeven."
+  },
+  {
+   "t": "Lenen",
+   "d": "Geld krijgen dat je later moet terugbetalen."
+  },
+  {
+   "t": "Tijdsvoorkeur",
+   "d": "De voorkeur om liever nu dan later te consumeren."
+  },
+  {
+   "t": "Rente",
+   "d": "De prijs van ruilen over de tijd."
+  },
+  {
+   "t": "Inflatie",
+   "d": "De gemiddelde stijging van de prijzen."
+  },
+  {
+   "t": "Reële rente",
+   "d": "Nominale rente min inflatie."
+  },
+  {
+   "t": "Consumentenvertrouwen",
+   "d": "Hoe optimistisch gezinnen zijn over de economie."
+  },
+  {
+   "t": "Conjunctuur",
+   "d": "De golfbeweging van de economie."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Een gezin ontvangt in een maand 2 800 euro. Welke soort grootheid is dit?",
+   "o": [
+    "een vermogen op een moment (verkeerde bewerking)",
+    "een inkomen over een periode",
+    "een schuld op een moment (eenheid vergeten)",
+    "een spaarsaldo (andere stap)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Inkomsten en uitgaven gaan over een periode, vermogen en schulden over een moment. Sparen is nu minder consumeren om later meer te kunnen, lenen is nu meer consumeren en later minder. Rente is de prijs van ruilen over de tijd.",
+   "uo": [
+    "Koos je een vermogen op een moment (verkeerde bewerking)? Dan gaa je vermogen over een moment. Inkomsten gelden per periode. Zo hoort het: per maand.",
+    "Klopt: per maand, dus het antwoord is een inkomen over een periode.",
+    "Koos je een schuld op een moment (eenheid vergeten)? Dan gaa je een schuld over een moment. Inkomsten gelden per periode. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een spaarsaldo (andere stap)? Dan is dat een stand op een moment. Inkomsten gelden per periode. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een gezin ontvangt in een maand 2 800 euro. Welke soort grootheid is dit?"
+  },
+  {
+   "v": "Een gezin heeft op 31 december 8 000 euro op de spaarrekening. Welke soort grootheid is dit?",
+   "o": [
+    "een inkomen over een periode",
+    "een uitgave",
+    "een overschot",
+    "vermogen op een moment"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Inkomsten en uitgaven gaan over een periode, vermogen en schulden over een moment. Sparen is nu minder consumeren om later meer te kunnen, lenen is nu meer consumeren en later minder. Rente is de prijs van ruilen over de tijd.",
+   "uo": [
+    "Koos je een inkomen over een periode? Dan is dat per periode. Een saldo op een datum is vermogen. Zo hoort het: stand op een datum.",
+    "Koos je een uitgave? Dan is dat een betaling. Een saldo op een datum is vermogen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een overschot? Dan is dat het verschil over een periode. Een saldo op een datum is vermogen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: stand op een datum, dus het antwoord is vermogen op een moment."
+   ],
+   "uh": "Een gezin heeft op 31 december 8 000 euro op de spaarrekening. Welke soort grootheid is dit?"
+  },
+  {
+   "v": "Een gezin geeft in een jaar meer uit dan het ontvangt. Wat gebeurt er met de schuld of het vermogen?",
+   "o": [
+    "de schuld stijgt of het vermogen daalt",
+    "het vermogen stijgt (verkeerde bewerking)",
+    "de schuld daalt (eenheid vergeten)",
+    "er verandert niets (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Inkomsten en uitgaven gaan over een periode, vermogen en schulden over een moment. Sparen is nu minder consumeren om later meer te kunnen, lenen is nu meer consumeren en later minder. Rente is de prijs van ruilen over de tijd.",
+   "uo": [
+    "Klopt: tekort, dus het antwoord is de schuld stijgt of het vermogen daalt.",
+    "Koos je het vermogen stijgt (verkeerde bewerking)? Dan zou het gezin sparen. Hier is de uitgave hoger. Zo hoort het: tekort.",
+    "Koos je de schuld daalt (eenheid vergeten)? Dan zou het gezin aflossen. Hier is de uitgave hoger. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je er verandert niets (andere stap)? Dan denk je dat tekorten geen gevolg hebben. Een tekort geeft schuld of lager vermogen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een gezin geeft in een jaar meer uit dan het ontvangt. Wat gebeurt er met de schuld of het vermogen?"
+  },
+  {
+   "v": "In welke levensfase lenen mensen meestal het meest?",
+   "o": [
+    "na pensionering (verkeerde bewerking)",
+    "op middelbare leeftijd (eenheid vergeten)",
+    "jonge leeftijd (studie en eerste huis)",
+    "rond de hoogste inkomsten (andere stap)"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 1,
+   "u": "Inkomsten en uitgaven gaan over een periode, vermogen en schulden over een moment. Sparen is nu minder consumeren om later meer te kunnen, lenen is nu meer consumeren en later minder. Rente is de prijs van ruilen over de tijd.",
+   "uo": [
+    "Koos je na pensionering (verkeerde bewerking)? Dan interen mensen dan op hun vermogen. Lenen gebeurt meestal jong. Zo hoort het: nog weinig inkomen.",
+    "Koos je op middelbare leeftijd (eenheid vergeten)? Dan sparen en aflossen mensen dan. Lenen gebeurt meestal jong. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: nog weinig inkomen, dus het antwoord is jonge leeftijd (studie en eerste huis).",
+    "Koos je rond de hoogste inkomsten (andere stap)? Dan lossen mensen dan af. Lenen gebeurt meestal jong. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "In welke levensfase lenen mensen meestal het meest?"
+  },
+  {
+   "v": "Een spaarder krijgt 30 euro bijgeschreven over zijn 1 000 euro spaargeld. Wat is dit bedrag?",
+   "o": [
+    "een belasting op sparen (verkeerde bewerking)",
+    "een vergoeding voor het uitstellen van consumptie",
+    "de prijs voor het lenen (eenheid vergeten)",
+    "een straf voor sparen (andere stap)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 2,
+   "u": "Inkomsten en uitgaven gaan over een periode, vermogen en schulden over een moment. Sparen is nu minder consumeren om later meer te kunnen, lenen is nu meer consumeren en later minder. Rente is de prijs van ruilen over de tijd.",
+   "uo": [
+    "Koos je een belasting op sparen (verkeerde bewerking)? Dan is dat geen belasting. Het is een vergoeding. Zo hoort het: rente.",
+    "Klopt: rente, dus het antwoord is een vergoeding voor het uitstellen van consumptie.",
+    "Koos je de prijs voor het lenen (eenheid vergeten)? Dan is dat de rente voor een lener. Voor een spaarder is het een vergoeding. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een straf voor sparen (andere stap)? Dan is rente geen straf. Het is een vergoeding. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een spaarder krijgt 30 euro bijgeschreven over zijn 1 000 euro spaargeld. Wat is dit bedrag?"
+  },
+  {
+   "v": "Alle prijzen in de supermarkt zijn gemiddeld 2% hoger dan vorig jaar. Hoe heet dit?",
+   "o": [
+    "loongroei",
+    "deflatie",
+    "economische groei",
+    "inflatie"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 3,
+   "u": "Inkomsten en uitgaven gaan over een periode, vermogen en schulden over een moment. Sparen is nu minder consumeren om later meer te kunnen, lenen is nu meer consumeren en later minder. Rente is de prijs van ruilen over de tijd.",
+   "uo": [
+    "Koos je loongroei? Dan is dat een stijging van de lonen. Het gaat om prijzen. Zo hoort het: prijzen omhoog.",
+    "Koos je deflatie? Dan is dat een daling van de prijzen. Hier stijgen ze. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je economische groei? Dan is dat een stijging van de productie. Het gaat om prijzen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: prijzen omhoog, dus het antwoord is inflatie."
+   ],
+   "uh": "Alle prijzen in de supermarkt zijn gemiddeld 2% hoger dan vorig jaar. Hoe heet dit?"
+  },
+  {
+   "v": "Wat betekent sparen voor consumptie in de toekomst?",
+   "o": [
+    "je kunt later meer consumeren",
+    "je consumeert meer in het heden",
+    "je consumeert even veel",
+    "je consumeert nooit meer"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 4,
+   "u": "Inkomsten en uitgaven gaan over een periode, vermogen en schulden over een moment. Sparen is nu minder consumeren om later meer te kunnen, lenen is nu meer consumeren en later minder. Rente is de prijs van ruilen over de tijd.",
+   "uo": [
+    "Klopt: nu minder, later meer, dus het antwoord is je kunt later meer consumeren.",
+    "Koos je je consumeert meer in het heden? Dan is dat lenen. Sparen betekent nu minder. Zo hoort het: nu minder, later meer.",
+    "Koos je je consumeert even veel? Dan verander je sparen de consumptie wel. Je stelt uit. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je je consumeert nooit meer? Dan is dat niet het doel. Je stelt consumptie uit. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat betekent sparen voor consumptie in de toekomst?"
+  },
+  {
+   "v": "Een gezin heeft in een jaar 4 000 euro meer ontvangen dan uitgegeven. Wat is dit?",
+   "o": [
+    "een tekort dat de schuld laat stijgen (verkeerde bewerking)",
+    "een daling van het vermogen (eenheid vergeten)",
+    "een overschot dat het vermogen laat stijgen",
+    "een hogere inflatie (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Inkomsten en uitgaven gaan over een periode, vermogen en schulden over een moment. Sparen is nu minder consumeren om later meer te kunnen, lenen is nu meer consumeren en later minder. Rente is de prijs van ruilen over de tijd.",
+   "uo": [
+    "Koos je een tekort dat de schuld laat stijgen (verkeerde bewerking)? Dan is dat bij meer uitgaven. Hier zijn de inkomsten hoger. Zo hoort het: sparen.",
+    "Koos je een daling van het vermogen (eenheid vergeten)? Dan daal je het vermogen bij een tekort. Hier is er een overschot. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: sparen, dus het antwoord is een overschot dat het vermogen laat stijgen.",
+    "Koos je een hogere inflatie (andere stap)? Dan is dat een prijsstijging. Hier gaat het om inkomsten en uitgaven. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een gezin heeft in een jaar 4 000 euro meer ontvangen dan uitgegeven. Wat is dit?",
+   "ctx": "Inkomsten en uitgaven zijn grootheden over een periode, zoals een maand of jaar. Vermogen (bezittingen minus schulden) en schulden gelden op een bepaald moment. Zijn de inkomsten groter dan de uitgaven, dan ontstaat een overschot: het gezin spaart en het vermogen stijgt of de schuld daalt. Zijn de uitgaven groter, dan ontstaat een tekort: het gezin leent of teert in op zijn vermogen en het vermogen daalt of de schuld stijgt."
+  },
+  {
+   "v": "Waarom lenen jonge mensen vaak, ook al is hun inkomen laag?",
+   "o": [
+    "omdat leningen gratis zijn (verkeerde bewerking)",
+    "ze verwachten later meer te verdienen",
+    "omdat ze niet sparen willen (eenheid vergeten)",
+    "omdat de overheid dat verplicht (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Inkomsten en uitgaven gaan over een periode, vermogen en schulden over een moment. Sparen is nu minder consumeren om later meer te kunnen, lenen is nu meer consumeren en later minder. Rente is de prijs van ruilen over de tijd.",
+   "uo": [
+    "Koos je omdat leningen gratis zijn (verkeerde bewerking)? Dan kos je lenen rente. Jonge mensen verwachten later meer te verdienen. Zo hoort het: toekomstige inkomsten.",
+    "Klopt: toekomstige inkomsten, dus het antwoord is ze verwachten later meer te verdienen.",
+    "Koos je omdat ze niet sparen willen (eenheid vergeten)? Dan is dat niet de reden. Ze verwachten later meer te verdienen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de overheid dat verplicht (andere stap)? Dan is dat niet zo. Ze verwachten later meer te verdienen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom lenen jonge mensen vaak, ook al is hun inkomen laag?",
+   "ctx": "Gezinnen kiezen in elke levensfase anders. Jonge mensen lenen vaak (studie, eerste huis) en bouwen schulden op. Op middelbare leeftijd verdienen ze het meest: ze lossen af en sparen. Na pensionering interen ze op hun vermogen. De keuze hangt ook af van de tijdsvoorkeur: de mate waarin iemand liever nu dan later consumeert."
+  },
+  {
+   "v": "Wat doen mensen na pensionering vaak met hun vermogen?",
+   "o": [
+    "ze lenen meer",
+    "ze sparen meer",
+    "ze betalen belasting terug",
+    "ze interen erop"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Inkomsten en uitgaven gaan over een periode, vermogen en schulden over een moment. Sparen is nu minder consumeren om later meer te kunnen, lenen is nu meer consumeren en later minder. Rente is de prijs van ruilen over de tijd.",
+   "uo": [
+    "Koos je ze lenen meer? Dan is dat de jonge fase. Na pensioen interen ze op vermogen. Zo hoort het: minder inkomen.",
+    "Koos je ze sparen meer? Dan is dat op middelbare leeftijd. Na pensioen interen ze op vermogen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze betalen belasting terug? Dan is dat geen kenmerk. Ze interen op vermogen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: minder inkomen, dus het antwoord is ze interen erop."
+   ],
+   "uh": "Wat doen mensen na pensionering vaak met hun vermogen?",
+   "ctx": "Gezinnen kiezen in elke levensfase anders. Jonge mensen lenen vaak (studie, eerste huis) en bouwen schulden op. Op middelbare leeftijd verdienen ze het meest: ze lossen af en sparen. Na pensionering interen ze op hun vermogen. De keuze hangt ook af van de tijdsvoorkeur: de mate waarin iemand liever nu dan later consumeert."
+  },
+  {
+   "v": "De rente stijgt van 2% naar 4%. Wat gebeurt er met de aantrekkelijkheid van sparen?",
+   "o": [
+    "sparen wordt aantrekkelijker",
+    "sparen wordt minder aantrekkelijk",
+    "er verandert niets",
+    "lenen wordt aantrekkelijker"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Inkomsten en uitgaven gaan over een periode, vermogen en schulden over een moment. Sparen is nu minder consumeren om later meer te kunnen, lenen is nu meer consumeren en later minder. Rente is de prijs van ruilen over de tijd.",
+   "uo": [
+    "Klopt: meer vergoeding, dus het antwoord is sparen wordt aantrekkelijker.",
+    "Koos je sparen wordt minder aantrekkelijk? Dan is dat bij een lagere rente. Bij een hogere rente stijgt de vergoeding.",
+    "Koos je er verandert niets? Dan denk je dat rente niet telt. Rente is de vergoeding voor sparen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je lenen wordt aantrekkelijker? Dan word je lenen juist duurder. Sparen wordt aantrekkelijker. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "De rente stijgt van 2% naar 4%. Wat gebeurt er met de aantrekkelijkheid van sparen?",
+   "ctx": "Rente is de prijs van ruilen over de tijd. Voor spaarders is het een vergoeding voor het uitstellen van consumptie. Voor leners is het de prijs voor het nu kunnen consumeren. Bij een hogere rente wordt sparen aantrekkelijker en lenen duurder. Op 1 000 euro spaargeld levert 3% rente 30 euro per jaar op."
+  },
+  {
+   "v": "Wat gebeurt er met de kosten van lenen als de rente stijgt?",
+   "o": [
+    "lenen wordt goedkoper",
+    "lenen blijft even duur",
+    "lenen wordt duurder",
+    "lenen is niet meer mogelijk"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Inkomsten en uitgaven gaan over een periode, vermogen en schulden over een moment. Sparen is nu minder consumeren om later meer te kunnen, lenen is nu meer consumeren en later minder. Rente is de prijs van ruilen over de tijd.",
+   "uo": [
+    "Koos je lenen wordt goedkoper? Dan is dat bij een lagere rente. Bij een hogere rente is lenen duurder. Zo hoort het: meer rente betalen.",
+    "Koos je lenen blijft even duur? Dan denk je dat rente niet telt. Rente is de prijs van lenen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: meer rente betalen, dus het antwoord is lenen wordt duurder.",
+    "Koos je lenen is niet meer mogelijk? Dan blijf je het mogelijk. Het wordt duurder. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat gebeurt er met de kosten van lenen als de rente stijgt?",
+   "ctx": "Rente is de prijs van ruilen over de tijd. Voor spaarders is het een vergoeding voor het uitstellen van consumptie. Voor leners is het de prijs voor het nu kunnen consumeren. Bij een hogere rente wordt sparen aantrekkelijker en lenen duurder. Op 1 000 euro spaargeld levert 3% rente 30 euro per jaar op."
+  },
+  {
+   "v": "De rente is 3% en de inflatie is 2%. Hoe groot is de reële rente ongeveer?",
+   "o": [
+    "5% (verkeerde bewerking)",
+    "1%",
+    "3% (eenheid vergeten)",
+    "2% (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Inkomsten en uitgaven gaan over een periode, vermogen en schulden over een moment. Sparen is nu minder consumeren om later meer te kunnen, lenen is nu meer consumeren en later minder. Rente is de prijs van ruilen over de tijd.",
+   "uo": [
+    "Koos je 5% (verkeerde bewerking)? Dan tel je ze op. De reële rente is nominale rente min inflatie. Zo hoort het: 3 − 2.",
+    "Klopt: 3 − 2, dus het antwoord is 1%. Dit is de juiste stap in de som.",
+    "Koos je 3% (eenheid vergeten)? Dan neem je de nominale rente. Trek de inflatie af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 2% (andere stap)? Dan neem je de inflatie. De reële rente is nominale rente min inflatie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "De rente is 3% en de inflatie is 2%. Hoe groot is de reële rente ongeveer?",
+   "ctx": "Inflatie is de gemiddelde stijging van de prijzen. De reële rente is ongeveer de nominale rente min de inflatie: bij 3% rente en 2% inflatie is de reële rente ongeveer 1%. In een slechte conjunctuur (recessie) en bij weinig consumentenvertrouwen sparen gezinnen meer en lenen ze minder, uit voorzorg. In een goede conjunctuur durven ze meer te lenen en uit te geven."
+  },
+  {
+   "v": "In een recessie dalen het consumentenvertrouwen en de koopkracht. Wat doen gezinnen vaak?",
+   "o": [
+    "ze lenen meer en sparen minder (verkeerde bewerking)",
+    "ze veranderen niets (eenheid vergeten)",
+    "ze nemen grote leningen (andere stap)",
+    "ze sparen meer en lenen minder"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Inkomsten en uitgaven gaan over een periode, vermogen en schulden over een moment. Sparen is nu minder consumeren om later meer te kunnen, lenen is nu meer consumeren en later minder. Rente is de prijs van ruilen over de tijd.",
+   "uo": [
+    "Koos je ze lenen meer en sparen minder (verkeerde bewerking)? Dan is dat bij hoog vertrouwen. In een recessie sparen ze uit voorzorg. Zo hoort het: voorzorg.",
+    "Koos je ze veranderen niets (eenheid vergeten)? Dan denk je dat conjunctuur niet telt. Gezinnen reageren. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze nemen grote leningen (andere stap)? Dan is dat bij hoog vertrouwen. Uit voorzorg sparen ze meer. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: voorzorg, dus het antwoord is ze sparen meer en lenen minder."
+   ],
+   "uh": "In een recessie dalen het consumentenvertrouwen en de koopkracht. Wat doen gezinnen vaak?",
+   "ctx": "Inflatie is de gemiddelde stijging van de prijzen. De reële rente is ongeveer de nominale rente min de inflatie: bij 3% rente en 2% inflatie is de reële rente ongeveer 1%. In een slechte conjunctuur (recessie) en bij weinig consumentenvertrouwen sparen gezinnen meer en lenen ze minder, uit voorzorg. In een goede conjunctuur durven ze meer te lenen en uit te geven."
+  },
+  {
+   "v": "Wat betekent lenen voor consumptie nu en later?",
+   "o": [
+    "nu meer, later minder",
+    "nu minder, later meer (verkeerde bewerking)",
+    "nu en later meer (eenheid vergeten)",
+    "nu en later minder (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "Inkomsten en uitgaven gaan over een periode, vermogen en schulden over een moment. Sparen is nu minder consumeren om later meer te kunnen, lenen is nu meer consumeren en later minder. Rente is de prijs van ruilen over de tijd.",
+   "uo": [
+    "Klopt: nu consumeren, later aflossen, dus het antwoord is nu meer, later minder.",
+    "Koos je nu minder, later meer (verkeerde bewerking)? Dan is dat sparen. Bij lenen is het omgekeerd. Zo hoort het: nu consumeren, later aflossen.",
+    "Koos je nu en later meer (eenheid vergeten)? Dan is dat niet mogelijk met een beperkt inkomen. Lenen verschuift consumptie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je nu en later minder (andere stap)? Dan is dat niet het gevolg. Lenen verschuift consumptie naar nu. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat betekent lenen voor consumptie nu en later?",
+   "ctx": "Sparen legt beslag op consumptie in de toekomst: je consumeert nu minder zodat je later meer kunt. Het geld dat gespaard wordt, kan door anderen worden geleend om nu te investeren, dus sparen legt ook beslag op productie in de toekomst. Lenen is het omgekeerde: je consumeert nu meer, en legt beslag op productie nu, maar je hebt later minder te besteden."
+  },
+  {
+   "v": "Waarom is een hypotheek een schuld en geen uitgave?",
+   "o": [
+    "omdat je niets terugbetaalt (verkeerde bewerking)",
+    "omdat het een inkomen is (eenheid vergeten)",
+    "het is een bedrag dat je op een moment verschuldigd bent",
+    "omdat het een belasting is (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Inkomsten en uitgaven gaan over een periode, vermogen en schulden over een moment. Sparen is nu minder consumeren om later meer te kunnen, lenen is nu meer consumeren en later minder. Rente is de prijs van ruilen over de tijd.",
+   "uo": [
+    "Koos je omdat je niets terugbetaalt (verkeerde bewerking)? Dan betaal je wel terug. Een schuld is een stand op een moment. Zo hoort het: stand.",
+    "Koos je omdat het een inkomen is (eenheid vergeten)? Dan is het geen inkomen. Het is een verplichting. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: stand, dus het antwoord is het is een bedrag dat je op een moment verschuldigd bent.",
+    "Koos je omdat het een belasting is (andere stap)? Dan is het geen belasting. Het is een verplichting. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is een hypotheek een schuld en geen uitgave?",
+   "ctx": "Inkomsten en uitgaven zijn grootheden over een periode, zoals een maand of jaar. Vermogen (bezittingen minus schulden) en schulden gelden op een bepaald moment. Zijn de inkomsten groter dan de uitgaven, dan ontstaat een overschot: het gezin spaart en het vermogen stijgt of de schuld daalt. Zijn de uitgaven groter, dan ontstaat een tekort: het gezin leent of teert in op zijn vermogen en het vermogen daalt of de schuld stijgt."
+  },
+  {
+   "v": "Hoeveel rente betaalt Eva over het eerste jaar?",
+   "o": [
+    "32 euro",
+    "320 euro",
+    "3 200 euro",
+    "8 004 euro"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 2,
+   "u": "Inkomsten en uitgaven gaan over een periode, vermogen en schulden over een moment. Sparen is nu minder consumeren om later meer te kunnen, lenen is nu meer consumeren en later minder. Rente is de prijs van ruilen over de tijd.",
+   "uo": [
+    "Koos je 32 euro? Dan neem je 0,4% van de lening. 4% is 0,04 maal 8 000. Zo hoort het: 4% van 8 000.",
+    "Klopt: 4% van 8 000, dus het antwoord is 320 euro. Dit is de juiste stap in de som.",
+    "Koos je 3 200 euro? Dan verschuif je de komma. 4% is 0,04 maal 8 000. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 8 004 euro? Dan tel je het percentage op bij de lening. Bereken 4% van 8 000. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel rente betaalt Eva over het eerste jaar?",
+   "ctx": "Student Eva leent 8 000 euro tegen 4% rente per jaar. Na haar studie krijgt ze een baan en kan ze gaan aflossen. Ze vraagt wat haar lening per jaar kost."
+  },
+  {
+   "v": "Hoeveel rente ontvangt dit gezin over een jaar?",
+   "o": [
+    "60 euro",
+    "6 000 euro",
+    "20 003 euro",
+    "600 euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Inkomsten en uitgaven gaan over een periode, vermogen en schulden over een moment. Sparen is nu minder consumeren om later meer te kunnen, lenen is nu meer consumeren en later minder. Rente is de prijs van ruilen over de tijd.",
+   "uo": [
+    "Koos je 60 euro? Dan neem je 0,3% van het spaargeld. 3% is 0,03 maal 20 000. Zo hoort het: 3% van 20 000.",
+    "Koos je 6 000 euro? Dan verschuif je de komma. 3% is 0,03 maal 20 000. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 20 003 euro? Dan tel je het percentage op. Bereken 3% van 20 000. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 3% van 20 000, dus het antwoord is 600 euro. Dit is de juiste stap in de som."
+   ],
+   "uh": "Hoeveel rente ontvangt dit gezin over een jaar?",
+   "ctx": "Een gezin heeft 20 000 euro spaargeld bij een spaarrente van 3%. De inflatie is 2%. Ze overwegen een deel van het geld te laten staan om later een auto te kopen."
+  },
+  {
+   "v": "Familie Smit: rente 2% en inflatie 3%. Wat is de reële rente ongeveer?",
+   "o": [
+    "−1%",
+    "1% (verkeerde bewerking)",
+    "5% (eenheid vergeten)",
+    "2% (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "Inkomsten en uitgaven gaan over een periode, vermogen en schulden over een moment. Sparen is nu minder consumeren om later meer te kunnen, lenen is nu meer consumeren en later minder. Rente is de prijs van ruilen over de tijd.",
+   "uo": [
+    "Klopt: 2 − 3, dus het antwoord is −1%. Dit is de juiste stap in de som.",
+    "Koos je 1% (verkeerde bewerking)? Dan draai je de aftrekking om. Reëel is nominaal min inflatie. Zo hoort het: 2 − 3.",
+    "Koos je 5% (eenheid vergeten)? Dan tel je de percentages op. Trek de inflatie af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 2% (andere stap)? Dan neem je alleen de nominale rente. Trek de inflatie af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Familie Smit: rente 2% en inflatie 3%. Wat is de reële rente ongeveer?",
+   "ctx": "Familie Smit ontvangt 3 000 euro per maand en geeft 2 700 euro uit. Ze hebben 10 000 euro spaargeld en een hypotheek van 150 000 euro. De spaarrente is 2% en de inflatie is 3%."
+  },
+  {
+   "v": "Wat betekent een negatieve reële rente voor de spaarder van Familie Smit?",
+   "o": [
+    "het spaargeld wint koopkracht",
+    "het spaargeld blijft even veel waard",
+    "het spaargeld verliest koopkracht",
+    "de spaarder krijgt geen rente"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Inkomsten en uitgaven gaan over een periode, vermogen en schulden over een moment. Sparen is nu minder consumeren om later meer te kunnen, lenen is nu meer consumeren en later minder. Rente is de prijs van ruilen over de tijd.",
+   "uo": [
+    "Koos je het spaargeld wint koopkracht? Dan zou de reële rente positief zijn. Hier is ze negatief. Zo hoort het: prijzen stijgen sneller dan rente.",
+    "Koos je het spaargeld blijft even veel waard? Dan zou de reële rente nul zijn. Hier is ze negatief. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: prijzen stijgen sneller dan rente, dus het antwoord is het spaargeld verliest koopkracht.",
+    "Koos je de spaarder krijgt geen rente? Dan krijg je hij wel rente. Maar de inflatie is hoger. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat betekent een negatieve reële rente voor de spaarder van Familie Smit?",
+   "ctx": "Familie Smit ontvangt 3 000 euro per maand en geeft 2 700 euro uit. Ze hebben 10 000 euro spaargeld en een hypotheek van 150 000 euro. De spaarrente is 2% en de inflatie is 3%."
+  },
+  {
+   "v": "Hoeveel spaart Familie Smit gemiddeld per maand?",
+   "o": [
+    "5 700 euro",
+    "300 euro",
+    "2 700 euro",
+    "3 000 euro"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 0,
+   "u": "Inkomsten en uitgaven gaan over een periode, vermogen en schulden over een moment. Sparen is nu minder consumeren om later meer te kunnen, lenen is nu meer consumeren en later minder. Rente is de prijs van ruilen over de tijd.",
+   "uo": [
+    "Koos je 5 700 euro? Dan tel je de bedragen op. Trek de uitgaven af. Zo hoort het: 3 000 − 2 700.",
+    "Klopt: 3 000 − 2 700, dus het antwoord is 300 euro. Dit is de juiste stap in de som.",
+    "Koos je 2 700 euro? Dan neem je de uitgaven. Trek ze af van de inkomsten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 3 000 euro? Dan neem je de inkomsten. Trek de uitgaven ervan af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel spaart Familie Smit gemiddeld per maand?",
+   "ctx": "Familie Smit ontvangt 3 000 euro per maand en geeft 2 700 euro uit. Ze hebben 10 000 euro spaargeld en een hypotheek van 150 000 euro. De spaarrente is 2% en de inflatie is 3%."
+  },
+  {
+   "v": "Hoe groot is het netto vermogen van Familie Smit (spaargeld min hypotheek)?",
+   "o": [
+    "160 000 euro (verkeerde bewerking)",
+    "140 000 euro (eenheid vergeten)",
+    "10 000 euro (andere stap)",
+    "−140 000 euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 0,
+   "u": "Inkomsten en uitgaven gaan over een periode, vermogen en schulden over een moment. Sparen is nu minder consumeren om later meer te kunnen, lenen is nu meer consumeren en later minder. Rente is de prijs van ruilen over de tijd.",
+   "uo": [
+    "Koos je 160 000 euro (verkeerde bewerking)? Dan tel je de bedragen op. Trek de schuld af. Zo hoort het: 10 000 − 150 000.",
+    "Koos je 140 000 euro (eenheid vergeten)? Dan vergeet je het minteken. De schuld is groter dan het spaargeld. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 10 000 euro (andere stap)? Dan neem je alleen het spaargeld. Trek de hypotheek af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 10 000 − 150 000, dus het antwoord is −140 000 euro."
+   ],
+   "uh": "Hoe groot is het netto vermogen van Familie Smit (spaargeld min hypotheek)?",
+   "ctx": "Familie Smit ontvangt 3 000 euro per maand en geeft 2 700 euro uit. Ze hebben 10 000 euro spaargeld en een hypotheek van 150 000 euro. De spaarrente is 2% en de inflatie is 3%."
+  },
+  {
+   "v": "Familie Smit heeft een groot overschot per maand en een hoge hypotheek. Wat past bij hun levensfase?",
+   "o": [
+    "aflossen en sparen",
+    "meer lenen voor studie",
+    "interen op vermogen",
+    "stoppen met sparen"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 1,
+   "u": "Inkomsten en uitgaven gaan over een periode, vermogen en schulden over een moment. Sparen is nu minder consumeren om later meer te kunnen, lenen is nu meer consumeren en later minder. Rente is de prijs van ruilen over de tijd.",
+   "uo": [
+    "Klopt: middelbare leeftijd, dus het antwoord is aflossen en sparen.",
+    "Koos je meer lenen voor studie? Dan pas je dat bij jongere mensen. Zij lossen af en sparen. Zo hoort het: middelbare leeftijd.",
+    "Koos je interen op vermogen? Dan pas je dat bij na pensioen. Zij lossen af en sparen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je stoppen met sparen? Dan is dat niet logisch bij een overschot. Zij lossen af en sparen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Familie Smit heeft een groot overschot per maand en een hoge hypotheek. Wat past bij hun levensfase?",
+   "ctx": "Familie Smit ontvangt 3 000 euro per maand en geeft 2 700 euro uit. Ze hebben 10 000 euro spaargeld en een hypotheek van 150 000 euro. De spaarrente is 2% en de inflatie is 3%."
+  },
+  {
+   "v": "Waarom legt sparen ook beslag op productie in de toekomst?",
+   "o": [
+    "omdat sparen niet kan (verkeerde bewerking)",
+    "omdat de rente stijgt (eenheid vergeten)",
+    "gespaard geld kan door anderen worden geleend om te investeren",
+    "omdat bedrijven stoppen (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Inkomsten en uitgaven gaan over een periode, vermogen en schulden over een moment. Sparen is nu minder consumeren om later meer te kunnen, lenen is nu meer consumeren en later minder. Rente is de prijs van ruilen over de tijd.",
+   "uo": [
+    "Koos je omdat sparen niet kan (verkeerde bewerking)? Dan kan sparen wel. Gespaard geld wordt uitgeleend. Zo hoort het: sparen financiert investeren.",
+    "Koos je omdat de rente stijgt (eenheid vergeten)? Dan is dat niet de reden. Gespaard geld wordt uitgeleend. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: sparen financiert investeren, dus het antwoord is gespaard geld kan door anderen worden geleend om te investeren.",
+    "Koos je omdat bedrijven stoppen (andere stap)? Dan is dat niet het gevolg. Gespaard geld wordt uitgeleend. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom legt sparen ook beslag op productie in de toekomst?",
+   "ctx": "Sparen legt beslag op consumptie in de toekomst: je consumeert nu minder zodat je later meer kunt. Het geld dat gespaard wordt, kan door anderen worden geleend om nu te investeren, dus sparen legt ook beslag op productie in de toekomst. Lenen is het omgekeerde: je consumeert nu meer, en legt beslag op productie nu, maar je hebt later minder te besteden."
+  },
+  {
+   "v": "Waarom willen mensen met een hoge tijdsvoorkeur liever lenen?",
+   "o": [
+    "ze hebben meer inkomen (verkeerde bewerking)",
+    "ze willen liever nu dan later consumeren",
+    "ze vinden rente leuk (eenheid vergeten)",
+    "ze verwachten deflatie (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 2,
+   "u": "Inkomsten en uitgaven gaan over een periode, vermogen en schulden over een moment. Sparen is nu minder consumeren om later meer te kunnen, lenen is nu meer consumeren en later minder. Rente is de prijs van ruilen over de tijd.",
+   "uo": [
+    "Koos je ze hebben meer inkomen (verkeerde bewerking)? Dan is dat niet de reden. Ze willen nu consumeren. Zo hoort het: ongeduldig.",
+    "Klopt: ongeduldig, dus het antwoord is ze willen liever nu dan later consumeren.",
+    "Koos je ze vinden rente leuk (eenheid vergeten)? Dan is dat geen reden. Ze willen nu consumeren. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze verwachten deflatie (andere stap)? Dan is dat niet de reden. Ze willen nu consumeren. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom willen mensen met een hoge tijdsvoorkeur liever lenen?",
+   "ctx": "Rente is de prijs van ruilen over de tijd. Voor spaarders is het een vergoeding voor het uitstellen van consumptie. Voor leners is het de prijs voor het nu kunnen consumeren. Bij een hogere rente wordt sparen aantrekkelijker en lenen duurder. Op 1 000 euro spaargeld levert 3% rente 30 euro per jaar op."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Familie Smit ontvangt 3 000 euro per maand en geeft 2 700 euro uit. Ze hebben 10 000 euro spaargeld en een hypotheek van 150 000 euro. De ouders willen weten wat hun financiële situatie is.",
+   "v": "Bereken hoeveel Familie Smit per maand spaart en het netto vermogen en leg uit wat het verschil is tussen die twee grootheden.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Sparen 3 000 − 2 700 = 300 euro per maand (1p). Netto vermogen 10 000 − 150 000 = −140 000 euro (1p). Inkomsten en uitgaven gelden per periode, vermogen op een moment (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "De spaarrente is 2% en de inflatie is 3%. Een spaarder met 10 000 euro vraagt zich af of zijn geld meer of minder waard wordt, terwijl de bank elk jaar rente bijschrijft.",
+   "v": "Bereken de reële rente en leg uit wat dit betekent voor de koopkracht van het spaargeld.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Reële rente ongeveer 2 − 3 = −1% (1p). De prijzen stijgen sneller dan het spaargeld (1p). De koopkracht van het spaargeld daalt (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Student Eva verwacht na haar studie meer te verdienen. Nu heeft ze weinig inkomen en leent ze 8 000 euro. Een vriendin vraagt waarom dat verstandig kan zijn.",
+   "v": "Leg uit hoe lenen consumptie en productie nu en later beïnvloedt.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Eva consumeert nu meer (1p). Lenen legt beslag op productie nu (1p). Later heeft ze minder te besteden door aflossen en rente (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "In een recessie daalt het consumentenvertrouwen. Veel gezinnen zijn bang hun baan te verliezen. Een winkelier merkt dat klanten minder kopen en meer sparen.",
+   "v": "Leg uit hoe conjunctuur en vertrouwen de keuze tussen sparen en lenen beïnvloeden.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "In een recessie daalt het vertrouwen (1p). Gezinnen sparen meer uit voorzorg (1p). Ze lenen minder en consumeren minder (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "De rente op spaargeld stijgt van 1% naar 4%. Een gezin overweegt meer te sparen en minder uit te geven. Een buurman denkt juist dat hij beter een lening kan nemen.",
+   "v": "Leg uit wat een hogere rente doet met sparen en lenen.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Sparen wordt aantrekkelijker door een hogere vergoeding (1p). Lenen wordt duurder (1p). De rente is de prijs van ruilen over de tijd (1p)."
+  }
+ ]
+}
