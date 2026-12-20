@@ -6223,6 +6223,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "C9",
+      "lo": "ec.C.9",
+      "gs": 2,
+      "naam": "Arbeidsmarkt: vraag, aanbod, evenwichtsloon, werkloosheid en instituties",
+      "beschrijving": "Je legt uit hoe loon en werkgelegenheid op de arbeidsmarkt ontstaan, wat er gebeurt bij een verandering van vraag of aanbod, en wat minimumloon, cao, vakbonden en contractvormen doen met werkloosheid en welvaart.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Vraag naar en aanbod van arbeid",
+       "Evenwichtsloon en veranderingen",
+       "Minimumloon en werkloosheid",
+       "Instituties en cao",
+       "Contractvormen"
+      ],
+      "nSv": 25,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },

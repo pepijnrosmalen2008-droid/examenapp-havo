@@ -1,0 +1,640 @@
+{
+ "id": "C9",
+ "lo": "ec.C.9",
+ "gs": 2,
+ "naam": "Arbeidsmarkt: vraag, aanbod, evenwichtsloon, werkloosheid en instituties",
+ "beschrijving": "Je legt uit hoe loon en werkgelegenheid op de arbeidsmarkt ontstaan, wat er gebeurt bij een verandering van vraag of aanbod, en wat minimumloon, cao, vakbonden en contractvormen doen met werkloosheid en welvaart.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Vraag naar en aanbod van arbeid",
+  "Evenwichtsloon en veranderingen",
+  "Minimumloon en werkloosheid",
+  "Instituties en cao",
+  "Contractvormen"
+ ],
+ "sam": "Het uurloon is de prijs van arbeid. Vraag naar arbeid daalt en aanbod van arbeid stijgt bij een hoger loon; in het evenwichtsloon zijn ze gelijk. Ligt het loon (minimumloon of cao) erboven, dan ontstaat werkloosheid. Meer vraag verhoogt het loon, meer aanbod verlaagt het. Vakbonden en werkgeversorganisaties sluiten cao’s. Vaste contracten geven zekerheid, flexibele wendbaarheid, zzp vrijheid met risico.",
+ "begrippen": [
+  {
+   "t": "Vraag naar arbeid",
+   "d": "Wat bedrijven aan arbeid willen inzetten; daalt bij een hoger loon."
+  },
+  {
+   "t": "Aanbod van arbeid",
+   "d": "Wat mensen aan arbeid willen aanbieden; stijgt bij een hoger loon."
+  },
+  {
+   "t": "Uurloon",
+   "d": "De prijs van arbeid per uur."
+  },
+  {
+   "t": "Evenwichtsloon",
+   "d": "Het loon waarbij vraag en aanbod gelijk zijn."
+  },
+  {
+   "t": "Werkloosheid",
+   "d": "Het aanbod van arbeid is groter dan de vraag."
+  },
+  {
+   "t": "Minimumloon",
+   "d": "Wettelijke ondergrens voor het loon."
+  },
+  {
+   "t": "Cao",
+   "d": "Collectieve arbeidsovereenkomst tussen vakbonden en werkgeversorganisaties."
+  },
+  {
+   "t": "Vakbond",
+   "d": "Organisatie die opkomt voor werknemers."
+  },
+  {
+   "t": "Werkgeversorganisatie",
+   "d": "Organisatie die opkomt voor bedrijven."
+  },
+  {
+   "t": "Vast contract",
+   "d": "Zekerheid voor de werknemer, minder wendbaarheid voor de werkgever."
+  },
+  {
+   "t": "Flexibel contract",
+   "d": "Wendbaarheid voor de werkgever, minder zekerheid voor de werknemer."
+  },
+  {
+   "t": "Zzp",
+   "d": "Zelfstandige zonder personeel."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Een kassière krijgt 12 euro voor elk gewerkt uur. Welk begrip is dit bedrag?",
+   "o": [
+    "de rente (verkeerde bewerking)",
+    "het uurloon",
+    "de huur (eenheid vergeten)",
+    "de winst (andere stap)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "De vraag naar arbeid daalt bij een hoger loon, het aanbod stijgt. Een bindend minimumloon of cao-loon boven het evenwichtsloon geeft werkloosheid. Vaste contracten geven zekerheid, flexibele contracten wendbaarheid.",
+   "uo": [
+    "Koos je de rente (verkeerde bewerking)? Dan is dat de prijs van kapitaal. De prijs van arbeid is het uurloon. Zo hoort het: prijs van arbeid.",
+    "Klopt: prijs van arbeid, dus het antwoord is het uurloon.",
+    "Koos je de huur (eenheid vergeten)? Dan is dat de prijs van grond. De prijs van arbeid is het uurloon. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de winst (andere stap)? Dan is dat de beloning van de ondernemer. De prijs van arbeid is het uurloon. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een kassière krijgt 12 euro voor elk gewerkt uur. Welk begrip is dit bedrag?"
+  },
+  {
+   "v": "Wie bieden arbeid aan op de arbeidsmarkt?",
+   "o": [
+    "bedrijven (verkeerde bewerking)",
+    "de overheid alleen (eenheid vergeten)",
+    "banken (andere stap)",
+    "mensen die willen werken"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "De vraag naar arbeid daalt bij een hoger loon, het aanbod stijgt. Een bindend minimumloon of cao-loon boven het evenwichtsloon geeft werkloosheid. Vaste contracten geven zekerheid, flexibele contracten wendbaarheid.",
+   "uo": [
+    "Koos je bedrijven (verkeerde bewerking)? Dan vragen die arbeid. Mensen bieden hun arbeid aan. Zo hoort het: werknemers.",
+    "Koos je de overheid alleen (eenheid vergeten)? Dan is dat niet het hele aanbod. Alle werkenden bieden arbeid aan. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je banken (andere stap)? Dan spelen die geen rol als aanbieder van arbeid. Mensen bieden arbeid aan. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: werknemers, dus het antwoord is mensen die willen werken."
+   ],
+   "uh": "Wie bieden arbeid aan op de arbeidsmarkt?"
+  },
+  {
+   "v": "Bij 10 euro willen precies evenveel mensen werken als bedrijven nodig hebben. Welk begrip is dit?",
+   "o": [
+    "het evenwichtsloon",
+    "het minimumloon",
+    "het cao-loon",
+    "het gemiddelde loon"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "De vraag naar arbeid daalt bij een hoger loon, het aanbod stijgt. Een bindend minimumloon of cao-loon boven het evenwichtsloon geeft werkloosheid. Vaste contracten geven zekerheid, flexibele contracten wendbaarheid.",
+   "uo": [
+    "Klopt: Qv = Qa, dus het antwoord is het evenwichtsloon.",
+    "Koos je het minimumloon? Dan is dat een wettelijke ondergrens. Het loon waarbij vraag en aanbod gelijk zijn is het evenwichtsloon.",
+    "Koos je het cao-loon? Dan is dat een afspraak van vakbonden en werkgevers. Gelijke vraag en aanbod geeft het evenwichtsloon.",
+    "Koos je het gemiddelde loon? Dan is dat een gemiddelde. Gelijke vraag en aanbod geeft het evenwichtsloon. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bij 10 euro willen precies evenveel mensen werken als bedrijven nodig hebben. Welk begrip is dit?"
+  },
+  {
+   "v": "Wat ontstaat als het loon boven het evenwichtsloon ligt?",
+   "o": [
+    "een tekort aan arbeid",
+    "evenwicht",
+    "werkloosheid",
+    "een hogere productie"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 2,
+   "u": "De vraag naar arbeid daalt bij een hoger loon, het aanbod stijgt. Een bindend minimumloon of cao-loon boven het evenwichtsloon geeft werkloosheid. Vaste contracten geven zekerheid, flexibele contracten wendbaarheid.",
+   "uo": [
+    "Koos je een tekort aan arbeid? Dan is dat bij een loon onder het evenwicht. Boven het evenwicht is er werkloosheid. Zo hoort het: aanbod > vraag.",
+    "Koos je evenwicht? Dan blijf je het evenwicht niet. Er is werkloosheid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: aanbod > vraag, dus het antwoord is werkloosheid.",
+    "Koos je een hogere productie? Dan is dat niet het gevolg. Er is werkloosheid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat ontstaat als het loon boven het evenwichtsloon ligt?"
+  },
+  {
+   "v": "Wie sluiten samen een cao?",
+   "o": [
+    "de overheid en de rechter (verkeerde bewerking)",
+    "vakbonden en werkgeversorganisaties",
+    "banken en bedrijven (eenheid vergeten)",
+    "consumenten en producenten (andere stap)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 3,
+   "u": "De vraag naar arbeid daalt bij een hoger loon, het aanbod stijgt. Een bindend minimumloon of cao-loon boven het evenwichtsloon geeft werkloosheid. Vaste contracten geven zekerheid, flexibele contracten wendbaarheid.",
+   "uo": [
+    "Koos je de overheid en de rechter (verkeerde bewerking)? Dan sluiten die geen cao. Een cao is van vakbonden en werkgevers. Zo hoort het: werknemers en werkgevers.",
+    "Klopt: werknemers en werkgevers, dus het antwoord is vakbonden en werkgeversorganisaties.",
+    "Koos je banken en bedrijven (eenheid vergeten)? Dan is dat geen cao. Een cao is van vakbonden en werkgevers. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je consumenten en producenten (andere stap)? Dan is dat de productmarkt. Een cao is van vakbonden en werkgevers. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wie sluiten samen een cao?"
+  },
+  {
+   "v": "Welk contract geeft de werknemer de meeste zekerheid?",
+   "o": [
+    "een oproepcontract",
+    "een tijdelijk contract",
+    "zzp",
+    "een vast contract"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 4,
+   "u": "De vraag naar arbeid daalt bij een hoger loon, het aanbod stijgt. Een bindend minimumloon of cao-loon boven het evenwichtsloon geeft werkloosheid. Vaste contracten geven zekerheid, flexibele contracten wendbaarheid.",
+   "uo": [
+    "Koos je een oproepcontract? Dan geef je dat weinig zekerheid. Een vast contract geeft de meeste. Zo hoort het: geen vaste einddatum.",
+    "Koos je een tijdelijk contract? Dan loop je dat af. Een vast contract geeft de meeste zekerheid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je zzp? Dan is dat werken voor eigen rekening. Een vast contract geeft de meeste zekerheid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: geen vaste einddatum, dus het antwoord is een vast contract."
+   ],
+   "uh": "Welk contract geeft de werknemer de meeste zekerheid?"
+  },
+  {
+   "v": "Een grafisch ontwerper werkt voor meerdere klanten en heeft geen werkgever. Welke vorm is dit?",
+   "o": [
+    "een zzp-er",
+    "een vast contract",
+    "een oproepcontract",
+    "een cao-werknemer"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 4,
+   "u": "De vraag naar arbeid daalt bij een hoger loon, het aanbod stijgt. Een bindend minimumloon of cao-loon boven het evenwichtsloon geeft werkloosheid. Vaste contracten geven zekerheid, flexibele contracten wendbaarheid.",
+   "uo": [
+    "Klopt: eigen rekening en risico, dus het antwoord is een zzp-er.",
+    "Koos je een vast contract? Dan heef je hij dan een werkgever. Hier werkt hij voor eigen rekening. Zo hoort het: eigen rekening en risico.",
+    "Koos je een oproepcontract? Dan heef je hij dan een werkgever. Hier werkt hij voor eigen rekening. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een cao-werknemer? Dan val je hij dan onder een cao. Hier werkt hij voor eigen rekening. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een grafisch ontwerper werkt voor meerdere klanten en heeft geen werkgever. Welke vorm is dit?"
+  },
+  {
+   "v": "Waarom daalt de vraag naar arbeid als het loon stijgt?",
+   "o": [
+    "omdat bedrijven meer winst willen (verkeerde bewerking)",
+    "omdat mensen minder willen werken (eenheid vergeten)",
+    "arbeid wordt duurder voor bedrijven",
+    "omdat de overheid ingrijpt (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "De vraag naar arbeid daalt bij een hoger loon, het aanbod stijgt. Een bindend minimumloon of cao-loon boven het evenwichtsloon geeft werkloosheid. Vaste contracten geven zekerheid, flexibele contracten wendbaarheid.",
+   "uo": [
+    "Koos je omdat bedrijven meer winst willen (verkeerde bewerking)? Dan is dat niet de reden. Arbeid wordt duurder. Zo hoort het: kosten omhoog.",
+    "Koos je omdat mensen minder willen werken (eenheid vergeten)? Dan gaa je dat over het aanbod. Het gaat om de vraag van bedrijven. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: kosten omhoog, dus het antwoord is arbeid wordt duurder voor bedrijven.",
+    "Koos je omdat de overheid ingrijpt (andere stap)? Dan is dat niet de reden. Arbeid wordt duurder. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom daalt de vraag naar arbeid als het loon stijgt?",
+   "ctx": "Op de arbeidsmarkt vragen bedrijven arbeid (vraag naar arbeid) en bieden mensen hun arbeid aan (aanbod van arbeid). De prijs van arbeid is het uurloon. Bij een hoger loon vragen bedrijven minder arbeid, dus de vraaglijn daalt. Bij een hoger loon willen meer mensen werken, dus de aanbodlijn stijgt."
+  },
+  {
+   "v": "Waarom stijgt het aanbod van arbeid als het loon stijgt?",
+   "o": [
+    "omdat bedrijven meer vragen (verkeerde bewerking)",
+    "werken wordt aantrekkelijker voor meer mensen",
+    "omdat de prijzen dalen (eenheid vergeten)",
+    "omdat de belasting stijgt (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "De vraag naar arbeid daalt bij een hoger loon, het aanbod stijgt. Een bindend minimumloon of cao-loon boven het evenwichtsloon geeft werkloosheid. Vaste contracten geven zekerheid, flexibele contracten wendbaarheid.",
+   "uo": [
+    "Koos je omdat bedrijven meer vragen (verkeerde bewerking)? Dan gaa je dat over de vraag. Meer mensen willen werken. Zo hoort het: meer loon, meer werkaanbod.",
+    "Klopt: meer loon, meer werkaanbod, dus het antwoord is werken wordt aantrekkelijker voor meer mensen.",
+    "Koos je omdat de prijzen dalen (eenheid vergeten)? Dan is dat niet de reden. Werken wordt aantrekkelijker. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de belasting stijgt (andere stap)? Dan is dat niet de reden. Werken wordt aantrekkelijker. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom stijgt het aanbod van arbeid als het loon stijgt?",
+   "ctx": "Op de arbeidsmarkt vragen bedrijven arbeid (vraag naar arbeid) en bieden mensen hun arbeid aan (aanbod van arbeid). De prijs van arbeid is het uurloon. Bij een hoger loon vragen bedrijven minder arbeid, dus de vraaglijn daalt. Bij een hoger loon willen meer mensen werken, dus de aanbodlijn stijgt."
+  },
+  {
+   "v": "Door economische groei stijgt de vraag naar arbeid. Wat gebeurt er met loon en werkgelegenheid?",
+   "o": [
+    "het loon daalt",
+    "de werkgelegenheid daalt",
+    "niets verandert",
+    "beide stijgen"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "De vraag naar arbeid daalt bij een hoger loon, het aanbod stijgt. Een bindend minimumloon of cao-loon boven het evenwichtsloon geeft werkloosheid. Vaste contracten geven zekerheid, flexibele contracten wendbaarheid.",
+   "uo": [
+    "Koos je het loon daalt? Dan is dat bij meer aanbod. Bij meer vraag stijgt het loon. Zo hoort het: vraaglijn naar rechts.",
+    "Koos je de werkgelegenheid daalt? Dan stijg je die bij meer vraag. Meer vraag geeft meer werk. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je niets verandert? Dan denk je dat groei niet telt. De vraaglijn schuift. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: vraaglijn naar rechts, dus het antwoord is beide stijgen."
+   ],
+   "uh": "Door economische groei stijgt de vraag naar arbeid. Wat gebeurt er met loon en werkgelegenheid?",
+   "ctx": "Het evenwichtsloon is het loon waarbij de gevraagde en aangeboden hoeveelheid arbeid gelijk zijn. Bij een loon boven het evenwicht is het aanbod groter dan de vraag: werkloosheid. Neemt de vraag naar arbeid toe (bijvoorbeeld door economische groei), dan schuift de vraaglijn naar rechts en stijgen loon en werkgelegenheid. Neemt het aanbod toe (bijvoorbeeld door een groeiende beroepsbevolking), dan schuift de aanbodlijn naar rechts en daalt het loon."
+  },
+  {
+   "v": "De beroepsbevolking groeit. Wat gebeurt er met het evenwichtsloon?",
+   "o": [
+    "het daalt",
+    "het stijgt",
+    "het blijft gelijk",
+    "het wordt nul"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 1,
+   "u": "De vraag naar arbeid daalt bij een hoger loon, het aanbod stijgt. Een bindend minimumloon of cao-loon boven het evenwichtsloon geeft werkloosheid. Vaste contracten geven zekerheid, flexibele contracten wendbaarheid.",
+   "uo": [
+    "Klopt: aanbodlijn naar rechts, dus het antwoord is het daalt.",
+    "Koos je het stijgt? Dan is dat bij meer vraag. Bij meer aanbod daalt het loon. Zo hoort het: aanbodlijn naar rechts.",
+    "Koos je het blijft gelijk? Dan denk je dat aanbod niet telt. De aanbodlijn schuift. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het wordt nul? Dan word je het loon niet nul. Het daalt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "De beroepsbevolking groeit. Wat gebeurt er met het evenwichtsloon?",
+   "ctx": "Het evenwichtsloon is het loon waarbij de gevraagde en aangeboden hoeveelheid arbeid gelijk zijn. Bij een loon boven het evenwicht is het aanbod groter dan de vraag: werkloosheid. Neemt de vraag naar arbeid toe (bijvoorbeeld door economische groei), dan schuift de vraaglijn naar rechts en stijgen loon en werkgelegenheid. Neemt het aanbod toe (bijvoorbeeld door een groeiende beroepsbevolking), dan schuift de aanbodlijn naar rechts en daalt het loon."
+  },
+  {
+   "v": "Het minimumloon ligt onder het evenwichtsloon. Wat is het effect?",
+   "o": [
+    "werkloosheid (verkeerde bewerking)",
+    "een tekort aan arbeid (eenheid vergeten)",
+    "geen effect, hij is niet bindend",
+    "een hoger evenwichtsloon (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "De vraag naar arbeid daalt bij een hoger loon, het aanbod stijgt. Een bindend minimumloon of cao-loon boven het evenwichtsloon geeft werkloosheid. Vaste contracten geven zekerheid, flexibele contracten wendbaarheid.",
+   "uo": [
+    "Koos je werkloosheid (verkeerde bewerking)? Dan ontstaa je die bij een bindend minimumloon boven het evenwicht. Hier ligt hij eronder. Zo hoort het: markt bepaalt het loon.",
+    "Koos je een tekort aan arbeid (eenheid vergeten)? Dan ontstaa je dat niet door een lager minimum. Hij heeft geen effect. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: markt bepaalt het loon, dus het antwoord is geen effect, hij is niet bindend.",
+    "Koos je een hoger evenwichtsloon (andere stap)? Dan verander je het evenwichtsloon niet. Het minimum is niet bindend. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Het minimumloon ligt onder het evenwichtsloon. Wat is het effect?",
+   "ctx": "Een minimumloon is een wettelijke ondergrens voor het uurloon. Ligt hij onder het evenwichtsloon, dan heeft hij geen effect. Ligt hij erboven, dan is hij bindend: het aanbod is groter dan de vraag en er ontstaat werkloosheid. Bij een minimumloon van 12 euro op de markt van de kassamedewerkers is Qv = 280 en Qa = 320: een werkloosheid van 40 duizend uur."
+  },
+  {
+   "v": "Een bindend minimumloon boven het evenwichtsloon. Wat gebeurt er met de werkloosheid?",
+   "o": [
+    "die daalt",
+    "die stijgt",
+    "die blijft gelijk",
+    "die verdwijnt"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "De vraag naar arbeid daalt bij een hoger loon, het aanbod stijgt. Een bindend minimumloon of cao-loon boven het evenwichtsloon geeft werkloosheid. Vaste contracten geven zekerheid, flexibele contracten wendbaarheid.",
+   "uo": [
+    "Koos je die daalt? Dan is dat niet zo. Bij een bindend minimum is het aanbod groter dan de vraag. Zo hoort het: aanbod > vraag.",
+    "Klopt: aanbod > vraag, dus het antwoord is die stijgt.",
+    "Koos je die blijft gelijk? Dan denk je dat het minimum niets doet. Het is bindend. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je die verdwijnt? Dan verdwijn je ze niet. Ze stijgt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een bindend minimumloon boven het evenwichtsloon. Wat gebeurt er met de werkloosheid?",
+   "ctx": "Een minimumloon is een wettelijke ondergrens voor het uurloon. Ligt hij onder het evenwichtsloon, dan heeft hij geen effect. Ligt hij erboven, dan is hij bindend: het aanbod is groter dan de vraag en er ontstaat werkloosheid. Bij een minimumloon van 12 euro op de markt van de kassamedewerkers is Qv = 280 en Qa = 320: een werkloosheid van 40 duizend uur."
+  },
+  {
+   "v": "Waarom kan een cao-loon boven het evenwicht werknemers kosten?",
+   "o": [
+    "omdat het aanbod daalt (verkeerde bewerking)",
+    "omdat het loon daalt (eenheid vergeten)",
+    "omdat de belasting stijgt (andere stap)",
+    "de vraag naar arbeid daalt en er ontstaat werkloosheid"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "De vraag naar arbeid daalt bij een hoger loon, het aanbod stijgt. Een bindend minimumloon of cao-loon boven het evenwichtsloon geeft werkloosheid. Vaste contracten geven zekerheid, flexibele contracten wendbaarheid.",
+   "uo": [
+    "Koos je omdat het aanbod daalt (verkeerde bewerking)? Dan daal je het aanbod niet. De vraag naar arbeid daalt. Zo hoort het: hoger loon, minder vraag.",
+    "Koos je omdat het loon daalt (eenheid vergeten)? Dan stijg je het loon juist. De vraag naar arbeid daalt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de belasting stijgt (andere stap)? Dan is dat niet de reden. Het gaat om de vraag naar arbeid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: hoger loon, minder vraag, dus het antwoord is de vraag naar arbeid daalt en er ontstaat werkloosheid."
+   ],
+   "uh": "Waarom kan een cao-loon boven het evenwicht werknemers kosten?",
+   "ctx": "Een cao (collectieve arbeidsovereenkomst) is een afspraak tussen vakbonden (werknemers) en werkgeversorganisaties over loon en arbeidsvoorwaarden voor een hele sector. Een cao-loon boven het evenwichtsloon geeft werknemers meer inkomen, maar kan de werkloosheid vergroten. Vakbonden komen op voor werknemers, werkgeversorganisaties voor bedrijven."
+  },
+  {
+   "v": "Waarom is een flexibel contract aantrekkelijk voor een werkgever?",
+   "o": [
+    "hij kan zijn personeel sneller aanpassen aan de drukte",
+    "omdat het goedkoper is om mensen te ontslaan en dit nooit risico geeft",
+    "omdat de werknemer meer zekerheid heeft",
+    "omdat er geen loon betaald wordt"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "De vraag naar arbeid daalt bij een hoger loon, het aanbod stijgt. Een bindend minimumloon of cao-loon boven het evenwichtsloon geeft werkloosheid. Vaste contracten geven zekerheid, flexibele contracten wendbaarheid.",
+   "uo": [
+    "Klopt: wendbaarheid, dus het antwoord is hij kan zijn personeel sneller aanpassen aan de drukte.",
+    "Koos je omdat het goedkoper is om mensen te ontslaan en dit nooit risico geeft? Dan denk je dat flexibel risicovrij is. Wendbaarheid is het voordeel.",
+    "Koos je omdat de werknemer meer zekerheid heeft? Dan is dat bij een vast contract. Flexibel geeft wendbaarheid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat er geen loon betaald wordt? Dan word je er wel loon betaald. Het voordeel is wendbaarheid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is een flexibel contract aantrekkelijk voor een werkgever?",
+   "ctx": "Een vast contract geeft de werknemer zekerheid, maar maakt het voor de werkgever duurder en lastiger om mensen te ontslaan. Een flexibel contract (tijdelijk, oproep) geeft de werkgever wendbaarheid, maar de werknemer minder zekerheid. Een zzp-er werkt voor eigen rekening: vrijheid, maar ook meer risico. Welvaart kan positief of negatief worden beïnvloed."
+  },
+  {
+   "v": "Wat is een belangrijk doel van een vakbond?",
+   "o": [
+    "lagere lonen voor werknemers (verkeerde bewerking)",
+    "meer winst voor bedrijven (eenheid vergeten)",
+    "betere arbeidsvoorwaarden voor werknemers",
+    "hogere belastingen (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 3,
+   "u": "De vraag naar arbeid daalt bij een hoger loon, het aanbod stijgt. Een bindend minimumloon of cao-loon boven het evenwichtsloon geeft werkloosheid. Vaste contracten geven zekerheid, flexibele contracten wendbaarheid.",
+   "uo": [
+    "Koos je lagere lonen voor werknemers (verkeerde bewerking)? Dan is dat het tegenovergestelde. Een vakbond komt op voor werknemers. Zo hoort het: cao-onderhandelingen.",
+    "Koos je meer winst voor bedrijven (eenheid vergeten)? Dan is dat een belang van werkgevers. Een vakbond komt op voor werknemers. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: cao-onderhandelingen, dus het antwoord is betere arbeidsvoorwaarden voor werknemers.",
+    "Koos je hogere belastingen (andere stap)? Dan is dat een overheidskeuze. Een vakbond komt op voor werknemers. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat is een belangrijk doel van een vakbond?",
+   "ctx": "Een cao (collectieve arbeidsovereenkomst) is een afspraak tussen vakbonden (werknemers) en werkgeversorganisaties over loon en arbeidsvoorwaarden voor een hele sector. Een cao-loon boven het evenwichtsloon geeft werknemers meer inkomen, maar kan de werkloosheid vergroten. Vakbonden komen op voor werknemers, werkgeversorganisaties voor bedrijven."
+  },
+  {
+   "v": "Het minimumloon wordt vastgesteld op 12 euro. Wat zijn Qv en Qa?",
+   "o": [
+    "Qv = 320 en Qa = 280 (verkeerde bewerking)",
+    "Qv = 280 en Qa = 320",
+    "Qv = 300 en Qa = 300 (eenheid vergeten)",
+    "Qv = 520 en Qa = 80 (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 2,
+   "u": "De vraag naar arbeid daalt bij een hoger loon, het aanbod stijgt. Een bindend minimumloon of cao-loon boven het evenwichtsloon geeft werkloosheid. Vaste contracten geven zekerheid, flexibele contracten wendbaarheid.",
+   "uo": [
+    "Koos je Qv = 320 en Qa = 280 (verkeerde bewerking)? Dan draai je de formules om. Qv = −10 · 12 + 400 = 280. Zo hoort het: −120 + 400 en 120 + 200.",
+    "Klopt: −120 + 400 en 120 + 200, dus het antwoord is Qv = 280 en Qa = 320.",
+    "Koos je Qv = 300 en Qa = 300 (eenheid vergeten)? Dan is dat het evenwicht bij 10 euro. Bij 12 euro verschillen ze. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je Qv = 520 en Qa = 80 (andere stap)? Dan vult je een verkeerd getal in. Bereken beide formules bij L = 12. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Het minimumloon wordt vastgesteld op 12 euro. Wat zijn Qv en Qa?",
+   "ctx": "Op de arbeidsmarkt voor kassamedewerkers geldt Qv = −10L + 400 en Qa = 10L + 200, met Q in duizenden uren per week en L het uurloon in euro. Het evenwicht ligt bij 10 euro en 300 duizend uur."
+  },
+  {
+   "v": "Hoe groot is de werkloosheid bij een minimumloon van 12 euro?",
+   "o": [
+    "20 duizend uur",
+    "320 duizend uur",
+    "280 duizend uur",
+    "40 duizend uur"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "De vraag naar arbeid daalt bij een hoger loon, het aanbod stijgt. Een bindend minimumloon of cao-loon boven het evenwichtsloon geeft werkloosheid. Vaste contracten geven zekerheid, flexibele contracten wendbaarheid.",
+   "uo": [
+    "Koos je 20 duizend uur? Dan is dat de werkloosheid bij 11 euro. Bij 12 euro is het 40. Zo hoort het: 320 − 280.",
+    "Koos je 320 duizend uur? Dan neem je het aanbod. Trek de vraag ervan af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 280 duizend uur? Dan neem je de vraag. Het gaat om het verschil. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 320 − 280, dus het antwoord is 40 duizend uur."
+   ],
+   "uh": "Hoe groot is de werkloosheid bij een minimumloon van 12 euro?",
+   "ctx": "Op de arbeidsmarkt voor kassamedewerkers geldt Qv = −10L + 400 en Qa = 10L + 200, met Q in duizenden uren per week en L het uurloon in euro. Het evenwicht ligt bij 10 euro en 300 duizend uur."
+  },
+  {
+   "v": "Het aanbod stijgt naar Qa = 10L + 250. Wat is het nieuwe evenwichtsloon?",
+   "o": [
+    "7,50 euro",
+    "10 euro (verkeerde bewerking)",
+    "15 euro (eenheid vergeten)",
+    "325 euro (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 1,
+   "u": "De vraag naar arbeid daalt bij een hoger loon, het aanbod stijgt. Een bindend minimumloon of cao-loon boven het evenwichtsloon geeft werkloosheid. Vaste contracten geven zekerheid, flexibele contracten wendbaarheid.",
+   "uo": [
+    "Klopt: −10L + 400 = 10L + 250, dus het antwoord is 7,50 euro.",
+    "Koos je 10 euro (verkeerde bewerking)? Dan is dat het oude evenwichtsloon. Los 150 = 20L op. Zo hoort het: −10L + 400 = 10L + 250.",
+    "Koos je 15 euro (eenheid vergeten)? Dan reken je het niet goed op. Los 150 = 20L op: L = 7,5. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 325 euro (andere stap)? Dan neem je de hoeveelheid. Dat is Q, niet L. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Het aanbod stijgt naar Qa = 10L + 250. Wat is het nieuwe evenwichtsloon?",
+   "ctx": "Op de arbeidsmarkt voor kassamedewerkers geldt Qv = −10L + 400 en Qa = 10L + 200, met Q in duizenden uren per week en L het uurloon in euro. Het evenwicht ligt bij 10 euro en 300 duizend uur."
+  },
+  {
+   "v": "Wat is de nieuwe evenwichtshoeveelheid bij L = 7,50 (Qv = −10L + 400)?",
+   "o": [
+    "300 duizend uur (verkeerde bewerking)",
+    "400 duizend uur (eenheid vergeten)",
+    "325 duizend uur",
+    "7,5 duizend uur (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 1,
+   "u": "De vraag naar arbeid daalt bij een hoger loon, het aanbod stijgt. Een bindend minimumloon of cao-loon boven het evenwichtsloon geeft werkloosheid. Vaste contracten geven zekerheid, flexibele contracten wendbaarheid.",
+   "uo": [
+    "Koos je 300 duizend uur (verkeerde bewerking)? Dan is dat de oude hoeveelheid. Vul L = 7,5 in. Zo hoort het: −75 + 400.",
+    "Koos je 400 duizend uur (eenheid vergeten)? Dan vergeet je het deel −10L. Vul L = 7,5 in. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: −75 + 400, dus het antwoord is 325 duizend uur.",
+    "Koos je 7,5 duizend uur (andere stap)? Dan neem je het loon als hoeveelheid. Vul L = 7,5 in. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat is de nieuwe evenwichtshoeveelheid bij L = 7,50 (Qv = −10L + 400)?",
+   "ctx": "Op de arbeidsmarkt voor kassamedewerkers geldt Qv = −10L + 400 en Qa = 10L + 200, met Q in duizenden uren per week en L het uurloon in euro. Het evenwicht ligt bij 10 euro en 300 duizend uur."
+  },
+  {
+   "v": "Een cao stelt het loon op 11 euro. Wat is het effect op de werkloosheid?",
+   "o": [
+    "geen werkloosheid (verkeerde bewerking)",
+    "werkloosheid van 20 duizend uur",
+    "een tekort aan arbeid (eenheid vergeten)",
+    "werkloosheid van 40 duizend uur (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 2,
+   "u": "De vraag naar arbeid daalt bij een hoger loon, het aanbod stijgt. Een bindend minimumloon of cao-loon boven het evenwichtsloon geeft werkloosheid. Vaste contracten geven zekerheid, flexibele contracten wendbaarheid.",
+   "uo": [
+    "Koos je geen werkloosheid (verkeerde bewerking)? Dan is dat bij het evenwichtsloon. Bij 11 euro is het aanbod groter. Zo hoort het: Qa = 310, Qv = 290.",
+    "Klopt: Qa = 310, Qv = 290, dus het antwoord is werkloosheid van 20 duizend uur.",
+    "Koos je een tekort aan arbeid (eenheid vergeten)? Dan is dat bij een loon onder het evenwicht. Bij 11 euro is er werkloosheid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je werkloosheid van 40 duizend uur (andere stap)? Dan is dat bij 12 euro. Bij 11 euro is het 20. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een cao stelt het loon op 11 euro. Wat is het effect op de werkloosheid?",
+   "ctx": "Op de arbeidsmarkt voor kassamedewerkers geldt Qv = −10L + 400 en Qa = 10L + 200, met Q in duizenden uren per week en L het uurloon in euro. Het evenwicht ligt bij 10 euro en 300 duizend uur."
+  },
+  {
+   "v": "Waarom kunnen vakbonden toch tegen een hoger loon met werkloosheid instemmen?",
+   "o": [
+    "omdat werkloosheid dan verdwijnt",
+    "omdat bedrijven dan meer personeel willen",
+    "omdat het minimumloon daalt",
+    "werknemers met werk gaan erop vooruit"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "De vraag naar arbeid daalt bij een hoger loon, het aanbod stijgt. Een bindend minimumloon of cao-loon boven het evenwichtsloon geeft werkloosheid. Vaste contracten geven zekerheid, flexibele contracten wendbaarheid.",
+   "uo": [
+    "Koos je omdat werkloosheid dan verdwijnt? Dan verdwijn je werkloosheid niet. Insiders gaan erop vooruit. Zo hoort het: insiders.",
+    "Koos je omdat bedrijven dan meer personeel willen? Dan vragen bedrijven dan minder. Insiders gaan erop vooruit. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat het minimumloon daalt? Dan daal je het minimumloon niet. Insiders gaan erop vooruit. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: insiders, dus het antwoord is werknemers met werk gaan erop vooruit."
+   ],
+   "uh": "Waarom kunnen vakbonden toch tegen een hoger loon met werkloosheid instemmen?",
+   "ctx": "Een cao (collectieve arbeidsovereenkomst) is een afspraak tussen vakbonden (werknemers) en werkgeversorganisaties over loon en arbeidsvoorwaarden voor een hele sector. Een cao-loon boven het evenwichtsloon geeft werknemers meer inkomen, maar kan de werkloosheid vergroten. Vakbonden komen op voor werknemers, werkgeversorganisaties voor bedrijven."
+  },
+  {
+   "v": "Een werkgever ziet zijn drukte sterk wisselen. Welk contract past het best?",
+   "o": [
+    "een flexibel contract",
+    "een vast contract met veel ontslagbescherming",
+    "geen contract",
+    "een cao zonder contract"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "De vraag naar arbeid daalt bij een hoger loon, het aanbod stijgt. Een bindend minimumloon of cao-loon boven het evenwichtsloon geeft werkloosheid. Vaste contracten geven zekerheid, flexibele contracten wendbaarheid.",
+   "uo": [
+    "Klopt: wendbaarheid, dus het antwoord is een flexibel contract.",
+    "Koos je een vast contract met veel ontslagbescherming? Dan maak je het duur om personeel te verminderen. Flexibel past bij wisselende drukte.",
+    "Koos je geen contract? Dan is werken zonder afspraak niet mogelijk. Flexibel past bij wisselende drukte. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een cao zonder contract? Dan is een cao geen contractvorm. Flexibel past bij wisselende drukte. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een werkgever ziet zijn drukte sterk wisselen. Welk contract past het best?",
+   "ctx": "Een vast contract geeft de werknemer zekerheid, maar maakt het voor de werkgever duurder en lastiger om mensen te ontslaan. Een flexibel contract (tijdelijk, oproep) geeft de werkgever wendbaarheid, maar de werknemer minder zekerheid. Een zzp-er werkt voor eigen rekening: vrijheid, maar ook meer risico. Welvaart kan positief of negatief worden beïnvloed."
+  },
+  {
+   "v": "Wat is een nadeel van een flexibel contract voor de werknemer?",
+   "o": [
+    "een te hoog loon (verkeerde bewerking)",
+    "te veel ontslagbescherming (eenheid vergeten)",
+    "minder zekerheid over werk en inkomen",
+    "geen vrije tijd (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "De vraag naar arbeid daalt bij een hoger loon, het aanbod stijgt. Een bindend minimumloon of cao-loon boven het evenwichtsloon geeft werkloosheid. Vaste contracten geven zekerheid, flexibele contracten wendbaarheid.",
+   "uo": [
+    "Koos je een te hoog loon (verkeerde bewerking)? Dan is dat geen nadeel. Het nadeel is onzekerheid. Zo hoort het: onzekerheid.",
+    "Koos je te veel ontslagbescherming (eenheid vergeten)? Dan is dat bij een vast contract. Het nadeel is onzekerheid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: onzekerheid, dus het antwoord is minder zekerheid over werk en inkomen.",
+    "Koos je geen vrije tijd (andere stap)? Dan is dat geen kenmerk. Het nadeel is onzekerheid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat is een nadeel van een flexibel contract voor de werknemer?",
+   "ctx": "Een vast contract geeft de werknemer zekerheid, maar maakt het voor de werkgever duurder en lastiger om mensen te ontslaan. Een flexibel contract (tijdelijk, oproep) geeft de werkgever wendbaarheid, maar de werknemer minder zekerheid. Een zzp-er werkt voor eigen rekening: vrijheid, maar ook meer risico. Welvaart kan positief of negatief worden beïnvloed."
+  },
+  {
+   "v": "Bij 12 euro willen 320 duizend uur werken en bedrijven vragen er 280. Hoe heet het verschil van 40?",
+   "o": [
+    "een vacature",
+    "werkloosheid",
+    "een tekort aan arbeid",
+    "de beroepsbevolking"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 0,
+   "u": "De vraag naar arbeid daalt bij een hoger loon, het aanbod stijgt. Een bindend minimumloon of cao-loon boven het evenwichtsloon geeft werkloosheid. Vaste contracten geven zekerheid, flexibele contracten wendbaarheid.",
+   "uo": [
+    "Koos je een vacature? Dan is dat een open plek. Het verschil is werkloosheid. Zo hoort het: aanbod > vraag.",
+    "Klopt: aanbod > vraag, dus het antwoord is werkloosheid.",
+    "Koos je een tekort aan arbeid? Dan is dat bij een te laag loon. Het verschil is werkloosheid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de beroepsbevolking? Dan is dat het aanbod zelf. Het verschil is werkloosheid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bij 12 euro willen 320 duizend uur werken en bedrijven vragen er 280. Hoe heet het verschil van 40?",
+   "ctx": "Op de arbeidsmarkt vragen bedrijven arbeid (vraag naar arbeid) en bieden mensen hun arbeid aan (aanbod van arbeid). De prijs van arbeid is het uurloon. Bij een hoger loon vragen bedrijven minder arbeid, dus de vraaglijn daalt. Bij een hoger loon willen meer mensen werken, dus de aanbodlijn stijgt."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Op de arbeidsmarkt voor kassamedewerkers geldt Qv = −10L + 400 en Qa = 10L + 200 (Q in duizenden uren, L in euro). Een vakbond wil weten bij welk loon de markt in evenwicht is en hoeveel er dan wordt gewerkt.",
+   "v": "Bereken het evenwichtsloon en de evenwichtshoeveelheid.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "−10L + 400 = 10L + 200 (1p). L = 10 (1p). Q = 300 duizend uur (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Op dezelfde markt (Qv = −10L + 400, Qa = 10L + 200) stelt de overheid het minimumloon op 12 euro. Een bedrijf vraagt wat dit voor het aantal gewerkte uren betekent.",
+   "v": "Bereken wat er op de arbeidsmarkt gebeurt bij dit minimumloon.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Qv = 280 en Qa = 320 (1p). Er is werkloosheid van 40 duizend uur (1p). Het minimumloon ligt boven het evenwicht, dus het is bindend (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "De beroepsbevolking in een regio groeit en het aanbod verandert in Qa = 10L + 250, terwijl Qv = −10L + 400 blijft. Een journalist vraagt wat er met het loon gebeurt.",
+   "v": "Bereken het nieuwe evenwichtsloon en leg uit wat er met het loon gebeurt.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "−10L + 400 = 10L + 250 geeft L = 7,50 (1p). De aanbodlijn schuift naar rechts (1p). Het loon daalt en de werkgelegenheid stijgt (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een vakbond onderhandelt met een werkgeversorganisatie over een cao. De vakbond wil een hoger loon voor alle werknemers in de sector, ook als dat boven het evenwichtsloon ligt.",
+   "v": "Leg uit welk gevolg een cao-loon boven het evenwicht kan hebben voor de werkgelegenheid.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Het loon ligt boven het evenwichtsloon (1p). Het aanbod is groter dan de vraag (1p). Er ontstaat werkloosheid (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een bedrijf met sterk wisselende drukte kiest voor veel flexibele contracten. De werknemers vinden dit onzeker, maar het bedrijf kan snel opschalen en afschalen.",
+   "v": "Leg uit het voordeel voor de werkgever en het nadeel voor de werknemer.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Voordeel werkgever: wendbaarheid (1p). Nadeel werknemer: minder zekerheid over werk en inkomen (1p). Een vast contract geeft juist zekerheid (1p)."
+  }
+ ]
+}
