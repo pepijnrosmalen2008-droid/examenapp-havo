@@ -6391,6 +6391,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "D7",
+      "lo": "ec.D.7",
+      "gs": 2,
+      "naam": "Risico en verzekeren: kans, verwacht schadebedrag, eigen risico en solidariteit",
+      "beschrijving": "Je onderscheidt risico als kans en als verwacht schadebedrag, rekent met kans en schade, beoordeelt of verzekeren verstandig is en legt uit hoe solidariteit, eigen risico en premiekorting de keuze beïnvloeden.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Risico als kans en als verwacht schadebedrag",
+       "Waarom verzekeren?",
+       "Solidariteit",
+       "Eigen risico en premiekorting",
+       "Risico-aversie en eigen middelen"
+      ],
+      "nSv": 25,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },

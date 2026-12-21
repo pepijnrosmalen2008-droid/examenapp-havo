@@ -254075,6 +254075,646 @@ var VAKKEN = [
         "u": "Gemaakte kosten die niet zijn terug te draaien (1p). Positief: ze tonen betrouwbaarheid (1p). Negatief: de leverancier is afhankelijk (1p)."
        }
       ]
+     },
+     {
+      "id": "D7",
+      "lo": "ec.D.7",
+      "gs": 2,
+      "naam": "Risico en verzekeren: kans, verwacht schadebedrag, eigen risico en solidariteit",
+      "beschrijving": "Je onderscheidt risico als kans en als verwacht schadebedrag, rekent met kans en schade, beoordeelt of verzekeren verstandig is en legt uit hoe solidariteit, eigen risico en premiekorting de keuze beïnvloeden.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Risico als kans en als verwacht schadebedrag",
+       "Waarom verzekeren?",
+       "Solidariteit",
+       "Eigen risico en premiekorting",
+       "Risico-aversie en eigen middelen"
+      ],
+      "sam": "Risico is een kans of een verwacht schadebedrag (kans × schade). Verzekeren hangt af van de premie en vergoeding, de risico-aversie en eigen financiële middelen. Door solidariteit wordt de schade gespreid. Een hoger eigen risico geeft premiekorting; het is voordelig als de korting groter is dan kans × extra eigen risico.",
+      "begrippen": [
+       {
+        "t": "Risico",
+        "d": "Kans op een gebeurtenis of het verwachte schadebedrag."
+       },
+       {
+        "t": "Kans",
+        "d": "Hoe waarschijnlijk een gebeurtenis is."
+       },
+       {
+        "t": "Verwacht schadebedrag",
+        "d": "Kans maal schade."
+       },
+       {
+        "t": "Premie",
+        "d": "Wat je betaalt voor een verzekering."
+       },
+       {
+        "t": "Verzekering",
+        "d": "Dekking tegen een financiële schade."
+       },
+       {
+        "t": "Risico-aversie",
+        "d": "Zekerheid verkiezen boven onzekerheid."
+       },
+       {
+        "t": "Solidariteit",
+        "d": "Veel verzekerden betalen samen de schade van enkelen."
+       },
+       {
+        "t": "Eigen risico",
+        "d": "Het deel van de schade dat de verzekerde zelf betaalt."
+       },
+       {
+        "t": "Premiekorting",
+        "d": "Lagere premie in ruil voor een hoger eigen risico."
+       },
+       {
+        "t": "Eigen financiële middelen",
+        "d": "Spaargeld waarmee schade zelf gedragen kan worden."
+       },
+       {
+        "t": "Schade",
+        "d": "Het financiële nadeel van een gebeurtenis."
+       },
+       {
+        "t": "Spreiding",
+        "d": "De schade over veel verzekerden verdelen."
+       }
+      ],
+      "sv": [
+       {
+        "v": "Hoe bereken je het verwachte schadebedrag?",
+        "o": [
+         "kans plus schade",
+         "kans maal schade",
+         "schade gedeeld door kans",
+         "schade min kans"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 0,
+        "u": "Verwacht schadebedrag = kans × schade. Of verzekeren verstandig is, hangt af van premie, kans en schade, risico-aversie en je eigen financiële middelen. Solidariteit spreidt het risico over veel verzekerden.",
+        "uo": [
+         "Koos je kans plus schade? Dan tel je op. Je moet vermenigvuldigen. Zo hoort het: p × S.",
+         "Klopt: p × S, dus het antwoord is kans maal schade. Dit is de juiste stap in de som.",
+         "Koos je schade gedeeld door kans? Dan deel je. Je moet vermenigvuldigen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je schade min kans? Dan trek je af. Je moet vermenigvuldigen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe bereken je het verwachte schadebedrag?"
+       },
+       {
+        "v": "Een gebeurtenis heeft 2% kans en 5 000 euro schade. Wat is het verwachte schadebedrag?",
+        "o": [
+         "10 euro",
+         "1 000 euro",
+         "5 002 euro",
+         "100 euro"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 0,
+        "u": "Verwacht schadebedrag = kans × schade. Of verzekeren verstandig is, hangt af van premie, kans en schade, risico-aversie en je eigen financiële middelen. Solidariteit spreidt het risico over veel verzekerden.",
+        "uo": [
+         "Koos je 10 euro? Dan verschuif je de komma verkeerd. 0,02 × 5 000 = 100. Zo hoort het: 0,02 × 5 000.",
+         "Koos je 1 000 euro? Dan is dat 20% maal 5 000. 2% is 0,02. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 5 002 euro? Dan tel je de getallen op. Vermenigvuldig kans en schade. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 0,02 × 5 000, dus het antwoord is 100 euro. Dit is de juiste stap in de som."
+        ],
+        "uh": "Een gebeurtenis heeft 2% kans en 5 000 euro schade. Wat is het verwachte schadebedrag?"
+       },
+       {
+        "v": "Wat betaal je aan een verzekeraar voor dekking?",
+        "o": [
+         "een premie",
+         "een eigen risico",
+         "een rente",
+         "een belasting"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 1,
+        "u": "Verwacht schadebedrag = kans × schade. Of verzekeren verstandig is, hangt af van premie, kans en schade, risico-aversie en je eigen financiële middelen. Solidariteit spreidt het risico over veel verzekerden.",
+        "uo": [
+         "Klopt: vast bedrag per jaar, dus het antwoord is een premie.",
+         "Koos je een eigen risico? Dan is dat het deel dat je zelf betaalt bij schade. Voor dekking betaal je premie. Zo hoort het: vast bedrag per jaar.",
+         "Koos je een rente? Dan is dat de prijs van geld. Voor dekking betaal je premie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je een belasting? Dan is dat een heffing van de overheid. Voor dekking betaal je premie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat betaal je aan een verzekeraar voor dekking?"
+       },
+       {
+        "v": "Veel mensen betalen premie en de schade van enkelen wordt uit die pot betaald. Hoe heet dit?",
+        "o": [
+         "averechtse selectie",
+         "moral hazard",
+         "solidariteit",
+         "verzonken kosten"
+        ],
+        "c": 2,
+        "d": 1,
+        "s": 2,
+        "u": "Verwacht schadebedrag = kans × schade. Of verzekeren verstandig is, hangt af van premie, kans en schade, risico-aversie en je eigen financiële middelen. Solidariteit spreidt het risico over veel verzekerden.",
+        "uo": [
+         "Koos je averechtse selectie? Dan is dat een probleem bij verzekeren. Hier gaat het om spreiding. Zo hoort het: spreiding.",
+         "Koos je moral hazard? Dan is dat een probleem bij verzekeren. Hier gaat het om spreiding. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: spreiding, dus het antwoord is solidariteit. Dit is de juiste stap in de som.",
+         "Koos je verzonken kosten? Dan zijn dat onomkeerbare kosten. Hier gaat het om spreiding. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Veel mensen betalen premie en de schade van enkelen wordt uit die pot betaald. Hoe heet dit?"
+       },
+       {
+        "v": "Bij een eigen risico betaalt de verzekerde...",
+        "o": [
+         "geen premie (verkeerde bewerking)",
+         "een deel van de schade zelf",
+         "de hele schade (eenheid vergeten)",
+         "niets bij schade (andere stap)"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 3,
+        "u": "Verwacht schadebedrag = kans × schade. Of verzekeren verstandig is, hangt af van premie, kans en schade, risico-aversie en je eigen financiële middelen. Solidariteit spreidt het risico over veel verzekerden.",
+        "uo": [
+         "Koos je geen premie (verkeerde bewerking)? Dan is er wel premie. Hij betaalt ook een deel van de schade. Zo hoort het: eerste euro’s.",
+         "Klopt: eerste euro’s, dus het antwoord is een deel van de schade zelf.",
+         "Koos je de hele schade (eenheid vergeten)? Dan is dat niet verzekerd. Hij betaalt een deel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je niets bij schade (andere stap)? Dan is dat geen eigen risico. Hij betaalt een deel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bij een eigen risico betaalt de verzekerde..."
+       },
+       {
+        "v": "Wie sterk risico-avers is, verkiest...",
+        "o": [
+         "onzekerheid boven zekerheid (verkeerde bewerking)",
+         "geen verzekering (eenheid vergeten)",
+         "een hoger eigen risico (andere stap)",
+         "zekerheid boven onzekerheid"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 4,
+        "u": "Verwacht schadebedrag = kans × schade. Of verzekeren verstandig is, hangt af van premie, kans en schade, risico-aversie en je eigen financiële middelen. Solidariteit spreidt het risico over veel verzekerden.",
+        "uo": [
+         "Koos je onzekerheid boven zekerheid (verkeerde bewerking)? Dan is dat risicozoekend. Risico-avers is zekerheid verkiezen. Zo hoort het: verzekeren.",
+         "Koos je geen verzekering (eenheid vergeten)? Dan kies je een risico-avers persoon eerder wel. Hij wil zekerheid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je een hoger eigen risico (andere stap)? Dan is dat meer onzekerheid. Hij kiest zekerheid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: verzekeren, dus het antwoord is zekerheid boven onzekerheid."
+        ],
+        "uh": "Wie sterk risico-avers is, verkiest..."
+       },
+       {
+        "v": "Wie veel spaargeld heeft...",
+        "o": [
+         "kan schade zelf dragen en heeft minder behoefte aan verzekering",
+         "moet altijd verzekeren (verkeerde bewerking)",
+         "heeft geen premie (eenheid vergeten)",
+         "kan niet verzekeren (andere stap)"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 4,
+        "u": "Verwacht schadebedrag = kans × schade. Of verzekeren verstandig is, hangt af van premie, kans en schade, risico-aversie en je eigen financiële middelen. Solidariteit spreidt het risico over veel verzekerden.",
+        "uo": [
+         "Klopt: eigen middelen, dus het antwoord is kan schade zelf dragen en heeft minder behoefte aan verzekering.",
+         "Koos je moet altijd verzekeren (verkeerde bewerking)? Dan is dat niet zo. Met veel spaargeld kan hij schade dragen. Zo hoort het: eigen middelen.",
+         "Koos je heeft geen premie (eenheid vergeten)? Dan betaal je hij premie als hij verzekert. Hij kan schade zelf dragen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je kan niet verzekeren (andere stap)? Dan kan hij wel. Hij heeft er minder behoefte aan. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wie veel spaargeld heeft..."
+       },
+       {
+        "v": "Een auto heeft 1% kans op 10 000 euro schade. Wat is het verwachte schadebedrag?",
+        "o": [
+         "10 euro",
+         "1 000 euro",
+         "100 euro",
+         "10 001 euro"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 0,
+        "u": "Verwacht schadebedrag = kans × schade. Of verzekeren verstandig is, hangt af van premie, kans en schade, risico-aversie en je eigen financiële middelen. Solidariteit spreidt het risico over veel verzekerden.",
+        "uo": [
+         "Koos je 10 euro? Dan verschuif je de komma verkeerd. 0,01 × 10 000 = 100. Zo hoort het: 0,01 × 10 000.",
+         "Koos je 1 000 euro? Dan is dat 10% maal 10 000. 1% is 0,01. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 0,01 × 10 000, dus het antwoord is 100 euro. Dit is de juiste stap in de som.",
+         "Koos je 10 001 euro? Dan tel je op. Vermenigvuldig kans en schade. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een auto heeft 1% kans op 10 000 euro schade. Wat is het verwachte schadebedrag?",
+        "ctx": "Risico heeft twee betekenissen: de kans dat een gebeurtenis plaatsvindt (bijvoorbeeld 1%) en het verwachte schadebedrag in euro’s. Het verwachte schadebedrag is kans maal schade: bij 1% kans op 10 000 euro schade is het 0,01 × 10 000 = 100 euro. Dit is een gemiddelde over veel gevallen."
+       },
+       {
+        "v": "Waarom is het verwachte schadebedrag een gemiddelde?",
+        "o": [
+         "omdat de schade altijd 100 euro is (verkeerde bewerking)",
+         "in een enkel geval is de schade 0 of de volle schade",
+         "omdat de kans 100% is (eenheid vergeten)",
+         "omdat de verzekeraar het bepaalt (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 0,
+        "u": "Verwacht schadebedrag = kans × schade. Of verzekeren verstandig is, hangt af van premie, kans en schade, risico-aversie en je eigen financiële middelen. Solidariteit spreidt het risico over veel verzekerden.",
+        "uo": [
+         "Koos je omdat de schade altijd 100 euro is (verkeerde bewerking)? Dan is de schade 0 of de volle schade. 100 is een gemiddelde. Zo hoort het: kans.",
+         "Klopt: kans, dus het antwoord is in een enkel geval is de schade 0 of de volle schade.",
+         "Koos je omdat de kans 100% is (eenheid vergeten)? Dan is de kans klein. Het bedrag is een gemiddelde. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat de verzekeraar het bepaalt (andere stap)? Dan is het een rekenkundig gemiddelde. Het is kans × schade. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom is het verwachte schadebedrag een gemiddelde?",
+        "ctx": "Risico heeft twee betekenissen: de kans dat een gebeurtenis plaatsvindt (bijvoorbeeld 1%) en het verwachte schadebedrag in euro’s. Het verwachte schadebedrag is kans maal schade: bij 1% kans op 10 000 euro schade is het 0,01 × 10 000 = 100 euro. Dit is een gemiddelde over veel gevallen."
+       },
+       {
+        "v": "Waarom ligt de premie meestal boven het verwachte schadebedrag?",
+        "o": [
+         "omdat de kans altijd 100% is",
+         "omdat schade nooit voorkomt",
+         "omdat de overheid dat voorschrijft",
+         "de verzekeraar heeft ook kosten"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 1,
+        "u": "Verwacht schadebedrag = kans × schade. Of verzekeren verstandig is, hangt af van premie, kans en schade, risico-aversie en je eigen financiële middelen. Solidariteit spreidt het risico over veel verzekerden.",
+        "uo": [
+         "Koos je omdat de kans altijd 100% is? Dan is de kans klein. De verzekeraar maakt ook kosten. Zo hoort het: kosten en winst.",
+         "Koos je omdat schade nooit voorkomt? Dan kom je schade wel voor. De verzekeraar maakt ook kosten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat de overheid dat voorschrijft? Dan is dat niet zo. De verzekeraar heeft kosten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: kosten en winst, dus het antwoord is de verzekeraar heeft ook kosten."
+        ],
+        "uh": "Waarom ligt de premie meestal boven het verwachte schadebedrag?",
+        "ctx": "Een premie is het bedrag dat je betaalt voor een verzekering. De verzekeraar betaalt de schade. Of iemand verzekert, hangt af van de afweging tussen de kosten (premie) en de opbrengsten (vergoeding bij schade), van zijn risico-aversie en van zijn eigen financiële middelen om schade zelf te dragen. De premie ligt meestal boven het verwachte schadebedrag, omdat de verzekeraar ook kosten maakt."
+       },
+       {
+        "v": "Waarom nemen risico-averse mensen toch een verzekering als de premie boven het verwachte schadebedrag ligt?",
+        "o": [
+         "ze verkiezen zekerheid",
+         "omdat de premie lager is",
+         "omdat verzekeren verplicht is",
+         "omdat de schade zeker optreedt"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 1,
+        "u": "Verwacht schadebedrag = kans × schade. Of verzekeren verstandig is, hangt af van premie, kans en schade, risico-aversie en je eigen financiële middelen. Solidariteit spreidt het risico over veel verzekerden.",
+        "uo": [
+         "Klopt: ze willen geen risico, dus het antwoord is ze verkiezen zekerheid.",
+         "Koos je omdat de premie lager is? Dan is de premie juist hoger. Ze verkiezen zekerheid. Zo hoort het: ze willen geen risico.",
+         "Koos je omdat verzekeren verplicht is? Dan is dat niet altijd zo. Ze verkiezen zekerheid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat de schade zeker optreedt? Dan is schade niet zeker. Ze verkiezen zekerheid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom nemen risico-averse mensen toch een verzekering als de premie boven het verwachte schadebedrag ligt?",
+        "ctx": "Een premie is het bedrag dat je betaalt voor een verzekering. De verzekeraar betaalt de schade. Of iemand verzekert, hangt af van de afweging tussen de kosten (premie) en de opbrengsten (vergoeding bij schade), van zijn risico-aversie en van zijn eigen financiële middelen om schade zelf te dragen. De premie ligt meestal boven het verwachte schadebedrag, omdat de verzekeraar ook kosten maakt."
+       },
+       {
+        "v": "Hoeveel schade verwacht je in totaal bij 1 000 verzekerden met 1% kans op 10 000 euro?",
+        "o": [
+         "10 000 euro",
+         "1 000 euro",
+         "100 000 euro",
+         "10 000 000 euro"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 2,
+        "u": "Verwacht schadebedrag = kans × schade. Of verzekeren verstandig is, hangt af van premie, kans en schade, risico-aversie en je eigen financiële middelen. Solidariteit spreidt het risico over veel verzekerden.",
+        "uo": [
+         "Koos je 10 000 euro? Dan neem je maar één schade. Er zijn 10 verwachte gevallen. Zo hoort het: 10 gevallen × 10 000.",
+         "Koos je 1 000 euro? Dan neem je 1% van 1 000 euro. Bereken 10 gevallen × 10 000. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 10 gevallen × 10 000, dus het antwoord is 100 000 euro.",
+         "Koos je 10 000 000 euro? Dan neem je alle verzekerden. Slechts 1% heeft schade. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel schade verwacht je in totaal bij 1 000 verzekerden met 1% kans op 10 000 euro?",
+        "ctx": "Solidariteit bij verzekeren betekent dat veel mensen premie betalen en dat de schade van enkelen uit de gezamenlijke pot wordt betaald. Bij 1 000 verzekerden met 1% kans op 10 000 euro schade is de verwachte schade 10 gevallen, dus 100 000 euro in totaal: 100 euro per verzekerde. Zo wordt het risico verkleind en gespreid."
+       },
+       {
+        "v": "Hoeveel premie per verzekerde is nodig om de verwachte schade te dekken (100 000 euro, 1 000 verzekerden)?",
+        "o": [
+         "10 euro",
+         "100 euro",
+         "1 000 euro",
+         "10 000 euro"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 2,
+        "u": "Verwacht schadebedrag = kans × schade. Of verzekeren verstandig is, hangt af van premie, kans en schade, risico-aversie en je eigen financiële middelen. Solidariteit spreidt het risico over veel verzekerden.",
+        "uo": [
+         "Koos je 10 euro? Dan verschuif je de komma. 100 000 : 1 000 = 100. Zo hoort het: 100 000 : 1 000.",
+         "Klopt: 100 000 : 1 000, dus het antwoord is 100 euro.",
+         "Koos je 1 000 euro? Dan deel je andersom. Deel de schade door het aantal verzekerden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 10 000 euro? Dan neem je de schade van één geval. Deel het totaal door 1 000. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel premie per verzekerde is nodig om de verwachte schade te dekken (100 000 euro, 1 000 verzekerden)?",
+        "ctx": "Solidariteit bij verzekeren betekent dat veel mensen premie betalen en dat de schade van enkelen uit de gezamenlijke pot wordt betaald. Bij 1 000 verzekerden met 1% kans op 10 000 euro schade is de verwachte schade 10 gevallen, dus 100 000 euro in totaal: 100 euro per verzekerde. Zo wordt het risico verkleind en gespreid."
+       },
+       {
+        "v": "Eigen risico +300, korting 40, kans 10%. Wat is het verwachte extra bedrag dat je zelf betaalt?",
+        "o": [
+         "300 euro",
+         "40 euro",
+         "3 euro",
+         "30 euro"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 3,
+        "u": "Verwacht schadebedrag = kans × schade. Of verzekeren verstandig is, hangt af van premie, kans en schade, risico-aversie en je eigen financiële middelen. Solidariteit spreidt het risico over veel verzekerden.",
+        "uo": [
+         "Koos je 300 euro? Dan neem je het volledige eigen risico. Vermenigvuldig met de kans. Zo hoort het: 0,10 × 300.",
+         "Koos je 40 euro? Dan is dat de premiekorting. Het extra bedrag is kans × eigen risico. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 3 euro? Dan verschuif je de komma. 0,10 × 300 = 30. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 0,10 × 300, dus het antwoord is 30 euro. Dit is de juiste stap in de som."
+        ],
+        "uh": "Eigen risico +300, korting 40, kans 10%. Wat is het verwachte extra bedrag dat je zelf betaalt?",
+        "ctx": "Bij een eigen risico betaal je een deel van de schade zelf. Daar staat een lagere premie tegenover. Is de premiekorting groter dan het verwachte extra bedrag dat je zelf moet betalen (kans × eigen risico), dan is een hoger eigen risico financieel voordelig. Bij 10% kans op schade en 300 euro extra eigen risico is dat 0,10 × 300 = 30 euro."
+       },
+       {
+        "v": "Is het hogere eigen risico (korting 40, verwacht extra 30) financieel voordelig?",
+        "o": [
+         "ja, 40 is meer dan 30",
+         "nee, 30 is meer dan 40",
+         "nee, het maakt niet uit",
+         "alleen als er geen schade is"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 3,
+        "u": "Verwacht schadebedrag = kans × schade. Of verzekeren verstandig is, hangt af van premie, kans en schade, risico-aversie en je eigen financiële middelen. Solidariteit spreidt het risico over veel verzekerden.",
+        "uo": [
+         "Klopt: korting > verwacht extra, dus het antwoord is ja, 40 is meer dan 30.",
+         "Koos je nee, 30 is meer dan 40? Dan is 40 groter dan 30. De korting is hoger. Zo hoort het: korting > verwacht extra.",
+         "Koos je nee, het maakt niet uit? Dan is er verschil. 40 is meer dan 30. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je alleen als er geen schade is? Dan blijf je het gemiddeld voordelig. Het gaat om het verwachte bedrag. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Is het hogere eigen risico (korting 40, verwacht extra 30) financieel voordelig?",
+        "ctx": "Bij een eigen risico betaal je een deel van de schade zelf. Daar staat een lagere premie tegenover. Is de premiekorting groter dan het verwachte extra bedrag dat je zelf moet betalen (kans × eigen risico), dan is een hoger eigen risico financieel voordelig. Bij 10% kans op schade en 300 euro extra eigen risico is dat 0,10 × 300 = 30 euro."
+       },
+       {
+        "v": "Een rijk gezin met veel spaargeld heeft een klein risico op schade. Wat is verstandig?",
+        "o": [
+         "altijd verzekeren (verkeerde bewerking)",
+         "lenen om te verzekeren (eenheid vergeten)",
+         "mogelijk niet verzekeren en schade zelf dragen",
+         "de premie verhogen (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 4,
+        "u": "Verwacht schadebedrag = kans × schade. Of verzekeren verstandig is, hangt af van premie, kans en schade, risico-aversie en je eigen financiële middelen. Solidariteit spreidt het risico over veel verzekerden.",
+        "uo": [
+         "Koos je altijd verzekeren (verkeerde bewerking)? Dan is dat niet nodig. Het gezin kan de schade dragen. Zo hoort het: eigen middelen.",
+         "Koos je lenen om te verzekeren (eenheid vergeten)? Dan is dat niet nodig. Het gezin heeft middelen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: eigen middelen, dus het antwoord is mogelijk niet verzekeren en schade zelf dragen.",
+         "Koos je de premie verhogen (andere stap)? Dan verhoog je dat alleen de kosten. Het gezin kan de schade dragen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een rijk gezin met veel spaargeld heeft een klein risico op schade. Wat is verstandig?",
+        "ctx": "Risico-aversie is de mate waarin iemand zekerheid verkiest boven onzekerheid. Iemand die sterk risico-avers is, verzekert eerder, ook als de premie boven het verwachte schadebedrag ligt. Wie veel eigen spaargeld heeft, kan een schade zelf dragen en heeft minder behoefte aan een verzekering."
+       },
+       {
+        "v": "Welke afweging maakt iemand bij het afsluiten van een verzekering?",
+        "o": [
+         "alleen de kans op schade (verkeerde bewerking)",
+         "kosten (premie) tegenover opbrengsten (vergoeding bij schade)",
+         "alleen het inkomen (eenheid vergeten)",
+         "de mening van de overheid (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 1,
+        "u": "Verwacht schadebedrag = kans × schade. Of verzekeren verstandig is, hangt af van premie, kans en schade, risico-aversie en je eigen financiële middelen. Solidariteit spreidt het risico over veel verzekerden.",
+        "uo": [
+         "Koos je alleen de kans op schade (verkeerde bewerking)? Dan is dat maar een deel. Ook de premie en vergoeding tellen. Zo hoort het: financieel.",
+         "Klopt: financieel, dus het antwoord is kosten (premie) tegenover opbrengsten (vergoeding bij schade).",
+         "Koos je alleen het inkomen (eenheid vergeten)? Dan is dat maar een deel. Premie en vergoeding tellen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de mening van de overheid (andere stap)? Dan is dat geen afweging. Premie en vergoeding tellen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke afweging maakt iemand bij het afsluiten van een verzekering?",
+        "ctx": "Een premie is het bedrag dat je betaalt voor een verzekering. De verzekeraar betaalt de schade. Of iemand verzekert, hangt af van de afweging tussen de kosten (premie) en de opbrengsten (vergoeding bij schade), van zijn risico-aversie en van zijn eigen financiële middelen om schade zelf te dragen. De premie ligt meestal boven het verwachte schadebedrag, omdat de verzekeraar ook kosten maakt."
+       },
+       {
+        "v": "Bereken het verwachte schadebedrag van het gezin.",
+        "o": [
+         "20 euro",
+         "2 000 euro",
+         "250 euro",
+         "200 euro"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 0,
+        "u": "Verwacht schadebedrag = kans × schade. Of verzekeren verstandig is, hangt af van premie, kans en schade, risico-aversie en je eigen financiële middelen. Solidariteit spreidt het risico over veel verzekerden.",
+        "uo": [
+         "Koos je 20 euro? Dan verschuif je de komma. 0,01 × 20 000 = 200. Zo hoort het: 0,01 × 20 000.",
+         "Koos je 2 000 euro? Dan is dat 10% maal 20 000. 1% is 0,01. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 250 euro? Dan is dat de premie. Het verwachte schadebedrag is 200. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 0,01 × 20 000, dus het antwoord is 200 euro. Dit is de juiste stap in de som."
+        ],
+        "uh": "Bereken het verwachte schadebedrag van het gezin.",
+        "ctx": "Een gezin heeft een kans van 1% op brandschade van 20 000 euro. De brandverzekering kost 250 euro per jaar. Het gezin heeft 5 000 euro spaargeld en is erg risico-avers."
+       },
+       {
+        "v": "Hoeveel hoger is de premie dan het verwachte schadebedrag?",
+        "o": [
+         "50 euro",
+         "450 euro",
+         "200 euro",
+         "0 euro"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 1,
+        "u": "Verwacht schadebedrag = kans × schade. Of verzekeren verstandig is, hangt af van premie, kans en schade, risico-aversie en je eigen financiële middelen. Solidariteit spreidt het risico over veel verzekerden.",
+        "uo": [
+         "Klopt: 250 − 200, dus het antwoord is 50 euro. Dit is de juiste stap in de som.",
+         "Koos je 450 euro? Dan tel je ze op. Trek het verwachte bedrag van de premie af. Zo hoort het: 250 − 200.",
+         "Koos je 200 euro? Dan neem je het verwachte bedrag. Trek het af van de premie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 0 euro? Dan denk je dat ze gelijk zijn. De premie is 250. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel hoger is de premie dan het verwachte schadebedrag?",
+        "ctx": "Een gezin heeft een kans van 1% op brandschade van 20 000 euro. De brandverzekering kost 250 euro per jaar. Het gezin heeft 5 000 euro spaargeld en is erg risico-avers."
+       },
+       {
+        "v": "Het gezin kan zijn eigen risico met 500 euro verhogen voor 30 euro premiekorting. Is dat voordelig?",
+        "o": [
+         "nee, het eigen risico is 500 (verkeerde bewerking)",
+         "nee, de korting is te klein (eenheid vergeten)",
+         "ja, het verwachte extra bedrag is 5 euro",
+         "alleen als er brand is (andere stap)"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 3,
+        "u": "Verwacht schadebedrag = kans × schade. Of verzekeren verstandig is, hangt af van premie, kans en schade, risico-aversie en je eigen financiële middelen. Solidariteit spreidt het risico over veel verzekerden.",
+        "uo": [
+         "Koos je nee, het eigen risico is 500 (verkeerde bewerking)? Dan vergelijk je met de volledige 500. Het verwachte extra bedrag is kans × 500.",
+         "Koos je nee, de korting is te klein (eenheid vergeten)? Dan is 30 groter dan 5. Het is voordelig. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 0,01 × 500 = 5, dus het antwoord is ja, het verwachte extra bedrag is 5 euro.",
+         "Koos je alleen als er brand is (andere stap)? Dan hang je het niet van één geval af. Gemiddeld is het voordelig. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Het gezin kan zijn eigen risico met 500 euro verhogen voor 30 euro premiekorting. Is dat voordelig?",
+        "ctx": "Een gezin heeft een kans van 1% op brandschade van 20 000 euro. De brandverzekering kost 250 euro per jaar. Het gezin heeft 5 000 euro spaargeld en is erg risico-avers."
+       },
+       {
+        "v": "Waarom kan het gezin toch kiezen voor verzekeren?",
+        "o": [
+         "omdat de premie lager is dan het verwachte bedrag (verkeerde bewerking)",
+         "het is risico-avers en een schade van 20 000 is groter dan het spaargeld",
+         "omdat het gezin veel spaargeld heeft (eenheid vergeten)",
+         "omdat de kans 100% is (andere stap)"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 4,
+        "u": "Verwacht schadebedrag = kans × schade. Of verzekeren verstandig is, hangt af van premie, kans en schade, risico-aversie en je eigen financiële middelen. Solidariteit spreidt het risico over veel verzekerden.",
+        "uo": [
+         "Koos je omdat de premie lager is dan het verwachte bedrag (verkeerde bewerking)? Dan is de premie hoger. Het gezin kiest zekerheid. Zo hoort het: zekerheid.",
+         "Klopt: zekerheid, dus het antwoord is het is risico-avers en een schade van 20 000 is groter dan het spaargeld.",
+         "Koos je omdat het gezin veel spaargeld heeft (eenheid vergeten)? Dan heef je het maar 5 000. Dat is minder dan de schade. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat de kans 100% is (andere stap)? Dan is de kans 1%. Het gezin is risico-avers. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom kan het gezin toch kiezen voor verzekeren?",
+        "ctx": "Een gezin heeft een kans van 1% op brandschade van 20 000 euro. De brandverzekering kost 250 euro per jaar. Het gezin heeft 5 000 euro spaargeld en is erg risico-avers."
+       },
+       {
+        "v": "Is het spaargeld (5 000) genoeg om de volledige schade zelf te dragen?",
+        "o": [
+         "ja, 5 000 is meer dan 200",
+         "ja, de premie is 250",
+         "ja, de kans is klein",
+         "nee, de schade is 20 000"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 4,
+        "u": "Verwacht schadebedrag = kans × schade. Of verzekeren verstandig is, hangt af van premie, kans en schade, risico-aversie en je eigen financiële middelen. Solidariteit spreidt het risico over veel verzekerden.",
+        "uo": [
+         "Koos je ja, 5 000 is meer dan 200? Dan vergelijk je met het verwachte bedrag. Het gaat om de schade van 20 000. Zo hoort het: te weinig middelen.",
+         "Koos je ja, de premie is 250? Dan is dat de premie. De schade is 20 000. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je ja, de kans is klein? Dan kan de schade toch optreden. Spaargeld 5 000 < 20 000. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: te weinig middelen, dus het antwoord is nee, de schade is 20 000."
+        ],
+        "uh": "Is het spaargeld (5 000) genoeg om de volledige schade zelf te dragen?",
+        "ctx": "Een gezin heeft een kans van 1% op brandschade van 20 000 euro. De brandverzekering kost 250 euro per jaar. Het gezin heeft 5 000 euro spaargeld en is erg risico-avers."
+       },
+       {
+        "v": "Waarom verkleint solidariteit het risico voor één verzekerde?",
+        "o": [
+         "de schade wordt over veel verzekerden gespreid",
+         "omdat de schade verdwijnt (verkeerde bewerking)",
+         "omdat de kans op schade daalt (eenheid vergeten)",
+         "omdat de premie nul wordt (andere stap)"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 2,
+        "u": "Verwacht schadebedrag = kans × schade. Of verzekeren verstandig is, hangt af van premie, kans en schade, risico-aversie en je eigen financiële middelen. Solidariteit spreidt het risico over veel verzekerden.",
+        "uo": [
+         "Klopt: spreiding, dus het antwoord is de schade wordt over veel verzekerden gespreid.",
+         "Koos je omdat de schade verdwijnt (verkeerde bewerking)? Dan verdwijn je de schade niet. Ze wordt gespreid. Zo hoort het: spreiding.",
+         "Koos je omdat de kans op schade daalt (eenheid vergeten)? Dan verander je de kans niet. De schade wordt gespreid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat de premie nul wordt (andere stap)? Dan blijf je er premie. De schade wordt gespreid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom verkleint solidariteit het risico voor één verzekerde?",
+        "ctx": "Solidariteit bij verzekeren betekent dat veel mensen premie betalen en dat de schade van enkelen uit de gezamenlijke pot wordt betaald. Bij 1 000 verzekerden met 1% kans op 10 000 euro schade is de verwachte schade 10 gevallen, dus 100 000 euro in totaal: 100 euro per verzekerde. Zo wordt het risico verkleind en gespreid."
+       },
+       {
+        "v": "Een verzekerde betaalt 40 euro minder premie voor een eigen risico van 500 bij 10% kans. Is dat voordelig?",
+        "o": [
+         "ja, 40 is meer dan 50 (verkeerde bewerking)",
+         "ja, het eigen risico is nooit duur (eenheid vergeten)",
+         "nee, het verwachte extra bedrag is 50 euro",
+         "nee, de korting is 500 (andere stap)"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 3,
+        "u": "Verwacht schadebedrag = kans × schade. Of verzekeren verstandig is, hangt af van premie, kans en schade, risico-aversie en je eigen financiële middelen. Solidariteit spreidt het risico over veel verzekerden.",
+        "uo": [
+         "Koos je ja, 40 is meer dan 50 (verkeerde bewerking)? Dan is 40 kleiner dan 50. Het is niet voordelig. Zo hoort het: 0,10 × 500 = 50.",
+         "Koos je ja, het eigen risico is nooit duur (eenheid vergeten)? Dan kan het wel duur zijn. 50 > 40. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 0,10 × 500 = 50, dus het antwoord is nee, het verwachte extra bedrag is 50 euro.",
+         "Koos je nee, de korting is 500 (andere stap)? Dan is de korting 40. Het verwachte extra bedrag is 50. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een verzekerde betaalt 40 euro minder premie voor een eigen risico van 500 bij 10% kans. Is dat voordelig?",
+        "ctx": "Bij een eigen risico betaal je een deel van de schade zelf. Daar staat een lagere premie tegenover. Is de premiekorting groter dan het verwachte extra bedrag dat je zelf moet betalen (kans × eigen risico), dan is een hoger eigen risico financieel voordelig. Bij 10% kans op schade en 300 euro extra eigen risico is dat 0,10 × 300 = 30 euro."
+       },
+       {
+        "v": "Waarom is een gebeurtenis met een kleine kans en grote schade toch een groot risico?",
+        "o": [
+         "omdat de kans groot is (verkeerde bewerking)",
+         "het verwachte schadebedrag kan hoog zijn en de schade is niet te dragen",
+         "omdat de schade altijd optreedt (eenheid vergeten)",
+         "omdat de premie nul is (andere stap)"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 0,
+        "u": "Verwacht schadebedrag = kans × schade. Of verzekeren verstandig is, hangt af van premie, kans en schade, risico-aversie en je eigen financiële middelen. Solidariteit spreidt het risico over veel verzekerden.",
+        "uo": [
+         "Koos je omdat de kans groot is (verkeerde bewerking)? Dan is de kans klein. De schade is groot. Zo hoort het: kans × schade.",
+         "Klopt: kans × schade, dus het antwoord is het verwachte schadebedrag kan hoog zijn en de schade is niet te dragen.",
+         "Koos je omdat de schade altijd optreedt (eenheid vergeten)? Dan treed je ze niet altijd op. De schade is groot. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat de premie nul is (andere stap)? Dan is de premie niet nul. De schade is groot. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom is een gebeurtenis met een kleine kans en grote schade toch een groot risico?",
+        "ctx": "Risico heeft twee betekenissen: de kans dat een gebeurtenis plaatsvindt (bijvoorbeeld 1%) en het verwachte schadebedrag in euro’s. Het verwachte schadebedrag is kans maal schade: bij 1% kans op 10 000 euro schade is het 0,01 × 10 000 = 100 euro. Dit is een gemiddelde over veel gevallen."
+       }
+      ],
+      "oe": [
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een gezin heeft een kans van 1% op brandschade van 20 000 euro. De brandverzekering kost 250 euro per jaar. Het gezin heeft 5 000 euro spaargeld en is erg risico-avers.",
+        "v": "Bereken het verwachte schadebedrag en leg uit waarom het gezin toch kan verzekeren.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Verwacht schadebedrag 0,01 × 20 000 = 200 euro (1p). De premie is hoger dan 200 (1p). Het gezin is risico-avers en het spaargeld is kleiner dan de schade (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een verzekeraar heeft 1 000 verzekerden. Elk heeft 1% kans op 10 000 euro schade. De verzekeraar rekent de premie uit om de schade te dekken en kijkt alleen naar de verwachte schadegevallen per jaar.",
+        "v": "Bereken de totale verwachte schade en de benodigde premie per verzekerde.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Verwachte gevallen 10, totaal 100 000 euro (1p). Premie 100 000 : 1 000 (1p). 100 euro per verzekerde (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Door veel verzekerden samen premie te laten betalen, kan een verzekeraar grote schades uitkeren aan enkelen. Een leerling vraagt wat het principe hierachter is en waarom één verzekerde daar baat bij heeft.",
+        "v": "Leg uit hoe solidariteit het risico verkleint.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Veel mensen betalen premie (1p). De schade van enkelen wordt uit de pot betaald (1p). Het risico wordt gespreid (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een verzekerde krijgt 40 euro premiekorting als hij zijn eigen risico met 300 euro verhoogt. De kans op schade is 10%. Hij twijfelt of dit verstandig is, omdat hij bij schade dan meer zelf moet betalen dan nu.",
+        "v": "Bereken het verwachte extra bedrag en leg uit of het voordelig is.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Verwacht extra 0,10 × 300 = 30 euro (1p). De korting is 40 (1p). De korting is hoger, dus voordelig (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een rijk gezin met veel spaargeld en een kleine kans op schade denkt erover om geen verzekering te nemen. Een buurman vindt dat onverstandig, omdat een brand toch enorm duur kan zijn.",
+        "v": "Leg uit van welke factoren het verzekeren afhangt.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Kosten van premie en opbrengsten van vergoeding (1p). Risico-aversie (1p). Eigen financiële middelen om schade te dragen (1p)."
+       }
+      ]
      }
     ]
    },
