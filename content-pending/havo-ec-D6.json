@@ -1,0 +1,640 @@
+{
+ "id": "D6",
+ "lo": "ec.D.6",
+ "gs": 2,
+ "naam": "Marktfalen als spel: externe effecten, dwang, boetes en verzonken kosten",
+ "beschrijving": "Je herkent een negatief en een positief extern effect als gevangenendilemma, beoordeelt hoe dwang, boetes, contracten, sociale normen en collectieve doelstellingen de opbrengsten en keuzes veranderen en legt het effect van verzonken kosten uit.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Negatieve externe effecten als spel",
+  "Positieve externe effecten als spel",
+  "Instrumenten die opbrengsten veranderen",
+  "Collectieve dwang en collectieve doelen",
+  "Verzonken kosten"
+ ],
+ "sam": "Externe effecten kunnen een gevangenendilemma vormen: spelers kiezen individueel een keuze die het collectief schaadt. Een boete, contract, sociale norm, collectieve dwang of een collectieve uitkomst als doelstelling verandert de opbrengsten en daarmee de keuze. Verzonken kosten zijn niet terug te draaien: ze scheppen vertrouwen maar maken afhankelijk.",
+ "begrippen": [
+  {
+   "t": "Negatief extern effect",
+   "d": "Nadeel voor derden dat niet in de prijs zit."
+  },
+  {
+   "t": "Positief extern effect",
+   "d": "Voordeel voor derden dat niet in de prijs zit."
+  },
+  {
+   "t": "Gevangenendilemma",
+   "d": "Beide spelers kiezen dominant en komen slechter uit dan bij samenwerken."
+  },
+  {
+   "t": "Collectieve dwang",
+   "d": "Een regel van de overheid die voor iedereen geldt."
+  },
+  {
+   "t": "Boete",
+   "d": "Straf die de opbrengst van overtreden verlaagt."
+  },
+  {
+   "t": "Contract",
+   "d": "Vastgelegde afspraak tussen spelers."
+  },
+  {
+   "t": "Sociale norm",
+   "d": "Ongeschreven regel die overtreden duurder maakt."
+  },
+  {
+   "t": "Collectieve uitkomst",
+   "d": "Spelers maximaliseren de som van de opbrengsten."
+  },
+  {
+   "t": "Verzonken kosten",
+   "d": "Kosten die al gemaakt zijn en niet terug te draaien zijn."
+  },
+  {
+   "t": "Quotum",
+   "d": "Maximale hoeveelheid die de overheid toestaat."
+  },
+  {
+   "t": "Overbevissing",
+   "d": "Te veel vissen waardoor de visstand daalt."
+  },
+  {
+   "t": "Opbrengst",
+   "d": "Wat een speler uit een combinatie van keuzes haalt."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Een visser vist veel en schaadt daarmee de visstand voor de ander. Welk effect is dit?",
+   "o": [
+    "een positief extern effect (verkeerde bewerking)",
+    "een negatief extern effect",
+    "een subsidie (eenheid vergeten)",
+    "een belasting (andere stap)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Bij externe effecten kiezen spelers individueel een keuze die het collectief schaadt (gevangenendilemma). Een instrument (boete, dwang, norm, contract) verandert de opbrengsten en daarmee de keuze. Verzonken kosten kun je niet terugdraaien.",
+   "uo": [
+    "Koos je een positief extern effect (verkeerde bewerking)? Dan zou de ander er voordeel van hebben. Hier heeft hij nadeel. Zo hoort het: nadeel voor derden.",
+    "Klopt: nadeel voor derden, dus het antwoord is een negatief extern effect.",
+    "Koos je een subsidie (eenheid vergeten)? Dan is dat een bijdrage van de overheid. Dit is een extern effect. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een belasting (andere stap)? Dan is dat een overheidsheffing. Dit is een extern effect. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een visser vist veel en schaadt daarmee de visstand voor de ander. Welk effect is dit?"
+  },
+  {
+   "v": "Een bedrijf investeert in onderzoek en andere bedrijven profiteren mee. Welk effect is dit?",
+   "o": [
+    "een negatief extern effect (verkeerde bewerking)",
+    "een kartel (eenheid vergeten)",
+    "een monopolie (andere stap)",
+    "een positief extern effect"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Bij externe effecten kiezen spelers individueel een keuze die het collectief schaadt (gevangenendilemma). Een instrument (boete, dwang, norm, contract) verandert de opbrengsten en daarmee de keuze. Verzonken kosten kun je niet terugdraaien.",
+   "uo": [
+    "Koos je een negatief extern effect (verkeerde bewerking)? Dan zou de ander nadeel hebben. Hier heeft hij voordeel. Zo hoort het: voordeel voor derden.",
+    "Koos je een kartel (eenheid vergeten)? Dan is dat een afspraak tussen aanbieders. Dit is een extern effect. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een monopolie (andere stap)? Dan is dat een marktvorm. Dit is een extern effect. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: voordeel voor derden, dus het antwoord is een positief extern effect."
+   ],
+   "uh": "Een bedrijf investeert in onderzoek en andere bedrijven profiteren mee. Welk effect is dit?"
+  },
+  {
+   "v": "Op veel vissen komt een boete. Wat gebeurt er met de opbrengst van veel vissen?",
+   "o": [
+    "de opbrengst van die keuze daalt",
+    "de opbrengst stijgt (verkeerde bewerking)",
+    "de opbrengst blijft gelijk (eenheid vergeten)",
+    "de keuze verdwijnt (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 2,
+   "u": "Bij externe effecten kiezen spelers individueel een keuze die het collectief schaadt (gevangenendilemma). Een instrument (boete, dwang, norm, contract) verandert de opbrengsten en daarmee de keuze. Verzonken kosten kun je niet terugdraaien.",
+   "uo": [
+    "Klopt: kost meer, dus het antwoord is de opbrengst van die keuze daalt.",
+    "Koos je de opbrengst stijgt (verkeerde bewerking)? Dan daal je de opbrengst juist. Een boete maakt de keuze duurder. Zo hoort het: kost meer.",
+    "Koos je de opbrengst blijft gelijk (eenheid vergeten)? Dan denk je dat een boete niets doet. De opbrengst daalt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de keuze verdwijnt (andere stap)? Dan verdwijn je de keuze niet. De opbrengst daalt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Op veel vissen komt een boete. Wat gebeurt er met de opbrengst van veel vissen?"
+  },
+  {
+   "v": "De overheid verbiedt iedereen meer dan een quotum te vissen. Hoe heet dit instrument?",
+   "o": [
+    "een vrijwillig contract",
+    "een sociale norm",
+    "collectieve dwang",
+    "verzonken kosten"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 3,
+   "u": "Bij externe effecten kiezen spelers individueel een keuze die het collectief schaadt (gevangenendilemma). Een instrument (boete, dwang, norm, contract) verandert de opbrengsten en daarmee de keuze. Verzonken kosten kun je niet terugdraaien.",
+   "uo": [
+    "Koos je een vrijwillig contract? Dan is dat een afspraak tussen spelers. Een quotum is dwang. Zo hoort het: verplicht voor iedereen.",
+    "Koos je een sociale norm? Dan is dat een ongeschreven regel. Een quotum is wettelijk. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: verplicht voor iedereen, dus het antwoord is collectieve dwang.",
+    "Koos je verzonken kosten? Dan zijn dat gemaakte kosten. Een quotum is dwang. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "De overheid verbiedt iedereen meer dan een quotum te vissen. Hoe heet dit instrument?"
+  },
+  {
+   "v": "Een bedrijf bouwt een fabriek en kan het geld niet terugkrijgen. Welk begrip past hierbij?",
+   "o": [
+    "variabele kosten (verkeerde bewerking)",
+    "verzonken kosten",
+    "marginale kosten (eenheid vergeten)",
+    "constante kosten (andere stap)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 4,
+   "u": "Bij externe effecten kiezen spelers individueel een keuze die het collectief schaadt (gevangenendilemma). Een instrument (boete, dwang, norm, contract) verandert de opbrengsten en daarmee de keuze. Verzonken kosten kun je niet terugdraaien.",
+   "uo": [
+    "Koos je variabele kosten (verkeerde bewerking)? Dan veranderen die met de afzet. Een fabriek die je niet terugkrijgt is verzonken. Zo hoort het: niet meer terug te krijgen.",
+    "Klopt: niet meer terug te krijgen, dus het antwoord is verzonken kosten.",
+    "Koos je marginale kosten (eenheid vergeten)? Dan zijn dat extra kosten van één stuk. Een fabriek die je niet terugkrijgt is verzonken. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je constante kosten (andere stap)? Dan zijn dat kosten die niet met de afzet veranderen. Dit zijn verzonken kosten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een bedrijf bouwt een fabriek en kan het geld niet terugkrijgen. Welk begrip past hierbij?"
+  },
+  {
+   "v": "Beide vissers kiezen veel. Wat is dit voor de visstand?",
+   "o": [
+    "een sterke visstand",
+    "een subsidie",
+    "een kartel",
+    "overbevissing"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Bij externe effecten kiezen spelers individueel een keuze die het collectief schaadt (gevangenendilemma). Een instrument (boete, dwang, norm, contract) verandert de opbrengsten en daarmee de keuze. Verzonken kosten kun je niet terugdraaien.",
+   "uo": [
+    "Koos je een sterke visstand? Dan is de visstand dan juist laag. Er is overbevissing. Zo hoort het: te veel vissen.",
+    "Koos je een subsidie? Dan is dat een overheidsbijdrage. Het is overbevissing. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een kartel? Dan is dat een afspraak. Het is overbevissing. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: te veel vissen, dus het antwoord is overbevissing."
+   ],
+   "uh": "Beide vissers kiezen veel. Wat is dit voor de visstand?"
+  },
+  {
+   "v": "Buren keuren af wie de afspraak niet nakomt. Wat is het effect op de opbrengst?",
+   "o": [
+    "schaamte verlaagt de opbrengst van overtreden",
+    "de norm verhoogt de opbrengst van overtreden (verkeerde bewerking)",
+    "de norm verandert niets (eenheid vergeten)",
+    "de norm verbiedt overtreden (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 2,
+   "u": "Bij externe effecten kiezen spelers individueel een keuze die het collectief schaadt (gevangenendilemma). Een instrument (boete, dwang, norm, contract) verandert de opbrengsten en daarmee de keuze. Verzonken kosten kun je niet terugdraaien.",
+   "uo": [
+    "Klopt: schaamte, dus het antwoord is schaamte verlaagt de opbrengst van overtreden.",
+    "Koos je de norm verhoogt de opbrengst van overtreden (verkeerde bewerking)? Dan verlaag je de norm juist die opbrengst. Er komt schaamte bij.",
+    "Koos je de norm verandert niets (eenheid vergeten)? Dan verander je de norm de opbrengst wel. Er komt schaamte bij. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de norm verbiedt overtreden (andere stap)? Dan is dat dwang. Een norm werkt via schaamte. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Buren keuren af wie de afspraak niet nakomt. Wat is het effect op de opbrengst?"
+  },
+  {
+   "v": "Waarom is veel vissen dominant (7 tegenover 5 en 3 tegenover 2)?",
+   "o": [
+    "omdat het alleen bij matig van de ander meer oplevert",
+    "omdat de visstand stijgt",
+    "het levert altijd meer op, wat de ander ook kiest",
+    "omdat de ander matig kiest"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Bij externe effecten kiezen spelers individueel een keuze die het collectief schaadt (gevangenendilemma). Een instrument (boete, dwang, norm, contract) verandert de opbrengsten en daarmee de keuze. Verzonken kosten kun je niet terugdraaien.",
+   "uo": [
+    "Koos je omdat het alleen bij matig van de ander meer oplevert? Dan is het ook meer bij veel. 3 is hoger dan 2. Zo hoort het: dominant.",
+    "Koos je omdat de visstand stijgt? Dan daal je die juist. Veel vissen levert toch meer op. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: dominant, dus het antwoord is het levert altijd meer op, wat de ander ook kiest.",
+    "Koos je omdat de ander matig kiest? Dan is het ook beter als de ander veel kiest. Het is altijd beter. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is veel vissen dominant (7 tegenover 5 en 3 tegenover 2)?",
+   "ctx": "Twee vissers A en B kiezen matig of veel vissen. Opbrengsten (A, B): beiden matig (5, 5); A veel en B matig (7, 2); A matig en B veel (2, 7); beiden veel (3, 3). Veel vissen veroorzaakt een negatief extern effect: de visstand daalt voor beiden. Veel vissen is dominant, dus de uitkomst is (3, 3), slechter dan (5, 5)."
+  },
+  {
+   "v": "Wat is de uitkomst als beide vissers hun dominante keuze doen?",
+   "o": [
+    "(5, 5) (verkeerde bewerking)",
+    "(3, 3)",
+    "(7, 2) (eenheid vergeten)",
+    "(2, 7) (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Bij externe effecten kiezen spelers individueel een keuze die het collectief schaadt (gevangenendilemma). Een instrument (boete, dwang, norm, contract) verandert de opbrengsten en daarmee de keuze. Verzonken kosten kun je niet terugdraaien.",
+   "uo": [
+    "Koos je (5, 5) (verkeerde bewerking)? Dan is dat beiden matig. De dominante keuze is veel vissen. Zo hoort het: beiden veel.",
+    "Klopt: beiden veel, dus het antwoord is (3, 3). Dit is de juiste stap in de som.",
+    "Koos je (7, 2) (eenheid vergeten)? Dan is dat A veel en B matig. Beiden kiezen veel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je (2, 7) (andere stap)? Dan is dat A matig en B veel. Beiden kiezen veel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat is de uitkomst als beide vissers hun dominante keuze doen?",
+   "ctx": "Twee vissers A en B kiezen matig of veel vissen. Opbrengsten (A, B): beiden matig (5, 5); A veel en B matig (7, 2); A matig en B veel (2, 7); beiden veel (3, 3). Veel vissen veroorzaakt een negatief extern effect: de visstand daalt voor beiden. Veel vissen is dominant, dus de uitkomst is (3, 3), slechter dan (5, 5)."
+  },
+  {
+   "v": "Waarom is dit een gevangenendilemma?",
+   "o": [
+    "omdat er geen evenwicht is (verkeerde bewerking)",
+    "omdat één speler wint (eenheid vergeten)",
+    "omdat de spelers niet kiezen (andere stap)",
+    "beiden kiezen dominant en komen slechter uit dan bij samenwerken"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 0,
+   "u": "Bij externe effecten kiezen spelers individueel een keuze die het collectief schaadt (gevangenendilemma). Een instrument (boete, dwang, norm, contract) verandert de opbrengsten en daarmee de keuze. Verzonken kosten kun je niet terugdraaien.",
+   "uo": [
+    "Koos je omdat er geen evenwicht is (verkeerde bewerking)? Dan is er wel een evenwicht (3, 3). Het is slecht. Zo hoort het: (3, 3) < (5, 5).",
+    "Koos je omdat één speler wint (eenheid vergeten)? Dan verliezen beiden ten opzichte van (5, 5). Het is een dilemma. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de spelers niet kiezen (andere stap)? Dan kiezen ze wel. Het gaat om de uitkomst. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: (3, 3) < (5, 5), dus het antwoord is beiden kiezen dominant en komen slechter uit dan bij samenwerken."
+   ],
+   "uh": "Waarom is dit een gevangenendilemma?",
+   "ctx": "Twee vissers A en B kiezen matig of veel vissen. Opbrengsten (A, B): beiden matig (5, 5); A veel en B matig (7, 2); A matig en B veel (2, 7); beiden veel (3, 3). Veel vissen veroorzaakt een negatief extern effect: de visstand daalt voor beiden. Veel vissen is dominant, dus de uitkomst is (3, 3), slechter dan (5, 5)."
+  },
+  {
+   "v": "Waarom is niet-investeren dominant in het opleidingsspel?",
+   "o": [
+    "investeren kost 6 en levert de investeerder maar 4 op",
+    "omdat opleiding niets oplevert (verkeerde bewerking)",
+    "omdat de ander altijd investeert (eenheid vergeten)",
+    "omdat de overheid verbiedt (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 1,
+   "u": "Bij externe effecten kiezen spelers individueel een keuze die het collectief schaadt (gevangenendilemma). Een instrument (boete, dwang, norm, contract) verandert de opbrengsten en daarmee de keuze. Verzonken kosten kun je niet terugdraaien.",
+   "uo": [
+    "Klopt: 6 > 4, dus het antwoord is investeren kost 6 en levert de investeerder maar 4 op.",
+    "Koos je omdat opleiding niets oplevert (verkeerde bewerking)? Dan lever je het wel iets op. Het kost meer dan de eigen opbrengst. Zo hoort het: 6 > 4.",
+    "Koos je omdat de ander altijd investeert (eenheid vergeten)? Dan is dat niet nodig. Niet investeren is altijd beter. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de overheid verbiedt (andere stap)? Dan is dat niet zo. De eigen kosten zijn hoger dan de eigen opbrengst. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is niet-investeren dominant in het opleidingsspel?",
+   "ctx": "Twee bedrijven kunnen investeren in opleiding van personeel. Investeren kost 6 en levert elk bedrijf 4 op, ook als het personeel bij de ander komt te werken (positief extern effect). Opbrengsten (A, B): beiden investeren (2, 2); A investeert en B niet (−2, 4); B investeert en A niet (4, −2); geen van beiden (0, 0). Niet investeren is dominant: de uitkomst is (0, 0), te weinig opleiding."
+  },
+  {
+   "v": "Wat is het gevolg van het dominante gedrag bij een positief extern effect?",
+   "o": [
+    "er wordt te veel geïnvesteerd",
+    "er wordt precies genoeg geïnvesteerd",
+    "er wordt te weinig geïnvesteerd",
+    "er wordt niets geproduceerd"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 1,
+   "u": "Bij externe effecten kiezen spelers individueel een keuze die het collectief schaadt (gevangenendilemma). Een instrument (boete, dwang, norm, contract) verandert de opbrengsten en daarmee de keuze. Verzonken kosten kun je niet terugdraaien.",
+   "uo": [
+    "Koos je er wordt te veel geïnvesteerd? Dan is dat bij een negatief extern effect. Hier is er te weinig. Zo hoort het: (0, 0) in plaats van (2, 2).",
+    "Koos je er wordt precies genoeg geïnvesteerd? Dan is (0, 0) niet optimaal. Er is te weinig. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: (0, 0) in plaats van (2, 2), dus het antwoord is er wordt te weinig geïnvesteerd.",
+    "Koos je er wordt niets geproduceerd? Dan is dat niet het gevolg. Er is te weinig investering. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat is het gevolg van het dominante gedrag bij een positief extern effect?",
+   "ctx": "Twee bedrijven kunnen investeren in opleiding van personeel. Investeren kost 6 en levert elk bedrijf 4 op, ook als het personeel bij de ander komt te werken (positief extern effect). Opbrengsten (A, B): beiden investeren (2, 2); A investeert en B niet (−2, 4); B investeert en A niet (4, −2); geen van beiden (0, 0). Niet investeren is dominant: de uitkomst is (0, 0), te weinig opleiding."
+  },
+  {
+   "v": "Een boete van 4 op veel vissen. Wat levert veel vissen nu op als de ander matig vist (7 − 4)?",
+   "o": [
+    "7",
+    "3",
+    "4",
+    "11"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Bij externe effecten kiezen spelers individueel een keuze die het collectief schaadt (gevangenendilemma). Een instrument (boete, dwang, norm, contract) verandert de opbrengsten en daarmee de keuze. Verzonken kosten kun je niet terugdraaien.",
+   "uo": [
+    "Koos je 7? Dan vergeet je de boete. Trek 4 van 7 af. Zo hoort het: 7 − 4.",
+    "Klopt: 7 − 4, dus het antwoord is 3. Dit is de juiste stap in de som.",
+    "Koos je 4? Dan neem je de boete. Trek die af van 7. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 11? Dan tel je de boete erbij op. Trek die af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een boete van 4 op veel vissen. Wat levert veel vissen nu op als de ander matig vist (7 − 4)?",
+   "ctx": "Instrumenten veranderen de opbrengsten. Een boete van 4 op veel vissen maakt veel vissen minder aantrekkelijk: de opbrengst daalt met 4. Een contract legt afspraken vast. Een sociale norm voegt schaamte toe bij overtreden. Collectieve dwang verbiedt de dominante keuze volledig. Daardoor kan een andere keuze de beste worden."
+  },
+  {
+   "v": "Met die boete levert matig vissen 5 op bij matig van de ander. Wat is de beste keuze nu?",
+   "o": [
+    "veel vissen (7) (verkeerde bewerking)",
+    "het maakt niet uit (eenheid vergeten)",
+    "stoppen (andere stap)",
+    "matig vissen (5 tegenover 3)"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 2,
+   "u": "Bij externe effecten kiezen spelers individueel een keuze die het collectief schaadt (gevangenendilemma). Een instrument (boete, dwang, norm, contract) verandert de opbrengsten en daarmee de keuze. Verzonken kosten kun je niet terugdraaien.",
+   "uo": [
+    "Koos je veel vissen (7) (verkeerde bewerking)? Dan is de boete niet meegeteld. Met boete is het 3. Zo hoort het: 5 > 3.",
+    "Koos je het maakt niet uit (eenheid vergeten)? Dan is er verschil. 5 is meer dan 3. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je stoppen (andere stap)? Dan is dat geen keuze. Matig vissen is het beste. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 5 > 3, dus het antwoord is matig vissen (5 tegenover 3)."
+   ],
+   "uh": "Met die boete levert matig vissen 5 op bij matig van de ander. Wat is de beste keuze nu?",
+   "ctx": "Instrumenten veranderen de opbrengsten. Een boete van 4 op veel vissen maakt veel vissen minder aantrekkelijk: de opbrengst daalt met 4. Een contract legt afspraken vast. Een sociale norm voegt schaamte toe bij overtreden. Collectieve dwang verbiedt de dominante keuze volledig. Daardoor kan een andere keuze de beste worden."
+  },
+  {
+   "v": "Hoe verandert een visquotum de uitkomst van het spel?",
+   "o": [
+    "iedereen kiest matig en de uitkomst is (5, 5)",
+    "iedereen kiest veel (verkeerde bewerking)",
+    "de uitkomst blijft (3, 3) (eenheid vergeten)",
+    "er is geen uitkomst (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 3,
+   "u": "Bij externe effecten kiezen spelers individueel een keuze die het collectief schaadt (gevangenendilemma). Een instrument (boete, dwang, norm, contract) verandert de opbrengsten en daarmee de keuze. Verzonken kosten kun je niet terugdraaien.",
+   "uo": [
+    "Klopt: verplicht matig, dus het antwoord is iedereen kiest matig en de uitkomst is (5, 5).",
+    "Koos je iedereen kiest veel (verkeerde bewerking)? Dan is dat verboden. Het quotum dwingt matig. Zo hoort het: verplicht matig.",
+    "Koos je de uitkomst blijft (3, 3) (eenheid vergeten)? Dan verander je de uitkomst wel. Het quotum dwingt matig. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je er is geen uitkomst (andere stap)? Dan is er altijd een uitkomst. Het is (5, 5). Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe verandert een visquotum de uitkomst van het spel?",
+   "ctx": "Bij collectieve dwang legt de overheid een regel op, zoals een visquotum, zodat iedereen matig vist. Een andere mogelijkheid is een collectieve uitkomst als individuele doelstelling: spelers maximaliseren de som van de opbrengsten van beiden en kiezen daardoor (matig, matig) met een som van 10."
+  },
+  {
+   "v": "Spelers maximaliseren de som van beide opbrengsten. Wat kiezen ze?",
+   "o": [
+    "veel en veel, met som 6 (verkeerde bewerking)",
+    "veel en matig, met som 9 (eenheid vergeten)",
+    "matig en matig, met som 10",
+    "het maakt niet uit (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 3,
+   "u": "Bij externe effecten kiezen spelers individueel een keuze die het collectief schaadt (gevangenendilemma). Een instrument (boete, dwang, norm, contract) verandert de opbrengsten en daarmee de keuze. Verzonken kosten kun je niet terugdraaien.",
+   "uo": [
+    "Koos je veel en veel, met som 6 (verkeerde bewerking)? Dan is dat de lagere som. De som is 10 bij matig. Zo hoort het: 10 > 6.",
+    "Koos je veel en matig, met som 9 (eenheid vergeten)? Dan is dat een lagere som dan 10. Matig en matig is het hoogst. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 10 > 6, dus het antwoord is matig en matig, met som 10.",
+    "Koos je het maakt niet uit (andere stap)? Dan is er verschil. 10 is het hoogst. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Spelers maximaliseren de som van beide opbrengsten. Wat kiezen ze?",
+   "ctx": "Bij collectieve dwang legt de overheid een regel op, zoals een visquotum, zodat iedereen matig vist. Een andere mogelijkheid is een collectieve uitkomst als individuele doelstelling: spelers maximaliseren de som van de opbrengsten van beiden en kiezen daardoor (matig, matig) met een som van 10."
+  },
+  {
+   "v": "Een investering in een speciale machine is niet terug te draaien. Wat voor kosten zijn dit?",
+   "o": [
+    "variabele kosten",
+    "verzonken kosten",
+    "marginale kosten",
+    "constante kosten die terug te krijgen zijn"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 4,
+   "u": "Bij externe effecten kiezen spelers individueel een keuze die het collectief schaadt (gevangenendilemma). Een instrument (boete, dwang, norm, contract) verandert de opbrengsten en daarmee de keuze. Verzonken kosten kun je niet terugdraaien.",
+   "uo": [
+    "Koos je variabele kosten? Dan veranderen die met de afzet. Deze zijn onomkeerbaar. Zo hoort het: niet terug te draaien.",
+    "Klopt: niet terug te draaien, dus het antwoord is verzonken kosten.",
+    "Koos je marginale kosten? Dan zijn dat extra kosten van één stuk. Deze zijn onomkeerbaar. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je constante kosten die terug te krijgen zijn? Dan zijn ze niet terug te krijgen. Verzonken kosten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een investering in een speciale machine is niet terug te draaien. Wat voor kosten zijn dit?",
+   "ctx": "Verzonken kosten zijn kosten die al gemaakt zijn en niet kunnen worden teruggedraaid. Ze spelen rationeel geen rol bij toekomstige keuzes. Een investering in een speciale machine voor één klant is zo’n verzonken kost. Het kan een positief effect hebben: het toont betrouwbaarheid en schept vertrouwen. Het kan ook een negatief effect hebben: de investeerder is afhankelijk en kan onder druk worden gezet."
+  },
+  {
+   "v": "De boete van 4 blijkt in praktijk niet opgelegd. Wat gebeurt er met de keuze van de vissers?",
+   "o": [
+    "ze kiezen matig vissen (verkeerde bewerking)",
+    "ze kiezen niets (eenheid vergeten)",
+    "ze stoppen met vissen (andere stap)",
+    "ze kiezen weer veel vissen"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Bij externe effecten kiezen spelers individueel een keuze die het collectief schaadt (gevangenendilemma). Een instrument (boete, dwang, norm, contract) verandert de opbrengsten en daarmee de keuze. Verzonken kosten kun je niet terugdraaien.",
+   "uo": [
+    "Koos je ze kiezen matig vissen (verkeerde bewerking)? Dan is dat alleen bij een echte boete. Zonder boete is veel dominant. Zo hoort het: geen boete, geen effect.",
+    "Koos je ze kiezen niets (eenheid vergeten)? Dan moeten ze kiezen. Zonder boete is veel dominant. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze stoppen met vissen (andere stap)? Dan is dat niet de uitkomst. Veel vissen is dominant. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: geen boete, geen effect, dus het antwoord is ze kiezen weer veel vissen."
+   ],
+   "uh": "De boete van 4 blijkt in praktijk niet opgelegd. Wat gebeurt er met de keuze van de vissers?",
+   "ctx": "Instrumenten veranderen de opbrengsten. Een boete van 4 op veel vissen maakt veel vissen minder aantrekkelijk: de opbrengst daalt met 4. Een contract legt afspraken vast. Een sociale norm voegt schaamte toe bij overtreden. Collectieve dwang verbiedt de dominante keuze volledig. Daardoor kan een andere keuze de beste worden."
+  },
+  {
+   "v": "Welk instrument kan de investeerders helpen om samen te werken (opleidingsspel)?",
+   "o": [
+    "een contract waarin beiden investeren",
+    "niets, het spel is niet op te lossen (verkeerde bewerking)",
+    "een boete op investeren (eenheid vergeten)",
+    "minder spelers (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 1,
+   "u": "Bij externe effecten kiezen spelers individueel een keuze die het collectief schaadt (gevangenendilemma). Een instrument (boete, dwang, norm, contract) verandert de opbrengsten en daarmee de keuze. Verzonken kosten kun je niet terugdraaien.",
+   "uo": [
+    "Klopt: afspraak, dus het antwoord is een contract waarin beiden investeren.",
+    "Koos je niets, het spel is niet op te lossen (verkeerde bewerking)? Dan is het wel op te lossen. Een contract helpt. Zo hoort het: afspraak.",
+    "Koos je een boete op investeren (eenheid vergeten)? Dan maak je dat investeren duurder. Een contract met beloning helpt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je minder spelers (andere stap)? Dan verander je dat niets. Een contract helpt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk instrument kan de investeerders helpen om samen te werken (opleidingsspel)?",
+   "ctx": "Twee bedrijven kunnen investeren in opleiding van personeel. Investeren kost 6 en levert elk bedrijf 4 op, ook als het personeel bij de ander komt te werken (positief extern effect). Opbrengsten (A, B): beiden investeren (2, 2); A investeert en B niet (−2, 4); B investeert en A niet (4, −2); geen van beiden (0, 0). Niet investeren is dominant: de uitkomst is (0, 0), te weinig opleiding."
+  },
+  {
+   "v": "Waarom is collectieve dwang soms nodig, ook als samenwerken beter is voor iedereen?",
+   "o": [
+    "omdat spelers niet willen samenwerken (verkeerde bewerking)",
+    "omdat er geen opbrengsten zijn (eenheid vergeten)",
+    "individuele prikkels leiden tot de slechte uitkomst",
+    "omdat de overheid dat leuk vindt (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Bij externe effecten kiezen spelers individueel een keuze die het collectief schaadt (gevangenendilemma). Een instrument (boete, dwang, norm, contract) verandert de opbrengsten en daarmee de keuze. Verzonken kosten kun je niet terugdraaien.",
+   "uo": [
+    "Koos je omdat spelers niet willen samenwerken (verkeerde bewerking)? Dan is dat niet de reden. De prikkel werkt tegen. Zo hoort het: dominante keuze.",
+    "Koos je omdat er geen opbrengsten zijn (eenheid vergeten)? Dan zijn er wel opbrengsten. De prikkel werkt tegen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: dominante keuze, dus het antwoord is individuele prikkels leiden tot de slechte uitkomst.",
+    "Koos je omdat de overheid dat leuk vindt (andere stap)? Dan is dat geen economische reden. De prikkels werken tegen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is collectieve dwang soms nodig, ook als samenwerken beter is voor iedereen?",
+   "ctx": "Bij collectieve dwang legt de overheid een regel op, zoals een visquotum, zodat iedereen matig vist. Een andere mogelijkheid is een collectieve uitkomst als individuele doelstelling: spelers maximaliseren de som van de opbrengsten van beiden en kiezen daardoor (matig, matig) met een som van 10."
+  },
+  {
+   "v": "De klant ziet dat de machine al is betaald en gaat de leverancier vertrouwen. Welk effect is dit?",
+   "o": [
+    "de kosten komen terug (verkeerde bewerking)",
+    "het positieve effect: betrouwbaarheid en vertrouwen",
+    "de investeerder wordt onafhankelijk (eenheid vergeten)",
+    "de prijs daalt (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Bij externe effecten kiezen spelers individueel een keuze die het collectief schaadt (gevangenendilemma). Een instrument (boete, dwang, norm, contract) verandert de opbrengsten en daarmee de keuze. Verzonken kosten kun je niet terugdraaien.",
+   "uo": [
+    "Koos je de kosten komen terug (verkeerde bewerking)? Dan komen ze niet terug. Verzonken kosten zijn weg. Zo hoort het: commitment.",
+    "Klopt: commitment, dus het antwoord is het positieve effect: betrouwbaarheid en vertrouwen.",
+    "Koos je de investeerder wordt onafhankelijk (eenheid vergeten)? Dan word je de investeerder juist afhankelijk. Het positieve is vertrouwen.",
+    "Koos je de prijs daalt (andere stap)? Dan is dat geen effect van verzonken kosten. Het positieve is vertrouwen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "De klant ziet dat de machine al is betaald en gaat de leverancier vertrouwen. Welk effect is dit?",
+   "ctx": "Verzonken kosten zijn kosten die al gemaakt zijn en niet kunnen worden teruggedraaid. Ze spelen rationeel geen rol bij toekomstige keuzes. Een investering in een speciale machine voor één klant is zo’n verzonken kost. Het kan een positief effect hebben: het toont betrouwbaarheid en schept vertrouwen. Het kan ook een negatief effect hebben: de investeerder is afhankelijk en kan onder druk worden gezet."
+  },
+  {
+   "v": "De leverancier kan na de aankoop onder druk worden gezet. Welk effect is dit?",
+   "o": [
+    "de kosten komen terug (verkeerde bewerking)",
+    "de klant wordt afhankelijk (eenheid vergeten)",
+    "de prijs stijgt altijd (andere stap)",
+    "het negatieve effect: de investeerder is afhankelijk"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Bij externe effecten kiezen spelers individueel een keuze die het collectief schaadt (gevangenendilemma). Een instrument (boete, dwang, norm, contract) verandert de opbrengsten en daarmee de keuze. Verzonken kosten kun je niet terugdraaien.",
+   "uo": [
+    "Koos je de kosten komen terug (verkeerde bewerking)? Dan komen ze niet terug. Verzonken kosten zijn weg. Zo hoort het: vastzitten.",
+    "Koos je de klant wordt afhankelijk (eenheid vergeten)? Dan word je de investeerder afhankelijk. Dat is het nadeel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de prijs stijgt altijd (andere stap)? Dan is dat geen effect. Het nadeel is afhankelijkheid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: vastzitten, dus het antwoord is het negatieve effect: de investeerder is afhankelijk."
+   ],
+   "uh": "De leverancier kan na de aankoop onder druk worden gezet. Welk effect is dit?",
+   "ctx": "Verzonken kosten zijn kosten die al gemaakt zijn en niet kunnen worden teruggedraaid. Ze spelen rationeel geen rol bij toekomstige keuzes. Een investering in een speciale machine voor één klant is zo’n verzonken kost. Het kan een positief effect hebben: het toont betrouwbaarheid en schept vertrouwen. Het kan ook een negatief effect hebben: de investeerder is afhankelijk en kan onder druk worden gezet."
+  },
+  {
+   "v": "Een fabriek van 1 miljoen is verzonken. Het bedrijf overweegt te stoppen. Wat telt rationeel mee?",
+   "o": [
+    "alleen de toekomstige kosten en opbrengsten",
+    "ook de verzonken 1 miljoen",
+    "alleen de verzonken kosten",
+    "geen kosten"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Bij externe effecten kiezen spelers individueel een keuze die het collectief schaadt (gevangenendilemma). Een instrument (boete, dwang, norm, contract) verandert de opbrengsten en daarmee de keuze. Verzonken kosten kun je niet terugdraaien.",
+   "uo": [
+    "Klopt: verleden telt niet, dus het antwoord is alleen de toekomstige kosten en opbrengsten.",
+    "Koos je ook de verzonken 1 miljoen? Dan kun je dat niet meer terugdraaien. Verzonken kosten tellen rationeel niet mee.",
+    "Koos je alleen de verzonken kosten? Dan is het verleden niet bepalend. Alleen de toekomst telt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je geen kosten? Dan moeten toekomstige kosten wel meetellen. Alleen de toekomst telt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een fabriek van 1 miljoen is verzonken. Het bedrijf overweegt te stoppen. Wat telt rationeel mee?",
+   "ctx": "Verzonken kosten zijn kosten die al gemaakt zijn en niet kunnen worden teruggedraaid. Ze spelen rationeel geen rol bij toekomstige keuzes. Een investering in een speciale machine voor één klant is zo’n verzonken kost. Het kan een positief effect hebben: het toont betrouwbaarheid en schept vertrouwen. Het kan ook een negatief effect hebben: de investeerder is afhankelijk en kan onder druk worden gezet."
+  },
+  {
+   "v": "Een boete van 3 op veel vissen geeft 4 en 0. Wat wordt dominant?",
+   "o": [
+    "veel vissen blijft dominant",
+    "niets verandert",
+    "matig vissen wordt dominant",
+    "beiden stoppen"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 0,
+   "u": "Bij externe effecten kiezen spelers individueel een keuze die het collectief schaadt (gevangenendilemma). Een instrument (boete, dwang, norm, contract) verandert de opbrengsten en daarmee de keuze. Verzonken kosten kun je niet terugdraaien.",
+   "uo": [
+    "Koos je veel vissen blijft dominant? Dan is 4 lager dan 5 en 0 lager dan 2. Matig wordt dominant. Zo hoort het: 5 > 4 en 2 > 0.",
+    "Koos je niets verandert? Dan verander je de opbrengst wel. Matig wordt dominant. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 5 > 4 en 2 > 0, dus het antwoord is matig vissen wordt dominant.",
+    "Koos je beiden stoppen? Dan stoppen ze niet. Ze kiezen matig. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een boete van 3 op veel vissen geeft 4 en 0. Wat wordt dominant?",
+   "ctx": "Twee vissers A en B kiezen matig of veel vissen. Opbrengsten (A, B): beiden matig (5, 5); A veel en B matig (7, 2); A matig en B veel (2, 7); beiden veel (3, 3). Veel vissen veroorzaakt een negatief extern effect: de visstand daalt voor beiden. Veel vissen is dominant, dus de uitkomst is (3, 3), slechter dan (5, 5)."
+  },
+  {
+   "v": "Waarom is de uitkomst (3, 3) niet optimaal voor de spelers samen?",
+   "o": [
+    "omdat de som 10 is",
+    "de som is 6, tegen 10 bij samenwerken",
+    "omdat er geen opbrengsten zijn",
+    "omdat één speler meer krijgt"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 0,
+   "u": "Bij externe effecten kiezen spelers individueel een keuze die het collectief schaadt (gevangenendilemma). Een instrument (boete, dwang, norm, contract) verandert de opbrengsten en daarmee de keuze. Verzonken kosten kun je niet terugdraaien.",
+   "uo": [
+    "Koos je omdat de som 10 is? Dan is de som van (3, 3) gelijk aan 6. Samenwerken geeft 10. Zo hoort het: 6 < 10.",
+    "Klopt: 6 < 10, dus het antwoord is de som is 6, tegen 10 bij samenwerken.",
+    "Koos je omdat er geen opbrengsten zijn? Dan zijn er opbrengsten. De som is lager. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat één speler meer krijgt? Dan krijgen beiden evenveel. De som is lager. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is de uitkomst (3, 3) niet optimaal voor de spelers samen?",
+   "ctx": "Twee vissers A en B kiezen matig of veel vissen. Opbrengsten (A, B): beiden matig (5, 5); A veel en B matig (7, 2); A matig en B veel (2, 7); beiden veel (3, 3). Veel vissen veroorzaakt een negatief extern effect: de visstand daalt voor beiden. Veel vissen is dominant, dus de uitkomst is (3, 3), slechter dan (5, 5)."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Twee vissers kiezen matig of veel vissen. Opbrengsten (A, B): beiden matig (5, 5); A veel en B matig (7, 2); A matig en B veel (2, 7); beiden veel (3, 3). Ze kunnen niet overleggen en willen allebei zo veel mogelijk verdienen.",
+   "v": "Bepaal de dominante strategie en de uitkomst en leg uit waarom dit marktfalen is.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Veel vissen is altijd beter (1p). De uitkomst is (3, 3) (1p). Er is een negatief extern effect en een gevangenendilemma: slechter dan (5, 5) (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "De overheid legt een boete van 4 op veel vissen. De vissers vragen zich af wat dit voor hun keuze betekent.",
+   "v": "Leg uit hoe de boete de keuze en de uitkomst verandert.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Veel vissen levert 4 minder op (1p). Matig vissen wordt dominant (1p). De uitkomst wordt (5, 5) (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Twee bedrijven kunnen investeren in opleiding. Investeren kost 6 en levert elk 4 op. Opbrengsten (A, B): beiden (2, 2); A alleen (−2, 4); B alleen (4, −2); geen (0, 0).",
+   "v": "Leg uit waarom er te weinig wordt geïnvesteerd.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Niet investeren is dominant (1p). De uitkomst is (0, 0) (1p). Er is een positief extern effect (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Spelers in een dorp voelen schaamte als ze meer vissen dan afgesproken. De schaamte telt voor hen als 3 minder opbrengst bij veel vissen. Een nieuwkomer vraagt of dit effect heeft.",
+   "v": "Leg uit hoe een sociale norm de keuze beïnvloedt.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "De opbrengst van veel vissen daalt (1p). Matig vissen wordt de beste keuze (1p). De norm verandert de opbrengsten, niet de regels (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leverancier koopt een machine van 100 000 euro die alleen geschikt is voor één klant. Dit geld kan niet worden teruggekregen. De klant zegt dat dit zijn vertrouwen vergroot.",
+   "v": "Leg uit wat verzonken kosten zijn en welk positief en negatief effect ze hebben.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Gemaakte kosten die niet zijn terug te draaien (1p). Positief: ze tonen betrouwbaarheid (1p). Negatief: de leverancier is afhankelijk (1p)."
+  }
+ ]
+}

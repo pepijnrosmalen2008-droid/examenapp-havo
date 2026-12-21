@@ -6370,6 +6370,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "D6",
+      "lo": "ec.D.6",
+      "gs": 2,
+      "naam": "Marktfalen als spel: externe effecten, dwang, boetes en verzonken kosten",
+      "beschrijving": "Je herkent een negatief en een positief extern effect als gevangenendilemma, beoordeelt hoe dwang, boetes, contracten, sociale normen en collectieve doelstellingen de opbrengsten en keuzes veranderen en legt het effect van verzonken kosten uit.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Negatieve externe effecten als spel",
+       "Positieve externe effecten als spel",
+       "Instrumenten die opbrengsten veranderen",
+       "Collectieve dwang en collectieve doelen",
+       "Verzonken kosten"
+      ],
+      "nSv": 25,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },
