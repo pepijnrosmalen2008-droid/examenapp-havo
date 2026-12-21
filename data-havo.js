@@ -254715,6 +254715,646 @@ var VAKKEN = [
         "u": "Kosten van premie en opbrengsten van vergoeding (1p). Risico-aversie (1p). Eigen financiële middelen om schade te dragen (1p)."
        }
       ]
+     },
+     {
+      "id": "D8",
+      "lo": "ec.D.8",
+      "gs": 2,
+      "naam": "Asymmetrische informatie: averechtse selectie en moral hazard",
+      "beschrijving": "Je legt uit wat asymmetrische informatie is, herkent averechtse selectie en moral hazard in verzekeringen en kiest de passende maatregelen: verplicht verzekeren, collectieve verzekering, eigen risico, bonusmalus en premiedifferentiatie.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Asymmetrische informatie",
+       "Averechtse selectie",
+       "Moral hazard",
+       "Maatregelen tegen averechtse selectie",
+       "Maatregelen tegen moral hazard"
+      ],
+      "sam": "Bij asymmetrische informatie weet de verzekerde meer dan de verzekeraar. Dat leidt tot averechtse selectie (risicovolle mensen verzekeren zich) en moral hazard (onvoorzichtig gedrag na het verzekeren). Tegen selectie helpen verplichte solidariteit, een verplichte verzekering en een collectieve verzekering; tegen moral hazard een eigen risico, een bonusmalussysteem en premiedifferentiatie.",
+      "begrippen": [
+       {
+        "t": "Asymmetrische informatie",
+        "d": "Eén partij weet meer dan de ander."
+       },
+       {
+        "t": "Averechtse selectie",
+        "d": "Vooral risicovolle mensen verzekeren zich, vóór het afsluiten."
+       },
+       {
+        "t": "Moral hazard",
+        "d": "Verzekerden gedragen zich onvoorzichtiger, ná het afsluiten."
+       },
+       {
+        "t": "Verplichte solidariteit",
+        "d": "Iedereen moet meedoen aan de verzekering."
+       },
+       {
+        "t": "Verplichte verzekering",
+        "d": "Wettelijke plicht om een verzekering te hebben."
+       },
+       {
+        "t": "Collectieve verzekering",
+        "d": "Een verzekering voor een hele groep."
+       },
+       {
+        "t": "Eigen risico",
+        "d": "Het deel van de schade dat de verzekerde zelf betaalt."
+       },
+       {
+        "t": "Bonusmalussysteem",
+        "d": "Korting na een schadevrij jaar, verhoging na schade."
+       },
+       {
+        "t": "Premiedifferentiatie",
+        "d": "Premie die past bij het risico van de groep."
+       },
+       {
+        "t": "Gemiddelde premie",
+        "d": "Premie op basis van het gemiddelde risico."
+       },
+       {
+        "t": "Laagrisico",
+        "d": "Klanten met een kleine kans op schade."
+       },
+       {
+        "t": "Hoogrisico",
+        "d": "Klanten met een grote kans op schade."
+       }
+      ],
+      "sv": [
+       {
+        "v": "Een verzekerde kent zijn eigen risico beter dan de verzekeraar. Hoe heet dit?",
+        "o": [
+         "symmetrische informatie (verkeerde bewerking)",
+         "asymmetrische informatie",
+         "complete informatie (eenheid vergeten)",
+         "marktmacht (andere stap)"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 0,
+        "u": "Averechtse selectie gebeurt vóór het sluiten van de verzekering (alleen risicovolle mensen verzekeren), moral hazard erna (verzekerden gedragen zich onvoorzichtiger). Elk heeft eigen maatregelen.",
+        "uo": [
+         "Koos je symmetrische informatie (verkeerde bewerking)? Dan weten beiden evenveel. Hier weet één partij meer. Zo hoort het: één partij weet meer.",
+         "Klopt: één partij weet meer, dus het antwoord is asymmetrische informatie.",
+         "Koos je complete informatie (eenheid vergeten)? Dan is dat een spel waarin iedereen alles kent. Hier weet één partij meer. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je marktmacht (andere stap)? Dan is dat invloed op de prijs. Hier gaat het om informatie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een verzekerde kent zijn eigen risico beter dan de verzekeraar. Hoe heet dit?"
+       },
+       {
+        "v": "Alleen risicovolle mensen sluiten een verzekering af. Welk probleem is dit?",
+        "o": [
+         "moral hazard",
+         "solidariteit",
+         "een gevangenendilemma",
+         "averechtse selectie"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 1,
+        "u": "Averechtse selectie gebeurt vóór het sluiten van de verzekering (alleen risicovolle mensen verzekeren), moral hazard erna (verzekerden gedragen zich onvoorzichtiger). Elk heeft eigen maatregelen.",
+        "uo": [
+         "Koos je moral hazard? Dan is dat gedrag na het afsluiten. Dit gebeurt vóór het afsluiten. Zo hoort het: selectie vooraf.",
+         "Koos je solidariteit? Dan is dat spreiding van schade. Dit is een probleem. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je een gevangenendilemma? Dan is dat een spel met dominante keuzes. Dit is selectie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: selectie vooraf, dus het antwoord is averechtse selectie."
+        ],
+        "uh": "Alleen risicovolle mensen sluiten een verzekering af. Welk probleem is dit?"
+       },
+       {
+        "v": "Verzekerden worden onvoorzichtiger omdat schade vergoed wordt. Welk probleem is dit?",
+        "o": [
+         "moral hazard",
+         "averechtse selectie",
+         "een tekort",
+         "solidariteit"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 2,
+        "u": "Averechtse selectie gebeurt vóór het sluiten van de verzekering (alleen risicovolle mensen verzekeren), moral hazard erna (verzekerden gedragen zich onvoorzichtiger). Elk heeft eigen maatregelen.",
+        "uo": [
+         "Klopt: gedrag na het verzekeren, dus het antwoord is moral hazard.",
+         "Koos je averechtse selectie? Dan is dat selectie vóór het afsluiten. Dit is gedrag erna. Zo hoort het: gedrag na het verzekeren.",
+         "Koos je een tekort? Dan is dat een prijsverschil. Dit is gedrag. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je solidariteit? Dan is dat een oplossing. Dit is een probleem. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Verzekerden worden onvoorzichtiger omdat schade vergoed wordt. Welk probleem is dit?"
+       },
+       {
+        "v": "Welke maatregel helpt tegen averechtse selectie?",
+        "o": [
+         "een eigen risico",
+         "een bonusmalus",
+         "een verplichte verzekering",
+         "een lagere premie voor iedereen"
+        ],
+        "c": 2,
+        "d": 1,
+        "s": 3,
+        "u": "Averechtse selectie gebeurt vóór het sluiten van de verzekering (alleen risicovolle mensen verzekeren), moral hazard erna (verzekerden gedragen zich onvoorzichtiger). Elk heeft eigen maatregelen.",
+        "uo": [
+         "Koos je een eigen risico? Dan is dat tegen moral hazard. Een verplichte verzekering helpt tegen selectie. Zo hoort het: iedereen doet mee.",
+         "Koos je een bonusmalus? Dan is dat tegen moral hazard. Een verplichte verzekering helpt tegen selectie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: iedereen doet mee, dus het antwoord is een verplichte verzekering.",
+         "Koos je een lagere premie voor iedereen? Dan los je dat selectie niet op. Een verplichte verzekering wel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke maatregel helpt tegen averechtse selectie?"
+       },
+       {
+        "v": "Welke maatregel helpt tegen moral hazard?",
+        "o": [
+         "een verplichte verzekering",
+         "een eigen risico",
+         "een collectieve verzekering",
+         "verplichte solidariteit"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 4,
+        "u": "Averechtse selectie gebeurt vóór het sluiten van de verzekering (alleen risicovolle mensen verzekeren), moral hazard erna (verzekerden gedragen zich onvoorzichtiger). Elk heeft eigen maatregelen.",
+        "uo": [
+         "Koos je een verplichte verzekering? Dan is dat tegen averechtse selectie. Een eigen risico helpt tegen moral hazard. Zo hoort het: prikkel tot voorzichtigheid.",
+         "Klopt: prikkel tot voorzichtigheid, dus het antwoord is een eigen risico.",
+         "Koos je een collectieve verzekering? Dan is dat tegen averechtse selectie. Een eigen risico helpt tegen moral hazard. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je verplichte solidariteit? Dan is dat tegen averechtse selectie. Een eigen risico helpt tegen moral hazard. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke maatregel helpt tegen moral hazard?"
+       },
+       {
+        "v": "Een bestuurder krijgt na een schadevrij jaar korting en na schade een hogere premie. Welk systeem is dit?",
+        "o": [
+         "een eigen risico",
+         "premiedifferentiatie",
+         "een collectieve verzekering",
+         "een bonusmalussysteem"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 4,
+        "u": "Averechtse selectie gebeurt vóór het sluiten van de verzekering (alleen risicovolle mensen verzekeren), moral hazard erna (verzekerden gedragen zich onvoorzichtiger). Elk heeft eigen maatregelen.",
+        "uo": [
+         "Koos je een eigen risico? Dan is dat een deel van de schade zelf betalen. Hier verandert de premie met schade. Zo hoort het: beloont voorzichtig gedrag.",
+         "Koos je premiedifferentiatie? Dan is dat een premie per risicogroep. Hier verandert de premie met de eigen schadehistorie.",
+         "Koos je een collectieve verzekering? Dan is dat een verzekering voor een groep. Hier verandert de premie met schade. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: beloont voorzichtig gedrag, dus het antwoord is een bonusmalussysteem."
+        ],
+        "uh": "Een bestuurder krijgt na een schadevrij jaar korting en na schade een hogere premie. Welk systeem is dit?"
+       },
+       {
+        "v": "Waarom heeft een verzekeraar moeite het risico per klant in te schatten?",
+        "o": [
+         "de klant kent zijn eigen risico beter",
+         "omdat er te weinig klanten zijn (verkeerde bewerking)",
+         "omdat de premie vastligt (eenheid vergeten)",
+         "omdat de overheid het verbiedt (andere stap)"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 0,
+        "u": "Averechtse selectie gebeurt vóór het sluiten van de verzekering (alleen risicovolle mensen verzekeren), moral hazard erna (verzekerden gedragen zich onvoorzichtiger). Elk heeft eigen maatregelen.",
+        "uo": [
+         "Klopt: informatieverschil, dus het antwoord is de klant kent zijn eigen risico beter.",
+         "Koos je omdat er te weinig klanten zijn (verkeerde bewerking)? Dan is dat niet de reden. De klant weet meer. Zo hoort het: informatieverschil.",
+         "Koos je omdat de premie vastligt (eenheid vergeten)? Dan is dat niet de reden. De klant weet meer. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat de overheid het verbiedt (andere stap)? Dan is dat niet zo. De klant weet meer. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom heeft een verzekeraar moeite het risico per klant in te schatten?"
+       },
+       {
+        "v": "Waarom haken laagrisico-mensen af bij premie 600 en eigen kosten 200?",
+        "o": [
+         "omdat ze niet verzekerd willen zijn (verkeerde bewerking)",
+         "omdat hun risico hoger is (eenheid vergeten)",
+         "ze betalen meer dan hun verwachte kosten",
+         "omdat de verzekeraar het verbiedt (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 1,
+        "u": "Averechtse selectie gebeurt vóór het sluiten van de verzekering (alleen risicovolle mensen verzekeren), moral hazard erna (verzekerden gedragen zich onvoorzichtiger). Elk heeft eigen maatregelen.",
+        "uo": [
+         "Koos je omdat ze niet verzekerd willen zijn (verkeerde bewerking)? Dan is dat niet de reden. De premie is te hoog voor hen. Zo hoort het: 600 > 200.",
+         "Koos je omdat hun risico hoger is (eenheid vergeten)? Dan is hun risico juist laag. De premie is te hoog. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 600 > 200, dus het antwoord is ze betalen meer dan hun verwachte kosten.",
+         "Koos je omdat de verzekeraar het verbiedt (andere stap)? Dan is dat niet zo. De premie is te hoog voor hen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom haken laagrisico-mensen af bij premie 600 en eigen kosten 200?",
+        "ctx": "Averechtse selectie treedt op vóór het afsluiten: vooral mensen met een hoog risico verzekeren zich, omdat zij het meest baat hebben bij een gemiddelde premie. Laagrisico-mensen vinden de premie te hoog en haken af. In een groep van 100 mensen met 50 laag (verwachte kosten 200) en 50 hoog risico (1 000) is de gemiddelde premie 600; de laagrisico-mensen stappen uit en de premie moet naar 1 000."
+       },
+       {
+        "v": "Wat gebeurt er met de premie als de laagrisico-mensen afhaken?",
+        "o": [
+         "de premie daalt (verkeerde bewerking)",
+         "de premie moet stijgen",
+         "de premie blijft 600 (eenheid vergeten)",
+         "de premie wordt nul (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 1,
+        "u": "Averechtse selectie gebeurt vóór het sluiten van de verzekering (alleen risicovolle mensen verzekeren), moral hazard erna (verzekerden gedragen zich onvoorzichtiger). Elk heeft eigen maatregelen.",
+        "uo": [
+         "Koos je de premie daalt (verkeerde bewerking)? Dan is dat niet zo. De overblijvende groep is duurder. Zo hoort het: overblijvende kosten zijn hoger.",
+         "Klopt: overblijvende kosten zijn hoger, dus het antwoord is de premie moet stijgen.",
+         "Koos je de premie blijft 600 (eenheid vergeten)? Dan kan dat niet. De gemiddelde kosten stijgen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de premie wordt nul (andere stap)? Dan is dat niet mogelijk. De premie stijgt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat gebeurt er met de premie als de laagrisico-mensen afhaken?",
+        "ctx": "Averechtse selectie treedt op vóór het afsluiten: vooral mensen met een hoog risico verzekeren zich, omdat zij het meest baat hebben bij een gemiddelde premie. Laagrisico-mensen vinden de premie te hoog en haken af. In een groep van 100 mensen met 50 laag (verwachte kosten 200) en 50 hoog risico (1 000) is de gemiddelde premie 600; de laagrisico-mensen stappen uit en de premie moet naar 1 000."
+       },
+       {
+        "v": "Wat is de nieuwe premie als alleen de hoogrisico-mensen overblijven?",
+        "o": [
+         "200 euro (verkeerde bewerking)",
+         "600 euro (eenheid vergeten)",
+         "800 euro (andere stap)",
+         "1 000 euro"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 1,
+        "u": "Averechtse selectie gebeurt vóór het sluiten van de verzekering (alleen risicovolle mensen verzekeren), moral hazard erna (verzekerden gedragen zich onvoorzichtiger). Elk heeft eigen maatregelen.",
+        "uo": [
+         "Koos je 200 euro (verkeerde bewerking)? Dan is dat het risico van de laagrisico-mensen. Alleen de hoge blijven over. Zo hoort het: alleen kosten van 1 000.",
+         "Koos je 600 euro (eenheid vergeten)? Dan is dat het oude gemiddelde. De groep is veranderd. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 800 euro (andere stap)? Dan is dat een gemiddelde van twee getallen. Alleen de hoge groep blijft. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: alleen kosten van 1 000, dus het antwoord is 1 000 euro."
+        ],
+        "uh": "Wat is de nieuwe premie als alleen de hoogrisico-mensen overblijven?",
+        "ctx": "Averechtse selectie treedt op vóór het afsluiten: vooral mensen met een hoog risico verzekeren zich, omdat zij het meest baat hebben bij een gemiddelde premie. Laagrisico-mensen vinden de premie te hoog en haken af. In een groep van 100 mensen met 50 laag (verwachte kosten 200) en 50 hoog risico (1 000) is de gemiddelde premie 600; de laagrisico-mensen stappen uit en de premie moet naar 1 000."
+       },
+       {
+        "v": "Kans op schade stijgt van 1% naar 2% (schade 20 000). Wat is het nieuwe verwachte bedrag?",
+        "o": [
+         "400 euro",
+         "200 euro",
+         "40 euro",
+         "4 000 euro"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 2,
+        "u": "Averechtse selectie gebeurt vóór het sluiten van de verzekering (alleen risicovolle mensen verzekeren), moral hazard erna (verzekerden gedragen zich onvoorzichtiger). Elk heeft eigen maatregelen.",
+        "uo": [
+         "Klopt: 0,02 × 20 000, dus het antwoord is 400 euro. Dit is de juiste stap in de som.",
+         "Koos je 200 euro? Dan is dat het bedrag bij 1%. Het is nu 2%. Zo hoort het: 0,02 × 20 000.",
+         "Koos je 40 euro? Dan verschuif je de komma. 0,02 × 20 000 = 400. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 4 000 euro? Dan is dat 20% maal 20 000. 2% is 0,02. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Kans op schade stijgt van 1% naar 2% (schade 20 000). Wat is het nieuwe verwachte bedrag?",
+        "ctx": "Moral hazard treedt op ná het afsluiten: omdat de schade vergoed wordt, gedraagt de verzekerde zich minder voorzichtig. Bij een autoverzekering stijgt de kans op schade van 1% naar 2% bij schade van 20 000 euro: het verwachte schadebedrag stijgt van 200 naar 400 euro."
+       },
+       {
+        "v": "Wat gebeurt er met het gemiddelde risico van de verzekerde groep als de goede risico’s vertrekken?",
+        "o": [
+         "het gemiddelde risico daalt",
+         "het gemiddelde risico blijft gelijk",
+         "het gemiddelde risico stijgt",
+         "het risico verdwijnt"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 1,
+        "u": "Averechtse selectie gebeurt vóór het sluiten van de verzekering (alleen risicovolle mensen verzekeren), moral hazard erna (verzekerden gedragen zich onvoorzichtiger). Elk heeft eigen maatregelen.",
+        "uo": [
+         "Koos je het gemiddelde risico daalt? Dan is dat niet zo. De overblijvers zijn hoogrisico. Zo hoort het: overblijvend zijn hoogrisico.",
+         "Koos je het gemiddelde risico blijft gelijk? Dan denk je dat vertrekkers niets uitmaken. Het stijgt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: overblijvend zijn hoogrisico, dus het antwoord is het gemiddelde risico stijgt.",
+         "Koos je het risico verdwijnt? Dan verdwijn je het niet. Het stijgt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat gebeurt er met het gemiddelde risico van de verzekerde groep als de goede risico’s vertrekken?",
+        "ctx": "Averechtse selectie treedt op vóór het afsluiten: vooral mensen met een hoog risico verzekeren zich, omdat zij het meest baat hebben bij een gemiddelde premie. Laagrisico-mensen vinden de premie te hoog en haken af. In een groep van 100 mensen met 50 laag (verwachte kosten 200) en 50 hoog risico (1 000) is de gemiddelde premie 600; de laagrisico-mensen stappen uit en de premie moet naar 1 000."
+       },
+       {
+        "v": "Waarom stijgt de premie voor voorzichtige klanten als anderen onvoorzichtiger worden?",
+        "o": [
+         "omdat ze zelf onvoorzichtig zijn (verkeerde bewerking)",
+         "de verzekeraar verdeelt de hogere schade over alle klanten",
+         "omdat de overheid het bepaalt (eenheid vergeten)",
+         "omdat de schade daalt (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 2,
+        "u": "Averechtse selectie gebeurt vóór het sluiten van de verzekering (alleen risicovolle mensen verzekeren), moral hazard erna (verzekerden gedragen zich onvoorzichtiger). Elk heeft eigen maatregelen.",
+        "uo": [
+         "Koos je omdat ze zelf onvoorzichtig zijn (verkeerde bewerking)? Dan zijn ze voorzichtig. De pot wordt duurder. Zo hoort het: gezamenlijke pot.",
+         "Klopt: gezamenlijke pot, dus het antwoord is de verzekeraar verdeelt de hogere schade over alle klanten.",
+         "Koos je omdat de overheid het bepaalt (eenheid vergeten)? Dan is dat niet zo. De verzekeraar verdeelt de schade. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat de schade daalt (andere stap)? Dan daal je de schade niet. Ze stijgt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom stijgt de premie voor voorzichtige klanten als anderen onvoorzichtiger worden?",
+        "ctx": "Moral hazard treedt op ná het afsluiten: omdat de schade vergoed wordt, gedraagt de verzekerde zich minder voorzichtig. Bij een autoverzekering stijgt de kans op schade van 1% naar 2% bij schade van 20 000 euro: het verwachte schadebedrag stijgt van 200 naar 400 euro."
+       },
+       {
+        "v": "Wat is een collectieve verzekering?",
+        "o": [
+         "een verzekering alleen voor hoogrisico-mensen (verkeerde bewerking)",
+         "een verzekering zonder premie (eenheid vergeten)",
+         "een eigen risico (andere stap)",
+         "een verzekering voor een hele groep waar iedereen aan meedoet"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 3,
+        "u": "Averechtse selectie gebeurt vóór het sluiten van de verzekering (alleen risicovolle mensen verzekeren), moral hazard erna (verzekerden gedragen zich onvoorzichtiger). Elk heeft eigen maatregelen.",
+        "uo": [
+         "Koos je een verzekering alleen voor hoogrisico-mensen (verkeerde bewerking)? Dan is dat niet collectief. Iedereen doet mee. Zo hoort het: groepsverzekering.",
+         "Koos je een verzekering zonder premie (eenheid vergeten)? Dan is er wel premie. Iedereen doet mee. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je een eigen risico (andere stap)? Dan is dat een ander instrument. Collectief is een groepsverzekering. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: groepsverzekering, dus het antwoord is een verzekering voor een hele groep waar iedereen aan meedoet."
+        ],
+        "uh": "Wat is een collectieve verzekering?",
+        "ctx": "Maatregelen tegen averechtse selectie zorgen dat ook laagrisico-mensen meedoen: verplichte solidariteit, het verplicht voorschrijven van een verzekering (zoals de zorgverzekering) of het instellen van een collectieve verzekering. Zo blijft de groep gemengd en kan de premie laag blijven."
+       },
+       {
+        "v": "Waarom helpt een verplichte zorgverzekering tegen averechtse selectie?",
+        "o": [
+         "ook laagrisico-mensen doen mee en de groep blijft gemengd",
+         "omdat de premie hoger wordt (verkeerde bewerking)",
+         "omdat mensen voorzichtiger worden (eenheid vergeten)",
+         "omdat de schade lager wordt (andere stap)"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 3,
+        "u": "Averechtse selectie gebeurt vóór het sluiten van de verzekering (alleen risicovolle mensen verzekeren), moral hazard erna (verzekerden gedragen zich onvoorzichtiger). Elk heeft eigen maatregelen.",
+        "uo": [
+         "Klopt: iedereen mee, dus het antwoord is ook laagrisico-mensen doen mee en de groep blijft gemengd.",
+         "Koos je omdat de premie hoger wordt (verkeerde bewerking)? Dan is dat niet het mechanisme. De groep blijft gemengd. Zo hoort het: iedereen mee.",
+         "Koos je omdat mensen voorzichtiger worden (eenheid vergeten)? Dan is dat moral hazard. Hier gaat het om selectie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat de schade lager wordt (andere stap)? Dan is dat niet het mechanisme. De groep blijft gemengd. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom helpt een verplichte zorgverzekering tegen averechtse selectie?",
+        "ctx": "Maatregelen tegen averechtse selectie zorgen dat ook laagrisico-mensen meedoen: verplichte solidariteit, het verplicht voorschrijven van een verzekering (zoals de zorgverzekering) of het instellen van een collectieve verzekering. Zo blijft de groep gemengd en kan de premie laag blijven."
+       },
+       {
+        "v": "Hoe vermindert een eigen risico moral hazard?",
+        "o": [
+         "doordat de premie stijgt (verkeerde bewerking)",
+         "doordat iedereen verplicht verzekert (eenheid vergeten)",
+         "de verzekerde betaalt een deel zelf en wordt voorzichtiger",
+         "doordat de schade nul wordt (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 4,
+        "u": "Averechtse selectie gebeurt vóór het sluiten van de verzekering (alleen risicovolle mensen verzekeren), moral hazard erna (verzekerden gedragen zich onvoorzichtiger). Elk heeft eigen maatregelen.",
+        "uo": [
+         "Koos je doordat de premie stijgt (verkeerde bewerking)? Dan is dat niet het mechanisme. Hij betaalt een deel zelf. Zo hoort het: prikkel.",
+         "Koos je doordat iedereen verplicht verzekert (eenheid vergeten)? Dan is dat tegen selectie. Hier gaat het om gedrag. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: prikkel, dus het antwoord is de verzekerde betaalt een deel zelf en wordt voorzichtiger.",
+         "Koos je doordat de schade nul wordt (andere stap)? Dan word je schade niet nul. Hij betaalt een deel zelf. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe vermindert een eigen risico moral hazard?",
+        "ctx": "Maatregelen tegen moral hazard geven de verzekerde een prikkel om voorzichtig te zijn: een eigen risico (je betaalt een deel zelf), een bonusmalussysteem (korting na een schadevrij jaar, verhoging na schade) en premiedifferentiatie (een premie die past bij het risico van de groep, zoals jonge bestuurders)."
+       },
+       {
+        "v": "Jonge bestuurders betalen meer dan ervaren bestuurders. Welk instrument is dit?",
+        "o": [
+         "dezelfde premie voor iedereen",
+         "premiedifferentiatie",
+         "een eigen risico",
+         "een verplichte verzekering"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 4,
+        "u": "Averechtse selectie gebeurt vóór het sluiten van de verzekering (alleen risicovolle mensen verzekeren), moral hazard erna (verzekerden gedragen zich onvoorzichtiger). Elk heeft eigen maatregelen.",
+        "uo": [
+         "Koos je dezelfde premie voor iedereen? Dan is dat geen differentiatie. De premie verschilt per groep. Zo hoort het: jong duurder.",
+         "Klopt: jong duurder, dus het antwoord is premiedifferentiatie.",
+         "Koos je een eigen risico? Dan is dat een ander instrument. Premiedifferentiatie verschilt per groep. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je een verplichte verzekering? Dan is dat een ander instrument. Premiedifferentiatie verschilt per groep. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Jonge bestuurders betalen meer dan ervaren bestuurders. Welk instrument is dit?",
+        "ctx": "Maatregelen tegen moral hazard geven de verzekerde een prikkel om voorzichtig te zijn: een eigen risico (je betaalt een deel zelf), een bonusmalussysteem (korting na een schadevrij jaar, verhoging na schade) en premiedifferentiatie (een premie die past bij het risico van de groep, zoals jonge bestuurders)."
+       },
+       {
+        "v": "Wat is de gemiddelde premie die de verzekeraar zonder kennis van het risico vraagt?",
+        "o": [
+         "200 euro",
+         "1 000 euro",
+         "1 200 euro",
+         "600 euro"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 1,
+        "u": "Averechtse selectie gebeurt vóór het sluiten van de verzekering (alleen risicovolle mensen verzekeren), moral hazard erna (verzekerden gedragen zich onvoorzichtiger). Elk heeft eigen maatregelen.",
+        "uo": [
+         "Koos je 200 euro? Dan is dat het risico van de laagrisico-groep. De verzekeraar rekent het gemiddelde. Zo hoort het: (50 × 200 + 50 × 1 000) : 100.",
+         "Koos je 1 000 euro? Dan is dat het risico van de hoogrisico-groep. Het gemiddelde is 600. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 1 200 euro? Dan tel je beide bedragen op. Neem het gemiddelde. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: (50 × 200 + 50 × 1 000) : 100, dus het antwoord is 600 euro."
+        ],
+        "uh": "Wat is de gemiddelde premie die de verzekeraar zonder kennis van het risico vraagt?",
+        "ctx": "In een groep van 100 mensen hebben 50 mensen een laag risico (verwachte kosten 200 euro per jaar) en 50 mensen een hoog risico (verwachte kosten 1 000 euro per jaar). De verzekeraar kent het risico per persoon niet en rekent iedereen dezelfde premie."
+       },
+       {
+        "v": "Waarom ontstaat averechtse selectie bij die premie?",
+        "o": [
+         "laagrisico-mensen haken af en het gemiddelde risico stijgt",
+         "omdat hoogrisico-mensen afhaken (verkeerde bewerking)",
+         "omdat de premie te laag is (eenheid vergeten)",
+         "omdat de verzekeraar bluft (andere stap)"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 1,
+        "u": "Averechtse selectie gebeurt vóór het sluiten van de verzekering (alleen risicovolle mensen verzekeren), moral hazard erna (verzekerden gedragen zich onvoorzichtiger). Elk heeft eigen maatregelen.",
+        "uo": [
+         "Klopt: premie > eigen kosten, dus het antwoord is laagrisico-mensen haken af en het gemiddelde risico stijgt.",
+         "Koos je omdat hoogrisico-mensen afhaken (verkeerde bewerking)? Dan blijven die juist. Laagrisico-mensen haken af. Zo hoort het: premie > eigen kosten.",
+         "Koos je omdat de premie te laag is (eenheid vergeten)? Dan is de premie voor de laagrisico-groep te hoog. Zij haken af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat de verzekeraar bluft (andere stap)? Dan is dat niet de reden. Het gaat om de premie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom ontstaat averechtse selectie bij die premie?",
+        "ctx": "In een groep van 100 mensen hebben 50 mensen een laag risico (verwachte kosten 200 euro per jaar) en 50 mensen een hoog risico (verwachte kosten 1 000 euro per jaar). De verzekeraar kent het risico per persoon niet en rekent iedereen dezelfde premie."
+       },
+       {
+        "v": "Welke maatregel voorkomt dat de laagrisico-mensen afhaken?",
+        "o": [
+         "een eigen risico (verkeerde bewerking)",
+         "een bonusmalus (eenheid vergeten)",
+         "verplicht verzekeren voor iedereen",
+         "een hogere premie (andere stap)"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 3,
+        "u": "Averechtse selectie gebeurt vóór het sluiten van de verzekering (alleen risicovolle mensen verzekeren), moral hazard erna (verzekerden gedragen zich onvoorzichtiger). Elk heeft eigen maatregelen.",
+        "uo": [
+         "Koos je een eigen risico (verkeerde bewerking)? Dan is dat tegen moral hazard. Verplicht verzekeren voorkomt het afhaken. Zo hoort het: iedereen doet mee.",
+         "Koos je een bonusmalus (eenheid vergeten)? Dan is dat tegen moral hazard. Verplicht verzekeren voorkomt het afhaken. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: iedereen doet mee, dus het antwoord is verplicht verzekeren voor iedereen.",
+         "Koos je een hogere premie (andere stap)? Dan stimuleer je dat afhaken. Verplicht verzekeren voorkomt het. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke maatregel voorkomt dat de laagrisico-mensen afhaken?",
+        "ctx": "In een groep van 100 mensen hebben 50 mensen een laag risico (verwachte kosten 200 euro per jaar) en 50 mensen een hoog risico (verwachte kosten 1 000 euro per jaar). De verzekeraar kent het risico per persoon niet en rekent iedereen dezelfde premie."
+       },
+       {
+        "v": "Waarom is een eigen risico een goed middel tegen moral hazard bij een autoverzekering?",
+        "o": [
+         "omdat de schade dan nul is (verkeerde bewerking)",
+         "de verzekerde loopt zelf een deel van de schade",
+         "omdat de verzekeraar alles betaalt (eenheid vergeten)",
+         "omdat het verplicht is (andere stap)"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 2,
+        "u": "Averechtse selectie gebeurt vóór het sluiten van de verzekering (alleen risicovolle mensen verzekeren), moral hazard erna (verzekerden gedragen zich onvoorzichtiger). Elk heeft eigen maatregelen.",
+        "uo": [
+         "Koos je omdat de schade dan nul is (verkeerde bewerking)? Dan is de schade niet nul. Hij betaalt een deel. Zo hoort het: prikkel.",
+         "Klopt: prikkel, dus het antwoord is de verzekerde loopt zelf een deel van de schade.",
+         "Koos je omdat de verzekeraar alles betaalt (eenheid vergeten)? Dan is dat het probleem. Hij betaalt een deel zelf. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat het verplicht is (andere stap)? Dan is dat tegen selectie. Hier gaat het om een prikkel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom is een eigen risico een goed middel tegen moral hazard bij een autoverzekering?",
+        "ctx": "Moral hazard treedt op ná het afsluiten: omdat de schade vergoed wordt, gedraagt de verzekerde zich minder voorzichtig. Bij een autoverzekering stijgt de kans op schade van 1% naar 2% bij schade van 20 000 euro: het verwachte schadebedrag stijgt van 200 naar 400 euro."
+       },
+       {
+        "v": "Een bestuurder krijgt na een schadevrij jaar korting. Welk mechanisme werkt dit tegen?",
+        "o": [
+         "averechtse selectie",
+         "een tekort",
+         "marktmacht",
+         "moral hazard"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 4,
+        "u": "Averechtse selectie gebeurt vóór het sluiten van de verzekering (alleen risicovolle mensen verzekeren), moral hazard erna (verzekerden gedragen zich onvoorzichtiger). Elk heeft eigen maatregelen.",
+        "uo": [
+         "Koos je averechtse selectie? Dan is dat vóór het afsluiten. Een korting werkt achteraf. Zo hoort het: beloont voorzichtigheid.",
+         "Koos je een tekort? Dan is dat een prijsverschil. Het werkt tegen moral hazard. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je marktmacht? Dan is dat invloed op de prijs. Het werkt tegen moral hazard. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: beloont voorzichtigheid, dus het antwoord is moral hazard."
+        ],
+        "uh": "Een bestuurder krijgt na een schadevrij jaar korting. Welk mechanisme werkt dit tegen?",
+        "ctx": "Maatregelen tegen moral hazard geven de verzekerde een prikkel om voorzichtig te zijn: een eigen risico (je betaalt een deel zelf), een bonusmalussysteem (korting na een schadevrij jaar, verhoging na schade) en premiedifferentiatie (een premie die past bij het risico van de groep, zoals jonge bestuurders)."
+       },
+       {
+        "v": "Waarom is een verzekeraar die de premie op het gemiddelde baseert kwetsbaar?",
+        "o": [
+         "hij kan de risico’s per klant niet onderscheiden",
+         "omdat hij geen winst wil (verkeerde bewerking)",
+         "omdat klanten alles weten (eenheid vergeten)",
+         "omdat de overheid de premie bepaalt (andere stap)"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 0,
+        "u": "Averechtse selectie gebeurt vóór het sluiten van de verzekering (alleen risicovolle mensen verzekeren), moral hazard erna (verzekerden gedragen zich onvoorzichtiger). Elk heeft eigen maatregelen.",
+        "uo": [
+         "Klopt: informatie, dus het antwoord is hij kan de risico’s per klant niet onderscheiden.",
+         "Koos je omdat hij geen winst wil (verkeerde bewerking)? Dan is dat niet de reden. Hij mist informatie. Zo hoort het: informatie.",
+         "Koos je omdat klanten alles weten (eenheid vergeten)? Dan weten klanten meer. De verzekeraar niet. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat de overheid de premie bepaalt (andere stap)? Dan is dat niet zo. Hij mist informatie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom is een verzekeraar die de premie op het gemiddelde baseert kwetsbaar?",
+        "ctx": "Bij asymmetrische informatie weet één partij meer dan de ander. Een verzekerde kent zijn eigen gezondheid of rijgedrag beter dan de verzekeraar. De verzekeraar kan het risico per klant daardoor niet goed inschatten en rekent een gemiddelde premie. Dit leidt tot twee problemen: averechtse selectie en moral hazard."
+       },
+       {
+        "v": "Een verzekerde laat zijn fiets onafgesloten omdat de schade vergoed wordt. Welk probleem is dit?",
+        "o": [
+         "averechtse selectie",
+         "solidariteit",
+         "moral hazard",
+         "een eigen risico"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 2,
+        "u": "Averechtse selectie gebeurt vóór het sluiten van de verzekering (alleen risicovolle mensen verzekeren), moral hazard erna (verzekerden gedragen zich onvoorzichtiger). Elk heeft eigen maatregelen.",
+        "uo": [
+         "Koos je averechtse selectie? Dan is dat selectie vóór het afsluiten. Dit is gedrag achteraf. Zo hoort het: gedrag na verzekeren.",
+         "Koos je solidariteit? Dan is dat spreiding. Dit is een probleem. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: gedrag na verzekeren, dus het antwoord is moral hazard.",
+         "Koos je een eigen risico? Dan is dat een maatregel. Dit is een probleem. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een verzekerde laat zijn fiets onafgesloten omdat de schade vergoed wordt. Welk probleem is dit?",
+        "ctx": "Moral hazard treedt op ná het afsluiten: omdat de schade vergoed wordt, gedraagt de verzekerde zich minder voorzichtig. Bij een autoverzekering stijgt de kans op schade van 1% naar 2% bij schade van 20 000 euro: het verwachte schadebedrag stijgt van 200 naar 400 euro."
+       },
+       {
+        "v": "Een jonge bestuurder betaalt een hogere premie dan een ervaren bestuurder. Wat is dit?",
+        "o": [
+         "averechtse selectie",
+         "premiedifferentiatie",
+         "moral hazard",
+         "een collectieve verzekering"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 4,
+        "u": "Averechtse selectie gebeurt vóór het sluiten van de verzekering (alleen risicovolle mensen verzekeren), moral hazard erna (verzekerden gedragen zich onvoorzichtiger). Elk heeft eigen maatregelen.",
+        "uo": [
+         "Koos je averechtse selectie? Dan is dat een probleem. Dit is een maatregel. Zo hoort het: premie per risicogroep.",
+         "Klopt: premie per risicogroep, dus het antwoord is premiedifferentiatie.",
+         "Koos je moral hazard? Dan is dat een probleem. Dit is een maatregel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je een collectieve verzekering? Dan is dat een verzekering voor iedereen. Dit is een premieverschil. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een jonge bestuurder betaalt een hogere premie dan een ervaren bestuurder. Wat is dit?",
+        "ctx": "Maatregelen tegen moral hazard geven de verzekerde een prikkel om voorzichtig te zijn: een eigen risico (je betaalt een deel zelf), een bonusmalussysteem (korting na een schadevrij jaar, verhoging na schade) en premiedifferentiatie (een premie die past bij het risico van de groep, zoals jonge bestuurders)."
+       }
+      ],
+      "oe": [
+       {
+        "bron": "Examenstijl",
+        "ctx": "In een groep van 100 mensen hebben 50 mensen een laag risico (verwachte kosten 200 euro) en 50 een hoog risico (1 000 euro). De verzekeraar kent het risico per persoon niet en rekent iedereen dezelfde premie.",
+        "v": "Bereken de gemiddelde premie en leg uit waarom averechtse selectie ontstaat.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Gemiddelde premie 600 euro (1p). Laagrisico-mensen betalen meer dan hun verwachte kosten en haken af (1p). De overblijvende groep is risicovoller en de premie stijgt (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "De overheid maakt een zorgverzekering verplicht voor iedereen. Een journalist vraagt waarom dit de premie laag kan houden, terwijl sommige mensen zelden naar de dokter gaan.",
+        "v": "Leg uit hoe een verplichte verzekering averechtse selectie voorkomt.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Ook laagrisico-mensen blijven meedoen (1p). De groep blijft gemengd (1p). De premie hoeft niet te stijgen (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Na het afsluiten van een autoverzekering rijden sommige verzekerden onvoorzichtiger. De kans op schade stijgt van 1% naar 2% bij 20 000 euro schade. Een manager wil weten wat dat kost.",
+        "v": "Bereken het verwachte schadebedrag voor en na en noem het probleem.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Voor 0,01 × 20 000 = 200 (1p). Na 0,02 × 20 000 = 400 (1p). Dit is moral hazard (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een verzekeraar voert een eigen risico van 500 euro in en een bonusmalussysteem. Klanten rijden daarna voorzichtiger. Een leerling vraagt hoe dat komt, omdat de verzekering de schade toch grotendeels vergoedt.",
+        "v": "Leg uit hoe een eigen risico en een bonusmalus moral hazard beperken.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Bij een eigen risico betaalt de verzekerde zelf een deel (1p). Bij een bonusmalus loont voorzichtigheid met korting (1p). Beide geven een prikkel tot voorzichtigheid (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een verzekeraar rekent aan jonge bestuurders een hogere premie dan aan ervaren bestuurders. Een jonge bestuurder vindt dat oneerlijk, omdat hij zichzelf een goede chauffeur vindt.",
+        "v": "Leg uit wat premiedifferentiatie is en waarom een verzekeraar dit doet.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "De premie past bij het risico van de groep (1p). Jonge bestuurders hebben een groter risico (1p). Zo is de premie eerlijker en voorkomt men averechtse selectie (1p)."
+       }
+      ]
      }
     ]
    },

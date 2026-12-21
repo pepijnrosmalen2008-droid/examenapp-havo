@@ -6412,6 +6412,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "D8",
+      "lo": "ec.D.8",
+      "gs": 2,
+      "naam": "Asymmetrische informatie: averechtse selectie en moral hazard",
+      "beschrijving": "Je legt uit wat asymmetrische informatie is, herkent averechtse selectie en moral hazard in verzekeringen en kiest de passende maatregelen: verplicht verzekeren, collectieve verzekering, eigen risico, bonusmalus en premiedifferentiatie.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Asymmetrische informatie",
+       "Averechtse selectie",
+       "Moral hazard",
+       "Maatregelen tegen averechtse selectie",
+       "Maatregelen tegen moral hazard"
+      ],
+      "nSv": 25,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },
