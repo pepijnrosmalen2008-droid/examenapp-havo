@@ -6433,6 +6433,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "D9",
+      "lo": "ec.D.9",
+      "gs": 2,
+      "naam": "Risico en rente: wanbetaling, inflatierisico en onderpand",
+      "beschrijving": "Je legt uit waarom rente een vergoeding is voor het uitstellen van consumptie, voor inflatierisico en voor het risico van wanbetaling, rekent met een risico-opslag en beoordeelt hoe onderpand het risico voor de kredietgever verkleint.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Rente als vergoeding voor uitstel",
+       "Inflatierisico",
+       "Risico van wanbetaling",
+       "Onderpand",
+       "Rentehoogte en risico samen"
+      ],
+      "nSv": 25,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },

@@ -1,0 +1,640 @@
+{
+ "id": "D9",
+ "lo": "ec.D.9",
+ "gs": 2,
+ "naam": "Risico en rente: wanbetaling, inflatierisico en onderpand",
+ "beschrijving": "Je legt uit waarom rente een vergoeding is voor het uitstellen van consumptie, voor inflatierisico en voor het risico van wanbetaling, rekent met een risico-opslag en beoordeelt hoe onderpand het risico voor de kredietgever verkleint.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Rente als vergoeding voor uitstel",
+  "Inflatierisico",
+  "Risico van wanbetaling",
+  "Onderpand",
+  "Rentehoogte en risico samen"
+ ],
+ "sam": "Rente vergoedt het uitstellen van consumptie, het inflatierisico en het risico van wanbetaling. Een hoger risico geeft een hogere risico-opslag. Onderpand, zoals een huis bij een hypotheek, verkleint het verlies bij wanbetaling en dus de rente. De rente is de som van uitstelvergoeding, inflatievergoeding en risico-opslag.",
+ "begrippen": [
+  {
+   "t": "Rente",
+   "d": "Vergoeding voor uitstel, inflatierisico en wanbetalingsrisico."
+  },
+  {
+   "t": "Uitstel van consumptie",
+   "d": "Geld uitlenen betekent dat je het niet zelf uitgeeft."
+  },
+  {
+   "t": "Tijdsvoorkeur",
+   "d": "De voorkeur om liever nu dan later te consumeren."
+  },
+  {
+   "t": "Inflatierisico",
+   "d": "Het terugbetaalde geld is minder waard door prijsstijging."
+  },
+  {
+   "t": "Wanbetaling",
+   "d": "De lener betaalt niet terug."
+  },
+  {
+   "t": "Risico-opslag",
+   "d": "Extra rente voor het verwachte verlies."
+  },
+  {
+   "t": "Onderpand",
+   "d": "Bezit dat de kredietgever mag verkopen bij wanbetaling."
+  },
+  {
+   "t": "Kredietgever",
+   "d": "Partij die geld uitleent."
+  },
+  {
+   "t": "Lener",
+   "d": "Partij die geld leent."
+  },
+  {
+   "t": "Hypotheek",
+   "d": "Lening met een huis als onderpand."
+  },
+  {
+   "t": "Verwacht verlies",
+   "d": "Kans op wanbetaling maal het verlies."
+  },
+  {
+   "t": "Basisvergoeding",
+   "d": "Vergoeding voor uitstel zonder risico."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Waarvoor is rente onder andere een vergoeding?",
+   "o": [
+    "het kopen van een huis (verkeerde bewerking)",
+    "het uitstellen van consumptie",
+    "het betalen van belasting (eenheid vergeten)",
+    "het maken van winst (andere stap)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Rente vergoedt drie dingen: uitstel van consumptie, inflatierisico en het risico van wanbetaling. Een groter risico geeft een hogere rente. Onderpand verkleint het verlies van de kredietgever bij wanbetaling en dus de rente.",
+   "uo": [
+    "Koos je het kopen van een huis (verkeerde bewerking)? Dan is dat geen vergoeding. Rente vergoedt uitstel van consumptie. Zo hoort het: je kunt het geld niet zelf uitgeven.",
+    "Klopt: je kunt het geld niet zelf uitgeven, dus het antwoord is het uitstellen van consumptie.",
+    "Koos je het betalen van belasting (eenheid vergeten)? Dan is dat geen vergoeding. Rente vergoedt uitstel van consumptie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het maken van winst (andere stap)? Dan is winst het resultaat van een ondernemer. Rente vergoedt uitstel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarvoor is rente onder andere een vergoeding?"
+  },
+  {
+   "v": "Waarom bevat de rente een vergoeding voor inflatie?",
+   "o": [
+    "omdat prijzen dalen (verkeerde bewerking)",
+    "omdat de lener rijker wordt (eenheid vergeten)",
+    "omdat de overheid het voorschrijft (andere stap)",
+    "het terugbetaalde geld is minder waard"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Rente vergoedt drie dingen: uitstel van consumptie, inflatierisico en het risico van wanbetaling. Een groter risico geeft een hogere rente. Onderpand verkleint het verlies van de kredietgever bij wanbetaling en dus de rente.",
+   "uo": [
+    "Koos je omdat prijzen dalen (verkeerde bewerking)? Dan zouden prijzen dan dalen. Inflatie betekent stijgen. Zo hoort het: koopkracht daalt.",
+    "Koos je omdat de lener rijker wordt (eenheid vergeten)? Dan is dat niet de reden. Het geld is minder waard. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de overheid het voorschrijft (andere stap)? Dan is dat niet zo. Het geld is minder waard. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: koopkracht daalt, dus het antwoord is het terugbetaalde geld is minder waard."
+   ],
+   "uh": "Waarom bevat de rente een vergoeding voor inflatie?"
+  },
+  {
+   "v": "Een lener kan zijn schuld niet meer aflossen en betaalt niets terug. Welk risico loopt de bank?",
+   "o": [
+    "wanbetaling",
+    "inflatierisico",
+    "uitstelrisico",
+    "renterisico"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 2,
+   "u": "Rente vergoedt drie dingen: uitstel van consumptie, inflatierisico en het risico van wanbetaling. Een groter risico geeft een hogere rente. Onderpand verkleint het verlies van de kredietgever bij wanbetaling en dus de rente.",
+   "uo": [
+    "Klopt: verliezen, dus het antwoord is wanbetaling. Dit is de juiste stap in de som.",
+    "Koos je inflatierisico? Dan is dat een waardedaling van geld. Hier betaalt de lener niet terug. Zo hoort het: verliezen.",
+    "Koos je uitstelrisico? Dan bestaa je dit niet als begrip. Hier betaalt de lener niet terug: wanbetaling. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je renterisico? Dan is dat een verandering van de rente. Hier betaalt de lener niet terug: wanbetaling. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een lener kan zijn schuld niet meer aflossen en betaalt niets terug. Welk risico loopt de bank?"
+  },
+  {
+   "v": "De bank mag het huis van de lener verkopen als hij niet betaalt. Welk begrip is dit?",
+   "o": [
+    "een risico-opslag",
+    "een eigen risico",
+    "onderpand",
+    "een belasting"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 3,
+   "u": "Rente vergoedt drie dingen: uitstel van consumptie, inflatierisico en het risico van wanbetaling. Een groter risico geeft een hogere rente. Onderpand verkleint het verlies van de kredietgever bij wanbetaling en dus de rente.",
+   "uo": [
+    "Koos je een risico-opslag? Dan is dat extra rente. Een huis dat verkocht mag worden is onderpand. Zo hoort het: zekerheid.",
+    "Koos je een eigen risico? Dan is dat een deel van de schade. Een huis dat verkocht mag worden is onderpand. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: zekerheid, dus het antwoord is onderpand. Dit is de juiste stap in de som.",
+    "Koos je een belasting? Dan is dat een heffing. Een huis dat verkocht mag worden is onderpand. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "De bank mag het huis van de lener verkopen als hij niet betaalt. Welk begrip is dit?"
+  },
+  {
+   "v": "Hoe verandert de rente bij een groter risico op wanbetaling?",
+   "o": [
+    "ze daalt",
+    "ze stijgt",
+    "ze blijft gelijk",
+    "ze wordt nul"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 4,
+   "u": "Rente vergoedt drie dingen: uitstel van consumptie, inflatierisico en het risico van wanbetaling. Een groter risico geeft een hogere rente. Onderpand verkleint het verlies van de kredietgever bij wanbetaling en dus de rente.",
+   "uo": [
+    "Koos je ze daalt? Dan is dat bij kleiner risico. Bij groter risico stijgt ze. Zo hoort het: risico-opslag.",
+    "Klopt: risico-opslag, dus het antwoord is ze stijgt.",
+    "Koos je ze blijft gelijk? Dan denk je dat risico niet telt. De opslag stijgt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze wordt nul? Dan word je ze niet nul. Ze stijgt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe verandert de rente bij een groter risico op wanbetaling?"
+  },
+  {
+   "v": "Een huis dient als onderpand voor een hypotheek. Wat betekent dat voor de bank?",
+   "o": [
+    "de bank betaalt het huis (verkeerde bewerking)",
+    "de bank krijgt geen rente (eenheid vergeten)",
+    "de lener betaalt niets (andere stap)",
+    "de bank mag het huis verkopen bij wanbetaling"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 3,
+   "u": "Rente vergoedt drie dingen: uitstel van consumptie, inflatierisico en het risico van wanbetaling. Een groter risico geeft een hogere rente. Onderpand verkleint het verlies van de kredietgever bij wanbetaling en dus de rente.",
+   "uo": [
+    "Koos je de bank betaalt het huis (verkeerde bewerking)? Dan is dat niet zo. De bank mag het verkopen. Zo hoort het: verlies kleiner.",
+    "Koos je de bank krijgt geen rente (eenheid vergeten)? Dan krijg je de bank wel rente. Zij mag het huis verkopen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de lener betaalt niets (andere stap)? Dan betaal je de lener wel. Het huis is zekerheid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: verlies kleiner, dus het antwoord is de bank mag het huis verkopen bij wanbetaling."
+   ],
+   "uh": "Een huis dient als onderpand voor een hypotheek. Wat betekent dat voor de bank?"
+  },
+  {
+   "v": "Iemand leent geld uit en kan het zelf niet uitgeven. Welke vergoeding verwacht hij?",
+   "o": [
+    "rente voor het uitstellen van consumptie",
+    "een belasting (verkeerde bewerking)",
+    "een subsidie (eenheid vergeten)",
+    "een boete (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 0,
+   "u": "Rente vergoedt drie dingen: uitstel van consumptie, inflatierisico en het risico van wanbetaling. Een groter risico geeft een hogere rente. Onderpand verkleint het verlies van de kredietgever bij wanbetaling en dus de rente.",
+   "uo": [
+    "Klopt: tijdsvoorkeur, dus het antwoord is rente voor het uitstellen van consumptie.",
+    "Koos je een belasting (verkeerde bewerking)? Dan is dat geen vergoeding. Rente vergoedt uitstel. Zo hoort het: tijdsvoorkeur.",
+    "Koos je een subsidie (eenheid vergeten)? Dan is dat een bijdrage van de overheid. Rente vergoedt uitstel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een boete (andere stap)? Dan is dat een straf. Rente vergoedt uitstel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Iemand leent geld uit en kan het zelf niet uitgeven. Welke vergoeding verwacht hij?"
+  },
+  {
+   "v": "Waarom is er een hogere vergoeding nodig als mensen liever nu consumeren?",
+   "o": [
+    "omdat de prijzen stijgen",
+    "omdat het risico daalt",
+    "uitstel kost hen meer",
+    "omdat de overheid het bepaalt"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Rente vergoedt drie dingen: uitstel van consumptie, inflatierisico en het risico van wanbetaling. Een groter risico geeft een hogere rente. Onderpand verkleint het verlies van de kredietgever bij wanbetaling en dus de rente.",
+   "uo": [
+    "Koos je omdat de prijzen stijgen? Dan is dat inflatie. Het gaat om tijdsvoorkeur. Zo hoort het: hoge tijdsvoorkeur.",
+    "Koos je omdat het risico daalt? Dan is dat niet de reden. Uitstel kost hen meer. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: hoge tijdsvoorkeur, dus het antwoord is uitstel kost hen meer.",
+    "Koos je omdat de overheid het bepaalt? Dan is dat niet zo. Uitstel kost hen meer. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is er een hogere vergoeding nodig als mensen liever nu consumeren?",
+   "ctx": "Rente is een vergoeding voor het uitstellen van consumptie: wie geld uitleent, kan het zelf niet uitgeven. Hoe liever mensen nu consumeren (hoge tijdsvoorkeur), hoe hoger de vergoeding die nodig is. Dit is de basis van de rente, zonder risico en zonder inflatie."
+  },
+  {
+   "v": "Basisvergoeding 2% en verwachte inflatie 2%. Hoeveel is de rente zonder wanbetalingsrisico ongeveer?",
+   "o": [
+    "0% (verkeerde bewerking)",
+    "4%",
+    "2% (eenheid vergeten)",
+    "1% (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Rente vergoedt drie dingen: uitstel van consumptie, inflatierisico en het risico van wanbetaling. Een groter risico geeft een hogere rente. Onderpand verkleint het verlies van de kredietgever bij wanbetaling en dus de rente.",
+   "uo": [
+    "Koos je 0% (verkeerde bewerking)? Dan trek je af. Tel de componenten op. Zo hoort het: 2 + 2.",
+    "Klopt: 2 + 2, dus het antwoord is 4%. Dit is de juiste stap in de som.",
+    "Koos je 2% (eenheid vergeten)? Dan neem je maar één component. Tel beide op. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 1% (andere stap)? Dan deel je ze. Tel de componenten op. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Basisvergoeding 2% en verwachte inflatie 2%. Hoeveel is de rente zonder wanbetalingsrisico ongeveer?",
+   "ctx": "Inflatie is de stijging van de prijzen. De kredietgever loopt het inflatierisico: het terugbetaalde geld is minder waard. Daarom bevat de rente een vergoeding voor de verwachte inflatie. Bij een verwachte inflatie van 2% en een basisvergoeding van 2% is de rente zonder wanbetalingsrisico ongeveer 4%."
+  },
+  {
+   "v": "Waarom bevat de rente een inflatievergoeding als inflatie verwacht wordt?",
+   "o": [
+    "omdat prijzen dalen (verkeerde bewerking)",
+    "omdat de lener zekerheid wil (eenheid vergeten)",
+    "omdat het gratis is (andere stap)",
+    "de kredietgever wil zijn koopkracht behouden"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Rente vergoedt drie dingen: uitstel van consumptie, inflatierisico en het risico van wanbetaling. Een groter risico geeft een hogere rente. Onderpand verkleint het verlies van de kredietgever bij wanbetaling en dus de rente.",
+   "uo": [
+    "Koos je omdat prijzen dalen (verkeerde bewerking)? Dan is dat deflatie. Inflatie is stijging. Zo hoort het: geld minder waard.",
+    "Koos je omdat de lener zekerheid wil (eenheid vergeten)? Dan is dat niet de reden. De kredietgever wil koopkracht. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat het gratis is (andere stap)? Dan is dat niet zo. De kredietgever wil koopkracht. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: geld minder waard, dus het antwoord is de kredietgever wil zijn koopkracht behouden."
+   ],
+   "uh": "Waarom bevat de rente een inflatievergoeding als inflatie verwacht wordt?",
+   "ctx": "Inflatie is de stijging van de prijzen. De kredietgever loopt het inflatierisico: het terugbetaalde geld is minder waard. Daarom bevat de rente een vergoeding voor de verwachte inflatie. Bij een verwachte inflatie van 2% en een basisvergoeding van 2% is de rente zonder wanbetalingsrisico ongeveer 4%."
+  },
+  {
+   "v": "Wat is het verwachte verlies bij 3% kans en een lening van 10 000 euro zonder onderpand?",
+   "o": [
+    "300 euro",
+    "30 euro",
+    "3 000 euro",
+    "10 003 euro"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Rente vergoedt drie dingen: uitstel van consumptie, inflatierisico en het risico van wanbetaling. Een groter risico geeft een hogere rente. Onderpand verkleint het verlies van de kredietgever bij wanbetaling en dus de rente.",
+   "uo": [
+    "Klopt: 0,03 × 10 000, dus het antwoord is 300 euro. Dit is de juiste stap in de som.",
+    "Koos je 30 euro? Dan verschuif je de komma. 0,03 × 10 000 = 300. Zo hoort het: 0,03 × 10 000.",
+    "Koos je 3 000 euro? Dan is dat 30% maal 10 000. 3% is 0,03. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 10 003 euro? Dan tel je op. Vermenigvuldig kans en lening. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat is het verwachte verlies bij 3% kans en een lening van 10 000 euro zonder onderpand?",
+   "ctx": "Wanbetaling is het risico dat de lener niet terugbetaalt. De kredietgever rekent een risico-opslag, ongeveer gelijk aan de kans op wanbetaling maal het verlies. Bij 3% kans en een lening van 10 000 euro zonder onderpand is het verwachte verlies 0,03 × 10 000 = 300 euro, dus ongeveer 3% extra rente."
+  },
+  {
+   "v": "Waarom rekent de bank een risico-opslag?",
+   "o": [
+    "omdat de rente altijd hoog moet zijn (verkeerde bewerking)",
+    "omdat de inflatie stijgt (eenheid vergeten)",
+    "het verwachte verlies bij wanbetaling moet gedekt worden",
+    "omdat de lener rijk is (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Rente vergoedt drie dingen: uitstel van consumptie, inflatierisico en het risico van wanbetaling. Een groter risico geeft een hogere rente. Onderpand verkleint het verlies van de kredietgever bij wanbetaling en dus de rente.",
+   "uo": [
+    "Koos je omdat de rente altijd hoog moet zijn (verkeerde bewerking)? Dan is dat niet de reden. De opslag dekt het verlies. Zo hoort het: dekt het verwachte verlies.",
+    "Koos je omdat de inflatie stijgt (eenheid vergeten)? Dan is dat inflatierisico. De opslag dekt het verlies. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: dekt het verwachte verlies, dus het antwoord is het verwachte verlies bij wanbetaling moet gedekt worden.",
+    "Koos je omdat de lener rijk is (andere stap)? Dan is dat niet de reden. De opslag dekt het verlies. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom rekent de bank een risico-opslag?",
+   "ctx": "Wanbetaling is het risico dat de lener niet terugbetaalt. De kredietgever rekent een risico-opslag, ongeveer gelijk aan de kans op wanbetaling maal het verlies. Bij 3% kans en een lening van 10 000 euro zonder onderpand is het verwachte verlies 0,03 × 10 000 = 300 euro, dus ongeveer 3% extra rente."
+  },
+  {
+   "v": "Waarom stijgt de rente als de verwachte inflatie stijgt?",
+   "o": [
+    "omdat de lener meer risico loopt (verkeerde bewerking)",
+    "de kredietgever wil de waardedaling van het geld vergoed krijgen",
+    "omdat onderpand verdwijnt (eenheid vergeten)",
+    "omdat de basisvergoeding daalt (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Rente vergoedt drie dingen: uitstel van consumptie, inflatierisico en het risico van wanbetaling. Een groter risico geeft een hogere rente. Onderpand verkleint het verlies van de kredietgever bij wanbetaling en dus de rente.",
+   "uo": [
+    "Koos je omdat de lener meer risico loopt (verkeerde bewerking)? Dan is dat wanbetaling. Het gaat om koopkracht. Zo hoort het: koopkracht.",
+    "Klopt: koopkracht, dus het antwoord is de kredietgever wil de waardedaling van het geld vergoed krijgen.",
+    "Koos je omdat onderpand verdwijnt (eenheid vergeten)? Dan is dat niet de reden. Het gaat om koopkracht. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de basisvergoeding daalt (andere stap)? Dan is dat niet de reden. Het gaat om koopkracht. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom stijgt de rente als de verwachte inflatie stijgt?",
+   "ctx": "Inflatie is de stijging van de prijzen. De kredietgever loopt het inflatierisico: het terugbetaalde geld is minder waard. Daarom bevat de rente een vergoeding voor de verwachte inflatie. Bij een verwachte inflatie van 2% en een basisvergoeding van 2% is de rente zonder wanbetalingsrisico ongeveer 4%."
+  },
+  {
+   "v": "Onderpand van 8 000 op een lening van 10 000. Hoeveel verliest de bank bij wanbetaling nog?",
+   "o": [
+    "8 000 euro",
+    "10 000 euro",
+    "18 000 euro",
+    "2 000 euro"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Rente vergoedt drie dingen: uitstel van consumptie, inflatierisico en het risico van wanbetaling. Een groter risico geeft een hogere rente. Onderpand verkleint het verlies van de kredietgever bij wanbetaling en dus de rente.",
+   "uo": [
+    "Koos je 8 000 euro? Dan neem je de waarde van het onderpand. Het verlies is het verschil. Zo hoort het: 10 000 − 8 000.",
+    "Koos je 10 000 euro? Dan neem je de hele lening. Het onderpand dekt een deel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 18 000 euro? Dan tel je op. Trek het onderpand af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 10 000 − 8 000, dus het antwoord is 2 000 euro."
+   ],
+   "uh": "Onderpand van 8 000 op een lening van 10 000. Hoeveel verliest de bank bij wanbetaling nog?",
+   "ctx": "Onderpand is een bezit van de lener dat de kredietgever mag verkopen als de lener niet betaalt, zoals een huis bij een hypotheek. Het verkleint het verlies van de kredietgever en dus de risico-opslag. Bij een onderpand van 8 000 euro op een lening van 10 000 euro is het verlies bij wanbetaling nog 2 000 euro: 0,03 × 2 000 = 60 euro, ongeveer 0,6% extra rente."
+  },
+  {
+   "v": "Wat gebeurt er met de rente als er onderpand is?",
+   "o": [
+    "de rente kan lager zijn",
+    "de rente moet hoger zijn",
+    "de rente blijft altijd gelijk",
+    "de rente verdwijnt"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 3,
+   "u": "Rente vergoedt drie dingen: uitstel van consumptie, inflatierisico en het risico van wanbetaling. Een groter risico geeft een hogere rente. Onderpand verkleint het verlies van de kredietgever bij wanbetaling en dus de rente.",
+   "uo": [
+    "Klopt: minder verlies, dus het antwoord is de rente kan lager zijn.",
+    "Koos je de rente moet hoger zijn? Dan is het risico juist kleiner. De rente kan lager. Zo hoort het: minder verlies.",
+    "Koos je de rente blijft altijd gelijk? Dan denk je dat onderpand niets doet. Het risico is kleiner. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de rente verdwijnt? Dan verdwijn je ze niet. Ze kan lager. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat gebeurt er met de rente als er onderpand is?",
+   "ctx": "Onderpand is een bezit van de lener dat de kredietgever mag verkopen als de lener niet betaalt, zoals een huis bij een hypotheek. Het verkleint het verlies van de kredietgever en dus de risico-opslag. Bij een onderpand van 8 000 euro op een lening van 10 000 euro is het verlies bij wanbetaling nog 2 000 euro: 0,03 × 2 000 = 60 euro, ongeveer 0,6% extra rente."
+  },
+  {
+   "v": "Een beginnend bedrijf en een overheid lenen. Wie betaalt waarschijnlijk meer rente?",
+   "o": [
+    "de overheid (verkeerde bewerking)",
+    "beiden evenveel (eenheid vergeten)",
+    "het beginnende bedrijf",
+    "geen van beiden (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Rente vergoedt drie dingen: uitstel van consumptie, inflatierisico en het risico van wanbetaling. Een groter risico geeft een hogere rente. Onderpand verkleint het verlies van de kredietgever bij wanbetaling en dus de rente.",
+   "uo": [
+    "Koos je de overheid (verkeerde bewerking)? Dan heef je de overheid een kleiner risico. Het bedrijf betaalt meer. Zo hoort het: groter risico.",
+    "Koos je beiden evenveel (eenheid vergeten)? Dan is het risico verschillend. Het bedrijf betaalt meer. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: groter risico, dus het antwoord is het beginnende bedrijf.",
+    "Koos je geen van beiden (andere stap)? Dan betalen beide rente. Het bedrijf meer. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een beginnend bedrijf en een overheid lenen. Wie betaalt waarschijnlijk meer rente?",
+   "ctx": "De rente is dus een som van drie onderdelen: de vergoeding voor uitstel van consumptie, de vergoeding voor verwachte inflatie en een opslag voor het risico van wanbetaling. Leners met een hoger risico, zoals een beginnend bedrijf, betalen een hogere rente dan leners met een laag risico, zoals een overheid met een goede reputatie."
+  },
+  {
+   "v": "Wanneer is de risico-opslag groter?",
+   "o": [
+    "als de kans op wanbetaling kleiner is",
+    "als de kans op wanbetaling groter is",
+    "als er veel onderpand is",
+    "als de inflatie daalt"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Rente vergoedt drie dingen: uitstel van consumptie, inflatierisico en het risico van wanbetaling. Een groter risico geeft een hogere rente. Onderpand verkleint het verlies van de kredietgever bij wanbetaling en dus de rente.",
+   "uo": [
+    "Koos je als de kans op wanbetaling kleiner is? Dan is de opslag dan kleiner. Bij grotere kans is ze groter. Zo hoort het: kans × verlies.",
+    "Klopt: kans × verlies, dus het antwoord is als de kans op wanbetaling groter is.",
+    "Koos je als er veel onderpand is? Dan is de opslag dan kleiner. Bij grotere kans is ze groter. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je als de inflatie daalt? Dan is dat een ander onderdeel. De opslag hangt van de kans. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wanneer is de risico-opslag groter?",
+   "ctx": "Wanbetaling is het risico dat de lener niet terugbetaalt. De kredietgever rekent een risico-opslag, ongeveer gelijk aan de kans op wanbetaling maal het verlies. Bij 3% kans en een lening van 10 000 euro zonder onderpand is het verwachte verlies 0,03 × 10 000 = 300 euro, dus ongeveer 3% extra rente."
+  },
+  {
+   "v": "Bereken het verwachte verlies van de bank.",
+   "o": [
+    "30 euro",
+    "3 000 euro",
+    "10 000 euro",
+    "300 euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Rente vergoedt drie dingen: uitstel van consumptie, inflatierisico en het risico van wanbetaling. Een groter risico geeft een hogere rente. Onderpand verkleint het verlies van de kredietgever bij wanbetaling en dus de rente.",
+   "uo": [
+    "Koos je 30 euro? Dan verschuif je de komma. 0,03 × 10 000 = 300. Zo hoort het: 0,03 × 10 000.",
+    "Koos je 3 000 euro? Dan is dat 30% maal 10 000. 3% is 0,03. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 10 000 euro? Dan neem je de hele lening. Vermenigvuldig met de kans. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 0,03 × 10 000, dus het antwoord is 300 euro. Dit is de juiste stap in de som."
+   ],
+   "uh": "Bereken het verwachte verlies van de bank.",
+   "ctx": "Een bank leent 10 000 euro uit voor een jaar. De basisvergoeding voor uitstel is 2% en de verwachte inflatie is 2%. De kans dat de lener niet terugbetaalt is 3%. Er is geen onderpand."
+  },
+  {
+   "v": "Hoe hoog is de rente ongeveer (2% uitstel, 2% inflatie, risico-opslag 3%)?",
+   "o": [
+    "7%",
+    "4% (verkeerde bewerking)",
+    "3% (eenheid vergeten)",
+    "5% (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Rente vergoedt drie dingen: uitstel van consumptie, inflatierisico en het risico van wanbetaling. Een groter risico geeft een hogere rente. Onderpand verkleint het verlies van de kredietgever bij wanbetaling en dus de rente.",
+   "uo": [
+    "Klopt: 2 + 2 + 3, dus het antwoord is 7%. Dit is de juiste stap in de som.",
+    "Koos je 4% (verkeerde bewerking)? Dan laat je de risico-opslag weg. Tel alle drie op. Zo hoort het: 2 + 2 + 3.",
+    "Koos je 3% (eenheid vergeten)? Dan neem je alleen de opslag. Tel alle drie op. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 5% (andere stap)? Dan laat je één component weg. Tel alle drie op. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe hoog is de rente ongeveer (2% uitstel, 2% inflatie, risico-opslag 3%)?",
+   "ctx": "Een bank leent 10 000 euro uit voor een jaar. De basisvergoeding voor uitstel is 2% en de verwachte inflatie is 2%. De kans dat de lener niet terugbetaalt is 3%. Er is geen onderpand."
+  },
+  {
+   "v": "De lener biedt onderpand van 8 000. Wat is nu het verwachte verlies?",
+   "o": [
+    "300 euro",
+    "240 euro",
+    "60 euro",
+    "2 000 euro"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Rente vergoedt drie dingen: uitstel van consumptie, inflatierisico en het risico van wanbetaling. Een groter risico geeft een hogere rente. Onderpand verkleint het verlies van de kredietgever bij wanbetaling en dus de rente.",
+   "uo": [
+    "Koos je 300 euro? Dan is dat zonder onderpand. Met onderpand is het verlies 2 000. Zo hoort het: 0,03 × 2 000.",
+    "Koos je 240 euro? Dan vermenigvuldig je de kans met het onderpand. Het is kans × resterend verlies. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 0,03 × 2 000, dus het antwoord is 60 euro. Dit is de juiste stap in de som.",
+    "Koos je 2 000 euro? Dan is dat het resterende verlies zelf. Vermenigvuldig met de kans. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "De lener biedt onderpand van 8 000. Wat is nu het verwachte verlies?",
+   "ctx": "Een bank leent 10 000 euro uit voor een jaar. De basisvergoeding voor uitstel is 2% en de verwachte inflatie is 2%. De kans dat de lener niet terugbetaalt is 3%. Er is geen onderpand."
+  },
+  {
+   "v": "Hoe verandert de risico-opslag door het onderpand?",
+   "o": [
+    "van 3% naar 6% (verkeerde bewerking)",
+    "van ongeveer 3% naar ongeveer 0,6%",
+    "niet (eenheid vergeten)",
+    "van 3% naar 30% (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Rente vergoedt drie dingen: uitstel van consumptie, inflatierisico en het risico van wanbetaling. Een groter risico geeft een hogere rente. Onderpand verkleint het verlies van de kredietgever bij wanbetaling en dus de rente.",
+   "uo": [
+    "Koos je van 3% naar 6% (verkeerde bewerking)? Dan stijg je de opslag niet. Ze daalt. Zo hoort het: 60 : 10 000.",
+    "Klopt: 60 : 10 000, dus het antwoord is van ongeveer 3% naar ongeveer 0,6%.",
+    "Koos je niet (eenheid vergeten)? Dan is het verlies kleiner. De opslag daalt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je van 3% naar 30% (andere stap)? Dan verschuif je de komma. De opslag daalt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe verandert de risico-opslag door het onderpand?",
+   "ctx": "Een bank leent 10 000 euro uit voor een jaar. De basisvergoeding voor uitstel is 2% en de verwachte inflatie is 2%. De kans dat de lener niet terugbetaalt is 3%. Er is geen onderpand."
+  },
+  {
+   "v": "Waarom daalt de reële opbrengst voor de kredietgever als de inflatie hoger uitvalt dan verwacht?",
+   "o": [
+    "omdat de lener niet betaalt (verkeerde bewerking)",
+    "omdat de rente stijgt (eenheid vergeten)",
+    "omdat het onderpand verdwijnt (andere stap)",
+    "het terugbetaalde geld is minder waard dan gedacht"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Rente vergoedt drie dingen: uitstel van consumptie, inflatierisico en het risico van wanbetaling. Een groter risico geeft een hogere rente. Onderpand verkleint het verlies van de kredietgever bij wanbetaling en dus de rente.",
+   "uo": [
+    "Koos je omdat de lener niet betaalt (verkeerde bewerking)? Dan is dat wanbetaling. Hier gaat het om inflatie. Zo hoort het: inflatierisico.",
+    "Koos je omdat de rente stijgt (eenheid vergeten)? Dan stijg je de rente niet vanzelf. Het geld is minder waard. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat het onderpand verdwijnt (andere stap)? Dan is dat niet zo. Het geld is minder waard. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: inflatierisico, dus het antwoord is het terugbetaalde geld is minder waard dan gedacht."
+   ],
+   "uh": "Waarom daalt de reële opbrengst voor de kredietgever als de inflatie hoger uitvalt dan verwacht?",
+   "ctx": "Inflatie is de stijging van de prijzen. De kredietgever loopt het inflatierisico: het terugbetaalde geld is minder waard. Daarom bevat de rente een vergoeding voor de verwachte inflatie. Bij een verwachte inflatie van 2% en een basisvergoeding van 2% is de rente zonder wanbetalingsrisico ongeveer 4%."
+  },
+  {
+   "v": "Een lener gaat failliet en betaalt niet terug. Welk risico is dit voor de kredietgever?",
+   "o": [
+    "het risico van wanbetaling",
+    "inflatierisico (verkeerde bewerking)",
+    "uitstelrisico (eenheid vergeten)",
+    "marktmacht (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Rente vergoedt drie dingen: uitstel van consumptie, inflatierisico en het risico van wanbetaling. Een groter risico geeft een hogere rente. Onderpand verkleint het verlies van de kredietgever bij wanbetaling en dus de rente.",
+   "uo": [
+    "Klopt: verlies, dus het antwoord is het risico van wanbetaling.",
+    "Koos je inflatierisico (verkeerde bewerking)? Dan is dat een waardedaling. Dit is wanbetaling. Zo hoort het: verlies.",
+    "Koos je uitstelrisico (eenheid vergeten)? Dan bestaa je dit niet als begrip. Dit is wanbetaling. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je marktmacht (andere stap)? Dan is dat invloed op de prijs. Dit is wanbetaling. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een lener gaat failliet en betaalt niet terug. Welk risico is dit voor de kredietgever?",
+   "ctx": "Wanbetaling is het risico dat de lener niet terugbetaalt. De kredietgever rekent een risico-opslag, ongeveer gelijk aan de kans op wanbetaling maal het verlies. Bij 3% kans en een lening van 10 000 euro zonder onderpand is het verwachte verlies 0,03 × 10 000 = 300 euro, dus ongeveer 3% extra rente."
+  },
+  {
+   "v": "Waarom is onderpand vooral nuttig als de lener een groot risico heeft?",
+   "o": [
+    "omdat de lener dan rijker wordt (verkeerde bewerking)",
+    "omdat de rente stijgt (eenheid vergeten)",
+    "het verkleint het verlies van de kredietgever aanzienlijk",
+    "omdat de inflatie daalt (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Rente vergoedt drie dingen: uitstel van consumptie, inflatierisico en het risico van wanbetaling. Een groter risico geeft een hogere rente. Onderpand verkleint het verlies van de kredietgever bij wanbetaling en dus de rente.",
+   "uo": [
+    "Koos je omdat de lener dan rijker wordt (verkeerde bewerking)? Dan is dat niet de reden. Het verkleint het verlies. Zo hoort het: minder verlies.",
+    "Koos je omdat de rente stijgt (eenheid vergeten)? Dan is dat niet de reden. Het verkleint het verlies. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: minder verlies, dus het antwoord is het verkleint het verlies van de kredietgever aanzienlijk.",
+    "Koos je omdat de inflatie daalt (andere stap)? Dan is dat niet de reden. Het verkleint het verlies. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is onderpand vooral nuttig als de lener een groot risico heeft?",
+   "ctx": "Onderpand is een bezit van de lener dat de kredietgever mag verkopen als de lener niet betaalt, zoals een huis bij een hypotheek. Het verkleint het verlies van de kredietgever en dus de risico-opslag. Bij een onderpand van 8 000 euro op een lening van 10 000 euro is het verlies bij wanbetaling nog 2 000 euro: 0,03 × 2 000 = 60 euro, ongeveer 0,6% extra rente."
+  },
+  {
+   "v": "Wat is de som van de drie delen van de rente?",
+   "o": [
+    "uitstelvergoeding min inflatie (verkeerde bewerking)",
+    "uitstelvergoeding plus inflatievergoeding plus risico-opslag",
+    "alleen de inflatie (eenheid vergeten)",
+    "de risico-opslag min onderpand (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Rente vergoedt drie dingen: uitstel van consumptie, inflatierisico en het risico van wanbetaling. Een groter risico geeft een hogere rente. Onderpand verkleint het verlies van de kredietgever bij wanbetaling en dus de rente.",
+   "uo": [
+    "Koos je uitstelvergoeding min inflatie (verkeerde bewerking)? Dan trek je af. Alle drie tellen op. Zo hoort het: drie delen.",
+    "Klopt: drie delen, dus het antwoord is uitstelvergoeding plus inflatievergoeding plus risico-opslag.",
+    "Koos je alleen de inflatie (eenheid vergeten)? Dan is dat maar één deel. Alle drie tellen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de risico-opslag min onderpand (andere stap)? Dan is dat geen som van drie delen. Alle drie tellen op. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat is de som van de drie delen van de rente?",
+   "ctx": "De rente is dus een som van drie onderdelen: de vergoeding voor uitstel van consumptie, de vergoeding voor verwachte inflatie en een opslag voor het risico van wanbetaling. Leners met een hoger risico, zoals een beginnend bedrijf, betalen een hogere rente dan leners met een laag risico, zoals een overheid met een goede reputatie."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een bank leent 10 000 euro uit voor een jaar. De vergoeding voor uitstel is 2%, de verwachte inflatie 2% en de kans op wanbetaling 3%. Er is geen onderpand. De bank wil weten welke rente ze moet vragen om haar risico te dekken.",
+   "v": "Bereken de risico-opslag en de rente en leg de drie onderdelen uit.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Verwacht verlies 0,03 × 10 000 = 300 (1p), dus 3% opslag. Rente 2 + 2 + 3 = 7% (1p). Uitstel, inflatie en wanbetalingsrisico (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Dezelfde lener biedt een onderpand van 8 000 euro. De kans op wanbetaling is 3%, de lening 10 000 euro. Een bankmedewerker vraagt wat dit voor de rente betekent en of de lener nog steeds evenveel moet betalen.",
+   "v": "Bereken het verwachte verlies met onderpand en leg uit wat er met de rente gebeurt.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Het verlies is 2 000 euro bij wanbetaling (1p). Verwacht verlies 0,03 × 2 000 = 60 (1p). De risico-opslag en de rente dalen (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een kredietgever verwacht 2% inflatie, maar de inflatie blijkt 4%. Een spaarder vraagt wat dit betekent voor zijn leningen en of hij nu verlies maakt op zijn uitgeleende geld.",
+   "v": "Leg uit welk risico de kredietgever loopt en waarom de rente daarom inflatie bevat.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Het terugbetaalde geld is minder waard (1p). Dat is het inflatierisico (1p). De rente bevat een vergoeding voor verwachte inflatie (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een beginnend bedrijf en een stabiele overheid lenen elk 1 miljoen euro. Een leerling ziet dat het bedrijf een veel hogere rente betaalt en vraagt zich af waarom een bank dat verschil maakt.",
+   "v": "Leg uit waarom het bedrijf meer rente betaalt.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Het risico op wanbetaling is bij het bedrijf groter (1p). De kredietgever rekent een hogere risico-opslag (1p). De rente is hoger (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een gezin koopt een huis met een hypotheek en het huis dient als onderpand. Als het gezin niet kan betalen, mag de bank het huis verkopen.",
+   "v": "Leg uit waarom een hypotheek met onderpand meestal een lagere rente heeft.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "De bank loopt minder verlies (1p). De risico-opslag is kleiner (1p). Dus een lagere rente (1p)."
+  }
+ ]
+}
