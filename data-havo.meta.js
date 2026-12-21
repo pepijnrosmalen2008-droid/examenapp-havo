@@ -6349,6 +6349,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "D5",
+      "lo": "ec.D.5",
+      "gs": 2,
+      "naam": "Samenwerken en onderhandelen: meeliften, zelfbinding, dreiging en sociale normen",
+      "beschrijving": "Je legt uit waarom meeliften tot een slechte uitkomst leidt en hoe zelfbinding, contracten, boetes, geloofwaardige dreiging, vertrouwen en sociale normen de opbrengsten van een spel veranderen.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Meeliften en niet-bijdragen",
+       "Zelfbinding en contracten",
+       "Geloofwaardige dreiging en vertrouwen",
+       "Sociale normen",
+       "Meerdere evenwichten en onderhandelen"
+      ],
+      "nSv": 25,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    },

@@ -252795,6 +252795,646 @@ var VAKKEN = [
         "u": "Bij accepteren krijgt B 1, bij weigeren 0 (1p). B accepteert (1p). De uitkomst is (9, 1) (1p)."
        }
       ]
+     },
+     {
+      "id": "D5",
+      "lo": "ec.D.5",
+      "gs": 2,
+      "naam": "Samenwerken en onderhandelen: meeliften, zelfbinding, dreiging en sociale normen",
+      "beschrijving": "Je legt uit waarom meeliften tot een slechte uitkomst leidt en hoe zelfbinding, contracten, boetes, geloofwaardige dreiging, vertrouwen en sociale normen de opbrengsten van een spel veranderen.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Meeliften en niet-bijdragen",
+       "Zelfbinding en contracten",
+       "Geloofwaardige dreiging en vertrouwen",
+       "Sociale normen",
+       "Meerdere evenwichten en onderhandelen"
+      ],
+      "sam": "Bij meeliften is niet-bijdragen dominant en is de uitkomst slechter dan samenwerken. Zelfbinding met een contract en boete, een geloofwaardige dreiging, vertrouwen en sociale normen veranderen de opbrengsten zodat samenwerken de beste keuze wordt. Een dreiging is alleen geloofwaardig als uitvoeren in het eigen belang is. Bij meerdere evenwichten kunnen spelers onderhandelen en zo meer surplus halen.",
+      "begrippen": [
+       {
+        "t": "Meeliften (free-riden)",
+        "d": "Profiteren van een gezamenlijk goed zonder bij te dragen."
+       },
+       {
+        "t": "Dominante strategie niet bij te dragen",
+        "d": "De beste keuze, wat de ander ook doet."
+       },
+       {
+        "t": "Zelfbinding",
+        "d": "Je vooraf binden aan een keuze, bijvoorbeeld met een contract."
+       },
+       {
+        "t": "Contract met boete",
+        "d": "Afspraak die niet-nakomen duurder maakt."
+       },
+       {
+        "t": "Geloofwaardige dreiging",
+        "d": "Dreiging die de dreiger zelf in zijn eigen belang uitvoert."
+       },
+       {
+        "t": "Vertrouwen",
+        "d": "De verwachting dat een ander zijn afspraken nakomt."
+       },
+       {
+        "t": "Sociale norm",
+        "d": "Ongeschreven regel die de opbrengsten van een spel verandert."
+       },
+       {
+        "t": "Evenwicht",
+        "d": "Combinatie van keuzes waarbij niemand wil veranderen."
+       },
+       {
+        "t": "Onderhandelen",
+        "d": "Afspraken maken over de verdeling van het surplus."
+       },
+       {
+        "t": "Surplus",
+        "d": "Het voordeel dat partijen samen behalen."
+       },
+       {
+        "t": "Opbrengst",
+        "d": "Wat een speler uit een combinatie van keuzes haalt."
+       },
+       {
+        "t": "Collectief goed",
+        "d": "Gezamenlijk goed waarvan iedereen profiteert."
+       }
+      ],
+      "sv": [
+       {
+        "v": "Iemand profiteert van een gemeenschappelijk goed zonder bij te dragen. Hoe heet hij?",
+        "o": [
+         "een prijsnemer (verkeerde bewerking)",
+         "een meelifter (free-rider)",
+         "een monopolist (eenheid vergeten)",
+         "een sparder (andere stap)"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 0,
+        "u": "Verandert een instrument (contract, boete, norm) de opbrengsten, dan kan de beste keuze veranderen. Een dreiging werkt alleen als het uitvoeren ervan voor de dreiger zelf de beste keuze is.",
+        "uo": [
+         "Koos je een prijsnemer (verkeerde bewerking)? Dan accepteer je die de marktprijs. Een meelifter betaalt niet mee. Zo hoort het: profiteert zonder te betalen.",
+         "Klopt: profiteert zonder te betalen, dus het antwoord is een meelifter (free-rider).",
+         "Koos je een monopolist (eenheid vergeten)? Dan is dat de enige aanbieder. Een meelifter betaalt niet mee. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je een sparder (andere stap)? Dan leg je die geld opzij. Een meelifter betaalt niet mee. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Iemand profiteert van een gemeenschappelijk goed zonder bij te dragen. Hoe heet hij?"
+       },
+       {
+        "v": "Wat is bij meeliften vaak de dominante strategie?",
+        "o": [
+         "bijdragen",
+         "stoppen met het spel",
+         "de overheid inschakelen",
+         "niet bijdragen"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 0,
+        "u": "Verandert een instrument (contract, boete, norm) de opbrengsten, dan kan de beste keuze veranderen. Een dreiging werkt alleen als het uitvoeren ervan voor de dreiger zelf de beste keuze is.",
+        "uo": [
+         "Koos je bijdragen? Dan is dat de samenwerkende keuze. De dominante keuze is niet bijdragen. Zo hoort het: profiteren zonder kosten.",
+         "Koos je stoppen met het spel? Dan is dat geen optie in het spel. De dominante keuze is niet bijdragen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de overheid inschakelen? Dan is dat geen strategie in het spel. De dominante keuze is niet bijdragen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: profiteren zonder kosten, dus het antwoord is niet bijdragen."
+        ],
+        "uh": "Wat is bij meeliften vaak de dominante strategie?"
+       },
+       {
+        "v": "Spelers spreken vooraf af dat wie niet bijdraagt een boete betaalt. Hoe heet dit?",
+        "o": [
+         "zelfbinding",
+         "een dominante strategie",
+         "een gevangenendilemma",
+         "een ultimatum"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 1,
+        "u": "Verandert een instrument (contract, boete, norm) de opbrengsten, dan kan de beste keuze veranderen. Een dreiging werkt alleen als het uitvoeren ervan voor de dreiger zelf de beste keuze is.",
+        "uo": [
+         "Klopt: binden aan een keuze, dus het antwoord is zelfbinding.",
+         "Koos je een dominante strategie? Dan is dat altijd de beste keuze. Een boete-afspraak is zelfbinding. Zo hoort het: binden aan een keuze.",
+         "Koos je een gevangenendilemma? Dan is dat de situatie zelf. Een boete-afspraak is zelfbinding. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je een ultimatum? Dan is dat een bod met een uiterste termijn. Een boete-afspraak is zelfbinding. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Spelers spreken vooraf af dat wie niet bijdraagt een boete betaalt. Hoe heet dit?"
+       },
+       {
+        "v": "Wanneer is een dreiging geloofwaardig?",
+        "o": [
+         "als de dreiging luid wordt uitgesproken (verkeerde bewerking)",
+         "als de dreiging de ander schaadt (eenheid vergeten)",
+         "als uitvoeren voor de dreiger zelf de beste keuze is",
+         "als de ander bang is (andere stap)"
+        ],
+        "c": 2,
+        "d": 1,
+        "s": 2,
+        "u": "Verandert een instrument (contract, boete, norm) de opbrengsten, dan kan de beste keuze veranderen. Een dreiging werkt alleen als het uitvoeren ervan voor de dreiger zelf de beste keuze is.",
+        "uo": [
+         "Koos je als de dreiging luid wordt uitgesproken (verkeerde bewerking)? Dan maak je volume een dreiging niet geloofwaardig. Het gaat om de eigen opbrengst.",
+         "Koos je als de dreiging de ander schaadt (eenheid vergeten)? Dan is dat niet genoeg. De dreiger moet er zelf beter van worden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: rationeel om uit te voeren, dus het antwoord is als uitvoeren voor de dreiger zelf de beste keuze is.",
+         "Koos je als de ander bang is (andere stap)? Dan is angst niet genoeg. De dreiger moet het willen uitvoeren. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wanneer is een dreiging geloofwaardig?"
+       },
+       {
+        "v": "Wat verandert een sociale norm in een spel?",
+        "o": [
+         "de regels van het spel (verkeerde bewerking)",
+         "de opbrengsten voor de spelers",
+         "het aantal spelers (eenheid vergeten)",
+         "de volgorde van de keuzes (andere stap)"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 3,
+        "u": "Verandert een instrument (contract, boete, norm) de opbrengsten, dan kan de beste keuze veranderen. Een dreiging werkt alleen als het uitvoeren ervan voor de dreiger zelf de beste keuze is.",
+        "uo": [
+         "Koos je de regels van het spel (verkeerde bewerking)? Dan blijven de regels gelijk. Een norm verandert de opbrengsten. Zo hoort het: schaamte telt mee.",
+         "Klopt: schaamte telt mee, dus het antwoord is de opbrengsten voor de spelers.",
+         "Koos je het aantal spelers (eenheid vergeten)? Dan verander je het aantal niet. Een norm verandert de opbrengsten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de volgorde van de keuzes (andere stap)? Dan verander je de volgorde niet. Een norm verandert de opbrengsten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat verandert een sociale norm in een spel?"
+       },
+       {
+        "v": "Wat levert samenwerken en onderhandelen vaak op?",
+        "o": [
+         "minder surplus voor de partijen",
+         "geen verandering",
+         "alleen winst voor één partij",
+         "meer surplus voor de partijen"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 4,
+        "u": "Verandert een instrument (contract, boete, norm) de opbrengsten, dan kan de beste keuze veranderen. Een dreiging werkt alleen als het uitvoeren ervan voor de dreiger zelf de beste keuze is.",
+        "uo": [
+         "Koos je minder surplus voor de partijen? Dan is dat niet het doel. Samenwerken levert meer op. Zo hoort het: allebei beter af.",
+         "Koos je geen verandering? Dan denk je dat afspraken niets doen. Ze leveren meer surplus. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je alleen winst voor één partij? Dan is dat niet het kenmerk. Beide partijen profiteren. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: allebei beter af, dus het antwoord is meer surplus voor de partijen."
+        ],
+        "uh": "Wat levert samenwerken en onderhandelen vaak op?"
+       },
+       {
+        "v": "Een spel heeft twee evenwichten waar A en B een verschillende voorkeur voor hebben. Wat kunnen ze doen?",
+        "o": [
+         "onderhandelen over welk evenwicht ze kiezen",
+         "niets, het spel beslist (verkeerde bewerking)",
+         "een dominante strategie kiezen (eenheid vergeten)",
+         "het spel afbreken (andere stap)"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 4,
+        "u": "Verandert een instrument (contract, boete, norm) de opbrengsten, dan kan de beste keuze veranderen. Een dreiging werkt alleen als het uitvoeren ervan voor de dreiger zelf de beste keuze is.",
+        "uo": [
+         "Klopt: afspreken, dus het antwoord is onderhandelen over welk evenwicht ze kiezen.",
+         "Koos je niets, het spel beslist (verkeerde bewerking)? Dan beslis je het spel niet. Ze kunnen onderhandelen. Zo hoort het: afspreken.",
+         "Koos je een dominante strategie kiezen (eenheid vergeten)? Dan is die er niet. Ze kunnen onderhandelen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je het spel afbreken (andere stap)? Dan lever je dat niets op. Ze kunnen onderhandelen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een spel heeft twee evenwichten waar A en B een verschillende voorkeur voor hebben. Wat kunnen ze doen?"
+       },
+       {
+        "v": "Waarom is niet-bijdragen dominant (bijdragen kost 4, levert elk 3 op)?",
+        "o": [
+         "omdat bijdragen niets oplevert (verkeerde bewerking)",
+         "omdat de buur altijd bijdraagt (eenheid vergeten)",
+         "de kosten van bijdragen zijn hoger dan de eigen opbrengst",
+         "omdat de overheid betaalt (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 0,
+        "u": "Verandert een instrument (contract, boete, norm) de opbrengsten, dan kan de beste keuze veranderen. Een dreiging werkt alleen als het uitvoeren ervan voor de dreiger zelf de beste keuze is.",
+        "uo": [
+         "Koos je omdat bijdragen niets oplevert (verkeerde bewerking)? Dan lever je bijdragen wel iets op. Maar minder dan het kost. Zo hoort het: 4 > 3.",
+         "Koos je omdat de buur altijd bijdraagt (eenheid vergeten)? Dan hoef je dat niet. Niet-bijdragen is altijd beter. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: 4 > 3, dus het antwoord is de kosten van bijdragen zijn hoger dan de eigen opbrengst.",
+         "Koos je omdat de overheid betaalt (andere stap)? Dan is dat niet zo. De eigen kosten zijn hoger dan de eigen opbrengst. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom is niet-bijdragen dominant (bijdragen kost 4, levert elk 3 op)?",
+        "ctx": "Twee buren kunnen allebei bijdragen aan een gemeenschappelijke tuin. Bijdragen kost 4 euro en levert elke buur 3 euro op. Opbrengsten (A, B): beiden bijdragen (2, 2); A bijdraagt en B niet (−1, 3); B bijdraagt en A niet (3, −1); niemand bijdraagt (0, 0). Niet-bijdragen is voor beiden dominant, dus beiden liften mee en de uitkomst is (0, 0)."
+       },
+       {
+        "v": "Wat is de uitkomst als beide buren hun dominante strategie kiezen?",
+        "o": [
+         "(2, 2)",
+         "(0, 0)",
+         "(3, −1)",
+         "(−1, 3)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 0,
+        "u": "Verandert een instrument (contract, boete, norm) de opbrengsten, dan kan de beste keuze veranderen. Een dreiging werkt alleen als het uitvoeren ervan voor de dreiger zelf de beste keuze is.",
+        "uo": [
+         "Koos je (2, 2)? Dan is dat beiden bijdragen. De dominante strategie is niet bijdragen. Zo hoort het: niemand draagt bij.",
+         "Klopt: niemand draagt bij, dus het antwoord is (0, 0).",
+         "Koos je (3, −1)? Dan is dat A mee en B bij. Beiden kiezen niet bijdragen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je (−1, 3)? Dan is dat A bij en B niet. Beiden kiezen niet bijdragen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat is de uitkomst als beide buren hun dominante strategie kiezen?",
+        "ctx": "Twee buren kunnen allebei bijdragen aan een gemeenschappelijke tuin. Bijdragen kost 4 euro en levert elke buur 3 euro op. Opbrengsten (A, B): beiden bijdragen (2, 2); A bijdraagt en B niet (−1, 3); B bijdraagt en A niet (3, −1); niemand bijdraagt (0, 0). Niet-bijdragen is voor beiden dominant, dus beiden liften mee en de uitkomst is (0, 0)."
+       },
+       {
+        "v": "Waarom is (2, 2) beter dan (0, 0) en toch geen evenwicht?",
+        "o": [
+         "omdat (0, 0) het hoogste is (verkeerde bewerking)",
+         "omdat er geen opbrengsten zijn (eenheid vergeten)",
+         "omdat ze niet kunnen kiezen (andere stap)",
+         "beiden zouden willen afwijken naar niet-bijdragen"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 0,
+        "u": "Verandert een instrument (contract, boete, norm) de opbrengsten, dan kan de beste keuze veranderen. Een dreiging werkt alleen als het uitvoeren ervan voor de dreiger zelf de beste keuze is.",
+        "uo": [
+         "Koos je omdat (0, 0) het hoogste is (verkeerde bewerking)? Dan is (2, 2) hoger. Maar beiden willen afwijken. Zo hoort het: free-rider locht.",
+         "Koos je omdat er geen opbrengsten zijn (eenheid vergeten)? Dan zijn er wel opbrengsten. Afwijken levert 3 op. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat ze niet kunnen kiezen (andere stap)? Dan kunnen ze dat wel. Beiden willen afwijken. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: free-rider locht, dus het antwoord is beiden zouden willen afwijken naar niet-bijdragen."
+        ],
+        "uh": "Waarom is (2, 2) beter dan (0, 0) en toch geen evenwicht?",
+        "ctx": "Twee buren kunnen allebei bijdragen aan een gemeenschappelijke tuin. Bijdragen kost 4 euro en levert elke buur 3 euro op. Opbrengsten (A, B): beiden bijdragen (2, 2); A bijdraagt en B niet (−1, 3); B bijdraagt en A niet (3, −1); niemand bijdraagt (0, 0). Niet-bijdragen is voor beiden dominant, dus beiden liften mee en de uitkomst is (0, 0)."
+       },
+       {
+        "v": "Met een boete van 5 voor niet-bijdragen: wat is nu de beste keuze als de ander bijdraagt?",
+        "o": [
+         "bijdragen (2 tegenover −2)",
+         "niet bijdragen (3) (verkeerde bewerking)",
+         "het maakt niet uit (eenheid vergeten)",
+         "geen van beide (andere stap)"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 1,
+        "u": "Verandert een instrument (contract, boete, norm) de opbrengsten, dan kan de beste keuze veranderen. Een dreiging werkt alleen als het uitvoeren ervan voor de dreiger zelf de beste keuze is.",
+        "uo": [
+         "Klopt: boete maakt niet-bijdragen duur, dus het antwoord is bijdragen (2 tegenover −2).",
+         "Koos je niet bijdragen (3) (verkeerde bewerking)? Dan vergeet je de boete. Met boete is het −2. Zo hoort het: boete maakt niet-bijdragen duur.",
+         "Koos je het maakt niet uit (eenheid vergeten)? Dan is er verschil. 2 is hoger dan −2. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je geen van beide (andere stap)? Dan is er een beste keuze. Bijdragen levert 2 op. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Met een boete van 5 voor niet-bijdragen: wat is nu de beste keuze als de ander bijdraagt?",
+        "ctx": "Zelfbinding betekent dat een speler zich vooraf bindt aan een keuze, bijvoorbeeld met een contract met boete. Spreken de buren af dat wie niet bijdraagt 5 euro boete betaalt, dan wordt niet-bijdragen: (−2) als de ander bijdraagt en (−5) als de ander dat niet doet. Bijdragen wordt dan dominant en de uitkomst is (2, 2)."
+       },
+       {
+        "v": "Wat is de uitkomst nadat de buren een boete van 5 hebben afgesproken?",
+        "o": [
+         "(0, 0)",
+         "(−1, 3)",
+         "(2, 2)",
+         "(−2, −2)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 1,
+        "u": "Verandert een instrument (contract, boete, norm) de opbrengsten, dan kan de beste keuze veranderen. Een dreiging werkt alleen als het uitvoeren ervan voor de dreiger zelf de beste keuze is.",
+        "uo": [
+         "Koos je (0, 0)? Dan is dat de uitkomst zonder boete. Met boete is bijdragen dominant. Zo hoort het: beiden bijdragen.",
+         "Koos je (−1, 3)? Dan is dat een situatie met één meelifter. Beiden dragen bij. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: beiden bijdragen, dus het antwoord is (2, 2).",
+         "Koos je (−2, −2)? Dan is dat niet een uitkomst. Beiden dragen bij en krijgen 2. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat is de uitkomst nadat de buren een boete van 5 hebben afgesproken?",
+        "ctx": "Zelfbinding betekent dat een speler zich vooraf bindt aan een keuze, bijvoorbeeld met een contract met boete. Spreken de buren af dat wie niet bijdraagt 5 euro boete betaalt, dan wordt niet-bijdragen: (−2) als de ander bijdraagt en (−5) als de ander dat niet doet. Bijdragen wordt dan dominant en de uitkomst is (2, 2)."
+       },
+       {
+        "v": "Is de dreiging van G met een prijzenoorlog geloofwaardig?",
+        "o": [
+         "ja, want vechten schaadt T (verkeerde bewerking)",
+         "nee, na toetreding is accepteren (5) beter dan vechten (3)",
+         "ja, want G is groter (eenheid vergeten)",
+         "ja, want G zegt het (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 2,
+        "u": "Verandert een instrument (contract, boete, norm) de opbrengsten, dan kan de beste keuze veranderen. Een dreiging werkt alleen als het uitvoeren ervan voor de dreiger zelf de beste keuze is.",
+        "uo": [
+         "Koos je ja, want vechten schaadt T (verkeerde bewerking)? Dan is dat niet genoeg. G moet er zelf beter van worden. Zo hoort het: niet in eigen belang.",
+         "Klopt: niet in eigen belang, dus het antwoord is nee, na toetreding is accepteren (5) beter dan vechten (3).",
+         "Koos je ja, want G is groter (eenheid vergeten)? Dan maak je grootte een dreiging niet geloofwaardig. Het gaat om de eigen opbrengst. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je ja, want G zegt het (andere stap)? Dan is zeggen niet genoeg. De dreiging is niet rationeel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Is de dreiging van G met een prijzenoorlog geloofwaardig?",
+        "ctx": "Een dreiging is alleen geloofwaardig als het uitvoeren ervan voor de dreiger zelf de beste keuze is, gegeven wat er al is gebeurd. Een gevestigd bedrijf G dreigt met een prijzenoorlog als T toetreedt. Opbrengsten (T, G): niet toetreden (0, 10); toetreden en G accepteert (4, 5); toetreden en G vecht (−2, 3). Na toetreding is accepteren (5) beter voor G dan vechten (3)."
+       },
+       {
+        "v": "Wat doet T als hij weet dat de dreiging niet geloofwaardig is?",
+        "o": [
+         "T treedt niet toe",
+         "T wacht",
+         "T vecht",
+         "T treedt toe"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 2,
+        "u": "Verandert een instrument (contract, boete, norm) de opbrengsten, dan kan de beste keuze veranderen. Een dreiging werkt alleen als het uitvoeren ervan voor de dreiger zelf de beste keuze is.",
+        "uo": [
+         "Koos je T treedt niet toe? Dan lever je dat 0 op. Toetreden levert 4 op. Zo hoort het: 4 > 0.",
+         "Koos je T wacht? Dan is wachten geen optie in dit spel. Toetreden levert 4 op. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je T vecht? Dan vech je alleen G. T treedt toe. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 4 > 0, dus het antwoord is T treedt toe. Dit is de juiste stap in de som."
+        ],
+        "uh": "Wat doet T als hij weet dat de dreiging niet geloofwaardig is?",
+        "ctx": "Een dreiging is alleen geloofwaardig als het uitvoeren ervan voor de dreiger zelf de beste keuze is, gegeven wat er al is gebeurd. Een gevestigd bedrijf G dreigt met een prijzenoorlog als T toetreedt. Opbrengsten (T, G): niet toetreden (0, 10); toetreden en G accepteert (4, 5); toetreden en G vecht (−2, 3). Na toetreding is accepteren (5) beter voor G dan vechten (3)."
+       },
+       {
+        "v": "Waarom noemen we een contract met boete zelfbinding?",
+        "o": [
+         "je bindt jezelf vooraf aan een keuze",
+         "omdat de ander je bindt (verkeerde bewerking)",
+         "omdat de overheid je bindt (eenheid vergeten)",
+         "omdat je niets kunt kiezen (andere stap)"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 1,
+        "u": "Verandert een instrument (contract, boete, norm) de opbrengsten, dan kan de beste keuze veranderen. Een dreiging werkt alleen als het uitvoeren ervan voor de dreiger zelf de beste keuze is.",
+        "uo": [
+         "Klopt: vooraf vastleggen, dus het antwoord is je bindt jezelf vooraf aan een keuze.",
+         "Koos je omdat de ander je bindt (verkeerde bewerking)? Dan bind je jezelf. Het is een eigen keuze vooraf. Zo hoort het: vooraf vastleggen.",
+         "Koos je omdat de overheid je bindt (eenheid vergeten)? Dan gaa je het om een afspraak tussen de spelers. Je bindt jezelf. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat je niets kunt kiezen (andere stap)? Dan kun je wel kiezen. Je bindt jezelf vooraf. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom noemen we een contract met boete zelfbinding?",
+        "ctx": "Zelfbinding betekent dat een speler zich vooraf bindt aan een keuze, bijvoorbeeld met een contract met boete. Spreken de buren af dat wie niet bijdraagt 5 euro boete betaalt, dan wordt niet-bijdragen: (−2) als de ander bijdraagt en (−5) als de ander dat niet doet. Bijdragen wordt dan dominant en de uitkomst is (2, 2)."
+       },
+       {
+        "v": "Beide buren voelen 3 schaamte bij niet-bijdragen. Wat verandert er?",
+        "o": [
+         "niets, de norm telt niet",
+         "niet-bijdragen blijft dominant",
+         "bijdragen wordt de beste keuze",
+         "het spel wordt een ander spel zonder spelers"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 3,
+        "u": "Verandert een instrument (contract, boete, norm) de opbrengsten, dan kan de beste keuze veranderen. Een dreiging werkt alleen als het uitvoeren ervan voor de dreiger zelf de beste keuze is.",
+        "uo": [
+         "Koos je niets, de norm telt niet? Dan denk je dat normen niets doen. Ze veranderen de opbrengsten. Zo hoort het: norm verandert opbrengsten.",
+         "Koos je niet-bijdragen blijft dominant? Dan zou de schaamte niet meetellen. Met schaamte wint bijdragen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: norm verandert opbrengsten, dus het antwoord is bijdragen wordt de beste keuze.",
+         "Koos je het spel wordt een ander spel zonder spelers? Dan blijven de spelers. Alleen de opbrengsten veranderen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Beide buren voelen 3 schaamte bij niet-bijdragen. Wat verandert er?",
+        "ctx": "Sociale normen zijn ongeschreven regels over wat ‘hoort’. Ze veranderen de opbrengsten: wie zich er niet aan houdt, voelt schaamte of wordt afgekeurd. Voelen beide buren 3 euro schaamte bij niet-bijdragen, dan is bijdragen de beste keuze, ook zonder contract of boete."
+       },
+       {
+        "v": "Waarom kan onderhandelen meer surplus opleveren dan ieder voor zich?",
+        "o": [
+         "omdat de prijzen dalen (verkeerde bewerking)",
+         "afspraken benutten wederzijdse voordelen",
+         "omdat er minder spelers zijn (eenheid vergeten)",
+         "omdat de overheid het verplicht (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 4,
+        "u": "Verandert een instrument (contract, boete, norm) de opbrengsten, dan kan de beste keuze veranderen. Een dreiging werkt alleen als het uitvoeren ervan voor de dreiger zelf de beste keuze is.",
+        "uo": [
+         "Koos je omdat de prijzen dalen (verkeerde bewerking)? Dan is dat niet de reden. Afspraken benutten voordelen. Zo hoort het: samenwerken.",
+         "Klopt: samenwerken, dus het antwoord is afspraken benutten wederzijdse voordelen.",
+         "Koos je omdat er minder spelers zijn (eenheid vergeten)? Dan is dat niet de reden. Afspraken benutten voordelen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat de overheid het verplicht (andere stap)? Dan is dat niet de reden. Afspraken benutten voordelen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom kan onderhandelen meer surplus opleveren dan ieder voor zich?",
+        "ctx": "Een spel kan meerdere evenwichten hebben waar spelers een verschillende voorkeur voor hebben. Door te onderhandelen en afspraken te maken kunnen ze een evenwicht kiezen en het surplus eerlijk verdelen. Samenwerken levert dan meer op dan ieder voor zich."
+       },
+       {
+        "v": "Zonder boete is (0, 0) de uitkomst, met boete (2, 2). Wat is de winst per buur?",
+        "o": [
+         "4 euro (verkeerde bewerking)",
+         "0 euro (eenheid vergeten)",
+         "5 euro (andere stap)",
+         "2 euro"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 1,
+        "u": "Verandert een instrument (contract, boete, norm) de opbrengsten, dan kan de beste keuze veranderen. Een dreiging werkt alleen als het uitvoeren ervan voor de dreiger zelf de beste keuze is.",
+        "uo": [
+         "Koos je 4 euro (verkeerde bewerking)? Dan tel je beide buren op. Het gaat om één buur. Zo hoort het: 2 − 0.",
+         "Koos je 0 euro (eenheid vergeten)? Dan denk je dat er geen verschil is. Met boete krijgt elke buur 2. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 5 euro (andere stap)? Dan is dat de boete. De winst per buur is 2. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 2 − 0, dus het antwoord is 2 euro. Dit is de juiste stap in de som."
+        ],
+        "uh": "Zonder boete is (0, 0) de uitkomst, met boete (2, 2). Wat is de winst per buur?",
+        "ctx": "Zelfbinding betekent dat een speler zich vooraf bindt aan een keuze, bijvoorbeeld met een contract met boete. Spreken de buren af dat wie niet bijdraagt 5 euro boete betaalt, dan wordt niet-bijdragen: (−2) als de ander bijdraagt en (−5) als de ander dat niet doet. Bijdragen wordt dan dominant en de uitkomst is (2, 2)."
+       },
+       {
+        "v": "Bij boete 1 geven bijdragen en niet-bijdragen beide 2. Is bijdragen strikt beter?",
+        "o": [
+         "nee, het levert evenveel op",
+         "ja, bijdragen levert meer op",
+         "ja, want de boete is positief",
+         "nee, niet-bijdragen levert 3 op"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 1,
+        "u": "Verandert een instrument (contract, boete, norm) de opbrengsten, dan kan de beste keuze veranderen. Een dreiging werkt alleen als het uitvoeren ervan voor de dreiger zelf de beste keuze is.",
+        "uo": [
+         "Klopt: 2 = 2, dus het antwoord is nee, het levert evenveel op.",
+         "Koos je ja, bijdragen levert meer op? Dan is 2 gelijk aan 2. Bijdragen is dan niet strikt beter. Zo hoort het: 2 = 2.",
+         "Koos je ja, want de boete is positief? Dan verander je dat niet dat beide opties 2 opleveren. Het is gelijk. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je nee, niet-bijdragen levert 3 op? Dan is de boete dan al afgetrokken. Het wordt 2. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bij boete 1 geven bijdragen en niet-bijdragen beide 2. Is bijdragen strikt beter?",
+        "ctx": "Zelfbinding betekent dat een speler zich vooraf bindt aan een keuze, bijvoorbeeld met een contract met boete. Spreken de buren af dat wie niet bijdraagt 5 euro boete betaalt, dan wordt niet-bijdragen: (−2) als de ander bijdraagt en (−5) als de ander dat niet doet. Bijdragen wordt dan dominant en de uitkomst is (2, 2)."
+       },
+       {
+        "v": "Welke maatregel maakt de dreiging van G wél geloofwaardig?",
+        "o": [
+         "een grote reclameposter (verkeerde bewerking)",
+         "de dreiging luider uitspreken (eenheid vergeten)",
+         "een eerder gemaakte investering die vechten goedkoper maakt",
+         "T uitnodigen (andere stap)"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 2,
+        "u": "Verandert een instrument (contract, boete, norm) de opbrengsten, dan kan de beste keuze veranderen. Een dreiging werkt alleen als het uitvoeren ervan voor de dreiger zelf de beste keuze is.",
+        "uo": [
+         "Koos je een grote reclameposter (verkeerde bewerking)? Dan verander je dat niets aan de opbrengsten. Het gaat om kosten die vechten voordelig maken.",
+         "Koos je de dreiging luider uitspreken (eenheid vergeten)? Dan verander je dat de opbrengsten niet. Het gaat om vooraf vastliggende kosten.",
+         "Klopt: verzonken kosten, dus het antwoord is een eerder gemaakte investering die vechten goedkoper maakt.",
+         "Koos je T uitnodigen (andere stap)? Dan verander je dat niets. De opbrengsten moeten veranderen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke maatregel maakt de dreiging van G wél geloofwaardig?",
+        "ctx": "Een dreiging is alleen geloofwaardig als het uitvoeren ervan voor de dreiger zelf de beste keuze is, gegeven wat er al is gebeurd. Een gevestigd bedrijf G dreigt met een prijzenoorlog als T toetreedt. Opbrengsten (T, G): niet toetreden (0, 10); toetreden en G accepteert (4, 5); toetreden en G vecht (−2, 3). Na toetreding is accepteren (5) beter voor G dan vechten (3)."
+       },
+       {
+        "v": "Waarom is vertrouwen belangrijk in een spel zonder contract?",
+        "o": [
+         "omdat vertrouwen de opbrengsten verlaagt (verkeerde bewerking)",
+         "spelers kunnen op elkaars afspraken rekenen",
+         "omdat vertrouwen het spel simultaan maakt (eenheid vergeten)",
+         "omdat vertrouwen een boete is (andere stap)"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 2,
+        "u": "Verandert een instrument (contract, boete, norm) de opbrengsten, dan kan de beste keuze veranderen. Een dreiging werkt alleen als het uitvoeren ervan voor de dreiger zelf de beste keuze is.",
+        "uo": [
+         "Koos je omdat vertrouwen de opbrengsten verlaagt (verkeerde bewerking)? Dan verlaag je het die niet. Het maakt samenwerken mogelijk. Zo hoort het: nakomen.",
+         "Klopt: nakomen, dus het antwoord is spelers kunnen op elkaars afspraken rekenen.",
+         "Koos je omdat vertrouwen het spel simultaan maakt (eenheid vergeten)? Dan verander je dat niet. Het gaat om nakomen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat vertrouwen een boete is (andere stap)? Dan is het geen boete. Het is verwachting van nakomen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom is vertrouwen belangrijk in een spel zonder contract?",
+        "ctx": "Een dreiging is alleen geloofwaardig als het uitvoeren ervan voor de dreiger zelf de beste keuze is, gegeven wat er al is gebeurd. Een gevestigd bedrijf G dreigt met een prijzenoorlog als T toetreedt. Opbrengsten (T, G): niet toetreden (0, 10); toetreden en G accepteert (4, 5); toetreden en G vecht (−2, 3). Na toetreding is accepteren (5) beter voor G dan vechten (3)."
+       },
+       {
+        "v": "Waarom kunnen sociale normen een gevangenendilemma oplossen?",
+        "o": [
+         "omdat ze de spelers verdelen (verkeerde bewerking)",
+         "omdat ze de keuze verplicht stellen door de overheid (eenheid vergeten)",
+         "omdat ze het spel stoppen (andere stap)",
+         "ze maken het niet-nakomen duurder en samenwerken aantrekkelijker"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 3,
+        "u": "Verandert een instrument (contract, boete, norm) de opbrengsten, dan kan de beste keuze veranderen. Een dreiging werkt alleen als het uitvoeren ervan voor de dreiger zelf de beste keuze is.",
+        "uo": [
+         "Koos je omdat ze de spelers verdelen (verkeerde bewerking)? Dan verdelen ze de spelers niet. Ze veranderen opbrengsten. Zo hoort het: opbrengsten veranderen.",
+         "Koos je omdat ze de keuze verplicht stellen door de overheid (eenheid vergeten)? Dan is dat dwang. Normen werken via schaamte. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat ze het spel stoppen (andere stap)? Dan stop je het spel niet. De opbrengsten veranderen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: opbrengsten veranderen, dus het antwoord is ze maken het niet-nakomen duurder en samenwerken aantrekkelijker."
+        ],
+        "uh": "Waarom kunnen sociale normen een gevangenendilemma oplossen?",
+        "ctx": "Sociale normen zijn ongeschreven regels over wat ‘hoort’. Ze veranderen de opbrengsten: wie zich er niet aan houdt, voelt schaamte of wordt afgekeurd. Voelen beide buren 3 euro schaamte bij niet-bijdragen, dan is bijdragen de beste keuze, ook zonder contract of boete."
+       },
+       {
+        "v": "Hoeveel punten verliest elke buur door (0, 0) in plaats van (2, 2)?",
+        "o": [
+         "2",
+         "4 (verkeerde bewerking)",
+         "0 (eenheid vergeten)",
+         "3 (andere stap)"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 0,
+        "u": "Verandert een instrument (contract, boete, norm) de opbrengsten, dan kan de beste keuze veranderen. Een dreiging werkt alleen als het uitvoeren ervan voor de dreiger zelf de beste keuze is.",
+        "uo": [
+         "Klopt: 2 − 0, dus het antwoord is 2. Dit is de juiste stap in de som.",
+         "Koos je 4 (verkeerde bewerking)? Dan tel je beide buren op. Het gaat om één buur. Zo hoort het: 2 − 0.",
+         "Koos je 0 (eenheid vergeten)? Dan denk je dat er niets verloren gaat. Elke buur verliest 2. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 3 (andere stap)? Dan is dat de opbrengst van meeliften. Het verlies is 2. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoeveel punten verliest elke buur door (0, 0) in plaats van (2, 2)?",
+        "ctx": "Twee buren kunnen allebei bijdragen aan een gemeenschappelijke tuin. Bijdragen kost 4 euro en levert elke buur 3 euro op. Opbrengsten (A, B): beiden bijdragen (2, 2); A bijdraagt en B niet (−1, 3); B bijdraagt en A niet (3, −1); niemand bijdraagt (0, 0). Niet-bijdragen is voor beiden dominant, dus beiden liften mee en de uitkomst is (0, 0)."
+       },
+       {
+        "v": "Twee bedrijven verkiezen een verschillende standaard. Wat is verstandig?",
+        "o": [
+         "hopen dat de ander kiest (verkeerde bewerking)",
+         "beiden hun voorkeur kiezen (eenheid vergeten)",
+         "onderhandelen en een regeling voor de verdeling afspreken",
+         "niets doen (andere stap)"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 4,
+        "u": "Verandert een instrument (contract, boete, norm) de opbrengsten, dan kan de beste keuze veranderen. Een dreiging werkt alleen als het uitvoeren ervan voor de dreiger zelf de beste keuze is.",
+        "uo": [
+         "Koos je hopen dat de ander kiest (verkeerde bewerking)? Dan is dat risicovol. Onderhandelen levert zekerheid. Zo hoort het: afspraak.",
+         "Koos je beiden hun voorkeur kiezen (eenheid vergeten)? Dan lever je dat (0, 0) op. Onderhandelen voorkomt dat. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: afspraak, dus het antwoord is onderhandelen en een regeling voor de verdeling afspreken.",
+         "Koos je niets doen (andere stap)? Dan lever je dat niets op. Onderhandelen is beter. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Twee bedrijven verkiezen een verschillende standaard. Wat is verstandig?",
+        "ctx": "Een spel kan meerdere evenwichten hebben waar spelers een verschillende voorkeur voor hebben. Door te onderhandelen en afspraken te maken kunnen ze een evenwicht kiezen en het surplus eerlijk verdelen. Samenwerken levert dan meer op dan ieder voor zich."
+       },
+       {
+        "v": "T gelooft de dreiging van G niet. Wat gebeurt er als G niet vecht?",
+        "o": [
+         "G krijgt 10",
+         "T heeft gelijk en G krijgt 5 in plaats van 3",
+         "T verliest 2",
+         "er verandert niets"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 2,
+        "u": "Verandert een instrument (contract, boete, norm) de opbrengsten, dan kan de beste keuze veranderen. Een dreiging werkt alleen als het uitvoeren ervan voor de dreiger zelf de beste keuze is.",
+        "uo": [
+         "Koos je G krijgt 10? Dan krijg je G 10 alleen bij niet toetreden. G krijgt 5. Zo hoort het: accepteren.",
+         "Klopt: accepteren, dus het antwoord is T heeft gelijk en G krijgt 5 in plaats van 3.",
+         "Koos je T verliest 2? Dan verlies je T dat bij vechten. Zonder vechten krijgt T 4. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je er verandert niets? Dan verander je er wel iets. T treedt toe. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "T gelooft de dreiging van G niet. Wat gebeurt er als G niet vecht?",
+        "ctx": "Een dreiging is alleen geloofwaardig als het uitvoeren ervan voor de dreiger zelf de beste keuze is, gegeven wat er al is gebeurd. Een gevestigd bedrijf G dreigt met een prijzenoorlog als T toetreedt. Opbrengsten (T, G): niet toetreden (0, 10); toetreden en G accepteert (4, 5); toetreden en G vecht (−2, 3). Na toetreding is accepteren (5) beter voor G dan vechten (3)."
+       }
+      ],
+      "oe": [
+       {
+        "bron": "Examenstijl",
+        "ctx": "Twee buren kunnen allebei bijdragen aan een gemeenschappelijke tuin. Bijdragen kost 4 euro en levert elke buur 3 euro op. Opbrengsten (A, B): beiden bijdragen (2, 2); A bijdraagt en B niet (−1, 3); B bijdraagt en A niet (3, −1); niemand bijdraagt (0, 0).",
+        "v": "Bepaal de dominante strategie en de uitkomst en leg uit waarom dit meeliften is.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Niet-bijdragen is altijd beter (1p). De uitkomst is (0, 0) (1p). Beiden profiteren liever mee dan zelf bij te dragen: meeliften (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "De buren spreken af dat wie niet bijdraagt een boete van 5 euro betaalt. Een van hen twijfelt of dit werkt en vraagt wat er met de opbrengsten gebeurt.",
+        "v": "Leg uit hoe de boete de keuze beïnvloedt en wat de uitkomst wordt.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Niet-bijdragen levert −2 (1p). Bijdragen wordt dominant (1p). De uitkomst wordt (2, 2) (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een gevestigd bedrijf dreigt met een prijzenoorlog als een nieuwkomer toetreedt. Opbrengsten (T, G): niet toetreden (0, 10); toetreden en accepteren (4, 5); toetreden en vechten (−2, 3).",
+        "v": "Leg uit of de dreiging geloofwaardig is en wat T zal doen.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Na toetreding is accepteren (5) beter dan vechten (3) (1p). De dreiging is niet geloofwaardig (1p). T treedt toe (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "In een dorp draagt iedereen bij aan de dorpsfeesten, ook zonder dat er een contract is. Wie niet komt, wordt afgekeurd door de buren. Een nieuwkomer vraagt waarom bijna iedereen meedoet.",
+        "v": "Leg uit hoe een sociale norm de opbrengsten en de keuze beïnvloedt.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Niet-bijdragen geeft schaamte (1p). De opbrengst van niet-bijdragen daalt (1p). Bijdragen wordt de beste keuze (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Twee bedrijven kiezen een standaard. Beide standaard 1 geeft A de meeste opbrengst, beide standaard 2 geeft B de meeste. Verschillende keuzes leveren beiden niets op.",
+        "v": "Leg uit waarom onderhandelen hier zinvol is.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Er zijn twee evenwichten met verschillende voorkeuren (1p). Zonder afspraak kan het mislukken (0, 0) (1p). Onderhandelen levert meer surplus voor beiden (1p)."
+       }
+      ]
      }
     ]
    },
