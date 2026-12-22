@@ -6496,6 +6496,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "E2",
+      "lo": "ec.E.2",
+      "gs": 2,
+      "naam": "Conjuncturele situaties: hoogconjunctuur, laagconjunctuur, recessie en depressie",
+      "beschrijving": "Je onderscheidt hoogconjunctuur, laagconjunctuur, recessie en depressie aan de hand van de indicatoren en beschrijft de gevolgen voor inflatie of deflatie, werkloosheid, werkgelegenheid en inkomens.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Hoogconjunctuur",
+       "Laagconjunctuur",
+       "Recessie en depressie",
+       "Gevolgen voor inflatie en werkloosheid",
+       "Gevolgen voor inkomens en werkgelegenheid"
+      ],
+      "nSv": 25,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    }

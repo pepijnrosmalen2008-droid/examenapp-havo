@@ -1,0 +1,640 @@
+{
+ "id": "E2",
+ "lo": "ec.E.2",
+ "gs": 2,
+ "naam": "Conjuncturele situaties: hoogconjunctuur, laagconjunctuur, recessie en depressie",
+ "beschrijving": "Je onderscheidt hoogconjunctuur, laagconjunctuur, recessie en depressie aan de hand van de indicatoren en beschrijft de gevolgen voor inflatie of deflatie, werkloosheid, werkgelegenheid en inkomens.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Hoogconjunctuur",
+  "Laagconjunctuur",
+  "Recessie en depressie",
+  "Gevolgen voor inflatie en werkloosheid",
+  "Gevolgen voor inkomens en werkgelegenheid"
+ ],
+ "sam": "Hoogconjunctuur is overbesteding met lage werkloosheid en toenemende inflatie. Laagconjunctuur is onderbesteding met hoge werkloosheid en afnemende inflatie. Een recessie is minimaal een half jaar negatieve groei; een depressie is een recessie met deflatie. In slechte tijden dalen de inkomens en kan een negatieve spiraal ontstaan.",
+ "begrippen": [
+  {
+   "t": "Hoogconjunctuur",
+   "d": "Overbesteding: lage werkloosheid en toenemende inflatie."
+  },
+  {
+   "t": "Laagconjunctuur",
+   "d": "Onderbesteding: hoge werkloosheid en afnemende inflatie."
+  },
+  {
+   "t": "Overbesteding",
+   "d": "Bestedingen groter dan de productiecapaciteit."
+  },
+  {
+   "t": "Onderbesteding",
+   "d": "Bestedingen kleiner dan de productiecapaciteit."
+  },
+  {
+   "t": "Recessie",
+   "d": "Minimaal een half jaar negatieve groei."
+  },
+  {
+   "t": "Depressie",
+   "d": "Recessie met deflatie."
+  },
+  {
+   "t": "Inflatie",
+   "d": "Gemiddelde stijging van de prijzen."
+  },
+  {
+   "t": "Deflatie",
+   "d": "Gemiddelde daling van de prijzen."
+  },
+  {
+   "t": "Productiecapaciteit",
+   "d": "Wat de economie maximaal kan produceren."
+  },
+  {
+   "t": "Werkloosheid",
+   "d": "Mensen zonder baan die werk zoeken."
+  },
+  {
+   "t": "Negatieve spiraal",
+   "d": "Slechte tijden versterken zichzelf."
+  },
+  {
+   "t": "Inkomensontwikkeling",
+   "d": "Verandering van lonen en winsten."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Hoe heet een situatie van overbesteding met lage werkloosheid en stijgende inflatie?",
+   "o": [
+    "laagconjunctuur (verkeerde bewerking)",
+    "hoogconjunctuur",
+    "recessie (eenheid vergeten)",
+    "depressie (andere stap)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Hoogconjunctuur: overbesteding, lage werkloosheid, stijgende inflatie. Laagconjunctuur: onderbesteding, hoge werkloosheid, dalende inflatie. Recessie: minstens een half jaar krimp. Depressie: recessie met deflatie.",
+   "uo": [
+    "Koos je laagconjunctuur (verkeerde bewerking)? Dan is dat onderbesteding. Overbesteding is hoogconjunctuur. Zo hoort het: vol bezig.",
+    "Klopt: vol bezig, dus het antwoord is hoogconjunctuur.",
+    "Koos je recessie (eenheid vergeten)? Dan is dat krimp. Overbesteding is hoogconjunctuur. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je depressie (andere stap)? Dan is dat recessie met deflatie. Overbesteding is hoogconjunctuur. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe heet een situatie van overbesteding met lage werkloosheid en stijgende inflatie?"
+  },
+  {
+   "v": "Hoe heet een situatie van onderbesteding met hoge werkloosheid en dalende inflatie?",
+   "o": [
+    "hoogconjunctuur",
+    "inflatie",
+    "structurele groei",
+    "laagconjunctuur"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Hoogconjunctuur: overbesteding, lage werkloosheid, stijgende inflatie. Laagconjunctuur: onderbesteding, hoge werkloosheid, dalende inflatie. Recessie: minstens een half jaar krimp. Depressie: recessie met deflatie.",
+   "uo": [
+    "Koos je hoogconjunctuur? Dan is dat overbesteding. Onderbesteding is laagconjunctuur. Zo hoort het: weinig bestedingen.",
+    "Koos je inflatie? Dan is dat een prijsstijging. Onderbesteding is laagconjunctuur. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je structurele groei? Dan is dat groei op lange termijn. Onderbesteding is laagconjunctuur. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: weinig bestedingen, dus het antwoord is laagconjunctuur."
+   ],
+   "uh": "Hoe heet een situatie van onderbesteding met hoge werkloosheid en dalende inflatie?"
+  },
+  {
+   "v": "Hoe lang moet er negatieve groei zijn voor een recessie?",
+   "o": [
+    "minimaal een half jaar",
+    "minimaal een maand (verkeerde bewerking)",
+    "minimaal drie jaar (eenheid vergeten)",
+    "één dag (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 2,
+   "u": "Hoogconjunctuur: overbesteding, lage werkloosheid, stijgende inflatie. Laagconjunctuur: onderbesteding, hoge werkloosheid, dalende inflatie. Recessie: minstens een half jaar krimp. Depressie: recessie met deflatie.",
+   "uo": [
+    "Klopt: twee kwartalen, dus het antwoord is minimaal een half jaar.",
+    "Koos je minimaal een maand (verkeerde bewerking)? Dan is dat te kort. Voor een recessie is het minimaal een half jaar. Zo hoort het: twee kwartalen.",
+    "Koos je minimaal drie jaar (eenheid vergeten)? Dan is dat te lang. Voor een recessie is het minimaal een half jaar. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je één dag (andere stap)? Dan is dat te kort. Voor een recessie is het minimaal een half jaar. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe lang moet er negatieve groei zijn voor een recessie?"
+  },
+  {
+   "v": "Wat onderscheidt een depressie van een recessie?",
+   "o": [
+    "de werkloosheid is laag (verkeerde bewerking)",
+    "de groei is positief (eenheid vergeten)",
+    "er is ook sprake van deflatie",
+    "er is overbesteding (andere stap)"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 2,
+   "u": "Hoogconjunctuur: overbesteding, lage werkloosheid, stijgende inflatie. Laagconjunctuur: onderbesteding, hoge werkloosheid, dalende inflatie. Recessie: minstens een half jaar krimp. Depressie: recessie met deflatie.",
+   "uo": [
+    "Koos je de werkloosheid is laag (verkeerde bewerking)? Dan is de werkloosheid hoog. Het verschil is deflatie. Zo hoort het: prijzen dalen.",
+    "Koos je de groei is positief (eenheid vergeten)? Dan is de groei negatief. Het verschil is deflatie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: prijzen dalen, dus het antwoord is er is ook sprake van deflatie.",
+    "Koos je er is overbesteding (andere stap)? Dan is dat hoogconjunctuur. Het verschil is deflatie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat onderscheidt een depressie van een recessie?"
+  },
+  {
+   "v": "Wat gebeurt er met de inflatie bij hoogconjunctuur?",
+   "o": [
+    "ze neemt af",
+    "ze neemt toe",
+    "ze wordt negatief",
+    "ze blijft nul"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 3,
+   "u": "Hoogconjunctuur: overbesteding, lage werkloosheid, stijgende inflatie. Laagconjunctuur: onderbesteding, hoge werkloosheid, dalende inflatie. Recessie: minstens een half jaar krimp. Depressie: recessie met deflatie.",
+   "uo": [
+    "Koos je ze neemt af? Dan is dat bij laagconjunctuur. Bij hoogconjunctuur neemt ze toe. Zo hoort het: prijzen stijgen sneller.",
+    "Klopt: prijzen stijgen sneller, dus het antwoord is ze neemt toe.",
+    "Koos je ze wordt negatief? Dan is dat deflatie. Bij hoogconjunctuur neemt ze toe. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze blijft nul? Dan is dat niet zo. Bij hoogconjunctuur neemt ze toe. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat gebeurt er met de inflatie bij hoogconjunctuur?"
+  },
+  {
+   "v": "Wat gebeurt er met de werkloosheid bij laagconjunctuur?",
+   "o": [
+    "ze is laag",
+    "ze verdwijnt",
+    "ze blijft nul",
+    "ze is hoog"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 4,
+   "u": "Hoogconjunctuur: overbesteding, lage werkloosheid, stijgende inflatie. Laagconjunctuur: onderbesteding, hoge werkloosheid, dalende inflatie. Recessie: minstens een half jaar krimp. Depressie: recessie met deflatie.",
+   "uo": [
+    "Koos je ze is laag? Dan is dat bij hoogconjunctuur. Bij laagconjunctuur is ze hoog. Zo hoort het: weinig werk.",
+    "Koos je ze verdwijnt? Dan verdwijn je ze niet. Ze is hoog. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze blijft nul? Dan is dat niet zo. Ze is hoog. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: weinig werk, dus het antwoord is ze is hoog. Dit is de juiste stap in de som."
+   ],
+   "uh": "Wat gebeurt er met de werkloosheid bij laagconjunctuur?"
+  },
+  {
+   "v": "Wat is overbesteding?",
+   "o": [
+    "de bestedingen zijn groter dan de productiecapaciteit aankan",
+    "de bestedingen zijn kleiner dan de productiecapaciteit (verkeerde bewerking)",
+    "de productie is hoger dan de bestedingen (eenheid vergeten)",
+    "de overheid geeft te veel uit (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 0,
+   "u": "Hoogconjunctuur: overbesteding, lage werkloosheid, stijgende inflatie. Laagconjunctuur: onderbesteding, hoge werkloosheid, dalende inflatie. Recessie: minstens een half jaar krimp. Depressie: recessie met deflatie.",
+   "uo": [
+    "Klopt: te veel vraag, dus het antwoord is de bestedingen zijn groter dan de productiecapaciteit aankan.",
+    "Koos je de bestedingen zijn kleiner dan de productiecapaciteit (verkeerde bewerking)? Dan is dat onderbesteding. Overbesteding is te veel vraag.",
+    "Koos je de productie is hoger dan de bestedingen (eenheid vergeten)? Dan is dat niet de betekenis. Overbesteding is te veel vraag. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de overheid geeft te veel uit (andere stap)? Dan is dat niet de betekenis. Overbesteding gaat over bestedingen en capaciteit."
+   ],
+   "uh": "Wat is overbesteding?"
+  },
+  {
+   "v": "Waarom kunnen bedrijven bij hoogconjunctuur hogere prijzen vragen?",
+   "o": [
+    "omdat de werkloosheid hoog is (verkeerde bewerking)",
+    "omdat de productie daalt (eenheid vergeten)",
+    "de vraag is groter dan wat ze kunnen produceren",
+    "omdat de overheid het verplicht (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Hoogconjunctuur: overbesteding, lage werkloosheid, stijgende inflatie. Laagconjunctuur: onderbesteding, hoge werkloosheid, dalende inflatie. Recessie: minstens een half jaar krimp. Depressie: recessie met deflatie.",
+   "uo": [
+    "Koos je omdat de werkloosheid hoog is (verkeerde bewerking)? Dan is de werkloosheid laag. De vraag is groot. Zo hoort het: schaarste.",
+    "Koos je omdat de productie daalt (eenheid vergeten)? Dan daal je de productie niet. De vraag is groot. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: schaarste, dus het antwoord is de vraag is groter dan wat ze kunnen produceren.",
+    "Koos je omdat de overheid het verplicht (andere stap)? Dan is dat niet zo. De vraag is groot. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom kunnen bedrijven bij hoogconjunctuur hogere prijzen vragen?",
+   "ctx": "Bij hoogconjunctuur is er overbesteding: de bestedingen zijn groter dan de productiecapaciteit aankan. De werkloosheid is laag, de werkgelegenheid hoog en de inflatie neemt toe. Bedrijven kunnen hogere prijzen vragen en kunnen moeilijk personeel vinden."
+  },
+  {
+   "v": "Waarom nemen bedrijven bij laagconjunctuur minder investeringen?",
+   "o": [
+    "omdat de prijzen stijgen (verkeerde bewerking)",
+    "er is overcapaciteit en weinig vraag",
+    "omdat de werkloosheid laag is (eenheid vergeten)",
+    "omdat het vertrouwen stijgt (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Hoogconjunctuur: overbesteding, lage werkloosheid, stijgende inflatie. Laagconjunctuur: onderbesteding, hoge werkloosheid, dalende inflatie. Recessie: minstens een half jaar krimp. Depressie: recessie met deflatie.",
+   "uo": [
+    "Koos je omdat de prijzen stijgen (verkeerde bewerking)? Dan dalen de prijzen. Er is overcapaciteit. Zo hoort het: onbenutte capaciteit.",
+    "Klopt: onbenutte capaciteit, dus het antwoord is er is overcapaciteit en weinig vraag.",
+    "Koos je omdat de werkloosheid laag is (eenheid vergeten)? Dan is de werkloosheid hoog. Er is overcapaciteit. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat het vertrouwen stijgt (andere stap)? Dan daal je het vertrouwen. Er is overcapaciteit. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom nemen bedrijven bij laagconjunctuur minder investeringen?",
+   "ctx": "Bij laagconjunctuur is er onderbesteding: de bestedingen zijn lager dan de productiecapaciteit toelaat. De werkloosheid is hoog en de inflatie neemt af. Bedrijven hebben overcapaciteit en verlagen hun investeringen en prijzen."
+  },
+  {
+   "v": "Twee kwartalen achter elkaar negatieve groei. Welke situatie is dit minimaal?",
+   "o": [
+    "een depressie",
+    "hoogconjunctuur",
+    "structurele groei",
+    "een recessie"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 2,
+   "u": "Hoogconjunctuur: overbesteding, lage werkloosheid, stijgende inflatie. Laagconjunctuur: onderbesteding, hoge werkloosheid, dalende inflatie. Recessie: minstens een half jaar krimp. Depressie: recessie met deflatie.",
+   "uo": [
+    "Koos je een depressie? Dan is er dan ook deflatie nodig. Dit is minimaal recessie. Zo hoort het: half jaar krimp.",
+    "Koos je hoogconjunctuur? Dan groei je de economie dan. Dit is krimp. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je structurele groei? Dan is dat groei op lange termijn. Dit is krimp. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: half jaar krimp, dus het antwoord is een recessie."
+   ],
+   "uh": "Twee kwartalen achter elkaar negatieve groei. Welke situatie is dit minimaal?",
+   "ctx": "Een recessie is een situatie waarin minimaal een half jaar (twee kwartalen achter elkaar) negatieve economische groei is. Een depressie is een situatie waarin sprake is van deflatie en recessie tegelijk: de prijzen dalen en de economie krimpt."
+  },
+  {
+   "v": "Waarom is deflatie bij een recessie gevaarlijk?",
+   "o": [
+    "consumenten stellen uitgaven uit, wat de krimp versterkt",
+    "omdat de prijzen dan stijgen (verkeerde bewerking)",
+    "omdat de werkloosheid daalt (eenheid vergeten)",
+    "omdat er overbesteding is (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Hoogconjunctuur: overbesteding, lage werkloosheid, stijgende inflatie. Laagconjunctuur: onderbesteding, hoge werkloosheid, dalende inflatie. Recessie: minstens een half jaar krimp. Depressie: recessie met deflatie.",
+   "uo": [
+    "Klopt: dalende prijzen, dus het antwoord is consumenten stellen uitgaven uit, wat de krimp versterkt.",
+    "Koos je omdat de prijzen dan stijgen (verkeerde bewerking)? Dan dalen ze bij deflatie. Uitstel versterkt de krimp. Zo hoort het: dalende prijzen.",
+    "Koos je omdat de werkloosheid daalt (eenheid vergeten)? Dan daal je die niet. Uitstel versterkt de krimp. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat er overbesteding is (andere stap)? Dan is er onderbesteding. Uitstel versterkt de krimp. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is deflatie bij een recessie gevaarlijk?",
+   "ctx": "Een recessie is een situatie waarin minimaal een half jaar (twee kwartalen achter elkaar) negatieve economische groei is. Een depressie is een situatie waarin sprake is van deflatie en recessie tegelijk: de prijzen dalen en de economie krimpt."
+  },
+  {
+   "v": "Welke combinatie hoort bij laagconjunctuur?",
+   "o": [
+    "lage werkloosheid en toenemende inflatie",
+    "hoge werkloosheid en toenemende inflatie",
+    "hoge werkloosheid en afnemende inflatie",
+    "lage werkloosheid en afnemende inflatie"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 3,
+   "u": "Hoogconjunctuur: overbesteding, lage werkloosheid, stijgende inflatie. Laagconjunctuur: onderbesteding, hoge werkloosheid, dalende inflatie. Recessie: minstens een half jaar krimp. Depressie: recessie met deflatie.",
+   "uo": [
+    "Koos je lage werkloosheid en toenemende inflatie? Dan is dat hoogconjunctuur. Laagconjunctuur is het omgekeerde. Zo hoort het: onderbesteding.",
+    "Koos je hoge werkloosheid en toenemende inflatie? Dan pas je dat niet. Bij laagconjunctuur neemt inflatie af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: onderbesteding, dus het antwoord is hoge werkloosheid en afnemende inflatie.",
+    "Koos je lage werkloosheid en afnemende inflatie? Dan pas je dat niet. Bij laagconjunctuur is de werkloosheid hoog. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke combinatie hoort bij laagconjunctuur?",
+   "ctx": "Bij hoogconjunctuur stijgen de prijzen sneller (inflatie), de werkloosheid daalt en de werkgelegenheid stijgt. Bij laagconjunctuur is de inflatie laag en de werkloosheid hoog. Bij een depressie dalen de prijzen (deflatie). Deflatie kan consumenten doen uitstellen, wat de krimp versterkt."
+  },
+  {
+   "v": "Waarom daalt de inflatie bij laagconjunctuur?",
+   "o": [
+    "omdat de vraag groter is dan het aanbod (verkeerde bewerking)",
+    "er is weinig vraag en bedrijven kunnen de prijzen niet verhogen",
+    "omdat de werkloosheid laag is (eenheid vergeten)",
+    "omdat de lonen stijgen (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Hoogconjunctuur: overbesteding, lage werkloosheid, stijgende inflatie. Laagconjunctuur: onderbesteding, hoge werkloosheid, dalende inflatie. Recessie: minstens een half jaar krimp. Depressie: recessie met deflatie.",
+   "uo": [
+    "Koos je omdat de vraag groter is dan het aanbod (verkeerde bewerking)? Dan is dat hoogconjunctuur. Bij laagconjunctuur is de vraag klein. Zo hoort het: onderbesteding.",
+    "Klopt: onderbesteding, dus het antwoord is er is weinig vraag en bedrijven kunnen de prijzen niet verhogen.",
+    "Koos je omdat de werkloosheid laag is (eenheid vergeten)? Dan is de werkloosheid hoog. De vraag is klein. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de lonen stijgen (andere stap)? Dan is dat niet de oorzaak. De vraag is klein. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom daalt de inflatie bij laagconjunctuur?",
+   "ctx": "Bij hoogconjunctuur stijgen de prijzen sneller (inflatie), de werkloosheid daalt en de werkgelegenheid stijgt. Bij laagconjunctuur is de inflatie laag en de werkloosheid hoog. Bij een depressie dalen de prijzen (deflatie). Deflatie kan consumenten doen uitstellen, wat de krimp versterkt."
+  },
+  {
+   "v": "Wat gebeurt er met inkomens in slechte tijden?",
+   "o": [
+    "ze stijgen (verkeerde bewerking)",
+    "ze blijven gelijk (eenheid vergeten)",
+    "ze verdubbelen (andere stap)",
+    "ze dalen en de werkloosheid neemt toe"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 4,
+   "u": "Hoogconjunctuur: overbesteding, lage werkloosheid, stijgende inflatie. Laagconjunctuur: onderbesteding, hoge werkloosheid, dalende inflatie. Recessie: minstens een half jaar krimp. Depressie: recessie met deflatie.",
+   "uo": [
+    "Koos je ze stijgen (verkeerde bewerking)? Dan is dat in goede tijden. In slechte tijden dalen ze. Zo hoort het: minder werk.",
+    "Koos je ze blijven gelijk (eenheid vergeten)? Dan blijven ze niet gelijk. Ze dalen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze verdubbelen (andere stap)? Dan is dat niet zo. Ze dalen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: minder werk, dus het antwoord is ze dalen en de werkloosheid neemt toe."
+   ],
+   "uh": "Wat gebeurt er met inkomens in slechte tijden?",
+   "ctx": "In goede tijden stijgen de inkomens: lonen en winsten groeien en er is veel werk. In slechte tijden dalen de inkomens en neemt de werkloosheid toe; gezinnen besteden minder en bedrijven investeren minder. Dit kan een negatieve spiraal veroorzaken."
+  },
+  {
+   "v": "Waarom kan een slechte conjunctuur een negatieve spiraal veroorzaken?",
+   "o": [
+    "minder inkomen, minder bestedingen, minder productie",
+    "omdat de prijzen stijgen (verkeerde bewerking)",
+    "omdat de werkloosheid daalt (eenheid vergeten)",
+    "omdat de overheid stopt (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "Hoogconjunctuur: overbesteding, lage werkloosheid, stijgende inflatie. Laagconjunctuur: onderbesteding, hoge werkloosheid, dalende inflatie. Recessie: minstens een half jaar krimp. Depressie: recessie met deflatie.",
+   "uo": [
+    "Klopt: versterkt zichzelf, dus het antwoord is minder inkomen, minder bestedingen, minder productie.",
+    "Koos je omdat de prijzen stijgen (verkeerde bewerking)? Dan is dat niet zo. Minder bestedingen versterken de krimp. Zo hoort het: versterkt zichzelf.",
+    "Koos je omdat de werkloosheid daalt (eenheid vergeten)? Dan daal je die niet. Ze stijgt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de overheid stopt (andere stap)? Dan is dat niet de reden. De bestedingen dalen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom kan een slechte conjunctuur een negatieve spiraal veroorzaken?",
+   "ctx": "In goede tijden stijgen de inkomens: lonen en winsten groeien en er is veel werk. In slechte tijden dalen de inkomens en neemt de werkloosheid toe; gezinnen besteden minder en bedrijven investeren minder. Dit kan een negatieve spiraal veroorzaken."
+  },
+  {
+   "v": "Wat gebeurt er met de werkgelegenheid bij hoogconjunctuur?",
+   "o": [
+    "ze daalt",
+    "ze verdwijnt",
+    "ze stijgt",
+    "ze blijft nul"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 3,
+   "u": "Hoogconjunctuur: overbesteding, lage werkloosheid, stijgende inflatie. Laagconjunctuur: onderbesteding, hoge werkloosheid, dalende inflatie. Recessie: minstens een half jaar krimp. Depressie: recessie met deflatie.",
+   "uo": [
+    "Koos je ze daalt? Dan is dat bij laagconjunctuur. Bij hoogconjunctuur stijgt ze. Zo hoort het: meer banen.",
+    "Koos je ze verdwijnt? Dan verdwijn je ze niet. Ze stijgt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: meer banen, dus het antwoord is ze stijgt. Dit is de juiste stap in de som.",
+    "Koos je ze blijft nul? Dan is dat niet zo. Ze stijgt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat gebeurt er met de werkgelegenheid bij hoogconjunctuur?",
+   "ctx": "Bij hoogconjunctuur stijgen de prijzen sneller (inflatie), de werkloosheid daalt en de werkgelegenheid stijgt. Bij laagconjunctuur is de inflatie laag en de werkloosheid hoog. Bij een depressie dalen de prijzen (deflatie). Deflatie kan consumenten doen uitstellen, wat de krimp versterkt."
+  },
+  {
+   "v": "Is er in deze periode sprake van een recessie?",
+   "o": [
+    "nee, de groei was in kwartaal 1 positief (verkeerde bewerking)",
+    "ja, twee kwartalen achter elkaar negatieve groei",
+    "nee, de inflatie is positief (eenheid vergeten)",
+    "ja, een depressie (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 2,
+   "u": "Hoogconjunctuur: overbesteding, lage werkloosheid, stijgende inflatie. Laagconjunctuur: onderbesteding, hoge werkloosheid, dalende inflatie. Recessie: minstens een half jaar krimp. Depressie: recessie met deflatie.",
+   "uo": [
+    "Koos je nee, de groei was in kwartaal 1 positief (verkeerde bewerking)? Dan tel je het om twee opeenvolgende negatieve kwartalen. Kwartaal 2 en 3 zijn negatief.",
+    "Klopt: −0,3 en −0,6, dus het antwoord is ja, twee kwartalen achter elkaar negatieve groei.",
+    "Koos je nee, de inflatie is positief (eenheid vergeten)? Dan is dat niet het criterium. De groei was twee kwartalen negatief. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ja, een depressie (andere stap)? Dan is er dan deflatie nodig. De inflatie is nog positief. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Is er in deze periode sprake van een recessie?",
+   "ctx": "De kwartaalgroei van het bbp van een land is: kwartaal 1 +0,5%, kwartaal 2 −0,3%, kwartaal 3 −0,6% en kwartaal 4 +0,2%. De inflatie is in die periode gedaald van 2% naar 0,5%, terwijl de werkloosheid is gestegen van 4% naar 6%."
+  },
+  {
+   "v": "Is er sprake van een depressie?",
+   "o": [
+    "ja, de groei was negatief (verkeerde bewerking)",
+    "ja, de werkloosheid stijgt (eenheid vergeten)",
+    "ja, de inflatie daalt (andere stap)",
+    "nee, de inflatie is positief (0,5%), dus geen deflatie"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Hoogconjunctuur: overbesteding, lage werkloosheid, stijgende inflatie. Laagconjunctuur: onderbesteding, hoge werkloosheid, dalende inflatie. Recessie: minstens een half jaar krimp. Depressie: recessie met deflatie.",
+   "uo": [
+    "Koos je ja, de groei was negatief (verkeerde bewerking)? Dan is dat een recessie. Een depressie heeft ook deflatie nodig. Zo hoort het: geen deflatie.",
+    "Koos je ja, de werkloosheid stijgt (eenheid vergeten)? Dan is dat niet het criterium. Er is geen deflatie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ja, de inflatie daalt (andere stap)? Dan daal je de inflatie maar blijft positief. Er is geen deflatie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: geen deflatie, dus het antwoord is nee, de inflatie is positief (0,5%), dus geen deflatie."
+   ],
+   "uh": "Is er sprake van een depressie?",
+   "ctx": "De kwartaalgroei van het bbp van een land is: kwartaal 1 +0,5%, kwartaal 2 −0,3%, kwartaal 3 −0,6% en kwartaal 4 +0,2%. De inflatie is in die periode gedaald van 2% naar 0,5%, terwijl de werkloosheid is gestegen van 4% naar 6%."
+  },
+  {
+   "v": "Welke conjuncturele situatie past bij de gegevens het best?",
+   "o": [
+    "laagconjunctuur met recessie",
+    "hoogconjunctuur (verkeerde bewerking)",
+    "overbesteding (eenheid vergeten)",
+    "structurele groei (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "Hoogconjunctuur: overbesteding, lage werkloosheid, stijgende inflatie. Laagconjunctuur: onderbesteding, hoge werkloosheid, dalende inflatie. Recessie: minstens een half jaar krimp. Depressie: recessie met deflatie.",
+   "uo": [
+    "Klopt: krimp, hoge werkloosheid, dus het antwoord is laagconjunctuur met recessie.",
+    "Koos je hoogconjunctuur (verkeerde bewerking)? Dan is de werkloosheid dan laag. Hier stijgt ze. Zo hoort het: krimp, hoge werkloosheid.",
+    "Koos je overbesteding (eenheid vergeten)? Dan is dat hoogconjunctuur. Hier daalt de inflatie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je structurele groei (andere stap)? Dan is dat lange termijn. Het gaat om een korte periode. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke conjuncturele situatie past bij de gegevens het best?",
+   "ctx": "De kwartaalgroei van het bbp van een land is: kwartaal 1 +0,5%, kwartaal 2 −0,3%, kwartaal 3 −0,6% en kwartaal 4 +0,2%. De inflatie is in die periode gedaald van 2% naar 0,5%, terwijl de werkloosheid is gestegen van 4% naar 6%."
+  },
+  {
+   "v": "De inflatie daalt van 2% naar 0,5%. Wat zegt dit over de bestedingen?",
+   "o": [
+    "de bestedingen stijgen sterk (verkeerde bewerking)",
+    "de bestedingen zijn constant (eenheid vergeten)",
+    "de bestedingen blijven achter bij de productiecapaciteit",
+    "de bestedingen zijn te hoog (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Hoogconjunctuur: overbesteding, lage werkloosheid, stijgende inflatie. Laagconjunctuur: onderbesteding, hoge werkloosheid, dalende inflatie. Recessie: minstens een half jaar krimp. Depressie: recessie met deflatie.",
+   "uo": [
+    "Koos je de bestedingen stijgen sterk (verkeerde bewerking)? Dan zou de inflatie dan stijgen. Ze daalt. Zo hoort het: onderbesteding.",
+    "Koos je de bestedingen zijn constant (eenheid vergeten)? Dan verander je de inflatie dan niet. Ze daalt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: onderbesteding, dus het antwoord is de bestedingen blijven achter bij de productiecapaciteit.",
+    "Koos je de bestedingen zijn te hoog (andere stap)? Dan is er dan overbesteding. De inflatie daalt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "De inflatie daalt van 2% naar 0,5%. Wat zegt dit over de bestedingen?",
+   "ctx": "De kwartaalgroei van het bbp van een land is: kwartaal 1 +0,5%, kwartaal 2 −0,3%, kwartaal 3 −0,6% en kwartaal 4 +0,2%. De inflatie is in die periode gedaald van 2% naar 0,5%, terwijl de werkloosheid is gestegen van 4% naar 6%."
+  },
+  {
+   "v": "Wat zal er met de inkomens gebeuren in dit land?",
+   "o": [
+    "ze stijgen snel (verkeerde bewerking)",
+    "ze stijgen langzamer of dalen",
+    "ze stijgen overal even sterk (eenheid vergeten)",
+    "ze blijven gelijk (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Hoogconjunctuur: overbesteding, lage werkloosheid, stijgende inflatie. Laagconjunctuur: onderbesteding, hoge werkloosheid, dalende inflatie. Recessie: minstens een half jaar krimp. Depressie: recessie met deflatie.",
+   "uo": [
+    "Koos je ze stijgen snel (verkeerde bewerking)? Dan is dat bij hoogconjunctuur. Hier daalt de groei. Zo hoort het: minder groei.",
+    "Klopt: minder groei, dus het antwoord is ze stijgen langzamer of dalen.",
+    "Koos je ze stijgen overal even sterk (eenheid vergeten)? Dan is dat niet zo. Er is krimp. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze blijven gelijk (andere stap)? Dan blijven ze niet gelijk. Ze dalen of stijgen langzamer. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat zal er met de inkomens gebeuren in dit land?",
+   "ctx": "De kwartaalgroei van het bbp van een land is: kwartaal 1 +0,5%, kwartaal 2 −0,3%, kwartaal 3 −0,6% en kwartaal 4 +0,2%. De inflatie is in die periode gedaald van 2% naar 0,5%, terwijl de werkloosheid is gestegen van 4% naar 6%."
+  },
+  {
+   "v": "Waarom is hoogconjunctuur niet altijd gunstig?",
+   "o": [
+    "omdat de werkloosheid hoog is (verkeerde bewerking)",
+    "omdat het bbp daalt (eenheid vergeten)",
+    "omdat er deflatie is (andere stap)",
+    "de inflatie loopt op en bedrijven kunnen geen personeel vinden"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 0,
+   "u": "Hoogconjunctuur: overbesteding, lage werkloosheid, stijgende inflatie. Laagconjunctuur: onderbesteding, hoge werkloosheid, dalende inflatie. Recessie: minstens een half jaar krimp. Depressie: recessie met deflatie.",
+   "uo": [
+    "Koos je omdat de werkloosheid hoog is (verkeerde bewerking)? Dan is de werkloosheid laag. De inflatie loopt op. Zo hoort het: overhitting.",
+    "Koos je omdat het bbp daalt (eenheid vergeten)? Dan stijg je het bbp. De inflatie loopt op. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat er deflatie is (andere stap)? Dan is er inflatie. De inflatie loopt op. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: overhitting, dus het antwoord is de inflatie loopt op en bedrijven kunnen geen personeel vinden."
+   ],
+   "uh": "Waarom is hoogconjunctuur niet altijd gunstig?",
+   "ctx": "Bij hoogconjunctuur is er overbesteding: de bestedingen zijn groter dan de productiecapaciteit aankan. De werkloosheid is laag, de werkgelegenheid hoog en de inflatie neemt toe. Bedrijven kunnen hogere prijzen vragen en kunnen moeilijk personeel vinden."
+  },
+  {
+   "v": "Waarom is onderbesteding een probleem voor de werkgelegenheid?",
+   "o": [
+    "bedrijven produceren minder en ontslaan personeel",
+    "omdat bedrijven meer personeel zoeken",
+    "omdat de prijzen stijgen",
+    "omdat de overheid belasting verlaagt"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 1,
+   "u": "Hoogconjunctuur: overbesteding, lage werkloosheid, stijgende inflatie. Laagconjunctuur: onderbesteding, hoge werkloosheid, dalende inflatie. Recessie: minstens een half jaar krimp. Depressie: recessie met deflatie.",
+   "uo": [
+    "Klopt: minder vraag, dus het antwoord is bedrijven produceren minder en ontslaan personeel.",
+    "Koos je omdat bedrijven meer personeel zoeken? Dan zoeken ze minder. Bedrijven ontslaan. Zo hoort het: minder vraag.",
+    "Koos je omdat de prijzen stijgen? Dan dalen ze. Bedrijven ontslaan. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de overheid belasting verlaagt? Dan is dat niet de oorzaak. Bedrijven ontslaan. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is onderbesteding een probleem voor de werkgelegenheid?",
+   "ctx": "Bij laagconjunctuur is er onderbesteding: de bestedingen zijn lager dan de productiecapaciteit toelaat. De werkloosheid is hoog en de inflatie neemt af. Bedrijven hebben overcapaciteit en verlagen hun investeringen en prijzen."
+  },
+  {
+   "v": "Een bedrijf ontslaat personeel door slechte tijden. Welk effect heeft dat op de bestedingen?",
+   "o": [
+    "de bestedingen stijgen",
+    "er verandert niets",
+    "de bestedingen dalen verder",
+    "de prijzen stijgen"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Hoogconjunctuur: overbesteding, lage werkloosheid, stijgende inflatie. Laagconjunctuur: onderbesteding, hoge werkloosheid, dalende inflatie. Recessie: minstens een half jaar krimp. Depressie: recessie met deflatie.",
+   "uo": [
+    "Koos je de bestedingen stijgen? Dan dalen de inkomens. De bestedingen dalen. Zo hoort het: negatieve spiraal.",
+    "Koos je er verandert niets? Dan verander je er iets. Minder inkomen, minder besteding. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: negatieve spiraal, dus het antwoord is de bestedingen dalen verder.",
+    "Koos je de prijzen stijgen? Dan is dat niet het gevolg. De bestedingen dalen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een bedrijf ontslaat personeel door slechte tijden. Welk effect heeft dat op de bestedingen?",
+   "ctx": "In goede tijden stijgen de inkomens: lonen en winsten groeien en er is veel werk. In slechte tijden dalen de inkomens en neemt de werkloosheid toe; gezinnen besteden minder en bedrijven investeren minder. Dit kan een negatieve spiraal veroorzaken."
+  },
+  {
+   "v": "Waarom wordt een recessie pas na een half jaar zo genoemd?",
+   "o": [
+    "omdat de groei dan positief is",
+    "een korte krimp kan toeval zijn, een half jaar is een patroon",
+    "omdat het bbp niet kan krimpen",
+    "omdat de overheid dat bepaalt"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 2,
+   "u": "Hoogconjunctuur: overbesteding, lage werkloosheid, stijgende inflatie. Laagconjunctuur: onderbesteding, hoge werkloosheid, dalende inflatie. Recessie: minstens een half jaar krimp. Depressie: recessie met deflatie.",
+   "uo": [
+    "Koos je omdat de groei dan positief is? Dan is de groei negatief. Een half jaar is een patroon. Zo hoort het: definitie.",
+    "Klopt: definitie, dus het antwoord is een korte krimp kan toeval zijn, een half jaar is een patroon.",
+    "Koos je omdat het bbp niet kan krimpen? Dan kan het wel. Een half jaar is een patroon. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de overheid dat bepaalt? Dan is het een definitie. Een half jaar is een patroon. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom wordt een recessie pas na een half jaar zo genoemd?",
+   "ctx": "Een recessie is een situatie waarin minimaal een half jaar (twee kwartalen achter elkaar) negatieve economische groei is. Een depressie is een situatie waarin sprake is van deflatie en recessie tegelijk: de prijzen dalen en de economie krimpt."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "De kwartaalgroei van het bbp van een land is: kwartaal 1 +0,5%, kwartaal 2 −0,3%, kwartaal 3 −0,6% en kwartaal 4 +0,2%. De inflatie is gedaald van 2% naar 0,5%. Een journalist wil weten welke term hier past.",
+   "v": "Leg uit of dit een recessie is en of het een depressie is.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Twee kwartalen achter elkaar negatieve groei (1p): recessie. Er is geen deflatie, de inflatie is positief (1p). Dus geen depressie (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "In een land is de werkloosheid laag, nemen de bestedingen sterk toe en stijgt de inflatie. Bedrijven kunnen nauwelijks personeel vinden. Een econoom noemt dit overbesteding.",
+   "v": "Leg uit welke conjuncturele situatie dit is en waarom de prijzen stijgen.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Hoogconjunctuur (1p). De bestedingen zijn groter dan de productiecapaciteit (1p). De vraag is groter dan het aanbod, dus stijgen de prijzen (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een land heeft een hoge werkloosheid, lage inflatie en bedrijven die hun fabrieken niet volledig benutten. Een minister vraagt zich af wat de oorzaak is.",
+   "v": "Leg uit welke conjuncturele situatie dit is en wat er met de bestedingen is.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Laagconjunctuur (1p). Onderbesteding: de bestedingen zijn kleiner dan de capaciteit (1p). Bedrijven hebben overcapaciteit en de werkloosheid is hoog (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "In slechte tijden ontslaan bedrijven personeel. De werklozen besteden minder, waardoor bedrijven nog minder verkopen. Een leerling vraagt waarom het steeds slechter gaat.",
+   "v": "Leg uit hoe een negatieve spiraal ontstaat.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Minder werk betekent minder inkomen (1p). Minder inkomen betekent minder bestedingen (1p). Minder bestedingen leiden tot minder productie en nog meer ontslagen (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "In een land dalen de prijzen en is er al twee kwartalen negatieve groei. Consumenten wachten met kopen omdat ze verwachten dat het goedkoper wordt. Een econoom spreekt van een depressie.",
+   "v": "Leg uit waarom dit een depressie is en waarom deflatie de krimp versterkt.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Recessie met deflatie is een depressie (1p). Consumenten stellen uitgaven uit (1p). Minder bestedingen versterken de krimp (1p)."
+  }
+ ]
+}
