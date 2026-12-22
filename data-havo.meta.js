@@ -6517,6 +6517,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "E3",
+      "lo": "ec.E.3",
+      "gs": 2,
+      "naam": "Overheid en conjunctuur: automatische stabilisatoren en anticyclisch begrotingsbeleid",
+      "beschrijving": "Je legt uit hoe een progressief belastingstelsel en sociale uitkeringen de conjunctuur automatisch dempen, en hoe de overheid met anticyclisch begrotingsbeleid de economie stimuleert of afremt en wat dat doet met inflatie, werkloosheid en inkomens.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Automatische stabilisatoren",
+       "Progressief belastingstelsel",
+       "Sociale uitkeringen",
+       "Anticyclisch begrotingsbeleid",
+       "Gevolgen voor de economie en de begroting"
+      ],
+      "nSv": 25,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    }

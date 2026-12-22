@@ -1,0 +1,640 @@
+{
+ "id": "E3",
+ "lo": "ec.E.3",
+ "gs": 2,
+ "naam": "Overheid en conjunctuur: automatische stabilisatoren en anticyclisch begrotingsbeleid",
+ "beschrijving": "Je legt uit hoe een progressief belastingstelsel en sociale uitkeringen de conjunctuur automatisch dempen, en hoe de overheid met anticyclisch begrotingsbeleid de economie stimuleert of afremt en wat dat doet met inflatie, werkloosheid en inkomens.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Automatische stabilisatoren",
+  "Progressief belastingstelsel",
+  "Sociale uitkeringen",
+  "Anticyclisch begrotingsbeleid",
+  "Gevolgen voor de economie en de begroting"
+ ],
+ "sam": "Automatische stabilisatoren (een progressief belastingstelsel en sociale uitkeringen) dempen de conjunctuur zonder besluit. Anticyclisch begrotingsbeleid is een besluit tegen de conjunctuur in: stimuleren bij laagconjunctuur (hogere uitgaven en lagere belastingen) en afremmen bij hoogconjunctuur. Stimuleren verlaagt de werkloosheid maar kan inflatie geven en vergroot het tekort.",
+ "begrippen": [
+  {
+   "t": "Automatische stabilisatoren",
+   "d": "Begrotingsonderdelen die de conjunctuur vanzelf dempen."
+  },
+  {
+   "t": "Progressief belastingstelsel",
+   "d": "Het belastingpercentage stijgt met het inkomen."
+  },
+  {
+   "t": "Sociale uitkeringen",
+   "d": "Betalingen aan bijvoorbeeld werklozen."
+  },
+  {
+   "t": "Anticyclisch begrotingsbeleid",
+   "d": "Beleid tegen de conjunctuur in."
+  },
+  {
+   "t": "Stimulerend beleid",
+   "d": "Hogere uitgaven en/of lagere belastingen bij laagconjunctuur."
+  },
+  {
+   "t": "Afremmend beleid",
+   "d": "Lagere uitgaven en/of hogere belastingen bij hoogconjunctuur."
+  },
+  {
+   "t": "Gemiddeld tarief",
+   "d": "Belasting als percentage van het inkomen."
+  },
+  {
+   "t": "Netto inkomen",
+   "d": "Bruto inkomen min belasting."
+  },
+  {
+   "t": "Begrotingstekort",
+   "d": "Uitgaven groter dan ontvangsten."
+  },
+  {
+   "t": "Bestedingen",
+   "d": "Wat gezinnen, bedrijven en overheid uitgeven."
+  },
+  {
+   "t": "Overheidsbegroting",
+   "d": "Overzicht van ontvangsten en uitgaven."
+  },
+  {
+   "t": "Procyclisch beleid",
+   "d": "Beleid dat de conjunctuur versterkt."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Zonder besluit dalen in een recessie belastingen en stijgen uitkeringen. Welk begrip is dit?",
+   "o": [
+    "anticyclisch beleid (verkeerde bewerking)",
+    "automatische stabilisatoren",
+    "monetair beleid (eenheid vergeten)",
+    "procyclisch beleid (andere stap)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Automatische stabilisatoren werken zonder besluit: in een recessie dalen de belastingen en stijgen de uitkeringen. Anticyclisch beleid is een besluit: bij laagconjunctuur stimuleren, bij hoogconjunctuur afremmen.",
+   "uo": [
+    "Koos je anticyclisch beleid (verkeerde bewerking)? Dan is dat een besluit van de overheid. Hier gebeurt het zonder besluit. Zo hoort het: zonder besluit.",
+    "Klopt: zonder besluit, dus het antwoord is automatische stabilisatoren.",
+    "Koos je monetair beleid (eenheid vergeten)? Dan is dat beleid van de centrale bank. Hier gaat het om de begroting. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je procyclisch beleid (andere stap)? Dan is dat beleid dat de golf versterkt. Hier dempt het vanzelf. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Zonder besluit dalen in een recessie belastingen en stijgen uitkeringen. Welk begrip is dit?"
+  },
+  {
+   "v": "Welk belastingstelsel werkt als automatische stabilisator?",
+   "o": [
+    "het proportionele belastingstelsel",
+    "het degressieve belastingstelsel",
+    "een vaste belasting per persoon",
+    "het progressieve belastingstelsel"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Automatische stabilisatoren werken zonder besluit: in een recessie dalen de belastingen en stijgen de uitkeringen. Anticyclisch beleid is een besluit: bij laagconjunctuur stimuleren, bij hoogconjunctuur afremmen.",
+   "uo": [
+    "Koos je het proportionele belastingstelsel? Dan blijf je het tarief gelijk. Progressief dempt meer. Zo hoort het: tarief stijgt met inkomen.",
+    "Koos je het degressieve belastingstelsel? Dan daal je het tarief met inkomen. Progressief dempt meer. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een vaste belasting per persoon? Dan is dat geen stelsel naar inkomen. Progressief dempt meer. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: tarief stijgt met inkomen, dus het antwoord is het progressieve belastingstelsel."
+   ],
+   "uh": "Welk belastingstelsel werkt als automatische stabilisator?"
+  },
+  {
+   "v": "Welke uitgave stijgt automatisch in een recessie?",
+   "o": [
+    "de uitkeringen bij werkloosheid",
+    "de rente (verkeerde bewerking)",
+    "de overheidsinvesteringen (eenheid vergeten)",
+    "de btw (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 2,
+   "u": "Automatische stabilisatoren werken zonder besluit: in een recessie dalen de belastingen en stijgen de uitkeringen. Anticyclisch beleid is een besluit: bij laagconjunctuur stimuleren, bij hoogconjunctuur afremmen.",
+   "uo": [
+    "Klopt: meer werklozen, dus het antwoord is de uitkeringen bij werkloosheid.",
+    "Koos je de rente (verkeerde bewerking)? Dan is dat geen uitgave die automatisch stijgt. Uitkeringen stijgen. Zo hoort het: meer werklozen.",
+    "Koos je de overheidsinvesteringen (eenheid vergeten)? Dan stijgen die niet automatisch. Uitkeringen stijgen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de btw (andere stap)? Dan is dat een ontvangst. Uitkeringen stijgen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke uitgave stijgt automatisch in een recessie?"
+  },
+  {
+   "v": "Een land zit in een diepe recessie. Welk begrotingsbeleid past?",
+   "o": [
+    "afremmen",
+    "niets doen",
+    "stimuleren",
+    "de belasting verhogen"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 3,
+   "u": "Automatische stabilisatoren werken zonder besluit: in een recessie dalen de belastingen en stijgen de uitkeringen. Anticyclisch beleid is een besluit: bij laagconjunctuur stimuleren, bij hoogconjunctuur afremmen.",
+   "uo": [
+    "Koos je afremmen? Dan is dat bij hoogconjunctuur. In een recessie stimuleert de overheid. Zo hoort het: tegen de conjunctuur in.",
+    "Koos je niets doen? Dan is dat geen beleid. In een recessie stimuleert de overheid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: tegen de conjunctuur in, dus het antwoord is stimuleren.",
+    "Koos je de belasting verhogen? Dan is dat afremmen. In een recessie stimuleert de overheid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een land zit in een diepe recessie. Welk begrotingsbeleid past?"
+  },
+  {
+   "v": "De economie oververhit: lage werkloosheid en stijgende inflatie. Welk beleid past?",
+   "o": [
+    "stimuleren",
+    "afremmen",
+    "niets doen",
+    "de belasting verlagen"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 3,
+   "u": "Automatische stabilisatoren werken zonder besluit: in een recessie dalen de belastingen en stijgen de uitkeringen. Anticyclisch beleid is een besluit: bij laagconjunctuur stimuleren, bij hoogconjunctuur afremmen.",
+   "uo": [
+    "Koos je stimuleren? Dan is dat bij laagconjunctuur. Bij oververhitting remt de overheid af. Zo hoort het: tegen de conjunctuur in.",
+    "Klopt: tegen de conjunctuur in, dus het antwoord is afremmen.",
+    "Koos je niets doen? Dan is dat geen beleid. Bij oververhitting remt de overheid af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de belasting verlagen? Dan is dat stimuleren. Bij oververhitting remt de overheid af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "De economie oververhit: lage werkloosheid en stijgende inflatie. Welk beleid past?"
+  },
+  {
+   "v": "Wat gebeurt er met het begrotingstekort als de overheid stimuleert?",
+   "o": [
+    "het tekort krimpt",
+    "het tekort blijft gelijk",
+    "het tekort verdwijnt",
+    "het tekort groeit"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 4,
+   "u": "Automatische stabilisatoren werken zonder besluit: in een recessie dalen de belastingen en stijgen de uitkeringen. Anticyclisch beleid is een besluit: bij laagconjunctuur stimuleren, bij hoogconjunctuur afremmen.",
+   "uo": [
+    "Koos je het tekort krimpt? Dan is dat bij afremmen. Bij stimuleren groeit het tekort. Zo hoort het: meer uitgaven.",
+    "Koos je het tekort blijft gelijk? Dan denk je dat beleid niets doet. Het groeit. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het tekort verdwijnt? Dan verdwijn je het niet. Het groeit. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: meer uitgaven, dus het antwoord is het tekort groeit."
+   ],
+   "uh": "Wat gebeurt er met het begrotingstekort als de overheid stimuleert?"
+  },
+  {
+   "v": "Waarom heten ze automatische stabilisatoren?",
+   "o": [
+    "ze werken zonder dat de overheid een besluit neemt",
+    "omdat de overheid ze voorspelt (verkeerde bewerking)",
+    "omdat de rente ze bepaalt (eenheid vergeten)",
+    "omdat ze nooit veranderen (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 0,
+   "u": "Automatische stabilisatoren werken zonder besluit: in een recessie dalen de belastingen en stijgen de uitkeringen. Anticyclisch beleid is een besluit: bij laagconjunctuur stimuleren, bij hoogconjunctuur afremmen.",
+   "uo": [
+    "Klopt: vanzelf, dus het antwoord is ze werken zonder dat de overheid een besluit neemt.",
+    "Koos je omdat de overheid ze voorspelt (verkeerde bewerking)? Dan is dat niet de reden. Ze werken vanzelf. Zo hoort het: vanzelf.",
+    "Koos je omdat de rente ze bepaalt (eenheid vergeten)? Dan is dat niet de reden. Ze werken vanzelf. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat ze nooit veranderen (andere stap)? Dan veranderen ze juist met de conjunctuur. Ze werken vanzelf. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom heten ze automatische stabilisatoren?"
+  },
+  {
+   "v": "Wat gebeurt er met de belastingontvangsten in een recessie?",
+   "o": [
+    "ze stijgen",
+    "ze blijven gelijk",
+    "ze dalen",
+    "ze verdwijnen"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Automatische stabilisatoren werken zonder besluit: in een recessie dalen de belastingen en stijgen de uitkeringen. Anticyclisch beleid is een besluit: bij laagconjunctuur stimuleren, bij hoogconjunctuur afremmen.",
+   "uo": [
+    "Koos je ze stijgen? Dan is dat in hoogconjunctuur. In een recessie dalen ze. Zo hoort het: minder inkomen.",
+    "Koos je ze blijven gelijk? Dan blijven ze niet gelijk. Ze dalen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: minder inkomen, dus het antwoord is ze dalen.",
+    "Koos je ze verdwijnen? Dan verdwijnen ze niet. Ze dalen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat gebeurt er met de belastingontvangsten in een recessie?",
+   "ctx": "Automatische stabilisatoren zijn onderdelen van de begroting die de conjunctuur vanzelf dempen, zonder dat de overheid een besluit neemt. De belangrijkste zijn het progressieve belastingstelsel en de sociale uitkeringen bij werkloosheid. In een recessie dalen de belastingontvangsten en stijgen de uitkeringen, waardoor de bestedingen minder sterk dalen."
+  },
+  {
+   "v": "Bruto 40 000 met 30%, daarna bruto 30 000 met 25%. Wat is het netto inkomen daarna?",
+   "o": [
+    "7 500 euro (verkeerde bewerking)",
+    "22 500 euro",
+    "28 000 euro (eenheid vergeten)",
+    "30 000 euro (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Automatische stabilisatoren werken zonder besluit: in een recessie dalen de belastingen en stijgen de uitkeringen. Anticyclisch beleid is een besluit: bij laagconjunctuur stimuleren, bij hoogconjunctuur afremmen.",
+   "uo": [
+    "Koos je 7 500 euro (verkeerde bewerking)? Dan is dat de belasting. Het netto inkomen is bruto min belasting. Zo hoort het: 30 000 × 0,75.",
+    "Klopt: 30 000 × 0,75, dus het antwoord is 22 500 euro.",
+    "Koos je 28 000 euro (eenheid vergeten)? Dan is dat het netto inkomen daarvoor. Bereken 30 000 × 0,75. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 30 000 euro (andere stap)? Dan is dat het bruto inkomen. Trek de belasting af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bruto 40 000 met 30%, daarna bruto 30 000 met 25%. Wat is het netto inkomen daarna?",
+   "ctx": "Bij een progressief belastingstelsel stijgt het belastingpercentage met het inkomen. Daalt het inkomen in een recessie, dan daalt ook het gemiddelde tarief. Voorbeeld: bruto 40 000 euro met 30% belasting geeft netto 28 000. Daalt het bruto inkomen naar 30 000 euro met 25% belasting, dan is het netto inkomen 22 500: het netto inkomen daalt minder (−19,6%) dan het bruto inkomen (−25%)."
+  },
+  {
+   "v": "Waarom daalt het netto inkomen procentueel minder dan het bruto inkomen?",
+   "o": [
+    "omdat het tarief stijgt (verkeerde bewerking)",
+    "omdat de uitkeringen dalen (eenheid vergeten)",
+    "omdat het bruto stijgt (andere stap)",
+    "het gemiddelde belastingtarief daalt mee"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Automatische stabilisatoren werken zonder besluit: in een recessie dalen de belastingen en stijgen de uitkeringen. Anticyclisch beleid is een besluit: bij laagconjunctuur stimuleren, bij hoogconjunctuur afremmen.",
+   "uo": [
+    "Koos je omdat het tarief stijgt (verkeerde bewerking)? Dan daal je het tarief juist. Daardoor daalt het netto minder. Zo hoort het: progressief.",
+    "Koos je omdat de uitkeringen dalen (eenheid vergeten)? Dan is dat niet de reden. Het tarief daalt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat het bruto stijgt (andere stap)? Dan daal je het bruto. Het tarief daalt mee. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: progressief, dus het antwoord is het gemiddelde belastingtarief daalt mee."
+   ],
+   "uh": "Waarom daalt het netto inkomen procentueel minder dan het bruto inkomen?",
+   "ctx": "Bij een progressief belastingstelsel stijgt het belastingpercentage met het inkomen. Daalt het inkomen in een recessie, dan daalt ook het gemiddelde tarief. Voorbeeld: bruto 40 000 euro met 30% belasting geeft netto 28 000. Daalt het bruto inkomen naar 30 000 euro met 25% belasting, dan is het netto inkomen 22 500: het netto inkomen daalt minder (−19,6%) dan het bruto inkomen (−25%)."
+  },
+  {
+   "v": "Waarom dempen uitkeringen de daling van de bestedingen?",
+   "o": [
+    "werklozen houden een deel van hun inkomen",
+    "omdat werklozen meer verdienen (verkeerde bewerking)",
+    "omdat de belasting stijgt (eenheid vergeten)",
+    "omdat de prijzen dalen (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Automatische stabilisatoren werken zonder besluit: in een recessie dalen de belastingen en stijgen de uitkeringen. Anticyclisch beleid is een besluit: bij laagconjunctuur stimuleren, bij hoogconjunctuur afremmen.",
+   "uo": [
+    "Klopt: uitkering, dus het antwoord is werklozen houden een deel van hun inkomen.",
+    "Koos je omdat werklozen meer verdienen (verkeerde bewerking)? Dan verdienen ze minder. Ze houden een deel. Zo hoort het: uitkering.",
+    "Koos je omdat de belasting stijgt (eenheid vergeten)? Dan is dat niet zo. Ze houden een deel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de prijzen dalen (andere stap)? Dan is dat niet de reden. Ze houden een deel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom dempen uitkeringen de daling van de bestedingen?",
+   "ctx": "Bij werkloosheid ontvangen mensen een uitkering. In een recessie stijgt het aantal werklozen en dus de uitkeringen die de overheid betaalt. Gezinnen houden daardoor een deel van hun inkomen, waardoor hun bestedingen minder dalen. In hoogconjunctuur dalen de uitkeringen weer."
+  },
+  {
+   "v": "Welke maatregel hoort bij stimulerend beleid?",
+   "o": [
+    "hogere belastingen en lagere uitgaven (verkeerde bewerking)",
+    "hogere rente (eenheid vergeten)",
+    "lagere belastingen en hogere uitgaven",
+    "minder uitkeringen (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 3,
+   "u": "Automatische stabilisatoren werken zonder besluit: in een recessie dalen de belastingen en stijgen de uitkeringen. Anticyclisch beleid is een besluit: bij laagconjunctuur stimuleren, bij hoogconjunctuur afremmen.",
+   "uo": [
+    "Koos je hogere belastingen en lagere uitgaven (verkeerde bewerking)? Dan is dat afremmend. Stimuleren is lager belasten. Zo hoort het: meer bestedingen.",
+    "Koos je hogere rente (eenheid vergeten)? Dan is dat monetair beleid. Stimuleren is lager belasten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: meer bestedingen, dus het antwoord is lagere belastingen en hogere uitgaven.",
+    "Koos je minder uitkeringen (andere stap)? Dan is dat afremmend. Stimuleren is meer uitgeven. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke maatregel hoort bij stimulerend beleid?",
+   "ctx": "Anticyclisch begrotingsbeleid is een besluit van de overheid om tegen de conjunctuur in te werken. Bij laagconjunctuur stimuleert de overheid: hogere uitgaven en/of lagere belastingen. Bij hoogconjunctuur remt de overheid af: lagere uitgaven en/of hogere belastingen. Het doel is de conjunctuur te dempen."
+  },
+  {
+   "v": "Een regering wil oververhitting tegengaan. Wat doet ze met belastingen en uitgaven?",
+   "o": [
+    "lagere belastingen en hogere uitgaven (verkeerde bewerking)",
+    "hogere belastingen en lagere uitgaven",
+    "lagere rente (eenheid vergeten)",
+    "meer uitkeringen (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Automatische stabilisatoren werken zonder besluit: in een recessie dalen de belastingen en stijgen de uitkeringen. Anticyclisch beleid is een besluit: bij laagconjunctuur stimuleren, bij hoogconjunctuur afremmen.",
+   "uo": [
+    "Koos je lagere belastingen en hogere uitgaven (verkeerde bewerking)? Dan is dat stimuleren. Afremmen is hoger belasten. Zo hoort het: minder bestedingen.",
+    "Klopt: minder bestedingen, dus het antwoord is hogere belastingen en lagere uitgaven.",
+    "Koos je lagere rente (eenheid vergeten)? Dan is dat monetair beleid. Afremmen is hoger belasten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je meer uitkeringen (andere stap)? Dan is dat stimuleren. Afremmen is minder uitgeven. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een regering wil oververhitting tegengaan. Wat doet ze met belastingen en uitgaven?",
+   "ctx": "Anticyclisch begrotingsbeleid is een besluit van de overheid om tegen de conjunctuur in te werken. Bij laagconjunctuur stimuleert de overheid: hogere uitgaven en/of lagere belastingen. Bij hoogconjunctuur remt de overheid af: lagere uitgaven en/of hogere belastingen. Het doel is de conjunctuur te dempen."
+  },
+  {
+   "v": "Waarom is een progressief stelsel een stabilisator in een hoogconjunctuur?",
+   "o": [
+    "omdat het tarief daalt (verkeerde bewerking)",
+    "omdat de uitkeringen stijgen (eenheid vergeten)",
+    "omdat het bruto inkomen daalt (andere stap)",
+    "het belastingtarief stijgt mee met het inkomen en remt de bestedingen"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Automatische stabilisatoren werken zonder besluit: in een recessie dalen de belastingen en stijgen de uitkeringen. Anticyclisch beleid is een besluit: bij laagconjunctuur stimuleren, bij hoogconjunctuur afremmen.",
+   "uo": [
+    "Koos je omdat het tarief daalt (verkeerde bewerking)? Dan stijg je het tarief juist. Het remt de bestedingen. Zo hoort het: tarief omhoog.",
+    "Koos je omdat de uitkeringen stijgen (eenheid vergeten)? Dan is dat een recessie-effect. Het tarief stijgt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat het bruto inkomen daalt (andere stap)? Dan stijg je het bruto in hoogconjunctuur. Het tarief stijgt mee. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: tarief omhoog, dus het antwoord is het belastingtarief stijgt mee met het inkomen en remt de bestedingen."
+   ],
+   "uh": "Waarom is een progressief stelsel een stabilisator in een hoogconjunctuur?",
+   "ctx": "Bij een progressief belastingstelsel stijgt het belastingpercentage met het inkomen. Daalt het inkomen in een recessie, dan daalt ook het gemiddelde tarief. Voorbeeld: bruto 40 000 euro met 30% belasting geeft netto 28 000. Daalt het bruto inkomen naar 30 000 euro met 25% belasting, dan is het netto inkomen 22 500: het netto inkomen daalt minder (−19,6%) dan het bruto inkomen (−25%)."
+  },
+  {
+   "v": "Welke groep krijgt in een recessie meer geld van de overheid?",
+   "o": [
+    "werklozen via uitkeringen",
+    "werkenden via lagere belastingen alleen",
+    "bedrijven via subsidies altijd",
+    "niemand"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Automatische stabilisatoren werken zonder besluit: in een recessie dalen de belastingen en stijgen de uitkeringen. Anticyclisch beleid is een besluit: bij laagconjunctuur stimuleren, bij hoogconjunctuur afremmen.",
+   "uo": [
+    "Klopt: meer werklozen, dus het antwoord is werklozen via uitkeringen.",
+    "Koos je werkenden via lagere belastingen alleen? Dan is dat niet de uitkering. Werklozen krijgen meer. Zo hoort het: meer werklozen.",
+    "Koos je bedrijven via subsidies altijd? Dan is dat niet automatisch. Werklozen krijgen meer. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je niemand? Dan is dat niet zo. Werklozen krijgen meer. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke groep krijgt in een recessie meer geld van de overheid?",
+   "ctx": "Bij werkloosheid ontvangen mensen een uitkering. In een recessie stijgt het aantal werklozen en dus de uitkeringen die de overheid betaalt. Gezinnen houden daardoor een deel van hun inkomen, waardoor hun bestedingen minder dalen. In hoogconjunctuur dalen de uitkeringen weer."
+  },
+  {
+   "v": "Wat doet stimulerend beleid met de werkloosheid?",
+   "o": [
+    "ze stijgt",
+    "ze blijft gelijk",
+    "ze daalt",
+    "ze verdwijnt"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Automatische stabilisatoren werken zonder besluit: in een recessie dalen de belastingen en stijgen de uitkeringen. Anticyclisch beleid is een besluit: bij laagconjunctuur stimuleren, bij hoogconjunctuur afremmen.",
+   "uo": [
+    "Koos je ze stijgt? Dan is dat afremmen. Stimuleren verlaagt de werkloosheid. Zo hoort het: meer vraag.",
+    "Koos je ze blijft gelijk? Dan denk je dat beleid niets doet. Ze daalt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: meer vraag, dus het antwoord is ze daalt. Dit is de juiste stap in de som.",
+    "Koos je ze verdwijnt? Dan verdwijn je ze niet. Ze daalt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat doet stimulerend beleid met de werkloosheid?",
+   "ctx": "Stimulerend beleid verhoogt de bestedingen, waardoor de werkloosheid daalt en de inkomens stijgen, maar de inflatie kan oplopen. Afremmend beleid verlaagt de bestedingen en dus de inflatie, maar kan de werkloosheid laten stijgen. De begroting verandert mee: stimuleren geeft een groter tekort, afremmen een kleiner tekort of een overschot."
+  },
+  {
+   "v": "Wat is een risico van stimulerend beleid?",
+   "o": [
+    "de werkloosheid stijgt",
+    "de inflatie kan oplopen",
+    "de belastingen stijgen automatisch",
+    "de export daalt altijd"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 4,
+   "u": "Automatische stabilisatoren werken zonder besluit: in een recessie dalen de belastingen en stijgen de uitkeringen. Anticyclisch beleid is een besluit: bij laagconjunctuur stimuleren, bij hoogconjunctuur afremmen.",
+   "uo": [
+    "Koos je de werkloosheid stijgt? Dan is dat bij afremmen. Stimuleren kan inflatie geven. Zo hoort het: hoge vraag.",
+    "Klopt: hoge vraag, dus het antwoord is de inflatie kan oplopen.",
+    "Koos je de belastingen stijgen automatisch? Dan is dat niet zo. De inflatie kan oplopen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de export daalt altijd? Dan is dat niet zo. De inflatie kan oplopen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat is een risico van stimulerend beleid?",
+   "ctx": "Stimulerend beleid verhoogt de bestedingen, waardoor de werkloosheid daalt en de inkomens stijgen, maar de inflatie kan oplopen. Afremmend beleid verlaagt de bestedingen en dus de inflatie, maar kan de werkloosheid laten stijgen. De begroting verandert mee: stimuleren geeft een groter tekort, afremmen een kleiner tekort of een overschot."
+  },
+  {
+   "v": "Wat is de verandering van het begrotingssaldo door deze twee effecten?",
+   "o": [
+    "+20 miljard (verkeerde bewerking)",
+    "−10 miljard (eenheid vergeten)",
+    "0 (andere stap)",
+    "−20 miljard"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 0,
+   "u": "Automatische stabilisatoren werken zonder besluit: in een recessie dalen de belastingen en stijgen de uitkeringen. Anticyclisch beleid is een besluit: bij laagconjunctuur stimuleren, bij hoogconjunctuur afremmen.",
+   "uo": [
+    "Koos je +20 miljard (verkeerde bewerking)? Dan draai je het om. Beide effecten verslechteren het saldo. Zo hoort het: −10 en −10.",
+    "Koos je −10 miljard (eenheid vergeten)? Dan neem je één effect. Tel beide op. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 0 (andere stap)? Dan denk je dat ze elkaar opheffen. Beide verslechteren het saldo. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: −10 en −10, dus het antwoord is −20 miljard. Dit is de juiste stap in de som."
+   ],
+   "uh": "Wat is de verandering van het begrotingssaldo door deze twee effecten?",
+   "ctx": "In een recessie dalen de belastingontvangsten van een land van 100 naar 90 miljard euro. Tegelijk stijgen de uitkeringen van 40 naar 50 miljard euro. De overheid heeft verder niets aan haar beleid veranderd."
+  },
+  {
+   "v": "Wat is dit effect voor de economie?",
+   "o": [
+    "de bestedingen dalen minder sterk dan zonder deze effecten",
+    "de bestedingen dalen sterker (verkeerde bewerking)",
+    "de bestedingen stijgen sterk (eenheid vergeten)",
+    "er is geen effect (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 0,
+   "u": "Automatische stabilisatoren werken zonder besluit: in een recessie dalen de belastingen en stijgen de uitkeringen. Anticyclisch beleid is een besluit: bij laagconjunctuur stimuleren, bij hoogconjunctuur afremmen.",
+   "uo": [
+    "Klopt: dempt de recessie, dus het antwoord is de bestedingen dalen minder sterk dan zonder deze effecten.",
+    "Koos je de bestedingen dalen sterker (verkeerde bewerking)? Dan dempen ze juist. Ze dalen minder sterk. Zo hoort het: dempt de recessie.",
+    "Koos je de bestedingen stijgen sterk (eenheid vergeten)? Dan is dat stimulerend beleid. Het is dempen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je er is geen effect (andere stap)? Dan is er een effect. Ze dempen de daling. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat is dit effect voor de economie?",
+   "ctx": "In een recessie dalen de belastingontvangsten van een land van 100 naar 90 miljard euro. Tegelijk stijgen de uitkeringen van 40 naar 50 miljard euro. De overheid heeft verder niets aan haar beleid veranderd."
+  },
+  {
+   "v": "Welk soort besluit nam de overheid hier?",
+   "o": [
+    "anticyclisch beleid (verkeerde bewerking)",
+    "afremmend beleid (eenheid vergeten)",
+    "geen, het zijn automatische stabilisatoren",
+    "monetair beleid (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 2,
+   "u": "Automatische stabilisatoren werken zonder besluit: in een recessie dalen de belastingen en stijgen de uitkeringen. Anticyclisch beleid is een besluit: bij laagconjunctuur stimuleren, bij hoogconjunctuur afremmen.",
+   "uo": [
+    "Koos je anticyclisch beleid (verkeerde bewerking)? Dan is dat een besluit. Hier was geen besluit. Zo hoort het: niets veranderd.",
+    "Koos je afremmend beleid (eenheid vergeten)? Dan is dat een besluit. Hier was geen besluit. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: niets veranderd, dus het antwoord is geen, het zijn automatische stabilisatoren.",
+    "Koos je monetair beleid (andere stap)? Dan is dat van de centrale bank. Hier was geen besluit. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk soort besluit nam de overheid hier?",
+   "ctx": "In een recessie dalen de belastingontvangsten van een land van 100 naar 90 miljard euro. Tegelijk stijgen de uitkeringen van 40 naar 50 miljard euro. De overheid heeft verder niets aan haar beleid veranderd."
+  },
+  {
+   "v": "Waarom kost anticyclisch beleid in een recessie geld, maar levert het in hoogconjunctuur ruimte op?",
+   "o": [
+    "omdat alle uitgaven stijgen (verkeerde bewerking)",
+    "stimuleren vergroot het tekort en afremmen verkleint het",
+    "omdat belastingen nooit veranderen (eenheid vergeten)",
+    "omdat de rente stijgt (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Automatische stabilisatoren werken zonder besluit: in een recessie dalen de belastingen en stijgen de uitkeringen. Anticyclisch beleid is een besluit: bij laagconjunctuur stimuleren, bij hoogconjunctuur afremmen.",
+   "uo": [
+    "Koos je omdat alle uitgaven stijgen (verkeerde bewerking)? Dan is dat niet zo. Stimuleren vergroot het tekort. Zo hoort het: tegen de golf.",
+    "Klopt: tegen de golf, dus het antwoord is stimuleren vergroot het tekort en afremmen verkleint het.",
+    "Koos je omdat belastingen nooit veranderen (eenheid vergeten)? Dan veranderen ze wel. Afremmen verkleint het tekort. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de rente stijgt (andere stap)? Dan is dat niet de reden. Stimuleren vergroot het tekort. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom kost anticyclisch beleid in een recessie geld, maar levert het in hoogconjunctuur ruimte op?",
+   "ctx": "Anticyclisch begrotingsbeleid is een besluit van de overheid om tegen de conjunctuur in te werken. Bij laagconjunctuur stimuleert de overheid: hogere uitgaven en/of lagere belastingen. Bij hoogconjunctuur remt de overheid af: lagere uitgaven en/of hogere belastingen. Het doel is de conjunctuur te dempen."
+  },
+  {
+   "v": "Een overheid verhoogt in een recessie de belastingen om het tekort te verkleinen. Welk soort beleid is dit?",
+   "o": [
+    "anticyclisch beleid (verkeerde bewerking)",
+    "stimulerend beleid (eenheid vergeten)",
+    "monetair beleid (andere stap)",
+    "procyclisch beleid dat de krimp versterkt"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "Automatische stabilisatoren werken zonder besluit: in een recessie dalen de belastingen en stijgen de uitkeringen. Anticyclisch beleid is een besluit: bij laagconjunctuur stimuleren, bij hoogconjunctuur afremmen.",
+   "uo": [
+    "Koos je anticyclisch beleid (verkeerde bewerking)? Dan is dat tegen de golf. Dit gaat mee met de golf. Zo hoort het: met de golf mee.",
+    "Koos je stimulerend beleid (eenheid vergeten)? Dan is dat het omgekeerde. Hier wordt afgeremd. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je monetair beleid (andere stap)? Dan is dat van de centrale bank. Dit is begrotingsbeleid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: met de golf mee, dus het antwoord is procyclisch beleid dat de krimp versterkt."
+   ],
+   "uh": "Een overheid verhoogt in een recessie de belastingen om het tekort te verkleinen. Welk soort beleid is dit?",
+   "ctx": "Anticyclisch begrotingsbeleid is een besluit van de overheid om tegen de conjunctuur in te werken. Bij laagconjunctuur stimuleert de overheid: hogere uitgaven en/of lagere belastingen. Bij hoogconjunctuur remt de overheid af: lagere uitgaven en/of hogere belastingen. Het doel is de conjunctuur te dempen."
+  },
+  {
+   "v": "Waarom kan afremmend beleid de werkloosheid laten stijgen?",
+   "o": [
+    "de bestedingen dalen en bedrijven verkopen minder",
+    "omdat de inflatie stijgt (verkeerde bewerking)",
+    "omdat de belastingen dalen (eenheid vergeten)",
+    "omdat de rente daalt (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Automatische stabilisatoren werken zonder besluit: in een recessie dalen de belastingen en stijgen de uitkeringen. Anticyclisch beleid is een besluit: bij laagconjunctuur stimuleren, bij hoogconjunctuur afremmen.",
+   "uo": [
+    "Klopt: minder vraag, dus het antwoord is de bestedingen dalen en bedrijven verkopen minder.",
+    "Koos je omdat de inflatie stijgt (verkeerde bewerking)? Dan daal je de inflatie. Bedrijven verkopen minder. Zo hoort het: minder vraag.",
+    "Koos je omdat de belastingen dalen (eenheid vergeten)? Dan stijgen ze. Bedrijven verkopen minder. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de rente daalt (andere stap)? Dan is dat niet de reden. Bedrijven verkopen minder. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom kan afremmend beleid de werkloosheid laten stijgen?",
+   "ctx": "Stimulerend beleid verhoogt de bestedingen, waardoor de werkloosheid daalt en de inkomens stijgen, maar de inflatie kan oplopen. Afremmend beleid verlaagt de bestedingen en dus de inflatie, maar kan de werkloosheid laten stijgen. De begroting verandert mee: stimuleren geeft een groter tekort, afremmen een kleiner tekort of een overschot."
+  },
+  {
+   "v": "Waarom is een proportioneel stelsel minder stabiliserend dan een progressief?",
+   "o": [
+    "omdat het tarief stijgt (verkeerde bewerking)",
+    "omdat het inkomen niet daalt (eenheid vergeten)",
+    "het gemiddelde tarief verandert niet mee met het inkomen",
+    "omdat het geen belasting is (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 1,
+   "u": "Automatische stabilisatoren werken zonder besluit: in een recessie dalen de belastingen en stijgen de uitkeringen. Anticyclisch beleid is een besluit: bij laagconjunctuur stimuleren, bij hoogconjunctuur afremmen.",
+   "uo": [
+    "Koos je omdat het tarief stijgt (verkeerde bewerking)? Dan is dat progressief. Bij proportioneel blijft het gelijk. Zo hoort het: vast tarief.",
+    "Koos je omdat het inkomen niet daalt (eenheid vergeten)? Dan daal je het inkomen wel. Het tarief blijft gelijk. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: vast tarief, dus het antwoord is het gemiddelde tarief verandert niet mee met het inkomen.",
+    "Koos je omdat het geen belasting is (andere stap)? Dan is het wel belasting. Het tarief blijft gelijk. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is een proportioneel stelsel minder stabiliserend dan een progressief?",
+   "ctx": "Bij een progressief belastingstelsel stijgt het belastingpercentage met het inkomen. Daalt het inkomen in een recessie, dan daalt ook het gemiddelde tarief. Voorbeeld: bruto 40 000 euro met 30% belasting geeft netto 28 000. Daalt het bruto inkomen naar 30 000 euro met 25% belasting, dan is het netto inkomen 22 500: het netto inkomen daalt minder (−19,6%) dan het bruto inkomen (−25%)."
+  },
+  {
+   "v": "Wat gebeurt er met de uitkeringen in hoogconjunctuur?",
+   "o": [
+    "ze stijgen",
+    "ze dalen",
+    "ze blijven gelijk",
+    "ze verdwijnen"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 2,
+   "u": "Automatische stabilisatoren werken zonder besluit: in een recessie dalen de belastingen en stijgen de uitkeringen. Anticyclisch beleid is een besluit: bij laagconjunctuur stimuleren, bij hoogconjunctuur afremmen.",
+   "uo": [
+    "Koos je ze stijgen? Dan is dat in een recessie. In hoogconjunctuur dalen ze. Zo hoort het: minder werklozen.",
+    "Klopt: minder werklozen, dus het antwoord is ze dalen.",
+    "Koos je ze blijven gelijk? Dan blijven ze niet gelijk. Ze dalen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze verdwijnen? Dan verdwijnen ze niet. Ze dalen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat gebeurt er met de uitkeringen in hoogconjunctuur?",
+   "ctx": "Bij werkloosheid ontvangen mensen een uitkering. In een recessie stijgt het aantal werklozen en dus de uitkeringen die de overheid betaalt. Gezinnen houden daardoor een deel van hun inkomen, waardoor hun bestedingen minder dalen. In hoogconjunctuur dalen de uitkeringen weer."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "In een recessie dalen de belastingontvangsten van een land van 100 naar 90 miljard euro en stijgen de uitkeringen van 40 naar 50 miljard euro. De overheid heeft niets aan haar beleid veranderd en wil weten wat dit voor de begroting betekent.",
+   "v": "Bereken de verandering van het begrotingssaldo en leg uit waarom dit de recessie dempt.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Belasting −10 en uitkeringen +10 geeft een saldoverandering van −20 miljard (1p). Dit zijn automatische stabilisatoren (1p). Gezinnen houden inkomen, dus de bestedingen dalen minder (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Bruto inkomen 40 000 euro met 30% belasting daalt in een recessie naar 30 000 euro met 25% belasting. Een leerling vraagt wat dit zegt over het belastingstelsel en waarom de belasting meegaat in de daling.",
+   "v": "Bereken beide netto inkomens en leg uit welk stelsel dit is.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Netto 28 000 en 22 500 (1p). Het netto inkomen daalt minder dan het bruto (1p). Dit is een progressief stelsel (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Het land zit in een diepe laagconjunctuur met hoge werkloosheid en lage inflatie. De regering overweegt om meer uit te geven en de belastingen te verlagen, om de bestedingen weer op gang te brengen.",
+   "v": "Leg uit wat voor beleid dit is en welke gevolgen het heeft voor werkloosheid, inflatie en begroting.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Anticyclisch en stimulerend (1p). De werkloosheid daalt en de inflatie kan stijgen (1p). Het begrotingstekort groeit (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een land heeft hoogconjunctuur met overbesteding en oplopende inflatie. De regering besluit de belastingen te verhogen en de uitgaven te verlagen.",
+   "v": "Leg uit hoe afremmend beleid de economie beïnvloedt.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Lagere bestedingen (1p). Lagere inflatie (1p). Hogere werkloosheid kan het gevolg zijn en het tekort wordt kleiner (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een regering verhoogt in een recessie de belastingen om het tekort weg te werken. Een econoom waarschuwt dat dit de krimp versterkt en de werkloosheid laat oplopen.",
+   "v": "Leg uit waarom dit beleid niet anticyclisch is.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Het gaat mee met de golf in plaats van ertegen (1p). Hogere belastingen verlagen de bestedingen (1p). De recessie wordt dieper (1p)."
+  }
+ ]
+}
