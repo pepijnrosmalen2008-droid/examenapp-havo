@@ -1,0 +1,661 @@
+{
+ "id": "E5",
+ "lo": "ec.E.5",
+ "gs": 2,
+ "naam": "Bbp en kringloop: berekenen vanuit productie, bestedingen en inkomen",
+ "beschrijving": "Je berekent het bruto binnenlands product vanuit productie, bestedingen en inkomen, beschrijft de geldstromen tussen gezinnen, bedrijven, overheid, banken en buitenland en leest de saldi van de sectoren.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Bbp vanuit productie",
+  "Bbp vanuit bestedingen",
+  "Bbp vanuit inkomen",
+  "De economische kringloop",
+  "Saldi van de sectoren"
+ ],
+ "sam": "Het bbp kun je berekenen vanuit de productie (som van toegevoegde waarde), vanuit de bestedingen (C + I + O + X − M) en vanuit het inkomen (arbeidsinkomen plus kapitaalinkomen). De drie uitkomsten zijn gelijk. De economische kringloop verbindt gezinnen, bedrijven, overheid, banken en buitenland. Het particuliere spaarsaldo, het overheidssaldo en het saldo van de lopende rekening laten overschotten en tekorten zien.",
+ "begrippen": [
+  {
+   "t": "Bruto binnenlands product (bbp)",
+   "d": "Waarde van de productie van een land in een jaar."
+  },
+  {
+   "t": "Toegevoegde waarde",
+   "d": "Omzet min kosten van inkopen."
+  },
+  {
+   "t": "Consumptie",
+   "d": "Bestedingen van gezinnen."
+  },
+  {
+   "t": "Investeringen",
+   "d": "Bestedingen van bedrijven aan kapitaalgoederen."
+  },
+  {
+   "t": "Overheidsbestedingen",
+   "d": "Wat de overheid uitgeeft aan producten."
+  },
+  {
+   "t": "Export",
+   "d": "Verkoop aan het buitenland."
+  },
+  {
+   "t": "Import",
+   "d": "Aankoop uit het buitenland."
+  },
+  {
+   "t": "Arbeidsinkomen",
+   "d": "Loonsom van werknemers en toegerekende lonen."
+  },
+  {
+   "t": "Kapitaalinkomen",
+   "d": "Rente, dividend, pacht, huur en winst."
+  },
+  {
+   "t": "Economische kringloop",
+   "d": "Geld- en goederenstromen tussen de sectoren."
+  },
+  {
+   "t": "Overheidssaldo",
+   "d": "Ontvangsten min uitgaven van de overheid."
+  },
+  {
+   "t": "Saldo lopende rekening",
+   "d": "Export min import van goederen en diensten, plus inkomens."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Alle producten die in een land in een jaar zijn gemaakt, in euro’s. Welk begrip is dit?",
+   "o": [
+    "het vermogen van het land (verkeerde bewerking)",
+    "het bruto binnenlands product",
+    "de belastingopbrengst (eenheid vergeten)",
+    "de bevolkingsgroei (andere stap)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Het bbp kun je op drie manieren berekenen met dezelfde uitkomst: som van toegevoegde waarde (productie), C + I + O + X − M (bestedingen) en arbeids- plus kapitaalinkomen (inkomen).",
+   "uo": [
+    "Koos je het vermogen van het land (verkeerde bewerking)? Dan is dat de waarde van bezittingen. Het bbp is de productie in een jaar. Zo hoort het: productie in een jaar.",
+    "Klopt: productie in een jaar, dus het antwoord is het bruto binnenlands product.",
+    "Koos je de belastingopbrengst (eenheid vergeten)? Dan is dat een begrotingspost. Het bbp is de productie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de bevolkingsgroei (andere stap)? Dan is dat geen waarde. Het bbp is de productie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Alle producten die in een land in een jaar zijn gemaakt, in euro’s. Welk begrip is dit?"
+  },
+  {
+   "v": "Hoe bereken je de toegevoegde waarde van een bedrijf?",
+   "o": [
+    "omzet plus de inkopen (verkeerde bewerking)",
+    "omzet min de lonen (eenheid vergeten)",
+    "winst min de omzet (andere stap)",
+    "omzet min de kosten van ingekochte grondstoffen"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Het bbp kun je op drie manieren berekenen met dezelfde uitkomst: som van toegevoegde waarde (productie), C + I + O + X − M (bestedingen) en arbeids- plus kapitaalinkomen (inkomen).",
+   "uo": [
+    "Koos je omzet plus de inkopen (verkeerde bewerking)? Dan tel je op. Trek de inkopen af. Zo hoort het: TW = omzet − inkopen.",
+    "Koos je omzet min de lonen (eenheid vergeten)? Dan is dat niet de definitie. Trek de inkopen af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je winst min de omzet (andere stap)? Dan is dat geen toegevoegde waarde. Trek de inkopen van de omzet af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: TW = omzet − inkopen, dus het antwoord is omzet min de kosten van ingekochte grondstoffen."
+   ],
+   "uh": "Hoe bereken je de toegevoegde waarde van een bedrijf?"
+  },
+  {
+   "v": "Hoe bereken je het bbp vanuit de bestedingen?",
+   "o": [
+    "C + I + O + X − M",
+    "C + I + O + X + M (verkeerde bewerking)",
+    "C + I + O − X + M (eenheid vergeten)",
+    "C − I + O + X (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Het bbp kun je op drie manieren berekenen met dezelfde uitkomst: som van toegevoegde waarde (productie), C + I + O + X − M (bestedingen) en arbeids- plus kapitaalinkomen (inkomen).",
+   "uo": [
+    "Klopt: som min import, dus het antwoord is C + I + O + X − M.",
+    "Koos je C + I + O + X + M (verkeerde bewerking)? Dan tel je de import erbij op. De import gaat eraf. Zo hoort het: som min import.",
+    "Koos je C + I + O − X + M (eenheid vergeten)? Dan draai je export en import om. Export erbij, import eraf. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je C − I + O + X (andere stap)? Dan laat je de import weg en trek je investeringen af. Gebruik de som min import. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe bereken je het bbp vanuit de bestedingen?"
+  },
+  {
+   "v": "Waarom gaat de import eraf bij het berekenen van het bbp vanuit de bestedingen?",
+   "o": [
+    "omdat import niet bestaat (verkeerde bewerking)",
+    "omdat import goedkoop is (eenheid vergeten)",
+    "de import is in het buitenland geproduceerd",
+    "omdat de overheid dat bepaalt (andere stap)"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 1,
+   "u": "Het bbp kun je op drie manieren berekenen met dezelfde uitkomst: som van toegevoegde waarde (productie), C + I + O + X − M (bestedingen) en arbeids- plus kapitaalinkomen (inkomen).",
+   "uo": [
+    "Koos je omdat import niet bestaat (verkeerde bewerking)? Dan bestaa je import wel. Ze is niet binnenlandse productie. Zo hoort het: buitenlandse productie.",
+    "Koos je omdat import goedkoop is (eenheid vergeten)? Dan is dat niet de reden. Ze is buitenlandse productie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: buitenlandse productie, dus het antwoord is de import is in het buitenland geproduceerd.",
+    "Koos je omdat de overheid dat bepaalt (andere stap)? Dan is dat niet de reden. Ze is buitenlandse productie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom gaat de import eraf bij het berekenen van het bbp vanuit de bestedingen?"
+  },
+  {
+   "v": "Hoe bereken je het bbp vanuit het inkomen?",
+   "o": [
+    "arbeidsinkomen min kapitaalinkomen (verkeerde bewerking)",
+    "arbeidsinkomen plus kapitaalinkomen",
+    "alleen het arbeidsinkomen (eenheid vergeten)",
+    "consumptie plus investeringen (andere stap)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 2,
+   "u": "Het bbp kun je op drie manieren berekenen met dezelfde uitkomst: som van toegevoegde waarde (productie), C + I + O + X − M (bestedingen) en arbeids- plus kapitaalinkomen (inkomen).",
+   "uo": [
+    "Koos je arbeidsinkomen min kapitaalinkomen (verkeerde bewerking)? Dan trek je af. Je moet optellen. Zo hoort het: som.",
+    "Klopt: som, dus het antwoord is arbeidsinkomen plus kapitaalinkomen.",
+    "Koos je alleen het arbeidsinkomen (eenheid vergeten)? Dan laat je kapitaalinkomen weg. Tel beide op. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je consumptie plus investeringen (andere stap)? Dan is dat een deel van de bestedingen. Gebruik arbeids- en kapitaalinkomen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe bereken je het bbp vanuit het inkomen?"
+  },
+  {
+   "v": "Welke sectoren zijn er in de economische kringloop?",
+   "o": [
+    "alleen gezinnen en bedrijven (verkeerde bewerking)",
+    "consumptie, investeringen en export (eenheid vergeten)",
+    "arbeid, kapitaal en natuur (andere stap)",
+    "gezinnen, bedrijven, overheid, banken en buitenland"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 3,
+   "u": "Het bbp kun je op drie manieren berekenen met dezelfde uitkomst: som van toegevoegde waarde (productie), C + I + O + X − M (bestedingen) en arbeids- plus kapitaalinkomen (inkomen).",
+   "uo": [
+    "Koos je alleen gezinnen en bedrijven (verkeerde bewerking)? Dan laat je overheid, banken en buitenland weg. Er zijn vijf sectoren. Zo hoort het: vijf sectoren.",
+    "Koos je consumptie, investeringen en export (eenheid vergeten)? Dan zijn dat bestedingen. De sectoren zijn gezinnen, bedrijven enzovoort.",
+    "Koos je arbeid, kapitaal en natuur (andere stap)? Dan zijn dat productiefactoren. De sectoren zijn gezinnen, bedrijven enzovoort. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: vijf sectoren, dus het antwoord is gezinnen, bedrijven, overheid, banken en buitenland."
+   ],
+   "uh": "Welke sectoren zijn er in de economische kringloop?"
+  },
+  {
+   "v": "De overheid ontvangt 90 en geeft 100 uit. Wat is het overheidssaldo?",
+   "o": [
+    "−10 (een tekort)",
+    "+10 (een overschot)",
+    "190",
+    "90"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 4,
+   "u": "Het bbp kun je op drie manieren berekenen met dezelfde uitkomst: som van toegevoegde waarde (productie), C + I + O + X − M (bestedingen) en arbeids- plus kapitaalinkomen (inkomen).",
+   "uo": [
+    "Klopt: 90 − 100, dus het antwoord is −10 (een tekort).",
+    "Koos je +10 (een overschot)? Dan draai je het om. De uitgaven zijn hoger. Zo hoort het: 90 − 100.",
+    "Koos je 190? Dan tel je de bedragen op. Trek de uitgaven af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 90? Dan neem je de ontvangsten. Trek de uitgaven ervan af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "De overheid ontvangt 90 en geeft 100 uit. Wat is het overheidssaldo?"
+  },
+  {
+   "v": "Een bakker verkoopt voor 300 en koopt voor 180 aan meel. Wat is zijn toegevoegde waarde?",
+   "o": [
+    "480 (verkeerde bewerking)",
+    "180 (eenheid vergeten)",
+    "120",
+    "300 (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Het bbp kun je op drie manieren berekenen met dezelfde uitkomst: som van toegevoegde waarde (productie), C + I + O + X − M (bestedingen) en arbeids- plus kapitaalinkomen (inkomen).",
+   "uo": [
+    "Koos je 480 (verkeerde bewerking)? Dan tel je op. Trek de inkopen af. Zo hoort het: 300 − 180.",
+    "Koos je 180 (eenheid vergeten)? Dan neem je de inkopen. Trek ze af van de omzet. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 300 − 180, dus het antwoord is 120. Dit is de juiste stap in de som.",
+    "Koos je 300 (andere stap)? Dan neem je de omzet. Trek de inkopen af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een bakker verkoopt voor 300 en koopt voor 180 aan meel. Wat is zijn toegevoegde waarde?",
+   "ctx": "Het bruto binnenlands product (bbp) is de waarde van alle goederen en diensten die in een land in een jaar worden geproduceerd. Vanuit de productie is het de som van de toegevoegde waarde van alle bedrijven. De toegevoegde waarde is de omzet min de kosten van ingekochte grond- en hulpstoffen en leveringen door derden."
+  },
+  {
+   "v": "Waarom telt men niet gewoon alle omzetten op om het bbp te vinden?",
+   "o": [
+    "omdat omzet geen waarde is (verkeerde bewerking)",
+    "dan telt men tussenproducten dubbel mee",
+    "omdat bedrijven geen omzet hebben (eenheid vergeten)",
+    "omdat de overheid dat verbiedt (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Het bbp kun je op drie manieren berekenen met dezelfde uitkomst: som van toegevoegde waarde (productie), C + I + O + X − M (bestedingen) en arbeids- plus kapitaalinkomen (inkomen).",
+   "uo": [
+    "Koos je omdat omzet geen waarde is (verkeerde bewerking)? Dan is omzet wel een waarde. Tussenproducten tellen dan dubbel. Zo hoort het: dubbeltelling.",
+    "Klopt: dubbeltelling, dus het antwoord is dan telt men tussenproducten dubbel mee.",
+    "Koos je omdat bedrijven geen omzet hebben (eenheid vergeten)? Dan hebben ze wel omzet. Tussenproducten tellen dubbel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de overheid dat verbiedt (andere stap)? Dan is dat niet de reden. Tussenproducten tellen dubbel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom telt men niet gewoon alle omzetten op om het bbp te vinden?",
+   "ctx": "Het bruto binnenlands product (bbp) is de waarde van alle goederen en diensten die in een land in een jaar worden geproduceerd. Vanuit de productie is het de som van de toegevoegde waarde van alle bedrijven. De toegevoegde waarde is de omzet min de kosten van ingekochte grond- en hulpstoffen en leveringen door derden."
+  },
+  {
+   "v": "Een land heeft C = 100, I = 20, O = 30, X = 50 en M = 40. Wat is het bbp?",
+   "o": [
+    "240 (verkeerde bewerking)",
+    "200 (eenheid vergeten)",
+    "120 (andere stap)",
+    "160"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Het bbp kun je op drie manieren berekenen met dezelfde uitkomst: som van toegevoegde waarde (productie), C + I + O + X − M (bestedingen) en arbeids- plus kapitaalinkomen (inkomen).",
+   "uo": [
+    "Koos je 240 (verkeerde bewerking)? Dan tel je de import erbij op. De import gaat eraf. Zo hoort het: 100+20+30+50−40.",
+    "Koos je 200 (eenheid vergeten)? Dan laat je de import weg. Trek de import af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 120 (andere stap)? Dan trek je de export af. Tel de export erbij op. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 100+20+30+50−40, dus het antwoord is 160. Dit is de juiste stap in de som."
+   ],
+   "uh": "Een land heeft C = 100, I = 20, O = 30, X = 50 en M = 40. Wat is het bbp?",
+   "ctx": "Vanuit de bestedingen is het bbp de som van de consumptie (C), de investeringen (I), de overheidsbestedingen (O) en de export (X), min de import (M): bbp = C + I + O + X − M. De import gaat eraf, omdat die in het buitenland is geproduceerd."
+  },
+  {
+   "v": "Wat gebeurt er met het bbp als de import stijgt en de rest gelijk blijft?",
+   "o": [
+    "het bbp daalt",
+    "het bbp stijgt",
+    "het bbp blijft gelijk",
+    "het bbp verdubbelt"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 1,
+   "u": "Het bbp kun je op drie manieren berekenen met dezelfde uitkomst: som van toegevoegde waarde (productie), C + I + O + X − M (bestedingen) en arbeids- plus kapitaalinkomen (inkomen).",
+   "uo": [
+    "Klopt: M gaat eraf, dus het antwoord is het bbp daalt.",
+    "Koos je het bbp stijgt? Dan tel je de import mee. De import gaat eraf. Zo hoort het: M gaat eraf.",
+    "Koos je het bbp blijft gelijk? Dan denk je dat import niet telt. Ze gaat eraf. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het bbp verdubbelt? Dan is dat niet zo. Het bbp daalt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat gebeurt er met het bbp als de import stijgt en de rest gelijk blijft?",
+   "ctx": "Vanuit de bestedingen is het bbp de som van de consumptie (C), de investeringen (I), de overheidsbestedingen (O) en de export (X), min de import (M): bbp = C + I + O + X − M. De import gaat eraf, omdat die in het buitenland is geproduceerd."
+  },
+  {
+   "v": "Een land heeft een loonsom van 200 en een kapitaalinkomen van 100. Wat is het bbp?",
+   "o": [
+    "100",
+    "200",
+    "300",
+    "20 000"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Het bbp kun je op drie manieren berekenen met dezelfde uitkomst: som van toegevoegde waarde (productie), C + I + O + X − M (bestedingen) en arbeids- plus kapitaalinkomen (inkomen).",
+   "uo": [
+    "Koos je 100? Dan neem je alleen het kapitaalinkomen. Tel beide op. Zo hoort het: 200 + 100.",
+    "Koos je 200? Dan neem je alleen de loonsom. Tel beide op. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 200 + 100, dus het antwoord is 300. Dit is de juiste stap in de som.",
+    "Koos je 20 000? Dan vermenigvuldig je. Je moet optellen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een land heeft een loonsom van 200 en een kapitaalinkomen van 100. Wat is het bbp?",
+   "ctx": "Vanuit het inkomen is het bbp de som van het arbeidsinkomen (loonsom van werknemers plus toegerekende lonen van zelfstandigen) en het kapitaalinkomen (rente, dividend, pacht, huur en winst). Alle productie levert immers inkomen op voor de productiefactoren."
+  },
+  {
+   "v": "Wie ontvangt loon in de kringloop?",
+   "o": [
+    "bedrijven van gezinnen",
+    "gezinnen van bedrijven",
+    "de overheid van gezinnen",
+    "banken van de overheid"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Het bbp kun je op drie manieren berekenen met dezelfde uitkomst: som van toegevoegde waarde (productie), C + I + O + X − M (bestedingen) en arbeids- plus kapitaalinkomen (inkomen).",
+   "uo": [
+    "Koos je bedrijven van gezinnen? Dan is dat omgekeerd. Gezinnen ontvangen loon. Zo hoort het: arbeid verkocht.",
+    "Klopt: arbeid verkocht, dus het antwoord is gezinnen van bedrijven.",
+    "Koos je de overheid van gezinnen? Dan ontvang je de overheid belasting. Gezinnen ontvangen loon. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je banken van de overheid? Dan is dat niet loon. Gezinnen ontvangen loon. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wie ontvangt loon in de kringloop?",
+   "ctx": "In de economische kringloop stromen geld, goederen en diensten tussen vijf sectoren: gezinnen, bedrijven, overheid, banken en buitenland. Gezinnen leveren arbeid en ontvangen loon, kopen producten van bedrijven, betalen belasting aan de overheid en sparen bij banken. Bedrijven investeren met leningen van banken en exporteren naar het buitenland."
+  },
+  {
+   "v": "Welke sector zorgt voor leningen die bedrijven gebruiken om te investeren?",
+   "o": [
+    "de overheid alleen",
+    "het buitenland alleen",
+    "de gezinnen rechtstreeks",
+    "de banken"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Het bbp kun je op drie manieren berekenen met dezelfde uitkomst: som van toegevoegde waarde (productie), C + I + O + X − M (bestedingen) en arbeids- plus kapitaalinkomen (inkomen).",
+   "uo": [
+    "Koos je de overheid alleen? Dan is dat niet de enige. Banken lenen het gespaarde geld uit. Zo hoort het: sparen → lenen.",
+    "Koos je het buitenland alleen? Dan is dat niet de enige. Banken lenen het gespaarde geld uit. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de gezinnen rechtstreeks? Dan sparen gezinnen via banken. Banken lenen uit. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: sparen → lenen, dus het antwoord is de banken."
+   ],
+   "uh": "Welke sector zorgt voor leningen die bedrijven gebruiken om te investeren?",
+   "ctx": "In de economische kringloop stromen geld, goederen en diensten tussen vijf sectoren: gezinnen, bedrijven, overheid, banken en buitenland. Gezinnen leveren arbeid en ontvangen loon, kopen producten van bedrijven, betalen belasting aan de overheid en sparen bij banken. Bedrijven investeren met leningen van banken en exporteren naar het buitenland."
+  },
+  {
+   "v": "Wat betekent een negatief overheidssaldo?",
+   "o": [
+    "een begrotingstekort",
+    "een overschot",
+    "een schuld van nul",
+    "een positief spaarsaldo"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "Het bbp kun je op drie manieren berekenen met dezelfde uitkomst: som van toegevoegde waarde (productie), C + I + O + X − M (bestedingen) en arbeids- plus kapitaalinkomen (inkomen).",
+   "uo": [
+    "Klopt: uitgaven > ontvangsten, dus het antwoord is een begrotingstekort.",
+    "Koos je een overschot? Dan is dat een positief saldo. Negatief is tekort. Zo hoort het: uitgaven > ontvangsten.",
+    "Koos je een schuld van nul? Dan is dat niet de betekenis. Negatief is tekort. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een positief spaarsaldo? Dan is dat een andere sector. Negatief is tekort. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat betekent een negatief overheidssaldo?",
+   "ctx": "Elke sector heeft een saldo: het particuliere spaarsaldo (gezinnen sparen meer dan ze lenen), het overheidssaldo (ontvangsten min uitgaven) en het saldo van de lopende rekening van de betalingsbalans (export min import van goederen en diensten, plus inkomens). Een positief saldo betekent een overschot, een negatief saldo een tekort."
+  },
+  {
+   "v": "Een land exporteert meer dan het importeert. Welk saldo is dan positief?",
+   "o": [
+    "het overheidssaldo (verkeerde bewerking)",
+    "het particuliere spaarsaldo (eenheid vergeten)",
+    "het saldo van de lopende rekening",
+    "het saldo van de kringloop (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Het bbp kun je op drie manieren berekenen met dezelfde uitkomst: som van toegevoegde waarde (productie), C + I + O + X − M (bestedingen) en arbeids- plus kapitaalinkomen (inkomen).",
+   "uo": [
+    "Koos je het overheidssaldo (verkeerde bewerking)? Dan is dat de begroting. Export min import is het saldo van de lopende rekening. Zo hoort het: export > import.",
+    "Koos je het particuliere spaarsaldo (eenheid vergeten)? Dan is dat sparen van gezinnen. Export min import is de lopende rekening. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: export > import, dus het antwoord is het saldo van de lopende rekening.",
+    "Koos je het saldo van de kringloop (andere stap)? Dan bestaa je dit niet. Export min import is de lopende rekening. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een land exporteert meer dan het importeert. Welk saldo is dan positief?",
+   "ctx": "Elke sector heeft een saldo: het particuliere spaarsaldo (gezinnen sparen meer dan ze lenen), het overheidssaldo (ontvangsten min uitgaven) en het saldo van de lopende rekening van de betalingsbalans (export min import van goederen en diensten, plus inkomens). Een positief saldo betekent een overschot, een negatief saldo een tekort."
+  },
+  {
+   "v": "De overheid geeft meer uit dan ze ontvangt. Welk saldo is dan negatief?",
+   "o": [
+    "het saldo van de lopende rekening",
+    "het overheidssaldo",
+    "het particuliere spaarsaldo",
+    "het saldo van de bedrijven"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 4,
+   "u": "Het bbp kun je op drie manieren berekenen met dezelfde uitkomst: som van toegevoegde waarde (productie), C + I + O + X − M (bestedingen) en arbeids- plus kapitaalinkomen (inkomen).",
+   "uo": [
+    "Koos je het saldo van de lopende rekening? Dan is dat export min import. Dit gaat om de begroting. Zo hoort het: tekort.",
+    "Klopt: tekort, dus het antwoord is het overheidssaldo.",
+    "Koos je het particuliere spaarsaldo? Dan is dat sparen van gezinnen. Dit gaat om de overheid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het saldo van de bedrijven? Dan is dat een andere sector. Dit gaat om de overheid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "De overheid geeft meer uit dan ze ontvangt. Welk saldo is dan negatief?",
+   "ctx": "Elke sector heeft een saldo: het particuliere spaarsaldo (gezinnen sparen meer dan ze lenen), het overheidssaldo (ontvangsten min uitgaven) en het saldo van de lopende rekening van de betalingsbalans (export min import van goederen en diensten, plus inkomens). Een positief saldo betekent een overschot, een negatief saldo een tekort."
+  },
+  {
+   "v": "Wat is de toegevoegde waarde van de molenaar?",
+   "o": [
+    "180 euro",
+    "100 euro",
+    "280 euro",
+    "80 euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 0,
+   "u": "Het bbp kun je op drie manieren berekenen met dezelfde uitkomst: som van toegevoegde waarde (productie), C + I + O + X − M (bestedingen) en arbeids- plus kapitaalinkomen (inkomen).",
+   "uo": [
+    "Koos je 180 euro? Dan neem je de omzet. Trek de inkopen af. Zo hoort het: 180 − 100.",
+    "Koos je 100 euro? Dan neem je de inkopen. Trek ze af van de omzet. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 280 euro? Dan tel je op. Trek de inkopen af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 180 − 100, dus het antwoord is 80 euro. Dit is de juiste stap in de som."
+   ],
+   "uh": "Wat is de toegevoegde waarde van de molenaar?",
+   "ctx": "In een land bestaat de economie uit een boer, een molenaar en een bakker. De boer verkoopt graan voor 100 euro. De molenaar koopt dat graan en verkoopt meel voor 180 euro. De bakker koopt het meel en verkoopt brood voor 300 euro aan gezinnen."
+  },
+  {
+   "v": "Welk bedrijf heeft de grootste toegevoegde waarde in deze keten?",
+   "o": [
+    "de bakker (120)",
+    "de boer (100)",
+    "de molenaar (80)",
+    "alle drie evenveel"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 0,
+   "u": "Het bbp kun je op drie manieren berekenen met dezelfde uitkomst: som van toegevoegde waarde (productie), C + I + O + X − M (bestedingen) en arbeids- plus kapitaalinkomen (inkomen).",
+   "uo": [
+    "Klopt: 300 − 180, dus het antwoord is de bakker (120).",
+    "Koos je de boer (100)? Dan is zijn waarde 100. De bakker heeft 120. Zo hoort het: 300 − 180.",
+    "Koos je de molenaar (80)? Dan is zijn waarde 80. De bakker heeft 120. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je alle drie evenveel? Dan verschillen de waarden. De bakker heeft 120. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk bedrijf heeft de grootste toegevoegde waarde in deze keten?",
+   "ctx": "In een land bestaat de economie uit een boer, een molenaar en een bakker. De boer verkoopt graan voor 100 euro. De molenaar koopt dat graan en verkoopt meel voor 180 euro. De bakker koopt het meel en verkoopt brood voor 300 euro aan gezinnen."
+  },
+  {
+   "v": "Wat is het bbp van dit land vanuit de productie (boer 100, molenaar 80, bakker 120)?",
+   "o": [
+    "580 euro (verkeerde bewerking)",
+    "120 euro (eenheid vergeten)",
+    "300 euro",
+    "200 euro (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 0,
+   "u": "Het bbp kun je op drie manieren berekenen met dezelfde uitkomst: som van toegevoegde waarde (productie), C + I + O + X − M (bestedingen) en arbeids- plus kapitaalinkomen (inkomen).",
+   "uo": [
+    "Koos je 580 euro (verkeerde bewerking)? Dan tel je alle omzetten op. Dan tel je tussenproducten dubbel. Zo hoort het: 100 + 80 + 120.",
+    "Koos je 120 euro (eenheid vergeten)? Dan neem je alleen de bakker. Tel alle toegevoegde waarden op. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 100 + 80 + 120, dus het antwoord is 300 euro.",
+    "Koos je 200 euro (andere stap)? Dan laat je de bakker weg. Tel alle drie op. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat is het bbp van dit land vanuit de productie (boer 100, molenaar 80, bakker 120)?",
+   "ctx": "In een land bestaat de economie uit een boer, een molenaar en een bakker. De boer verkoopt graan voor 100 euro. De molenaar koopt dat graan en verkoopt meel voor 180 euro. De bakker koopt het meel en verkoopt brood voor 300 euro aan gezinnen."
+  },
+  {
+   "v": "Welk bbp volgt uit de vijf bestedingsposten?",
+   "o": [
+    "320 (verkeerde bewerking)",
+    "300",
+    "340 (eenheid vergeten)",
+    "280 (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "Het bbp kun je op drie manieren berekenen met dezelfde uitkomst: som van toegevoegde waarde (productie), C + I + O + X − M (bestedingen) en arbeids- plus kapitaalinkomen (inkomen).",
+   "uo": [
+    "Koos je 320 (verkeerde bewerking)? Dan laat je de import weg. Trek de import af. Zo hoort het: 150+40+50+80−20.",
+    "Klopt: 150+40+50+80−20, dus het antwoord is 300. Dit is de juiste stap in de som.",
+    "Koos je 340 (eenheid vergeten)? Dan tel je de import erbij op. De import gaat eraf. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 280 (andere stap)? Dan trek je de export af. Tel de export erbij op. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk bbp volgt uit de vijf bestedingsposten?",
+   "ctx": "Een land heeft in een jaar de volgende bestedingen (in miljarden euro): consumptie 150, investeringen 40, overheidsbestedingen 50, export 80 en import 20. De loonsom is 200 en het kapitaalinkomen is 100."
+  },
+  {
+   "v": "Hoe groot is het bbp als je loonsom en kapitaalinkomen optelt?",
+   "o": [
+    "200",
+    "100",
+    "20 000",
+    "300"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Het bbp kun je op drie manieren berekenen met dezelfde uitkomst: som van toegevoegde waarde (productie), C + I + O + X − M (bestedingen) en arbeids- plus kapitaalinkomen (inkomen).",
+   "uo": [
+    "Koos je 200? Dan laat je het kapitaalinkomen weg. Tel beide op. Zo hoort het: 200 + 100.",
+    "Koos je 100? Dan neem je alleen kapitaalinkomen. Tel beide op. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 20 000? Dan vermenigvuldig je. Je moet optellen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 200 + 100, dus het antwoord is 300. Dit is de juiste stap in de som."
+   ],
+   "uh": "Hoe groot is het bbp als je loonsom en kapitaalinkomen optelt?",
+   "ctx": "Een land heeft in een jaar de volgende bestedingen (in miljarden euro): consumptie 150, investeringen 40, overheidsbestedingen 50, export 80 en import 20. De loonsom is 200 en het kapitaalinkomen is 100."
+  },
+  {
+   "v": "Wat valt op aan beide uitkomsten (bestedingen en inkomen)?",
+   "o": [
+    "ze zijn gelijk, want productie levert inkomen en wordt besteed",
+    "ze zijn nooit gelijk (verkeerde bewerking)",
+    "de bestedingen zijn altijd hoger (eenheid vergeten)",
+    "het inkomen is altijd hoger (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Het bbp kun je op drie manieren berekenen met dezelfde uitkomst: som van toegevoegde waarde (productie), C + I + O + X − M (bestedingen) en arbeids- plus kapitaalinkomen (inkomen).",
+   "uo": [
+    "Klopt: zelfde uitkomst, dus het antwoord is ze zijn gelijk, want productie levert inkomen en wordt besteed.",
+    "Koos je ze zijn nooit gelijk (verkeerde bewerking)? Dan is dat niet zo. Ze zijn gelijk. Zo hoort het: zelfde uitkomst.",
+    "Koos je de bestedingen zijn altijd hoger (eenheid vergeten)? Dan is dat niet zo. Ze zijn gelijk. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het inkomen is altijd hoger (andere stap)? Dan is dat niet zo. Ze zijn gelijk. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat valt op aan beide uitkomsten (bestedingen en inkomen)?",
+   "ctx": "Een land heeft in een jaar de volgende bestedingen (in miljarden euro): consumptie 150, investeringen 40, overheidsbestedingen 50, export 80 en import 20. De loonsom is 200 en het kapitaalinkomen is 100."
+  },
+  {
+   "v": "Gezinnen sparen meer dan ze lenen. Welk saldo hoort daarbij?",
+   "o": [
+    "een negatief overheidssaldo (verkeerde bewerking)",
+    "een negatief saldo lopende rekening (eenheid vergeten)",
+    "een positief particulier spaarsaldo",
+    "een negatief spaarsaldo (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Het bbp kun je op drie manieren berekenen met dezelfde uitkomst: som van toegevoegde waarde (productie), C + I + O + X − M (bestedingen) en arbeids- plus kapitaalinkomen (inkomen).",
+   "uo": [
+    "Koos je een negatief overheidssaldo (verkeerde bewerking)? Dan is dat de overheid. Gezinnen: spaarsaldo. Zo hoort het: overschot.",
+    "Koos je een negatief saldo lopende rekening (eenheid vergeten)? Dan is dat het buitenland. Gezinnen: spaarsaldo. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: overschot, dus het antwoord is een positief particulier spaarsaldo.",
+    "Koos je een negatief spaarsaldo (andere stap)? Dan is dat lenen. Gezinnen sparen meer dan lenen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Gezinnen sparen meer dan ze lenen. Welk saldo hoort daarbij?",
+   "ctx": "Elke sector heeft een saldo: het particuliere spaarsaldo (gezinnen sparen meer dan ze lenen), het overheidssaldo (ontvangsten min uitgaven) en het saldo van de lopende rekening van de betalingsbalans (export min import van goederen en diensten, plus inkomens). Een positief saldo betekent een overschot, een negatief saldo een tekort."
+  },
+  {
+   "v": "Waarom is de overheid in de kringloop belangrijk voor bedrijven?",
+   "o": [
+    "omdat ze alle productie bezit (verkeerde bewerking)",
+    "ze koopt producten en betaalt uitkeringen en salarissen",
+    "omdat ze rente betaalt aan banken (eenheid vergeten)",
+    "omdat ze niets uitgeeft (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Het bbp kun je op drie manieren berekenen met dezelfde uitkomst: som van toegevoegde waarde (productie), C + I + O + X − M (bestedingen) en arbeids- plus kapitaalinkomen (inkomen).",
+   "uo": [
+    "Koos je omdat ze alle productie bezit (verkeerde bewerking)? Dan bezi je ze dat niet. Ze koopt producten. Zo hoort het: bestedingen.",
+    "Klopt: bestedingen, dus het antwoord is ze koopt producten en betaalt uitkeringen en salarissen.",
+    "Koos je omdat ze rente betaalt aan banken (eenheid vergeten)? Dan is dat niet de rol. Ze koopt producten en betaalt uitkeringen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat ze niets uitgeeft (andere stap)? Dan geef je ze veel uit. Ze koopt producten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is de overheid in de kringloop belangrijk voor bedrijven?",
+   "ctx": "In de economische kringloop stromen geld, goederen en diensten tussen vijf sectoren: gezinnen, bedrijven, overheid, banken en buitenland. Gezinnen leveren arbeid en ontvangen loon, kopen producten van bedrijven, betalen belasting aan de overheid en sparen bij banken. Bedrijven investeren met leningen van banken en exporteren naar het buitenland."
+  },
+  {
+   "v": "Waarom stijgt het bbp als de export stijgt?",
+   "o": [
+    "omdat de import daalt (verkeerde bewerking)",
+    "omdat de consumptie daalt (eenheid vergeten)",
+    "omdat de belasting stijgt (andere stap)",
+    "het buitenland vraagt meer binnenlandse producten"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Het bbp kun je op drie manieren berekenen met dezelfde uitkomst: som van toegevoegde waarde (productie), C + I + O + X − M (bestedingen) en arbeids- plus kapitaalinkomen (inkomen).",
+   "uo": [
+    "Koos je omdat de import daalt (verkeerde bewerking)? Dan is dat niet de reden. Export is buitenlandse vraag. Zo hoort het: meer vraag.",
+    "Koos je omdat de consumptie daalt (eenheid vergeten)? Dan is dat niet de reden. Export is buitenlandse vraag. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de belasting stijgt (andere stap)? Dan is dat niet de reden. Export is buitenlandse vraag. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: meer vraag, dus het antwoord is het buitenland vraagt meer binnenlandse producten."
+   ],
+   "uh": "Waarom stijgt het bbp als de export stijgt?",
+   "ctx": "Vanuit de bestedingen is het bbp de som van de consumptie (C), de investeringen (I), de overheidsbestedingen (O) en de export (X), min de import (M): bbp = C + I + O + X − M. De import gaat eraf, omdat die in het buitenland is geproduceerd."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "In een land verkoopt een boer graan voor 100 euro. De molenaar koopt het en verkoopt meel voor 180 euro. De bakker koopt het meel en verkoopt brood voor 300 euro aan gezinnen. Een student wil het bbp berekenen.",
+   "v": "Bereken de toegevoegde waarde per bedrijf en het bbp vanuit de productie.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Boer 100, molenaar 180 − 100 = 80, bakker 300 − 180 = 120 (1p). Som 100 + 80 + 120 (1p). Bbp 300 euro (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een land heeft consumptie 150, investeringen 40, overheidsbestedingen 50, export 80 en import 20 (miljard euro). De loonsom is 200 en het kapitaalinkomen 100. Een econoom vraagt of beide methoden hetzelfde geven.",
+   "v": "Bereken het bbp vanuit de bestedingen en vanuit het inkomen.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Bestedingen 150 + 40 + 50 + 80 − 20 = 300 (1p). Inkomen 200 + 100 = 300 (1p). Beide geven 300, want productie levert inkomen op dat wordt besteed (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een leerling telt alle omzetten van de boer, molenaar en bakker op (100 + 180 + 300 = 580) en noemt dat het bbp. Een docent zegt dat dit niet klopt.",
+   "v": "Leg uit waarom dit niet klopt.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Tussenproducten worden dubbel geteld (1p). Het bbp is de som van de toegevoegde waarde (1p). Dat is 300 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "In de economische kringloop leveren gezinnen arbeid aan bedrijven en ontvangen loon. Gezinnen kopen producten, betalen belasting en sparen bij banken. Een leerling maakt een schema.",
+   "v": "Beschrijf de geldstromen tussen gezinnen, bedrijven, overheid en banken.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Bedrijven betalen loon aan gezinnen (1p). Gezinnen besteden aan producten, betalen belasting aan de overheid en sparen bij banken (1p). Banken lenen aan bedrijven voor investeringen (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "De overheid van een land heeft een tekort, gezinnen sparen veel en de export is groter dan de import. Een journalist vraagt welke saldi positief en negatief zijn.",
+   "v": "Benoem de drie saldi en geef aan of ze positief of negatief zijn.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Overheidssaldo negatief (1p). Particulier spaarsaldo positief (1p). Saldo lopende rekening positief (1p)."
+  }
+ ]
+}

@@ -6559,6 +6559,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "E5",
+      "lo": "ec.E.5",
+      "gs": 2,
+      "naam": "Bbp en kringloop: berekenen vanuit productie, bestedingen en inkomen",
+      "beschrijving": "Je berekent het bruto binnenlands product vanuit productie, bestedingen en inkomen, beschrijft de geldstromen tussen gezinnen, bedrijven, overheid, banken en buitenland en leest de saldi van de sectoren.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Bbp vanuit productie",
+       "Bbp vanuit bestedingen",
+       "Bbp vanuit inkomen",
+       "De economische kringloop",
+       "Saldi van de sectoren"
+      ],
+      "nSv": 26,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    }
