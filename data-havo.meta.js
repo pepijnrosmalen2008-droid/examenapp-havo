@@ -6474,7 +6474,30 @@ var VAKKEN = [
     "nSv": 163,
     "nOe": 13,
     "nBeg": 39,
-    "hasSam": true
+    "hasSam": true,
+    "leerdoelen": [
+     {
+      "id": "E1",
+      "lo": "ec.E.1",
+      "gs": 2,
+      "naam": "Conjunctuur en conjunctuurindicatoren: bbp, vertrouwen en arbeidsmarkt",
+      "beschrijving": "Je legt uit wat conjunctuur is, leest de indicatoren van de economische ontwikkeling op korte termijn (bbp, export, investeringen, consumptie, vertrouwen, werkloosheid) en beoordeelt aan de hand van niveau en verandering hoe het met de economie gaat.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Wat is conjunctuur?",
+       "Economische indicatoren",
+       "Vertrouwensindicatoren",
+       "Arbeidsmarktindicatoren",
+       "Niveau en verandering lezen"
+      ],
+      "nSv": 25,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
+     }
+    ]
    }
   ]
  },

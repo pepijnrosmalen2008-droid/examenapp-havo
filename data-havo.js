@@ -258407,6 +258407,648 @@ var VAKKEN = [
       "t": "Structurele economische groei",
       "d": "blijvende groei van het reële bbp per capita door meer of betere productiefactoren (onderwijs, innovatie/R&D, infrastructuur)"
      }
+    ],
+    "leerdoelen": [
+     {
+      "id": "E1",
+      "lo": "ec.E.1",
+      "gs": 2,
+      "naam": "Conjunctuur en conjunctuurindicatoren: bbp, vertrouwen en arbeidsmarkt",
+      "beschrijving": "Je legt uit wat conjunctuur is, leest de indicatoren van de economische ontwikkeling op korte termijn (bbp, export, investeringen, consumptie, vertrouwen, werkloosheid) en beoordeelt aan de hand van niveau en verandering hoe het met de economie gaat.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Wat is conjunctuur?",
+       "Economische indicatoren",
+       "Vertrouwensindicatoren",
+       "Arbeidsmarktindicatoren",
+       "Niveau en verandering lezen"
+      ],
+      "sam": "Conjunctuur is de golfbeweging van de economie op korte termijn. Je leest haar af aan economische indicatoren (bbp, export, investeringen, consumptie), vertrouwensindicatoren (consumenten- en producentenvertrouwen) en arbeidsmarktindicatoren (werkloosheid, werkgelegenheid), steeds naar niveau en verandering. Structurele groei is groei op lange termijn.",
+      "begrippen": [
+       {
+        "t": "Conjunctuur",
+        "d": "Golfbeweging van de economische activiteit op korte termijn."
+       },
+       {
+        "t": "Conjunctuurindicator",
+        "d": "Gegeven waaraan je de conjunctuur afleest."
+       },
+       {
+        "t": "Bruto binnenlands product (bbp)",
+        "d": "Waarde van de productie in een land in een jaar."
+       },
+       {
+        "t": "Economische groei",
+        "d": "Procentuele verandering van het bbp."
+       },
+       {
+        "t": "Export",
+        "d": "Verkoop van producten aan het buitenland."
+       },
+       {
+        "t": "Investeringen",
+        "d": "Bestedingen van bedrijven aan kapitaalgoederen."
+       },
+       {
+        "t": "Consumptie",
+        "d": "Bestedingen van gezinnen."
+       },
+       {
+        "t": "Consumentenvertrouwen",
+        "d": "Verwachtingen van gezinnen over de economie."
+       },
+       {
+        "t": "Producentenvertrouwen",
+        "d": "Verwachtingen van bedrijven over de economie."
+       },
+       {
+        "t": "Werkloosheid",
+        "d": "Mensen die werk zoeken maar geen baan hebben."
+       },
+       {
+        "t": "Werkgelegenheid",
+        "d": "Het aantal banen."
+       },
+       {
+        "t": "Structurele groei",
+        "d": "Groei op lange termijn."
+       }
+      ],
+      "sv": [
+       {
+        "v": "Wat beschrijft conjunctuur?",
+        "o": [
+         "de groei van de productie op lange termijn (verkeerde bewerking)",
+         "korte-termijnschommelingen in de economische activiteit",
+         "de samenstelling van de bevolking (eenheid vergeten)",
+         "de hoogte van de belastingen (andere stap)"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 0,
+        "u": "Conjunctuur is de korte-termijnschommeling in de economische activiteit. Je beoordeelt haar met drie soorten indicatoren: economisch (bbp, export, investeringen, consumptie), vertrouwen en arbeidsmarkt. Kijk naar het niveau én naar de verandering.",
+        "uo": [
+         "Koos je de groei van de productie op lange termijn (verkeerde bewerking)? Dan is dat structurele groei. Conjunctuur is korte termijn. Zo hoort het: golfbeweging.",
+         "Klopt: golfbeweging, dus het antwoord is korte-termijnschommelingen in de economische activiteit.",
+         "Koos je de samenstelling van de bevolking (eenheid vergeten)? Dan is dat demografie. Conjunctuur gaat over de economische activiteit. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de hoogte van de belastingen (andere stap)? Dan is dat een beleidskeuze. Conjunctuur gaat over de economische activiteit. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat beschrijft conjunctuur?"
+       },
+       {
+        "v": "Welke indicator hoort bij de economische indicatoren?",
+        "o": [
+         "het consumentenvertrouwen (verkeerde bewerking)",
+         "de werkloosheid (eenheid vergeten)",
+         "het producentenvertrouwen (andere stap)",
+         "het bruto binnenlands product"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 1,
+        "u": "Conjunctuur is de korte-termijnschommeling in de economische activiteit. Je beoordeelt haar met drie soorten indicatoren: economisch (bbp, export, investeringen, consumptie), vertrouwen en arbeidsmarkt. Kijk naar het niveau én naar de verandering.",
+        "uo": [
+         "Koos je het consumentenvertrouwen (verkeerde bewerking)? Dan is dat een vertrouwensindicator. Het bbp is economisch. Zo hoort het: productie.",
+         "Koos je de werkloosheid (eenheid vergeten)? Dan is dat een arbeidsmarktindicator. Het bbp is economisch. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je het producentenvertrouwen (andere stap)? Dan is dat een vertrouwensindicator. Het bbp is economisch. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: productie, dus het antwoord is het bruto binnenlands product."
+        ],
+        "uh": "Welke indicator hoort bij de economische indicatoren?"
+       },
+       {
+        "v": "Welke indicator meet de verwachtingen van gezinnen?",
+        "o": [
+         "het consumentenvertrouwen",
+         "het producentenvertrouwen (verkeerde bewerking)",
+         "de export (eenheid vergeten)",
+         "de werkgelegenheid (andere stap)"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 2,
+        "u": "Conjunctuur is de korte-termijnschommeling in de economische activiteit. Je beoordeelt haar met drie soorten indicatoren: economisch (bbp, export, investeringen, consumptie), vertrouwen en arbeidsmarkt. Kijk naar het niveau én naar de verandering.",
+        "uo": [
+         "Klopt: vertrouwen, dus het antwoord is het consumentenvertrouwen.",
+         "Koos je het producentenvertrouwen (verkeerde bewerking)? Dan mee je dat de verwachtingen van bedrijven. Gezinnen: consumentenvertrouwen. Zo hoort het: vertrouwen.",
+         "Koos je de export (eenheid vergeten)? Dan is dat een economische indicator. Verwachtingen zijn vertrouwen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de werkgelegenheid (andere stap)? Dan is dat een arbeidsmarktindicator. Verwachtingen zijn vertrouwen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke indicator meet de verwachtingen van gezinnen?"
+       },
+       {
+        "v": "Welke indicator hoort bij de arbeidsmarkt?",
+        "o": [
+         "de investeringen",
+         "het consumentenvertrouwen",
+         "de werkloosheid",
+         "de export"
+        ],
+        "c": 2,
+        "d": 1,
+        "s": 3,
+        "u": "Conjunctuur is de korte-termijnschommeling in de economische activiteit. Je beoordeelt haar met drie soorten indicatoren: economisch (bbp, export, investeringen, consumptie), vertrouwen en arbeidsmarkt. Kijk naar het niveau én naar de verandering.",
+        "uo": [
+         "Koos je de investeringen? Dan is dat een economische indicator. De werkloosheid hoort bij de arbeidsmarkt. Zo hoort het: arbeidsmarkt.",
+         "Koos je het consumentenvertrouwen? Dan is dat een vertrouwensindicator. De werkloosheid hoort bij de arbeidsmarkt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: arbeidsmarkt, dus het antwoord is de werkloosheid.",
+         "Koos je de export? Dan is dat een economische indicator. De werkloosheid hoort bij de arbeidsmarkt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke indicator hoort bij de arbeidsmarkt?"
+       },
+       {
+        "v": "De bbp-groei is eerst +3% en daarna +1%. Wat is er gebeurd?",
+        "o": [
+         "het bbp is gekrompen (verkeerde bewerking)",
+         "de groei is afgenomen maar het bbp groeit nog",
+         "het bbp is gestegen (eenheid vergeten)",
+         "de economie is in recessie (andere stap)"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 4,
+        "u": "Conjunctuur is de korte-termijnschommeling in de economische activiteit. Je beoordeelt haar met drie soorten indicatoren: economisch (bbp, export, investeringen, consumptie), vertrouwen en arbeidsmarkt. Kijk naar het niveau én naar de verandering.",
+        "uo": [
+         "Koos je het bbp is gekrompen (verkeerde bewerking)? Dan is dat bij negatieve groei. +1% is nog groei. Zo hoort het: verandering.",
+         "Klopt: verandering, dus het antwoord is de groei is afgenomen maar het bbp groeit nog.",
+         "Koos je het bbp is gestegen (eenheid vergeten)? Dan stijg je het bbp nog wel, maar langzamer. De groei neemt af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de economie is in recessie (andere stap)? Dan is een recessie krimp. +1% is nog groei. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "De bbp-groei is eerst +3% en daarna +1%. Wat is er gebeurd?"
+       },
+       {
+        "v": "Wat is structurele groei in tegenstelling tot conjunctuur?",
+        "o": [
+         "groei op korte termijn",
+         "krimp op korte termijn",
+         "groei door export alleen",
+         "groei op lange termijn"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 0,
+        "u": "Conjunctuur is de korte-termijnschommeling in de economische activiteit. Je beoordeelt haar met drie soorten indicatoren: economisch (bbp, export, investeringen, consumptie), vertrouwen en arbeidsmarkt. Kijk naar het niveau én naar de verandering.",
+        "uo": [
+         "Koos je groei op korte termijn? Dan is dat conjunctuur. Structureel is lange termijn. Zo hoort het: trend.",
+         "Koos je krimp op korte termijn? Dan is dat een recessie. Structureel is lange termijn. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je groei door export alleen? Dan is dat niet de betekenis. Structureel is lange termijn. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: trend, dus het antwoord is groei op lange termijn."
+        ],
+        "uh": "Wat is structurele groei in tegenstelling tot conjunctuur?"
+       },
+       {
+        "v": "Wat betekent een stijgend producentenvertrouwen?",
+        "o": [
+         "bedrijven verwachten betere tijden en investeren meer",
+         "gezinnen sparen meer (verkeerde bewerking)",
+         "de werkloosheid stijgt (eenheid vergeten)",
+         "de export daalt (andere stap)"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 2,
+        "u": "Conjunctuur is de korte-termijnschommeling in de economische activiteit. Je beoordeelt haar met drie soorten indicatoren: economisch (bbp, export, investeringen, consumptie), vertrouwen en arbeidsmarkt. Kijk naar het niveau én naar de verandering.",
+        "uo": [
+         "Klopt: bedrijven, dus het antwoord is bedrijven verwachten betere tijden en investeren meer.",
+         "Koos je gezinnen sparen meer (verkeerde bewerking)? Dan is dat bij laag consumentenvertrouwen. Hier verwachten bedrijven betere tijden. Zo hoort het: bedrijven.",
+         "Koos je de werkloosheid stijgt (eenheid vergeten)? Dan is dat niet het gevolg. Bedrijven investeren meer. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de export daalt (andere stap)? Dan is dat niet het gevolg. Bedrijven verwachten betere tijden. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat betekent een stijgend producentenvertrouwen?"
+       },
+       {
+        "v": "Welke economische indicator toont de bestedingen van gezinnen?",
+        "o": [
+         "de investeringen",
+         "de export",
+         "de consumptie",
+         "de werkloosheid"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 1,
+        "u": "Conjunctuur is de korte-termijnschommeling in de economische activiteit. Je beoordeelt haar met drie soorten indicatoren: economisch (bbp, export, investeringen, consumptie), vertrouwen en arbeidsmarkt. Kijk naar het niveau én naar de verandering.",
+        "uo": [
+         "Koos je de investeringen? Dan zijn dat bedrijfsbestedingen. Gezinnen: consumptie. Zo hoort het: gezinsbestedingen.",
+         "Koos je de export? Dan is dat verkoop aan het buitenland. Gezinnen: consumptie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: gezinsbestedingen, dus het antwoord is de consumptie.",
+         "Koos je de werkloosheid? Dan is dat een arbeidsmarktindicator. Gezinnen: consumptie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke economische indicator toont de bestedingen van gezinnen?",
+        "ctx": "Economische indicatoren laten de productie en bestedingen zien: het bruto binnenlands product (bbp), de export, de investeringen van bedrijven en de consumptie van gezinnen. Stijgen ze, dan groeit de economie. Een daling van bbp en bestedingen wijst op een afkoeling."
+       },
+       {
+        "v": "Wat toont een stijgende export?",
+        "o": [
+         "gezinnen besteden minder (verkeerde bewerking)",
+         "het buitenland vraagt meer producten uit het land",
+         "de werkloosheid stijgt (eenheid vergeten)",
+         "het vertrouwen daalt (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 1,
+        "u": "Conjunctuur is de korte-termijnschommeling in de economische activiteit. Je beoordeelt haar met drie soorten indicatoren: economisch (bbp, export, investeringen, consumptie), vertrouwen en arbeidsmarkt. Kijk naar het niveau én naar de verandering.",
+        "uo": [
+         "Koos je gezinnen besteden minder (verkeerde bewerking)? Dan is dat niet zo. Export gaat over het buitenland. Zo hoort het: buitenlandse vraag.",
+         "Klopt: buitenlandse vraag, dus het antwoord is het buitenland vraagt meer producten uit het land.",
+         "Koos je de werkloosheid stijgt (eenheid vergeten)? Dan is dat niet het gevolg. De buitenlandse vraag stijgt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je het vertrouwen daalt (andere stap)? Dan is dat niet het gevolg. De buitenlandse vraag stijgt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat toont een stijgende export?",
+        "ctx": "Economische indicatoren laten de productie en bestedingen zien: het bruto binnenlands product (bbp), de export, de investeringen van bedrijven en de consumptie van gezinnen. Stijgen ze, dan groeit de economie. Een daling van bbp en bestedingen wijst op een afkoeling."
+       },
+       {
+        "v": "Waarom versterkt stijgend vertrouwen vaak de conjunctuur?",
+        "o": [
+         "omdat het bbp dan daalt (verkeerde bewerking)",
+         "omdat de rente stijgt (eenheid vergeten)",
+         "omdat de belastingen dalen (andere stap)",
+         "gezinnen en bedrijven durven meer te besteden en te investeren"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 2,
+        "u": "Conjunctuur is de korte-termijnschommeling in de economische activiteit. Je beoordeelt haar met drie soorten indicatoren: economisch (bbp, export, investeringen, consumptie), vertrouwen en arbeidsmarkt. Kijk naar het niveau én naar de verandering.",
+        "uo": [
+         "Koos je omdat het bbp dan daalt (verkeerde bewerking)? Dan daal je het bbp niet. Bestedingen stijgen. Zo hoort het: verwachtingen.",
+         "Koos je omdat de rente stijgt (eenheid vergeten)? Dan is dat niet de reden. Bestedingen stijgen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat de belastingen dalen (andere stap)? Dan is dat niet de reden. Bestedingen stijgen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: verwachtingen, dus het antwoord is gezinnen en bedrijven durven meer te besteden en te investeren."
+        ],
+        "uh": "Waarom versterkt stijgend vertrouwen vaak de conjunctuur?",
+        "ctx": "Vertrouwensindicatoren meten de verwachtingen van gezinnen en bedrijven: het consumentenvertrouwen en het producentenvertrouwen. Een stijgend vertrouwen betekent dat gezinnen en bedrijven meer durven te besteden en te investeren, wat de conjunctuur meestal versterkt. Dalend vertrouwen werkt omgekeerd."
+       },
+       {
+        "v": "Wat gebeurt er in goede tijden met werkgelegenheid en werkloosheid?",
+        "o": [
+         "werkgelegenheid stijgt en werkloosheid daalt",
+         "werkgelegenheid daalt en werkloosheid stijgt (verkeerde bewerking)",
+         "beide stijgen (eenheid vergeten)",
+         "beide dalen (andere stap)"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 3,
+        "u": "Conjunctuur is de korte-termijnschommeling in de economische activiteit. Je beoordeelt haar met drie soorten indicatoren: economisch (bbp, export, investeringen, consumptie), vertrouwen en arbeidsmarkt. Kijk naar het niveau én naar de verandering.",
+        "uo": [
+         "Klopt: meer werk, dus het antwoord is werkgelegenheid stijgt en werkloosheid daalt.",
+         "Koos je werkgelegenheid daalt en werkloosheid stijgt (verkeerde bewerking)? Dan gebeur je dat in slechte tijden. In goede tijden stijgt de werkgelegenheid.",
+         "Koos je beide stijgen (eenheid vergeten)? Dan kan dat niet zo. Werkloosheid daalt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je beide dalen (andere stap)? Dan daal je de werkgelegenheid niet. Ze stijgt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat gebeurt er in goede tijden met werkgelegenheid en werkloosheid?",
+        "ctx": "Arbeidsmarktindicatoren zijn de werkloosheid en de werkgelegenheid. In goede tijden stijgt de werkgelegenheid en daalt de werkloosheid; in slechte tijden is het omgekeerd. De arbeidsmarkt reageert meestal met enige vertraging op het bbp."
+       },
+       {
+        "v": "Waarom reageert de arbeidsmarkt vaak met vertraging op het bbp?",
+        "o": [
+         "omdat het bbp niet telt (verkeerde bewerking)",
+         "omdat werknemers niet willen werken (eenheid vergeten)",
+         "bedrijven nemen pas mensen aan of laten ze gaan als ze zeker zijn",
+         "omdat de overheid dat bepaalt (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 3,
+        "u": "Conjunctuur is de korte-termijnschommeling in de economische activiteit. Je beoordeelt haar met drie soorten indicatoren: economisch (bbp, export, investeringen, consumptie), vertrouwen en arbeidsmarkt. Kijk naar het niveau én naar de verandering.",
+        "uo": [
+         "Koos je omdat het bbp niet telt (verkeerde bewerking)? Dan tel je het bbp wel. De arbeidsmarkt reageert later. Zo hoort het: traag.",
+         "Koos je omdat werknemers niet willen werken (eenheid vergeten)? Dan is dat niet de reden. Bedrijven reageren later. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: traag, dus het antwoord is bedrijven nemen pas mensen aan of laten ze gaan als ze zeker zijn.",
+         "Koos je omdat de overheid dat bepaalt (andere stap)? Dan is dat niet zo. Bedrijven reageren later. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom reageert de arbeidsmarkt vaak met vertraging op het bbp?",
+        "ctx": "Arbeidsmarktindicatoren zijn de werkloosheid en de werkgelegenheid. In goede tijden stijgt de werkgelegenheid en daalt de werkloosheid; in slechte tijden is het omgekeerd. De arbeidsmarkt reageert meestal met enige vertraging op het bbp."
+       },
+       {
+        "v": "Het bbp van 800 miljard stijgt naar 824 miljard. Wat is de groei?",
+        "o": [
+         "24%",
+         "3%",
+         "30%",
+         "0,3%"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 4,
+        "u": "Conjunctuur is de korte-termijnschommeling in de economische activiteit. Je beoordeelt haar met drie soorten indicatoren: economisch (bbp, export, investeringen, consumptie), vertrouwen en arbeidsmarkt. Kijk naar het niveau én naar de verandering.",
+        "uo": [
+         "Koos je 24%? Dan neem je het bedrag als procent. Deel door 800. Zo hoort het: 24 : 800.",
+         "Klopt: 24 : 800, dus het antwoord is 3%. Dit is de juiste stap in de som.",
+         "Koos je 30%? Dan deel je 24 door 80. Deel door 800. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 0,3%? Dan verschuif je de komma. 24 : 800 = 0,03. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Het bbp van 800 miljard stijgt naar 824 miljard. Wat is de groei?",
+        "ctx": "Bij elke indicator kijk je naar het niveau (bijvoorbeeld werkloosheid 4%) en naar de verandering (bijvoorbeeld bbp-groei +2% of −1%). Een bbp dat nog hoog is maar minder snel groeit, kan wijzen op een afkoelende conjunctuur. De groei van het bbp in procenten is de procentuele verandering ten opzichte van het jaar ervoor."
+       },
+       {
+        "v": "De werkloosheid is 4% en blijft 4%. Wat is de verandering?",
+        "o": [
+         "4%",
+         "stijging",
+         "daling",
+         "nul"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 4,
+        "u": "Conjunctuur is de korte-termijnschommeling in de economische activiteit. Je beoordeelt haar met drie soorten indicatoren: economisch (bbp, export, investeringen, consumptie), vertrouwen en arbeidsmarkt. Kijk naar het niveau én naar de verandering.",
+        "uo": [
+         "Koos je 4%? Dan neem je het niveau. De verandering is nul. Zo hoort het: geen verandering.",
+         "Koos je stijging? Dan denk je dat 4% hoog is. Het niveau blijft gelijk. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je daling? Dan denk je dat het daalt. Het blijft gelijk. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: geen verandering, dus het antwoord is nul. Dit is de juiste stap in de som."
+        ],
+        "uh": "De werkloosheid is 4% en blijft 4%. Wat is de verandering?",
+        "ctx": "Bij elke indicator kijk je naar het niveau (bijvoorbeeld werkloosheid 4%) en naar de verandering (bijvoorbeeld bbp-groei +2% of −1%). Een bbp dat nog hoog is maar minder snel groeit, kan wijzen op een afkoelende conjunctuur. De groei van het bbp in procenten is de procentuele verandering ten opzichte van het jaar ervoor."
+       },
+       {
+        "v": "Waarom schommelt de economie op korte termijn?",
+        "o": [
+         "vraag en vertrouwen veranderen",
+         "omdat de bevolking constant is (verkeerde bewerking)",
+         "omdat de overheid dat plant (eenheid vergeten)",
+         "omdat er geen indicatoren zijn (andere stap)"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 0,
+        "u": "Conjunctuur is de korte-termijnschommeling in de economische activiteit. Je beoordeelt haar met drie soorten indicatoren: economisch (bbp, export, investeringen, consumptie), vertrouwen en arbeidsmarkt. Kijk naar het niveau én naar de verandering.",
+        "uo": [
+         "Klopt: golfbeweging, dus het antwoord is vraag en vertrouwen veranderen.",
+         "Koos je omdat de bevolking constant is (verkeerde bewerking)? Dan is dat geen verklaring. Vraag en vertrouwen veranderen. Zo hoort het: golfbeweging.",
+         "Koos je omdat de overheid dat plant (eenheid vergeten)? Dan plan je de overheid dat niet. Vraag en vertrouwen veranderen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat er geen indicatoren zijn (andere stap)? Dan zijn er wel indicatoren. Vraag en vertrouwen veranderen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom schommelt de economie op korte termijn?",
+        "ctx": "Conjunctuur is de golfbeweging van de economische activiteit op korte termijn: periodes van snelle groei worden afgewisseld met periodes van trage groei of krimp. Dit staat los van de structurele groei op lange termijn. De conjunctuur wordt gemeten met indicatoren."
+       },
+       {
+        "v": "Een econoom bekijkt de bbp-groei van de afgelopen tien jaar. Wat wil hij met conjunctuur bestuderen?",
+        "o": [
+         "de groei op lange termijn (verkeerde bewerking)",
+         "de verdeling van inkomen (eenheid vergeten)",
+         "de schommelingen op korte termijn",
+         "de omvang van de bevolking (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 0,
+        "u": "Conjunctuur is de korte-termijnschommeling in de economische activiteit. Je beoordeelt haar met drie soorten indicatoren: economisch (bbp, export, investeringen, consumptie), vertrouwen en arbeidsmarkt. Kijk naar het niveau én naar de verandering.",
+        "uo": [
+         "Koos je de groei op lange termijn (verkeerde bewerking)? Dan is dat structurele groei. Conjunctuur is korte termijn. Zo hoort het: golven.",
+         "Koos je de verdeling van inkomen (eenheid vergeten)? Dan is dat een ander onderwerp. Conjunctuur gaat over schommelingen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: golven, dus het antwoord is de schommelingen op korte termijn.",
+         "Koos je de omvang van de bevolking (andere stap)? Dan is dat geen conjunctuurindicator. Conjunctuur gaat over schommelingen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een econoom bekijkt de bbp-groei van de afgelopen tien jaar. Wat wil hij met conjunctuur bestuderen?",
+        "ctx": "Conjunctuur is de golfbeweging van de economische activiteit op korte termijn: periodes van snelle groei worden afgewisseld met periodes van trage groei of krimp. Dit staat los van de structurele groei op lange termijn. De conjunctuur wordt gemeten met indicatoren."
+       },
+       {
+        "v": "Wat laten de bbp-gegevens van Noordland zien?",
+        "o": [
+         "de economie groeit steeds sneller (verkeerde bewerking)",
+         "de groei neemt af en wordt negatief",
+         "het bbp stijgt elk jaar (eenheid vergeten)",
+         "de groei blijft gelijk (andere stap)"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 4,
+        "u": "Conjunctuur is de korte-termijnschommeling in de economische activiteit. Je beoordeelt haar met drie soorten indicatoren: economisch (bbp, export, investeringen, consumptie), vertrouwen en arbeidsmarkt. Kijk naar het niveau én naar de verandering.",
+        "uo": [
+         "Koos je de economie groeit steeds sneller (verkeerde bewerking)? Dan daal je de groei. De groei neemt af. Zo hoort het: 3 naar −1,5.",
+         "Klopt: 3 naar −1,5, dus het antwoord is de groei neemt af en wordt negatief.",
+         "Koos je het bbp stijgt elk jaar (eenheid vergeten)? Dan krimp je het bbp in jaar 4 en 5. De groei wordt negatief. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de groei blijft gelijk (andere stap)? Dan verander je de groei. Hij daalt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat laten de bbp-gegevens van Noordland zien?",
+        "ctx": "Land Noordland heeft in vijf jaren de volgende bbp-groei: jaar 1 +3,0%, jaar 2 +2,0%, jaar 3 +0,5%, jaar 4 −1,0% en jaar 5 −1,5%. Het consumentenvertrouwen daalt in diezelfde jaren van +10 naar −15 en de werkloosheid stijgt van 4% naar 7%."
+       },
+       {
+        "v": "In welk jaar krimpt het bbp van Noordland voor het eerst?",
+        "o": [
+         "jaar 3 (verkeerde bewerking)",
+         "jaar 5 (eenheid vergeten)",
+         "jaar 2 (andere stap)",
+         "jaar 4"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 4,
+        "u": "Conjunctuur is de korte-termijnschommeling in de economische activiteit. Je beoordeelt haar met drie soorten indicatoren: economisch (bbp, export, investeringen, consumptie), vertrouwen en arbeidsmarkt. Kijk naar het niveau én naar de verandering.",
+        "uo": [
+         "Koos je jaar 3 (verkeerde bewerking)? Dan is de groei dan +0,5%. Het bbp groeit nog. Zo hoort het: −1,0%.",
+         "Koos je jaar 5 (eenheid vergeten)? Dan is dat het tweede jaar met krimp. Het begint in jaar 4. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je jaar 2 (andere stap)? Dan is de groei dan +2,0%. Het bbp groeit nog. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: −1,0%, dus het antwoord is jaar 4. Dit is de juiste stap in de som."
+        ],
+        "uh": "In welk jaar krimpt het bbp van Noordland voor het eerst?",
+        "ctx": "Land Noordland heeft in vijf jaren de volgende bbp-groei: jaar 1 +3,0%, jaar 2 +2,0%, jaar 3 +0,5%, jaar 4 −1,0% en jaar 5 −1,5%. Het consumentenvertrouwen daalt in diezelfde jaren van +10 naar −15 en de werkloosheid stijgt van 4% naar 7%."
+       },
+       {
+        "v": "Wat wijst het dalende consumentenvertrouwen van +10 naar −15 aan?",
+        "o": [
+         "gezinnen worden pessimistischer en besteden minder",
+         "gezinnen worden optimistischer (verkeerde bewerking)",
+         "de export stijgt (eenheid vergeten)",
+         "de werkloosheid daalt (andere stap)"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 2,
+        "u": "Conjunctuur is de korte-termijnschommeling in de economische activiteit. Je beoordeelt haar met drie soorten indicatoren: economisch (bbp, export, investeringen, consumptie), vertrouwen en arbeidsmarkt. Kijk naar het niveau én naar de verandering.",
+        "uo": [
+         "Klopt: vertrouwen daalt, dus het antwoord is gezinnen worden pessimistischer en besteden minder.",
+         "Koos je gezinnen worden optimistischer (verkeerde bewerking)? Dan is dat bij stijgend vertrouwen. Hier daalt het. Zo hoort het: vertrouwen daalt.",
+         "Koos je de export stijgt (eenheid vergeten)? Dan is dat niet het gevolg. Gezinnen worden pessimistisch. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je de werkloosheid daalt (andere stap)? Dan is dat niet het gevolg. Gezinnen worden pessimistisch. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat wijst het dalende consumentenvertrouwen van +10 naar −15 aan?",
+        "ctx": "Land Noordland heeft in vijf jaren de volgende bbp-groei: jaar 1 +3,0%, jaar 2 +2,0%, jaar 3 +0,5%, jaar 4 −1,0% en jaar 5 −1,5%. Het consumentenvertrouwen daalt in diezelfde jaren van +10 naar −15 en de werkloosheid stijgt van 4% naar 7%."
+       },
+       {
+        "v": "De werkloosheid stijgt van 4% naar 7%. Welke indicator is dit en wat zegt ze?",
+        "o": [
+         "economisch: de economie groeit",
+         "vertrouwen: bedrijven zijn optimistisch",
+         "arbeidsmarkt: de economie koelt af",
+         "economisch: de export stijgt"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 3,
+        "u": "Conjunctuur is de korte-termijnschommeling in de economische activiteit. Je beoordeelt haar met drie soorten indicatoren: economisch (bbp, export, investeringen, consumptie), vertrouwen en arbeidsmarkt. Kijk naar het niveau én naar de verandering.",
+        "uo": [
+         "Koos je economisch: de economie groeit? Dan is werkloosheid geen economische indicator. Ze toont afkoeling. Zo hoort het: werkloosheid ↑.",
+         "Koos je vertrouwen: bedrijven zijn optimistisch? Dan is dat niet het geval. Ze toont afkoeling. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: werkloosheid ↑, dus het antwoord is arbeidsmarkt: de economie koelt af.",
+         "Koos je economisch: de export stijgt? Dan is dat niet het geval. Ze toont afkoeling. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "De werkloosheid stijgt van 4% naar 7%. Welke indicator is dit en wat zegt ze?",
+        "ctx": "Land Noordland heeft in vijf jaren de volgende bbp-groei: jaar 1 +3,0%, jaar 2 +2,0%, jaar 3 +0,5%, jaar 4 −1,0% en jaar 5 −1,5%. Het consumentenvertrouwen daalt in diezelfde jaren van +10 naar −15 en de werkloosheid stijgt van 4% naar 7%."
+       },
+       {
+        "v": "Welke conclusie past bij alle indicatoren van Noordland samen?",
+        "o": [
+         "de conjunctuur verbetert",
+         "de conjunctuur verslechtert",
+         "de conjunctuur is stabiel",
+         "er is geen conclusie mogelijk"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 4,
+        "u": "Conjunctuur is de korte-termijnschommeling in de economische activiteit. Je beoordeelt haar met drie soorten indicatoren: economisch (bbp, export, investeringen, consumptie), vertrouwen en arbeidsmarkt. Kijk naar het niveau én naar de verandering.",
+        "uo": [
+         "Koos je de conjunctuur verbetert? Dan wijzen alle indicatoren omlaag. De conjunctuur verslechtert. Zo hoort het: alle wijzen naar beneden.",
+         "Klopt: alle wijzen naar beneden, dus het antwoord is de conjunctuur verslechtert.",
+         "Koos je de conjunctuur is stabiel? Dan veranderen alle indicatoren. De conjunctuur verslechtert. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je er is geen conclusie mogelijk? Dan kun je dat wel. Alle indicatoren wijzen omlaag. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke conclusie past bij alle indicatoren van Noordland samen?",
+        "ctx": "Land Noordland heeft in vijf jaren de volgende bbp-groei: jaar 1 +3,0%, jaar 2 +2,0%, jaar 3 +0,5%, jaar 4 −1,0% en jaar 5 −1,5%. Het consumentenvertrouwen daalt in diezelfde jaren van +10 naar −15 en de werkloosheid stijgt van 4% naar 7%."
+       },
+       {
+        "v": "Waarom kan een stijgend bbp toch samengaan met een dalende consumptie?",
+        "o": [
+         "omdat bbp alleen consumptie is (verkeerde bewerking)",
+         "omdat consumptie niet telt (eenheid vergeten)",
+         "omdat het bbp niet kan stijgen (andere stap)",
+         "de investeringen of export kunnen sterk stijgen"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 1,
+        "u": "Conjunctuur is de korte-termijnschommeling in de economische activiteit. Je beoordeelt haar met drie soorten indicatoren: economisch (bbp, export, investeringen, consumptie), vertrouwen en arbeidsmarkt. Kijk naar het niveau én naar de verandering.",
+        "uo": [
+         "Koos je omdat bbp alleen consumptie is (verkeerde bewerking)? Dan is het bbp meer dan consumptie. Investeringen en export tellen mee. Zo hoort het: delen van het bbp.",
+         "Koos je omdat consumptie niet telt (eenheid vergeten)? Dan tel je consumptie mee. Andere delen kunnen sterker stijgen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat het bbp niet kan stijgen (andere stap)? Dan kan het bbp wel stijgen. Andere delen stijgen sterker. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: delen van het bbp, dus het antwoord is de investeringen of export kunnen sterk stijgen."
+        ],
+        "uh": "Waarom kan een stijgend bbp toch samengaan met een dalende consumptie?",
+        "ctx": "Economische indicatoren laten de productie en bestedingen zien: het bruto binnenlands product (bbp), de export, de investeringen van bedrijven en de consumptie van gezinnen. Stijgen ze, dan groeit de economie. Een daling van bbp en bestedingen wijst op een afkoeling."
+       },
+       {
+        "v": "Waarom is het consumentenvertrouwen een voorspeller voor de conjunctuur?",
+        "o": [
+         "gezinnen passen hun bestedingen aan hun verwachtingen aan",
+         "omdat het vertrouwen de productie meet (verkeerde bewerking)",
+         "omdat het de werkloosheid is (eenheid vergeten)",
+         "omdat het de rente bepaalt (andere stap)"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 2,
+        "u": "Conjunctuur is de korte-termijnschommeling in de economische activiteit. Je beoordeelt haar met drie soorten indicatoren: economisch (bbp, export, investeringen, consumptie), vertrouwen en arbeidsmarkt. Kijk naar het niveau én naar de verandering.",
+        "uo": [
+         "Klopt: verwachting → besteding, dus het antwoord is gezinnen passen hun bestedingen aan hun verwachtingen aan.",
+         "Koos je omdat het vertrouwen de productie meet (verkeerde bewerking)? Dan mee je het vertrouwen geen productie. Het voorspelt bestedingen. Zo hoort het: verwachting → besteding.",
+         "Koos je omdat het de werkloosheid is (eenheid vergeten)? Dan is dat niet zo. Het voorspelt bestedingen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat het de rente bepaalt (andere stap)? Dan is dat niet zo. Het voorspelt bestedingen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom is het consumentenvertrouwen een voorspeller voor de conjunctuur?",
+        "ctx": "Vertrouwensindicatoren meten de verwachtingen van gezinnen en bedrijven: het consumentenvertrouwen en het producentenvertrouwen. Een stijgend vertrouwen betekent dat gezinnen en bedrijven meer durven te besteden en te investeren, wat de conjunctuur meestal versterkt. Dalend vertrouwen werkt omgekeerd."
+       },
+       {
+        "v": "Wat gebeurt er met de werkgelegenheid als het bbp krimpt?",
+        "o": [
+         "ze stijgt",
+         "ze blijft altijd gelijk",
+         "ze daalt meestal na enige tijd",
+         "ze verdwijnt direct"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 3,
+        "u": "Conjunctuur is de korte-termijnschommeling in de economische activiteit. Je beoordeelt haar met drie soorten indicatoren: economisch (bbp, export, investeringen, consumptie), vertrouwen en arbeidsmarkt. Kijk naar het niveau én naar de verandering.",
+        "uo": [
+         "Koos je ze stijgt? Dan stijg je ze niet bij krimp. Ze daalt na enige tijd. Zo hoort het: later.",
+         "Koos je ze blijft altijd gelijk? Dan blijf je ze niet gelijk. Ze daalt na enige tijd. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: later, dus het antwoord is ze daalt meestal na enige tijd.",
+         "Koos je ze verdwijnt direct? Dan verdwijn je ze niet direct. Ze daalt na enige tijd. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat gebeurt er met de werkgelegenheid als het bbp krimpt?",
+        "ctx": "Arbeidsmarktindicatoren zijn de werkloosheid en de werkgelegenheid. In goede tijden stijgt de werkgelegenheid en daalt de werkloosheid; in slechte tijden is het omgekeerd. De arbeidsmarkt reageert meestal met enige vertraging op het bbp."
+       },
+       {
+        "v": "Waarom is een eenmalige daling van het bbp nog geen structurele verandering?",
+        "o": [
+         "omdat het bbp nooit daalt",
+         "conjunctuur is tijdelijk en schommelt rond de groeitrend",
+         "omdat de groei altijd negatief is",
+         "omdat structurele groei ontbreekt"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 0,
+        "u": "Conjunctuur is de korte-termijnschommeling in de economische activiteit. Je beoordeelt haar met drie soorten indicatoren: economisch (bbp, export, investeringen, consumptie), vertrouwen en arbeidsmarkt. Kijk naar het niveau én naar de verandering.",
+        "uo": [
+         "Koos je omdat het bbp nooit daalt? Dan daal je het bbp soms wel. Conjunctuur is tijdelijk. Zo hoort het: korte termijn.",
+         "Klopt: korte termijn, dus het antwoord is conjunctuur is tijdelijk en schommelt rond de groeitrend.",
+         "Koos je omdat de groei altijd negatief is? Dan is dat niet zo. Conjunctuur is tijdelijk. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat structurele groei ontbreekt? Dan is die er wel. Conjunctuur is tijdelijk. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom is een eenmalige daling van het bbp nog geen structurele verandering?",
+        "ctx": "Conjunctuur is de golfbeweging van de economische activiteit op korte termijn: periodes van snelle groei worden afgewisseld met periodes van trage groei of krimp. Dit staat los van de structurele groei op lange termijn. De conjunctuur wordt gemeten met indicatoren."
+       }
+      ],
+      "oe": [
+       {
+        "bron": "Examenstijl",
+        "ctx": "Land Noordland heeft in vijf jaren de volgende bbp-groei: jaar 1 +3,0%, jaar 2 +2,0%, jaar 3 +0,5%, jaar 4 −1,0% en jaar 5 −1,5%. Een leerling bekijkt de cijfers en vraagt wat ze betekenen.",
+        "v": "Leg uit wat de bbp-groei over de conjunctuur zegt.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "De groei neemt af (1p). In jaar 4 en 5 is de groei negatief: het bbp krimpt (1p). De conjunctuur verslechtert (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "In Noordland daalt het consumentenvertrouwen van +10 naar −15 en stijgt de werkloosheid van 4% naar 7%. Een journalist vraagt hoe deze indicatoren samenhangen met het bbp en of er al sprake is van een heel slechte tijd.",
+        "v": "Leg uit hoe het vertrouwen en de werkloosheid de conjunctuur laten zien.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Dalend vertrouwen: gezinnen besteden minder (1p). Minder bestedingen verlagen het bbp (1p). Stijgende werkloosheid toont afkoeling van de arbeidsmarkt (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Het bbp van een land groeit van 800 naar 824 miljard euro. Een jaar later is het 830 miljard. Een student wil de groeicijfers van beide jaren vergelijken en vraagt of de economie nog groeit.",
+        "v": "Bereken de groei in beide jaren en leg uit wat het verschil betekent.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Eerste jaar 24 : 800 = 3% (1p). Tweede jaar 6 : 824 ≈ 0,7% (1p). De groei neemt af maar het bbp stijgt nog (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een bedrijf ziet dat de export blijft stijgen, terwijl gezinnen minder besteden. Een manager vraagt of het bbp dan automatisch daalt en of de export hier niets aan kan veranderen.",
+        "v": "Leg uit waarom het bbp kan stijgen terwijl de consumptie daalt.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Het bbp bestaat uit meer delen dan consumptie (1p). Export en investeringen kunnen sterker stijgen (1p). Het totaal kan dus stijgen (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een econoom zegt dat de conjunctuur korte termijnschommelingen toont en dat de structurele groei op lange termijn doorgaat. Een leerling begrijpt het verschil niet.",
+        "v": "Leg het verschil uit tussen conjunctuur en structurele groei.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Conjunctuur is korte-termijnschommeling (1p). Structurele groei is groei op lange termijn (1p). De conjunctuur schommelt rond de groeitrend (1p)."
+       }
+      ]
+     }
     ]
    }
   ]
