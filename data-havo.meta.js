@@ -6538,6 +6538,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "E4",
+      "lo": "ec.E.4",
+      "gs": 2,
+      "naam": "Centrale bank, rente en inflatie",
+      "beschrijving": "Je legt uit hoe een centrale bank met de rente de inflatie of deflatie beïnvloedt, wat een renteverhoging en renteverlaging doen met sparen, lenen en bestedingen en hoe dit samenhangt met de conjunctuur.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "De centrale bank en prijsstabiliteit",
+       "Rente omhoog bij hoge inflatie",
+       "Rente omlaag bij lage inflatie of deflatie",
+       "Hoe rente de bestedingen beïnvloedt",
+       "Rente en conjunctuur"
+      ],
+      "nSv": 25,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    }

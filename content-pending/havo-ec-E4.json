@@ -1,0 +1,640 @@
+{
+ "id": "E4",
+ "lo": "ec.E.4",
+ "gs": 2,
+ "naam": "Centrale bank, rente en inflatie",
+ "beschrijving": "Je legt uit hoe een centrale bank met de rente de inflatie of deflatie beïnvloedt, wat een renteverhoging en renteverlaging doen met sparen, lenen en bestedingen en hoe dit samenhangt met de conjunctuur.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "De centrale bank en prijsstabiliteit",
+  "Rente omhoog bij hoge inflatie",
+  "Rente omlaag bij lage inflatie of deflatie",
+  "Hoe rente de bestedingen beïnvloedt",
+  "Rente en conjunctuur"
+ ],
+ "sam": "De centrale bank (ECB) streeft naar prijsstabiliteit: inflatie rond 2%. Bij hoge inflatie verhoogt ze de rente, zodat lenen duurder en sparen aantrekkelijker wordt en de bestedingen en inflatie dalen. Bij lage inflatie of deflatie verlaagt ze de rente en stijgen de bestedingen. De werking kost tijd en bij zeer lage rente is de ruimte beperkt.",
+ "begrippen": [
+  {
+   "t": "Centrale bank",
+   "d": "Bank die de rente bepaalt en de inflatie in de gaten houdt."
+  },
+  {
+   "t": "ECB",
+   "d": "Europese Centrale Bank, de centrale bank van de eurozone."
+  },
+  {
+   "t": "Prijsstabiliteit",
+   "d": "Lage en stabiele inflatie, ongeveer 2%."
+  },
+  {
+   "t": "Rente-instrument",
+   "d": "Het aanpassen van de rente om de bestedingen te sturen."
+  },
+  {
+   "t": "Renteverhoging",
+   "d": "Lenen duurder, sparen aantrekkelijker: afremmen."
+  },
+  {
+   "t": "Renteverlaging",
+   "d": "Lenen goedkoper, sparen minder aantrekkelijk: stimuleren."
+  },
+  {
+   "t": "Inflatie",
+   "d": "Gemiddelde prijsstijging."
+  },
+  {
+   "t": "Deflatie",
+   "d": "Gemiddelde prijsdaling."
+  },
+  {
+   "t": "Bestedingen",
+   "d": "Wat gezinnen, bedrijven en overheid uitgeven."
+  },
+  {
+   "t": "Investeringen",
+   "d": "Bestedingen van bedrijven aan kapitaalgoederen."
+  },
+  {
+   "t": "Consumptie",
+   "d": "Bestedingen van gezinnen."
+  },
+  {
+   "t": "Rente",
+   "d": "Prijs van lenen en vergoeding voor sparen."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Wat is het hoofddoel van de centrale bank?",
+   "o": [
+    "hoge belastingen",
+    "prijsstabiliteit",
+    "een hoge werkloosheid",
+    "meer subsidies"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "De centrale bank gebruikt de rente om de inflatie in de buurt van 2% te houden. Hoge inflatie: rente omhoog (minder bestedingen). Lage inflatie of deflatie: rente omlaag (meer bestedingen).",
+   "uo": [
+    "Koos je hoge belastingen? Dan is dat een overheidsinstrument. De centrale bank streeft naar prijsstabiliteit. Zo hoort het: lage, stabiele inflatie.",
+    "Klopt: lage, stabiele inflatie, dus het antwoord is prijsstabiliteit.",
+    "Koos je een hoge werkloosheid? Dan is dat geen doel. Prijsstabiliteit is het hoofddoel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je meer subsidies? Dan is dat een overheidsinstrument. Prijsstabiliteit is het hoofddoel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat is het hoofddoel van de centrale bank?"
+  },
+  {
+   "v": "Welk instrument gebruikt de centrale bank om de inflatie te beïnvloeden?",
+   "o": [
+    "de belastingen",
+    "de uitkeringen",
+    "het minimumloon",
+    "de rente"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "De centrale bank gebruikt de rente om de inflatie in de buurt van 2% te houden. Hoge inflatie: rente omhoog (minder bestedingen). Lage inflatie of deflatie: rente omlaag (meer bestedingen).",
+   "uo": [
+    "Koos je de belastingen? Dan is dat overheidsbeleid. De centrale bank gebruikt de rente. Zo hoort het: rente-instrument.",
+    "Koos je de uitkeringen? Dan is dat overheidsbeleid. De centrale bank gebruikt de rente. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het minimumloon? Dan is dat overheidsbeleid. De centrale bank gebruikt de rente. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: rente-instrument, dus het antwoord is de rente."
+   ],
+   "uh": "Welk instrument gebruikt de centrale bank om de inflatie te beïnvloeden?"
+  },
+  {
+   "v": "Wat doet de centrale bank bij te hoge inflatie?",
+   "o": [
+    "ze verhoogt de rente",
+    "ze verlaagt de rente",
+    "ze verhoogt de belasting",
+    "ze doet niets"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "De centrale bank gebruikt de rente om de inflatie in de buurt van 2% te houden. Hoge inflatie: rente omhoog (minder bestedingen). Lage inflatie of deflatie: rente omlaag (meer bestedingen).",
+   "uo": [
+    "Klopt: minder bestedingen, dus het antwoord is ze verhoogt de rente.",
+    "Koos je ze verlaagt de rente? Dan is dat bij te lage inflatie. Bij te hoge inflatie gaat de rente omhoog. Zo hoort het: minder bestedingen.",
+    "Koos je ze verhoogt de belasting? Dan is dat overheidsbeleid. Zij gebruikt de rente. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze doet niets? Dan is dat geen beleid. Ze verhoogt de rente. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat doet de centrale bank bij te hoge inflatie?"
+  },
+  {
+   "v": "Wat doet de centrale bank bij deflatie?",
+   "o": [
+    "ze verhoogt de rente",
+    "ze verhoogt de belasting",
+    "ze verlaagt de rente",
+    "ze doet niets"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 2,
+   "u": "De centrale bank gebruikt de rente om de inflatie in de buurt van 2% te houden. Hoge inflatie: rente omhoog (minder bestedingen). Lage inflatie of deflatie: rente omlaag (meer bestedingen).",
+   "uo": [
+    "Koos je ze verhoogt de rente? Dan is dat bij te hoge inflatie. Bij deflatie gaat de rente omlaag. Zo hoort het: meer bestedingen.",
+    "Koos je ze verhoogt de belasting? Dan is dat overheidsbeleid. Zij gebruikt de rente. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: meer bestedingen, dus het antwoord is ze verlaagt de rente.",
+    "Koos je ze doet niets? Dan is dat geen beleid. Ze verlaagt de rente. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat doet de centrale bank bij deflatie?"
+  },
+  {
+   "v": "Wat gebeurt er met lenen als de rente stijgt?",
+   "o": [
+    "lenen wordt goedkoper",
+    "lenen wordt duurder",
+    "lenen blijft gelijk",
+    "lenen verdwijnt"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 3,
+   "u": "De centrale bank gebruikt de rente om de inflatie in de buurt van 2% te houden. Hoge inflatie: rente omhoog (minder bestedingen). Lage inflatie of deflatie: rente omlaag (meer bestedingen).",
+   "uo": [
+    "Koos je lenen wordt goedkoper? Dan is dat bij een lagere rente. Bij een hogere rente is lenen duurder. Zo hoort het: meer rente betalen.",
+    "Klopt: meer rente betalen, dus het antwoord is lenen wordt duurder.",
+    "Koos je lenen blijft gelijk? Dan denk je dat de rente niets doet. Lenen wordt duurder. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je lenen verdwijnt? Dan verdwijn je het niet. Het wordt duurder. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat gebeurt er met lenen als de rente stijgt?"
+  },
+  {
+   "v": "Wat gebeurt er met sparen als de rente stijgt?",
+   "o": [
+    "sparen wordt minder aantrekkelijk",
+    "sparen blijft gelijk",
+    "sparen verdwijnt",
+    "sparen wordt aantrekkelijker"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 3,
+   "u": "De centrale bank gebruikt de rente om de inflatie in de buurt van 2% te houden. Hoge inflatie: rente omhoog (minder bestedingen). Lage inflatie of deflatie: rente omlaag (meer bestedingen).",
+   "uo": [
+    "Koos je sparen wordt minder aantrekkelijk? Dan is dat bij een lagere rente. Bij een hogere rente stijgt de vergoeding.",
+    "Koos je sparen blijft gelijk? Dan denk je dat de rente niets doet. Sparen wordt aantrekkelijker. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je sparen verdwijnt? Dan verdwijn je het niet. Het wordt aantrekkelijker. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: meer vergoeding, dus het antwoord is sparen wordt aantrekkelijker."
+   ],
+   "uh": "Wat gebeurt er met sparen als de rente stijgt?"
+  },
+  {
+   "v": "Welke conjuncturele situatie past bij een renteverhoging?",
+   "o": [
+    "hoogconjunctuur",
+    "laagconjunctuur (verkeerde bewerking)",
+    "recessie (eenheid vergeten)",
+    "depressie (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 4,
+   "u": "De centrale bank gebruikt de rente om de inflatie in de buurt van 2% te houden. Hoge inflatie: rente omhoog (minder bestedingen). Lage inflatie of deflatie: rente omlaag (meer bestedingen).",
+   "uo": [
+    "Klopt: overbesteding, dus het antwoord is hoogconjunctuur.",
+    "Koos je laagconjunctuur (verkeerde bewerking)? Dan pas je een renteverlaging bij. Een renteverhoging past bij hoogconjunctuur. Zo hoort het: overbesteding.",
+    "Koos je recessie (eenheid vergeten)? Dan pas je een renteverlaging bij. Een renteverhoging past bij hoogconjunctuur. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je depressie (andere stap)? Dan pas je een renteverlaging bij. Een renteverhoging past bij hoogconjunctuur. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke conjuncturele situatie past bij een renteverhoging?"
+  },
+  {
+   "v": "Op welke inflatie streeft de ECB op middellange termijn?",
+   "o": [
+    "0% (verkeerde bewerking)",
+    "5% (eenheid vergeten)",
+    "ongeveer 2%",
+    "10% (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "De centrale bank gebruikt de rente om de inflatie in de buurt van 2% te houden. Hoge inflatie: rente omhoog (minder bestedingen). Lage inflatie of deflatie: rente omlaag (meer bestedingen).",
+   "uo": [
+    "Koos je 0% (verkeerde bewerking)? Dan is dat nulinflatie. De ECB streeft naar ongeveer 2%. Zo hoort het: prijsstabiliteit.",
+    "Koos je 5% (eenheid vergeten)? Dan is dat te hoog. De ECB streeft naar ongeveer 2%. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: prijsstabiliteit, dus het antwoord is ongeveer 2%.",
+    "Koos je 10% (andere stap)? Dan is dat veel te hoog. De ECB streeft naar ongeveer 2%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Op welke inflatie streeft de ECB op middellange termijn?",
+   "ctx": "De centrale bank (in het eurogebied de ECB) heeft als hoofddoel prijsstabiliteit: de inflatie moet laag en stabiel blijven, rond de 2% op middellange termijn. Een belangrijk instrument is de rente: de centrale bank bepaalt de rente waartegen banken geld lenen. Dat werkt door in de rente voor gezinnen en bedrijven."
+  },
+  {
+   "v": "Waarom daalt de inflatie na een renteverhoging?",
+   "o": [
+    "omdat de prijzen stijgen (verkeerde bewerking)",
+    "gezinnen en bedrijven besteden minder en de vraag daalt",
+    "omdat de werkloosheid daalt (eenheid vergeten)",
+    "omdat de belastingen dalen (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "De centrale bank gebruikt de rente om de inflatie in de buurt van 2% te houden. Hoge inflatie: rente omhoog (minder bestedingen). Lage inflatie of deflatie: rente omlaag (meer bestedingen).",
+   "uo": [
+    "Koos je omdat de prijzen stijgen (verkeerde bewerking)? Dan is dat inflatie. Door minder vraag daalt ze. Zo hoort het: minder vraag.",
+    "Klopt: minder vraag, dus het antwoord is gezinnen en bedrijven besteden minder en de vraag daalt.",
+    "Koos je omdat de werkloosheid daalt (eenheid vergeten)? Dan is dat niet de reden. Door minder vraag daalt de inflatie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de belastingen dalen (andere stap)? Dan is dat overheidsbeleid. Door minder vraag daalt de inflatie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom daalt de inflatie na een renteverhoging?",
+   "ctx": "Is de inflatie te hoog (overbesteding, hoogconjunctuur), dan verhoogt de centrale bank de rente. Lenen wordt duurder en sparen aantrekkelijker, dus gezinnen en bedrijven besteden en investeren minder. De vraag daalt en de inflatie daalt. Bij een lening van 10 000 euro stijgt de rente van 4% naar 6% van 400 naar 600 euro per jaar."
+  },
+  {
+   "v": "Een lening van 10 000 euro tegen 4% wordt 6%. Wat is de extra rente per jaar?",
+   "o": [
+    "600 euro",
+    "400 euro",
+    "2 000 euro",
+    "200 euro"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "De centrale bank gebruikt de rente om de inflatie in de buurt van 2% te houden. Hoge inflatie: rente omhoog (minder bestedingen). Lage inflatie of deflatie: rente omlaag (meer bestedingen).",
+   "uo": [
+    "Koos je 600 euro? Dan is dat de nieuwe rente. De extra is het verschil. Zo hoort het: 600 − 400.",
+    "Koos je 400 euro? Dan is dat de oude rente. De extra is het verschil. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 2 000 euro? Dan is dat 20%. Het verschil is 2% van 10 000. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 600 − 400, dus het antwoord is 200 euro. Dit is de juiste stap in de som."
+   ],
+   "uh": "Een lening van 10 000 euro tegen 4% wordt 6%. Wat is de extra rente per jaar?",
+   "ctx": "Is de inflatie te hoog (overbesteding, hoogconjunctuur), dan verhoogt de centrale bank de rente. Lenen wordt duurder en sparen aantrekkelijker, dus gezinnen en bedrijven besteden en investeren minder. De vraag daalt en de inflatie daalt. Bij een lening van 10 000 euro stijgt de rente van 4% naar 6% van 400 naar 600 euro per jaar."
+  },
+  {
+   "v": "Waarom stimuleert een renteverlaging de bestedingen?",
+   "o": [
+    "lenen wordt goedkoper en sparen minder aantrekkelijk",
+    "omdat lenen duurder wordt (verkeerde bewerking)",
+    "omdat sparen aantrekkelijker wordt (eenheid vergeten)",
+    "omdat de belastingen stijgen (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "De centrale bank gebruikt de rente om de inflatie in de buurt van 2% te houden. Hoge inflatie: rente omhoog (minder bestedingen). Lage inflatie of deflatie: rente omlaag (meer bestedingen).",
+   "uo": [
+    "Klopt: meer uitgeven, dus het antwoord is lenen wordt goedkoper en sparen minder aantrekkelijk.",
+    "Koos je omdat lenen duurder wordt (verkeerde bewerking)? Dan is dat bij een verhoging. Een verlaging maakt lenen goedkoper. Zo hoort het: meer uitgeven.",
+    "Koos je omdat sparen aantrekkelijker wordt (eenheid vergeten)? Dan is dat bij een verhoging. Een verlaging maakt sparen minder aantrekkelijk.",
+    "Koos je omdat de belastingen stijgen (andere stap)? Dan is dat niet de reden. Lenen wordt goedkoper. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom stimuleert een renteverlaging de bestedingen?",
+   "ctx": "Is de inflatie te laag of is er deflatie (laagconjunctuur), dan verlaagt de centrale bank de rente. Lenen wordt goedkoper en sparen minder aantrekkelijk, dus gezinnen en bedrijven besteden en investeren meer. De vraag stijgt en de inflatie stijgt."
+  },
+  {
+   "v": "Waarom is een renteverlaging een stimulerend instrument bij laagconjunctuur?",
+   "o": [
+    "omdat ze de bestedingen verlaagt (verkeerde bewerking)",
+    "omdat ze de belasting verhoogt (eenheid vergeten)",
+    "ze vergroot de bestedingen en dempt de onderbesteding",
+    "omdat ze de inflatie verhoogt tot nul (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "De centrale bank gebruikt de rente om de inflatie in de buurt van 2% te houden. Hoge inflatie: rente omhoog (minder bestedingen). Lage inflatie of deflatie: rente omlaag (meer bestedingen).",
+   "uo": [
+    "Koos je omdat ze de bestedingen verlaagt (verkeerde bewerking)? Dan verlaag je een renteverhoging de bestedingen. Een verlaging vergroot ze.",
+    "Koos je omdat ze de belasting verhoogt (eenheid vergeten)? Dan is dat overheidsbeleid. Een verlaging vergroot de bestedingen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: meer vraag, dus het antwoord is ze vergroot de bestedingen en dempt de onderbesteding.",
+    "Koos je omdat ze de inflatie verhoogt tot nul (andere stap)? Dan is dat niet het doel. Een verlaging vergroot de bestedingen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is een renteverlaging een stimulerend instrument bij laagconjunctuur?",
+   "ctx": "Is de inflatie te laag of is er deflatie (laagconjunctuur), dan verlaagt de centrale bank de rente. Lenen wordt goedkoper en sparen minder aantrekkelijk, dus gezinnen en bedrijven besteden en investeren meer. De vraag stijgt en de inflatie stijgt."
+  },
+  {
+   "v": "Hoe beïnvloedt een hogere rente de investeringen van bedrijven?",
+   "o": [
+    "ze stijgen omdat leningen goedkoper worden",
+    "ze dalen omdat leningen duurder worden",
+    "ze blijven gelijk",
+    "ze verdubbelen"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "De centrale bank gebruikt de rente om de inflatie in de buurt van 2% te houden. Hoge inflatie: rente omhoog (minder bestedingen). Lage inflatie of deflatie: rente omlaag (meer bestedingen).",
+   "uo": [
+    "Koos je ze stijgen omdat leningen goedkoper worden? Dan is dat bij een lagere rente. Bij hogere rente dalen ze. Zo hoort het: kosten.",
+    "Klopt: kosten, dus het antwoord is ze dalen omdat leningen duurder worden.",
+    "Koos je ze blijven gelijk? Dan denk je dat de rente niet telt. Ze dalen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze verdubbelen? Dan is dat niet zo. Ze dalen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe beïnvloedt een hogere rente de investeringen van bedrijven?",
+   "ctx": "De rente beïnvloedt de bestedingen via twee wegen: bij een hogere rente stellen gezinnen aankopen op krediet uit en sparen ze meer (consumptie daalt), en bedrijven investeren minder omdat leningen duurder zijn. Een lagere rente werkt omgekeerd. Zo werkt het rente-instrument door op de totale bestedingen en daarmee op prijzen en werkgelegenheid."
+  },
+  {
+   "v": "Hoe beïnvloedt een hogere rente de consumptie van gezinnen?",
+   "o": [
+    "ze stijgen (verkeerde bewerking)",
+    "ze blijven gelijk (eenheid vergeten)",
+    "ze verdwijnen (andere stap)",
+    "ze dalen doordat gezinnen meer sparen en minder lenen"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "De centrale bank gebruikt de rente om de inflatie in de buurt van 2% te houden. Hoge inflatie: rente omhoog (minder bestedingen). Lage inflatie of deflatie: rente omlaag (meer bestedingen).",
+   "uo": [
+    "Koos je ze stijgen (verkeerde bewerking)? Dan is dat bij een lagere rente. Bij hogere rente daalt ze. Zo hoort het: sparen aantrekkelijker.",
+    "Koos je ze blijven gelijk (eenheid vergeten)? Dan denk je dat de rente niet telt. Ze daalt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze verdwijnen (andere stap)? Dan verdwijn je ze niet. Ze daalt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: sparen aantrekkelijker, dus het antwoord is ze dalen doordat gezinnen meer sparen en minder lenen."
+   ],
+   "uh": "Hoe beïnvloedt een hogere rente de consumptie van gezinnen?",
+   "ctx": "De rente beïnvloedt de bestedingen via twee wegen: bij een hogere rente stellen gezinnen aankopen op krediet uit en sparen ze meer (consumptie daalt), en bedrijven investeren minder omdat leningen duurder zijn. Een lagere rente werkt omgekeerd. Zo werkt het rente-instrument door op de totale bestedingen en daarmee op prijzen en werkgelegenheid."
+  },
+  {
+   "v": "Waarom zijn de gevolgen van renteveranderingen niet direct zichtbaar?",
+   "o": [
+    "het werkt pas na enkele kwartalen door",
+    "omdat de rente niet telt (verkeerde bewerking)",
+    "omdat de inflatie nooit verandert (eenheid vergeten)",
+    "omdat banken niet reageren (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "De centrale bank gebruikt de rente om de inflatie in de buurt van 2% te houden. Hoge inflatie: rente omhoog (minder bestedingen). Lage inflatie of deflatie: rente omlaag (meer bestedingen).",
+   "uo": [
+    "Klopt: vertraging, dus het antwoord is het werkt pas na enkele kwartalen door.",
+    "Koos je omdat de rente niet telt (verkeerde bewerking)? Dan tel je de rente wel. Het werkt later door. Zo hoort het: vertraging.",
+    "Koos je omdat de inflatie nooit verandert (eenheid vergeten)? Dan verander je ze wel. Het werkt later door. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat banken niet reageren (andere stap)? Dan reageren ze wel. Het werkt later door. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom zijn de gevolgen van renteveranderingen niet direct zichtbaar?",
+   "ctx": "Een renteverhoging remt de conjunctuur af en past bij hoogconjunctuur. Een renteverlaging stimuleert en past bij laagconjunctuur. De werking kost tijd: de gevolgen zijn pas na enkele kwartalen zichtbaar. Bij zeer lage rente en deflatie is de ruimte om de rente verder te verlagen beperkt."
+  },
+  {
+   "v": "Waarom is de ruimte om de rente te verlagen bij deflatie beperkt?",
+   "o": [
+    "omdat de rente altijd stijgt (verkeerde bewerking)",
+    "omdat de inflatie te hoog is (eenheid vergeten)",
+    "de rente is al zeer laag en kan niet ver onder nul",
+    "omdat de overheid het verbiedt (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "De centrale bank gebruikt de rente om de inflatie in de buurt van 2% te houden. Hoge inflatie: rente omhoog (minder bestedingen). Lage inflatie of deflatie: rente omlaag (meer bestedingen).",
+   "uo": [
+    "Koos je omdat de rente altijd stijgt (verkeerde bewerking)? Dan is dat niet zo. De rente is al laag. Zo hoort het: ondergrens.",
+    "Koos je omdat de inflatie te hoog is (eenheid vergeten)? Dan is er deflatie. De rente is al laag. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: ondergrens, dus het antwoord is de rente is al zeer laag en kan niet ver onder nul.",
+    "Koos je omdat de overheid het verbiedt (andere stap)? Dan is dat niet de reden. De rente is al laag. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is de ruimte om de rente te verlagen bij deflatie beperkt?",
+   "ctx": "Een renteverhoging remt de conjunctuur af en past bij hoogconjunctuur. Een renteverlaging stimuleert en past bij laagconjunctuur. De werking kost tijd: de gevolgen zijn pas na enkele kwartalen zichtbaar. Bij zeer lage rente en deflatie is de ruimte om de rente verder te verlagen beperkt."
+  },
+  {
+   "v": "Welke maatregel past de centrale bank hier toe?",
+   "o": [
+    "ze verlaagt de rente",
+    "ze verhoogt de rente",
+    "ze verhoogt de belasting",
+    "ze verlaagt de uitkeringen"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "De centrale bank gebruikt de rente om de inflatie in de buurt van 2% te houden. Hoge inflatie: rente omhoog (minder bestedingen). Lage inflatie of deflatie: rente omlaag (meer bestedingen).",
+   "uo": [
+    "Koos je ze verlaagt de rente? Dan is dat bij te lage inflatie. Hier is de inflatie te hoog. Zo hoort het: inflatie 5%.",
+    "Klopt: inflatie 5%, dus het antwoord is ze verhoogt de rente.",
+    "Koos je ze verhoogt de belasting? Dan is dat overheidsbeleid. Zij gebruikt de rente. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze verlaagt de uitkeringen? Dan is dat overheidsbeleid. Zij gebruikt de rente. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke maatregel past de centrale bank hier toe?",
+   "ctx": "In een land loopt de inflatie op van 2% naar 5% door sterke bestedingen. De werkloosheid is laag en bedrijven kunnen nauwelijks personeel vinden. De centrale bank overweegt de rente te verhogen van 1% naar 3%."
+  },
+  {
+   "v": "De rente stijgt van 1% naar 3%. Hoeveel extra rente betaalt een lener van 20 000 euro per jaar?",
+   "o": [
+    "600 euro",
+    "200 euro",
+    "4 000 euro",
+    "400 euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "De centrale bank gebruikt de rente om de inflatie in de buurt van 2% te houden. Hoge inflatie: rente omhoog (minder bestedingen). Lage inflatie of deflatie: rente omlaag (meer bestedingen).",
+   "uo": [
+    "Koos je 600 euro? Dan is dat 3% van 20 000. Het verschil is 2%. Zo hoort het: 2% van 20 000.",
+    "Koos je 200 euro? Dan is dat 1% van 20 000. Het verschil is 2%. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 4 000 euro? Dan is dat 20%. Het verschil is 2%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 2% van 20 000, dus het antwoord is 400 euro. Dit is de juiste stap in de som."
+   ],
+   "uh": "De rente stijgt van 1% naar 3%. Hoeveel extra rente betaalt een lener van 20 000 euro per jaar?",
+   "ctx": "In een land loopt de inflatie op van 2% naar 5% door sterke bestedingen. De werkloosheid is laag en bedrijven kunnen nauwelijks personeel vinden. De centrale bank overweegt de rente te verhogen van 1% naar 3%."
+  },
+  {
+   "v": "Wat verwacht je dat er met de bestedingen en de inflatie gebeurt na de renteverhoging?",
+   "o": [
+    "de bestedingen dalen en de inflatie daalt",
+    "de bestedingen stijgen en de inflatie daalt",
+    "de bestedingen dalen en de inflatie stijgt",
+    "er verandert niets"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "De centrale bank gebruikt de rente om de inflatie in de buurt van 2% te houden. Hoge inflatie: rente omhoog (minder bestedingen). Lage inflatie of deflatie: rente omlaag (meer bestedingen).",
+   "uo": [
+    "Klopt: minder vraag, dus het antwoord is de bestedingen dalen en de inflatie daalt.",
+    "Koos je de bestedingen stijgen en de inflatie daalt? Dan dalen de bestedingen bij hogere rente. Daardoor daalt de inflatie.",
+    "Koos je de bestedingen dalen en de inflatie stijgt? Dan daal je de inflatie door minder vraag. Beide dalen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je er verandert niets? Dan verander je er wel iets. Beide dalen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat verwacht je dat er met de bestedingen en de inflatie gebeurt na de renteverhoging?",
+   "ctx": "In een land loopt de inflatie op van 2% naar 5% door sterke bestedingen. De werkloosheid is laag en bedrijven kunnen nauwelijks personeel vinden. De centrale bank overweegt de rente te verhogen van 1% naar 3%."
+  },
+  {
+   "v": "Wat is een mogelijk nadeel van de renteverhoging voor de werkgelegenheid?",
+   "o": [
+    "de werkgelegenheid stijgt sterk",
+    "de inflatie stijgt",
+    "de werkloosheid kan stijgen",
+    "er is geen nadeel"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "De centrale bank gebruikt de rente om de inflatie in de buurt van 2% te houden. Hoge inflatie: rente omhoog (minder bestedingen). Lage inflatie of deflatie: rente omlaag (meer bestedingen).",
+   "uo": [
+    "Koos je de werkgelegenheid stijgt sterk? Dan daal je de vraag. De werkloosheid kan stijgen. Zo hoort het: minder vraag naar arbeid.",
+    "Koos je de inflatie stijgt? Dan daal je ze. De werkloosheid kan stijgen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: minder vraag naar arbeid, dus het antwoord is de werkloosheid kan stijgen.",
+    "Koos je er is geen nadeel? Dan is er wel een. De werkloosheid kan stijgen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat is een mogelijk nadeel van de renteverhoging voor de werkgelegenheid?",
+   "ctx": "In een land loopt de inflatie op van 2% naar 5% door sterke bestedingen. De werkloosheid is laag en bedrijven kunnen nauwelijks personeel vinden. De centrale bank overweegt de rente te verhogen van 1% naar 3%."
+  },
+  {
+   "v": "Een centrale bank is onafhankelijk van de regering. Waarom is dat nuttig?",
+   "o": [
+    "omdat de regering geen invloed wil (verkeerde bewerking)",
+    "ze kan ook onpopulaire maatregelen nemen om de inflatie laag te houden",
+    "omdat de rente niet telt (eenheid vergeten)",
+    "omdat de belastingen dalen (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 0,
+   "u": "De centrale bank gebruikt de rente om de inflatie in de buurt van 2% te houden. Hoge inflatie: rente omhoog (minder bestedingen). Lage inflatie of deflatie: rente omlaag (meer bestedingen).",
+   "uo": [
+    "Koos je omdat de regering geen invloed wil (verkeerde bewerking)? Dan is dat niet de reden. Ze kan onpopulaire maatregelen nemen. Zo hoort het: lange termijn.",
+    "Klopt: lange termijn, dus het antwoord is ze kan ook onpopulaire maatregelen nemen om de inflatie laag te houden.",
+    "Koos je omdat de rente niet telt (eenheid vergeten)? Dan tel je de rente wel. Ze kan onpopulaire maatregelen nemen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de belastingen dalen (andere stap)? Dan is dat niet de reden. Ze kan onpopulaire maatregelen nemen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een centrale bank is onafhankelijk van de regering. Waarom is dat nuttig?",
+   "ctx": "De centrale bank (in het eurogebied de ECB) heeft als hoofddoel prijsstabiliteit: de inflatie moet laag en stabiel blijven, rond de 2% op middellange termijn. Een belangrijk instrument is de rente: de centrale bank bepaalt de rente waartegen banken geld lenen. Dat werkt door in de rente voor gezinnen en bedrijven."
+  },
+  {
+   "v": "Bij een recessie met lage inflatie verlaagt de centrale bank de rente. Welke bestedingen stijgen eerst?",
+   "o": [
+    "de uitkeringen (verkeerde bewerking)",
+    "de belastingen (eenheid vergeten)",
+    "de export direct (andere stap)",
+    "de investeringen en consumptie op krediet"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "De centrale bank gebruikt de rente om de inflatie in de buurt van 2% te houden. Hoge inflatie: rente omhoog (minder bestedingen). Lage inflatie of deflatie: rente omlaag (meer bestedingen).",
+   "uo": [
+    "Koos je de uitkeringen (verkeerde bewerking)? Dan is dat overheid. Investeringen en consumptie stijgen. Zo hoort het: goedkoper lenen.",
+    "Koos je de belastingen (eenheid vergeten)? Dan is dat overheid. Investeringen en consumptie stijgen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de export direct (andere stap)? Dan hang je dat van het buitenland af. Investeringen en consumptie stijgen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: goedkoper lenen, dus het antwoord is de investeringen en consumptie op krediet."
+   ],
+   "uh": "Bij een recessie met lage inflatie verlaagt de centrale bank de rente. Welke bestedingen stijgen eerst?",
+   "ctx": "Is de inflatie te laag of is er deflatie (laagconjunctuur), dan verlaagt de centrale bank de rente. Lenen wordt goedkoper en sparen minder aantrekkelijk, dus gezinnen en bedrijven besteden en investeren meer. De vraag stijgt en de inflatie stijgt."
+  },
+  {
+   "v": "Waarom werken renteverhogingen en begrotingsbeleid beter samen?",
+   "o": [
+    "ze versterken het afremmende effect bij hoogconjunctuur",
+    "omdat ze elkaar tegenwerken (verkeerde bewerking)",
+    "omdat de rente niet telt (eenheid vergeten)",
+    "omdat de belastingen dalen (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "De centrale bank gebruikt de rente om de inflatie in de buurt van 2% te houden. Hoge inflatie: rente omhoog (minder bestedingen). Lage inflatie of deflatie: rente omlaag (meer bestedingen).",
+   "uo": [
+    "Klopt: tegen oververhitting, dus het antwoord is ze versterken het afremmende effect bij hoogconjunctuur.",
+    "Koos je omdat ze elkaar tegenwerken (verkeerde bewerking)? Dan is dat niet zo. Ze versterken elkaar. Zo hoort het: tegen oververhitting.",
+    "Koos je omdat de rente niet telt (eenheid vergeten)? Dan tel je ze wel. Ze versterken elkaar. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de belastingen dalen (andere stap)? Dan is dat niet nodig. Ze versterken elkaar. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom werken renteverhogingen en begrotingsbeleid beter samen?",
+   "ctx": "Een renteverhoging remt de conjunctuur af en past bij hoogconjunctuur. Een renteverlaging stimuleert en past bij laagconjunctuur. De werking kost tijd: de gevolgen zijn pas na enkele kwartalen zichtbaar. Bij zeer lage rente en deflatie is de ruimte om de rente verder te verlagen beperkt."
+  },
+  {
+   "v": "Waarom daalt de vraag naar hypotheken als de rente stijgt?",
+   "o": [
+    "omdat de huizenprijzen dalen",
+    "omdat banken stoppen",
+    "de maandlasten worden hoger",
+    "omdat de inflatie daalt"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "De centrale bank gebruikt de rente om de inflatie in de buurt van 2% te houden. Hoge inflatie: rente omhoog (minder bestedingen). Lage inflatie of deflatie: rente omlaag (meer bestedingen).",
+   "uo": [
+    "Koos je omdat de huizenprijzen dalen? Dan is dat niet de oorzaak. De maandlasten stijgen. Zo hoort het: duurder.",
+    "Koos je omdat banken stoppen? Dan is dat niet de oorzaak. De maandlasten stijgen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: duurder, dus het antwoord is de maandlasten worden hoger.",
+    "Koos je omdat de inflatie daalt? Dan is dat niet de oorzaak. De maandlasten stijgen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom daalt de vraag naar hypotheken als de rente stijgt?",
+   "ctx": "De rente beïnvloedt de bestedingen via twee wegen: bij een hogere rente stellen gezinnen aankopen op krediet uit en sparen ze meer (consumptie daalt), en bedrijven investeren minder omdat leningen duurder zijn. Een lagere rente werkt omgekeerd. Zo werkt het rente-instrument door op de totale bestedingen en daarmee op prijzen en werkgelegenheid."
+  },
+  {
+   "v": "Waarom neemt de overbesteding af als de rente stijgt?",
+   "o": [
+    "omdat de productie stijgt (verkeerde bewerking)",
+    "minder lenen en meer sparen verlagen de totale bestedingen",
+    "omdat de prijzen dalen eerst (eenheid vergeten)",
+    "omdat de belasting stijgt (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "De centrale bank gebruikt de rente om de inflatie in de buurt van 2% te houden. Hoge inflatie: rente omhoog (minder bestedingen). Lage inflatie of deflatie: rente omlaag (meer bestedingen).",
+   "uo": [
+    "Koos je omdat de productie stijgt (verkeerde bewerking)? Dan is dat niet de reden. De vraag daalt. Zo hoort het: vraag daalt.",
+    "Klopt: vraag daalt, dus het antwoord is minder lenen en meer sparen verlagen de totale bestedingen.",
+    "Koos je omdat de prijzen dalen eerst (eenheid vergeten)? Dan is dat niet de reden. De vraag daalt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de belasting stijgt (andere stap)? Dan is dat overheidsbeleid. De vraag daalt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom neemt de overbesteding af als de rente stijgt?",
+   "ctx": "Is de inflatie te hoog (overbesteding, hoogconjunctuur), dan verhoogt de centrale bank de rente. Lenen wordt duurder en sparen aantrekkelijker, dus gezinnen en bedrijven besteden en investeren minder. De vraag daalt en de inflatie daalt. Bij een lening van 10 000 euro stijgt de rente van 4% naar 6% van 400 naar 600 euro per jaar."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "In een land loopt de inflatie op van 2% naar 5% door sterke bestedingen. De werkloosheid is laag. De centrale bank overweegt de rente te verhogen van 1% naar 3%.",
+   "v": "Leg uit hoe een renteverhoging de inflatie beïnvloedt.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Lenen wordt duurder en sparen aantrekkelijker (1p). De bestedingen en investeringen dalen (1p). De vraag daalt en de inflatie daalt (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een lener heeft 20 000 euro geleend tegen een variabele rente. De rente stijgt van 1% naar 3%. Hij vraagt zich af wat dit voor zijn maandlasten betekent en of hij nog wel kan blijven uitgeven zoals voorheen.",
+   "v": "Bereken de extra rente per jaar en leg uit wat dit voor bestedingen doet.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Extra 2% van 20 000 = 400 euro (1p). Gezinnen houden minder over (1p). De bestedingen dalen (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een land heeft deflatie, een recessie en een zeer lage rente. De centrale bank verlaagt de rente nog verder. Een leerling vraagt of dat altijd werkt, omdat de rente toch al bijna nul is en gezinnen nog steeds weinig besteden.",
+   "v": "Leg uit waarom een renteverlaging bij deflatie bedoeld is en waarom de werking beperkt kan zijn.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Lenen wordt goedkoper en bestedingen stijgen (1p). De inflatie moet stijgen (1p). De rente kan niet ver onder nul, dus de ruimte is beperkt (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "De ECB streeft naar een inflatie van ongeveer 2%. Een journalist vraagt waarom een lage en stabiele inflatie belangrijk is voor gezinnen en bedrijven die plannen willen maken.",
+   "v": "Leg uit wat prijsstabiliteit is en welk instrument de centrale bank gebruikt.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Prijsstabiliteit is lage en stabiele inflatie (1p). Het instrument is de rente (1p). Ze verhoogt of verlaagt de rente (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een regering verhoogt de belastingen en de centrale bank verhoogt de rente tegelijk bij hoogconjunctuur. Een econoom zegt dat de maatregelen elkaar versterken.",
+   "v": "Leg uit hoe beide maatregelen de bestedingen beïnvloeden.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Hogere belastingen verlagen het inkomen en de bestedingen (1p). Een hogere rente maakt lenen duurder (1p). Beide remmen de bestedingen af en verlagen de inflatie (1p)."
+  }
+ ]
+}
