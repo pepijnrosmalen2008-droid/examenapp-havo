@@ -1,0 +1,640 @@
+{
+ "id": "E8",
+ "lo": "ec.E.8",
+ "gs": 2,
+ "naam": "Ongelijkheid en herverdeling: belastingstelsels, Lorenzcurve en sociale zekerheid",
+ "beschrijving": "Je rekent met progressieve, proportionele en degressieve belastingstelsels (gemiddeld en marginaal tarief, aftrekposten, heffingskortingen), leest een Lorenzcurve en beschrijft hoe belastingen en sociale zekerheid inkomens herverdelen.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Belastingstelsels",
+  "Tarieven, aftrekposten en heffingskortingen",
+  "Lorenzcurve",
+  "Herverdeling door de overheid",
+  "Ongelijkheid en economische ontwikkeling"
+ ],
+ "sam": "Een progressief belastingstelsel verhoogt het percentage met het inkomen en nivelleert; een proportioneel stelsel heeft een gelijk percentage; een degressief stelsel denivelleert. Aftrekposten verlagen het belastbare inkomen vóór de heffing, heffingskortingen de belasting erna. De Lorenzcurve toont de inkomensverdeling: hoe dichter bij de diagonaal, hoe gelijker. Herverdeling gebeurt via het belastingstelsel en de sociale zekerheid.",
+ "begrippen": [
+  {
+   "t": "Progressief belastingstelsel",
+   "d": "Percentage stijgt met het inkomen."
+  },
+  {
+   "t": "Proportioneel belastingstelsel",
+   "d": "Percentage is voor iedereen gelijk."
+  },
+  {
+   "t": "Degressief belastingstelsel",
+   "d": "Percentage daalt met het inkomen."
+  },
+  {
+   "t": "Nivelleren",
+   "d": "Inkomensverschillen verkleinen."
+  },
+  {
+   "t": "Denivelleren",
+   "d": "Inkomensverschillen vergroten."
+  },
+  {
+   "t": "Gemiddeld belastingtarief",
+   "d": "Belasting als percentage van het inkomen."
+  },
+  {
+   "t": "Marginaal belastingtarief",
+   "d": "Tarief over de laatste verdiende euro’s."
+  },
+  {
+   "t": "Aftrekpost",
+   "d": "Verlaagt het belastbare inkomen vóór de heffing."
+  },
+  {
+   "t": "Heffingskorting",
+   "d": "Verlaagt de te betalen belasting ná de heffing."
+  },
+  {
+   "t": "Lorenzcurve",
+   "d": "Grafiek van de inkomensverdeling."
+  },
+  {
+   "t": "Primaire inkomensverdeling",
+   "d": "Verdeling vóór herverdeling."
+  },
+  {
+   "t": "Secundaire inkomensverdeling",
+   "d": "Verdeling na herverdeling."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Het belastingpercentage stijgt met het inkomen. Welk stelsel is dit?",
+   "o": [
+    "proportioneel",
+    "progressief",
+    "degressief",
+    "vlaktaks zonder tarief"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Progressief: het tarief stijgt met het inkomen (nivelleren). Proportioneel: gelijk tarief. Degressief: het tarief daalt (denivelleren). Een aftrekpost werkt vóór de belasting, een heffingskorting erna. De Lorenzcurve toont de verdeling: hoe verder van de diagonaal, hoe ongelijker.",
+   "uo": [
+    "Koos je proportioneel? Dan blijf je het percentage gelijk. Hier stijgt het. Zo hoort het: hoger inkomen, hoger percentage.",
+    "Klopt: hoger inkomen, hoger percentage, dus het antwoord is progressief.",
+    "Koos je degressief? Dan daal je het percentage. Hier stijgt het. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je vlaktaks zonder tarief? Dan is dat geen progressief stelsel. Hier stijgt het percentage. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Het belastingpercentage stijgt met het inkomen. Welk stelsel is dit?"
+  },
+  {
+   "v": "Het belastingpercentage is voor iedereen gelijk. Welk stelsel is dit?",
+   "o": [
+    "progressief (verkeerde bewerking)",
+    "degressief (eenheid vergeten)",
+    "een uitkering (andere stap)",
+    "proportioneel"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Progressief: het tarief stijgt met het inkomen (nivelleren). Proportioneel: gelijk tarief. Degressief: het tarief daalt (denivelleren). Een aftrekpost werkt vóór de belasting, een heffingskorting erna. De Lorenzcurve toont de verdeling: hoe verder van de diagonaal, hoe ongelijker.",
+   "uo": [
+    "Koos je progressief (verkeerde bewerking)? Dan stijg je het percentage. Hier blijft het gelijk. Zo hoort het: vlak.",
+    "Koos je degressief (eenheid vergeten)? Dan daal je het percentage. Hier blijft het gelijk. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een uitkering (andere stap)? Dan is dat geen belasting. Hier gaat het om het percentage. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: vlak, dus het antwoord is proportioneel. Dit is de juiste stap in de som."
+   ],
+   "uh": "Het belastingpercentage is voor iedereen gelijk. Welk stelsel is dit?"
+  },
+  {
+   "v": "Een werknemer verdient 100 euro extra en betaalt daarover 40 euro belasting. Welk tarief is dit?",
+   "o": [
+    "het marginale tarief",
+    "het gemiddelde tarief",
+    "het proportionele tarief",
+    "een heffingskorting"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Progressief: het tarief stijgt met het inkomen (nivelleren). Proportioneel: gelijk tarief. Degressief: het tarief daalt (denivelleren). Een aftrekpost werkt vóór de belasting, een heffingskorting erna. De Lorenzcurve toont de verdeling: hoe verder van de diagonaal, hoe ongelijker.",
+   "uo": [
+    "Klopt: laatste euro’s, dus het antwoord is het marginale tarief.",
+    "Koos je het gemiddelde tarief? Dan is dat belasting over het hele inkomen. Dit gaat over extra inkomen. Zo hoort het: laatste euro’s.",
+    "Koos je het proportionele tarief? Dan is dat een gelijk tarief voor iedereen. Dit gaat over extra inkomen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een heffingskorting? Dan is dat een korting op de belasting. Dit is een tarief. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een werknemer verdient 100 euro extra en betaalt daarover 40 euro belasting. Welk tarief is dit?"
+  },
+  {
+   "v": "Wanneer wordt een aftrekpost toegepast?",
+   "o": [
+    "ná de belastingheffing (verkeerde bewerking)",
+    "alleen bij een uitkering (eenheid vergeten)",
+    "vóór de belastingheffing",
+    "alleen bij btw (andere stap)"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 1,
+   "u": "Progressief: het tarief stijgt met het inkomen (nivelleren). Proportioneel: gelijk tarief. Degressief: het tarief daalt (denivelleren). Een aftrekpost werkt vóór de belasting, een heffingskorting erna. De Lorenzcurve toont de verdeling: hoe verder van de diagonaal, hoe ongelijker.",
+   "uo": [
+    "Koos je ná de belastingheffing (verkeerde bewerking)? Dan is dat een heffingskorting. Een aftrekpost werkt vooraf. Zo hoort het: verlaagt belastbaar inkomen.",
+    "Koos je alleen bij een uitkering (eenheid vergeten)? Dan is dat niet zo. Een aftrekpost werkt vooraf. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: verlaagt belastbaar inkomen, dus het antwoord is vóór de belastingheffing.",
+    "Koos je alleen bij btw (andere stap)? Dan is dat niet zo. Een aftrekpost werkt vooraf. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wanneer wordt een aftrekpost toegepast?"
+  },
+  {
+   "v": "Een grafiek zet cumulatief inkomen uit tegen cumulatieve huishoudens. Welke grafiek is dit?",
+   "o": [
+    "de vraaglijn",
+    "de Lorenzcurve",
+    "de aanbodlijn",
+    "de begrotingslijn"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 2,
+   "u": "Progressief: het tarief stijgt met het inkomen (nivelleren). Proportioneel: gelijk tarief. Degressief: het tarief daalt (denivelleren). Een aftrekpost werkt vóór de belasting, een heffingskorting erna. De Lorenzcurve toont de verdeling: hoe verder van de diagonaal, hoe ongelijker.",
+   "uo": [
+    "Koos je de vraaglijn? Dan toon je die prijs en hoeveelheid. Dit is de verdeling van inkomen. Zo hoort het: verdeling.",
+    "Klopt: verdeling, dus het antwoord is de Lorenzcurve.",
+    "Koos je de aanbodlijn? Dan toon je die prijs en hoeveelheid. Dit is de verdeling van inkomen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de begrotingslijn? Dan toon je die combinaties van twee producten. Dit is de verdeling van inkomen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een grafiek zet cumulatief inkomen uit tegen cumulatieve huishoudens. Welke grafiek is dit?"
+  },
+  {
+   "v": "Hoe ziet de Lorenzcurve eruit bij perfecte gelijkheid?",
+   "o": [
+    "als een bol hoog boven de diagonaal",
+    "als een horizontale lijn",
+    "als een verticale lijn",
+    "als een rechte diagonaal"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 2,
+   "u": "Progressief: het tarief stijgt met het inkomen (nivelleren). Proportioneel: gelijk tarief. Degressief: het tarief daalt (denivelleren). Een aftrekpost werkt vóór de belasting, een heffingskorting erna. De Lorenzcurve toont de verdeling: hoe verder van de diagonaal, hoe ongelijker.",
+   "uo": [
+    "Koos je als een bol hoog boven de diagonaal? Dan is dat niet mogelijk. Gelijkheid is de diagonaal. Zo hoort het: 45 graden.",
+    "Koos je als een horizontale lijn? Dan is dat niet zo. Gelijkheid is de diagonaal. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je als een verticale lijn? Dan is dat niet zo. Gelijkheid is de diagonaal. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 45 graden, dus het antwoord is als een rechte diagonaal."
+   ],
+   "uh": "Hoe ziet de Lorenzcurve eruit bij perfecte gelijkheid?"
+  },
+  {
+   "v": "Welke herverdeling gebeurt via sociale zekerheid?",
+   "o": [
+    "sociale uitkeringen en toeslagen",
+    "inkomstenbelasting (verkeerde bewerking)",
+    "heffingskortingen (eenheid vergeten)",
+    "aftrekposten (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 3,
+   "u": "Progressief: het tarief stijgt met het inkomen (nivelleren). Proportioneel: gelijk tarief. Degressief: het tarief daalt (denivelleren). Een aftrekpost werkt vóór de belasting, een heffingskorting erna. De Lorenzcurve toont de verdeling: hoe verder van de diagonaal, hoe ongelijker.",
+   "uo": [
+    "Klopt: uitkering, dus het antwoord is sociale uitkeringen en toeslagen.",
+    "Koos je inkomstenbelasting (verkeerde bewerking)? Dan is dat belastingstelsel. Sociale zekerheid: uitkeringen en toeslagen. Zo hoort het: uitkering.",
+    "Koos je heffingskortingen (eenheid vergeten)? Dan is dat belastingstelsel. Sociale zekerheid: uitkeringen en toeslagen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je aftrekposten (andere stap)? Dan is dat belastingstelsel. Sociale zekerheid: uitkeringen en toeslagen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke herverdeling gebeurt via sociale zekerheid?"
+  },
+  {
+   "v": "Rijken betalen een hoger percentage belasting dan armen. Wat gebeurt er met de inkomensverschillen?",
+   "o": [
+    "ze worden groter (denivelleren)",
+    "ze blijven gelijk",
+    "ze worden kleiner (nivelleren)",
+    "ze verdwijnen"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Progressief: het tarief stijgt met het inkomen (nivelleren). Proportioneel: gelijk tarief. Degressief: het tarief daalt (denivelleren). Een aftrekpost werkt vóór de belasting, een heffingskorting erna. De Lorenzcurve toont de verdeling: hoe verder van de diagonaal, hoe ongelijker.",
+   "uo": [
+    "Koos je ze worden groter (denivelleren)? Dan is dat een degressief stelsel. Hier worden ze kleiner. Zo hoort het: rijk betaalt meer.",
+    "Koos je ze blijven gelijk? Dan denk je dat het niets doet. Ze worden kleiner. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: rijk betaalt meer, dus het antwoord is ze worden kleiner (nivelleren).",
+    "Koos je ze verdwijnen? Dan verdwijnen ze niet. Ze worden kleiner. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Rijken betalen een hoger percentage belasting dan armen. Wat gebeurt er met de inkomensverschillen?",
+   "ctx": "Bij een progressief belastingstelsel stijgt het belastingpercentage met het inkomen; bij een proportioneel stelsel is het percentage voor iedereen gelijk; bij een degressief stelsel daalt het percentage met het inkomen. Een progressief stelsel verkleint de inkomensverschillen (nivelleren), een degressief stelsel vergroot ze (denivelleren)."
+  },
+  {
+   "v": "Welk belastingstelsel vergroot de ongelijkheid na belasting?",
+   "o": [
+    "het progressieve stelsel",
+    "het degressieve stelsel",
+    "het proportionele stelsel",
+    "een heffingskorting voor iedereen"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Progressief: het tarief stijgt met het inkomen (nivelleren). Proportioneel: gelijk tarief. Degressief: het tarief daalt (denivelleren). Een aftrekpost werkt vóór de belasting, een heffingskorting erna. De Lorenzcurve toont de verdeling: hoe verder van de diagonaal, hoe ongelijker.",
+   "uo": [
+    "Koos je het progressieve stelsel? Dan verklein je dat de ongelijkheid. Degressief vergroot ze. Zo hoort het: arm betaalt relatief meer.",
+    "Klopt: arm betaalt relatief meer, dus het antwoord is het degressieve stelsel.",
+    "Koos je het proportionele stelsel? Dan houd je dat de verhoudingen gelijk. Degressief vergroot ze. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een heffingskorting voor iedereen? Dan is dat geen stelsel. Degressief vergroot ze. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk belastingstelsel vergroot de ongelijkheid na belasting?",
+   "ctx": "Bij een progressief belastingstelsel stijgt het belastingpercentage met het inkomen; bij een proportioneel stelsel is het percentage voor iedereen gelijk; bij een degressief stelsel daalt het percentage met het inkomen. Een progressief stelsel verkleint de inkomensverschillen (nivelleren), een degressief stelsel vergroot ze (denivelleren)."
+  },
+  {
+   "v": "Hoeveel belasting is er verschuldigd bij 30 000 euro (20% en 40%)?",
+   "o": [
+    "12 000 euro",
+    "6 000 euro",
+    "4 000 euro",
+    "8 000 euro"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Progressief: het tarief stijgt met het inkomen (nivelleren). Proportioneel: gelijk tarief. Degressief: het tarief daalt (denivelleren). Een aftrekpost werkt vóór de belasting, een heffingskorting erna. De Lorenzcurve toont de verdeling: hoe verder van de diagonaal, hoe ongelijker.",
+   "uo": [
+    "Koos je 12 000 euro? Dan is dat 40% van 30 000. Het eerste deel is 20%. Zo hoort het: 4 000 + 4 000.",
+    "Koos je 6 000 euro? Dan is dat 20% van 30 000. Het deel boven 20 000 is 40%. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 4 000 euro? Dan neem je alleen de eerste schijf. Tel de tweede erbij. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 4 000 + 4 000, dus het antwoord is 8 000 euro."
+   ],
+   "uh": "Hoeveel belasting is er verschuldigd bij 30 000 euro (20% en 40%)?",
+   "ctx": "Voorbeeld: tot 20 000 euro 20% belasting en daarboven 40%. Bij 30 000 euro is de belasting 4 000 + 0,4 × 10 000 = 8 000 euro. Het gemiddelde tarief is 8 000 : 30 000 ≈ 26,7%. Het marginale tarief is 40%: het tarief over de laatste euro’s. Bij 60 000 euro is de belasting 4 000 + 0,4 × 40 000 = 20 000 euro, gemiddeld 33,3%."
+  },
+  {
+   "v": "Een werknemer verdient 30 000 en betaalt 8 000 belasting. Welk percentage is dat gemiddeld?",
+   "o": [
+    "ongeveer 26,7%",
+    "40% (verkeerde bewerking)",
+    "20% (eenheid vergeten)",
+    "8% (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 1,
+   "u": "Progressief: het tarief stijgt met het inkomen (nivelleren). Proportioneel: gelijk tarief. Degressief: het tarief daalt (denivelleren). Een aftrekpost werkt vóór de belasting, een heffingskorting erna. De Lorenzcurve toont de verdeling: hoe verder van de diagonaal, hoe ongelijker.",
+   "uo": [
+    "Klopt: 8 000 : 30 000, dus het antwoord is ongeveer 26,7%.",
+    "Koos je 40% (verkeerde bewerking)? Dan is dat het marginale tarief. Het gemiddelde is 8 000 : 30 000. Zo hoort het: 8 000 : 30 000.",
+    "Koos je 20% (eenheid vergeten)? Dan is dat het tarief over de eerste schijf. Het gemiddelde is 8 000 : 30 000. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 8% (andere stap)? Dan is dat 8 000 : 100 000. Het gemiddelde is 8 000 : 30 000. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een werknemer verdient 30 000 en betaalt 8 000 belasting. Welk percentage is dat gemiddeld?",
+   "ctx": "Voorbeeld: tot 20 000 euro 20% belasting en daarboven 40%. Bij 30 000 euro is de belasting 4 000 + 0,4 × 10 000 = 8 000 euro. Het gemiddelde tarief is 8 000 : 30 000 ≈ 26,7%. Het marginale tarief is 40%: het tarief over de laatste euro’s. Bij 60 000 euro is de belasting 4 000 + 0,4 × 40 000 = 20 000 euro, gemiddeld 33,3%."
+  },
+  {
+   "v": "Welke werking heeft een heffingskorting?",
+   "o": [
+    "ze verlaagt het belastbare inkomen vooraf (verkeerde bewerking)",
+    "ze verhoogt de belasting (eenheid vergeten)",
+    "ze verlaagt de te betalen belasting ná de berekening",
+    "ze is een uitkering (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 1,
+   "u": "Progressief: het tarief stijgt met het inkomen (nivelleren). Proportioneel: gelijk tarief. Degressief: het tarief daalt (denivelleren). Een aftrekpost werkt vóór de belasting, een heffingskorting erna. De Lorenzcurve toont de verdeling: hoe verder van de diagonaal, hoe ongelijker.",
+   "uo": [
+    "Koos je ze verlaagt het belastbare inkomen vooraf (verkeerde bewerking)? Dan is dat een aftrekpost. Een heffingskorting werkt erna. Zo hoort het: korting op de aanslag.",
+    "Koos je ze verhoogt de belasting (eenheid vergeten)? Dan is dat niet zo. Ze verlaagt de aanslag. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: korting op de aanslag, dus het antwoord is ze verlaagt de te betalen belasting ná de berekening.",
+    "Koos je ze is een uitkering (andere stap)? Dan is dat niet zo. Ze verlaagt de aanslag. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke werking heeft een heffingskorting?",
+   "ctx": "Aftrekposten worden vóór de belastingheffing van het inkomen afgetrokken, zodat het belastbare inkomen daalt. Heffingskortingen worden ná de belastingheffing van de te betalen belasting afgetrokken. Bij 30 000 euro met 2 000 euro aftrekpost is het belastbaar inkomen 28 000 en de belasting 4 000 + 0,4 × 8 000 = 7 200 euro. Een heffingskorting van 1 000 euro maakt het 6 200 euro, dus netto inkomen 23 800 euro."
+  },
+  {
+   "v": "De Lorenzcurve ligt ver van de diagonaal. Wat betekent dat?",
+   "o": [
+    "de verdeling is gelijk (verkeerde bewerking)",
+    "de inkomensverdeling is zeer ongelijk",
+    "het bbp is groot (eenheid vergeten)",
+    "de inflatie is hoog (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Progressief: het tarief stijgt met het inkomen (nivelleren). Proportioneel: gelijk tarief. Degressief: het tarief daalt (denivelleren). Een aftrekpost werkt vóór de belasting, een heffingskorting erna. De Lorenzcurve toont de verdeling: hoe verder van de diagonaal, hoe ongelijker.",
+   "uo": [
+    "Koos je de verdeling is gelijk (verkeerde bewerking)? Dan lig je de curve dan op de diagonaal. Hier is ze ver ervan. Zo hoort het: groot verschil.",
+    "Klopt: groot verschil, dus het antwoord is de inkomensverdeling is zeer ongelijk.",
+    "Koos je het bbp is groot (eenheid vergeten)? Dan is dat niet het gevolg. Het gaat om de verdeling. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de inflatie is hoog (andere stap)? Dan is dat niet het gevolg. Het gaat om de verdeling. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "De Lorenzcurve ligt ver van de diagonaal. Wat betekent dat?",
+   "ctx": "De Lorenzcurve toont de inkomensverdeling: op de horizontale as het cumulatieve percentage huishoudens (van arm naar rijk) en op de verticale as het cumulatieve percentage van het inkomen. De diagonaal is perfecte gelijkheid. Hoe verder de curve van de diagonaal ligt, hoe ongelijker de verdeling. De primaire verdeling is vóór herverdeling, de secundaire erna."
+  },
+  {
+   "v": "Hoe ligt de Lorenzcurve na herverdeling ten opzichte van de diagonaal?",
+   "o": [
+    "ze schuift van de diagonaal af",
+    "ze blijft gelijk",
+    "ze verdwijnt",
+    "dichterbij de diagonaal"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Progressief: het tarief stijgt met het inkomen (nivelleren). Proportioneel: gelijk tarief. Degressief: het tarief daalt (denivelleren). Een aftrekpost werkt vóór de belasting, een heffingskorting erna. De Lorenzcurve toont de verdeling: hoe verder van de diagonaal, hoe ongelijker.",
+   "uo": [
+    "Koos je ze schuift van de diagonaal af? Dan is dat bij meer ongelijkheid. Herverdeling maakt gelijker. Zo hoort het: gelijker.",
+    "Koos je ze blijft gelijk? Dan denk je dat herverdeling niets doet. Ze schuift naar de diagonaal. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze verdwijnt? Dan verdwijn je ze niet. Ze schuift naar de diagonaal. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: gelijker, dus het antwoord is dichterbij de diagonaal."
+   ],
+   "uh": "Hoe ligt de Lorenzcurve na herverdeling ten opzichte van de diagonaal?",
+   "ctx": "De overheid herverdeelt inkomen via belastingen, aftrekposten en heffingskortingen (belastingstelsel) en via sociale uitkeringen, toeslagen, subsidies en persoonsgebonden overdrachten (sociale zekerheid). Dit maakt de secundaire inkomensverdeling gelijker dan de primaire: de Lorenzcurve schuift naar de diagonaal. Te veel ongelijkheid kan economische ontwikkeling remmen, maar sterke nivellering kan prikkels verminderen."
+  },
+  {
+   "v": "Waarom kan sterke nivellering nadelig zijn?",
+   "o": [
+    "prikkels om meer te verdienen kunnen afnemen",
+    "omdat de inkomens dalen voor iedereen even sterk",
+    "omdat de belasting verdwijnt",
+    "omdat het bbp altijd stijgt"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "Progressief: het tarief stijgt met het inkomen (nivelleren). Proportioneel: gelijk tarief. Degressief: het tarief daalt (denivelleren). Een aftrekpost werkt vóór de belasting, een heffingskorting erna. De Lorenzcurve toont de verdeling: hoe verder van de diagonaal, hoe ongelijker.",
+   "uo": [
+    "Klopt: minder werken, dus het antwoord is prikkels om meer te verdienen kunnen afnemen.",
+    "Koos je omdat de inkomens dalen voor iedereen even sterk? Dan is dat niet de bezwaar. De prikkels nemen af. Zo hoort het: minder werken.",
+    "Koos je omdat de belasting verdwijnt? Dan verdwijn je ze niet. De prikkels nemen af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat het bbp altijd stijgt? Dan is dat niet het bezwaar. De prikkels nemen af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom kan sterke nivellering nadelig zijn?",
+   "ctx": "De overheid herverdeelt inkomen via belastingen, aftrekposten en heffingskortingen (belastingstelsel) en via sociale uitkeringen, toeslagen, subsidies en persoonsgebonden overdrachten (sociale zekerheid). Dit maakt de secundaire inkomensverdeling gelijker dan de primaire: de Lorenzcurve schuift naar de diagonaal. Te veel ongelijkheid kan economische ontwikkeling remmen, maar sterke nivellering kan prikkels verminderen."
+  },
+  {
+   "v": "Een belasting van 10 euro per persoon voor iedereen, ongeacht het inkomen. Hoe werkt dat voor lage inkomens?",
+   "o": [
+    "relatief lichter (verkeerde bewerking)",
+    "gelijk voor iedereen in procenten (eenheid vergeten)",
+    "relatief zwaarder, dus degressief",
+    "niet te bepalen (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Progressief: het tarief stijgt met het inkomen (nivelleren). Proportioneel: gelijk tarief. Degressief: het tarief daalt (denivelleren). Een aftrekpost werkt vóór de belasting, een heffingskorting erna. De Lorenzcurve toont de verdeling: hoe verder van de diagonaal, hoe ongelijker.",
+   "uo": [
+    "Koos je relatief lichter (verkeerde bewerking)? Dan is dat bij progressief. Een vast bedrag drukt zwaarder op lage inkomens. Zo hoort het: vast bedrag.",
+    "Koos je gelijk voor iedereen in procenten (eenheid vergeten)? Dan is dat proportioneel. Een vast bedrag drukt zwaarder. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: vast bedrag, dus het antwoord is relatief zwaarder, dus degressief.",
+    "Koos je niet te bepalen (andere stap)? Dan is dat wel te bepalen. Het is degressief. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een belasting van 10 euro per persoon voor iedereen, ongeacht het inkomen. Hoe werkt dat voor lage inkomens?",
+   "ctx": "Bij een progressief belastingstelsel stijgt het belastingpercentage met het inkomen; bij een proportioneel stelsel is het percentage voor iedereen gelijk; bij een degressief stelsel daalt het percentage met het inkomen. Een progressief stelsel verkleint de inkomensverschillen (nivelleren), een degressief stelsel vergroot ze (denivelleren)."
+  },
+  {
+   "v": "Hoeveel belasting betaalt de werknemer vóór aftrekposten en heffingskorting?",
+   "o": [
+    "12 000 euro",
+    "8 000 euro",
+    "6 000 euro",
+    "4 000 euro"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "Progressief: het tarief stijgt met het inkomen (nivelleren). Proportioneel: gelijk tarief. Degressief: het tarief daalt (denivelleren). Een aftrekpost werkt vóór de belasting, een heffingskorting erna. De Lorenzcurve toont de verdeling: hoe verder van de diagonaal, hoe ongelijker.",
+   "uo": [
+    "Koos je 12 000 euro? Dan is dat 40% van 30 000. De eerste 20 000 is 20%. Zo hoort het: 4 000 + 0,4 × 10 000.",
+    "Klopt: 4 000 + 0,4 × 10 000, dus het antwoord is 8 000 euro.",
+    "Koos je 6 000 euro? Dan is dat 20% van 30 000. Het deel boven 20 000 is 40%. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 4 000 euro? Dan neem je alleen de eerste schijf. Tel de tweede erbij. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel belasting betaalt de werknemer vóór aftrekposten en heffingskorting?",
+   "ctx": "In een land geldt een belasting van 20% over de eerste 20 000 euro en 40% over alles daarboven. Een werknemer verdient 30 000 euro, heeft 2 000 euro aftrekposten en 1 000 euro heffingskorting."
+  },
+  {
+   "v": "Hoeveel belasting is er na de aftrekpost van 2 000 euro (belastbaar 28 000)?",
+   "o": [
+    "8 000 euro (verkeerde bewerking)",
+    "6 800 euro (eenheid vergeten)",
+    "5 600 euro (andere stap)",
+    "7 200 euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Progressief: het tarief stijgt met het inkomen (nivelleren). Proportioneel: gelijk tarief. Degressief: het tarief daalt (denivelleren). Een aftrekpost werkt vóór de belasting, een heffingskorting erna. De Lorenzcurve toont de verdeling: hoe verder van de diagonaal, hoe ongelijker.",
+   "uo": [
+    "Koos je 8 000 euro (verkeerde bewerking)? Dan is dat zonder aftrekpost. Trek de aftrekpost af vóór de heffing. Zo hoort het: 4 000 + 0,4 × 8 000.",
+    "Koos je 6 800 euro (eenheid vergeten)? Dan trek je de aftrekpost direct van de belasting af. De aftrekpost verlaagt het inkomen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 5 600 euro (andere stap)? Dan neem je 20% van 28 000. Het deel boven 20 000 is 40%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 4 000 + 0,4 × 8 000, dus het antwoord is 7 200 euro."
+   ],
+   "uh": "Hoeveel belasting is er na de aftrekpost van 2 000 euro (belastbaar 28 000)?",
+   "ctx": "In een land geldt een belasting van 20% over de eerste 20 000 euro en 40% over alles daarboven. Een werknemer verdient 30 000 euro, heeft 2 000 euro aftrekposten en 1 000 euro heffingskorting."
+  },
+  {
+   "v": "Hoeveel belasting resteert na een heffingskorting van 1 000 euro (7 200)?",
+   "o": [
+    "6 200 euro",
+    "8 200 euro (verkeerde bewerking)",
+    "7 200 euro (eenheid vergeten)",
+    "1 000 euro (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 1,
+   "u": "Progressief: het tarief stijgt met het inkomen (nivelleren). Proportioneel: gelijk tarief. Degressief: het tarief daalt (denivelleren). Een aftrekpost werkt vóór de belasting, een heffingskorting erna. De Lorenzcurve toont de verdeling: hoe verder van de diagonaal, hoe ongelijker.",
+   "uo": [
+    "Klopt: 7 200 − 1 000, dus het antwoord is 6 200 euro.",
+    "Koos je 8 200 euro (verkeerde bewerking)? Dan tel je op. Een korting wordt afgetrokken. Zo hoort het: 7 200 − 1 000.",
+    "Koos je 7 200 euro (eenheid vergeten)? Dan denk je dat de korting niets doet. Trek ze af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 1 000 euro (andere stap)? Dan neem je de korting. Trek ze af van de belasting. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel belasting resteert na een heffingskorting van 1 000 euro (7 200)?",
+   "ctx": "In een land geldt een belasting van 20% over de eerste 20 000 euro en 40% over alles daarboven. Een werknemer verdient 30 000 euro, heeft 2 000 euro aftrekposten en 1 000 euro heffingskorting."
+  },
+  {
+   "v": "Hoeveel houdt de werknemer netto over (30 000 − 6 200)?",
+   "o": [
+    "36 200 euro (verkeerde bewerking)",
+    "22 800 euro (eenheid vergeten)",
+    "23 800 euro",
+    "24 800 euro (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 1,
+   "u": "Progressief: het tarief stijgt met het inkomen (nivelleren). Proportioneel: gelijk tarief. Degressief: het tarief daalt (denivelleren). Een aftrekpost werkt vóór de belasting, een heffingskorting erna. De Lorenzcurve toont de verdeling: hoe verder van de diagonaal, hoe ongelijker.",
+   "uo": [
+    "Koos je 36 200 euro (verkeerde bewerking)? Dan tel je op. Trek de belasting af. Zo hoort het: 30 000 − 6 200.",
+    "Koos je 22 800 euro (eenheid vergeten)? Dan trek je ook de heffingskorting af. Alleen de belasting. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 30 000 − 6 200, dus het antwoord is 23 800 euro.",
+    "Koos je 24 800 euro (andere stap)? Dan verwar je de bedragen. 30 000 − 6 200. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel houdt de werknemer netto over (30 000 − 6 200)?",
+   "ctx": "In een land geldt een belasting van 20% over de eerste 20 000 euro en 40% over alles daarboven. Een werknemer verdient 30 000 euro, heeft 2 000 euro aftrekposten en 1 000 euro heffingskorting."
+  },
+  {
+   "v": "Welk tarief geldt voor de laatste verdiende euro’s van deze werknemer?",
+   "o": [
+    "20%",
+    "40%",
+    "26,7%",
+    "30%"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "Progressief: het tarief stijgt met het inkomen (nivelleren). Proportioneel: gelijk tarief. Degressief: het tarief daalt (denivelleren). Een aftrekpost werkt vóór de belasting, een heffingskorting erna. De Lorenzcurve toont de verdeling: hoe verder van de diagonaal, hoe ongelijker.",
+   "uo": [
+    "Koos je 20%? Dan is dat het tarief over de eerste schijf. De laatste euro’s zitten in 40%. Zo hoort het: boven 20 000.",
+    "Klopt: boven 20 000, dus het antwoord is 40%. Dit is de juiste stap in de som.",
+    "Koos je 26,7%? Dan is dat het gemiddelde tarief. Marginaal is het tarief van de laatste euro’s. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 30%? Dan is dat het gemiddelde van 20% en 40%. Het marginale tarief is 40%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk tarief geldt voor de laatste verdiende euro’s van deze werknemer?",
+   "ctx": "In een land geldt een belasting van 20% over de eerste 20 000 euro en 40% over alles daarboven. Een werknemer verdient 30 000 euro, heeft 2 000 euro aftrekposten en 1 000 euro heffingskorting."
+  },
+  {
+   "v": "Na herverdeling krijgt de armste 20% van de huishoudens 8% van het inkomen in plaats van 5%. Wat betekent dit?",
+   "o": [
+    "de secundaire verdeling is ongelijker (verkeerde bewerking)",
+    "er is geen verandering (eenheid vergeten)",
+    "het bbp is gedaald (andere stap)",
+    "de secundaire verdeling is gelijker dan de primaire"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Progressief: het tarief stijgt met het inkomen (nivelleren). Proportioneel: gelijk tarief. Degressief: het tarief daalt (denivelleren). Een aftrekpost werkt vóór de belasting, een heffingskorting erna. De Lorenzcurve toont de verdeling: hoe verder van de diagonaal, hoe ongelijker.",
+   "uo": [
+    "Koos je de secundaire verdeling is ongelijker (verkeerde bewerking)? Dan is 8% meer dan 5%. Het is gelijker. Zo hoort het: 8 > 5.",
+    "Koos je er is geen verandering (eenheid vergeten)? Dan is er een verandering. Het aandeel stijgt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het bbp is gedaald (andere stap)? Dan is dat niet de conclusie. Het gaat om de verdeling. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 8 > 5, dus het antwoord is de secundaire verdeling is gelijker dan de primaire."
+   ],
+   "uh": "Na herverdeling krijgt de armste 20% van de huishoudens 8% van het inkomen in plaats van 5%. Wat betekent dit?",
+   "ctx": "De Lorenzcurve toont de inkomensverdeling: op de horizontale as het cumulatieve percentage huishoudens (van arm naar rijk) en op de verticale as het cumulatieve percentage van het inkomen. De diagonaal is perfecte gelijkheid. Hoe verder de curve van de diagonaal ligt, hoe ongelijker de verdeling. De primaire verdeling is vóór herverdeling, de secundaire erna."
+  },
+  {
+   "v": "Waarom kan zeer grote ongelijkheid economische ontwikkeling remmen?",
+   "o": [
+    "arme gezinnen investeren minder in onderwijs en gezondheid",
+    "omdat rijke gezinnen minder besteden (verkeerde bewerking)",
+    "omdat de belasting stijgt (eenheid vergeten)",
+    "omdat het bbp niet gemeten wordt (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Progressief: het tarief stijgt met het inkomen (nivelleren). Proportioneel: gelijk tarief. Degressief: het tarief daalt (denivelleren). Een aftrekpost werkt vóór de belasting, een heffingskorting erna. De Lorenzcurve toont de verdeling: hoe verder van de diagonaal, hoe ongelijker.",
+   "uo": [
+    "Klopt: kansen, dus het antwoord is arme gezinnen investeren minder in onderwijs en gezondheid.",
+    "Koos je omdat rijke gezinnen minder besteden (verkeerde bewerking)? Dan is dat niet de reden. Arme gezinnen investeren minder. Zo hoort het: kansen.",
+    "Koos je omdat de belasting stijgt (eenheid vergeten)? Dan is dat niet de reden. Arme gezinnen investeren minder. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat het bbp niet gemeten wordt (andere stap)? Dan is dat niet de reden. Arme gezinnen investeren minder. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom kan zeer grote ongelijkheid economische ontwikkeling remmen?",
+   "ctx": "De overheid herverdeelt inkomen via belastingen, aftrekposten en heffingskortingen (belastingstelsel) en via sociale uitkeringen, toeslagen, subsidies en persoonsgebonden overdrachten (sociale zekerheid). Dit maakt de secundaire inkomensverdeling gelijker dan de primaire: de Lorenzcurve schuift naar de diagonaal. Te veel ongelijkheid kan economische ontwikkeling remmen, maar sterke nivellering kan prikkels verminderen."
+  },
+  {
+   "v": "Welke twee instrumenten gebruikt de overheid om te herverdelen?",
+   "o": [
+    "de rente en de wisselkoers (verkeerde bewerking)",
+    "import en export (eenheid vergeten)",
+    "het belastingstelsel en de sociale zekerheid",
+    "kartels en quota (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Progressief: het tarief stijgt met het inkomen (nivelleren). Proportioneel: gelijk tarief. Degressief: het tarief daalt (denivelleren). Een aftrekpost werkt vóór de belasting, een heffingskorting erna. De Lorenzcurve toont de verdeling: hoe verder van de diagonaal, hoe ongelijker.",
+   "uo": [
+    "Koos je de rente en de wisselkoers (verkeerde bewerking)? Dan zijn dat monetaire instrumenten. Herverdelen doet ze via belasting en uitkeringen.",
+    "Koos je import en export (eenheid vergeten)? Dan zijn dat handelsinstrumenten. Herverdelen doet ze via belasting en uitkeringen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: belasting en uitkering, dus het antwoord is het belastingstelsel en de sociale zekerheid.",
+    "Koos je kartels en quota (andere stap)? Dan zijn dat marktinstrumenten. Herverdelen doet ze via belasting en uitkeringen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke twee instrumenten gebruikt de overheid om te herverdelen?",
+   "ctx": "De overheid herverdeelt inkomen via belastingen, aftrekposten en heffingskortingen (belastingstelsel) en via sociale uitkeringen, toeslagen, subsidies en persoonsgebonden overdrachten (sociale zekerheid). Dit maakt de secundaire inkomensverdeling gelijker dan de primaire: de Lorenzcurve schuift naar de diagonaal. Te veel ongelijkheid kan economische ontwikkeling remmen, maar sterke nivellering kan prikkels verminderen."
+  },
+  {
+   "v": "Waarom kan een proportionele belasting toch herverdelend werken als er een heffingskorting is?",
+   "o": [
+    "omdat het tarief stijgt (verkeerde bewerking)",
+    "de korting is voor lage inkomens relatief groot",
+    "omdat de belasting verdwijnt (eenheid vergeten)",
+    "omdat de korting stijgt met het inkomen (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 0,
+   "u": "Progressief: het tarief stijgt met het inkomen (nivelleren). Proportioneel: gelijk tarief. Degressief: het tarief daalt (denivelleren). Een aftrekpost werkt vóór de belasting, een heffingskorting erna. De Lorenzcurve toont de verdeling: hoe verder van de diagonaal, hoe ongelijker.",
+   "uo": [
+    "Koos je omdat het tarief stijgt (verkeerde bewerking)? Dan blijf je het tarief gelijk. De korting is vast. Zo hoort het: vaste korting.",
+    "Klopt: vaste korting, dus het antwoord is de korting is voor lage inkomens relatief groot.",
+    "Koos je omdat de belasting verdwijnt (eenheid vergeten)? Dan verdwijn je ze niet. De korting is vast. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de korting stijgt met het inkomen (andere stap)? Dan is dat niet zo. De vaste korting drukt zwaarder op lage inkomens."
+   ],
+   "uh": "Waarom kan een proportionele belasting toch herverdelend werken als er een heffingskorting is?",
+   "ctx": "Bij een progressief belastingstelsel stijgt het belastingpercentage met het inkomen; bij een proportioneel stelsel is het percentage voor iedereen gelijk; bij een degressief stelsel daalt het percentage met het inkomen. Een progressief stelsel verkleint de inkomensverschillen (nivelleren), een degressief stelsel vergroot ze (denivelleren)."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "In een land geldt een belasting van 20% over de eerste 20 000 euro en 40% over alles daarboven. Een werknemer verdient 30 000 euro. Hij wil weten hoeveel belasting hij betaalt en wat zijn gemiddelde en marginale tarief zijn.",
+   "v": "Bereken de belasting, het gemiddelde tarief en het marginale tarief.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Belasting 4 000 + 0,4 × 10 000 = 8 000 euro (1p). Gemiddeld 8 000 : 30 000 ≈ 26,7% (1p). Marginaal 40% (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Dezelfde werknemer heeft 2 000 euro aftrekposten en 1 000 euro heffingskorting. Een collega vraagt wat het verschil tussen beide is voor de belasting.",
+   "v": "Bereken de te betalen belasting en het netto inkomen en leg het verschil uit.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Belastbaar 28 000, belasting 7 200 (1p). Na korting 6 200 en netto 23 800 (1p). Aftrekpost vóór, korting ná de berekening (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een regering overweegt een belastingstelsel waarin iedereen 25% betaalt, in plaats van het huidige progressieve stelsel. Een vakbond waarschuwt dat de verschillen groter worden.",
+   "v": "Leg uit hoe een proportioneel stelsel zich verhoudt tot een progressief stelsel voor de inkomensverschillen.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Progressief verkleint de verschillen (1p). Proportioneel is gelijk in procenten, dus minder nivellerend (1p). De verschillen worden groter dan bij progressief (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "De Lorenzcurve van een land vóór herverdeling ligt ver van de diagonaal. Na belastingen en uitkeringen ligt ze dichterbij. Een journalist vraagt wat dit betekent.",
+   "v": "Leg uit wat de verschuiving van de Lorenzcurve betekent.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "De verdeling was ongelijk (1p). Herverdeling maakt de verdeling gelijker (1p). De secundaire verdeling is gelijker dan de primaire (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "De overheid verhoogt de uitkeringen en de toeslagen voor lage inkomens en betaalt dat met hogere belastingen voor hoge inkomens. Een econoom waarschuwt voor de gevolgen voor de prikkels.",
+   "v": "Leg uit hoe dit de inkomensverdeling beïnvloedt en welk nadeel kan optreden.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "De verdeling wordt gelijker (1p). Hoge inkomens betalen meer, lage inkomens krijgen meer (1p). Mogelijk minder prikkel om meer te verdienen (1p)."
+  }
+ ]
+}

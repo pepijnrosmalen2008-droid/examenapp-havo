@@ -6622,6 +6622,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "E8",
+      "lo": "ec.E.8",
+      "gs": 2,
+      "naam": "Ongelijkheid en herverdeling: belastingstelsels, Lorenzcurve en sociale zekerheid",
+      "beschrijving": "Je rekent met progressieve, proportionele en degressieve belastingstelsels (gemiddeld en marginaal tarief, aftrekposten, heffingskortingen), leest een Lorenzcurve en beschrijft hoe belastingen en sociale zekerheid inkomens herverdelen.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Belastingstelsels",
+       "Tarieven, aftrekposten en heffingskortingen",
+       "Lorenzcurve",
+       "Herverdeling door de overheid",
+       "Ongelijkheid en economische ontwikkeling"
+      ],
+      "nSv": 25,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    }
