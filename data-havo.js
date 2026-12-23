@@ -262269,6 +262269,646 @@ var VAKKEN = [
         "u": "Totaal surplus is consumenten- plus producentensurplus (1p). Minder handel verlaagt het totale surplus (1p). De welvaart daalt volgens deze indicator (1p)."
        }
       ]
+     },
+     {
+      "id": "E7",
+      "lo": "ec.E.7",
+      "gs": 2,
+      "naam": "Economische groei: productiefactoren, productiviteit, innovatie en internationale handel",
+      "beschrijving": "Je legt uit wat structurele groei bepaalt (hoeveelheid en kwaliteit van de productiefactoren, productiviteit, innovatie), de rol van internationale stromen en de overheid, en de motieven en middelen van handelsbeleid en protectie.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Structurele groei en productiefactoren",
+       "Arbeidsproductiviteit en innovatie",
+       "Internationale betrekkingen en concurrentiepositie",
+       "Rol van de overheid",
+       "Handelsbeleid en protectie"
+      ],
+      "sam": "Structurele groei hangt af van de hoeveelheid en kwaliteit van de productiefactoren. De arbeidsproductiviteit stijgt door onderwijs, learning by doing, samenwerking en innovatie (product- en procesinnovatie, R&D, octrooien). Internationale handels-, kennis- en investeringsstromen en een goede concurrentiepositie bevorderen groei, evenals overheidsbeleid voor onderwijs, infrastructuur en wetgeving. Protectie (tarieven, quota, voorschriften) beschermt maar remt vrijhandel.",
+      "begrippen": [
+       {
+        "t": "Structurele groei",
+        "d": "Groei van het bbp op lange termijn."
+       },
+       {
+        "t": "Productiefactoren",
+        "d": "Arbeid, kapitaal, natuur en ondernemerschap."
+       },
+       {
+        "t": "Arbeidsproductiviteit",
+        "d": "Bbp per werknemer of per gewerkt uur."
+       },
+       {
+        "t": "Learning by doing",
+        "d": "Beter worden door ervaring."
+       },
+       {
+        "t": "Productinnovatie",
+        "d": "Een nieuw product ontwikkelen."
+       },
+       {
+        "t": "Procesinnovatie",
+        "d": "Efficiënter produceren."
+       },
+       {
+        "t": "Octrooi / patent",
+        "d": "Tijdelijk alleenrecht op een uitvinding."
+       },
+       {
+        "t": "Handelsstromen",
+        "d": "Export en import tussen landen."
+       },
+       {
+        "t": "Concurrentiepositie",
+        "d": "Hoe goed een land kan concurreren op de wereldmarkt."
+       },
+       {
+        "t": "Importtarief",
+        "d": "Heffing op ingevoerde producten."
+       },
+       {
+        "t": "Importquotum",
+        "d": "Maximale hoeveelheid import."
+       },
+       {
+        "t": "Infant industry-argument",
+        "d": "Een jonge sector tijdelijk beschermen."
+       }
+      ],
+      "sv": [
+       {
+        "v": "Wat bepaalt de structurele groei?",
+        "o": [
+         "de hoogte van het consumentenvertrouwen (verkeerde bewerking)",
+         "de hoeveelheid en kwaliteit van de productiefactoren",
+         "de rente van de centrale bank (eenheid vergeten)",
+         "het begrotingstekort (andere stap)"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 0,
+        "u": "Structurele groei hangt af van meer en betere productiefactoren: arbeid, kapitaal, natuur en ondernemerschap. Productiviteit stijgt door onderwijs, learning by doing en samenwerking, en door innovatie. Protectie beschermt de eigen economie maar remt vrijhandel.",
+        "uo": [
+         "Koos je de hoogte van het consumentenvertrouwen (verkeerde bewerking)? Dan is dat een conjunctuurindicator. Structurele groei is aanbodzijde.",
+         "Klopt: aanbodzijde, dus het antwoord is de hoeveelheid en kwaliteit van de productiefactoren.",
+         "Koos je de rente van de centrale bank (eenheid vergeten)? Dan is dat monetair beleid. Structurele groei is aanbodzijde. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je het begrotingstekort (andere stap)? Dan is dat begrotingsbeleid. Structurele groei is aanbodzijde. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat bepaalt de structurele groei?"
+       },
+       {
+        "v": "Welke vier productiefactoren bepalen de groei?",
+        "o": [
+         "loon, rente, huur en winst",
+         "consumptie, investeringen, overheid en export",
+         "vraag, aanbod, prijs en winst",
+         "arbeid, kapitaal, natuur en ondernemerschap"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 0,
+        "u": "Structurele groei hangt af van meer en betere productiefactoren: arbeid, kapitaal, natuur en ondernemerschap. Productiviteit stijgt door onderwijs, learning by doing en samenwerking, en door innovatie. Protectie beschermt de eigen economie maar remt vrijhandel.",
+        "uo": [
+         "Koos je loon, rente, huur en winst? Dan zijn dat beloningen. De factoren zijn arbeid, kapitaal, natuur en ondernemerschap.",
+         "Koos je consumptie, investeringen, overheid en export? Dan zijn dat bestedingen. De factoren zijn arbeid, kapitaal, natuur en ondernemerschap.",
+         "Koos je vraag, aanbod, prijs en winst? Dan zijn dat marktbegrippen. De factoren zijn arbeid, kapitaal, natuur en ondernemerschap.",
+         "Klopt: vier, dus het antwoord is arbeid, kapitaal, natuur en ondernemerschap."
+        ],
+        "uh": "Welke vier productiefactoren bepalen de groei?"
+       },
+       {
+        "v": "Hoe bereken je de arbeidsproductiviteit?",
+        "o": [
+         "bbp gedeeld door het aantal werknemers",
+         "bbp maal het aantal werknemers (verkeerde bewerking)",
+         "bbp min het aantal werknemers (eenheid vergeten)",
+         "werknemers gedeeld door bbp (andere stap)"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 1,
+        "u": "Structurele groei hangt af van meer en betere productiefactoren: arbeid, kapitaal, natuur en ondernemerschap. Productiviteit stijgt door onderwijs, learning by doing en samenwerking, en door innovatie. Protectie beschermt de eigen economie maar remt vrijhandel.",
+        "uo": [
+         "Klopt: bbp per werknemer, dus het antwoord is bbp gedeeld door het aantal werknemers.",
+         "Koos je bbp maal het aantal werknemers (verkeerde bewerking)? Dan vermenigvuldig je. Je moet delen. Zo hoort het: bbp per werknemer.",
+         "Koos je bbp min het aantal werknemers (eenheid vergeten)? Dan trek je af. Je moet delen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je werknemers gedeeld door bbp (andere stap)? Dan draai je de deling om. Het bbp wordt gedeeld door werknemers. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe bereken je de arbeidsproductiviteit?"
+       },
+       {
+        "v": "Een bedrijf ontwikkelt een nieuw product. Welke vorm van innovatie is dit?",
+        "o": [
+         "procesinnovatie",
+         "learning by doing",
+         "productinnovatie",
+         "dumping"
+        ],
+        "c": 2,
+        "d": 1,
+        "s": 1,
+        "u": "Structurele groei hangt af van meer en betere productiefactoren: arbeid, kapitaal, natuur en ondernemerschap. Productiviteit stijgt door onderwijs, learning by doing en samenwerking, en door innovatie. Protectie beschermt de eigen economie maar remt vrijhandel.",
+        "uo": [
+         "Koos je procesinnovatie? Dan gaa je het om efficiënter produceren. Hier is een nieuw product. Zo hoort het: nieuw product.",
+         "Koos je learning by doing? Dan is dat leren door ervaring. Hier is een nieuw product. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: nieuw product, dus het antwoord is productinnovatie.",
+         "Koos je dumping? Dan is dat verkopen onder de kostprijs. Hier is een nieuw product. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een bedrijf ontwikkelt een nieuw product. Welke vorm van innovatie is dit?"
+       },
+       {
+        "v": "Welke stromen verbinden landen internationaal?",
+        "o": [
+         "belasting-, loon- en renteoverdrachten (verkeerde bewerking)",
+         "handels-, kennis- en investeringsstromen",
+         "alleen handelsstromen (eenheid vergeten)",
+         "alleen investeringsstromen (andere stap)"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 2,
+        "u": "Structurele groei hangt af van meer en betere productiefactoren: arbeid, kapitaal, natuur en ondernemerschap. Productiviteit stijgt door onderwijs, learning by doing en samenwerking, en door innovatie. Protectie beschermt de eigen economie maar remt vrijhandel.",
+        "uo": [
+         "Koos je belasting-, loon- en renteoverdrachten (verkeerde bewerking)? Dan zijn dat geen internationale stromen. Het zijn handel, kennis en investeringen.",
+         "Klopt: drie, dus het antwoord is handels-, kennis- en investeringsstromen.",
+         "Koos je alleen handelsstromen (eenheid vergeten)? Dan laat je kennis en investeringen weg. Er zijn drie soorten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je alleen investeringsstromen (andere stap)? Dan laat je handel en kennis weg. Er zijn drie soorten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke stromen verbinden landen internationaal?"
+       },
+       {
+        "v": "Welke van deze dingen is een manier waarop de overheid structurele groei bevordert?",
+        "o": [
+         "een hogere rente",
+         "meer uitkeringen",
+         "hogere belastingen op investeringen",
+         "onderwijs en infrastructuur"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 3,
+        "u": "Structurele groei hangt af van meer en betere productiefactoren: arbeid, kapitaal, natuur en ondernemerschap. Productiviteit stijgt door onderwijs, learning by doing en samenwerking, en door innovatie. Protectie beschermt de eigen economie maar remt vrijhandel.",
+        "uo": [
+         "Koos je een hogere rente? Dan is dat monetair beleid. Onderwijs en infrastructuur bevorderen groei. Zo hoort het: arbeid en kapitaal.",
+         "Koos je meer uitkeringen? Dan is dat geen groeiversneller. Onderwijs en infrastructuur wel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je hogere belastingen op investeringen? Dan rem je dat groei. Onderwijs en infrastructuur bevorderen groei. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: arbeid en kapitaal, dus het antwoord is onderwijs en infrastructuur."
+        ],
+        "uh": "Welke van deze dingen is een manier waarop de overheid structurele groei bevordert?"
+       },
+       {
+        "v": "Wat is een importtarief?",
+        "o": [
+         "een heffing op ingevoerde producten",
+         "een maximale hoeveelheid import (verkeerde bewerking)",
+         "een eis aan producten (eenheid vergeten)",
+         "een subsidie op export (andere stap)"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 4,
+        "u": "Structurele groei hangt af van meer en betere productiefactoren: arbeid, kapitaal, natuur en ondernemerschap. Productiviteit stijgt door onderwijs, learning by doing en samenwerking, en door innovatie. Protectie beschermt de eigen economie maar remt vrijhandel.",
+        "uo": [
+         "Klopt: belasting op import, dus het antwoord is een heffing op ingevoerde producten.",
+         "Koos je een maximale hoeveelheid import (verkeerde bewerking)? Dan is dat een quotum. Een tarief is een heffing. Zo hoort het: belasting op import.",
+         "Koos je een eis aan producten (eenheid vergeten)? Dan is dat een voorschrift. Een tarief is een heffing. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je een subsidie op export (andere stap)? Dan is dat geen tarief. Een tarief is een heffing op import. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat is een importtarief?"
+       },
+       {
+        "v": "Waarom vergroten meer en betere machines de groei op lange termijn?",
+        "o": [
+         "omdat de vraag stijgt (verkeerde bewerking)",
+         "omdat de rente daalt (eenheid vergeten)",
+         "de productiecapaciteit neemt toe",
+         "omdat de prijzen stijgen (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 0,
+        "u": "Structurele groei hangt af van meer en betere productiefactoren: arbeid, kapitaal, natuur en ondernemerschap. Productiviteit stijgt door onderwijs, learning by doing en samenwerking, en door innovatie. Protectie beschermt de eigen economie maar remt vrijhandel.",
+        "uo": [
+         "Koos je omdat de vraag stijgt (verkeerde bewerking)? Dan is dat conjunctuur. De productiecapaciteit neemt toe. Zo hoort het: kapitaal.",
+         "Koos je omdat de rente daalt (eenheid vergeten)? Dan is dat niet de reden. De productiecapaciteit neemt toe. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: kapitaal, dus het antwoord is de productiecapaciteit neemt toe.",
+         "Koos je omdat de prijzen stijgen (andere stap)? Dan is dat inflatie. De productiecapaciteit neemt toe. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom vergroten meer en betere machines de groei op lange termijn?",
+        "ctx": "Structurele groei is de groei van het bbp op lange termijn en wordt bepaald door de aanbodzijde: de hoeveelheid en de kwaliteit van de productiefactoren arbeid, kapitaal, natuur en ondernemerschap. Meer en betere machines, een grotere en beter opgeleide beroepsbevolking en betere organisatie vergroten de productiecapaciteit."
+       },
+       {
+        "v": "Bbp 600 miljard, 5 miljoen werknemers. Wat is de arbeidsproductiviteit?",
+        "o": [
+         "12 000 euro (verkeerde bewerking)",
+         "120 000 euro",
+         "3 000 euro (eenheid vergeten)",
+         "600 000 euro (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 1,
+        "u": "Structurele groei hangt af van meer en betere productiefactoren: arbeid, kapitaal, natuur en ondernemerschap. Productiviteit stijgt door onderwijs, learning by doing en samenwerking, en door innovatie. Protectie beschermt de eigen economie maar remt vrijhandel.",
+        "uo": [
+         "Koos je 12 000 euro (verkeerde bewerking)? Dan verschuif je de komma. 600 miljard : 5 miljoen = 120 000. Zo hoort het: 600 miljard : 5 miljoen.",
+         "Klopt: 600 miljard : 5 miljoen, dus het antwoord is 120 000 euro.",
+         "Koos je 3 000 euro (eenheid vergeten)? Dan vermenigvuldig je. Deel het bbp door de werknemers. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 600 000 euro (andere stap)? Dan neem je het bbp zonder te delen. Deel door 5 miljoen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Bbp 600 miljard, 5 miljoen werknemers. Wat is de arbeidsproductiviteit?",
+        "ctx": "De arbeidsproductiviteit is het bbp per werknemer of per gewerkt uur. Ze stijgt door onderwijs, learning by doing (door ervaring beter worden) en samenwerking. Innovatie, zoals productinnovatie (nieuwe producten) en procesinnovatie (efficiëntere productie), research and development en octrooien of patenten, verhoogt de productiviteit. Bij 600 miljard bbp en 5 miljoen werknemers is de productiviteit 120 000 euro per werknemer."
+       },
+       {
+        "v": "Wat is learning by doing?",
+        "o": [
+         "een nieuw product bedenken (verkeerde bewerking)",
+         "verkopen onder de kostprijs (eenheid vergeten)",
+         "een patent aanvragen (andere stap)",
+         "beter worden door ervaring in het werk"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 1,
+        "u": "Structurele groei hangt af van meer en betere productiefactoren: arbeid, kapitaal, natuur en ondernemerschap. Productiviteit stijgt door onderwijs, learning by doing en samenwerking, en door innovatie. Protectie beschermt de eigen economie maar remt vrijhandel.",
+        "uo": [
+         "Koos je een nieuw product bedenken (verkeerde bewerking)? Dan is dat productinnovatie. Learning by doing is leren door ervaring. Zo hoort het: praktijk.",
+         "Koos je verkopen onder de kostprijs (eenheid vergeten)? Dan is dat dumping. Learning by doing is leren door ervaring. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je een patent aanvragen (andere stap)? Dan is dat bescherming van een idee. Learning by doing is leren door ervaring. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: praktijk, dus het antwoord is beter worden door ervaring in het werk."
+        ],
+        "uh": "Wat is learning by doing?",
+        "ctx": "De arbeidsproductiviteit is het bbp per werknemer of per gewerkt uur. Ze stijgt door onderwijs, learning by doing (door ervaring beter worden) en samenwerking. Innovatie, zoals productinnovatie (nieuwe producten) en procesinnovatie (efficiëntere productie), research and development en octrooien of patenten, verhoogt de productiviteit. Bij 600 miljard bbp en 5 miljoen werknemers is de productiviteit 120 000 euro per werknemer."
+       },
+       {
+        "v": "Waarom stimuleren octrooien en patenten innovatie?",
+        "o": [
+         "uitvinders krijgen een tijdelijk alleenrecht op hun idee",
+         "omdat ze imitatie verplichten (verkeerde bewerking)",
+         "omdat ze prijzen verlagen (eenheid vergeten)",
+         "omdat ze belasting afschaffen (andere stap)"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 1,
+        "u": "Structurele groei hangt af van meer en betere productiefactoren: arbeid, kapitaal, natuur en ondernemerschap. Productiviteit stijgt door onderwijs, learning by doing en samenwerking, en door innovatie. Protectie beschermt de eigen economie maar remt vrijhandel.",
+        "uo": [
+         "Klopt: beloning, dus het antwoord is uitvinders krijgen een tijdelijk alleenrecht op hun idee.",
+         "Koos je omdat ze imitatie verplichten (verkeerde bewerking)? Dan is dat niet zo. Uitvinders krijgen een alleenrecht. Zo hoort het: beloning.",
+         "Koos je omdat ze prijzen verlagen (eenheid vergeten)? Dan is dat niet de reden. Uitvinders krijgen een alleenrecht. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat ze belasting afschaffen (andere stap)? Dan is dat niet de reden. Uitvinders krijgen een alleenrecht. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom stimuleren octrooien en patenten innovatie?",
+        "ctx": "De arbeidsproductiviteit is het bbp per werknemer of per gewerkt uur. Ze stijgt door onderwijs, learning by doing (door ervaring beter worden) en samenwerking. Innovatie, zoals productinnovatie (nieuwe producten) en procesinnovatie (efficiëntere productie), research and development en octrooien of patenten, verhoogt de productiviteit. Bij 600 miljard bbp en 5 miljoen werknemers is de productiviteit 120 000 euro per werknemer."
+       },
+       {
+        "v": "Waarom bevordert een goede concurrentiepositie de groei?",
+        "o": [
+         "omdat de import verdwijnt (verkeerde bewerking)",
+         "omdat de rente stijgt (eenheid vergeten)",
+         "de export en productie nemen toe",
+         "omdat de belasting daalt (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 2,
+        "u": "Structurele groei hangt af van meer en betere productiefactoren: arbeid, kapitaal, natuur en ondernemerschap. Productiviteit stijgt door onderwijs, learning by doing en samenwerking, en door innovatie. Protectie beschermt de eigen economie maar remt vrijhandel.",
+        "uo": [
+         "Koos je omdat de import verdwijnt (verkeerde bewerking)? Dan verdwijn je de import niet. De export neemt toe. Zo hoort het: buitenlandse vraag.",
+         "Koos je omdat de rente stijgt (eenheid vergeten)? Dan is dat niet de reden. De export neemt toe. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: buitenlandse vraag, dus het antwoord is de export en productie nemen toe.",
+         "Koos je omdat de belasting daalt (andere stap)? Dan is dat niet de reden. De export neemt toe. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom bevordert een goede concurrentiepositie de groei?",
+        "ctx": "Internationale betrekkingen beïnvloeden groei via handelsstromen (export en import), kennisstromen (technologie en ideeën) en investeringsstromen, bijvoorbeeld door multinationals. Een goede internationale concurrentiepositie, door lage kosten of kwaliteit, bevordert de export en dus de groei."
+       },
+       {
+        "v": "Een multinational bouwt een fabriek in een ander land. Welke stroom is dit?",
+        "o": [
+         "een handelsstroom (verkeerde bewerking)",
+         "een investeringsstroom",
+         "een kennisstroom (eenheid vergeten)",
+         "een belastingstroom (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 2,
+        "u": "Structurele groei hangt af van meer en betere productiefactoren: arbeid, kapitaal, natuur en ondernemerschap. Productiviteit stijgt door onderwijs, learning by doing en samenwerking, en door innovatie. Protectie beschermt de eigen economie maar remt vrijhandel.",
+        "uo": [
+         "Koos je een handelsstroom (verkeerde bewerking)? Dan is dat export of import. Een fabriek bouwen is investeren. Zo hoort het: kapitaal.",
+         "Klopt: kapitaal, dus het antwoord is een investeringsstroom.",
+         "Koos je een kennisstroom (eenheid vergeten)? Dan is dat de uitwisseling van ideeën. Een fabriek is een investering. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je een belastingstroom (andere stap)? Dan is dat geen internationale stroom. Een fabriek is een investering. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een multinational bouwt een fabriek in een ander land. Welke stroom is dit?",
+        "ctx": "Internationale betrekkingen beïnvloeden groei via handelsstromen (export en import), kennisstromen (technologie en ideeën) en investeringsstromen, bijvoorbeeld door multinationals. Een goede internationale concurrentiepositie, door lage kosten of kwaliteit, bevordert de export en dus de groei."
+       },
+       {
+        "v": "Waarom is rechtszekerheid goed voor de groei?",
+        "o": [
+         "omdat de belastingen stijgen (verkeerde bewerking)",
+         "omdat de rente stijgt (eenheid vergeten)",
+         "omdat de inflatie daalt (andere stap)",
+         "bedrijven durven te investeren"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 3,
+        "u": "Structurele groei hangt af van meer en betere productiefactoren: arbeid, kapitaal, natuur en ondernemerschap. Productiviteit stijgt door onderwijs, learning by doing en samenwerking, en door innovatie. Protectie beschermt de eigen economie maar remt vrijhandel.",
+        "uo": [
+         "Koos je omdat de belastingen stijgen (verkeerde bewerking)? Dan is dat niet de reden. Bedrijven durven te investeren. Zo hoort het: vertrouwen.",
+         "Koos je omdat de rente stijgt (eenheid vergeten)? Dan is dat niet de reden. Bedrijven durven te investeren. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat de inflatie daalt (andere stap)? Dan is dat niet de reden. Bedrijven durven te investeren. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: vertrouwen, dus het antwoord is bedrijven durven te investeren."
+        ],
+        "uh": "Waarom is rechtszekerheid goed voor de groei?",
+        "ctx": "De overheid beïnvloedt de structurele groei via onderwijs (betere arbeid), infrastructuur (wegen, havens en digitale netwerken) en wetgeving (rechtszekerheid, bescherming van eigendom en patenten). Goede instituties verlagen de kosten voor bedrijven en stimuleren investeringen."
+       },
+       {
+        "v": "Welke maatregel van de overheid verhoogt de kwaliteit van de arbeid?",
+        "o": [
+         "meer geld voor onderwijs",
+         "een hogere rente",
+         "meer importtarieven",
+         "hogere belasting op winst"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 3,
+        "u": "Structurele groei hangt af van meer en betere productiefactoren: arbeid, kapitaal, natuur en ondernemerschap. Productiviteit stijgt door onderwijs, learning by doing en samenwerking, en door innovatie. Protectie beschermt de eigen economie maar remt vrijhandel.",
+        "uo": [
+         "Klopt: scholing, dus het antwoord is meer geld voor onderwijs.",
+         "Koos je een hogere rente? Dan is dat monetair beleid. Onderwijs verhoogt de kwaliteit van arbeid. Zo hoort het: scholing.",
+         "Koos je meer importtarieven? Dan is dat protectie. Onderwijs verhoogt de kwaliteit van arbeid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je hogere belasting op winst? Dan is dat geen maatregel voor kwaliteit. Onderwijs verhoogt haar. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke maatregel van de overheid verhoogt de kwaliteit van de arbeid?",
+        "ctx": "De overheid beïnvloedt de structurele groei via onderwijs (betere arbeid), infrastructuur (wegen, havens en digitale netwerken) en wetgeving (rechtszekerheid, bescherming van eigendom en patenten). Goede instituties verlagen de kosten voor bedrijven en stimuleren investeringen."
+       },
+       {
+        "v": "Welk motief past bij het beschermen van een jonge sector tegen sterke buitenlandse concurrentie?",
+        "o": [
+         "het voorkomen van dumping",
+         "het beschermen van strategische sectoren",
+         "het infant industry-argument",
+         "de vrijhandel"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 4,
+        "u": "Structurele groei hangt af van meer en betere productiefactoren: arbeid, kapitaal, natuur en ondernemerschap. Productiviteit stijgt door onderwijs, learning by doing en samenwerking, en door innovatie. Protectie beschermt de eigen economie maar remt vrijhandel.",
+        "uo": [
+         "Koos je het voorkomen van dumping? Dan gaa je het om verkopen onder de kostprijs. Het gaat hier om een jonge sector. Zo hoort het: jong beschermen.",
+         "Koos je het beschermen van strategische sectoren? Dan gaa je het om belangrijke sectoren. Het gaat hier om een jonge sector.",
+         "Klopt: jong beschermen, dus het antwoord is het infant industry-argument.",
+         "Koos je de vrijhandel? Dan is dat het tegenovergestelde. Het gaat hier om bescherming. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk motief past bij het beschermen van een jonge sector tegen sterke buitenlandse concurrentie?",
+        "ctx": "De overheid kan de internationale handel beperken met protectiemaatregelen: importtarieven (een heffing op invoer), importquota (een maximale hoeveelheid) en importvoorschriften (eisen aan producten). Motieven zijn het infant industry-argument (een jonge sector beschermen tegen sterke buitenlandse concurrentie), het voorkomen van dumping (verkopen onder de kostprijs) en het beschermen van strategische sectoren. Vrijhandel geeft specialisatie en welvaart."
+       },
+       {
+        "v": "Wat is dumping?",
+        "o": [
+         "verkopen boven de marktprijs (verkeerde bewerking)",
+         "verkopen onder de kostprijs op een buitenlandse markt",
+         "een quotum instellen (eenheid vergeten)",
+         "een patent aanvragen (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 4,
+        "u": "Structurele groei hangt af van meer en betere productiefactoren: arbeid, kapitaal, natuur en ondernemerschap. Productiviteit stijgt door onderwijs, learning by doing en samenwerking, en door innovatie. Protectie beschermt de eigen economie maar remt vrijhandel.",
+        "uo": [
+         "Koos je verkopen boven de marktprijs (verkeerde bewerking)? Dan is dat geen dumping. Dumping is onder de kostprijs. Zo hoort het: te goedkoop.",
+         "Klopt: te goedkoop, dus het antwoord is verkopen onder de kostprijs op een buitenlandse markt.",
+         "Koos je een quotum instellen (eenheid vergeten)? Dan is dat een maatregel. Dumping is onder de kostprijs verkopen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je een patent aanvragen (andere stap)? Dan is dat een beschermingsrecht. Dumping is onder de kostprijs verkopen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat is dumping?",
+        "ctx": "De overheid kan de internationale handel beperken met protectiemaatregelen: importtarieven (een heffing op invoer), importquota (een maximale hoeveelheid) en importvoorschriften (eisen aan producten). Motieven zijn het infant industry-argument (een jonge sector beschermen tegen sterke buitenlandse concurrentie), het voorkomen van dumping (verkopen onder de kostprijs) en het beschermen van strategische sectoren. Vrijhandel geeft specialisatie en welvaart."
+       },
+       {
+        "v": "Hoe groot is de arbeidsproductiviteit in het tweede jaar?",
+        "o": [
+         "120 000 euro (verkeerde bewerking)",
+         "12 600 euro (eenheid vergeten)",
+         "630 000 euro (andere stap)",
+         "126 000 euro"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 1,
+        "u": "Structurele groei hangt af van meer en betere productiefactoren: arbeid, kapitaal, natuur en ondernemerschap. Productiviteit stijgt door onderwijs, learning by doing en samenwerking, en door innovatie. Protectie beschermt de eigen economie maar remt vrijhandel.",
+        "uo": [
+         "Koos je 120 000 euro (verkeerde bewerking)? Dan is dat het eerste jaar. Het tweede jaar is 126 000. Zo hoort het: 630 miljard : 5 miljoen.",
+         "Koos je 12 600 euro (eenheid vergeten)? Dan verschuif je de komma. 630 miljard : 5 miljoen = 126 000. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 630 000 euro (andere stap)? Dan neem je het bbp zonder te delen. Deel door 5 miljoen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 630 miljard : 5 miljoen, dus het antwoord is 126 000 euro."
+        ],
+        "uh": "Hoe groot is de arbeidsproductiviteit in het tweede jaar?",
+        "ctx": "Een land heeft een bbp van 600 miljard euro en 5 miljoen werknemers. Een jaar later is het bbp 630 miljard euro bij nog steeds 5 miljoen werknemers. Een buitenlands staalbedrijf verkoopt staal onder de kostprijs in het land."
+       },
+       {
+        "v": "Met hoeveel procent stijgt de arbeidsproductiviteit?",
+        "o": [
+         "5%",
+         "30%",
+         "6%",
+         "0%"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 1,
+        "u": "Structurele groei hangt af van meer en betere productiefactoren: arbeid, kapitaal, natuur en ondernemerschap. Productiviteit stijgt door onderwijs, learning by doing en samenwerking, en door innovatie. Protectie beschermt de eigen economie maar remt vrijhandel.",
+        "uo": [
+         "Klopt: 6 000 : 120 000, dus het antwoord is 5%. Dit is de juiste stap in de som.",
+         "Koos je 30%? Dan neem je het bedrag als procent. Deel door de oude productiviteit. Zo hoort het: 6 000 : 120 000.",
+         "Koos je 6%? Dan is dat 6 000 gedeeld door 100 000. Deel door 120 000. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 0%? Dan denk je dat het aantal werknemers gelijk blijft zonder effect. De productiviteit stijgt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Met hoeveel procent stijgt de arbeidsproductiviteit?",
+        "ctx": "Een land heeft een bbp van 600 miljard euro en 5 miljoen werknemers. Een jaar later is het bbp 630 miljard euro bij nog steeds 5 miljoen werknemers. Een buitenlands staalbedrijf verkoopt staal onder de kostprijs in het land."
+       },
+       {
+        "v": "Welk motief voor handelsbeleid past bij het buitenlandse staalbedrijf?",
+        "o": [
+         "het infant industry-argument",
+         "het beschermen van een strategische sector",
+         "het voorkomen van dumping",
+         "vrijhandel"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 4,
+        "u": "Structurele groei hangt af van meer en betere productiefactoren: arbeid, kapitaal, natuur en ondernemerschap. Productiviteit stijgt door onderwijs, learning by doing en samenwerking, en door innovatie. Protectie beschermt de eigen economie maar remt vrijhandel.",
+        "uo": [
+         "Koos je het infant industry-argument? Dan gaa je het om een jonge sector. Hier is het onder de kostprijs verkopen. Zo hoort het: onder de kostprijs.",
+         "Koos je het beschermen van een strategische sector? Dan is dat niet het motief. Hier is het dumping. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: onder de kostprijs, dus het antwoord is het voorkomen van dumping.",
+         "Koos je vrijhandel? Dan is dat geen beperking. Hier is het dumping. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welk motief voor handelsbeleid past bij het buitenlandse staalbedrijf?",
+        "ctx": "Een land heeft een bbp van 600 miljard euro en 5 miljoen werknemers. Een jaar later is het bbp 630 miljard euro bij nog steeds 5 miljoen werknemers. Een buitenlands staalbedrijf verkoopt staal onder de kostprijs in het land."
+       },
+       {
+        "v": "Het land legt een invoerheffing van 10% op het staal. Wat gebeurt er met de prijs van het buitenlandse staal?",
+        "o": [
+         "die daalt met 10% (verkeerde bewerking)",
+         "die stijgt met 10%",
+         "die blijft gelijk (eenheid vergeten)",
+         "die verdwijnt (andere stap)"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 4,
+        "u": "Structurele groei hangt af van meer en betere productiefactoren: arbeid, kapitaal, natuur en ondernemerschap. Productiviteit stijgt door onderwijs, learning by doing en samenwerking, en door innovatie. Protectie beschermt de eigen economie maar remt vrijhandel.",
+        "uo": [
+         "Koos je die daalt met 10% (verkeerde bewerking)? Dan daal je de prijs niet. Hij stijgt. Zo hoort het: tarief.",
+         "Klopt: tarief, dus het antwoord is die stijgt met 10%.",
+         "Koos je die blijft gelijk (eenheid vergeten)? Dan blijf je de prijs niet gelijk. Hij stijgt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je die verdwijnt (andere stap)? Dan verdwijn je de prijs niet. Hij stijgt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Het land legt een invoerheffing van 10% op het staal. Wat gebeurt er met de prijs van het buitenlandse staal?",
+        "ctx": "Een land heeft een bbp van 600 miljard euro en 5 miljoen werknemers. Een jaar later is het bbp 630 miljard euro bij nog steeds 5 miljoen werknemers. Een buitenlands staalbedrijf verkoopt staal onder de kostprijs in het land."
+       },
+       {
+        "v": "Waarom remmen protectiemaatregelen de welvaart op lange termijn?",
+        "o": [
+         "omdat ze de import verhogen (verkeerde bewerking)",
+         "omdat ze de export verhogen (eenheid vergeten)",
+         "omdat ze de inflatie verlagen (andere stap)",
+         "ze verminderen de specialisatie en handel"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 4,
+        "u": "Structurele groei hangt af van meer en betere productiefactoren: arbeid, kapitaal, natuur en ondernemerschap. Productiviteit stijgt door onderwijs, learning by doing en samenwerking, en door innovatie. Protectie beschermt de eigen economie maar remt vrijhandel.",
+        "uo": [
+         "Koos je omdat ze de import verhogen (verkeerde bewerking)? Dan verhogen ze de import niet. Ze verminderen de handel. Zo hoort het: vrijhandel geeft specialisatie.",
+         "Koos je omdat ze de export verhogen (eenheid vergeten)? Dan verhogen ze de export niet. Ze verminderen de handel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat ze de inflatie verlagen (andere stap)? Dan is dat niet het effect. Ze verminderen de handel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: vrijhandel geeft specialisatie, dus het antwoord is ze verminderen de specialisatie en handel."
+        ],
+        "uh": "Waarom remmen protectiemaatregelen de welvaart op lange termijn?",
+        "ctx": "De overheid kan de internationale handel beperken met protectiemaatregelen: importtarieven (een heffing op invoer), importquota (een maximale hoeveelheid) en importvoorschriften (eisen aan producten). Motieven zijn het infant industry-argument (een jonge sector beschermen tegen sterke buitenlandse concurrentie), het voorkomen van dumping (verkopen onder de kostprijs) en het beschermen van strategische sectoren. Vrijhandel geeft specialisatie en welvaart."
+       },
+       {
+        "v": "Waarom investeert de overheid in havens en wegen?",
+        "o": [
+         "ze verlagen de kosten van bedrijven en bevorderen de groei",
+         "omdat ze het bbp verlagen (verkeerde bewerking)",
+         "omdat ze de rente verlagen (eenheid vergeten)",
+         "omdat ze de inflatie verhogen (andere stap)"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 3,
+        "u": "Structurele groei hangt af van meer en betere productiefactoren: arbeid, kapitaal, natuur en ondernemerschap. Productiviteit stijgt door onderwijs, learning by doing en samenwerking, en door innovatie. Protectie beschermt de eigen economie maar remt vrijhandel.",
+        "uo": [
+         "Klopt: infrastructuur, dus het antwoord is ze verlagen de kosten van bedrijven en bevorderen de groei.",
+         "Koos je omdat ze het bbp verlagen (verkeerde bewerking)? Dan verlagen ze het bbp niet. Ze verlagen de kosten. Zo hoort het: infrastructuur.",
+         "Koos je omdat ze de rente verlagen (eenheid vergeten)? Dan is dat niet de reden. Ze verlagen de kosten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat ze de inflatie verhogen (andere stap)? Dan is dat niet de reden. Ze verlagen de kosten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom investeert de overheid in havens en wegen?",
+        "ctx": "De overheid beïnvloedt de structurele groei via onderwijs (betere arbeid), infrastructuur (wegen, havens en digitale netwerken) en wetgeving (rechtszekerheid, bescherming van eigendom en patenten). Goede instituties verlagen de kosten voor bedrijven en stimuleren investeringen."
+       },
+       {
+        "v": "Een land krijgt meer werkenden en investeert veel. Wat is het effect op de structurele groei?",
+        "o": [
+         "de groei daalt",
+         "de inflatie daalt vanzelf",
+         "de productiecapaciteit en groei nemen toe",
+         "er verandert niets"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 0,
+        "u": "Structurele groei hangt af van meer en betere productiefactoren: arbeid, kapitaal, natuur en ondernemerschap. Productiviteit stijgt door onderwijs, learning by doing en samenwerking, en door innovatie. Protectie beschermt de eigen economie maar remt vrijhandel.",
+        "uo": [
+         "Koos je de groei daalt? Dan daal je de groei niet. Ze neemt toe. Zo hoort het: meer en betere factoren.",
+         "Koos je de inflatie daalt vanzelf? Dan is dat niet het effect. De groei neemt toe. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: meer en betere factoren, dus het antwoord is de productiecapaciteit en groei nemen toe.",
+         "Koos je er verandert niets? Dan verander je er wel iets. De groei neemt toe. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een land krijgt meer werkenden en investeert veel. Wat is het effect op de structurele groei?",
+        "ctx": "Structurele groei is de groei van het bbp op lange termijn en wordt bepaald door de aanbodzijde: de hoeveelheid en de kwaliteit van de productiefactoren arbeid, kapitaal, natuur en ondernemerschap. Meer en betere machines, een grotere en beter opgeleide beroepsbevolking en betere organisatie vergroten de productiecapaciteit."
+       },
+       {
+        "v": "Kennis stroomt via handel en multinationals naar andere landen. Wat is het effect op de groei?",
+        "o": [
+         "de productiviteit daalt",
+         "de productiviteit stijgt door de nieuwe technieken",
+         "de import verdwijnt",
+         "er is geen effect"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 2,
+        "u": "Structurele groei hangt af van meer en betere productiefactoren: arbeid, kapitaal, natuur en ondernemerschap. Productiviteit stijgt door onderwijs, learning by doing en samenwerking, en door innovatie. Protectie beschermt de eigen economie maar remt vrijhandel.",
+        "uo": [
+         "Koos je de productiviteit daalt? Dan daal je ze niet. Ze stijgt. Zo hoort het: kennisstroom.",
+         "Klopt: kennisstroom, dus het antwoord is de productiviteit stijgt door de nieuwe technieken.",
+         "Koos je de import verdwijnt? Dan verdwijn je die niet. De productiviteit stijgt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je er is geen effect? Dan is er wel een effect. De productiviteit stijgt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Kennis stroomt via handel en multinationals naar andere landen. Wat is het effect op de groei?",
+        "ctx": "Internationale betrekkingen beïnvloeden groei via handelsstromen (export en import), kennisstromen (technologie en ideeën) en investeringsstromen, bijvoorbeeld door multinationals. Een goede internationale concurrentiepositie, door lage kosten of kwaliteit, bevordert de export en dus de groei."
+       }
+      ],
+      "oe": [
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een land heeft een bbp van 600 miljard euro en 5 miljoen werknemers. Een jaar later is het bbp 630 miljard euro bij 5 miljoen werknemers. Een minister wil weten of de productiviteit is gestegen en welke oorzaken daarvoor in aanmerking komen.",
+        "v": "Bereken de arbeidsproductiviteit in beide jaren en de procentuele stijging.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Productiviteit 120 000 en 126 000 euro (1p). Stijging 6 000 : 120 000 (1p). 5% (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een land wil de structurele groei verhogen en overweegt te investeren in scholen, wegen en onderzoek. Een leerling vraagt hoe dat de groei beïnvloedt, omdat de resultaten pas na jaren zichtbaar worden.",
+        "v": "Leg uit hoe onderwijs, infrastructuur en innovatie de groei beïnvloeden.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Onderwijs verhoogt de kwaliteit van arbeid (1p). Infrastructuur verlaagt de kosten van bedrijven (1p). Innovatie verhoogt de productiviteit en de productiecapaciteit (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een buitenlands staalbedrijf verkoopt staal onder de kostprijs op de markt van een land. Binnenlandse staalfabrieken dreigen te sluiten.",
+        "v": "Leg uit wat dumping is en welke maatregel de overheid kan nemen.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Dumping is verkopen onder de kostprijs (1p). De overheid kan een importtarief opleggen (1p). Het tarief maakt het buitenlandse staal duurder (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een jonge elektronicasector in een ontwikkelingsland kan nog niet concurreren met buitenlandse bedrijven. De regering overweegt tijdelijk invoerheffingen.",
+        "v": "Leg uit welk motief dit is en waarom het tijdelijk is.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Infant industry-argument (1p). De sector moet eerst groeien en leren (1p). Daarna moet ze zelf kunnen concurreren, dus de bescherming is tijdelijk (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een multinational bouwt een fabriek in een ander land en brengt nieuwe technieken mee. Een econoom zegt dat dit de groei in dat land bevordert, ook al verdwijnt een deel van de winst naar het buitenland.",
+        "v": "Leg uit welke internationale stromen hier meespelen en hoe ze de groei beïnvloeden.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Investeringsstroom: de fabriek (1p). Kennisstroom: nieuwe technieken (1p). Productiviteit en groei stijgen (1p)."
+       }
+      ]
      }
     ]
    }

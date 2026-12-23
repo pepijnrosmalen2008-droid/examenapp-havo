@@ -6601,6 +6601,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "E7",
+      "lo": "ec.E.7",
+      "gs": 2,
+      "naam": "Economische groei: productiefactoren, productiviteit, innovatie en internationale handel",
+      "beschrijving": "Je legt uit wat structurele groei bepaalt (hoeveelheid en kwaliteit van de productiefactoren, productiviteit, innovatie), de rol van internationale stromen en de overheid, en de motieven en middelen van handelsbeleid en protectie.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Structurele groei en productiefactoren",
+       "Arbeidsproductiviteit en innovatie",
+       "Internationale betrekkingen en concurrentiepositie",
+       "Rol van de overheid",
+       "Handelsbeleid en protectie"
+      ],
+      "nSv": 25,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    }
