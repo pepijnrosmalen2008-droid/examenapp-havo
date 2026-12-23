@@ -1,0 +1,640 @@
+{
+ "id": "E6",
+ "lo": "ec.E.6",
+ "gs": 2,
+ "naam": "Welvaart meten: nominaal en reëel bbp, bbp per hoofd en alternatieve maatstaven",
+ "beschrijving": "Je legt uit waarom het bbp een beperkte welvaartsmaatstaf is (nominaal en reëel, per hoofd, informele sector, externe effecten) en kent en gebruikt de alternatieve maatstaven: Human Development Index, groen bbp en World Happiness Index.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Nominaal en reëel bbp",
+  "Bbp per hoofd",
+  "Informele sector en externe effecten",
+  "Alternatieve maatstaven",
+  "Surplus als welvaartsindicator"
+ ],
+ "sam": "Het bbp is een beperkte welvaartsmaatstaf: het nominale bbp stijgt ook door inflatie (kijk naar het reële bbp), het totale bbp zegt weinig per persoon (kijk naar bbp per hoofd), en de informele sector en externe effecten ontbreken. Alternatieven zijn de Human Development Index, het groene bbp (bbp min milieuschade plus milieuverbetering) en de World Happiness Index. Het totale surplus is een beperkte indicator van welvaart.",
+ "begrippen": [
+  {
+   "t": "Nominaal bbp",
+   "d": "Bbp in prijzen van het jaar zelf."
+  },
+  {
+   "t": "Reëel bbp",
+   "d": "Bbp gecorrigeerd voor inflatie."
+  },
+  {
+   "t": "Bbp per hoofd",
+   "d": "Bbp gedeeld door het aantal inwoners."
+  },
+  {
+   "t": "Informele sector",
+   "d": "Productie die niet in het bbp zit, zoals vrijwilligerswerk."
+  },
+  {
+   "t": "Extern effect",
+   "d": "Voor- of nadeel voor derden buiten de prijs."
+  },
+  {
+   "t": "Human Development Index",
+   "d": "Levensverwachting, onderwijs en inkomen."
+  },
+  {
+   "t": "Groen bbp",
+   "d": "Bbp min milieuschade plus milieuverbetering."
+  },
+  {
+   "t": "World Happiness Index",
+   "d": "Hoe gelukkig mensen zich voelen."
+  },
+  {
+   "t": "Totaal surplus",
+   "d": "Consumenten- plus producentensurplus."
+  },
+  {
+   "t": "Welvaart",
+   "d": "Mate waarin behoeften worden bevredigd."
+  },
+  {
+   "t": "Inflatie",
+   "d": "Gemiddelde prijsstijging."
+  },
+  {
+   "t": "Milieuschade",
+   "d": "Schade aan de natuur door productie."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Het bbp stijgt met 6% terwijl de prijzen met 4% stijgen. Welke groei is dit echt?",
+   "o": [
+    "6% reële groei (verkeerde bewerking)",
+    "ongeveer 2% reële groei",
+    "4% reële groei (eenheid vergeten)",
+    "10% reële groei (andere stap)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Het bbp is een beperkte welvaartsmaatstaf: kijk naar reëel bbp, bbp per hoofd, de informele sector en externe effecten. Alternatieven zijn HDI, groen bbp (bbp − milieuschade + milieuverbetering) en de World Happiness Index.",
+   "uo": [
+    "Koos je 6% reële groei (verkeerde bewerking)? Dan laat je de inflatie weg. Corrigeer voor de prijsstijging. Zo hoort het: 6 − 4.",
+    "Klopt: 6 − 4, dus het antwoord is ongeveer 2% reële groei.",
+    "Koos je 4% reële groei (eenheid vergeten)? Dan neem je de inflatie als groei. De reële groei is 6 − 4. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 10% reële groei (andere stap)? Dan tel je de percentages op. Trek de inflatie af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Het bbp stijgt met 6% terwijl de prijzen met 4% stijgen. Welke groei is dit echt?"
+  },
+  {
+   "v": "Welk bbp is gecorrigeerd voor inflatie?",
+   "o": [
+    "het nominale bbp",
+    "het bbp per hoofd",
+    "het groene bbp",
+    "het reële bbp"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Het bbp is een beperkte welvaartsmaatstaf: kijk naar reëel bbp, bbp per hoofd, de informele sector en externe effecten. Alternatieven zijn HDI, groen bbp (bbp − milieuschade + milieuverbetering) en de World Happiness Index.",
+   "uo": [
+    "Koos je het nominale bbp? Dan is dat niet gecorrigeerd. Het reële bbp is gecorrigeerd. Zo hoort het: prijzen constant.",
+    "Koos je het bbp per hoofd? Dan is dat gedeeld door inwoners. Het reële bbp is gecorrigeerd voor inflatie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het groene bbp? Dan is dat gecorrigeerd voor milieuschade. Reëel is gecorrigeerd voor inflatie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: prijzen constant, dus het antwoord is het reële bbp."
+   ],
+   "uh": "Welk bbp is gecorrigeerd voor inflatie?"
+  },
+  {
+   "v": "Hoe bereken je het bbp per hoofd?",
+   "o": [
+    "het bbp gedeeld door het aantal inwoners",
+    "het bbp maal het aantal inwoners (verkeerde bewerking)",
+    "het bbp min het aantal inwoners (eenheid vergeten)",
+    "het aantal inwoners gedeeld door het bbp (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Het bbp is een beperkte welvaartsmaatstaf: kijk naar reëel bbp, bbp per hoofd, de informele sector en externe effecten. Alternatieven zijn HDI, groen bbp (bbp − milieuschade + milieuverbetering) en de World Happiness Index.",
+   "uo": [
+    "Klopt: per persoon, dus het antwoord is het bbp gedeeld door het aantal inwoners.",
+    "Koos je het bbp maal het aantal inwoners (verkeerde bewerking)? Dan vermenigvuldig je. Je moet delen. Zo hoort het: per persoon.",
+    "Koos je het bbp min het aantal inwoners (eenheid vergeten)? Dan trek je af. Je moet delen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het aantal inwoners gedeeld door het bbp (andere stap)? Dan draai je de deling om. Het bbp wordt gedeeld door inwoners. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe bereken je het bbp per hoofd?"
+  },
+  {
+   "v": "Waarom staat vrijwilligerswerk niet in het bbp?",
+   "o": [
+    "omdat het geen nut heeft (verkeerde bewerking)",
+    "omdat de overheid het verbiedt (eenheid vergeten)",
+    "het hoort bij de informele sector en wordt niet verhandeld",
+    "omdat het te weinig is (andere stap)"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 2,
+   "u": "Het bbp is een beperkte welvaartsmaatstaf: kijk naar reëel bbp, bbp per hoofd, de informele sector en externe effecten. Alternatieven zijn HDI, groen bbp (bbp − milieuschade + milieuverbetering) en de World Happiness Index.",
+   "uo": [
+    "Koos je omdat het geen nut heeft (verkeerde bewerking)? Dan heef je het wel nut. Het wordt niet verhandeld. Zo hoort het: geen marktprijs.",
+    "Koos je omdat de overheid het verbiedt (eenheid vergeten)? Dan is dat niet zo. Het wordt niet verhandeld. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: geen marktprijs, dus het antwoord is het hoort bij de informele sector en wordt niet verhandeld.",
+    "Koos je omdat het te weinig is (andere stap)? Dan is dat niet de reden. Het wordt niet verhandeld. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom staat vrijwilligerswerk niet in het bbp?"
+  },
+  {
+   "v": "Welke maatstaf combineert levensverwachting, onderwijs en inkomen?",
+   "o": [
+    "het groene bbp (verkeerde bewerking)",
+    "de Human Development Index",
+    "de World Happiness Index (eenheid vergeten)",
+    "het reële bbp (andere stap)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 3,
+   "u": "Het bbp is een beperkte welvaartsmaatstaf: kijk naar reëel bbp, bbp per hoofd, de informele sector en externe effecten. Alternatieven zijn HDI, groen bbp (bbp − milieuschade + milieuverbetering) en de World Happiness Index.",
+   "uo": [
+    "Koos je het groene bbp (verkeerde bewerking)? Dan is dat bbp min milieuschade. De HDI combineert drie delen. Zo hoort het: HDI.",
+    "Klopt: HDI, dus het antwoord is de Human Development Index.",
+    "Koos je de World Happiness Index (eenheid vergeten)? Dan mee je dat geluk. De HDI combineert drie delen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het reële bbp (andere stap)? Dan is dat gecorrigeerd voor inflatie. De HDI combineert drie delen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke maatstaf combineert levensverwachting, onderwijs en inkomen?"
+  },
+  {
+   "v": "Welke maatstaf meet hoe gelukkig mensen zich voelen?",
+   "o": [
+    "de Human Development Index",
+    "het groene bbp",
+    "het nominale bbp",
+    "de World Happiness Index"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 3,
+   "u": "Het bbp is een beperkte welvaartsmaatstaf: kijk naar reëel bbp, bbp per hoofd, de informele sector en externe effecten. Alternatieven zijn HDI, groen bbp (bbp − milieuschade + milieuverbetering) en de World Happiness Index.",
+   "uo": [
+    "Koos je de Human Development Index? Dan combineer je die levensverwachting, onderwijs en inkomen. De WHI meet geluk. Zo hoort het: geluk.",
+    "Koos je het groene bbp? Dan reken je dat met milieu. De WHI meet geluk. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het nominale bbp? Dan is dat in lopende prijzen. De WHI meet geluk. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: geluk, dus het antwoord is de World Happiness Index."
+   ],
+   "uh": "Welke maatstaf meet hoe gelukkig mensen zich voelen?"
+  },
+  {
+   "v": "Hoe is het totale surplus opgebouwd?",
+   "o": [
+    "consumentensurplus plus producentensurplus",
+    "consumentensurplus min producentensurplus (verkeerde bewerking)",
+    "alleen het producentensurplus (eenheid vergeten)",
+    "het bbp min de kosten (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 4,
+   "u": "Het bbp is een beperkte welvaartsmaatstaf: kijk naar reëel bbp, bbp per hoofd, de informele sector en externe effecten. Alternatieven zijn HDI, groen bbp (bbp − milieuschade + milieuverbetering) en de World Happiness Index.",
+   "uo": [
+    "Klopt: som, dus het antwoord is consumentensurplus plus producentensurplus.",
+    "Koos je consumentensurplus min producentensurplus (verkeerde bewerking)? Dan trek je af. Tel beide op. Zo hoort het: som.",
+    "Koos je alleen het producentensurplus (eenheid vergeten)? Dan laat je consumenten weg. Tel beide op. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het bbp min de kosten (andere stap)? Dan is dat geen surplus. Tel de twee surplussen op. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe is het totale surplus opgebouwd?"
+  },
+  {
+   "v": "Waarom is het nominale bbp misleidend als de prijzen stijgen?",
+   "o": [
+    "omdat het altijd daalt (verkeerde bewerking)",
+    "omdat het geen prijzen bevat (eenheid vergeten)",
+    "het stijgt ook door inflatie zonder dat de productie groeit",
+    "omdat het alleen de export meet (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Het bbp is een beperkte welvaartsmaatstaf: kijk naar reëel bbp, bbp per hoofd, de informele sector en externe effecten. Alternatieven zijn HDI, groen bbp (bbp − milieuschade + milieuverbetering) en de World Happiness Index.",
+   "uo": [
+    "Koos je omdat het altijd daalt (verkeerde bewerking)? Dan daal je het niet altijd. Het stijgt ook door inflatie. Zo hoort het: prijzen.",
+    "Koos je omdat het geen prijzen bevat (eenheid vergeten)? Dan beva je het wel prijzen. Het stijgt ook door inflatie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: prijzen, dus het antwoord is het stijgt ook door inflatie zonder dat de productie groeit.",
+    "Koos je omdat het alleen de export meet (andere stap)? Dan mee je het meer. Het stijgt ook door inflatie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is het nominale bbp misleidend als de prijzen stijgen?",
+   "ctx": "Het nominale bbp wordt gemeten in prijzen van het jaar zelf en stijgt ook door inflatie. Het reële bbp is gecorrigeerd voor inflatie en meet de echte toename van de productie. Stijgt het nominale bbp met 6% en de prijzen met 4%, dan is de reële groei ongeveer 2%."
+  },
+  {
+   "v": "Land A: bbp 600 miljard, 10 miljoen inwoners. Wat is het bbp per hoofd?",
+   "o": [
+    "6 000 euro",
+    "60 000 euro",
+    "600 000 euro",
+    "610 euro"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Het bbp is een beperkte welvaartsmaatstaf: kijk naar reëel bbp, bbp per hoofd, de informele sector en externe effecten. Alternatieven zijn HDI, groen bbp (bbp − milieuschade + milieuverbetering) en de World Happiness Index.",
+   "uo": [
+    "Koos je 6 000 euro? Dan verschuif je de komma. 600 miljard : 10 miljoen = 60 000. Zo hoort het: 600 miljard : 10 miljoen.",
+    "Klopt: 600 miljard : 10 miljoen, dus het antwoord is 60 000 euro.",
+    "Koos je 600 000 euro? Dan verschuif je de komma. Deel door 10 miljoen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 610 euro? Dan tel je op. Deel het bbp door de inwoners. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Land A: bbp 600 miljard, 10 miljoen inwoners. Wat is het bbp per hoofd?",
+   "ctx": "Het bbp per hoofd is het bbp gedeeld door het aantal inwoners. Land A heeft een bbp van 600 miljard en 10 miljoen inwoners: 60 000 euro per hoofd. Land B heeft een bbp van 900 miljard en 30 miljoen inwoners: 30 000 euro per hoofd. Het grotere totale bbp zegt dus weinig over de welvaart per persoon."
+  },
+  {
+   "v": "Waarom zegt het totale bbp weinig over de welvaart per persoon?",
+   "o": [
+    "omdat het bbp altijd klein is (verkeerde bewerking)",
+    "omdat inwoners geen bbp maken (eenheid vergeten)",
+    "omdat het bbp niet bestaat (andere stap)",
+    "een groot land heeft veel inwoners die het bbp delen"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Het bbp is een beperkte welvaartsmaatstaf: kijk naar reëel bbp, bbp per hoofd, de informele sector en externe effecten. Alternatieven zijn HDI, groen bbp (bbp − milieuschade + milieuverbetering) en de World Happiness Index.",
+   "uo": [
+    "Koos je omdat het bbp altijd klein is (verkeerde bewerking)? Dan is dat niet zo. Het deelt over inwoners. Zo hoort het: per hoofd.",
+    "Koos je omdat inwoners geen bbp maken (eenheid vergeten)? Dan maken ze dat wel. Het deelt over inwoners. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat het bbp niet bestaat (andere stap)? Dan bestaa je het wel. Het deelt over inwoners. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: per hoofd, dus het antwoord is een groot land heeft veel inwoners die het bbp delen."
+   ],
+   "uh": "Waarom zegt het totale bbp weinig over de welvaart per persoon?",
+   "ctx": "Het bbp per hoofd is het bbp gedeeld door het aantal inwoners. Land A heeft een bbp van 600 miljard en 10 miljoen inwoners: 60 000 euro per hoofd. Land B heeft een bbp van 900 miljard en 30 miljoen inwoners: 30 000 euro per hoofd. Het grotere totale bbp zegt dus weinig over de welvaart per persoon."
+  },
+  {
+   "v": "Waarom staat zwartwerk niet in het bbp?",
+   "o": [
+    "het is informele productie die niet wordt geregistreerd",
+    "omdat het waardeloos is (verkeerde bewerking)",
+    "omdat het altijd klein is (eenheid vergeten)",
+    "omdat de overheid het verhandelt (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Het bbp is een beperkte welvaartsmaatstaf: kijk naar reëel bbp, bbp per hoofd, de informele sector en externe effecten. Alternatieven zijn HDI, groen bbp (bbp − milieuschade + milieuverbetering) en de World Happiness Index.",
+   "uo": [
+    "Klopt: informeel, dus het antwoord is het is informele productie die niet wordt geregistreerd.",
+    "Koos je omdat het waardeloos is (verkeerde bewerking)? Dan heef je het wel waarde. Het is niet geregistreerd. Zo hoort het: informeel.",
+    "Koos je omdat het altijd klein is (eenheid vergeten)? Dan is dat niet de reden. Het is niet geregistreerd. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de overheid het verhandelt (andere stap)? Dan is dat niet zo. Het is niet geregistreerd. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom staat zwartwerk niet in het bbp?",
+   "ctx": "De informele sector bestaat uit productie die niet in het bbp is opgenomen, zoals vrijwilligerswerk, zwartwerk en huishoudelijk werk. Externe effecten (zoals vervuiling of voordelen voor derden) staan niet in de marktprijs en dus niet goed in het bbp. Een groeiend bbp kan daardoor een te rooskleurig beeld van de welvaart geven."
+  },
+  {
+   "v": "Waarom kan een groeiend bbp toch een te rooskleurig beeld geven?",
+   "o": [
+    "omdat het bbp nooit groeit (verkeerde bewerking)",
+    "omdat het bbp alleen consumptie meet (eenheid vergeten)",
+    "milieuschade en andere externe effecten staan niet in het bbp",
+    "omdat de prijzen dalen (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Het bbp is een beperkte welvaartsmaatstaf: kijk naar reëel bbp, bbp per hoofd, de informele sector en externe effecten. Alternatieven zijn HDI, groen bbp (bbp − milieuschade + milieuverbetering) en de World Happiness Index.",
+   "uo": [
+    "Koos je omdat het bbp nooit groeit (verkeerde bewerking)? Dan groei je het soms wel. Externe effecten ontbreken. Zo hoort het: extern.",
+    "Koos je omdat het bbp alleen consumptie meet (eenheid vergeten)? Dan mee je het meer. Externe effecten ontbreken. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: extern, dus het antwoord is milieuschade en andere externe effecten staan niet in het bbp.",
+    "Koos je omdat de prijzen dalen (andere stap)? Dan is dat niet de reden. Externe effecten ontbreken. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom kan een groeiend bbp toch een te rooskleurig beeld geven?",
+   "ctx": "De informele sector bestaat uit productie die niet in het bbp is opgenomen, zoals vrijwilligerswerk, zwartwerk en huishoudelijk werk. Externe effecten (zoals vervuiling of voordelen voor derden) staan niet in de marktprijs en dus niet goed in het bbp. Een groeiend bbp kan daardoor een te rooskleurig beeld van de welvaart geven."
+  },
+  {
+   "v": "Hoe bereken je het groene bbp?",
+   "o": [
+    "bbp plus milieuschade min milieuverbetering (verkeerde bewerking)",
+    "bbp min milieuschade plus milieuverbetering",
+    "bbp maal milieuschade (eenheid vergeten)",
+    "bbp gedeeld door inwoners (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Het bbp is een beperkte welvaartsmaatstaf: kijk naar reëel bbp, bbp per hoofd, de informele sector en externe effecten. Alternatieven zijn HDI, groen bbp (bbp − milieuschade + milieuverbetering) en de World Happiness Index.",
+   "uo": [
+    "Koos je bbp plus milieuschade min milieuverbetering (verkeerde bewerking)? Dan draai je het om. Schade gaat eraf, verbetering erbij. Zo hoort het: groen.",
+    "Klopt: groen, dus het antwoord is bbp min milieuschade plus milieuverbetering.",
+    "Koos je bbp maal milieuschade (eenheid vergeten)? Dan vermenigvuldig je. Je telt op en trekt af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je bbp gedeeld door inwoners (andere stap)? Dan is dat het bbp per hoofd. Groen is bbp min schade plus verbetering. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe bereken je het groene bbp?",
+   "ctx": "De Human Development Index (HDI) combineert levensverwachting, onderwijs en inkomen. Het groene bbp is het bbp min de geschatte (monetaire) waarde van de schade aan het milieu plus de geschatte waarde van verbetering aan het milieu. De World Happiness Index meet hoe gelukkig mensen zich voelen."
+  },
+  {
+   "v": "Welke drie delen heeft de HDI?",
+   "o": [
+    "inkomen, geluk en milieu (verkeerde bewerking)",
+    "consumptie, investeringen en export (eenheid vergeten)",
+    "arbeid, kapitaal en natuur (andere stap)",
+    "levensverwachting, onderwijs en inkomen"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Het bbp is een beperkte welvaartsmaatstaf: kijk naar reëel bbp, bbp per hoofd, de informele sector en externe effecten. Alternatieven zijn HDI, groen bbp (bbp − milieuschade + milieuverbetering) en de World Happiness Index.",
+   "uo": [
+    "Koos je inkomen, geluk en milieu (verkeerde bewerking)? Dan is dat niet de HDI. Het zijn levensverwachting, onderwijs en inkomen. Zo hoort het: drie delen.",
+    "Koos je consumptie, investeringen en export (eenheid vergeten)? Dan zijn dat bestedingen. HDI: levensverwachting, onderwijs, inkomen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je arbeid, kapitaal en natuur (andere stap)? Dan zijn dat productiefactoren. HDI: levensverwachting, onderwijs, inkomen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: drie delen, dus het antwoord is levensverwachting, onderwijs en inkomen."
+   ],
+   "uh": "Welke drie delen heeft de HDI?",
+   "ctx": "De Human Development Index (HDI) combineert levensverwachting, onderwijs en inkomen. Het groene bbp is het bbp min de geschatte (monetaire) waarde van de schade aan het milieu plus de geschatte waarde van verbetering aan het milieu. De World Happiness Index meet hoe gelukkig mensen zich voelen."
+  },
+  {
+   "v": "Een maatregel verkleint het totale surplus. Wat zegt dit over de welvaart?",
+   "o": [
+    "de welvaart daalt volgens deze indicator",
+    "de welvaart stijgt (verkeerde bewerking)",
+    "de welvaart blijft altijd gelijk (eenheid vergeten)",
+    "er is geen verband (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "Het bbp is een beperkte welvaartsmaatstaf: kijk naar reëel bbp, bbp per hoofd, de informele sector en externe effecten. Alternatieven zijn HDI, groen bbp (bbp − milieuschade + milieuverbetering) en de World Happiness Index.",
+   "uo": [
+    "Klopt: totaal surplus, dus het antwoord is de welvaart daalt volgens deze indicator.",
+    "Koos je de welvaart stijgt (verkeerde bewerking)? Dan stijg je het surplus dan niet. De welvaart daalt. Zo hoort het: totaal surplus.",
+    "Koos je de welvaart blijft altijd gelijk (eenheid vergeten)? Dan blijf je het surplus dan niet gelijk. De welvaart daalt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je er is geen verband (andere stap)? Dan is er een verband. De welvaart daalt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een maatregel verkleint het totale surplus. Wat zegt dit over de welvaart?",
+   "ctx": "Het totale surplus (consumentensurplus plus producentensurplus) is een beperkte indicator van welvaart. Stijgt het totale surplus door een maatregel, dan neemt de welvaart toe; een maatregel die handel verhindert, verkleint het totale surplus. Het zegt niets over verdeling of milieu."
+  },
+  {
+   "v": "Het nominale bbp stijgt 3% en de inflatie is 3%. Wat is de reële groei?",
+   "o": [
+    "3% (verkeerde bewerking)",
+    "6% (eenheid vergeten)",
+    "ongeveer 0%",
+    "−3% (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Het bbp is een beperkte welvaartsmaatstaf: kijk naar reëel bbp, bbp per hoofd, de informele sector en externe effecten. Alternatieven zijn HDI, groen bbp (bbp − milieuschade + milieuverbetering) en de World Happiness Index.",
+   "uo": [
+    "Koos je 3% (verkeerde bewerking)? Dan laat je de inflatie weg. Trek de inflatie af. Zo hoort het: 3 − 3.",
+    "Koos je 6% (eenheid vergeten)? Dan tel je op. Trek de inflatie af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 3 − 3, dus het antwoord is ongeveer 0%. Dit is de juiste stap in de som.",
+    "Koos je −3% (andere stap)? Dan is dat niet zo. 3 − 3 = 0. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Het nominale bbp stijgt 3% en de inflatie is 3%. Wat is de reële groei?",
+   "ctx": "Het nominale bbp wordt gemeten in prijzen van het jaar zelf en stijgt ook door inflatie. Het reële bbp is gecorrigeerd voor inflatie en meet de echte toename van de productie. Stijgt het nominale bbp met 6% en de prijzen met 4%, dan is de reële groei ongeveer 2%."
+  },
+  {
+   "v": "Wat is de nominale groei van het bbp?",
+   "o": [
+    "30%",
+    "6%",
+    "4%",
+    "2%"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 0,
+   "u": "Het bbp is een beperkte welvaartsmaatstaf: kijk naar reëel bbp, bbp per hoofd, de informele sector en externe effecten. Alternatieven zijn HDI, groen bbp (bbp − milieuschade + milieuverbetering) en de World Happiness Index.",
+   "uo": [
+    "Koos je 30%? Dan neem je het bedrag als procent. Deel door 500. Zo hoort het: 30 : 500.",
+    "Klopt: 30 : 500, dus het antwoord is 6%. Dit is de juiste stap in de som.",
+    "Koos je 4%? Dan is dat de inflatie. De nominale groei is 30 : 500. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 2%? Dan is dat de reële groei. De nominale groei is 6%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat is de nominale groei van het bbp?",
+   "ctx": "In een land is het nominale bbp 500 miljard euro in jaar 1 en 530 miljard euro in jaar 2. De prijzen stijgen 4% per jaar. Het land heeft 10 miljoen inwoners en een milieuschade van 40 miljard euro, met een milieuverbetering van 10 miljard euro."
+  },
+  {
+   "v": "Wat is de reële groei ongeveer?",
+   "o": [
+    "6%",
+    "4%",
+    "10%",
+    "2%"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 0,
+   "u": "Het bbp is een beperkte welvaartsmaatstaf: kijk naar reëel bbp, bbp per hoofd, de informele sector en externe effecten. Alternatieven zijn HDI, groen bbp (bbp − milieuschade + milieuverbetering) en de World Happiness Index.",
+   "uo": [
+    "Koos je 6%? Dan is dat de nominale groei. Corrigeer voor de inflatie. Zo hoort het: 6 − 4.",
+    "Koos je 4%? Dan is dat de inflatie. De reële groei is 6 − 4. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 10%? Dan tel je op. Trek de inflatie af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 6 − 4, dus het antwoord is 2%. Dit is de juiste stap in de som."
+   ],
+   "uh": "Wat is de reële groei ongeveer?",
+   "ctx": "In een land is het nominale bbp 500 miljard euro in jaar 1 en 530 miljard euro in jaar 2. De prijzen stijgen 4% per jaar. Het land heeft 10 miljoen inwoners en een milieuschade van 40 miljard euro, met een milieuverbetering van 10 miljard euro."
+  },
+  {
+   "v": "Wat is het nominale bbp per hoofd in jaar 2?",
+   "o": [
+    "53 000 euro",
+    "5 300 euro",
+    "50 000 euro",
+    "530 000 euro"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 1,
+   "u": "Het bbp is een beperkte welvaartsmaatstaf: kijk naar reëel bbp, bbp per hoofd, de informele sector en externe effecten. Alternatieven zijn HDI, groen bbp (bbp − milieuschade + milieuverbetering) en de World Happiness Index.",
+   "uo": [
+    "Klopt: 530 miljard : 10 miljoen, dus het antwoord is 53 000 euro.",
+    "Koos je 5 300 euro? Dan verschuif je de komma. 530 miljard : 10 miljoen = 53 000. Zo hoort het: 530 miljard : 10 miljoen.",
+    "Koos je 50 000 euro? Dan neem je het bbp van jaar 1. Gebruik jaar 2. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 530 000 euro? Dan verschuif je de komma. Deel door 10 miljoen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat is het nominale bbp per hoofd in jaar 2?",
+   "ctx": "In een land is het nominale bbp 500 miljard euro in jaar 1 en 530 miljard euro in jaar 2. De prijzen stijgen 4% per jaar. Het land heeft 10 miljoen inwoners en een milieuschade van 40 miljard euro, met een milieuverbetering van 10 miljard euro."
+  },
+  {
+   "v": "Hoeveel is het groene bbp in jaar 2 (bbp 530, schade 40, verbetering 10)?",
+   "o": [
+    "580 miljard euro (verkeerde bewerking)",
+    "490 miljard euro (eenheid vergeten)",
+    "500 miljard euro",
+    "530 miljard euro (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Het bbp is een beperkte welvaartsmaatstaf: kijk naar reëel bbp, bbp per hoofd, de informele sector en externe effecten. Alternatieven zijn HDI, groen bbp (bbp − milieuschade + milieuverbetering) en de World Happiness Index.",
+   "uo": [
+    "Koos je 580 miljard euro (verkeerde bewerking)? Dan tel je de schade erbij. De schade gaat eraf. Zo hoort het: 530 − 40 + 10.",
+    "Koos je 490 miljard euro (eenheid vergeten)? Dan vergeet je de verbetering. Tel de verbetering erbij op. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 530 − 40 + 10, dus het antwoord is 500 miljard euro.",
+    "Koos je 530 miljard euro (andere stap)? Dan neem je het gewone bbp. Corrigeer voor het milieu. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel is het groene bbp in jaar 2 (bbp 530, schade 40, verbetering 10)?",
+   "ctx": "In een land is het nominale bbp 500 miljard euro in jaar 1 en 530 miljard euro in jaar 2. De prijzen stijgen 4% per jaar. Het land heeft 10 miljoen inwoners en een milieuschade van 40 miljard euro, met een milieuverbetering van 10 miljard euro."
+  },
+  {
+   "v": "Waarom kan het groene bbp lager zijn dan het gewone bbp?",
+   "o": [
+    "omdat het bbp te hoog is (verkeerde bewerking)",
+    "de milieuschade is groter dan de milieuverbetering",
+    "omdat de inflatie hoog is (eenheid vergeten)",
+    "omdat er geen schade is (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Het bbp is een beperkte welvaartsmaatstaf: kijk naar reëel bbp, bbp per hoofd, de informele sector en externe effecten. Alternatieven zijn HDI, groen bbp (bbp − milieuschade + milieuverbetering) en de World Happiness Index.",
+   "uo": [
+    "Koos je omdat het bbp te hoog is (verkeerde bewerking)? Dan is dat niet de reden. De schade is groter. Zo hoort het: schade > verbetering.",
+    "Klopt: schade > verbetering, dus het antwoord is de milieuschade is groter dan de milieuverbetering.",
+    "Koos je omdat de inflatie hoog is (eenheid vergeten)? Dan is dat niet de reden. De schade is groter. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat er geen schade is (andere stap)? Dan is er wel schade. Ze is groter dan de verbetering. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom kan het groene bbp lager zijn dan het gewone bbp?",
+   "ctx": "De Human Development Index (HDI) combineert levensverwachting, onderwijs en inkomen. Het groene bbp is het bbp min de geschatte (monetaire) waarde van de schade aan het milieu plus de geschatte waarde van verbetering aan het milieu. De World Happiness Index meet hoe gelukkig mensen zich voelen."
+  },
+  {
+   "v": "Een land vervuilt zwaar maar zijn bbp groeit snel. Welke maatstaf geeft een eerlijker beeld?",
+   "o": [
+    "het nominale bbp",
+    "het totale bbp",
+    "het aantal inwoners",
+    "het groene bbp"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Het bbp is een beperkte welvaartsmaatstaf: kijk naar reëel bbp, bbp per hoofd, de informele sector en externe effecten. Alternatieven zijn HDI, groen bbp (bbp − milieuschade + milieuverbetering) en de World Happiness Index.",
+   "uo": [
+    "Koos je het nominale bbp? Dan tel je de vervuiling niet mee. Het groene bbp doet dat wel. Zo hoort het: milieu.",
+    "Koos je het totale bbp? Dan tel je de vervuiling niet mee. Het groene bbp doet dat wel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het aantal inwoners? Dan is dat geen welvaartsmaatstaf. Het groene bbp doet dat wel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: milieu, dus het antwoord is het groene bbp. Dit is de juiste stap in de som."
+   ],
+   "uh": "Een land vervuilt zwaar maar zijn bbp groeit snel. Welke maatstaf geeft een eerlijker beeld?",
+   "ctx": "De informele sector bestaat uit productie die niet in het bbp is opgenomen, zoals vrijwilligerswerk, zwartwerk en huishoudelijk werk. Externe effecten (zoals vervuiling of voordelen voor derden) staan niet in de marktprijs en dus niet goed in het bbp. Een groeiend bbp kan daardoor een te rooskleurig beeld van de welvaart geven."
+  },
+  {
+   "v": "Een invoerheffing vermindert de handel. Wat gebeurt er met het totale surplus?",
+   "o": [
+    "het daalt",
+    "het stijgt",
+    "het blijft gelijk",
+    "het wordt nul"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Het bbp is een beperkte welvaartsmaatstaf: kijk naar reëel bbp, bbp per hoofd, de informele sector en externe effecten. Alternatieven zijn HDI, groen bbp (bbp − milieuschade + milieuverbetering) en de World Happiness Index.",
+   "uo": [
+    "Klopt: minder handel, dus het antwoord is het daalt.",
+    "Koos je het stijgt? Dan stijg je het surplus niet. Minder handel verlaagt het. Zo hoort het: minder handel.",
+    "Koos je het blijft gelijk? Dan blijf je het niet gelijk. Het daalt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het wordt nul? Dan word je het niet nul. Het daalt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een invoerheffing vermindert de handel. Wat gebeurt er met het totale surplus?",
+   "ctx": "Het totale surplus (consumentensurplus plus producentensurplus) is een beperkte indicator van welvaart. Stijgt het totale surplus door een maatregel, dan neemt de welvaart toe; een maatregel die handel verhindert, verkleint het totale surplus. Het zegt niets over verdeling of milieu."
+  },
+  {
+   "v": "Land B heeft een groter bbp dan land A maar 3 keer zoveel inwoners. Welk land heeft het hoogste bbp per hoofd?",
+   "o": [
+    "land B (verkeerde bewerking)",
+    "ze zijn gelijk (eenheid vergeten)",
+    "land A (60 000 tegen 30 000)",
+    "dat is niet te bepalen (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 1,
+   "u": "Het bbp is een beperkte welvaartsmaatstaf: kijk naar reëel bbp, bbp per hoofd, de informele sector en externe effecten. Alternatieven zijn HDI, groen bbp (bbp − milieuschade + milieuverbetering) en de World Happiness Index.",
+   "uo": [
+    "Koos je land B (verkeerde bewerking)? Dan heef je land B een lager bbp per hoofd. Het grotere bbp wordt over meer mensen verdeeld. Zo hoort het: 900 : 30 < 600 : 10.",
+    "Koos je ze zijn gelijk (eenheid vergeten)? Dan is dat niet zo. 60 000 tegen 30 000. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 900 : 30 < 600 : 10, dus het antwoord is land A (60 000 tegen 30 000).",
+    "Koos je dat is niet te bepalen (andere stap)? Dan is dat wel te bepalen. Deel het bbp door de inwoners. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Land B heeft een groter bbp dan land A maar 3 keer zoveel inwoners. Welk land heeft het hoogste bbp per hoofd?",
+   "ctx": "Het bbp per hoofd is het bbp gedeeld door het aantal inwoners. Land A heeft een bbp van 600 miljard en 10 miljoen inwoners: 60 000 euro per hoofd. Land B heeft een bbp van 900 miljard en 30 miljoen inwoners: 30 000 euro per hoofd. Het grotere totale bbp zegt dus weinig over de welvaart per persoon."
+  },
+  {
+   "v": "Waarom meet het reële bbp de echte groei beter dan het nominale bbp?",
+   "o": [
+    "omdat het groter is",
+    "het is gecorrigeerd voor prijsstijging",
+    "omdat het de export meet",
+    "omdat het per hoofd is"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 0,
+   "u": "Het bbp is een beperkte welvaartsmaatstaf: kijk naar reëel bbp, bbp per hoofd, de informele sector en externe effecten. Alternatieven zijn HDI, groen bbp (bbp − milieuschade + milieuverbetering) en de World Happiness Index.",
+   "uo": [
+    "Koos je omdat het groter is? Dan is dat niet de reden. Het is gecorrigeerd voor prijzen. Zo hoort het: constante prijzen.",
+    "Klopt: constante prijzen, dus het antwoord is het is gecorrigeerd voor prijsstijging.",
+    "Koos je omdat het de export meet? Dan is dat niet de reden. Het is gecorrigeerd voor prijzen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat het per hoofd is? Dan is dat niet de reden. Het is gecorrigeerd voor prijzen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom meet het reële bbp de echte groei beter dan het nominale bbp?",
+   "ctx": "Het nominale bbp wordt gemeten in prijzen van het jaar zelf en stijgt ook door inflatie. Het reële bbp is gecorrigeerd voor inflatie en meet de echte toename van de productie. Stijgt het nominale bbp met 6% en de prijzen met 4%, dan is de reële groei ongeveer 2%."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "In een land is het nominale bbp 500 miljard euro in jaar 1 en 530 miljard euro in jaar 2. De prijzen stijgen 4% per jaar. Een journalist schrijft dat de economie 6% groeit en dat de koopkracht dus flink is gestegen.",
+   "v": "Bereken de nominale groei en de reële groei en leg uit wat het verschil betekent.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Nominaal 30 : 500 = 6% (1p). Reëel ongeveer 6 − 4 = 2% (1p). Het nominale bbp stijgt ook door inflatie (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Land A heeft een bbp van 600 miljard en 10 miljoen inwoners. Land B heeft een bbp van 900 miljard en 30 miljoen inwoners. Een leerling zegt dat land B welvarender is omdat het bbp groter is.",
+   "v": "Bereken het bbp per hoofd van beide landen en leg uit wie het hoogste heeft.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Land A 60 000 euro (1p). Land B 30 000 euro (1p). Land A heeft het hoogste bbp per hoofd (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een land heeft een bbp van 530 miljard euro, een milieuschade van 40 miljard euro en een milieuverbetering van 10 miljard euro. Een milieuorganisatie vraagt naar het groene bbp en wil weten of de groei eigenlijk wel zo goed is.",
+   "v": "Bereken het groene bbp en leg uit waarom het lager is.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "530 − 40 + 10 = 500 miljard (1p). De schade is groter dan de verbetering (1p). Het groene bbp houdt rekening met milieu (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een land kijkt naar het bbp, de HDI en de World Happiness Index om de welvaart te beoordelen. Een leerling vraagt wat die maatstaven meten en waarom één getal niet genoeg is om welvaart te beoordelen.",
+   "v": "Noem wat de HDI en de World Happiness Index meten en waarom het bbp beperkt is.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "HDI: levensverwachting, onderwijs en inkomen (1p). WHI: geluk (1p). Het bbp mist informele sector en externe effecten (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een maatregel van de overheid leidt tot minder handel op een markt. Een econoom zegt dat het totale surplus daalt en dat dit invloed heeft op de welvaart van consumenten en producenten.",
+   "v": "Leg uit hoe het totale surplus de welvaart aangeeft.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Totaal surplus is consumenten- plus producentensurplus (1p). Minder handel verlaagt het totale surplus (1p). De welvaart daalt volgens deze indicator (1p)."
+  }
+ ]
+}

@@ -6580,6 +6580,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "E6",
+      "lo": "ec.E.6",
+      "gs": 2,
+      "naam": "Welvaart meten: nominaal en reëel bbp, bbp per hoofd en alternatieve maatstaven",
+      "beschrijving": "Je legt uit waarom het bbp een beperkte welvaartsmaatstaf is (nominaal en reëel, per hoofd, informele sector, externe effecten) en kent en gebruikt de alternatieve maatstaven: Human Development Index, groen bbp en World Happiness Index.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Nominaal en reëel bbp",
+       "Bbp per hoofd",
+       "Informele sector en externe effecten",
+       "Alternatieve maatstaven",
+       "Surplus als welvaartsindicator"
+      ],
+      "nSv": 25,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    }
