@@ -6643,6 +6643,27 @@ var VAKKEN = [
       "nOe": 5,
       "nBeg": 12,
       "hasSam": true
+     },
+     {
+      "id": "E9",
+      "lo": "ec.E.9",
+      "gs": 2,
+      "naam": "Werkloosheid: soorten, oorzaken en gevolgen",
+      "beschrijving": "Je rekent met arbeidsaanbod, arbeidsvraag, werkgelegenheid en vacatures, berekent het werkloosheidspercentage en onderscheidt frictie-, structurele, conjuncturele en seizoenswerkloosheid met hun oorzaken.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Arbeidsaanbod en arbeidsvraag",
+       "Het werkloosheidspercentage",
+       "Soorten werkloosheid",
+       "Oorzaken van werkloosheid",
+       "Maatregelen en gevolgen"
+      ],
+      "nSv": 25,
+      "nOe": 5,
+      "nBeg": 12,
+      "hasSam": true
      }
     ]
    }

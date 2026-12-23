@@ -263549,6 +263549,646 @@ var VAKKEN = [
         "u": "De verdeling wordt gelijker (1p). Hoge inkomens betalen meer, lage inkomens krijgen meer (1p). Mogelijk minder prikkel om meer te verdienen (1p)."
        }
       ]
+     },
+     {
+      "id": "E9",
+      "lo": "ec.E.9",
+      "gs": 2,
+      "naam": "Werkloosheid: soorten, oorzaken en gevolgen",
+      "beschrijving": "Je rekent met arbeidsaanbod, arbeidsvraag, werkgelegenheid en vacatures, berekent het werkloosheidspercentage en onderscheidt frictie-, structurele, conjuncturele en seizoenswerkloosheid met hun oorzaken.",
+      "ceStatus": "CE",
+      "binas": "",
+      "val": "",
+      "onderwerpen": [
+       "Arbeidsaanbod en arbeidsvraag",
+       "Het werkloosheidspercentage",
+       "Soorten werkloosheid",
+       "Oorzaken van werkloosheid",
+       "Maatregelen en gevolgen"
+      ],
+      "sam": "Het arbeidsaanbod is de beroepsbevolking, de arbeidsvraag is werkgelegenheid plus vacatures. Het werkloosheidspercentage is werklozen gedeeld door de beroepsbevolking maal 100%. Er zijn frictie-, structurele (kwalitatief en kwantitatief), conjuncturele en seizoenswerkloosheid. Oorzaken zijn onder meer mismatch, te weinig vraag, hoge loonkosten, uitkeringen, nieuwe technologie en outsourcing.",
+      "begrippen": [
+       {
+        "t": "Arbeidsaanbod",
+        "d": "De beroepsbevolking."
+       },
+       {
+        "t": "Arbeidsvraag",
+        "d": "Werkgelegenheid plus openstaande vacatures."
+       },
+       {
+        "t": "Werkloosheid",
+        "d": "Mensen die werk zoeken zonder baan."
+       },
+       {
+        "t": "Werkloosheidspercentage",
+        "d": "Werklozen gedeeld door de beroepsbevolking maal 100%."
+       },
+       {
+        "t": "Frictiewerkloosheid",
+        "d": "Tijdelijk tussen twee banen."
+       },
+       {
+        "t": "Structurele werkloosheid",
+        "d": "Mismatch of banentekort."
+       },
+       {
+        "t": "Kwalitatief structureel",
+        "d": "Opleiding, kwaliteiten of regio passen niet."
+       },
+       {
+        "t": "Kwantitatief structureel",
+        "d": "Te weinig banen."
+       },
+       {
+        "t": "Conjuncturele werkloosheid",
+        "d": "Te weinig vraag naar producten."
+       },
+       {
+        "t": "Seizoenswerkloosheid",
+        "d": "Werk dat per seizoen verschilt."
+       },
+       {
+        "t": "Mismatch",
+        "d": "Vraag en aanbod van arbeid passen niet bij elkaar."
+       },
+       {
+        "t": "Outsourcing",
+        "d": "Werk verplaatsen naar het buitenland."
+       }
+      ],
+      "sv": [
+       {
+        "v": "Wat is het arbeidsaanbod?",
+        "o": [
+         "de werkgelegenheid",
+         "de beroepsbevolking",
+         "het aantal vacatures",
+         "het aantal werklozen"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 0,
+        "u": "Werkloosheidspercentage = werklozen : beroepsbevolking × 100%. Frictie: tijd tussen twee banen. Structureel: mismatch of te weinig banen. Conjunctureel: te weinig vraag naar producten. Seizoen: werk dat per seizoen verschilt.",
+        "uo": [
+         "Koos je de werkgelegenheid? Dan is dat het aantal banen. Het aanbod is de beroepsbevolking. Zo hoort het: werk of werk zoekend.",
+         "Klopt: werk of werk zoekend, dus het antwoord is de beroepsbevolking.",
+         "Koos je het aantal vacatures? Dan is dat een deel van de vraag. Het aanbod is de beroepsbevolking. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je het aantal werklozen? Dan is dat een deel van het aanbod. Het aanbod is de beroepsbevolking. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat is het arbeidsaanbod?"
+       },
+       {
+        "v": "Waaruit bestaat de arbeidsvraag?",
+        "o": [
+         "beroepsbevolking plus werklozen",
+         "alleen werkgelegenheid",
+         "werklozen plus vacatures",
+         "werkgelegenheid plus vacatures"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 0,
+        "u": "Werkloosheidspercentage = werklozen : beroepsbevolking × 100%. Frictie: tijd tussen twee banen. Structureel: mismatch of te weinig banen. Conjunctureel: te weinig vraag naar producten. Seizoen: werk dat per seizoen verschilt.",
+        "uo": [
+         "Koos je beroepsbevolking plus werklozen? Dan is dat aanbod. De vraag is werkgelegenheid plus vacatures. Zo hoort het: banen en open banen.",
+         "Koos je alleen werkgelegenheid? Dan laat je vacatures weg. Tel beide op. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je werklozen plus vacatures? Dan is dat niet de vraag. De vraag is werkgelegenheid plus vacatures. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: banen en open banen, dus het antwoord is werkgelegenheid plus vacatures."
+        ],
+        "uh": "Waaruit bestaat de arbeidsvraag?"
+       },
+       {
+        "v": "Hoe bereken je het werkloosheidspercentage?",
+        "o": [
+         "werklozen gedeeld door de beroepsbevolking maal 100%",
+         "werklozen gedeeld door het aantal werkenden (verkeerde bewerking)",
+         "werkenden gedeeld door werklozen (eenheid vergeten)",
+         "vacatures gedeeld door werklozen (andere stap)"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 1,
+        "u": "Werkloosheidspercentage = werklozen : beroepsbevolking × 100%. Frictie: tijd tussen twee banen. Structureel: mismatch of te weinig banen. Conjunctureel: te weinig vraag naar producten. Seizoen: werk dat per seizoen verschilt.",
+        "uo": [
+         "Klopt: aandeel, dus het antwoord is werklozen gedeeld door de beroepsbevolking maal 100%.",
+         "Koos je werklozen gedeeld door het aantal werkenden (verkeerde bewerking)? Dan deel je door werkenden. Deel door de beroepsbevolking. Zo hoort het: aandeel.",
+         "Koos je werkenden gedeeld door werklozen (eenheid vergeten)? Dan draai je de deling om. Het is werklozen : beroepsbevolking. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je vacatures gedeeld door werklozen (andere stap)? Dan is dat geen werkloosheidspercentage. Het is werklozen : beroepsbevolking."
+        ],
+        "uh": "Hoe bereken je het werkloosheidspercentage?"
+       },
+       {
+        "v": "Iemand verlaat zijn baan en zoekt een nieuwe. Welke werkloosheid is dit?",
+        "o": [
+         "structurele werkloosheid",
+         "conjuncturele werkloosheid",
+         "frictiewerkloosheid",
+         "seizoenswerkloosheid"
+        ],
+        "c": 2,
+        "d": 1,
+        "s": 2,
+        "u": "Werkloosheidspercentage = werklozen : beroepsbevolking × 100%. Frictie: tijd tussen twee banen. Structureel: mismatch of te weinig banen. Conjunctureel: te weinig vraag naar producten. Seizoen: werk dat per seizoen verschilt.",
+        "uo": [
+         "Koos je structurele werkloosheid? Dan is dat een mismatch of banentekort. Dit is tijdelijk tussen banen. Zo hoort het: tijdelijk tussen banen.",
+         "Koos je conjuncturele werkloosheid? Dan is dat door te weinig vraag. Dit is tijdelijk tussen banen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: tijdelijk tussen banen, dus het antwoord is frictiewerkloosheid.",
+         "Koos je seizoenswerkloosheid? Dan is dat per seizoen. Dit is tijdelijk tussen banen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Iemand verlaat zijn baan en zoekt een nieuwe. Welke werkloosheid is dit?"
+       },
+       {
+        "v": "Een bouwvakker is in de winter zonder werk. Welke werkloosheid is dit?",
+        "o": [
+         "frictiewerkloosheid",
+         "seizoenswerkloosheid",
+         "structurele werkloosheid",
+         "conjuncturele werkloosheid"
+        ],
+        "c": 1,
+        "d": 1,
+        "s": 2,
+        "u": "Werkloosheidspercentage = werklozen : beroepsbevolking × 100%. Frictie: tijd tussen twee banen. Structureel: mismatch of te weinig banen. Conjunctureel: te weinig vraag naar producten. Seizoen: werk dat per seizoen verschilt.",
+        "uo": [
+         "Koos je frictiewerkloosheid? Dan is dat tussen twee banen. Dit is seizoensgebonden. Zo hoort het: per seizoen.",
+         "Klopt: per seizoen, dus het antwoord is seizoenswerkloosheid.",
+         "Koos je structurele werkloosheid? Dan is dat een mismatch of banentekort. Dit is seizoensgebonden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je conjuncturele werkloosheid? Dan is dat door te weinig vraag. Dit is seizoensgebonden. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Een bouwvakker is in de winter zonder werk. Welke werkloosheid is dit?"
+       },
+       {
+        "v": "Door een recessie is er te weinig vraag naar producten. Welke werkloosheid ontstaat?",
+        "o": [
+         "frictiewerkloosheid (verkeerde bewerking)",
+         "seizoenswerkloosheid (eenheid vergeten)",
+         "structurele werkloosheid (andere stap)",
+         "conjuncturele werkloosheid"
+        ],
+        "c": 3,
+        "d": 1,
+        "s": 2,
+        "u": "Werkloosheidspercentage = werklozen : beroepsbevolking × 100%. Frictie: tijd tussen twee banen. Structureel: mismatch of te weinig banen. Conjunctureel: te weinig vraag naar producten. Seizoen: werk dat per seizoen verschilt.",
+        "uo": [
+         "Koos je frictiewerkloosheid (verkeerde bewerking)? Dan is dat tussen twee banen. Dit is conjunctuurgebonden. Zo hoort het: te weinig vraag.",
+         "Koos je seizoenswerkloosheid (eenheid vergeten)? Dan is dat per seizoen. Dit is conjunctuurgebonden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je structurele werkloosheid (andere stap)? Dan is dat een mismatch. Dit is conjunctuurgebonden. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: te weinig vraag, dus het antwoord is conjuncturele werkloosheid."
+        ],
+        "uh": "Door een recessie is er te weinig vraag naar producten. Welke werkloosheid ontstaat?"
+       },
+       {
+        "v": "Welke oorzaak van werkloosheid is een mismatch?",
+        "o": [
+         "opleiding of regio van werklozen past niet bij de vacatures",
+         "een te lage rente (verkeerde bewerking)",
+         "te weinig inflatie (eenheid vergeten)",
+         "te veel export (andere stap)"
+        ],
+        "c": 0,
+        "d": 1,
+        "s": 3,
+        "u": "Werkloosheidspercentage = werklozen : beroepsbevolking × 100%. Frictie: tijd tussen twee banen. Structureel: mismatch of te weinig banen. Conjunctureel: te weinig vraag naar producten. Seizoen: werk dat per seizoen verschilt.",
+        "uo": [
+         "Klopt: kwalitatief, dus het antwoord is opleiding of regio van werklozen past niet bij de vacatures.",
+         "Koos je een te lage rente (verkeerde bewerking)? Dan is dat geen mismatch. Een mismatch is opleiding of regio die niet past. Zo hoort het: kwalitatief.",
+         "Koos je te weinig inflatie (eenheid vergeten)? Dan is dat geen mismatch. Een mismatch is opleiding of regio die niet past. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je te veel export (andere stap)? Dan is dat geen mismatch. Een mismatch is opleiding of regio die niet past. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke oorzaak van werkloosheid is een mismatch?"
+       },
+       {
+        "v": "Waarom is de arbeidsvraag meer dan alleen de werkgelegenheid?",
+        "o": [
+         "omdat werklozen ook vragen (verkeerde bewerking)",
+         "omdat het aanbod groter is (eenheid vergeten)",
+         "ook de openstaande vacatures horen erbij",
+         "omdat de loonkosten stijgen (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 0,
+        "u": "Werkloosheidspercentage = werklozen : beroepsbevolking × 100%. Frictie: tijd tussen twee banen. Structureel: mismatch of te weinig banen. Conjunctureel: te weinig vraag naar producten. Seizoen: werk dat per seizoen verschilt.",
+        "uo": [
+         "Koos je omdat werklozen ook vragen (verkeerde bewerking)? Dan vragen werklozen geen arbeid. Vacatures horen erbij. Zo hoort het: banen en open banen.",
+         "Koos je omdat het aanbod groter is (eenheid vergeten)? Dan is dat niet de reden. Vacatures horen erbij. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: banen en open banen, dus het antwoord is ook de openstaande vacatures horen erbij.",
+         "Koos je omdat de loonkosten stijgen (andere stap)? Dan is dat niet de reden. Vacatures horen erbij. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom is de arbeidsvraag meer dan alleen de werkgelegenheid?",
+        "ctx": "Het arbeidsaanbod is de beroepsbevolking: iedereen die werkt of werk zoekt. De arbeidsvraag is de werkgelegenheid (het aantal banen dat bezet is) plus het aantal openstaande vacatures. Werkloosheid is het deel van de beroepsbevolking dat werk zoekt maar geen baan heeft. Loonontwikkeling en contractvormen (vast, flexibel) beïnvloeden de arbeidsmarkt."
+       },
+       {
+        "v": "Beroepsbevolking 9 miljoen, werklozen 0,4 miljoen. Wat is het werkloosheidspercentage?",
+        "o": [
+         "ongeveer 44% (verkeerde bewerking)",
+         "ongeveer 4,4%",
+         "ongeveer 0,4% (eenheid vergeten)",
+         "ongeveer 4,7% (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 1,
+        "u": "Werkloosheidspercentage = werklozen : beroepsbevolking × 100%. Frictie: tijd tussen twee banen. Structureel: mismatch of te weinig banen. Conjunctureel: te weinig vraag naar producten. Seizoen: werk dat per seizoen verschilt.",
+        "uo": [
+         "Koos je ongeveer 44% (verkeerde bewerking)? Dan verschuif je de komma. 0,4 : 9 ≈ 0,044. Zo hoort het: 0,4 : 9.",
+         "Klopt: 0,4 : 9, dus het antwoord is ongeveer 4,4%. Dit is de juiste stap in de som.",
+         "Koos je ongeveer 0,4% (eenheid vergeten)? Dan neem je het getal als percentage. Deel door de beroepsbevolking. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je ongeveer 4,7% (andere stap)? Dan deel je door de werkenden (8,6). Deel door de beroepsbevolking. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Beroepsbevolking 9 miljoen, werklozen 0,4 miljoen. Wat is het werkloosheidspercentage?",
+        "ctx": "Het werkloosheidspercentage is het aantal werklozen gedeeld door de beroepsbevolking, maal 100%. Bij een beroepsbevolking van 9 miljoen met 8,6 miljoen werkenden zijn er 0,4 miljoen werklozen: 0,4 : 9 × 100% ≈ 4,4%. De arbeidsvraag is 8,6 miljoen banen plus 0,2 miljoen vacatures, samen 8,8 miljoen."
+       },
+       {
+        "v": "Hoe groot is de arbeidsvraag (8,6 miljoen banen en 0,2 miljoen vacatures)?",
+        "o": [
+         "8,4 miljoen (verkeerde bewerking)",
+         "9 miljoen (eenheid vergeten)",
+         "0,2 miljoen (andere stap)",
+         "8,8 miljoen"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 1,
+        "u": "Werkloosheidspercentage = werklozen : beroepsbevolking × 100%. Frictie: tijd tussen twee banen. Structureel: mismatch of te weinig banen. Conjunctureel: te weinig vraag naar producten. Seizoen: werk dat per seizoen verschilt.",
+        "uo": [
+         "Koos je 8,4 miljoen (verkeerde bewerking)? Dan trek je af. Tel op. Zo hoort het: 8,6 + 0,2.",
+         "Koos je 9 miljoen (eenheid vergeten)? Dan is dat de beroepsbevolking. De vraag is 8,8. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 0,2 miljoen (andere stap)? Dan neem je alleen de vacatures. Tel de banen erbij. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 8,6 + 0,2, dus het antwoord is 8,8 miljoen. Dit is de juiste stap in de som."
+        ],
+        "uh": "Hoe groot is de arbeidsvraag (8,6 miljoen banen en 0,2 miljoen vacatures)?",
+        "ctx": "Het werkloosheidspercentage is het aantal werklozen gedeeld door de beroepsbevolking, maal 100%. Bij een beroepsbevolking van 9 miljoen met 8,6 miljoen werkenden zijn er 0,4 miljoen werklozen: 0,4 : 9 × 100% ≈ 4,4%. De arbeidsvraag is 8,6 miljoen banen plus 0,2 miljoen vacatures, samen 8,8 miljoen."
+       },
+       {
+        "v": "Hoe groot is de beroepsbevolking als er 8,6 miljoen werkenden en 0,4 miljoen werklozen zijn?",
+        "o": [
+         "9 miljoen",
+         "8,2 miljoen",
+         "8,6 miljoen",
+         "0,4 miljoen"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 1,
+        "u": "Werkloosheidspercentage = werklozen : beroepsbevolking × 100%. Frictie: tijd tussen twee banen. Structureel: mismatch of te weinig banen. Conjunctureel: te weinig vraag naar producten. Seizoen: werk dat per seizoen verschilt.",
+        "uo": [
+         "Klopt: 8,6 + 0,4, dus het antwoord is 9 miljoen. Dit is de juiste stap in de som.",
+         "Koos je 8,2 miljoen? Dan trek je af. Tel werkenden en werklozen op. Zo hoort het: 8,6 + 0,4.",
+         "Koos je 8,6 miljoen? Dan neem je alleen de werkenden. Tel de werklozen erbij. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 0,4 miljoen? Dan neem je alleen de werklozen. Tel de werkenden erbij. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoe groot is de beroepsbevolking als er 8,6 miljoen werkenden en 0,4 miljoen werklozen zijn?",
+        "ctx": "Het werkloosheidspercentage is het aantal werklozen gedeeld door de beroepsbevolking, maal 100%. Bij een beroepsbevolking van 9 miljoen met 8,6 miljoen werkenden zijn er 0,4 miljoen werklozen: 0,4 : 9 × 100% ≈ 4,4%. De arbeidsvraag is 8,6 miljoen banen plus 0,2 miljoen vacatures, samen 8,8 miljoen."
+       },
+       {
+        "v": "Wat is kwalitatief structurele werkloosheid?",
+        "o": [
+         "er zijn te weinig banen door automatisering (verkeerde bewerking)",
+         "tijdelijke werkloosheid door een recessie (eenheid vergeten)",
+         "de opleiding of kwaliteiten passen niet bij de vacatures",
+         "werkloosheid per seizoen (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 2,
+        "u": "Werkloosheidspercentage = werklozen : beroepsbevolking × 100%. Frictie: tijd tussen twee banen. Structureel: mismatch of te weinig banen. Conjunctureel: te weinig vraag naar producten. Seizoen: werk dat per seizoen verschilt.",
+        "uo": [
+         "Koos je er zijn te weinig banen door automatisering (verkeerde bewerking)? Dan is dat kwantitatief structureel. Kwalitatief is mismatch. Zo hoort het: mismatch.",
+         "Koos je tijdelijke werkloosheid door een recessie (eenheid vergeten)? Dan is dat conjunctureel. Kwalitatief is mismatch. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: mismatch, dus het antwoord is de opleiding of kwaliteiten passen niet bij de vacatures.",
+         "Koos je werkloosheid per seizoen (andere stap)? Dan is dat seizoensgebonden. Kwalitatief is mismatch. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat is kwalitatief structurele werkloosheid?",
+        "ctx": "Frictiewerkloosheid is tijdelijke werkloosheid tussen twee banen. Structurele werkloosheid heeft een mismatch (kwalitatief: opleiding, kwaliteiten of regio passen niet) of een tekort aan banen (kwantitatief). Conjuncturele werkloosheid komt door te weinig vraag naar producten in een laagconjunctuur. Seizoenswerkloosheid hangt samen met werk dat per seizoen verschilt, zoals in de bouw of toerisme."
+       },
+       {
+        "v": "Door automatisering verdwijnen banen in de industrie. Welke werkloosheid is dit?",
+        "o": [
+         "kwalitatief structurele werkloosheid (verkeerde bewerking)",
+         "kwantitatief structurele werkloosheid",
+         "frictiewerkloosheid (eenheid vergeten)",
+         "seizoenswerkloosheid (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 2,
+        "u": "Werkloosheidspercentage = werklozen : beroepsbevolking × 100%. Frictie: tijd tussen twee banen. Structureel: mismatch of te weinig banen. Conjunctureel: te weinig vraag naar producten. Seizoen: werk dat per seizoen verschilt.",
+        "uo": [
+         "Koos je kwalitatief structurele werkloosheid (verkeerde bewerking)? Dan is dat een mismatch. Hier verdwijnen banen. Zo hoort het: te weinig banen.",
+         "Klopt: te weinig banen, dus het antwoord is kwantitatief structurele werkloosheid.",
+         "Koos je frictiewerkloosheid (eenheid vergeten)? Dan is dat tussen twee banen. Hier verdwijnen banen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je seizoenswerkloosheid (andere stap)? Dan is dat per seizoen. Hier verdwijnen banen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Door automatisering verdwijnen banen in de industrie. Welke werkloosheid is dit?",
+        "ctx": "Frictiewerkloosheid is tijdelijke werkloosheid tussen twee banen. Structurele werkloosheid heeft een mismatch (kwalitatief: opleiding, kwaliteiten of regio passen niet) of een tekort aan banen (kwantitatief). Conjuncturele werkloosheid komt door te weinig vraag naar producten in een laagconjunctuur. Seizoenswerkloosheid hangt samen met werk dat per seizoen verschilt, zoals in de bouw of toerisme."
+       },
+       {
+        "v": "Een hoog minimumloon of cao-loon maakt arbeid duurder. Wat kan het gevolg zijn?",
+        "o": [
+         "werkgevers vragen meer arbeid (verkeerde bewerking)",
+         "de werkloosheid daalt (eenheid vergeten)",
+         "er verandert niets (andere stap)",
+         "werkgevers vragen minder arbeid en de werkloosheid stijgt"
+        ],
+        "c": 3,
+        "d": 2,
+        "s": 3,
+        "u": "Werkloosheidspercentage = werklozen : beroepsbevolking × 100%. Frictie: tijd tussen twee banen. Structureel: mismatch of te weinig banen. Conjunctureel: te weinig vraag naar producten. Seizoen: werk dat per seizoen verschilt.",
+        "uo": [
+         "Koos je werkgevers vragen meer arbeid (verkeerde bewerking)? Dan vragen ze minder bij duurdere arbeid. De werkloosheid stijgt. Zo hoort het: loonkosten.",
+         "Koos je de werkloosheid daalt (eenheid vergeten)? Dan stijg je ze juist. Werkgevers vragen minder. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je er verandert niets (andere stap)? Dan verander je er wel iets. Werkgevers vragen minder. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: loonkosten, dus het antwoord is werkgevers vragen minder arbeid en de werkloosheid stijgt."
+        ],
+        "uh": "Een hoog minimumloon of cao-loon maakt arbeid duurder. Wat kan het gevolg zijn?",
+        "ctx": "Oorzaken zijn fricties op de arbeidsmarkt, een mismatch tussen vraag en aanbod (opleiding, kwaliteiten, regio), te weinig vraag naar producten (binnenlands of export), te hoge loonkosten (cao, minimumloon), de hoogte en voorwaarden van sociale uitkeringen, en vrijhandel, nieuwe technologie en outsourcing."
+       },
+       {
+        "v": "Waarom kan outsourcing naar het buitenland werkloosheid veroorzaken?",
+        "o": [
+         "banen verdwijnen naar landen met lagere kosten",
+         "omdat de rente stijgt (verkeerde bewerking)",
+         "omdat de belasting daalt (eenheid vergeten)",
+         "omdat het bbp stijgt (andere stap)"
+        ],
+        "c": 0,
+        "d": 2,
+        "s": 3,
+        "u": "Werkloosheidspercentage = werklozen : beroepsbevolking × 100%. Frictie: tijd tussen twee banen. Structureel: mismatch of te weinig banen. Conjunctureel: te weinig vraag naar producten. Seizoen: werk dat per seizoen verschilt.",
+        "uo": [
+         "Klopt: vrijhandel, dus het antwoord is banen verdwijnen naar landen met lagere kosten.",
+         "Koos je omdat de rente stijgt (verkeerde bewerking)? Dan is dat niet de reden. Banen verdwijnen naar het buitenland. Zo hoort het: vrijhandel.",
+         "Koos je omdat de belasting daalt (eenheid vergeten)? Dan is dat niet de reden. Banen verdwijnen naar het buitenland. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat het bbp stijgt (andere stap)? Dan is dat niet de reden. Banen verdwijnen naar het buitenland. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom kan outsourcing naar het buitenland werkloosheid veroorzaken?",
+        "ctx": "Oorzaken zijn fricties op de arbeidsmarkt, een mismatch tussen vraag en aanbod (opleiding, kwaliteiten, regio), te weinig vraag naar producten (binnenlands of export), te hoge loonkosten (cao, minimumloon), de hoogte en voorwaarden van sociale uitkeringen, en vrijhandel, nieuwe technologie en outsourcing."
+       },
+       {
+        "v": "Welke maatregel helpt tegen mismatch?",
+        "o": [
+         "een lagere rente (verkeerde bewerking)",
+         "hogere importtarieven (eenheid vergeten)",
+         "omscholing van werklozen",
+         "hogere uitkeringen (andere stap)"
+        ],
+        "c": 2,
+        "d": 2,
+        "s": 4,
+        "u": "Werkloosheidspercentage = werklozen : beroepsbevolking × 100%. Frictie: tijd tussen twee banen. Structureel: mismatch of te weinig banen. Conjunctureel: te weinig vraag naar producten. Seizoen: werk dat per seizoen verschilt.",
+        "uo": [
+         "Koos je een lagere rente (verkeerde bewerking)? Dan is dat monetair beleid. Omscholing past bij mismatch. Zo hoort het: nieuwe vaardigheden.",
+         "Koos je hogere importtarieven (eenheid vergeten)? Dan is dat protectie. Omscholing past bij mismatch. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: nieuwe vaardigheden, dus het antwoord is omscholing van werklozen.",
+         "Koos je hogere uitkeringen (andere stap)? Dan los je dat de mismatch niet op. Omscholing past erbij. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke maatregel helpt tegen mismatch?",
+        "ctx": "Werkloosheid kost de samenleving productie en inkomen, en verlaagt het bbp. Maatregelen zijn omscholing (tegen mismatch), stimulerend begrotingsbeleid (tegen conjuncturele werkloosheid), lagere loonkosten of flexibelere contracten. De overheid betaalt bovendien uitkeringen, wat het begrotingstekort vergroot."
+       },
+       {
+        "v": "Welke maatregel helpt tegen conjuncturele werkloosheid?",
+        "o": [
+         "afremmend begrotingsbeleid (verkeerde bewerking)",
+         "stimulerend begrotingsbeleid",
+         "omscholing alleen (eenheid vergeten)",
+         "hogere belastingen (andere stap)"
+        ],
+        "c": 1,
+        "d": 2,
+        "s": 4,
+        "u": "Werkloosheidspercentage = werklozen : beroepsbevolking × 100%. Frictie: tijd tussen twee banen. Structureel: mismatch of te weinig banen. Conjunctureel: te weinig vraag naar producten. Seizoen: werk dat per seizoen verschilt.",
+        "uo": [
+         "Koos je afremmend begrotingsbeleid (verkeerde bewerking)? Dan vergroo je dat de werkloosheid. Stimuleren verhoogt de vraag. Zo hoort het: meer vraag.",
+         "Klopt: meer vraag, dus het antwoord is stimulerend begrotingsbeleid.",
+         "Koos je omscholing alleen (eenheid vergeten)? Dan is dat voor mismatch. Stimuleren verhoogt de vraag. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je hogere belastingen (andere stap)? Dan verlaag je dat de vraag. Stimuleren verhoogt de vraag. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke maatregel helpt tegen conjuncturele werkloosheid?",
+        "ctx": "Werkloosheid kost de samenleving productie en inkomen, en verlaagt het bbp. Maatregelen zijn omscholing (tegen mismatch), stimulerend begrotingsbeleid (tegen conjuncturele werkloosheid), lagere loonkosten of flexibelere contracten. De overheid betaalt bovendien uitkeringen, wat het begrotingstekort vergroot."
+       },
+       {
+        "v": "Hoeveel werklozen zijn er (beroepsbevolking 9, werkenden 8,6)?",
+        "o": [
+         "17,6 miljoen",
+         "0,2 miljoen",
+         "4,4 miljoen",
+         "0,4 miljoen"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 3,
+        "u": "Werkloosheidspercentage = werklozen : beroepsbevolking × 100%. Frictie: tijd tussen twee banen. Structureel: mismatch of te weinig banen. Conjunctureel: te weinig vraag naar producten. Seizoen: werk dat per seizoen verschilt.",
+        "uo": [
+         "Koos je 17,6 miljoen? Dan tel je de beide bedragen op in plaats van af te trekken. Werklozen zijn beroepsbevolking min werkenden.",
+         "Koos je 0,2 miljoen? Dan is dat het aantal vacatures. Trek de werkenden af van de beroepsbevolking. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je 4,4 miljoen? Dan is dat het percentage. Het aantal is 0,4. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: 9 − 8,6, dus het antwoord is 0,4 miljoen. Dit is de juiste stap in de som."
+        ],
+        "uh": "Hoeveel werklozen zijn er (beroepsbevolking 9, werkenden 8,6)?",
+        "ctx": "Een land heeft een beroepsbevolking van 9 miljoen mensen. Daarvan hebben 8,6 miljoen een baan. Er staan 0,2 miljoen vacatures open. Veel werklozen zijn laagopgeleid, terwijl de vacatures hogere opleidingen vragen."
+       },
+       {
+        "v": "Wat is het werkloosheidspercentage?",
+        "o": [
+         "ongeveer 4,4%",
+         "ongeveer 2,2% (verkeerde bewerking)",
+         "ongeveer 44% (eenheid vergeten)",
+         "ongeveer 4,7% (andere stap)"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 1,
+        "u": "Werkloosheidspercentage = werklozen : beroepsbevolking × 100%. Frictie: tijd tussen twee banen. Structureel: mismatch of te weinig banen. Conjunctureel: te weinig vraag naar producten. Seizoen: werk dat per seizoen verschilt.",
+        "uo": [
+         "Klopt: 0,4 : 9, dus het antwoord is ongeveer 4,4%. Dit is de juiste stap in de som.",
+         "Koos je ongeveer 2,2% (verkeerde bewerking)? Dan neem je de vacatures. Gebruik de werklozen. Zo hoort het: 0,4 : 9.",
+         "Koos je ongeveer 44% (eenheid vergeten)? Dan verschuif je de komma. 0,4 : 9 ≈ 0,044. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je ongeveer 4,7% (andere stap)? Dan deel je door de werkenden. Deel door de beroepsbevolking. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Wat is het werkloosheidspercentage?",
+        "ctx": "Een land heeft een beroepsbevolking van 9 miljoen mensen. Daarvan hebben 8,6 miljoen een baan. Er staan 0,2 miljoen vacatures open. Veel werklozen zijn laagopgeleid, terwijl de vacatures hogere opleidingen vragen."
+       },
+       {
+        "v": "Er zijn 0,4 miljoen werklozen en 0,2 miljoen vacatures. Wat zegt dit?",
+        "o": [
+         "er is geen werkloosheid (verkeerde bewerking)",
+         "er zijn te veel banen (eenheid vergeten)",
+         "er is een mismatch, want er zijn meer werklozen dan vacatures en toch blijven vacatures open",
+         "de economie groeit sterk (andere stap)"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 2,
+        "u": "Werkloosheidspercentage = werklozen : beroepsbevolking × 100%. Frictie: tijd tussen twee banen. Structureel: mismatch of te weinig banen. Conjunctureel: te weinig vraag naar producten. Seizoen: werk dat per seizoen verschilt.",
+        "uo": [
+         "Koos je er is geen werkloosheid (verkeerde bewerking)? Dan is er wel werkloosheid. Er is een mismatch. Zo hoort het: kwalitatief.",
+         "Koos je er zijn te veel banen (eenheid vergeten)? Dan zijn er meer werklozen dan vacatures. Er is een mismatch. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: kwalitatief, dus het antwoord is er is een mismatch, want er zijn meer werklozen dan vacatures en toch blijven vacatures open.",
+         "Koos je de economie groeit sterk (andere stap)? Dan is dat niet de conclusie. Er is een mismatch. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Er zijn 0,4 miljoen werklozen en 0,2 miljoen vacatures. Wat zegt dit?",
+        "ctx": "Een land heeft een beroepsbevolking van 9 miljoen mensen. Daarvan hebben 8,6 miljoen een baan. Er staan 0,2 miljoen vacatures open. Veel werklozen zijn laagopgeleid, terwijl de vacatures hogere opleidingen vragen."
+       },
+       {
+        "v": "Welke maatregel past het best bij de mismatch in dit land?",
+        "o": [
+         "afremmend begrotingsbeleid (verkeerde bewerking)",
+         "omscholing van laagopgeleiden naar de vacatures",
+         "een hogere rente (eenheid vergeten)",
+         "lagere importtarieven (andere stap)"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 3,
+        "u": "Werkloosheidspercentage = werklozen : beroepsbevolking × 100%. Frictie: tijd tussen twee banen. Structureel: mismatch of te weinig banen. Conjunctureel: te weinig vraag naar producten. Seizoen: werk dat per seizoen verschilt.",
+        "uo": [
+         "Koos je afremmend begrotingsbeleid (verkeerde bewerking)? Dan verhoog je dat de werkloosheid. Omscholing past bij mismatch. Zo hoort het: kwalitatief.",
+         "Klopt: kwalitatief, dus het antwoord is omscholing van laagopgeleiden naar de vacatures.",
+         "Koos je een hogere rente (eenheid vergeten)? Dan is dat monetair beleid. Omscholing past bij mismatch. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je lagere importtarieven (andere stap)? Dan is dat handelsbeleid. Omscholing past bij mismatch. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Welke maatregel past het best bij de mismatch in dit land?",
+        "ctx": "Een land heeft een beroepsbevolking van 9 miljoen mensen. Daarvan hebben 8,6 miljoen een baan. Er staan 0,2 miljoen vacatures open. Veel werklozen zijn laagopgeleid, terwijl de vacatures hogere opleidingen vragen."
+       },
+       {
+        "v": "Waarom vergroot werkloosheid het begrotingstekort?",
+        "o": [
+         "omdat de uitgaven dalen (verkeerde bewerking)",
+         "omdat de belasting stijgt (eenheid vergeten)",
+         "omdat de rente daalt (andere stap)",
+         "de uitkeringen stijgen en de belastingontvangsten dalen"
+        ],
+        "c": 3,
+        "d": 3,
+        "s": 4,
+        "u": "Werkloosheidspercentage = werklozen : beroepsbevolking × 100%. Frictie: tijd tussen twee banen. Structureel: mismatch of te weinig banen. Conjunctureel: te weinig vraag naar producten. Seizoen: werk dat per seizoen verschilt.",
+        "uo": [
+         "Koos je omdat de uitgaven dalen (verkeerde bewerking)? Dan stijgen de uitkeringen. De ontvangsten dalen. Zo hoort het: minder inkomen.",
+         "Koos je omdat de belasting stijgt (eenheid vergeten)? Dan dalen de ontvangsten. De uitkeringen stijgen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat de rente daalt (andere stap)? Dan is dat niet de oorzaak. De uitkeringen stijgen en ontvangsten dalen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+         "Klopt: minder inkomen, dus het antwoord is de uitkeringen stijgen en de belastingontvangsten dalen."
+        ],
+        "uh": "Waarom vergroot werkloosheid het begrotingstekort?",
+        "ctx": "Werkloosheid kost de samenleving productie en inkomen, en verlaagt het bbp. Maatregelen zijn omscholing (tegen mismatch), stimulerend begrotingsbeleid (tegen conjuncturele werkloosheid), lagere loonkosten of flexibelere contracten. De overheid betaalt bovendien uitkeringen, wat het begrotingstekort vergroot."
+       },
+       {
+        "v": "Hoge uitkeringen met weinig voorwaarden kunnen de werkloosheid verhogen. Waarom?",
+        "o": [
+         "de prikkel om snel een baan te zoeken wordt kleiner",
+         "omdat de uitkeringen belasting verhogen",
+         "omdat banen verdwijnen",
+         "omdat de loonkosten dalen"
+        ],
+        "c": 0,
+        "d": 3,
+        "s": 3,
+        "u": "Werkloosheidspercentage = werklozen : beroepsbevolking × 100%. Frictie: tijd tussen twee banen. Structureel: mismatch of te weinig banen. Conjunctureel: te weinig vraag naar producten. Seizoen: werk dat per seizoen verschilt.",
+        "uo": [
+         "Klopt: prikkel, dus het antwoord is de prikkel om snel een baan te zoeken wordt kleiner.",
+         "Koos je omdat de uitkeringen belasting verhogen? Dan is dat niet de reden. De prikkel wordt kleiner. Zo hoort het: prikkel.",
+         "Koos je omdat banen verdwijnen? Dan is dat niet de reden. De prikkel wordt kleiner. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat de loonkosten dalen? Dan is dat niet de reden. De prikkel wordt kleiner. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Hoge uitkeringen met weinig voorwaarden kunnen de werkloosheid verhogen. Waarom?",
+        "ctx": "Oorzaken zijn fricties op de arbeidsmarkt, een mismatch tussen vraag en aanbod (opleiding, kwaliteiten, regio), te weinig vraag naar producten (binnenlands of export), te hoge loonkosten (cao, minimumloon), de hoogte en voorwaarden van sociale uitkeringen, en vrijhandel, nieuwe technologie en outsourcing."
+       },
+       {
+        "v": "Waarom is frictiewerkloosheid minder zorgwekkend dan structurele werkloosheid?",
+        "o": [
+         "omdat ze groter is",
+         "omdat ze nooit voorkomt",
+         "ze is tijdelijk en duurt kort",
+         "omdat ze door mismatch komt"
+        ],
+        "c": 2,
+        "d": 3,
+        "s": 2,
+        "u": "Werkloosheidspercentage = werklozen : beroepsbevolking × 100%. Frictie: tijd tussen twee banen. Structureel: mismatch of te weinig banen. Conjunctureel: te weinig vraag naar producten. Seizoen: werk dat per seizoen verschilt.",
+        "uo": [
+         "Koos je omdat ze groter is? Dan is ze kleiner. Ze is tijdelijk. Zo hoort het: tussen banen.",
+         "Koos je omdat ze nooit voorkomt? Dan kom je ze wel voor. Ze is tijdelijk. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Klopt: tussen banen, dus het antwoord is ze is tijdelijk en duurt kort.",
+         "Koos je omdat ze door mismatch komt? Dan is dat structureel. Frictie is tijdelijk. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom is frictiewerkloosheid minder zorgwekkend dan structurele werkloosheid?",
+        "ctx": "Frictiewerkloosheid is tijdelijke werkloosheid tussen twee banen. Structurele werkloosheid heeft een mismatch (kwalitatief: opleiding, kwaliteiten of regio passen niet) of een tekort aan banen (kwantitatief). Conjuncturele werkloosheid komt door te weinig vraag naar producten in een laagconjunctuur. Seizoenswerkloosheid hangt samen met werk dat per seizoen verschilt, zoals in de bouw of toerisme."
+       },
+       {
+        "v": "Waarom kan er tegelijk werkloosheid en vacatures zijn?",
+        "o": [
+         "omdat er te weinig vacatures zijn",
+         "de vaardigheden of regio van werklozen passen niet bij de vacatures",
+         "omdat werklozen niet willen werken",
+         "omdat de rente hoog is"
+        ],
+        "c": 1,
+        "d": 3,
+        "s": 0,
+        "u": "Werkloosheidspercentage = werklozen : beroepsbevolking × 100%. Frictie: tijd tussen twee banen. Structureel: mismatch of te weinig banen. Conjunctureel: te weinig vraag naar producten. Seizoen: werk dat per seizoen verschilt.",
+        "uo": [
+         "Koos je omdat er te weinig vacatures zijn? Dan zijn er juist ook vacatures. Vaardigheden passen niet. Zo hoort het: mismatch.",
+         "Klopt: mismatch, dus het antwoord is de vaardigheden of regio van werklozen passen niet bij de vacatures.",
+         "Koos je omdat werklozen niet willen werken? Dan is dat niet de reden. Vaardigheden passen niet. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+         "Koos je omdat de rente hoog is? Dan is dat niet de reden. Vaardigheden passen niet. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+        ],
+        "uh": "Waarom kan er tegelijk werkloosheid en vacatures zijn?",
+        "ctx": "Het arbeidsaanbod is de beroepsbevolking: iedereen die werkt of werk zoekt. De arbeidsvraag is de werkgelegenheid (het aantal banen dat bezet is) plus het aantal openstaande vacatures. Werkloosheid is het deel van de beroepsbevolking dat werk zoekt maar geen baan heeft. Loonontwikkeling en contractvormen (vast, flexibel) beïnvloeden de arbeidsmarkt."
+       }
+      ],
+      "oe": [
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een land heeft een beroepsbevolking van 9 miljoen mensen, waarvan 8,6 miljoen werkenden. Er staan 0,2 miljoen vacatures open. Een journalist wil weten hoe groot de werkloosheid is en of de arbeidsmarkt krap of ruim is.",
+        "v": "Bereken het aantal werklozen en het werkloosheidspercentage.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Werklozen 9 − 8,6 = 0,4 miljoen (1p). Percentage 0,4 : 9 × 100% (1p). Ongeveer 4,4% (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "In hetzelfde land zijn er 0,4 miljoen werklozen en 0,2 miljoen vacatures. Veel werklozen zijn laagopgeleid, terwijl de vacatures hogere opleidingen vragen. Een minister vraagt zich af wat er mis is en welk beleid daarbij het beste past.",
+        "v": "Leg uit welk soort werkloosheid dit is en welke maatregel past.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Kwalitatief structurele werkloosheid, een mismatch (1p). Opleiding past niet bij de vacatures (1p). Omscholing is de passende maatregel (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Door een recessie vermindert de vraag naar producten. Bedrijven ontslaan personeel en de werkloosheid stijgt. Een econoom spreekt van conjuncturele werkloosheid en wijst op de dalende bestedingen van gezinnen.",
+        "v": "Leg uit hoe een recessie werkloosheid veroorzaakt en welk beleid helpt.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Te weinig vraag naar producten (1p). Bedrijven verminderen de arbeidsvraag (1p). Stimulerend begrotingsbeleid verhoogt de vraag (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "De overheid verhoogt het minimumloon sterk. Een werkgeversorganisatie waarschuwt dat de werkloosheid hierdoor zal stijgen, vooral onder jongeren en laagopgeleiden.",
+        "v": "Leg uit waarom een hoger minimumloon werkloosheid kan veroorzaken.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Arbeid wordt duurder (1p). Werkgevers vragen minder arbeid (1p). Het aanbod is groter dan de vraag, dus werkloosheid (1p)."
+       },
+       {
+        "bron": "Examenstijl",
+        "ctx": "Een fabrikant vervangt veel werknemers door robots en verplaatst een deel van de productie naar het buitenland. Een vakbond maakt zich zorgen over de werknemers die hun baan verliezen en vraagt wat de overheid kan doen.",
+        "v": "Leg uit welke oorzaken van werkloosheid hier spelen.",
+        "o": [
+         ""
+        ],
+        "c": 0,
+        "u": "Nieuwe technologie vervangt banen (1p). Outsourcing verplaatst banen (1p). Er zijn minder banen: kwantitatief structurele werkloosheid (1p)."
+       }
+      ]
      }
     ]
    }
