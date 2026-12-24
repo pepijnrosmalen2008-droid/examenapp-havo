@@ -1,0 +1,661 @@
+{
+ "id": "A2",
+ "lo": "ec.A.2",
+ "gs": 2,
+ "naam": "Rekenen met procenten, procentpunten en indexcijfers",
+ "beschrijving": "Je berekent procentuele mutaties, onderscheidt procentpunt en procent, rekent met promille en verhoudingen en gebruikt partiële en samengestelde indexcijfers, ook als je het basisjaar verlegt.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Procentuele mutatie",
+  "Procent en procentpunt",
+  "Promille en verhoudingen",
+  "Indexcijfers",
+  "Samengesteld indexcijfer en basisjaar verleggen"
+ ],
+ "sam": "De procentuele mutatie is (nieuw − oud) : oud × 100%. Een procentpunt is het verschil tussen twee percentages; verwar het niet met de procentuele mutatie. Promille is een duizendste (25‰ = 2,5%). Een indexcijfer is waarde : basiswaarde × 100; een samengesteld cijfer weegt meerdere producten en bij het verleggen van het basisjaar deel je door de index van het nieuwe basisjaar.",
+ "begrippen": [
+  {
+   "t": "Procentuele mutatie",
+   "d": "Verandering ten opzichte van de beginwaarde in procenten."
+  },
+  {
+   "t": "Procentpunt",
+   "d": "Verschil tussen twee percentages."
+  },
+  {
+   "t": "Promille",
+   "d": "Een duizendste; 25‰ = 2,5%."
+  },
+  {
+   "t": "Perunage",
+   "d": "Hetzelfde als promille."
+  },
+  {
+   "t": "Indexcijfer",
+   "d": "Waarde gedeeld door basiswaarde maal 100."
+  },
+  {
+   "t": "Basisjaar",
+   "d": "Het jaar waarvan de index 100 is."
+  },
+  {
+   "t": "Partieel indexcijfer",
+   "d": "Indexcijfer van één product."
+  },
+  {
+   "t": "Samengesteld indexcijfer",
+   "d": "Gewogen index van meerdere producten."
+  },
+  {
+   "t": "Gewicht",
+   "d": "Het aandeel van een product in het samengestelde cijfer."
+  },
+  {
+   "t": "Basisjaar verleggen",
+   "d": "Delen door de index van het nieuwe basisjaar."
+  },
+  {
+   "t": "Verhouding",
+   "d": "Rekenen met een kruistabel of per stuk."
+  },
+  {
+   "t": "Afronden",
+   "d": "Een getal op een bepaald aantal decimalen zetten."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Hoe bereken je een procentuele mutatie?",
+   "o": [
+    "(nieuw min oud) gedeeld door nieuw maal 100%",
+    "(nieuw min oud) gedeeld door oud maal 100%",
+    "nieuw gedeeld door oud",
+    "oud min nieuw"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Procentuele mutatie = (nieuw − oud) : oud × 100%. Een procentpunt is het verschil tussen twee percentages. Index = waarde : basiswaarde × 100. Verleg je het basisjaar, deel dan door de index van het nieuwe basisjaar.",
+   "uo": [
+    "Koos je (nieuw min oud) gedeeld door nieuw maal 100%? Dan deel je door de nieuwe waarde. Deel door de beginwaarde. Zo hoort het: verandering t.o.v. begin.",
+    "Klopt: verandering t.o.v. begin, dus het antwoord is (nieuw min oud) gedeeld door oud maal 100%.",
+    "Koos je nieuw gedeeld door oud? Dan mis je de aftrekking. Het is (nieuw − oud) : oud. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je oud min nieuw? Dan is dat geen percentage. Het is (nieuw − oud) : oud × 100%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe bereken je een procentuele mutatie?"
+  },
+  {
+   "v": "Een prijs stijgt van 80 naar 92 euro. Wat is de procentuele mutatie?",
+   "o": [
+    "+12%",
+    "+13%",
+    "+0,15%",
+    "+15%"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Procentuele mutatie = (nieuw − oud) : oud × 100%. Een procentpunt is het verschil tussen twee percentages. Index = waarde : basiswaarde × 100. Verleg je het basisjaar, deel dan door de index van het nieuwe basisjaar.",
+   "uo": [
+    "Koos je +12%? Dan is dat het bedrag. Deel door de beginwaarde: 12 : 80. Zo hoort het: 12 : 80.",
+    "Koos je +13%? Dan deel je door de nieuwe waarde. 12 : 92 is 13%; deel door 80. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je +0,15%? Dan verschuif je de komma. 12 : 80 = 0,15 = 15%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 12 : 80, dus het antwoord is +15%. Dit is de juiste stap in de som."
+   ],
+   "uh": "Een prijs stijgt van 80 naar 92 euro. Wat is de procentuele mutatie?"
+  },
+  {
+   "v": "De werkloosheid stijgt van 4% naar 6%. Hoeveel procentpunten is dat?",
+   "o": [
+    "2 procentpunten",
+    "50 procentpunten",
+    "1,5 procentpunt",
+    "10 procentpunten"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Procentuele mutatie = (nieuw − oud) : oud × 100%. Een procentpunt is het verschil tussen twee percentages. Index = waarde : basiswaarde × 100. Verleg je het basisjaar, deel dan door de index van het nieuwe basisjaar.",
+   "uo": [
+    "Klopt: 6 − 4, dus het antwoord is 2 procentpunten. Dit is de juiste stap in de som.",
+    "Koos je 50 procentpunten? Dan is dat de procentuele mutatie. Een procentpunt is het verschil: 2. Zo hoort het: 6 − 4.",
+    "Koos je 1,5 procentpunt? Dan deel je. Trek de percentages af: 2. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 10 procentpunten? Dan tel je op. Trek de percentages af: 2. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "De werkloosheid stijgt van 4% naar 6%. Hoeveel procentpunten is dat?"
+  },
+  {
+   "v": "Een percentage daalt van 6% naar 4%. In welke eenheid noem je de daling van 2?",
+   "o": [
+    "procenten (verkeerde bewerking)",
+    "promille (eenheid vergeten)",
+    "procentpunten",
+    "indexpunten (andere stap)"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 1,
+   "u": "Procentuele mutatie = (nieuw − oud) : oud × 100%. Een procentpunt is het verschil tussen twee percentages. Index = waarde : basiswaarde × 100. Verleg je het basisjaar, deel dan door de index van het nieuwe basisjaar.",
+   "uo": [
+    "Koos je procenten (verkeerde bewerking)? Dan is dat de procentuele mutatie. Het verschil van 2 is in procentpunten. Zo hoort het: verschil.",
+    "Koos je promille (eenheid vergeten)? Dan is dat een duizendste. Het verschil van 2 is in procentpunten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: verschil, dus het antwoord is procentpunten. Dit is de juiste stap in de som.",
+    "Koos je indexpunten (andere stap)? Dan is dat bij een indexcijfer. Het verschil van 2 is in procentpunten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een percentage daalt van 6% naar 4%. In welke eenheid noem je de daling van 2?"
+  },
+  {
+   "v": "Hoeveel procent is 25 promille?",
+   "o": [
+    "25%",
+    "2,5%",
+    "0,25%",
+    "250%"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 2,
+   "u": "Procentuele mutatie = (nieuw − oud) : oud × 100%. Een procentpunt is het verschil tussen twee percentages. Index = waarde : basiswaarde × 100. Verleg je het basisjaar, deel dan door de index van het nieuwe basisjaar.",
+   "uo": [
+    "Koos je 25%? Dan verwar je promille met procent. 25‰ = 2,5%. Zo hoort het: 25 : 10.",
+    "Klopt: 25 : 10, dus het antwoord is 2,5%. Dit is de juiste stap in de som.",
+    "Koos je 0,25%? Dan verschuif je de komma verkeerd. 25‰ = 2,5%. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 250%? Dan vermenigvuldig je. 25‰ = 2,5%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel procent is 25 promille?"
+  },
+  {
+   "v": "In een indexreeks heeft één jaar altijd de waarde 100. Welk jaar is dat?",
+   "o": [
+    "het hoogste jaar",
+    "het laatste jaar",
+    "het eerste jaar altijd",
+    "het basisjaar"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 3,
+   "u": "Procentuele mutatie = (nieuw − oud) : oud × 100%. Een procentpunt is het verschil tussen twee percentages. Index = waarde : basiswaarde × 100. Verleg je het basisjaar, deel dan door de index van het nieuwe basisjaar.",
+   "uo": [
+    "Koos je het hoogste jaar? Dan is dat niet zo. Het is het basisjaar. Zo hoort het: vergelijkingsjaar.",
+    "Koos je het laatste jaar? Dan is dat niet zo. Het is het basisjaar. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het eerste jaar altijd? Dan is dat niet altijd zo. Het is het gekozen basisjaar. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: vergelijkingsjaar, dus het antwoord is het basisjaar."
+   ],
+   "uh": "In een indexreeks heeft één jaar altijd de waarde 100. Welk jaar is dat?"
+  },
+  {
+   "v": "De prijs is in het basisjaar 50 en later 55 euro. Wat is de index?",
+   "o": [
+    "110",
+    "10 (verkeerde bewerking)",
+    "105 (eenheid vergeten)",
+    "91 (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 3,
+   "u": "Procentuele mutatie = (nieuw − oud) : oud × 100%. Een procentpunt is het verschil tussen twee percentages. Index = waarde : basiswaarde × 100. Verleg je het basisjaar, deel dan door de index van het nieuwe basisjaar.",
+   "uo": [
+    "Klopt: 55 : 50 × 100, dus het antwoord is 110. Dit is de juiste stap in de som.",
+    "Koos je 10 (verkeerde bewerking)? Dan is dat de procentuele mutatie. De index is 110. Zo hoort het: 55 : 50 × 100.",
+    "Koos je 105 (eenheid vergeten)? Dan neem je een gemiddelde. De index is 55 : 50 × 100 = 110. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 91 (andere stap)? Dan deel je andersom. De index is 55 : 50 × 100. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "De prijs is in het basisjaar 50 en later 55 euro. Wat is de index?"
+  },
+  {
+   "v": "Een bedrag daalt van 200 naar 150. Wat is de procentuele mutatie?",
+   "o": [
+    "+25% (verkeerde bewerking)",
+    "−33% (eenheid vergeten)",
+    "−25%",
+    "−50% (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Procentuele mutatie = (nieuw − oud) : oud × 100%. Een procentpunt is het verschil tussen twee percentages. Index = waarde : basiswaarde × 100. Verleg je het basisjaar, deel dan door de index van het nieuwe basisjaar.",
+   "uo": [
+    "Koos je +25% (verkeerde bewerking)? Dan vergeet je het minteken. Het bedrag daalt. Zo hoort het: (150 − 200) : 200.",
+    "Koos je −33% (eenheid vergeten)? Dan deel je door de nieuwe waarde. Deel door de beginwaarde. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: (150 − 200) : 200, dus het antwoord is −25%. Dit is de juiste stap in de som.",
+    "Koos je −50% (andere stap)? Dan is dat niet zo. 50 : 200 = 25%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een bedrag daalt van 200 naar 150. Wat is de procentuele mutatie?",
+   "ctx": "De procentuele mutatie is de verandering ten opzichte van de beginwaarde: (nieuw − oud) : oud × 100%. Stijgt een prijs van 80 naar 92 euro, dan is de mutatie (92 − 80) : 80 × 100% = +15%. Bij een daling is de mutatie negatief."
+  },
+  {
+   "v": "Waarom deel je bij de procentuele mutatie door de beginwaarde?",
+   "o": [
+    "omdat de nieuwe waarde onbekend is (verkeerde bewerking)",
+    "de verandering wordt afgemeten aan de oorspronkelijke waarde",
+    "omdat het zo hoort zonder reden (eenheid vergeten)",
+    "omdat het resultaat dan hoger is (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Procentuele mutatie = (nieuw − oud) : oud × 100%. Een procentpunt is het verschil tussen twee percentages. Index = waarde : basiswaarde × 100. Verleg je het basisjaar, deel dan door de index van het nieuwe basisjaar.",
+   "uo": [
+    "Koos je omdat de nieuwe waarde onbekend is (verkeerde bewerking)? Dan is die bekend. De verandering wordt afgemeten aan het begin. Zo hoort het: vergelijkingsbasis.",
+    "Klopt: vergelijkingsbasis, dus het antwoord is de verandering wordt afgemeten aan de oorspronkelijke waarde.",
+    "Koos je omdat het zo hoort zonder reden (eenheid vergeten)? Dan is er wel een reden. De verandering wordt afgemeten aan het begin. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat het resultaat dan hoger is (andere stap)? Dan is dat niet de reden. De verandering wordt afgemeten aan het begin. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom deel je bij de procentuele mutatie door de beginwaarde?",
+   "ctx": "De procentuele mutatie is de verandering ten opzichte van de beginwaarde: (nieuw − oud) : oud × 100%. Stijgt een prijs van 80 naar 92 euro, dan is de mutatie (92 − 80) : 80 × 100% = +15%. Bij een daling is de mutatie negatief."
+  },
+  {
+   "v": "De werkloosheid stijgt van 4% naar 6%. Wat is de procentuele mutatie?",
+   "o": [
+    "+2%",
+    "+33%",
+    "+150%",
+    "+50%"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Procentuele mutatie = (nieuw − oud) : oud × 100%. Een procentpunt is het verschil tussen twee percentages. Index = waarde : basiswaarde × 100. Verleg je het basisjaar, deel dan door de index van het nieuwe basisjaar.",
+   "uo": [
+    "Koos je +2%? Dan is dat de verandering in procentpunten. De mutatie is 2 : 4 = 50%. Zo hoort het: 2 : 4.",
+    "Koos je +33%? Dan deel je door de nieuwe waarde. Deel door de beginwaarde 4. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je +150%? Dan is dat niet zo. 2 : 4 = 50%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 2 : 4, dus het antwoord is +50%. Dit is de juiste stap in de som."
+   ],
+   "uh": "De werkloosheid stijgt van 4% naar 6%. Wat is de procentuele mutatie?",
+   "ctx": "Een procentpunt is het verschil tussen twee percentages. Stijgt de werkloosheid van 4% naar 6%, dan stijgt ze met 2 procentpunten. De procentuele mutatie is (6 − 4) : 4 × 100% = +50%. Verwar procentpunt en procent niet."
+  },
+  {
+   "v": "Waarom is ‘stijging van 2%’ misleidend als de werkloosheid van 4% naar 6% gaat?",
+   "o": [
+    "het is 2 procentpunten en 50% procentueel",
+    "omdat de werkloosheid daalt (verkeerde bewerking)",
+    "omdat 2% juist is (eenheid vergeten)",
+    "omdat het promille is (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 1,
+   "u": "Procentuele mutatie = (nieuw − oud) : oud × 100%. Een procentpunt is het verschil tussen twee percentages. Index = waarde : basiswaarde × 100. Verleg je het basisjaar, deel dan door de index van het nieuwe basisjaar.",
+   "uo": [
+    "Klopt: verwarring, dus het antwoord is het is 2 procentpunten en 50% procentueel.",
+    "Koos je omdat de werkloosheid daalt (verkeerde bewerking)? Dan stijg je ze. Het is 2 procentpunten en 50%. Zo hoort het: verwarring.",
+    "Koos je omdat 2% juist is (eenheid vergeten)? Dan is het niet juist. Het is 2 procentpunten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat het promille is (andere stap)? Dan is het geen promille. Het is 2 procentpunten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is ‘stijging van 2%’ misleidend als de werkloosheid van 4% naar 6% gaat?",
+   "ctx": "Een procentpunt is het verschil tussen twee percentages. Stijgt de werkloosheid van 4% naar 6%, dan stijgt ze met 2 procentpunten. De procentuele mutatie is (6 − 4) : 4 × 100% = +50%. Verwar procentpunt en procent niet."
+  },
+  {
+   "v": "Als 3 stuks 12 euro kosten, wat kosten 5 stuks?",
+   "o": [
+    "15 euro (verkeerde bewerking)",
+    "36 euro (eenheid vergeten)",
+    "20 euro",
+    "60 euro (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Procentuele mutatie = (nieuw − oud) : oud × 100%. Een procentpunt is het verschil tussen twee percentages. Index = waarde : basiswaarde × 100. Verleg je het basisjaar, deel dan door de index van het nieuwe basisjaar.",
+   "uo": [
+    "Koos je 15 euro (verkeerde bewerking)? Dan tel je 3 erbij. Reken per stuk: 4 euro. Zo hoort het: 12 : 3 × 5.",
+    "Koos je 36 euro (eenheid vergeten)? Dan vermenigvuldig je. Reken per stuk: 4 × 5. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 12 : 3 × 5, dus het antwoord is 20 euro. Dit is de juiste stap in de som.",
+    "Koos je 60 euro (andere stap)? Dan vermenigvuldig je 12 met 5. Reken per stuk eerst. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Als 3 stuks 12 euro kosten, wat kosten 5 stuks?",
+   "ctx": "Een promille is een duizendste (‰): 25‰ is 2,5%. Een perunage is hetzelfde als een promille. Bij verhoudingen reken je met een kruistabel: als 3 stuks 12 euro kosten, kosten 5 stuks 20 euro. Bij schattingen controleer je je antwoord op redelijkheid."
+  },
+  {
+   "v": "Een index is 130. Wat betekent dat?",
+   "o": [
+    "de waarde is 130% hoger (verkeerde bewerking)",
+    "de waarde is 30% hoger dan in het basisjaar",
+    "de waarde is 13% hoger (eenheid vergeten)",
+    "de waarde is gelijk (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Procentuele mutatie = (nieuw − oud) : oud × 100%. Een procentpunt is het verschil tussen twee percentages. Index = waarde : basiswaarde × 100. Verleg je het basisjaar, deel dan door de index van het nieuwe basisjaar.",
+   "uo": [
+    "Koos je de waarde is 130% hoger (verkeerde bewerking)? Dan is dat te veel. De index 130 is 30% hoger. Zo hoort het: 130 − 100.",
+    "Klopt: 130 − 100, dus het antwoord is de waarde is 30% hoger dan in het basisjaar.",
+    "Koos je de waarde is 13% hoger (eenheid vergeten)? Dan is dat te weinig. De index 130 is 30% hoger. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de waarde is gelijk (andere stap)? Dan is het basisjaar 100. 130 is 30% hoger. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een index is 130. Wat betekent dat?",
+   "ctx": "Een indexcijfer vergelijkt een waarde met die van een basisjaar dat 100 is: index = waarde : basiswaarde × 100. Is de prijs in het basisjaar 50 euro en later 55 euro, dan is de index 110. Een partieel indexcijfer geldt voor één product of grootheid."
+  },
+  {
+   "v": "Een index meet alleen de prijs van brood. Welk soort indexcijfer is dit?",
+   "o": [
+    "een samengesteld indexcijfer",
+    "een gewogen gemiddelde",
+    "een procentpunt",
+    "een partieel indexcijfer"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Procentuele mutatie = (nieuw − oud) : oud × 100%. Een procentpunt is het verschil tussen twee percentages. Index = waarde : basiswaarde × 100. Verleg je het basisjaar, deel dan door de index van het nieuwe basisjaar.",
+   "uo": [
+    "Koos je een samengesteld indexcijfer? Dan is dat een gewogen index van meerdere producten. Dit meet één product. Zo hoort het: één product.",
+    "Koos je een gewogen gemiddelde? Dan is dat een samengesteld cijfer. Dit meet één product. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een procentpunt? Dan is dat een verschil van percentages. Dit meet één product. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: één product, dus het antwoord is een partieel indexcijfer."
+   ],
+   "uh": "Een index meet alleen de prijs van brood. Welk soort indexcijfer is dit?",
+   "ctx": "Een indexcijfer vergelijkt een waarde met die van een basisjaar dat 100 is: index = waarde : basiswaarde × 100. Is de prijs in het basisjaar 50 euro en later 55 euro, dan is de index 110. Een partieel indexcijfer geldt voor één product of grootheid."
+  },
+  {
+   "v": "Voeding (gewicht 40%, index 110) en kleding (60%, index 120). Hoeveel is het samengestelde cijfer?",
+   "o": [
+    "116",
+    "115 (verkeerde bewerking)",
+    "230 (eenheid vergeten)",
+    "120 (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "Procentuele mutatie = (nieuw − oud) : oud × 100%. Een procentpunt is het verschil tussen twee percentages. Index = waarde : basiswaarde × 100. Verleg je het basisjaar, deel dan door de index van het nieuwe basisjaar.",
+   "uo": [
+    "Klopt: 0,4×110 + 0,6×120, dus het antwoord is 116. Dit is de juiste stap in de som.",
+    "Koos je 115 (verkeerde bewerking)? Dan is dat het gemiddelde zonder gewichten. Gebruik de gewichten. Zo hoort het: 0,4×110 + 0,6×120.",
+    "Koos je 230 (eenheid vergeten)? Dan tel je de indexen op. Weeg met 40% en 60%. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 120 (andere stap)? Dan neem je het hoogste cijfer. Weeg met 40% en 60%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Voeding (gewicht 40%, index 110) en kleding (60%, index 120). Hoeveel is het samengestelde cijfer?",
+   "ctx": "Een samengesteld indexcijfer combineert meerdere producten met gewichten: bij voeding (gewicht 40%, index 110) en kleding (gewicht 60%, index 120) is het samengestelde cijfer 0,4 × 110 + 0,6 × 120 = 116. Wil je het basisjaar verleggen naar een jaar met index 104, deel dan elk indexcijfer door 104 en vermenigvuldig met 100."
+  },
+  {
+   "v": "Waarom gebruik je gewichten bij een samengesteld indexcijfer?",
+   "o": [
+    "omdat alle producten gelijk zijn (verkeerde bewerking)",
+    "omdat het basisjaar 100 is (eenheid vergeten)",
+    "producten wegen niet even zwaar in de bestedingen",
+    "omdat de prijs constant is (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Procentuele mutatie = (nieuw − oud) : oud × 100%. Een procentpunt is het verschil tussen twee percentages. Index = waarde : basiswaarde × 100. Verleg je het basisjaar, deel dan door de index van het nieuwe basisjaar.",
+   "uo": [
+    "Koos je omdat alle producten gelijk zijn (verkeerde bewerking)? Dan zijn ze niet gelijk. De gewichten verschillen. Zo hoort het: gewogen.",
+    "Koos je omdat het basisjaar 100 is (eenheid vergeten)? Dan is dat niet de reden. De gewichten verschillen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: gewogen, dus het antwoord is producten wegen niet even zwaar in de bestedingen.",
+    "Koos je omdat de prijs constant is (andere stap)? Dan is dat niet de reden. De gewichten verschillen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom gebruik je gewichten bij een samengesteld indexcijfer?",
+   "ctx": "Een samengesteld indexcijfer combineert meerdere producten met gewichten: bij voeding (gewicht 40%, index 110) en kleding (gewicht 60%, index 120) is het samengestelde cijfer 0,4 × 110 + 0,6 × 120 = 116. Wil je het basisjaar verleggen naar een jaar met index 104, deel dan elk indexcijfer door 104 en vermenigvuldig met 100."
+  },
+  {
+   "v": "Je verlegt het basisjaar naar het jaar met index 104. Wat doe je met een andere index?",
+   "o": [
+    "min 104 (verkeerde bewerking)",
+    "delen door 104 en maal 100",
+    "plus 104 (eenheid vergeten)",
+    "maal 104 (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 4,
+   "u": "Procentuele mutatie = (nieuw − oud) : oud × 100%. Een procentpunt is het verschil tussen twee percentages. Index = waarde : basiswaarde × 100. Verleg je het basisjaar, deel dan door de index van het nieuwe basisjaar.",
+   "uo": [
+    "Koos je min 104 (verkeerde bewerking)? Dan trek je af. Deel door 104 en vermenigvuldig met 100. Zo hoort het: nieuwe basis.",
+    "Klopt: nieuwe basis, dus het antwoord is delen door 104 en maal 100.",
+    "Koos je plus 104 (eenheid vergeten)? Dan tel je op. Deel door 104 en vermenigvuldig met 100. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je maal 104 (andere stap)? Dan vermenigvuldig je. Deel door 104. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Je verlegt het basisjaar naar het jaar met index 104. Wat doe je met een andere index?",
+   "ctx": "Een samengesteld indexcijfer combineert meerdere producten met gewichten: bij voeding (gewicht 40%, index 110) en kleding (gewicht 60%, index 120) is het samengestelde cijfer 0,4 × 110 + 0,6 × 120 = 116. Wil je het basisjaar verleggen naar een jaar met index 104, deel dan elk indexcijfer door 104 en vermenigvuldig met 100."
+  },
+  {
+   "v": "Een koers stijgt 10% en daarna daalt hij 10%. Is hij weer even hoog als voorheen?",
+   "o": [
+    "ja, precies gelijk",
+    "nee, hij is hoger",
+    "dat is niet te berekenen",
+    "nee, hij is lager (99%)"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 0,
+   "u": "Procentuele mutatie = (nieuw − oud) : oud × 100%. Een procentpunt is het verschil tussen twee percentages. Index = waarde : basiswaarde × 100. Verleg je het basisjaar, deel dan door de index van het nieuwe basisjaar.",
+   "uo": [
+    "Koos je ja, precies gelijk? Dan is dat niet zo. 100 × 1,1 × 0,9 = 99. Zo hoort het: 110 × 0,9.",
+    "Koos je nee, hij is hoger? Dan is dat niet zo. Hij is lager. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je dat is niet te berekenen? Dan is dat wel te berekenen. 99. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 110 × 0,9, dus het antwoord is nee, hij is lager (99%)."
+   ],
+   "uh": "Een koers stijgt 10% en daarna daalt hij 10%. Is hij weer even hoog als voorheen?",
+   "ctx": "De procentuele mutatie is de verandering ten opzichte van de beginwaarde: (nieuw − oud) : oud × 100%. Stijgt een prijs van 80 naar 92 euro, dan is de mutatie (92 − 80) : 80 × 100% = +15%. Bij een daling is de mutatie negatief."
+  },
+  {
+   "v": "Wat is de procentuele stijging van de prijsindex van 2022 naar 2023?",
+   "o": [
+    "ongeveer 10%",
+    "11% (verkeerde bewerking)",
+    "21% (eenheid vergeten)",
+    "9% (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "Procentuele mutatie = (nieuw − oud) : oud × 100%. Een procentpunt is het verschil tussen twee percentages. Index = waarde : basiswaarde × 100. Verleg je het basisjaar, deel dan door de index van het nieuwe basisjaar.",
+   "uo": [
+    "Klopt: (121 − 110) : 110, dus het antwoord is ongeveer 10%.",
+    "Koos je 11% (verkeerde bewerking)? Dan verwar je de indexpunten met procenten. Deel door de beginwaarde 110. Zo hoort het: (121 − 110) : 110.",
+    "Koos je 21% (eenheid vergeten)? Dan is dat de stijging sinds 2020. Gebruik 2022 als begin. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 9% (andere stap)? Dan deel je door 121. Deel door 110. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat is de procentuele stijging van de prijsindex van 2022 naar 2023?",
+   "ctx": "De consumentenprijsindex (2020 = 100) is in 2021 104, in 2022 110 en in 2023 121. De werkloosheid daalt in dezelfde periode van 6% naar 4%."
+  },
+  {
+   "v": "Verleg het basisjaar naar 2021. Wat is de index van 2022?",
+   "o": [
+    "110 (verkeerde bewerking)",
+    "6 (eenheid vergeten)",
+    "ongeveer 105,8",
+    "94,5 (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Procentuele mutatie = (nieuw − oud) : oud × 100%. Een procentpunt is het verschil tussen twee percentages. Index = waarde : basiswaarde × 100. Verleg je het basisjaar, deel dan door de index van het nieuwe basisjaar.",
+   "uo": [
+    "Koos je 110 (verkeerde bewerking)? Dan is dat de oude index. Deel door 104 en maal 100. Zo hoort het: 110 : 104 × 100.",
+    "Koos je 6 (eenheid vergeten)? Dan is dat het verschil in indexpunten. Deel door 104 en maal 100. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 110 : 104 × 100, dus het antwoord is ongeveer 105,8.",
+    "Koos je 94,5 (andere stap)? Dan deel je andersom. 110 : 104 × 100. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Verleg het basisjaar naar 2021. Wat is de index van 2022?",
+   "ctx": "De consumentenprijsindex (2020 = 100) is in 2021 104, in 2022 110 en in 2023 121. De werkloosheid daalt in dezelfde periode van 6% naar 4%."
+  },
+  {
+   "v": "Welke index heeft 2021 zelf als 2021 het nieuwe basisjaar wordt?",
+   "o": [
+    "104 (verkeerde bewerking)",
+    "100",
+    "0 (eenheid vergeten)",
+    "4 (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Procentuele mutatie = (nieuw − oud) : oud × 100%. Een procentpunt is het verschil tussen twee percentages. Index = waarde : basiswaarde × 100. Verleg je het basisjaar, deel dan door de index van het nieuwe basisjaar.",
+   "uo": [
+    "Koos je 104 (verkeerde bewerking)? Dan is dat de oude index. Het nieuwe basisjaar is 100. Zo hoort het: 104 : 104 × 100.",
+    "Klopt: 104 : 104 × 100, dus het antwoord is 100. Dit is de juiste stap in de som.",
+    "Koos je 0 (eenheid vergeten)? Dan is het basisjaar niet nul. Het is 100. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 4 (andere stap)? Dan is dat het verschil met het oude basisjaar. Het nieuwe basisjaar is 100. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke index heeft 2021 zelf als 2021 het nieuwe basisjaar wordt?",
+   "ctx": "De consumentenprijsindex (2020 = 100) is in 2021 104, in 2022 110 en in 2023 121. De werkloosheid daalt in dezelfde periode van 6% naar 4%."
+  },
+  {
+   "v": "De werkloosheid daalt van 6% naar 4%. Wat is de verandering in procentpunten?",
+   "o": [
+    "−33% (verkeerde bewerking)",
+    "−50% (eenheid vergeten)",
+    "+2 procentpunten (andere stap)",
+    "−2 procentpunten"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Procentuele mutatie = (nieuw − oud) : oud × 100%. Een procentpunt is het verschil tussen twee percentages. Index = waarde : basiswaarde × 100. Verleg je het basisjaar, deel dan door de index van het nieuwe basisjaar.",
+   "uo": [
+    "Koos je −33% (verkeerde bewerking)? Dan is dat de procentuele mutatie. Procentpunten is het verschil. Zo hoort het: 4 − 6.",
+    "Koos je −50% (eenheid vergeten)? Dan is dat niet zo. Procentpunten is het verschil. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je +2 procentpunten (andere stap)? Dan vergeet je het minteken. Ze daalt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 4 − 6, dus het antwoord is −2 procentpunten. Dit is de juiste stap in de som."
+   ],
+   "uh": "De werkloosheid daalt van 6% naar 4%. Wat is de verandering in procentpunten?",
+   "ctx": "De consumentenprijsindex (2020 = 100) is in 2021 104, in 2022 110 en in 2023 121. De werkloosheid daalt in dezelfde periode van 6% naar 4%."
+  },
+  {
+   "v": "Wat is de procentuele mutatie van de werkloosheid van 6% naar 4%?",
+   "o": [
+    "ongeveer −33%",
+    "−2% (verkeerde bewerking)",
+    "−50% (eenheid vergeten)",
+    "+33% (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 1,
+   "u": "Procentuele mutatie = (nieuw − oud) : oud × 100%. Een procentpunt is het verschil tussen twee percentages. Index = waarde : basiswaarde × 100. Verleg je het basisjaar, deel dan door de index van het nieuwe basisjaar.",
+   "uo": [
+    "Klopt: (4 − 6) : 6, dus het antwoord is ongeveer −33%.",
+    "Koos je −2% (verkeerde bewerking)? Dan is dat de verandering in procentpunten. Deel door 6. Zo hoort het: (4 − 6) : 6.",
+    "Koos je −50% (eenheid vergeten)? Dan deel je door 4. Deel door de beginwaarde 6. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je +33% (andere stap)? Dan vergeet je het minteken. Ze daalt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat is de procentuele mutatie van de werkloosheid van 6% naar 4%?",
+   "ctx": "De consumentenprijsindex (2020 = 100) is in 2021 104, in 2022 110 en in 2023 121. De werkloosheid daalt in dezelfde periode van 6% naar 4%."
+  },
+  {
+   "v": "Wat zegt de index 121 in 2023 (2020 = 100)?",
+   "o": [
+    "de prijzen zijn 121% hoger (verkeerde bewerking)",
+    "de prijzen zijn 21% lager (eenheid vergeten)",
+    "de prijzen zijn 21% hoger dan in 2020",
+    "de prijzen zijn gelijk (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Procentuele mutatie = (nieuw − oud) : oud × 100%. Een procentpunt is het verschil tussen twee percentages. Index = waarde : basiswaarde × 100. Verleg je het basisjaar, deel dan door de index van het nieuwe basisjaar.",
+   "uo": [
+    "Koos je de prijzen zijn 121% hoger (verkeerde bewerking)? Dan is dat te veel. De index 121 is 21% hoger. Zo hoort het: 121 − 100.",
+    "Koos je de prijzen zijn 21% lager (eenheid vergeten)? Dan is het cijfer hoger. De index 121 is 21% hoger. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 121 − 100, dus het antwoord is de prijzen zijn 21% hoger dan in 2020.",
+    "Koos je de prijzen zijn gelijk (andere stap)? Dan is 100 het basisjaar. 121 is 21% hoger. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat zegt de index 121 in 2023 (2020 = 100)?",
+   "ctx": "De consumentenprijsindex (2020 = 100) is in 2021 104, in 2022 110 en in 2023 121. De werkloosheid daalt in dezelfde periode van 6% naar 4%."
+  },
+  {
+   "v": "Kleding (index 120) krijgt een groter gewicht (80%) naast voeding (110). Wat gebeurt er met het cijfer?",
+   "o": [
+    "het daalt",
+    "het stijgt naar 118",
+    "het blijft 116",
+    "het wordt 120"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Procentuele mutatie = (nieuw − oud) : oud × 100%. Een procentpunt is het verschil tussen twee percentages. Index = waarde : basiswaarde × 100. Verleg je het basisjaar, deel dan door de index van het nieuwe basisjaar.",
+   "uo": [
+    "Koos je het daalt? Dan daal je het niet. Kleding heeft de hogere index en weegt zwaarder. Zo hoort het: 0,2×110 + 0,8×120.",
+    "Klopt: 0,2×110 + 0,8×120, dus het antwoord is het stijgt naar 118.",
+    "Koos je het blijft 116? Dan blijf je het niet. Het gewicht van de hogere index stijgt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het wordt 120? Dan is dat alleen bij 100% kleding. Het wordt 118. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Kleding (index 120) krijgt een groter gewicht (80%) naast voeding (110). Wat gebeurt er met het cijfer?",
+   "ctx": "Een samengesteld indexcijfer combineert meerdere producten met gewichten: bij voeding (gewicht 40%, index 110) en kleding (gewicht 60%, index 120) is het samengestelde cijfer 0,4 × 110 + 0,6 × 120 = 116. Wil je het basisjaar verleggen naar een jaar met index 104, deel dan elk indexcijfer door 104 en vermenigvuldig met 100."
+  },
+  {
+   "v": "Een product kost 40 euro per 8 stuks. Wat kosten 20 stuks?",
+   "o": [
+    "60 euro",
+    "160 euro",
+    "800 euro",
+    "100 euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Procentuele mutatie = (nieuw − oud) : oud × 100%. Een procentpunt is het verschil tussen twee percentages. Index = waarde : basiswaarde × 100. Verleg je het basisjaar, deel dan door de index van het nieuwe basisjaar.",
+   "uo": [
+    "Koos je 60 euro? Dan tel je 20 erbij. Reken per stuk: 5 euro. Zo hoort het: 40 : 8 × 20.",
+    "Koos je 160 euro? Dan vermenigvuldig je. Reken per stuk eerst. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 800 euro? Dan vermenigvuldig je alles. Reken per stuk: 5 × 20. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 40 : 8 × 20, dus het antwoord is 100 euro. Dit is de juiste stap in de som."
+   ],
+   "uh": "Een product kost 40 euro per 8 stuks. Wat kosten 20 stuks?",
+   "ctx": "Een promille is een duizendste (‰): 25‰ is 2,5%. Een perunage is hetzelfde als een promille. Bij verhoudingen reken je met een kruistabel: als 3 stuks 12 euro kosten, kosten 5 stuks 20 euro. Bij schattingen controleer je je antwoord op redelijkheid."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "De consumentenprijsindex (2020 = 100) is in 2021 104, in 2022 110 en in 2023 121. De werkloosheid daalt in dezelfde periode van 6% naar 4%. Een journalist wil de cijfers vergelijken en schrijft dat de werkloosheid ‘met 2 procent’ is gedaald.",
+   "v": "Bereken de procentuele prijsstijging van 2022 naar 2023 en de verandering van de werkloosheid in procentpunten.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Prijsstijging (121 − 110) : 110 × 100% = 10% (1p). Werkloosheid 4 − 6 = −2 procentpunten (1p). Verschil tussen procent en procentpunt (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Dezelfde prijsindex (2020 = 100): 2021 is 104, 2022 is 110 en 2023 is 121. Een econoom wil 2021 als nieuw basisjaar gebruiken om de recente ontwikkeling beter te kunnen vergelijken.",
+   "v": "Bereken de index van 2022 en 2023 met 2021 als basisjaar.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "2022: 110 : 104 × 100 ≈ 105,8 (1p). 2023: 121 : 104 × 100 ≈ 116,3 (1p). Deel door de index van het nieuwe basisjaar (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een prijsindex voor voeding is 110 (gewicht 40%) en voor kleding 120 (gewicht 60%). Een statisticus wil een samengesteld indexcijfer voor de huishoudelijke uitgaven berekenen en let op het verschil in gewichten.",
+   "v": "Bereken het samengestelde indexcijfer en leg uit waarom gewichten nodig zijn.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "0,4 × 110 + 0,6 × 120 (1p). 116 (1p). Producten wegen niet even zwaar in de bestedingen (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "De werkloosheid stijgt van 4% naar 6%. Een krant schrijft dat de werkloosheid met 2% is gestegen. Een econoom vindt dat misleidend en wil de berekening laten zien.",
+   "v": "Bereken de verandering in procentpunten en procenten en leg uit waarom de krant misleidend is.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "2 procentpunten (1p). Procentueel (6 − 4) : 4 = 50% (1p). Een stijging van 2% suggereert iets anders dan 50% (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een product kost 40 euro per 8 stuks. Een inkoper wil 20 stuks kopen en vraagt wat dit kost. Hij schat eerst en berekent dan.",
+   "v": "Bereken de kosten van 20 stuks en controleer met een schatting.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Per stuk 40 : 8 = 5 euro (1p). 20 × 5 = 100 euro (1p). Schatting 2,5 keer 40 is ongeveer 100, dus redelijk (1p)."
+  }
+ ]
+}
