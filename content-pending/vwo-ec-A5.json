@@ -1,0 +1,661 @@
+{
+ "id": "A5",
+ "lo": "ec.A.5",
+ "gs": 2,
+ "naam": "Standpuntbepaling: perspectieven, belangen en argumenten",
+ "beschrijving": "Je bepaalt een standpunt in een economisch vraagstuk: je onderscheidt perspectieven van actoren, herkent botsende belangen, geeft argumenten voor (pro) of tegen (contra) en weegt ze af.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Perspectieven van actoren",
+  "Botsende belangen",
+  "Argumenten pro en contra",
+  "Standpunt onderbouwen en relativeren",
+  "Afwegingsvraagstukken"
+ ],
+ "sam": "Een actor kijkt vanuit zijn eigen perspectief en belang naar een vraagstuk; belangen kunnen botsen. Een argument bestaat uit een bewering met onderbouwing: argumenten pro steunen je standpunt, argumenten contra spreken het tegen. Een tegenargument relativeer of weerleg je. Bij een afwegingsvraagstuk kies je tussen botsende doelen.",
+ "begrippen": [
+  {
+   "t": "Actor",
+   "d": "Partij die in een economisch vraagstuk handelt."
+  },
+  {
+   "t": "Perspectief",
+   "d": "Kijk op een vraagstuk door een actor."
+  },
+  {
+   "t": "Belang",
+   "d": "Wat een actor wil bereiken of beschermen."
+  },
+  {
+   "t": "Botsing van belangen",
+   "d": "Wat de één helpt, schaadt de ander."
+  },
+  {
+   "t": "Argument",
+   "d": "Bewering met onderbouwing."
+  },
+  {
+   "t": "Argument pro",
+   "d": "Argument dat een standpunt steunt."
+  },
+  {
+   "t": "Argument contra",
+   "d": "Argument dat een standpunt tegenspreekt."
+  },
+  {
+   "t": "Standpunt",
+   "d": "Een onderbouwde keuze in een vraagstuk."
+  },
+  {
+   "t": "Relativeren",
+   "d": "Laten zien dat een tegenargument minder weegt."
+  },
+  {
+   "t": "Weerleggen",
+   "d": "Laten zien dat een argument niet klopt."
+  },
+  {
+   "t": "Afwegingsvraagstuk",
+   "d": "Kiezen tussen doelen die botsen."
+  },
+  {
+   "t": "Argumentatievraag",
+   "d": "Vraag om argumenten te geven."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Hoe heet een partij die in een economisch vraagstuk handelt?",
+   "o": [
+    "indicator",
+    "actor",
+    "perspectief",
+    "argument"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Noem bij elk argument de actor, het belang en de economische redenering. Een goed standpunt weegt ook het sterkste tegenargument.",
+   "uo": [
+    "Koos je indicator? Dan is dat een maatstaf. Een partij die handelt is een actor. Zo hoort het: partij.",
+    "Klopt: partij, dus het antwoord is actor. Dit is de juiste stap in de som.",
+    "Koos je perspectief? Dan is dat de kijk van een partij. De partij zelf is een actor. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je argument? Dan is dat een onderbouwing. De partij zelf is een actor. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe heet een partij die in een economisch vraagstuk handelt?"
+  },
+  {
+   "v": "Een consument kijkt anders naar prijzen dan een producent. Waarom?",
+   "o": [
+    "omdat prijzen niet bestaan",
+    "omdat ze andere wiskunde gebruiken",
+    "omdat een producent geen kosten heeft",
+    "hun belangen verschillen"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Noem bij elk argument de actor, het belang en de economische redenering. Een goed standpunt weegt ook het sterkste tegenargument.",
+   "uo": [
+    "Koos je omdat prijzen niet bestaan? Dan bestaan prijzen wel. De belangen verschillen. Zo hoort het: belang.",
+    "Koos je omdat ze andere wiskunde gebruiken? Dan is dat niet de reden. De belangen verschillen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat een producent geen kosten heeft? Dan heef je een producent wel kosten. De belangen verschillen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: belang, dus het antwoord is hun belangen verschillen."
+   ],
+   "uh": "Een consument kijkt anders naar prijzen dan een producent. Waarom?"
+  },
+  {
+   "v": "Wat gebeurt er als de belangen van twee partijen botsen?",
+   "o": [
+    "wat de één helpt, schaadt de ander",
+    "beide partijen winnen altijd (verkeerde bewerking)",
+    "er is geen verschil (eenheid vergeten)",
+    "de overheid verdwijnt (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Noem bij elk argument de actor, het belang en de economische redenering. Een goed standpunt weegt ook het sterkste tegenargument.",
+   "uo": [
+    "Klopt: botsing, dus het antwoord is wat de één helpt, schaadt de ander.",
+    "Koos je beide partijen winnen altijd (verkeerde bewerking)? Dan is dat niet zo. Bij botsing schaadt wat de één helpt de ander. Zo hoort het: botsing.",
+    "Koos je er is geen verschil (eenheid vergeten)? Dan is er wel verschil. Bij botsing schaadt wat de één helpt de ander. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de overheid verdwijnt (andere stap)? Dan is dat niet zo. Bij botsing schaadt wat de één helpt de ander. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat gebeurt er als de belangen van twee partijen botsen?"
+  },
+  {
+   "v": "Welk soort argument steunt je standpunt?",
+   "o": [
+    "een argument contra",
+    "een ongeldig argument",
+    "een argument pro",
+    "een feit zonder verband"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 2,
+   "u": "Noem bij elk argument de actor, het belang en de economische redenering. Een goed standpunt weegt ook het sterkste tegenargument.",
+   "uo": [
+    "Koos je een argument contra? Dan spreekt dat je standpunt tegen. Steunen is pro. Zo hoort het: voor.",
+    "Koos je een ongeldig argument? Dan is dat geen steun. Steunen is pro. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: voor, dus het antwoord is een argument pro. Dit is de juiste stap in de som.",
+    "Koos je een feit zonder verband? Dan steun je dat niets. Steunen is pro. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk soort argument steunt je standpunt?"
+  },
+  {
+   "v": "Welk soort argument spreekt je standpunt tegen?",
+   "o": [
+    "een argument pro",
+    "een argument contra",
+    "een argument zonder inhoud",
+    "een standpunt"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 2,
+   "u": "Noem bij elk argument de actor, het belang en de economische redenering. Een goed standpunt weegt ook het sterkste tegenargument.",
+   "uo": [
+    "Koos je een argument pro? Dan steunt dat je standpunt. Tegenspreken is contra. Zo hoort het: tegen.",
+    "Klopt: tegen, dus het antwoord is een argument contra.",
+    "Koos je een argument zonder inhoud? Dan spreek je dat niet tegen. Tegenspreken is contra. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een standpunt? Dan is dat geen argument. Tegenspreken is contra. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk soort argument spreekt je standpunt tegen?"
+  },
+  {
+   "v": "Waarom kun je bij een afwegingsvraagstuk niet alles tegelijk bereiken?",
+   "o": [
+    "doelen bestaan niet (verkeerde bewerking)",
+    "omdat alles gratis is (eenheid vergeten)",
+    "omdat de overheid alles bepaalt (andere stap)",
+    "doelen sluiten elkaar deels uit"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 4,
+   "u": "Noem bij elk argument de actor, het belang en de economische redenering. Een goed standpunt weegt ook het sterkste tegenargument.",
+   "uo": [
+    "Koos je doelen bestaan niet (verkeerde bewerking)? Dan bestaan doelen wel. Ze sluiten elkaar deels uit. Zo hoort het: schaarste.",
+    "Koos je omdat alles gratis is (eenheid vergeten)? Dan is niet alles gratis. Doelen sluiten elkaar deels uit. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de overheid alles bepaalt (andere stap)? Dan bepaal je de overheid niet alles. Doelen sluiten elkaar deels uit. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: schaarste, dus het antwoord is doelen sluiten elkaar deels uit."
+   ],
+   "uh": "Waarom kun je bij een afwegingsvraagstuk niet alles tegelijk bereiken?"
+  },
+  {
+   "v": "Waarmee onderbouw je een standpunt?",
+   "o": [
+    "met argumenten",
+    "met een gok",
+    "met alleen een mening",
+    "met een lege tabel"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 3,
+   "u": "Noem bij elk argument de actor, het belang en de economische redenering. Een goed standpunt weegt ook het sterkste tegenargument.",
+   "uo": [
+    "Klopt: argumenten, dus het antwoord is met argumenten.",
+    "Koos je met een gok? Dan is dat geen onderbouwing. Je gebruikt argumenten. Zo hoort het: argumenten.",
+    "Koos je met alleen een mening? Dan is dat geen onderbouwing. Je gebruikt argumenten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je met een lege tabel? Dan is dat geen onderbouwing. Je gebruikt argumenten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarmee onderbouw je een standpunt?"
+  },
+  {
+   "v": "Waarom heeft de overheid een ander perspectief dan een producent?",
+   "o": [
+    "omdat de overheid geen belangen heeft (verkeerde bewerking)",
+    "omdat producenten geen winst willen (eenheid vergeten)",
+    "de overheid let op het algemeen belang",
+    "omdat de overheid niet kan kiezen (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Noem bij elk argument de actor, het belang en de economische redenering. Een goed standpunt weegt ook het sterkste tegenargument.",
+   "uo": [
+    "Koos je omdat de overheid geen belangen heeft (verkeerde bewerking)? Dan heef je de overheid wel belangen. Zij let op het algemeen belang. Zo hoort het: belang.",
+    "Koos je omdat producenten geen winst willen (eenheid vergeten)? Dan willen producenten wel winst. De overheid let op het algemeen belang.",
+    "Klopt: belang, dus het antwoord is de overheid let op het algemeen belang.",
+    "Koos je omdat de overheid niet kan kiezen (andere stap)? Dan kan de overheid wel kiezen. Zij let op het algemeen belang. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom heeft de overheid een ander perspectief dan een producent?",
+   "ctx": "Een actor is een partij die in een economisch vraagstuk handelt, zoals consument, producent of overheid. Elke actor heeft een eigen perspectief: de manier waarop hij naar het vraagstuk kijkt, bepaald door zijn belang en zijn mogelijkheden."
+  },
+  {
+   "v": "Een hogere prijs geldt als botsend belang. Wie profiteert er direct van?",
+   "o": [
+    "de consument",
+    "de producent",
+    "niemand",
+    "de koper van een ander product"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Noem bij elk argument de actor, het belang en de economische redenering. Een goed standpunt weegt ook het sterkste tegenargument.",
+   "uo": [
+    "Koos je de consument? Dan betaal je juist meer. De producent profiteert. Zo hoort het: verkoper.",
+    "Klopt: verkoper, dus het antwoord is de producent. Dit is de juiste stap in de som.",
+    "Koos je niemand? Dan profiteer je iemand wel. De producent profiteert. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de koper van een ander product? Dan heef je daar niets mee te maken. De producent profiteert. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een hogere prijs geldt als botsend belang. Wie profiteert er direct van?",
+   "ctx": "Belangen botsen als wat goed is voor de ene partij nadelig is voor een andere. Een hogere prijs is gunstig voor de producent maar ongunstig voor de consument. Bij een afwegingsvraagstuk moet je kiezen tussen doelen die elkaar deels uitsluiten."
+  },
+  {
+   "v": "Welke partij is nadelig getroffen als de prijs stijgt?",
+   "o": [
+    "de producent",
+    "de verkoper met winst",
+    "niemand",
+    "de consument"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Noem bij elk argument de actor, het belang en de economische redenering. Een goed standpunt weegt ook het sterkste tegenargument.",
+   "uo": [
+    "Koos je de producent? Dan profiteer je juist. De consument betaalt meer. Zo hoort het: koper.",
+    "Koos je de verkoper met winst? Dan is dat de producent. De consument betaalt meer. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je niemand? Dan is er wel iemand getroffen. De consument betaalt meer. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: koper, dus het antwoord is de consument. Dit is de juiste stap in de som."
+   ],
+   "uh": "Welke partij is nadelig getroffen als de prijs stijgt?",
+   "ctx": "Belangen botsen als wat goed is voor de ene partij nadelig is voor een andere. Een hogere prijs is gunstig voor de producent maar ongunstig voor de consument. Bij een afwegingsvraagstuk moet je kiezen tussen doelen die elkaar deels uitsluiten."
+  },
+  {
+   "v": "Welke onderdelen heeft een goed argument?",
+   "o": [
+    "een bewering met onderbouwing",
+    "alleen een bewering (verkeerde bewerking)",
+    "alleen een cijfer (eenheid vergeten)",
+    "een vraag zonder antwoord (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Noem bij elk argument de actor, het belang en de economische redenering. Een goed standpunt weegt ook het sterkste tegenargument.",
+   "uo": [
+    "Klopt: bewering, dus het antwoord is een bewering met onderbouwing.",
+    "Koos je alleen een bewering (verkeerde bewerking)? Dan mis je dat de onderbouwing. Een argument heeft beide. Zo hoort het: bewering.",
+    "Koos je alleen een cijfer (eenheid vergeten)? Dan is dat geen argument. Een argument heeft bewering en onderbouwing. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een vraag zonder antwoord (andere stap)? Dan is dat geen argument. Een argument heeft bewering en onderbouwing. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke onderdelen heeft een goed argument?",
+   "ctx": "Een argument bestaat uit een bewering en een onderbouwing. Een argument pro steunt het standpunt, een argument contra spreekt het tegen. Een goed argument noemt de actor, het belang en de economische redenering, bijvoorbeeld via de gevolgen voor vraag en aanbod."
+  },
+  {
+   "v": "Waarom noem je bij een argument de actor?",
+   "o": [
+    "omdat dat leuker klinkt (verkeerde bewerking)",
+    "omdat de actor altijd gelijk heeft (eenheid vergeten)",
+    "zo is duidelijk wiens belang je bedoelt",
+    "omdat dat verplicht is voor cijfers (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Noem bij elk argument de actor, het belang en de economische redenering. Een goed standpunt weegt ook het sterkste tegenargument.",
+   "uo": [
+    "Koos je omdat dat leuker klinkt (verkeerde bewerking)? Dan is dat niet de reden. Zo is duidelijk wiens belang je bedoelt. Zo hoort het: actor.",
+    "Koos je omdat de actor altijd gelijk heeft (eenheid vergeten)? Dan heef je de actor niet altijd gelijk. Zo is duidelijk wiens belang je bedoelt.",
+    "Klopt: actor, dus het antwoord is zo is duidelijk wiens belang je bedoelt.",
+    "Koos je omdat dat verplicht is voor cijfers (andere stap)? Dan is dat niet zo. Zo is duidelijk wiens belang je bedoelt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom noem je bij een argument de actor?",
+   "ctx": "Een argument bestaat uit een bewering en een onderbouwing. Een argument pro steunt het standpunt, een argument contra spreekt het tegen. Een goed argument noemt de actor, het belang en de economische redenering, bijvoorbeeld via de gevolgen voor vraag en aanbod."
+  },
+  {
+   "v": "Hoe relativeer je een tegenargument?",
+   "o": [
+    "je negeert het (verkeerde bewerking)",
+    "je laat zien dat het minder zwaar weegt",
+    "je herhaalt je standpunt (eenheid vergeten)",
+    "je geeft toe dat je ongelijk hebt (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Noem bij elk argument de actor, het belang en de economische redenering. Een goed standpunt weegt ook het sterkste tegenargument.",
+   "uo": [
+    "Koos je je negeert het (verkeerde bewerking)? Dan is dat niet relativeren. Je laat zien dat het minder zwaar weegt. Zo hoort het: relativeren.",
+    "Klopt: relativeren, dus het antwoord is je laat zien dat het minder zwaar weegt.",
+    "Koos je je herhaalt je standpunt (eenheid vergeten)? Dan is dat geen relativering. Je laat zien dat het minder zwaar weegt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je je geeft toe dat je ongelijk hebt (andere stap)? Dan is dat geen relativering. Je laat zien dat het minder zwaar weegt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe relativeer je een tegenargument?",
+   "ctx": "Een standpunt onderbouw je met argumenten pro. Je relativeert of weerlegt een tegenargument door aan te geven dat het minder zwaar weegt, alleen geldt voor een deel van de groep of op de korte termijn, en dat de voordelen groter zijn."
+  },
+  {
+   "v": "Een nadeel geldt alleen voor een klein deel van de groep. Wat doe je met dat tegenargument?",
+   "o": [
+    "je laat het gelden voor iedereen",
+    "je schrapt je standpunt",
+    "je noemt het een voordeel",
+    "je relativeert het"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Noem bij elk argument de actor, het belang en de economische redenering. Een goed standpunt weegt ook het sterkste tegenargument.",
+   "uo": [
+    "Koos je je laat het gelden voor iedereen? Dan klop je dat niet. Je relativeert het. Zo hoort het: klein deel.",
+    "Koos je je schrapt je standpunt? Dan is dat niet nodig. Je relativeert het. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je je noemt het een voordeel? Dan is het een nadeel. Je relativeert het. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: klein deel, dus het antwoord is je relativeert het."
+   ],
+   "uh": "Een nadeel geldt alleen voor een klein deel van de groep. Wat doe je met dat tegenargument?",
+   "ctx": "Een standpunt onderbouw je met argumenten pro. Je relativeert of weerlegt een tegenargument door aan te geven dat het minder zwaar weegt, alleen geldt voor een deel van de groep of op de korte termijn, en dat de voordelen groter zijn."
+  },
+  {
+   "v": "Wat is typisch voor een afwegingsvraagstuk?",
+   "o": [
+    "je kiest tussen doelen die botsen",
+    "alle doelen zijn tegelijk haalbaar",
+    "er is maar één partij",
+    "de uitkomst staat vast"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "Noem bij elk argument de actor, het belang en de economische redenering. Een goed standpunt weegt ook het sterkste tegenargument.",
+   "uo": [
+    "Klopt: kiezen, dus het antwoord is je kiest tussen doelen die botsen.",
+    "Koos je alle doelen zijn tegelijk haalbaar? Dan is dat niet zo. Je kiest tussen botsende doelen. Zo hoort het: kiezen.",
+    "Koos je er is maar één partij? Dan zijn er meerdere partijen. Je kiest tussen botsende doelen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de uitkomst staat vast? Dan staa je die niet vast. Je kiest tussen botsende doelen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat is typisch voor een afwegingsvraagstuk?",
+   "ctx": "Belangen botsen als wat goed is voor de ene partij nadelig is voor een andere. Een hogere prijs is gunstig voor de producent maar ongunstig voor de consument. Bij een afwegingsvraagstuk moet je kiezen tussen doelen die elkaar deels uitsluiten."
+  },
+  {
+   "v": "Waarom is een argument zonder economische redenering zwak?",
+   "o": [
+    "omdat het te lang is (verkeerde bewerking)",
+    "omdat het altijd fout is (eenheid vergeten)",
+    "het laat niet zien waarom het standpunt klopt",
+    "omdat het geen actor heeft (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Noem bij elk argument de actor, het belang en de economische redenering. Een goed standpunt weegt ook het sterkste tegenargument.",
+   "uo": [
+    "Koos je omdat het te lang is (verkeerde bewerking)? Dan is dat niet de reden. Het laat niet zien waarom het klopt. Zo hoort het: redenering.",
+    "Koos je omdat het altijd fout is (eenheid vergeten)? Dan is dat niet zo. Het laat niet zien waarom het klopt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: redenering, dus het antwoord is het laat niet zien waarom het standpunt klopt.",
+    "Koos je omdat het geen actor heeft (andere stap)? Dan is dat niet de kern. Het laat niet zien waarom het klopt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is een argument zonder economische redenering zwak?",
+   "ctx": "Een argument bestaat uit een bewering en een onderbouwing. Een argument pro steunt het standpunt, een argument contra spreekt het tegen. Een goed argument noemt de actor, het belang en de economische redenering, bijvoorbeeld via de gevolgen voor vraag en aanbod."
+  },
+  {
+   "v": "Welke actor heeft in dit voorbeeld een belang dat botst met dat van de winkeliers?",
+   "o": [
+    "de klanten die graag parkeren",
+    "de omwonenden",
+    "de gemeente zonder plannen",
+    "de producent van auto’s"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "Noem bij elk argument de actor, het belang en de economische redenering. Een goed standpunt weegt ook het sterkste tegenargument.",
+   "uo": [
+    "Koos je de klanten die graag parkeren? Dan delen dat belang juist. Omwonenden willen minder verkeer. Zo hoort het: overlast.",
+    "Klopt: overlast, dus het antwoord is de omwonenden. Dit is de juiste stap in de som.",
+    "Koos je de gemeente zonder plannen? Dan heef je plannen. Omwonenden botsen met de winkeliers. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de producent van auto’s? Dan speel je hier geen rol. Omwonenden botsen met de winkeliers. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke actor heeft in dit voorbeeld een belang dat botst met dat van de winkeliers?",
+   "ctx": "De gemeente wil een gratis parkeerterrein sluiten en er woningen bouwen. Winkeliers vrezen minder klanten, omwonenden verwachten minder overlast en de gemeente wil de woningnood verkleinen."
+  },
+  {
+   "v": "Wie profiteert direct van het sluiten, en wat is dan het pro-argument?",
+   "o": [
+    "minder klanten voor winkeliers (verkeerde bewerking)",
+    "meer parkeerplekken (eenheid vergeten)",
+    "de winkeliers zijn blij (andere stap)",
+    "minder overlast voor omwonenden"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Noem bij elk argument de actor, het belang en de economische redenering. Een goed standpunt weegt ook het sterkste tegenargument.",
+   "uo": [
+    "Koos je minder klanten voor winkeliers (verkeerde bewerking)? Dan is dat een argument contra. Minder overlast steunt sluiten. Zo hoort het: pro.",
+    "Koos je meer parkeerplekken (eenheid vergeten)? Dan is dat het tegendeel. Minder overlast steunt sluiten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de winkeliers zijn blij (andere stap)? Dan klop je dat niet. Minder overlast steunt sluiten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: pro, dus het antwoord is minder overlast voor omwonenden."
+   ],
+   "uh": "Wie profiteert direct van het sluiten, en wat is dan het pro-argument?",
+   "ctx": "De gemeente wil een gratis parkeerterrein sluiten en er woningen bouwen. Winkeliers vrezen minder klanten, omwonenden verwachten minder overlast en de gemeente wil de woningnood verkleinen."
+  },
+  {
+   "v": "Wat voeren de winkeliers aan tegen het plan van de gemeente?",
+   "o": [
+    "winkeliers verliezen klanten",
+    "de woningnood neemt af",
+    "omwonenden hebben minder overlast",
+    "er komen woningen"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Noem bij elk argument de actor, het belang en de economische redenering. Een goed standpunt weegt ook het sterkste tegenargument.",
+   "uo": [
+    "Klopt: contra, dus het antwoord is winkeliers verliezen klanten.",
+    "Koos je de woningnood neemt af? Dan is dat een argument pro. Verlies van klanten is contra. Zo hoort het: contra.",
+    "Koos je omwonenden hebben minder overlast? Dan is dat een argument pro. Verlies van klanten is contra. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je er komen woningen? Dan is dat een argument pro. Verlies van klanten is contra. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat voeren de winkeliers aan tegen het plan van de gemeente?",
+   "ctx": "De gemeente wil een gratis parkeerterrein sluiten en er woningen bouwen. Winkeliers vrezen minder klanten, omwonenden verwachten minder overlast en de gemeente wil de woningnood verkleinen."
+  },
+  {
+   "v": "Producenten verwachten minder omzet. Hoe relativeer je dat tegenargument?",
+   "o": [
+    "door de omzet te schrappen (verkeerde bewerking)",
+    "door producenten niet te noemen (eenheid vergeten)",
+    "de gezondheidswinst op termijn weegt zwaarder",
+    "door de accijns te verlagen (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Noem bij elk argument de actor, het belang en de economische redenering. Een goed standpunt weegt ook het sterkste tegenargument.",
+   "uo": [
+    "Koos je door de omzet te schrappen (verkeerde bewerking)? Dan is dat geen relativering. Je laat zien dat gezondheid zwaarder weegt. Zo hoort het: termijn.",
+    "Koos je door producenten niet te noemen (eenheid vergeten)? Dan is dat geen relativering. Je laat zien dat gezondheid zwaarder weegt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: termijn, dus het antwoord is de gezondheidswinst op termijn weegt zwaarder.",
+    "Koos je door de accijns te verlagen (andere stap)? Dan is dat een ander standpunt. Je relativeert met gezondheidswinst. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Producenten verwachten minder omzet. Hoe relativeer je dat tegenargument?",
+   "ctx": "De overheid verhoogt de accijns op frisdrank om het gebruik te verminderen. Producenten verwachten minder omzet, consumenten betalen meer en de zorgsector verwacht op termijn minder zorgkosten door minder suikergebruik."
+  },
+  {
+   "v": "Welke twee doelen botsen in dit afwegingsvraagstuk?",
+   "o": [
+    "gezondheid en gezondheid (verkeerde bewerking)",
+    "gezondheid en omzet van producenten",
+    "prijs en prijs (eenheid vergeten)",
+    "belasting en belasting (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Noem bij elk argument de actor, het belang en de economische redenering. Een goed standpunt weegt ook het sterkste tegenargument.",
+   "uo": [
+    "Koos je gezondheid en gezondheid (verkeerde bewerking)? Dan botsen die niet. Gezondheid en omzet botsen. Zo hoort het: botsing.",
+    "Klopt: botsing, dus het antwoord is gezondheid en omzet van producenten.",
+    "Koos je prijs en prijs (eenheid vergeten)? Dan botsen die niet. Gezondheid en omzet botsen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je belasting en belasting (andere stap)? Dan botsen die niet. Gezondheid en omzet botsen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke twee doelen botsen in dit afwegingsvraagstuk?",
+   "ctx": "De overheid verhoogt de accijns op frisdrank om het gebruik te verminderen. Producenten verwachten minder omzet, consumenten betalen meer en de zorgsector verwacht op termijn minder zorgkosten door minder suikergebruik."
+  },
+  {
+   "v": "Welke twee partijen hebben tegengestelde belangen bij een hoger minimumloon?",
+   "o": [
+    "vakbonden en werknemers",
+    "werkgevers en onderzoekers",
+    "onderzoekers en vakbonden",
+    "vakbonden en werkgevers"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Noem bij elk argument de actor, het belang en de economische redenering. Een goed standpunt weegt ook het sterkste tegenargument.",
+   "uo": [
+    "Koos je vakbonden en werknemers? Dan delen dat belang. Werkgevers vrezen loonkosten. Zo hoort het: loon.",
+    "Koos je werkgevers en onderzoekers? Dan is dat geen botsing. Vakbonden en werkgevers botsen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je onderzoekers en vakbonden? Dan is dat geen botsing. Vakbonden en werkgevers botsen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: loon, dus het antwoord is vakbonden en werkgevers."
+   ],
+   "uh": "Welke twee partijen hebben tegengestelde belangen bij een hoger minimumloon?",
+   "ctx": "Een regering overweegt het minimumloon te verhogen. Vakbonden willen hogere koopkracht, werkgevers vrezen hogere loonkosten en onderzoekers verwachten dat vooral lager opgeleide jongeren minder snel een baan vinden."
+  },
+  {
+   "v": "Hoe onderbouw je het standpunt tegen een hogere minimumloon?",
+   "o": [
+    "jongeren vinden minder snel een baan",
+    "de koopkracht stijgt voor iedereen (verkeerde bewerking)",
+    "de vakbond is blij (eenheid vergeten)",
+    "werkgevers hebben minder kosten (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "Noem bij elk argument de actor, het belang en de economische redenering. Een goed standpunt weegt ook het sterkste tegenargument.",
+   "uo": [
+    "Klopt: baan, dus het antwoord is jongeren vinden minder snel een baan.",
+    "Koos je de koopkracht stijgt voor iedereen (verkeerde bewerking)? Dan is dat een argument pro. Banenverlies steunt tegen. Zo hoort het: baan.",
+    "Koos je de vakbond is blij (eenheid vergeten)? Dan is dat geen economische redenering. Banenverlies steunt tegen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je werkgevers hebben minder kosten (andere stap)? Dan klop je dat niet. Banenverlies steunt tegen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe onderbouw je het standpunt tegen een hogere minimumloon?",
+   "ctx": "Een regering overweegt het minimumloon te verhogen. Vakbonden willen hogere koopkracht, werkgevers vrezen hogere loonkosten en onderzoekers verwachten dat vooral lager opgeleide jongeren minder snel een baan vinden."
+  },
+  {
+   "v": "Hoe zwak je het argument tegen dit minimumloon af?",
+   "o": [
+    "door het banenverlies te ontkennen zonder reden (verkeerde bewerking)",
+    "door het standpunt te laten vallen (eenheid vergeten)",
+    "door te laten zien dat meer koopkracht zwaarder weegt",
+    "door alleen werkgevers te noemen (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Noem bij elk argument de actor, het belang en de economische redenering. Een goed standpunt weegt ook het sterkste tegenargument.",
+   "uo": [
+    "Koos je door het banenverlies te ontkennen zonder reden (verkeerde bewerking)? Dan is dat geen goed antwoord. Wegen met koopkracht. Zo hoort het: relativeren.",
+    "Koos je door het standpunt te laten vallen (eenheid vergeten)? Dan is dat geen relativering. Wegen met koopkracht. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: relativeren, dus het antwoord is door te laten zien dat meer koopkracht zwaarder weegt.",
+    "Koos je door alleen werkgevers te noemen (andere stap)? Dan is dat eenzijdig. Wegen met koopkracht. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe zwak je het argument tegen dit minimumloon af?",
+   "ctx": "Een regering overweegt het minimumloon te verhogen. Vakbonden willen hogere koopkracht, werkgevers vrezen hogere loonkosten en onderzoekers verwachten dat vooral lager opgeleide jongeren minder snel een baan vinden."
+  },
+  {
+   "v": "Waarom is dit een afwegingsvraagstuk?",
+   "o": [
+    "omdat alle partijen hetzelfde willen (verkeerde bewerking)",
+    "koopkracht en werkgelegenheid kunnen botsen",
+    "omdat er geen belangen zijn (eenheid vergeten)",
+    "omdat de uitkomst vaststaat (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Noem bij elk argument de actor, het belang en de economische redenering. Een goed standpunt weegt ook het sterkste tegenargument.",
+   "uo": [
+    "Koos je omdat alle partijen hetzelfde willen (verkeerde bewerking)? Dan is dat niet zo. Koopkracht en werkgelegenheid botsen. Zo hoort het: kiezen.",
+    "Klopt: kiezen, dus het antwoord is koopkracht en werkgelegenheid kunnen botsen.",
+    "Koos je omdat er geen belangen zijn (eenheid vergeten)? Dan zijn die er wel. Koopkracht en werkgelegenheid botsen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de uitkomst vaststaat (andere stap)? Dan staa je die niet vast. Koopkracht en werkgelegenheid botsen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is dit een afwegingsvraagstuk?",
+   "ctx": "Een regering overweegt het minimumloon te verhogen. Vakbonden willen hogere koopkracht, werkgevers vrezen hogere loonkosten en onderzoekers verwachten dat vooral lager opgeleide jongeren minder snel een baan vinden."
+  },
+  {
+   "v": "Welke actor kijkt met een kosten-en-batenperspectief op lange termijn?",
+   "o": [
+    "de producenten op korte termijn",
+    "de consument zonder belang",
+    "de frisdrankwinkel",
+    "de zorgsector"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 0,
+   "u": "Noem bij elk argument de actor, het belang en de economische redenering. Een goed standpunt weegt ook het sterkste tegenargument.",
+   "uo": [
+    "Koos je de producenten op korte termijn? Dan kijken die naar omzet. De zorgsector kijkt naar kosten op lange termijn. Zo hoort het: termijn.",
+    "Koos je de consument zonder belang? Dan heef je belang. De zorgsector kijkt naar lange termijn. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de frisdrankwinkel? Dan kijk je naar omzet. De zorgsector kijkt naar lange termijn. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: termijn, dus het antwoord is de zorgsector. Dit is de juiste stap in de som."
+   ],
+   "uh": "Welke actor kijkt met een kosten-en-batenperspectief op lange termijn?",
+   "ctx": "De overheid verhoogt de accijns op frisdrank om het gebruik te verminderen. Producenten verwachten minder omzet, consumenten betalen meer en de zorgsector verwacht op termijn minder zorgkosten door minder suikergebruik."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "De gemeente wil een gratis parkeerterrein sluiten en er woningen bouwen. Winkeliers vrezen minder klanten, omwonenden verwachten minder overlast en de gemeente wil de woningnood verkleinen. Je krijgt de vraag een standpunt te kiezen.",
+   "v": "Geef één argument pro en één argument contra voor sluiten van het parkeerterrein.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Argument pro: woningnood neemt af of minder overlast (1p). Argument contra: winkeliers verliezen klanten (1p). Elk argument noemt de actor of het belang (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "De overheid verhoogt de accijns op frisdrank om het gebruik te verminderen. Producenten verwachten minder omzet, consumenten betalen meer en de zorgsector verwacht minder zorgkosten door minder suikergebruik.",
+   "v": "Noem twee actoren en hun belang in dit vraagstuk.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Producent: omzet en winst (1p). Consument: lage prijs of gezondheid (1p). Zorgsector of overheid met passend belang (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een regering overweegt het minimumloon te verhogen. Vakbonden willen hogere koopkracht, werkgevers vrezen hogere loonkosten en onderzoekers verwachten dat vooral lager opgeleide jongeren minder snel een baan vinden.",
+   "v": "Leg uit waarom dit een afwegingsvraagstuk is.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Koopkracht en werkgelegenheid kunnen botsen (1p). Een hoger loon helpt werknemers maar kan banen kosten (1p). Je moet kiezen en de doelen afwegen (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een regering overweegt het minimumloon te verhogen. Vakbonden willen hogere koopkracht, werkgevers vrezen hogere loonkosten en onderzoekers verwachten banenverlies voor lager opgeleide jongeren. Een leerling kiest voor een hoger minimumloon.",
+   "v": "Relativeer het tegenargument van banenverlies en onderbouw het standpunt.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Het banenverlies geldt vooral voor een deel van de groep of op korte termijn (1p). De koopkrachtwinst geldt voor veel werknemers (1p). Dat weegt zwaarder, dus het standpunt blijft staan (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "De overheid verhoogt de accijns op frisdrank. Een commentator zegt dat de maatregel alleen producenten schaadt en niets oplevert. Je moet een standpunt formuleren en onderbouwen met argumenten pro en contra.",
+   "v": "Beoordeel de uitspraak van de commentator met een argument pro de maatregel.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Hij vergeet de zorgsector en consumenten (1p). Minder suikergebruik geeft op termijn lagere zorgkosten (1p). De uitspraak is dus eenzijdig (1p)."
+  }
+ ]
+}
