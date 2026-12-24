@@ -1,0 +1,661 @@
+{
+ "id": "A1",
+ "lo": "ec.A.1",
+ "gs": 2,
+ "naam": "Informatievaardigheden: bronnen selecteren, beoordelen en interpreteren",
+ "beschrijving": "Je haalt de juiste gegevens uit teksten, tabellen en grafieken, beoordeelt bronnen op bruikbaarheid en relevantie, scheidt feiten van meningen en onderscheidt een model van de werkelijkheid.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Informatie selecteren uit bronnen",
+  "Bronnen beoordelen",
+  "Feiten en meningen",
+  "Model en werkelijkheid",
+  "Informatie toepassen in nieuwe contexten"
+ ],
+ "sam": "Informatievaardigheden betekenen: uit bronnen de benodigde gegevens selecteren, bronnen beoordelen op bruikbaarheid en relevantie, feiten van meningen scheiden, een model met zijn vooronderstellingen onderscheiden van de werkelijkheid en concepten toepassen in nieuwe contexten (transfer).",
+ "begrippen": [
+  {
+   "t": "Informatieselectie",
+   "d": "Uit een bron de benodigde gegevens halen."
+  },
+  {
+   "t": "Bron",
+   "d": "Tekst, tabel, grafiek of afbeelding met informatie."
+  },
+  {
+   "t": "Bruikbaarheid",
+   "d": "Is de bron geschikt voor het doel?"
+  },
+  {
+   "t": "Relevantie",
+   "d": "Gaat de bron over de vraag?"
+  },
+  {
+   "t": "Feit",
+   "d": "Uitspraak die je kunt controleren."
+  },
+  {
+   "t": "Mening",
+   "d": "Oordeel of verwachting."
+  },
+  {
+   "t": "Model",
+   "d": "Vereenvoudigde weergave van de werkelijkheid."
+  },
+  {
+   "t": "Vooronderstelling",
+   "d": "Aanname waarop een model rust."
+  },
+  {
+   "t": "Randvoorwaarde",
+   "d": "Voorwaarde waaronder het model geldt."
+  },
+  {
+   "t": "Transfer",
+   "d": "Een concept toepassen in een nieuwe context."
+  },
+  {
+   "t": "Informatiebegripsvraag",
+   "d": "Begrippen herkennen en verbinden met andere begrippen."
+  },
+  {
+   "t": "Informatiebewerkingsvraag",
+   "d": "Begrippen toepassen in een aanverwante context."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Wat doe je eerst bij een vraag met een bron erbij?",
+   "o": [
+    "de hele bron uit je hoofd leren (verkeerde bewerking)",
+    "de vraag lezen en bepalen welke gegevens je nodig hebt",
+    "meteen een antwoord gokken (eenheid vergeten)",
+    "alleen de titel lezen (andere stap)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Lees eerst de vraag, zoek dan in de bron welke gegevens nodig zijn, en gebruik de juiste economische begrippen. Onderscheid wat de bron zegt (feit of mening) van wat het model veronderstelt.",
+   "uo": [
+    "Koos je de hele bron uit je hoofd leren (verkeerde bewerking)? Dan is dat niet efficiënt. Eerst de vraag, dan de relevante gegevens. Zo hoort het: selecteren.",
+    "Klopt: selecteren, dus het antwoord is de vraag lezen en bepalen welke gegevens je nodig hebt.",
+    "Koos je meteen een antwoord gokken (eenheid vergeten)? Dan mis je daarmee de gegevens. Eerst de vraag, dan de bron. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je alleen de titel lezen (andere stap)? Dan mis je dan de gegevens. Eerst de vraag, dan de bron. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat doe je eerst bij een vraag met een bron erbij?"
+  },
+  {
+   "v": "Welk type gegeven haal je uit een tabel?",
+   "o": [
+    "alleen de mening van de schrijver (verkeerde bewerking)",
+    "alleen de titel (eenheid vergeten)",
+    "een model (andere stap)",
+    "getallen met eenheden en jaartallen"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Lees eerst de vraag, zoek dan in de bron welke gegevens nodig zijn, en gebruik de juiste economische begrippen. Onderscheid wat de bron zegt (feit of mening) van wat het model veronderstelt.",
+   "uo": [
+    "Koos je alleen de mening van de schrijver (verkeerde bewerking)? Dan staa je een mening niet in een tabel. Een tabel bevat getallen. Zo hoort het: bron-specifiek.",
+    "Koos je alleen de titel (eenheid vergeten)? Dan is dat niet genoeg. Een tabel bevat getallen met eenheden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een model (andere stap)? Dan is dat geen gegeven. Een tabel bevat getallen met eenheden. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: bron-specifiek, dus het antwoord is getallen met eenheden en jaartallen."
+   ],
+   "uh": "Welk type gegeven haal je uit een tabel?"
+  },
+  {
+   "v": "Een bron is veel te oud voor de vraag. Welk probleem is dat?",
+   "o": [
+    "de bron is niet relevant of niet meer bruikbaar",
+    "de bron is te nieuw (verkeerde bewerking)",
+    "de bron is te kort (eenheid vergeten)",
+    "de bron is te mooi (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Lees eerst de vraag, zoek dan in de bron welke gegevens nodig zijn, en gebruik de juiste economische begrippen. Onderscheid wat de bron zegt (feit of mening) van wat het model veronderstelt.",
+   "uo": [
+    "Klopt: verouderd, dus het antwoord is de bron is niet relevant of niet meer bruikbaar.",
+    "Koos je de bron is te nieuw (verkeerde bewerking)? Dan is dat geen probleem. Het probleem is verouderde informatie. Zo hoort het: verouderd.",
+    "Koos je de bron is te kort (eenheid vergeten)? Dan is dat niet het probleem. Het probleem is verouderde informatie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de bron is te mooi (andere stap)? Dan is dat geen probleem. Het probleem is verouderde informatie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een bron is veel te oud voor de vraag. Welk probleem is dat?"
+  },
+  {
+   "v": "‘De werkloosheid was 4,5%.’ Is dit een feit of een mening?",
+   "o": [
+    "een mening",
+    "een verwachting",
+    "een feit",
+    "een model"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 2,
+   "u": "Lees eerst de vraag, zoek dan in de bron welke gegevens nodig zijn, en gebruik de juiste economische begrippen. Onderscheid wat de bron zegt (feit of mening) van wat het model veronderstelt.",
+   "uo": [
+    "Koos je een mening? Dan is een mening niet controleerbaar. Dit kun je controleren. Zo hoort het: controleerbaar.",
+    "Koos je een verwachting? Dan gaa je dat over de toekomst. Dit gaat over het verleden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: controleerbaar, dus het antwoord is een feit.",
+    "Koos je een model? Dan is dat geen uitspraak. Dit is een feit. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "‘De werkloosheid was 4,5%.’ Is dit een feit of een mening?"
+  },
+  {
+   "v": "‘De regering moet de belastingen verlagen.’ Is dit een feit of een mening?",
+   "o": [
+    "een feit",
+    "een mening",
+    "een gegeven uit een tabel",
+    "een rekenregel"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 2,
+   "u": "Lees eerst de vraag, zoek dan in de bron welke gegevens nodig zijn, en gebruik de juiste economische begrippen. Onderscheid wat de bron zegt (feit of mening) van wat het model veronderstelt.",
+   "uo": [
+    "Koos je een feit? Dan is een feit controleerbaar. Dit is een oordeel. Zo hoort het: oordeel.",
+    "Klopt: oordeel, dus het antwoord is een mening. Dit is de juiste stap in de som.",
+    "Koos je een gegeven uit een tabel? Dan staa je dit niet in een tabel. Dit is een oordeel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een rekenregel? Dan is dat geen uitspraak. Dit is een oordeel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "‘De regering moet de belastingen verlagen.’ Is dit een feit of een mening?"
+  },
+  {
+   "v": "Wat zijn vooronderstellingen van een economisch model?",
+   "o": [
+    "uitkomsten van een berekening (verkeerde bewerking)",
+    "gegevens uit een krant (eenheid vergeten)",
+    "meningen van economen (andere stap)",
+    "aannames waarop het model rust, zoals een homogeen product"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 3,
+   "u": "Lees eerst de vraag, zoek dan in de bron welke gegevens nodig zijn, en gebruik de juiste economische begrippen. Onderscheid wat de bron zegt (feit of mening) van wat het model veronderstelt.",
+   "uo": [
+    "Koos je uitkomsten van een berekening (verkeerde bewerking)? Dan zijn dat resultaten. Vooronderstellingen zijn aannames vooraf. Zo hoort het: randvoorwaarden.",
+    "Koos je gegevens uit een krant (eenheid vergeten)? Dan zijn dat bronnen. Vooronderstellingen zijn aannames vooraf. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je meningen van economen (andere stap)? Dan zijn dat geen vooronderstellingen. Het zijn aannames vooraf. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: randvoorwaarden, dus het antwoord is aannames waarop het model rust, zoals een homogeen product."
+   ],
+   "uh": "Wat zijn vooronderstellingen van een economisch model?"
+  },
+  {
+   "v": "Wat is transfer?",
+   "o": [
+    "een concept toepassen in een nieuwe context",
+    "een bron beoordelen (verkeerde bewerking)",
+    "een tabel tekenen (eenheid vergeten)",
+    "een mening geven (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 4,
+   "u": "Lees eerst de vraag, zoek dan in de bron welke gegevens nodig zijn, en gebruik de juiste economische begrippen. Onderscheid wat de bron zegt (feit of mening) van wat het model veronderstelt.",
+   "uo": [
+    "Klopt: nieuwe situatie, dus het antwoord is een concept toepassen in een nieuwe context.",
+    "Koos je een bron beoordelen (verkeerde bewerking)? Dan is dat een andere vaardigheid. Transfer is toepassen in een nieuwe context. Zo hoort het: nieuwe situatie.",
+    "Koos je een tabel tekenen (eenheid vergeten)? Dan is dat een rekenvaardigheid. Transfer is toepassen in een nieuwe context. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een mening geven (andere stap)? Dan is dat geen transfer. Transfer is toepassen in een nieuwe context. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat is transfer?"
+  },
+  {
+   "v": "Een vraag gaat over de prijs in 2022. Welke gegevens zoek je in de bron?",
+   "o": [
+    "alle prijzen van alle jaren (verkeerde bewerking)",
+    "alleen de gemiddelde prijs (eenheid vergeten)",
+    "de prijs van het jaar 2022 met de eenheid",
+    "de mening van de schrijver (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Lees eerst de vraag, zoek dan in de bron welke gegevens nodig zijn, en gebruik de juiste economische begrippen. Onderscheid wat de bron zegt (feit of mening) van wat het model veronderstelt.",
+   "uo": [
+    "Koos je alle prijzen van alle jaren (verkeerde bewerking)? Dan zijn dat te veel gegevens. Alleen het jaar 2022. Zo hoort het: selecteren.",
+    "Koos je alleen de gemiddelde prijs (eenheid vergeten)? Dan is dat niet het gevraagde jaar. Zoek het jaar 2022. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: selecteren, dus het antwoord is de prijs van het jaar 2022 met de eenheid.",
+    "Koos je de mening van de schrijver (andere stap)? Dan is dat geen gegeven voor de vraag. Zoek de prijs in 2022. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een vraag gaat over de prijs in 2022. Welke gegevens zoek je in de bron?",
+   "ctx": "Informatie selecteren betekent uit een bron (tekst, tabel, grafiek, afbeelding) precies de gegevens halen die de vraag nodig heeft. Je leest eerst de vraag, zoekt dan de bron-specifieke gegevens (getallen, jaartallen, eenheden) en de economische begrippen die erbij horen."
+  },
+  {
+   "v": "Waarom let je op eenheden in een tabel?",
+   "o": [
+    "omdat eenheden niet belangrijk zijn (verkeerde bewerking)",
+    "een getal betekent iets anders in euro dan in miljoen euro",
+    "omdat ze altijd gelijk zijn (eenheid vergeten)",
+    "omdat de titel dat zegt (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Lees eerst de vraag, zoek dan in de bron welke gegevens nodig zijn, en gebruik de juiste economische begrippen. Onderscheid wat de bron zegt (feit of mening) van wat het model veronderstelt.",
+   "uo": [
+    "Koos je omdat eenheden niet belangrijk zijn (verkeerde bewerking)? Dan zijn ze belangrijk. Een getal betekent iets anders per eenheid. Zo hoort het: eenheid telt.",
+    "Klopt: eenheid telt, dus het antwoord is een getal betekent iets anders in euro dan in miljoen euro.",
+    "Koos je omdat ze altijd gelijk zijn (eenheid vergeten)? Dan zijn ze dat niet. Een getal betekent iets anders per eenheid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de titel dat zegt (andere stap)? Dan is dat niet de reden. Een getal betekent iets anders per eenheid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom let je op eenheden in een tabel?",
+   "ctx": "Informatie selecteren betekent uit een bron (tekst, tabel, grafiek, afbeelding) precies de gegevens halen die de vraag nodig heeft. Je leest eerst de vraag, zoekt dan de bron-specifieke gegevens (getallen, jaartallen, eenheden) en de economische begrippen die erbij horen."
+  },
+  {
+   "v": "Een bron is betrouwbaar maar gaat over een ander land. Wat is het probleem?",
+   "o": [
+    "de bron is niet betrouwbaar (verkeerde bewerking)",
+    "de bron is te lang (eenheid vergeten)",
+    "de bron is een model (andere stap)",
+    "de bron is niet relevant voor de vraag"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Lees eerst de vraag, zoek dan in de bron welke gegevens nodig zijn, en gebruik de juiste economische begrippen. Onderscheid wat de bron zegt (feit of mening) van wat het model veronderstelt.",
+   "uo": [
+    "Koos je de bron is niet betrouwbaar (verkeerde bewerking)? Dan is dat niet zo. De bron is niet relevant. Zo hoort het: niet relevant.",
+    "Koos je de bron is te lang (eenheid vergeten)? Dan is dat niet het probleem. De bron is niet relevant. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de bron is een model (andere stap)? Dan is dat geen probleem. De bron is niet relevant. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: niet relevant, dus het antwoord is de bron is niet relevant voor de vraag."
+   ],
+   "uh": "Een bron is betrouwbaar maar gaat over een ander land. Wat is het probleem?",
+   "ctx": "Een bron beoordeel je op bruikbaarheid en relevantie: wie schreef het, wanneer, met welk doel, en gaat het over de goede groep of periode? Een bron kan betrouwbaar zijn maar niet relevant voor de vraag, of relevant maar verouderd."
+  },
+  {
+   "v": "Waarom let je op het doel van de schrijver?",
+   "o": [
+    "een belang kan de inhoud kleuren",
+    "omdat het doel altijd gelijk is",
+    "omdat het doel niet uitmaakt",
+    "omdat het doel het aantal woorden bepaalt"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 1,
+   "u": "Lees eerst de vraag, zoek dan in de bron welke gegevens nodig zijn, en gebruik de juiste economische begrippen. Onderscheid wat de bron zegt (feit of mening) van wat het model veronderstelt.",
+   "uo": [
+    "Klopt: belang, dus het antwoord is een belang kan de inhoud kleuren.",
+    "Koos je omdat het doel altijd gelijk is? Dan is dat niet zo. Een belang kan de inhoud kleuren. Zo hoort het: belang.",
+    "Koos je omdat het doel niet uitmaakt? Dan maak je het wel uit. Een belang kan de inhoud kleuren. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat het doel het aantal woorden bepaalt? Dan is dat niet de reden. Een belang kan de inhoud kleuren. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom let je op het doel van de schrijver?",
+   "ctx": "Een bron beoordeel je op bruikbaarheid en relevantie: wie schreef het, wanneer, met welk doel, en gaat het over de goede groep of periode? Een bron kan betrouwbaar zijn maar niet relevant voor de vraag, of relevant maar verouderd."
+  },
+  {
+   "v": "‘Naar verwachting stijgt de inflatie volgend jaar.’ Feit of mening?",
+   "o": [
+    "een controleerbaar feit (verkeerde bewerking)",
+    "een vooronderstelling van het model (eenheid vergeten)",
+    "een verwachting, dus geen controleerbaar feit",
+    "een rekenregel (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Lees eerst de vraag, zoek dan in de bron welke gegevens nodig zijn, en gebruik de juiste economische begrippen. Onderscheid wat de bron zegt (feit of mening) van wat het model veronderstelt.",
+   "uo": [
+    "Koos je een controleerbaar feit (verkeerde bewerking)? Dan kun je een toekomst niet controleren. Het is een verwachting. Zo hoort het: toekomst.",
+    "Koos je een vooronderstelling van het model (eenheid vergeten)? Dan is dat niet zo. Het is een verwachting. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: toekomst, dus het antwoord is een verwachting, dus geen controleerbaar feit.",
+    "Koos je een rekenregel (andere stap)? Dan is dat niet zo. Het is een verwachting. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "‘Naar verwachting stijgt de inflatie volgend jaar.’ Feit of mening?",
+   "ctx": "Een feit kan gecontroleerd worden (bijvoorbeeld de werkloosheid was 4,5%). Een mening is een oordeel of verwachting (bijvoorbeeld de regering moet de belastingen verlagen). Bij standpunten is het belangrijk te zien wat feit is en wat een mening."
+  },
+  {
+   "v": "Waarom kun je een model niet zomaar op een echte markt toepassen?",
+   "o": [
+    "omdat modellen altijd fout zijn (verkeerde bewerking)",
+    "de werkelijkheid wijkt af van de vooronderstellingen",
+    "omdat modellen geen getallen bevatten (eenheid vergeten)",
+    "omdat de markt geen vraag heeft (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Lees eerst de vraag, zoek dan in de bron welke gegevens nodig zijn, en gebruik de juiste economische begrippen. Onderscheid wat de bron zegt (feit of mening) van wat het model veronderstelt.",
+   "uo": [
+    "Koos je omdat modellen altijd fout zijn (verkeerde bewerking)? Dan zijn modellen niet altijd fout. De werkelijkheid wijkt af. Zo hoort het: model vs werkelijkheid.",
+    "Klopt: model vs werkelijkheid, dus het antwoord is de werkelijkheid wijkt af van de vooronderstellingen.",
+    "Koos je omdat modellen geen getallen bevatten (eenheid vergeten)? Dan bevatten ze getallen. De werkelijkheid wijkt af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de markt geen vraag heeft (andere stap)? Dan heef je ze wel vraag. De werkelijkheid wijkt af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom kun je een model niet zomaar op een echte markt toepassen?",
+   "ctx": "Een economisch model gaat uit van randvoorwaarden en vooronderstellingen: bij volkomen concurrentie is het product homogeen en zijn er veel aanbieders. Gegevens uit realistische contexten kunnen daarvan afwijken. Je rekent en redeneert binnen het model, en je redeneert buiten het model als de context daar aanleiding toe geeft."
+  },
+  {
+   "v": "Wat bedoelt men met redeneren buiten het model?",
+   "o": [
+    "alleen met het model rekenen (verkeerde bewerking)",
+    "het model weggooien (eenheid vergeten)",
+    "een nieuw model maken (andere stap)",
+    "nadenken over effecten die het model niet meeneemt"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Lees eerst de vraag, zoek dan in de bron welke gegevens nodig zijn, en gebruik de juiste economische begrippen. Onderscheid wat de bron zegt (feit of mening) van wat het model veronderstelt.",
+   "uo": [
+    "Koos je alleen met het model rekenen (verkeerde bewerking)? Dan is dat binnen het model. Buiten het model is verder kijken. Zo hoort het: context.",
+    "Koos je het model weggooien (eenheid vergeten)? Dan is dat niet de bedoeling. Buiten het model kijk je verder. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een nieuw model maken (andere stap)? Dan is dat niet de bedoeling. Buiten het model kijk je verder. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: context, dus het antwoord is nadenken over effecten die het model niet meeneemt."
+   ],
+   "uh": "Wat bedoelt men met redeneren buiten het model?",
+   "ctx": "Een economisch model gaat uit van randvoorwaarden en vooronderstellingen: bij volkomen concurrentie is het product homogeen en zijn er veel aanbieders. Gegevens uit realistische contexten kunnen daarvan afwijken. Je rekent en redeneert binnen het model, en je redeneert buiten het model als de context daar aanleiding toe geeft."
+  },
+  {
+   "v": "Een gemeente kiest tussen een park en een parkeergarage. Welk concept is toepasbaar?",
+   "o": [
+    "opportuniteitskosten",
+    "het gevangenendilemma",
+    "de wet van de vraag",
+    "inflatie"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "Lees eerst de vraag, zoek dan in de bron welke gegevens nodig zijn, en gebruik de juiste economische begrippen. Onderscheid wat de bron zegt (feit of mening) van wat het model veronderstelt.",
+   "uo": [
+    "Klopt: transfer, dus het antwoord is opportuniteitskosten.",
+    "Koos je het gevangenendilemma? Dan pas je dat niet. Het gaat om een keuze met een offer. Zo hoort het: transfer.",
+    "Koos je de wet van de vraag? Dan pas je dat niet. Het gaat om een keuze met een offer. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je inflatie? Dan pas je dat niet. Het gaat om een keuze met een offer. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een gemeente kiest tussen een park en een parkeergarage. Welk concept is toepasbaar?",
+   "ctx": "Transfer is het toepassen van een concept in een nieuwe context. Een begrip als opportuniteitskosten kun je bijvoorbeeld toepassen op een student die kiest tussen werken en studeren, of op een gemeente die kiest tussen een park en een parkeergarage."
+  },
+  {
+   "v": "Waarom is een grafiek soms handiger dan een tabel?",
+   "o": [
+    "omdat een grafiek geen getallen heeft",
+    "omdat een tabel altijd fout is",
+    "je ziet het verband in één oogopslag",
+    "omdat een grafiek korter is"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Lees eerst de vraag, zoek dan in de bron welke gegevens nodig zijn, en gebruik de juiste economische begrippen. Onderscheid wat de bron zegt (feit of mening) van wat het model veronderstelt.",
+   "uo": [
+    "Koos je omdat een grafiek geen getallen heeft? Dan heef je een grafiek wel waarden. Je ziet het verband. Zo hoort het: visueel.",
+    "Koos je omdat een tabel altijd fout is? Dan is dat niet zo. Een grafiek toont het verband. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: visueel, dus het antwoord is je ziet het verband in één oogopslag.",
+    "Koos je omdat een grafiek korter is? Dan is dat niet de reden. Een grafiek toont het verband. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is een grafiek soms handiger dan een tabel?",
+   "ctx": "Informatie selecteren betekent uit een bron (tekst, tabel, grafiek, afbeelding) precies de gegevens halen die de vraag nodig heeft. Je leest eerst de vraag, zoekt dan de bron-specifieke gegevens (getallen, jaartallen, eenheden) en de economische begrippen die erbij horen."
+  },
+  {
+   "v": "Hoeveel ambachtelijke bakkers waren er in 2020?",
+   "o": [
+    "1 250",
+    "1 400",
+    "150",
+    "280 000"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 0,
+   "u": "Lees eerst de vraag, zoek dan in de bron welke gegevens nodig zijn, en gebruik de juiste economische begrippen. Onderscheid wat de bron zegt (feit of mening) van wat het model veronderstelt.",
+   "uo": [
+    "Koos je 1 250? Dan is dat het aantal in 2023. Gevraagd is 2020. Zo hoort het: uit de bron.",
+    "Klopt: uit de bron, dus het antwoord is 1 400. Dit is de juiste stap in de som.",
+    "Koos je 150? Dan is dat het verschil. Gevraagd is 2020. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 280 000? Dan is dat een omzet. Gevraagd is het aantal bakkers. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel ambachtelijke bakkers waren er in 2020?",
+   "ctx": "Uit een krantenbericht over de bakkersmarkt: ‘In 2023 zijn er 1 250 ambachtelijke bakkers actief, tegenover 1 400 in 2020. De omzet per bakker steeg van 280 000 naar 310 000 euro. Volgens branchevoorzitter Jansen is de sector “ten dode opgeschreven”.’"
+  },
+  {
+   "v": "Met hoeveel bakkers is het aantal gedaald?",
+   "o": [
+    "1 250",
+    "1 400",
+    "30 000",
+    "150"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 0,
+   "u": "Lees eerst de vraag, zoek dan in de bron welke gegevens nodig zijn, en gebruik de juiste economische begrippen. Onderscheid wat de bron zegt (feit of mening) van wat het model veronderstelt.",
+   "uo": [
+    "Koos je 1 250? Dan is dat het aantal in 2023. De daling is het verschil. Zo hoort het: 1 400 − 1 250.",
+    "Koos je 1 400? Dan is dat het aantal in 2020. De daling is het verschil. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 30 000? Dan is dat de omzetstijging per bakker. De daling is het verschil in aantal. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 1 400 − 1 250, dus het antwoord is 150. Dit is de juiste stap in de som."
+   ],
+   "uh": "Met hoeveel bakkers is het aantal gedaald?",
+   "ctx": "Uit een krantenbericht over de bakkersmarkt: ‘In 2023 zijn er 1 250 ambachtelijke bakkers actief, tegenover 1 400 in 2020. De omzet per bakker steeg van 280 000 naar 310 000 euro. Volgens branchevoorzitter Jansen is de sector “ten dode opgeschreven”.’"
+  },
+  {
+   "v": "Welke uitspraak in de bron is een mening?",
+   "o": [
+    "“ten dode opgeschreven”",
+    "in 2023 zijn er 1 250 bakkers actief",
+    "tegenover 1 400 in 2020",
+    "de omzet steeg naar 310 000 euro"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Lees eerst de vraag, zoek dan in de bron welke gegevens nodig zijn, en gebruik de juiste economische begrippen. Onderscheid wat de bron zegt (feit of mening) van wat het model veronderstelt.",
+   "uo": [
+    "Klopt: oordeel, dus het antwoord is “ten dode opgeschreven”.",
+    "Koos je in 2023 zijn er 1 250 bakkers actief? Dan is dat controleerbaar. Het is een feit. Zo hoort het: oordeel.",
+    "Koos je tegenover 1 400 in 2020? Dan is dat een getal. Het is een feit. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de omzet steeg naar 310 000 euro? Dan is dat controleerbaar. Het is een feit. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke uitspraak in de bron is een mening?",
+   "ctx": "Uit een krantenbericht over de bakkersmarkt: ‘In 2023 zijn er 1 250 ambachtelijke bakkers actief, tegenover 1 400 in 2020. De omzet per bakker steeg van 280 000 naar 310 000 euro. Volgens branchevoorzitter Jansen is de sector “ten dode opgeschreven”.’"
+  },
+  {
+   "v": "Waarom ondersteunen de cijfers de mening van Jansen niet volledig?",
+   "o": [
+    "omdat er geen cijfers zijn (verkeerde bewerking)",
+    "omdat Jansen een feit noemt (eenheid vergeten)",
+    "de omzet per bakker steeg, terwijl alleen het aantal daalde",
+    "omdat de omzet per bakker daalde (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 2,
+   "u": "Lees eerst de vraag, zoek dan in de bron welke gegevens nodig zijn, en gebruik de juiste economische begrippen. Onderscheid wat de bron zegt (feit of mening) van wat het model veronderstelt.",
+   "uo": [
+    "Koos je omdat er geen cijfers zijn (verkeerde bewerking)? Dan zijn er wel cijfers. De omzet per bakker steeg. Zo hoort het: tegenspraak.",
+    "Koos je omdat Jansen een feit noemt (eenheid vergeten)? Dan noem je hij een mening. De omzet per bakker steeg. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: tegenspraak, dus het antwoord is de omzet per bakker steeg, terwijl alleen het aantal daalde.",
+    "Koos je omdat de omzet per bakker daalde (andere stap)? Dan steeg hij juist. De omzet per bakker steeg. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom ondersteunen de cijfers de mening van Jansen niet volledig?",
+   "ctx": "Uit een krantenbericht over de bakkersmarkt: ‘In 2023 zijn er 1 250 ambachtelijke bakkers actief, tegenover 1 400 in 2020. De omzet per bakker steeg van 280 000 naar 310 000 euro. Volgens branchevoorzitter Jansen is de sector “ten dode opgeschreven”.’"
+  },
+  {
+   "v": "Welk probleem zit er in de bron over het consumentenvertrouwen?",
+   "o": [
+    "de bron bevat geen getallen (verkeerde bewerking)",
+    "het bureau heeft een belang en doet een verwachting zonder onderbouwing",
+    "de bron is te oud (eenheid vergeten)",
+    "de bron is een feit (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "Lees eerst de vraag, zoek dan in de bron welke gegevens nodig zijn, en gebruik de juiste economische begrippen. Onderscheid wat de bron zegt (feit of mening) van wat het model veronderstelt.",
+   "uo": [
+    "Koos je de bron bevat geen getallen (verkeerde bewerking)? Dan beva je ze wel getallen. Het bureau heeft een belang. Zo hoort het: belang.",
+    "Klopt: belang, dus het antwoord is het bureau heeft een belang en doet een verwachting zonder onderbouwing.",
+    "Koos je de bron is te oud (eenheid vergeten)? Dan is dat niet het probleem. Het bureau heeft een belang. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de bron is een feit (andere stap)? Dan is de verwachting geen feit. Het bureau heeft een belang. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk probleem zit er in de bron over het consumentenvertrouwen?",
+   "ctx": "Een onderzoeksbureau schrijft: ‘Het consumentenvertrouwen daalde in het vierde kwartaal van +5 naar −10. Wij verwachten dat de economie daardoor in 2025 zal krimpen.’ Het bureau is gefinancierd door een brancheorganisatie van winkeliers."
+  },
+  {
+   "v": "Welk deel van de bron is een feit?",
+   "o": [
+    "de economie zal krimpen",
+    "het bureau verwacht krimp in 2025",
+    "winkeliers hebben het bureau gefinancierd",
+    "het vertrouwen daalde van +5 naar −10"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Lees eerst de vraag, zoek dan in de bron welke gegevens nodig zijn, en gebruik de juiste economische begrippen. Onderscheid wat de bron zegt (feit of mening) van wat het model veronderstelt.",
+   "uo": [
+    "Koos je de economie zal krimpen? Dan is dat een verwachting. Het vertrouwen is gemeten. Zo hoort het: controleerbaar.",
+    "Koos je het bureau verwacht krimp in 2025? Dan is dat een verwachting. Het vertrouwen is gemeten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je winkeliers hebben het bureau gefinancierd? Dan is dat geen conjunctuurgegeven. Het vertrouwen is gemeten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: controleerbaar, dus het antwoord is het vertrouwen daalde van +5 naar −10."
+   ],
+   "uh": "Welk deel van de bron is een feit?",
+   "ctx": "Een onderzoeksbureau schrijft: ‘Het consumentenvertrouwen daalde in het vierde kwartaal van +5 naar −10. Wij verwachten dat de economie daardoor in 2025 zal krimpen.’ Het bureau is gefinancierd door een brancheorganisatie van winkeliers."
+  },
+  {
+   "v": "Is er bij 4 euro een tekort of een overschot, volgens de tabellen?",
+   "o": [
+    "een tekort van 20 stuks",
+    "een overschot van 20 stuks",
+    "geen tekort of overschot",
+    "een tekort van 60 stuks"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "Lees eerst de vraag, zoek dan in de bron welke gegevens nodig zijn, en gebruik de juiste economische begrippen. Onderscheid wat de bron zegt (feit of mening) van wat het model veronderstelt.",
+   "uo": [
+    "Klopt: vraag 60, aanbod 40, dus het antwoord is een tekort van 20 stuks.",
+    "Koos je een overschot van 20 stuks? Dan is dat andersom. De vraag (60) is groter dan het aanbod (40). Zo hoort het: vraag 60, aanbod 40.",
+    "Koos je geen tekort of overschot? Dan is er een verschil. Vraag 60 en aanbod 40. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een tekort van 60 stuks? Dan neem je alleen de vraag. Trek het aanbod af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Is er bij 4 euro een tekort of een overschot, volgens de tabellen?",
+   "ctx": "Een tabel toont de prijs en de gevraagde hoeveelheid van een product: bij 2 euro worden 80 stuks gevraagd, bij 4 euro 60 stuks, bij 6 euro 40 stuks en bij 8 euro 20 stuks. Een tweede tabel toont de aangeboden hoeveelheid: bij 2 euro 20 stuks, bij 4 euro 40 stuks, bij 6 euro 60 stuks."
+  },
+  {
+   "v": "Een model veronderstelt een homogeen product, maar de echte markt heeft merken. Wat kun je doen?",
+   "o": [
+    "het model negeren (verkeerde bewerking)",
+    "de merken weglaten (eenheid vergeten)",
+    "de uitkomst van het model met voorbehoud gebruiken en buiten het model redeneren",
+    "het model altijd volgen (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Lees eerst de vraag, zoek dan in de bron welke gegevens nodig zijn, en gebruik de juiste economische begrippen. Onderscheid wat de bron zegt (feit of mening) van wat het model veronderstelt.",
+   "uo": [
+    "Koos je het model negeren (verkeerde bewerking)? Dan is dat niet nodig. Gebruik het met voorbehoud. Zo hoort het: context.",
+    "Koos je de merken weglaten (eenheid vergeten)? Dan is dat niet realistisch. Redeneer ook buiten het model. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: context, dus het antwoord is de uitkomst van het model met voorbehoud gebruiken en buiten het model redeneren.",
+    "Koos je het model altijd volgen (andere stap)? Dan is dat niet realistisch. Redeneer ook buiten het model. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een model veronderstelt een homogeen product, maar de echte markt heeft merken. Wat kun je doen?",
+   "ctx": "Een economisch model gaat uit van randvoorwaarden en vooronderstellingen: bij volkomen concurrentie is het product homogeen en zijn er veel aanbieders. Gegevens uit realistische contexten kunnen daarvan afwijken. Je rekent en redeneert binnen het model, en je redeneert buiten het model als de context daar aanleiding toe geeft."
+  },
+  {
+   "v": "Een student kiest tussen werken en studeren. Wat zijn de opportuniteitskosten van studeren?",
+   "o": [
+    "de kosten van het boek (verkeerde bewerking)",
+    "het inkomen dat hij had kunnen verdienen",
+    "de collegegeld (eenheid vergeten)",
+    "niets (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Lees eerst de vraag, zoek dan in de bron welke gegevens nodig zijn, en gebruik de juiste economische begrippen. Onderscheid wat de bron zegt (feit of mening) van wat het model veronderstelt.",
+   "uo": [
+    "Koos je de kosten van het boek (verkeerde bewerking)? Dan zijn dat directe kosten. De opportuniteitskosten zijn het gemiste inkomen. Zo hoort het: offer.",
+    "Klopt: offer, dus het antwoord is het inkomen dat hij had kunnen verdienen.",
+    "Koos je de collegegeld (eenheid vergeten)? Dan is dat een directe kost. De opportuniteitskosten zijn het gemiste inkomen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je niets (andere stap)? Dan zijn er wel kosten. Het is het gemiste inkomen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een student kiest tussen werken en studeren. Wat zijn de opportuniteitskosten van studeren?",
+   "ctx": "Transfer is het toepassen van een concept in een nieuwe context. Een begrip als opportuniteitskosten kun je bijvoorbeeld toepassen op een student die kiest tussen werken en studeren, of op een gemeente die kiest tussen een park en een parkeergarage."
+  },
+  {
+   "v": "Een bron geeft het gemiddelde inkomen, maar de vraag gaat over lage inkomens. Wat is het probleem?",
+   "o": [
+    "de bron is te nieuw (verkeerde bewerking)",
+    "de bron is een model (eenheid vergeten)",
+    "de bron bevat geen getallen (andere stap)",
+    "de bron is niet specifiek genoeg voor de vraag"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Lees eerst de vraag, zoek dan in de bron welke gegevens nodig zijn, en gebruik de juiste economische begrippen. Onderscheid wat de bron zegt (feit of mening) van wat het model veronderstelt.",
+   "uo": [
+    "Koos je de bron is te nieuw (verkeerde bewerking)? Dan is dat geen probleem. De bron is niet specifiek genoeg. Zo hoort het: relevantie.",
+    "Koos je de bron is een model (eenheid vergeten)? Dan is dat niet het probleem. De bron is niet specifiek genoeg. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de bron bevat geen getallen (andere stap)? Dan beva je ze wel getallen. De bron is niet specifiek genoeg. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: relevantie, dus het antwoord is de bron is niet specifiek genoeg voor de vraag."
+   ],
+   "uh": "Een bron geeft het gemiddelde inkomen, maar de vraag gaat over lage inkomens. Wat is het probleem?",
+   "ctx": "Een bron beoordeel je op bruikbaarheid en relevantie: wie schreef het, wanneer, met welk doel, en gaat het over de goede groep of periode? Een bron kan betrouwbaar zijn maar niet relevant voor de vraag, of relevant maar verouderd."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Uit een krantenbericht: ‘In 2023 zijn er 1 250 ambachtelijke bakkers actief, tegenover 1 400 in 2020. De omzet per bakker steeg van 280 000 naar 310 000 euro. Volgens branchevoorzitter Jansen is de sector ten dode opgeschreven.’ Een leerling analyseert het bericht.",
+   "v": "Onderscheid twee feiten en één mening uit het bericht.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Feit: 1 250 bakkers in 2023 en 1 400 in 2020 (1p). Feit: omzet per bakker steeg van 280 000 naar 310 000 (1p). Mening: de sector is ten dode opgeschreven (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een onderzoeksbureau, gefinancierd door een brancheorganisatie van winkeliers, schrijft dat het consumentenvertrouwen van +5 naar −10 daalt en verwacht daarom een krimpende economie in 2025. Een journalist twijfelt aan de bron.",
+   "v": "Beoordeel de bruikbaarheid van de bron.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Het vertrouwen is een feit (1p). De verwachting van krimp is een mening of voorspelling (1p). Het bureau heeft een belang, dus de bron is niet neutraal (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "In een tabel staat bij 2 euro 80 stuks gevraagd, bij 4 euro 60 en bij 6 euro 40. De aangeboden hoeveelheid is 20, 40 en 60 bij dezelfde prijzen. Een student zoekt naar het evenwicht en wil weten of er tekort of overschot is.",
+   "v": "Bepaal bij 4 en bij 6 euro of er een tekort of overschot is en tussen welke prijzen het evenwicht ligt.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Bij 4 euro is de vraag 60 en het aanbod 40: tekort van 20 (1p). Bij 6 euro is de vraag 40 en het aanbod 60: overschot van 20 (1p). Het evenwicht ligt tussen 4 en 6 euro (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een model van volkomen concurrentie veronderstelt een homogeen product en veel aanbieders. In de werkelijkheid hebben de bedrijven merken en zijn er slechts weinig aanbieders. Een econoom vraagt hoe goed het model past.",
+   "v": "Leg uit hoe je het model toepast op deze markt en wat je buiten het model nog moet beoordelen.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Het model veronderstelt een homogeen product en veel aanbieders (1p). De markt wijkt af (merken, weinig aanbieders) (1p). Je redeneert buiten het model over marktmacht (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een gemeente kiest tussen een park en een parkeergarage op dezelfde plek. Een raadslid zegt dat het kiezen voor het park niets kost. Een ander raadslid denkt anders.",
+   "v": "Pas het concept opportuniteitskosten toe op deze keuze.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Kiezen voor het park betekent geen garage (1p). De opportuniteitskosten zijn het gemiste voordeel van de garage (1p). Dus het park kost iets: het alternatief (1p)."
+  }
+ ]
+}
