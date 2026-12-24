@@ -1,0 +1,640 @@
+{
+ "id": "A4",
+ "lo": "ec.A.4",
+ "gs": 2,
+ "naam": "Tabellen, diagrammen, gemiddelden, contante waarde en eindwaarde",
+ "beschrijving": "Je leest tabellen met klassen en cumulatieve aantallen, kiest het juiste diagram (lijn, staaf, cirkel), berekent gewogen en ongewogen gemiddelden en rekent met contante waarde en eindwaarde over één of meer jaren.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Tabellen en klassen",
+  "Cumuleren en percentielen",
+  "Diagrammen kiezen en lezen",
+  "Gewogen en ongewogen gemiddelden",
+  "Eindwaarde en contante waarde"
+ ],
+ "sam": "In een tabel deel je waarden in klassen en tel je de frequenties op (cumuleren); deciel en percentiel verdelen een groep in tien of honderd delen. Kies een lijndiagram voor tijd, een staafdiagram voor categorieën en een cirkeldiagram voor delen van een geheel. Een gewogen gemiddelde telt gewichten mee; eindwaarde is bedrag × (1 + r)ⁿ en contante waarde is bedrag : (1 + r)ⁿ.",
+ "begrippen": [
+  {
+   "t": "Klasse",
+   "d": "Groep waarden binnen een bereik."
+  },
+  {
+   "t": "Frequentie",
+   "d": "Aantal waarnemingen in een klasse."
+  },
+  {
+   "t": "Cumuleren",
+   "d": "Frequenties oplopend optellen."
+  },
+  {
+   "t": "Deciel",
+   "d": "Een tiende van een geordende groep."
+  },
+  {
+   "t": "Percentiel",
+   "d": "Een honderdste van een geordende groep."
+  },
+  {
+   "t": "Lijndiagram",
+   "d": "Ontwikkeling in de tijd."
+  },
+  {
+   "t": "Staafdiagram",
+   "d": "Vergelijking van categorieën."
+  },
+  {
+   "t": "Cirkeldiagram",
+   "d": "Delen van een geheel."
+  },
+  {
+   "t": "Gewogen gemiddelde",
+   "d": "Gemiddelde met gewichten."
+  },
+  {
+   "t": "Ongewogen gemiddelde",
+   "d": "Som gedeeld door aantal waarden."
+  },
+  {
+   "t": "Eindwaarde",
+   "d": "Bedrag × (1 + r)ⁿ."
+  },
+  {
+   "t": "Contante waarde",
+   "d": "Bedrag : (1 + r)ⁿ."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Inkomens van 0 tot 20 000 vormen samen één groep. Hoe noem je zo’n groep?",
+   "o": [
+    "één losse waarde (verkeerde bewerking)",
+    "een groep waarden binnen een bepaald bereik",
+    "een totaal van alles (eenheid vergeten)",
+    "een grafiek (andere stap)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Een gewogen gemiddelde telt elke waarde mee naar zijn gewicht. Eindwaarde = bedrag × (1 + r)ⁿ, contante waarde = bedrag : (1 + r)ⁿ, met r de rente per jaar en n het aantal jaren.",
+   "uo": [
+    "Koos je één losse waarde (verkeerde bewerking)? Dan is dat geen klas. Een klas is een groep binnen een bereik. Zo hoort het: indeling.",
+    "Klopt: indeling, dus het antwoord is een groep waarden binnen een bepaald bereik.",
+    "Koos je een totaal van alles (eenheid vergeten)? Dan is dat geen klas. Een klas is een groep binnen een bereik. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een grafiek (andere stap)? Dan is dat geen tabelbegrip. Een klas is een groep binnen een bereik. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Inkomens van 0 tot 20 000 vormen samen één groep. Hoe noem je zo’n groep?"
+  },
+  {
+   "v": "Een docent telt aantallen steeds op tot een lopend totaal. Wat doet hij?",
+   "o": [
+    "de frequenties aftrekken (verkeerde bewerking)",
+    "de frequenties delen (eenheid vergeten)",
+    "de klassen verkleinen (andere stap)",
+    "de frequenties opeenvolgend optellen"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Een gewogen gemiddelde telt elke waarde mee naar zijn gewicht. Eindwaarde = bedrag × (1 + r)ⁿ, contante waarde = bedrag : (1 + r)ⁿ, met r de rente per jaar en n het aantal jaren.",
+   "uo": [
+    "Koos je de frequenties aftrekken (verkeerde bewerking)? Dan trek je niet af. Je telt op. Zo hoort het: oplopend totaal.",
+    "Koos je de frequenties delen (eenheid vergeten)? Dan deel je niet. Je telt op. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de klassen verkleinen (andere stap)? Dan is dat niet de betekenis. Je telt op. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: oplopend totaal, dus het antwoord is de frequenties opeenvolgend optellen."
+   ],
+   "uh": "Een docent telt aantallen steeds op tot een lopend totaal. Wat doet hij?"
+  },
+  {
+   "v": "Welke groep vormt het eerste deciel van een geordende groep?",
+   "o": [
+    "de laagste 10%",
+    "de hoogste 10%",
+    "de laagste 1%",
+    "de middelste 10%"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Een gewogen gemiddelde telt elke waarde mee naar zijn gewicht. Eindwaarde = bedrag × (1 + r)ⁿ, contante waarde = bedrag : (1 + r)ⁿ, met r de rente per jaar en n het aantal jaren.",
+   "uo": [
+    "Klopt: tien delen, dus het antwoord is de laagste 10%.",
+    "Koos je de hoogste 10%? Dan is dat het laatste deciel. Het eerste is de laagste 10%. Zo hoort het: tien delen.",
+    "Koos je de laagste 1%? Dan is dat het eerste percentiel. Het eerste deciel is 10%. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de middelste 10%? Dan is dat niet zo. Het eerste deciel is de laagste 10%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke groep vormt het eerste deciel van een geordende groep?"
+  },
+  {
+   "v": "Welk diagram past bij een ontwikkeling in de tijd?",
+   "o": [
+    "een cirkeldiagram",
+    "een staafdiagram voor één jaar",
+    "een lijndiagram",
+    "geen diagram"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 2,
+   "u": "Een gewogen gemiddelde telt elke waarde mee naar zijn gewicht. Eindwaarde = bedrag × (1 + r)ⁿ, contante waarde = bedrag : (1 + r)ⁿ, met r de rente per jaar en n het aantal jaren.",
+   "uo": [
+    "Koos je een cirkeldiagram? Dan toon je dat delen van een geheel. Voor tijd is een lijn geschikt. Zo hoort het: tijd.",
+    "Koos je een staafdiagram voor één jaar? Dan vergelijk je dat categorieën. Voor tijd is een lijn geschikt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: tijd, dus het antwoord is een lijndiagram. Dit is de juiste stap in de som.",
+    "Koos je geen diagram? Dan kan dat niet. Voor tijd is een lijn geschikt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk diagram past bij een ontwikkeling in de tijd?"
+  },
+  {
+   "v": "Welk diagram toont de delen van een geheel?",
+   "o": [
+    "een lijndiagram",
+    "een cirkeldiagram",
+    "een tabel zonder diagram",
+    "een staafdiagram altijd"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 2,
+   "u": "Een gewogen gemiddelde telt elke waarde mee naar zijn gewicht. Eindwaarde = bedrag × (1 + r)ⁿ, contante waarde = bedrag : (1 + r)ⁿ, met r de rente per jaar en n het aantal jaren.",
+   "uo": [
+    "Koos je een lijndiagram? Dan toon je dat een ontwikkeling. Delen van een geheel: cirkel. Zo hoort het: taart.",
+    "Klopt: taart, dus het antwoord is een cirkeldiagram.",
+    "Koos je een tabel zonder diagram? Dan is dat geen diagram. Delen van een geheel: cirkel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een staafdiagram altijd? Dan vergelijk je dat vooral. Delen van een geheel: cirkel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk diagram toont de delen van een geheel?"
+  },
+  {
+   "v": "Hoe werkt een gewogen gemiddelde ten opzichte van een gewoon gemiddelde?",
+   "o": [
+    "de som gedeeld door het aantal waarden (verkeerde bewerking)",
+    "de middelste waarde (eenheid vergeten)",
+    "de hoogste waarde (andere stap)",
+    "een gemiddelde dat rekening houdt met gewichten"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 3,
+   "u": "Een gewogen gemiddelde telt elke waarde mee naar zijn gewicht. Eindwaarde = bedrag × (1 + r)ⁿ, contante waarde = bedrag : (1 + r)ⁿ, met r de rente per jaar en n het aantal jaren.",
+   "uo": [
+    "Koos je de som gedeeld door het aantal waarden (verkeerde bewerking)? Dan is dat een ongewogen gemiddelde. Gewogen gebruikt gewichten. Zo hoort het: weging.",
+    "Koos je de middelste waarde (eenheid vergeten)? Dan is dat de mediaan. Gewogen gebruikt gewichten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de hoogste waarde (andere stap)? Dan is dat het maximum. Gewogen gebruikt gewichten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: weging, dus het antwoord is een gemiddelde dat rekening houdt met gewichten."
+   ],
+   "uh": "Hoe werkt een gewogen gemiddelde ten opzichte van een gewoon gemiddelde?"
+  },
+  {
+   "v": "Waarop slaat de contante waarde van een toekomstig bedrag?",
+   "o": [
+    "wat een toekomstig bedrag nu waard is",
+    "wat een bedrag over n jaar waard is (verkeerde bewerking)",
+    "de rente over een jaar (eenheid vergeten)",
+    "het basisjaar (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 4,
+   "u": "Een gewogen gemiddelde telt elke waarde mee naar zijn gewicht. Eindwaarde = bedrag × (1 + r)ⁿ, contante waarde = bedrag : (1 + r)ⁿ, met r de rente per jaar en n het aantal jaren.",
+   "uo": [
+    "Klopt: NU, dus het antwoord is wat een toekomstig bedrag nu waard is.",
+    "Koos je wat een bedrag over n jaar waard is (verkeerde bewerking)? Dan is dat de eindwaarde. De contante waarde is de waarde nu. Zo hoort het: NU.",
+    "Koos je de rente over een jaar (eenheid vergeten)? Dan is dat geen waarde. De contante waarde is de waarde nu. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het basisjaar (andere stap)? Dan is dat een indexbegrip. De contante waarde is de waarde nu. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarop slaat de contante waarde van een toekomstig bedrag?"
+  },
+  {
+   "v": "Waarom deel je veel waarden in klassen in?",
+   "o": [
+    "omdat klassen exacter zijn (verkeerde bewerking)",
+    "omdat dat verplicht is (eenheid vergeten)",
+    "zo blijft de tabel overzichtelijk",
+    "omdat de waarden verdwijnen (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Een gewogen gemiddelde telt elke waarde mee naar zijn gewicht. Eindwaarde = bedrag × (1 + r)ⁿ, contante waarde = bedrag : (1 + r)ⁿ, met r de rente per jaar en n het aantal jaren.",
+   "uo": [
+    "Koos je omdat klassen exacter zijn (verkeerde bewerking)? Dan zijn klassen minder exact. Ze maken overzichtelijk. Zo hoort het: ordening.",
+    "Koos je omdat dat verplicht is (eenheid vergeten)? Dan is dat niet zo. Ze maken overzichtelijk. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: ordening, dus het antwoord is zo blijft de tabel overzichtelijk.",
+    "Koos je omdat de waarden verdwijnen (andere stap)? Dan verdwijnen ze niet. Ze maken overzichtelijk. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom deel je veel waarden in klassen in?",
+   "ctx": "Een tabel heeft rijen en kolommen. Bij grote datasets deel je de waarden in klassen in, bijvoorbeeld inkomens van 0 tot 20 000, van 20 000 tot 40 000 en van 40 000 en meer. Per klas tel je het aantal waarnemingen (de frequentie)."
+  },
+  {
+   "v": "Klassen met 20, 30 en 50 huishoudens. Wat zijn de cumulatieve aantallen?",
+   "o": [
+    "20, 30 en 50 (verkeerde bewerking)",
+    "20, 50 en 100",
+    "50, 80 en 100 (eenheid vergeten)",
+    "100, 80 en 50 (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Een gewogen gemiddelde telt elke waarde mee naar zijn gewicht. Eindwaarde = bedrag × (1 + r)ⁿ, contante waarde = bedrag : (1 + r)ⁿ, met r de rente per jaar en n het aantal jaren.",
+   "uo": [
+    "Koos je 20, 30 en 50 (verkeerde bewerking)? Dan zijn dat de aantallen zelf. Cumuleren is optellen. Zo hoort het: 20, 20+30, 20+30+50.",
+    "Klopt: 20, 20+30, 20+30+50, dus het antwoord is 20, 50 en 100.",
+    "Koos je 50, 80 en 100 (eenheid vergeten)? Dan begin je niet bij 20. Tel op vanaf de eerste klasse. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 100, 80 en 50 (andere stap)? Dan draai je de volgorde om. Tel op vanaf de eerste klasse. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Klassen met 20, 30 en 50 huishoudens. Wat zijn de cumulatieve aantallen?",
+   "ctx": "Bij cumuleren tel je de frequenties op: bij klassen met 20, 30 en 50 huishoudens zijn de cumulatieve aantallen 20, 50 en 100. Deciel en percentiel verdelen een geordende groep in tien of honderd gelijke delen: het eerste deciel is de laagste 10%."
+  },
+  {
+   "v": "Welk deel van een geordende groep vormt het eerste percentiel?",
+   "o": [
+    "de laagste 10%",
+    "de hoogste 1%",
+    "de helft",
+    "de laagste 1%"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Een gewogen gemiddelde telt elke waarde mee naar zijn gewicht. Eindwaarde = bedrag × (1 + r)ⁿ, contante waarde = bedrag : (1 + r)ⁿ, met r de rente per jaar en n het aantal jaren.",
+   "uo": [
+    "Koos je de laagste 10%? Dan is dat het eerste deciel. Het eerste percentiel is 1%. Zo hoort het: honderd delen.",
+    "Koos je de hoogste 1%? Dan is dat het laatste percentiel. Het eerste is de laagste 1%. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de helft? Dan is dat de mediaan. Het eerste percentiel is de laagste 1%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: honderd delen, dus het antwoord is de laagste 1%."
+   ],
+   "uh": "Welk deel van een geordende groep vormt het eerste percentiel?",
+   "ctx": "Bij cumuleren tel je de frequenties op: bij klassen met 20, 30 en 50 huishoudens zijn de cumulatieve aantallen 20, 50 en 100. Deciel en percentiel verdelen een geordende groep in tien of honderd gelijke delen: het eerste deciel is de laagste 10%."
+  },
+  {
+   "v": "Welk diagram kies je om de omzet van drie producten in één jaar te vergelijken?",
+   "o": [
+    "een staafdiagram",
+    "een lijndiagram",
+    "een cirkeldiagram met één product",
+    "geen"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Een gewogen gemiddelde telt elke waarde mee naar zijn gewicht. Eindwaarde = bedrag × (1 + r)ⁿ, contante waarde = bedrag : (1 + r)ⁿ, met r de rente per jaar en n het aantal jaren.",
+   "uo": [
+    "Klopt: categorieën, dus het antwoord is een staafdiagram.",
+    "Koos je een lijndiagram? Dan toon je dat tijd. Voor categorieën is een staaf geschikt. Zo hoort het: categorieën.",
+    "Koos je een cirkeldiagram met één product? Dan toon je dat delen van een geheel. Voor vergelijken is een staaf geschikt.",
+    "Koos je geen? Dan is er wel een geschikt diagram. Een staaf. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk diagram kies je om de omzet van drie producten in één jaar te vergelijken?",
+   "ctx": "Een lijndiagram toont een ontwikkeling in de tijd. Een staafdiagram vergelijkt categorieën. Een cirkeldiagram toont de delen van een geheel. Een samengesteld diagram toont meerdere reeksen of onderdelen in één figuur, bijvoorbeeld gestapelde staven."
+  },
+  {
+   "v": "Twee groepen verdienen 2 000 en 3 000. Wat is het ongewogen gemiddelde?",
+   "o": [
+    "2 600 (verkeerde bewerking)",
+    "5 000 (eenheid vergeten)",
+    "2 500",
+    "3 000 (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 3,
+   "u": "Een gewogen gemiddelde telt elke waarde mee naar zijn gewicht. Eindwaarde = bedrag × (1 + r)ⁿ, contante waarde = bedrag : (1 + r)ⁿ, met r de rente per jaar en n het aantal jaren.",
+   "uo": [
+    "Koos je 2 600 (verkeerde bewerking)? Dan is dat het gewogen gemiddelde. Ongewogen: gewoon gemiddeld. Zo hoort het: (2 000 + 3 000) : 2.",
+    "Koos je 5 000 (eenheid vergeten)? Dan tel je alleen op. Deel door het aantal waarden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: (2 000 + 3 000) : 2, dus het antwoord is 2 500.",
+    "Koos je 3 000 (andere stap)? Dan neem je de hoogste waarde. Neem het gemiddelde. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Twee groepen verdienen 2 000 en 3 000. Wat is het ongewogen gemiddelde?",
+   "ctx": "Een ongewogen gemiddelde is de som gedeeld door het aantal waarden: (2 000 + 3 000) : 2 = 2 500. Een gewogen gemiddelde houdt rekening met gewichten, zoals aantallen: 20 mensen verdienen 2 000 en 30 mensen 3 000, dus (20 × 2 000 + 30 × 3 000) : 50 = 2 600."
+  },
+  {
+   "v": "20 mensen verdienen 2 000 en 30 mensen 3 000. Wat is het gewogen gemiddelde?",
+   "o": [
+    "2 500 (verkeerde bewerking)",
+    "2 600",
+    "3 000 (eenheid vergeten)",
+    "5 000 (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Een gewogen gemiddelde telt elke waarde mee naar zijn gewicht. Eindwaarde = bedrag × (1 + r)ⁿ, contante waarde = bedrag : (1 + r)ⁿ, met r de rente per jaar en n het aantal jaren.",
+   "uo": [
+    "Koos je 2 500 (verkeerde bewerking)? Dan is dat het ongewogen gemiddelde. Weeg met 20 en 30. Zo hoort het: (40 000 + 90 000) : 50.",
+    "Klopt: (40 000 + 90 000) : 50, dus het antwoord is 2 600.",
+    "Koos je 3 000 (eenheid vergeten)? Dan neem je de hoogste waarde. Weeg met 20 en 30. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 5 000 (andere stap)? Dan tel je de bedragen op. Deel door 50. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "20 mensen verdienen 2 000 en 30 mensen 3 000. Wat is het gewogen gemiddelde?",
+   "ctx": "Een ongewogen gemiddelde is de som gedeeld door het aantal waarden: (2 000 + 3 000) : 2 = 2 500. Een gewogen gemiddelde houdt rekening met gewichten, zoals aantallen: 20 mensen verdienen 2 000 en 30 mensen 3 000, dus (20 × 2 000 + 30 × 3 000) : 50 = 2 600."
+  },
+  {
+   "v": "Hoeveel bedraagt de eindwaarde van 1 000 euro bij 5% over 1 jaar?",
+   "o": [
+    "1 005 euro (verkeerde bewerking)",
+    "1 500 euro (eenheid vergeten)",
+    "950 euro (andere stap)",
+    "1 050 euro"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 4,
+   "u": "Een gewogen gemiddelde telt elke waarde mee naar zijn gewicht. Eindwaarde = bedrag × (1 + r)ⁿ, contante waarde = bedrag : (1 + r)ⁿ, met r de rente per jaar en n het aantal jaren.",
+   "uo": [
+    "Koos je 1 005 euro (verkeerde bewerking)? Dan neem je 0,5%. 5% is 0,05. Zo hoort het: 1 000 × 1,05.",
+    "Koos je 1 500 euro (eenheid vergeten)? Dan vermenigvuldig je met 1,5. Gebruik 1,05. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 950 euro (andere stap)? Dan trek je af. Voeg rente toe. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 1 000 × 1,05, dus het antwoord is 1 050 euro."
+   ],
+   "uh": "Hoeveel bedraagt de eindwaarde van 1 000 euro bij 5% over 1 jaar?",
+   "ctx": "De eindwaarde van een bedrag is wat het over n jaar waard is bij rente r per jaar: EW = bedrag × (1 + r)ⁿ. Voor 1 000 euro bij 5% over 2 jaar is dat 1 000 × 1,05² = 1 102,50 euro. De contante waarde is wat een toekomstig bedrag nu waard is: CW = bedrag : (1 + r)ⁿ, dus 1 102,50 over twee jaar bij 5% is nu 1 000 waard."
+  },
+  {
+   "v": "Hoeveel bedraagt de contante waarde van 1 050 euro over 1 jaar bij 5%?",
+   "o": [
+    "1 000 euro",
+    "1 102,50 euro",
+    "1 100 euro",
+    "950 euro"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "Een gewogen gemiddelde telt elke waarde mee naar zijn gewicht. Eindwaarde = bedrag × (1 + r)ⁿ, contante waarde = bedrag : (1 + r)ⁿ, met r de rente per jaar en n het aantal jaren.",
+   "uo": [
+    "Klopt: 1 050 : 1,05, dus het antwoord is 1 000 euro.",
+    "Koos je 1 102,50 euro? Dan is dat de eindwaarde over 2 jaar. Deel door 1,05. Zo hoort het: 1 050 : 1,05.",
+    "Koos je 1 100 euro? Dan tel je 5% erbij. Deel door 1,05. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 950 euro? Dan trek je 5% af. Deel door 1,05. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel bedraagt de contante waarde van 1 050 euro over 1 jaar bij 5%?",
+   "ctx": "De eindwaarde van een bedrag is wat het over n jaar waard is bij rente r per jaar: EW = bedrag × (1 + r)ⁿ. Voor 1 000 euro bij 5% over 2 jaar is dat 1 000 × 1,05² = 1 102,50 euro. De contante waarde is wat een toekomstig bedrag nu waard is: CW = bedrag : (1 + r)ⁿ, dus 1 102,50 over twee jaar bij 5% is nu 1 000 waard."
+  },
+  {
+   "v": "Waarom is een bedrag over een jaar nu minder waard?",
+   "o": [
+    "omdat prijzen altijd dalen (verkeerde bewerking)",
+    "omdat het bedrag verdwijnt (eenheid vergeten)",
+    "je kunt het nu beleggen en rente krijgen",
+    "omdat de overheid dat bepaalt (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Een gewogen gemiddelde telt elke waarde mee naar zijn gewicht. Eindwaarde = bedrag × (1 + r)ⁿ, contante waarde = bedrag : (1 + r)ⁿ, met r de rente per jaar en n het aantal jaren.",
+   "uo": [
+    "Koos je omdat prijzen altijd dalen (verkeerde bewerking)? Dan is dat niet de reden. Je kunt het nu beleggen. Zo hoort het: tijdswaarde.",
+    "Koos je omdat het bedrag verdwijnt (eenheid vergeten)? Dan verdwijn je het niet. Je kunt het nu beleggen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: tijdswaarde, dus het antwoord is je kunt het nu beleggen en rente krijgen.",
+    "Koos je omdat de overheid dat bepaalt (andere stap)? Dan is dat niet de reden. Je kunt het nu beleggen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is een bedrag over een jaar nu minder waard?",
+   "ctx": "De eindwaarde van een bedrag is wat het over n jaar waard is bij rente r per jaar: EW = bedrag × (1 + r)ⁿ. Voor 1 000 euro bij 5% over 2 jaar is dat 1 000 × 1,05² = 1 102,50 euro. De contante waarde is wat een toekomstig bedrag nu waard is: CW = bedrag : (1 + r)ⁿ, dus 1 102,50 over twee jaar bij 5% is nu 1 000 waard."
+  },
+  {
+   "v": "Bereken het gewogen gemiddelde van de cijfers 6 (1), 8 (2) en 7 (3).",
+   "o": [
+    "7,0 (verkeerde bewerking)",
+    "7,17",
+    "43 (eenheid vergeten)",
+    "7,5 (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Een gewogen gemiddelde telt elke waarde mee naar zijn gewicht. Eindwaarde = bedrag × (1 + r)ⁿ, contante waarde = bedrag : (1 + r)ⁿ, met r de rente per jaar en n het aantal jaren.",
+   "uo": [
+    "Koos je 7,0 (verkeerde bewerking)? Dan is dat het ongewogen gemiddelde. Weeg met 1, 2 en 3. Zo hoort het: (6 + 16 + 21) : 6.",
+    "Klopt: (6 + 16 + 21) : 6, dus het antwoord is 7,17. Dit is de juiste stap in de som.",
+    "Koos je 43 (eenheid vergeten)? Dan is dat de som van de producten. Deel door de som van de gewichten 6. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 7,5 (andere stap)? Dan is dat niet zo. (6 + 16 + 21) : 6 ≈ 7,17. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bereken het gewogen gemiddelde van de cijfers 6 (1), 8 (2) en 7 (3).",
+   "ctx": "Een klas heeft voor een vak drie cijfers: een 6 met weging 1, een 8 met weging 2 en een 7 met weging 3. De docent bepaalt het eindcijfer met die wegingen."
+  },
+  {
+   "v": "Hoeveel bedraagt het ongewogen gemiddelde van die drie cijfers?",
+   "o": [
+    "7,17",
+    "21",
+    "8",
+    "7,0"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "Een gewogen gemiddelde telt elke waarde mee naar zijn gewicht. Eindwaarde = bedrag × (1 + r)ⁿ, contante waarde = bedrag : (1 + r)ⁿ, met r de rente per jaar en n het aantal jaren.",
+   "uo": [
+    "Koos je 7,17? Dan is dat het gewogen gemiddelde. Ongewogen: gewoon gemiddeld. Zo hoort het: (6 + 8 + 7) : 3.",
+    "Koos je 21? Dan is dat de som. Deel door 3. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 8? Dan neem je het hoogste cijfer. Neem het gemiddelde. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: (6 + 8 + 7) : 3, dus het antwoord is 7,0. Dit is de juiste stap in de som."
+   ],
+   "uh": "Hoeveel bedraagt het ongewogen gemiddelde van die drie cijfers?",
+   "ctx": "Een klas heeft voor een vak drie cijfers: een 6 met weging 1, een 8 met weging 2 en een 7 met weging 3. De docent bepaalt het eindcijfer met die wegingen."
+  },
+  {
+   "v": "Hoeveel huishoudens hebben minder dan 40 000 euro (cumulatief)?",
+   "o": [
+    "5 000",
+    "2 000",
+    "10 000",
+    "3 000"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 1,
+   "u": "Een gewogen gemiddelde telt elke waarde mee naar zijn gewicht. Eindwaarde = bedrag × (1 + r)ⁿ, contante waarde = bedrag : (1 + r)ⁿ, met r de rente per jaar en n het aantal jaren.",
+   "uo": [
+    "Klopt: 2 000 + 3 000, dus het antwoord is 5 000. Dit is de juiste stap in de som.",
+    "Koos je 2 000? Dan is dat alleen de eerste klasse. Tel de tweede klasse erbij. Zo hoort het: 2 000 + 3 000.",
+    "Koos je 10 000? Dan is dat het totaal. Neem alleen tot 40 000. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 3 000? Dan is dat alleen de tweede klasse. Tel de eerste erbij. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel huishoudens hebben minder dan 40 000 euro (cumulatief)?",
+   "ctx": "In een gemeente zijn de inkomens ingedeeld in klassen: tot 20 000 euro 2 000 huishoudens, van 20 000 tot 40 000 euro 3 000 huishoudens en vanaf 40 000 euro 5 000 huishoudens."
+  },
+  {
+   "v": "Hoeveel procent van de huishoudens heeft minder dan 40 000 euro?",
+   "o": [
+    "30% (verkeerde bewerking)",
+    "20% (eenheid vergeten)",
+    "50%",
+    "5% (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 1,
+   "u": "Een gewogen gemiddelde telt elke waarde mee naar zijn gewicht. Eindwaarde = bedrag × (1 + r)ⁿ, contante waarde = bedrag : (1 + r)ⁿ, met r de rente per jaar en n het aantal jaren.",
+   "uo": [
+    "Koos je 30% (verkeerde bewerking)? Dan is dat alleen de tweede klasse. Tel de eerste klasse erbij. Zo hoort het: 5 000 : 10 000.",
+    "Koos je 20% (eenheid vergeten)? Dan is dat alleen de eerste klasse. Tel de tweede erbij. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 5 000 : 10 000, dus het antwoord is 50%. Dit is de juiste stap in de som.",
+    "Koos je 5% (andere stap)? Dan is dat 5 000 gedeeld door 100 000. Deel door 10 000. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel procent van de huishoudens heeft minder dan 40 000 euro?",
+   "ctx": "In een gemeente zijn de inkomens ingedeeld in klassen: tot 20 000 euro 2 000 huishoudens, van 20 000 tot 40 000 euro 3 000 huishoudens en vanaf 40 000 euro 5 000 huishoudens."
+  },
+  {
+   "v": "Hoeveel bedraagt de eindwaarde van de 1 000 euro over 2 jaar?",
+   "o": [
+    "1 100 euro (verkeerde bewerking)",
+    "1 102,50 euro",
+    "1 050 euro (eenheid vergeten)",
+    "1 010 euro (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Een gewogen gemiddelde telt elke waarde mee naar zijn gewicht. Eindwaarde = bedrag × (1 + r)ⁿ, contante waarde = bedrag : (1 + r)ⁿ, met r de rente per jaar en n het aantal jaren.",
+   "uo": [
+    "Koos je 1 100 euro (verkeerde bewerking)? Dan tel je 5% twee keer op zonder rente op rente. 1 000 × 1,05². Zo hoort het: 1 000 × 1,05².",
+    "Klopt: 1 000 × 1,05², dus het antwoord is 1 102,50 euro.",
+    "Koos je 1 050 euro (eenheid vergeten)? Dan is dat de eindwaarde na 1 jaar. Het is 2 jaar. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 1 010 euro (andere stap)? Dan neem je 0,5%. 5% is 0,05. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel bedraagt de eindwaarde van de 1 000 euro over 2 jaar?",
+   "ctx": "Een belegger zet 1 000 euro op een spaarrekening tegen 5% rente per jaar. Over 2 jaar ontvangt iemand anders 1 102,50 euro."
+  },
+  {
+   "v": "Hoeveel bedraagt de contante waarde van 1 102,50 euro over 2 jaar bij 5%?",
+   "o": [
+    "1 050 euro",
+    "1 100 euro",
+    "1 102,50 euro",
+    "1 000 euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Een gewogen gemiddelde telt elke waarde mee naar zijn gewicht. Eindwaarde = bedrag × (1 + r)ⁿ, contante waarde = bedrag : (1 + r)ⁿ, met r de rente per jaar en n het aantal jaren.",
+   "uo": [
+    "Koos je 1 050 euro? Dan deel je maar één keer. Het zijn 2 jaar. Zo hoort het: 1 102,50 : 1,05².",
+    "Koos je 1 100 euro? Dan tel je erbij. Deel door 1,05². Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 1 102,50 euro? Dan is dat het toekomstige bedrag. Deel door 1,05². Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 1 102,50 : 1,05², dus het antwoord is 1 000 euro."
+   ],
+   "uh": "Hoeveel bedraagt de contante waarde van 1 102,50 euro over 2 jaar bij 5%?",
+   "ctx": "Een belegger zet 1 000 euro op een spaarrekening tegen 5% rente per jaar. Over 2 jaar ontvangt iemand anders 1 102,50 euro."
+  },
+  {
+   "v": "Een bedrag van 1 331 euro komt over 3 jaar vrij bij 10% rente. Wat is dat nu waard?",
+   "o": [
+    "1 000 euro",
+    "1 331 euro (verkeerde bewerking)",
+    "1 100 euro (eenheid vergeten)",
+    "1 031 euro (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Een gewogen gemiddelde telt elke waarde mee naar zijn gewicht. Eindwaarde = bedrag × (1 + r)ⁿ, contante waarde = bedrag : (1 + r)ⁿ, met r de rente per jaar en n het aantal jaren.",
+   "uo": [
+    "Klopt: 1 331 : 1,1³, dus het antwoord is 1 000 euro.",
+    "Koos je 1 331 euro (verkeerde bewerking)? Dan is dat het toekomstige bedrag. Deel door 1,1³. Zo hoort het: 1 331 : 1,1³.",
+    "Koos je 1 100 euro (eenheid vergeten)? Dan deel je maar één keer. Het zijn 3 jaar. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 1 031 euro (andere stap)? Dan trek je 300 af. Deel door 1,1³. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een bedrag van 1 331 euro komt over 3 jaar vrij bij 10% rente. Wat is dat nu waard?",
+   "ctx": "De eindwaarde van een bedrag is wat het over n jaar waard is bij rente r per jaar: EW = bedrag × (1 + r)ⁿ. Voor 1 000 euro bij 5% over 2 jaar is dat 1 000 × 1,05² = 1 102,50 euro. De contante waarde is wat een toekomstig bedrag nu waard is: CW = bedrag : (1 + r)ⁿ, dus 1 102,50 over twee jaar bij 5% is nu 1 000 waard."
+  },
+  {
+   "v": "Je wilt zien welk deel van het inkomen naar huur gaat. Welk diagram past het best?",
+   "o": [
+    "een lijndiagram",
+    "een staafdiagram met één staaf",
+    "een cirkeldiagram",
+    "een tabel met alleen totalen"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 2,
+   "u": "Een gewogen gemiddelde telt elke waarde mee naar zijn gewicht. Eindwaarde = bedrag × (1 + r)ⁿ, contante waarde = bedrag : (1 + r)ⁿ, met r de rente per jaar en n het aantal jaren.",
+   "uo": [
+    "Koos je een lijndiagram? Dan toon je dat een ontwikkeling. Delen van een geheel: cirkel. Zo hoort het: delen van een geheel.",
+    "Koos je een staafdiagram met één staaf? Dan toon je dat geen delen. Delen van een geheel: cirkel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: delen van een geheel, dus het antwoord is een cirkeldiagram.",
+    "Koos je een tabel met alleen totalen? Dan toon je dat geen delen. Delen van een geheel: cirkel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Je wilt zien welk deel van het inkomen naar huur gaat. Welk diagram past het best?",
+   "ctx": "Een lijndiagram toont een ontwikkeling in de tijd. Een staafdiagram vergelijkt categorieën. Een cirkeldiagram toont de delen van een geheel. Een samengesteld diagram toont meerdere reeksen of onderdelen in één figuur, bijvoorbeeld gestapelde staven."
+  },
+  {
+   "v": "Waarom is het gewogen gemiddelde hoger dan het ongewogen gemiddelde in het voorbeeld (2 600 tegen 2 500)?",
+   "o": [
+    "omdat de lonen stijgen (verkeerde bewerking)",
+    "de groep met het hogere loon is groter",
+    "omdat er meer rente is (eenheid vergeten)",
+    "omdat het gemiddelde fout is (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Een gewogen gemiddelde telt elke waarde mee naar zijn gewicht. Eindwaarde = bedrag × (1 + r)ⁿ, contante waarde = bedrag : (1 + r)ⁿ, met r de rente per jaar en n het aantal jaren.",
+   "uo": [
+    "Koos je omdat de lonen stijgen (verkeerde bewerking)? Dan is dat niet de reden. De hogere groep is groter. Zo hoort het: meer gewicht.",
+    "Klopt: meer gewicht, dus het antwoord is de groep met het hogere loon is groter.",
+    "Koos je omdat er meer rente is (eenheid vergeten)? Dan is dat niet de reden. De hogere groep is groter. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat het gemiddelde fout is (andere stap)? Dan is dat niet zo. De hogere groep is groter. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is het gewogen gemiddelde hoger dan het ongewogen gemiddelde in het voorbeeld (2 600 tegen 2 500)?",
+   "ctx": "Een ongewogen gemiddelde is de som gedeeld door het aantal waarden: (2 000 + 3 000) : 2 = 2 500. Een gewogen gemiddelde houdt rekening met gewichten, zoals aantallen: 20 mensen verdienen 2 000 en 30 mensen 3 000, dus (20 × 2 000 + 30 × 3 000) : 50 = 2 600."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "In een gemeente hebben tot 20 000 euro 2 000 huishoudens, van 20 000 tot 40 000 euro 3 000 huishoudens en vanaf 40 000 euro 5 000 huishoudens. Een beleidsmedewerker wil de cumulatieve verdeling bekijken en vergelijken met de totale groep.",
+   "v": "Bereken de cumulatieve aantallen en het percentage onder 40 000 euro.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Cumulatief 2 000, 5 000 en 10 000 (1p). Onder 40 000 euro: 5 000 huishoudens (1p). 5 000 : 10 000 = 50% (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Twintig mensen verdienen 2 000 euro per maand en dertig mensen 3 000 euro. Een journalist schrijft dat het gemiddelde loon 2 500 euro is. De vakbond vindt dat niet kloppen.",
+   "v": "Bereken het ongewogen en het gewogen gemiddelde en leg uit welk gemiddelde klopt.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Ongewogen 2 500 (1p). Gewogen (40 000 + 90 000) : 50 = 2 600 (1p). Het gewogen gemiddelde houdt rekening met de groepsgrootte (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een belegger zet 1 000 euro op een spaarrekening tegen 5% rente per jaar. Een tweede belegger heeft over twee jaar 1 102,50 euro nodig en wil weten wat dat nu waard is.",
+   "v": "Bereken de eindwaarde na twee jaar en de contante waarde van 1 102,50 euro.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Eindwaarde 1 000 × 1,05² = 1 102,50 (1p). Contante waarde 1 102,50 : 1,05² (1p). Dat is 1 000 euro (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een bedrijf wil de omzet van drie producten in één jaar vergelijken en de ontwikkeling van het totaal over vijf jaar tonen. Een medewerker twijfelt welke diagrammen het best passen.",
+   "v": "Kies en motiveer het diagram voor beide doelen.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Staafdiagram voor het vergelijken van categorieën (1p). Lijndiagram voor een ontwikkeling in de tijd (1p). Elk diagram past bij zijn doel (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een student heeft cijfers 6 met weging 1, 8 met weging 2 en 7 met weging 3. Hij vergelijkt een gewone en een gewogen berekening.",
+   "v": "Bereken het gewogen gemiddelde en leg uit waarom het afwijkt van het ongewogen gemiddelde.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "(6 + 16 + 21) : 6 ≈ 7,17 (1p). Ongewogen 7,0 (1p). Het cijfer met de hoogste weging is 7, dus het gewogen gemiddelde ligt hoger dan het ongewogen (1p)."
+  }
+ ]
+}
