@@ -515,7 +515,7 @@
   - [x] E7 · ec.H.3 Economische groei: productiefactoren, productiviteit, innovatie en internationale handel · 25 vragen, 12 begrippen, 5 oe, 4 figuren (grafiek productiviteit, boom bronnen van groei, boom motieven protectie, fragment dumping en tarief), geen clip
   - [x] E8 · ec.H.4 Ongelijkheid en herverdeling: belastingstelsels, Lorenzcurve en sociale zekerheid · 25 vragen, 12 begrippen, 5 oe, 4 figuren (boom belastingstelsels, fragment belastingberekening, grafiek Lorenzcurve, kring herverdeling), geen clip
   - [x] E9 · ec.H.5 Werkloosheid: soorten, oorzaken en gevolgen · 25 vragen, 12 begrippen, 5 oe, 4 figuren (fragment arbeidsmarkt, boom soorten, boom oorzaken en maatregelen, grafiek werkloosheid), geen clip
-- [ ] **VWO · Economie** (`ec`) · domein A — Vaardigheden
+- [x] **VWO · Economie** (`ec`) · domein A — Vaardigheden (6 van 6 leerdoelen op v2)
   - [x] A1 · ec.A.1 Informatievaardigheden: bronnen selecteren, beoordelen en interpreteren · 26 vragen, 12 begrippen, 5 oe, 4 figuren (fragment bakkersmarkt, boom bron beoordelen, kring informatie verwerken, grafiek vraag en aanbod uit tabellen), geen clip
   - [x] A2 · ec.A.2 Rekenen met procenten, procentpunten en indexcijfers · 26 vragen, 12 begrippen, 5 oe, 4 figuren (fragment procentpunt, boom rekenhulpen, grafiek prijsindex, kring basisjaar verleggen), geen clip
   - [x] A3 · ec.A.3 Vergelijkingen, assenstelsels en oppervlakten in economische vraagstukken · 25 vragen, 12 begrippen, 5 oe, 4 figuren (grafiek evenwicht, fragment afgeleide, boom kwadranten, grafiek omzet en surplus), geen clip
