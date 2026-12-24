@@ -128,6 +128,17 @@
    "verwacht": 120,
    "laag": 80,
    "hoog": 170,
+   "uitkomst": 134,
+   "raak": true,
+   "afwijking": 14
+  },
+  {
+   "gedaan": "2026-12-24",
+   "voor": "2026-12-31",
+   "metriek": "betrokken dagbezoeken per week",
+   "verwacht": 110,
+   "laag": 70,
+   "hoog": 170,
    "uitkomst": null,
    "raak": null
   }
@@ -217,13 +228,23 @@
   },
   {
    "gestart": "2026-12-17",
-   "status": "loopt",
-   "resultaat": "",
+   "status": "gestopt",
+   "resultaat": "Niet aangetoond: 0 van de 6 deed na 17 december nog een bewuste actie (doel minstens 3), maar ook 0 van de 37 apparaten die in de week ervoor actief waren; vakantieweek.",
    "titel": "Volg de zes leerlingen die een toets planden",
    "hypothese": "Wie een toets of examen plant, komt binnen een week terug om te oefenen; dat is het gedrag waar de planner voor bedoeld is.",
    "actie": "Geen actie nodig van jou. Ik tel volgende week voor deze 6 apparaten (f3c9e2eb, 8ba76fb8, 67dd7475, 533ca516, beec593a, 503cab3f) of ze na 17 december nog een bewuste actie doen.",
    "meting": "Aantal van de 6 apparaten met minstens één bewuste actie tussen 17 en 23 december; dagen tussen het plannen en de volgende actie.",
    "doel": "Minstens 3 van de 6 komen terug met een actie."
+  },
+  {
+   "gestart": "2026-12-24",
+   "status": "loopt",
+   "resultaat": "",
+   "titel": "Meet wie na de kerstvakantie terugkomt",
+   "hypothese": "Leerlingen die vóór de vakantie oefenden komen na de vakantie terug, vooral wie een toets plande.",
+   "actie": "Geen actie nodig van jou. Ik tel in de week van 4 tot 10 januari hoeveel van de 37 apparaten van 10 tot 16 december en van de 9 van deze week weer een bewuste actie doen.",
+   "meting": "Aantal van deze 46 apparaten met minstens één bewuste actie tussen 4 en 10 januari (eigen telling).",
+   "doel": "Minstens 5 van de 46 komen terug met een actie (nu 0 van 37 in de week na de piek)."
   }
  ],
  "backlog": [
@@ -433,7 +454,9 @@
    "titel": "Leerdoelpagina's van havo aardrijkskunde laten werken: `binas` als tekst of lijst accepteren",
    "waarom": "Bezoekers die zo'n leerdoel openen krijgen geen pagina; twee meldingen deze week.",
    "bewijs": "31 leerdoelen havo sk met `binas` als string (sk.C.C4='48', sk.C.C5='57, 58', sk.D.D3='66D'); vak.js:916 `d.binas&&d.binas.length?...d.binas.map(...)`; duFind (state.js:384) geeft het leerdoel terug aan openDomein; js_error 'd.binas.map is not a function' op 26 nov (sc-leerdoelen) en 1 dec (sc-detail).",
-   "voorstel": "In vak.js:916 `const b=Array.isArray(d.binas)?d.binas:(d.binas?String(d.binas).split(/\\s*,\\s*/):[])` gebruiken en daarover mappen; ook leerdoel-ID's met een letter ('66D') netjes tonen. Controleer met `ldRender`-pagina's van sk C4 en D3 in een browser en bump de SW-cache."
+   "voorstel": "In vak.js:916 `const b=Array.isArray(d.binas)?d.binas:(d.binas?String(d.binas).split(/\\s*,\\s*/):[])` gebruiken en daarover mappen; ook leerdoel-ID's met een letter ('66D') netjes tonen. Controleer met `ldRender`-pagina's van sk C4 en D3 in een browser en bump de SW-cache.",
+   "notitie": "Correctie 24 dec: 31 leerdoelen = 23 natuurkunde en 8 aardrijkskunde (niet alleen aardrijkskunde). Zelf nagespeeld op de live site: natuurkunde A1 en aardrijkskunde C4 geven de fout. 5 meldingen op 5 apparaten in de week van 17 tot 23 december.",
+   "bijgewerkt": "2026-12-24"
   },
   {
    "id": "B-18",
