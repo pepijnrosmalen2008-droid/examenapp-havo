@@ -1,0 +1,640 @@
+{
+ "id": "A3",
+ "lo": "ec.A.3",
+ "gs": 2,
+ "naam": "Vergelijkingen, assenstelsels en oppervlakten in economische vraagstukken",
+ "beschrijving": "Je werkt met eerste- en tweedegraadsvergelijkingen, bepaalt marginale grootheden als afgeleide, lost een stelsel op door substitutie, tekent in een assenstelsel met kwadranten en berekent oppervlakten van driehoek en rechthoek.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Eerstegraadsvergelijkingen en evenwicht",
+  "Tweedegraadsvergelijking en marginale functie",
+  "Stelsel oplossen door substitutie",
+  "Assenstelsel en kwadranten",
+  "Oppervlakten van driehoek en rechthoek"
+ ],
+ "sam": "Bij evenwicht stel je Qv = Qa gelijk en los je op door substitutie. Een tweedegraads totale functie geeft door de afgeleide een eerstegraads marginale functie. In een assenstelsel liggen punten in kwadranten; saldi en groei kunnen negatief zijn. De omzet is een rechthoek (prijs maal hoeveelheid) en het consumentensurplus een driehoek (een half maal basis maal hoogte).",
+ "begrippen": [
+  {
+   "t": "Eerstegraadsvergelijking",
+   "d": "Vergelijking waarin de onbekende alleen in de eerste macht staat."
+  },
+  {
+   "t": "Tweedegraadsvergelijking",
+   "d": "Vergelijking met een kwadraat, zoals TO = 20q − 0,5q²."
+  },
+  {
+   "t": "Afgeleide",
+   "d": "Marginale functie van een totale functie."
+  },
+  {
+   "t": "Marginale opbrengst",
+   "d": "Afgeleide van de totale opbrengst."
+  },
+  {
+   "t": "Stelsel van vergelijkingen",
+   "d": "Twee vergelijkingen met dezelfde onbekenden."
+  },
+  {
+   "t": "Substitutie",
+   "d": "Een vergelijking in een andere invullen."
+  },
+  {
+   "t": "Assenstelsel",
+   "d": "Horizontale en verticale as."
+  },
+  {
+   "t": "Kwadrant",
+   "d": "Een van de vier delen van het assenstelsel."
+  },
+  {
+   "t": "Oppervlakte rechthoek",
+   "d": "Breedte maal hoogte."
+  },
+  {
+   "t": "Oppervlakte driehoek",
+   "d": "Een half maal basis maal hoogte."
+  },
+  {
+   "t": "Consumentensurplus",
+   "d": "Driehoek tussen vraaglijn en prijs."
+  },
+  {
+   "t": "Omzet",
+   "d": "Prijs maal hoeveelheid, als rechthoek."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Wat geldt in een evenwicht voor Qv en Qa?",
+   "o": [
+    "Qv is groter dan Qa",
+    "ze zijn gelijk",
+    "Qv is kleiner dan Qa",
+    "Qv is nul"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Bij evenwicht stel je Qv = Qa gelijk en los je op. Een marginale functie is de afgeleide van een totale functie. Een oppervlakte lees je af als rechthoek (omzet) of driehoek (surplus).",
+   "uo": [
+    "Koos je Qv is groter dan Qa? Dan is dat een tekort. In evenwicht zijn ze gelijk. Zo hoort het: Qv = Qa.",
+    "Klopt: Qv = Qa, dus het antwoord is ze zijn gelijk. Dit is de juiste stap in de som.",
+    "Koos je Qv is kleiner dan Qa? Dan is dat een overschot. In evenwicht zijn ze gelijk. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je Qv is nul? Dan is dat niet zo. In evenwicht zijn ze gelijk. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat geldt in een evenwicht voor Qv en Qa?"
+  },
+  {
+   "v": "Wat is de afgeleide van 20q?",
+   "o": [
+    "20q",
+    "0",
+    "q",
+    "20"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Bij evenwicht stel je Qv = Qa gelijk en los je op. Een marginale functie is de afgeleide van een totale functie. Een oppervlakte lees je af als rechthoek (omzet) of driehoek (surplus).",
+   "uo": [
+    "Koos je 20q? Dan blijf je dat dezelfde term. De afgeleide van bq is b. Zo hoort het: b.",
+    "Koos je 0? Dan is dat de afgeleide van een constante. Hier is het 20. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je q? Dan is dat niet zo. De afgeleide van 20q is 20. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: b, dus het antwoord is 20. Dit is de juiste stap in de som."
+   ],
+   "uh": "Wat is de afgeleide van 20q?"
+  },
+  {
+   "v": "Wat is de afgeleide van 0,5q²?",
+   "o": [
+    "q",
+    "0,5q",
+    "0,5",
+    "q²"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Bij evenwicht stel je Qv = Qa gelijk en los je op. Een marginale functie is de afgeleide van een totale functie. Een oppervlakte lees je af als rechthoek (omzet) of driehoek (surplus).",
+   "uo": [
+    "Klopt: 2 × 0,5q, dus het antwoord is q. Dit is de juiste stap in de som.",
+    "Koos je 0,5q? Dan is dat maar de helft. De afgeleide van aq² is 2aq. Zo hoort het: 2 × 0,5q.",
+    "Koos je 0,5? Dan is dat niet zo. De afgeleide is 2 × 0,5q = q. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je q²? Dan is dat de oorspronkelijke term zonder coëfficiënt. De afgeleide is q. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat is de afgeleide van 0,5q²?"
+  },
+  {
+   "v": "Hoe los je een stelsel van twee vergelijkingen op door substitutie?",
+   "o": [
+    "je trekt de vergelijkingen van elkaar af zonder invullen",
+    "je tekent alleen een grafiek",
+    "je vult de ene vergelijking in de andere in",
+    "je kiest een willekeurig getal"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 2,
+   "u": "Bij evenwicht stel je Qv = Qa gelijk en los je op. Een marginale functie is de afgeleide van een totale functie. Een oppervlakte lees je af als rechthoek (omzet) of driehoek (surplus).",
+   "uo": [
+    "Koos je je trekt de vergelijkingen van elkaar af zonder invullen? Dan is dat een andere methode. Substitueren is invullen.",
+    "Koos je je tekent alleen een grafiek? Dan is dat grafisch oplossen. Substitutie is invullen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: invullen, dus het antwoord is je vult de ene vergelijking in de andere in.",
+    "Koos je je kiest een willekeurig getal? Dan is dat niet de methode. Substitutie is invullen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe los je een stelsel van twee vergelijkingen op door substitutie?"
+  },
+  {
+   "v": "In welk kwadrant liggen punten met x negatief en y positief?",
+   "o": [
+    "rechtsboven",
+    "linksboven",
+    "linksonder",
+    "rechtsonder"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 3,
+   "u": "Bij evenwicht stel je Qv = Qa gelijk en los je op. Een marginale functie is de afgeleide van een totale functie. Een oppervlakte lees je af als rechthoek (omzet) of driehoek (surplus).",
+   "uo": [
+    "Koos je rechtsboven? Dan zijn dan beide positief. Hier is x negatief. Zo hoort het: tweede kwadrant.",
+    "Klopt: tweede kwadrant, dus het antwoord is linksboven.",
+    "Koos je linksonder? Dan zijn dan beide negatief. Hier is y positief. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je rechtsonder? Dan is dan y negatief. Hier is y positief. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "In welk kwadrant liggen punten met x negatief en y positief?"
+  },
+  {
+   "v": "Hoe bereken je de oppervlakte van een rechthoek?",
+   "o": [
+    "breedte plus hoogte",
+    "½ × breedte × hoogte",
+    "breedte gedeeld door hoogte",
+    "breedte maal hoogte"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 4,
+   "u": "Bij evenwicht stel je Qv = Qa gelijk en los je op. Een marginale functie is de afgeleide van een totale functie. Een oppervlakte lees je af als rechthoek (omzet) of driehoek (surplus).",
+   "uo": [
+    "Koos je breedte plus hoogte? Dan tel je op. Vermenigvuldig. Zo hoort het: b × h.",
+    "Koos je ½ × breedte × hoogte? Dan is dat een driehoek. Een rechthoek is b × h. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je breedte gedeeld door hoogte? Dan deel je. Vermenigvuldig. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: b × h, dus het antwoord is breedte maal hoogte."
+   ],
+   "uh": "Hoe bereken je de oppervlakte van een rechthoek?"
+  },
+  {
+   "v": "Hoe bereken je de oppervlakte van een driehoek?",
+   "o": [
+    "½ × basis × hoogte",
+    "basis × hoogte (verkeerde bewerking)",
+    "basis + hoogte (eenheid vergeten)",
+    "basis : hoogte (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 4,
+   "u": "Bij evenwicht stel je Qv = Qa gelijk en los je op. Een marginale functie is de afgeleide van een totale functie. Een oppervlakte lees je af als rechthoek (omzet) of driehoek (surplus).",
+   "uo": [
+    "Klopt: helft van b × h, dus het antwoord is ½ × basis × hoogte.",
+    "Koos je basis × hoogte (verkeerde bewerking)? Dan is dat een rechthoek. Een driehoek is de helft. Zo hoort het: helft van b × h.",
+    "Koos je basis + hoogte (eenheid vergeten)? Dan tel je op. Vermenigvuldig en neem de helft. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je basis : hoogte (andere stap)? Dan deel je. Vermenigvuldig en neem de helft. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe bereken je de oppervlakte van een driehoek?"
+  },
+  {
+   "v": "Los op: −10P + 120 = 20P − 60. Wat is P?",
+   "o": [
+    "2",
+    "10",
+    "6",
+    "60"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Bij evenwicht stel je Qv = Qa gelijk en los je op. Een marginale functie is de afgeleide van een totale functie. Een oppervlakte lees je af als rechthoek (omzet) of driehoek (surplus).",
+   "uo": [
+    "Koos je 2? Dan trek je de getallen verkeerd af. 180 = 30P geeft P = 6. Zo hoort het: 180 = 30P.",
+    "Koos je 10? Dan neem je de coëfficiënt van de vraag. 180 = 30P geeft P = 6. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 180 = 30P, dus het antwoord is 6. Dit is de juiste stap in de som.",
+    "Koos je 60? Dan neem je de hoeveelheid. 180 = 30P geeft P = 6. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Los op: −10P + 120 = 20P − 60. Wat is P?",
+   "ctx": "Bij een eerstegraadsvergelijking is de onbekende alleen in de eerste macht aanwezig, zoals Qv = −10P + 120 en Qa = 20P − 60. In evenwicht is Qv = Qa: −10P + 120 = 20P − 60, dus 180 = 30P en P = 6. Vul dan P in om Q te vinden: Q = −60 + 120 = 60."
+  },
+  {
+   "v": "Vul P = 6 in Qv = −10P + 120. Wat is Q?",
+   "o": [
+    "120",
+    "60",
+    "180",
+    "6"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Bij evenwicht stel je Qv = Qa gelijk en los je op. Een marginale functie is de afgeleide van een totale functie. Een oppervlakte lees je af als rechthoek (omzet) of driehoek (surplus).",
+   "uo": [
+    "Koos je 120? Dan vergeet je het deel −10P. Vul P = 6 in. Zo hoort het: −60 + 120.",
+    "Klopt: −60 + 120, dus het antwoord is 60. Dit is de juiste stap in de som.",
+    "Koos je 180? Dan tel je de getallen op. Vul P = 6 in. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 6? Dan neem je de prijs als hoeveelheid. Vul P = 6 in. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Vul P = 6 in Qv = −10P + 120. Wat is Q?",
+   "ctx": "Bij een eerstegraadsvergelijking is de onbekende alleen in de eerste macht aanwezig, zoals Qv = −10P + 120 en Qa = 20P − 60. In evenwicht is Qv = Qa: −10P + 120 = 20P − 60, dus 180 = 30P en P = 6. Vul dan P in om Q te vinden: Q = −60 + 120 = 60."
+  },
+  {
+   "v": "TO = 20q − 0,5q². Wat is MO?",
+   "o": [
+    "20 − 0,5q",
+    "20q − q",
+    "−q",
+    "20 − q"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Bij evenwicht stel je Qv = Qa gelijk en los je op. Een marginale functie is de afgeleide van een totale functie. Een oppervlakte lees je af als rechthoek (omzet) of driehoek (surplus).",
+   "uo": [
+    "Koos je 20 − 0,5q? Dan neem je 0,5q ipv q. De afgeleide van 0,5q² is q. Zo hoort het: afgeleide.",
+    "Koos je 20q − q? Dan is dat niet de afgeleide. MO = 20 − q. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je −q? Dan laat je de 20 weg. MO = 20 − q. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: afgeleide, dus het antwoord is 20 − q. Dit is de juiste stap in de som."
+   ],
+   "uh": "TO = 20q − 0,5q². Wat is MO?",
+   "ctx": "Een totale functie is vaak een tweedegraadsvergelijking, zoals de totale opbrengst TO = 20q − 0,5q². De marginale opbrengst is de afgeleide: MO = 20 − q. Zo wordt een tweedegraadsfunctie een eerstegraadsfunctie. De afgeleide van aq² is 2aq en van bq is b."
+  },
+  {
+   "v": "Waarom is de marginale functie een eerstegraadsfunctie als de totale functie tweedegraads is?",
+   "o": [
+    "de afgeleide verlaagt de macht van q met één",
+    "omdat de totale functie fout is (verkeerde bewerking)",
+    "omdat q verdwijnt (eenheid vergeten)",
+    "omdat de constante verdwijnt (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 1,
+   "u": "Bij evenwicht stel je Qv = Qa gelijk en los je op. Een marginale functie is de afgeleide van een totale functie. Een oppervlakte lees je af als rechthoek (omzet) of driehoek (surplus).",
+   "uo": [
+    "Klopt: afgeleide, dus het antwoord is de afgeleide verlaagt de macht van q met één.",
+    "Koos je omdat de totale functie fout is (verkeerde bewerking)? Dan is dat niet zo. De afgeleide verlaagt de macht. Zo hoort het: afgeleide.",
+    "Koos je omdat q verdwijnt (eenheid vergeten)? Dan verdwijn je q niet. De macht wordt één lager. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de constante verdwijnt (andere stap)? Dan is dat niet de oorzaak. De macht wordt één lager. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is de marginale functie een eerstegraadsfunctie als de totale functie tweedegraads is?",
+   "ctx": "Een totale functie is vaak een tweedegraadsvergelijking, zoals de totale opbrengst TO = 20q − 0,5q². De marginale opbrengst is de afgeleide: MO = 20 − q. Zo wordt een tweedegraadsfunctie een eerstegraadsfunctie. De afgeleide van aq² is 2aq en van bq is b."
+  },
+  {
+   "v": "Waarom werkt substitutie bij evenwicht?",
+   "o": [
+    "omdat de prijs vastligt (verkeerde bewerking)",
+    "omdat het stelsel geen oplossing heeft (eenheid vergeten)",
+    "omdat Qv en Qa gelijk zijn kun je de ene voor de andere invullen",
+    "omdat Q altijd nul is (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Bij evenwicht stel je Qv = Qa gelijk en los je op. Een marginale functie is de afgeleide van een totale functie. Een oppervlakte lees je af als rechthoek (omzet) of driehoek (surplus).",
+   "uo": [
+    "Koos je omdat de prijs vastligt (verkeerde bewerking)? Dan is dat niet de reden. Qv = Qa maakt invullen mogelijk. Zo hoort het: Qv = Qa.",
+    "Koos je omdat het stelsel geen oplossing heeft (eenheid vergeten)? Dan heef je het wel een oplossing. Qv = Qa maakt invullen mogelijk. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: Qv = Qa, dus het antwoord is omdat Qv en Qa gelijk zijn kun je de ene voor de andere invullen.",
+    "Koos je omdat Q altijd nul is (andere stap)? Dan is dat niet zo. Qv = Qa. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom werkt substitutie bij evenwicht?",
+   "ctx": "Een stelsel van twee vergelijkingen los je op door substitutie: je vult de ene vergelijking in de andere in. Voorbeeld: Qv = −10P + 120 en Qa = 20P − 60 met Qv = Qa. Substitueer: −10P + 120 = 20P − 60. Je krijgt P = 6 en daarna Q = 60."
+  },
+  {
+   "v": "In welk kwadrant ligt een punt met een negatieve groei (y) en een positieve tijd (x)?",
+   "o": [
+    "rechtsboven (verkeerde bewerking)",
+    "rechtsonder",
+    "linksboven (eenheid vergeten)",
+    "linksonder (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Bij evenwicht stel je Qv = Qa gelijk en los je op. Een marginale functie is de afgeleide van een totale functie. Een oppervlakte lees je af als rechthoek (omzet) of driehoek (surplus).",
+   "uo": [
+    "Koos je rechtsboven (verkeerde bewerking)? Dan zijn dan beide positief. Hier is y negatief. Zo hoort het: x positief, y negatief.",
+    "Klopt: x positief, y negatief, dus het antwoord is rechtsonder.",
+    "Koos je linksboven (eenheid vergeten)? Dan is dan x negatief. Hier is x positief. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je linksonder (andere stap)? Dan zijn dan beide negatief. Hier is x positief. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "In welk kwadrant ligt een punt met een negatieve groei (y) en een positieve tijd (x)?",
+   "ctx": "Een assenstelsel heeft een horizontale x-as en een verticale y-as. De kwadranten zijn: rechtsboven (x en y positief), linksboven (x negatief, y positief), linksonder (beide negatief) en rechtsonder (x positief, y negatief). In de economie gebruik je meestal het eerste kwadrant (prijs en hoeveelheid positief); negatieve waarden komen voor bij saldi en groei."
+  },
+  {
+   "v": "Waarom gebruik je bij vraag en aanbod meestal alleen het eerste kwadrant?",
+   "o": [
+    "omdat de grafiek anders niet past",
+    "omdat negatieve getallen niet bestaan",
+    "omdat het zo hoort zonder reden",
+    "prijs en hoeveelheid zijn positief"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Bij evenwicht stel je Qv = Qa gelijk en los je op. Een marginale functie is de afgeleide van een totale functie. Een oppervlakte lees je af als rechthoek (omzet) of driehoek (surplus).",
+   "uo": [
+    "Koos je omdat de grafiek anders niet past? Dan is dat niet de reden. Prijs en hoeveelheid zijn positief. Zo hoort het: geen negatieve prijzen.",
+    "Koos je omdat negatieve getallen niet bestaan? Dan bestaan ze wel. Prijs en hoeveelheid zijn positief. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat het zo hoort zonder reden? Dan is er een reden. Prijs en hoeveelheid zijn positief. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: geen negatieve prijzen, dus het antwoord is prijs en hoeveelheid zijn positief."
+   ],
+   "uh": "Waarom gebruik je bij vraag en aanbod meestal alleen het eerste kwadrant?",
+   "ctx": "Een assenstelsel heeft een horizontale x-as en een verticale y-as. De kwadranten zijn: rechtsboven (x en y positief), linksboven (x negatief, y positief), linksonder (beide negatief) en rechtsonder (x positief, y negatief). In de economie gebruik je meestal het eerste kwadrant (prijs en hoeveelheid positief); negatieve waarden komen voor bij saldi en groei."
+  },
+  {
+   "v": "Een prijs van 6 en een hoeveelheid van 6. Wat is de omzet als rechthoek?",
+   "o": [
+    "36",
+    "12 (verkeerde bewerking)",
+    "18 (eenheid vergeten)",
+    "6 (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "Bij evenwicht stel je Qv = Qa gelijk en los je op. Een marginale functie is de afgeleide van een totale functie. Een oppervlakte lees je af als rechthoek (omzet) of driehoek (surplus).",
+   "uo": [
+    "Klopt: 6 × 6, dus het antwoord is 36. Dit is de juiste stap in de som.",
+    "Koos je 12 (verkeerde bewerking)? Dan tel je op. Vermenigvuldig. Zo hoort het: 6 × 6.",
+    "Koos je 18 (eenheid vergeten)? Dan is dat de driehoek. Een rechthoek is 6 × 6. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 6 (andere stap)? Dan neem je één getal. Vermenigvuldig beide. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een prijs van 6 en een hoeveelheid van 6. Wat is de omzet als rechthoek?",
+   "ctx": "De oppervlakte van een rechthoek is breedte maal hoogte: de omzet is prijs × hoeveelheid. De oppervlakte van een driehoek is ½ × basis × hoogte: het consumentensurplus is de driehoek tussen de vraaglijn en de prijs. Bij P = 12 − q en een prijs van 6 is q = 6 en is het surplus ½ × 6 × (12 − 6) = 18."
+  },
+  {
+   "v": "Basis 6 en hoogte 6. Wat is de oppervlakte van de driehoek?",
+   "o": [
+    "36 (verkeerde bewerking)",
+    "12 (eenheid vergeten)",
+    "18",
+    "6 (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Bij evenwicht stel je Qv = Qa gelijk en los je op. Een marginale functie is de afgeleide van een totale functie. Een oppervlakte lees je af als rechthoek (omzet) of driehoek (surplus).",
+   "uo": [
+    "Koos je 36 (verkeerde bewerking)? Dan is dat de rechthoek. Neem de helft. Zo hoort het: ½ × 6 × 6.",
+    "Koos je 12 (eenheid vergeten)? Dan tel je op. Vermenigvuldig en neem de helft. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: ½ × 6 × 6, dus het antwoord is 18. Dit is de juiste stap in de som.",
+    "Koos je 6 (andere stap)? Dan neem je één getal. Vermenigvuldig en neem de helft. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Basis 6 en hoogte 6. Wat is de oppervlakte van de driehoek?",
+   "ctx": "De oppervlakte van een rechthoek is breedte maal hoogte: de omzet is prijs × hoeveelheid. De oppervlakte van een driehoek is ½ × basis × hoogte: het consumentensurplus is de driehoek tussen de vraaglijn en de prijs. Bij P = 12 − q en een prijs van 6 is q = 6 en is het surplus ½ × 6 × (12 − 6) = 18."
+  },
+  {
+   "v": "Welke stap komt eerst bij substitutie?",
+   "o": [
+    "de uitkomst controleren (verkeerde bewerking)",
+    "de vergelijkingen gelijkstellen of de ene in de andere invullen",
+    "de grafiek tekenen (eenheid vergeten)",
+    "afronden (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Bij evenwicht stel je Qv = Qa gelijk en los je op. Een marginale functie is de afgeleide van een totale functie. Een oppervlakte lees je af als rechthoek (omzet) of driehoek (surplus).",
+   "uo": [
+    "Koos je de uitkomst controleren (verkeerde bewerking)? Dan is dat de laatste stap. Eerst invullen. Zo hoort het: eerst gelijkstellen.",
+    "Klopt: eerst gelijkstellen, dus het antwoord is de vergelijkingen gelijkstellen of de ene in de andere invullen.",
+    "Koos je de grafiek tekenen (eenheid vergeten)? Dan is dat een andere methode. Eerst invullen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je afronden (andere stap)? Dan is dat de laatste stap. Eerst invullen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke stap komt eerst bij substitutie?",
+   "ctx": "Een stelsel van twee vergelijkingen los je op door substitutie: je vult de ene vergelijking in de andere in. Voorbeeld: Qv = −10P + 120 en Qa = 20P − 60 met Qv = Qa. Substitueer: −10P + 120 = 20P − 60. Je krijgt P = 6 en daarna Q = 60."
+  },
+  {
+   "v": "Wat is MO bij TO = 20q − 0,5q²?",
+   "o": [
+    "20 − 0,5q",
+    "20 − 0,5q²",
+    "−q",
+    "20 − q"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Bij evenwicht stel je Qv = Qa gelijk en los je op. Een marginale functie is de afgeleide van een totale functie. Een oppervlakte lees je af als rechthoek (omzet) of driehoek (surplus).",
+   "uo": [
+    "Koos je 20 − 0,5q? Dan neem je 0,5q ipv q. De afgeleide van 0,5q² is q. Zo hoort het: afgeleide van TO.",
+    "Koos je 20 − 0,5q²? Dan laat je het kwadraat staan. De afgeleide van 0,5q² is q: MO = 20 − q. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je −q? Dan laat je de 20 weg. MO = 20 − q. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: afgeleide van TO, dus het antwoord is 20 − q."
+   ],
+   "uh": "Wat is MO bij TO = 20q − 0,5q²?",
+   "ctx": "Een producent op een markt met prijszettende macht heeft de totale opbrengst TO = 20q − 0,5q² en marginale kosten van MK = 8 euro per stuk. Hij wil de winstmaximale afzet bepalen."
+  },
+  {
+   "v": "Bij welke q is MO = MK (MK = 8)?",
+   "o": [
+    "q = 12",
+    "q = 8 (verkeerde bewerking)",
+    "q = 28 (eenheid vergeten)",
+    "q = 16 (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 1,
+   "u": "Bij evenwicht stel je Qv = Qa gelijk en los je op. Een marginale functie is de afgeleide van een totale functie. Een oppervlakte lees je af als rechthoek (omzet) of driehoek (surplus).",
+   "uo": [
+    "Klopt: 20 − q = 8, dus het antwoord is q = 12. Dit is de juiste stap in de som.",
+    "Koos je q = 8 (verkeerde bewerking)? Dan neem je de MK als q. Los 20 − q = 8 op. Zo hoort het: 20 − q = 8.",
+    "Koos je q = 28 (eenheid vergeten)? Dan tel je op. Los 20 − q = 8 op: q = 12. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je q = 16 (andere stap)? Dan is dat niet zo. 20 − q = 8 geeft q = 12. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bij welke q is MO = MK (MK = 8)?",
+   "ctx": "Een producent op een markt met prijszettende macht heeft de totale opbrengst TO = 20q − 0,5q² en marginale kosten van MK = 8 euro per stuk. Hij wil de winstmaximale afzet bepalen."
+  },
+  {
+   "v": "Los het stelsel op door substitutie. Wat is Q in het evenwicht?",
+   "o": [
+    "6",
+    "120",
+    "60",
+    "180"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 2,
+   "u": "Bij evenwicht stel je Qv = Qa gelijk en los je op. Een marginale functie is de afgeleide van een totale functie. Een oppervlakte lees je af als rechthoek (omzet) of driehoek (surplus).",
+   "uo": [
+    "Koos je 6? Dan neem je de prijs. Vul in voor Q: 60. Zo hoort het: P = 6, dan Q = 60.",
+    "Koos je 120? Dan vergeet je het deel −10P. Vul P = 6 in. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: P = 6, dan Q = 60, dus het antwoord is 60. Dit is de juiste stap in de som.",
+    "Koos je 180? Dan tel je op. Vul P = 6 in. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Los het stelsel op door substitutie. Wat is Q in het evenwicht?",
+   "ctx": "Op een markt voor fietsen geldt de vraag Qv = −10P + 120 en het aanbod Qa = 20P − 60, met P in euro en Q in stuks. De markt is in evenwicht als vraag en aanbod gelijk zijn."
+  },
+  {
+   "v": "Hoeveel stuks worden gevraagd bij P = 6 (P = 12 − q)?",
+   "o": [
+    "12",
+    "6",
+    "18",
+    "0"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Bij evenwicht stel je Qv = Qa gelijk en los je op. Een marginale functie is de afgeleide van een totale functie. Een oppervlakte lees je af als rechthoek (omzet) of driehoek (surplus).",
+   "uo": [
+    "Koos je 12? Dan neem je het maximum. Los 12 − q = 6 op. Zo hoort het: 12 − q = 6.",
+    "Klopt: 12 − q = 6, dus het antwoord is 6. Dit is de juiste stap in de som.",
+    "Koos je 18? Dan tel je op. Los 12 − q = 6 op. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 0? Dan is dat bij P = 12. Los 12 − q = 6 op. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel stuks worden gevraagd bij P = 6 (P = 12 − q)?",
+   "ctx": "De vraaglijn van een product is P = 12 − q (P in euro, q in stuks). De marktprijs is 6 euro en consumenten kopen daarom meer dan bij een hogere prijs. De prijslijn loopt horizontaal op 6 euro."
+  },
+  {
+   "v": "Bereken het consumentensurplus als driehoek (basis 6, hoogte 12 − 6).",
+   "o": [
+    "36 (verkeerde bewerking)",
+    "12 (eenheid vergeten)",
+    "72 (andere stap)",
+    "18"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Bij evenwicht stel je Qv = Qa gelijk en los je op. Een marginale functie is de afgeleide van een totale functie. Een oppervlakte lees je af als rechthoek (omzet) of driehoek (surplus).",
+   "uo": [
+    "Koos je 36 (verkeerde bewerking)? Dan is dat de rechthoek. Neem de helft. Zo hoort het: ½ × 6 × 6.",
+    "Koos je 12 (eenheid vergeten)? Dan tel je op. Vermenigvuldig en neem de helft. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 72 (andere stap)? Dan neem je als hoogte 12 in plaats van 12 − 6 = 6. Het surplus is ½ × 6 × 6. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: ½ × 6 × 6, dus het antwoord is 18. Dit is de juiste stap in de som."
+   ],
+   "uh": "Bereken het consumentensurplus als driehoek (basis 6, hoogte 12 − 6).",
+   "ctx": "De vraaglijn van een product is P = 12 − q (P in euro, q in stuks). De marktprijs is 6 euro en consumenten kopen daarom meer dan bij een hogere prijs. De prijslijn loopt horizontaal op 6 euro."
+  },
+  {
+   "v": "Bereken de omzet bij P = 6 en q = 6 als rechthoek.",
+   "o": [
+    "36",
+    "18 (verkeerde bewerking)",
+    "12 (eenheid vergeten)",
+    "72 (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Bij evenwicht stel je Qv = Qa gelijk en los je op. Een marginale functie is de afgeleide van een totale functie. Een oppervlakte lees je af als rechthoek (omzet) of driehoek (surplus).",
+   "uo": [
+    "Klopt: 6 × 6, dus het antwoord is 36. Dit is de juiste stap in de som.",
+    "Koos je 18 (verkeerde bewerking)? Dan is dat het surplus. Omzet is 6 × 6. Zo hoort het: 6 × 6.",
+    "Koos je 12 (eenheid vergeten)? Dan tel je op. Vermenigvuldig. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 72 (andere stap)? Dan neem je 6 × 12. De omzet is 6 × 6. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bereken de omzet bij P = 6 en q = 6 als rechthoek.",
+   "ctx": "De vraaglijn van een product is P = 12 − q (P in euro, q in stuks). De marktprijs is 6 euro en consumenten kopen daarom meer dan bij een hogere prijs. De prijslijn loopt horizontaal op 6 euro."
+  },
+  {
+   "v": "Een negatief saldo en een positieve tijd. In welk kwadrant ligt het punt?",
+   "o": [
+    "rechtsboven (verkeerde bewerking)",
+    "linksonder (eenheid vergeten)",
+    "rechtsonder",
+    "linksboven (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Bij evenwicht stel je Qv = Qa gelijk en los je op. Een marginale functie is de afgeleide van een totale functie. Een oppervlakte lees je af als rechthoek (omzet) of driehoek (surplus).",
+   "uo": [
+    "Koos je rechtsboven (verkeerde bewerking)? Dan is y dan positief. Hier is het saldo negatief. Zo hoort het: x positief, y negatief.",
+    "Koos je linksonder (eenheid vergeten)? Dan is x dan negatief. Hier is de tijd positief. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: x positief, y negatief, dus het antwoord is rechtsonder.",
+    "Koos je linksboven (andere stap)? Dan is x dan negatief. Hier is de tijd positief. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een negatief saldo en een positieve tijd. In welk kwadrant ligt het punt?",
+   "ctx": "Een assenstelsel heeft een horizontale x-as en een verticale y-as. De kwadranten zijn: rechtsboven (x en y positief), linksboven (x negatief, y positief), linksonder (beide negatief) en rechtsonder (x positief, y negatief). In de economie gebruik je meestal het eerste kwadrant (prijs en hoeveelheid positief); negatieve waarden komen voor bij saldi en groei."
+  },
+  {
+   "v": "Bij welke prijs wordt de gevraagde hoeveelheid nul?",
+   "o": [
+    "120 euro",
+    "12 euro",
+    "6 euro",
+    "0 euro"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 0,
+   "u": "Bij evenwicht stel je Qv = Qa gelijk en los je op. Een marginale functie is de afgeleide van een totale functie. Een oppervlakte lees je af als rechthoek (omzet) of driehoek (surplus).",
+   "uo": [
+    "Koos je 120 euro? Dan neem je het getal 120 als prijs. Los −10P + 120 = 0 op. Zo hoort het: −10P + 120 = 0.",
+    "Klopt: −10P + 120 = 0, dus het antwoord is 12 euro. Dit is de juiste stap in de som.",
+    "Koos je 6 euro? Dan is dat de evenwichtsprijs. Bij 6 is de vraag nog 60. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 0 euro? Dan is dan Qv 120. Los −10P + 120 = 0 op. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bij welke prijs wordt de gevraagde hoeveelheid nul?",
+   "ctx": "Op een markt voor fietsen geldt de vraag Qv = −10P + 120 en het aanbod Qa = 20P − 60, met P in euro en Q in stuks. De markt is in evenwicht als vraag en aanbod gelijk zijn."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Op een markt geldt Qv = −10P + 120 en Qa = 20P − 60, met P in euro en Q in stuks. Een student wil het evenwicht algebraïsch bepalen en daarna controleren met een grafiek.",
+   "v": "Bereken de evenwichtsprijs en -hoeveelheid door substitutie.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Qv = Qa: −10P + 120 = 20P − 60, dus 180 = 30P (1p). P = 180 : 30 = 6 euro (1p). Q = −10 · 6 + 120 = 60 stuks (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een producent heeft de totale opbrengst TO = 20q − 0,5q² en marginale kosten van 8 euro per stuk. Hij wil de winstmaximale afzet bepalen en vraagt zich af hoe hij de marginale opbrengst moet bepalen uit de totale opbrengst.",
+   "v": "Bepaal MO en bereken de afzet waarbij MO = MK.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "MO is de afgeleide van TO: MO = 20 − q (1p). MO = MK geeft 20 − q = 8 (1p). Dus q = 12 stuks (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "De vraaglijn van een product is P = 12 − q en de marktprijs is 6 euro. Een econoom wil het consumentensurplus en de omzet vergelijken en tekent daarvoor een grafiek met arcering.",
+   "v": "Bereken de omzet als rechthoek en het consumentensurplus als driehoek.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Bij P = 6 geldt q = 12 − 6 = 6 (1p). Omzet is een rechthoek: 6 × 6 = 36 (1p). Surplus is een driehoek: ½ × 6 × (12 − 6) = 18 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een grafiek toont de bbp-groei van een land met waarden van +3% tot −1,5% over de jaren. Een leerling vraagt in welke kwadranten de punten liggen en hoe je dat aan de tekens van x en y ziet.",
+   "v": "Leg uit in welke kwadranten punten met positieve en negatieve groei liggen.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Positieve groei ligt boven de horizontale as (1p). Negatieve groei ligt eronder (1p). Met positieve tijd liggen ze in het eerste en vierde kwadrant (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een tweedegraads totale kostenfunctie TK = 100 + 4q + 0,25q² geeft de marginale kosten. Een manager wil weten hoe de kosten van één extra stuk veranderen als hij meer produceert en gebruikt daarvoor de afgeleide.",
+   "v": "Bepaal de marginale kosten door de afgeleide te nemen.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "De afgeleide van 4q is 4 (1p). De afgeleide van 0,25q² is 0,5q (1p). MK = 4 + 0,5q (1p)."
+  }
+ ]
+}
