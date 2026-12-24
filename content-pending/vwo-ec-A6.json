@@ -1,0 +1,661 @@
+{
+ "id": "A6",
+ "lo": "ec.A.6",
+ "gs": 2,
+ "naam": "Strategisch inzicht: oorzaak en gevolg, korte en lange termijn, evenwicht",
+ "beschrijving": "Je redeneert economisch: je herkent de relevante economische aspecten, onderscheidt oorzaak en gevolg, probleem en oplossing, korte en lange termijn en beoordeelt evenwicht en onevenwicht.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Economische denkwijze",
+  "Oorzaak en gevolg",
+  "Probleem en oplossing",
+  "Korte en lange termijn",
+  "Evenwicht en onevenwicht"
+ ],
+ "sam": "De economische denkwijze begint bij schaarste en keuzes. Je onderscheidt oorzaak en gevolg, probleem en oplossing en let op neveneffecten. Op korte termijn passen partijen zich nauwelijks aan, op lange termijn wel. Bij evenwicht zijn vraag en aanbod gelijk; bij onevenwicht is er een tekort of overschot.",
+ "begrippen": [
+  {
+   "t": "Economische denkwijze",
+   "d": "Kiezen bij schaarste door kosten en baten te wegen."
+  },
+  {
+   "t": "Schaarste",
+   "d": "Beperkte middelen bij onbegrensde behoeften."
+  },
+  {
+   "t": "Oorzaak",
+   "d": "Wat een gebeurtenis veroorzaakt."
+  },
+  {
+   "t": "Gevolg",
+   "d": "Wat uit een oorzaak volgt."
+  },
+  {
+   "t": "Probleem",
+   "d": "Afwijking van wat gewenst is."
+  },
+  {
+   "t": "Oplossing",
+   "d": "Maatregel die een probleem verkleint."
+  },
+  {
+   "t": "Neveneffect",
+   "d": "Ongewenst bijgevolg van een maatregel."
+  },
+  {
+   "t": "Korte termijn",
+   "d": "Periode zonder veel aanpassing."
+  },
+  {
+   "t": "Lange termijn",
+   "d": "Periode waarin partijen zich aanpassen."
+  },
+  {
+   "t": "Evenwicht",
+   "d": "Vraag en aanbod zijn gelijk."
+  },
+  {
+   "t": "Onevenwicht",
+   "d": "Tekort of overschot op de markt."
+  },
+  {
+   "t": "Evenwichtsprijs",
+   "d": "Prijs waarbij vraag en aanbod gelijk zijn."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Waarom moet je volgens de economische denkwijze kiezen?",
+   "o": [
+    "omdat alles gratis is",
+    "middelen zijn schaars",
+    "omdat behoeften beperkt zijn",
+    "omdat er maar één product is"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Begin met het probleem, zoek de oorzaak, bedenk een oplossing en bekijk de gevolgen op korte en lange termijn. Controleer of er evenwicht of onevenwicht is.",
+   "uo": [
+    "Koos je omdat alles gratis is? Dan is dat niet zo. Middelen zijn schaars. Zo hoort het: schaarste.",
+    "Klopt: schaarste, dus het antwoord is middelen zijn schaars.",
+    "Koos je omdat behoeften beperkt zijn? Dan zijn behoeften onbegrensd. Middelen zijn schaars. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat er maar één product is? Dan is dat niet zo. Middelen zijn schaars. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom moet je volgens de economische denkwijze kiezen?"
+  },
+  {
+   "v": "Door slecht weer daalt het aanbod tomaten en stijgt de prijs. Wat is de oorzaak?",
+   "o": [
+    "de hogere prijs (verkeerde bewerking)",
+    "de vraag (eenheid vergeten)",
+    "de consument (andere stap)",
+    "het slechte weer"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Begin met het probleem, zoek de oorzaak, bedenk een oplossing en bekijk de gevolgen op korte en lange termijn. Controleer of er evenwicht of onevenwicht is.",
+   "uo": [
+    "Koos je de hogere prijs (verkeerde bewerking)? Dan is dat het gevolg. De oorzaak is het slechte weer. Zo hoort het: oorzaak.",
+    "Koos je de vraag (eenheid vergeten)? Dan is dat niet de oorzaak. De oorzaak is het slechte weer. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de consument (andere stap)? Dan is dat niet de oorzaak. De oorzaak is het slechte weer. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: oorzaak, dus het antwoord is het slechte weer."
+   ],
+   "uh": "Door slecht weer daalt het aanbod tomaten en stijgt de prijs. Wat is de oorzaak?"
+  },
+  {
+   "v": "Slecht weer verlaagt het aanbod tomaten. Wat gebeurt er daardoor met de prijs?",
+   "o": [
+    "de hogere prijs",
+    "het slechte weer",
+    "de lagere vraag eerst",
+    "de oogst"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Begin met het probleem, zoek de oorzaak, bedenk een oplossing en bekijk de gevolgen op korte en lange termijn. Controleer of er evenwicht of onevenwicht is.",
+   "uo": [
+    "Klopt: gevolg, dus het antwoord is de hogere prijs. Dit is de juiste stap in de som.",
+    "Koos je het slechte weer? Dan is dat de oorzaak. Het gevolg is de hogere prijs. Zo hoort het: gevolg.",
+    "Koos je de lagere vraag eerst? Dan volg je dat later. Eerst is het gevolg de hogere prijs. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de oogst? Dan is dat de oorzaak. Het gevolg is de hogere prijs. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Slecht weer verlaagt het aanbod tomaten. Wat gebeurt er daardoor met de prijs?"
+  },
+  {
+   "v": "Hoge werkloosheid is een afwijking van wat gewenst is. Hoe heet dat?",
+   "o": [
+    "een oplossing",
+    "een evenwicht",
+    "een probleem",
+    "een oorzaak"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 2,
+   "u": "Begin met het probleem, zoek de oorzaak, bedenk een oplossing en bekijk de gevolgen op korte en lange termijn. Controleer of er evenwicht of onevenwicht is.",
+   "uo": [
+    "Koos je een oplossing? Dan is dat een maatregel. Een afwijking is een probleem. Zo hoort het: afwijking.",
+    "Koos je een evenwicht? Dan is dat geen afwijking. Een afwijking is een probleem. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: afwijking, dus het antwoord is een probleem. Dit is de juiste stap in de som.",
+    "Koos je een oorzaak? Dan is dat wat iets veroorzaakt. Een afwijking is een probleem. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoge werkloosheid is een afwijking van wat gewenst is. Hoe heet dat?"
+  },
+  {
+   "v": "Wanneer passen bedrijven en consumenten zich pas aan?",
+   "o": [
+    "op korte termijn",
+    "op lange termijn",
+    "nooit",
+    "vóór de maatregel"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 3,
+   "u": "Begin met het probleem, zoek de oorzaak, bedenk een oplossing en bekijk de gevolgen op korte en lange termijn. Controleer of er evenwicht of onevenwicht is.",
+   "uo": [
+    "Koos je op korte termijn? Dan passen ze zich nauwelijks aan. Aanpassing komt op lange termijn. Zo hoort het: termijn.",
+    "Klopt: termijn, dus het antwoord is op lange termijn.",
+    "Koos je nooit? Dan passen ze zich wel aan. Aanpassing komt op lange termijn. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je vóór de maatregel? Dan gebeur je dat niet. Aanpassing komt op lange termijn. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wanneer passen bedrijven en consumenten zich pas aan?"
+  },
+  {
+   "v": "Bij de evenwichtsprijs is er geen tekort en geen overschot. Waarom?",
+   "o": [
+    "de vraag is nul (verkeerde bewerking)",
+    "het aanbod is nul (eenheid vergeten)",
+    "de prijs is nul (andere stap)",
+    "vraag en aanbod zijn gelijk"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 4,
+   "u": "Begin met het probleem, zoek de oorzaak, bedenk een oplossing en bekijk de gevolgen op korte en lange termijn. Controleer of er evenwicht of onevenwicht is.",
+   "uo": [
+    "Koos je de vraag is nul (verkeerde bewerking)? Dan is dat niet zo. Vraag en aanbod zijn gelijk. Zo hoort het: evenwicht.",
+    "Koos je het aanbod is nul (eenheid vergeten)? Dan is dat niet zo. Vraag en aanbod zijn gelijk. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de prijs is nul (andere stap)? Dan is dat niet zo. Vraag en aanbod zijn gelijk. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: evenwicht, dus het antwoord is vraag en aanbod zijn gelijk."
+   ],
+   "uh": "Bij de evenwichtsprijs is er geen tekort en geen overschot. Waarom?"
+  },
+  {
+   "v": "Bij een prijs boven het evenwicht is de aangeboden hoeveelheid groter dan de gevraagde. Wat ontstaat er?",
+   "o": [
+    "een overschot",
+    "een tekort",
+    "evenwicht",
+    "geen verandering"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 4,
+   "u": "Begin met het probleem, zoek de oorzaak, bedenk een oplossing en bekijk de gevolgen op korte en lange termijn. Controleer of er evenwicht of onevenwicht is.",
+   "uo": [
+    "Klopt: overschot, dus het antwoord is een overschot.",
+    "Koos je een tekort? Dan is dat het omgekeerde. Het ontstaat een overschot. Zo hoort het: overschot.",
+    "Koos je evenwicht? Dan is dat niet zo. Het ontstaat een overschot. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je geen verandering? Dan is dat niet zo. Het ontstaat een overschot. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bij een prijs boven het evenwicht is de aangeboden hoeveelheid groter dan de gevraagde. Wat ontstaat er?"
+  },
+  {
+   "v": "Waarom let een econoom ook op kosten en baten?",
+   "o": [
+    "omdat keuzes gratis zijn (verkeerde bewerking)",
+    "omdat baten niet bestaan (eenheid vergeten)",
+    "keuzes hebben altijd een prijs in gemiste alternatieven",
+    "omdat alleen kosten tellen (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Begin met het probleem, zoek de oorzaak, bedenk een oplossing en bekijk de gevolgen op korte en lange termijn. Controleer of er evenwicht of onevenwicht is.",
+   "uo": [
+    "Koos je omdat keuzes gratis zijn (verkeerde bewerking)? Dan zijn ze dat niet. Keuzes hebben een prijs in gemiste alternatieven. Zo hoort het: kosten.",
+    "Koos je omdat baten niet bestaan (eenheid vergeten)? Dan bestaan baten wel. Keuzes hebben een prijs in gemiste alternatieven. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: kosten, dus het antwoord is keuzes hebben altijd een prijs in gemiste alternatieven.",
+    "Koos je omdat alleen kosten tellen (andere stap)? Dan is dat niet zo. Keuzes hebben een prijs in gemiste alternatieven. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom let een econoom ook op kosten en baten?",
+   "ctx": "De economische denkwijze begint bij schaarste: middelen zijn beperkt en behoeften onbegrensd, dus je moet kiezen. Bij een keuze weeg je kosten tegen baten en let je op de gevolgen voor alle betrokkenen. Een economisch aspect is een kant van een situatie die met schaarste, keuzes, prijzen en inkomens te maken heeft."
+  },
+  {
+   "v": "Een gemeente kiest tussen een park en een parkeergarage. Welk economisch aspect speelt hier?",
+   "o": [
+    "alleen de kleur van het park (verkeerde bewerking)",
+    "schaarste van ruimte en geld",
+    "geen enkel aspect (eenheid vergeten)",
+    "alleen het weer (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Begin met het probleem, zoek de oorzaak, bedenk een oplossing en bekijk de gevolgen op korte en lange termijn. Controleer of er evenwicht of onevenwicht is.",
+   "uo": [
+    "Koos je alleen de kleur van het park (verkeerde bewerking)? Dan is dat geen economisch aspect. Schaarste speelt. Zo hoort het: keuze.",
+    "Klopt: keuze, dus het antwoord is schaarste van ruimte en geld.",
+    "Koos je geen enkel aspect (eenheid vergeten)? Dan is dat niet zo. Schaarste speelt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je alleen het weer (andere stap)? Dan is dat geen economisch aspect. Schaarste speelt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een gemeente kiest tussen een park en een parkeergarage. Welk economisch aspect speelt hier?",
+   "ctx": "De economische denkwijze begint bij schaarste: middelen zijn beperkt en behoeften onbegrensd, dus je moet kiezen. Bij een keuze weeg je kosten tegen baten en let je op de gevolgen voor alle betrokkenen. Een economisch aspect is een kant van een situatie die met schaarste, keuzes, prijzen en inkomens te maken heeft."
+  },
+  {
+   "v": "Hogere olieprijs, hogere transportkosten, hogere prijzen in de winkel. Wat voor verband is dit?",
+   "o": [
+    "drie losse gebeurtenissen (verkeerde bewerking)",
+    "een evenwicht (eenheid vergeten)",
+    "een toevallig verband (andere stap)",
+    "een keten van oorzaak en gevolg"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Begin met het probleem, zoek de oorzaak, bedenk een oplossing en bekijk de gevolgen op korte en lange termijn. Controleer of er evenwicht of onevenwicht is.",
+   "uo": [
+    "Koos je drie losse gebeurtenissen (verkeerde bewerking)? Dan zijn ze niet los. Het is een keten. Zo hoort het: keten.",
+    "Koos je een evenwicht (eenheid vergeten)? Dan is dat geen evenwicht. Het is een keten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een toevallig verband (andere stap)? Dan is het niet toevallig. Het is een keten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: keten, dus het antwoord is een keten van oorzaak en gevolg."
+   ],
+   "uh": "Hogere olieprijs, hogere transportkosten, hogere prijzen in de winkel. Wat voor verband is dit?",
+   "ctx": "Een oorzaak is wat een gebeurtenis veroorzaakt; een gevolg is wat daaruit volgt. Als het aanbod van tomaten daalt door slecht weer, stijgt de prijs. Het slechte weer is de oorzaak, de hogere prijs het gevolg. Een gevolg kan zelf weer een oorzaak zijn, waardoor een keten ontstaat."
+  },
+  {
+   "v": "Waarom kan een gevolg zelf weer een oorzaak zijn?",
+   "o": [
+    "het veroorzaakt zelf weer een nieuwe verandering",
+    "omdat gevolgen niet bestaan (verkeerde bewerking)",
+    "omdat oorzaken verdwijnen (eenheid vergeten)",
+    "omdat het toeval is (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 1,
+   "u": "Begin met het probleem, zoek de oorzaak, bedenk een oplossing en bekijk de gevolgen op korte en lange termijn. Controleer of er evenwicht of onevenwicht is.",
+   "uo": [
+    "Klopt: keten, dus het antwoord is het veroorzaakt zelf weer een nieuwe verandering.",
+    "Koos je omdat gevolgen niet bestaan (verkeerde bewerking)? Dan bestaan ze wel. Het veroorzaakt weer een verandering. Zo hoort het: keten.",
+    "Koos je omdat oorzaken verdwijnen (eenheid vergeten)? Dan verdwijnen ze niet. Het veroorzaakt weer een verandering. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat het toeval is (andere stap)? Dan is het geen toeval. Het veroorzaakt weer een verandering. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom kan een gevolg zelf weer een oorzaak zijn?",
+   "ctx": "Een oorzaak is wat een gebeurtenis veroorzaakt; een gevolg is wat daaruit volgt. Als het aanbod van tomaten daalt door slecht weer, stijgt de prijs. Het slechte weer is de oorzaak, de hogere prijs het gevolg. Een gevolg kan zelf weer een oorzaak zijn, waardoor een keten ontstaat."
+  },
+  {
+   "v": "Een overheid voert een maatregel in tegen hoge prijzen. Wat is de maatregel in dit verband?",
+   "o": [
+    "een probleem (verkeerde bewerking)",
+    "een oorzaak (eenheid vergeten)",
+    "een oplossing",
+    "een evenwicht (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Begin met het probleem, zoek de oorzaak, bedenk een oplossing en bekijk de gevolgen op korte en lange termijn. Controleer of er evenwicht of onevenwicht is.",
+   "uo": [
+    "Koos je een probleem (verkeerde bewerking)? Dan is dat de afwijking. De maatregel is de oplossing. Zo hoort het: maatregel.",
+    "Koos je een oorzaak (eenheid vergeten)? Dan is dat wat het veroorzaakt. De maatregel is de oplossing. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: maatregel, dus het antwoord is een oplossing.",
+    "Koos je een evenwicht (andere stap)? Dan is dat geen maatregel. De maatregel is de oplossing. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een overheid voert een maatregel in tegen hoge prijzen. Wat is de maatregel in dit verband?",
+   "ctx": "Een probleem is een afwijking van wat gewenst is, zoals hoge werkloosheid of te hoge prijzen. Een oplossing is een maatregel die het probleem moet verkleinen. Elke oplossing heeft ook neveneffecten die je moet meewegen."
+  },
+  {
+   "v": "Waarom moet je bij een oplossing ook neveneffecten bekijken?",
+   "o": [
+    "omdat oplossingen nooit werken (verkeerde bewerking)",
+    "een maatregel kan ongewenste gevolgen hebben",
+    "omdat dat niet kan (eenheid vergeten)",
+    "omdat neveneffecten altijd goed zijn (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Begin met het probleem, zoek de oorzaak, bedenk een oplossing en bekijk de gevolgen op korte en lange termijn. Controleer of er evenwicht of onevenwicht is.",
+   "uo": [
+    "Koos je omdat oplossingen nooit werken (verkeerde bewerking)? Dan werken ze soms wel. Er kunnen ongewenste gevolgen zijn. Zo hoort het: neveneffect.",
+    "Klopt: neveneffect, dus het antwoord is een maatregel kan ongewenste gevolgen hebben.",
+    "Koos je omdat dat niet kan (eenheid vergeten)? Dan kan dat wel. Er kunnen ongewenste gevolgen zijn. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat neveneffecten altijd goed zijn (andere stap)? Dan zijn ze dat niet altijd. Er kunnen ongewenste gevolgen zijn. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom moet je bij een oplossing ook neveneffecten bekijken?",
+   "ctx": "Een probleem is een afwijking van wat gewenst is, zoals hoge werkloosheid of te hoge prijzen. Een oplossing is een maatregel die het probleem moet verkleinen. Elke oplossing heeft ook neveneffecten die je moet meewegen."
+  },
+  {
+   "v": "Hoe gedragen aanbod en consumenten zich op korte termijn na een maatregel?",
+   "o": [
+    "iedereen past zich volledig aan (verkeerde bewerking)",
+    "er verandert niets (eenheid vergeten)",
+    "de maatregel verdwijnt (andere stap)",
+    "aanbod en gedrag passen zich nauwelijks aan"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Begin met het probleem, zoek de oorzaak, bedenk een oplossing en bekijk de gevolgen op korte en lange termijn. Controleer of er evenwicht of onevenwicht is.",
+   "uo": [
+    "Koos je iedereen past zich volledig aan (verkeerde bewerking)? Dan gebeur je dat op lange termijn. Op korte termijn nauwelijks. Zo hoort het: termijn.",
+    "Koos je er verandert niets (eenheid vergeten)? Dan is dat te stellig. Op korte termijn nauwelijks aanpassing. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de maatregel verdwijnt (andere stap)? Dan is dat niet zo. Op korte termijn nauwelijks aanpassing. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: termijn, dus het antwoord is aanbod en gedrag passen zich nauwelijks aan."
+   ],
+   "uh": "Hoe gedragen aanbod en consumenten zich op korte termijn na een maatregel?",
+   "ctx": "Korte termijn: de eerste periode na een maatregel waarin aanbod en gedrag nog nauwelijks aanpassen. Lange termijn: de periode waarin bedrijven en consumenten zich wel aanpassen. Een gevolg op korte termijn kan het tegenovergestelde zijn van dat op lange termijn."
+  },
+  {
+   "v": "Bij een overschot is de gevraagde hoeveelheid kleiner dan de aangeboden. Wat gebeurt er met de prijs?",
+   "o": [
+    "de prijs daalt",
+    "de prijs stijgt",
+    "de prijs blijft vast",
+    "de prijs wordt nul"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "Begin met het probleem, zoek de oorzaak, bedenk een oplossing en bekijk de gevolgen op korte en lange termijn. Controleer of er evenwicht of onevenwicht is.",
+   "uo": [
+    "Klopt: prijs, dus het antwoord is de prijs daalt. Dit is de juiste stap in de som.",
+    "Koos je de prijs stijgt? Dan gebeur je dat bij een tekort. Bij overschot daalt hij. Zo hoort het: prijs.",
+    "Koos je de prijs blijft vast? Dan gebeur je dat niet vanzelf. Bij overschot daalt hij. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de prijs wordt nul? Dan is dat niet zo. Bij overschot daalt hij. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bij een overschot is de gevraagde hoeveelheid kleiner dan de aangeboden. Wat gebeurt er met de prijs?",
+   "ctx": "Evenwicht betekent dat vraag en aanbod gelijk zijn: bij de evenwichtsprijs is er geen tekort en geen overschot. Bij onevenwicht is de gevraagde hoeveelheid groter (tekort) of kleiner (overschot) dan de aangeboden hoeveelheid, waardoor de prijs gaat bewegen."
+  },
+  {
+   "v": "Welke oorzaak en welk gevolg zie je in dit voorbeeld?",
+   "o": [
+    "oorzaak: hogere prijs, gevolg: mislukte oogst (verkeerde bewerking)",
+    "oorzaak: lege winkel, gevolg: oogst (eenheid vergeten)",
+    "oorzaak: mislukte oogst, gevolg: hogere prijs",
+    "oorzaak en gevolg zijn hetzelfde (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 1,
+   "u": "Begin met het probleem, zoek de oorzaak, bedenk een oplossing en bekijk de gevolgen op korte en lange termijn. Controleer of er evenwicht of onevenwicht is.",
+   "uo": [
+    "Koos je oorzaak: hogere prijs, gevolg: mislukte oogst (verkeerde bewerking)? Dan draai je dat de volgorde om. De oogst is de oorzaak. Zo hoort het: keten.",
+    "Koos je oorzaak: lege winkel, gevolg: oogst (eenheid vergeten)? Dan draai je dat het om. De oogst is de oorzaak. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: keten, dus het antwoord is oorzaak: mislukte oogst, gevolg: hogere prijs.",
+    "Koos je oorzaak en gevolg zijn hetzelfde (andere stap)? Dan is dat niet zo. De oogst is de oorzaak. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke oorzaak en welk gevolg zie je in dit voorbeeld?",
+   "ctx": "Door een mislukte oogst daalt het aanbod van aardappelen met 20%. De vraag blijft gelijk. Supermarkten merken dat het magazijn leeg raakt en de inkoopprijs flink stijgt."
+  },
+  {
+   "v": "Het aanbod daalt en de vraag blijft gelijk. Wat ontstaat er bij de oude prijs?",
+   "o": [
+    "een overschot",
+    "een tekort",
+    "evenwicht",
+    "geen verandering"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Begin met het probleem, zoek de oorzaak, bedenk een oplossing en bekijk de gevolgen op korte en lange termijn. Controleer of er evenwicht of onevenwicht is.",
+   "uo": [
+    "Koos je een overschot? Dan is dat omgekeerd. Er is een tekort. Zo hoort het: tekort.",
+    "Klopt: tekort, dus het antwoord is een tekort. Dit is de juiste stap in de som.",
+    "Koos je evenwicht? Dan is dat niet zo. Er is een tekort. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je geen verandering? Dan is dat niet zo. Er is een tekort. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Het aanbod daalt en de vraag blijft gelijk. Wat ontstaat er bij de oude prijs?",
+   "ctx": "Door een mislukte oogst daalt het aanbod van aardappelen met 20%. De vraag blijft gelijk. Supermarkten merken dat het magazijn leeg raakt en de inkoopprijs flink stijgt."
+  },
+  {
+   "v": "Welk effect heeft de maximumprijs op korte termijn?",
+   "o": [
+    "er komen meer huurwoningen",
+    "verhuurders verdienen meer",
+    "de huurprijs stijgt",
+    "huurders betalen minder"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "Begin met het probleem, zoek de oorzaak, bedenk een oplossing en bekijk de gevolgen op korte en lange termijn. Controleer of er evenwicht of onevenwicht is.",
+   "uo": [
+    "Koos je er komen meer huurwoningen? Dan is dat een mogelijk effect later. Op korte termijn minder huur. Zo hoort het: korte termijn.",
+    "Koos je verhuurders verdienen meer? Dan is dat niet zo. Op korte termijn minder huur. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de huurprijs stijgt? Dan is dat niet zo. Op korte termijn minder huur. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: korte termijn, dus het antwoord is huurders betalen minder."
+   ],
+   "uh": "Welk effect heeft de maximumprijs op korte termijn?",
+   "ctx": "De overheid stelt een maximumprijs in voor huurwoningen om huren betaalbaar te houden. Op korte termijn betalen huurders minder, maar verhuurders verhuren minder woningen en bouwen nauwelijks nieuwe."
+  },
+  {
+   "v": "Welk gevolg heeft de maximumprijs op lange termijn?",
+   "o": [
+    "er worden weinig nieuwe woningen gebouwd",
+    "huren dalen steeds verder (verkeerde bewerking)",
+    "iedereen vindt direct een woning (eenheid vergeten)",
+    "het aanbod stijgt flink (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "Begin met het probleem, zoek de oorzaak, bedenk een oplossing en bekijk de gevolgen op korte en lange termijn. Controleer of er evenwicht of onevenwicht is.",
+   "uo": [
+    "Klopt: lange termijn, dus het antwoord is er worden weinig nieuwe woningen gebouwd.",
+    "Koos je huren dalen steeds verder (verkeerde bewerking)? Dan is dat niet logisch. Er komt weinig nieuwbouw. Zo hoort het: lange termijn.",
+    "Koos je iedereen vindt direct een woning (eenheid vergeten)? Dan is dat niet zo. Er komt weinig nieuwbouw. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het aanbod stijgt flink (andere stap)? Dan is dat niet zo. Er komt weinig nieuwbouw. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk gevolg heeft de maximumprijs op lange termijn?",
+   "ctx": "De overheid stelt een maximumprijs in voor huurwoningen om huren betaalbaar te houden. Op korte termijn betalen huurders minder, maar verhuurders verhuren minder woningen en bouwen nauwelijks nieuwe."
+  },
+  {
+   "v": "Het probleem is dat huren te hoog zijn. Wat is de oplossing in dit voorbeeld?",
+   "o": [
+    "minder huurders (verkeerde bewerking)",
+    "een kortere oogst (eenheid vergeten)",
+    "een maximumprijs voor huurwoningen",
+    "meer verhuurders zonder maatregel (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 2,
+   "u": "Begin met het probleem, zoek de oorzaak, bedenk een oplossing en bekijk de gevolgen op korte en lange termijn. Controleer of er evenwicht of onevenwicht is.",
+   "uo": [
+    "Koos je minder huurders (verkeerde bewerking)? Dan is dat geen oplossing. De maatregel is een maximumprijs. Zo hoort het: oplossing.",
+    "Koos je een kortere oogst (eenheid vergeten)? Dan heef je dat niets met woningen te maken. De maatregel is een maximumprijs. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: oplossing, dus het antwoord is een maximumprijs voor huurwoningen.",
+    "Koos je meer verhuurders zonder maatregel (andere stap)? Dan is dat geen maatregel. De maatregel is een maximumprijs. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Het probleem is dat huren te hoog zijn. Wat is de oplossing in dit voorbeeld?",
+   "ctx": "De overheid stelt een maximumprijs in voor huurwoningen om huren betaalbaar te houden. Op korte termijn betalen huurders minder, maar verhuurders verhuren minder woningen en bouwen nauwelijks nieuwe."
+  },
+  {
+   "v": "Wat zie je op lange termijn bij het parkeerverbod?",
+   "o": [
+    "alles blijft gelijk (verkeerde bewerking)",
+    "bezoekers en winkels passen zich aan",
+    "het verkeer neemt toe (eenheid vergeten)",
+    "de winkels verhuizen niet (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Begin met het probleem, zoek de oorzaak, bedenk een oplossing en bekijk de gevolgen op korte en lange termijn. Controleer of er evenwicht of onevenwicht is.",
+   "uo": [
+    "Koos je alles blijft gelijk (verkeerde bewerking)? Dan is dat niet zo. Bezoekers en winkels passen zich aan. Zo hoort het: aanpassing.",
+    "Klopt: aanpassing, dus het antwoord is bezoekers en winkels passen zich aan.",
+    "Koos je het verkeer neemt toe (eenheid vergeten)? Dan is dat niet zo. Bezoekers en winkels passen zich aan. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de winkels verhuizen niet (andere stap)? Dan is dat niet zo. Bezoekers en winkels passen zich aan. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat zie je op lange termijn bij het parkeerverbod?",
+   "ctx": "Een gemeente voert een parkeerverbod in. Op korte termijn verdwijnt het verkeer uit de straat. Op lange termijn kiezen bezoekers een andere winkelstraat en verhuizen winkels naar een locatie met meer ruimte."
+  },
+  {
+   "v": "Waarom is het gevolg op korte termijn anders dan op lange termijn?",
+   "o": [
+    "omdat de maatregel verandert (verkeerde bewerking)",
+    "omdat de tijd stopt (eenheid vergeten)",
+    "omdat winkels niet bestaan (andere stap)",
+    "op lange termijn passen mensen zich aan"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "Begin met het probleem, zoek de oorzaak, bedenk een oplossing en bekijk de gevolgen op korte en lange termijn. Controleer of er evenwicht of onevenwicht is.",
+   "uo": [
+    "Koos je omdat de maatregel verandert (verkeerde bewerking)? Dan is dat niet zo. Mensen passen zich aan. Zo hoort het: termijn.",
+    "Koos je omdat de tijd stopt (eenheid vergeten)? Dan is dat niet zo. Mensen passen zich aan. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat winkels niet bestaan (andere stap)? Dan is dat niet zo. Mensen passen zich aan. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: termijn, dus het antwoord is op lange termijn passen mensen zich aan."
+   ],
+   "uh": "Waarom is het gevolg op korte termijn anders dan op lange termijn?",
+   "ctx": "Een gemeente voert een parkeerverbod in. Op korte termijn verdwijnt het verkeer uit de straat. Op lange termijn kiezen bezoekers een andere winkelstraat en verhuizen winkels naar een locatie met meer ruimte."
+  },
+  {
+   "v": "Welke economische aspecten spelen bij dit parkeerverbod?",
+   "o": [
+    "keuzes van bezoekers en winkeliers",
+    "alleen de kleur van de straat (verkeerde bewerking)",
+    "geen economisch aspect (eenheid vergeten)",
+    "alleen het weer (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 0,
+   "u": "Begin met het probleem, zoek de oorzaak, bedenk een oplossing en bekijk de gevolgen op korte en lange termijn. Controleer of er evenwicht of onevenwicht is.",
+   "uo": [
+    "Klopt: keuze, dus het antwoord is keuzes van bezoekers en winkeliers.",
+    "Koos je alleen de kleur van de straat (verkeerde bewerking)? Dan is dat geen economisch aspect. Het gaat om keuzes. Zo hoort het: keuze.",
+    "Koos je geen economisch aspect (eenheid vergeten)? Dan is dat niet zo. Het gaat om keuzes. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je alleen het weer (andere stap)? Dan is dat geen economisch aspect. Het gaat om keuzes. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke economische aspecten spelen bij dit parkeerverbod?",
+   "ctx": "Een gemeente voert een parkeerverbod in. Op korte termijn verdwijnt het verkeer uit de straat. Op lange termijn kiezen bezoekers een andere winkelstraat en verhuizen winkels naar een locatie met meer ruimte."
+  },
+  {
+   "v": "Welke oplossing past bij het probleem van schaarse aardappelen?",
+   "o": [
+    "minder import",
+    "de prijs verbieden te stijgen zonder meer aanbod",
+    "meer aanbod, bijvoorbeeld via import",
+    "de vraag verhogen"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 2,
+   "u": "Begin met het probleem, zoek de oorzaak, bedenk een oplossing en bekijk de gevolgen op korte en lange termijn. Controleer of er evenwicht of onevenwicht is.",
+   "uo": [
+    "Koos je minder import? Dan vererger je dat het tekort. Meer aanbod via import. Zo hoort het: aanbod.",
+    "Koos je de prijs verbieden te stijgen zonder meer aanbod? Dan los je dat het tekort niet op. Meer aanbod via import. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: aanbod, dus het antwoord is meer aanbod, bijvoorbeeld via import.",
+    "Koos je de vraag verhogen? Dan vererger je dat het tekort. Meer aanbod via import. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke oplossing past bij het probleem van schaarse aardappelen?",
+   "ctx": "Door een mislukte oogst daalt het aanbod van aardappelen met 20%. De vraag blijft gelijk. Supermarkten merken dat het magazijn leeg raakt en de inkoopprijs flink stijgt."
+  },
+  {
+   "v": "Wat gebeurt er bij een tekort met de prijs?",
+   "o": [
+    "de prijs daalt",
+    "de prijs stijgt",
+    "de prijs blijft vast",
+    "de prijs wordt nul"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 4,
+   "u": "Begin met het probleem, zoek de oorzaak, bedenk een oplossing en bekijk de gevolgen op korte en lange termijn. Controleer of er evenwicht of onevenwicht is.",
+   "uo": [
+    "Koos je de prijs daalt? Dan gebeur je dat bij overschot. Bij tekort stijgt hij. Zo hoort het: tekort.",
+    "Klopt: tekort, dus het antwoord is de prijs stijgt. Dit is de juiste stap in de som.",
+    "Koos je de prijs blijft vast? Dan gebeur je dat niet vanzelf. Bij tekort stijgt hij. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de prijs wordt nul? Dan is dat niet zo. Bij tekort stijgt hij. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat gebeurt er bij een tekort met de prijs?",
+   "ctx": "Evenwicht betekent dat vraag en aanbod gelijk zijn: bij de evenwichtsprijs is er geen tekort en geen overschot. Bij onevenwicht is de gevraagde hoeveelheid groter (tekort) of kleiner (overschot) dan de aangeboden hoeveelheid, waardoor de prijs gaat bewegen."
+  },
+  {
+   "v": "Een markt zit in onevenwicht met een overschot. Wat verwacht je op den duur?",
+   "o": [
+    "de prijs stijgt altijd verder (verkeerde bewerking)",
+    "het overschot groeit vanzelf (eenheid vergeten)",
+    "de markt verdwijnt (andere stap)",
+    "de prijs daalt tot vraag en aanbod gelijk zijn"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Begin met het probleem, zoek de oorzaak, bedenk een oplossing en bekijk de gevolgen op korte en lange termijn. Controleer of er evenwicht of onevenwicht is.",
+   "uo": [
+    "Koos je de prijs stijgt altijd verder (verkeerde bewerking)? Dan is dat niet zo. De prijs daalt naar evenwicht. Zo hoort het: herstel.",
+    "Koos je het overschot groeit vanzelf (eenheid vergeten)? Dan is dat niet zo. De prijs daalt naar evenwicht. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de markt verdwijnt (andere stap)? Dan is dat niet zo. De prijs daalt naar evenwicht. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: herstel, dus het antwoord is de prijs daalt tot vraag en aanbod gelijk zijn."
+   ],
+   "uh": "Een markt zit in onevenwicht met een overschot. Wat verwacht je op den duur?",
+   "ctx": "Evenwicht betekent dat vraag en aanbod gelijk zijn: bij de evenwichtsprijs is er geen tekort en geen overschot. Bij onevenwicht is de gevraagde hoeveelheid groter (tekort) of kleiner (overschot) dan de aangeboden hoeveelheid, waardoor de prijs gaat bewegen."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Door een mislukte oogst daalt het aanbod van aardappelen met 20%. De vraag blijft gelijk. Supermarkten merken dat het magazijn leeg raakt en de inkoopprijs flink stijgt. Een leerling bekijkt de keten van gebeurtenissen.",
+   "v": "Noem de oorzaak en het gevolg en leg uit wat er bij de oude prijs op de markt ontstaat.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Oorzaak: mislukte oogst, gevolg: hogere prijs (1p). Bij de oude prijs is de gevraagde hoeveelheid groter dan het aanbod (1p). Dus een tekort (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "De overheid stelt een maximumprijs in voor huurwoningen om huren betaalbaar te houden. Op korte termijn betalen huurders minder, maar verhuurders verhuren minder woningen en bouwen nauwelijks nieuwe woningen.",
+   "v": "Beschrijf het effect op korte en op lange termijn.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Korte termijn: huurders betalen minder (1p). Lange termijn: weinig nieuwbouw en minder aanbod (1p). Het effect op lange termijn werkt tegen het doel (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een gemeente voert een parkeerverbod in. Op korte termijn verdwijnt het verkeer uit de straat. Op lange termijn kiezen bezoekers een andere winkelstraat en verhuizen winkels naar een locatie met meer ruimte.",
+   "v": "Leg uit waarom het gevolg op lange termijn anders is dan op korte termijn.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Op korte termijn passen mensen zich niet aan (1p). Op lange termijn passen bezoekers en winkels zich aan (1p). Daardoor kan het effect tegenovergesteld zijn aan het doel (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een markt voor sinaasappelen kent een evenwichtsprijs. Door een grote oogst stijgt het aanbod en de producenten houden de prijs eerst gelijk. Een journalist zegt dat de markt nu in evenwicht blijft.",
+   "v": "Leg uit waarom er onevenwicht is en wat er met de prijs gebeurt.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Het aanbod is groter dan de vraag bij de oude prijs (1p). Er is een overschot (1p). De prijs daalt tot vraag en aanbod gelijk zijn (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een regering wil de hoge werkloosheid aanpakken met een subsidie voor bedrijven die extra mensen aannemen. Een econoom wijst op neveneffecten zoals hogere overheidsuitgaven en verdringing van bestaande banen.",
+   "v": "Benoem het probleem, de oplossing en één neveneffect.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Probleem: hoge werkloosheid (1p). Oplossing: subsidie voor extra banen (1p). Neveneffect: hogere uitgaven of verdringing (1p)."
+  }
+ ]
+}
