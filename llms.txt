@@ -5,7 +5,7 @@
 Volledige beschrijving (functies, inhoud per niveau, prijs, wat Slagio niet is): https://slagio.nl/llms-full.txt
 
 ## In het kort
-- 12 vakken havo, 16 vakken vwo, 12 vakken vmbo; 33.240 oefenvragen en 4.346 begrippen.
+- 12 vakken havo, 16 vakken vwo, 12 vakken vmbo; 33.267 oefenvragen en 4.346 begrippen.
 - Adaptief oefenen: na een fout een vraag over hetzelfde onderwerp, een niveau makkelijker; uitleg bij elk fout antwoord.
 - Foutenboek en herhalen met gespreide herhaling, beheersing per leerdoel, studieplan tot het examen.
 - Examens met klok, proefexamens in examenstijl met modelantwoord en puntenverdeling, archief met officiële oude examens.
@@ -432,6 +432,7 @@ Volledige beschrijving (functies, inhoud per niveau, prijs, wat Slagio niet is):
 - [Standpuntbepaling: perspectieven, belangen en argumenten (Economie VWO)](https://slagio.nl/leren/vwo/economie/standpuntbepaling-perspectieven-belangen-en-argumenten.html): Je bepaalt een standpunt in een economisch vraagstuk: je onderscheidt perspectieven van actoren, herkent botsende belangen, geeft argumenten voor (pro) of…
 - [Strategisch inzicht: oorzaak en gevolg, korte en lange termijn, evenwicht (Economie VWO)](https://slagio.nl/leren/vwo/economie/strategisch-inzicht-oorzaak-en-gevolg-korte-en-lange-termijn-evenwicht.html): Je redeneert economisch: je herkent de relevante economische aspecten, onderscheidt oorzaak en gevolg, probleem en oplossing, korte en lange termijn en…
 - [Schaarste: onbegrensde behoeften, beperkte middelen en de noodzaak om te kiezen (Economie VWO)](https://slagio.nl/leren/vwo/economie/schaarste-onbegrensde-behoeften-beperkte-middelen-en-de-noodzaak-om-te.html): Je legt uit waarom schaarste ontstaat, hoe behoeften en middelen zich tot elkaar verhouden en waarom elke keuze om afweging vraagt, voor consumenten,…
+- [Opportuniteitskosten en marginale afweging (Economie VWO)](https://slagio.nl/leren/vwo/economie/opportuniteitskosten-en-marginale-afweging.html): Je bepaalt wat een keuze echt kost: de waarde van het beste alternatief dat je laat liggen. Daarnaast weeg je extra opbrengsten tegen extra kosten om te…
 - [Feit en mening onderscheiden (Nederlands VMBO)](https://slagio.nl/leren/vmbo/nederlands/feit-en-mening-onderscheiden.html): Je hoort of ziet een tekst en weet of een uitspraak een feit of een mening is. Je let op woorden die een oordeel geven en je controleert wat te controleren is.
 - [De hoofdzaak en de kernboodschap vinden (Nederlands VMBO)](https://slagio.nl/leren/vmbo/nederlands/de-hoofdzaak-en-de-kernboodschap-vinden.html): Je luistert naar een gesproken tekst en vindt de hoofdzaak, de bijzaken en de kernboodschap, zodat je die kort en volledig kunt samenvatten.
 - [Het doel van de spreker herkennen (Nederlands VMBO)](https://slagio.nl/leren/vmbo/nederlands/het-doel-van-de-spreker-herkennen.html): Je hoort of ziet een tekst en herkent wat de spreker wil: informeren, overtuigen of amuseren. Je let op signalen zoals oproepen, meningen en grapjes.

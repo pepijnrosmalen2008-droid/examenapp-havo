@@ -1,0 +1,682 @@
+{
+ "id": "B2",
+ "lo": "ec.B.2",
+ "gs": 2,
+ "naam": "Opportuniteitskosten en marginale afweging",
+ "beschrijving": "Je bepaalt wat een keuze echt kost: de waarde van het beste alternatief dat je laat liggen. Daarnaast weeg je extra opbrengsten tegen extra kosten om te bepalen hoeveel je van iets doet.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Opportuniteitskosten",
+  "Expliciete en impliciete kosten",
+  "Opportuniteitskosten berekenen",
+  "Marginale afweging",
+  "Keuzes van bedrijven en overheid"
+ ],
+ "sam": "Opportuniteitskosten zijn de waarde van het beste alternatief dat je laat liggen. Samen met de expliciete kosten vormen de impliciete kosten de economische kosten. Bij een marginale afweging vergelijk je de marginale opbrengst met de marginale kosten en stop je als de marginale kosten hoger worden.",
+ "begrippen": [
+  {
+   "t": "Opportuniteitskosten",
+   "d": "Waarde van het beste alternatief dat je laat liggen."
+  },
+  {
+   "t": "Alternatief",
+   "d": "Wat je kunt kiezen in plaats van iets anders."
+  },
+  {
+   "t": "Expliciete kosten",
+   "d": "Uitgaven in geld."
+  },
+  {
+   "t": "Impliciete kosten",
+   "d": "Gemiste opbrengsten."
+  },
+  {
+   "t": "Economische kosten",
+   "d": "Expliciete plus impliciete kosten."
+  },
+  {
+   "t": "Marginale opbrengst",
+   "d": "Extra opbrengst van één eenheid meer."
+  },
+  {
+   "t": "Marginale kosten",
+   "d": "Extra kosten van één eenheid meer."
+  },
+  {
+   "t": "Marginale afweging",
+   "d": "Extra opbrengst tegen extra kosten wegen."
+  },
+  {
+   "t": "Keuze",
+   "d": "Kiezen tussen alternatieven."
+  },
+  {
+   "t": "Schaarste",
+   "d": "Behoeften groter dan middelen."
+  },
+  {
+   "t": "Eigen vermogen",
+   "d": "Kapitaal van de ondernemer zelf."
+  },
+  {
+   "t": "Rente",
+   "d": "Prijs voor het lenen of uitlenen van geld."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Hoe noem je de waarde van het beste alternatief dat je laat liggen?",
+   "o": [
+    "de verkoopprijs",
+    "opportuniteitskosten",
+    "de marginale opbrengst",
+    "de winst van een bedrijf"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Opportuniteitskosten zijn altijd de waarde van het beste alternatief, niet van alle alternatieven bij elkaar. Gebruik bij marginale vragen: doe er één bij zolang de extra opbrengst groter is dan de extra kosten.",
+   "uo": [
+    "Koos je de verkoopprijs? Dan is dat wat je vraagt voor een goed. De gemiste waarde van het beste alternatief heet opportuniteitskosten.",
+    "Klopt: alternatief, dus het antwoord is opportuniteitskosten.",
+    "Koos je de marginale opbrengst? Dan is dat de extra opbrengst van één eenheid meer. Het gemiste alternatief heet opportuniteitskosten.",
+    "Koos je de winst van een bedrijf? Dan is dat iets anders. Het gemiste beste alternatief heet opportuniteitskosten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe noem je de waarde van het beste alternatief dat je laat liggen?"
+  },
+  {
+   "v": "Een uitgave in geld bij een keuze, zoals een entreeprijs. Hoe heet zo’n kostenpost?",
+   "o": [
+    "impliciete kosten",
+    "opportuniteitskosten",
+    "marginale opbrengst",
+    "expliciete kosten"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Opportuniteitskosten zijn altijd de waarde van het beste alternatief, niet van alle alternatieven bij elkaar. Gebruik bij marginale vragen: doe er één bij zolang de extra opbrengst groter is dan de extra kosten.",
+   "uo": [
+    "Koos je impliciete kosten? Dan zijn dat gemiste opbrengsten zonder uitgave. Een uitgave in geld is expliciet. Zo hoort het: geld.",
+    "Koos je opportuniteitskosten? Dan zijn dat gemiste alternatieven. Een uitgave in geld is expliciet. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je marginale opbrengst? Dan is dat een opbrengst. Een uitgave in geld is expliciet. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: geld, dus het antwoord is expliciete kosten. Dit is de juiste stap in de som."
+   ],
+   "uh": "Een uitgave in geld bij een keuze, zoals een entreeprijs. Hoe heet zo’n kostenpost?"
+  },
+  {
+   "v": "Loon dat je niet verdient omdat je studeert is een voorbeeld van wat?",
+   "o": [
+    "impliciete kosten",
+    "expliciete kosten (verkeerde bewerking)",
+    "een belasting (eenheid vergeten)",
+    "een subsidie (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Opportuniteitskosten zijn altijd de waarde van het beste alternatief, niet van alle alternatieven bij elkaar. Gebruik bij marginale vragen: doe er één bij zolang de extra opbrengst groter is dan de extra kosten.",
+   "uo": [
+    "Klopt: gemist, dus het antwoord is impliciete kosten.",
+    "Koos je expliciete kosten (verkeerde bewerking)? Dan zijn dat uitgaven in geld. Gemist loon is impliciet. Zo hoort het: gemist.",
+    "Koos je een belasting (eenheid vergeten)? Dan is dat een heffing. Gemist loon is impliciet. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een subsidie (andere stap)? Dan is dat een bijdrage. Gemist loon is impliciet. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Loon dat je niet verdient omdat je studeert is een voorbeeld van wat?"
+  },
+  {
+   "v": "Je kunt kiezen uit drie alternatieven. Welke telt als opportuniteitskosten?",
+   "o": [
+    "alle alternatieven bij elkaar (verkeerde bewerking)",
+    "het goedkoopste alternatief (eenheid vergeten)",
+    "het alternatief met de hoogste waarde",
+    "het eerste alternatief (andere stap)"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 2,
+   "u": "Opportuniteitskosten zijn altijd de waarde van het beste alternatief, niet van alle alternatieven bij elkaar. Gebruik bij marginale vragen: doe er één bij zolang de extra opbrengst groter is dan de extra kosten.",
+   "uo": [
+    "Koos je alle alternatieven bij elkaar (verkeerde bewerking)? Dan is dat niet zo. Alleen het beste alternatief telt. Zo hoort het: beste.",
+    "Koos je het goedkoopste alternatief (eenheid vergeten)? Dan is dat niet de maatstaf. Het beste alternatief telt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: beste, dus het antwoord is het alternatief met de hoogste waarde.",
+    "Koos je het eerste alternatief (andere stap)? Dan is dat niet de maatstaf. Het beste alternatief telt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Je kunt kiezen uit drie alternatieven. Welke telt als opportuniteitskosten?"
+  },
+  {
+   "v": "Wanneer loont het om één eenheid meer te doen?",
+   "o": [
+    "als de marginale kosten groter zijn dan de marginale opbrengst",
+    "als de marginale opbrengst groter is dan de marginale kosten",
+    "als de totale kosten laag zijn",
+    "altijd"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 3,
+   "u": "Opportuniteitskosten zijn altijd de waarde van het beste alternatief, niet van alle alternatieven bij elkaar. Gebruik bij marginale vragen: doe er één bij zolang de extra opbrengst groter is dan de extra kosten.",
+   "uo": [
+    "Koos je als de marginale kosten groter zijn dan de marginale opbrengst? Dan verlies je dan juist. Het loont als de opbrengst groter is.",
+    "Klopt: marginaal, dus het antwoord is als de marginale opbrengst groter is dan de marginale kosten.",
+    "Koos je als de totale kosten laag zijn? Dan is dat niet de maatstaf. Het loont als de marginale opbrengst groter is. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je altijd? Dan is dat niet zo. Het loont als de marginale opbrengst groter is. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wanneer loont het om één eenheid meer te doen?"
+  },
+  {
+   "v": "Waarom heeft elke keuze opportuniteitskosten?",
+   "o": [
+    "omdat alles gratis is (verkeerde bewerking)",
+    "omdat er maar één alternatief is (eenheid vergeten)",
+    "omdat prijzen vastliggen (andere stap)",
+    "door schaarste moet je het ene opgeven voor het andere"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Opportuniteitskosten zijn altijd de waarde van het beste alternatief, niet van alle alternatieven bij elkaar. Gebruik bij marginale vragen: doe er één bij zolang de extra opbrengst groter is dan de extra kosten.",
+   "uo": [
+    "Koos je omdat alles gratis is (verkeerde bewerking)? Dan is dat niet zo. Door schaarste geef je iets anders op. Zo hoort het: schaarste.",
+    "Koos je omdat er maar één alternatief is (eenheid vergeten)? Dan is dat niet nodig. Door schaarste geef je altijd iets op. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat prijzen vastliggen (andere stap)? Dan is dat niet de reden. Door schaarste geef je iets op. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: schaarste, dus het antwoord is door schaarste moet je het ene opgeven voor het andere."
+   ],
+   "uh": "Waarom heeft elke keuze opportuniteitskosten?"
+  },
+  {
+   "v": "Wie kunnen opportuniteitskosten hebben?",
+   "o": [
+    "consumenten, bedrijven en overheid",
+    "alleen consumenten (verkeerde bewerking)",
+    "alleen bedrijven (eenheid vergeten)",
+    "niemand met een groot budget (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 4,
+   "u": "Opportuniteitskosten zijn altijd de waarde van het beste alternatief, niet van alle alternatieven bij elkaar. Gebruik bij marginale vragen: doe er één bij zolang de extra opbrengst groter is dan de extra kosten.",
+   "uo": [
+    "Klopt: iedereen, dus het antwoord is consumenten, bedrijven en overheid.",
+    "Koos je alleen consumenten (verkeerde bewerking)? Dan is dat te beperkt. Ook bedrijven en overheid maken keuzes. Zo hoort het: iedereen.",
+    "Koos je alleen bedrijven (eenheid vergeten)? Dan is dat te beperkt. Ook consumenten en overheid maken keuzes. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je niemand met een groot budget (andere stap)? Dan is dat niet zo. Ook rijke partijen maken keuzes. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wie kunnen opportuniteitskosten hebben?"
+  },
+  {
+   "v": "Waarom kost een gratis concert tóch iets?",
+   "o": [
+    "omdat gratis niet bestaat in de economie (verkeerde bewerking)",
+    "omdat de entree later betaald wordt (eenheid vergeten)",
+    "je geeft het beste alternatief voor die tijd op",
+    "omdat concerten altijd duur zijn (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Opportuniteitskosten zijn altijd de waarde van het beste alternatief, niet van alle alternatieven bij elkaar. Gebruik bij marginale vragen: doe er één bij zolang de extra opbrengst groter is dan de extra kosten.",
+   "uo": [
+    "Koos je omdat gratis niet bestaat in de economie (verkeerde bewerking)? Dan is dat te algemeen. Je tijd heeft een alternatief. Zo hoort het: tijd.",
+    "Koos je omdat de entree later betaald wordt (eenheid vergeten)? Dan is dat niet de reden. De tijd heeft een alternatief. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: tijd, dus het antwoord is je geeft het beste alternatief voor die tijd op.",
+    "Koos je omdat concerten altijd duur zijn (andere stap)? Dan is dat niet de reden. De tijd heeft een alternatief. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom kost een gratis concert tóch iets?",
+   "ctx": "Opportuniteitskosten zijn de waarde van het beste alternatief dat je opgeeft als je een keuze maakt. Ze laten zien wat een keuze werkelijk kost, ook als je er niets voor betaalt. Wie een uur gaat studeren, geeft het beste alternatief op: bijvoorbeeld een uur werken."
+  },
+  {
+   "v": "Wat vormt samen de economische kosten van een keuze?",
+   "o": [
+    "alleen expliciete kosten",
+    "expliciete en impliciete kosten",
+    "alleen impliciete kosten",
+    "de marginale opbrengst en de winst"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Opportuniteitskosten zijn altijd de waarde van het beste alternatief, niet van alle alternatieven bij elkaar. Gebruik bij marginale vragen: doe er één bij zolang de extra opbrengst groter is dan de extra kosten.",
+   "uo": [
+    "Koos je alleen expliciete kosten? Dan mis je dat de gemiste opbrengsten. Beide samen vormen de economische kosten. Zo hoort het: totaal.",
+    "Klopt: totaal, dus het antwoord is expliciete en impliciete kosten.",
+    "Koos je alleen impliciete kosten? Dan mis je dat de uitgaven in geld. Beide samen vormen de economische kosten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de marginale opbrengst en de winst? Dan is dat geen kostenmaat. Beide kostenvormen samen vormen de economische kosten."
+   ],
+   "uh": "Wat vormt samen de economische kosten van een keuze?",
+   "ctx": "Expliciete kosten zijn uitgaven in geld, zoals een entreeprijs. Impliciete kosten zijn gemiste opbrengsten, zoals loon dat je niet verdient. Samen vormen ze de economische kosten van een keuze. Opportuniteitskosten zijn dus vooral impliciet."
+  },
+  {
+   "v": "Waarom noem je opportuniteitskosten vooral impliciet?",
+   "o": [
+    "omdat je ze altijd betaalt (verkeerde bewerking)",
+    "omdat ze nooit bestaan (eenheid vergeten)",
+    "omdat ze belasting zijn (andere stap)",
+    "er is geen uitgave, maar wel een gemiste opbrengst"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Opportuniteitskosten zijn altijd de waarde van het beste alternatief, niet van alle alternatieven bij elkaar. Gebruik bij marginale vragen: doe er één bij zolang de extra opbrengst groter is dan de extra kosten.",
+   "uo": [
+    "Koos je omdat je ze altijd betaalt (verkeerde bewerking)? Dan betaal je ze niet in geld. Ze zijn gemist, dus impliciet. Zo hoort het: impliciet.",
+    "Koos je omdat ze nooit bestaan (eenheid vergeten)? Dan bestaan ze wel. Ze zijn gemist, dus impliciet. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat ze belasting zijn (andere stap)? Dan zijn ze geen belasting. Ze zijn gemist, dus impliciet. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: impliciet, dus het antwoord is er is geen uitgave, maar wel een gemiste opbrengst."
+   ],
+   "uh": "Waarom noem je opportuniteitskosten vooral impliciet?",
+   "ctx": "Expliciete kosten zijn uitgaven in geld, zoals een entreeprijs. Impliciete kosten zijn gemiste opbrengsten, zoals loon dat je niet verdient. Samen vormen ze de economische kosten van een keuze. Opportuniteitskosten zijn dus vooral impliciet."
+  },
+  {
+   "v": "Je kunt voor 15, 20 of 18 euro iets anders doen. Wat zijn de opportuniteitskosten van je keuze?",
+   "o": [
+    "20 euro",
+    "53 euro (verkeerde bewerking)",
+    "15 euro (eenheid vergeten)",
+    "18 euro (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Opportuniteitskosten zijn altijd de waarde van het beste alternatief, niet van alle alternatieven bij elkaar. Gebruik bij marginale vragen: doe er één bij zolang de extra opbrengst groter is dan de extra kosten.",
+   "uo": [
+    "Klopt: hoogste, dus het antwoord is 20 euro. Dit is de juiste stap in de som.",
+    "Koos je 53 euro (verkeerde bewerking)? Dan tel je alle alternatieven op. Alleen het beste telt. Zo hoort het: hoogste.",
+    "Koos je 15 euro (eenheid vergeten)? Dan is dat het laagste alternatief. Het beste telt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 18 euro (andere stap)? Dan is dat niet het hoogste alternatief. Het beste telt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Je kunt voor 15, 20 of 18 euro iets anders doen. Wat zijn de opportuniteitskosten van je keuze?",
+   "ctx": "Je berekent opportuniteitskosten door te kijken naar het beste alternatief en de waarde daarvan in geld of in de andere opgegeven eenheid. Bij meerdere alternatieven tel je ze niet bij elkaar op, maar neem je het alternatief met de hoogste waarde."
+  },
+  {
+   "v": "Waarom tel je alternatieven niet bij elkaar op?",
+   "o": [
+    "omdat alternatieven geen waarde hebben (verkeerde bewerking)",
+    "omdat optellen niet mag (eenheid vergeten)",
+    "je kunt maar één alternatief kiezen in plaats van je keuze",
+    "omdat alle alternatieven gelijk zijn (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Opportuniteitskosten zijn altijd de waarde van het beste alternatief, niet van alle alternatieven bij elkaar. Gebruik bij marginale vragen: doe er één bij zolang de extra opbrengst groter is dan de extra kosten.",
+   "uo": [
+    "Koos je omdat alternatieven geen waarde hebben (verkeerde bewerking)? Dan hebben ze wel waarde. Je kunt er maar één kiezen. Zo hoort het: één keuze.",
+    "Koos je omdat optellen niet mag (eenheid vergeten)? Dan is dat geen reden. Je kunt er maar één kiezen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: één keuze, dus het antwoord is je kunt maar één alternatief kiezen in plaats van je keuze.",
+    "Koos je omdat alle alternatieven gelijk zijn (andere stap)? Dan zijn ze niet gelijk. Je kunt er maar één kiezen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom tel je alternatieven niet bij elkaar op?",
+   "ctx": "Je berekent opportuniteitskosten door te kijken naar het beste alternatief en de waarde daarvan in geld of in de andere opgegeven eenheid. Bij meerdere alternatieven tel je ze niet bij elkaar op, maar neem je het alternatief met de hoogste waarde."
+  },
+  {
+   "v": "Wat bedoelt de marginale opbrengst?",
+   "o": [
+    "de totale opbrengst van alles (verkeerde bewerking)",
+    "de extra opbrengst van één eenheid méér",
+    "de opbrengst van de eerste eenheid (eenheid vergeten)",
+    "de winst na kosten (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Opportuniteitskosten zijn altijd de waarde van het beste alternatief, niet van alle alternatieven bij elkaar. Gebruik bij marginale vragen: doe er één bij zolang de extra opbrengst groter is dan de extra kosten.",
+   "uo": [
+    "Koos je de totale opbrengst van alles (verkeerde bewerking)? Dan is dat de totale opbrengst. Marginaal is de extra opbrengst van één meer. Zo hoort het: marginaal.",
+    "Klopt: marginaal, dus het antwoord is de extra opbrengst van één eenheid méér.",
+    "Koos je de opbrengst van de eerste eenheid (eenheid vergeten)? Dan is dat niet de definitie. Marginaal is het extra. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de winst na kosten (andere stap)? Dan is dat winst. Marginaal is de extra opbrengst van één meer. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat bedoelt de marginale opbrengst?",
+   "ctx": "Bij een marginale afweging vergelijk je de marginale opbrengst (extra opbrengst van één eenheid méér) met de marginale kosten (extra kosten van die eenheid). Zolang de marginale opbrengst groter is dan de marginale kosten loont het om er één bij te doen. Je stopt als de marginale kosten hoger worden."
+  },
+  {
+   "v": "Wanneer stop je met extra eenheden doen?",
+   "o": [
+    "als de totale opbrengst nul is (verkeerde bewerking)",
+    "nooit (eenheid vergeten)",
+    "als de eerste eenheid af is (andere stap)",
+    "als de marginale kosten hoger worden dan de marginale opbrengst"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Opportuniteitskosten zijn altijd de waarde van het beste alternatief, niet van alle alternatieven bij elkaar. Gebruik bij marginale vragen: doe er één bij zolang de extra opbrengst groter is dan de extra kosten.",
+   "uo": [
+    "Koos je als de totale opbrengst nul is (verkeerde bewerking)? Dan is dat niet de maatstaf. Je stopt als marginale kosten hoger zijn. Zo hoort het: stop.",
+    "Koos je nooit (eenheid vergeten)? Dan is dat niet zo. Je stopt als de marginale kosten hoger zijn. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je als de eerste eenheid af is (andere stap)? Dan is dat niet de maatstaf. Je stopt als marginale kosten hoger zijn. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: stop, dus het antwoord is als de marginale kosten hoger worden dan de marginale opbrengst."
+   ],
+   "uh": "Wanneer stop je met extra eenheden doen?",
+   "ctx": "Bij een marginale afweging vergelijk je de marginale opbrengst (extra opbrengst van één eenheid méér) met de marginale kosten (extra kosten van die eenheid). Zolang de marginale opbrengst groter is dan de marginale kosten loont het om er één bij te doen. Je stopt als de marginale kosten hoger worden."
+  },
+  {
+   "v": "Een gemeente legt een park aan op bouwgrond. Wat zijn de opportuniteitskosten?",
+   "o": [
+    "de waarde van de woningen die er hadden kunnen komen",
+    "de aanlegkosten van het park (verkeerde bewerking)",
+    "de opbrengst van het park (eenheid vergeten)",
+    "de waarde van het park (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "Opportuniteitskosten zijn altijd de waarde van het beste alternatief, niet van alle alternatieven bij elkaar. Gebruik bij marginale vragen: doe er één bij zolang de extra opbrengst groter is dan de extra kosten.",
+   "uo": [
+    "Klopt: alternatief, dus het antwoord is de waarde van de woningen die er hadden kunnen komen.",
+    "Koos je de aanlegkosten van het park (verkeerde bewerking)? Dan zijn dat expliciete kosten. De gemiste woningen zijn de opportuniteitskosten.",
+    "Koos je de opbrengst van het park (eenheid vergeten)? Dan is dat een baat. De gemiste woningen zijn de opportuniteitskosten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de waarde van het park (andere stap)? Dan is dat niet het alternatief. De gemiste woningen zijn de opportuniteitskosten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een gemeente legt een park aan op bouwgrond. Wat zijn de opportuniteitskosten?",
+   "ctx": "Ook bedrijven en overheden hebben opportuniteitskosten. Een gemeente die een park aanlegt op een terrein, geeft de waarde op van het beste alternatief, zoals woningen. Een bedrijf dat eigen kapitaal inzet, geeft de rente op die middelen op die het ook had kunnen krijgen."
+  },
+  {
+   "v": "Een bedrijf zet eigen geld in en krijgt geen rente. Welke opportuniteitskosten spelen mee?",
+   "o": [
+    "de aanschaf van het kantoor (verkeerde bewerking)",
+    "de loonkosten (eenheid vergeten)",
+    "de rente die het had kunnen krijgen",
+    "de omzet (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Opportuniteitskosten zijn altijd de waarde van het beste alternatief, niet van alle alternatieven bij elkaar. Gebruik bij marginale vragen: doe er één bij zolang de extra opbrengst groter is dan de extra kosten.",
+   "uo": [
+    "Koos je de aanschaf van het kantoor (verkeerde bewerking)? Dan is dat een expliciete uitgave. Gemiste rente is een opportuniteitskostenpost.",
+    "Koos je de loonkosten (eenheid vergeten)? Dan zijn dat expliciete kosten. Gemiste rente is een opportuniteitskostenpost. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: rente, dus het antwoord is de rente die het had kunnen krijgen.",
+    "Koos je de omzet (andere stap)? Dan is dat een opbrengst. Gemiste rente is een opportuniteitskostenpost. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een bedrijf zet eigen geld in en krijgt geen rente. Welke opportuniteitskosten spelen mee?",
+   "ctx": "Ook bedrijven en overheden hebben opportuniteitskosten. Een gemeente die een park aanlegt op een terrein, geeft de waarde op van het beste alternatief, zoals woningen. Een bedrijf dat eigen kapitaal inzet, geeft de rente op die middelen op die het ook had kunnen krijgen."
+  },
+  {
+   "v": "Hoeveel loon mist Sanne door de dierentuin te kiezen?",
+   "o": [
+    "20 euro",
+    "96 euro",
+    "116 euro",
+    "12 euro"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 2,
+   "u": "Opportuniteitskosten zijn altijd de waarde van het beste alternatief, niet van alle alternatieven bij elkaar. Gebruik bij marginale vragen: doe er één bij zolang de extra opbrengst groter is dan de extra kosten.",
+   "uo": [
+    "Koos je 20 euro? Dan zijn dat de expliciete kosten van de entree. Het gemiste loon is 8 × 12. Zo hoort het: 8 × 12.",
+    "Klopt: 8 × 12, dus het antwoord is 96 euro. Dit is de juiste stap in de som.",
+    "Koos je 116 euro? Dan is dat de economische kosten. Het gemiste loon is 8 × 12. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 12 euro? Dan is dat het loon per uur. Het gemiste loon is 8 × 12. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel loon mist Sanne door de dierentuin te kiezen?",
+   "ctx": "Sanne heeft een vrije zaterdag. Ze kan 8 uur werken tegen 12 euro per uur of een dagje naar de dierentuin (entree 20 euro). Ze kiest voor de dierentuin."
+  },
+  {
+   "v": "Wat zijn de economische kosten van haar dagje dierentuin?",
+   "o": [
+    "96 euro (verkeerde bewerking)",
+    "20 euro (eenheid vergeten)",
+    "76 euro (andere stap)",
+    "116 euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Opportuniteitskosten zijn altijd de waarde van het beste alternatief, niet van alle alternatieven bij elkaar. Gebruik bij marginale vragen: doe er één bij zolang de extra opbrengst groter is dan de extra kosten.",
+   "uo": [
+    "Koos je 96 euro (verkeerde bewerking)? Dan mis je dat de entree. Het zijn expliciete plus impliciete kosten. Zo hoort het: 96 + 20.",
+    "Koos je 20 euro (eenheid vergeten)? Dan mis je dat het gemiste loon. Het zijn expliciete plus impliciete kosten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 76 euro (andere stap)? Dan is dat het verschil. Het zijn expliciete plus impliciete kosten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 96 + 20, dus het antwoord is 116 euro. Dit is de juiste stap in de som."
+   ],
+   "uh": "Wat zijn de economische kosten van haar dagje dierentuin?",
+   "ctx": "Sanne heeft een vrije zaterdag. Ze kan 8 uur werken tegen 12 euro per uur of een dagje naar de dierentuin (entree 20 euro). Ze kiest voor de dierentuin."
+  },
+  {
+   "v": "Welke kosten van Sanne zijn expliciet?",
+   "o": [
+    "de entree van 20 euro",
+    "het gemiste loon",
+    "de opportuniteitskosten",
+    "de 8 uur die ze werkt"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 1,
+   "u": "Opportuniteitskosten zijn altijd de waarde van het beste alternatief, niet van alle alternatieven bij elkaar. Gebruik bij marginale vragen: doe er één bij zolang de extra opbrengst groter is dan de extra kosten.",
+   "uo": [
+    "Klopt: geld, dus het antwoord is de entree van 20 euro.",
+    "Koos je het gemiste loon? Dan zijn dat impliciete kosten. De entree is een uitgave. Zo hoort het: geld.",
+    "Koos je de opportuniteitskosten? Dan zijn dat gemiste alternatieven. De entree is een uitgave. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de 8 uur die ze werkt? Dan zijn dat gemiste uren. De entree is een uitgave. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke kosten van Sanne zijn expliciet?",
+   "ctx": "Sanne heeft een vrije zaterdag. Ze kan 8 uur werken tegen 12 euro per uur of een dagje naar de dierentuin (entree 20 euro). Ze kiest voor de dierentuin."
+  },
+  {
+   "v": "Wat zijn de opportuniteitskosten van één hectare aardappelen?",
+   "o": [
+    "4 000 euro uit de aardappelopbrengst",
+    "7 000 euro uit beide samen",
+    "3 000 euro uit de maïsopbrengst",
+    "1 000 euro"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 2,
+   "u": "Opportuniteitskosten zijn altijd de waarde van het beste alternatief, niet van alle alternatieven bij elkaar. Gebruik bij marginale vragen: doe er één bij zolang de extra opbrengst groter is dan de extra kosten.",
+   "uo": [
+    "Koos je 4 000 euro uit de aardappelopbrengst? Dan is dat de opbrengst van de gekozen teelt. Het alternatief is maïs. Zo hoort het: alternatief.",
+    "Koos je 7 000 euro uit beide samen? Dan is dat een optelling. Alleen het alternatief telt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: alternatief, dus het antwoord is 3 000 euro uit de maïsopbrengst.",
+    "Koos je 1 000 euro? Dan is dat het verschil in opbrengst. De opportuniteitskosten zijn de waarde van maïs. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat zijn de opportuniteitskosten van één hectare aardappelen?",
+   "ctx": "Een boer heeft 10 hectare grond. Aardappelen leveren 4 000 euro per hectare op, maïs 3 000 euro per hectare. Hij zaait op alle 10 hectare aardappelen."
+  },
+  {
+   "v": "Hoeveel opbrengst geeft de boer op door overal aardappelen te telen?",
+   "o": [
+    "40 000 euro aan aardappelopbrengst",
+    "30 000 euro aan maïsopbrengst",
+    "10 000 euro aan verschil",
+    "70 000 euro aan beide gewassen"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 2,
+   "u": "Opportuniteitskosten zijn altijd de waarde van het beste alternatief, niet van alle alternatieven bij elkaar. Gebruik bij marginale vragen: doe er één bij zolang de extra opbrengst groter is dan de extra kosten.",
+   "uo": [
+    "Koos je 40 000 euro aan aardappelopbrengst? Dan is dat de opbrengst van de gekozen teelt. Hij geeft de maïsopbrengst op.",
+    "Klopt: 10 × 3 000, dus het antwoord is 30 000 euro aan maïsopbrengst.",
+    "Koos je 10 000 euro aan verschil? Dan is dat het verschil in winst. Hij geeft de maïsopbrengst op. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 70 000 euro aan beide gewassen? Dan is dat een optelling. Hij geeft de maïsopbrengst op. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel opbrengst geeft de boer op door overal aardappelen te telen?",
+   "ctx": "Een boer heeft 10 hectare grond. Aardappelen leveren 4 000 euro per hectare op, maïs 3 000 euro per hectare. Hij zaait op alle 10 hectare aardappelen."
+  },
+  {
+   "v": "Waarom is het voor de boer verstandig aardappelen te telen?",
+   "o": [
+    "omdat maïs niet groeit (verkeerde bewerking)",
+    "omdat aardappelen geen kosten hebben (eenheid vergeten)",
+    "omdat hectares onbeperkt zijn (andere stap)",
+    "de opbrengst is hoger dan die van het alternatief"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 0,
+   "u": "Opportuniteitskosten zijn altijd de waarde van het beste alternatief, niet van alle alternatieven bij elkaar. Gebruik bij marginale vragen: doe er één bij zolang de extra opbrengst groter is dan de extra kosten.",
+   "uo": [
+    "Koos je omdat maïs niet groeit (verkeerde bewerking)? Dan is dat niet zo. Aardappelen leveren meer op dan het alternatief. Zo hoort het: vergelijken.",
+    "Koos je omdat aardappelen geen kosten hebben (eenheid vergeten)? Dan is dat niet zo. Aardappelen leveren meer op dan het alternatief. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat hectares onbeperkt zijn (andere stap)? Dan is dat niet zo. Aardappelen leveren meer op dan het alternatief. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: vergelijken, dus het antwoord is de opbrengst is hoger dan die van het alternatief."
+   ],
+   "uh": "Waarom is het voor de boer verstandig aardappelen te telen?",
+   "ctx": "Een boer heeft 10 hectare grond. Aardappelen leveren 4 000 euro per hectare op, maïs 3 000 euro per hectare. Hij zaait op alle 10 hectare aardappelen."
+  },
+  {
+   "v": "Moet het bedrijf de eerste machine kopen?",
+   "o": [
+    "ja, de extra opbrengst is hoger dan de kosten",
+    "nee, de kosten zijn hoger dan de opbrengst (verkeerde bewerking)",
+    "nee, omdat de machine niets oplevert (eenheid vergeten)",
+    "het maakt niet uit (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "Opportuniteitskosten zijn altijd de waarde van het beste alternatief, niet van alle alternatieven bij elkaar. Gebruik bij marginale vragen: doe er één bij zolang de extra opbrengst groter is dan de extra kosten.",
+   "uo": [
+    "Klopt: 10 000 > 8 000, dus het antwoord is ja, de extra opbrengst is hoger dan de kosten.",
+    "Koos je nee, de kosten zijn hoger dan de opbrengst (verkeerde bewerking)? Dan klop je dat niet. De extra opbrengst is hoger. Zo hoort het: 10 000 > 8 000.",
+    "Koos je nee, omdat de machine niets oplevert (eenheid vergeten)? Dan lever je hij wel iets op. De extra opbrengst is hoger. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het maakt niet uit (andere stap)? Dan is dat niet zo. De extra opbrengst is hoger. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Moet het bedrijf de eerste machine kopen?",
+   "ctx": "Een bedrijf overweegt een extra machine. De eerste machine kost 8 000 euro per jaar en levert 10 000 euro extra opbrengst. Een tweede machine kost ook 8 000 euro en levert 6 000 euro extra op."
+  },
+  {
+   "v": "De directeur wil ook de tweede machine. Wat adviseert een marginale afweging?",
+   "o": [
+    "ja, want de eerste was winstgevend (verkeerde bewerking)",
+    "ja, want hij levert 6 000 euro op (eenheid vergeten)",
+    "nee, de marginale kosten zijn hoger dan de marginale opbrengst",
+    "het maakt niet uit (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Opportuniteitskosten zijn altijd de waarde van het beste alternatief, niet van alle alternatieven bij elkaar. Gebruik bij marginale vragen: doe er één bij zolang de extra opbrengst groter is dan de extra kosten.",
+   "uo": [
+    "Koos je ja, want de eerste was winstgevend (verkeerde bewerking)? Dan is dat geen reden. De tweede levert minder op dan hij kost. Zo hoort het: 8 000 > 6 000.",
+    "Koos je ja, want hij levert 6 000 euro op (eenheid vergeten)? Dan mis je dat de kosten. De tweede kost meer dan hij oplevert. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 8 000 > 6 000, dus het antwoord is nee, de marginale kosten zijn hoger dan de marginale opbrengst.",
+    "Koos je het maakt niet uit (andere stap)? Dan is dat niet zo. De tweede levert minder op dan hij kost. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "De directeur wil ook de tweede machine. Wat adviseert een marginale afweging?",
+   "ctx": "Een bedrijf overweegt een extra machine. De eerste machine kost 8 000 euro per jaar en levert 10 000 euro extra opbrengst. Een tweede machine kost ook 8 000 euro en levert 6 000 euro extra op."
+  },
+  {
+   "v": "Hoeveel netto voordeel levert de eerste machine het bedrijf op?",
+   "o": [
+    "10 000 euro",
+    "2 000 euro",
+    "8 000 euro",
+    "18 000 euro"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Opportuniteitskosten zijn altijd de waarde van het beste alternatief, niet van alle alternatieven bij elkaar. Gebruik bij marginale vragen: doe er één bij zolang de extra opbrengst groter is dan de extra kosten.",
+   "uo": [
+    "Koos je 10 000 euro? Dan is dat alleen de opbrengst. De kosten gaan er nog af. Zo hoort het: 10 000 − 8 000.",
+    "Klopt: 10 000 − 8 000, dus het antwoord is 2 000 euro.",
+    "Koos je 8 000 euro? Dan zijn dat de kosten. Het extra voordeel is opbrengst min kosten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 18 000 euro? Dan is dat een optelling. Het extra voordeel is opbrengst min kosten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel netto voordeel levert de eerste machine het bedrijf op?",
+   "ctx": "Een bedrijf overweegt een extra machine. De eerste machine kost 8 000 euro per jaar en levert 10 000 euro extra opbrengst. Een tweede machine kost ook 8 000 euro en levert 6 000 euro extra op."
+  },
+  {
+   "v": "Hoe groot is het nadeel als het bedrijf toch de tweede machine neemt?",
+   "o": [
+    "6 000 euro",
+    "8 000 euro",
+    "14 000 euro",
+    "2 000 euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "Opportuniteitskosten zijn altijd de waarde van het beste alternatief, niet van alle alternatieven bij elkaar. Gebruik bij marginale vragen: doe er één bij zolang de extra opbrengst groter is dan de extra kosten.",
+   "uo": [
+    "Koos je 6 000 euro? Dan is dat alleen de opbrengst. Het verlies is kosten min opbrengst. Zo hoort het: 8 000 − 6 000.",
+    "Koos je 8 000 euro? Dan zijn dat alleen de kosten. Het verlies is kosten min opbrengst. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 14 000 euro? Dan is dat een optelling. Het verlies is kosten min opbrengst. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 8 000 − 6 000, dus het antwoord is 2 000 euro."
+   ],
+   "uh": "Hoe groot is het nadeel als het bedrijf toch de tweede machine neemt?",
+   "ctx": "Een bedrijf overweegt een extra machine. De eerste machine kost 8 000 euro per jaar en levert 10 000 euro extra opbrengst. Een tweede machine kost ook 8 000 euro en levert 6 000 euro extra op."
+  },
+  {
+   "v": "Een bedrijf zet 100 000 euro eigen geld in en miste 4% rente. Hoeveel is dat per jaar?",
+   "o": [
+    "4 000 euro per jaar",
+    "400 euro per jaar",
+    "104 000 euro per jaar",
+    "40 000 euro per jaar"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Opportuniteitskosten zijn altijd de waarde van het beste alternatief, niet van alle alternatieven bij elkaar. Gebruik bij marginale vragen: doe er één bij zolang de extra opbrengst groter is dan de extra kosten.",
+   "uo": [
+    "Klopt: 4% van 100 000, dus het antwoord is 4 000 euro per jaar.",
+    "Koos je 400 euro per jaar? Dan neem je 0,4%. 4% van 100 000 is 4 000. Zo hoort het: 4% van 100 000.",
+    "Koos je 104 000 euro per jaar? Dan is dat het bedrag plus rente. Alleen de rente telt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 40 000 euro per jaar? Dan neem je 40%. 4% van 100 000 is 4 000. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een bedrijf zet 100 000 euro eigen geld in en miste 4% rente. Hoeveel is dat per jaar?",
+   "ctx": "Ook bedrijven en overheden hebben opportuniteitskosten. Een gemeente die een park aanlegt op een terrein, geeft de waarde op van het beste alternatief, zoals woningen. Een bedrijf dat eigen kapitaal inzet, geeft de rente op die middelen op die het ook had kunnen krijgen."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Sanne heeft een vrije zaterdag. Ze kan 8 uur werken tegen 12 euro per uur of een dagje naar de dierentuin met een entree van 20 euro. Ze kiest voor de dierentuin. Haar vriendin zegt dat het dagje maar 20 euro kost.",
+   "v": "Bereken de economische kosten van het dagje dierentuin en beoordeel de uitspraak.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Gemist loon is 8 × 12 = 96 euro (1p). Totaal 96 + 20 = 116 euro (1p). De uitspraak is onjuist: de gemiste opbrengst telt ook mee (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een boer heeft 10 hectare grond. Aardappelen leveren 4 000 euro per hectare op, maïs 3 000 euro. Hij zaait op alle 10 hectare aardappelen en vraagt zich af wat hem dat werkelijk kost.",
+   "v": "Bereken de opportuniteitskosten van zijn keuze.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Beste alternatief is maïs (1p). 10 × 3 000 (1p). Dus 30 000 euro (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een bedrijf overweegt een extra machine. De eerste machine kost 8 000 euro per jaar en levert 10 000 euro extra op. Een tweede machine kost ook 8 000 euro en levert 6 000 euro extra op. De directeur wil beide machines.",
+   "v": "Beredeneer met marginale afweging welke machines gekocht moeten worden.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Eerste machine: 10 000 > 8 000, dus kopen (1p). Tweede machine: 6 000 < 8 000, dus niet (1p). Marginale opbrengst moet groter zijn dan marginale kosten (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een gemeente heeft een leeg terrein en overweegt een park of woningen. Het park kost 1 miljoen euro. Woningen zouden 3 miljoen euro opleveren. De wethouder zegt dat het park alleen die 1 miljoen kost.",
+   "v": "Leg uit waarom de uitspraak van de wethouder onvolledig is.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Naast 1 miljoen aan kosten zijn er opportuniteitskosten (1p). De gemiste opbrengst van woningen is 3 miljoen (1p). Economische kosten bestaan uit expliciete plus impliciete kosten (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Marie heeft een eigen kledingwinkel met 100 000 euro eigen geld. Ze kan het geld ook op een spaarrekening zetten tegen 4% rente per jaar. Ze verdient 3 000 euro winst per jaar uit de winkel.",
+   "v": "Leg uit waarom de winkel economisch gezien verlies oplevert.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Gemiste rente is 4% van 100 000 = 4 000 euro (1p). Winst 3 000 < 4 000 (1p). Na verrekening van de opportuniteitskosten blijft 1 000 euro verlies (1p)."
+  }
+ ]
+}
