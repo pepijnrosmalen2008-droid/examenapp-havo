@@ -1,0 +1,661 @@
+{
+ "id": "B5",
+ "lo": "ec.B.5",
+ "gs": 2,
+ "naam": "Budget en keuzes: de budgetlijn en het verdelen van een beperkt budget",
+ "beschrijving": "Je tekent en leest een budgetlijn, bepaalt welke combinaties betaalbaar zijn, rekent de opportuniteitskosten uit langs de lijn en beredeneert wat een inkomens- of prijsverandering met de lijn doet.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Budget en prijzen",
+  "De budgetlijn tekenen",
+  "Combinaties beoordelen",
+  "Opportuniteitskosten langs de lijn",
+  "Inkomens- en prijsveranderingen"
+ ],
+ "sam": "De budgetlijn verbindt alle combinaties die precies het budget kosten; de uiteinden vind je met budget : prijs. Combinaties binnen de lijn zijn betaalbaar met geld over, erbuiten niet. De helling toont de opportuniteitskosten. Een hoger inkomen schuift de lijn parallel naar buiten, een prijsstijging draait hem naar binnen.",
+ "begrippen": [
+  {
+   "t": "Budget",
+   "d": "Bedrag om te besteden."
+  },
+  {
+   "t": "Budgetlijn",
+   "d": "Alle combinaties die het hele budget kosten."
+  },
+  {
+   "t": "Besteding",
+   "d": "Aantal maal prijs."
+  },
+  {
+   "t": "Maximum",
+   "d": "Budget gedeeld door prijs."
+  },
+  {
+   "t": "Opportuniteitskosten",
+   "d": "Wat je opgeeft voor één eenheid van het andere."
+  },
+  {
+   "t": "Binnen de lijn",
+   "d": "Kost minder dan het budget."
+  },
+  {
+   "t": "Buiten de lijn",
+   "d": "Kost meer dan het budget."
+  },
+  {
+   "t": "Inkomensverandering",
+   "d": "Verschuift de lijn parallel."
+  },
+  {
+   "t": "Prijsverandering",
+   "d": "Draait de lijn."
+  },
+  {
+   "t": "Combinatie",
+   "d": "Aantal van beide goederen samen."
+  },
+  {
+   "t": "Helling",
+   "d": "Verhouding tussen de prijzen."
+  },
+  {
+   "t": "Keuze",
+   "d": "Een punt op de lijn kiezen."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Hoe noem je het bedrag dat je in een periode kunt besteden?",
+   "o": [
+    "inkomen per uur",
+    "budget",
+    "prijs",
+    "winst"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "De budgetlijn verbindt alle combinaties die precies je hele budget kosten. Reken uit: budget gedeeld door prijs geeft het maximum van elk goed.",
+   "uo": [
+    "Koos je inkomen per uur? Dan is dat een tarief. Het bedrag om te besteden is het budget. Zo hoort het: bedrag.",
+    "Klopt: bedrag, dus het antwoord is budget. Dit is de juiste stap in de som.",
+    "Koos je prijs? Dan is dat wat één goed kost. Het bedrag om te besteden is het budget. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je winst? Dan is dat een beloning. Het bedrag om te besteden is het budget. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe noem je het bedrag dat je in een periode kunt besteden?"
+  },
+  {
+   "v": "Welke combinaties staan op de budgetlijn?",
+   "o": [
+    "combinaties die niets kosten (verkeerde bewerking)",
+    "combinaties die meer kosten dan het budget (eenheid vergeten)",
+    "combinaties met één goed (andere stap)",
+    "combinaties die precies het hele budget kosten"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "De budgetlijn verbindt alle combinaties die precies je hele budget kosten. Reken uit: budget gedeeld door prijs geeft het maximum van elk goed.",
+   "uo": [
+    "Koos je combinaties die niets kosten (verkeerde bewerking)? Dan zijn dat geen combinaties. De lijn toont precies het budget. Zo hoort het: budget.",
+    "Koos je combinaties die meer kosten dan het budget (eenheid vergeten)? Dan zijn die niet betaalbaar. De lijn toont precies het budget. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je combinaties met één goed (andere stap)? Dan zijn dat slechts de uiteinden. De lijn toont precies het budget. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: budget, dus het antwoord is combinaties die precies het hele budget kosten."
+   ],
+   "uh": "Welke combinaties staan op de budgetlijn?"
+  },
+  {
+   "v": "Een combinatie ligt buiten de budgetlijn. Wat betekent dat?",
+   "o": [
+    "ze is niet betaalbaar",
+    "ze is goedkoop",
+    "ze kost precies het budget",
+    "ze is altijd te kiezen"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 2,
+   "u": "De budgetlijn verbindt alle combinaties die precies je hele budget kosten. Reken uit: budget gedeeld door prijs geeft het maximum van elk goed.",
+   "uo": [
+    "Klopt: buiten, dus het antwoord is ze is niet betaalbaar.",
+    "Koos je ze is goedkoop? Dan is dat niet zo. Ze kost meer dan het budget. Zo hoort het: buiten.",
+    "Koos je ze kost precies het budget? Dan lig je ze dan op de lijn. Buiten kost meer. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze is altijd te kiezen? Dan is dat niet zo. Ze kost meer dan het budget. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een combinatie ligt buiten de budgetlijn. Wat betekent dat?"
+  },
+  {
+   "v": "Wat zegt het als een combinatie onder de budgetlijn ligt?",
+   "o": [
+    "ze kost meer dan het budget (verkeerde bewerking)",
+    "ze is niet te kopen (eenheid vergeten)",
+    "ze kost minder dan het budget",
+    "ze kost precies het budget (andere stap)"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 2,
+   "u": "De budgetlijn verbindt alle combinaties die precies je hele budget kosten. Reken uit: budget gedeeld door prijs geeft het maximum van elk goed.",
+   "uo": [
+    "Koos je ze kost meer dan het budget (verkeerde bewerking)? Dan is dat buiten de lijn. Binnen kost minder. Zo hoort het: binnen.",
+    "Koos je ze is niet te kopen (eenheid vergeten)? Dan is dat niet zo. Ze is betaalbaar. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: binnen, dus het antwoord is ze kost minder dan het budget.",
+    "Koos je ze kost precies het budget (andere stap)? Dan lig je ze dan op de lijn. Binnen kost minder. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat zegt het als een combinatie onder de budgetlijn ligt?"
+  },
+  {
+   "v": "Wat doet de budgetlijn als het inkomen stijgt?",
+   "o": [
+    "ze draait naar binnen (verkeerde bewerking)",
+    "ze schuift parallel naar buiten",
+    "ze blijft gelijk (eenheid vergeten)",
+    "ze wordt steiler (andere stap)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 4,
+   "u": "De budgetlijn verbindt alle combinaties die precies je hele budget kosten. Reken uit: budget gedeeld door prijs geeft het maximum van elk goed.",
+   "uo": [
+    "Koos je ze draait naar binnen (verkeerde bewerking)? Dan is dat bij een prijsstijging. Hier schuift ze naar buiten. Zo hoort het: inkomen.",
+    "Klopt: inkomen, dus het antwoord is ze schuift parallel naar buiten.",
+    "Koos je ze blijft gelijk (eenheid vergeten)? Dan is dat niet zo. Ze schuift naar buiten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze wordt steiler (andere stap)? Dan is dat niet zo. Ze schuift parallel naar buiten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat doet de budgetlijn als het inkomen stijgt?"
+  },
+  {
+   "v": "Wat doet de budgetlijn als de prijs van één goed stijgt?",
+   "o": [
+    "ze schuift parallel naar buiten",
+    "ze verdwijnt",
+    "ze blijft gelijk",
+    "ze draait naar binnen"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 4,
+   "u": "De budgetlijn verbindt alle combinaties die precies je hele budget kosten. Reken uit: budget gedeeld door prijs geeft het maximum van elk goed.",
+   "uo": [
+    "Koos je ze schuift parallel naar buiten? Dan is dat bij hoger inkomen. Hier draait ze naar binnen. Zo hoort het: prijs.",
+    "Koos je ze verdwijnt? Dan is dat niet zo. Ze draait naar binnen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze blijft gelijk? Dan is dat niet zo. Ze draait naar binnen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: prijs, dus het antwoord is ze draait naar binnen."
+   ],
+   "uh": "Wat doet de budgetlijn als de prijs van één goed stijgt?"
+  },
+  {
+   "v": "Wat laat de helling van de budgetlijn zien?",
+   "o": [
+    "hoeveel je van het ene goed opgeeft voor één eenheid van het andere",
+    "hoeveel winst je maakt (verkeerde bewerking)",
+    "hoeveel belasting je betaalt (eenheid vergeten)",
+    "hoeveel budget je hebt (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 3,
+   "u": "De budgetlijn verbindt alle combinaties die precies je hele budget kosten. Reken uit: budget gedeeld door prijs geeft het maximum van elk goed.",
+   "uo": [
+    "Klopt: helling, dus het antwoord is hoeveel je van het ene goed opgeeft voor één eenheid van het andere.",
+    "Koos je hoeveel winst je maakt (verkeerde bewerking)? Dan is dat niet zo. Het gaat om opoffering. Zo hoort het: helling.",
+    "Koos je hoeveel belasting je betaalt (eenheid vergeten)? Dan is dat niet zo. Het gaat om opoffering. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je hoeveel budget je hebt (andere stap)? Dan is dat de ligging van de lijn. De helling toont de opoffering. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat laat de helling van de budgetlijn zien?"
+  },
+  {
+   "v": "Hoe bepaal je de besteding aan een goed?",
+   "o": [
+    "prijs gedeeld door aantal",
+    "aantal plus prijs",
+    "aantal maal prijs",
+    "budget gedeeld door prijs"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "De budgetlijn verbindt alle combinaties die precies je hele budget kosten. Reken uit: budget gedeeld door prijs geeft het maximum van elk goed.",
+   "uo": [
+    "Koos je prijs gedeeld door aantal? Dan is dat niet zo. Het is aantal × prijs. Zo hoort het: prijs.",
+    "Koos je aantal plus prijs? Dan is dat niet zo. Het is aantal × prijs. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: prijs, dus het antwoord is aantal maal prijs.",
+    "Koos je budget gedeeld door prijs? Dan is dat het maximum. De besteding is aantal × prijs. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe bepaal je de besteding aan een goed?",
+   "ctx": "Een budget is het bedrag dat je in een periode kunt besteden. Met prijzen en een budget bepaal je wat je kunt kopen. Bestedingen zijn aantal × prijs, en alle bestedingen samen mogen het budget niet overschrijden."
+  },
+  {
+   "v": "Met 100 euro en 25 euro per stuk: hoeveel stuks kun je maximaal kopen?",
+   "o": [
+    "2 stuks",
+    "4 stuks",
+    "25 stuks",
+    "125 stuks"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "De budgetlijn verbindt alle combinaties die precies je hele budget kosten. Reken uit: budget gedeeld door prijs geeft het maximum van elk goed.",
+   "uo": [
+    "Koos je 2 stuks? Dan neem je de helft. 100 : 25 = 4. Zo hoort het: 100 : 25.",
+    "Klopt: 100 : 25, dus het antwoord is 4 stuks. Dit is de juiste stap in de som.",
+    "Koos je 25 stuks? Dan deel je andersom. 100 : 25 = 4. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 125 stuks? Dan tel je op. 100 : 25 = 4. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Met 100 euro en 25 euro per stuk: hoeveel stuks kun je maximaal kopen?",
+   "ctx": "De budgetlijn is de lijn van alle combinaties van twee goederen die precies het hele budget kosten. Je vindt de uiteinden door het budget te delen door de prijs van elk goed: dat is het maximum van het ene goed als je niets van het andere koopt. Daartussen ligt een rechte lijn."
+  },
+  {
+   "v": "Waarom verbind je de twee uiteinden met een rechte lijn?",
+   "o": [
+    "omdat prijzen veranderen (verkeerde bewerking)",
+    "omdat het budget oneindig is (eenheid vergeten)",
+    "omdat goederen gratis zijn (andere stap)",
+    "de prijzen zijn vast, dus de ruil is constant"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "De budgetlijn verbindt alle combinaties die precies je hele budget kosten. Reken uit: budget gedeeld door prijs geeft het maximum van elk goed.",
+   "uo": [
+    "Koos je omdat prijzen veranderen (verkeerde bewerking)? Dan is dat niet zo. De prijzen zijn vast. Zo hoort het: lineair.",
+    "Koos je omdat het budget oneindig is (eenheid vergeten)? Dan is dat niet zo. De prijzen zijn vast. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat goederen gratis zijn (andere stap)? Dan is dat niet zo. De prijzen zijn vast. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: lineair, dus het antwoord is de prijzen zijn vast, dus de ruil is constant."
+   ],
+   "uh": "Waarom verbind je de twee uiteinden met een rechte lijn?",
+   "ctx": "De budgetlijn is de lijn van alle combinaties van twee goederen die precies het hele budget kosten. Je vindt de uiteinden door het budget te delen door de prijs van elk goed: dat is het maximum van het ene goed als je niets van het andere koopt. Daartussen ligt een rechte lijn."
+  },
+  {
+   "v": "Waarom is een punt boven de lijn niet te kiezen?",
+   "o": [
+    "het kost meer dan het budget",
+    "omdat het te weinig kost (verkeerde bewerking)",
+    "omdat het geen goed is (eenheid vergeten)",
+    "omdat het gratis is (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "De budgetlijn verbindt alle combinaties die precies je hele budget kosten. Reken uit: budget gedeeld door prijs geeft het maximum van elk goed.",
+   "uo": [
+    "Klopt: buiten, dus het antwoord is het kost meer dan het budget.",
+    "Koos je omdat het te weinig kost (verkeerde bewerking)? Dan is dat niet zo. Het kost te veel. Zo hoort het: buiten.",
+    "Koos je omdat het geen goed is (eenheid vergeten)? Dan is dat niet de reden. Het kost te veel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat het gratis is (andere stap)? Dan is dat niet de reden. Het kost te veel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is een punt boven de lijn niet te kiezen?",
+   "ctx": "Een combinatie op de lijn kost precies het budget, een combinatie binnen de lijn kost minder dan het budget en laat geld over, een combinatie buiten de lijn kost meer dan het budget en is dus niet betaalbaar."
+  },
+  {
+   "v": "Wat laat een punt onder de budgetlijn over?",
+   "o": [
+    "niets, het budget is op (verkeerde bewerking)",
+    "een tekort (eenheid vergeten)",
+    "geld om nog meer te besteden",
+    "een extra goed (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "De budgetlijn verbindt alle combinaties die precies je hele budget kosten. Reken uit: budget gedeeld door prijs geeft het maximum van elk goed.",
+   "uo": [
+    "Koos je niets, het budget is op (verkeerde bewerking)? Dan is dat bij een punt op de lijn. Hier blijft geld over. Zo hoort het: binnen.",
+    "Koos je een tekort (eenheid vergeten)? Dan is dat bij een punt boven de lijn. Hier blijft geld over. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: binnen, dus het antwoord is geld om nog meer te besteden.",
+    "Koos je een extra goed (andere stap)? Dan is dat niet zo. Hier blijft geld over. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat laat een punt onder de budgetlijn over?",
+   "ctx": "Een combinatie op de lijn kost precies het budget, een combinatie binnen de lijn kost minder dan het budget en laat geld over, een combinatie buiten de lijn kost meer dan het budget en is dus niet betaalbaar."
+  },
+  {
+   "v": "Bij prijzen van 20 en 10 euro: hoeveel kaartjes geeft Daan op voor één extra boek?",
+   "o": [
+    "1 kaartje",
+    "2 kaartjes",
+    "3 kaartjes",
+    "10 kaartjes"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "De budgetlijn verbindt alle combinaties die precies je hele budget kosten. Reken uit: budget gedeeld door prijs geeft het maximum van elk goed.",
+   "uo": [
+    "Koos je 1 kaartje? Dan neem je te weinig. 20 : 10 = 2. Zo hoort het: 20 : 10.",
+    "Klopt: 20 : 10, dus het antwoord is 2 kaartjes. Dit is de juiste stap in de som.",
+    "Koos je 3 kaartjes? Dan neem je te veel. 20 : 10 = 2. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 10 kaartjes? Dan verwar je prijs met aantal. 20 : 10 = 2. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bij prijzen van 20 en 10 euro: hoeveel kaartjes geeft Daan op voor één extra boek?",
+   "ctx": "De helling van de budgetlijn laat zien hoeveel je van het ene goed moet opgeven voor één eenheid van het andere. Dat is de opportuniteitskost. Bij prijzen van 20 en 10 euro geeft elk extra boek twee kaartjes op."
+  },
+  {
+   "v": "Waarom is de opoffering langs de lijn constant?",
+   "o": [
+    "omdat het budget groeit",
+    "omdat de lijn kromt",
+    "omdat goederen gratis zijn",
+    "de prijzen blijven gelijk"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "De budgetlijn verbindt alle combinaties die precies je hele budget kosten. Reken uit: budget gedeeld door prijs geeft het maximum van elk goed.",
+   "uo": [
+    "Koos je omdat het budget groeit? Dan is dat niet de reden. De prijzen blijven gelijk. Zo hoort het: vast.",
+    "Koos je omdat de lijn kromt? Dan is dat niet zo. De lijn is recht omdat de prijzen vast zijn. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat goederen gratis zijn? Dan is dat niet zo. De prijzen blijven gelijk. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: vast, dus het antwoord is de prijzen blijven gelijk."
+   ],
+   "uh": "Waarom is de opoffering langs de lijn constant?",
+   "ctx": "De helling van de budgetlijn laat zien hoeveel je van het ene goed moet opgeven voor één eenheid van het andere. Dat is de opportuniteitskost. Bij prijzen van 20 en 10 euro geeft elk extra boek twee kaartjes op."
+  },
+  {
+   "v": "Het inkomen stijgt en de prijzen blijven gelijk. Wat gebeurt er met de maxima van beide goederen?",
+   "o": [
+    "beide maxima nemen toe",
+    "alleen het ene maximum stijgt",
+    "beide maxima dalen",
+    "de maxima blijven gelijk"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "De budgetlijn verbindt alle combinaties die precies je hele budget kosten. Reken uit: budget gedeeld door prijs geeft het maximum van elk goed.",
+   "uo": [
+    "Klopt: parallel, dus het antwoord is beide maxima nemen toe.",
+    "Koos je alleen het ene maximum stijgt? Dan is dat bij een prijsverandering. Hier stijgen beide. Zo hoort het: parallel.",
+    "Koos je beide maxima dalen? Dan is dat niet zo. Beide stijgen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de maxima blijven gelijk? Dan is dat niet zo. Beide stijgen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Het inkomen stijgt en de prijzen blijven gelijk. Wat gebeurt er met de maxima van beide goederen?",
+   "ctx": "Stijgt het inkomen, dan schuift de budgetlijn parallel naar buiten. Stijgt de prijs van één goed, dan draait de lijn naar binnen om het punt van het andere goed. Daalt de prijs, dan draait hij naar buiten."
+  },
+  {
+   "v": "Wat gebeurt er met de budgetlijn als de prijs van een goed daalt?",
+   "o": [
+    "de lijn draait naar binnen (verkeerde bewerking)",
+    "de lijn schuift parallel naar binnen (eenheid vergeten)",
+    "de lijn draait naar buiten voor dat goed",
+    "de lijn blijft gelijk (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "De budgetlijn verbindt alle combinaties die precies je hele budget kosten. Reken uit: budget gedeeld door prijs geeft het maximum van elk goed.",
+   "uo": [
+    "Koos je de lijn draait naar binnen (verkeerde bewerking)? Dan is dat bij een prijsstijging. Bij daling draait ze naar buiten. Zo hoort het: prijs.",
+    "Koos je de lijn schuift parallel naar binnen (eenheid vergeten)? Dan is dat bij minder inkomen. Bij prijsdaling draait ze. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: prijs, dus het antwoord is de lijn draait naar buiten voor dat goed.",
+    "Koos je de lijn blijft gelijk (andere stap)? Dan is dat niet zo. Ze draait naar buiten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat gebeurt er met de budgetlijn als de prijs van een goed daalt?",
+   "ctx": "Stijgt het inkomen, dan schuift de budgetlijn parallel naar buiten. Stijgt de prijs van één goed, dan draait de lijn naar binnen om het punt van het andere goed. Daalt de prijs, dan draait hij naar buiten."
+  },
+  {
+   "v": "Hoeveel boeken kan Daan maximaal kopen als hij geen kaartjes koopt?",
+   "o": [
+    "12 boeken",
+    "6 boeken",
+    "3 boeken",
+    "100 boeken"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "De budgetlijn verbindt alle combinaties die precies je hele budget kosten. Reken uit: budget gedeeld door prijs geeft het maximum van elk goed.",
+   "uo": [
+    "Koos je 12 boeken? Dan is dat het aantal kaartjes. 120 : 20 = 6. Zo hoort het: 120 : 20.",
+    "Klopt: 120 : 20, dus het antwoord is 6 boeken. Dit is de juiste stap in de som.",
+    "Koos je 3 boeken? Dan neem je de helft. 120 : 20 = 6. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 100 boeken? Dan is dat niet zo. 120 : 20 = 6. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel boeken kan Daan maximaal kopen als hij geen kaartjes koopt?",
+   "ctx": "Daan heeft 120 euro per maand voor boeken van 20 euro en bioscoopkaartjes van 10 euro. Hij besteedt alles aan deze twee goederen en kan ze alleen per stuk kopen."
+  },
+  {
+   "v": "Daan koopt alleen kaartjes en geen boeken. Hoeveel kaartjes zijn dat maximaal?",
+   "o": [
+    "6 kaartjes",
+    "3 kaartjes",
+    "130 kaartjes",
+    "12 kaartjes"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "De budgetlijn verbindt alle combinaties die precies je hele budget kosten. Reken uit: budget gedeeld door prijs geeft het maximum van elk goed.",
+   "uo": [
+    "Koos je 6 kaartjes? Dan is dat het aantal boeken. 120 : 10 = 12. Zo hoort het: 120 : 10.",
+    "Koos je 3 kaartjes? Dan neem je een kwart. 120 : 10 = 12. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 130 kaartjes? Dan tel je op. 120 : 10 = 12. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 120 : 10, dus het antwoord is 12 kaartjes. Dit is de juiste stap in de som."
+   ],
+   "uh": "Daan koopt alleen kaartjes en geen boeken. Hoeveel kaartjes zijn dat maximaal?",
+   "ctx": "Daan heeft 120 euro per maand voor boeken van 20 euro en bioscoopkaartjes van 10 euro. Hij besteedt alles aan deze twee goederen en kan ze alleen per stuk kopen."
+  },
+  {
+   "v": "Daan overweegt 3 boeken en 6 kaartjes. Waar ligt dat ten opzichte van de lijn?",
+   "o": [
+    "op de lijn, het kost precies 120 euro",
+    "binnen, het kost minder (verkeerde bewerking)",
+    "buiten, het kost meer (eenheid vergeten)",
+    "niet te bepalen (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "De budgetlijn verbindt alle combinaties die precies je hele budget kosten. Reken uit: budget gedeeld door prijs geeft het maximum van elk goed.",
+   "uo": [
+    "Klopt: 60 + 60, dus het antwoord is op de lijn, het kost precies 120 euro.",
+    "Koos je binnen, het kost minder (verkeerde bewerking)? Dan klop je dat niet. 3 × 20 + 6 × 10 = 120. Zo hoort het: 60 + 60.",
+    "Koos je buiten, het kost meer (eenheid vergeten)? Dan klop je dat niet. 3 × 20 + 6 × 10 = 120. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je niet te bepalen (andere stap)? Dan is dat niet zo. 3 × 20 + 6 × 10 = 120. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Daan overweegt 3 boeken en 6 kaartjes. Waar ligt dat ten opzichte van de lijn?",
+   "ctx": "Daan heeft 120 euro per maand voor boeken van 20 euro en bioscoopkaartjes van 10 euro. Hij besteedt alles aan deze twee goederen en kan ze alleen per stuk kopen."
+  },
+  {
+   "v": "Hij twijfelt over 4 boeken en 5 kaartjes. Is dat betaalbaar en waarom?",
+   "o": [
+    "ja, het kost precies 120 euro (verkeerde bewerking)",
+    "ja, het kost maar 110 euro (eenheid vergeten)",
+    "nee, buiten de lijn: het kost 130 euro",
+    "ja, het kost slechts 100 euro (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 2,
+   "u": "De budgetlijn verbindt alle combinaties die precies je hele budget kosten. Reken uit: budget gedeeld door prijs geeft het maximum van elk goed.",
+   "uo": [
+    "Koos je ja, het kost precies 120 euro (verkeerde bewerking)? Dan klop je dat niet. 4 × 20 + 5 × 10 = 130. Zo hoort het: 80 + 50.",
+    "Koos je ja, het kost maar 110 euro (eenheid vergeten)? Dan klop je dat niet. 4 × 20 + 5 × 10 = 130. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 80 + 50, dus het antwoord is nee, buiten de lijn: het kost 130 euro.",
+    "Koos je ja, het kost slechts 100 euro (andere stap)? Dan is dat te laag. 4 × 20 + 5 × 10 = 130. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hij twijfelt over 4 boeken en 5 kaartjes. Is dat betaalbaar en waarom?",
+   "ctx": "Daan heeft 120 euro per maand voor boeken van 20 euro en bioscoopkaartjes van 10 euro. Hij besteedt alles aan deze twee goederen en kan ze alleen per stuk kopen."
+  },
+  {
+   "v": "Hoeveel kaartjes geeft Daan op als hij één boek méér koopt?",
+   "o": [
+    "1 kaartje (verkeerde bewerking)",
+    "2 kaartjes",
+    "3 kaartjes (eenheid vergeten)",
+    "6 kaartjes (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "De budgetlijn verbindt alle combinaties die precies je hele budget kosten. Reken uit: budget gedeeld door prijs geeft het maximum van elk goed.",
+   "uo": [
+    "Koos je 1 kaartje (verkeerde bewerking)? Dan neem je te weinig. 20 : 10 = 2. Zo hoort het: 20 : 10.",
+    "Klopt: 20 : 10, dus het antwoord is 2 kaartjes. Dit is de juiste stap in de som.",
+    "Koos je 3 kaartjes (eenheid vergeten)? Dan neem je te veel. 20 : 10 = 2. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 6 kaartjes (andere stap)? Dan is dat het aantal boeken. 20 : 10 = 2. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel kaartjes geeft Daan op als hij één boek méér koopt?",
+   "ctx": "Daan heeft 120 euro per maand voor boeken van 20 euro en bioscoopkaartjes van 10 euro. Hij besteedt alles aan deze twee goederen en kan ze alleen per stuk kopen."
+  },
+  {
+   "v": "Hoeveel boeken kan Daan nu maximaal kopen met het hogere budget?",
+   "o": [
+    "6 boeken",
+    "12 boeken",
+    "16 boeken",
+    "8 boeken"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "De budgetlijn verbindt alle combinaties die precies je hele budget kosten. Reken uit: budget gedeeld door prijs geeft het maximum van elk goed.",
+   "uo": [
+    "Koos je 6 boeken? Dan is dat het maximum bij 120 euro. Nu is het 160 : 20 = 8. Zo hoort het: 160 : 20.",
+    "Koos je 12 boeken? Dan is dat niet zo. 160 : 20 = 8. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 16 boeken? Dan is dat het aantal kaartjes. 160 : 20 = 8. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 160 : 20, dus het antwoord is 8 boeken. Dit is de juiste stap in de som."
+   ],
+   "uh": "Hoeveel boeken kan Daan nu maximaal kopen met het hogere budget?",
+   "ctx": "Het budget van Daan stijgt van 120 naar 160 euro per maand. De prijzen blijven 20 euro voor een boek en 10 euro voor een kaartje."
+  },
+  {
+   "v": "Wat gebeurt er met de budgetlijn van Daan?",
+   "o": [
+    "ze schuift parallel naar buiten",
+    "ze draait naar binnen",
+    "ze draait alleen bij de kaartjes",
+    "ze blijft op dezelfde plaats"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "De budgetlijn verbindt alle combinaties die precies je hele budget kosten. Reken uit: budget gedeeld door prijs geeft het maximum van elk goed.",
+   "uo": [
+    "Klopt: parallel, dus het antwoord is ze schuift parallel naar buiten.",
+    "Koos je ze draait naar binnen? Dan is dat niet zo. De prijzen veranderen niet. Zo hoort het: parallel.",
+    "Koos je ze draait alleen bij de kaartjes? Dan is dat niet zo. De prijzen veranderen niet. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze blijft op dezelfde plaats? Dan is dat niet zo. Het budget stijgt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat gebeurt er met de budgetlijn van Daan?",
+   "ctx": "Het budget van Daan stijgt van 120 naar 160 euro per maand. De prijzen blijven 20 euro voor een boek en 10 euro voor een kaartje."
+  },
+  {
+   "v": "Hoeveel boeken kan Daan nu maximaal kopen?",
+   "o": [
+    "6 boeken",
+    "3 boeken",
+    "4 boeken",
+    "12 boeken"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "De budgetlijn verbindt alle combinaties die precies je hele budget kosten. Reken uit: budget gedeeld door prijs geeft het maximum van elk goed.",
+   "uo": [
+    "Koos je 6 boeken? Dan is dat het maximum bij 20 euro. Nu is het 120 : 30 = 4. Zo hoort het: 120 : 30.",
+    "Koos je 3 boeken? Dan is dat niet zo. 120 : 30 = 4. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 120 : 30, dus het antwoord is 4 boeken. Dit is de juiste stap in de som.",
+    "Koos je 12 boeken? Dan is dat het aantal kaartjes. 120 : 30 = 4. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel boeken kan Daan nu maximaal kopen?",
+   "ctx": "Het budget van Daan blijft 120 euro, maar de prijs van een boek stijgt van 20 naar 30 euro. Een kaartje kost nog steeds 10 euro."
+  },
+  {
+   "v": "Hoe verandert de budgetlijn van Daan?",
+   "o": [
+    "ze schuift parallel naar buiten (verkeerde bewerking)",
+    "ze draait naar binnen, het kaartjemaximum blijft 12",
+    "ze draait naar buiten (eenheid vergeten)",
+    "ze blijft ongewijzigd (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "De budgetlijn verbindt alle combinaties die precies je hele budget kosten. Reken uit: budget gedeeld door prijs geeft het maximum van elk goed.",
+   "uo": [
+    "Koos je ze schuift parallel naar buiten (verkeerde bewerking)? Dan is dat bij hoger inkomen. Hier stijgt de prijs. Zo hoort het: prijs.",
+    "Klopt: prijs, dus het antwoord is ze draait naar binnen, het kaartjemaximum blijft 12.",
+    "Koos je ze draait naar buiten (eenheid vergeten)? Dan is dat bij een prijsdaling. Hier stijgt de prijs. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze blijft ongewijzigd (andere stap)? Dan is dat niet zo. De boekprijs is hoger. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe verandert de budgetlijn van Daan?",
+   "ctx": "Het budget van Daan blijft 120 euro, maar de prijs van een boek stijgt van 20 naar 30 euro. Een kaartje kost nog steeds 10 euro."
+  },
+  {
+   "v": "Hoeveel kaartjes kost één extra boek Daan nu?",
+   "o": [
+    "2 kaartjes",
+    "1 kaartje",
+    "30 kaartjes",
+    "3 kaartjes"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "De budgetlijn verbindt alle combinaties die precies je hele budget kosten. Reken uit: budget gedeeld door prijs geeft het maximum van elk goed.",
+   "uo": [
+    "Koos je 2 kaartjes? Dan was dat bij 20 euro. Nu 30 : 10 = 3. Zo hoort het: 30 : 10.",
+    "Koos je 1 kaartje? Dan is dat niet zo. 30 : 10 = 3. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 30 kaartjes? Dan verwar je prijs en aantal. 30 : 10 = 3. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 30 : 10, dus het antwoord is 3 kaartjes. Dit is de juiste stap in de som."
+   ],
+   "uh": "Hoeveel kaartjes kost één extra boek Daan nu?",
+   "ctx": "Het budget van Daan blijft 120 euro, maar de prijs van een boek stijgt van 20 naar 30 euro. Een kaartje kost nog steeds 10 euro."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Daan heeft 120 euro per maand voor boeken van 20 euro en bioscoopkaartjes van 10 euro. Hij besteedt alles aan deze twee goederen. Hij wil weten welke combinaties mogelijk zijn voordat hij een bestelling plaatst bij de boekhandel en het filmhuis.",
+   "v": "Bereken het maximum van elk goed en teken de budgetlijn in woorden.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Boeken maximaal 120 : 20 = 6 (1p). Kaartjes maximaal 120 : 10 = 12 (1p). Rechte lijn tussen (6;0) en (0;12) (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Daan heeft 120 euro per maand voor boeken van 20 euro en bioscoopkaartjes van 10 euro. Hij overweegt deze maand 4 boeken en 5 kaartjes te kopen en wil zeker weten dat hij niet over zijn budget heen gaat.",
+   "v": "Laat met een berekening zien of deze combinatie betaalbaar is.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "4 × 20 = 80 (1p). 5 × 10 = 50, samen 130 (1p). 130 > 120, dus buiten de budgetlijn en niet betaalbaar (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Het budget van Daan stijgt van 120 naar 160 euro per maand. De prijzen blijven 20 euro voor een boek en 10 euro voor een kaartje. Hij vraagt zich af wat dit betekent voor zijn mogelijke keuzes.",
+   "v": "Leg uit wat er met de budgetlijn gebeurt en bereken de nieuwe maxima.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "De lijn schuift parallel naar buiten (1p). Boeken maximaal 160 : 20 = 8 (1p). Kaartjes maximaal 160 : 10 = 16 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Het budget van Daan blijft 120 euro, maar de prijs van een boek stijgt van 20 naar 30 euro. Een kaartje kost nog steeds 10 euro. Daan merkt dat hij zijn keuzes opnieuw moet bekijken.",
+   "v": "Beschrijf de verandering van de budgetlijn en de opportuniteitskosten van een boek.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "De lijn draait naar binnen, kaartjemaximum blijft 12 (1p). Boekenmaximum is 120 : 30 = 4 (1p). Een boek kost nu 3 kaartjes in plaats van 2 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een student heeft 80 euro per maand voor lunch en koffie. Een lunch kost 8 euro, een koffie 4 euro. Hij koopt beide dagelijks. Een medestudent zegt dat elke extra lunch evenveel koffies kost als twee, ongeacht hoeveel hij al koopt.",
+   "v": "Beoordeel de uitspraak met behulp van de budgetlijn.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "De lijn is recht omdat de prijzen vast zijn (1p). Opoffering: 8 : 4 = 2 koffies per lunch (1p). De uitspraak klopt dus (1p)."
+  }
+ ]
+}
