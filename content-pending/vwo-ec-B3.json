@@ -1,0 +1,682 @@
+{
+ "id": "B3",
+ "lo": "ec.B.3",
+ "gs": 2,
+ "naam": "Productiefactoren en hun beloning: arbeid, natuur, kapitaal en ondernemerschap",
+ "beschrijving": "Je onderscheidt de productiefactoren arbeid, natuur, kapitaal en ondernemerschap, koppelt er de juiste beloning aan en herkent welke factor in een voorbeeld wordt ingezet.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Productiefactoren herkennen",
+  "Beloning van productiefactoren",
+  "Kapitaal en kapitaalgoederen",
+  "Ondernemerschap en winst",
+  "Productiefactoren in situaties"
+ ],
+ "sam": "Productiefactoren zijn arbeid, natuur, kapitaal en ondernemerschap. Hun beloningen zijn loon, pacht of huur, rente en winst. Kapitaal zijn gemaakte productiemiddelen, geen geld. De ondernemer organiseert en draagt het risico: winst is niet gegarandeerd en kan een verlies zijn.",
+ "begrippen": [
+  {
+   "t": "Productiefactor",
+   "d": "Middel waarmee goederen en diensten worden gemaakt."
+  },
+  {
+   "t": "Arbeid",
+   "d": "Werk van mensen."
+  },
+  {
+   "t": "Natuur",
+   "d": "Grond en grondstoffen."
+  },
+  {
+   "t": "Kapitaal",
+   "d": "Gemaakte productiemiddelen."
+  },
+  {
+   "t": "Ondernemerschap",
+   "d": "Organiseren en risico dragen."
+  },
+  {
+   "t": "Loon",
+   "d": "Beloning voor arbeid."
+  },
+  {
+   "t": "Pacht",
+   "d": "Beloning voor natuur."
+  },
+  {
+   "t": "Rente",
+   "d": "Beloning voor kapitaal."
+  },
+  {
+   "t": "Winst",
+   "d": "Beloning voor ondernemerschap."
+  },
+  {
+   "t": "Kapitaalgoed",
+   "d": "Machine of gebouw voor productie."
+  },
+  {
+   "t": "Financieel kapitaal",
+   "d": "Geld om kapitaalgoederen te financieren."
+  },
+  {
+   "t": "Verlies",
+   "d": "Opbrengst lager dan de kosten."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Hoe heet het werk van mensen als productiefactor?",
+   "o": [
+    "natuur",
+    "arbeid",
+    "kapitaal",
+    "winst"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Kapitaal in de economie zijn machines en gebouwen, niet geld. Koppel elke factor aan zijn beloning: arbeid loon, natuur pacht of huur, kapitaal rente, ondernemerschap winst.",
+   "uo": [
+    "Koos je natuur? Dan zijn dat grond en grondstoffen. Het werk van mensen is arbeid. Zo hoort het: werk.",
+    "Klopt: werk, dus het antwoord is arbeid. Dit is de juiste stap in de som.",
+    "Koos je kapitaal? Dan zijn dat gemaakte productiemiddelen. Het werk van mensen is arbeid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je winst? Dan is dat een beloning. Het werk van mensen is arbeid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe heet het werk van mensen als productiefactor?"
+  },
+  {
+   "v": "Welke productiefactor omvat grond en grondstoffen?",
+   "o": [
+    "arbeid",
+    "kapitaal",
+    "ondernemerschap",
+    "natuur"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Kapitaal in de economie zijn machines en gebouwen, niet geld. Koppel elke factor aan zijn beloning: arbeid loon, natuur pacht of huur, kapitaal rente, ondernemerschap winst.",
+   "uo": [
+    "Koos je arbeid? Dan is dat het werk van mensen. Grond en grondstoffen horen bij natuur. Zo hoort het: grond.",
+    "Koos je kapitaal? Dan zijn dat gemaakte productiemiddelen. Grond en grondstoffen horen bij natuur. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ondernemerschap? Dan is dat organiseren en risico dragen. Grond en grondstoffen horen bij natuur. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: grond, dus het antwoord is natuur. Dit is de juiste stap in de som."
+   ],
+   "uh": "Welke productiefactor omvat grond en grondstoffen?"
+  },
+  {
+   "v": "Welke beloning krijgt arbeid?",
+   "o": [
+    "loon",
+    "rente",
+    "pacht",
+    "winst"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Kapitaal in de economie zijn machines en gebouwen, niet geld. Koppel elke factor aan zijn beloning: arbeid loon, natuur pacht of huur, kapitaal rente, ondernemerschap winst.",
+   "uo": [
+    "Klopt: loon, dus het antwoord is loon. Dit is de juiste stap in de som.",
+    "Koos je rente? Dan is dat de beloning voor kapitaal. Arbeid krijgt loon. Zo hoort het: loon.",
+    "Koos je pacht? Dan is dat de beloning voor natuur. Arbeid krijgt loon. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je winst? Dan is dat de beloning voor ondernemerschap. Arbeid krijgt loon. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke beloning krijgt arbeid?"
+  },
+  {
+   "v": "Welke beloning krijgt natuur?",
+   "o": [
+    "loon (verkeerde bewerking)",
+    "rente (eenheid vergeten)",
+    "pacht of huur",
+    "winst (andere stap)"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 1,
+   "u": "Kapitaal in de economie zijn machines en gebouwen, niet geld. Koppel elke factor aan zijn beloning: arbeid loon, natuur pacht of huur, kapitaal rente, ondernemerschap winst.",
+   "uo": [
+    "Koos je loon (verkeerde bewerking)? Dan is dat de beloning voor arbeid. Natuur krijgt pacht of huur. Zo hoort het: grond.",
+    "Koos je rente (eenheid vergeten)? Dan is dat de beloning voor kapitaal. Natuur krijgt pacht of huur. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: grond, dus het antwoord is pacht of huur. Dit is de juiste stap in de som.",
+    "Koos je winst (andere stap)? Dan is dat de beloning voor ondernemerschap. Natuur krijgt pacht of huur. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke beloning krijgt natuur?"
+  },
+  {
+   "v": "Welke beloning krijgt kapitaal?",
+   "o": [
+    "loon (verkeerde bewerking)",
+    "rente",
+    "pacht (eenheid vergeten)",
+    "winst (andere stap)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 2,
+   "u": "Kapitaal in de economie zijn machines en gebouwen, niet geld. Koppel elke factor aan zijn beloning: arbeid loon, natuur pacht of huur, kapitaal rente, ondernemerschap winst.",
+   "uo": [
+    "Koos je loon (verkeerde bewerking)? Dan is dat de beloning voor arbeid. Kapitaal krijgt rente. Zo hoort het: rente.",
+    "Klopt: rente, dus het antwoord is rente. Dit is de juiste stap in de som.",
+    "Koos je pacht (eenheid vergeten)? Dan is dat de beloning voor natuur. Kapitaal krijgt rente. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je winst (andere stap)? Dan is dat de beloning voor ondernemerschap. Kapitaal krijgt rente. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke beloning krijgt kapitaal?"
+  },
+  {
+   "v": "Welke beloning krijgt ondernemerschap?",
+   "o": [
+    "loon (verkeerde bewerking)",
+    "rente (eenheid vergeten)",
+    "pacht (andere stap)",
+    "winst"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 3,
+   "u": "Kapitaal in de economie zijn machines en gebouwen, niet geld. Koppel elke factor aan zijn beloning: arbeid loon, natuur pacht of huur, kapitaal rente, ondernemerschap winst.",
+   "uo": [
+    "Koos je loon (verkeerde bewerking)? Dan is dat de beloning voor arbeid. Ondernemerschap krijgt winst. Zo hoort het: risico.",
+    "Koos je rente (eenheid vergeten)? Dan is dat de beloning voor kapitaal. Ondernemerschap krijgt winst. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je pacht (andere stap)? Dan is dat de beloning voor natuur. Ondernemerschap krijgt winst. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: risico, dus het antwoord is winst. Dit is de juiste stap in de som."
+   ],
+   "uh": "Welke beloning krijgt ondernemerschap?"
+  },
+  {
+   "v": "Is een machine een voorbeeld van kapitaal in de economische zin?",
+   "o": [
+    "ja, een machine is een gemaakt productiemiddel",
+    "nee, kapitaal is alleen geld (verkeerde bewerking)",
+    "nee, het is arbeid (eenheid vergeten)",
+    "nee, het is natuur (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 2,
+   "u": "Kapitaal in de economie zijn machines en gebouwen, niet geld. Koppel elke factor aan zijn beloning: arbeid loon, natuur pacht of huur, kapitaal rente, ondernemerschap winst.",
+   "uo": [
+    "Klopt: kapitaalgoed, dus het antwoord is ja, een machine is een gemaakt productiemiddel.",
+    "Koos je nee, kapitaal is alleen geld (verkeerde bewerking)? Dan is dat niet zo. Machines zijn kapitaalgoederen. Zo hoort het: kapitaalgoed.",
+    "Koos je nee, het is arbeid (eenheid vergeten)? Dan is het geen werk van mensen. Machines zijn kapitaalgoederen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je nee, het is natuur (andere stap)? Dan is het geen grond of grondstof. Machines zijn kapitaalgoederen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Is een machine een voorbeeld van kapitaal in de economische zin?"
+  },
+  {
+   "v": "Waarom is een kantoorgebouw kapitaal en geen natuur?",
+   "o": [
+    "omdat het groot is (verkeerde bewerking)",
+    "omdat het op grond staat (eenheid vergeten)",
+    "het is door mensen gemaakt voor de productie",
+    "omdat het geld kost (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Kapitaal in de economie zijn machines en gebouwen, niet geld. Koppel elke factor aan zijn beloning: arbeid loon, natuur pacht of huur, kapitaal rente, ondernemerschap winst.",
+   "uo": [
+    "Koos je omdat het groot is (verkeerde bewerking)? Dan is dat niet de reden. Het is door mensen gemaakt. Zo hoort het: gemaakt.",
+    "Koos je omdat het op grond staat (eenheid vergeten)? Dan is dat niet de reden. Het is door mensen gemaakt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: gemaakt, dus het antwoord is het is door mensen gemaakt voor de productie.",
+    "Koos je omdat het geld kost (andere stap)? Dan is dat niet de reden. Het is door mensen gemaakt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is een kantoorgebouw kapitaal en geen natuur?",
+   "ctx": "Productiefactoren zijn de middelen waarmee goederen en diensten worden gemaakt: arbeid, natuur, kapitaal en ondernemerschap. Arbeid is het werk van mensen. Natuur zijn grond en grondstoffen. Kapitaal zijn de door mensen gemaakte productiemiddelen, zoals machines en gebouwen. Ondernemerschap is het organiseren van de productie en het dragen van het risico."
+  },
+  {
+   "v": "Wat doet de ondernemer in het productieproces?",
+   "o": [
+    "alleen werk uitvoeren (verkeerde bewerking)",
+    "de productie organiseren en het risico dragen",
+    "grond leveren (eenheid vergeten)",
+    "machines maken (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Kapitaal in de economie zijn machines en gebouwen, niet geld. Koppel elke factor aan zijn beloning: arbeid loon, natuur pacht of huur, kapitaal rente, ondernemerschap winst.",
+   "uo": [
+    "Koos je alleen werk uitvoeren (verkeerde bewerking)? Dan is dat arbeid. De ondernemer organiseert en draagt risico. Zo hoort het: organiseren.",
+    "Klopt: organiseren, dus het antwoord is de productie organiseren en het risico dragen.",
+    "Koos je grond leveren (eenheid vergeten)? Dan is dat natuur. De ondernemer organiseert en draagt risico. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je machines maken (andere stap)? Dan is dat kapitaal. De ondernemer organiseert en draagt risico. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat doet de ondernemer in het productieproces?",
+   "ctx": "Productiefactoren zijn de middelen waarmee goederen en diensten worden gemaakt: arbeid, natuur, kapitaal en ondernemerschap. Arbeid is het werk van mensen. Natuur zijn grond en grondstoffen. Kapitaal zijn de door mensen gemaakte productiemiddelen, zoals machines en gebouwen. Ondernemerschap is het organiseren van de productie en het dragen van het risico."
+  },
+  {
+   "v": "Hoe zijn beloningen verbonden met de inkomens in de economie?",
+   "o": [
+    "ze zijn kosten zonder inkomen (verkeerde bewerking)",
+    "ze bestaan niet (eenheid vergeten)",
+    "ze zijn belastingen (andere stap)",
+    "ze zijn inkomen van de eigenaren van de factoren"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Kapitaal in de economie zijn machines en gebouwen, niet geld. Koppel elke factor aan zijn beloning: arbeid loon, natuur pacht of huur, kapitaal rente, ondernemerschap winst.",
+   "uo": [
+    "Koos je ze zijn kosten zonder inkomen (verkeerde bewerking)? Dan is dat niet zo. Ze zijn kosten en inkomen tegelijk. Zo hoort het: inkomen.",
+    "Koos je ze bestaan niet (eenheid vergeten)? Dan bestaan ze wel. Ze zijn inkomen van de eigenaren. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze zijn belastingen (andere stap)? Dan zijn ze geen belasting. Ze zijn inkomen van de eigenaren. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: inkomen, dus het antwoord is ze zijn inkomen van de eigenaren van de factoren."
+   ],
+   "uh": "Hoe zijn beloningen verbonden met de inkomens in de economie?",
+   "ctx": "Elke productiefactor krijgt een beloning. Voor arbeid is dat loon, voor natuur pacht of huur, voor kapitaal rente en voor ondernemerschap winst. Samen vormen ze de kosten voor het bedrijf en de inkomens voor de eigenaren van de factoren."
+  },
+  {
+   "v": "Wie ontvangt pacht?",
+   "o": [
+    "de eigenaar van de grond",
+    "de werknemer (verkeerde bewerking)",
+    "de bank (eenheid vergeten)",
+    "de ondernemer (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 1,
+   "u": "Kapitaal in de economie zijn machines en gebouwen, niet geld. Koppel elke factor aan zijn beloning: arbeid loon, natuur pacht of huur, kapitaal rente, ondernemerschap winst.",
+   "uo": [
+    "Klopt: natuur, dus het antwoord is de eigenaar van de grond.",
+    "Koos je de werknemer (verkeerde bewerking)? Dan ontvang je loon. De eigenaar van de grond ontvangt pacht. Zo hoort het: natuur.",
+    "Koos je de bank (eenheid vergeten)? Dan ontvang je rente. De eigenaar van de grond ontvangt pacht. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de ondernemer (andere stap)? Dan ontvang je winst. De eigenaar van de grond ontvangt pacht. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wie ontvangt pacht?",
+   "ctx": "Elke productiefactor krijgt een beloning. Voor arbeid is dat loon, voor natuur pacht of huur, voor kapitaal rente en voor ondernemerschap winst. Samen vormen ze de kosten voor het bedrijf en de inkomens voor de eigenaren van de factoren."
+  },
+  {
+   "v": "Waarom is geld op zich geen productiefactor kapitaal?",
+   "o": [
+    "omdat geld geen waarde heeft (verkeerde bewerking)",
+    "omdat geld arbeid is (eenheid vergeten)",
+    "kapitaal zijn gemaakte productiemiddelen, geen geld",
+    "omdat geld natuur is (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Kapitaal in de economie zijn machines en gebouwen, niet geld. Koppel elke factor aan zijn beloning: arbeid loon, natuur pacht of huur, kapitaal rente, ondernemerschap winst.",
+   "uo": [
+    "Koos je omdat geld geen waarde heeft (verkeerde bewerking)? Dan heef je geld wel waarde. Maar kapitaal zijn productiemiddelen. Zo hoort het: gemaakt.",
+    "Koos je omdat geld arbeid is (eenheid vergeten)? Dan is dat niet zo. Kapitaal zijn productiemiddelen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: gemaakt, dus het antwoord is kapitaal zijn gemaakte productiemiddelen, geen geld.",
+    "Koos je omdat geld natuur is (andere stap)? Dan is dat niet zo. Kapitaal zijn productiemiddelen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is geld op zich geen productiefactor kapitaal?",
+   "ctx": "Kapitaal is hier niet geld, maar kapitaalgoederen: machines, gereedschap en gebouwen die zijn gemaakt om andere goederen mee te maken. Geld om dat te financieren heet financieel kapitaal en leent een bedrijf vaak bij een bank, waarover het rente betaalt."
+  },
+  {
+   "v": "Hoe heet geld waarmee een bedrijf kapitaalgoederen financiert?",
+   "o": [
+    "arbeid (verkeerde bewerking)",
+    "financieel kapitaal",
+    "natuur (eenheid vergeten)",
+    "loon (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Kapitaal in de economie zijn machines en gebouwen, niet geld. Koppel elke factor aan zijn beloning: arbeid loon, natuur pacht of huur, kapitaal rente, ondernemerschap winst.",
+   "uo": [
+    "Koos je arbeid (verkeerde bewerking)? Dan is dat werk van mensen. Het geld heet financieel kapitaal. Zo hoort het: financiering.",
+    "Klopt: financiering, dus het antwoord is financieel kapitaal.",
+    "Koos je natuur (eenheid vergeten)? Dan is dat grond. Het geld heet financieel kapitaal. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je loon (andere stap)? Dan is dat een beloning. Het geld heet financieel kapitaal. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe heet geld waarmee een bedrijf kapitaalgoederen financiert?",
+   "ctx": "Kapitaal is hier niet geld, maar kapitaalgoederen: machines, gereedschap en gebouwen die zijn gemaakt om andere goederen mee te maken. Geld om dat te financieren heet financieel kapitaal en leent een bedrijf vaak bij een bank, waarover het rente betaalt."
+  },
+  {
+   "v": "Wat gebeurt er als de opbrengst lager is dan alle kosten?",
+   "o": [
+    "de ondernemer krijgt winst (verkeerde bewerking)",
+    "de lonen stijgen (eenheid vergeten)",
+    "de rente verdwijnt (andere stap)",
+    "de ondernemer lijdt verlies"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Kapitaal in de economie zijn machines en gebouwen, niet geld. Koppel elke factor aan zijn beloning: arbeid loon, natuur pacht of huur, kapitaal rente, ondernemerschap winst.",
+   "uo": [
+    "Koos je de ondernemer krijgt winst (verkeerde bewerking)? Dan is dat niet zo. Bij lagere opbrengst is er verlies. Zo hoort het: verlies.",
+    "Koos je de lonen stijgen (eenheid vergeten)? Dan is dat niet het gevolg. De ondernemer lijdt verlies. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de rente verdwijnt (andere stap)? Dan is dat niet het gevolg. De ondernemer lijdt verlies. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: verlies, dus het antwoord is de ondernemer lijdt verlies."
+   ],
+   "uh": "Wat gebeurt er als de opbrengst lager is dan alle kosten?",
+   "ctx": "De ondernemer bundelt arbeid, natuur en kapitaal, neemt beslissingen en draagt het risico. Is de opbrengst hoger dan alle kosten, dan blijft winst over. Is ze lager, dan lijdt de ondernemer verlies. Winst is dus de beloning voor ondernemerschap, maar niet gegarandeerd."
+  },
+  {
+   "v": "Waarom is winst geen gegarandeerde beloning?",
+   "o": [
+    "de ondernemer draagt het risico dat de opbrengst tegenvalt",
+    "omdat winst altijd negatief is (verkeerde bewerking)",
+    "omdat de overheid het verbiedt (eenheid vergeten)",
+    "omdat loon eerder komt (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 3,
+   "u": "Kapitaal in de economie zijn machines en gebouwen, niet geld. Koppel elke factor aan zijn beloning: arbeid loon, natuur pacht of huur, kapitaal rente, ondernemerschap winst.",
+   "uo": [
+    "Klopt: risico, dus het antwoord is de ondernemer draagt het risico dat de opbrengst tegenvalt.",
+    "Koos je omdat winst altijd negatief is (verkeerde bewerking)? Dan is dat niet zo. Winst kan positief zijn, maar is niet gegarandeerd. Zo hoort het: risico.",
+    "Koos je omdat de overheid het verbiedt (eenheid vergeten)? Dan is dat niet de reden. Winst is niet gegarandeerd. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat loon eerder komt (andere stap)? Dan is dat niet de reden. Winst is niet gegarandeerd. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is winst geen gegarandeerde beloning?",
+   "ctx": "De ondernemer bundelt arbeid, natuur en kapitaal, neemt beslissingen en draagt het risico. Is de opbrengst hoger dan alle kosten, dan blijft winst over. Is ze lager, dan lijdt de ondernemer verlies. Winst is dus de beloning voor ondernemerschap, maar niet gegarandeerd."
+  },
+  {
+   "v": "Een bedrijf verhuurt een kantoor aan een ander bedrijf. Welke beloning ontvangt de eigenaar?",
+   "o": [
+    "loon voor zijn arbeid (verkeerde bewerking)",
+    "rente van de bank (eenheid vergeten)",
+    "huur voor de gebruikte ruimte",
+    "winst van het bedrijf (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Kapitaal in de economie zijn machines en gebouwen, niet geld. Koppel elke factor aan zijn beloning: arbeid loon, natuur pacht of huur, kapitaal rente, ondernemerschap winst.",
+   "uo": [
+    "Koos je loon voor zijn arbeid (verkeerde bewerking)? Dan is dat voor arbeid. De eigenaar ontvangt huur. Zo hoort het: verhuur.",
+    "Koos je rente van de bank (eenheid vergeten)? Dan is dat voor geleend geld. De eigenaar ontvangt huur. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: verhuur, dus het antwoord is huur voor de gebruikte ruimte.",
+    "Koos je winst van het bedrijf (andere stap)? Dan is dat voor de ondernemer. De eigenaar ontvangt huur. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een bedrijf verhuurt een kantoor aan een ander bedrijf. Welke beloning ontvangt de eigenaar?",
+   "ctx": "In een situatie kijk je eerst naar wat het bedrijf maakt, welke inputs het gebruikt en wie daarvoor betaald krijgt. Zo koppel je elk onderdeel aan een productiefactor en aan de bijbehorende beloning."
+  },
+  {
+   "v": "Welke factoren en beloningen kun je koppelen aan een bakkerij met personeel en oven?",
+   "o": [
+    "arbeid met rente en kapitaal met loon (verkeerde bewerking)",
+    "arbeid met loon en kapitaal met rente",
+    "natuur met loon (eenheid vergeten)",
+    "ondernemerschap met rente (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 4,
+   "u": "Kapitaal in de economie zijn machines en gebouwen, niet geld. Koppel elke factor aan zijn beloning: arbeid loon, natuur pacht of huur, kapitaal rente, ondernemerschap winst.",
+   "uo": [
+    "Koos je arbeid met rente en kapitaal met loon (verkeerde bewerking)? Dan verwissel je de beloningen. Arbeid krijgt loon en kapitaal rente. Zo hoort het: koppelen.",
+    "Klopt: koppelen, dus het antwoord is arbeid met loon en kapitaal met rente.",
+    "Koos je natuur met loon (eenheid vergeten)? Dan krijg je natuur pacht of huur. Arbeid krijgt loon. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ondernemerschap met rente (andere stap)? Dan krijg je ondernemerschap winst. Kapitaal krijgt rente. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke factoren en beloningen kun je koppelen aan een bakkerij met personeel en oven?",
+   "ctx": "In een situatie kijk je eerst naar wat het bedrijf maakt, welke inputs het gebruikt en wie daarvoor betaald krijgt. Zo koppel je elk onderdeel aan een productiefactor en aan de bijbehorende beloning."
+  },
+  {
+   "v": "Welke productiefactor is de nieuwe oven van de bakker?",
+   "o": [
+    "arbeid",
+    "natuur",
+    "ondernemerschap",
+    "kapitaal"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 0,
+   "u": "Kapitaal in de economie zijn machines en gebouwen, niet geld. Koppel elke factor aan zijn beloning: arbeid loon, natuur pacht of huur, kapitaal rente, ondernemerschap winst.",
+   "uo": [
+    "Koos je arbeid? Dan is dat het werk van mensen. Een oven is gemaakt, dus kapitaal. Zo hoort het: gemaakt.",
+    "Koos je natuur? Dan is dat grond of grondstof. Een oven is gemaakt, dus kapitaal. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ondernemerschap? Dan is dat organiseren en risico. Een oven is gemaakt, dus kapitaal. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: gemaakt, dus het antwoord is kapitaal. Dit is de juiste stap in de som."
+   ],
+   "uh": "Welke productiefactor is de nieuwe oven van de bakker?",
+   "ctx": "Een bakker koopt een nieuwe oven, huurt een pand, neemt twee medewerkers aan en neemt zelf alle beslissingen. Aan het eind van het jaar houdt hij een bedrag over."
+  },
+  {
+   "v": "Welke beloning ontvangt de eigenaar van het gehuurde pand?",
+   "o": [
+    "huur",
+    "loon",
+    "rente",
+    "winst"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 1,
+   "u": "Kapitaal in de economie zijn machines en gebouwen, niet geld. Koppel elke factor aan zijn beloning: arbeid loon, natuur pacht of huur, kapitaal rente, ondernemerschap winst.",
+   "uo": [
+    "Klopt: pand, dus het antwoord is huur. Dit is de juiste stap in de som.",
+    "Koos je loon? Dan is dat voor arbeid. De eigenaar van het pand ontvangt huur. Zo hoort het: pand.",
+    "Koos je rente? Dan is dat voor kapitaal. Het pand is natuur of gebouw, de beloning is huur. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je winst? Dan is dat voor de ondernemer. De eigenaar van het pand ontvangt huur. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke beloning ontvangt de eigenaar van het gehuurde pand?",
+   "ctx": "Een bakker koopt een nieuwe oven, huurt een pand, neemt twee medewerkers aan en neemt zelf alle beslissingen. Aan het eind van het jaar houdt hij een bedrag over."
+  },
+  {
+   "v": "Wat is het bedrag dat de bakker aan het eind van het jaar overhoudt?",
+   "o": [
+    "loon (verkeerde bewerking)",
+    "rente (eenheid vergeten)",
+    "winst",
+    "huur (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Kapitaal in de economie zijn machines en gebouwen, niet geld. Koppel elke factor aan zijn beloning: arbeid loon, natuur pacht of huur, kapitaal rente, ondernemerschap winst.",
+   "uo": [
+    "Koos je loon (verkeerde bewerking)? Dan is dat voor zijn medewerkers. Wat overblijft is winst. Zo hoort het: overschot.",
+    "Koos je rente (eenheid vergeten)? Dan is dat voor het kapitaal. Wat overblijft is winst. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: overschot, dus het antwoord is winst. Dit is de juiste stap in de som.",
+    "Koos je huur (andere stap)? Dan is dat voor het pand. Wat overblijft is winst. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat is het bedrag dat de bakker aan het eind van het jaar overhoudt?",
+   "ctx": "Een bakker koopt een nieuwe oven, huurt een pand, neemt twee medewerkers aan en neemt zelf alle beslissingen. Aan het eind van het jaar houdt hij een bedrag over."
+  },
+  {
+   "v": "Welke beloning ontvangt de landeigenaar van de boer?",
+   "o": [
+    "loon (verkeerde bewerking)",
+    "pacht",
+    "winst (eenheid vergeten)",
+    "rente (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "Kapitaal in de economie zijn machines en gebouwen, niet geld. Koppel elke factor aan zijn beloning: arbeid loon, natuur pacht of huur, kapitaal rente, ondernemerschap winst.",
+   "uo": [
+    "Koos je loon (verkeerde bewerking)? Dan is dat voor arbeid. De landeigenaar ontvangt pacht. Zo hoort het: grond.",
+    "Klopt: grond, dus het antwoord is pacht. Dit is de juiste stap in de som.",
+    "Koos je winst (eenheid vergeten)? Dan is dat voor de ondernemer. De landeigenaar ontvangt pacht. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je rente (andere stap)? Dan is dat voor kapitaal. De landeigenaar ontvangt pacht. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke beloning ontvangt de landeigenaar van de boer?",
+   "ctx": "Een boer pacht 20 hectare grond van een landeigenaar. Hij gebruikt een tractor, werkt samen met twee knechten en verkoopt zijn oogst aan een supermarkt."
+  },
+  {
+   "v": "Welke factor vormt de tractor in het voorbeeld van de boer?",
+   "o": [
+    "arbeid",
+    "natuur",
+    "ondernemerschap",
+    "kapitaal"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 0,
+   "u": "Kapitaal in de economie zijn machines en gebouwen, niet geld. Koppel elke factor aan zijn beloning: arbeid loon, natuur pacht of huur, kapitaal rente, ondernemerschap winst.",
+   "uo": [
+    "Koos je arbeid? Dan is dat het werk van mensen. Een tractor is een machine, dus kapitaal. Zo hoort het: machine.",
+    "Koos je natuur? Dan is dat grond. Een tractor is een machine, dus kapitaal. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ondernemerschap? Dan is dat organiseren. Een tractor is een machine, dus kapitaal. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: machine, dus het antwoord is kapitaal. Dit is de juiste stap in de som."
+   ],
+   "uh": "Welke factor vormt de tractor in het voorbeeld van de boer?",
+   "ctx": "Een boer pacht 20 hectare grond van een landeigenaar. Hij gebruikt een tractor, werkt samen met twee knechten en verkoopt zijn oogst aan een supermarkt."
+  },
+  {
+   "v": "Welke factor leveren de twee knechten?",
+   "o": [
+    "arbeid",
+    "natuur",
+    "kapitaal",
+    "ondernemerschap"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 0,
+   "u": "Kapitaal in de economie zijn machines en gebouwen, niet geld. Koppel elke factor aan zijn beloning: arbeid loon, natuur pacht of huur, kapitaal rente, ondernemerschap winst.",
+   "uo": [
+    "Klopt: werk, dus het antwoord is arbeid. Dit is de juiste stap in de som.",
+    "Koos je natuur? Dan is dat grond. Knechten leveren arbeid. Zo hoort het: werk.",
+    "Koos je kapitaal? Dan zijn dat machines. Knechten leveren arbeid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ondernemerschap? Dan is dat het organiseren. Knechten leveren arbeid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke factor leveren de twee knechten?",
+   "ctx": "Een boer pacht 20 hectare grond van een landeigenaar. Hij gebruikt een tractor, werkt samen met twee knechten en verkoopt zijn oogst aan een supermarkt."
+  },
+  {
+   "v": "Hoeveel rente betaalt het softwarebedrijf per jaar over de lening?",
+   "o": [
+    "1 000 euro",
+    "100 000 euro",
+    "10 000 euro",
+    "210 000 euro"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 2,
+   "u": "Kapitaal in de economie zijn machines en gebouwen, niet geld. Koppel elke factor aan zijn beloning: arbeid loon, natuur pacht of huur, kapitaal rente, ondernemerschap winst.",
+   "uo": [
+    "Koos je 1 000 euro? Dan neem je 0,5%. 5% van 200 000 is 10 000. Zo hoort het: 5% van 200 000.",
+    "Koos je 100 000 euro? Dan neem je 50%. 5% van 200 000 is 10 000. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 5% van 200 000, dus het antwoord is 10 000 euro.",
+    "Koos je 210 000 euro? Dan is dat het bedrag plus rente. Rente is 5% van 200 000. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel rente betaalt het softwarebedrijf per jaar over de lening?",
+   "ctx": "Een softwarebedrijf leent 200 000 euro van de bank om servers te kopen. Het betaalt jaarlijks 5% rente. De programmeurs krijgen maandelijks salaris en de oprichter ontvangt wat er na alle kosten overblijft."
+  },
+  {
+   "v": "Wie krijgt wat er na alle kosten overblijft in het softwarebedrijf?",
+   "o": [
+    "de bank als rente",
+    "de oprichter als winst",
+    "de programmeurs als loon",
+    "de verhuurder als huur"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Kapitaal in de economie zijn machines en gebouwen, niet geld. Koppel elke factor aan zijn beloning: arbeid loon, natuur pacht of huur, kapitaal rente, ondernemerschap winst.",
+   "uo": [
+    "Koos je de bank als rente? Dan krijg je de bank vaste rente. Wat overblijft is winst voor de oprichter. Zo hoort het: ondernemer.",
+    "Klopt: ondernemer, dus het antwoord is de oprichter als winst.",
+    "Koos je de programmeurs als loon? Dan krijgen die loon. Wat overblijft is winst voor de oprichter. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de verhuurder als huur? Dan krijg je die huur. Wat overblijft is winst voor de oprichter. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wie krijgt wat er na alle kosten overblijft in het softwarebedrijf?",
+   "ctx": "Een softwarebedrijf leent 200 000 euro van de bank om servers te kopen. Het betaalt jaarlijks 5% rente. De programmeurs krijgen maandelijks salaris en de oprichter ontvangt wat er na alle kosten overblijft."
+  },
+  {
+   "v": "Welke productiefactor financiert de lening van de bank in het bedrijf?",
+   "o": [
+    "het financiert arbeid direct",
+    "het financiert natuur",
+    "het is zelf een productiefactor natuur",
+    "het financiert het kapitaal, namelijk de servers"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Kapitaal in de economie zijn machines en gebouwen, niet geld. Koppel elke factor aan zijn beloning: arbeid loon, natuur pacht of huur, kapitaal rente, ondernemerschap winst.",
+   "uo": [
+    "Koos je het financiert arbeid direct? Dan is dat niet zo. De lening financiert kapitaalgoederen. Zo hoort het: servers.",
+    "Koos je het financiert natuur? Dan is dat niet zo. De lening financiert kapitaalgoederen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het is zelf een productiefactor natuur? Dan is dat niet zo. De lening financiert kapitaalgoederen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: servers, dus het antwoord is het financiert het kapitaal, namelijk de servers."
+   ],
+   "uh": "Welke productiefactor financiert de lening van de bank in het bedrijf?",
+   "ctx": "Een softwarebedrijf leent 200 000 euro van de bank om servers te kopen. Het betaalt jaarlijks 5% rente. De programmeurs krijgen maandelijks salaris en de oprichter ontvangt wat er na alle kosten overblijft."
+  },
+  {
+   "v": "Welke beloning krijgen de programmeurs?",
+   "o": [
+    "loon of salaris",
+    "rente voor geleend geld",
+    "pacht",
+    "winst"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 1,
+   "u": "Kapitaal in de economie zijn machines en gebouwen, niet geld. Koppel elke factor aan zijn beloning: arbeid loon, natuur pacht of huur, kapitaal rente, ondernemerschap winst.",
+   "uo": [
+    "Klopt: arbeid, dus het antwoord is loon of salaris. Dit is de juiste stap in de som.",
+    "Koos je rente voor geleend geld? Dan is dat voor kapitaal. Programmeurs leveren arbeid en krijgen loon. Zo hoort het: arbeid.",
+    "Koos je pacht? Dan is dat voor natuur. Programmeurs leveren arbeid en krijgen loon. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je winst? Dan is dat voor de ondernemer. Programmeurs leveren arbeid en krijgen loon. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke beloning krijgen de programmeurs?",
+   "ctx": "Een softwarebedrijf leent 200 000 euro van de bank om servers te kopen. Het betaalt jaarlijks 5% rente. De programmeurs krijgen maandelijks salaris en de oprichter ontvangt wat er na alle kosten overblijft."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een bakker koopt een nieuwe oven, huurt een pand, neemt twee medewerkers aan en neemt zelf alle beslissingen. Aan het eind van het jaar houdt hij een bedrag over. Hij vraagt zich af wie wat verdient.",
+   "v": "Koppel arbeid, kapitaal en ondernemerschap aan hun beloning.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Arbeid krijgt loon (1p). Kapitaal krijgt rente of de oven is kapitaalgoed (1p). Ondernemerschap krijgt winst (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een boer pacht 20 hectare grond van een landeigenaar. Hij gebruikt een tractor, werkt samen met twee knechten en verkoopt zijn oogst aan een supermarkt. De boer wil weten welke inkomens bij zijn bedrijf horen.",
+   "v": "Noem de productiefactoren en wie er welke beloning voor krijgt.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Natuur: landeigenaar krijgt pacht (1p). Arbeid: knechten krijgen loon (1p). Kapitaal: tractor, de boer houdt winst over (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een softwarebedrijf leent 200 000 euro van de bank om servers te kopen. Het betaalt jaarlijks 5% rente. De programmeurs krijgen maandelijks salaris en de oprichter ontvangt wat er na alle kosten overblijft.",
+   "v": "Bereken de jaarlijkse rente en leg uit waarom winst anders is dan rente.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "5% van 200 000 = 10 000 euro (1p). Rente is vast, winst is wat overblijft (1p). Winst is onzeker en beloont het risico (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een student zegt dat een bedrijf geld nodig heeft en dat geld dus de productiefactor kapitaal is. Zijn docent is het daar niet mee eens.",
+   "v": "Leg uit waarom geld zelf geen kapitaal als productiefactor is.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Kapitaal zijn gemaakte productiemiddelen (1p). Zoals machines en gebouwen (1p). Geld is financieel kapitaal, waarmee deze worden gekocht (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een ondernemer zet 100 000 euro van zichzelf in zijn winkel. Het jaarresultaat is 2 000 euro. Een vriend zegt dat hij dus een goede ondernemer is, een tweede vriend zegt dat hij beter op een spaarrekening had kunnen zetten.",
+   "v": "Leg uit hoe winst en verlies samenhangen met ondernemerschap.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Winst is beloning voor ondernemerschap en risico (1p). Is de opbrengst hoger dan alle kosten, dan is er winst (1p). Is ze lager, dan lijdt de ondernemer verlies (1p)."
+  }
+ ]
+}
