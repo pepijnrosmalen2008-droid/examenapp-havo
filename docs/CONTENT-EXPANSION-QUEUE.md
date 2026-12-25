@@ -522,7 +522,7 @@
   - [x] A4 · ec.A.4 Tabellen, diagrammen, gemiddelden, contante waarde en eindwaarde · klassen en cumuleren, diagrammen kiezen, gewogen gemiddelde, eindwaarde en contante waarde
   - [x] A5 · ec.A.5 Standpuntbepaling: perspectieven, belangen en argumenten · actoren en belangen, argumenten pro en contra, relativeren, afwegingsvraagstukken
   - [x] A6 · ec.A.6 Strategisch inzicht: oorzaak en gevolg, korte en lange termijn, evenwicht · oorzaak en gevolg, probleem en oplossing, korte en lange termijn, evenwicht en onevenwicht
-- [ ] **VWO · Economie** (`ec`) · domein B — Schaarste
+- [x] **VWO · Economie** (`ec`) · domein B — Schaarste (5 van 5 leerdoelen op v2)
   - [x] B1 · ec.B.1 Schaarste: onbegrensde behoeften, beperkte middelen en de noodzaak om te kiezen · behoeften, middelen en schaarste, soorten behoeften, keuzes van consument, producent en overheid, welvaart
   - [x] B2 · ec.B.2 Opportuniteitskosten en marginale afweging · opportuniteitskosten, expliciet en impliciet, berekenen, marginale afweging, bedrijven en overheid
   - [x] B3 · ec.B.3 Productiefactoren en hun beloning: arbeid, natuur, kapitaal en ondernemerschap · vier productiefactoren en beloningen, kapitaal en financieel kapitaal, ondernemerschap en winst, herkennen in situaties
