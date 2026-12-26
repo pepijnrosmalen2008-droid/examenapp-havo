@@ -528,7 +528,7 @@
   - [x] B3 · ec.B.3 Productiefactoren en hun beloning: arbeid, natuur, kapitaal en ondernemerschap · vier productiefactoren en beloningen, kapitaal en financieel kapitaal, ondernemerschap en winst, herkennen in situaties
   - [x] B4 · ec.B.4 Soorten goederen: vrije en economische, private en collectieve goederen en free-riders · vrije en economische goederen, privaat en collectief via uitsluitbaarheid en rivaliteit, free-riderprobleem, indelen in situaties
   - [x] B5 · ec.B.5 Budget en keuzes: de budgetlijn en het verdelen van een beperkt budget · budgetlijn, combinaties beoordelen, opportuniteitskosten langs de lijn, inkomens- en prijsveranderingen
-- [ ] **VWO · Economie** (`ec`) · domein C — Ruil
+- [x] **VWO · Economie** (`ec`) · domein C — Ruil (5 van 5 leerdoelen op v2)
   - [x] C1 · ec.C.1 Ruil en welvaartswinst: vrijwillige ruil en optimale inzet van middelen · vrijwillige ruil, betalingsbereidheid en minimumprijs, welvaartswinst, optimale inzet, ruilhandel
   - [x] C2 · ec.C.2 Absolute en comparatieve voordelen en opportuniteitskosten · absoluut voordeel, opportuniteitskosten per product, comparatief voordeel, ruilprijs en winst van handel, specialisatie
   - [x] C3 · ec.C.3 Specialisatie en internationale handel: de productiemogelijkhedenkromme · kromme lezen, op/binnen/buiten, opportuniteitskosten en technologie, consumptie na handel
