@@ -1,0 +1,661 @@
+{
+ "id": "C1",
+ "lo": "ec.C.1",
+ "gs": 2,
+ "naam": "Ruil en welvaartswinst: vrijwillige ruil en optimale inzet van middelen",
+ "beschrijving": "Je legt uit waarom vrijwillige ruil beide partijen beter maakt, hoe betalingsbereidheid en minimumprijs de winst bepalen en waarom ruil middelen naar de hoogste waardering brengt.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Vrijwillige ruil",
+  "Betalingsbereidheid en minimumprijs",
+  "Welvaartswinst berekenen",
+  "Optimale inzet van middelen",
+  "Ruilhandel en de beperkingen ervan"
+ ],
+ "sam": "Vrijwillige ruil maakt beide partijen beter af. De prijs ligt tussen de minimumprijs van de verkoper en de betalingsbereidheid van de koper; de welvaartswinst is het verschil daartussen. Door ruil komen goederen bij wie ze het hoogst waardeert, zodat middelen optimaal worden ingezet. Ruilhandel vraagt een dubbele samenloop van behoeften en kost veel zoektijd.",
+ "begrippen": [
+  {
+   "t": "Ruil",
+   "d": "Vrijwillig goederen of geld uitwisselen."
+  },
+  {
+   "t": "Betalingsbereidheid",
+   "d": "Maximale prijs die een koper wil betalen."
+  },
+  {
+   "t": "Minimumprijs",
+   "d": "Laagste prijs waarvoor een verkoper wil verkopen."
+  },
+  {
+   "t": "Welvaartswinst",
+   "d": "Winst van koper en verkoper samen."
+  },
+  {
+   "t": "Optimale inzet",
+   "d": "Geen verbeterende ruil meer mogelijk."
+  },
+  {
+   "t": "Ruilhandel",
+   "d": "Goed rechtstreeks tegen goed ruilen."
+  },
+  {
+   "t": "Dubbele samenloop",
+   "d": "Beide partijen willen wat de ander biedt."
+  },
+  {
+   "t": "Vrijwillig",
+   "d": "Zonder dwang."
+  },
+  {
+   "t": "Waardering",
+   "d": "Hoe belangrijk iemand een goed vindt."
+  },
+  {
+   "t": "Zoektijd",
+   "d": "Tijd om een ruilpartner te vinden."
+  },
+  {
+   "t": "Welvaart",
+   "d": "Mate van bevredigde behoeften."
+  },
+  {
+   "t": "Prijs",
+   "d": "Wat je betaalt voor één eenheid."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Waarom ruilen mensen vrijwillig?",
+   "o": [
+    "omdat de overheid het verplicht (verkeerde bewerking)",
+    "ze verwachten er beter van te worden",
+    "omdat ze niets anders kunnen (eenheid vergeten)",
+    "omdat goederen gratis zijn (andere stap)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Ruil vindt alleen plaats als de prijs tussen de minimumprijs van de verkoper en de betalingsbereidheid van de koper ligt. De winst van koper en verkoper samen is het verschil tussen die twee.",
+   "uo": [
+    "Koos je omdat de overheid het verplicht (verkeerde bewerking)? Dan is dat dwang en geen vrijwillige ruil. Mensen ruilen omdat ze er beter van worden.",
+    "Klopt: vrijwillig, dus het antwoord is ze verwachten er beter van te worden.",
+    "Koos je omdat ze niets anders kunnen (eenheid vergeten)? Dan is dat niet de reden. Ze verwachten er beter van te worden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat goederen gratis zijn (andere stap)? Dan zijn goederen niet gratis. Ze verwachten er beter van te worden. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom ruilen mensen vrijwillig?"
+  },
+  {
+   "v": "Hoe heet de maximale prijs die een koper wil betalen?",
+   "o": [
+    "minimumprijs (verkeerde bewerking)",
+    "evenwichtsprijs (eenheid vergeten)",
+    "inkoopprijs (andere stap)",
+    "betalingsbereidheid"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Ruil vindt alleen plaats als de prijs tussen de minimumprijs van de verkoper en de betalingsbereidheid van de koper ligt. De winst van koper en verkoper samen is het verschil tussen die twee.",
+   "uo": [
+    "Koos je minimumprijs (verkeerde bewerking)? Dan is dat de ondergrens van de verkoper. Het maximum van de koper is betalingsbereidheid. Zo hoort het: maximum.",
+    "Koos je evenwichtsprijs (eenheid vergeten)? Dan is dat een marktuitkomst. Het maximum van de koper is betalingsbereidheid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je inkoopprijs (andere stap)? Dan is dat wat een winkelier betaalt. Het maximum van de koper is betalingsbereidheid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: maximum, dus het antwoord is betalingsbereidheid."
+   ],
+   "uh": "Hoe heet de maximale prijs die een koper wil betalen?"
+  },
+  {
+   "v": "Hoe heet de laagste prijs waarvoor een verkoper wil verkopen?",
+   "o": [
+    "minimumprijs",
+    "betalingsbereidheid",
+    "verkoopprijs",
+    "kostprijs"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Ruil vindt alleen plaats als de prijs tussen de minimumprijs van de verkoper en de betalingsbereidheid van de koper ligt. De winst van koper en verkoper samen is het verschil tussen die twee.",
+   "uo": [
+    "Klopt: minimum, dus het antwoord is minimumprijs. Dit is de juiste stap in de som.",
+    "Koos je betalingsbereidheid? Dan is dat het maximum van de koper. De ondergrens van de verkoper is de minimumprijs. Zo hoort het: minimum.",
+    "Koos je verkoopprijs? Dan is dat de werkelijke prijs. De ondergrens van de verkoper is de minimumprijs. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je kostprijs? Dan is dat een kostenbegrip. De ondergrens van de verkoper is de minimumprijs. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe heet de laagste prijs waarvoor een verkoper wil verkopen?"
+  },
+  {
+   "v": "Wie krijgt een goed door ruil meestal in handen?",
+   "o": [
+    "degene die het eerst komt",
+    "degene met het meeste geld zonder waardering",
+    "degene die het goed het hoogst waardeert",
+    "degene die het goed maakt"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 3,
+   "u": "Ruil vindt alleen plaats als de prijs tussen de minimumprijs van de verkoper en de betalingsbereidheid van de koper ligt. De winst van koper en verkoper samen is het verschil tussen die twee.",
+   "uo": [
+    "Koos je degene die het eerst komt? Dan is dat niet de maatstaf. Het gaat om de hoogste waardering. Zo hoort het: waardering.",
+    "Koos je degene met het meeste geld zonder waardering? Dan is dat niet de maatstaf. Het gaat om de hoogste waardering. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: waardering, dus het antwoord is degene die het goed het hoogst waardeert.",
+    "Koos je degene die het goed maakt? Dan is dat niet de maatstaf. Het gaat om de hoogste waardering. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wie krijgt een goed door ruil meestal in handen?"
+  },
+  {
+   "v": "Twee mensen ruilen een fiets tegen een tent zonder geld. Hoe heet dat?",
+   "o": [
+    "goed tegen geld ruilen (verkeerde bewerking)",
+    "ruilhandel, goed rechtstreeks tegen goed",
+    "geld tegen geld ruilen (eenheid vergeten)",
+    "goederen weggeven (andere stap)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 4,
+   "u": "Ruil vindt alleen plaats als de prijs tussen de minimumprijs van de verkoper en de betalingsbereidheid van de koper ligt. De winst van koper en verkoper samen is het verschil tussen die twee.",
+   "uo": [
+    "Koos je goed tegen geld ruilen (verkeerde bewerking)? Dan is dat gewone koop. Bij ruilhandel gebruik je geen geld. Zo hoort het: ruilhandel.",
+    "Klopt: ruilhandel, dus het antwoord is ruilhandel, goed rechtstreeks tegen goed.",
+    "Koos je geld tegen geld ruilen (eenheid vergeten)? Dan is dat wisselen. Bij ruilhandel gebruik je geen geld. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je goederen weggeven (andere stap)? Dan is dat een gift. Bij ruilhandel krijg je iets terug. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Twee mensen ruilen een fiets tegen een tent zonder geld. Hoe heet dat?"
+  },
+  {
+   "v": "Wat gebeurt er met de welvaart als twee mensen vrijwillig ruilen?",
+   "o": [
+    "de welvaart daalt voor beide (verkeerde bewerking)",
+    "de ene wint, de ander verliest altijd (eenheid vergeten)",
+    "de welvaart blijft altijd gelijk (andere stap)",
+    "de welvaart stijgt voor beide partijen"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Ruil vindt alleen plaats als de prijs tussen de minimumprijs van de verkoper en de betalingsbereidheid van de koper ligt. De winst van koper en verkoper samen is het verschil tussen die twee.",
+   "uo": [
+    "Koos je de welvaart daalt voor beide (verkeerde bewerking)? Dan is dat niet zo. Vrijwillige ruil verhoogt de welvaart. Zo hoort het: welvaart.",
+    "Koos je de ene wint, de ander verliest altijd (eenheid vergeten)? Dan is dat niet zo. Beide partijen winnen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de welvaart blijft altijd gelijk (andere stap)? Dan is dat niet zo. Beide partijen winnen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: welvaart, dus het antwoord is de welvaart stijgt voor beide partijen."
+   ],
+   "uh": "Wat gebeurt er met de welvaart als twee mensen vrijwillig ruilen?"
+  },
+  {
+   "v": "Uit welke delen bestaat de welvaartswinst van een ruil?",
+   "o": [
+    "de som van de winst van koper en verkoper",
+    "alleen de winst van de koper (verkeerde bewerking)",
+    "alleen de winst van de verkoper (eenheid vergeten)",
+    "het verschil tussen twee verkopers (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 2,
+   "u": "Ruil vindt alleen plaats als de prijs tussen de minimumprijs van de verkoper en de betalingsbereidheid van de koper ligt. De winst van koper en verkoper samen is het verschil tussen die twee.",
+   "uo": [
+    "Klopt: som, dus het antwoord is de som van de winst van koper en verkoper.",
+    "Koos je alleen de winst van de koper (verkeerde bewerking)? Dan mis je dat de winst van de verkoper. De som van beide is de welvaartswinst. Zo hoort het: som.",
+    "Koos je alleen de winst van de verkoper (eenheid vergeten)? Dan mis je dat de winst van de koper. De som van beide is de welvaartswinst. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het verschil tussen twee verkopers (andere stap)? Dan is dat niet de maatstaf. De som van koper en verkoper telt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Uit welke delen bestaat de welvaartswinst van een ruil?"
+  },
+  {
+   "v": "Waarom schept ruil welvaart zonder dat er extra wordt geproduceerd?",
+   "o": [
+    "omdat er meer geld komt (verkeerde bewerking)",
+    "omdat er meer grondstoffen zijn (eenheid vergeten)",
+    "goederen komen bij wie ze hoger waardeert",
+    "omdat prijzen dalen (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Ruil vindt alleen plaats als de prijs tussen de minimumprijs van de verkoper en de betalingsbereidheid van de koper ligt. De winst van koper en verkoper samen is het verschil tussen die twee.",
+   "uo": [
+    "Koos je omdat er meer geld komt (verkeerde bewerking)? Dan is dat niet de reden. Goederen gaan naar wie ze hoger waardeert. Zo hoort het: waardering.",
+    "Koos je omdat er meer grondstoffen zijn (eenheid vergeten)? Dan is dat niet de reden. Goederen gaan naar wie ze hoger waardeert. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: waardering, dus het antwoord is goederen komen bij wie ze hoger waardeert.",
+    "Koos je omdat prijzen dalen (andere stap)? Dan is dat niet de reden. Goederen gaan naar wie ze hoger waardeert. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom schept ruil welvaart zonder dat er extra wordt geproduceerd?",
+   "ctx": "Ruil is het vrijwillig uitwisselen van goederen, diensten of geld. Omdat beide partijen vrijwillig meedoen, verwachten ze er beter van te worden; anders ruilen ze niet. Ruil kan daarom welvaart scheppen zonder dat er iets extra wordt geproduceerd."
+  },
+  {
+   "v": "De betalingsbereidheid is 80 euro en de minimumprijs 90 euro. Wat gebeurt er?",
+   "o": [
+    "de ruil komt tot stand bij 85 euro",
+    "er komt geen ruil tot stand",
+    "de ruil komt tot stand bij 90 euro",
+    "de ruil komt tot stand bij 80 euro"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Ruil vindt alleen plaats als de prijs tussen de minimumprijs van de verkoper en de betalingsbereidheid van de koper ligt. De winst van koper en verkoper samen is het verschil tussen die twee.",
+   "uo": [
+    "Koos je de ruil komt tot stand bij 85 euro? Dan lig je 85 niet boven de minimumprijs. Er is geen overlap. Zo hoort het: geen overlap.",
+    "Klopt: geen overlap, dus het antwoord is er komt geen ruil tot stand.",
+    "Koos je de ruil komt tot stand bij 90 euro? Dan is dat boven de betalingsbereidheid. Er is geen overlap. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de ruil komt tot stand bij 80 euro? Dan is dat onder de minimumprijs. Er is geen overlap. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "De betalingsbereidheid is 80 euro en de minimumprijs 90 euro. Wat gebeurt er?",
+   "ctx": "De betalingsbereidheid is de maximale prijs die een koper wil betalen. De minimumprijs is de laagste prijs waarvoor een verkoper wil verkopen. Een ruil komt alleen tot stand als de prijs tussen beide ligt. Is de minimumprijs hoger dan de betalingsbereidheid, dan is er geen ruil mogelijk."
+  },
+  {
+   "v": "Tussen welke grenzen ligt de prijs bij een geslaagde ruil?",
+   "o": [
+    "tussen nul en de minimumprijs (verkeerde bewerking)",
+    "boven de betalingsbereidheid (eenheid vergeten)",
+    "precies op de kostprijs (andere stap)",
+    "tussen minimumprijs en betalingsbereidheid"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Ruil vindt alleen plaats als de prijs tussen de minimumprijs van de verkoper en de betalingsbereidheid van de koper ligt. De winst van koper en verkoper samen is het verschil tussen die twee.",
+   "uo": [
+    "Koos je tussen nul en de minimumprijs (verkeerde bewerking)? Dan is de verkoper dan niet bereid. De prijs ligt tussen minimumprijs en betalingsbereidheid.",
+    "Koos je boven de betalingsbereidheid (eenheid vergeten)? Dan wil de koper dan niet kopen. De prijs ligt tussen beide grenzen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je precies op de kostprijs (andere stap)? Dan is dat niet vereist. De prijs ligt tussen beide grenzen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: grenzen, dus het antwoord is tussen minimumprijs en betalingsbereidheid."
+   ],
+   "uh": "Tussen welke grenzen ligt de prijs bij een geslaagde ruil?",
+   "ctx": "De betalingsbereidheid is de maximale prijs die een koper wil betalen. De minimumprijs is de laagste prijs waarvoor een verkoper wil verkopen. Een ruil komt alleen tot stand als de prijs tussen beide ligt. Is de minimumprijs hoger dan de betalingsbereidheid, dan is er geen ruil mogelijk."
+  },
+  {
+   "v": "De betalingsbereidheid is 60 en de minimumprijs 40 euro. Hoe groot is de welvaartswinst?",
+   "o": [
+    "20 euro",
+    "100 euro",
+    "40 euro",
+    "60 euro"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Ruil vindt alleen plaats als de prijs tussen de minimumprijs van de verkoper en de betalingsbereidheid van de koper ligt. De winst van koper en verkoper samen is het verschil tussen die twee.",
+   "uo": [
+    "Klopt: 60 − 40, dus het antwoord is 20 euro. Dit is de juiste stap in de som.",
+    "Koos je 100 euro? Dan tel je beide op. De winst is het verschil: 20. Zo hoort het: 60 − 40.",
+    "Koos je 40 euro? Dan neem je alleen de minimumprijs. De winst is het verschil: 20. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 60 euro? Dan neem je alleen de betalingsbereidheid. De winst is het verschil: 20. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "De betalingsbereidheid is 60 en de minimumprijs 40 euro. Hoe groot is de welvaartswinst?",
+   "ctx": "De winst van de koper is zijn betalingsbereidheid min de betaalde prijs. De winst van de verkoper is de prijs min zijn minimumprijs. Samen vormen ze de welvaartswinst: betalingsbereidheid min minimumprijs, onafhankelijk van de gekozen prijs."
+  },
+  {
+   "v": "Waarom hangt de totale welvaartswinst niet af van de afgesproken prijs?",
+   "o": [
+    "omdat de prijs altijd nul is (verkeerde bewerking)",
+    "omdat de prijs er niet toe doet voor de koper (eenheid vergeten)",
+    "de prijs verdeelt de winst alleen tussen koper en verkoper",
+    "omdat de winst altijd verdwijnt (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Ruil vindt alleen plaats als de prijs tussen de minimumprijs van de verkoper en de betalingsbereidheid van de koper ligt. De winst van koper en verkoper samen is het verschil tussen die twee.",
+   "uo": [
+    "Koos je omdat de prijs altijd nul is (verkeerde bewerking)? Dan is dat niet zo. De prijs verdeelt alleen de winst. Zo hoort het: verdeling.",
+    "Koos je omdat de prijs er niet toe doet voor de koper (eenheid vergeten)? Dan is dat niet zo. De prijs verdeelt de winst. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: verdeling, dus het antwoord is de prijs verdeelt de winst alleen tussen koper en verkoper.",
+    "Koos je omdat de winst altijd verdwijnt (andere stap)? Dan is dat niet zo. De prijs verdeelt de winst. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom hangt de totale welvaartswinst niet af van de afgesproken prijs?",
+   "ctx": "De winst van de koper is zijn betalingsbereidheid min de betaalde prijs. De winst van de verkoper is de prijs min zijn minimumprijs. Samen vormen ze de welvaartswinst: betalingsbereidheid min minimumprijs, onafhankelijk van de gekozen prijs."
+  },
+  {
+   "v": "Wanneer zijn middelen optimaal ingezet door ruil?",
+   "o": [
+    "als iedereen evenveel heeft (verkeerde bewerking)",
+    "als geen ruil meer mogelijk is die iemand beter maakt zonder een ander slechter",
+    "als de prijzen zo laag mogelijk zijn (eenheid vergeten)",
+    "als de overheid alles verdeelt (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Ruil vindt alleen plaats als de prijs tussen de minimumprijs van de verkoper en de betalingsbereidheid van de koper ligt. De winst van koper en verkoper samen is het verschil tussen die twee.",
+   "uo": [
+    "Koos je als iedereen evenveel heeft (verkeerde bewerking)? Dan is dat niet de maatstaf. Er is geen verbeterde ruil meer mogelijk. Zo hoort het: optimum.",
+    "Klopt: optimum, dus het antwoord is als geen ruil meer mogelijk is die iemand beter maakt zonder een ander slechter.",
+    "Koos je als de prijzen zo laag mogelijk zijn (eenheid vergeten)? Dan is dat niet de maatstaf. Er is geen verbeterde ruil meer mogelijk. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je als de overheid alles verdeelt (andere stap)? Dan is dat niet de maatstaf. Er is geen verbeterde ruil meer mogelijk. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wanneer zijn middelen optimaal ingezet door ruil?",
+   "ctx": "Door ruil komen goederen terecht bij wie ze het hoogst waardeert. Zo worden middelen optimaal ingezet: er is geen verdere ruil meer mogelijk die minstens één partij beter maakt zonder iemand slechter te maken."
+  },
+  {
+   "v": "Waarom stoppen ruilers pas als ze niet meer winnen?",
+   "o": [
+    "omdat ze zijn vermoeid (verkeerde bewerking)",
+    "omdat producten op zijn (eenheid vergeten)",
+    "omdat prijzen verboden zijn (andere stap)",
+    "verder ruilen maakt een partij slechter af"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Ruil vindt alleen plaats als de prijs tussen de minimumprijs van de verkoper en de betalingsbereidheid van de koper ligt. De winst van koper en verkoper samen is het verschil tussen die twee.",
+   "uo": [
+    "Koos je omdat ze zijn vermoeid (verkeerde bewerking)? Dan is dat niet de reden. Verder ruilen maakt iemand slechter af. Zo hoort het: grens.",
+    "Koos je omdat producten op zijn (eenheid vergeten)? Dan is dat niet de reden. Verder ruilen maakt iemand slechter af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat prijzen verboden zijn (andere stap)? Dan is dat niet de reden. Verder ruilen maakt iemand slechter af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: grens, dus het antwoord is verder ruilen maakt een partij slechter af."
+   ],
+   "uh": "Waarom stoppen ruilers pas als ze niet meer winnen?",
+   "ctx": "Door ruil komen goederen terecht bij wie ze het hoogst waardeert. Zo worden middelen optimaal ingezet: er is geen verdere ruil meer mogelijk die minstens één partij beter maakt zonder iemand slechter te maken."
+  },
+  {
+   "v": "Welk probleem geeft ruilhandel bij het zoeken van een partner?",
+   "o": [
+    "je moet iemand vinden die jouw goed wil en iets biedt wat jij wilt",
+    "er zijn geen goederen (verkeerde bewerking)",
+    "goederen zijn te goedkoop (eenheid vergeten)",
+    "de overheid verbiedt ruilen (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "Ruil vindt alleen plaats als de prijs tussen de minimumprijs van de verkoper en de betalingsbereidheid van de koper ligt. De winst van koper en verkoper samen is het verschil tussen die twee.",
+   "uo": [
+    "Klopt: samenloop, dus het antwoord is je moet iemand vinden die jouw goed wil en iets biedt wat jij wilt.",
+    "Koos je er zijn geen goederen (verkeerde bewerking)? Dan is dat niet het probleem. Het is de dubbele samenloop van behoeften. Zo hoort het: samenloop.",
+    "Koos je goederen zijn te goedkoop (eenheid vergeten)? Dan is dat niet het probleem. Het is de dubbele samenloop van behoeften. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de overheid verbiedt ruilen (andere stap)? Dan is dat niet het probleem. Het is de dubbele samenloop van behoeften. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk probleem geeft ruilhandel bij het zoeken van een partner?",
+   "ctx": "Bij ruilhandel ruil je direct goed tegen goed. Dat vraagt een dubbele samenloop van behoeften: wat jij aanbiedt wil de ander, én wat de ander aanbiedt wil jij. Ruilhandel is daardoor omslachtig en kost veel zoektijd."
+  },
+  {
+   "v": "Wat kost ruilhandel veel?",
+   "o": [
+    "belasting op goederen (verkeerde bewerking)",
+    "rente over een lening (eenheid vergeten)",
+    "zoektijd om een passende ruilpartner te vinden",
+    "geld voor het goed (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Ruil vindt alleen plaats als de prijs tussen de minimumprijs van de verkoper en de betalingsbereidheid van de koper ligt. De winst van koper en verkoper samen is het verschil tussen die twee.",
+   "uo": [
+    "Koos je belasting op goederen (verkeerde bewerking)? Dan is dat niet het kenmerk. Ruilhandel kost vooral zoektijd. Zo hoort het: zoeken.",
+    "Koos je rente over een lening (eenheid vergeten)? Dan is dat niet het kenmerk. Ruilhandel kost vooral zoektijd. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: zoeken, dus het antwoord is zoektijd om een passende ruilpartner te vinden.",
+    "Koos je geld voor het goed (andere stap)? Dan is er bij ruilhandel geen geld. Het kost vooral zoektijd. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat kost ruilhandel veel?",
+   "ctx": "Bij ruilhandel ruil je direct goed tegen goed. Dat vraagt een dubbele samenloop van behoeften: wat jij aanbiedt wil de ander, én wat de ander aanbiedt wil jij. Ruilhandel is daardoor omslachtig en kost veel zoektijd."
+  },
+  {
+   "v": "Welke prijzen zijn voor Anna en Bram acceptabel?",
+   "o": [
+    "alle prijzen onder 100 euro (verkeerde bewerking)",
+    "alle prijzen van 100 tot 150 euro",
+    "alle prijzen boven 150 euro (eenheid vergeten)",
+    "alleen precies 120 euro (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "Ruil vindt alleen plaats als de prijs tussen de minimumprijs van de verkoper en de betalingsbereidheid van de koper ligt. De winst van koper en verkoper samen is het verschil tussen die twee.",
+   "uo": [
+    "Koos je alle prijzen onder 100 euro (verkeerde bewerking)? Dan wil Bram dan niet verkopen. Acceptabel is 100 tot 150. Zo hoort het: grenzen.",
+    "Klopt: grenzen, dus het antwoord is alle prijzen van 100 tot 150 euro.",
+    "Koos je alle prijzen boven 150 euro (eenheid vergeten)? Dan wil Anna dan niet kopen. Acceptabel is 100 tot 150. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je alleen precies 120 euro (andere stap)? Dan is dat te beperkt. Acceptabel is 100 tot 150. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke prijzen zijn voor Anna en Bram acceptabel?",
+   "ctx": "Anna wil een tweedehands fiets kopen en wil er maximaal 150 euro voor betalen. Bram wil zijn fiets niet verkopen voor minder dan 100 euro. Ze spreken een prijs af van 120 euro."
+  },
+  {
+   "v": "Anna koopt voor 120 euro. Hoeveel scheelt dat met wat ze maximaal wilde geven?",
+   "o": [
+    "20 euro",
+    "50 euro",
+    "120 euro",
+    "30 euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Ruil vindt alleen plaats als de prijs tussen de minimumprijs van de verkoper en de betalingsbereidheid van de koper ligt. De winst van koper en verkoper samen is het verschil tussen die twee.",
+   "uo": [
+    "Koos je 20 euro? Dan is dat de winst van Bram. Annas winst is 150 min 120. Zo hoort het: 150 − 120.",
+    "Koos je 50 euro? Dan is dat de totale winst. Annas winst is 150 min 120. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 120 euro? Dan is dat de prijs. Annas winst is 150 min 120. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 150 − 120, dus het antwoord is 30 euro. Dit is de juiste stap in de som."
+   ],
+   "uh": "Anna koopt voor 120 euro. Hoeveel scheelt dat met wat ze maximaal wilde geven?",
+   "ctx": "Anna wil een tweedehands fiets kopen en wil er maximaal 150 euro voor betalen. Bram wil zijn fiets niet verkopen voor minder dan 100 euro. Ze spreken een prijs af van 120 euro."
+  },
+  {
+   "v": "Bram verkoopt voor 120 euro. Hoeveel houdt hij er boven zijn minimum aan over?",
+   "o": [
+    "20 euro",
+    "30 euro",
+    "50 euro",
+    "100 euro"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Ruil vindt alleen plaats als de prijs tussen de minimumprijs van de verkoper en de betalingsbereidheid van de koper ligt. De winst van koper en verkoper samen is het verschil tussen die twee.",
+   "uo": [
+    "Klopt: 120 − 100, dus het antwoord is 20 euro. Dit is de juiste stap in de som.",
+    "Koos je 30 euro? Dan is dat de winst van Anna. Brams winst is 120 min 100. Zo hoort het: 120 − 100.",
+    "Koos je 50 euro? Dan is dat de totale winst. Brams winst is 120 min 100. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 100 euro? Dan is dat zijn minimumprijs. Brams winst is 120 min 100. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bram verkoopt voor 120 euro. Hoeveel houdt hij er boven zijn minimum aan over?",
+   "ctx": "Anna wil een tweedehands fiets kopen en wil er maximaal 150 euro voor betalen. Bram wil zijn fiets niet verkopen voor minder dan 100 euro. Ze spreken een prijs af van 120 euro."
+  },
+  {
+   "v": "Hoeveel welvaart scheppen Anna en Bram samen met deze ruil?",
+   "o": [
+    "20 euro",
+    "30 euro",
+    "50 euro",
+    "270 euro"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 2,
+   "u": "Ruil vindt alleen plaats als de prijs tussen de minimumprijs van de verkoper en de betalingsbereidheid van de koper ligt. De winst van koper en verkoper samen is het verschil tussen die twee.",
+   "uo": [
+    "Koos je 20 euro? Dan is dat alleen de winst van Bram. De totale winst is 150 min 100. Zo hoort het: 150 − 100.",
+    "Koos je 30 euro? Dan is dat alleen de winst van Anna. De totale winst is 150 min 100. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 150 − 100, dus het antwoord is 50 euro. Dit is de juiste stap in de som.",
+    "Koos je 270 euro? Dan tel je alle bedragen op. De totale winst is 150 min 100. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel welvaart scheppen Anna en Bram samen met deze ruil?",
+   "ctx": "Anna wil een tweedehands fiets kopen en wil er maximaal 150 euro voor betalen. Bram wil zijn fiets niet verkopen voor minder dan 100 euro. Ze spreken een prijs af van 120 euro."
+  },
+  {
+   "v": "Waarom lukt directe ruil tussen bakker, boer en kippenhouder niet meteen?",
+   "o": [
+    "omdat niemand iets heeft (verkeerde bewerking)",
+    "geen paar partijen wil precies wat de ander biedt",
+    "omdat de overheid het verbiedt (eenheid vergeten)",
+    "omdat ze geen behoeften hebben (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Ruil vindt alleen plaats als de prijs tussen de minimumprijs van de verkoper en de betalingsbereidheid van de koper ligt. De winst van koper en verkoper samen is het verschil tussen die twee.",
+   "uo": [
+    "Koos je omdat niemand iets heeft (verkeerde bewerking)? Dan is dat niet zo. Ze hebben wel iets, maar de wensen sluiten niet op elkaar aan. Zo hoort het: samenloop.",
+    "Klopt: samenloop, dus het antwoord is geen paar partijen wil precies wat de ander biedt.",
+    "Koos je omdat de overheid het verbiedt (eenheid vergeten)? Dan is dat niet zo. De wensen sluiten niet op elkaar aan. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat ze geen behoeften hebben (andere stap)? Dan is dat niet zo. De wensen sluiten niet op elkaar aan. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom lukt directe ruil tussen bakker, boer en kippenhouder niet meteen?",
+   "ctx": "Een bakker heeft brood over maar wil melk. Een boer heeft melk over maar wil geen brood, hij wil graag eieren. Een kippenhouder heeft eieren over en wil graag brood."
+  },
+  {
+   "v": "Hoe kan de bakker toch aan melk komen zonder geld?",
+   "o": [
+    "rechtstreeks met de boer (verkeerde bewerking)",
+    "door niets te doen (eenheid vergeten)",
+    "door melk te maken zonder koeien (andere stap)",
+    "via een ruilketen met kippenhouder en boer"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Ruil vindt alleen plaats als de prijs tussen de minimumprijs van de verkoper en de betalingsbereidheid van de koper ligt. De winst van koper en verkoper samen is het verschil tussen die twee.",
+   "uo": [
+    "Koos je rechtstreeks met de boer (verkeerde bewerking)? Dan wil die geen brood. Een ruilketen via de kippenhouder werkt. Zo hoort het: keten.",
+    "Koos je door niets te doen (eenheid vergeten)? Dan lever je dat geen melk op. Een ruilketen werkt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je door melk te maken zonder koeien (andere stap)? Dan is dat niet realistisch. Een ruilketen werkt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: keten, dus het antwoord is via een ruilketen met kippenhouder en boer."
+   ],
+   "uh": "Hoe kan de bakker toch aan melk komen zonder geld?",
+   "ctx": "Een bakker heeft brood over maar wil melk. Een boer heeft melk over maar wil geen brood, hij wil graag eieren. Een kippenhouder heeft eieren over en wil graag brood."
+  },
+  {
+   "v": "Hoeveel winst maakt Chris bij de ruil van 30 euro?",
+   "o": [
+    "10 euro",
+    "5 euro (verkeerde bewerking)",
+    "15 euro (eenheid vergeten)",
+    "20 euro (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 0,
+   "u": "Ruil vindt alleen plaats als de prijs tussen de minimumprijs van de verkoper en de betalingsbereidheid van de koper ligt. De winst van koper en verkoper samen is het verschil tussen die twee.",
+   "uo": [
+    "Klopt: 30 − 20, dus het antwoord is 10 euro. Dit is de juiste stap in de som.",
+    "Koos je 5 euro (verkeerde bewerking)? Dan is dat de winst van Dilara. Chris wint 30 min 20. Zo hoort het: 30 − 20.",
+    "Koos je 15 euro (eenheid vergeten)? Dan is dat de totale winst. Chris wint 30 min 20. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 20 euro (andere stap)? Dan is dat zijn waardering. Chris wint 30 min 20. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel winst maakt Chris bij de ruil van 30 euro?",
+   "ctx": "Chris heeft een gamecontroller waar hij zelf nog maar 20 euro waarde aan hecht. Dilara wil er maximaal 35 euro voor betalen. Ze ruilen voor 30 euro."
+  },
+  {
+   "v": "Welk argument laat zien dat de ruil de middelen beter inzet?",
+   "o": [
+    "omdat er een extra controller wordt gemaakt",
+    "omdat de prijs gedaald is",
+    "de controller gaat naar degene die hem hoger waardeert",
+    "omdat Chris verliest"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Ruil vindt alleen plaats als de prijs tussen de minimumprijs van de verkoper en de betalingsbereidheid van de koper ligt. De winst van koper en verkoper samen is het verschil tussen die twee.",
+   "uo": [
+    "Koos je omdat er een extra controller wordt gemaakt? Dan is dat niet zo. De controller gaat naar wie hem hoger waardeert.",
+    "Koos je omdat de prijs gedaald is? Dan is dat niet het argument. De controller gaat naar wie hem hoger waardeert. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: waardering, dus het antwoord is de controller gaat naar degene die hem hoger waardeert.",
+    "Koos je omdat Chris verliest? Dan is dat niet zo. Beide winnen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk argument laat zien dat de ruil de middelen beter inzet?",
+   "ctx": "Chris heeft een gamecontroller waar hij zelf nog maar 20 euro waarde aan hecht. Dilara wil er maximaal 35 euro voor betalen. Ze ruilen voor 30 euro."
+  },
+  {
+   "v": "Hoeveel is de totale welvaartswinst van Chris en Dilara?",
+   "o": [
+    "10 euro",
+    "15 euro",
+    "5 euro",
+    "55 euro"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 2,
+   "u": "Ruil vindt alleen plaats als de prijs tussen de minimumprijs van de verkoper en de betalingsbereidheid van de koper ligt. De winst van koper en verkoper samen is het verschil tussen die twee.",
+   "uo": [
+    "Koos je 10 euro? Dan is dat alleen de winst van Chris. Totaal is 35 min 20. Zo hoort het: 35 − 20.",
+    "Klopt: 35 − 20, dus het antwoord is 15 euro. Dit is de juiste stap in de som.",
+    "Koos je 5 euro? Dan is dat alleen de winst van Dilara. Totaal is 35 min 20. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 55 euro? Dan tel je beide bedragen op. Totaal is 35 min 20. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel is de totale welvaartswinst van Chris en Dilara?",
+   "ctx": "Chris heeft een gamecontroller waar hij zelf nog maar 20 euro waarde aan hecht. Dilara wil er maximaal 35 euro voor betalen. Ze ruilen voor 30 euro."
+  },
+  {
+   "v": "Zou een ruil voor 40 euro tussen Chris en Dilara tot stand komen?",
+   "o": [
+    "ja, Chris vindt 40 prima",
+    "ja, want de winst stijgt",
+    "ja, de prijs maakt niet uit",
+    "nee, 40 is hoger dan wat Dilara wil betalen"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Ruil vindt alleen plaats als de prijs tussen de minimumprijs van de verkoper en de betalingsbereidheid van de koper ligt. De winst van koper en verkoper samen is het verschil tussen die twee.",
+   "uo": [
+    "Koos je ja, Chris vindt 40 prima? Dan kan Dilara dat niet betalen. De ruil komt niet tot stand. Zo hoort het: grens.",
+    "Koos je ja, want de winst stijgt? Dan kan dat niet. Dilara betaalt maximaal 35. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ja, de prijs maakt niet uit? Dan is dat niet zo. De prijs moet tussen 20 en 35 liggen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: grens, dus het antwoord is nee, 40 is hoger dan wat Dilara wil betalen."
+   ],
+   "uh": "Zou een ruil voor 40 euro tussen Chris en Dilara tot stand komen?",
+   "ctx": "Chris heeft een gamecontroller waar hij zelf nog maar 20 euro waarde aan hecht. Dilara wil er maximaal 35 euro voor betalen. Ze ruilen voor 30 euro."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Anna wil een tweedehands fiets kopen en wil er maximaal 150 euro voor betalen. Bram wil zijn fiets niet verkopen voor minder dan 100 euro. Ze spreken een prijs af van 120 euro en zijn beiden tevreden.",
+   "v": "Bereken de winst van Anna, die van Bram en de totale welvaartswinst.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Anna 150 − 120 = 30 (1p). Bram 120 − 100 = 20 (1p). Totaal 50 euro (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Chris heeft een gamecontroller waar hij zelf nog maar 20 euro waarde aan hecht. Dilara wil er maximaal 35 euro voor betalen. Ze overwegen een prijs, maar komen er niet meteen uit.",
+   "v": "Tussen welke prijzen komt de ruil tot stand en waarom?",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Ondergrens 20 (minimumprijs) (1p). Bovengrens 35 (betalingsbereidheid) (1p). Alleen dan winnen beiden (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een bakker heeft brood over maar wil melk. Een boer heeft melk over maar wil geen brood, hij wil graag eieren. Een kippenhouder heeft eieren over en wil graag brood. Zonder geld lukt een directe ruil niet.",
+   "v": "Leg uit wat het probleem is en hoe een ruilketen helpt.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Dubbele samenloop van behoeften ontbreekt (1p). Brood naar kippenhouder, eieren naar boer, melk naar bakker (1p). Zo gaat elk goed naar wie het wil (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een student zegt dat bij elke ruil een van beide partijen verliest, want wat de één wint, verliest de ander. Een medestudent is het hier niet mee eens en wijst op vrijwillige ruil.",
+   "v": "Beoordeel deze uitspraak met een economisch argument.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Vrijwillige ruil gebeurt alleen als beide winnen (1p). Elk waardeert wat hij krijgt hoger dan wat hij geeft (1p). Welvaart stijgt zonder extra productie (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een verzamelaar heeft een zeldzame kaart die hij waardeert op 50 euro. Een andere verzamelaar waardeert dezelfde kaart op 80 euro. Een derde waardeert hem op 60 euro. Alleen de kaart is te koop.",
+   "v": "Bij wie komt de kaart terecht en welke welvaartswinst ontstaat maximaal?",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "De kaart gaat naar de hoogste waardering van 80 euro (1p). Dit zet de middelen optimaal in (1p). Welvaartswinst maximaal 80 − 50 = 30 euro (1p)."
+  }
+ ]
+}
