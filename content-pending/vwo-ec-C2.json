@@ -1,0 +1,682 @@
+{
+ "id": "C2",
+ "lo": "ec.C.2",
+ "gs": 2,
+ "naam": "Absolute en comparatieve voordelen en opportuniteitskosten",
+ "beschrijving": "Je bepaalt wie iets absoluut en wie comparatief het best kan produceren, rekent opportuniteitskosten uit en legt uit waarom specialisatie op comparatief voordeel en ruil beide partijen voordeel geeft.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Absoluut voordeel",
+  "Opportuniteitskosten per product",
+  "Comparatief voordeel",
+  "Ruilprijs en winst van handel",
+  "Specialisatie en welvaart"
+ ],
+ "sam": "Een absoluut voordeel is met dezelfde middelen meer produceren, een comparatief voordeel is de laagste opportuniteitskosten voor een product. Elke producent heeft in één product een comparatief voordeel, ook als een ander overal absoluut beter is. Handel loont als de ruilprijs tussen beide opportuniteitskosten ligt; specialisatie en ruil verhogen de welvaart.",
+ "begrippen": [
+  {
+   "t": "Absoluut voordeel",
+   "d": "Met dezelfde middelen meer van een goed maken."
+  },
+  {
+   "t": "Comparatief voordeel",
+   "d": "Laagste opportuniteitskosten voor een product."
+  },
+  {
+   "t": "Opportuniteitskosten",
+   "d": "Wat je opgeeft voor één eenheid van een product."
+  },
+  {
+   "t": "Specialisatie",
+   "d": "Je richten op het product met comparatief voordeel."
+  },
+  {
+   "t": "Ruilprijs",
+   "d": "Prijs waartegen goederen worden geruild."
+  },
+  {
+   "t": "Internationale handel",
+   "d": "Ruil tussen landen."
+  },
+  {
+   "t": "Productie",
+   "d": "Hoeveelheid die wordt gemaakt."
+  },
+  {
+   "t": "Welvaart",
+   "d": "Mate van bevredigde behoeften."
+  },
+  {
+   "t": "Winst van handel",
+   "d": "Beide partijen krijgen goed voor minder dan zelf maken."
+  },
+  {
+   "t": "Arbeid",
+   "d": "Werk van mensen als productiefactor."
+  },
+  {
+   "t": "Ruil",
+   "d": "Vrijwillige uitwisseling."
+  },
+  {
+   "t": "Voordeel",
+   "d": "Wat een partij wint."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Een producent maakt met dezelfde middelen meer van een goed dan een ander. Welk voordeel heeft hij?",
+   "o": [
+    "een comparatief voordeel",
+    "een absoluut voordeel",
+    "een prijsvoordeel",
+    "een kostenvoordeel"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Reken altijd de opportuniteitskosten per product uit. Wie die voor een product het laagst heeft, heeft het comparatieve voordeel, ook als hij overal absoluut beter is.",
+   "uo": [
+    "Koos je een comparatief voordeel? Dan kijk je dat naar opportuniteitskosten. Meer produceren is een absoluut voordeel.",
+    "Klopt: meer, dus het antwoord is een absoluut voordeel.",
+    "Koos je een prijsvoordeel? Dan is dat geen standaardbegrip hier. Meer produceren is een absoluut voordeel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een kostenvoordeel? Dan is dat een algemene term. Meer produceren is een absoluut voordeel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een producent maakt met dezelfde middelen meer van een goed dan een ander. Welk voordeel heeft hij?"
+  },
+  {
+   "v": "Je maakt per dag 10 broden of 5 taarten. Wat kost één taart in broden?",
+   "o": [
+    "0,5 brood",
+    "5 broden",
+    "15 broden",
+    "2 broden"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Reken altijd de opportuniteitskosten per product uit. Wie die voor een product het laagst heeft, heeft het comparatieve voordeel, ook als hij overal absoluut beter is.",
+   "uo": [
+    "Koos je 0,5 brood? Dan is dat de kost van een brood in taarten. Een taart kost 10 : 5 = 2. Zo hoort het: 10 : 5.",
+    "Koos je 5 broden? Dan neem je het aantal taarten. Een taart kost 10 : 5 = 2. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 15 broden? Dan tel je op. Een taart kost 10 : 5 = 2. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 10 : 5, dus het antwoord is 2 broden. Dit is de juiste stap in de som."
+   ],
+   "uh": "Je maakt per dag 10 broden of 5 taarten. Wat kost één taart in broden?"
+  },
+  {
+   "v": "Wie heeft een comparatief voordeel in een product?",
+   "o": [
+    "wie de laagste opportuniteitskosten heeft",
+    "wie het meest produceert (verkeerde bewerking)",
+    "wie de hoogste prijs vraagt (eenheid vergeten)",
+    "wie de meeste arbeid heeft (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 2,
+   "u": "Reken altijd de opportuniteitskosten per product uit. Wie die voor een product het laagst heeft, heeft het comparatieve voordeel, ook als hij overal absoluut beter is.",
+   "uo": [
+    "Klopt: laagste, dus het antwoord is wie de laagste opportuniteitskosten heeft.",
+    "Koos je wie het meest produceert (verkeerde bewerking)? Dan is dat absoluut voordeel. Comparatief is de laagste opportuniteitskosten. Zo hoort het: laagste.",
+    "Koos je wie de hoogste prijs vraagt (eenheid vergeten)? Dan is dat niet de maatstaf. Comparatief is de laagste opportuniteitskosten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je wie de meeste arbeid heeft (andere stap)? Dan is dat niet de maatstaf. Comparatief is de laagste opportuniteitskosten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wie heeft een comparatief voordeel in een product?"
+  },
+  {
+   "v": "Waarop is internationale handel vooral gebaseerd?",
+   "o": [
+    "absolute voordelen alleen",
+    "verbod op import",
+    "comparatieve voordelen",
+    "gelijke productie in alle landen"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 4,
+   "u": "Reken altijd de opportuniteitskosten per product uit. Wie die voor een product het laagst heeft, heeft het comparatieve voordeel, ook als hij overal absoluut beter is.",
+   "uo": [
+    "Koos je absolute voordelen alleen? Dan kan een land ook zonder handelen beter zijn. Handel steunt op comparatieve voordelen.",
+    "Koos je verbod op import? Dan is dat protectie. Handel steunt op comparatieve voordelen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: handel, dus het antwoord is comparatieve voordelen.",
+    "Koos je gelijke productie in alle landen? Dan is dat niet zo. Handel steunt op comparatieve voordelen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarop is internationale handel vooral gebaseerd?"
+  },
+  {
+   "v": "Wanneer loont handel voor beide partijen?",
+   "o": [
+    "als de prijs boven beide kosten ligt (verkeerde bewerking)",
+    "als de ruilprijs tussen hun opportuniteitskosten ligt",
+    "als de prijs onder beide kosten ligt (eenheid vergeten)",
+    "als de prijs nul is (andere stap)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 3,
+   "u": "Reken altijd de opportuniteitskosten per product uit. Wie die voor een product het laagst heeft, heeft het comparatieve voordeel, ook als hij overal absoluut beter is.",
+   "uo": [
+    "Koos je als de prijs boven beide kosten ligt (verkeerde bewerking)? Dan win je de ene dan niets. De prijs moet ertussen liggen. Zo hoort het: prijs.",
+    "Klopt: prijs, dus het antwoord is als de ruilprijs tussen hun opportuniteitskosten ligt.",
+    "Koos je als de prijs onder beide kosten ligt (eenheid vergeten)? Dan win je de andere dan niets. De prijs moet ertussen liggen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je als de prijs nul is (andere stap)? Dan is dat niet zo. De prijs moet ertussen liggen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wanneer loont handel voor beide partijen?"
+  },
+  {
+   "v": "Wat gebeurt er met de totale productie bij specialisatie op comparatief voordeel?",
+   "o": [
+    "de totale productie daalt altijd",
+    "de productie blijft altijd gelijk",
+    "de productie verdwijnt",
+    "de totale productie kan stijgen"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 4,
+   "u": "Reken altijd de opportuniteitskosten per product uit. Wie die voor een product het laagst heeft, heeft het comparatieve voordeel, ook als hij overal absoluut beter is.",
+   "uo": [
+    "Koos je de totale productie daalt altijd? Dan is dat niet zo. Specialisatie kan de productie verhogen. Zo hoort het: welvaart.",
+    "Koos je de productie blijft altijd gelijk? Dan is dat niet zo. Specialisatie kan de productie verhogen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de productie verdwijnt? Dan is dat niet zo. Specialisatie kan de productie verhogen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: welvaart, dus het antwoord is de totale productie kan stijgen."
+   ],
+   "uh": "Wat gebeurt er met de totale productie bij specialisatie op comparatief voordeel?"
+  },
+  {
+   "v": "Kan een producent in beide goederen een absoluut voordeel hebben?",
+   "o": [
+    "ja, absoluut voordeel kan in beide goederen",
+    "nee, nooit (verkeerde bewerking)",
+    "alleen als hij geen arbeid gebruikt (eenheid vergeten)",
+    "alleen bij gratis goederen (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 2,
+   "u": "Reken altijd de opportuniteitskosten per product uit. Wie die voor een product het laagst heeft, heeft het comparatieve voordeel, ook als hij overal absoluut beter is.",
+   "uo": [
+    "Klopt: beide, dus het antwoord is ja, absoluut voordeel kan in beide goederen.",
+    "Koos je nee, nooit (verkeerde bewerking)? Dan is dat niet zo. Hij kan overal meer maken dan een ander. Zo hoort het: beide.",
+    "Koos je alleen als hij geen arbeid gebruikt (eenheid vergeten)? Dan is dat niet zo. Hij kan overal meer maken. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je alleen bij gratis goederen (andere stap)? Dan is dat niet zo. Hij kan overal meer maken. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Kan een producent in beide goederen een absoluut voordeel hebben?"
+  },
+  {
+   "v": "Waarom zegt absoluut voordeel weinig over wat je moet produceren?",
+   "o": [
+    "omdat het alleen prijzen telt",
+    "omdat het geen hoeveelheden gebruikt",
+    "het kijkt niet naar wat je opgeeft",
+    "omdat het altijd gelijk is"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Reken altijd de opportuniteitskosten per product uit. Wie die voor een product het laagst heeft, heeft het comparatieve voordeel, ook als hij overal absoluut beter is.",
+   "uo": [
+    "Koos je omdat het alleen prijzen telt? Dan is dat niet zo. Het kijkt alleen naar aantallen, niet naar wat je opgeeft. Zo hoort het: opoffering.",
+    "Koos je omdat het geen hoeveelheden gebruikt? Dan is dat niet zo. Het gebruikt hoeveelheden, niet de opoffering. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: opoffering, dus het antwoord is het kijkt niet naar wat je opgeeft.",
+    "Koos je omdat het altijd gelijk is? Dan is dat niet zo. Het kijkt niet naar wat je opgeeft. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom zegt absoluut voordeel weinig over wat je moet produceren?",
+   "ctx": "Een producent heeft een absoluut voordeel als hij met dezelfde middelen meer van een goed kan maken dan een ander. Absoluut voordeel kijkt alleen naar de hoeveelheid die je maakt, niet naar wat je daarvoor opgeeft."
+  },
+  {
+   "v": "Een land maakt per dag 12 broden of 6 taarten. Wat kost één brood in taarten?",
+   "o": [
+    "2 taarten",
+    "0,5 taart",
+    "6 taarten",
+    "18 taarten"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Reken altijd de opportuniteitskosten per product uit. Wie die voor een product het laagst heeft, heeft het comparatieve voordeel, ook als hij overal absoluut beter is.",
+   "uo": [
+    "Koos je 2 taarten? Dan is dat de kost van een taart in broden. Een brood kost 6 : 12 = 0,5. Zo hoort het: 6 : 12.",
+    "Klopt: 6 : 12, dus het antwoord is 0,5 taart. Dit is de juiste stap in de som.",
+    "Koos je 6 taarten? Dan neem je het aantal taarten. Een brood kost 6 : 12 = 0,5. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 18 taarten? Dan tel je op. Een brood kost 6 : 12 = 0,5. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een land maakt per dag 12 broden of 6 taarten. Wat kost één brood in taarten?",
+   "ctx": "De opportuniteitskosten van een product zijn de hoeveelheid van het andere product die je opgeeft voor één eenheid ervan. Kun je per dag 12 broden of 6 taarten maken, dan kost één taart 12 : 6 = 2 broden en één brood 6 : 12 = 0,5 taart."
+  },
+  {
+   "v": "Waarom zijn de opportuniteitskosten van brood en taart elkaars omgekeerde?",
+   "o": [
+    "omdat prijzen vastliggen (verkeerde bewerking)",
+    "omdat er maar één product is (eenheid vergeten)",
+    "omdat producten gratis zijn (andere stap)",
+    "wat je voor het ene opgeeft is wat je voor het andere wint"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Reken altijd de opportuniteitskosten per product uit. Wie die voor een product het laagst heeft, heeft het comparatieve voordeel, ook als hij overal absoluut beter is.",
+   "uo": [
+    "Koos je omdat prijzen vastliggen (verkeerde bewerking)? Dan is dat niet de reden. Wat je opgeeft voor het ene is de winst bij het andere. Zo hoort het: omgekeerd.",
+    "Koos je omdat er maar één product is (eenheid vergeten)? Dan is dat niet zo. Er zijn twee producten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat producten gratis zijn (andere stap)? Dan is dat niet zo. Het gaat om opoffering. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: omgekeerd, dus het antwoord is wat je voor het ene opgeeft is wat je voor het andere wint."
+   ],
+   "uh": "Waarom zijn de opportuniteitskosten van brood en taart elkaars omgekeerde?",
+   "ctx": "De opportuniteitskosten van een product zijn de hoeveelheid van het andere product die je opgeeft voor één eenheid ervan. Kun je per dag 12 broden of 6 taarten maken, dan kost één taart 12 : 6 = 2 broden en één brood 6 : 12 = 0,5 taart."
+  },
+  {
+   "v": "Waarom heeft een producent comparatief voordeel in maar één van twee producten?",
+   "o": [
+    "de opportuniteitskosten van twee producten zijn elkaars omgekeerde",
+    "omdat hij maar één product kan maken (verkeerde bewerking)",
+    "omdat hij geen absoluut voordeel heeft (eenheid vergeten)",
+    "omdat de ander alles beter kan (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Reken altijd de opportuniteitskosten per product uit. Wie die voor een product het laagst heeft, heeft het comparatieve voordeel, ook als hij overal absoluut beter is.",
+   "uo": [
+    "Klopt: één, dus het antwoord is de opportuniteitskosten van twee producten zijn elkaars omgekeerde.",
+    "Koos je omdat hij maar één product kan maken (verkeerde bewerking)? Dan is dat niet zo. Hij maakt beide, maar vergelijkt kosten. Zo hoort het: één.",
+    "Koos je omdat hij geen absoluut voordeel heeft (eenheid vergeten)? Dan is dat niet de reden. De kosten zijn elkaars omgekeerde. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de ander alles beter kan (andere stap)? Dan is dat niet de reden. De kosten zijn elkaars omgekeerde. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom heeft een producent comparatief voordeel in maar één van twee producten?",
+   "ctx": "Een producent heeft een comparatief voordeel in het product waarvan hij de laagste opportuniteitskosten heeft. Een producent kan een absoluut voordeel hebben in beide producten, maar een comparatief voordeel heeft hij altijd maar in één van de twee."
+  },
+  {
+   "v": "X heeft lage opportuniteitskosten voor brood. Waar moet X zich dan op richten?",
+   "o": [
+    "op taarten",
+    "op niets",
+    "op brood",
+    "op beide gelijk"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Reken altijd de opportuniteitskosten per product uit. Wie die voor een product het laagst heeft, heeft het comparatieve voordeel, ook als hij overal absoluut beter is.",
+   "uo": [
+    "Koos je op taarten? Dan heef je hij daar juist hoge opportuniteitskosten. Richt je op het product met lage kosten. Zo hoort het: laagste kosten.",
+    "Koos je op niets? Dan is dat geen voordeel. Richt je op het product met lage kosten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: laagste kosten, dus het antwoord is op brood.",
+    "Koos je op beide gelijk? Dan lever je dat minder op. Richt je op het product met lage kosten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "X heeft lage opportuniteitskosten voor brood. Waar moet X zich dan op richten?",
+   "ctx": "Een producent heeft een comparatief voordeel in het product waarvan hij de laagste opportuniteitskosten heeft. Een producent kan een absoluut voordeel hebben in beide producten, maar een comparatief voordeel heeft hij altijd maar in één van de twee."
+  },
+  {
+   "v": "Waarom wil geen partij ruilen voor een prijs buiten het gebied tussen beide kosten?",
+   "o": [
+    "omdat prijzen nooit mogen veranderen (verkeerde bewerking)",
+    "één partij krijgt dan het goed niet goedkoper dan zelf maken",
+    "omdat de ruil verboden is (eenheid vergeten)",
+    "omdat goederen verdwijnen (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Reken altijd de opportuniteitskosten per product uit. Wie die voor een product het laagst heeft, heeft het comparatieve voordeel, ook als hij overal absoluut beter is.",
+   "uo": [
+    "Koos je omdat prijzen nooit mogen veranderen (verkeerde bewerking)? Dan is dat niet zo. Buiten dat gebied wint één partij niets. Zo hoort het: prijs.",
+    "Klopt: prijs, dus het antwoord is één partij krijgt dan het goed niet goedkoper dan zelf maken.",
+    "Koos je omdat de ruil verboden is (eenheid vergeten)? Dan is dat niet zo. Buiten dat gebied wint één partij niets. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat goederen verdwijnen (andere stap)? Dan is dat niet zo. Buiten dat gebied wint één partij niets. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom wil geen partij ruilen voor een prijs buiten het gebied tussen beide kosten?",
+   "ctx": "Handel loont als de ruilprijs tussen de opportuniteitskosten van beide partijen ligt. Dan krijgt elk partij het goed voor minder dan het hem zelf kost om te maken. Buiten dat gebied wint één van beide partijen niets."
+  },
+  {
+   "v": "Een land maakt een taart voor 2 broden zelf. Voor welke ruilprijs koopt het liever uit het buitenland?",
+   "o": [
+    "voor meer dan 2 broden",
+    "voor precies 2 broden en geen winst",
+    "voor 5 broden",
+    "voor minder dan 2 broden"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Reken altijd de opportuniteitskosten per product uit. Wie die voor een product het laagst heeft, heeft het comparatieve voordeel, ook als hij overal absoluut beter is.",
+   "uo": [
+    "Koos je voor meer dan 2 broden? Dan is dat duurder dan zelf maken. Het koopt alleen onder 2 broden. Zo hoort het: goedkoper.",
+    "Koos je voor precies 2 broden en geen winst? Dan lever je dat niets op. Het wil minder dan 2. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je voor 5 broden? Dan is dat veel duurder. Het wil minder dan 2. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: goedkoper, dus het antwoord is voor minder dan 2 broden."
+   ],
+   "uh": "Een land maakt een taart voor 2 broden zelf. Voor welke ruilprijs koopt het liever uit het buitenland?",
+   "ctx": "Handel loont als de ruilprijs tussen de opportuniteitskosten van beide partijen ligt. Dan krijgt elk partij het goed voor minder dan het hem zelf kost om te maken. Buiten dat gebied wint één van beide partijen niets."
+  },
+  {
+   "v": "Waarom stijgt de welvaart als landen zich specialiseren en ruilen?",
+   "o": [
+    "elk land maakt wat het tegen de laagste opoffering kan",
+    "omdat landen minder gaan werken (verkeerde bewerking)",
+    "omdat prijzen vastliggen (eenheid vergeten)",
+    "omdat de overheid alles bepaalt (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "Reken altijd de opportuniteitskosten per product uit. Wie die voor een product het laagst heeft, heeft het comparatieve voordeel, ook als hij overal absoluut beter is.",
+   "uo": [
+    "Klopt: specialiseren, dus het antwoord is elk land maakt wat het tegen de laagste opoffering kan.",
+    "Koos je omdat landen minder gaan werken (verkeerde bewerking)? Dan is dat niet zo. Ze benutten hun voordelen. Zo hoort het: specialiseren.",
+    "Koos je omdat prijzen vastliggen (eenheid vergeten)? Dan is dat niet zo. Ze benutten hun voordelen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de overheid alles bepaalt (andere stap)? Dan is dat niet zo. Ze benutten hun voordelen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom stijgt de welvaart als landen zich specialiseren en ruilen?",
+   "ctx": "Als iedereen zich specialiseert in het product waarin hij een comparatief voordeel heeft en daarna ruilt, kan de totale productie en daarmee de welvaart stijgen. Dat geldt ook voor landen: internationale handel is gebaseerd op comparatieve voordelen."
+  },
+  {
+   "v": "Een land kan alles beter maken dan een ander land. Heeft handel dan zin?",
+   "o": [
+    "nee, het wint niets (verkeerde bewerking)",
+    "alleen als het land arm is (eenheid vergeten)",
+    "ja, door te specialiseren op comparatief voordeel",
+    "alleen als de prijs nul is (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Reken altijd de opportuniteitskosten per product uit. Wie die voor een product het laagst heeft, heeft het comparatieve voordeel, ook als hij overal absoluut beter is.",
+   "uo": [
+    "Koos je nee, het wint niets (verkeerde bewerking)? Dan is dat niet zo. Het heeft nog steeds een comparatief voordeel. Zo hoort het: zin.",
+    "Koos je alleen als het land arm is (eenheid vergeten)? Dan is dat niet zo. Voor elk land bestaat zo’n voordeel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: zin, dus het antwoord is ja, door te specialiseren op comparatief voordeel.",
+    "Koos je alleen als de prijs nul is (andere stap)? Dan is dat niet zo. Voor elk land bestaat zo’n voordeel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een land kan alles beter maken dan een ander land. Heeft handel dan zin?",
+   "ctx": "Als iedereen zich specialiseert in het product waarin hij een comparatief voordeel heeft en daarna ruilt, kan de totale productie en daarmee de welvaart stijgen. Dat geldt ook voor landen: internationale handel is gebaseerd op comparatieve voordelen."
+  },
+  {
+   "v": "Wie heeft in de situatie van X en Y absoluut voordeel in broden?",
+   "o": [
+    "Y, want Y maakt minder (verkeerde bewerking)",
+    "X, want 12 is meer dan 4",
+    "beiden even veel (eenheid vergeten)",
+    "geen van beiden (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 0,
+   "u": "Reken altijd de opportuniteitskosten per product uit. Wie die voor een product het laagst heeft, heeft het comparatieve voordeel, ook als hij overal absoluut beter is.",
+   "uo": [
+    "Koos je Y, want Y maakt minder (verkeerde bewerking)? Dan is dat niet zo. X maakt meer broden. Zo hoort het: meer.",
+    "Klopt: meer, dus het antwoord is X, want 12 is meer dan 4.",
+    "Koos je beiden even veel (eenheid vergeten)? Dan is dat niet zo. X maakt meer. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je geen van beiden (andere stap)? Dan is dat niet zo. X maakt meer broden. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wie heeft in de situatie van X en Y absoluut voordeel in broden?",
+   "ctx": "Producent X maakt per dag 12 broden of 6 taarten. Producent Y maakt per dag 4 broden of 4 taarten. Beide gebruiken een volledige dag arbeid."
+  },
+  {
+   "v": "Y bakt taarten in plaats van broden. Hoeveel broden geeft Y op per taart?",
+   "o": [
+    "2 broden",
+    "4 broden",
+    "0,5 brood",
+    "1 brood"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Reken altijd de opportuniteitskosten per product uit. Wie die voor een product het laagst heeft, heeft het comparatieve voordeel, ook als hij overal absoluut beter is.",
+   "uo": [
+    "Koos je 2 broden? Dan is dat de kost voor X. Y geeft 4 : 4 = 1 brood op. Zo hoort het: 4 : 4.",
+    "Koos je 4 broden? Dan neem je het aantal broden. Y geeft 4 : 4 = 1 brood op. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 0,5 brood? Dan is dat de kost van een brood in taarten voor X. Y geeft 1 brood op. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 4 : 4, dus het antwoord is 1 brood. Dit is de juiste stap in de som."
+   ],
+   "uh": "Y bakt taarten in plaats van broden. Hoeveel broden geeft Y op per taart?",
+   "ctx": "Producent X maakt per dag 12 broden of 6 taarten. Producent Y maakt per dag 4 broden of 4 taarten. Beide gebruiken een volledige dag arbeid."
+  },
+  {
+   "v": "Hoeveel broden kost één taart voor X?",
+   "o": [
+    "2 broden",
+    "1 brood",
+    "6 broden",
+    "0,5 brood"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 1,
+   "u": "Reken altijd de opportuniteitskosten per product uit. Wie die voor een product het laagst heeft, heeft het comparatieve voordeel, ook als hij overal absoluut beter is.",
+   "uo": [
+    "Klopt: 12 : 6, dus het antwoord is 2 broden. Dit is de juiste stap in de som.",
+    "Koos je 1 brood? Dan is dat de kost voor Y. X geeft 12 : 6 = 2 broden op. Zo hoort het: 12 : 6.",
+    "Koos je 6 broden? Dan neem je het aantal taarten. X geeft 12 : 6 = 2 broden op. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 0,5 brood? Dan is dat de kost van een brood in taarten. X geeft 2 broden op. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel broden kost één taart voor X?",
+   "ctx": "Producent X maakt per dag 12 broden of 6 taarten. Producent Y maakt per dag 4 broden of 4 taarten. Beide gebruiken een volledige dag arbeid."
+  },
+  {
+   "v": "In welk product heeft X een comparatief voordeel?",
+   "o": [
+    "in taarten",
+    "in geen van beide",
+    "in broden",
+    "in beide"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 2,
+   "u": "Reken altijd de opportuniteitskosten per product uit. Wie die voor een product het laagst heeft, heeft het comparatieve voordeel, ook als hij overal absoluut beter is.",
+   "uo": [
+    "Koos je in taarten? Dan kos je een taart X meer dan Y. X heeft comparatief voordeel in broden. Zo hoort het: laagste kosten.",
+    "Koos je in geen van beide? Dan is dat niet zo. X heeft altijd één comparatief voordeel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: laagste kosten, dus het antwoord is in broden.",
+    "Koos je in beide? Dan is dat niet mogelijk. X heeft één comparatief voordeel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "In welk product heeft X een comparatief voordeel?",
+   "ctx": "Producent X maakt per dag 12 broden of 6 taarten. Producent Y maakt per dag 4 broden of 4 taarten. Beide gebruiken een volledige dag arbeid."
+  },
+  {
+   "v": "In welk product heeft Y een comparatief voordeel ondanks dat X overal meer maakt?",
+   "o": [
+    "in broden",
+    "in taarten",
+    "in geen van beide",
+    "in beide"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 2,
+   "u": "Reken altijd de opportuniteitskosten per product uit. Wie die voor een product het laagst heeft, heeft het comparatieve voordeel, ook als hij overal absoluut beter is.",
+   "uo": [
+    "Koos je in broden? Dan kos je een brood Y meer dan X. Y heeft comparatief voordeel in taarten. Zo hoort het: laagste kosten.",
+    "Klopt: laagste kosten, dus het antwoord is in taarten.",
+    "Koos je in geen van beide? Dan is dat niet zo. Y heeft altijd één comparatief voordeel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je in beide? Dan is dat niet mogelijk. Y heeft één comparatief voordeel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "In welk product heeft Y een comparatief voordeel ondanks dat X overal meer maakt?",
+   "ctx": "Producent X maakt per dag 12 broden of 6 taarten. Producent Y maakt per dag 4 broden of 4 taarten. Beide gebruiken een volledige dag arbeid."
+  },
+  {
+   "v": "Hoeveel kilo kaas kost één kilo bloemen voor land A?",
+   "o": [
+    "1 kilo kaas",
+    "4 kilo kaas",
+    "0,5 kilo kaas",
+    "2 kilo kaas"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Reken altijd de opportuniteitskosten per product uit. Wie die voor een product het laagst heeft, heeft het comparatieve voordeel, ook als hij overal absoluut beter is.",
+   "uo": [
+    "Koos je 1 kilo kaas? Dan is dat de kost voor land B. Land A geeft 8 : 4 = 2 kilo kaas op. Zo hoort het: 8 : 4.",
+    "Koos je 4 kilo kaas? Dan neem je het aantal bloemen. Land A geeft 8 : 4 = 2 op. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 0,5 kilo kaas? Dan is dat de kost van kaas in bloemen. Land A geeft 2 kilo op. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 8 : 4, dus het antwoord is 2 kilo kaas. Dit is de juiste stap in de som."
+   ],
+   "uh": "Hoeveel kilo kaas kost één kilo bloemen voor land A?",
+   "ctx": "Land A maakt per uur 8 kilo kaas of 4 kilo bloemen. Land B maakt per uur 3 kilo kaas of 3 kilo bloemen. Beide landen gebruiken één uur arbeid."
+  },
+  {
+   "v": "Welk land heeft een comparatief voordeel in bloemen?",
+   "o": [
+    "land B",
+    "land A",
+    "geen van beide",
+    "beide even veel"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Reken altijd de opportuniteitskosten per product uit. Wie die voor een product het laagst heeft, heeft het comparatieve voordeel, ook als hij overal absoluut beter is.",
+   "uo": [
+    "Klopt: 1 < 2, dus het antwoord is land B. Dit is de juiste stap in de som.",
+    "Koos je land A? Dan heef je land A daar hogere kosten. Land B heeft het voordeel. Zo hoort het: 1 < 2.",
+    "Koos je geen van beide? Dan is dat niet zo. Land B heeft het voordeel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je beide even veel? Dan is dat niet zo. Land B heeft het voordeel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk land heeft een comparatief voordeel in bloemen?",
+   "ctx": "Land A maakt per uur 8 kilo kaas of 4 kilo bloemen. Land B maakt per uur 3 kilo kaas of 3 kilo bloemen. Beide landen gebruiken één uur arbeid."
+  },
+  {
+   "v": "Bij welke ruilprijs voor bloemen winnen beide landen?",
+   "o": [
+    "0,5 kilo kaas per kilo bloemen (verkeerde bewerking)",
+    "2,5 kilo kaas per kilo bloemen (eenheid vergeten)",
+    "1,5 kilo kaas per kilo bloemen",
+    "3 kilo kaas per kilo bloemen (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Reken altijd de opportuniteitskosten per product uit. Wie die voor een product het laagst heeft, heeft het comparatieve voordeel, ook als hij overal absoluut beter is.",
+   "uo": [
+    "Koos je 0,5 kilo kaas per kilo bloemen (verkeerde bewerking)? Dan is dat lager dan wat land B zelf kwijt is. Land B wint niets. Zo hoort het: ertussen.",
+    "Koos je 2,5 kilo kaas per kilo bloemen (eenheid vergeten)? Dan is dat hoger dan wat land A zelf kwijt is. Land A wint niets. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: ertussen, dus het antwoord is 1,5 kilo kaas per kilo bloemen.",
+    "Koos je 3 kilo kaas per kilo bloemen (andere stap)? Dan is dat veel hoger dan wat land A zelf kwijt is. Land A wint niets. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bij welke ruilprijs voor bloemen winnen beide landen?",
+   "ctx": "Land A en land B ruilen kaas en bloemen met elkaar. Land A heeft opportuniteitskosten van 2 kilo kaas per kilo bloemen, land B van 1 kilo kaas per kilo bloemen. Ze overwegen de ruilprijs."
+  },
+  {
+   "v": "Bij 2,5 kilo kaas per kilo bloemen: wie koopt liever zelf dan ruilen?",
+   "o": [
+    "land B (verkeerde bewerking)",
+    "land A, het kost minder om zelf te maken",
+    "beiden (eenheid vergeten)",
+    "niemand (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Reken altijd de opportuniteitskosten per product uit. Wie die voor een product het laagst heeft, heeft het comparatieve voordeel, ook als hij overal absoluut beter is.",
+   "uo": [
+    "Koos je land B (verkeerde bewerking)? Dan win je land B juist veel. Land A koopt liever zelf. Zo hoort het: te duur.",
+    "Klopt: te duur, dus het antwoord is land A, het kost minder om zelf te maken.",
+    "Koos je beiden (eenheid vergeten)? Dan is dat niet zo. Land B wint wel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je niemand (andere stap)? Dan is dat niet zo. Land A koopt liever zelf. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bij 2,5 kilo kaas per kilo bloemen: wie koopt liever zelf dan ruilen?",
+   "ctx": "Land A en land B ruilen kaas en bloemen met elkaar. Land A heeft opportuniteitskosten van 2 kilo kaas per kilo bloemen, land B van 1 kilo kaas per kilo bloemen. Ze overwegen de ruilprijs."
+  },
+  {
+   "v": "Land A koopt bloemen voor 1,5 kilo kaas per kilo. Wat levert dat land A op?",
+   "o": [
+    "het verliest 0,5 kilo kaas (verkeerde bewerking)",
+    "het verdient niets (eenheid vergeten)",
+    "het betaalt meer dan zelf maken (andere stap)",
+    "het bespaart 0,5 kilo kaas per kilo bloemen"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Reken altijd de opportuniteitskosten per product uit. Wie die voor een product het laagst heeft, heeft het comparatieve voordeel, ook als hij overal absoluut beter is.",
+   "uo": [
+    "Koos je het verliest 0,5 kilo kaas (verkeerde bewerking)? Dan is dat niet zo. Zelf maken kost 2, kopen kost 1,5. Zo hoort het: besparing.",
+    "Koos je het verdient niets (eenheid vergeten)? Dan is dat niet zo. Zelf maken kost 2, kopen kost 1,5. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het betaalt meer dan zelf maken (andere stap)? Dan is dat niet zo. Zelf maken kost 2, kopen kost 1,5. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: besparing, dus het antwoord is het bespaart 0,5 kilo kaas per kilo bloemen."
+   ],
+   "uh": "Land A koopt bloemen voor 1,5 kilo kaas per kilo. Wat levert dat land A op?",
+   "ctx": "Land A en land B ruilen kaas en bloemen met elkaar. Land A heeft opportuniteitskosten van 2 kilo kaas per kilo bloemen, land B van 1 kilo kaas per kilo bloemen. Ze overwegen de ruilprijs."
+  },
+  {
+   "v": "Land B verkoopt bloemen voor 1,5 kilo kaas per kilo. Hoeveel wint B daarmee?",
+   "o": [
+    "het krijgt 0,5 kilo kaas meer per kilo bloemen",
+    "het verliest kaas (verkeerde bewerking)",
+    "het verdient niets (eenheid vergeten)",
+    "het krijgt 2 kilo kaas extra (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Reken altijd de opportuniteitskosten per product uit. Wie die voor een product het laagst heeft, heeft het comparatieve voordeel, ook als hij overal absoluut beter is.",
+   "uo": [
+    "Klopt: meeropbrengst, dus het antwoord is het krijgt 0,5 kilo kaas meer per kilo bloemen.",
+    "Koos je het verliest kaas (verkeerde bewerking)? Dan is dat niet zo. Zelf maken kost 1, verkopen levert 1,5. Zo hoort het: meeropbrengst.",
+    "Koos je het verdient niets (eenheid vergeten)? Dan is dat niet zo. Zelf maken kost 1, verkopen levert 1,5. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het krijgt 2 kilo kaas extra (andere stap)? Dan is dat niet zo. Het krijgt 1,5 in plaats van 1. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Land B verkoopt bloemen voor 1,5 kilo kaas per kilo. Hoeveel wint B daarmee?",
+   "ctx": "Land A en land B ruilen kaas en bloemen met elkaar. Land A heeft opportuniteitskosten van 2 kilo kaas per kilo bloemen, land B van 1 kilo kaas per kilo bloemen. Ze overwegen de ruilprijs."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Producent X maakt per dag 12 broden of 6 taarten. Producent Y maakt per dag 4 broden of 4 taarten. Beide gebruiken een volledige dag arbeid. Ze willen weten wie waarin het best kan produceren.",
+   "v": "Bereken de opportuniteitskosten van een taart voor X en voor Y.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "X: 12 : 6 = 2 broden (1p). Y: 4 : 4 = 1 brood (1p). Y heeft de laagste kosten voor een taart (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Producent X maakt per dag 12 broden of 6 taarten. Producent Y maakt per dag 4 broden of 4 taarten. Een student zegt dat X alles moet produceren, omdat X in beide producten absoluut beter is.",
+   "v": "Beoordeel de uitspraak met comparatieve voordelen.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "X heeft comparatief voordeel in broden, Y in taarten (1p). Specialiseren en ruilen levert beiden meer op (1p). De uitspraak is onjuist: absoluut voordeel is niet doorslaggevend (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Land A en land B ruilen kaas en bloemen met elkaar. Land A heeft opportuniteitskosten van 2 kilo kaas per kilo bloemen, land B van 1 kilo kaas per kilo bloemen. Ze overwegen de ruilprijs.",
+   "v": "Tussen welke ruilprijzen winnen beide landen en waarom?",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Tussen 1 en 2 kilo kaas per kilo bloemen (1p). Land B krijgt meer kaas dan zelf maken (1p). Land A betaalt minder dan zelf maken (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Land A maakt per uur 8 kilo kaas of 4 kilo bloemen. Land B maakt per uur 3 kilo kaas of 3 kilo bloemen. Een politicus pleit voor het sluiten van de grens, omdat land A alles zelf kan produceren.",
+   "v": "Leg uit waarom land A toch baat heeft bij handel met land B.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Land A heeft comparatief voordeel in kaas (1p). Land B in bloemen (1p). Beide kunnen door specialisatie en ruil meer krijgen (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een architect typt sneller dan zijn assistent en kan ook beter tekenen. Hij overweegt zelf alles te doen. De assistent typt langzamer maar tekent bijna even goed als hij.",
+   "v": "Leg uit waarom de architect toch beter tekenen kan overlaten aan de assistent.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "De architect heeft hoge opportuniteitskosten bij tekenen (1p). De assistent heeft comparatief voordeel in iets anders (1p). Specialiseren levert in totaal meer op (1p)."
+  }
+ ]
+}
