@@ -5,7 +5,7 @@
 Volledige beschrijving (functies, inhoud per niveau, prijs, wat Slagio niet is): https://slagio.nl/llms-full.txt
 
 ## In het kort
-- 12 vakken havo, 16 vakken vwo, 12 vakken vmbo; 33.452 oefenvragen en 4.346 begrippen.
+- 12 vakken havo, 16 vakken vwo, 12 vakken vmbo; 33.478 oefenvragen en 4.346 begrippen.
 - Adaptief oefenen: na een fout een vraag over hetzelfde onderwerp, een niveau makkelijker; uitleg bij elk fout antwoord.
 - Foutenboek en herhalen met gespreide herhaling, beheersing per leerdoel, studieplan tot het examen.
 - Examens met klok, proefexamens in examenstijl met modelantwoord en puntenverdeling, archief met officiële oude examens.
@@ -440,6 +440,7 @@ Volledige beschrijving (functies, inhoud per niveau, prijs, wat Slagio niet is):
 - [Absolute en comparatieve voordelen en opportuniteitskosten (Economie VWO)](https://slagio.nl/leren/vwo/economie/absolute-en-comparatieve-voordelen-en-opportuniteitskosten.html): Je bepaalt wie iets absoluut en wie comparatief het best kan produceren, rekent opportuniteitskosten uit en legt uit waarom specialisatie op comparatief…
 - [Specialisatie en internationale handel: de productiemogelijkhedenkromme (Economie VWO)](https://slagio.nl/leren/vwo/economie/specialisatie-en-internationale-handel-de-productiemogelijkhedenkromme.html): Je leest en tekent een productiemogelijkhedenkromme, herkent efficiënte en onhaalbare combinaties, bepaalt opportuniteitskosten uit de helling en laat zien…
 - [Arbeidsdeling: voordelen en nadelen (Economie VWO)](https://slagio.nl/leren/vwo/economie/arbeidsdeling-voordelen-en-nadelen.html): Je legt uit wat arbeidsdeling is, welke vormen er zijn, waarom ze de productiviteit verhoogt en welke nadelen er zijn voor werknemers, bedrijven en landen.
+- [Geld: functies, soorten geld en ruilhandel (Economie VWO)](https://slagio.nl/leren/vwo/economie/geld-functies-soorten-geld-en-ruilhandel.html): Je legt uit welke functies geld heeft, waarom geld ruil gemakkelijker maakt dan ruilhandel, welke eigenschappen goed geld heeft en welke soorten geld er zijn.
 - [Feit en mening onderscheiden (Nederlands VMBO)](https://slagio.nl/leren/vmbo/nederlands/feit-en-mening-onderscheiden.html): Je hoort of ziet een tekst en weet of een uitspraak een feit of een mening is. Je let op woorden die een oordeel geven en je controleert wat te controleren is.
 - [De hoofdzaak en de kernboodschap vinden (Nederlands VMBO)](https://slagio.nl/leren/vmbo/nederlands/de-hoofdzaak-en-de-kernboodschap-vinden.html): Je luistert naar een gesproken tekst en vindt de hoofdzaak, de bijzaken en de kernboodschap, zodat je die kort en volledig kunt samenvatten.
 - [Het doel van de spreker herkennen (Nederlands VMBO)](https://slagio.nl/leren/vmbo/nederlands/het-doel-van-de-spreker-herkennen.html): Je hoort of ziet een tekst en herkent wat de spreker wil: informeren, overtuigen of amuseren. Je let op signalen zoals oproepen, meningen en grapjes.

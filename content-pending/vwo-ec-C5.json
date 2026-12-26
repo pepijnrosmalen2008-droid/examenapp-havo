@@ -1,0 +1,661 @@
+{
+ "id": "C5",
+ "lo": "ec.C.5",
+ "gs": 2,
+ "naam": "Geld: functies, soorten geld en ruilhandel",
+ "beschrijving": "Je legt uit welke functies geld heeft, waarom geld ruil gemakkelijker maakt dan ruilhandel, welke eigenschappen goed geld heeft en welke soorten geld er zijn.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Functies van geld",
+  "Geld en ruilhandel",
+  "Eigenschappen van goed geld",
+  "Soorten geld",
+  "Waardevastheid en inflatie"
+ ],
+ "sam": "Geld is ruilmiddel, rekeneenheid en bewaarmiddel. Het lost het probleem van de dubbele samenloop en de zoektijd van ruilhandel op. Goed geld is algemeen aanvaard, deelbaar, duurzaam en moeilijk na te maken. Chartaal geld zijn munten en biljetten, giraal geld is tegoed op een bankrekening. Inflatie verlaagt de koopkracht van geld.",
+ "begrippen": [
+  {
+   "t": "Geld",
+   "d": "Algemeen aanvaard ruilmiddel."
+  },
+  {
+   "t": "Ruilmiddel",
+   "d": "Geld waarmee je betaalt."
+  },
+  {
+   "t": "Rekeneenheid",
+   "d": "Waarde in één eenheid uitgedrukt."
+  },
+  {
+   "t": "Bewaarmiddel",
+   "d": "Koopkracht bewaren voor later."
+  },
+  {
+   "t": "Chartaal geld",
+   "d": "Munten en bankbiljetten."
+  },
+  {
+   "t": "Giraal geld",
+   "d": "Tegoed op een bankrekening."
+  },
+  {
+   "t": "Koopkracht",
+   "d": "Wat je met geld kunt kopen."
+  },
+  {
+   "t": "Inflatie",
+   "d": "Algemene prijsstijging."
+  },
+  {
+   "t": "Zoektijd",
+   "d": "Tijd om een ruilpartner te vinden."
+  },
+  {
+   "t": "Ruilhandel",
+   "d": "Goed tegen goed ruilen."
+  },
+  {
+   "t": "Deelbaar",
+   "d": "In kleine eenheden te gebruiken."
+  },
+  {
+   "t": "Algemeen aanvaard",
+   "d": "Iedereen accepteert het."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Welke functie heeft geld als je ermee betaalt voor boodschappen?",
+   "o": [
+    "rekeneenheid",
+    "ruilmiddel",
+    "bewaarmiddel",
+    "verzekering"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Noem bij functies van geld: ruilmiddel, rekeneenheid en bewaarmiddel. Leg daarbij steeds uit welk probleem van ruilhandel geld oplost.",
+   "uo": [
+    "Koos je rekeneenheid? Dan is dat het uitdrukken van waarde. Betalen is ruilmiddel. Zo hoort het: betalen.",
+    "Klopt: betalen, dus het antwoord is ruilmiddel. Dit is de juiste stap in de som.",
+    "Koos je bewaarmiddel? Dan is dat koopkracht bewaren. Betalen is ruilmiddel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je verzekering? Dan is dat geen functie van geld. Betalen is ruilmiddel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke functie heeft geld als je ermee betaalt voor boodschappen?"
+  },
+  {
+   "v": "Prijzen in euro maken vergelijken makkelijk. Welke functie is dit?",
+   "o": [
+    "ruilmiddel (verkeerde bewerking)",
+    "bewaarmiddel (eenheid vergeten)",
+    "belasting (andere stap)",
+    "rekeneenheid"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Noem bij functies van geld: ruilmiddel, rekeneenheid en bewaarmiddel. Leg daarbij steeds uit welk probleem van ruilhandel geld oplost.",
+   "uo": [
+    "Koos je ruilmiddel (verkeerde bewerking)? Dan is dat het betalen. Vergelijken is rekeneenheid. Zo hoort het: vergelijken.",
+    "Koos je bewaarmiddel (eenheid vergeten)? Dan is dat koopkracht bewaren. Vergelijken is rekeneenheid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je belasting (andere stap)? Dan is dat geen functie van geld. Vergelijken is rekeneenheid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: vergelijken, dus het antwoord is rekeneenheid."
+   ],
+   "uh": "Prijzen in euro maken vergelijken makkelijk. Welke functie is dit?"
+  },
+  {
+   "v": "Je spaart geld voor later. Welke functie van geld gebruik je?",
+   "o": [
+    "bewaarmiddel",
+    "ruilmiddel (verkeerde bewerking)",
+    "rekeneenheid (eenheid vergeten)",
+    "prijsmiddel (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 0,
+   "u": "Noem bij functies van geld: ruilmiddel, rekeneenheid en bewaarmiddel. Leg daarbij steeds uit welk probleem van ruilhandel geld oplost.",
+   "uo": [
+    "Klopt: sparen, dus het antwoord is bewaarmiddel. Dit is de juiste stap in de som.",
+    "Koos je ruilmiddel (verkeerde bewerking)? Dan is dat het betalen. Sparen is bewaarmiddel. Zo hoort het: sparen.",
+    "Koos je rekeneenheid (eenheid vergeten)? Dan is dat het uitdrukken van waarde. Sparen is bewaarmiddel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je prijsmiddel (andere stap)? Dan is dat geen functie van geld. Sparen is bewaarmiddel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Je spaart geld voor later. Welke functie van geld gebruik je?"
+  },
+  {
+   "v": "Welk probleem van ruilhandel lost geld op?",
+   "o": [
+    "goederen zijn te goedkoop (verkeerde bewerking)",
+    "er zijn geen producten (eenheid vergeten)",
+    "je hoeft geen partner te zoeken die jouw goed wil",
+    "de overheid verbiedt ruilen (andere stap)"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 1,
+   "u": "Noem bij functies van geld: ruilmiddel, rekeneenheid en bewaarmiddel. Leg daarbij steeds uit welk probleem van ruilhandel geld oplost.",
+   "uo": [
+    "Koos je goederen zijn te goedkoop (verkeerde bewerking)? Dan is dat niet het probleem. Geld lost het zoeken op. Zo hoort het: zoeken.",
+    "Koos je er zijn geen producten (eenheid vergeten)? Dan is dat niet het probleem. Geld lost het zoeken op. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: zoeken, dus het antwoord is je hoeft geen partner te zoeken die jouw goed wil.",
+    "Koos je de overheid verbiedt ruilen (andere stap)? Dan is dat niet het probleem. Geld lost het zoeken op. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk probleem van ruilhandel lost geld op?"
+  },
+  {
+   "v": "Wat zijn munten en bankbiljetten?",
+   "o": [
+    "giraal geld",
+    "chartaal geld",
+    "een kredietkaart",
+    "een aandeel"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 3,
+   "u": "Noem bij functies van geld: ruilmiddel, rekeneenheid en bewaarmiddel. Leg daarbij steeds uit welk probleem van ruilhandel geld oplost.",
+   "uo": [
+    "Koos je giraal geld? Dan is dat tegoed op een rekening. Munten en biljetten zijn chartaal. Zo hoort het: munten.",
+    "Klopt: munten, dus het antwoord is chartaal geld. Dit is de juiste stap in de som.",
+    "Koos je een kredietkaart? Dan is dat een betaalmiddel. Munten en biljetten zijn chartaal. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een aandeel? Dan is dat een bezit. Munten en biljetten zijn chartaal. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat zijn munten en bankbiljetten?"
+  },
+  {
+   "v": "Wat is een tegoed op een bankrekening dat je met pinpas gebruikt?",
+   "o": [
+    "chartaal geld",
+    "een aandeel",
+    "een obligatie",
+    "giraal geld"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 3,
+   "u": "Noem bij functies van geld: ruilmiddel, rekeneenheid en bewaarmiddel. Leg daarbij steeds uit welk probleem van ruilhandel geld oplost.",
+   "uo": [
+    "Koos je chartaal geld? Dan zijn dat munten en biljetten. Tegoed op de bank is giraal. Zo hoort het: bank.",
+    "Koos je een aandeel? Dan is dat een bezit. Tegoed op de bank is giraal. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een obligatie? Dan is dat een lening. Tegoed op de bank is giraal. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: bank, dus het antwoord is giraal geld. Dit is de juiste stap in de som."
+   ],
+   "uh": "Wat is een tegoed op een bankrekening dat je met pinpas gebruikt?"
+  },
+  {
+   "v": "Wat doet inflatie met de koopkracht van geld?",
+   "o": [
+    "ze daalt",
+    "ze stijgt",
+    "ze blijft gelijk",
+    "ze wordt nul"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 4,
+   "u": "Noem bij functies van geld: ruilmiddel, rekeneenheid en bewaarmiddel. Leg daarbij steeds uit welk probleem van ruilhandel geld oplost.",
+   "uo": [
+    "Klopt: prijzen, dus het antwoord is ze daalt. Dit is de juiste stap in de som.",
+    "Koos je ze stijgt? Dan is dat het tegendeel. Bij inflatie daalt de koopkracht. Zo hoort het: prijzen.",
+    "Koos je ze blijft gelijk? Dan is dat niet zo. Bij inflatie daalt de koopkracht. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze wordt nul? Dan is dat niet zo. Bij inflatie daalt de koopkracht. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat doet inflatie met de koopkracht van geld?"
+  },
+  {
+   "v": "Waarom helpt een rekeneenheid bij het kiezen tussen een jas en een boek?",
+   "o": [
+    "omdat de prijzen altijd gelijk zijn (verkeerde bewerking)",
+    "omdat de jas gratis is (eenheid vergeten)",
+    "de prijzen staan in dezelfde eenheid",
+    "omdat er geen prijzen zijn (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Noem bij functies van geld: ruilmiddel, rekeneenheid en bewaarmiddel. Leg daarbij steeds uit welk probleem van ruilhandel geld oplost.",
+   "uo": [
+    "Koos je omdat de prijzen altijd gelijk zijn (verkeerde bewerking)? Dan is dat niet zo. Ze staan in dezelfde eenheid. Zo hoort het: vergelijken.",
+    "Koos je omdat de jas gratis is (eenheid vergeten)? Dan is dat niet zo. Ze staan in dezelfde eenheid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: vergelijken, dus het antwoord is de prijzen staan in dezelfde eenheid.",
+    "Koos je omdat er geen prijzen zijn (andere stap)? Dan is dat niet zo. Ze staan in dezelfde eenheid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom helpt een rekeneenheid bij het kiezen tussen een jas en een boek?",
+   "ctx": "Geld heeft drie functies. Als ruilmiddel betaal je ermee voor goederen en diensten. Als rekeneenheid druk je de waarde van alle goederen uit in dezelfde eenheid, zodat je prijzen kunt vergelijken. Als bewaarmiddel kun je koopkracht bewaren voor later."
+  },
+  {
+   "v": "Waarom maakt geld arbeidsdeling gemakkelijker?",
+   "o": [
+    "omdat iedereen alles zelf maakt (verkeerde bewerking)",
+    "specialisten verkopen voor geld en kopen daarmee wat ze nodig hebben",
+    "omdat er geen markten zijn (eenheid vergeten)",
+    "omdat producten gratis zijn (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Noem bij functies van geld: ruilmiddel, rekeneenheid en bewaarmiddel. Leg daarbij steeds uit welk probleem van ruilhandel geld oplost.",
+   "uo": [
+    "Koos je omdat iedereen alles zelf maakt (verkeerde bewerking)? Dan is dat het tegendeel. Specialisten kopen met geld. Zo hoort het: ruil.",
+    "Klopt: ruil, dus het antwoord is specialisten verkopen voor geld en kopen daarmee wat ze nodig hebben.",
+    "Koos je omdat er geen markten zijn (eenheid vergeten)? Dan is dat niet zo. Specialisten kopen met geld. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat producten gratis zijn (andere stap)? Dan is dat niet zo. Specialisten kopen met geld. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom maakt geld arbeidsdeling gemakkelijker?",
+   "ctx": "Geld lost de problemen van ruilhandel op. Je hoeft geen partner te vinden die precies jouw goed wil en jou iets biedt wat jij wilt: je verkoopt voor geld en koopt met geld. Dat bespaart zoektijd en maakt arbeidsdeling en handel veel gemakkelijker."
+  },
+  {
+   "v": "Wat bespaart geld ten opzichte van ruilhandel vooral?",
+   "o": [
+    "de prijs van producten (verkeerde bewerking)",
+    "de productie (eenheid vergeten)",
+    "de belasting (andere stap)",
+    "zoektijd naar een ruilpartner"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Noem bij functies van geld: ruilmiddel, rekeneenheid en bewaarmiddel. Leg daarbij steeds uit welk probleem van ruilhandel geld oplost.",
+   "uo": [
+    "Koos je de prijs van producten (verkeerde bewerking)? Dan is dat niet het voordeel. Het bespaart zoektijd. Zo hoort het: zoektijd.",
+    "Koos je de productie (eenheid vergeten)? Dan is dat niet het voordeel. Het bespaart zoektijd. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de belasting (andere stap)? Dan is dat niet het voordeel. Het bespaart zoektijd. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: zoektijd, dus het antwoord is zoektijd naar een ruilpartner."
+   ],
+   "uh": "Wat bespaart geld ten opzichte van ruilhandel vooral?",
+   "ctx": "Geld lost de problemen van ruilhandel op. Je hoeft geen partner te vinden die precies jouw goed wil en jou iets biedt wat jij wilt: je verkoopt voor geld en koopt met geld. Dat bespaart zoektijd en maakt arbeidsdeling en handel veel gemakkelijker."
+  },
+  {
+   "v": "Waarom is een zeer gemakkelijk na te maken munt een slechte vorm van geld?",
+   "o": [
+    "de waarde van het geld daalt en vertrouwen verdwijnt",
+    "omdat munten zwaar zijn (verkeerde bewerking)",
+    "omdat munten rond zijn (eenheid vergeten)",
+    "omdat ze te groot zijn (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Noem bij functies van geld: ruilmiddel, rekeneenheid en bewaarmiddel. Leg daarbij steeds uit welk probleem van ruilhandel geld oplost.",
+   "uo": [
+    "Klopt: nep, dus het antwoord is de waarde van het geld daalt en vertrouwen verdwijnt.",
+    "Koos je omdat munten zwaar zijn (verkeerde bewerking)? Dan is dat niet de reden. De waarde daalt en vertrouwen verdwijnt. Zo hoort het: nep.",
+    "Koos je omdat munten rond zijn (eenheid vergeten)? Dan is dat niet de reden. De waarde daalt en vertrouwen verdwijnt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat ze te groot zijn (andere stap)? Dan is dat niet de reden. De waarde daalt en vertrouwen verdwijnt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is een zeer gemakkelijk na te maken munt een slechte vorm van geld?",
+   "ctx": "Goed geld wordt algemeen geaccepteerd, is duurzaam, draagbaar, deelbaar in kleine eenheden en moeilijk na te maken. Is het geld te makkelijk te maken, dan verliest het waarde. Is het ondeelbaar, dan is het niet bruikbaar voor kleine aankopen."
+  },
+  {
+   "v": "Waarom moet geld deelbaar zijn?",
+   "o": [
+    "omdat grote aankopen verboden zijn (verkeerde bewerking)",
+    "omdat geld dan nep is (eenheid vergeten)",
+    "je kunt dan ook kleine aankopen doen",
+    "omdat rente dan hoger wordt (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Noem bij functies van geld: ruilmiddel, rekeneenheid en bewaarmiddel. Leg daarbij steeds uit welk probleem van ruilhandel geld oplost.",
+   "uo": [
+    "Koos je omdat grote aankopen verboden zijn (verkeerde bewerking)? Dan is dat niet zo. Je kunt dan ook kleine aankopen doen. Zo hoort het: deelbaar.",
+    "Koos je omdat geld dan nep is (eenheid vergeten)? Dan is dat niet zo. Je kunt dan ook kleine aankopen doen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: deelbaar, dus het antwoord is je kunt dan ook kleine aankopen doen.",
+    "Koos je omdat rente dan hoger wordt (andere stap)? Dan is dat niet zo. Je kunt dan ook kleine aankopen doen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom moet geld deelbaar zijn?",
+   "ctx": "Goed geld wordt algemeen geaccepteerd, is duurzaam, draagbaar, deelbaar in kleine eenheden en moeilijk na te maken. Is het geld te makkelijk te maken, dan verliest het waarde. Is het ondeelbaar, dan is het niet bruikbaar voor kleine aankopen."
+  },
+  {
+   "v": "Waaruit bestaat in een moderne economie het grootste deel van het geld?",
+   "o": [
+    "uit chartaal geld",
+    "uit giraal geld",
+    "uit goud",
+    "uit ruilhandel"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Noem bij functies van geld: ruilmiddel, rekeneenheid en bewaarmiddel. Leg daarbij steeds uit welk probleem van ruilhandel geld oplost.",
+   "uo": [
+    "Koos je uit chartaal geld? Dan is dat een kleiner deel. Het grootste deel is giraal. Zo hoort het: bank.",
+    "Klopt: bank, dus het antwoord is uit giraal geld. Dit is de juiste stap in de som.",
+    "Koos je uit goud? Dan is dat geen gebruikelijk geld. Het grootste deel is giraal. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je uit ruilhandel? Dan is dat geen geld. Het grootste deel is giraal. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waaruit bestaat in een moderne economie het grootste deel van het geld?",
+   "ctx": "Chartaal geld bestaat uit munten en bankbiljetten. Giraal geld is tegoed op een bankrekening dat je met een pinpas of overschrijving kunt gebruiken. In een moderne economie bestaat het grootste deel van het geld uit giraal geld."
+  },
+  {
+   "v": "Waarom is een overschrijving betalen met giraal geld?",
+   "o": [
+    "omdat er munten worden gebruikt (verkeerde bewerking)",
+    "omdat er niets wordt betaald (eenheid vergeten)",
+    "omdat de overheid betaalt (andere stap)",
+    "het bedrag wordt tussen bankrekeningen verplaatst"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Noem bij functies van geld: ruilmiddel, rekeneenheid en bewaarmiddel. Leg daarbij steeds uit welk probleem van ruilhandel geld oplost.",
+   "uo": [
+    "Koos je omdat er munten worden gebruikt (verkeerde bewerking)? Dan is dat chartaal. Bij giraal verplaats je een tegoed. Zo hoort het: overschrijving.",
+    "Koos je omdat er niets wordt betaald (eenheid vergeten)? Dan is dat niet zo. Het tegoed verplaatst. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de overheid betaalt (andere stap)? Dan is dat niet zo. Het tegoed verplaatst. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: overschrijving, dus het antwoord is het bedrag wordt tussen bankrekeningen verplaatst."
+   ],
+   "uh": "Waarom is een overschrijving betalen met giraal geld?",
+   "ctx": "Chartaal geld bestaat uit munten en bankbiljetten. Giraal geld is tegoed op een bankrekening dat je met een pinpas of overschrijving kunt gebruiken. In een moderne economie bestaat het grootste deel van het geld uit giraal geld."
+  },
+  {
+   "v": "Waarom werkt geld bij hoge inflatie slecht als bewaarmiddel?",
+   "o": [
+    "je kunt er later minder mee kopen",
+    "omdat het geld verdwijnt (verkeerde bewerking)",
+    "omdat de rente nul is (eenheid vergeten)",
+    "omdat prijzen dalen (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "Noem bij functies van geld: ruilmiddel, rekeneenheid en bewaarmiddel. Leg daarbij steeds uit welk probleem van ruilhandel geld oplost.",
+   "uo": [
+    "Klopt: inflatie, dus het antwoord is je kunt er later minder mee kopen.",
+    "Koos je omdat het geld verdwijnt (verkeerde bewerking)? Dan is dat niet zo. De koopkracht daalt. Zo hoort het: inflatie.",
+    "Koos je omdat de rente nul is (eenheid vergeten)? Dan is dat niet de reden. De koopkracht daalt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat prijzen dalen (andere stap)? Dan is dat het tegendeel. De koopkracht daalt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom werkt geld bij hoge inflatie slecht als bewaarmiddel?",
+   "ctx": "Als prijzen stijgen (inflatie), kun je met hetzelfde bedrag minder kopen: geld verliest koopkracht. Daardoor werkt geld minder goed als bewaarmiddel. Bij hoge inflatie vertrouwen mensen hun geld minder en vluchten ze in goederen of een stabielere valuta."
+  },
+  {
+   "v": "Wat doen mensen vaak bij zeer hoge inflatie met hun geld?",
+   "o": [
+    "ze sparen nog meer in de oude munt (verkeerde bewerking)",
+    "ze geven alles weg (eenheid vergeten)",
+    "ze stappen over op goederen of een stabielere munt",
+    "ze stoppen met ruilen (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Noem bij functies van geld: ruilmiddel, rekeneenheid en bewaarmiddel. Leg daarbij steeds uit welk probleem van ruilhandel geld oplost.",
+   "uo": [
+    "Koos je ze sparen nog meer in de oude munt (verkeerde bewerking)? Dan is dat niet logisch. Ze zoeken zekerheid. Zo hoort het: vlucht.",
+    "Koos je ze geven alles weg (eenheid vergeten)? Dan is dat niet zo. Ze zoeken zekerheid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: vlucht, dus het antwoord is ze stappen over op goederen of een stabielere munt.",
+    "Koos je ze stoppen met ruilen (andere stap)? Dan is dat niet zo. Ze zoeken zekerheid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat doen mensen vaak bij zeer hoge inflatie met hun geld?",
+   "ctx": "Als prijzen stijgen (inflatie), kun je met hetzelfde bedrag minder kopen: geld verliest koopkracht. Daardoor werkt geld minder goed als bewaarmiddel. Bij hoge inflatie vertrouwen mensen hun geld minder en vluchten ze in goederen of een stabielere valuta."
+  },
+  {
+   "v": "Welke functie van geld gebruikt Sam als hij een jas koopt met zijn loon?",
+   "o": [
+    "rekeneenheid",
+    "ruilmiddel",
+    "bewaarmiddel",
+    "geen functie"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 0,
+   "u": "Noem bij functies van geld: ruilmiddel, rekeneenheid en bewaarmiddel. Leg daarbij steeds uit welk probleem van ruilhandel geld oplost.",
+   "uo": [
+    "Koos je rekeneenheid? Dan is dat het vergelijken. Koop met loon is ruilmiddel. Zo hoort het: betalen.",
+    "Klopt: betalen, dus het antwoord is ruilmiddel. Dit is de juiste stap in de som.",
+    "Koos je bewaarmiddel? Dan is dat sparen. Koop met loon is ruilmiddel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je geen functie? Dan is dat niet zo. Koop met loon is ruilmiddel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke functie van geld gebruikt Sam als hij een jas koopt met zijn loon?",
+   "ctx": "Sam krijgt 12 euro per uur en koopt met zijn loon een jas van 60 euro. Hij weet dat een boek 15 euro kost en een bioscoopkaartje 10 euro, dus hij kan alles in dezelfde eenheid vergelijken."
+  },
+  {
+   "v": "Welke functie gebruikt Sam als hij een boek van 15 euro vergelijkt met een kaartje van 10 euro?",
+   "o": [
+    "ruilmiddel (verkeerde bewerking)",
+    "bewaarmiddel (eenheid vergeten)",
+    "geen functie (andere stap)",
+    "rekeneenheid"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 0,
+   "u": "Noem bij functies van geld: ruilmiddel, rekeneenheid en bewaarmiddel. Leg daarbij steeds uit welk probleem van ruilhandel geld oplost.",
+   "uo": [
+    "Koos je ruilmiddel (verkeerde bewerking)? Dan is dat het betalen. Vergelijken is rekeneenheid. Zo hoort het: vergelijken.",
+    "Koos je bewaarmiddel (eenheid vergeten)? Dan is dat sparen. Vergelijken is rekeneenheid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je geen functie (andere stap)? Dan is dat niet zo. Vergelijken is rekeneenheid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: vergelijken, dus het antwoord is rekeneenheid."
+   ],
+   "uh": "Welke functie gebruikt Sam als hij een boek van 15 euro vergelijkt met een kaartje van 10 euro?",
+   "ctx": "Sam krijgt 12 euro per uur en koopt met zijn loon een jas van 60 euro. Hij weet dat een boek 15 euro kost en een bioscoopkaartje 10 euro, dus hij kan alles in dezelfde eenheid vergelijken."
+  },
+  {
+   "v": "Hoeveel uur moet Sam werken voor een jas van 60 euro?",
+   "o": [
+    "5 uur",
+    "12 uur",
+    "72 uur",
+    "720 uur"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 0,
+   "u": "Noem bij functies van geld: ruilmiddel, rekeneenheid en bewaarmiddel. Leg daarbij steeds uit welk probleem van ruilhandel geld oplost.",
+   "uo": [
+    "Klopt: 60 : 12, dus het antwoord is 5 uur. Dit is de juiste stap in de som.",
+    "Koos je 12 uur? Dan neem je het uurloon. 60 : 12 = 5. Zo hoort het: 60 : 12.",
+    "Koos je 72 uur? Dan tel je op. 60 : 12 = 5. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 720 uur? Dan vermenigvuldig je. 60 : 12 = 5. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel uur moet Sam werken voor een jas van 60 euro?",
+   "ctx": "Sam krijgt 12 euro per uur en koopt met zijn loon een jas van 60 euro. Hij weet dat een boek 15 euro kost en een bioscoopkaartje 10 euro, dus hij kan alles in dezelfde eenheid vergelijken."
+  },
+  {
+   "v": "Waarom werkt de fietsenmaker niet mee aan een ruil van brood tegen een fiets?",
+   "o": [
+    "omdat hij geen fietsen heeft",
+    "omdat brood te duur is",
+    "hij wil geen brood",
+    "omdat de overheid het verbiedt"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 1,
+   "u": "Noem bij functies van geld: ruilmiddel, rekeneenheid en bewaarmiddel. Leg daarbij steeds uit welk probleem van ruilhandel geld oplost.",
+   "uo": [
+    "Koos je omdat hij geen fietsen heeft? Dan is dat niet zo. Hij wil geen brood. Zo hoort het: samenloop.",
+    "Koos je omdat brood te duur is? Dan is dat niet de reden. Hij wil geen brood. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: samenloop, dus het antwoord is hij wil geen brood.",
+    "Koos je omdat de overheid het verbiedt? Dan is dat niet de reden. Hij wil geen brood. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom werkt de fietsenmaker niet mee aan een ruil van brood tegen een fiets?",
+   "ctx": "Een bakker wil een fiets, maar de fietsenmaker wil geen brood. Hij verkoopt zijn brood daarom voor geld aan klanten en koopt met dat geld de fiets."
+  },
+  {
+   "v": "Hoe lost geld het probleem van de bakker op?",
+   "o": [
+    "hij maakt zelf een fiets (verkeerde bewerking)",
+    "hij verkoopt brood voor geld en betaalt daarmee de fiets",
+    "hij ruilt tegen kippen (eenheid vergeten)",
+    "hij stopt met bakken (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "Noem bij functies van geld: ruilmiddel, rekeneenheid en bewaarmiddel. Leg daarbij steeds uit welk probleem van ruilhandel geld oplost.",
+   "uo": [
+    "Koos je hij maakt zelf een fiets (verkeerde bewerking)? Dan is dat niet het voorbeeld. Hij gebruikt geld als tussenstap. Zo hoort het: tussenstap.",
+    "Klopt: tussenstap, dus het antwoord is hij verkoopt brood voor geld en betaalt daarmee de fiets.",
+    "Koos je hij ruilt tegen kippen (eenheid vergeten)? Dan is dat een omweg. Hij gebruikt geld als tussenstap. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je hij stopt met bakken (andere stap)? Dan is dat niet het voorbeeld. Hij gebruikt geld als tussenstap. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe lost geld het probleem van de bakker op?",
+   "ctx": "Een bakker wil een fiets, maar de fietsenmaker wil geen brood. Hij verkoopt zijn brood daarom voor geld aan klanten en koopt met dat geld de fiets."
+  },
+  {
+   "v": "Hoeveel procent van haar koopkracht verliest Marie ongeveer?",
+   "o": [
+    "10% (verkeerde bewerking)",
+    "1% (eenheid vergeten)",
+    "0% (andere stap)",
+    "ongeveer 9%"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Noem bij functies van geld: ruilmiddel, rekeneenheid en bewaarmiddel. Leg daarbij steeds uit welk probleem van ruilhandel geld oplost.",
+   "uo": [
+    "Koos je 10% (verkeerde bewerking)? Dan neem je de inflatie als verlies. Het verlies is 100 : 1 100 ≈ 9%. Zo hoort het: 100 : 1 100.",
+    "Koos je 1% (eenheid vergeten)? Dan is dat niet zo. Het verlies is ongeveer 9%. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 0% (andere stap)? Dan is dat niet zo. Haar geld koopt minder. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 100 : 1 100, dus het antwoord is ongeveer 9%."
+   ],
+   "uh": "Hoeveel procent van haar koopkracht verliest Marie ongeveer?",
+   "ctx": "In een land stijgen de prijzen met 10% per jaar. Marie spaart 1 000 euro in een kluis zonder rente. Na een jaar kost haar mandje boodschappen van 1 000 euro nu 1 100 euro."
+  },
+  {
+   "v": "Welke functie van geld werkt voor Marie minder goed door de inflatie?",
+   "o": [
+    "bewaarmiddel",
+    "ruilmiddel (verkeerde bewerking)",
+    "rekeneenheid (eenheid vergeten)",
+    "geen enkele (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Noem bij functies van geld: ruilmiddel, rekeneenheid en bewaarmiddel. Leg daarbij steeds uit welk probleem van ruilhandel geld oplost.",
+   "uo": [
+    "Klopt: bewaren, dus het antwoord is bewaarmiddel. Dit is de juiste stap in de som.",
+    "Koos je ruilmiddel (verkeerde bewerking)? Dan is dat het betalen. Het bewaren werkt slechter. Zo hoort het: bewaren.",
+    "Koos je rekeneenheid (eenheid vergeten)? Dan is dat het vergelijken. Het bewaren werkt slechter. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je geen enkele (andere stap)? Dan is dat niet zo. Het bewaren werkt slechter. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke functie van geld werkt voor Marie minder goed door de inflatie?",
+   "ctx": "In een land stijgen de prijzen met 10% per jaar. Marie spaart 1 000 euro in een kluis zonder rente. Na een jaar kost haar mandje boodschappen van 1 000 euro nu 1 100 euro."
+  },
+  {
+   "v": "Wat kan Marie doen om haar koopkracht beter te bewaren?",
+   "o": [
+    "haar geld in de kluis laten (verkeerde bewerking)",
+    "haar geld uitgeven zonder plan (eenheid vergeten)",
+    "haar geld sparen tegen een rente die minstens de inflatie dekt",
+    "haar geld weggeven (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Noem bij functies van geld: ruilmiddel, rekeneenheid en bewaarmiddel. Leg daarbij steeds uit welk probleem van ruilhandel geld oplost.",
+   "uo": [
+    "Koos je haar geld in de kluis laten (verkeerde bewerking)? Dan verlies je dat koopkracht. Een rente boven de inflatie helpt. Zo hoort het: rente.",
+    "Koos je haar geld uitgeven zonder plan (eenheid vergeten)? Dan is dat geen bewaren. Een rente boven de inflatie helpt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: rente, dus het antwoord is haar geld sparen tegen een rente die minstens de inflatie dekt.",
+    "Koos je haar geld weggeven (andere stap)? Dan is dat geen bewaren. Een rente boven de inflatie helpt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat kan Marie doen om haar koopkracht beter te bewaren?",
+   "ctx": "In een land stijgen de prijzen met 10% per jaar. Marie spaart 1 000 euro in een kluis zonder rente. Na een jaar kost haar mandje boodschappen van 1 000 euro nu 1 100 euro."
+  },
+  {
+   "v": "Waarom is duurzaamheid een eigenschap van goed geld?",
+   "o": [
+    "omdat geld snel moet verslijten",
+    "het geld moet zijn waarde kunnen behouden en blijven bestaan",
+    "omdat het geld nooit gebruikt wordt",
+    "omdat het geld zwaar moet zijn"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Noem bij functies van geld: ruilmiddel, rekeneenheid en bewaarmiddel. Leg daarbij steeds uit welk probleem van ruilhandel geld oplost.",
+   "uo": [
+    "Koos je omdat geld snel moet verslijten? Dan is dat het tegendeel. Goed geld blijft bestaan. Zo hoort het: duurzaam.",
+    "Klopt: duurzaam, dus het antwoord is het geld moet zijn waarde kunnen behouden en blijven bestaan.",
+    "Koos je omdat het geld nooit gebruikt wordt? Dan is dat niet de reden. Goed geld blijft bestaan. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat het geld zwaar moet zijn? Dan is dat niet de reden. Goed geld blijft bestaan. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is duurzaamheid een eigenschap van goed geld?",
+   "ctx": "Goed geld wordt algemeen geaccepteerd, is duurzaam, draagbaar, deelbaar in kleine eenheden en moeilijk na te maken. Is het geld te makkelijk te maken, dan verliest het waarde. Is het ondeelbaar, dan is het niet bruikbaar voor kleine aankopen."
+  },
+  {
+   "v": "Hoeveel boodschappen kan Marie na het jaar met haar 1 000 euro kopen vergeleken met eerder?",
+   "o": [
+    "meer, de prijs is gedaald",
+    "evenveel, het bedrag is gelijk",
+    "geen enkele boodschap",
+    "minder, het mandje kost nu 1 100 euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Noem bij functies van geld: ruilmiddel, rekeneenheid en bewaarmiddel. Leg daarbij steeds uit welk probleem van ruilhandel geld oplost.",
+   "uo": [
+    "Koos je meer, de prijs is gedaald? Dan is dat niet zo. De prijs is gestegen. Zo hoort het: koopkracht.",
+    "Koos je evenveel, het bedrag is gelijk? Dan is dat niet zo. De prijzen zijn gestegen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je geen enkele boodschap? Dan is dat te sterk. Ze kan nog 1 000 van 1 100 kopen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: koopkracht, dus het antwoord is minder, het mandje kost nu 1 100 euro."
+   ],
+   "uh": "Hoeveel boodschappen kan Marie na het jaar met haar 1 000 euro kopen vergeleken met eerder?",
+   "ctx": "In een land stijgen de prijzen met 10% per jaar. Marie spaart 1 000 euro in een kluis zonder rente. Na een jaar kost haar mandje boodschappen van 1 000 euro nu 1 100 euro."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Sam krijgt 12 euro per uur en koopt met zijn loon een jas van 60 euro. Hij weet dat een boek 15 euro kost en een bioscoopkaartje 10 euro, dus hij kan alles in dezelfde eenheid vergelijken.",
+   "v": "Noem twee functies van geld die in dit voorbeeld zichtbaar zijn en leg ze uit.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Ruilmiddel: hij betaalt de jas met zijn loon (1p). Rekeneenheid: hij vergelijkt prijzen in één eenheid (1p). Daardoor kan hij makkelijk kiezen (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een bakker wil een fiets, maar de fietsenmaker wil geen brood. Hij verkoopt zijn brood daarom voor geld aan klanten en koopt met dat geld de fiets.",
+   "v": "Leg uit welk probleem van ruilhandel geld hier oplost.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Dubbele samenloop van behoeften ontbreekt (1p). Geld is een algemeen aanvaard ruilmiddel (1p). Het bespaart zoektijd (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "In een land stijgen de prijzen met 10% per jaar. Marie spaart 1 000 euro in een kluis zonder rente. Na een jaar kost haar mandje boodschappen van 1 000 euro nu 1 100 euro.",
+   "v": "Leg uit wat er met de koopkracht van Marie gebeurt en welke functie van geld wordt aangetast.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Met 1 000 euro koopt zij na een jaar minder dan voorheen (1p). Koopkracht daalt door inflatie (1p). De functie van bewaarmiddel werkt slechter (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een samenleving gebruikt zeldzame schelpen als geld. Eén dag worden grote hoeveelheden schelpen gevonden aan het strand. Handelaren merken dat prijzen in schelpen stijgen.",
+   "v": "Leg uit waarom de schelpen minder goed geld worden.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Schelpen zijn niet langer schaars (1p). De waarde per schelp daalt en prijzen stijgen (1p). Het vertrouwen als bewaarmiddel en rekeneenheid neemt af (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een bank biedt klanten giraal geld aan en een muntenautomaat voor chartaal geld. Een klant vraagt waarom het eerste vaker wordt gebruikt dan het tweede.",
+   "v": "Geef het verschil tussen chartaal en giraal geld en een reden voor het gebruik van giraal geld.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Chartaal: munten en biljetten, giraal: tegoed op een rekening (1p). Giraal is veiliger en makkelijker voor grote bedragen (1p). Het wordt met pinpas of overschrijving gebruikt (1p)."
+  }
+ ]
+}
