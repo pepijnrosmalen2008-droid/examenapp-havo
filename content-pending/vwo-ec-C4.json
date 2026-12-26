@@ -1,0 +1,661 @@
+{
+ "id": "C4",
+ "lo": "ec.C.4",
+ "gs": 2,
+ "naam": "Arbeidsdeling: voordelen en nadelen",
+ "beschrijving": "Je legt uit wat arbeidsdeling is, welke vormen er zijn, waarom ze de productiviteit verhoogt en welke nadelen er zijn voor werknemers, bedrijven en landen.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Vormen van arbeidsdeling",
+  "Voordelen van arbeidsdeling",
+  "Nadelen van arbeidsdeling",
+  "Productiviteit berekenen",
+  "Arbeidsdeling en ruil"
+ ],
+ "sam": "Arbeidsdeling is het verdelen van een proces in taken voor verschillende mensen: functioneel, als beroepsspecialisatie of internationaal. Voordelen zijn oefening, tijdwinst en betere inzet van machines, waardoor de productiviteit stijgt. Nadelen zijn eentonig werk, afhankelijkheid en kwetsbaarheid. Arbeidsdeling vraagt een goed ruilsysteem.",
+ "begrippen": [
+  {
+   "t": "Arbeidsdeling",
+   "d": "Taken verdelen over verschillende mensen."
+  },
+  {
+   "t": "Functionele arbeidsdeling",
+   "d": "Proces verdelen in deeltaken."
+  },
+  {
+   "t": "Beroepsspecialisatie",
+   "d": "Kiezen voor een beroep."
+  },
+  {
+   "t": "Internationale arbeidsdeling",
+   "d": "Landen specialiseren zich."
+  },
+  {
+   "t": "Productiviteit",
+   "d": "Productie per werknemer."
+  },
+  {
+   "t": "Oefening",
+   "d": "Vaardiger worden door herhaling."
+  },
+  {
+   "t": "Eentonig werk",
+   "d": "Steeds dezelfde taak."
+  },
+  {
+   "t": "Afhankelijkheid",
+   "d": "Aangewezen zijn op anderen."
+  },
+  {
+   "t": "Kwetsbaarheid",
+   "d": "Een storing legt alles stil."
+  },
+  {
+   "t": "Specialisatie",
+   "d": "Zich richten op één taak of product."
+  },
+  {
+   "t": "Ruil",
+   "d": "Vrijwillige uitwisseling."
+  },
+  {
+   "t": "Motivatie",
+   "d": "Wil om te werken."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Hoe noem je het verdelen van een proces in taken voor verschillende mensen?",
+   "o": [
+    "arbeidsproductiviteit",
+    "arbeidsdeling",
+    "automatisering",
+    "concurrentie"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Noem bij voordelen: oefening, tijdwinst en machines. Bij nadelen: eentonig werk, afhankelijkheid en kwetsbaarheid. Koppel arbeidsdeling altijd aan ruil: wie specialiseert, is afhankelijk van anderen.",
+   "uo": [
+    "Koos je arbeidsproductiviteit? Dan is dat de productie per werknemer. Het verdelen van taken is arbeidsdeling. Zo hoort het: taken.",
+    "Klopt: taken, dus het antwoord is arbeidsdeling. Dit is de juiste stap in de som.",
+    "Koos je automatisering? Dan is dat het inzetten van machines. Het verdelen van taken is arbeidsdeling. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je concurrentie? Dan is dat strijd tussen aanbieders. Het verdelen van taken is arbeidsdeling. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe noem je het verdelen van een proces in taken voor verschillende mensen?"
+  },
+  {
+   "v": "Een bakker kiest ervoor alleen bakker te zijn. Welke vorm van arbeidsdeling is dit?",
+   "o": [
+    "functionele arbeidsdeling",
+    "internationale arbeidsdeling",
+    "geen arbeidsdeling",
+    "beroepsspecialisatie"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Noem bij voordelen: oefening, tijdwinst en machines. Bij nadelen: eentonig werk, afhankelijkheid en kwetsbaarheid. Koppel arbeidsdeling altijd aan ruil: wie specialiseert, is afhankelijk van anderen.",
+   "uo": [
+    "Koos je functionele arbeidsdeling? Dan is dat het verdelen van deeltaken binnen een bedrijf. Een beroep kiezen is beroepsspecialisatie.",
+    "Koos je internationale arbeidsdeling? Dan is dat specialisatie van landen. Een beroep kiezen is beroepsspecialisatie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je geen arbeidsdeling? Dan is er wel arbeidsdeling. Een beroep kiezen is beroepsspecialisatie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: beroep, dus het antwoord is beroepsspecialisatie."
+   ],
+   "uh": "Een bakker kiest ervoor alleen bakker te zijn. Welke vorm van arbeidsdeling is dit?"
+  },
+  {
+   "v": "Landen specialiseren zich in verschillende producten. Welke vorm van arbeidsdeling is dit?",
+   "o": [
+    "internationale arbeidsdeling",
+    "functionele arbeidsdeling (verkeerde bewerking)",
+    "beroepsspecialisatie (eenheid vergeten)",
+    "ruilhandel (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 0,
+   "u": "Noem bij voordelen: oefening, tijdwinst en machines. Bij nadelen: eentonig werk, afhankelijkheid en kwetsbaarheid. Koppel arbeidsdeling altijd aan ruil: wie specialiseert, is afhankelijk van anderen.",
+   "uo": [
+    "Klopt: landen, dus het antwoord is internationale arbeidsdeling.",
+    "Koos je functionele arbeidsdeling (verkeerde bewerking)? Dan is dat binnen een bedrijf. Landen specialiseren is internationale arbeidsdeling.",
+    "Koos je beroepsspecialisatie (eenheid vergeten)? Dan is dat een persoon met een beroep. Landen specialiseren is internationale arbeidsdeling.",
+    "Koos je ruilhandel (andere stap)? Dan is dat goed tegen goed ruilen. Landen specialiseren is internationale arbeidsdeling. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Landen specialiseren zich in verschillende producten. Welke vorm van arbeidsdeling is dit?"
+  },
+  {
+   "v": "Een medewerker raakt door oefening steeds vaardiger. Welk voordeel van arbeidsdeling is dit?",
+   "o": [
+    "lagere productiviteit (verkeerde bewerking)",
+    "meer ziekteverzuim (eenheid vergeten)",
+    "hogere vaardigheid door oefening",
+    "minder ruil (andere stap)"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 1,
+   "u": "Noem bij voordelen: oefening, tijdwinst en machines. Bij nadelen: eentonig werk, afhankelijkheid en kwetsbaarheid. Koppel arbeidsdeling altijd aan ruil: wie specialiseert, is afhankelijk van anderen.",
+   "uo": [
+    "Koos je lagere productiviteit (verkeerde bewerking)? Dan is dat geen voordeel. Oefening geeft hogere vaardigheid. Zo hoort het: oefening.",
+    "Koos je meer ziekteverzuim (eenheid vergeten)? Dan is dat geen voordeel. Oefening geeft hogere vaardigheid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: oefening, dus het antwoord is hogere vaardigheid door oefening.",
+    "Koos je minder ruil (andere stap)? Dan is dat geen voordeel. Oefening geeft hogere vaardigheid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een medewerker raakt door oefening steeds vaardiger. Welk voordeel van arbeidsdeling is dit?"
+  },
+  {
+   "v": "Wat is een nadeel van arbeidsdeling voor werknemers?",
+   "o": [
+    "meer variatie in het werk",
+    "eentonig werk",
+    "hogere vaardigheid",
+    "meer tijdwinst"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 2,
+   "u": "Noem bij voordelen: oefening, tijdwinst en machines. Bij nadelen: eentonig werk, afhankelijkheid en kwetsbaarheid. Koppel arbeidsdeling altijd aan ruil: wie specialiseert, is afhankelijk van anderen.",
+   "uo": [
+    "Koos je meer variatie in het werk? Dan is dat het tegendeel. Eentonig werk is het nadeel. Zo hoort het: eentonig.",
+    "Klopt: eentonig, dus het antwoord is eentonig werk. Dit is de juiste stap in de som.",
+    "Koos je hogere vaardigheid? Dan is dat een voordeel. Eentonig werk is het nadeel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je meer tijdwinst? Dan is dat een voordeel. Eentonig werk is het nadeel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat is een nadeel van arbeidsdeling voor werknemers?"
+  },
+  {
+   "v": "Hoe bereken je de productiviteit?",
+   "o": [
+    "totale productie maal het aantal werknemers (verkeerde bewerking)",
+    "het aantal werknemers gedeeld door de productie (eenheid vergeten)",
+    "totale productie min het aantal werknemers (andere stap)",
+    "totale productie gedeeld door het aantal werknemers"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 3,
+   "u": "Noem bij voordelen: oefening, tijdwinst en machines. Bij nadelen: eentonig werk, afhankelijkheid en kwetsbaarheid. Koppel arbeidsdeling altijd aan ruil: wie specialiseert, is afhankelijk van anderen.",
+   "uo": [
+    "Koos je totale productie maal het aantal werknemers (verkeerde bewerking)? Dan vermenigvuldig je dan. Je deelt door het aantal. Zo hoort het: delen.",
+    "Koos je het aantal werknemers gedeeld door de productie (eenheid vergeten)? Dan draai je dan om. Je deelt productie door werknemers. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je totale productie min het aantal werknemers (andere stap)? Dan trek je dan af. Je deelt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: delen, dus het antwoord is totale productie gedeeld door het aantal werknemers."
+   ],
+   "uh": "Hoe bereken je de productiviteit?"
+  },
+  {
+   "v": "Wat is nodig om specialisatie zinvol te maken?",
+   "o": [
+    "ruil van de producten",
+    "minder productie",
+    "geen markten",
+    "gelijke taken voor iedereen"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 4,
+   "u": "Noem bij voordelen: oefening, tijdwinst en machines. Bij nadelen: eentonig werk, afhankelijkheid en kwetsbaarheid. Koppel arbeidsdeling altijd aan ruil: wie specialiseert, is afhankelijk van anderen.",
+   "uo": [
+    "Klopt: ruil, dus het antwoord is ruil van de producten.",
+    "Koos je minder productie? Dan is dat niet het doel. Specialisatie vraagt ruil. Zo hoort het: ruil.",
+    "Koos je geen markten? Dan is dat het tegendeel. Specialisatie vraagt ruil. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je gelijke taken voor iedereen? Dan is dat geen specialisatie. Specialisatie vraagt ruil. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat is nodig om specialisatie zinvol te maken?"
+  },
+  {
+   "v": "Een fabriek verdeelt het maken van een stoel in zagen, schuren en monteren. Welke vorm is dit?",
+   "o": [
+    "beroepsspecialisatie",
+    "internationale arbeidsdeling",
+    "functionele arbeidsdeling",
+    "ruilhandel"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Noem bij voordelen: oefening, tijdwinst en machines. Bij nadelen: eentonig werk, afhankelijkheid en kwetsbaarheid. Koppel arbeidsdeling altijd aan ruil: wie specialiseert, is afhankelijk van anderen.",
+   "uo": [
+    "Koos je beroepsspecialisatie? Dan is dat de keuze voor een beroep. Verdelen in deeltaken is functioneel. Zo hoort het: deeltaken.",
+    "Koos je internationale arbeidsdeling? Dan is dat tussen landen. Verdelen in deeltaken is functioneel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: deeltaken, dus het antwoord is functionele arbeidsdeling.",
+    "Koos je ruilhandel? Dan is dat goed tegen goed. Verdelen in deeltaken is functioneel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een fabriek verdeelt het maken van een stoel in zagen, schuren en monteren. Welke vorm is dit?",
+   "ctx": "Arbeidsdeling betekent dat een productieproces wordt verdeeld in afzonderlijke taken die door verschillende mensen worden uitgevoerd. Bij functionele arbeidsdeling verdeel je een proces in deeltaken, bij beroepsspecialisatie kiest iemand een beroep, en bij internationale arbeidsdeling specialiseren landen zich."
+  },
+  {
+   "v": "Waarom bespaart arbeidsdeling tijd?",
+   "o": [
+    "omdat taken verdwijnen (verkeerde bewerking)",
+    "werknemers wisselen niet steeds van taak",
+    "omdat machines niet nodig zijn (eenheid vergeten)",
+    "omdat werknemers langzamer werken (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Noem bij voordelen: oefening, tijdwinst en machines. Bij nadelen: eentonig werk, afhankelijkheid en kwetsbaarheid. Koppel arbeidsdeling altijd aan ruil: wie specialiseert, is afhankelijk van anderen.",
+   "uo": [
+    "Koos je omdat taken verdwijnen (verkeerde bewerking)? Dan is dat niet zo. Er gaat geen tijd verloren met wisselen. Zo hoort het: wisselen.",
+    "Klopt: wisselen, dus het antwoord is werknemers wisselen niet steeds van taak.",
+    "Koos je omdat machines niet nodig zijn (eenheid vergeten)? Dan is dat niet zo. Er gaat geen tijd verloren met wisselen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat werknemers langzamer werken (andere stap)? Dan is dat niet zo. Er gaat geen tijd verloren met wisselen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom bespaart arbeidsdeling tijd?",
+   "ctx": "Voordelen van arbeidsdeling zijn: mensen worden vaardiger door oefening, er gaat geen tijd verloren met wisselen van taak en machines kunnen beter worden ingezet. Daardoor stijgt de productiviteit: de productie per werknemer. Ook kan iedereen doen waar hij het best in is."
+  },
+  {
+   "v": "Waarom kunnen machines beter worden ingezet bij arbeidsdeling?",
+   "o": [
+    "omdat machines taken zelf verdelen (verkeerde bewerking)",
+    "omdat machines geen taken uitvoeren (eenheid vergeten)",
+    "omdat werknemers dan stoppen (andere stap)",
+    "een machine hoort bij een vaste deeltaak"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Noem bij voordelen: oefening, tijdwinst en machines. Bij nadelen: eentonig werk, afhankelijkheid en kwetsbaarheid. Koppel arbeidsdeling altijd aan ruil: wie specialiseert, is afhankelijk van anderen.",
+   "uo": [
+    "Koos je omdat machines taken zelf verdelen (verkeerde bewerking)? Dan is dat niet zo. Een machine hoort bij een vaste deeltaak. Zo hoort het: machines.",
+    "Koos je omdat machines geen taken uitvoeren (eenheid vergeten)? Dan is dat niet zo. Een machine hoort bij een vaste deeltaak. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat werknemers dan stoppen (andere stap)? Dan is dat niet zo. Een machine hoort bij een vaste deeltaak. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: machines, dus het antwoord is een machine hoort bij een vaste deeltaak."
+   ],
+   "uh": "Waarom kunnen machines beter worden ingezet bij arbeidsdeling?",
+   "ctx": "Voordelen van arbeidsdeling zijn: mensen worden vaardiger door oefening, er gaat geen tijd verloren met wisselen van taak en machines kunnen beter worden ingezet. Daardoor stijgt de productiviteit: de productie per werknemer. Ook kan iedereen doen waar hij het best in is."
+  },
+  {
+   "v": "Waarom is een lange keten met arbeidsdeling kwetsbaar?",
+   "o": [
+    "één storing kan het hele proces stilzetten",
+    "omdat taken verdwijnen (verkeerde bewerking)",
+    "omdat niemand werkt (eenheid vergeten)",
+    "omdat machines nooit stuk gaan (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Noem bij voordelen: oefening, tijdwinst en machines. Bij nadelen: eentonig werk, afhankelijkheid en kwetsbaarheid. Koppel arbeidsdeling altijd aan ruil: wie specialiseert, is afhankelijk van anderen.",
+   "uo": [
+    "Klopt: keten, dus het antwoord is één storing kan het hele proces stilzetten.",
+    "Koos je omdat taken verdwijnen (verkeerde bewerking)? Dan is dat niet de reden. Eén storing legt het proces stil. Zo hoort het: keten.",
+    "Koos je omdat niemand werkt (eenheid vergeten)? Dan is dat niet zo. Eén storing legt het proces stil. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat machines nooit stuk gaan (andere stap)? Dan is dat niet zo. Eén storing legt het proces stil. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is een lange keten met arbeidsdeling kwetsbaar?",
+   "ctx": "Nadelen van arbeidsdeling zijn: eentonig werk dat kan leiden tot verveling en lagere motivatie, afhankelijkheid van anderen en een kwetsbare keten waarin één storing het hele proces stilzet. Werknemers zijn ook moeilijker inwisselbaar bij ziekte."
+  },
+  {
+   "v": "Waarom kan eentonig werk de productiviteit verlagen?",
+   "o": [
+    "omdat ze te veel oefenen (verkeerde bewerking)",
+    "omdat de machines sneller gaan (eenheid vergeten)",
+    "werknemers raken minder gemotiveerd",
+    "omdat de prijs stijgt (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Noem bij voordelen: oefening, tijdwinst en machines. Bij nadelen: eentonig werk, afhankelijkheid en kwetsbaarheid. Koppel arbeidsdeling altijd aan ruil: wie specialiseert, is afhankelijk van anderen.",
+   "uo": [
+    "Koos je omdat ze te veel oefenen (verkeerde bewerking)? Dan is dat een voordeel. Eentonig werk verlaagt de motivatie. Zo hoort het: motivatie.",
+    "Koos je omdat de machines sneller gaan (eenheid vergeten)? Dan is dat niet de reden. Eentonig werk verlaagt de motivatie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: motivatie, dus het antwoord is werknemers raken minder gemotiveerd.",
+    "Koos je omdat de prijs stijgt (andere stap)? Dan is dat niet de reden. Eentonig werk verlaagt de motivatie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom kan eentonig werk de productiviteit verlagen?",
+   "ctx": "Nadelen van arbeidsdeling zijn: eentonig werk dat kan leiden tot verveling en lagere motivatie, afhankelijkheid van anderen en een kwetsbare keten waarin één storing het hele proces stilzet. Werknemers zijn ook moeilijker inwisselbaar bij ziekte."
+  },
+  {
+   "v": "Vier arbeiders maken samen 60 stuks. Hoeveel is de productiviteit per arbeider?",
+   "o": [
+    "240 stuks",
+    "15 stuks",
+    "56 stuks",
+    "64 stuks"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Noem bij voordelen: oefening, tijdwinst en machines. Bij nadelen: eentonig werk, afhankelijkheid en kwetsbaarheid. Koppel arbeidsdeling altijd aan ruil: wie specialiseert, is afhankelijk van anderen.",
+   "uo": [
+    "Koos je 240 stuks? Dan vermenigvuldig je dan. Je deelt door het aantal. Zo hoort het: 60 : 4.",
+    "Klopt: 60 : 4, dus het antwoord is 15 stuks. Dit is de juiste stap in de som.",
+    "Koos je 56 stuks? Dan trek je dan af. Je deelt door het aantal. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 64 stuks? Dan tel je op. Je deelt door het aantal. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Vier arbeiders maken samen 60 stuks. Hoeveel is de productiviteit per arbeider?",
+   "ctx": "Productiviteit is de productie per arbeidskracht, per uur of per dag. Je berekent haar door de totale productie te delen door het aantal arbeiders. Stijgt de productiviteit, dan wordt met dezelfde arbeid meer gemaakt."
+  },
+  {
+   "v": "Wat betekent een hogere productiviteit?",
+   "o": [
+    "met meer arbeid wordt minder gemaakt (verkeerde bewerking)",
+    "er zijn meer werknemers nodig (eenheid vergeten)",
+    "de prijs is lager (andere stap)",
+    "met dezelfde arbeid wordt meer gemaakt"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Noem bij voordelen: oefening, tijdwinst en machines. Bij nadelen: eentonig werk, afhankelijkheid en kwetsbaarheid. Koppel arbeidsdeling altijd aan ruil: wie specialiseert, is afhankelijk van anderen.",
+   "uo": [
+    "Koos je met meer arbeid wordt minder gemaakt (verkeerde bewerking)? Dan is dat het tegendeel. Hogere productiviteit is meer met dezelfde arbeid.",
+    "Koos je er zijn meer werknemers nodig (eenheid vergeten)? Dan is dat niet zo. Hogere productiviteit is meer met dezelfde arbeid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de prijs is lager (andere stap)? Dan is dat niet de betekenis. Hogere productiviteit is meer met dezelfde arbeid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: meer, dus het antwoord is met dezelfde arbeid wordt meer gemaakt."
+   ],
+   "uh": "Wat betekent een hogere productiviteit?",
+   "ctx": "Productiviteit is de productie per arbeidskracht, per uur of per dag. Je berekent haar door de totale productie te delen door het aantal arbeiders. Stijgt de productiviteit, dan wordt met dezelfde arbeid meer gemaakt."
+  },
+  {
+   "v": "Wat gebeurt er met de productie per werknemer als zijn vaardigheid stijgt?",
+   "o": [
+    "ze stijgt, hij maakt meer in dezelfde tijd",
+    "ze daalt, hij werkt trager (verkeerde bewerking)",
+    "ze blijft altijd gelijk (eenheid vergeten)",
+    "ze wordt nul (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 1,
+   "u": "Noem bij voordelen: oefening, tijdwinst en machines. Bij nadelen: eentonig werk, afhankelijkheid en kwetsbaarheid. Koppel arbeidsdeling altijd aan ruil: wie specialiseert, is afhankelijk van anderen.",
+   "uo": [
+    "Klopt: oefening, dus het antwoord is ze stijgt, hij maakt meer in dezelfde tijd.",
+    "Koos je ze daalt, hij werkt trager (verkeerde bewerking)? Dan is dat het tegendeel. Oefening verhoogt de productie. Zo hoort het: oefening.",
+    "Koos je ze blijft altijd gelijk (eenheid vergeten)? Dan is dat niet zo. Oefening verhoogt de productie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze wordt nul (andere stap)? Dan is dat niet zo. Oefening verhoogt de productie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat gebeurt er met de productie per werknemer als zijn vaardigheid stijgt?",
+   "ctx": "Voordelen van arbeidsdeling zijn: mensen worden vaardiger door oefening, er gaat geen tijd verloren met wisselen van taak en machines kunnen beter worden ingezet. Daardoor stijgt de productiviteit: de productie per werknemer. Ook kan iedereen doen waar hij het best in is."
+  },
+  {
+   "v": "Bij gelijke arbeiders stijgt de productie van 100 naar 120 stuks. Hoeveel procent stijgt de productiviteit?",
+   "o": [
+    "120%",
+    "2%",
+    "20%",
+    "83%"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 3,
+   "u": "Noem bij voordelen: oefening, tijdwinst en machines. Bij nadelen: eentonig werk, afhankelijkheid en kwetsbaarheid. Koppel arbeidsdeling altijd aan ruil: wie specialiseert, is afhankelijk van anderen.",
+   "uo": [
+    "Koos je 120%? Dan is dat het nieuwe niveau. De stijging is 20 : 100 = 20%. Zo hoort het: 20 : 100.",
+    "Koos je 2%? Dan neem je 2 in plaats van 20. De stijging is 20 : 100 = 20%. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 20 : 100, dus het antwoord is 20%. Dit is de juiste stap in de som.",
+    "Koos je 83%? Dan is dat niet zo. De stijging is 20 : 100 = 20%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bij gelijke arbeiders stijgt de productie van 100 naar 120 stuks. Hoeveel procent stijgt de productiviteit?",
+   "ctx": "Productiviteit is de productie per arbeidskracht, per uur of per dag. Je berekent haar door de totale productie te delen door het aantal arbeiders. Stijgt de productiviteit, dan wordt met dezelfde arbeid meer gemaakt."
+  },
+  {
+   "v": "Waarom hoort bij arbeidsdeling een goed ruilsysteem?",
+   "o": [
+    "omdat iedereen alles zelf maakt (verkeerde bewerking)",
+    "wie specialiseert, moet de rest van wat hij nodig heeft ruilen",
+    "omdat er geen markten zijn (eenheid vergeten)",
+    "omdat producten gratis zijn (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 4,
+   "u": "Noem bij voordelen: oefening, tijdwinst en machines. Bij nadelen: eentonig werk, afhankelijkheid en kwetsbaarheid. Koppel arbeidsdeling altijd aan ruil: wie specialiseert, is afhankelijk van anderen.",
+   "uo": [
+    "Koos je omdat iedereen alles zelf maakt (verkeerde bewerking)? Dan is dat niet zo. Specialisten ruilen. Zo hoort het: ruil.",
+    "Klopt: ruil, dus het antwoord is wie specialiseert, moet de rest van wat hij nodig heeft ruilen.",
+    "Koos je omdat er geen markten zijn (eenheid vergeten)? Dan is dat niet zo. Specialisten ruilen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat producten gratis zijn (andere stap)? Dan is dat niet zo. Specialisten ruilen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom hoort bij arbeidsdeling een goed ruilsysteem?",
+   "ctx": "Arbeidsdeling maakt ruil noodzakelijk: wie zich specialiseert, maakt veel van één product en moet de rest ruilen. Daarom hoort bij arbeidsdeling een goed ruilsysteem, zoals markten en geld. Zonder ruil heeft specialisatie geen zin."
+  },
+  {
+   "v": "Wat verandert er in een samenleving met meer arbeidsdeling?",
+   "o": [
+    "mensen zijn minder afhankelijk (verkeerde bewerking)",
+    "iedereen maakt weer alles zelf (eenheid vergeten)",
+    "er is geen ruil meer (andere stap)",
+    "mensen zijn meer van elkaar afhankelijk"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 4,
+   "u": "Noem bij voordelen: oefening, tijdwinst en machines. Bij nadelen: eentonig werk, afhankelijkheid en kwetsbaarheid. Koppel arbeidsdeling altijd aan ruil: wie specialiseert, is afhankelijk van anderen.",
+   "uo": [
+    "Koos je mensen zijn minder afhankelijk (verkeerde bewerking)? Dan is dat het tegendeel. Ze zijn afhankelijk van anderen. Zo hoort het: afhankelijk.",
+    "Koos je iedereen maakt weer alles zelf (eenheid vergeten)? Dan is dat het tegendeel. Ze zijn afhankelijk van anderen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je er is geen ruil meer (andere stap)? Dan is dat het tegendeel. Er is meer ruil nodig. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: afhankelijk, dus het antwoord is mensen zijn meer van elkaar afhankelijk."
+   ],
+   "uh": "Wat verandert er in een samenleving met meer arbeidsdeling?",
+   "ctx": "Arbeidsdeling maakt ruil noodzakelijk: wie zich specialiseert, maakt veel van één product en moet de rest ruilen. Daarom hoort bij arbeidsdeling een goed ruilsysteem, zoals markten en geld. Zonder ruil heeft specialisatie geen zin."
+  },
+  {
+   "v": "Hoeveel paar schoenen maakt iedere werknemer gemiddeld bij arbeidsdeling?",
+   "o": [
+    "6 paar",
+    "4 paar",
+    "30 paar",
+    "150 paar"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "Noem bij voordelen: oefening, tijdwinst en machines. Bij nadelen: eentonig werk, afhankelijkheid en kwetsbaarheid. Koppel arbeidsdeling altijd aan ruil: wie specialiseert, is afhankelijk van anderen.",
+   "uo": [
+    "Klopt: 30 : 5, dus het antwoord is 6 paar. Dit is de juiste stap in de som.",
+    "Koos je 4 paar? Dan is dat de productie van de schoenmaker alleen. Het gemiddelde is 30 : 5 = 6. Zo hoort het: 30 : 5.",
+    "Koos je 30 paar? Dan is dat het totaal. Het gemiddelde is 30 : 5 = 6. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 150 paar? Dan vermenigvuldig je dan. Het gemiddelde is 30 : 5 = 6. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel paar schoenen maakt iedere werknemer gemiddeld bij arbeidsdeling?",
+   "ctx": "In een schoenfabriek maakt een schoenmaker die alles alleen doet 4 paar schoenen per dag. Vijf werknemers die elk een deel van het werk doen, maken samen 30 paar per dag."
+  },
+  {
+   "v": "Met hoeveel procent stijgt de productie per persoon?",
+   "o": [
+    "20%",
+    "150%",
+    "50%",
+    "600%"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Noem bij voordelen: oefening, tijdwinst en machines. Bij nadelen: eentonig werk, afhankelijkheid en kwetsbaarheid. Koppel arbeidsdeling altijd aan ruil: wie specialiseert, is afhankelijk van anderen.",
+   "uo": [
+    "Koos je 20%? Dan neem je 2 : 10. De stijging is 2 : 4 = 50%. Zo hoort het: 2 : 4.",
+    "Koos je 150%? Dan is dat het niveau. De stijging is 50%. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 2 : 4, dus het antwoord is 50%. Dit is de juiste stap in de som.",
+    "Koos je 600%? Dan is dat niet zo. De stijging is 2 : 4 = 50%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Met hoeveel procent stijgt de productie per persoon?",
+   "ctx": "In een schoenfabriek maakt een schoenmaker die alles alleen doet 4 paar schoenen per dag. Vijf werknemers die elk een deel van het werk doen, maken samen 30 paar per dag."
+  },
+  {
+   "v": "Welk voordeel van arbeidsdeling zie je in het voorbeeld?",
+   "o": [
+    "de productie daalt (verkeerde bewerking)",
+    "de productie per persoon stijgt",
+    "er zijn minder schoenen nodig (eenheid vergeten)",
+    "de werknemers werken niet meer (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "Noem bij voordelen: oefening, tijdwinst en machines. Bij nadelen: eentonig werk, afhankelijkheid en kwetsbaarheid. Koppel arbeidsdeling altijd aan ruil: wie specialiseert, is afhankelijk van anderen.",
+   "uo": [
+    "Koos je de productie daalt (verkeerde bewerking)? Dan is dat niet zo. De productie stijgt van 4 naar 6. Zo hoort het: productiviteit.",
+    "Klopt: productiviteit, dus het antwoord is de productie per persoon stijgt.",
+    "Koos je er zijn minder schoenen nodig (eenheid vergeten)? Dan is dat niet zo. De productie stijgt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de werknemers werken niet meer (andere stap)? Dan is dat niet zo. De productie stijgt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk voordeel van arbeidsdeling zie je in het voorbeeld?",
+   "ctx": "In een schoenfabriek maakt een schoenmaker die alles alleen doet 4 paar schoenen per dag. Vijf werknemers die elk een deel van het werk doen, maken samen 30 paar per dag."
+  },
+  {
+   "v": "Welk nadeel van arbeidsdeling ervaart de werknemer die onderdelen scant?",
+   "o": [
+    "te veel afwisseling (verkeerde bewerking)",
+    "te veel inkomen (eenheid vergeten)",
+    "te weinig machines (andere stap)",
+    "eentonig werk en weinig inwisselbaarheid"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Noem bij voordelen: oefening, tijdwinst en machines. Bij nadelen: eentonig werk, afhankelijkheid en kwetsbaarheid. Koppel arbeidsdeling altijd aan ruil: wie specialiseert, is afhankelijk van anderen.",
+   "uo": [
+    "Koos je te veel afwisseling (verkeerde bewerking)? Dan is dat niet zo. Hij doet steeds hetzelfde. Zo hoort het: nadeel.",
+    "Koos je te veel inkomen (eenheid vergeten)? Dan is dat geen nadeel. Het gaat om eentonigheid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je te weinig machines (andere stap)? Dan is dat niet het probleem. Het gaat om eentonigheid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: nadeel, dus het antwoord is eentonig werk en weinig inwisselbaarheid."
+   ],
+   "uh": "Welk nadeel van arbeidsdeling ervaart de werknemer die onderdelen scant?",
+   "ctx": "Een werknemer scant de hele dag dezelfde onderdelen aan de lopende band. Hij raakt verveeld en kan bij ziekte van een collega niet invallen bij een andere stap van het proces."
+  },
+  {
+   "v": "Waarom stokt het proces als een collega ziek is?",
+   "o": [
+    "niemand kan een andere stap overnemen",
+    "omdat er te veel werknemers zijn (verkeerde bewerking)",
+    "omdat de machines uitvallen (eenheid vergeten)",
+    "omdat er geen taken zijn (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Noem bij voordelen: oefening, tijdwinst en machines. Bij nadelen: eentonig werk, afhankelijkheid en kwetsbaarheid. Koppel arbeidsdeling altijd aan ruil: wie specialiseert, is afhankelijk van anderen.",
+   "uo": [
+    "Klopt: kwetsbaar, dus het antwoord is niemand kan een andere stap overnemen.",
+    "Koos je omdat er te veel werknemers zijn (verkeerde bewerking)? Dan is dat niet zo. Niemand kan de stap overnemen. Zo hoort het: kwetsbaar.",
+    "Koos je omdat de machines uitvallen (eenheid vergeten)? Dan is dat niet de reden. Niemand kan de stap overnemen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat er geen taken zijn (andere stap)? Dan is dat niet zo. Niemand kan de stap overnemen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom stokt het proces als een collega ziek is?",
+   "ctx": "Een werknemer scant de hele dag dezelfde onderdelen aan de lopende band. Hij raakt verveeld en kan bij ziekte van een collega niet invallen bij een andere stap van het proces."
+  },
+  {
+   "v": "Welk nadeel van specialisatie van een land toont het voorbeeld?",
+   "o": [
+    "te veel verschillende producten",
+    "hogere productie",
+    "afhankelijkheid van één sector",
+    "te weinig auto’s"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Noem bij voordelen: oefening, tijdwinst en machines. Bij nadelen: eentonig werk, afhankelijkheid en kwetsbaarheid. Koppel arbeidsdeling altijd aan ruil: wie specialiseert, is afhankelijk van anderen.",
+   "uo": [
+    "Koos je te veel verschillende producten? Dan is dat het tegendeel. Het land is afhankelijk van één sector. Zo hoort het: kwetsbaar.",
+    "Koos je hogere productie? Dan is dat een voordeel. Het nadeel is afhankelijkheid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: kwetsbaar, dus het antwoord is afhankelijkheid van één sector.",
+    "Koos je te weinig auto’s? Dan is dat niet zo. Het land maakt er veel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk nadeel van specialisatie van een land toont het voorbeeld?",
+   "ctx": "Een land specialiseert zich in auto’s en produceert er veel meer dan vroeger. Bij een crisis in de autosector valt een groot deel van het werk in dat land tegelijk weg."
+  },
+  {
+   "v": "Hoe kan het land het risico van specialisatie verkleinen?",
+   "o": [
+    "door nog meer auto’s te maken (verkeerde bewerking)",
+    "door meer verschillende sectoren te ontwikkelen",
+    "door te stoppen met ruilen (eenheid vergeten)",
+    "door werknemers te ontslaan (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 2,
+   "u": "Noem bij voordelen: oefening, tijdwinst en machines. Bij nadelen: eentonig werk, afhankelijkheid en kwetsbaarheid. Koppel arbeidsdeling altijd aan ruil: wie specialiseert, is afhankelijk van anderen.",
+   "uo": [
+    "Koos je door nog meer auto’s te maken (verkeerde bewerking)? Dan vergroo je dat de afhankelijkheid. Spreiden over sectoren verkleint het risico.",
+    "Klopt: spreiden, dus het antwoord is door meer verschillende sectoren te ontwikkelen.",
+    "Koos je door te stoppen met ruilen (eenheid vergeten)? Dan is dat niet de oplossing. Spreiden over sectoren verkleint het risico. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je door werknemers te ontslaan (andere stap)? Dan is dat niet de oplossing. Spreiden over sectoren verkleint het risico. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe kan het land het risico van specialisatie verkleinen?",
+   "ctx": "Een land specialiseert zich in auto’s en produceert er veel meer dan vroeger. Bij een crisis in de autosector valt een groot deel van het werk in dat land tegelijk weg."
+  },
+  {
+   "v": "Welk voordeel van specialisatie toont het voorbeeld?",
+   "o": [
+    "het land is minder afhankelijk (verkeerde bewerking)",
+    "het land heeft geen risico (eenheid vergeten)",
+    "het land ruilt niet meer (andere stap)",
+    "het land produceert veel meer dan vroeger"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Noem bij voordelen: oefening, tijdwinst en machines. Bij nadelen: eentonig werk, afhankelijkheid en kwetsbaarheid. Koppel arbeidsdeling altijd aan ruil: wie specialiseert, is afhankelijk van anderen.",
+   "uo": [
+    "Koos je het land is minder afhankelijk (verkeerde bewerking)? Dan is dat niet zo. Het voordeel is veel meer productie. Zo hoort het: productie.",
+    "Koos je het land heeft geen risico (eenheid vergeten)? Dan is dat niet zo. Het voordeel is veel meer productie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het land ruilt niet meer (andere stap)? Dan is dat niet zo. Het voordeel is veel meer productie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: productie, dus het antwoord is het land produceert veel meer dan vroeger."
+   ],
+   "uh": "Welk voordeel van specialisatie toont het voorbeeld?",
+   "ctx": "Een land specialiseert zich in auto’s en produceert er veel meer dan vroeger. Bij een crisis in de autosector valt een groot deel van het werk in dat land tegelijk weg."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "In een schoenfabriek maakt een schoenmaker die alles alleen doet 4 paar schoenen per dag. Vijf werknemers die elk een deel van het werk doen, maken samen 30 paar per dag. De eigenaar vraagt zich af of arbeidsdeling loont.",
+   "v": "Bereken de productiviteit per werknemer in beide situaties en leg uit waarom ze verschilt.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Alleen 4 paar per dag (1p). Met deling 30 : 5 = 6 paar (1p). Oefening, tijdwinst en betere inzet van machines (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een werknemer scant de hele dag dezelfde onderdelen aan de lopende band. Hij raakt verveeld en kan bij ziekte van een collega niet invallen bij een andere stap van het proces.",
+   "v": "Noem twee nadelen van arbeidsdeling die uit dit voorbeeld blijken.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Eentonig werk, minder motivatie (1p). Weinig inwisselbaar bij ziekte (1p). De keten is kwetsbaar (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een land specialiseert zich in auto’s en produceert er veel meer dan vroeger. Bij een crisis in de autosector valt een groot deel van het werk in dat land tegelijk weg.",
+   "v": "Leg uit welk voordeel en welk nadeel hier zichtbaar zijn.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Voordeel: hogere productie door specialisatie (1p). Nadeel: afhankelijk van één sector (1p). Kwetsbaar bij een crisis (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een vakbondsman zegt dat arbeidsdeling alleen nadelen heeft voor werknemers. Een directeur zegt dat arbeidsdeling alleen voordelen heeft voor werknemers.",
+   "v": "Beoordeel beide uitspraken.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Voordelen: hogere vaardigheid, hoger loon door hogere productiviteit (1p). Nadelen: eentonigheid en afhankelijkheid (1p). Beide uitspraken zijn eenzijdig (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een dorp met handwerklieden wil overstappen naar een fabriek met gespecialiseerde werknemers. De bewoners vragen zich af of dat verstandig is en wat er gebeurt als de fabriek sluit.",
+   "v": "Bespreek een argument pro en een argument contra.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Pro: hogere productiviteit en lagere kosten (1p). Contra: afhankelijkheid van één werkgever (1p). Argumenten zijn onderbouwd met arbeidsdeling (1p)."
+  }
+ ]
+}
