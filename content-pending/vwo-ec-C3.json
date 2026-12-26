@@ -1,0 +1,661 @@
+{
+ "id": "C3",
+ "lo": "ec.C.3",
+ "gs": 2,
+ "naam": "Specialisatie en internationale handel: de productiemogelijkhedenkromme",
+ "beschrijving": "Je leest en tekent een productiemogelijkhedenkromme, herkent efficiënte en onhaalbare combinaties, bepaalt opportuniteitskosten uit de helling en laat zien hoe handel de consumptiemogelijkheden vergroot.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "De productiemogelijkhedenkromme",
+  "Efficiënt, inefficiënt en onhaalbaar",
+  "Opportuniteitskosten en helling",
+  "Verschuiving door technologie",
+  "Specialisatie en consumptie na handel"
+ ],
+ "sam": "De productiemogelijkhedenkromme toont de maximale combinaties van twee goederen. Op de kromme worden alle middelen benut, binnen is verspilling en buiten onhaalbaar. De helling geeft de opportuniteitskosten. Betere technologie verschuift of draait de kromme naar buiten. Door handel kan een land consumeren buiten zijn eigen kromme.",
+ "begrippen": [
+  {
+   "t": "Productiemogelijkhedenkromme",
+   "d": "Maximale combinaties van twee goederen."
+  },
+  {
+   "t": "Efficiënt",
+   "d": "Alle middelen volledig benut."
+  },
+  {
+   "t": "Inefficiënt",
+   "d": "Verspilling, binnen de kromme."
+  },
+  {
+   "t": "Onhaalbaar",
+   "d": "Buiten de kromme."
+  },
+  {
+   "t": "Opportuniteitskosten",
+   "d": "Wat je opgeeft voor één eenheid."
+  },
+  {
+   "t": "Helling",
+   "d": "Opportuniteitskosten van de kromme."
+  },
+  {
+   "t": "Technologie",
+   "d": "Maakt productie efficiënter."
+  },
+  {
+   "t": "Specialisatie",
+   "d": "Zich richten op comparatief voordeel."
+  },
+  {
+   "t": "Consumptiemogelijkheden",
+   "d": "Wat je kunt verbruiken na handel."
+  },
+  {
+   "t": "Ruilprijs",
+   "d": "Prijs waartegen geruild wordt."
+  },
+  {
+   "t": "Schaarste",
+   "d": "Beperkte middelen."
+  },
+  {
+   "t": "Werkloosheid",
+   "d": "Niet benutte arbeid."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Wat laat een productiemogelijkhedenkromme zien?",
+   "o": [
+    "de prijzen van twee goederen (verkeerde bewerking)",
+    "de maximale combinaties van twee goederen",
+    "de winst van een bedrijf (eenheid vergeten)",
+    "de vraag naar twee goederen (andere stap)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Een punt op de kromme is efficiënt, binnen de kromme is verspilling en buiten de kromme is onhaalbaar. Handel maakt een consumptiepunt buiten je eigen kromme mogelijk.",
+   "uo": [
+    "Koos je de prijzen van twee goederen (verkeerde bewerking)? Dan is dat niet het doel. Ze toont maximale combinaties. Zo hoort het: maximum.",
+    "Klopt: maximum, dus het antwoord is de maximale combinaties van twee goederen.",
+    "Koos je de winst van een bedrijf (eenheid vergeten)? Dan is dat niet zo. Ze toont maximale combinaties. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de vraag naar twee goederen (andere stap)? Dan is dat niet zo. Ze toont maximale combinaties. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat laat een productiemogelijkhedenkromme zien?"
+  },
+  {
+   "v": "Een punt ligt op de productiemogelijkhedenkromme. Wat betekent dat?",
+   "o": [
+    "er is verspilling (verkeerde bewerking)",
+    "het is onmogelijk (eenheid vergeten)",
+    "er wordt niets gemaakt (andere stap)",
+    "alle middelen worden volledig benut"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Een punt op de kromme is efficiënt, binnen de kromme is verspilling en buiten de kromme is onhaalbaar. Handel maakt een consumptiepunt buiten je eigen kromme mogelijk.",
+   "uo": [
+    "Koos je er is verspilling (verkeerde bewerking)? Dan is dat binnen de kromme. Op de kromme wordt alles benut. Zo hoort het: efficiënt.",
+    "Koos je het is onmogelijk (eenheid vergeten)? Dan is dat buiten de kromme. Op de kromme wordt alles benut. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je er wordt niets gemaakt (andere stap)? Dan is dat niet zo. Op de kromme wordt alles benut. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: efficiënt, dus het antwoord is alle middelen worden volledig benut."
+   ],
+   "uh": "Een punt ligt op de productiemogelijkhedenkromme. Wat betekent dat?"
+  },
+  {
+   "v": "Een punt ligt binnen de kromme. Wat betekent dat?",
+   "o": [
+    "er is verspilling van middelen",
+    "de middelen worden volledig benut",
+    "het is onmogelijk",
+    "het goed is gratis"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Een punt op de kromme is efficiënt, binnen de kromme is verspilling en buiten de kromme is onhaalbaar. Handel maakt een consumptiepunt buiten je eigen kromme mogelijk.",
+   "uo": [
+    "Klopt: binnen, dus het antwoord is er is verspilling van middelen.",
+    "Koos je de middelen worden volledig benut? Dan is dat op de kromme. Binnen is er verspilling. Zo hoort het: binnen.",
+    "Koos je het is onmogelijk? Dan is dat buiten de kromme. Binnen is verspilling. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het goed is gratis? Dan is dat niet zo. Binnen is verspilling. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een punt ligt binnen de kromme. Wat betekent dat?"
+  },
+  {
+   "v": "Een combinatie vraagt meer middelen dan er zijn. Is ze haalbaar?",
+   "o": [
+    "ja, ze ligt op de kromme (verkeerde bewerking)",
+    "ja, ze ligt binnen de kromme (eenheid vergeten)",
+    "nee, ze ligt buiten de kromme",
+    "ja, als het goed gratis is (andere stap)"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 1,
+   "u": "Een punt op de kromme is efficiënt, binnen de kromme is verspilling en buiten de kromme is onhaalbaar. Handel maakt een consumptiepunt buiten je eigen kromme mogelijk.",
+   "uo": [
+    "Koos je ja, ze ligt op de kromme (verkeerde bewerking)? Dan vraag je een punt op de kromme precies alle middelen. Meer dan de middelen is buiten.",
+    "Koos je ja, ze ligt binnen de kromme (eenheid vergeten)? Dan gebruik je een punt binnen minder middelen. Meer dan de middelen is buiten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: te veel, dus het antwoord is nee, ze ligt buiten de kromme.",
+    "Koos je ja, als het goed gratis is (andere stap)? Dan maak je de prijs de middelen niet groter. Meer dan de middelen is buiten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een combinatie vraagt meer middelen dan er zijn. Is ze haalbaar?"
+  },
+  {
+   "v": "Wat doet betere technologie met de kromme?",
+   "o": [
+    "ze schuift naar binnen (verkeerde bewerking)",
+    "ze schuift naar buiten",
+    "ze blijft gelijk (eenheid vergeten)",
+    "ze verdwijnt (andere stap)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 3,
+   "u": "Een punt op de kromme is efficiënt, binnen de kromme is verspilling en buiten de kromme is onhaalbaar. Handel maakt een consumptiepunt buiten je eigen kromme mogelijk.",
+   "uo": [
+    "Koos je ze schuift naar binnen (verkeerde bewerking)? Dan is dat bij minder middelen. Technologie verschuift naar buiten. Zo hoort het: groei.",
+    "Klopt: groei, dus het antwoord is ze schuift naar buiten.",
+    "Koos je ze blijft gelijk (eenheid vergeten)? Dan is dat niet zo. Technologie verschuift naar buiten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze verdwijnt (andere stap)? Dan is dat niet zo. Technologie verschuift naar buiten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat doet betere technologie met de kromme?"
+  },
+  {
+   "v": "Waarop kan een land door handel consumeren?",
+   "o": [
+    "alleen op zijn eigen kromme (verkeerde bewerking)",
+    "alleen binnen zijn kromme (eenheid vergeten)",
+    "op niets (andere stap)",
+    "op een punt buiten zijn eigen kromme"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 4,
+   "u": "Een punt op de kromme is efficiënt, binnen de kromme is verspilling en buiten de kromme is onhaalbaar. Handel maakt een consumptiepunt buiten je eigen kromme mogelijk.",
+   "uo": [
+    "Koos je alleen op zijn eigen kromme (verkeerde bewerking)? Dan is dat zonder handel. Met handel ligt de consumptie erbuiten. Zo hoort het: handel.",
+    "Koos je alleen binnen zijn kromme (eenheid vergeten)? Dan is dat niet het voordeel. Met handel ligt de consumptie erbuiten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je op niets (andere stap)? Dan is dat niet zo. Met handel ligt de consumptie erbuiten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: handel, dus het antwoord is op een punt buiten zijn eigen kromme."
+   ],
+   "uh": "Waarop kan een land door handel consumeren?"
+  },
+  {
+   "v": "Wat zijn de kosten bij een rechte kromme voor elke extra eenheid?",
+   "o": [
+    "de opportuniteitskosten zijn constant",
+    "de kosten stijgen steeds (verkeerde bewerking)",
+    "de kosten dalen steeds (eenheid vergeten)",
+    "de kosten zijn nul (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 2,
+   "u": "Een punt op de kromme is efficiënt, binnen de kromme is verspilling en buiten de kromme is onhaalbaar. Handel maakt een consumptiepunt buiten je eigen kromme mogelijk.",
+   "uo": [
+    "Klopt: recht, dus het antwoord is de opportuniteitskosten zijn constant.",
+    "Koos je de kosten stijgen steeds (verkeerde bewerking)? Dan is dat bij een gekromde PMK. Bij een rechte is het constant. Zo hoort het: recht.",
+    "Koos je de kosten dalen steeds (eenheid vergeten)? Dan is dat niet zo. Bij een rechte is het constant. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de kosten zijn nul (andere stap)? Dan is dat niet zo. Bij een rechte is het constant. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat zijn de kosten bij een rechte kromme voor elke extra eenheid?"
+  },
+  {
+   "v": "Waarom kun je meer van het ene goed alleen maken met minder van het andere?",
+   "o": [
+    "omdat prijzen vastliggen (verkeerde bewerking)",
+    "omdat vraag stijgt (eenheid vergeten)",
+    "omdat middelen schaars zijn",
+    "omdat het gratis is (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Een punt op de kromme is efficiënt, binnen de kromme is verspilling en buiten de kromme is onhaalbaar. Handel maakt een consumptiepunt buiten je eigen kromme mogelijk.",
+   "uo": [
+    "Koos je omdat prijzen vastliggen (verkeerde bewerking)? Dan is dat niet de reden. Middelen zijn schaars. Zo hoort het: schaarste.",
+    "Koos je omdat vraag stijgt (eenheid vergeten)? Dan is dat niet de reden. Middelen zijn schaars. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: schaarste, dus het antwoord is omdat middelen schaars zijn.",
+    "Koos je omdat het gratis is (andere stap)? Dan is dat niet de reden. Middelen zijn schaars. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom kun je meer van het ene goed alleen maken met minder van het andere?",
+   "ctx": "De productiemogelijkhedenkromme (PMK) toont alle combinaties van twee goederen die een land maximaal kan produceren met al zijn middelen. Ze laat zien dat meer van het ene goed alleen kan door minder van het andere te maken: dat is schaarste."
+  },
+  {
+   "v": "Een land heeft hoge werkloosheid. Waar ligt het ten opzichte van de kromme?",
+   "o": [
+    "op de kromme",
+    "binnen de kromme",
+    "buiten de kromme",
+    "precies op het maximum"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Een punt op de kromme is efficiënt, binnen de kromme is verspilling en buiten de kromme is onhaalbaar. Handel maakt een consumptiepunt buiten je eigen kromme mogelijk.",
+   "uo": [
+    "Koos je op de kromme? Dan is dat bij volledige benutting. Werkloosheid ligt binnen. Zo hoort het: inefficiënt.",
+    "Klopt: inefficiënt, dus het antwoord is binnen de kromme.",
+    "Koos je buiten de kromme? Dan is dat onhaalbaar. Werkloosheid ligt binnen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je precies op het maximum? Dan is dat niet zo. Werkloosheid ligt binnen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een land heeft hoge werkloosheid. Waar ligt het ten opzichte van de kromme?",
+   "ctx": "Een combinatie op de kromme is efficiënt: alle middelen worden benut. Een combinatie binnen de kromme is inefficiënt: er is verspilling, bijvoorbeeld door werkloosheid. Een combinatie buiten de kromme is met de beschikbare middelen onmogelijk."
+  },
+  {
+   "v": "Waarom is een punt buiten de kromme niet haalbaar?",
+   "o": [
+    "omdat de prijs te hoog is (verkeerde bewerking)",
+    "omdat er geen vraag is (eenheid vergeten)",
+    "omdat de overheid het verbiedt (andere stap)",
+    "er zijn te weinig middelen voor die productie"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Een punt op de kromme is efficiënt, binnen de kromme is verspilling en buiten de kromme is onhaalbaar. Handel maakt een consumptiepunt buiten je eigen kromme mogelijk.",
+   "uo": [
+    "Koos je omdat de prijs te hoog is (verkeerde bewerking)? Dan is dat niet de reden. Er zijn te weinig middelen. Zo hoort het: grens.",
+    "Koos je omdat er geen vraag is (eenheid vergeten)? Dan is dat niet de reden. Er zijn te weinig middelen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de overheid het verbiedt (andere stap)? Dan is dat niet de reden. Er zijn te weinig middelen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: grens, dus het antwoord is er zijn te weinig middelen voor die productie."
+   ],
+   "uh": "Waarom is een punt buiten de kromme niet haalbaar?",
+   "ctx": "Een combinatie op de kromme is efficiënt: alle middelen worden benut. Een combinatie binnen de kromme is inefficiënt: er is verspilling, bijvoorbeeld door werkloosheid. Een combinatie buiten de kromme is met de beschikbare middelen onmogelijk."
+  },
+  {
+   "v": "Een land maakt 12 broden of 6 taarten. Wat kost één taart in broden?",
+   "o": [
+    "2 broden",
+    "0,5 brood",
+    "6 broden",
+    "18 broden"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Een punt op de kromme is efficiënt, binnen de kromme is verspilling en buiten de kromme is onhaalbaar. Handel maakt een consumptiepunt buiten je eigen kromme mogelijk.",
+   "uo": [
+    "Klopt: 12 : 6, dus het antwoord is 2 broden. Dit is de juiste stap in de som.",
+    "Koos je 0,5 brood? Dan is dat de kost van een brood in taarten. Een taart kost 12 : 6 = 2. Zo hoort het: 12 : 6.",
+    "Koos je 6 broden? Dan neem je het aantal taarten. Een taart kost 12 : 6 = 2. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 18 broden? Dan tel je op. Een taart kost 12 : 6 = 2. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een land maakt 12 broden of 6 taarten. Wat kost één taart in broden?",
+   "ctx": "Bij een rechte PMK zijn de opportuniteitskosten constant. Je berekent ze met de maxima: kan een land maximaal 12 broden of 6 taarten maken, dan kost één taart 12 : 6 = 2 broden. Bij een bol naar buiten gekromde PMK stijgen de opportuniteitskosten naarmate je meer van een goed maakt."
+  },
+  {
+   "v": "Wat gebeurt er met de opportuniteitskosten bij een gekromde PMK als je meer van een goed maakt?",
+   "o": [
+    "ze dalen",
+    "ze blijven gelijk",
+    "ze stijgen",
+    "ze verdwijnen"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Een punt op de kromme is efficiënt, binnen de kromme is verspilling en buiten de kromme is onhaalbaar. Handel maakt een consumptiepunt buiten je eigen kromme mogelijk.",
+   "uo": [
+    "Koos je ze dalen? Dan is dat niet zo. Ze stijgen. Zo hoort het: toenemend.",
+    "Koos je ze blijven gelijk? Dan is dat bij een rechte kromme. Bij een gekromde stijgen ze. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: toenemend, dus het antwoord is ze stijgen. Dit is de juiste stap in de som.",
+    "Koos je ze verdwijnen? Dan is dat niet zo. Ze stijgen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat gebeurt er met de opportuniteitskosten bij een gekromde PMK als je meer van een goed maakt?",
+   "ctx": "Bij een rechte PMK zijn de opportuniteitskosten constant. Je berekent ze met de maxima: kan een land maximaal 12 broden of 6 taarten maken, dan kost één taart 12 : 6 = 2 broden. Bij een bol naar buiten gekromde PMK stijgen de opportuniteitskosten naarmate je meer van een goed maakt."
+  },
+  {
+   "v": "Alleen de technologie voor taarten verbetert. Wat gebeurt er met de kromme?",
+   "o": [
+    "ze verschuift parallel (verkeerde bewerking)",
+    "ze draait aan de kant van taarten naar buiten",
+    "ze draait aan de kant van broden (eenheid vergeten)",
+    "ze blijft gelijk (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Een punt op de kromme is efficiënt, binnen de kromme is verspilling en buiten de kromme is onhaalbaar. Handel maakt een consumptiepunt buiten je eigen kromme mogelijk.",
+   "uo": [
+    "Koos je ze verschuift parallel (verkeerde bewerking)? Dan is dat bij beide goederen. Hier draait ze. Zo hoort het: draaien.",
+    "Klopt: draaien, dus het antwoord is ze draait aan de kant van taarten naar buiten.",
+    "Koos je ze draait aan de kant van broden (eenheid vergeten)? Dan is dat niet zo. Het gaat om taarten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze blijft gelijk (andere stap)? Dan is dat niet zo. Ze draait. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Alleen de technologie voor taarten verbetert. Wat gebeurt er met de kromme?",
+   "ctx": "Betere technologie of meer productiefactoren verschuiven de PMK naar buiten. Verbetert de technologie maar voor één goed, dan draait de kromme alleen aan de kant van dat goed. De opportuniteitskosten veranderen dan ook."
+  },
+  {
+   "v": "Waarom veranderen de opportuniteitskosten als de kromme draait?",
+   "o": [
+    "omdat prijzen veranderen (verkeerde bewerking)",
+    "omdat de vraag verandert (eenheid vergeten)",
+    "omdat iedereen werkloos wordt (andere stap)",
+    "de verhouding tussen de maxima verandert"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Een punt op de kromme is efficiënt, binnen de kromme is verspilling en buiten de kromme is onhaalbaar. Handel maakt een consumptiepunt buiten je eigen kromme mogelijk.",
+   "uo": [
+    "Koos je omdat prijzen veranderen (verkeerde bewerking)? Dan is dat niet de reden. De helling verandert. Zo hoort het: helling.",
+    "Koos je omdat de vraag verandert (eenheid vergeten)? Dan is dat niet de reden. De helling verandert. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat iedereen werkloos wordt (andere stap)? Dan is dat niet zo. De helling verandert. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: helling, dus het antwoord is de verhouding tussen de maxima verandert."
+   ],
+   "uh": "Waarom veranderen de opportuniteitskosten als de kromme draait?",
+   "ctx": "Betere technologie of meer productiefactoren verschuiven de PMK naar buiten. Verbetert de technologie maar voor één goed, dan draait de kromme alleen aan de kant van dat goed. De opportuniteitskosten veranderen dan ook."
+  },
+  {
+   "v": "Waar blijft de productie van een land bij handel?",
+   "o": [
+    "op de eigen kromme",
+    "buiten de kromme (verkeerde bewerking)",
+    "binnen de kromme (eenheid vergeten)",
+    "op nul (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "Een punt op de kromme is efficiënt, binnen de kromme is verspilling en buiten de kromme is onhaalbaar. Handel maakt een consumptiepunt buiten je eigen kromme mogelijk.",
+   "uo": [
+    "Klopt: productie, dus het antwoord is op de eigen kromme.",
+    "Koos je buiten de kromme (verkeerde bewerking)? Dan is dat niet haalbaar. De productie blijft op de kromme. Zo hoort het: productie.",
+    "Koos je binnen de kromme (eenheid vergeten)? Dan is dat verspilling. De productie blijft op de kromme. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je op nul (andere stap)? Dan is dat niet zo. De productie blijft op de kromme. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waar blijft de productie van een land bij handel?",
+   "ctx": "Door handel kan een land consumeren buiten zijn eigen PMK. Het specialiseert zich in het goed met comparatief voordeel en ruilt een deel tegen het andere goed. De productie blijft op de PMK, de consumptie ligt erbuiten."
+  },
+  {
+   "v": "Waar kan de consumptie bij handel liggen?",
+   "o": [
+    "altijd op de kromme",
+    "altijd binnen de kromme",
+    "buiten de eigen kromme",
+    "altijd op nul"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Een punt op de kromme is efficiënt, binnen de kromme is verspilling en buiten de kromme is onhaalbaar. Handel maakt een consumptiepunt buiten je eigen kromme mogelijk.",
+   "uo": [
+    "Koos je altijd op de kromme? Dan is dat zonder handel. Met handel ligt ze erbuiten. Zo hoort het: handel.",
+    "Koos je altijd binnen de kromme? Dan is dat niet zo. Met handel ligt ze erbuiten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: handel, dus het antwoord is buiten de eigen kromme.",
+    "Koos je altijd op nul? Dan is dat niet zo. Met handel ligt ze erbuiten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waar kan de consumptie bij handel liggen?",
+   "ctx": "Door handel kan een land consumeren buiten zijn eigen PMK. Het specialiseert zich in het goed met comparatief voordeel en ruilt een deel tegen het andere goed. De productie blijft op de PMK, de consumptie ligt erbuiten."
+  },
+  {
+   "v": "Welke combinatie ligt op de kromme van land X?",
+   "o": [
+    "B, 4 broden en 2 taarten",
+    "A, 6 broden en 3 taarten",
+    "C, 10 broden en 5 taarten",
+    "geen van de drie"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "Een punt op de kromme is efficiënt, binnen de kromme is verspilling en buiten de kromme is onhaalbaar. Handel maakt een consumptiepunt buiten je eigen kromme mogelijk.",
+   "uo": [
+    "Koos je B, 4 broden en 2 taarten? Dan lig je die binnen. B gebruikt maar 8 van de 12. Zo hoort het: 6 + 3 × 2 = 12.",
+    "Klopt: 6 + 3 × 2 = 12, dus het antwoord is A, 6 broden en 3 taarten.",
+    "Koos je C, 10 broden en 5 taarten? Dan lig je die erbuiten. C vraagt 20 van de 12. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je geen van de drie? Dan is dat niet zo. A ligt op de kromme. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke combinatie ligt op de kromme van land X?",
+   "ctx": "Land X maakt met al zijn middelen maximaal 12 broden of 6 taarten per dag. Het overweegt drie combinaties: A (6 broden en 3 taarten), B (4 broden en 2 taarten) en C (10 broden en 5 taarten)."
+  },
+  {
+   "v": "Welke combinatie is onhaalbaar voor land X?",
+   "o": [
+    "A, 6 broden en 3 taarten (verkeerde bewerking)",
+    "B, 4 broden en 2 taarten (eenheid vergeten)",
+    "geen van de drie (andere stap)",
+    "C, 10 broden en 5 taarten"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Een punt op de kromme is efficiënt, binnen de kromme is verspilling en buiten de kromme is onhaalbaar. Handel maakt een consumptiepunt buiten je eigen kromme mogelijk.",
+   "uo": [
+    "Koos je A, 6 broden en 3 taarten (verkeerde bewerking)? Dan is die haalbaar. A ligt op de kromme. Zo hoort het: te veel.",
+    "Koos je B, 4 broden en 2 taarten (eenheid vergeten)? Dan is die haalbaar. B ligt binnen de kromme. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je geen van de drie (andere stap)? Dan is dat niet zo. C ligt buiten de kromme. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: te veel, dus het antwoord is C, 10 broden en 5 taarten."
+   ],
+   "uh": "Welke combinatie is onhaalbaar voor land X?",
+   "ctx": "Land X maakt met al zijn middelen maximaal 12 broden of 6 taarten per dag. Het overweegt drie combinaties: A (6 broden en 3 taarten), B (4 broden en 2 taarten) en C (10 broden en 5 taarten)."
+  },
+  {
+   "v": "Wat zegt combinatie B over de inzet van de middelen?",
+   "o": [
+    "er is verspilling, want B ligt binnen de kromme",
+    "alle middelen worden benut (verkeerde bewerking)",
+    "de middelen zijn te weinig (eenheid vergeten)",
+    "er wordt niets gemaakt (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 1,
+   "u": "Een punt op de kromme is efficiënt, binnen de kromme is verspilling en buiten de kromme is onhaalbaar. Handel maakt een consumptiepunt buiten je eigen kromme mogelijk.",
+   "uo": [
+    "Klopt: binnen, dus het antwoord is er is verspilling, want B ligt binnen de kromme.",
+    "Koos je alle middelen worden benut (verkeerde bewerking)? Dan is dat op de kromme. B ligt eronder. Zo hoort het: binnen.",
+    "Koos je de middelen zijn te weinig (eenheid vergeten)? Dan is dat bij punten erbuiten. B ligt eronder. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je er wordt niets gemaakt (andere stap)? Dan is dat niet zo. B ligt eronder. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat zegt combinatie B over de inzet van de middelen?",
+   "ctx": "Land X maakt met al zijn middelen maximaal 12 broden of 6 taarten per dag. Het overweegt drie combinaties: A (6 broden en 3 taarten), B (4 broden en 2 taarten) en C (10 broden en 5 taarten)."
+  },
+  {
+   "v": "Hoeveel broden geeft land X op voor één taart?",
+   "o": [
+    "0,5 brood",
+    "6 broden",
+    "2 broden",
+    "1 brood"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 2,
+   "u": "Een punt op de kromme is efficiënt, binnen de kromme is verspilling en buiten de kromme is onhaalbaar. Handel maakt een consumptiepunt buiten je eigen kromme mogelijk.",
+   "uo": [
+    "Koos je 0,5 brood? Dan is dat de kost van een brood. Een taart kost 2 broden. Zo hoort het: 12 : 6.",
+    "Koos je 6 broden? Dan neem je het aantal taarten. Een taart kost 2 broden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 12 : 6, dus het antwoord is 2 broden. Dit is de juiste stap in de som.",
+    "Koos je 1 brood? Dan is dat niet zo. Een taart kost 12 : 6 = 2 broden. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel broden geeft land X op voor één taart?",
+   "ctx": "Land X maakt met al zijn middelen maximaal 12 broden of 6 taarten per dag. Het overweegt drie combinaties: A (6 broden en 3 taarten), B (4 broden en 2 taarten) en C (10 broden en 5 taarten)."
+  },
+  {
+   "v": "Wat gebeurt er met de kromme van land X door de nieuwe oven?",
+   "o": [
+    "ze verschuift parallel naar buiten (verkeerde bewerking)",
+    "ze draait naar buiten aan de kant van taarten",
+    "ze draait naar buiten aan de kant van broden (eenheid vergeten)",
+    "ze schuift naar binnen (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Een punt op de kromme is efficiënt, binnen de kromme is verspilling en buiten de kromme is onhaalbaar. Handel maakt een consumptiepunt buiten je eigen kromme mogelijk.",
+   "uo": [
+    "Koos je ze verschuift parallel naar buiten (verkeerde bewerking)? Dan is dat bij beide goederen. Hier alleen taarten. Zo hoort het: draaien.",
+    "Klopt: draaien, dus het antwoord is ze draait naar buiten aan de kant van taarten.",
+    "Koos je ze draait naar buiten aan de kant van broden (eenheid vergeten)? Dan is dat niet zo. Het gaat om taarten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze schuift naar binnen (andere stap)? Dan is dat niet zo. De oven verbetert de productie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat gebeurt er met de kromme van land X door de nieuwe oven?",
+   "ctx": "Land X kan maximaal 12 broden of 6 taarten per dag maken. Door een nieuwe oven kan het nu maximaal 12 broden of 8 taarten maken. Het maximum voor broden verandert niet."
+  },
+  {
+   "v": "Hoeveel broden kost een taart na de nieuwe oven?",
+   "o": [
+    "2 broden (verkeerde bewerking)",
+    "8 broden (eenheid vergeten)",
+    "4 broden (andere stap)",
+    "1,5 brood"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "Een punt op de kromme is efficiënt, binnen de kromme is verspilling en buiten de kromme is onhaalbaar. Handel maakt een consumptiepunt buiten je eigen kromme mogelijk.",
+   "uo": [
+    "Koos je 2 broden (verkeerde bewerking)? Dan was dat de kost voor de oven. Nu 12 : 8 = 1,5. Zo hoort het: 12 : 8.",
+    "Koos je 8 broden (eenheid vergeten)? Dan neem je het aantal taarten. Nu 12 : 8 = 1,5. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 4 broden (andere stap)? Dan is dat niet zo. 12 : 8 = 1,5. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 12 : 8, dus het antwoord is 1,5 brood. Dit is de juiste stap in de som."
+   ],
+   "uh": "Hoeveel broden kost een taart na de nieuwe oven?",
+   "ctx": "Land X kan maximaal 12 broden of 6 taarten per dag maken. Door een nieuwe oven kan het nu maximaal 12 broden of 8 taarten maken. Het maximum voor broden verandert niet."
+  },
+  {
+   "v": "Hoeveel taarten consumeert land X na de ruil?",
+   "o": [
+    "4 taarten",
+    "6 taarten (verkeerde bewerking)",
+    "3 taarten (eenheid vergeten)",
+    "9 taarten (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Een punt op de kromme is efficiënt, binnen de kromme is verspilling en buiten de kromme is onhaalbaar. Handel maakt een consumptiepunt buiten je eigen kromme mogelijk.",
+   "uo": [
+    "Klopt: 6 : 1,5, dus het antwoord is 4 taarten. Dit is de juiste stap in de som.",
+    "Koos je 6 taarten (verkeerde bewerking)? Dan is dat het maximum bij eigen productie. Het krijgt 6 : 1,5 = 4. Zo hoort het: 6 : 1,5.",
+    "Koos je 3 taarten (eenheid vergeten)? Dan is dat zonder handel bij 6 broden. Het krijgt 4. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 9 taarten (andere stap)? Dan is dat niet zo. 6 : 1,5 = 4. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel taarten consumeert land X na de ruil?",
+   "ctx": "Land X maakt maximaal 12 broden of 6 taarten. Het specialiseert zich in broden, maakt er 12 en ruilt 6 broden tegen 4 taarten met het buitenland. De ruilprijs is 1,5 brood per taart."
+  },
+  {
+   "v": "Ligt de consumptie van 6 broden en 4 taarten binnen of buiten de eigen kromme?",
+   "o": [
+    "op de kromme",
+    "binnen de kromme",
+    "buiten, door handel mogelijk",
+    "niet te bepalen"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Een punt op de kromme is efficiënt, binnen de kromme is verspilling en buiten de kromme is onhaalbaar. Handel maakt een consumptiepunt buiten je eigen kromme mogelijk.",
+   "uo": [
+    "Koos je op de kromme? Dan is dat niet zo. Dat zou 6 broden en 3 taarten zijn. Zo hoort het: buiten.",
+    "Koos je binnen de kromme? Dan is dat niet zo. Het ligt erbuiten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: buiten, dus het antwoord is buiten, door handel mogelijk.",
+    "Koos je niet te bepalen? Dan is dat niet zo. 6 + 4 × 2 = 14 > 12. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Ligt de consumptie van 6 broden en 4 taarten binnen of buiten de eigen kromme?",
+   "ctx": "Land X maakt maximaal 12 broden of 6 taarten. Het specialiseert zich in broden, maakt er 12 en ruilt 6 broden tegen 4 taarten met het buitenland. De ruilprijs is 1,5 brood per taart."
+  },
+  {
+   "v": "Waarom is de ruil gunstig voor land X?",
+   "o": [
+    "omdat een taart gratis is",
+    "het krijgt een taart voor 1,5 brood terwijl zelf maken 2 broden kost",
+    "omdat broden schaarser worden",
+    "omdat het land stopt met broden"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Een punt op de kromme is efficiënt, binnen de kromme is verspilling en buiten de kromme is onhaalbaar. Handel maakt een consumptiepunt buiten je eigen kromme mogelijk.",
+   "uo": [
+    "Koos je omdat een taart gratis is? Dan is dat niet zo. Het kost 1,5 brood. Zo hoort het: prijs.",
+    "Klopt: prijs, dus het antwoord is het krijgt een taart voor 1,5 brood terwijl zelf maken 2 broden kost.",
+    "Koos je omdat broden schaarser worden? Dan is dat niet de reden. De taart is goedkoper dan zelf maken. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat het land stopt met broden? Dan is dat niet zo. Het blijft broden maken. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is de ruil gunstig voor land X?",
+   "ctx": "Land X maakt maximaal 12 broden of 6 taarten. Het specialiseert zich in broden, maakt er 12 en ruilt 6 broden tegen 4 taarten met het buitenland. De ruilprijs is 1,5 brood per taart."
+  },
+  {
+   "v": "Wat is de opportuniteitskost van een taart bij zelf maken en wat bij ruilen?",
+   "o": [
+    "1,5 bij zelf maken en 2 bij ruilen",
+    "2 broden bij beide",
+    "1,5 brood bij beide",
+    "2 broden bij zelf maken en 1,5 bij ruilen"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Een punt op de kromme is efficiënt, binnen de kromme is verspilling en buiten de kromme is onhaalbaar. Handel maakt een consumptiepunt buiten je eigen kromme mogelijk.",
+   "uo": [
+    "Koos je 1,5 bij zelf maken en 2 bij ruilen? Dan verwissel je de volgorde. Zelf maken is 2, ruilen 1,5. Zo hoort het: verschil.",
+    "Koos je 2 broden bij beide? Dan is dat niet zo. Ruilen kost 1,5. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 1,5 brood bij beide? Dan is dat niet zo. Zelf maken kost 2. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: verschil, dus het antwoord is 2 broden bij zelf maken en 1,5 bij ruilen."
+   ],
+   "uh": "Wat is de opportuniteitskost van een taart bij zelf maken en wat bij ruilen?",
+   "ctx": "Land X maakt maximaal 12 broden of 6 taarten. Het specialiseert zich in broden, maakt er 12 en ruilt 6 broden tegen 4 taarten met het buitenland. De ruilprijs is 1,5 brood per taart."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Land X maakt met al zijn middelen maximaal 12 broden of 6 taarten per dag. Het overweegt drie combinaties: A (6 broden en 3 taarten), B (4 broden en 2 taarten) en C (10 broden en 5 taarten).",
+   "v": "Beoordeel elke combinatie ten opzichte van de kromme.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "A ligt op de kromme: efficiënt (1p). B ligt binnen: verspilling (1p). C ligt erbuiten: onhaalbaar (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Land X maakt maximaal 12 broden of 6 taarten per dag. Een medewerker beweert dat de opportuniteitskosten van een taart overal op de kromme gelijk zijn.",
+   "v": "Bereken de opportuniteitskosten van een taart en beoordeel de uitspraak.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "12 : 6 = 2 broden (1p). De kromme is recht, dus de kosten zijn constant (1p). De uitspraak klopt voor een rechte kromme (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Land X kan maximaal 12 broden of 6 taarten per dag maken. Door een nieuwe oven kan het nu maximaal 12 broden of 8 taarten maken. Het maximum voor broden verandert niet.",
+   "v": "Beschrijf wat er met de kromme gebeurt en bereken de nieuwe opportuniteitskosten.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "De kromme draait naar buiten aan de kant van taarten (1p). Nieuwe kosten 12 : 8 = 1,5 broden (1p). Een taart is goedkoper geworden (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Land X maakt maximaal 12 broden of 6 taarten. Het specialiseert zich in broden, maakt er 12 en ruilt 6 broden tegen 4 taarten met het buitenland. De ruilprijs is 1,5 brood per taart.",
+   "v": "Laat zien dat de consumptie buiten de eigen kromme ligt.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Consumptie 6 broden en 4 taarten (1p). Zelf kost 4 taarten 8 broden en samen 14 > 12 (1p). Dus buiten de eigen kromme dankzij handel (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een land heeft 10 procent werkloosheid en maakt daardoor minder dan mogelijk. Een politicus zegt dat het land op zijn kromme zit omdat het produceert.",
+   "v": "Beoordeel de uitspraak met de productiemogelijkhedenkromme.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Werkloosheid betekent niet-benutte middelen (1p). Het land ligt dus binnen de kromme (1p). Het kan meer van beide goederen maken (1p)."
+  }
+ ]
+}
