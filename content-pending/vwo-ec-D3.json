@@ -1,0 +1,703 @@
+{
+ "id": "D3",
+ "lo": "ec.D.3",
+ "gs": 2,
+ "naam": "Inkomenselasticiteit, kruislingse elasticiteit, substituten en complementen",
+ "beschrijving": "Je berekent inkomenselasticiteit en kruislingse elasticiteit, deelt goederen in als inferieur, normaal of luxe en herkent aan het teken of goederen substituten of complementen zijn.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Inkomenselasticiteit berekenen",
+  "Inferieure, normale en luxe goederen",
+  "Kruislingse elasticiteit berekenen",
+  "Substituten en complementen",
+  "Elasticiteiten in situaties toepassen"
+ ],
+ "sam": "De inkomenselasticiteit is de relatieve vraagverandering gedeeld door de relatieve inkomensverandering. Onder 0 is een goed inferieur, tussen 0 en 1 normaal en boven 1 luxe. De kruislingse elasticiteit meet de reactie van de vraag naar X op de prijs van Y: positief betekent substituut, negatief complement en bijna nul onafhankelijk.",
+ "begrippen": [
+  {
+   "t": "Inkomenselasticiteit",
+   "d": "Relatieve vraagverandering door relatieve inkomensverandering."
+  },
+  {
+   "t": "Kruislingse elasticiteit",
+   "d": "Relatieve vraagverandering van X door relatieve prijsverandering van Y."
+  },
+  {
+   "t": "Inferieur goed",
+   "d": "Ey kleiner dan 0."
+  },
+  {
+   "t": "Normaal goed",
+   "d": "Ey tussen 0 en 1."
+  },
+  {
+   "t": "Luxe goed",
+   "d": "Ey groter dan 1."
+  },
+  {
+   "t": "Substituut",
+   "d": "Exy positief."
+  },
+  {
+   "t": "Complement",
+   "d": "Exy negatief."
+  },
+  {
+   "t": "Onafhankelijke goederen",
+   "d": "Exy ongeveer nul."
+  },
+  {
+   "t": "Beginwaarde",
+   "d": "Waarde waarmee de relatieve verandering wordt berekend."
+  },
+  {
+   "t": "Relatieve verandering",
+   "d": "Verandering gedeeld door beginwaarde."
+  },
+  {
+   "t": "Recessie",
+   "d": "Daling van het inkomen."
+  },
+  {
+   "t": "Vraag",
+   "d": "Gevraagde hoeveelheid."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Waarvoor staat Ey?",
+   "o": [
+    "de prijselasticiteit van de vraag (verkeerde bewerking)",
+    "de inkomenselasticiteit van de vraag",
+    "de kruislingse elasticiteit (eenheid vergeten)",
+    "de elasticiteit van het aanbod (andere stap)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Kijk naar het teken en de grootte: negatieve inkomenselasticiteit is inferieur, tussen 0 en 1 normaal, boven 1 luxe. Positieve kruislingse elasticiteit is substituut, negatieve is complement.",
+   "uo": [
+    "Koos je de prijselasticiteit van de vraag (verkeerde bewerking)? Dan is dat Ep. Ey hoort bij het inkomen. Zo hoort het: inkomen.",
+    "Klopt: inkomen, dus het antwoord is de inkomenselasticiteit van de vraag.",
+    "Koos je de kruislingse elasticiteit (eenheid vergeten)? Dan is dat Exy. Ey hoort bij het inkomen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de elasticiteit van het aanbod (andere stap)? Dan is dat Ea. Ey hoort bij het inkomen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarvoor staat Ey?"
+  },
+  {
+   "v": "Een goed heeft een negatieve inkomenselasticiteit. Hoe heet zo’n goed?",
+   "o": [
+    "een luxe goed (verkeerde bewerking)",
+    "een normaal goed (eenheid vergeten)",
+    "een substituut (andere stap)",
+    "een inferieur goed"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Kijk naar het teken en de grootte: negatieve inkomenselasticiteit is inferieur, tussen 0 en 1 normaal, boven 1 luxe. Positieve kruislingse elasticiteit is substituut, negatieve is complement.",
+   "uo": [
+    "Koos je een luxe goed (verkeerde bewerking)? Dan heef je dat Ey boven 1. Negatief is inferieur. Zo hoort het: negatief.",
+    "Koos je een normaal goed (eenheid vergeten)? Dan heef je dat Ey tussen 0 en 1. Negatief is inferieur. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een substituut (andere stap)? Dan is dat geen type voor het inkomen. Negatief is inferieur. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: negatief, dus het antwoord is een inferieur goed."
+   ],
+   "uh": "Een goed heeft een negatieve inkomenselasticiteit. Hoe heet zo’n goed?"
+  },
+  {
+   "v": "Een goed heeft een inkomenselasticiteit boven 1. Hoe heet zo’n goed?",
+   "o": [
+    "een luxe goed",
+    "een inferieur goed",
+    "een normaal goed",
+    "een complement"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Kijk naar het teken en de grootte: negatieve inkomenselasticiteit is inferieur, tussen 0 en 1 normaal, boven 1 luxe. Positieve kruislingse elasticiteit is substituut, negatieve is complement.",
+   "uo": [
+    "Klopt: boven 1, dus het antwoord is een luxe goed. Dit is de juiste stap in de som.",
+    "Koos je een inferieur goed? Dan heef je dat Ey onder 0. Boven 1 is luxe. Zo hoort het: boven 1.",
+    "Koos je een normaal goed? Dan heef je dat Ey tussen 0 en 1. Boven 1 is luxe. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een complement? Dan is dat geen type voor het inkomen. Boven 1 is luxe. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een goed heeft een inkomenselasticiteit boven 1. Hoe heet zo’n goed?"
+  },
+  {
+   "v": "Een positieve kruislingse elasticiteit wijst op welke relatie?",
+   "o": [
+    "complementen",
+    "onafhankelijke goederen",
+    "substituten",
+    "inferieure goederen"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 2,
+   "u": "Kijk naar het teken en de grootte: negatieve inkomenselasticiteit is inferieur, tussen 0 en 1 normaal, boven 1 luxe. Positieve kruislingse elasticiteit is substituut, negatieve is complement.",
+   "uo": [
+    "Koos je complementen? Dan geven een negatieve waarde. Positief is substituut. Zo hoort het: positief.",
+    "Koos je onafhankelijke goederen? Dan geven ongeveer nul. Positief is substituut. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: positief, dus het antwoord is substituten. Dit is de juiste stap in de som.",
+    "Koos je inferieure goederen? Dan is dat een inkomensbegrip. Positief is substituut. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een positieve kruislingse elasticiteit wijst op welke relatie?"
+  },
+  {
+   "v": "Een negatieve kruislingse elasticiteit wijst op welke relatie?",
+   "o": [
+    "substituten",
+    "complementen",
+    "onafhankelijke goederen",
+    "luxe goederen"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 3,
+   "u": "Kijk naar het teken en de grootte: negatieve inkomenselasticiteit is inferieur, tussen 0 en 1 normaal, boven 1 luxe. Positieve kruislingse elasticiteit is substituut, negatieve is complement.",
+   "uo": [
+    "Koos je substituten? Dan geven een positieve waarde. Negatief is complement. Zo hoort het: negatief.",
+    "Klopt: negatief, dus het antwoord is complementen. Dit is de juiste stap in de som.",
+    "Koos je onafhankelijke goederen? Dan geven ongeveer nul. Negatief is complement. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je luxe goederen? Dan is dat een inkomensbegrip. Negatief is complement. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een negatieve kruislingse elasticiteit wijst op welke relatie?"
+  },
+  {
+   "v": "Wat gebeurt er met de vraag naar een luxe goed bij een recessie?",
+   "o": [
+    "de vraag stijgt (verkeerde bewerking)",
+    "de vraag blijft gelijk (eenheid vergeten)",
+    "de vraag daalt relatief zwakker dan het inkomen (andere stap)",
+    "de vraag daalt relatief sterker dan het inkomen"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 4,
+   "u": "Kijk naar het teken en de grootte: negatieve inkomenselasticiteit is inferieur, tussen 0 en 1 normaal, boven 1 luxe. Positieve kruislingse elasticiteit is substituut, negatieve is complement.",
+   "uo": [
+    "Koos je de vraag stijgt (verkeerde bewerking)? Dan is dat bij een inferieur goed. Bij luxe daalt ze. Zo hoort het: recessie.",
+    "Koos je de vraag blijft gelijk (eenheid vergeten)? Dan is dat niet zo. Bij luxe daalt ze sterk. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de vraag daalt relatief zwakker dan het inkomen (andere stap)? Dan is dat bij een noodzakelijk goed. Bij luxe daalt ze sterker.",
+    "Klopt: recessie, dus het antwoord is de vraag daalt relatief sterker dan het inkomen."
+   ],
+   "uh": "Wat gebeurt er met de vraag naar een luxe goed bij een recessie?"
+  },
+  {
+   "v": "Een goed Y wordt duurder en de vraag naar X blijft gelijk. Wat zegt dit over Exy?",
+   "o": [
+    "ongeveer nul, de goederen zijn onafhankelijk",
+    "sterk positief (verkeerde bewerking)",
+    "sterk negatief (eenheid vergeten)",
+    "groter dan 1 (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 2,
+   "u": "Kijk naar het teken en de grootte: negatieve inkomenselasticiteit is inferieur, tussen 0 en 1 normaal, boven 1 luxe. Positieve kruislingse elasticiteit is substituut, negatieve is complement.",
+   "uo": [
+    "Klopt: nul, dus het antwoord is ongeveer nul, de goederen zijn onafhankelijk.",
+    "Koos je sterk positief (verkeerde bewerking)? Dan zou de vraag stijgen. Gelijk blijven betekent nul. Zo hoort het: nul.",
+    "Koos je sterk negatief (eenheid vergeten)? Dan zou de vraag dalen. Gelijk blijven betekent nul. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je groter dan 1 (andere stap)? Dan zou de vraag sterk stijgen. Gelijk blijven betekent nul. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een goed Y wordt duurder en de vraag naar X blijft gelijk. Wat zegt dit over Exy?"
+  },
+  {
+   "v": "Bij 10% meer inkomen stijgt de vraag met 5%. Welke waarde heeft Ey?",
+   "o": [
+    "2",
+    "15",
+    "0,5",
+    "−0,5"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Kijk naar het teken en de grootte: negatieve inkomenselasticiteit is inferieur, tussen 0 en 1 normaal, boven 1 luxe. Positieve kruislingse elasticiteit is substituut, negatieve is complement.",
+   "uo": [
+    "Koos je 2? Dan draai je de breuk om. Ey is 5 : 10 = 0,5. Zo hoort het: 5 : 10.",
+    "Koos je 15? Dan tel je op. Ey is 5 : 10 = 0,5. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 5 : 10, dus het antwoord is 0,5. Dit is de juiste stap in de som.",
+    "Koos je −0,5? Dan vergeet je het juiste teken. Beide stijgen, dus positief. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bij 10% meer inkomen stijgt de vraag met 5%. Welke waarde heeft Ey?",
+   "ctx": "De inkomenselasticiteit (Ey) is de relatieve verandering van de gevraagde hoeveelheid gedeeld door de relatieve verandering van het inkomen, berekend met de beginwaarden: Ey = (ΔQ : Q) : (ΔY : Y). Ze laat zien hoe sterk de vraag naar een goed meebeweegt met het inkomen."
+  },
+  {
+   "v": "Na 20% meer inkomen wordt een goed 30% meer gevraagd. Bereken Ey.",
+   "o": [
+    "0,67",
+    "1,5",
+    "50",
+    "10"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Kijk naar het teken en de grootte: negatieve inkomenselasticiteit is inferieur, tussen 0 en 1 normaal, boven 1 luxe. Positieve kruislingse elasticiteit is substituut, negatieve is complement.",
+   "uo": [
+    "Koos je 0,67? Dan draai je de breuk om. Ey is 30 : 20 = 1,5. Zo hoort het: 30 : 20.",
+    "Klopt: 30 : 20, dus het antwoord is 1,5. Dit is de juiste stap in de som.",
+    "Koos je 50? Dan tel je op. Ey is 30 : 20 = 1,5. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 10? Dan trek je af. Ey is 30 : 20 = 1,5. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Na 20% meer inkomen wordt een goed 30% meer gevraagd. Bereken Ey.",
+   "ctx": "De inkomenselasticiteit (Ey) is de relatieve verandering van de gevraagde hoeveelheid gedeeld door de relatieve verandering van het inkomen, berekend met de beginwaarden: Ey = (ΔQ : Q) : (ΔY : Y). Ze laat zien hoe sterk de vraag naar een goed meebeweegt met het inkomen."
+  },
+  {
+   "v": "Het inkomen stijgt 10% en de vraag naar een goed daalt 5%. Welk soort goed is dit?",
+   "o": [
+    "een normaal goed (verkeerde bewerking)",
+    "een luxe goed (eenheid vergeten)",
+    "een complement (andere stap)",
+    "een inferieur goed"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Kijk naar het teken en de grootte: negatieve inkomenselasticiteit is inferieur, tussen 0 en 1 normaal, boven 1 luxe. Positieve kruislingse elasticiteit is substituut, negatieve is complement.",
+   "uo": [
+    "Koos je een normaal goed (verkeerde bewerking)? Dan heef je dat een positieve Ey. Hier is Ey = −0,5, dus inferieur. Zo hoort het: negatief.",
+    "Koos je een luxe goed (eenheid vergeten)? Dan heef je dat Ey boven 1. Hier is Ey = −0,5, dus inferieur. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een complement (andere stap)? Dan is dat geen inkomensbegrip. Hier is Ey = −0,5, dus inferieur. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: negatief, dus het antwoord is een inferieur goed."
+   ],
+   "uh": "Het inkomen stijgt 10% en de vraag naar een goed daalt 5%. Welk soort goed is dit?",
+   "ctx": "Is Ey kleiner dan 0, dan is het goed inferieur: bij hoger inkomen vraag je er minder van. Ligt Ey tussen 0 en 1, dan is het een normaal goed (noodzakelijk): de vraag stijgt, maar minder sterk dan het inkomen. Is Ey groter dan 1, dan is het een luxe goed: de vraag stijgt relatief sterker dan het inkomen."
+  },
+  {
+   "v": "Ey = 0,4. Welk soort goed is dit?",
+   "o": [
+    "een normaal goed",
+    "een inferieur goed",
+    "een luxe goed",
+    "een substituut"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 1,
+   "u": "Kijk naar het teken en de grootte: negatieve inkomenselasticiteit is inferieur, tussen 0 en 1 normaal, boven 1 luxe. Positieve kruislingse elasticiteit is substituut, negatieve is complement.",
+   "uo": [
+    "Klopt: 0 tot 1, dus het antwoord is een normaal goed.",
+    "Koos je een inferieur goed? Dan heef je dat een negatieve Ey. 0,4 ligt tussen 0 en 1, dus normaal. Zo hoort het: 0 tot 1.",
+    "Koos je een luxe goed? Dan heef je dat Ey boven 1. 0,4 ligt tussen 0 en 1, dus normaal. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een substituut? Dan is dat geen inkomensbegrip. 0,4 ligt tussen 0 en 1, dus normaal. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Ey = 0,4. Welk soort goed is dit?",
+   "ctx": "Is Ey kleiner dan 0, dan is het goed inferieur: bij hoger inkomen vraag je er minder van. Ligt Ey tussen 0 en 1, dan is het een normaal goed (noodzakelijk): de vraag stijgt, maar minder sterk dan het inkomen. Is Ey groter dan 1, dan is het een luxe goed: de vraag stijgt relatief sterker dan het inkomen."
+  },
+  {
+   "v": "Waarom stijgt de vraag naar een noodzakelijk goed minder sterk dan het inkomen?",
+   "o": [
+    "omdat het goed duurder wordt (verkeerde bewerking)",
+    "omdat het goed inferieur is (eenheid vergeten)",
+    "mensen kopen er al genoeg van, extra inkomen gaat naar andere goederen",
+    "omdat het inkomen niet telt (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 1,
+   "u": "Kijk naar het teken en de grootte: negatieve inkomenselasticiteit is inferieur, tussen 0 en 1 normaal, boven 1 luxe. Positieve kruislingse elasticiteit is substituut, negatieve is complement.",
+   "uo": [
+    "Koos je omdat het goed duurder wordt (verkeerde bewerking)? Dan is dat niet de reden. De vraag is al grotendeels verzadigd. Zo hoort het: verzadigd.",
+    "Koos je omdat het goed inferieur is (eenheid vergeten)? Dan is dat niet zo. Het is normaal, Ey tussen 0 en 1. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: verzadigd, dus het antwoord is mensen kopen er al genoeg van, extra inkomen gaat naar andere goederen.",
+    "Koos je omdat het inkomen niet telt (andere stap)? Dan is dat niet zo. De vraag stijgt, maar zwakker. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom stijgt de vraag naar een noodzakelijk goed minder sterk dan het inkomen?",
+   "ctx": "Is Ey kleiner dan 0, dan is het goed inferieur: bij hoger inkomen vraag je er minder van. Ligt Ey tussen 0 en 1, dan is het een normaal goed (noodzakelijk): de vraag stijgt, maar minder sterk dan het inkomen. Is Ey groter dan 1, dan is het een luxe goed: de vraag stijgt relatief sterker dan het inkomen."
+  },
+  {
+   "v": "De prijs van Y stijgt 10% en de vraag naar X stijgt 5%. Hoe groot is Exy?",
+   "o": [
+    "2",
+    "0,5",
+    "−0,5",
+    "15"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Kijk naar het teken en de grootte: negatieve inkomenselasticiteit is inferieur, tussen 0 en 1 normaal, boven 1 luxe. Positieve kruislingse elasticiteit is substituut, negatieve is complement.",
+   "uo": [
+    "Koos je 2? Dan draai je de breuk om. Exy is 5 : 10 = 0,5. Zo hoort het: 5 : 10.",
+    "Klopt: 5 : 10, dus het antwoord is 0,5. Dit is de juiste stap in de som.",
+    "Koos je −0,5? Dan is dat bij dalende vraag. Hier stijgt ze, dus positief. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 15? Dan tel je op. Exy is 5 : 10 = 0,5. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "De prijs van Y stijgt 10% en de vraag naar X stijgt 5%. Hoe groot is Exy?",
+   "ctx": "De kruislingse elasticiteit (Exy) is de relatieve verandering van de gevraagde hoeveelheid van goed X gedeeld door de relatieve verandering van de prijs van goed Y, met de beginwaarden: Exy = (ΔQx : Qx) : (ΔPy : Py)."
+  },
+  {
+   "v": "Wat staat in de noemer van de kruislingse elasticiteit?",
+   "o": [
+    "de relatieve inkomensverandering (verkeerde bewerking)",
+    "de relatieve afzetverandering van het andere goed (eenheid vergeten)",
+    "de prijsverandering van het goed zelf (andere stap)",
+    "de relatieve prijsverandering van het andere goed"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 2,
+   "u": "Kijk naar het teken en de grootte: negatieve inkomenselasticiteit is inferieur, tussen 0 en 1 normaal, boven 1 luxe. Positieve kruislingse elasticiteit is substituut, negatieve is complement.",
+   "uo": [
+    "Koos je de relatieve inkomensverandering (verkeerde bewerking)? Dan is dat de noemer van Ey. Bij Exy is het de prijs van Y. Zo hoort het: prijs Y.",
+    "Koos je de relatieve afzetverandering van het andere goed (eenheid vergeten)? Dan is dat niet de noemer. Het is de prijs van Y. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de prijsverandering van het goed zelf (andere stap)? Dan is dat de noemer van Ep. Bij Exy is het de prijs van het andere goed.",
+    "Klopt: prijs Y, dus het antwoord is de relatieve prijsverandering van het andere goed."
+   ],
+   "uh": "Wat staat in de noemer van de kruislingse elasticiteit?",
+   "ctx": "De kruislingse elasticiteit (Exy) is de relatieve verandering van de gevraagde hoeveelheid van goed X gedeeld door de relatieve verandering van de prijs van goed Y, met de beginwaarden: Exy = (ΔQx : Qx) : (ΔPy : Py)."
+  },
+  {
+   "v": "Gegeven Exy = 0,8. Wat betekent dat voor X en Y?",
+   "o": [
+    "X en Y zijn substituten",
+    "X en Y zijn complementen",
+    "X en Y zijn onafhankelijk",
+    "X is inferieur"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 3,
+   "u": "Kijk naar het teken en de grootte: negatieve inkomenselasticiteit is inferieur, tussen 0 en 1 normaal, boven 1 luxe. Positieve kruislingse elasticiteit is substituut, negatieve is complement.",
+   "uo": [
+    "Klopt: positief, dus het antwoord is X en Y zijn substituten.",
+    "Koos je X en Y zijn complementen? Dan heef je dat een negatieve waarde. Positief is substituut. Zo hoort het: positief.",
+    "Koos je X en Y zijn onafhankelijk? Dan is dat bij nul. 0,8 is duidelijk positief. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je X is inferieur? Dan is dat een inkomensbegrip. Exy = 0,8 betekent substituut. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Gegeven Exy = 0,8. Wat betekent dat voor X en Y?",
+   "ctx": "Is Exy positief, dan zijn X en Y substituten: wordt Y duurder, dan stijgt de vraag naar X. Is Exy negatief, dan zijn ze complementen: wordt Y duurder, dan daalt de vraag naar X. Is Exy ongeveer nul, dan zijn de goederen onafhankelijk van elkaar. Hoe groter de waarde, hoe sterker het verband."
+  },
+  {
+   "v": "Als thee duurder wordt, daalt de vraag naar citroen sterk (−1,2). Hoe liggen ze?",
+   "o": [
+    "X en Y zijn substituten (verkeerde bewerking)",
+    "X en Y zijn onafhankelijk (eenheid vergeten)",
+    "thee en citroen zijn sterke complementen",
+    "X is een luxe goed (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 3,
+   "u": "Kijk naar het teken en de grootte: negatieve inkomenselasticiteit is inferieur, tussen 0 en 1 normaal, boven 1 luxe. Positieve kruislingse elasticiteit is substituut, negatieve is complement.",
+   "uo": [
+    "Koos je X en Y zijn substituten (verkeerde bewerking)? Dan heef je dat een positieve waarde. Negatief is complement. Zo hoort het: negatief.",
+    "Koos je X en Y zijn onafhankelijk (eenheid vergeten)? Dan is dat bij nul. −1,2 is sterk negatief. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: negatief, dus het antwoord is thee en citroen zijn sterke complementen.",
+    "Koos je X is een luxe goed (andere stap)? Dan is dat een inkomensbegrip. Exy negatief is complement. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Als thee duurder wordt, daalt de vraag naar citroen sterk (−1,2). Hoe liggen ze?",
+   "ctx": "Is Exy positief, dan zijn X en Y substituten: wordt Y duurder, dan stijgt de vraag naar X. Is Exy negatief, dan zijn ze complementen: wordt Y duurder, dan daalt de vraag naar X. Is Exy ongeveer nul, dan zijn de goederen onafhankelijk van elkaar. Hoe groter de waarde, hoe sterker het verband."
+  },
+  {
+   "v": "Waarom wil een bedrijf de inkomenselasticiteit weten?",
+   "o": [
+    "om de kosten te berekenen (verkeerde bewerking)",
+    "om te voorspellen hoe de vraag meebeweegt met het inkomen",
+    "om de belasting te verlagen (eenheid vergeten)",
+    "om de prijs vast te zetten (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 4,
+   "u": "Kijk naar het teken en de grootte: negatieve inkomenselasticiteit is inferieur, tussen 0 en 1 normaal, boven 1 luxe. Positieve kruislingse elasticiteit is substituut, negatieve is complement.",
+   "uo": [
+    "Koos je om de kosten te berekenen (verkeerde bewerking)? Dan is dat niet het doel. Het gaat om de vraag. Zo hoort het: voorspellen.",
+    "Klopt: voorspellen, dus het antwoord is om te voorspellen hoe de vraag meebeweegt met het inkomen.",
+    "Koos je om de belasting te verlagen (eenheid vergeten)? Dan is dat niet het doel. Het gaat om de vraag. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je om de prijs vast te zetten (andere stap)? Dan is dat niet het doel. Het gaat om de vraag. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom wil een bedrijf de inkomenselasticiteit weten?",
+   "ctx": "Bij situaties bereken je eerst de relatieve veranderingen, dan de elasticiteit en tot slot lees je het type goed of de relatie tussen goederen af uit het teken en de grootte. Een bedrijf gebruikt dit om te voorspellen hoe de vraag meebeweegt met een recessie of met de prijzen van concurrenten."
+  },
+  {
+   "v": "Bereken Ey voor restaurantbezoeken met de gegevens.",
+   "o": [
+    "0,4 (verkeerde bewerking)",
+    "10 (eenheid vergeten)",
+    "35 (andere stap)",
+    "2,5"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 0,
+   "u": "Kijk naar het teken en de grootte: negatieve inkomenselasticiteit is inferieur, tussen 0 en 1 normaal, boven 1 luxe. Positieve kruislingse elasticiteit is substituut, negatieve is complement.",
+   "uo": [
+    "Koos je 0,4 (verkeerde bewerking)? Dan draai je de breuk om. Ey is 25 : 10 = 2,5. Zo hoort het: 25 : 10.",
+    "Koos je 10 (eenheid vergeten)? Dan neem je de inkomensverandering. Ey is 25 : 10 = 2,5. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 35 (andere stap)? Dan tel je op. Ey is 25 : 10 = 2,5. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 25 : 10, dus het antwoord is 2,5. Dit is de juiste stap in de som."
+   ],
+   "uh": "Bereken Ey voor restaurantbezoeken met de gegevens.",
+   "ctx": "Het inkomen van een huishouden stijgt van 2 000 naar 2 200 euro per maand (+10%). De vraag naar restaurantbezoeken stijgt van 40 naar 50 per jaar. De vraag naar brood stijgt van 100 naar 102 broden per maand. De vraag naar busritten daalt van 50 naar 45 per maand."
+  },
+  {
+   "v": "Past een restaurantbezoek bij inferieur, normaal of luxe?",
+   "o": [
+    "een luxe goed",
+    "een normaal goed",
+    "een inferieur goed",
+    "een complement"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 1,
+   "u": "Kijk naar het teken en de grootte: negatieve inkomenselasticiteit is inferieur, tussen 0 en 1 normaal, boven 1 luxe. Positieve kruislingse elasticiteit is substituut, negatieve is complement.",
+   "uo": [
+    "Klopt: 2,5 > 1, dus het antwoord is een luxe goed. Dit is de juiste stap in de som.",
+    "Koos je een normaal goed? Dan heef je dat Ey tussen 0 en 1. 2,5 is boven 1, dus luxe. Zo hoort het: 2,5 > 1.",
+    "Koos je een inferieur goed? Dan heef je dat Ey onder 0. 2,5 is boven 1, dus luxe. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een complement? Dan is dat geen inkomensbegrip. 2,5 is boven 1, dus luxe. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Past een restaurantbezoek bij inferieur, normaal of luxe?",
+   "ctx": "Het inkomen van een huishouden stijgt van 2 000 naar 2 200 euro per maand (+10%). De vraag naar restaurantbezoeken stijgt van 40 naar 50 per jaar. De vraag naar brood stijgt van 100 naar 102 broden per maand. De vraag naar busritten daalt van 50 naar 45 per maand."
+  },
+  {
+   "v": "De broodvraag stijgt 2% bij 10% meer inkomen. Bereken Ey.",
+   "o": [
+    "5 (verkeerde bewerking)",
+    "2 (eenheid vergeten)",
+    "0,2",
+    "12 (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 0,
+   "u": "Kijk naar het teken en de grootte: negatieve inkomenselasticiteit is inferieur, tussen 0 en 1 normaal, boven 1 luxe. Positieve kruislingse elasticiteit is substituut, negatieve is complement.",
+   "uo": [
+    "Koos je 5 (verkeerde bewerking)? Dan draai je de breuk om. Ey is 2 : 10 = 0,2. Zo hoort het: 2 : 10.",
+    "Koos je 2 (eenheid vergeten)? Dan neem je het aantal. Ey is 2 : 10 = 0,2. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 2 : 10, dus het antwoord is 0,2. Dit is de juiste stap in de som.",
+    "Koos je 12 (andere stap)? Dan tel je op. Ey is 2 : 10 = 0,2. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "De broodvraag stijgt 2% bij 10% meer inkomen. Bereken Ey.",
+   "ctx": "Het inkomen van een huishouden stijgt van 2 000 naar 2 200 euro per maand (+10%). De vraag naar restaurantbezoeken stijgt van 40 naar 50 per jaar. De vraag naar brood stijgt van 100 naar 102 broden per maand. De vraag naar busritten daalt van 50 naar 45 per maand."
+  },
+  {
+   "v": "Hoe typeer je brood met Ey = 0,2?",
+   "o": [
+    "een luxe goed",
+    "een normaal goed",
+    "een inferieur goed",
+    "een substituut"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "Kijk naar het teken en de grootte: negatieve inkomenselasticiteit is inferieur, tussen 0 en 1 normaal, boven 1 luxe. Positieve kruislingse elasticiteit is substituut, negatieve is complement.",
+   "uo": [
+    "Koos je een luxe goed? Dan heef je dat Ey boven 1. 0,2 ligt tussen 0 en 1, dus normaal. Zo hoort het: 0,2.",
+    "Klopt: 0,2, dus het antwoord is een normaal goed. Dit is de juiste stap in de som.",
+    "Koos je een inferieur goed? Dan heef je dat Ey onder 0. 0,2 ligt tussen 0 en 1, dus normaal. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een substituut? Dan is dat geen inkomensbegrip. 0,2 ligt tussen 0 en 1, dus normaal. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe typeer je brood met Ey = 0,2?",
+   "ctx": "Het inkomen van een huishouden stijgt van 2 000 naar 2 200 euro per maand (+10%). De vraag naar restaurantbezoeken stijgt van 40 naar 50 per jaar. De vraag naar brood stijgt van 100 naar 102 broden per maand. De vraag naar busritten daalt van 50 naar 45 per maand."
+  },
+  {
+   "v": "De busvraag daalt bij hoger inkomen. Hoe typeer je het goed?",
+   "o": [
+    "een normaal goed (verkeerde bewerking)",
+    "een luxe goed (eenheid vergeten)",
+    "een complement (andere stap)",
+    "een inferieur goed"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Kijk naar het teken en de grootte: negatieve inkomenselasticiteit is inferieur, tussen 0 en 1 normaal, boven 1 luxe. Positieve kruislingse elasticiteit is substituut, negatieve is complement.",
+   "uo": [
+    "Koos je een normaal goed (verkeerde bewerking)? Dan heef je dat een positieve Ey. De vraag daalt bij hoger inkomen, dus inferieur. Zo hoort het: −1.",
+    "Koos je een luxe goed (eenheid vergeten)? Dan heef je dat Ey boven 1. De vraag daalt bij hoger inkomen, dus inferieur. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een complement (andere stap)? Dan is dat geen inkomensbegrip. De vraag daalt bij hoger inkomen, dus inferieur. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: −1, dus het antwoord is een inferieur goed. Dit is de juiste stap in de som."
+   ],
+   "uh": "De busvraag daalt bij hoger inkomen. Hoe typeer je het goed?",
+   "ctx": "Het inkomen van een huishouden stijgt van 2 000 naar 2 200 euro per maand (+10%). De vraag naar restaurantbezoeken stijgt van 40 naar 50 per jaar. De vraag naar brood stijgt van 100 naar 102 broden per maand. De vraag naar busritten daalt van 50 naar 45 per maand."
+  },
+  {
+   "v": "Bereken Exy voor koffie bij de duurdere thee.",
+   "o": [
+    "0,4",
+    "2,5",
+    "−0,4",
+    "35"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Kijk naar het teken en de grootte: negatieve inkomenselasticiteit is inferieur, tussen 0 en 1 normaal, boven 1 luxe. Positieve kruislingse elasticiteit is substituut, negatieve is complement.",
+   "uo": [
+    "Klopt: 10 : 25, dus het antwoord is 0,4. Dit is de juiste stap in de som.",
+    "Koos je 2,5? Dan draai je de breuk om. Exy is 10 : 25 = 0,4. Zo hoort het: 10 : 25.",
+    "Koos je −0,4? Dan vergeet je dat de vraag stijgt. Exy is positief. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 35? Dan tel je op. Exy is 10 : 25 = 0,4. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bereken Exy voor koffie bij de duurdere thee.",
+   "ctx": "De prijs van thee stijgt van 2 naar 2,50 euro (+25%). De vraag naar koffie stijgt daardoor van 100 naar 110 kopjes per dag. De prijs van suiker stijgt met 10% en de vraag naar koffie daalt daardoor met 3%."
+  },
+  {
+   "v": "Thee wordt duurder en koffie meer gevraagd. Welk verband?",
+   "o": [
+    "complementen",
+    "onafhankelijk",
+    "substituten",
+    "luxe goederen"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Kijk naar het teken en de grootte: negatieve inkomenselasticiteit is inferieur, tussen 0 en 1 normaal, boven 1 luxe. Positieve kruislingse elasticiteit is substituut, negatieve is complement.",
+   "uo": [
+    "Koos je complementen? Dan heef je dat een negatieve waarde. Positief is substituut. Zo hoort het: positief.",
+    "Koos je onafhankelijk? Dan is dat bij nul. 0,4 is positief. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: positief, dus het antwoord is substituten. Dit is de juiste stap in de som.",
+    "Koos je luxe goederen? Dan is dat een inkomensbegrip. Positief is substituut. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Thee wordt duurder en koffie meer gevraagd. Welk verband?",
+   "ctx": "De prijs van thee stijgt van 2 naar 2,50 euro (+25%). De vraag naar koffie stijgt daardoor van 100 naar 110 kopjes per dag. De prijs van suiker stijgt met 10% en de vraag naar koffie daalt daardoor met 3%."
+  },
+  {
+   "v": "Suiker kost 10% meer en de koffievraag daalt 3%. Wat is de waarde van Exy?",
+   "o": [
+    "0,3 (verkeerde bewerking)",
+    "−0,3",
+    "−3,3 (eenheid vergeten)",
+    "7 (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 2,
+   "u": "Kijk naar het teken en de grootte: negatieve inkomenselasticiteit is inferieur, tussen 0 en 1 normaal, boven 1 luxe. Positieve kruislingse elasticiteit is substituut, negatieve is complement.",
+   "uo": [
+    "Koos je 0,3 (verkeerde bewerking)? Dan vergeet je het teken. De vraag daalt, dus negatief. Zo hoort het: −3 : 10.",
+    "Klopt: −3 : 10, dus het antwoord is −0,3. Dit is de juiste stap in de som.",
+    "Koos je −3,3 (eenheid vergeten)? Dan is dat niet zo. Exy is −3 : 10 = −0,3. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 7 (andere stap)? Dan trek je af. Exy is −3 : 10 = −0,3. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Suiker kost 10% meer en de koffievraag daalt 3%. Wat is de waarde van Exy?",
+   "ctx": "De prijs van thee stijgt van 2 naar 2,50 euro (+25%). De vraag naar koffie stijgt daardoor van 100 naar 110 kopjes per dag. De prijs van suiker stijgt met 10% en de vraag naar koffie daalt daardoor met 3%."
+  },
+  {
+   "v": "Suiker wordt duurder en koffie minder gevraagd. Welk verband?",
+   "o": [
+    "substituten",
+    "onafhankelijk",
+    "inferieure goederen",
+    "complementen"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "Kijk naar het teken en de grootte: negatieve inkomenselasticiteit is inferieur, tussen 0 en 1 normaal, boven 1 luxe. Positieve kruislingse elasticiteit is substituut, negatieve is complement.",
+   "uo": [
+    "Koos je substituten? Dan heef je dat een positieve waarde. Negatief is complement. Zo hoort het: negatief.",
+    "Koos je onafhankelijk? Dan is dat bij nul. −0,3 is negatief. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je inferieure goederen? Dan is dat een inkomensbegrip. Negatief is complement. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: negatief, dus het antwoord is complementen. Dit is de juiste stap in de som."
+   ],
+   "uh": "Suiker wordt duurder en koffie minder gevraagd. Welk verband?",
+   "ctx": "De prijs van thee stijgt van 2 naar 2,50 euro (+25%). De vraag naar koffie stijgt daardoor van 100 naar 110 kopjes per dag. De prijs van suiker stijgt met 10% en de vraag naar koffie daalt daardoor met 3%."
+  },
+  {
+   "v": "Een koffiebar overweegt de koffieprijs te verlagen als thee duurder wordt. Wat zegt Exy hierover?",
+   "o": [
+    "thee en koffie zijn substituten, dus de vraag naar koffie stijgt vanzelf",
+    "thee en koffie zijn complementen, dus de vraag daalt (verkeerde bewerking)",
+    "de vraag naar koffie verandert niet (eenheid vergeten)",
+    "de koffie is inferieur (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Kijk naar het teken en de grootte: negatieve inkomenselasticiteit is inferieur, tussen 0 en 1 normaal, boven 1 luxe. Positieve kruislingse elasticiteit is substituut, negatieve is complement.",
+   "uo": [
+    "Klopt: substituut, dus het antwoord is thee en koffie zijn substituten, dus de vraag naar koffie stijgt vanzelf.",
+    "Koos je thee en koffie zijn complementen, dus de vraag daalt (verkeerde bewerking)? Dan is dat niet zo. Exy is positief. Zo hoort het: substituut.",
+    "Koos je de vraag naar koffie verandert niet (eenheid vergeten)? Dan is dat niet zo. Exy is 0,4. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de koffie is inferieur (andere stap)? Dan is dat een inkomensbegrip. Exy is positief. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een koffiebar overweegt de koffieprijs te verlagen als thee duurder wordt. Wat zegt Exy hierover?",
+   "ctx": "De prijs van thee stijgt van 2 naar 2,50 euro (+25%). De vraag naar koffie stijgt daardoor van 100 naar 110 kopjes per dag. De prijs van suiker stijgt met 10% en de vraag naar koffie daalt daardoor met 3%."
+  },
+  {
+   "v": "Waarom is een recessie slecht nieuws voor aanbieders van luxe goederen?",
+   "o": [
+    "omdat luxe goederen inferieur zijn (verkeerde bewerking)",
+    "omdat de prijs stijgt (eenheid vergeten)",
+    "de vraag daalt relatief sterker dan het inkomen",
+    "omdat het inkomen niet telt (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Kijk naar het teken en de grootte: negatieve inkomenselasticiteit is inferieur, tussen 0 en 1 normaal, boven 1 luxe. Positieve kruislingse elasticiteit is substituut, negatieve is complement.",
+   "uo": [
+    "Koos je omdat luxe goederen inferieur zijn (verkeerde bewerking)? Dan is dat niet zo. Ze hebben Ey boven 1. Zo hoort het: Ey > 1.",
+    "Koos je omdat de prijs stijgt (eenheid vergeten)? Dan is dat niet de reden. De vraag daalt sterk. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: Ey > 1, dus het antwoord is de vraag daalt relatief sterker dan het inkomen.",
+    "Koos je omdat het inkomen niet telt (andere stap)? Dan is dat niet zo. De vraag daalt sterker dan het inkomen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is een recessie slecht nieuws voor aanbieders van luxe goederen?",
+   "ctx": "Bij situaties bereken je eerst de relatieve veranderingen, dan de elasticiteit en tot slot lees je het type goed of de relatie tussen goederen af uit het teken en de grootte. Een bedrijf gebruikt dit om te voorspellen hoe de vraag meebeweegt met een recessie of met de prijzen van concurrenten."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Het inkomen van een huishouden stijgt van 2 000 naar 2 200 euro per maand. De vraag naar restaurantbezoeken stijgt van 40 naar 50 per jaar. De vraag naar busritten daalt van 50 naar 45 per maand.",
+   "v": "Bereken Ey van beide goederen en geef het type goed.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Restaurant: +25% : +10% = 2,5, luxe (1p). Bus: −10% : +10% = −1, inferieur (1p). Beide met juiste teken en grootte (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "De prijs van thee stijgt van 2 naar 2,50 euro (+25%). De vraag naar koffie stijgt daardoor van 100 naar 110 kopjes per dag. Een caféhouder vraagt zich af hoe hij hierop moet reageren.",
+   "v": "Bereken de kruislingse elasticiteit en geef de relatie tussen thee en koffie.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Exy = +10% : +25% = 0,4 (1p). De waarde is positief (1p). Dus zijn thee en koffie substituten (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "De prijs van suiker stijgt met 10% en de vraag naar koffie daalt daardoor met 3%. Een leerling zegt dat koffie en suiker substituten zijn.",
+   "v": "Beoordeel de uitspraak met de kruislingse elasticiteit.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Exy = −3 : 10 = −0,3 (1p). Negatief: complement (1p). De uitspraak is onjuist (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een recessie verlaagt het inkomen met 5%. De vraag naar een bepaald luxemerk daalt met 15%, die naar brood met 1% en de vraag naar goedkope instantmaaltijden stijgt met 2%.",
+   "v": "Bereken Ey van de drie goederen en benoem het type.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Luxemerk: 3, luxe (1p). Brood: 0,2, normaal (1p). Instantmaaltijden: −0,4, inferieur (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een bedrijf ziet dat de vraag naar zijn product bij een inkomensstijging van 8% met 4% stijgt. Een manager zegt dat het een luxe goed is, een andere manager zegt dat het een normaal goed is.",
+   "v": "Beoordeel beide uitspraken.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Ey = 4 : 8 = 0,5 (1p). Tussen 0 en 1: normaal goed (1p). De tweede manager heeft gelijk (1p)."
+  }
+ ]
+}
