@@ -1,0 +1,682 @@
+{
+ "id": "D5",
+ "lo": "ec.D.5",
+ "gs": 2,
+ "naam": "Kosten: constante, variabele, totale, gemiddelde en marginale kosten",
+ "beschrijving": "Je splitst kosten in constante en variabele kosten, berekent totale, gemiddelde totale en marginale kosten uit een tabel, legt hun samenhang uit en koppelt de aanbodlijn aan de marginale kosten.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Constante en variabele kosten",
+  "Totale kosten en gemiddelde kosten",
+  "Marginale kosten",
+  "Samenhang tussen MK en GTK",
+  "Kosten en aanbodlijn"
+ ],
+ "sam": "Totale kosten bestaan uit constante en variabele kosten. De gemiddelde totale kosten zijn TK gedeeld door q, de marginale kosten zijn de extra kosten van één eenheid meer. Liggen de MK onder de GTK, dan dalen de GTK; erboven stijgen ze, dus de MK-lijn snijdt de GTK in het minimum. De individuele aanbodlijn is het deel van de MK-lijn boven het minimum van de GVK.",
+ "begrippen": [
+  {
+   "t": "Constante kosten (TCK)",
+   "d": "Kosten die niet met de productie veranderen."
+  },
+  {
+   "t": "Variabele kosten (TVK)",
+   "d": "Kosten die meebewegen met de productie."
+  },
+  {
+   "t": "Totale kosten (TK)",
+   "d": "TCK plus TVK."
+  },
+  {
+   "t": "Gemiddelde totale kosten (GTK)",
+   "d": "TK gedeeld door q."
+  },
+  {
+   "t": "Gemiddelde constante kosten (GCK)",
+   "d": "TCK gedeeld door q."
+  },
+  {
+   "t": "Gemiddelde variabele kosten (GVK)",
+   "d": "TVK gedeeld door q."
+  },
+  {
+   "t": "Marginale kosten (MK)",
+   "d": "Extra kosten van één eenheid meer."
+  },
+  {
+   "t": "Minimum van de GTK",
+   "d": "Snijpunt met de MK-lijn."
+  },
+  {
+   "t": "Aanbodlijn",
+   "d": "Deel van de MK boven het minimum van de GVK."
+  },
+  {
+   "t": "Hoeveelheid (q)",
+   "d": "Aantal geproduceerde eenheden."
+  },
+  {
+   "t": "Constant versus variabel",
+   "d": "Verandert wel of niet mee."
+  },
+  {
+   "t": "Kosten per eenheid",
+   "d": "Gemiddelde kosten."
+  }
+ ],
+ "sv": [
+  {
+   "v": "De huur van een bedrijf blijft gelijk bij elke productie. Welk soort kosten is dit?",
+   "o": [
+    "variabele kosten",
+    "constante kosten",
+    "marginale kosten",
+    "gemiddelde kosten"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Totale kosten TK = TCK + TVK. Gemiddelde totale kosten GTK = TK : q. Marginale kosten MK = de verandering van TK bij één eenheid méér. MK snijdt GTK in het minimum van GTK.",
+   "uo": [
+    "Koos je variabele kosten? Dan veranderen die mee met de productie. Huur blijft gelijk, dus constant. Zo hoort het: vast.",
+    "Klopt: vast, dus het antwoord is constante kosten. Dit is de juiste stap in de som.",
+    "Koos je marginale kosten? Dan zijn dat extra kosten van één eenheid. Huur is constant. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je gemiddelde kosten? Dan zijn dat kosten per eenheid. Huur is een constante kostenpost. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "De huur van een bedrijf blijft gelijk bij elke productie. Welk soort kosten is dit?"
+  },
+  {
+   "v": "Grondstoffen die per stuk worden gekocht. Welk soort kosten is dit?",
+   "o": [
+    "constante kosten",
+    "vaste kosten",
+    "gemiddelde kosten",
+    "variabele kosten"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Totale kosten TK = TCK + TVK. Gemiddelde totale kosten GTK = TK : q. Marginale kosten MK = de verandering van TK bij één eenheid méér. MK snijdt GTK in het minimum van GTK.",
+   "uo": [
+    "Koos je constante kosten? Dan blijven die gelijk. Grondstoffen veranderen met de productie, dus variabel. Zo hoort het: per stuk.",
+    "Koos je vaste kosten? Dan is dat hetzelfde als constant. Grondstoffen zijn variabel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je gemiddelde kosten? Dan zijn dat kosten per eenheid. Grondstoffen zijn variabel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: per stuk, dus het antwoord is variabele kosten."
+   ],
+   "uh": "Grondstoffen die per stuk worden gekocht. Welk soort kosten is dit?"
+  },
+  {
+   "v": "Hoe bereken je de totale kosten?",
+   "o": [
+    "constante plus variabele kosten",
+    "constante min variabele kosten",
+    "constante maal variabele kosten",
+    "variabele kosten gedeeld door afzet"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Totale kosten TK = TCK + TVK. Gemiddelde totale kosten GTK = TK : q. Marginale kosten MK = de verandering van TK bij één eenheid méér. MK snijdt GTK in het minimum van GTK.",
+   "uo": [
+    "Klopt: som, dus het antwoord is constante plus variabele kosten.",
+    "Koos je constante min variabele kosten? Dan trek je dan af. TK is de som. Zo hoort het: som.",
+    "Koos je constante maal variabele kosten? Dan vermenigvuldig je dan. TK is de som. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je variabele kosten gedeeld door afzet? Dan is dat de GVK. TK is de som. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe bereken je de totale kosten?"
+  },
+  {
+   "v": "Alle 20 stuks samen kosten 300 euro. Hoeveel is dat gemiddeld per stuk?",
+   "o": [
+    "6 000 euro",
+    "280 euro",
+    "15 euro",
+    "0,07 euro"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 1,
+   "u": "Totale kosten TK = TCK + TVK. Gemiddelde totale kosten GTK = TK : q. Marginale kosten MK = de verandering van TK bij één eenheid méér. MK snijdt GTK in het minimum van GTK.",
+   "uo": [
+    "Koos je 6 000 euro? Dan vermenigvuldig je dan. Het gemiddelde is 300 : 20 = 15. Zo hoort het: 300 : 20.",
+    "Koos je 280 euro? Dan trek je dan af. Het gemiddelde is 300 : 20 = 15. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 300 : 20, dus het antwoord is 15 euro. Dit is de juiste stap in de som.",
+    "Koos je 0,07 euro? Dan draai je de breuk om. Het gemiddelde is 300 : 20 = 15. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Alle 20 stuks samen kosten 300 euro. Hoeveel is dat gemiddeld per stuk?"
+  },
+  {
+   "v": "Wat zijn marginale kosten?",
+   "o": [
+    "de kosten per eenheid gemiddeld (verkeerde bewerking)",
+    "de extra kosten van één eenheid méér produceren",
+    "alle kosten samen (eenheid vergeten)",
+    "de vaste kosten (andere stap)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 2,
+   "u": "Totale kosten TK = TCK + TVK. Gemiddelde totale kosten GTK = TK : q. Marginale kosten MK = de verandering van TK bij één eenheid méér. MK snijdt GTK in het minimum van GTK.",
+   "uo": [
+    "Koos je de kosten per eenheid gemiddeld (verkeerde bewerking)? Dan zijn dat de GTK. Marginaal is het extra. Zo hoort het: extra.",
+    "Klopt: extra, dus het antwoord is de extra kosten van één eenheid méér produceren.",
+    "Koos je alle kosten samen (eenheid vergeten)? Dan zijn dat de totale kosten. Marginaal is het extra. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de vaste kosten (andere stap)? Dan zijn dat de constante kosten. Marginaal is het extra. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat zijn marginale kosten?"
+  },
+  {
+   "v": "Waar snijdt de MK-lijn de GTK-lijn?",
+   "o": [
+    "in het maximum van de GTK (verkeerde bewerking)",
+    "bij q = 0 (eenheid vergeten)",
+    "ze snijden elkaar nooit (andere stap)",
+    "in het minimum van de GTK"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 3,
+   "u": "Totale kosten TK = TCK + TVK. Gemiddelde totale kosten GTK = TK : q. Marginale kosten MK = de verandering van TK bij één eenheid méér. MK snijdt GTK in het minimum van GTK.",
+   "uo": [
+    "Koos je in het maximum van de GTK (verkeerde bewerking)? Dan is dat niet zo. Ze snijden in het minimum. Zo hoort het: minimum.",
+    "Koos je bij q = 0 (eenheid vergeten)? Dan is dat niet zo. Ze snijden in het minimum. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze snijden elkaar nooit (andere stap)? Dan is dat niet zo. Ze snijden in het minimum. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: minimum, dus het antwoord is in het minimum van de GTK."
+   ],
+   "uh": "Waar snijdt de MK-lijn de GTK-lijn?"
+  },
+  {
+   "v": "Welk deel van de MK-lijn is de individuele aanbodlijn?",
+   "o": [
+    "het deel boven het minimum van de GVK",
+    "het deel onder het minimum van de GVK (verkeerde bewerking)",
+    "de hele MK-lijn (eenheid vergeten)",
+    "de GTK-lijn (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 4,
+   "u": "Totale kosten TK = TCK + TVK. Gemiddelde totale kosten GTK = TK : q. Marginale kosten MK = de verandering van TK bij één eenheid méér. MK snijdt GTK in het minimum van GTK.",
+   "uo": [
+    "Klopt: aanbod, dus het antwoord is het deel boven het minimum van de GVK.",
+    "Koos je het deel onder het minimum van de GVK (verkeerde bewerking)? Dan is dat niet zo. Het aanbod ligt boven het minimum. Zo hoort het: aanbod.",
+    "Koos je de hele MK-lijn (eenheid vergeten)? Dan is dat niet zo. Alleen boven het minimum van de GVK. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de GTK-lijn (andere stap)? Dan is dat niet zo. Het aanbod volgt de MK-lijn. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk deel van de MK-lijn is de individuele aanbodlijn?"
+  },
+  {
+   "v": "Bij TCK = 100 en TVK = 150. Hoe hoog zijn de totale kosten?",
+   "o": [
+    "50 euro",
+    "15 000 euro",
+    "250 euro",
+    "150 euro"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Totale kosten TK = TCK + TVK. Gemiddelde totale kosten GTK = TK : q. Marginale kosten MK = de verandering van TK bij één eenheid méér. MK snijdt GTK in het minimum van GTK.",
+   "uo": [
+    "Koos je 50 euro? Dan trek je af. TK = 100 + 150 = 250. Zo hoort het: 100 + 150.",
+    "Koos je 15 000 euro? Dan vermenigvuldig je. TK = 100 + 150 = 250. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 100 + 150, dus het antwoord is 250 euro. Dit is de juiste stap in de som.",
+    "Koos je 150 euro? Dan neem je alleen TVK. TK = 100 + 150 = 250. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bij TCK = 100 en TVK = 150. Hoe hoog zijn de totale kosten?",
+   "ctx": "Constante kosten (TCK) zijn kosten die niet veranderen met de productie, zoals huur. Variabele kosten (TVK) veranderen wel mee met de hoeveelheid q, zoals grondstoffen. Samen vormen ze de totale kosten: TK = TCK + TVK."
+  },
+  {
+   "v": "Wat gebeurt er met TCK als de productie verdubbelt?",
+   "o": [
+    "TCK verdubbelt (verkeerde bewerking)",
+    "TCK blijft gelijk",
+    "TCK halveert (eenheid vergeten)",
+    "TCK wordt nul (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Totale kosten TK = TCK + TVK. Gemiddelde totale kosten GTK = TK : q. Marginale kosten MK = de verandering van TK bij één eenheid méér. MK snijdt GTK in het minimum van GTK.",
+   "uo": [
+    "Koos je TCK verdubbelt (verkeerde bewerking)? Dan is dat TVK. TCK blijft gelijk. Zo hoort het: vast.",
+    "Klopt: vast, dus het antwoord is TCK blijft gelijk. Dit is de juiste stap in de som.",
+    "Koos je TCK halveert (eenheid vergeten)? Dan is dat niet zo. TCK blijft gelijk. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je TCK wordt nul (andere stap)? Dan is dat niet zo. TCK blijft gelijk. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat gebeurt er met TCK als de productie verdubbelt?",
+   "ctx": "Constante kosten (TCK) zijn kosten die niet veranderen met de productie, zoals huur. Variabele kosten (TVK) veranderen wel mee met de hoeveelheid q, zoals grondstoffen. Samen vormen ze de totale kosten: TK = TCK + TVK."
+  },
+  {
+   "v": "TK = 400 en q = 50. Hoe hoog is de GTK?",
+   "o": [
+    "20 000 euro",
+    "350 euro",
+    "0,125 euro",
+    "8 euro"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Totale kosten TK = TCK + TVK. Gemiddelde totale kosten GTK = TK : q. Marginale kosten MK = de verandering van TK bij één eenheid méér. MK snijdt GTK in het minimum van GTK.",
+   "uo": [
+    "Koos je 20 000 euro? Dan vermenigvuldig je. GTK = 400 : 50 = 8. Zo hoort het: 400 : 50.",
+    "Koos je 350 euro? Dan trek je af. GTK = 400 : 50 = 8. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 0,125 euro? Dan draai je de breuk om. GTK = 400 : 50 = 8. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 400 : 50, dus het antwoord is 8 euro. Dit is de juiste stap in de som."
+   ],
+   "uh": "TK = 400 en q = 50. Hoe hoog is de GTK?",
+   "ctx": "De gemiddelde totale kosten (GTK) zijn de totale kosten per eenheid: GTK = TK : q. Ook zijn er gemiddelde constante kosten (GCK = TCK : q) en gemiddelde variabele kosten (GVK = TVK : q). GTK = GCK + GVK."
+  },
+  {
+   "v": "Wat is de relatie tussen GTK, GCK en GVK?",
+   "o": [
+    "GTK = GCK + GVK",
+    "GTK = GCK − GVK (verkeerde bewerking)",
+    "GTK = GCK × GVK (eenheid vergeten)",
+    "GTK = GVK : GCK (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 1,
+   "u": "Totale kosten TK = TCK + TVK. Gemiddelde totale kosten GTK = TK : q. Marginale kosten MK = de verandering van TK bij één eenheid méér. MK snijdt GTK in het minimum van GTK.",
+   "uo": [
+    "Klopt: optellen, dus het antwoord is GTK = GCK + GVK.",
+    "Koos je GTK = GCK − GVK (verkeerde bewerking)? Dan trek je dan af. GTK = GCK + GVK. Zo hoort het: optellen.",
+    "Koos je GTK = GCK × GVK (eenheid vergeten)? Dan vermenigvuldig je dan. GTK = GCK + GVK. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je GTK = GVK : GCK (andere stap)? Dan deel je dan. GTK = GCK + GVK. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat is de relatie tussen GTK, GCK en GVK?",
+   "ctx": "De gemiddelde totale kosten (GTK) zijn de totale kosten per eenheid: GTK = TK : q. Ook zijn er gemiddelde constante kosten (GCK = TCK : q) en gemiddelde variabele kosten (GVK = TVK : q). GTK = GCK + GVK."
+  },
+  {
+   "v": "De totale kosten stijgen van 130 naar 150 bij één stuk meer. Hoe hoog zijn de MK?",
+   "o": [
+    "150 euro",
+    "130 euro",
+    "20 euro",
+    "280 euro"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Totale kosten TK = TCK + TVK. Gemiddelde totale kosten GTK = TK : q. Marginale kosten MK = de verandering van TK bij één eenheid méér. MK snijdt GTK in het minimum van GTK.",
+   "uo": [
+    "Koos je 150 euro? Dan neem je de nieuwe TK. MK = 150 − 130 = 20. Zo hoort het: 150 − 130.",
+    "Koos je 130 euro? Dan neem je de oude TK. MK = 150 − 130 = 20. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 150 − 130, dus het antwoord is 20 euro. Dit is de juiste stap in de som.",
+    "Koos je 280 euro? Dan tel je op. MK = 150 − 130 = 20. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "De totale kosten stijgen van 130 naar 150 bij één stuk meer. Hoe hoog zijn de MK?",
+   "ctx": "De marginale kosten (MK) zijn de extra totale kosten van één eenheid méér: MK = ΔTK : Δq. Omdat de constante kosten niet veranderen, volgt MK alleen uit de variabele kosten."
+  },
+  {
+   "v": "Waarom hangen de MK alleen af van de variabele kosten?",
+   "o": [
+    "omdat de constante kosten stijgen (verkeerde bewerking)",
+    "de constante kosten veranderen niet bij een extra eenheid",
+    "omdat de MK altijd nul zijn (eenheid vergeten)",
+    "omdat de prijs vastligt (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Totale kosten TK = TCK + TVK. Gemiddelde totale kosten GTK = TK : q. Marginale kosten MK = de verandering van TK bij één eenheid méér. MK snijdt GTK in het minimum van GTK.",
+   "uo": [
+    "Koos je omdat de constante kosten stijgen (verkeerde bewerking)? Dan is dat niet zo. Ze blijven gelijk. Zo hoort het: vast.",
+    "Klopt: vast, dus het antwoord is de constante kosten veranderen niet bij een extra eenheid.",
+    "Koos je omdat de MK altijd nul zijn (eenheid vergeten)? Dan is dat niet zo. Ze komen uit TVK. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de prijs vastligt (andere stap)? Dan is dat niet de reden. De constante kosten veranderen niet. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom hangen de MK alleen af van de variabele kosten?",
+   "ctx": "De marginale kosten (MK) zijn de extra totale kosten van één eenheid méér: MK = ΔTK : Δq. Omdat de constante kosten niet veranderen, volgt MK alleen uit de variabele kosten."
+  },
+  {
+   "v": "De MK liggen onder de GTK. Wat doen de GTK dan?",
+   "o": [
+    "ze stijgen",
+    "ze blijven gelijk",
+    "ze zijn nul",
+    "ze dalen"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Totale kosten TK = TCK + TVK. Gemiddelde totale kosten GTK = TK : q. Marginale kosten MK = de verandering van TK bij één eenheid méér. MK snijdt GTK in het minimum van GTK.",
+   "uo": [
+    "Koos je ze stijgen? Dan is dat als MK boven de GTK ligt. Onder de GTK dalen ze. Zo hoort het: onder.",
+    "Koos je ze blijven gelijk? Dan is dat niet zo. Ze dalen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze zijn nul? Dan is dat niet zo. Ze dalen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: onder, dus het antwoord is ze dalen. Dit is de juiste stap in de som."
+   ],
+   "uh": "De MK liggen onder de GTK. Wat doen de GTK dan?",
+   "ctx": "Liggen de marginale kosten onder de GTK, dan dalen de GTK. Liggen ze erboven, dan stijgen de GTK. De MK-lijn snijdt de GTK-lijn dus in het minimum van de GTK. Hetzelfde geldt voor de GVK en de MK-lijn."
+  },
+  {
+   "v": "Een extra eenheid kost meer dan het huidige gemiddelde. Wat gebeurt er met dat gemiddelde?",
+   "o": [
+    "ze stijgen",
+    "ze dalen",
+    "ze blijven gelijk",
+    "ze zijn nul"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 3,
+   "u": "Totale kosten TK = TCK + TVK. Gemiddelde totale kosten GTK = TK : q. Marginale kosten MK = de verandering van TK bij één eenheid méér. MK snijdt GTK in het minimum van GTK.",
+   "uo": [
+    "Klopt: boven, dus het antwoord is ze stijgen. Dit is de juiste stap in de som.",
+    "Koos je ze dalen? Dan is dat als MK onder de GTK ligt. Boven de GTK stijgen ze. Zo hoort het: boven.",
+    "Koos je ze blijven gelijk? Dan is dat niet zo. Ze stijgen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze zijn nul? Dan is dat niet zo. Ze stijgen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een extra eenheid kost meer dan het huidige gemiddelde. Wat gebeurt er met dat gemiddelde?",
+   "ctx": "Liggen de marginale kosten onder de GTK, dan dalen de GTK. Liggen ze erboven, dan stijgen de GTK. De MK-lijn snijdt de GTK-lijn dus in het minimum van de GTK. Hetzelfde geldt voor de GVK en de MK-lijn."
+  },
+  {
+   "v": "Waarom bieden bedrijven bij volkomen concurrentie aan waar P = MK?",
+   "o": [
+    "omdat dat de laagste prijs is",
+    "omdat de overheid dat eist",
+    "daar is de winst maximaal",
+    "omdat de GTK dan nul is"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Totale kosten TK = TCK + TVK. Gemiddelde totale kosten GTK = TK : q. Marginale kosten MK = de verandering van TK bij één eenheid méér. MK snijdt GTK in het minimum van GTK.",
+   "uo": [
+    "Koos je omdat dat de laagste prijs is? Dan is dat niet de reden. Daar is de winst maximaal. Zo hoort het: winstmaximalisatie.",
+    "Koos je omdat de overheid dat eist? Dan is dat niet de reden. Daar is de winst maximaal. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: winstmaximalisatie, dus het antwoord is daar is de winst maximaal.",
+    "Koos je omdat de GTK dan nul is? Dan is dat niet de reden. Daar is de winst maximaal. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom bieden bedrijven bij volkomen concurrentie aan waar P = MK?",
+   "ctx": "Een aanbieder bij volkomen concurrentie biedt aan waar de prijs gelijk is aan de marginale kosten. De individuele aanbodlijn is daarom het deel van de MK-lijn boven het minimum van de gemiddelde variabele kosten."
+  },
+  {
+   "v": "Tel constante en variabele kosten op bij 4 stuks. Hoeveel is dat?",
+   "o": [
+    "105 euro",
+    "205 euro",
+    "51,25 euro",
+    "100 euro"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "Totale kosten TK = TCK + TVK. Gemiddelde totale kosten GTK = TK : q. Marginale kosten MK = de verandering van TK bij één eenheid méér. MK snijdt GTK in het minimum van GTK.",
+   "uo": [
+    "Koos je 105 euro? Dan neem je alleen TVK. TK = 100 + 105 = 205. Zo hoort het: 100 + 105.",
+    "Klopt: 100 + 105, dus het antwoord is 205 euro. Dit is de juiste stap in de som.",
+    "Koos je 51,25 euro? Dan is dat de GTK. TK = 100 + 105 = 205. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 100 euro? Dan neem je alleen TCK. TK = 100 + 105 = 205. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Tel constante en variabele kosten op bij 4 stuks. Hoeveel is dat?",
+   "ctx": "Een bedrijf heeft constante kosten van 100 euro. De variabele kosten zijn 30 euro bij 1 stuk, 50 bij 2, 75 bij 3, 105 bij 4, 145 bij 5 en 195 bij 6 stuks."
+  },
+  {
+   "v": "Hoeveel extra kost het vierde stuk het bedrijf?",
+   "o": [
+    "105 euro",
+    "51,25 euro",
+    "205 euro",
+    "30 euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Totale kosten TK = TCK + TVK. Gemiddelde totale kosten GTK = TK : q. Marginale kosten MK = de verandering van TK bij één eenheid méér. MK snijdt GTK in het minimum van GTK.",
+   "uo": [
+    "Koos je 105 euro? Dan is dat de TVK bij 4. MK = 205 − 175 = 30. Zo hoort het: 205 − 175.",
+    "Koos je 51,25 euro? Dan is dat de GTK. MK = 205 − 175 = 30. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 205 euro? Dan is dat de TK. MK = 205 − 175 = 30. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 205 − 175, dus het antwoord is 30 euro. Dit is de juiste stap in de som."
+   ],
+   "uh": "Hoeveel extra kost het vierde stuk het bedrijf?",
+   "ctx": "Een bedrijf heeft constante kosten van 100 euro. De variabele kosten zijn 30 euro bij 1 stuk, 50 bij 2, 75 bij 3, 105 bij 4, 145 bij 5 en 195 bij 6 stuks."
+  },
+  {
+   "v": "Wat kost een stuk gemiddeld als het bedrijf er 5 maakt?",
+   "o": [
+    "49 euro",
+    "145 euro",
+    "40 euro",
+    "245 euro"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 1,
+   "u": "Totale kosten TK = TCK + TVK. Gemiddelde totale kosten GTK = TK : q. Marginale kosten MK = de verandering van TK bij één eenheid méér. MK snijdt GTK in het minimum van GTK.",
+   "uo": [
+    "Klopt: 245 : 5, dus het antwoord is 49 euro. Dit is de juiste stap in de som.",
+    "Koos je 145 euro? Dan is dat de TVK. GTK = 245 : 5 = 49. Zo hoort het: 245 : 5.",
+    "Koos je 40 euro? Dan is dat de MK. GTK = 245 : 5 = 49. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 245 euro? Dan is dat de TK. GTK = 245 : 5 = 49. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat kost een stuk gemiddeld als het bedrijf er 5 maakt?",
+   "ctx": "Een bedrijf heeft constante kosten van 100 euro. De variabele kosten zijn 30 euro bij 1 stuk, 50 bij 2, 75 bij 3, 105 bij 4, 145 bij 5 en 195 bij 6 stuks."
+  },
+  {
+   "v": "Wat kost het zesde stuk extra aan het bedrijf?",
+   "o": [
+    "195 euro",
+    "49,17 euro",
+    "50 euro",
+    "295 euro"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 2,
+   "u": "Totale kosten TK = TCK + TVK. Gemiddelde totale kosten GTK = TK : q. Marginale kosten MK = de verandering van TK bij één eenheid méér. MK snijdt GTK in het minimum van GTK.",
+   "uo": [
+    "Koos je 195 euro? Dan is dat de TVK bij 6. MK = 295 − 245 = 50. Zo hoort het: 295 − 245.",
+    "Koos je 49,17 euro? Dan is dat de GTK. MK = 295 − 245 = 50. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 295 − 245, dus het antwoord is 50 euro. Dit is de juiste stap in de som.",
+    "Koos je 295 euro? Dan is dat de TK. MK = 295 − 245 = 50. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat kost het zesde stuk extra aan het bedrijf?",
+   "ctx": "Een bedrijf heeft constante kosten van 100 euro. De variabele kosten zijn 30 euro bij 1 stuk, 50 bij 2, 75 bij 3, 105 bij 4, 145 bij 5 en 195 bij 6 stuks."
+  },
+  {
+   "v": "Bij welke hoeveelheid liggen de GTK het laagst in de tabel?",
+   "o": [
+    "bij 1 stuk (verkeerde bewerking)",
+    "bij 5 stuks, GTK = 49",
+    "bij 6 stuks (eenheid vergeten)",
+    "bij 3 stuks (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Totale kosten TK = TCK + TVK. Gemiddelde totale kosten GTK = TK : q. Marginale kosten MK = de verandering van TK bij één eenheid méér. MK snijdt GTK in het minimum van GTK.",
+   "uo": [
+    "Koos je bij 1 stuk (verkeerde bewerking)? Dan is de GTK daar 130. Het minimum ligt bij 5. Zo hoort het: minimum.",
+    "Klopt: minimum, dus het antwoord is bij 5 stuks, GTK = 49.",
+    "Koos je bij 6 stuks (eenheid vergeten)? Dan is de GTK daar 49,17. Het minimum is 49 bij 5 stuks. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je bij 3 stuks (andere stap)? Dan is de GTK daar 58,33. Het minimum ligt bij 5. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bij welke hoeveelheid liggen de GTK het laagst in de tabel?",
+   "ctx": "Een bedrijf heeft constante kosten van 100 euro. De variabele kosten zijn 30 euro bij 1 stuk, 50 bij 2, 75 bij 3, 105 bij 4, 145 bij 5 en 195 bij 6 stuks."
+  },
+  {
+   "v": "De bakkerij bakt 250 broden. Wat kost de week in totaal?",
+   "o": [
+    "500 euro (verkeerde bewerking)",
+    "750 euro (eenheid vergeten)",
+    "1 500 euro (andere stap)",
+    "1 000 euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 0,
+   "u": "Totale kosten TK = TCK + TVK. Gemiddelde totale kosten GTK = TK : q. Marginale kosten MK = de verandering van TK bij één eenheid méér. MK snijdt GTK in het minimum van GTK.",
+   "uo": [
+    "Koos je 500 euro (verkeerde bewerking)? Dan neem je alleen de huur. TK = 500 + 2 × 250 = 1 000. Zo hoort het: 500 + 500.",
+    "Koos je 750 euro (eenheid vergeten)? Dan is dat niet zo. TK = 500 + 500 = 1 000. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 1 500 euro (andere stap)? Dan is dat niet zo. TK = 500 + 500 = 1 000. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 500 + 500, dus het antwoord is 1 000 euro. Dit is de juiste stap in de som."
+   ],
+   "uh": "De bakkerij bakt 250 broden. Wat kost de week in totaal?",
+   "ctx": "Een bakkerij betaalt 500 euro huur per week (constant) en 2 euro grondstoffen per brood (variabel). Ze bakt in een week 250 broden."
+  },
+  {
+   "v": "Wat kost een brood gemiddeld bij 250 broden per week?",
+   "o": [
+    "4 euro",
+    "2 euro",
+    "1 000 euro",
+    "250 euro"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 1,
+   "u": "Totale kosten TK = TCK + TVK. Gemiddelde totale kosten GTK = TK : q. Marginale kosten MK = de verandering van TK bij één eenheid méér. MK snijdt GTK in het minimum van GTK.",
+   "uo": [
+    "Klopt: 1 000 : 250, dus het antwoord is 4 euro. Dit is de juiste stap in de som.",
+    "Koos je 2 euro? Dan is dat alleen de variabele kost per brood. GTK = 1 000 : 250 = 4. Zo hoort het: 1 000 : 250.",
+    "Koos je 1 000 euro? Dan is dat de TK. GTK = 1 000 : 250 = 4. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 250 euro? Dan is dat de hoeveelheid. GTK = 1 000 : 250 = 4. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat kost een brood gemiddeld bij 250 broden per week?",
+   "ctx": "Een bakkerij betaalt 500 euro huur per week (constant) en 2 euro grondstoffen per brood (variabel). Ze bakt in een week 250 broden."
+  },
+  {
+   "v": "Hoe hoog zijn de marginale kosten van een extra brood?",
+   "o": [
+    "4 euro",
+    "500 euro",
+    "2 euro",
+    "0 euro"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 2,
+   "u": "Totale kosten TK = TCK + TVK. Gemiddelde totale kosten GTK = TK : q. Marginale kosten MK = de verandering van TK bij één eenheid méér. MK snijdt GTK in het minimum van GTK.",
+   "uo": [
+    "Koos je 4 euro? Dan is dat de GTK. MK is de extra grondstof: 2 euro. Zo hoort het: grondstoffen.",
+    "Koos je 500 euro? Dan is dat de huur. MK is 2 euro. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: grondstoffen, dus het antwoord is 2 euro. Dit is de juiste stap in de som.",
+    "Koos je 0 euro? Dan is dat niet zo. Een extra brood kost 2 euro aan grondstoffen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe hoog zijn de marginale kosten van een extra brood?",
+   "ctx": "Een bakkerij betaalt 500 euro huur per week (constant) en 2 euro grondstoffen per brood (variabel). Ze bakt in een week 250 broden."
+  },
+  {
+   "v": "Hoe hoog zijn de marginale kosten per stuk van de fabriek?",
+   "o": [
+    "10 euro",
+    "5 euro",
+    "200 euro",
+    "0 euro"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 2,
+   "u": "Totale kosten TK = TCK + TVK. Gemiddelde totale kosten GTK = TK : q. Marginale kosten MK = de verandering van TK bij één eenheid méér. MK snijdt GTK in het minimum van GTK.",
+   "uo": [
+    "Koos je 10 euro? Dan is dat de GTK. MK is 5 euro. Zo hoort het: TVK per stuk.",
+    "Klopt: TVK per stuk, dus het antwoord is 5 euro. Dit is de juiste stap in de som.",
+    "Koos je 200 euro? Dan is dat de TCK. MK is 5 euro. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 0 euro? Dan is dat niet zo. MK is 5 euro. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe hoog zijn de marginale kosten per stuk van de fabriek?",
+   "ctx": "Een fabriek heeft constante kosten van 200 euro. De variabele kosten zijn 5 euro per stuk, onafhankelijk van de productie. Ze maakt 40 stuks."
+  },
+  {
+   "v": "Hoe hoog zijn de GTK bij 40 stuks?",
+   "o": [
+    "5 euro",
+    "400 euro",
+    "20 euro",
+    "10 euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Totale kosten TK = TCK + TVK. Gemiddelde totale kosten GTK = TK : q. Marginale kosten MK = de verandering van TK bij één eenheid méér. MK snijdt GTK in het minimum van GTK.",
+   "uo": [
+    "Koos je 5 euro? Dan is dat de MK. GTK = 400 : 40 = 10. Zo hoort het: (200 + 200) : 40.",
+    "Koos je 400 euro? Dan is dat de TK. GTK = 400 : 40 = 10. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 20 euro? Dan is dat niet zo. GTK = 400 : 40 = 10. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: (200 + 200) : 40, dus het antwoord is 10 euro."
+   ],
+   "uh": "Hoe hoog zijn de GTK bij 40 stuks?",
+   "ctx": "Een fabriek heeft constante kosten van 200 euro. De variabele kosten zijn 5 euro per stuk, onafhankelijk van de productie. Ze maakt 40 stuks."
+  },
+  {
+   "v": "Wat doen de GTK als de fabriek meer produceert, gegeven MK = 5 onder de GTK?",
+   "o": [
+    "de GTK dalen",
+    "de GTK stijgen",
+    "de GTK blijven 10",
+    "de GTK worden nul"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "Totale kosten TK = TCK + TVK. Gemiddelde totale kosten GTK = TK : q. Marginale kosten MK = de verandering van TK bij één eenheid méér. MK snijdt GTK in het minimum van GTK.",
+   "uo": [
+    "Klopt: onder, dus het antwoord is de GTK dalen. Dit is de juiste stap in de som.",
+    "Koos je de GTK stijgen? Dan is dat bij MK boven de GTK. Hier dalen ze. Zo hoort het: onder.",
+    "Koos je de GTK blijven 10? Dan is dat niet zo. Ze dalen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de GTK worden nul? Dan is dat niet zo. Ze dalen richting 5. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat doen de GTK als de fabriek meer produceert, gegeven MK = 5 onder de GTK?",
+   "ctx": "Een fabriek heeft constante kosten van 200 euro. De variabele kosten zijn 5 euro per stuk, onafhankelijk van de productie. Ze maakt 40 stuks."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een bedrijf heeft constante kosten van 100 euro. De variabele kosten zijn 30 euro bij 1 stuk, 50 bij 2, 75 bij 3, 105 bij 4, 145 bij 5 en 195 bij 6 stuks. De directeur wil de kosten per productieniveau in kaart brengen.",
+   "v": "Bereken TK, MK en GTK bij 4 en 5 stuks.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "TK(4) = 205, TK(5) = 245 (1p). MK(5) = 40 (1p). GTK(4) = 51,25 en GTK(5) = 49 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een bakkerij betaalt 500 euro huur per week (constant) en 2 euro grondstoffen per brood (variabel). Ze bakt in een week 250 broden. De eigenaar wil weten wat een extra brood kost.",
+   "v": "Bereken TK, GTK en MK bij 250 broden.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "TK = 500 + 2 × 250 = 1 000 (1p). GTK = 1 000 : 250 = 4 (1p). MK = 2 euro (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een fabriek heeft constante kosten van 200 euro. De variabele kosten zijn 5 euro per stuk, onafhankelijk van de productie. Ze maakt 40 stuks. Een medewerker beweert dat de GTK nooit onder 10 euro komen.",
+   "v": "Beoordeel die uitspraak.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "GTK = (200 + 5q) : q (1p). Bij grotere q daalt de GTK richting 5 (1p). De uitspraak is onjuist (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "In de tabel van een bedrijf zijn bij 5 stuks de MK 40 euro en de GTK 49 euro. Bij 6 stuks zijn de MK 50 euro en de GTK 49,17 euro. Een analist zoekt het minimum van de GTK.",
+   "v": "Leg uit waarom het minimum van de GTK bij 5 stuks ligt.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Bij 5 stuks ligt MK (40) onder GTK (49): GTK daalt (1p). Bij 6 stuks ligt MK (50) boven GTK: GTK stijgt (1p). Het minimum ligt dus rond 5 stuks (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een bedrijf produceert bij volkomen concurrentie en vraagt zich af hoeveel het moet aanbieden bij een marktprijs van 40 euro. De MK zijn 30 bij 4 stuks, 40 bij 5 en 50 bij 6 stuks.",
+   "v": "Bepaal de winstmaximale hoeveelheid en leg uit waarom.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Aanbieden waar P = MK (1p). Bij 40 euro is dat 5 stuks (1p). Daar is het extra voordeel van een stuk gelijk aan de extra kosten (1p)."
+  }
+ ]
+}
