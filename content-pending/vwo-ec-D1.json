@@ -1,0 +1,661 @@
+{
+ "id": "D1",
+ "lo": "ec.D.1",
+ "gs": 2,
+ "naam": "Vraag: betalingsbereidheid, individuele en collectieve vraaglijn en verschuivingen",
+ "beschrijving": "Je leest en tekent individuele en collectieve vraaglijnen, legt uit hoe de betalingsbereidheid de vraaglijn bepaalt en onderscheidt een beweging langs de lijn van een verschuiving van de hele lijn.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Betalingsbereidheid",
+  "Individuele vraaglijn",
+  "Collectieve vraaglijn",
+  "Beweging langs en verschuiving van de lijn",
+  "Oorzaken van een verschuiving"
+ ],
+ "sam": "De betalingsbereidheid is de maximale prijs voor één eenheid. De individuele vraaglijn toont de hoeveelheid van één vrager bij verschillende prijzen, de collectieve vraaglijn is de som van alle individuele. Verandert de eigen prijs, dan beweeg je langs de lijn. Verandert het inkomen, de behoeften, een prijs van een ander goed of het aantal vragers, dan verschuift de lijn.",
+ "begrippen": [
+  {
+   "t": "Betalingsbereidheid",
+   "d": "Maximale prijs voor één eenheid."
+  },
+  {
+   "t": "Individuele vraaglijn",
+   "d": "Vraag van één vrager bij verschillende prijzen."
+  },
+  {
+   "t": "Collectieve vraaglijn",
+   "d": "Vraag van alle vragers samen."
+  },
+  {
+   "t": "Gevraagde hoeveelheid",
+   "d": "Wat gekocht wil worden bij een prijs."
+  },
+  {
+   "t": "Beweging langs de lijn",
+   "d": "Door verandering van de eigen prijs."
+  },
+  {
+   "t": "Verschuiving van de lijn",
+   "d": "Door een andere factor dan de eigen prijs."
+  },
+  {
+   "t": "Normaal goed",
+   "d": "Vraag stijgt mee met het inkomen."
+  },
+  {
+   "t": "Substituut",
+   "d": "Goed dat een ander vervangt."
+  },
+  {
+   "t": "Complement",
+   "d": "Goed dat samen met een ander wordt gebruikt."
+  },
+  {
+   "t": "Aantal vragers",
+   "d": "Meer vragers geven meer vraag."
+  },
+  {
+   "t": "Behoeften",
+   "d": "Wensen die de vraag bepalen."
+  },
+  {
+   "t": "Marktvraag",
+   "d": "Collectieve vraag."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Een vrager wil maximaal 12 euro betalen voor een kaartje. Hoe heet dat bedrag?",
+   "o": [
+    "evenwichtsprijs (verkeerde bewerking)",
+    "betalingsbereidheid",
+    "minimumprijs (eenheid vergeten)",
+    "kostprijs (andere stap)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Verandert de eigen prijs, dan beweeg je langs de vraaglijn. Verandert iets anders (inkomen, behoeften, prijzen van andere goederen, aantal vragers), dan verschuift de hele lijn.",
+   "uo": [
+    "Koos je evenwichtsprijs (verkeerde bewerking)? Dan is dat de marktuitkomst. Het maximum van één vrager is zijn betalingsbereidheid. Zo hoort het: maximum.",
+    "Klopt: maximum, dus het antwoord is betalingsbereidheid.",
+    "Koos je minimumprijs (eenheid vergeten)? Dan is dat de ondergrens van een aanbieder. Het maximum van één vrager is zijn betalingsbereidheid.",
+    "Koos je kostprijs (andere stap)? Dan is dat een kostenbegrip. Het maximum van één vrager is zijn betalingsbereidheid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een vrager wil maximaal 12 euro betalen voor een kaartje. Hoe heet dat bedrag?"
+  },
+  {
+   "v": "Wat laat de individuele vraaglijn zien?",
+   "o": [
+    "de gevraagde hoeveelheid van alle vragers samen (verkeerde bewerking)",
+    "de aangeboden hoeveelheid van één aanbieder (eenheid vergeten)",
+    "de winst van een bedrijf (andere stap)",
+    "de gevraagde hoeveelheid van één vrager bij verschillende prijzen"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Verandert de eigen prijs, dan beweeg je langs de vraaglijn. Verandert iets anders (inkomen, behoeften, prijzen van andere goederen, aantal vragers), dan verschuift de hele lijn.",
+   "uo": [
+    "Koos je de gevraagde hoeveelheid van alle vragers samen (verkeerde bewerking)? Dan is dat de collectieve vraaglijn. Individueel is één vrager.",
+    "Koos je de aangeboden hoeveelheid van één aanbieder (eenheid vergeten)? Dan is dat de aanbodlijn. De vraaglijn gaat over vragers. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de winst van een bedrijf (andere stap)? Dan is dat niet zo. De vraaglijn toont gevraagde hoeveelheden. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: individueel, dus het antwoord is de gevraagde hoeveelheid van één vrager bij verschillende prijzen."
+   ],
+   "uh": "Wat laat de individuele vraaglijn zien?"
+  },
+  {
+   "v": "Hoe ontstaat de collectieve vraaglijn uit de individuele?",
+   "o": [
+    "door de hoeveelheden bij elke prijs op te tellen",
+    "door de prijzen bij elke hoeveelheid op te tellen",
+    "door de laagste lijn te kiezen",
+    "door één lijn te verdubbelen"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 2,
+   "u": "Verandert de eigen prijs, dan beweeg je langs de vraaglijn. Verandert iets anders (inkomen, behoeften, prijzen van andere goederen, aantal vragers), dan verschuift de hele lijn.",
+   "uo": [
+    "Klopt: optellen, dus het antwoord is door de hoeveelheden bij elke prijs op te tellen.",
+    "Koos je door de prijzen bij elke hoeveelheid op te tellen? Dan is dat verticaal optellen. Je telt de hoeveelheden bij elke prijs op.",
+    "Koos je door de laagste lijn te kiezen? Dan is dat niet zo. Je telt hoeveelheden op. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je door één lijn te verdubbelen? Dan is dat niet zo. Je telt de lijnen van alle vragers op. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe ontstaat de collectieve vraaglijn uit de individuele?"
+  },
+  {
+   "v": "Wat gebeurt er met de gevraagde hoeveelheid als de eigen prijs stijgt?",
+   "o": [
+    "de lijn verschuift naar rechts door de prijsstijging",
+    "de hele lijn verschuift naar links door de prijsstijging",
+    "ze daalt, je beweegt langs de lijn",
+    "de gevraagde hoeveelheid stijgt"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 3,
+   "u": "Verandert de eigen prijs, dan beweeg je langs de vraaglijn. Verandert iets anders (inkomen, behoeften, prijzen van andere goederen, aantal vragers), dan verschuift de hele lijn.",
+   "uo": [
+    "Koos je de lijn verschuift naar rechts door de prijsstijging? Dan is dat een foute lezing. Een eigen prijsstijging verschuift de lijn niet, je beweegt erlangs.",
+    "Koos je de hele lijn verschuift naar links door de prijsstijging? Dan is dat bij een andere oorzaak, zoals minder inkomen. De eigen prijs geeft een beweging langs de lijn.",
+    "Klopt: langs, dus het antwoord is ze daalt, je beweegt langs de lijn.",
+    "Koos je de gevraagde hoeveelheid stijgt? Dan is dat het tegendeel. Ze daalt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat gebeurt er met de gevraagde hoeveelheid als de eigen prijs stijgt?"
+  },
+  {
+   "v": "Welke verandering verschuift de vraaglijn van een normaal goed naar rechts?",
+   "o": [
+    "een daling van het inkomen",
+    "een stijging van het inkomen",
+    "een stijging van de eigen prijs",
+    "een daling van het aantal vragers"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 4,
+   "u": "Verandert de eigen prijs, dan beweeg je langs de vraaglijn. Verandert iets anders (inkomen, behoeften, prijzen van andere goederen, aantal vragers), dan verschuift de hele lijn.",
+   "uo": [
+    "Koos je een daling van het inkomen? Dan verschuif je dat naar links. Hoger inkomen verschuift naar rechts. Zo hoort het: inkomen.",
+    "Klopt: inkomen, dus het antwoord is een stijging van het inkomen.",
+    "Koos je een stijging van de eigen prijs? Dan is dat een beweging langs de lijn. Hoger inkomen verschuift naar rechts. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een daling van het aantal vragers? Dan verschuif je dat naar links. Hoger inkomen verschuift naar rechts. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke verandering verschuift de vraaglijn van een normaal goed naar rechts?"
+  },
+  {
+   "v": "Een vrager koopt een eenheid niet. Wat is waar voor de prijs ten opzichte van zijn betalingsbereidheid?",
+   "o": [
+    "de prijs is lager dan zijn betalingsbereidheid (verkeerde bewerking)",
+    "de prijs is nul (eenheid vergeten)",
+    "de prijs doet er niet toe (andere stap)",
+    "de prijs is hoger dan zijn betalingsbereidheid"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Verandert de eigen prijs, dan beweeg je langs de vraaglijn. Verandert iets anders (inkomen, behoeften, prijzen van andere goederen, aantal vragers), dan verschuift de hele lijn.",
+   "uo": [
+    "Koos je de prijs is lager dan zijn betalingsbereidheid (verkeerde bewerking)? Dan koop je hij dan wel. Hij koopt niet bij een hogere prijs. Zo hoort het: boven.",
+    "Koos je de prijs is nul (eenheid vergeten)? Dan koop je hij dan wel. Hij koopt niet bij een hogere prijs. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de prijs doet er niet toe (andere stap)? Dan is dat niet zo. De prijs is hoger dan zijn bereidheid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: boven, dus het antwoord is de prijs is hoger dan zijn betalingsbereidheid."
+   ],
+   "uh": "Een vrager koopt een eenheid niet. Wat is waar voor de prijs ten opzichte van zijn betalingsbereidheid?"
+  },
+  {
+   "v": "Waarom loopt de collectieve vraaglijn ook dalend?",
+   "o": [
+    "bij een lagere prijs willen meer vragers en eenheden kopen",
+    "omdat de aanbieders dat willen (verkeerde bewerking)",
+    "omdat de inkomens dalen (eenheid vergeten)",
+    "omdat de lijn altijd recht is (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 2,
+   "u": "Verandert de eigen prijs, dan beweeg je langs de vraaglijn. Verandert iets anders (inkomen, behoeften, prijzen van andere goederen, aantal vragers), dan verschuift de hele lijn.",
+   "uo": [
+    "Klopt: dalend, dus het antwoord is bij een lagere prijs willen meer vragers en eenheden kopen.",
+    "Koos je omdat de aanbieders dat willen (verkeerde bewerking)? Dan is dat niet de reden. Bij een lagere prijs willen meer vragers kopen. Zo hoort het: dalend.",
+    "Koos je omdat de inkomens dalen (eenheid vergeten)? Dan is dat niet de reden. Bij een lagere prijs willen meer vragers kopen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de lijn altijd recht is (andere stap)? Dan is dat niet de reden. Bij een lagere prijs willen meer vragers kopen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom loopt de collectieve vraaglijn ook dalend?"
+  },
+  {
+   "v": "Waarom koopt een vrager niet bij een prijs boven zijn betalingsbereidheid?",
+   "o": [
+    "omdat hij geen geld heeft (verkeerde bewerking)",
+    "omdat het goed schaars is (eenheid vergeten)",
+    "hij vindt het goed minder waard dan de prijs",
+    "omdat de aanbieder niet wil verkopen (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Verandert de eigen prijs, dan beweeg je langs de vraaglijn. Verandert iets anders (inkomen, behoeften, prijzen van andere goederen, aantal vragers), dan verschuift de hele lijn.",
+   "uo": [
+    "Koos je omdat hij geen geld heeft (verkeerde bewerking)? Dan is dat niet de reden. Hij vindt het minder waard dan de prijs. Zo hoort het: waarde.",
+    "Koos je omdat het goed schaars is (eenheid vergeten)? Dan is dat niet de reden. Hij vindt het minder waard dan de prijs. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: waarde, dus het antwoord is hij vindt het goed minder waard dan de prijs.",
+    "Koos je omdat de aanbieder niet wil verkopen (andere stap)? Dan is dat niet de reden. Hij vindt het minder waard dan de prijs. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom koopt een vrager niet bij een prijs boven zijn betalingsbereidheid?",
+   "ctx": "Betalingsbereidheid is de maximale prijs die een vrager voor één eenheid van een goed wil betalen. Bij een prijs gelijk aan of lager dan zijn betalingsbereidheid koopt hij die eenheid, bij een hogere prijs niet."
+  },
+  {
+   "v": "Waarom daalt de betalingsbereidheid vaak voor een extra eenheid?",
+   "o": [
+    "omdat de prijs vaststaat (verkeerde bewerking)",
+    "de extra eenheid levert minder nut op",
+    "omdat producenten dat bepalen (eenheid vergeten)",
+    "omdat het goed duurder wordt (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Verandert de eigen prijs, dan beweeg je langs de vraaglijn. Verandert iets anders (inkomen, behoeften, prijzen van andere goederen, aantal vragers), dan verschuift de hele lijn.",
+   "uo": [
+    "Koos je omdat de prijs vaststaat (verkeerde bewerking)? Dan is dat niet de reden. De extra eenheid levert minder nut. Zo hoort het: nut.",
+    "Klopt: nut, dus het antwoord is de extra eenheid levert minder nut op.",
+    "Koos je omdat producenten dat bepalen (eenheid vergeten)? Dan is dat niet de reden. De extra eenheid levert minder nut. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat het goed duurder wordt (andere stap)? Dan is dat niet de reden. De extra eenheid levert minder nut. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom daalt de betalingsbereidheid vaak voor een extra eenheid?",
+   "ctx": "De individuele vraaglijn toont de gevraagde hoeveelheid van één vrager bij verschillende prijzen. Omdat de betalingsbereidheid per extra eenheid daalt, loopt de lijn dalend: bij een hogere prijs vraagt hij minder."
+  },
+  {
+   "v": "Een vrager wil bij een prijs van 5 euro twee eenheden en bij 3 euro vier eenheden. Wat zegt dit?",
+   "o": [
+    "hij vraagt minder bij een lagere prijs (verkeerde bewerking)",
+    "de lijn is horizontaal (eenheid vergeten)",
+    "de lijn schuift naar rechts (andere stap)",
+    "hij vraagt meer bij een lagere prijs, de lijn daalt"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Verandert de eigen prijs, dan beweeg je langs de vraaglijn. Verandert iets anders (inkomen, behoeften, prijzen van andere goederen, aantal vragers), dan verschuift de hele lijn.",
+   "uo": [
+    "Koos je hij vraagt minder bij een lagere prijs (verkeerde bewerking)? Dan is dat het tegendeel. Bij lagere prijs meer. Zo hoort het: dalend.",
+    "Koos je de lijn is horizontaal (eenheid vergeten)? Dan is dat niet zo. De hoeveelheid verandert met de prijs. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de lijn schuift naar rechts (andere stap)? Dan is dat niet zo. Het is een beweging langs de lijn. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: dalend, dus het antwoord is hij vraagt meer bij een lagere prijs, de lijn daalt."
+   ],
+   "uh": "Een vrager wil bij een prijs van 5 euro twee eenheden en bij 3 euro vier eenheden. Wat zegt dit?",
+   "ctx": "De individuele vraaglijn toont de gevraagde hoeveelheid van één vrager bij verschillende prijzen. Omdat de betalingsbereidheid per extra eenheid daalt, loopt de lijn dalend: bij een hogere prijs vraagt hij minder."
+  },
+  {
+   "v": "Bij prijs 4 vraagt vrager A 3 en vrager B 5 eenheden. Hoeveel vraagt de markt bij die prijs?",
+   "o": [
+    "8 eenheden",
+    "2 eenheden",
+    "15 eenheden",
+    "4 eenheden"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Verandert de eigen prijs, dan beweeg je langs de vraaglijn. Verandert iets anders (inkomen, behoeften, prijzen van andere goederen, aantal vragers), dan verschuift de hele lijn.",
+   "uo": [
+    "Klopt: 3 + 5, dus het antwoord is 8 eenheden. Dit is de juiste stap in de som.",
+    "Koos je 2 eenheden? Dan trek je af. De markt telt de hoeveelheden op: 3 + 5 = 8. Zo hoort het: 3 + 5.",
+    "Koos je 15 eenheden? Dan vermenigvuldig je. De markt telt op: 3 + 5 = 8. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 4 eenheden? Dan neem je het gemiddelde. De markt telt op: 3 + 5 = 8. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bij prijs 4 vraagt vrager A 3 en vrager B 5 eenheden. Hoeveel vraagt de markt bij die prijs?",
+   "ctx": "De collectieve vraaglijn (marktvraag) ontstaat door de individuele vraaglijnen horizontaal op te tellen: bij elke prijs tel je de hoeveelheden van alle vragers bij elkaar op. Hij loopt daardoor ook dalend en geeft de betalingsbereidheid van alle vragers samen weer."
+  },
+  {
+   "v": "Waarom tel je bij de collectieve vraag de hoeveelheden bij elke prijs op en niet de prijzen?",
+   "o": [
+    "omdat prijzen niet bestaan (verkeerde bewerking)",
+    "omdat prijzen altijd gelijk zijn (eenheid vergeten)",
+    "de markt vraagt bij elke prijs de som van alle gevraagde hoeveelheden",
+    "omdat optellen niet mag (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Verandert de eigen prijs, dan beweeg je langs de vraaglijn. Verandert iets anders (inkomen, behoeften, prijzen van andere goederen, aantal vragers), dan verschuift de hele lijn.",
+   "uo": [
+    "Koos je omdat prijzen niet bestaan (verkeerde bewerking)? Dan is dat niet zo. Je telt bij een gegeven prijs hoeveelheden op. Zo hoort het: horizontaal.",
+    "Koos je omdat prijzen altijd gelijk zijn (eenheid vergeten)? Dan is dat niet zo. Je telt hoeveelheden op. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: horizontaal, dus het antwoord is de markt vraagt bij elke prijs de som van alle gevraagde hoeveelheden.",
+    "Koos je omdat optellen niet mag (andere stap)? Dan is dat niet zo. Je telt hoeveelheden op. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom tel je bij de collectieve vraag de hoeveelheden bij elke prijs op en niet de prijzen?",
+   "ctx": "De collectieve vraaglijn (marktvraag) ontstaat door de individuele vraaglijnen horizontaal op te tellen: bij elke prijs tel je de hoeveelheden van alle vragers bij elkaar op. Hij loopt daardoor ook dalend en geeft de betalingsbereidheid van alle vragers samen weer."
+  },
+  {
+   "v": "Welke twee veranderingen verschuiven de vraaglijn niet maar zijn een beweging langs de lijn?",
+   "o": [
+    "een verandering van het inkomen",
+    "een verandering van de eigen prijs",
+    "een verandering van het aantal vragers",
+    "een verandering van behoeften"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Verandert de eigen prijs, dan beweeg je langs de vraaglijn. Verandert iets anders (inkomen, behoeften, prijzen van andere goederen, aantal vragers), dan verschuift de hele lijn.",
+   "uo": [
+    "Koos je een verandering van het inkomen? Dan verschuif je dat de lijn. Alleen de eigen prijs is een beweging. Zo hoort het: prijs.",
+    "Klopt: prijs, dus het antwoord is een verandering van de eigen prijs.",
+    "Koos je een verandering van het aantal vragers? Dan verschuif je dat de lijn. Alleen de eigen prijs is een beweging. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een verandering van behoeften? Dan verschuif je dat de lijn. Alleen de eigen prijs is een beweging. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke twee veranderingen verschuiven de vraaglijn niet maar zijn een beweging langs de lijn?",
+   "ctx": "Verandert de prijs van het goed zelf, dan beweeg je langs de vraaglijn. Verandert een andere factor, zoals inkomen, behoeften, prijzen van andere goederen of het aantal vragers, dan verschuift de hele lijn: bij elke prijs verandert de gevraagde hoeveelheid. Bij een lineaire vraag is dat een parallelle verschuiving."
+  },
+  {
+   "v": "Waarom is een inkomensstijging bij een lineaire vraag vaak een parallelle verschuiving?",
+   "o": [
+    "omdat de prijs verandert (verkeerde bewerking)",
+    "omdat de lijn draait (eenheid vergeten)",
+    "omdat de aanbieder verandert (andere stap)",
+    "bij elke prijs verandert de gevraagde hoeveelheid met hetzelfde bedrag"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Verandert de eigen prijs, dan beweeg je langs de vraaglijn. Verandert iets anders (inkomen, behoeften, prijzen van andere goederen, aantal vragers), dan verschuift de hele lijn.",
+   "uo": [
+    "Koos je omdat de prijs verandert (verkeerde bewerking)? Dan is dat niet zo. De prijs is gelijk. Zo hoort het: parallel.",
+    "Koos je omdat de lijn draait (eenheid vergeten)? Dan is dat niet zo. Parallel betekent gelijke helling. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de aanbieder verandert (andere stap)? Dan is dat niet zo. Het gaat om de vraag. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: parallel, dus het antwoord is bij elke prijs verandert de gevraagde hoeveelheid met hetzelfde bedrag."
+   ],
+   "uh": "Waarom is een inkomensstijging bij een lineaire vraag vaak een parallelle verschuiving?",
+   "ctx": "Verandert de prijs van het goed zelf, dan beweeg je langs de vraaglijn. Verandert een andere factor, zoals inkomen, behoeften, prijzen van andere goederen of het aantal vragers, dan verschuift de hele lijn: bij elke prijs verandert de gevraagde hoeveelheid. Bij een lineaire vraag is dat een parallelle verschuiving."
+  },
+  {
+   "v": "De prijs van een substituut stijgt. Wat gebeurt er met de vraag naar het goed zelf?",
+   "o": [
+    "de vraag stijgt, de lijn verschuift naar rechts",
+    "de vraag daalt (verkeerde bewerking)",
+    "de vraag blijft gelijk (eenheid vergeten)",
+    "de lijn verdwijnt (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "Verandert de eigen prijs, dan beweeg je langs de vraaglijn. Verandert iets anders (inkomen, behoeften, prijzen van andere goederen, aantal vragers), dan verschuift de hele lijn.",
+   "uo": [
+    "Klopt: substituut, dus het antwoord is de vraag stijgt, de lijn verschuift naar rechts.",
+    "Koos je de vraag daalt (verkeerde bewerking)? Dan is dat bij een complement. Bij een substituut stijgt ze. Zo hoort het: substituut.",
+    "Koos je de vraag blijft gelijk (eenheid vergeten)? Dan is dat niet zo. Consumenten stappen over. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de lijn verdwijnt (andere stap)? Dan is dat niet zo. Ze verschuift naar rechts. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "De prijs van een substituut stijgt. Wat gebeurt er met de vraag naar het goed zelf?",
+   "ctx": "Stijgt het inkomen en is het goed normaal, dan stijgt de vraag en verschuift de lijn naar rechts. Stijgt de prijs van een substituut, dan stijgt de vraag naar dit goed. Stijgt de prijs van een complement, dan daalt de vraag naar dit goed. Meer vragers verschuiven de lijn naar rechts."
+  },
+  {
+   "v": "Auto’s en benzine horen bij elkaar. Benzine wordt duurder. Wat doet de vraag naar auto’s?",
+   "o": [
+    "de vraag stijgt (verkeerde bewerking)",
+    "de vraag blijft gelijk (eenheid vergeten)",
+    "de vraag daalt, de lijn verschuift naar links",
+    "de lijn draait alleen (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Verandert de eigen prijs, dan beweeg je langs de vraaglijn. Verandert iets anders (inkomen, behoeften, prijzen van andere goederen, aantal vragers), dan verschuift de hele lijn.",
+   "uo": [
+    "Koos je de vraag stijgt (verkeerde bewerking)? Dan is dat bij een substituut. Bij een complement daalt ze. Zo hoort het: complement.",
+    "Koos je de vraag blijft gelijk (eenheid vergeten)? Dan is dat niet zo. Het gebruik daalt mee. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: complement, dus het antwoord is de vraag daalt, de lijn verschuift naar links.",
+    "Koos je de lijn draait alleen (andere stap)? Dan is dat niet zo. Ze verschuift. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Auto’s en benzine horen bij elkaar. Benzine wordt duurder. Wat doet de vraag naar auto’s?",
+   "ctx": "Stijgt het inkomen en is het goed normaal, dan stijgt de vraag en verschuift de lijn naar rechts. Stijgt de prijs van een substituut, dan stijgt de vraag naar dit goed. Stijgt de prijs van een complement, dan daalt de vraag naar dit goed. Meer vragers verschuiven de lijn naar rechts."
+  },
+  {
+   "v": "Het aantal vragers naar een goed neemt toe. Wat gebeurt er met de vraaglijn?",
+   "o": [
+    "ze verschuift naar links (verkeerde bewerking)",
+    "ze verschuift naar rechts",
+    "ze beweegt langs de lijn (eenheid vergeten)",
+    "ze blijft gelijk (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 4,
+   "u": "Verandert de eigen prijs, dan beweeg je langs de vraaglijn. Verandert iets anders (inkomen, behoeften, prijzen van andere goederen, aantal vragers), dan verschuift de hele lijn.",
+   "uo": [
+    "Koos je ze verschuift naar links (verkeerde bewerking)? Dan is dat bij minder vragers. Meer vragers geven meer vraag. Zo hoort het: vragers.",
+    "Klopt: vragers, dus het antwoord is ze verschuift naar rechts.",
+    "Koos je ze beweegt langs de lijn (eenheid vergeten)? Dan is dat bij een eigen prijsverandering. Hier verschuift de lijn. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze blijft gelijk (andere stap)? Dan is dat niet zo. Bij elke prijs wordt meer gevraagd. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Het aantal vragers naar een goed neemt toe. Wat gebeurt er met de vraaglijn?",
+   "ctx": "Stijgt het inkomen en is het goed normaal, dan stijgt de vraag en verschuift de lijn naar rechts. Stijgt de prijs van een substituut, dan stijgt de vraag naar dit goed. Stijgt de prijs van een complement, dan daalt de vraag naar dit goed. Meer vragers verschuiven de lijn naar rechts."
+  },
+  {
+   "v": "Een vrager heeft een betalingsbereidheid van 9 euro. Bij welke prijzen koopt hij?",
+   "o": [
+    "alleen bij precies 9 euro (verkeerde bewerking)",
+    "bij een prijs van 9 euro of hoger (eenheid vergeten)",
+    "alleen bij prijzen boven 9 euro (andere stap)",
+    "bij een prijs van 9 euro of lager"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 0,
+   "u": "Verandert de eigen prijs, dan beweeg je langs de vraaglijn. Verandert iets anders (inkomen, behoeften, prijzen van andere goederen, aantal vragers), dan verschuift de hele lijn.",
+   "uo": [
+    "Koos je alleen bij precies 9 euro (verkeerde bewerking)? Dan is dat te beperkt. Hij koopt ook bij lagere prijzen. Zo hoort het: tot 9.",
+    "Koos je bij een prijs van 9 euro of hoger (eenheid vergeten)? Dan koop je hij dan niet bij hogere prijzen. Hij koopt tot en met 9. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je alleen bij prijzen boven 9 euro (andere stap)? Dan is dat het tegendeel. Hij koopt tot en met 9. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: tot 9, dus het antwoord is bij een prijs van 9 euro of lager."
+   ],
+   "uh": "Een vrager heeft een betalingsbereidheid van 9 euro. Bij welke prijzen koopt hij?",
+   "ctx": "Betalingsbereidheid is de maximale prijs die een vrager voor één eenheid van een goed wil betalen. Bij een prijs gelijk aan of lager dan zijn betalingsbereidheid koopt hij die eenheid, bij een hogere prijs niet."
+  },
+  {
+   "v": "Bij welke prijs kopen Ali, Bo en Cas alle drie een kaartje?",
+   "o": [
+    "bij 6 euro of lager",
+    "bij 10 euro (verkeerde bewerking)",
+    "bij 8 euro (eenheid vergeten)",
+    "bij 7 euro (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 0,
+   "u": "Verandert de eigen prijs, dan beweeg je langs de vraaglijn. Verandert iets anders (inkomen, behoeften, prijzen van andere goederen, aantal vragers), dan verschuift de hele lijn.",
+   "uo": [
+    "Klopt: 6, dus het antwoord is bij 6 euro of lager. Dit is de juiste stap in de som.",
+    "Koos je bij 10 euro (verkeerde bewerking)? Dan kopen Bo en Cas dan niet. Alle drie kopen bij 6 of lager. Zo hoort het: 6.",
+    "Koos je bij 8 euro (eenheid vergeten)? Dan koop je Cas dan niet. Alle drie kopen bij 6 of lager. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je bij 7 euro (andere stap)? Dan koop je Cas dan niet. Alle drie kopen bij 6 of lager. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bij welke prijs kopen Ali, Bo en Cas alle drie een kaartje?",
+   "ctx": "Ali wil maximaal 10 euro betalen voor een concertkaartje, Bo maximaal 8 euro en Cas maximaal 6 euro. Elk van hen wil precies één kaartje kopen."
+  },
+  {
+   "v": "Hoeveel kaartjes wordt er gevraagd bij een prijs van 8 euro?",
+   "o": [
+    "1 kaartje (verkeerde bewerking)",
+    "3 kaartjes (eenheid vergeten)",
+    "2 kaartjes",
+    "0 kaartjes (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 2,
+   "u": "Verandert de eigen prijs, dan beweeg je langs de vraaglijn. Verandert iets anders (inkomen, behoeften, prijzen van andere goederen, aantal vragers), dan verschuift de hele lijn.",
+   "uo": [
+    "Koos je 1 kaartje (verkeerde bewerking)? Dan vergeet je Bo. Bij 8 euro kopen Ali en Bo. Zo hoort het: Ali en Bo.",
+    "Koos je 3 kaartjes (eenheid vergeten)? Dan tel je Cas mee. Cas heeft maximaal 6. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: Ali en Bo, dus het antwoord is 2 kaartjes. Dit is de juiste stap in de som.",
+    "Koos je 0 kaartjes (andere stap)? Dan is dat niet zo. Ali en Bo kopen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel kaartjes wordt er gevraagd bij een prijs van 8 euro?",
+   "ctx": "Ali wil maximaal 10 euro betalen voor een concertkaartje, Bo maximaal 8 euro en Cas maximaal 6 euro. Elk van hen wil precies één kaartje kopen."
+  },
+  {
+   "v": "Wat gebeurt er met de collectieve vraag als de prijs van 8 naar 6 euro daalt?",
+   "o": [
+    "de vraag daalt (verkeerde bewerking)",
+    "de vraag stijgt van 2 naar 3 kaartjes",
+    "de vraag blijft 2 kaartjes (eenheid vergeten)",
+    "de vraag stijgt naar 6 kaartjes (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 2,
+   "u": "Verandert de eigen prijs, dan beweeg je langs de vraaglijn. Verandert iets anders (inkomen, behoeften, prijzen van andere goederen, aantal vragers), dan verschuift de hele lijn.",
+   "uo": [
+    "Koos je de vraag daalt (verkeerde bewerking)? Dan is dat het tegendeel. Cas komt erbij. Zo hoort het: Cas erbij.",
+    "Klopt: Cas erbij, dus het antwoord is de vraag stijgt van 2 naar 3 kaartjes.",
+    "Koos je de vraag blijft 2 kaartjes (eenheid vergeten)? Dan is dat niet zo. Cas wil bij 6 kopen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de vraag stijgt naar 6 kaartjes (andere stap)? Dan is dat niet zo. Elk wil één kaartje. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat gebeurt er met de collectieve vraag als de prijs van 8 naar 6 euro daalt?",
+   "ctx": "Ali wil maximaal 10 euro betalen voor een concertkaartje, Bo maximaal 8 euro en Cas maximaal 6 euro. Elk van hen wil precies één kaartje kopen."
+  },
+  {
+   "v": "Hoeveel pakken thee worden gevraagd bij een prijs van 10 euro vóór de inkomensstijging?",
+   "o": [
+    "30 pakken",
+    "40 pakken",
+    "50 pakken",
+    "20 pakken"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "Verandert de eigen prijs, dan beweeg je langs de vraaglijn. Verandert iets anders (inkomen, behoeften, prijzen van andere goederen, aantal vragers), dan verschuift de hele lijn.",
+   "uo": [
+    "Koos je 30 pakken? Dan is dat na de stijging. Voor de stijging is het 20. Zo hoort het: −2 × 10 + 40.",
+    "Koos je 40 pakken? Dan is dat bij prijs nul. Bij 10 is het 20. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 50 pakken? Dan is dat bij prijs nul na de stijging. Bij 10 is het 20. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: −2 × 10 + 40, dus het antwoord is 20 pakken. Dit is de juiste stap in de som."
+   ],
+   "uh": "Hoeveel pakken thee worden gevraagd bij een prijs van 10 euro vóór de inkomensstijging?",
+   "ctx": "De vraag naar thee wordt gegeven door Qv = −2P + 40 (P in euro per pak, Qv in pakken). Daarna stijgt het inkomen van de consumenten en wordt de vraag Qv = −2P + 50."
+  },
+  {
+   "v": "Bereken de gevraagde hoeveelheid bij P = 10 met Qv = −2P + 50.",
+   "o": [
+    "30 pakken",
+    "20 pakken",
+    "40 pakken",
+    "50 pakken"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "Verandert de eigen prijs, dan beweeg je langs de vraaglijn. Verandert iets anders (inkomen, behoeften, prijzen van andere goederen, aantal vragers), dan verschuift de hele lijn.",
+   "uo": [
+    "Klopt: −2 × 10 + 50, dus het antwoord is 30 pakken. Dit is de juiste stap in de som.",
+    "Koos je 20 pakken? Dan is dat vóór de stijging. Na de stijging is het 30. Zo hoort het: −2 × 10 + 50.",
+    "Koos je 40 pakken? Dan is dat niet zo. −20 + 50 = 30. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 50 pakken? Dan is dat bij prijs nul. Bij 10 is het 30. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bereken de gevraagde hoeveelheid bij P = 10 met Qv = −2P + 50.",
+   "ctx": "De vraag naar thee wordt gegeven door Qv = −2P + 40 (P in euro per pak, Qv in pakken). Daarna stijgt het inkomen van de consumenten en wordt de vraag Qv = −2P + 50."
+  },
+  {
+   "v": "Welke verandering zie je in de vraaglijn na de inkomensstijging?",
+   "o": [
+    "een beweging langs de lijn",
+    "een draaiing van de lijn",
+    "een parallelle verschuiving naar rechts",
+    "een verschuiving naar links"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Verandert de eigen prijs, dan beweeg je langs de vraaglijn. Verandert iets anders (inkomen, behoeften, prijzen van andere goederen, aantal vragers), dan verschuift de hele lijn.",
+   "uo": [
+    "Koos je een beweging langs de lijn? Dan is dat bij een prijsverandering. Hier verschuift de lijn. Zo hoort het: parallel.",
+    "Koos je een draaiing van de lijn? Dan is dat niet zo. De helling −2 blijft gelijk. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: parallel, dus het antwoord is een parallelle verschuiving naar rechts.",
+    "Koos je een verschuiving naar links? Dan is dat niet zo. De vraag stijgt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke verandering zie je in de vraaglijn na de inkomensstijging?",
+   "ctx": "De vraag naar thee wordt gegeven door Qv = −2P + 40 (P in euro per pak, Qv in pakken). Daarna stijgt het inkomen van de consumenten en wordt de vraag Qv = −2P + 50."
+  },
+  {
+   "v": "Wat gebeurt er met de vraag naar koffie als de prijs van suiker (complement) stijgt?",
+   "o": [
+    "de vraag naar koffie stijgt",
+    "de vraag naar koffie daalt",
+    "de vraag blijft gelijk",
+    "de koffieprijs stijgt automatisch"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Verandert de eigen prijs, dan beweeg je langs de vraaglijn. Verandert iets anders (inkomen, behoeften, prijzen van andere goederen, aantal vragers), dan verschuift de hele lijn.",
+   "uo": [
+    "Koos je de vraag naar koffie stijgt? Dan is dat bij een substituut. Bij een complement daalt ze. Zo hoort het: complement.",
+    "Klopt: complement, dus het antwoord is de vraag naar koffie daalt.",
+    "Koos je de vraag blijft gelijk? Dan is dat niet zo. Koffie en suiker horen samen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de koffieprijs stijgt automatisch? Dan is dat niet zo. De vraag daalt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat gebeurt er met de vraag naar koffie als de prijs van suiker (complement) stijgt?",
+   "ctx": "Veel mensen drinken koffie met suiker en wisselen soms koffie voor thee. De prijs van suiker stijgt, daarna stijgt de prijs van thee, terwijl de koffieprijs gelijk blijft."
+  },
+  {
+   "v": "Thee wordt duurder terwijl koffie gelijk blijft. Wat gebeurt er met de vraag naar koffie?",
+   "o": [
+    "de vraag naar koffie daalt",
+    "de vraag blijft gelijk",
+    "de koffielijn draait alleen",
+    "de vraag naar koffie stijgt"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Verandert de eigen prijs, dan beweeg je langs de vraaglijn. Verandert iets anders (inkomen, behoeften, prijzen van andere goederen, aantal vragers), dan verschuift de hele lijn.",
+   "uo": [
+    "Koos je de vraag naar koffie daalt? Dan is dat bij een complement. Bij een substituut stijgt ze. Zo hoort het: substituut.",
+    "Koos je de vraag blijft gelijk? Dan is dat niet zo. Mensen stappen over op koffie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de koffielijn draait alleen? Dan is dat niet zo. De lijn verschuift naar rechts. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: substituut, dus het antwoord is de vraag naar koffie stijgt."
+   ],
+   "uh": "Thee wordt duurder terwijl koffie gelijk blijft. Wat gebeurt er met de vraag naar koffie?",
+   "ctx": "Veel mensen drinken koffie met suiker en wisselen soms koffie voor thee. De prijs van suiker stijgt, daarna stijgt de prijs van thee, terwijl de koffieprijs gelijk blijft."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Ali wil maximaal 10 euro betalen voor een concertkaartje, Bo maximaal 8 euro en Cas maximaal 6 euro. Elk van hen wil precies één kaartje kopen. De organisator overweegt een prijs van 8 euro.",
+   "v": "Bepaal de collectieve vraag bij 6, 8 en 10 euro.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Bij 10 euro 1 kaartje (1p). Bij 8 euro 2 kaartjes (1p). Bij 6 euro 3 kaartjes (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "De vraag naar thee wordt gegeven door Qv = −2P + 40 (P in euro per pak, Qv in pakken). Daarna stijgt het inkomen van de consumenten en wordt de vraag Qv = −2P + 50. Thee is een normaal goed.",
+   "v": "Bereken de gevraagde hoeveelheid bij P = 10 vóór en na de inkomensstijging en beschrijf de verandering van de lijn.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Vóór 20 pakken (1p). Na 30 pakken (1p). Parallelle verschuiving naar rechts (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Veel mensen drinken koffie met suiker en wisselen soms koffie voor thee. De prijs van suiker stijgt, daarna stijgt de prijs van thee, terwijl de koffieprijs gelijk blijft.",
+   "v": "Beschrijf het effect van beide prijsstijgingen op de vraag naar koffie.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Suiker is een complement, vraag daalt (1p). Thee is een substituut, vraag stijgt (1p). De lijn verschuift telkens, geen beweging langs de lijn (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een lokale winkelier ziet dat de verkoop van een product daalt nadat hij de prijs verhoogde. Zijn partner zegt dat de vraaglijn naar links is verschoven.",
+   "v": "Beoordeel de uitspraak van de partner.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Een eigen prijsverhoging geeft een beweging langs de lijn (1p). De lijn verschuift niet (1p). De uitspraak is onjuist (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "In een wijk komen er veel nieuwe bewoners en stijgt het gemiddelde inkomen. De buurtsuper ziet de verkoop van een luxe broodsoort stijgen terwijl de prijs gelijk blijft.",
+   "v": "Verklaar de stijging met de vraaglijn.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Meer vragers en hoger inkomen (1p). De vraaglijn verschuift naar rechts (1p). Bij dezelfde prijs wordt meer gevraagd (1p)."
+  }
+ ]
+}
