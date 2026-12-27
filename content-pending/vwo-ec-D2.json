@@ -1,0 +1,661 @@
+{
+ "id": "D2",
+ "lo": "ec.D.2",
+ "gs": 2,
+ "naam": "Prijselasticiteit van de vraag en de totale opbrengst",
+ "beschrijving": "Je berekent de prijselasticiteit van de vraag over een segment, bepaalt of de vraag elastisch of inelastisch is, legt uit waardoor dat komt en voorspelt wat een prijsverandering met de totale opbrengst doet.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Totale opbrengst",
+  "Prijselasticiteit berekenen",
+  "Elastisch en inelastisch",
+  "Elasticiteit en omzet",
+  "Wat de elasticiteit bepaalt"
+ ],
+ "sam": "De totale opbrengst is prijs maal afzet. De prijselasticiteit van de vraag is de relatieve afzetverandering gedeeld door de relatieve prijsverandering, berekend met de beginwaarden. Is de absolute waarde groter dan 1, dan is de vraag elastisch; kleiner dan 1 inelastisch. Bij elastische vraag verlaagt een prijsverhoging de totale opbrengst, bij inelastische vraag verhoogt ze die.",
+ "begrippen": [
+  {
+   "t": "Totale opbrengst",
+   "d": "Prijs maal afzet."
+  },
+  {
+   "t": "Omzet",
+   "d": "Zelfde als totale opbrengst."
+  },
+  {
+   "t": "Prijselasticiteit van de vraag",
+   "d": "Relatieve afzetverandering door relatieve prijsverandering."
+  },
+  {
+   "t": "Segmentelasticiteit",
+   "d": "Elasticiteit berekend met de beginwaarden."
+  },
+  {
+   "t": "Elastische vraag",
+   "d": "Absolute waarde groter dan 1."
+  },
+  {
+   "t": "Inelastische vraag",
+   "d": "Absolute waarde kleiner dan 1."
+  },
+  {
+   "t": "Relatieve verandering",
+   "d": "Verandering gedeeld door beginwaarde."
+  },
+  {
+   "t": "Substituut",
+   "d": "Goed dat een ander kan vervangen."
+  },
+  {
+   "t": "Noodzaak",
+   "d": "Maakt de vraag inelastisch."
+  },
+  {
+   "t": "Afzet",
+   "d": "Verkochte hoeveelheid."
+  },
+  {
+   "t": "Prijsverhoging",
+   "d": "Hogere prijs per eenheid."
+  },
+  {
+   "t": "Prijsverlaging",
+   "d": "Lagere prijs per eenheid."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Hoe bereken je de totale opbrengst?",
+   "o": [
+    "prijs plus afzet",
+    "prijs maal afzet",
+    "afzet gedeeld door prijs",
+    "prijs min kosten"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Bereken eerst de relatieve verandering van de hoeveelheid en van de prijs met de beginwaarden. Elasticiteit onder −1 (in absolute waarde boven 1): elastisch; dan werkt prijsverhoging omzetverlagend.",
+   "uo": [
+    "Koos je prijs plus afzet? Dan tel je op. De opbrengst is prijs maal afzet. Zo hoort het: P × Q.",
+    "Klopt: P × Q, dus het antwoord is prijs maal afzet. Dit is de juiste stap in de som.",
+    "Koos je afzet gedeeld door prijs? Dan deel je. De opbrengst is prijs maal afzet. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je prijs min kosten? Dan is dat winst. De opbrengst is prijs maal afzet. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe bereken je de totale opbrengst?"
+  },
+  {
+   "v": "Wat meet de prijselasticiteit van de vraag?",
+   "o": [
+    "hoe hoog de prijs is (verkeerde bewerking)",
+    "hoeveel winst een bedrijf maakt (eenheid vergeten)",
+    "hoeveel aanbieders er zijn (andere stap)",
+    "hoe sterk de gevraagde hoeveelheid reageert op een prijsverandering"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Bereken eerst de relatieve verandering van de hoeveelheid en van de prijs met de beginwaarden. Elasticiteit onder −1 (in absolute waarde boven 1): elastisch; dan werkt prijsverhoging omzetverlagend.",
+   "uo": [
+    "Koos je hoe hoog de prijs is (verkeerde bewerking)? Dan is dat niet zo. Het gaat om de reactie van de hoeveelheid. Zo hoort het: reactie.",
+    "Koos je hoeveel winst een bedrijf maakt (eenheid vergeten)? Dan is dat niet zo. Het gaat om de reactie van de hoeveelheid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je hoeveel aanbieders er zijn (andere stap)? Dan is dat niet zo. Het gaat om de reactie van de hoeveelheid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: reactie, dus het antwoord is hoe sterk de gevraagde hoeveelheid reageert op een prijsverandering."
+   ],
+   "uh": "Wat meet de prijselasticiteit van de vraag?"
+  },
+  {
+   "v": "De absolute waarde van de elasticiteit is groter dan 1. Hoe heet zo’n vraag?",
+   "o": [
+    "elastisch",
+    "inelastisch",
+    "volkomen vast",
+    "perfect rond"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 2,
+   "u": "Bereken eerst de relatieve verandering van de hoeveelheid en van de prijs met de beginwaarden. Elasticiteit onder −1 (in absolute waarde boven 1): elastisch; dan werkt prijsverhoging omzetverlagend.",
+   "uo": [
+    "Klopt: groot, dus het antwoord is elastisch. Dit is de juiste stap in de som.",
+    "Koos je inelastisch? Dan is dat kleiner dan 1. Groter dan 1 is elastisch. Zo hoort het: groot.",
+    "Koos je volkomen vast? Dan is dat niet zo. Groter dan 1 is elastisch. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je perfect rond? Dan is dat geen begrip. Groter dan 1 is elastisch. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "De absolute waarde van de elasticiteit is groter dan 1. Hoe heet zo’n vraag?"
+  },
+  {
+   "v": "De vraag reageert zwak op de prijs en |Ep| ligt onder 1. Welk type vraag is dit?",
+   "o": [
+    "elastisch (verkeerde bewerking)",
+    "volkomen (eenheid vergeten)",
+    "inelastisch",
+    "dalend (andere stap)"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 2,
+   "u": "Bereken eerst de relatieve verandering van de hoeveelheid en van de prijs met de beginwaarden. Elasticiteit onder −1 (in absolute waarde boven 1): elastisch; dan werkt prijsverhoging omzetverlagend.",
+   "uo": [
+    "Koos je elastisch (verkeerde bewerking)? Dan is dat groter dan 1. Kleiner dan 1 is inelastisch. Zo hoort het: klein.",
+    "Koos je volkomen (eenheid vergeten)? Dan is dat geen begrip hier. Kleiner dan 1 is inelastisch. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: klein, dus het antwoord is inelastisch. Dit is de juiste stap in de som.",
+    "Koos je dalend (andere stap)? Dan is dat een richting. Kleiner dan 1 is inelastisch. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "De vraag reageert zwak op de prijs en |Ep| ligt onder 1. Welk type vraag is dit?"
+  },
+  {
+   "v": "Bij elastische vraag stijgt de prijs. Wat gebeurt er met de totale opbrengst?",
+   "o": [
+    "ze stijgt",
+    "ze daalt",
+    "ze blijft altijd gelijk",
+    "ze wordt nul"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 3,
+   "u": "Bereken eerst de relatieve verandering van de hoeveelheid en van de prijs met de beginwaarden. Elasticiteit onder −1 (in absolute waarde boven 1): elastisch; dan werkt prijsverhoging omzetverlagend.",
+   "uo": [
+    "Koos je ze stijgt? Dan is dat bij inelastische vraag. Bij elastische vraag daalt ze. Zo hoort het: daalt.",
+    "Klopt: daalt, dus het antwoord is ze daalt. Dit is de juiste stap in de som.",
+    "Koos je ze blijft altijd gelijk? Dan is dat niet zo. Bij elastische vraag daalt ze. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze wordt nul? Dan is dat niet zo. Bij elastische vraag daalt ze. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bij elastische vraag stijgt de prijs. Wat gebeurt er met de totale opbrengst?"
+  },
+  {
+   "v": "Een noodzakelijk medicijn wordt duurder en de vraag is inelastisch. Wat doet de totale opbrengst?",
+   "o": [
+    "ze daalt",
+    "ze blijft altijd gelijk",
+    "ze wordt nul",
+    "ze stijgt"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 3,
+   "u": "Bereken eerst de relatieve verandering van de hoeveelheid en van de prijs met de beginwaarden. Elasticiteit onder −1 (in absolute waarde boven 1): elastisch; dan werkt prijsverhoging omzetverlagend.",
+   "uo": [
+    "Koos je ze daalt? Dan is dat bij elastische vraag. Bij inelastische vraag stijgt ze. Zo hoort het: stijgt.",
+    "Koos je ze blijft altijd gelijk? Dan is dat niet zo. Bij inelastische vraag stijgt ze. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze wordt nul? Dan is dat niet zo. Bij inelastische vraag stijgt ze. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: stijgt, dus het antwoord is ze stijgt. Dit is de juiste stap in de som."
+   ],
+   "uh": "Een noodzakelijk medicijn wordt duurder en de vraag is inelastisch. Wat doet de totale opbrengst?"
+  },
+  {
+   "v": "Welk soort goed heeft vaak een inelastische vraag?",
+   "o": [
+    "een noodzakelijk goed zonder goed alternatief",
+    "een luxegoed met veel substituten (verkeerde bewerking)",
+    "een goed met veel concurrenten (eenheid vergeten)",
+    "een goed dat bijna niemand wil (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 4,
+   "u": "Bereken eerst de relatieve verandering van de hoeveelheid en van de prijs met de beginwaarden. Elasticiteit onder −1 (in absolute waarde boven 1): elastisch; dan werkt prijsverhoging omzetverlagend.",
+   "uo": [
+    "Klopt: noodzaak, dus het antwoord is een noodzakelijk goed zonder goed alternatief.",
+    "Koos je een luxegoed met veel substituten (verkeerde bewerking)? Dan heef je dat juist een elastische vraag. Noodzaak maakt inelastisch. Zo hoort het: noodzaak.",
+    "Koos je een goed met veel concurrenten (eenheid vergeten)? Dan heef je dat juist een elastische vraag. Noodzaak maakt inelastisch. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een goed dat bijna niemand wil (andere stap)? Dan is dat niet het kenmerk. Noodzaak maakt inelastisch. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk soort goed heeft vaak een inelastische vraag?"
+  },
+  {
+   "v": "De prijs is 8 euro en de afzet 50 stuks. Hoe hoog is de totale opbrengst?",
+   "o": [
+    "58 euro",
+    "6,25 euro",
+    "400 euro",
+    "42 euro"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Bereken eerst de relatieve verandering van de hoeveelheid en van de prijs met de beginwaarden. Elasticiteit onder −1 (in absolute waarde boven 1): elastisch; dan werkt prijsverhoging omzetverlagend.",
+   "uo": [
+    "Koos je 58 euro? Dan tel je prijs en afzet op in plaats van te vermenigvuldigen. De opbrengst is 8 × 50 = 400. Zo hoort het: 8 × 50.",
+    "Koos je 6,25 euro? Dan deel je. 8 × 50 = 400. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 8 × 50, dus het antwoord is 400 euro. Dit is de juiste stap in de som.",
+    "Koos je 42 euro? Dan trek je af. 8 × 50 = 400. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "De prijs is 8 euro en de afzet 50 stuks. Hoe hoog is de totale opbrengst?",
+   "ctx": "De totale opbrengst (TO, omzet) is de prijs maal de afzet: TO = P × Q. Bij een prijs van 10 euro en een afzet van 100 stuks is TO = 1 000 euro. Verandert de prijs, dan verandert meestal ook de afzet; wat dat voor TO betekent hangt van de elasticiteit af."
+  },
+  {
+   "v": "De prijs stijgt van 10 naar 12 euro, de afzet daalt van 100 naar 70. Hoe groot is de prijsverandering?",
+   "o": [
+    "−30%",
+    "+20%",
+    "+2%",
+    "+120%"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Bereken eerst de relatieve verandering van de hoeveelheid en van de prijs met de beginwaarden. Elasticiteit onder −1 (in absolute waarde boven 1): elastisch; dan werkt prijsverhoging omzetverlagend.",
+   "uo": [
+    "Koos je −30%? Dan is dat de relatieve afzetverandering. De prijs stijgt 2 : 10 = 20%. Zo hoort het: 2 : 10.",
+    "Klopt: 2 : 10, dus het antwoord is +20%. Dit is de juiste stap in de som.",
+    "Koos je +2%? Dan neem je het absolute verschil. De prijs stijgt 2 : 10 = 20%. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je +120%? Dan is dat niet zo. De prijs stijgt 2 : 10 = 20%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "De prijs stijgt van 10 naar 12 euro, de afzet daalt van 100 naar 70. Hoe groot is de prijsverandering?",
+   "ctx": "De prijselasticiteit van de vraag (segmentelasticiteit) is de relatieve verandering van de gevraagde hoeveelheid gedeeld door de relatieve verandering van de prijs, berekend met de beginwaarden: Ep = (ΔQ : Q) : (ΔP : P). Omdat prijs en hoeveelheid tegengesteld bewegen, is Ep bij een normale vraag negatief."
+  },
+  {
+   "v": "Prijs +20%, afzet −30%. Hoe groot is de prijselasticiteit?",
+   "o": [
+    "−0,67",
+    "+1,5",
+    "−10",
+    "−1,5"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Bereken eerst de relatieve verandering van de hoeveelheid en van de prijs met de beginwaarden. Elasticiteit onder −1 (in absolute waarde boven 1): elastisch; dan werkt prijsverhoging omzetverlagend.",
+   "uo": [
+    "Koos je −0,67? Dan draai je de breuk om. De elasticiteit is −30 : 20 = −1,5. Zo hoort het: −30 : 20.",
+    "Koos je +1,5? Dan vergeet je het teken. De elasticiteit is negatief: −1,5. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je −10? Dan trek je af. De elasticiteit is −30 : 20 = −1,5. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: −30 : 20, dus het antwoord is −1,5. Dit is de juiste stap in de som."
+   ],
+   "uh": "Prijs +20%, afzet −30%. Hoe groot is de prijselasticiteit?",
+   "ctx": "De prijselasticiteit van de vraag (segmentelasticiteit) is de relatieve verandering van de gevraagde hoeveelheid gedeeld door de relatieve verandering van de prijs, berekend met de beginwaarden: Ep = (ΔQ : Q) : (ΔP : P). Omdat prijs en hoeveelheid tegengesteld bewegen, is Ep bij een normale vraag negatief."
+  },
+  {
+   "v": "Waarom is de prijselasticiteit van een normale vraag negatief?",
+   "o": [
+    "prijs en hoeveelheid bewegen in tegengestelde richting",
+    "omdat prijzen negatief zijn (verkeerde bewerking)",
+    "omdat de vraag verdwijnt (eenheid vergeten)",
+    "omdat de aanbieders verliezen (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 1,
+   "u": "Bereken eerst de relatieve verandering van de hoeveelheid en van de prijs met de beginwaarden. Elasticiteit onder −1 (in absolute waarde boven 1): elastisch; dan werkt prijsverhoging omzetverlagend.",
+   "uo": [
+    "Klopt: teken, dus het antwoord is prijs en hoeveelheid bewegen in tegengestelde richting.",
+    "Koos je omdat prijzen negatief zijn (verkeerde bewerking)? Dan is dat niet zo. Ze bewegen tegengesteld. Zo hoort het: teken.",
+    "Koos je omdat de vraag verdwijnt (eenheid vergeten)? Dan is dat niet zo. Ze bewegen tegengesteld. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de aanbieders verliezen (andere stap)? Dan is dat niet de reden. Ze bewegen tegengesteld. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is de prijselasticiteit van een normale vraag negatief?",
+   "ctx": "De prijselasticiteit van de vraag (segmentelasticiteit) is de relatieve verandering van de gevraagde hoeveelheid gedeeld door de relatieve verandering van de prijs, berekend met de beginwaarden: Ep = (ΔQ : Q) : (ΔP : P). Omdat prijs en hoeveelheid tegengesteld bewegen, is Ep bij een normale vraag negatief."
+  },
+  {
+   "v": "Een elasticiteit van −0,5. Welk type vraag is dit?",
+   "o": [
+    "elastisch",
+    "volkomen elastisch",
+    "inelastisch",
+    "negatief elastisch"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Bereken eerst de relatieve verandering van de hoeveelheid en van de prijs met de beginwaarden. Elasticiteit onder −1 (in absolute waarde boven 1): elastisch; dan werkt prijsverhoging omzetverlagend.",
+   "uo": [
+    "Koos je elastisch? Dan is dat boven 1. De waarde 0,5 is kleiner dan 1. Zo hoort het: |−0,5| < 1.",
+    "Koos je volkomen elastisch? Dan is dat niet zo. De waarde 0,5 is kleiner dan 1. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: |−0,5| < 1, dus het antwoord is inelastisch. Dit is de juiste stap in de som.",
+    "Koos je negatief elastisch? Dan is dat geen type. De waarde 0,5 is kleiner dan 1. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een elasticiteit van −0,5. Welk type vraag is dit?",
+   "ctx": "Is de absolute waarde van Ep groter dan 1, dan is de vraag elastisch: de hoeveelheid verandert relatief sterker dan de prijs. Is die kleiner dan 1, dan is de vraag inelastisch: de hoeveelheid reageert relatief zwak op de prijs."
+  },
+  {
+   "v": "Wat betekent een elastische vraag voor de hoeveelheid bij een prijsstijging?",
+   "o": [
+    "de hoeveelheid daalt relatief zwakker dan de prijs stijgt (verkeerde bewerking)",
+    "de hoeveelheid daalt relatief sterker dan de prijs stijgt",
+    "de hoeveelheid stijgt (eenheid vergeten)",
+    "de hoeveelheid blijft gelijk (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Bereken eerst de relatieve verandering van de hoeveelheid en van de prijs met de beginwaarden. Elasticiteit onder −1 (in absolute waarde boven 1): elastisch; dan werkt prijsverhoging omzetverlagend.",
+   "uo": [
+    "Koos je de hoeveelheid daalt relatief zwakker dan de prijs stijgt (verkeerde bewerking)? Dan is dat inelastisch. Bij elastisch daalt ze sterker.",
+    "Klopt: sterk, dus het antwoord is de hoeveelheid daalt relatief sterker dan de prijs stijgt.",
+    "Koos je de hoeveelheid stijgt (eenheid vergeten)? Dan is dat niet zo. Ze daalt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de hoeveelheid blijft gelijk (andere stap)? Dan is dat niet zo. Ze daalt sterk. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat betekent een elastische vraag voor de hoeveelheid bij een prijsstijging?",
+   "ctx": "Is de absolute waarde van Ep groter dan 1, dan is de vraag elastisch: de hoeveelheid verandert relatief sterker dan de prijs. Is die kleiner dan 1, dan is de vraag inelastisch: de hoeveelheid reageert relatief zwak op de prijs."
+  },
+  {
+   "v": "Een bedrijf verlaagt de prijs bij een elastische vraag. Wat gebeurt er met de totale opbrengst?",
+   "o": [
+    "ze daalt",
+    "ze blijft altijd gelijk",
+    "ze wordt nul",
+    "ze stijgt"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Bereken eerst de relatieve verandering van de hoeveelheid en van de prijs met de beginwaarden. Elasticiteit onder −1 (in absolute waarde boven 1): elastisch; dan werkt prijsverhoging omzetverlagend.",
+   "uo": [
+    "Koos je ze daalt? Dan is dat bij inelastische vraag. Bij elastisch en lagere prijs stijgt ze. Zo hoort het: elastisch.",
+    "Koos je ze blijft altijd gelijk? Dan is dat niet zo. De afzet stijgt relatief sterker. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze wordt nul? Dan is dat niet zo. De afzet stijgt relatief sterker. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: elastisch, dus het antwoord is ze stijgt. Dit is de juiste stap in de som."
+   ],
+   "uh": "Een bedrijf verlaagt de prijs bij een elastische vraag. Wat gebeurt er met de totale opbrengst?",
+   "ctx": "Bij een elastische vraag leidt een prijsverhoging tot een lagere TO, omdat de afzet relatief sterker daalt dan de prijs stijgt. Bij een inelastische vraag leidt een prijsverhoging tot een hogere TO. Een prijsverlaging werkt omgekeerd: bij elastische vraag stijgt TO, bij inelastische vraag daalt TO."
+  },
+  {
+   "v": "Een winkel verlaagt de prijs van brood, waarop de vraag inelastisch is. Wat doet de opbrengst?",
+   "o": [
+    "ze daalt",
+    "ze stijgt",
+    "ze blijft altijd gelijk",
+    "ze wordt oneindig"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 3,
+   "u": "Bereken eerst de relatieve verandering van de hoeveelheid en van de prijs met de beginwaarden. Elasticiteit onder −1 (in absolute waarde boven 1): elastisch; dan werkt prijsverhoging omzetverlagend.",
+   "uo": [
+    "Klopt: inelastisch, dus het antwoord is ze daalt. Dit is de juiste stap in de som.",
+    "Koos je ze stijgt? Dan is dat bij elastische vraag. Bij inelastisch en lagere prijs daalt ze. Zo hoort het: inelastisch.",
+    "Koos je ze blijft altijd gelijk? Dan is dat niet zo. De afzet stijgt relatief zwak. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze wordt oneindig? Dan is dat niet zo. De afzet stijgt relatief zwak. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een winkel verlaagt de prijs van brood, waarop de vraag inelastisch is. Wat doet de opbrengst?",
+   "ctx": "Bij een elastische vraag leidt een prijsverhoging tot een lagere TO, omdat de afzet relatief sterker daalt dan de prijs stijgt. Bij een inelastische vraag leidt een prijsverhoging tot een hogere TO. Een prijsverlaging werkt omgekeerd: bij elastische vraag stijgt TO, bij inelastische vraag daalt TO."
+  },
+  {
+   "v": "Waarom is de vraag naar een specifiek merk frisdrank vaak elastisch?",
+   "o": [
+    "omdat het merk noodzakelijk is (verkeerde bewerking)",
+    "omdat het merk duur is (eenheid vergeten)",
+    "er zijn veel goede substituten",
+    "omdat er geen concurrentie is (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Bereken eerst de relatieve verandering van de hoeveelheid en van de prijs met de beginwaarden. Elasticiteit onder −1 (in absolute waarde boven 1): elastisch; dan werkt prijsverhoging omzetverlagend.",
+   "uo": [
+    "Koos je omdat het merk noodzakelijk is (verkeerde bewerking)? Dan is dat niet zo. Er zijn veel alternatieven. Zo hoort het: alternatieven.",
+    "Koos je omdat het merk duur is (eenheid vergeten)? Dan is dat niet de reden. Er zijn veel alternatieven. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: alternatieven, dus het antwoord is er zijn veel goede substituten.",
+    "Koos je omdat er geen concurrentie is (andere stap)? Dan is dat niet zo. Er zijn veel alternatieven. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is de vraag naar een specifiek merk frisdrank vaak elastisch?",
+   "ctx": "De prijselasticiteit is groter (vraag elastischer) als er goede substituten zijn, als het goed geen noodzaak is, als het een groot deel van het inkomen kost en als er meer tijd is om aan te passen. Voor noodzakelijke goederen zonder alternatief is de vraag vaak inelastisch."
+  },
+  {
+   "v": "Hoe groot is de relatieve verandering van de afzet bij de kaartjes?",
+   "o": [
+    "−90% (verkeerde bewerking)",
+    "−10%",
+    "+20% (eenheid vergeten)",
+    "−1% (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "Bereken eerst de relatieve verandering van de hoeveelheid en van de prijs met de beginwaarden. Elasticiteit onder −1 (in absolute waarde boven 1): elastisch; dan werkt prijsverhoging omzetverlagend.",
+   "uo": [
+    "Koos je −90% (verkeerde bewerking)? Dan neem je de nieuwe afzet. De afname is 10 : 100 = 10%. Zo hoort het: −10 : 100.",
+    "Klopt: −10 : 100, dus het antwoord is −10%. Dit is de juiste stap in de som.",
+    "Koos je +20% (eenheid vergeten)? Dan is dat de prijsverandering. De afname is 10%. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je −1% (andere stap)? Dan is dat niet zo. 10 : 100 = 10%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe groot is de relatieve verandering van de afzet bij de kaartjes?",
+   "ctx": "Een verkoper verhoogt de prijs van een kaartje van 10 naar 12 euro. De afzet daalt daardoor van 100 naar 90 kaartjes per week."
+  },
+  {
+   "v": "Hoeveel bedraagt de prijselasticiteit bij de kaartjes?",
+   "o": [
+    "−2 (verkeerde bewerking)",
+    "+0,5 (eenheid vergeten)",
+    "−10 (andere stap)",
+    "−0,5"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Bereken eerst de relatieve verandering van de hoeveelheid en van de prijs met de beginwaarden. Elasticiteit onder −1 (in absolute waarde boven 1): elastisch; dan werkt prijsverhoging omzetverlagend.",
+   "uo": [
+    "Koos je −2 (verkeerde bewerking)? Dan draai je de breuk om. De elasticiteit is −10 : 20 = −0,5. Zo hoort het: −10 : 20.",
+    "Koos je +0,5 (eenheid vergeten)? Dan vergeet je het teken. De elasticiteit is negatief. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je −10 (andere stap)? Dan neem je alleen de afzetverandering. De elasticiteit is −10 : 20 = −0,5. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: −10 : 20, dus het antwoord is −0,5. Dit is de juiste stap in de som."
+   ],
+   "uh": "Hoeveel bedraagt de prijselasticiteit bij de kaartjes?",
+   "ctx": "Een verkoper verhoogt de prijs van een kaartje van 10 naar 12 euro. De afzet daalt daardoor van 100 naar 90 kaartjes per week."
+  },
+  {
+   "v": "Wat gebeurt er met de totale opbrengst van de kaartjes?",
+   "o": [
+    "ze stijgt van 1 000 naar 1 080 euro",
+    "ze daalt van 1 000 naar 900 euro (verkeerde bewerking)",
+    "ze blijft 1 000 euro (eenheid vergeten)",
+    "ze stijgt naar 1 200 euro (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "Bereken eerst de relatieve verandering van de hoeveelheid en van de prijs met de beginwaarden. Elasticiteit onder −1 (in absolute waarde boven 1): elastisch; dan werkt prijsverhoging omzetverlagend.",
+   "uo": [
+    "Klopt: 12 × 90, dus het antwoord is ze stijgt van 1 000 naar 1 080 euro.",
+    "Koos je ze daalt van 1 000 naar 900 euro (verkeerde bewerking)? Dan neem je de afzet maal de oude prijs. Nieuwe TO = 12 × 90 = 1 080. Zo hoort het: 12 × 90.",
+    "Koos je ze blijft 1 000 euro (eenheid vergeten)? Dan is dat niet zo. 12 × 90 = 1 080. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze stijgt naar 1 200 euro (andere stap)? Dan neem je de nieuwe prijs maal de oude afzet. 12 × 90 = 1 080. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat gebeurt er met de totale opbrengst van de kaartjes?",
+   "ctx": "Een verkoper verhoogt de prijs van een kaartje van 10 naar 12 euro. De afzet daalt daardoor van 100 naar 90 kaartjes per week."
+  },
+  {
+   "v": "Waarom past de opbrengstverandering bij de elasticiteit van de kaartjes?",
+   "o": [
+    "de vraag is elastisch en TO stijgt (verkeerde bewerking)",
+    "de vraag is elastisch en TO daalt (eenheid vergeten)",
+    "de vraag is inelastisch en bij prijsverhoging stijgt TO",
+    "de vraag is perfect inelastisch (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Bereken eerst de relatieve verandering van de hoeveelheid en van de prijs met de beginwaarden. Elasticiteit onder −1 (in absolute waarde boven 1): elastisch; dan werkt prijsverhoging omzetverlagend.",
+   "uo": [
+    "Koos je de vraag is elastisch en TO stijgt (verkeerde bewerking)? Dan is dat niet de combinatie. Inelastisch geeft hogere TO. Zo hoort het: inelastisch.",
+    "Koos je de vraag is elastisch en TO daalt (eenheid vergeten)? Dan is de vraag niet elastisch. Elasticiteit is −0,5. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: inelastisch, dus het antwoord is de vraag is inelastisch en bij prijsverhoging stijgt TO.",
+    "Koos je de vraag is perfect inelastisch (andere stap)? Dan is dat te sterk. De afzet daalt wel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom past de opbrengstverandering bij de elasticiteit van de kaartjes?",
+   "ctx": "Een verkoper verhoogt de prijs van een kaartje van 10 naar 12 euro. De afzet daalt daardoor van 100 naar 90 kaartjes per week."
+  },
+  {
+   "v": "Hoeveel bedraagt de prijselasticiteit bij het menu?",
+   "o": [
+    "−0,5",
+    "−2",
+    "+2",
+    "−25"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "Bereken eerst de relatieve verandering van de hoeveelheid en van de prijs met de beginwaarden. Elasticiteit onder −1 (in absolute waarde boven 1): elastisch; dan werkt prijsverhoging omzetverlagend.",
+   "uo": [
+    "Koos je −0,5? Dan draai je de breuk om. De elasticiteit is +50 : −25 = −2. Zo hoort het: +50 : −25.",
+    "Klopt: +50 : −25, dus het antwoord is −2. Dit is de juiste stap in de som.",
+    "Koos je +2? Dan vergeet je het teken. De elasticiteit is negatief. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je −25? Dan neem je alleen de prijsverandering. De elasticiteit is −2. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel bedraagt de prijselasticiteit bij het menu?",
+   "ctx": "Een fastfoodketen verlaagt de prijs van een menu van 4 naar 3 euro. De afzet stijgt daardoor van 200 naar 300 menu’s per dag."
+  },
+  {
+   "v": "Wat gebeurt er met de totale opbrengst van de keten?",
+   "o": [
+    "ze daalt van 800 naar 600 euro (verkeerde bewerking)",
+    "ze blijft 800 euro (eenheid vergeten)",
+    "ze stijgt naar 1 200 euro (andere stap)",
+    "ze stijgt van 800 naar 900 euro per dag"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "Bereken eerst de relatieve verandering van de hoeveelheid en van de prijs met de beginwaarden. Elasticiteit onder −1 (in absolute waarde boven 1): elastisch; dan werkt prijsverhoging omzetverlagend.",
+   "uo": [
+    "Koos je ze daalt van 800 naar 600 euro (verkeerde bewerking)? Dan neem je prijs maal oude afzet. Nieuwe TO = 3 × 300 = 900. Zo hoort het: 3 × 300.",
+    "Koos je ze blijft 800 euro (eenheid vergeten)? Dan is dat niet zo. 3 × 300 = 900. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze stijgt naar 1 200 euro (andere stap)? Dan neem je de oude prijs maal nieuwe afzet. 3 × 300 = 900. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 3 × 300, dus het antwoord is ze stijgt van 800 naar 900 euro per dag."
+   ],
+   "uh": "Wat gebeurt er met de totale opbrengst van de keten?",
+   "ctx": "Een fastfoodketen verlaagt de prijs van een menu van 4 naar 3 euro. De afzet stijgt daardoor van 200 naar 300 menu’s per dag."
+  },
+  {
+   "v": "Is de vraag naar het menu elastisch of inelastisch?",
+   "o": [
+    "elastisch, want |−2| is groter dan 1",
+    "inelastisch, want 2 is groter dan 1 (verkeerde bewerking)",
+    "inelastisch, want de prijs daalt (eenheid vergeten)",
+    "niet te bepalen (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Bereken eerst de relatieve verandering van de hoeveelheid en van de prijs met de beginwaarden. Elasticiteit onder −1 (in absolute waarde boven 1): elastisch; dan werkt prijsverhoging omzetverlagend.",
+   "uo": [
+    "Klopt: groot, dus het antwoord is elastisch, want |−2| is groter dan 1.",
+    "Koos je inelastisch, want 2 is groter dan 1 (verkeerde bewerking)? Dan is dat tegenstrijdig. Groter dan 1 is elastisch. Zo hoort het: groot.",
+    "Koos je inelastisch, want de prijs daalt (eenheid vergeten)? Dan is dat niet de maatstaf. De waarde is 2. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je niet te bepalen (andere stap)? Dan is dat niet zo. |−2| > 1. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Is de vraag naar het menu elastisch of inelastisch?",
+   "ctx": "Een fastfoodketen verlaagt de prijs van een menu van 4 naar 3 euro. De afzet stijgt daardoor van 200 naar 300 menu’s per dag."
+  },
+  {
+   "v": "Hoeveel bedraagt de prijselasticiteit van het medicijn?",
+   "o": [
+    "−5",
+    "+0,2",
+    "−0,2",
+    "−1,25"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 1,
+   "u": "Bereken eerst de relatieve verandering van de hoeveelheid en van de prijs met de beginwaarden. Elasticiteit onder −1 (in absolute waarde boven 1): elastisch; dan werkt prijsverhoging omzetverlagend.",
+   "uo": [
+    "Koos je −5? Dan draai je de breuk om. De elasticiteit is −5 : 25 = −0,2. Zo hoort het: −5 : 25.",
+    "Koos je +0,2? Dan vergeet je het teken. De elasticiteit is negatief. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: −5 : 25, dus het antwoord is −0,2. Dit is de juiste stap in de som.",
+    "Koos je −1,25? Dan neem je het verschil in een andere eenheid. De elasticiteit is −0,2. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel bedraagt de prijselasticiteit van het medicijn?",
+   "ctx": "Een apotheek verhoogt de prijs van een noodzakelijk medicijn van 20 naar 25 euro. De afzet daalt van 400 naar 380 doosjes per week."
+  },
+  {
+   "v": "Wat gebeurt er met de totale opbrengst van de apotheek?",
+   "o": [
+    "ze daalt van 8 000 naar 7 600 euro (verkeerde bewerking)",
+    "ze stijgt van 8 000 naar 9 500 euro per week",
+    "ze blijft 8 000 euro (eenheid vergeten)",
+    "ze stijgt naar 10 000 euro (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Bereken eerst de relatieve verandering van de hoeveelheid en van de prijs met de beginwaarden. Elasticiteit onder −1 (in absolute waarde boven 1): elastisch; dan werkt prijsverhoging omzetverlagend.",
+   "uo": [
+    "Koos je ze daalt van 8 000 naar 7 600 euro (verkeerde bewerking)? Dan neem je de afzet maal oude prijs. Nieuwe TO = 25 × 380 = 9 500. Zo hoort het: 25 × 380.",
+    "Klopt: 25 × 380, dus het antwoord is ze stijgt van 8 000 naar 9 500 euro per week.",
+    "Koos je ze blijft 8 000 euro (eenheid vergeten)? Dan is dat niet zo. 25 × 380 = 9 500. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze stijgt naar 10 000 euro (andere stap)? Dan neem je nieuwe prijs maal oude afzet. 25 × 380 = 9 500. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat gebeurt er met de totale opbrengst van de apotheek?",
+   "ctx": "Een apotheek verhoogt de prijs van een noodzakelijk medicijn van 20 naar 25 euro. De afzet daalt van 400 naar 380 doosjes per week."
+  },
+  {
+   "v": "Waarom reageert de afzet van het medicijn zo zwak op de prijs?",
+   "o": [
+    "omdat er veel substituten zijn (verkeerde bewerking)",
+    "omdat het een luxegoed is (eenheid vergeten)",
+    "omdat het medicijn gratis is (andere stap)",
+    "het is noodzakelijk en er is geen alternatief"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Bereken eerst de relatieve verandering van de hoeveelheid en van de prijs met de beginwaarden. Elasticiteit onder −1 (in absolute waarde boven 1): elastisch; dan werkt prijsverhoging omzetverlagend.",
+   "uo": [
+    "Koos je omdat er veel substituten zijn (verkeerde bewerking)? Dan is dat niet zo. Het is noodzakelijk. Zo hoort het: noodzaak.",
+    "Koos je omdat het een luxegoed is (eenheid vergeten)? Dan is dat niet zo. Het is noodzakelijk. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat het medicijn gratis is (andere stap)? Dan is dat niet zo. Het is noodzakelijk. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: noodzaak, dus het antwoord is het is noodzakelijk en er is geen alternatief."
+   ],
+   "uh": "Waarom reageert de afzet van het medicijn zo zwak op de prijs?",
+   "ctx": "Een apotheek verhoogt de prijs van een noodzakelijk medicijn van 20 naar 25 euro. De afzet daalt van 400 naar 380 doosjes per week."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een verkoper verhoogt de prijs van een kaartje van 10 naar 12 euro. De afzet daalt daardoor van 100 naar 90 kaartjes per week. De verkoper vraagt zich af of dit slim was.",
+   "v": "Bereken de prijselasticiteit en de verandering van de totale opbrengst.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Prijs +20%, afzet −10% (1p). Ep = −10 : 20 = −0,5 (1p). TO stijgt van 1 000 naar 1 080 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een fastfoodketen verlaagt de prijs van een menu van 4 naar 3 euro. De afzet stijgt daardoor van 200 naar 300 menu’s per dag. De manager wil weten of de actie loont.",
+   "v": "Bereken de elasticiteit en de totale opbrengst voor en na de verlaging.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Prijs −25%, afzet +50%, Ep = −2 (1p). TO van 800 naar 900 (1p). Elastische vraag: prijsverlaging verhoogt TO (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een apotheek verhoogt de prijs van een noodzakelijk medicijn van 20 naar 25 euro. De afzet daalt van 400 naar 380 doosjes per week. Een patiëntenvereniging protesteert.",
+   "v": "Leg uit waarom de afzet zo weinig daalt en wat er met de omzet gebeurt.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Noodzaak en weinig alternatieven: inelastische vraag (1p). Ep = −5 : 25 = −0,2 (1p). TO stijgt van 8 000 naar 9 500 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een student beweert dat een bedrijf altijd meer verdient door de prijs te verhogen, omdat elk product dan meer opbrengt. Zijn docent noemt dit onvolledig.",
+   "v": "Beoordeel de uitspraak met het begrip prijselasticiteit.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Bij elastische vraag daalt de afzet relatief sterker (1p). Dan daalt de TO bij prijsverhoging (1p). De uitspraak geldt alleen bij inelastische vraag (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een merk limonade heeft veel concurrenten die vrijwel hetzelfde product verkopen. Een supermarkt overweegt de prijs te verhogen.",
+   "v": "Beredeneer of de vraag elastisch is en wat dit voor de omzet betekent.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Veel substituten, dus elastische vraag (1p). Afzet daalt relatief sterker dan de prijs stijgt (1p). TO daalt bij een prijsverhoging (1p)."
+  }
+ ]
+}
