@@ -1,0 +1,661 @@
+{
+ "id": "D6",
+ "lo": "ec.D.6",
+ "gs": 2,
+ "naam": "Winst: break-even en maximale winst met marginale opbrengst en kosten",
+ "beschrijving": "Je berekent totale en gemiddelde winst, bepaalt de break-even-afzet en vindt de winstmaximale afzet met marginale opbrengst en marginale kosten.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Totale opbrengst en winst",
+  "Gemiddelde winst",
+  "Break-even-afzet",
+  "Marginale opbrengst en marginale kosten",
+  "Winstmaximalisatie"
+ ],
+ "sam": "De totale winst is TO min TK en de gemiddelde winst is P min GTK. Bij break-even is TO gelijk aan TK, dus is de winst nul. De marginale opbrengst is de extra opbrengst van één stuk meer; bij een vaste prijs is MO gelijk aan P. De winst is maximaal bij de afzet waar MO gelijk is aan MK: zolang MO boven MK ligt, loont een extra stuk.",
+ "begrippen": [
+  {
+   "t": "Totale winst",
+   "d": "Totale opbrengst min totale kosten."
+  },
+  {
+   "t": "Totale opbrengst",
+   "d": "Prijs maal afzet."
+  },
+  {
+   "t": "Gemiddelde winst",
+   "d": "Prijs min GTK."
+  },
+  {
+   "t": "Break-even",
+   "d": "TO is gelijk aan TK."
+  },
+  {
+   "t": "Break-even-afzet",
+   "d": "Afzet bij nul winst."
+  },
+  {
+   "t": "Marginale opbrengst",
+   "d": "Extra opbrengst van één stuk meer."
+  },
+  {
+   "t": "Marginale kosten",
+   "d": "Extra kosten van één stuk meer."
+  },
+  {
+   "t": "Winstmaximalisatie",
+   "d": "Afzet waarbij MO = MK."
+  },
+  {
+   "t": "Verlies",
+   "d": "TO lager dan TK."
+  },
+  {
+   "t": "Vaste prijs",
+   "d": "Prijs onafhankelijk van de afzet."
+  },
+  {
+   "t": "Gemiddelde totale kosten",
+   "d": "TK gedeeld door afzet."
+  },
+  {
+   "t": "Marginale analyse",
+   "d": "Vergelijking van MO en MK."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Hoe bereken je de totale winst?",
+   "o": [
+    "totale opbrengst plus totale kosten",
+    "totale opbrengst min totale kosten",
+    "prijs minus marginale kosten",
+    "totale kosten gedeeld door afzet"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Winst = TO − TK. Break-even: TO = TK (of P = GTK). Maximale winst: breid uit zolang MO groter is dan MK, en stop zodra MK boven MO komt.",
+   "uo": [
+    "Koos je totale opbrengst plus totale kosten? Dan tel je dan op. Winst = TO − TK. Zo hoort het: TO − TK.",
+    "Klopt: TO − TK, dus het antwoord is totale opbrengst min totale kosten.",
+    "Koos je prijs minus marginale kosten? Dan is dat de winst per extra stuk. Totale winst = TO − TK. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je totale kosten gedeeld door afzet? Dan is dat de GTK. Totale winst = TO − TK. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe bereken je de totale winst?"
+  },
+  {
+   "v": "Hoe bereken je de gemiddelde winst per stuk?",
+   "o": [
+    "totale kosten min totale opbrengst",
+    "marginale opbrengst min marginale kosten",
+    "prijs plus gemiddelde totale kosten",
+    "prijs min gemiddelde totale kosten"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Winst = TO − TK. Break-even: TO = TK (of P = GTK). Maximale winst: breid uit zolang MO groter is dan MK, en stop zodra MK boven MO komt.",
+   "uo": [
+    "Koos je totale kosten min totale opbrengst? Dan is dat het verlies. Gemiddelde winst = P − GTK. Zo hoort het: P − GTK.",
+    "Koos je marginale opbrengst min marginale kosten? Dan is dat de winst van één extra stuk. Gemiddelde winst = P − GTK. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je prijs plus gemiddelde totale kosten? Dan tel je dan op. Gemiddelde winst = P − GTK. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: P − GTK, dus het antwoord is prijs min gemiddelde totale kosten."
+   ],
+   "uh": "Hoe bereken je de gemiddelde winst per stuk?"
+  },
+  {
+   "v": "Bij welke afzet is er break-even?",
+   "o": [
+    "als totale opbrengst gelijk is aan totale kosten",
+    "als de totale opbrengst maximaal is (verkeerde bewerking)",
+    "als de marginale kosten minimaal zijn (eenheid vergeten)",
+    "als de winst maximaal is (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 2,
+   "u": "Winst = TO − TK. Break-even: TO = TK (of P = GTK). Maximale winst: breid uit zolang MO groter is dan MK, en stop zodra MK boven MO komt.",
+   "uo": [
+    "Klopt: nul winst, dus het antwoord is als totale opbrengst gelijk is aan totale kosten.",
+    "Koos je als de totale opbrengst maximaal is (verkeerde bewerking)? Dan is dat niet de definitie. Break-even is TO = TK. Zo hoort het: nul winst.",
+    "Koos je als de marginale kosten minimaal zijn (eenheid vergeten)? Dan is dat niet de definitie. Break-even is TO = TK. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je als de winst maximaal is (andere stap)? Dan is dat niet de definitie. Break-even is nul winst. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bij welke afzet is er break-even?"
+  },
+  {
+   "v": "Wat zijn marginale opbrengsten?",
+   "o": [
+    "de totale opbrengst (verkeerde bewerking)",
+    "de opbrengst per stuk gemiddeld (eenheid vergeten)",
+    "de extra opbrengst van één stuk meer",
+    "de winst van het bedrijf (andere stap)"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 3,
+   "u": "Winst = TO − TK. Break-even: TO = TK (of P = GTK). Maximale winst: breid uit zolang MO groter is dan MK, en stop zodra MK boven MO komt.",
+   "uo": [
+    "Koos je de totale opbrengst (verkeerde bewerking)? Dan is dat TO. MO is het extra. Zo hoort het: extra.",
+    "Koos je de opbrengst per stuk gemiddeld (eenheid vergeten)? Dan is dat de prijs. MO is het extra. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: extra, dus het antwoord is de extra opbrengst van één stuk meer.",
+    "Koos je de winst van het bedrijf (andere stap)? Dan is dat niet zo. MO is de extra opbrengst. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat zijn marginale opbrengsten?"
+  },
+  {
+   "v": "Hoe groot is de MO bij een vaste prijs van 20 euro?",
+   "o": [
+    "0 euro (verkeerde bewerking)",
+    "20 euro",
+    "de MK (eenheid vergeten)",
+    "40 euro (andere stap)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 3,
+   "u": "Winst = TO − TK. Break-even: TO = TK (of P = GTK). Maximale winst: breid uit zolang MO groter is dan MK, en stop zodra MK boven MO komt.",
+   "uo": [
+    "Koos je 0 euro (verkeerde bewerking)? Dan is dat niet zo. Bij een vaste prijs is MO gelijk aan P. Zo hoort het: MO = P.",
+    "Klopt: MO = P, dus het antwoord is 20 euro. Dit is de juiste stap in de som.",
+    "Koos je de MK (eenheid vergeten)? Dan is dat niet zo. MO is gelijk aan de prijs. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 40 euro (andere stap)? Dan is dat niet zo. MO is gelijk aan de prijs. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe groot is de MO bij een vaste prijs van 20 euro?"
+  },
+  {
+   "v": "Bij welke voorwaarde is de winst maximaal?",
+   "o": [
+    "P is gelijk aan GTK",
+    "de GTK zijn minimaal",
+    "TO is maximaal",
+    "MO is gelijk aan MK"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 4,
+   "u": "Winst = TO − TK. Break-even: TO = TK (of P = GTK). Maximale winst: breid uit zolang MO groter is dan MK, en stop zodra MK boven MO komt.",
+   "uo": [
+    "Koos je P is gelijk aan GTK? Dan is dat break-even. Maximale winst is bij MO = MK. Zo hoort het: MO = MK.",
+    "Koos je de GTK zijn minimaal? Dan is dat niet de voorwaarde. Maximale winst is bij MO = MK. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je TO is maximaal? Dan is dat niet de voorwaarde. Maximale winst is bij MO = MK. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: MO = MK, dus het antwoord is MO is gelijk aan MK."
+   ],
+   "uh": "Bij welke voorwaarde is de winst maximaal?"
+  },
+  {
+   "v": "De winst is precies nul. Hoe heet dat?",
+   "o": [
+    "break-even",
+    "winstmaximalisatie",
+    "verlies",
+    "monopolie"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 2,
+   "u": "Winst = TO − TK. Break-even: TO = TK (of P = GTK). Maximale winst: breid uit zolang MO groter is dan MK, en stop zodra MK boven MO komt.",
+   "uo": [
+    "Klopt: nul, dus het antwoord is break-even. Dit is de juiste stap in de som.",
+    "Koos je winstmaximalisatie? Dan is dat de hoogste winst. Nul winst is break-even. Zo hoort het: nul.",
+    "Koos je verlies? Dan is dat negatieve winst. Nul winst is break-even. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je monopolie? Dan is dat een marktvorm. Nul winst is break-even. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "De winst is precies nul. Hoe heet dat?"
+  },
+  {
+   "v": "TO = 300 en TK = 245. Hoe hoog is de totale winst?",
+   "o": [
+    "545 euro",
+    "−55 euro",
+    "55 euro",
+    "1,22 euro"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Winst = TO − TK. Break-even: TO = TK (of P = GTK). Maximale winst: breid uit zolang MO groter is dan MK, en stop zodra MK boven MO komt.",
+   "uo": [
+    "Koos je 545 euro? Dan tel je op. TW = 300 − 245 = 55. Zo hoort het: 300 − 245.",
+    "Koos je −55 euro? Dan draai je het teken om. TW = 300 − 245 = 55. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 300 − 245, dus het antwoord is 55 euro. Dit is de juiste stap in de som.",
+    "Koos je 1,22 euro? Dan deel je. TW = 300 − 245 = 55. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "TO = 300 en TK = 245. Hoe hoog is de totale winst?",
+   "ctx": "De totale opbrengst is TO = P × q, de totale winst is TW = TO − TK. Is TW positief, dan maakt het bedrijf winst; is TW negatief, dan verlies. De gemiddelde winst per stuk is P − GTK."
+  },
+  {
+   "v": "P = 12 en GTK = 9. Hoe hoog is de gemiddelde winst?",
+   "o": [
+    "21 euro per stuk",
+    "3 euro per stuk",
+    "1,33 euro per stuk",
+    "−3 euro per stuk"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Winst = TO − TK. Break-even: TO = TK (of P = GTK). Maximale winst: breid uit zolang MO groter is dan MK, en stop zodra MK boven MO komt.",
+   "uo": [
+    "Koos je 21 euro per stuk? Dan tel je op. Winst per stuk = 12 − 9 = 3. Zo hoort het: 12 − 9.",
+    "Klopt: 12 − 9, dus het antwoord is 3 euro per stuk. Dit is de juiste stap in de som.",
+    "Koos je 1,33 euro per stuk? Dan deel je. Winst per stuk = 12 − 9 = 3. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je −3 euro per stuk? Dan draai je het teken om. Winst per stuk = 3. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "P = 12 en GTK = 9. Hoe hoog is de gemiddelde winst?",
+   "ctx": "De totale opbrengst is TO = P × q, de totale winst is TW = TO − TK. Is TW positief, dan maakt het bedrijf winst; is TW negatief, dan verlies. De gemiddelde winst per stuk is P − GTK."
+  },
+  {
+   "v": "TO = 1 000 en TK = 1 000. Wat betekent dit?",
+   "o": [
+    "het bedrijf maakt maximale winst",
+    "het bedrijf lijdt verlies",
+    "het bedrijf maakt winst",
+    "het bedrijf zit op break-even"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 2,
+   "u": "Winst = TO − TK. Break-even: TO = TK (of P = GTK). Maximale winst: breid uit zolang MO groter is dan MK, en stop zodra MK boven MO komt.",
+   "uo": [
+    "Koos je het bedrijf maakt maximale winst? Dan is dat niet zo. Gelijke TO en TK betekent nul winst. Zo hoort het: gelijk.",
+    "Koos je het bedrijf lijdt verlies? Dan is dat niet zo. Nul winst, dus break-even. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het bedrijf maakt winst? Dan is dat niet zo. Nul winst, dus break-even. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: gelijk, dus het antwoord is het bedrijf zit op break-even."
+   ],
+   "uh": "TO = 1 000 en TK = 1 000. Wat betekent dit?",
+   "ctx": "Break-even is de afzet waarbij de totale opbrengst gelijk is aan de totale kosten (TO = TK), dus waar de winst nul is. Gelijkwaardig: de prijs is gelijk aan de gemiddelde totale kosten (P = GTK). Bij lineaire kosten is q = TCK : (P − variabele kosten per stuk)."
+  },
+  {
+   "v": "Waarom geldt bij break-even ook P = GTK?",
+   "o": [
+    "TO = TK delen door q geeft P = GTK",
+    "omdat de MK dan nul zijn",
+    "omdat de prijs altijd gelijk is aan de MK",
+    "omdat de constante kosten verdwijnen"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Winst = TO − TK. Break-even: TO = TK (of P = GTK). Maximale winst: breid uit zolang MO groter is dan MK, en stop zodra MK boven MO komt.",
+   "uo": [
+    "Klopt: delen, dus het antwoord is TO = TK delen door q geeft P = GTK.",
+    "Koos je omdat de MK dan nul zijn? Dan is dat niet zo. TO = TK gedeeld door q geeft P = GTK. Zo hoort het: delen.",
+    "Koos je omdat de prijs altijd gelijk is aan de MK? Dan is dat niet de reden. TO = TK gedeeld door q geeft P = GTK. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de constante kosten verdwijnen? Dan is dat niet zo. TO = TK gedeeld door q geeft P = GTK. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom geldt bij break-even ook P = GTK?",
+   "ctx": "Break-even is de afzet waarbij de totale opbrengst gelijk is aan de totale kosten (TO = TK), dus waar de winst nul is. Gelijkwaardig: de prijs is gelijk aan de gemiddelde totale kosten (P = GTK). Bij lineaire kosten is q = TCK : (P − variabele kosten per stuk)."
+  },
+  {
+   "v": "De TO stijgt van 200 naar 250 bij één stuk meer. Hoe hoog is de MO?",
+   "o": [
+    "450 euro",
+    "250 euro",
+    "50 euro",
+    "200 euro"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 3,
+   "u": "Winst = TO − TK. Break-even: TO = TK (of P = GTK). Maximale winst: breid uit zolang MO groter is dan MK, en stop zodra MK boven MO komt.",
+   "uo": [
+    "Koos je 450 euro? Dan tel je op. MO = 250 − 200 = 50. Zo hoort het: 250 − 200.",
+    "Koos je 250 euro? Dan neem je de nieuwe TO. MO = 250 − 200 = 50. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 250 − 200, dus het antwoord is 50 euro. Dit is de juiste stap in de som.",
+    "Koos je 200 euro? Dan neem je de oude TO. MO = 250 − 200 = 50. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "De TO stijgt van 200 naar 250 bij één stuk meer. Hoe hoog is de MO?",
+   "ctx": "De marginale opbrengst (MO) is de extra opbrengst van één stuk meer: MO = ΔTO : Δq. Bij een vaste prijs (volkomen concurrentie) is MO = P. De marginale kosten (MK) zijn de extra kosten van één stuk meer."
+  },
+  {
+   "v": "Waarom is MO gelijk aan P bij volkomen concurrentie?",
+   "o": [
+    "omdat de MK nul zijn (verkeerde bewerking)",
+    "elk extra stuk wordt tegen dezelfde prijs verkocht",
+    "omdat de prijs daalt (eenheid vergeten)",
+    "omdat de winst nul is (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Winst = TO − TK. Break-even: TO = TK (of P = GTK). Maximale winst: breid uit zolang MO groter is dan MK, en stop zodra MK boven MO komt.",
+   "uo": [
+    "Koos je omdat de MK nul zijn (verkeerde bewerking)? Dan is dat niet zo. Elk stuk wordt tegen dezelfde prijs verkocht. Zo hoort het: vaste prijs.",
+    "Klopt: vaste prijs, dus het antwoord is elk extra stuk wordt tegen dezelfde prijs verkocht.",
+    "Koos je omdat de prijs daalt (eenheid vergeten)? Dan is dat niet zo. De prijs is vast. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de winst nul is (andere stap)? Dan is dat niet zo. De prijs is vast. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is MO gelijk aan P bij volkomen concurrentie?",
+   "ctx": "De marginale opbrengst (MO) is de extra opbrengst van één stuk meer: MO = ΔTO : Δq. Bij een vaste prijs (volkomen concurrentie) is MO = P. De marginale kosten (MK) zijn de extra kosten van één stuk meer."
+  },
+  {
+   "v": "MO = 55 en MK = 40 bij het volgende stuk. Wat is verstandig?",
+   "o": [
+    "dat stuk niet produceren (verkeerde bewerking)",
+    "de prijs verhogen (eenheid vergeten)",
+    "stoppen met de productie (andere stap)",
+    "dat stuk produceren, de winst stijgt"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 4,
+   "u": "Winst = TO − TK. Break-even: TO = TK (of P = GTK). Maximale winst: breid uit zolang MO groter is dan MK, en stop zodra MK boven MO komt.",
+   "uo": [
+    "Koos je dat stuk niet produceren (verkeerde bewerking)? Dan daal je de winst dan juist als je het niet maakt. MO > MK dus produceren. Zo hoort het: MO > MK.",
+    "Koos je de prijs verhogen (eenheid vergeten)? Dan is dat niet nodig. MO > MK dus produceren. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je stoppen met de productie (andere stap)? Dan is dat niet zo. MO > MK dus produceren. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: MO > MK, dus het antwoord is dat stuk produceren, de winst stijgt."
+   ],
+   "uh": "MO = 55 en MK = 40 bij het volgende stuk. Wat is verstandig?",
+   "ctx": "De totale winst is maximaal bij de afzet waar MO = MK, in praktijk de laatste eenheid waarvoor MO ≥ MK. Zolang MO groter is dan MK, verhoogt een extra stuk de winst; zodra MK groter wordt dan MO, verlaagt een extra stuk de winst."
+  },
+  {
+   "v": "Het volgende stuk levert 55 op maar kost 60 extra. Wat doet een winstmaximaliserend bedrijf?",
+   "o": [
+    "dat stuk niet produceren",
+    "dat stuk wel produceren",
+    "de MK verlagen door te stoppen met alles",
+    "de prijs verhogen"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "Winst = TO − TK. Break-even: TO = TK (of P = GTK). Maximale winst: breid uit zolang MO groter is dan MK, en stop zodra MK boven MO komt.",
+   "uo": [
+    "Klopt: MK > MO, dus het antwoord is dat stuk niet produceren.",
+    "Koos je dat stuk wel produceren? Dan daal je de winst dan. MK > MO dus niet produceren. Zo hoort het: MK > MO.",
+    "Koos je de MK verlagen door te stoppen met alles? Dan is dat niet nodig. Maak dit stuk niet. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de prijs verhogen? Dan is dat niet de vraag. MK > MO dus niet produceren. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Het volgende stuk levert 55 op maar kost 60 extra. Wat doet een winstmaximaliserend bedrijf?",
+   "ctx": "De totale winst is maximaal bij de afzet waar MO = MK, in praktijk de laatste eenheid waarvoor MO ≥ MK. Zolang MO groter is dan MK, verhoogt een extra stuk de winst; zodra MK groter wordt dan MO, verlaagt een extra stuk de winst."
+  },
+  {
+   "v": "Waarom bepaalt de GTK niet de winstmaximale afzet?",
+   "o": [
+    "omdat de GTK altijd nul zijn (verkeerde bewerking)",
+    "omdat de GTK de prijs bepalen (eenheid vergeten)",
+    "de GTK zeggen niets over de winst van het volgende stuk",
+    "omdat de GTK dalen (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Winst = TO − TK. Break-even: TO = TK (of P = GTK). Maximale winst: breid uit zolang MO groter is dan MK, en stop zodra MK boven MO komt.",
+   "uo": [
+    "Koos je omdat de GTK altijd nul zijn (verkeerde bewerking)? Dan is dat niet zo. Het gaat om marginale vergelijking. Zo hoort het: marginaal.",
+    "Koos je omdat de GTK de prijs bepalen (eenheid vergeten)? Dan is dat niet zo. Het gaat om MO en MK. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: marginaal, dus het antwoord is de GTK zeggen niets over de winst van het volgende stuk.",
+    "Koos je omdat de GTK dalen (andere stap)? Dan is dat niet de reden. Het gaat om MO en MK. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom bepaalt de GTK niet de winstmaximale afzet?",
+   "ctx": "Bij winstmaximalisatie kijk je dus niet naar de GTK, maar naar MO en MK. De GTK bepalen alleen hoeveel de winst per stuk is. Een bedrijf met een prijs onder het minimum van de GTK maakt altijd verlies, maar het kan op korte termijn toch produceren als de prijs de variabele kosten dekt."
+  },
+  {
+   "v": "Hoe hoog is de totale winst bij 6 stuks?",
+   "o": [
+    "330 euro",
+    "35 euro",
+    "295 euro",
+    "625 euro"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 0,
+   "u": "Winst = TO − TK. Break-even: TO = TK (of P = GTK). Maximale winst: breid uit zolang MO groter is dan MK, en stop zodra MK boven MO komt.",
+   "uo": [
+    "Koos je 330 euro? Dan is dat de TO. Winst = 330 − 295 = 35. Zo hoort het: 330 − 295.",
+    "Klopt: 330 − 295, dus het antwoord is 35 euro. Dit is de juiste stap in de som.",
+    "Koos je 295 euro? Dan is dat de TK. Winst = 330 − 295 = 35. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 625 euro? Dan tel je op. Winst = 330 − 295 = 35. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe hoog is de totale winst bij 6 stuks?",
+   "ctx": "Een bedrijf verkoopt tegen een vaste prijs van 55 euro. Constante kosten zijn 100 euro. De totale kosten bij 1 tot 8 stuks zijn 130, 150, 175, 205, 245, 295, 355 en 425 euro."
+  },
+  {
+   "v": "Het bedrijf breidt uit tot 8 stuks. Hoeveel winst blijft er over?",
+   "o": [
+    "440 euro",
+    "425 euro",
+    "865 euro",
+    "15 euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 0,
+   "u": "Winst = TO − TK. Break-even: TO = TK (of P = GTK). Maximale winst: breid uit zolang MO groter is dan MK, en stop zodra MK boven MO komt.",
+   "uo": [
+    "Koos je 440 euro? Dan is dat de TO. Winst = 440 − 425 = 15. Zo hoort het: 440 − 425.",
+    "Koos je 425 euro? Dan is dat de TK. Winst = 440 − 425 = 15. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 865 euro? Dan tel je op. Winst = 440 − 425 = 15. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 440 − 425, dus het antwoord is 15 euro. Dit is de juiste stap in de som."
+   ],
+   "uh": "Het bedrijf breidt uit tot 8 stuks. Hoeveel winst blijft er over?",
+   "ctx": "Een bedrijf verkoopt tegen een vaste prijs van 55 euro. Constante kosten zijn 100 euro. De totale kosten bij 1 tot 8 stuks zijn 130, 150, 175, 205, 245, 295, 355 en 425 euro."
+  },
+  {
+   "v": "Hoe hoog zijn de marginale kosten van het zevende stuk?",
+   "o": [
+    "60 euro",
+    "355 euro",
+    "50,71 euro",
+    "55 euro"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Winst = TO − TK. Break-even: TO = TK (of P = GTK). Maximale winst: breid uit zolang MO groter is dan MK, en stop zodra MK boven MO komt.",
+   "uo": [
+    "Klopt: 355 − 295, dus het antwoord is 60 euro. Dit is de juiste stap in de som.",
+    "Koos je 355 euro? Dan is dat de TK. MK = 355 − 295 = 60. Zo hoort het: 355 − 295.",
+    "Koos je 50,71 euro? Dan is dat de GTK. MK = 355 − 295 = 60. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 55 euro? Dan is dat de prijs. MK = 355 − 295 = 60. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe hoog zijn de marginale kosten van het zevende stuk?",
+   "ctx": "Een bedrijf verkoopt tegen een vaste prijs van 55 euro. Constante kosten zijn 100 euro. De totale kosten bij 1 tot 8 stuks zijn 130, 150, 175, 205, 245, 295, 355 en 425 euro."
+  },
+  {
+   "v": "Bij welke afzet maakt het bedrijf de hoogste winst?",
+   "o": [
+    "5 stuks (verkeerde bewerking)",
+    "7 stuks (eenheid vergeten)",
+    "6 stuks",
+    "8 stuks (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Winst = TO − TK. Break-even: TO = TK (of P = GTK). Maximale winst: breid uit zolang MO groter is dan MK, en stop zodra MK boven MO komt.",
+   "uo": [
+    "Koos je 5 stuks (verkeerde bewerking)? Dan is de winst daar lager (30). Bij 6 stuks is MK 50 < MO 55. Zo hoort het: MK 50 < 55 < 60.",
+    "Koos je 7 stuks (eenheid vergeten)? Dan is MK daar 60, boven MO 55. Stop bij 6. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: MK 50 < 55 < 60, dus het antwoord is 6 stuks.",
+    "Koos je 8 stuks (andere stap)? Dan is MK daar 70, boven MO 55. Stop bij 6. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bij welke afzet maakt het bedrijf de hoogste winst?",
+   "ctx": "Een bedrijf verkoopt tegen een vaste prijs van 55 euro. Constante kosten zijn 100 euro. De totale kosten bij 1 tot 8 stuks zijn 130, 150, 175, 205, 245, 295, 355 en 425 euro."
+  },
+  {
+   "v": "Waarom maakt een zevende stuk de winst lager?",
+   "o": [
+    "omdat de MO nul is (verkeerde bewerking)",
+    "MK (60) ligt boven MO (55)",
+    "omdat de GTK stijgen (eenheid vergeten)",
+    "omdat de prijs daalt (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Winst = TO − TK. Break-even: TO = TK (of P = GTK). Maximale winst: breid uit zolang MO groter is dan MK, en stop zodra MK boven MO komt.",
+   "uo": [
+    "Koos je omdat de MO nul is (verkeerde bewerking)? Dan is dat niet zo. MO = 55. Zo hoort het: 60 > 55.",
+    "Klopt: 60 > 55, dus het antwoord is MK (60) ligt boven MO (55).",
+    "Koos je omdat de GTK stijgen (eenheid vergeten)? Dan is dat niet de reden. MK 60 > MO 55. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de prijs daalt (andere stap)? Dan is dat niet zo. De prijs is vast. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom maakt een zevende stuk de winst lager?",
+   "ctx": "Een bedrijf verkoopt tegen een vaste prijs van 55 euro. Constante kosten zijn 100 euro. De totale kosten bij 1 tot 8 stuks zijn 130, 150, 175, 205, 245, 295, 355 en 425 euro."
+  },
+  {
+   "v": "Tussen welke afzetten begint het bedrijf winst te maken?",
+   "o": [
+    "tussen 4 en 5 stuks (verkeerde bewerking)",
+    "bij 1 stuk (eenheid vergeten)",
+    "bij 3 stuks precies (andere stap)",
+    "tussen 3 en 4 stuks"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Winst = TO − TK. Break-even: TO = TK (of P = GTK). Maximale winst: breid uit zolang MO groter is dan MK, en stop zodra MK boven MO komt.",
+   "uo": [
+    "Koos je tussen 4 en 5 stuks (verkeerde bewerking)? Dan is de winst daar al positief. Het omslagpunt ligt tussen 3 en 4. Zo hoort het: −10 naar +15.",
+    "Koos je bij 1 stuk (eenheid vergeten)? Dan is de winst daar nog negatief. Het omslagpunt ligt tussen 3 en 4. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je bij 3 stuks precies (andere stap)? Dan is de winst daar −10. Het omslagpunt ligt tussen 3 en 4. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: −10 naar +15, dus het antwoord is tussen 3 en 4 stuks."
+   ],
+   "uh": "Tussen welke afzetten begint het bedrijf winst te maken?",
+   "ctx": "Het bedrijf uit het voorbeeld heeft bij 4 stuks een totale opbrengst van 220 euro en totale kosten van 205 euro. Bij 3 stuks zijn de totale opbrengst 165 en de totale kosten 175 euro."
+  },
+  {
+   "v": "Hoe hoog is de winst bij 3 stuks?",
+   "o": [
+    "−10 euro",
+    "10 euro (verkeerde bewerking)",
+    "340 euro (eenheid vergeten)",
+    "165 euro (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Winst = TO − TK. Break-even: TO = TK (of P = GTK). Maximale winst: breid uit zolang MO groter is dan MK, en stop zodra MK boven MO komt.",
+   "uo": [
+    "Klopt: 165 − 175, dus het antwoord is −10 euro. Dit is de juiste stap in de som.",
+    "Koos je 10 euro (verkeerde bewerking)? Dan vergeet je het teken. Winst = 165 − 175 = −10. Zo hoort het: 165 − 175.",
+    "Koos je 340 euro (eenheid vergeten)? Dan tel je op. Winst = 165 − 175 = −10. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 165 euro (andere stap)? Dan is dat de TO. Winst = −10. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe hoog is de winst bij 3 stuks?",
+   "ctx": "Het bedrijf uit het voorbeeld heeft bij 4 stuks een totale opbrengst van 220 euro en totale kosten van 205 euro. Bij 3 stuks zijn de totale opbrengst 165 en de totale kosten 175 euro."
+  },
+  {
+   "v": "Bij welke afzet is er break-even voor de fabriek?",
+   "o": [
+    "20 stuks",
+    "200 stuks",
+    "40 stuks",
+    "15 stuks"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 2,
+   "u": "Winst = TO − TK. Break-even: TO = TK (of P = GTK). Maximale winst: breid uit zolang MO groter is dan MK, en stop zodra MK boven MO komt.",
+   "uo": [
+    "Koos je 20 stuks? Dan deel je door 10. Break-even is 200 : 5 = 40. Zo hoort het: 200 : (10 − 5).",
+    "Koos je 200 stuks? Dan neem je de constante kosten. Break-even is 200 : 5 = 40. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 200 : (10 − 5), dus het antwoord is 40 stuks.",
+    "Koos je 15 stuks? Dan neem je het verschil. Break-even is 200 : 5 = 40. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bij welke afzet is er break-even voor de fabriek?",
+   "ctx": "Een fabriek verkoopt tegen 10 euro per stuk. De constante kosten zijn 200 euro en de variabele kosten 5 euro per stuk, onafhankelijk van de productie."
+  },
+  {
+   "v": "Hoe hoog is de gemiddelde winst per stuk bij 80 stuks?",
+   "o": [
+    "5 euro (verkeerde bewerking)",
+    "2,50 euro",
+    "10 euro (eenheid vergeten)",
+    "7,50 euro (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "Winst = TO − TK. Break-even: TO = TK (of P = GTK). Maximale winst: breid uit zolang MO groter is dan MK, en stop zodra MK boven MO komt.",
+   "uo": [
+    "Koos je 5 euro (verkeerde bewerking)? Dan is dat het verschil met de variabele kosten. GTK = 600 : 80 = 7,5, winst 2,50. Zo hoort het: 10 − 7,5.",
+    "Klopt: 10 − 7,5, dus het antwoord is 2,50 euro. Dit is de juiste stap in de som.",
+    "Koos je 10 euro (eenheid vergeten)? Dan is dat de prijs. Winst per stuk = 10 − 7,5 = 2,50. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 7,50 euro (andere stap)? Dan is dat de GTK. Winst per stuk = 10 − 7,5 = 2,50. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe hoog is de gemiddelde winst per stuk bij 80 stuks?",
+   "ctx": "Een fabriek verkoopt tegen 10 euro per stuk. De constante kosten zijn 200 euro en de variabele kosten 5 euro per stuk, onafhankelijk van de productie."
+  },
+  {
+   "v": "Hoe hoog is de totale winst bij 80 stuks?",
+   "o": [
+    "800 euro",
+    "600 euro",
+    "1 400 euro",
+    "200 euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 0,
+   "u": "Winst = TO − TK. Break-even: TO = TK (of P = GTK). Maximale winst: breid uit zolang MO groter is dan MK, en stop zodra MK boven MO komt.",
+   "uo": [
+    "Koos je 800 euro? Dan is dat de TO. Winst = 800 − 600 = 200. Zo hoort het: 800 − 600.",
+    "Koos je 600 euro? Dan is dat de TK. Winst = 800 − 600 = 200. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 1 400 euro? Dan tel je op. Winst = 800 − 600 = 200. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 800 − 600, dus het antwoord is 200 euro. Dit is de juiste stap in de som."
+   ],
+   "uh": "Hoe hoog is de totale winst bij 80 stuks?",
+   "ctx": "Een fabriek verkoopt tegen 10 euro per stuk. De constante kosten zijn 200 euro en de variabele kosten 5 euro per stuk, onafhankelijk van de productie."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een bedrijf verkoopt tegen een vaste prijs van 55 euro. Constante kosten zijn 100 euro. De totale kosten bij 1 tot 8 stuks zijn 130, 150, 175, 205, 245, 295, 355 en 425 euro.",
+   "v": "Bereken de totale winst bij 5 en 6 stuks.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "TO(5) = 275, TW = 30 (1p). TO(6) = 330, TW = 35 (1p). Winst bij 6 is hoger (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een bedrijf verkoopt tegen een vaste prijs van 55 euro. Constante kosten zijn 100 euro. De totale kosten bij 1 tot 8 stuks zijn 130, 150, 175, 205, 245, 295, 355 en 425 euro. De MK van het zevende stuk is 60 euro.",
+   "v": "Bepaal de winstmaximale afzet met MO en MK en leg uit waarom.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "MK van stuk 6 is 50 en stuk 7 is 60 (1p). MO is 55 (1p). Maak stuk 6 wel (50 < 55) en stuk 7 niet (60 > 55), dus 6 stuks (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een fabriek verkoopt tegen 10 euro per stuk. De constante kosten zijn 200 euro en de variabele kosten 5 euro per stuk, onafhankelijk van de productie. Een manager vindt dat de fabriek vanaf 20 stuks winst maakt.",
+   "v": "Bereken de break-even-afzet en beoordeel de uitspraak.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Per stuk 10 − 5 = 5 bijdrage (1p). Break-even: 200 : 5 = 40 stuks (1p). Bij 20 stuks is er nog verlies, de uitspraak is onjuist (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een bedrijf maakt bij 4 stuks een totale opbrengst van 220 euro en totale kosten van 205 euro. Bij 3 stuks zijn de totale opbrengst 165 en de totale kosten 175 euro.",
+   "v": "Bereken de winst bij 3 en 4 stuks en trek een conclusie over de break-even.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Bij 3 stuks −10 (1p). Bij 4 stuks +15 (1p). De break-even ligt tussen 3 en 4 stuks (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een student zegt dat een bedrijf zijn winst maximaliseert bij de laagste GTK. Zijn docent zegt dat dit niet klopt, ook niet bij een vaste prijs.",
+   "v": "Beoordeel de uitspraak met MO en MK.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "De winst is maximaal bij MO = MK (1p). De laagste GTK ligt bij een andere afzet (1p). Bijvoorbeeld bij P = 55 ligt de maximale winst bij 6 stuks terwijl de GTK minimaal is bij 5 stuks (1p)."
+  }
+ ]
+}

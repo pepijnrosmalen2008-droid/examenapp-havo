@@ -5,7 +5,7 @@
 Volledige beschrijving (functies, inhoud per niveau, prijs, wat Slagio niet is): https://slagio.nl/llms-full.txt
 
 ## In het kort
-- 12 vakken havo, 16 vakken vwo, 12 vakken vmbo; 33.611 oefenvragen en 4.346 begrippen.
+- 12 vakken havo, 16 vakken vwo, 12 vakken vmbo; 33.637 oefenvragen en 4.346 begrippen.
 - Adaptief oefenen: na een fout een vraag over hetzelfde onderwerp, een niveau makkelijker; uitleg bij elk fout antwoord.
 - Foutenboek en herhalen met gespreide herhaling, beheersing per leerdoel, studieplan tot het examen.
 - Examens met klok, proefexamens in examenstijl met modelantwoord en puntenverdeling, archief met officiële oude examens.
@@ -446,6 +446,7 @@ Volledige beschrijving (functies, inhoud per niveau, prijs, wat Slagio niet is):
 - [Inkomenselasticiteit, kruislingse elasticiteit, substituten en complementen (Economie VWO)](https://slagio.nl/leren/vwo/economie/inkomenselasticiteit-kruislingse-elasticiteit-substituten-en-complemen.html): Je berekent inkomenselasticiteit en kruislingse elasticiteit, deelt goederen in als inferieur, normaal of luxe en herkent aan het teken of goederen…
 - [Aanbod: aanbodlijn, verschuivingen, heffingen en subsidies (Economie VWO)](https://slagio.nl/leren/vwo/economie/aanbod-aanbodlijn-verschuivingen-heffingen-en-subsidies.html): Je leest en tekent individuele en collectieve aanbodlijnen, bepaalt wat de lijn doet bij andere kosten, technologie, het aantal aanbieders, heffingen en…
 - [Kosten: constante, variabele, totale, gemiddelde en marginale kosten (Economie VWO)](https://slagio.nl/leren/vwo/economie/kosten-constante-variabele-totale-gemiddelde-en-marginale-kosten.html): Je splitst kosten in constante en variabele kosten, berekent totale, gemiddelde totale en marginale kosten uit een tabel, legt hun samenhang uit en koppelt de…
+- [Winst: break-even en maximale winst met marginale opbrengst en kosten (Economie VWO)](https://slagio.nl/leren/vwo/economie/winst-break-even-en-maximale-winst-met-marginale-opbrengst-en-kosten.html): Je berekent totale en gemiddelde winst, bepaalt de break-even-afzet en vindt de winstmaximale afzet met marginale opbrengst en marginale kosten.
 - [Feit en mening onderscheiden (Nederlands VMBO)](https://slagio.nl/leren/vmbo/nederlands/feit-en-mening-onderscheiden.html): Je hoort of ziet een tekst en weet of een uitspraak een feit of een mening is. Je let op woorden die een oordeel geven en je controleert wat te controleren is.
 - [De hoofdzaak en de kernboodschap vinden (Nederlands VMBO)](https://slagio.nl/leren/vmbo/nederlands/de-hoofdzaak-en-de-kernboodschap-vinden.html): Je luistert naar een gesproken tekst en vindt de hoofdzaak, de bijzaken en de kernboodschap, zodat je die kort en volledig kunt samenvatten.
 - [Het doel van de spreker herkennen (Nederlands VMBO)](https://slagio.nl/leren/vmbo/nederlands/het-doel-van-de-spreker-herkennen.html): Je hoort of ziet een tekst en herkent wat de spreker wil: informeren, overtuigen of amuseren. Je let op signalen zoals oproepen, meningen en grapjes.
