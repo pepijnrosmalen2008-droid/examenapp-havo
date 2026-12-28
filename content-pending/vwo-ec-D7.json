@@ -1,0 +1,640 @@
+{
+ "id": "D7",
+ "lo": "ec.D.7",
+ "gs": 2,
+ "naam": "Marktevenwicht en veranderingen in vraag en aanbod",
+ "beschrijving": "Je bepaalt de evenwichtsprijs en evenwichtshoeveelheid, herkent tekort en overschot en voorspelt wat verschuivingen van vraag of aanbod doen met prijs, hoeveelheid en totale opbrengst.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "De markt als coördinatiemechanisme",
+  "Evenwicht berekenen",
+  "Tekort en overschot",
+  "Verschuiving van de vraag",
+  "Verschuiving van het aanbod"
+ ],
+ "sam": "De markt stemt vraag en aanbod af via de prijs. Bij marktevenwicht is de gevraagde hoeveelheid gelijk aan de aangeboden hoeveelheid. Onder de evenwichtsprijs is er een tekort en stijgt de prijs, erboven een overschot en daalt de prijs. Meer vraag geeft een hogere prijs en hoeveelheid, meer aanbod een lagere prijs en grotere hoeveelheid; de totale opbrengst bereken je steeds opnieuw.",
+ "begrippen": [
+  {
+   "t": "Markt",
+   "d": "Mechanisme dat vraag en aanbod via de prijs op elkaar afstemt."
+  },
+  {
+   "t": "Marktevenwicht",
+   "d": "Situatie waarin de gevraagde en aangeboden hoeveelheid gelijk zijn (Qv = Qa)."
+  },
+  {
+   "t": "Evenwichtsprijs",
+   "d": "Prijs waarbij Qv = Qa."
+  },
+  {
+   "t": "Evenwichtshoeveelheid",
+   "d": "Hoeveelheid bij evenwicht."
+  },
+  {
+   "t": "Tekort",
+   "d": "Qv groter dan Qa."
+  },
+  {
+   "t": "Overschot",
+   "d": "Qa groter dan Qv."
+  },
+  {
+   "t": "Vraagverschuiving",
+   "d": "Lijn naar rechts of links."
+  },
+  {
+   "t": "Aanbodverschuiving",
+   "d": "Lijn naar rechts of links."
+  },
+  {
+   "t": "Totale evenwichtsopbrengst",
+   "d": "P maal Q bij evenwicht."
+  },
+  {
+   "t": "Coördinatiemechanisme",
+   "d": "Manier waarop de prijs vraag en aanbod op elkaar afstemt."
+  },
+  {
+   "t": "Gevraagde hoeveelheid",
+   "d": "Hoeveel vragers willen kopen bij een prijs (Qv)."
+  },
+  {
+   "t": "Aangeboden hoeveelheid",
+   "d": "Hoeveel aanbieders willen verkopen bij een prijs (Qa)."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Wat coördineert in een markt vraag en aanbod?",
+   "o": [
+    "de overheid altijd",
+    "de prijs",
+    "de belasting",
+    "de producent alleen"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Evenwicht: Qv = Qa. Teken de verschuiving, lees de nieuwe prijs en hoeveelheid af en bereken de totale opbrengst P × Q opnieuw.",
+   "uo": [
+    "Koos je de overheid altijd? Dan is dat niet het mechanisme. De prijs stemt af. Zo hoort het: prijs.",
+    "Klopt: prijs, dus het antwoord is de prijs. Dit is de juiste stap in de som.",
+    "Koos je de belasting? Dan is dat niet het mechanisme. De prijs stemt af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de producent alleen? Dan is dat niet zo. De prijs stemt af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat coördineert in een markt vraag en aanbod?"
+  },
+  {
+   "v": "Wanneer is er marktevenwicht?",
+   "o": [
+    "als de prijs nul is (verkeerde bewerking)",
+    "als de vraag maximaal is (eenheid vergeten)",
+    "als de winst maximaal is (andere stap)",
+    "als de gevraagde hoeveelheid gelijk is aan de aangeboden hoeveelheid"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Evenwicht: Qv = Qa. Teken de verschuiving, lees de nieuwe prijs en hoeveelheid af en bereken de totale opbrengst P × Q opnieuw.",
+   "uo": [
+    "Koos je als de prijs nul is (verkeerde bewerking)? Dan is dat niet zo. Evenwicht is Qv = Qa. Zo hoort het: Qv = Qa.",
+    "Koos je als de vraag maximaal is (eenheid vergeten)? Dan is dat niet zo. Evenwicht is Qv = Qa. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je als de winst maximaal is (andere stap)? Dan is dat niet zo. Evenwicht is Qv = Qa. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: Qv = Qa, dus het antwoord is als de gevraagde hoeveelheid gelijk is aan de aangeboden hoeveelheid."
+   ],
+   "uh": "Wanneer is er marktevenwicht?"
+  },
+  {
+   "v": "Bij een lage prijs vragen mensen meer dan er wordt aangeboden. Wat is dat?",
+   "o": [
+    "een tekort",
+    "een overschot",
+    "een evenwicht met gelijke hoeveelheden",
+    "een subsidie"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 2,
+   "u": "Evenwicht: Qv = Qa. Teken de verschuiving, lees de nieuwe prijs en hoeveelheid af en bereken de totale opbrengst P × Q opnieuw.",
+   "uo": [
+    "Klopt: tekort, dus het antwoord is een tekort. Dit is de juiste stap in de som.",
+    "Koos je een overschot? Dan is dat Qa > Qv. Qv > Qa is een tekort. Zo hoort het: tekort.",
+    "Koos je een evenwicht met gelijke hoeveelheden? Dan is dat Qv = Qa. Qv > Qa is een tekort. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een subsidie? Dan is dat geen marktsituatie. Qv > Qa is een tekort. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bij een lage prijs vragen mensen meer dan er wordt aangeboden. Wat is dat?"
+  },
+  {
+   "v": "Bij een prijs boven het evenwicht is Qa groter dan Qv. Wat is dat?",
+   "o": [
+    "een tekort (verkeerde bewerking)",
+    "evenwicht (eenheid vergeten)",
+    "een overschot",
+    "een belasting (andere stap)"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 2,
+   "u": "Evenwicht: Qv = Qa. Teken de verschuiving, lees de nieuwe prijs en hoeveelheid af en bereken de totale opbrengst P × Q opnieuw.",
+   "uo": [
+    "Koos je een tekort (verkeerde bewerking)? Dan is dat Qv > Qa. Qa > Qv is een overschot. Zo hoort het: overschot.",
+    "Koos je evenwicht (eenheid vergeten)? Dan is dat Qv = Qa. Qa > Qv is een overschot. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: overschot, dus het antwoord is een overschot.",
+    "Koos je een belasting (andere stap)? Dan is dat geen marktsituatie. Qa > Qv is een overschot. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bij een prijs boven het evenwicht is Qa groter dan Qv. Wat is dat?"
+  },
+  {
+   "v": "Wat doet de prijs bij een tekort?",
+   "o": [
+    "de prijs daalt",
+    "de prijs stijgt",
+    "de prijs blijft gelijk",
+    "de prijs wordt nul"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 2,
+   "u": "Evenwicht: Qv = Qa. Teken de verschuiving, lees de nieuwe prijs en hoeveelheid af en bereken de totale opbrengst P × Q opnieuw.",
+   "uo": [
+    "Koos je de prijs daalt? Dan is dat bij een overschot. Bij een tekort stijgt hij. Zo hoort het: stijgt.",
+    "Klopt: stijgt, dus het antwoord is de prijs stijgt. Dit is de juiste stap in de som.",
+    "Koos je de prijs blijft gelijk? Dan is dat niet zo. Hij stijgt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de prijs wordt nul? Dan is dat niet zo. Hij stijgt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat doet de prijs bij een tekort?"
+  },
+  {
+   "v": "Wat doet een stijging van de vraag met de evenwichtsprijs?",
+   "o": [
+    "de prijs daalt",
+    "de prijs blijft gelijk",
+    "de prijs wordt nul",
+    "de prijs stijgt"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 3,
+   "u": "Evenwicht: Qv = Qa. Teken de verschuiving, lees de nieuwe prijs en hoeveelheid af en bereken de totale opbrengst P × Q opnieuw.",
+   "uo": [
+    "Koos je de prijs daalt? Dan is dat bij meer aanbod. Meer vraag verhoogt de prijs. Zo hoort het: vraag omhoog.",
+    "Koos je de prijs blijft gelijk? Dan is dat niet zo. Hij stijgt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de prijs wordt nul? Dan is dat niet zo. Hij stijgt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: vraag omhoog, dus het antwoord is de prijs stijgt."
+   ],
+   "uh": "Wat doet een stijging van de vraag met de evenwichtsprijs?"
+  },
+  {
+   "v": "Wat doet een stijging van het aanbod met de evenwichtsprijs?",
+   "o": [
+    "de prijs daalt",
+    "de prijs stijgt",
+    "de prijs blijft gelijk",
+    "de prijs wordt oneindig"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 4,
+   "u": "Evenwicht: Qv = Qa. Teken de verschuiving, lees de nieuwe prijs en hoeveelheid af en bereken de totale opbrengst P × Q opnieuw.",
+   "uo": [
+    "Klopt: aanbod omhoog, dus het antwoord is de prijs daalt.",
+    "Koos je de prijs stijgt? Dan is dat bij meer vraag. Meer aanbod verlaagt de prijs. Zo hoort het: aanbod omhoog.",
+    "Koos je de prijs blijft gelijk? Dan is dat niet zo. Hij daalt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de prijs wordt oneindig? Dan is dat niet zo. Hij daalt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat doet een stijging van het aanbod met de evenwichtsprijs?"
+  },
+  {
+   "v": "Waarom zoekt de prijs zichzelf naar het evenwicht?",
+   "o": [
+    "omdat de overheid hem verandert (verkeerde bewerking)",
+    "omdat vragers altijd gelijk hebben (eenheid vergeten)",
+    "bij tekort stijgt hij en bij overschot daalt hij",
+    "omdat aanbieders hem vastzetten (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Evenwicht: Qv = Qa. Teken de verschuiving, lees de nieuwe prijs en hoeveelheid af en bereken de totale opbrengst P × Q opnieuw.",
+   "uo": [
+    "Koos je omdat de overheid hem verandert (verkeerde bewerking)? Dan is dat niet de reden. Tekort en overschot sturen de prijs. Zo hoort het: mechanisme.",
+    "Koos je omdat vragers altijd gelijk hebben (eenheid vergeten)? Dan is dat niet de reden. Tekort en overschot sturen de prijs. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: mechanisme, dus het antwoord is bij tekort stijgt hij en bij overschot daalt hij.",
+    "Koos je omdat aanbieders hem vastzetten (andere stap)? Dan is dat niet de reden. Tekort en overschot sturen de prijs. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom zoekt de prijs zichzelf naar het evenwicht?",
+   "ctx": "De markt is het coördinatiemechanisme waarmee vraag en aanbod op elkaar worden afgestemd via de prijs. Een hoge prijs ontmoedigt vragers en moedigt aanbieders aan; een lage prijs doet het omgekeerde. Zo zoekt de prijs zichzelf naar het evenwicht."
+  },
+  {
+   "v": "Qv = −P + 20 en Qa = P − 4. Bij welke prijs is er evenwicht?",
+   "o": [
+    "8 euro (verkeerde bewerking)",
+    "12 euro",
+    "24 euro (eenheid vergeten)",
+    "16 euro (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Evenwicht: Qv = Qa. Teken de verschuiving, lees de nieuwe prijs en hoeveelheid af en bereken de totale opbrengst P × Q opnieuw.",
+   "uo": [
+    "Koos je 8 euro (verkeerde bewerking)? Dan is dat niet zo. 2P = 24, dus P = 12. Zo hoort het: −P + 20 = P − 4.",
+    "Klopt: −P + 20 = P − 4, dus het antwoord is 12 euro.",
+    "Koos je 24 euro (eenheid vergeten)? Dan is dat 2P. P = 12. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 16 euro (andere stap)? Dan is dat niet zo. P = 12. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Qv = −P + 20 en Qa = P − 4. Bij welke prijs is er evenwicht?",
+   "ctx": "Marktevenwicht is de situatie waarin de gevraagde hoeveelheid gelijk is aan de aangeboden hoeveelheid (Qv = Qa) bij de evenwichtsprijs. Je berekent het door Qv = Qa op te lossen voor P en de prijs daarna in te vullen in vraag of aanbod."
+  },
+  {
+   "v": "Qv = −P + 20 en Qa = P − 4. Hoe groot is de evenwichtshoeveelheid?",
+   "o": [
+    "12 stuks",
+    "16 stuks",
+    "4 stuks",
+    "8 stuks"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Evenwicht: Qv = Qa. Teken de verschuiving, lees de nieuwe prijs en hoeveelheid af en bereken de totale opbrengst P × Q opnieuw.",
+   "uo": [
+    "Koos je 12 stuks? Dan is dat de prijs. Q = −12 + 20 = 8. Zo hoort het: −12 + 20.",
+    "Koos je 16 stuks? Dan is dat niet zo. Q = 8. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 4 stuks? Dan is dat niet zo. Q = 8. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: −12 + 20, dus het antwoord is 8 stuks. Dit is de juiste stap in de som."
+   ],
+   "uh": "Qv = −P + 20 en Qa = P − 4. Hoe groot is de evenwichtshoeveelheid?",
+   "ctx": "Marktevenwicht is de situatie waarin de gevraagde hoeveelheid gelijk is aan de aangeboden hoeveelheid (Qv = Qa) bij de evenwichtsprijs. Je berekent het door Qv = Qa op te lossen voor P en de prijs daarna in te vullen in vraag of aanbod."
+  },
+  {
+   "v": "Bij P = 8 is Qv = 24 en Qa = 14. Wat is er aan de hand?",
+   "o": [
+    "een tekort van 10 stuks",
+    "een overschot van 10 stuks",
+    "de markt is in evenwicht bij 8 euro",
+    "een tekort van 38 stuks"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Evenwicht: Qv = Qa. Teken de verschuiving, lees de nieuwe prijs en hoeveelheid af en bereken de totale opbrengst P × Q opnieuw.",
+   "uo": [
+    "Klopt: 24 − 14, dus het antwoord is een tekort van 10 stuks.",
+    "Koos je een overschot van 10 stuks? Dan is dat het tegendeel. Qv > Qa is een tekort. Zo hoort het: 24 − 14.",
+    "Koos je de markt is in evenwicht bij 8 euro? Dan is dat niet zo. Qv en Qa zijn ongelijk. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een tekort van 38 stuks? Dan tel je op. Het tekort is 24 − 14 = 10. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bij P = 8 is Qv = 24 en Qa = 14. Wat is er aan de hand?",
+   "ctx": "Is de prijs lager dan de evenwichtsprijs, dan is Qv > Qa: er is een tekort en de prijs stijgt. Is de prijs hoger, dan is Qa > Qv: er is een overschot en de prijs daalt. Zo beweegt de prijs naar het evenwicht."
+  },
+  {
+   "v": "Bij P = 12 is Qv = 16 en Qa = 26. Wat gebeurt er met de prijs?",
+   "o": [
+    "de prijs stijgt",
+    "de prijs blijft gelijk",
+    "de prijs daalt",
+    "de prijs wordt negatief"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Evenwicht: Qv = Qa. Teken de verschuiving, lees de nieuwe prijs en hoeveelheid af en bereken de totale opbrengst P × Q opnieuw.",
+   "uo": [
+    "Koos je de prijs stijgt? Dan is dat bij een tekort. Bij overschot daalt hij. Zo hoort het: overschot.",
+    "Koos je de prijs blijft gelijk? Dan is dat niet zo. Hij daalt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: overschot, dus het antwoord is de prijs daalt.",
+    "Koos je de prijs wordt negatief? Dan is dat niet zo. Hij daalt richting 10. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bij P = 12 is Qv = 16 en Qa = 26. Wat gebeurt er met de prijs?",
+   "ctx": "Is de prijs lager dan de evenwichtsprijs, dan is Qv > Qa: er is een tekort en de prijs stijgt. Is de prijs hoger, dan is Qa > Qv: er is een overschot en de prijs daalt. Zo beweegt de prijs naar het evenwicht."
+  },
+  {
+   "v": "Bij gelijk aanbod daalt de vraag. Wat gebeurt er met prijs en hoeveelheid?",
+   "o": [
+    "beide stijgen",
+    "beide dalen",
+    "de prijs stijgt, de hoeveelheid daalt",
+    "de prijs daalt, de hoeveelheid stijgt"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Evenwicht: Qv = Qa. Teken de verschuiving, lees de nieuwe prijs en hoeveelheid af en bereken de totale opbrengst P × Q opnieuw.",
+   "uo": [
+    "Koos je beide stijgen? Dan is dat bij meer vraag. Bij minder vraag dalen ze. Zo hoort het: vraag omlaag.",
+    "Klopt: vraag omlaag, dus het antwoord is beide dalen.",
+    "Koos je de prijs stijgt, de hoeveelheid daalt? Dan is dat bij minder aanbod. Hier dalen beide. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de prijs daalt, de hoeveelheid stijgt? Dan is dat bij meer aanbod. Hier dalen beide. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bij gelijk aanbod daalt de vraag. Wat gebeurt er met prijs en hoeveelheid?",
+   "ctx": "Een stijging van de vraag (lijn naar rechts) geeft een hogere evenwichtsprijs en een grotere evenwichtshoeveelheid. Een daling van de vraag geeft een lagere prijs en een kleinere hoeveelheid."
+  },
+  {
+   "v": "Bij gelijke vraag stijgt het aanbod. Wat gebeurt er met prijs en hoeveelheid?",
+   "o": [
+    "de prijs stijgt, de hoeveelheid stijgt",
+    "de prijs daalt, de hoeveelheid daalt",
+    "de prijs stijgt, de hoeveelheid daalt",
+    "de prijs daalt, de hoeveelheid stijgt"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 4,
+   "u": "Evenwicht: Qv = Qa. Teken de verschuiving, lees de nieuwe prijs en hoeveelheid af en bereken de totale opbrengst P × Q opnieuw.",
+   "uo": [
+    "Koos je de prijs stijgt, de hoeveelheid stijgt? Dan is dat bij meer vraag. Bij meer aanbod daalt de prijs. Zo hoort het: aanbod omhoog.",
+    "Koos je de prijs daalt, de hoeveelheid daalt? Dan is dat niet zo. De hoeveelheid stijgt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de prijs stijgt, de hoeveelheid daalt? Dan is dat bij minder aanbod. Hier daalt de prijs. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: aanbod omhoog, dus het antwoord is de prijs daalt, de hoeveelheid stijgt."
+   ],
+   "uh": "Bij gelijke vraag stijgt het aanbod. Wat gebeurt er met prijs en hoeveelheid?",
+   "ctx": "Een stijging van het aanbod (lijn naar rechts) geeft een lagere evenwichtsprijs en een grotere hoeveelheid; een daling van het aanbod een hogere prijs en een kleinere hoeveelheid. Het effect op de totale opbrengst P × Q moet je steeds opnieuw berekenen."
+  },
+  {
+   "v": "Waarom moet je het effect op de totale opbrengst altijd nagaan?",
+   "o": [
+    "prijs en hoeveelheid bewegen soms tegengesteld",
+    "omdat TO altijd stijgt (verkeerde bewerking)",
+    "omdat TO altijd daalt (eenheid vergeten)",
+    "omdat TO altijd gelijk blijft (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "Evenwicht: Qv = Qa. Teken de verschuiving, lees de nieuwe prijs en hoeveelheid af en bereken de totale opbrengst P × Q opnieuw.",
+   "uo": [
+    "Klopt: P × Q, dus het antwoord is prijs en hoeveelheid bewegen soms tegengesteld.",
+    "Koos je omdat TO altijd stijgt (verkeerde bewerking)? Dan is dat niet zo. Je moet rekenen. Zo hoort het: P × Q.",
+    "Koos je omdat TO altijd daalt (eenheid vergeten)? Dan is dat niet zo. Je moet rekenen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat TO altijd gelijk blijft (andere stap)? Dan is dat niet zo. Je moet rekenen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom moet je het effect op de totale opbrengst altijd nagaan?",
+   "ctx": "Een stijging van het aanbod (lijn naar rechts) geeft een lagere evenwichtsprijs en een grotere hoeveelheid; een daling van het aanbod een hogere prijs en een kleinere hoeveelheid. Het effect op de totale opbrengst P × Q moet je steeds opnieuw berekenen."
+  },
+  {
+   "v": "Bij welke prijs is er evenwicht?",
+   "o": [
+    "8 euro (verkeerde bewerking)",
+    "12 euro (eenheid vergeten)",
+    "10 euro",
+    "50 euro (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 1,
+   "u": "Evenwicht: Qv = Qa. Teken de verschuiving, lees de nieuwe prijs en hoeveelheid af en bereken de totale opbrengst P × Q opnieuw.",
+   "uo": [
+    "Koos je 8 euro (verkeerde bewerking)? Dan is dat niet zo. −2P + 40 = 3P − 10 geeft P = 10. Zo hoort het: 5P = 50.",
+    "Koos je 12 euro (eenheid vergeten)? Dan is dat niet zo. P = 10. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 5P = 50, dus het antwoord is 10 euro. Dit is de juiste stap in de som.",
+    "Koos je 50 euro (andere stap)? Dan is dat 5P. P = 10. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bij welke prijs is er evenwicht?",
+   "ctx": "De vraag naar een product op een lokale markt is Qv = −2P + 40 en het aanbod is Qa = 3P − 10 (P in euro per stuk, Q in stuks per week). Alle aanbieders en vragers nemen de marktprijs als gegeven."
+  },
+  {
+   "v": "Hoe groot is de evenwichtshoeveelheid?",
+   "o": [
+    "10 stuks (verkeerde bewerking)",
+    "20 stuks",
+    "40 stuks (eenheid vergeten)",
+    "30 stuks (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "Evenwicht: Qv = Qa. Teken de verschuiving, lees de nieuwe prijs en hoeveelheid af en bereken de totale opbrengst P × Q opnieuw.",
+   "uo": [
+    "Koos je 10 stuks (verkeerde bewerking)? Dan is dat de prijs. Q = 20. Zo hoort het: −20 + 40.",
+    "Klopt: −20 + 40, dus het antwoord is 20 stuks. Dit is de juiste stap in de som.",
+    "Koos je 40 stuks (eenheid vergeten)? Dan is dat de hoeveelheid bij P = 0. Q = 20. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 30 stuks (andere stap)? Dan is dat niet zo. Q = 20. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe groot is de evenwichtshoeveelheid?",
+   "ctx": "De vraag naar een product op een lokale markt is Qv = −2P + 40 en het aanbod is Qa = 3P − 10 (P in euro per stuk, Q in stuks per week). Alle aanbieders en vragers nemen de marktprijs als gegeven."
+  },
+  {
+   "v": "Hoe groot is de totale evenwichtsopbrengst?",
+   "o": [
+    "30 euro (verkeerde bewerking)",
+    "20 euro (eenheid vergeten)",
+    "400 euro (andere stap)",
+    "200 euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Evenwicht: Qv = Qa. Teken de verschuiving, lees de nieuwe prijs en hoeveelheid af en bereken de totale opbrengst P × Q opnieuw.",
+   "uo": [
+    "Koos je 30 euro (verkeerde bewerking)? Dan tel je op. TO = 10 × 20 = 200. Zo hoort het: 10 × 20.",
+    "Koos je 20 euro (eenheid vergeten)? Dan is dat de hoeveelheid. TO = 10 × 20 = 200. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 400 euro (andere stap)? Dan is dat niet zo. TO = 10 × 20 = 200. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 10 × 20, dus het antwoord is 200 euro. Dit is de juiste stap in de som."
+   ],
+   "uh": "Hoe groot is de totale evenwichtsopbrengst?",
+   "ctx": "De vraag naar een product op een lokale markt is Qv = −2P + 40 en het aanbod is Qa = 3P − 10 (P in euro per stuk, Q in stuks per week). Alle aanbieders en vragers nemen de marktprijs als gegeven."
+  },
+  {
+   "v": "Bij P = 8 is Qv = 24 en Qa = 14. Wat gebeurt er met de prijs?",
+   "o": [
+    "de prijs stijgt door het tekort",
+    "de prijs daalt (verkeerde bewerking)",
+    "de prijs blijft 8 (eenheid vergeten)",
+    "de prijs daalt naar 6 (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Evenwicht: Qv = Qa. Teken de verschuiving, lees de nieuwe prijs en hoeveelheid af en bereken de totale opbrengst P × Q opnieuw.",
+   "uo": [
+    "Klopt: tekort, dus het antwoord is de prijs stijgt door het tekort.",
+    "Koos je de prijs daalt (verkeerde bewerking)? Dan is dat bij een overschot. Hier is er een tekort. Zo hoort het: tekort.",
+    "Koos je de prijs blijft 8 (eenheid vergeten)? Dan is dat niet zo. Hij stijgt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de prijs daalt naar 6 (andere stap)? Dan is dat niet zo. Hij stijgt naar 10. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bij P = 8 is Qv = 24 en Qa = 14. Wat gebeurt er met de prijs?",
+   "ctx": "De vraag naar een product op een lokale markt is Qv = −2P + 40 en het aanbod is Qa = 3P − 10 (P in euro per stuk, Q in stuks per week). Alle aanbieders en vragers nemen de marktprijs als gegeven."
+  },
+  {
+   "v": "Wat is de nieuwe evenwichtsprijs na de vraagstijging?",
+   "o": [
+    "10 euro (verkeerde bewerking)",
+    "14 euro (eenheid vergeten)",
+    "12 euro",
+    "8 euro (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Evenwicht: Qv = Qa. Teken de verschuiving, lees de nieuwe prijs en hoeveelheid af en bereken de totale opbrengst P × Q opnieuw.",
+   "uo": [
+    "Koos je 10 euro (verkeerde bewerking)? Dan is dat de oude prijs. Nu −2P + 50 = 3P − 10, P = 12. Zo hoort het: 5P = 60.",
+    "Koos je 14 euro (eenheid vergeten)? Dan is dat niet zo. P = 12. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 5P = 60, dus het antwoord is 12 euro. Dit is de juiste stap in de som.",
+    "Koos je 8 euro (andere stap)? Dan is dat niet zo. P = 12. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat is de nieuwe evenwichtsprijs na de vraagstijging?",
+   "ctx": "Op die markt stijgt het inkomen van de consumenten, waardoor de vraag stijgt naar Qv = −2P + 50 (P in euro, Q in stuks). Het aanbod blijft ongewijzigd Qa = 3P − 10 en de oude prijs was 10 euro."
+  },
+  {
+   "v": "Hoe groot is de nieuwe evenwichtshoeveelheid?",
+   "o": [
+    "20 stuks (verkeerde bewerking)",
+    "26 stuks",
+    "24 stuks (eenheid vergeten)",
+    "36 stuks (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Evenwicht: Qv = Qa. Teken de verschuiving, lees de nieuwe prijs en hoeveelheid af en bereken de totale opbrengst P × Q opnieuw.",
+   "uo": [
+    "Koos je 20 stuks (verkeerde bewerking)? Dan is dat de oude hoeveelheid. Nu is het 26. Zo hoort het: 3 × 12 − 10.",
+    "Klopt: 3 × 12 − 10, dus het antwoord is 26 stuks. Dit is de juiste stap in de som.",
+    "Koos je 24 stuks (eenheid vergeten)? Dan is dat niet zo. 36 − 10 = 26. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 36 stuks (andere stap)? Dan is dat 3P. Q = 36 − 10 = 26. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe groot is de nieuwe evenwichtshoeveelheid?",
+   "ctx": "Op die markt stijgt het inkomen van de consumenten, waardoor de vraag stijgt naar Qv = −2P + 50 (P in euro, Q in stuks). Het aanbod blijft ongewijzigd Qa = 3P − 10 en de oude prijs was 10 euro."
+  },
+  {
+   "v": "Hoe verandert de totale opbrengst na de vraagstijging?",
+   "o": [
+    "ze daalt van 200 naar 120 euro (verkeerde bewerking)",
+    "ze blijft 200 euro (eenheid vergeten)",
+    "ze stijgt naar 240 euro (andere stap)",
+    "ze stijgt van 200 naar 312 euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "Evenwicht: Qv = Qa. Teken de verschuiving, lees de nieuwe prijs en hoeveelheid af en bereken de totale opbrengst P × Q opnieuw.",
+   "uo": [
+    "Koos je ze daalt van 200 naar 120 euro (verkeerde bewerking)? Dan is dat niet zo. TO = 12 × 26 = 312. Zo hoort het: 12 × 26.",
+    "Koos je ze blijft 200 euro (eenheid vergeten)? Dan is dat niet zo. TO = 312. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze stijgt naar 240 euro (andere stap)? Dan is dat niet zo. 12 × 26 = 312. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 12 × 26, dus het antwoord is ze stijgt van 200 naar 312 euro."
+   ],
+   "uh": "Hoe verandert de totale opbrengst na de vraagstijging?",
+   "ctx": "Op die markt stijgt het inkomen van de consumenten, waardoor de vraag stijgt naar Qv = −2P + 50 (P in euro, Q in stuks). Het aanbod blijft ongewijzigd Qa = 3P − 10 en de oude prijs was 10 euro."
+  },
+  {
+   "v": "Wat is de nieuwe evenwichtsprijs na de aanbodsdaling?",
+   "o": [
+    "12 euro",
+    "10 euro (verkeerde bewerking)",
+    "8 euro (eenheid vergeten)",
+    "20 euro (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Evenwicht: Qv = Qa. Teken de verschuiving, lees de nieuwe prijs en hoeveelheid af en bereken de totale opbrengst P × Q opnieuw.",
+   "uo": [
+    "Klopt: 5P = 60, dus het antwoord is 12 euro. Dit is de juiste stap in de som.",
+    "Koos je 10 euro (verkeerde bewerking)? Dan is dat de oude prijs. Nu −2P + 40 = 3P − 20, P = 12. Zo hoort het: 5P = 60.",
+    "Koos je 8 euro (eenheid vergeten)? Dan is dat niet zo. P = 12. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 20 euro (andere stap)? Dan is dat niet zo. P = 12. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat is de nieuwe evenwichtsprijs na de aanbodsdaling?",
+   "ctx": "Op die markt blijft de vraag Qv = −2P + 40, maar door duurdere grondstoffen dalen het aanbod en de bereidheid te produceren: het aanbod wordt Qa = 3P − 20 (P in euro, Q in stuks). De oude prijs was 10 euro."
+  },
+  {
+   "v": "Hoe groot is de nieuwe evenwichtshoeveelheid?",
+   "o": [
+    "20 stuks (verkeerde bewerking)",
+    "26 stuks (eenheid vergeten)",
+    "16 stuks",
+    "12 stuks (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Evenwicht: Qv = Qa. Teken de verschuiving, lees de nieuwe prijs en hoeveelheid af en bereken de totale opbrengst P × Q opnieuw.",
+   "uo": [
+    "Koos je 20 stuks (verkeerde bewerking)? Dan is dat de oude hoeveelheid. Nu is het 16. Zo hoort het: −24 + 40.",
+    "Koos je 26 stuks (eenheid vergeten)? Dan is dat bij het andere scenario. Nu is het 16. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: −24 + 40, dus het antwoord is 16 stuks. Dit is de juiste stap in de som.",
+    "Koos je 12 stuks (andere stap)? Dan is dat de prijs. Q = 16. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe groot is de nieuwe evenwichtshoeveelheid?",
+   "ctx": "Op die markt blijft de vraag Qv = −2P + 40, maar door duurdere grondstoffen dalen het aanbod en de bereidheid te produceren: het aanbod wordt Qa = 3P − 20 (P in euro, Q in stuks). De oude prijs was 10 euro."
+  },
+  {
+   "v": "Hoe verandert de totale opbrengst na de aanbodsdaling?",
+   "o": [
+    "ze stijgt naar 240 euro (verkeerde bewerking)",
+    "ze daalt van 200 naar 192 euro",
+    "ze blijft 200 euro (eenheid vergeten)",
+    "ze daalt naar 120 euro (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Evenwicht: Qv = Qa. Teken de verschuiving, lees de nieuwe prijs en hoeveelheid af en bereken de totale opbrengst P × Q opnieuw.",
+   "uo": [
+    "Koos je ze stijgt naar 240 euro (verkeerde bewerking)? Dan is dat niet zo. TO = 12 × 16 = 192. Zo hoort het: 12 × 16.",
+    "Klopt: 12 × 16, dus het antwoord is ze daalt van 200 naar 192 euro.",
+    "Koos je ze blijft 200 euro (eenheid vergeten)? Dan is dat niet zo. TO = 192. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze daalt naar 120 euro (andere stap)? Dan is dat niet zo. 12 × 16 = 192. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe verandert de totale opbrengst na de aanbodsdaling?",
+   "ctx": "Op die markt blijft de vraag Qv = −2P + 40, maar door duurdere grondstoffen dalen het aanbod en de bereidheid te produceren: het aanbod wordt Qa = 3P − 20 (P in euro, Q in stuks). De oude prijs was 10 euro."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "De vraag naar een product is Qv = −2P + 40 en het aanbod Qa = 3P − 10 (P in euro, Q in stuks). Een leerling wil de marktuitkomst bepalen en leest daarvoor eerst de gegevens goed door. Alle bedragen zijn in euro.",
+   "v": "Bereken de evenwichtsprijs, de evenwichtshoeveelheid en de totale opbrengst.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "−2P + 40 = 3P − 10 geeft P = 10 (1p). Q = 20 (1p). TO = 200 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "De vraag stijgt door een inkomensstijging naar Qv = −2P + 50. Het aanbod blijft Qa = 3P − 10. De prijs in de markt is nog 10 euro. De inkoper van een winkel vraagt zich af wat er gebeurt.",
+   "v": "Bepaal tekort of overschot bij P = 10 en de nieuwe evenwichtsprijs.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Bij P = 10: Qv = 30 en Qa = 20, tekort 10 (1p). Nieuw evenwicht P = 12 (1p). Q = 26, TO = 312 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "De vraag blijft Qv = −2P + 40, maar door duurdere grondstoffen daalt het aanbod naar Qa = 3P − 20. De oude prijs was 10 euro. Een analist wil de nieuwe markt doorrekenen.",
+   "v": "Bereken het nieuwe evenwicht en vergelijk de totale opbrengst met de oude.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "P = 12 en Q = 16 (1p). TO = 192 (1p). Dat is lager dan de oude 200 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een markt heeft een prijs van 12 euro bij Qv = −2P + 40 en Qa = 3P − 10. Een manager zegt dat er schaarste is omdat de vraag groot is. Een stagiair twijfelt aan die uitspraak en wil het narekenen.",
+   "v": "Beoordeel die uitspraak met een berekening.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Bij P = 12: Qv = 16 en Qa = 26 (1p). Er is een overschot van 10 (1p). Er is geen tekort en de prijs daalt (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Door een innovatie stijgt het aanbod van een product sterk. De vraag blijft gelijk. Een columnist schrijft dat producenten daar altijd beter van worden. Een lezer reageert dat dit van de elasticiteit afhangt en vraagt om uitleg.",
+   "v": "Beoordeel de uitspraak met evenwichtsanalyse.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Meer aanbod verlaagt de prijs en vergroot Q (1p). TO kan stijgen of dalen, afhankelijk van de elasticiteit (1p). De uitspraak is te stellig (1p)."
+  }
+ ]
+}
