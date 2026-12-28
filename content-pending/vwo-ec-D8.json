@@ -1,0 +1,661 @@
+{
+ "id": "D8",
+ "lo": "ec.D.8",
+ "gs": 2,
+ "naam": "Marktvormen en prijsbepaling bij volkomen en onvolkomen concurrentie",
+ "beschrijving": "Je onderscheidt marktvormen op aantal aanbieders, soort goed en toetreding en bepaalt de winstmaximale prijs en afzet bij volkomen concurrentie en bij monopolie.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Marktvormen onderscheiden",
+  "Marktmacht",
+  "Volkomen concurrentie: P = MK",
+  "Monopolie: MO = MK",
+  "Vergelijking en winst"
+ ],
+ "sam": "Marktvormen onderscheid je naar het aantal aanbieders, homogene of heterogene goederen en toetreding. Bij volkomen concurrentie is de aanbieder prijsnemer en kiest hij de afzet waar P = MK. Een monopolist heeft marktmacht: zijn MO ligt onder de prijs en hij kiest de afzet waar MO = MK, met een hogere prijs en lagere afzet dan bij concurrentie.",
+ "begrippen": [
+  {
+   "t": "Volkomen concurrentie",
+   "d": "Veel aanbieders, homogeen goed, vrije toetreding."
+  },
+  {
+   "t": "Monopolistische concurrentie",
+   "d": "Veel aanbieders met heterogene goederen."
+  },
+  {
+   "t": "Oligopolie",
+   "d": "Weinig aanbieders."
+  },
+  {
+   "t": "Monopolie",
+   "d": "Eén aanbieder."
+  },
+  {
+   "t": "Marktmacht",
+   "d": "Invloed op de prijs."
+  },
+  {
+   "t": "Prijsnemer",
+   "d": "Aanbieder die de marktprijs als gegeven neemt."
+  },
+  {
+   "t": "Homogeen goed",
+   "d": "Goed zonder onderscheid tussen aanbieders."
+  },
+  {
+   "t": "Heterogeen goed",
+   "d": "Goed dat per aanbieder verschilt."
+  },
+  {
+   "t": "Toetreding",
+   "d": "Mogelijkheid voor nieuwe aanbieders om te starten."
+  },
+  {
+   "t": "Afzetlijn",
+   "d": "Vraaglijn die een aanbieder ziet."
+  },
+  {
+   "t": "Marginale opbrengst",
+   "d": "Extra opbrengst van één stuk meer."
+  },
+  {
+   "t": "Winstmaximalisatie",
+   "d": "Afzet waar MO = MK."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Een markt met één aanbieder. Welke marktvorm is dit?",
+   "o": [
+    "oligopolie",
+    "monopolie",
+    "volkomen concurrentie",
+    "monopolistische concurrentie"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Bij volkomen concurrentie is de aanbieder prijsnemer: MO = P en je kiest q waar P = MK. Bij een monopolie daalt de MO sneller dan de prijs: kies q waar MO = MK en lees de prijs af op de vraaglijn.",
+   "uo": [
+    "Koos je oligopolie? Dan zijn er weinig aanbieders. Eén aanbieder is monopolie. Zo hoort het: één.",
+    "Klopt: één, dus het antwoord is monopolie. Dit is de juiste stap in de som.",
+    "Koos je volkomen concurrentie? Dan zijn er veel aanbieders. Eén aanbieder is monopolie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je monopolistische concurrentie? Dan zijn er veel aanbieders met verschillende producten. Eén aanbieder is monopolie."
+   ],
+   "uh": "Een markt met één aanbieder. Welke marktvorm is dit?"
+  },
+  {
+   "v": "Een markt met veel aanbieders, een gelijk goed en vrije toetreding. Welke marktvorm is dit?",
+   "o": [
+    "monopolie",
+    "oligopolie",
+    "monopolistische concurrentie",
+    "volkomen concurrentie"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Bij volkomen concurrentie is de aanbieder prijsnemer: MO = P en je kiest q waar P = MK. Bij een monopolie daalt de MO sneller dan de prijs: kies q waar MO = MK en lees de prijs af op de vraaglijn.",
+   "uo": [
+    "Koos je monopolie? Dan is er één aanbieder. Dit is volkomen concurrentie. Zo hoort het: veel.",
+    "Koos je oligopolie? Dan zijn er weinig aanbieders. Dit is volkomen concurrentie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je monopolistische concurrentie? Dan zijn de goederen verschillend. Dit is volkomen concurrentie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: veel, dus het antwoord is volkomen concurrentie."
+   ],
+   "uh": "Een markt met veel aanbieders, een gelijk goed en vrije toetreding. Welke marktvorm is dit?"
+  },
+  {
+   "v": "Een markt met veel aanbieders van verschillende producten. Welke marktvorm is dit?",
+   "o": [
+    "monopolistische concurrentie",
+    "volkomen concurrentie (verkeerde bewerking)",
+    "monopolie (eenheid vergeten)",
+    "oligopolie (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 0,
+   "u": "Bij volkomen concurrentie is de aanbieder prijsnemer: MO = P en je kiest q waar P = MK. Bij een monopolie daalt de MO sneller dan de prijs: kies q waar MO = MK en lees de prijs af op de vraaglijn.",
+   "uo": [
+    "Klopt: heterogeen, dus het antwoord is monopolistische concurrentie.",
+    "Koos je volkomen concurrentie (verkeerde bewerking)? Dan zijn de goederen gelijk. Dit is monopolistische concurrentie. Zo hoort het: heterogeen.",
+    "Koos je monopolie (eenheid vergeten)? Dan is er één aanbieder. Dit is monopolistische concurrentie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je oligopolie (andere stap)? Dan zijn er weinig aanbieders. Dit is monopolistische concurrentie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een markt met veel aanbieders van verschillende producten. Welke marktvorm is dit?"
+  },
+  {
+   "v": "Een markt met weinig aanbieders. Welke marktvorm is dit?",
+   "o": [
+    "monopolie",
+    "volkomen concurrentie",
+    "oligopolie",
+    "monopolistische concurrentie"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 0,
+   "u": "Bij volkomen concurrentie is de aanbieder prijsnemer: MO = P en je kiest q waar P = MK. Bij een monopolie daalt de MO sneller dan de prijs: kies q waar MO = MK en lees de prijs af op de vraaglijn.",
+   "uo": [
+    "Koos je monopolie? Dan is er één aanbieder. Weinig aanbieders is oligopolie. Zo hoort het: weinig.",
+    "Koos je volkomen concurrentie? Dan zijn er veel aanbieders. Weinig aanbieders is oligopolie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: weinig, dus het antwoord is oligopolie. Dit is de juiste stap in de som.",
+    "Koos je monopolistische concurrentie? Dan zijn er veel aanbieders. Weinig aanbieders is oligopolie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een markt met weinig aanbieders. Welke marktvorm is dit?"
+  },
+  {
+   "v": "Een teler neemt de marktprijs als gegeven. Hoe heet zo’n aanbieder?",
+   "o": [
+    "een aanbieder die de prijs bepaalt",
+    "een prijsnemer",
+    "een vrager met veel macht",
+    "een overheid die prijzen vaststelt"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 1,
+   "u": "Bij volkomen concurrentie is de aanbieder prijsnemer: MO = P en je kiest q waar P = MK. Bij een monopolie daalt de MO sneller dan de prijs: kies q waar MO = MK en lees de prijs af op de vraaglijn.",
+   "uo": [
+    "Koos je een aanbieder die de prijs bepaalt? Dan is dat een aanbieder met marktmacht. Een prijsnemer neemt de prijs als gegeven.",
+    "Klopt: gegeven prijs, dus het antwoord is een prijsnemer.",
+    "Koos je een vrager met veel macht? Dan is dat niet zo. Een prijsnemer is een aanbieder zonder macht. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een overheid die prijzen vaststelt? Dan is dat niet zo. Een prijsnemer neemt de marktprijs. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een teler neemt de marktprijs als gegeven. Hoe heet zo’n aanbieder?"
+  },
+  {
+   "v": "Waar kiest een aanbieder bij volkomen concurrentie zijn afzet?",
+   "o": [
+    "waar MO = P en MK nul zijn",
+    "waar de GTK nul zijn",
+    "waar de prijs maximaal is",
+    "waar P = MK"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 2,
+   "u": "Bij volkomen concurrentie is de aanbieder prijsnemer: MO = P en je kiest q waar P = MK. Bij een monopolie daalt de MO sneller dan de prijs: kies q waar MO = MK en lees de prijs af op de vraaglijn.",
+   "uo": [
+    "Koos je waar MO = P en MK nul zijn? Dan is dat niet zo. De afzet ligt waar P = MK. Zo hoort het: P = MK.",
+    "Koos je waar de GTK nul zijn? Dan is dat niet zo. De afzet ligt waar P = MK. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je waar de prijs maximaal is? Dan is dat niet zo. De afzet ligt waar P = MK. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: P = MK, dus het antwoord is waar P = MK. Dit is de juiste stap in de som."
+   ],
+   "uh": "Waar kiest een aanbieder bij volkomen concurrentie zijn afzet?"
+  },
+  {
+   "v": "Waar kiest een monopolist zijn afzet?",
+   "o": [
+    "waar MO = MK",
+    "waar P = MK",
+    "waar de prijs maximaal is",
+    "waar de vraag nul is"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 3,
+   "u": "Bij volkomen concurrentie is de aanbieder prijsnemer: MO = P en je kiest q waar P = MK. Bij een monopolie daalt de MO sneller dan de prijs: kies q waar MO = MK en lees de prijs af op de vraaglijn.",
+   "uo": [
+    "Klopt: MO = MK, dus het antwoord is waar MO = MK. Dit is de juiste stap in de som.",
+    "Koos je waar P = MK? Dan is dat bij volkomen concurrentie. Een monopolist kiest MO = MK. Zo hoort het: MO = MK.",
+    "Koos je waar de prijs maximaal is? Dan is dat niet zo. Hij kiest MO = MK. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je waar de vraag nul is? Dan is dat niet zo. Hij kiest MO = MK. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waar kiest een monopolist zijn afzet?"
+  },
+  {
+   "v": "Waarom is een tandpastamerk een voorbeeld van monopolistische concurrentie?",
+   "o": [
+    "omdat er één aanbieder is (verkeerde bewerking)",
+    "omdat de goederen exact gelijk zijn (eenheid vergeten)",
+    "veel aanbieders met eigen, verschillende producten",
+    "omdat toetreding onmogelijk is (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Bij volkomen concurrentie is de aanbieder prijsnemer: MO = P en je kiest q waar P = MK. Bij een monopolie daalt de MO sneller dan de prijs: kies q waar MO = MK en lees de prijs af op de vraaglijn.",
+   "uo": [
+    "Koos je omdat er één aanbieder is (verkeerde bewerking)? Dan is dat monopolie. Hier zijn er veel aanbieders. Zo hoort het: heterogeen.",
+    "Koos je omdat de goederen exact gelijk zijn (eenheid vergeten)? Dan is dat volkomen concurrentie. Hier zijn ze verschillend. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: heterogeen, dus het antwoord is veel aanbieders met eigen, verschillende producten.",
+    "Koos je omdat toetreding onmogelijk is (andere stap)? Dan is dat niet de reden. Het gaat om heterogene goederen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is een tandpastamerk een voorbeeld van monopolistische concurrentie?",
+   "ctx": "Marktvormen onderscheid je naar het aantal aanbieders, of het goed homogeen (gelijk) of heterogeen (verschillend) is en of toetreding vrij is. Volkomen concurrentie: veel aanbieders, homogeen goed, vrije toetreding. Monopolistische concurrentie: veel aanbieders met heterogene goederen. Oligopolie: weinig aanbieders. Monopolie: één aanbieder."
+  },
+  {
+   "v": "Wat onderscheidt oligopolie van monopolie?",
+   "o": [
+    "het goed is gratis (verkeerde bewerking)",
+    "weinig in plaats van één aanbieder",
+    "de prijs ligt vast (eenheid vergeten)",
+    "de vraag is nul (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Bij volkomen concurrentie is de aanbieder prijsnemer: MO = P en je kiest q waar P = MK. Bij een monopolie daalt de MO sneller dan de prijs: kies q waar MO = MK en lees de prijs af op de vraaglijn.",
+   "uo": [
+    "Koos je het goed is gratis (verkeerde bewerking)? Dan is dat niet zo. Het gaat om het aantal aanbieders. Zo hoort het: aantal.",
+    "Klopt: aantal, dus het antwoord is weinig in plaats van één aanbieder.",
+    "Koos je de prijs ligt vast (eenheid vergeten)? Dan is dat niet zo. Het gaat om het aantal aanbieders. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de vraag is nul (andere stap)? Dan is dat niet zo. Het gaat om het aantal aanbieders. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat onderscheidt oligopolie van monopolie?",
+   "ctx": "Marktvormen onderscheid je naar het aantal aanbieders, of het goed homogeen (gelijk) of heterogeen (verschillend) is en of toetreding vrij is. Volkomen concurrentie: veel aanbieders, homogeen goed, vrije toetreding. Monopolistische concurrentie: veel aanbieders met heterogene goederen. Oligopolie: weinig aanbieders. Monopolie: één aanbieder."
+  },
+  {
+   "v": "Een aanbieder kan de prijs sterk beïnvloeden. Waarover beschikt hij dan?",
+   "o": [
+    "het vermogen om te produceren",
+    "het aantal klanten",
+    "de omvang van het bedrijf",
+    "marktmacht"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Bij volkomen concurrentie is de aanbieder prijsnemer: MO = P en je kiest q waar P = MK. Bij een monopolie daalt de MO sneller dan de prijs: kies q waar MO = MK en lees de prijs af op de vraaglijn.",
+   "uo": [
+    "Koos je het vermogen om te produceren? Dan is dat niet zo. Het gaat om invloed op de prijs. Zo hoort het: invloed.",
+    "Koos je het aantal klanten? Dan is dat niet zo. Het gaat om invloed op de prijs. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de omvang van het bedrijf? Dan is dat niet zo. Het gaat om invloed op de prijs. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: invloed, dus het antwoord is marktmacht. Dit is de juiste stap in de som."
+   ],
+   "uh": "Een aanbieder kan de prijs sterk beïnvloeden. Waarover beschikt hij dan?",
+   "ctx": "Marktmacht is het vermogen van een aanbieder om de prijs te beïnvloeden. Bij volkomen concurrentie is die er niet: de aanbieder is prijsnemer. Bij onvolkomen concurrentie (monopolistische concurrentie, oligopolie, monopolie) is er beperkte toetreding en dus enige marktmacht."
+  },
+  {
+   "v": "Waarom heeft een aanbieder bij volkomen concurrentie geen marktmacht?",
+   "o": [
+    "er zijn veel aanbieders van een gelijk goed",
+    "omdat hij geen kosten heeft (verkeerde bewerking)",
+    "omdat de vraag nul is (eenheid vergeten)",
+    "omdat de overheid de prijs bepaalt (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 1,
+   "u": "Bij volkomen concurrentie is de aanbieder prijsnemer: MO = P en je kiest q waar P = MK. Bij een monopolie daalt de MO sneller dan de prijs: kies q waar MO = MK en lees de prijs af op de vraaglijn.",
+   "uo": [
+    "Klopt: veel, dus het antwoord is er zijn veel aanbieders van een gelijk goed.",
+    "Koos je omdat hij geen kosten heeft (verkeerde bewerking)? Dan is dat niet de reden. Er zijn veel concurrenten. Zo hoort het: veel.",
+    "Koos je omdat de vraag nul is (eenheid vergeten)? Dan is dat niet de reden. Er zijn veel concurrenten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de overheid de prijs bepaalt (andere stap)? Dan is dat niet de reden. Er zijn veel concurrenten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom heeft een aanbieder bij volkomen concurrentie geen marktmacht?",
+   "ctx": "Marktmacht is het vermogen van een aanbieder om de prijs te beïnvloeden. Bij volkomen concurrentie is die er niet: de aanbieder is prijsnemer. Bij onvolkomen concurrentie (monopolistische concurrentie, oligopolie, monopolie) is er beperkte toetreding en dus enige marktmacht."
+  },
+  {
+   "v": "P = 4 en MK = 4 bij q = 16. Wat zegt dit voor een aanbieder bij volkomen concurrentie?",
+   "o": [
+    "hij moet meer produceren (verkeerde bewerking)",
+    "hij moet minder produceren (eenheid vergeten)",
+    "hij zit op de winstmaximale afzet",
+    "hij maakt verlies (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Bij volkomen concurrentie is de aanbieder prijsnemer: MO = P en je kiest q waar P = MK. Bij een monopolie daalt de MO sneller dan de prijs: kies q waar MO = MK en lees de prijs af op de vraaglijn.",
+   "uo": [
+    "Koos je hij moet meer produceren (verkeerde bewerking)? Dan is dat niet nodig. P = MK is optimaal. Zo hoort het: P = MK.",
+    "Koos je hij moet minder produceren (eenheid vergeten)? Dan is dat niet nodig. P = MK is optimaal. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: P = MK, dus het antwoord is hij zit op de winstmaximale afzet.",
+    "Koos je hij maakt verlies (andere stap)? Dan is dat niet zo. P = MK is winstmaximaal. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "P = 4 en MK = 4 bij q = 16. Wat zegt dit voor een aanbieder bij volkomen concurrentie?",
+   "ctx": "Bij volkomen concurrentie ligt de prijs vast en is MO = P. De winstmaximale afzet ligt waar P = MK. Een enkele aanbieder kan de prijs niet beïnvloeden: verhoogt hij zijn prijs, dan verkoopt hij niets."
+  },
+  {
+   "v": "Waarom verkoopt een prijsnemer niets als hij zijn prijs verhoogt?",
+   "o": [
+    "omdat vragers geld hebben (verkeerde bewerking)",
+    "vragers kopen bij de concurrenten voor de marktprijs",
+    "omdat het goed duurder wordt (eenheid vergeten)",
+    "omdat zijn MK stijgen (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Bij volkomen concurrentie is de aanbieder prijsnemer: MO = P en je kiest q waar P = MK. Bij een monopolie daalt de MO sneller dan de prijs: kies q waar MO = MK en lees de prijs af op de vraaglijn.",
+   "uo": [
+    "Koos je omdat vragers geld hebben (verkeerde bewerking)? Dan is dat niet de reden. Ze kopen bij concurrenten. Zo hoort het: concurrentie.",
+    "Klopt: concurrentie, dus het antwoord is vragers kopen bij de concurrenten voor de marktprijs.",
+    "Koos je omdat het goed duurder wordt (eenheid vergeten)? Dan is dat niet de reden. Ze kopen bij concurrenten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat zijn MK stijgen (andere stap)? Dan is dat niet de reden. Ze kopen bij concurrenten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom verkoopt een prijsnemer niets als hij zijn prijs verhoogt?",
+   "ctx": "Bij volkomen concurrentie ligt de prijs vast en is MO = P. De winstmaximale afzet ligt waar P = MK. Een enkele aanbieder kan de prijs niet beïnvloeden: verhoogt hij zijn prijs, dan verkoopt hij niets."
+  },
+  {
+   "v": "Waarom is bij een monopolie MO kleiner dan P?",
+   "o": [
+    "omdat de MK nul zijn (verkeerde bewerking)",
+    "omdat er veel aanbieders zijn (eenheid vergeten)",
+    "omdat de vraag stijgt (andere stap)",
+    "een lagere prijs voor extra stuks geldt voor alle stuks"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Bij volkomen concurrentie is de aanbieder prijsnemer: MO = P en je kiest q waar P = MK. Bij een monopolie daalt de MO sneller dan de prijs: kies q waar MO = MK en lees de prijs af op de vraaglijn.",
+   "uo": [
+    "Koos je omdat de MK nul zijn (verkeerde bewerking)? Dan is dat niet zo. De prijsverlaging geldt voor alle stuks. Zo hoort het: prijs.",
+    "Koos je omdat er veel aanbieders zijn (eenheid vergeten)? Dan is dat niet zo. De monopolist moet de prijs verlagen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de vraag stijgt (andere stap)? Dan is dat niet zo. De prijsverlaging geldt voor alle stuks. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: prijs, dus het antwoord is een lagere prijs voor extra stuks geldt voor alle stuks."
+   ],
+   "uh": "Waarom is bij een monopolie MO kleiner dan P?",
+   "ctx": "Een monopolist ziet de hele vraaglijn als zijn afzetlijn. Om meer te verkopen moet hij de prijs verlagen voor alle stuks. Daardoor is MO kleiner dan P en daalt de MO bij een lineaire vraag twee keer zo snel als de prijs. De winstmaximale afzet ligt waar MO = MK; de prijs lees je af op de vraaglijn bij die afzet."
+  },
+  {
+   "v": "P = 20 − q. Hoe luidt de MO-lijn van de monopolist?",
+   "o": [
+    "MO = 20 − 2q",
+    "MO = 20 − q (verkeerde bewerking)",
+    "MO = 20 + 2q (eenheid vergeten)",
+    "MO = 10 − q (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 3,
+   "u": "Bij volkomen concurrentie is de aanbieder prijsnemer: MO = P en je kiest q waar P = MK. Bij een monopolie daalt de MO sneller dan de prijs: kies q waar MO = MK en lees de prijs af op de vraaglijn.",
+   "uo": [
+    "Klopt: TO = 20q − q², dus het antwoord is MO = 20 − 2q.",
+    "Koos je MO = 20 − q (verkeerde bewerking)? Dan is dat de vraaglijn. MO daalt twee keer zo snel: 20 − 2q. Zo hoort het: TO = 20q − q².",
+    "Koos je MO = 20 + 2q (eenheid vergeten)? Dan stijg je dat. MO daalt: 20 − 2q. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je MO = 10 − q (andere stap)? Dan is dat niet zo. MO = 20 − 2q. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "P = 20 − q. Hoe luidt de MO-lijn van de monopolist?",
+   "ctx": "Een monopolist ziet de hele vraaglijn als zijn afzetlijn. Om meer te verkopen moet hij de prijs verlagen voor alle stuks. Daardoor is MO kleiner dan P en daalt de MO bij een lineaire vraag twee keer zo snel als de prijs. De winstmaximale afzet ligt waar MO = MK; de prijs lees je af op de vraaglijn bij die afzet."
+  },
+  {
+   "v": "Hoe vergaat het afnemers bij een monopolie vergeleken met volkomen concurrentie?",
+   "o": [
+    "ze betalen minder en kopen meer (verkeerde bewerking)",
+    "ze betalen evenveel (eenheid vergeten)",
+    "ze betalen meer en kopen minder",
+    "ze kopen meer (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Bij volkomen concurrentie is de aanbieder prijsnemer: MO = P en je kiest q waar P = MK. Bij een monopolie daalt de MO sneller dan de prijs: kies q waar MO = MK en lees de prijs af op de vraaglijn.",
+   "uo": [
+    "Koos je ze betalen minder en kopen meer (verkeerde bewerking)? Dan is dat het tegendeel. Ze betalen meer. Zo hoort het: prijs.",
+    "Koos je ze betalen evenveel (eenheid vergeten)? Dan is dat niet zo. Ze betalen meer. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: prijs, dus het antwoord is ze betalen meer en kopen minder.",
+    "Koos je ze kopen meer (andere stap)? Dan is dat niet zo. Ze kopen minder. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe vergaat het afnemers bij een monopolie vergeleken met volkomen concurrentie?",
+   "ctx": "Bij dezelfde kosten en vraag levert een monopolie een hogere prijs en een lagere afzet op dan volkomen concurrentie. De monopolist maakt dan een hogere winst per stuk, maar de afnemers betalen meer en kopen minder."
+  },
+  {
+   "v": "Waarom is de monopoliewinst per stuk hoger dan bij concurrentie?",
+   "o": [
+    "omdat de kosten lager zijn",
+    "de prijs ligt boven de MK",
+    "omdat er meer geproduceerd wordt",
+    "omdat de vraag hoger is"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 4,
+   "u": "Bij volkomen concurrentie is de aanbieder prijsnemer: MO = P en je kiest q waar P = MK. Bij een monopolie daalt de MO sneller dan de prijs: kies q waar MO = MK en lees de prijs af op de vraaglijn.",
+   "uo": [
+    "Koos je omdat de kosten lager zijn? Dan is dat niet de reden. De prijs ligt boven de MK. Zo hoort het: marge.",
+    "Klopt: marge, dus het antwoord is de prijs ligt boven de MK.",
+    "Koos je omdat er meer geproduceerd wordt? Dan is dat niet zo. Er wordt minder geproduceerd. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de vraag hoger is? Dan is dat niet zo. De prijs ligt boven de MK. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is de monopoliewinst per stuk hoger dan bij concurrentie?",
+   "ctx": "Bij dezelfde kosten en vraag levert een monopolie een hogere prijs en een lagere afzet op dan volkomen concurrentie. De monopolist maakt dan een hogere winst per stuk, maar de afnemers betalen meer en kopen minder."
+  },
+  {
+   "v": "Bij welke afzet is de winst van de monopolist maximaal?",
+   "o": [
+    "16 stuks",
+    "4 stuks",
+    "12 stuks",
+    "8 stuks"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Bij volkomen concurrentie is de aanbieder prijsnemer: MO = P en je kiest q waar P = MK. Bij een monopolie daalt de MO sneller dan de prijs: kies q waar MO = MK en lees de prijs af op de vraaglijn.",
+   "uo": [
+    "Koos je 16 stuks? Dan is dat bij P = MK. De monopolist kiest MO = MK: 8 stuks. Zo hoort het: 20 − 2q = 4.",
+    "Koos je 4 stuks? Dan is dat de MK. 20 − 2q = 4 geeft q = 8. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 12 stuks? Dan is dat niet zo. q = 8. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 20 − 2q = 4, dus het antwoord is 8 stuks. Dit is de juiste stap in de som."
+   ],
+   "uh": "Bij welke afzet is de winst van de monopolist maximaal?",
+   "ctx": "Op een markt is de vraag P = 20 − q (P in euro, q in stuks per week). De marginale kosten zijn constant 4 euro per stuk en er zijn geen constante kosten. Er is maar één aanbieder, die de winst wil maximaliseren."
+  },
+  {
+   "v": "Welke prijs vraagt de monopolist bij die afzet?",
+   "o": [
+    "12 euro",
+    "4 euro (verkeerde bewerking)",
+    "8 euro (eenheid vergeten)",
+    "16 euro (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "Bij volkomen concurrentie is de aanbieder prijsnemer: MO = P en je kiest q waar P = MK. Bij een monopolie daalt de MO sneller dan de prijs: kies q waar MO = MK en lees de prijs af op de vraaglijn.",
+   "uo": [
+    "Klopt: 20 − 8, dus het antwoord is 12 euro. Dit is de juiste stap in de som.",
+    "Koos je 4 euro (verkeerde bewerking)? Dan is dat de MK. De prijs staat op de vraaglijn: 20 − 8 = 12. Zo hoort het: 20 − 8.",
+    "Koos je 8 euro (eenheid vergeten)? Dan is dat niet zo. P = 20 − 8 = 12. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 16 euro (andere stap)? Dan is dat niet zo. P = 12. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke prijs vraagt de monopolist bij die afzet?",
+   "ctx": "Op een markt is de vraag P = 20 − q (P in euro, q in stuks per week). De marginale kosten zijn constant 4 euro per stuk en er zijn geen constante kosten. Er is maar één aanbieder, die de winst wil maximaliseren."
+  },
+  {
+   "v": "Hoeveel winst maakt de monopolist zonder constante kosten bij die afzet?",
+   "o": [
+    "96 euro (verkeerde bewerking)",
+    "32 euro (eenheid vergeten)",
+    "64 euro",
+    "12 euro (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Bij volkomen concurrentie is de aanbieder prijsnemer: MO = P en je kiest q waar P = MK. Bij een monopolie daalt de MO sneller dan de prijs: kies q waar MO = MK en lees de prijs af op de vraaglijn.",
+   "uo": [
+    "Koos je 96 euro (verkeerde bewerking)? Dan is dat de TO. Winst = (12 − 4) × 8 = 64. Zo hoort het: (12 − 4) × 8.",
+    "Koos je 32 euro (eenheid vergeten)? Dan is dat niet zo. Winst = 8 × 8 = 64. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: (12 − 4) × 8, dus het antwoord is 64 euro. Dit is de juiste stap in de som.",
+    "Koos je 12 euro (andere stap)? Dan is dat de prijs. Winst = 64. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel winst maakt de monopolist zonder constante kosten bij die afzet?",
+   "ctx": "Op een markt is de vraag P = 20 − q (P in euro, q in stuks per week). De marginale kosten zijn constant 4 euro per stuk en er zijn geen constante kosten. Er is maar één aanbieder, die de winst wil maximaliseren."
+  },
+  {
+   "v": "Hoeveel bedraagt de MO bij q = 8 voor de monopolist?",
+   "o": [
+    "12 euro",
+    "4 euro",
+    "8 euro",
+    "20 euro"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Bij volkomen concurrentie is de aanbieder prijsnemer: MO = P en je kiest q waar P = MK. Bij een monopolie daalt de MO sneller dan de prijs: kies q waar MO = MK en lees de prijs af op de vraaglijn.",
+   "uo": [
+    "Koos je 12 euro? Dan is dat de prijs. MO = 20 − 2 × 8 = 4. Zo hoort het: 20 − 16.",
+    "Klopt: 20 − 16, dus het antwoord is 4 euro. Dit is de juiste stap in de som.",
+    "Koos je 8 euro? Dan is dat niet zo. MO = 4. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 20 euro? Dan is dat het maximum. MO = 4. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel bedraagt de MO bij q = 8 voor de monopolist?",
+   "ctx": "Op een markt is de vraag P = 20 − q (P in euro, q in stuks per week). De marginale kosten zijn constant 4 euro per stuk en er zijn geen constante kosten. Er is maar één aanbieder, die de winst wil maximaliseren."
+  },
+  {
+   "v": "Bij welke prijs eindigt de markt met veel aanbieders?",
+   "o": [
+    "12 euro",
+    "8 euro",
+    "20 euro",
+    "4 euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Bij volkomen concurrentie is de aanbieder prijsnemer: MO = P en je kiest q waar P = MK. Bij een monopolie daalt de MO sneller dan de prijs: kies q waar MO = MK en lees de prijs af op de vraaglijn.",
+   "uo": [
+    "Koos je 12 euro? Dan is dat de monopolieprijs. Bij concurrentie is P = MK = 4. Zo hoort het: P = MK.",
+    "Koos je 8 euro? Dan is dat niet zo. P = 4. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 20 euro? Dan is dat de maximale prijs. P = 4. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: P = MK, dus het antwoord is 4 euro. Dit is de juiste stap in de som."
+   ],
+   "uh": "Bij welke prijs eindigt de markt met veel aanbieders?",
+   "ctx": "Op dezelfde markt (vraag P = 20 − q, marginale kosten constant 4 euro per stuk) zijn er nu juist veel aanbieders van een homogeen goed en is toetreding voor nieuwe aanbieders vrij."
+  },
+  {
+   "v": "Hoeveel stuks worden dan afgezet?",
+   "o": [
+    "16 stuks",
+    "8 stuks (verkeerde bewerking)",
+    "4 stuks (eenheid vergeten)",
+    "12 stuks (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Bij volkomen concurrentie is de aanbieder prijsnemer: MO = P en je kiest q waar P = MK. Bij een monopolie daalt de MO sneller dan de prijs: kies q waar MO = MK en lees de prijs af op de vraaglijn.",
+   "uo": [
+    "Klopt: 20 − 4, dus het antwoord is 16 stuks. Dit is de juiste stap in de som.",
+    "Koos je 8 stuks (verkeerde bewerking)? Dan is dat de monopolieafzet. Bij concurrentie 20 − 4 = 16. Zo hoort het: 20 − 4.",
+    "Koos je 4 stuks (eenheid vergeten)? Dan is dat de MK. q = 16. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 12 stuks (andere stap)? Dan is dat niet zo. q = 16. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel stuks worden dan afgezet?",
+   "ctx": "Op dezelfde markt (vraag P = 20 − q, marginale kosten constant 4 euro per stuk) zijn er nu juist veel aanbieders van een homogeen goed en is toetreding voor nieuwe aanbieders vrij."
+  },
+  {
+   "v": "Hoe verschillen prijs en afzet hier van die bij monopolie?",
+   "o": [
+    "bij concurrentie een hogere prijs en kleinere afzet (verkeerde bewerking)",
+    "geen verschil (eenheid vergeten)",
+    "bij concurrentie een lagere prijs en een grotere afzet",
+    "bij concurrentie een lagere prijs en kleinere afzet (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Bij volkomen concurrentie is de aanbieder prijsnemer: MO = P en je kiest q waar P = MK. Bij een monopolie daalt de MO sneller dan de prijs: kies q waar MO = MK en lees de prijs af op de vraaglijn.",
+   "uo": [
+    "Koos je bij concurrentie een hogere prijs en kleinere afzet (verkeerde bewerking)? Dan is dat het tegendeel. Concurrentie is goedkoper. Zo hoort het: vergelijken.",
+    "Koos je geen verschil (eenheid vergeten)? Dan is dat niet zo. P 4 tegen 12 en q 16 tegen 8. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: vergelijken, dus het antwoord is bij concurrentie een lagere prijs en een grotere afzet.",
+    "Koos je bij concurrentie een lagere prijs en kleinere afzet (andere stap)? Dan is dat niet zo. De afzet is groter. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe verschillen prijs en afzet hier van die bij monopolie?",
+   "ctx": "Op dezelfde markt (vraag P = 20 − q, marginale kosten constant 4 euro per stuk) zijn er nu juist veel aanbieders van een homogeen goed en is toetreding voor nieuwe aanbieders vrij."
+  },
+  {
+   "v": "Welke marktvorm past bij de smartphonemarkt met drie grote merken?",
+   "o": [
+    "volkomen concurrentie",
+    "oligopolie",
+    "monopolie",
+    "monopolistische concurrentie"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 0,
+   "u": "Bij volkomen concurrentie is de aanbieder prijsnemer: MO = P en je kiest q waar P = MK. Bij een monopolie daalt de MO sneller dan de prijs: kies q waar MO = MK en lees de prijs af op de vraaglijn.",
+   "uo": [
+    "Koos je volkomen concurrentie? Dan zijn er veel aanbieders. Hier zijn er weinig. Zo hoort het: weinig.",
+    "Klopt: weinig, dus het antwoord is oligopolie. Dit is de juiste stap in de som.",
+    "Koos je monopolie? Dan is er één aanbieder. Hier zijn er drie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je monopolistische concurrentie? Dan zijn er veel aanbieders. Hier zijn er weinig. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke marktvorm past bij de smartphonemarkt met drie grote merken?",
+   "ctx": "Een fabrikant van smartphones concurreert met twee andere grote merken. De toestellen verschillen in ontwerp en software en nieuwe merken komen moeilijk op de markt."
+  },
+  {
+   "v": "Welk kenmerk geeft deze fabrikant marktmacht?",
+   "o": [
+    "veel gelijke concurrenten (verkeerde bewerking)",
+    "een prijs van nul (eenheid vergeten)",
+    "geen eigen ontwerp (andere stap)",
+    "beperkte toetreding en verschillende producten"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Bij volkomen concurrentie is de aanbieder prijsnemer: MO = P en je kiest q waar P = MK. Bij een monopolie daalt de MO sneller dan de prijs: kies q waar MO = MK en lees de prijs af op de vraaglijn.",
+   "uo": [
+    "Koos je veel gelijke concurrenten (verkeerde bewerking)? Dan is dat volkomen concurrentie. Hier is toetreding beperkt. Zo hoort het: toetreding.",
+    "Koos je een prijs van nul (eenheid vergeten)? Dan is dat niet zo. Het gaat om toetreding en productverschil. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je geen eigen ontwerp (andere stap)? Dan is dat niet zo. Het ontwerp onderscheidt de producten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: toetreding, dus het antwoord is beperkte toetreding en verschillende producten."
+   ],
+   "uh": "Welk kenmerk geeft deze fabrikant marktmacht?",
+   "ctx": "Een fabrikant van smartphones concurreert met twee andere grote merken. De toestellen verschillen in ontwerp en software en nieuwe merken komen moeilijk op de markt."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Op een markt is de vraag P = 20 − q (P in euro, q in stuks). De marginale kosten zijn constant 4 euro per stuk. Er is één aanbieder, die de winst wil maximaliseren.",
+   "v": "Bereken de winstmaximale afzet en prijs van de monopolist.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "MO = 20 − 2q (1p). MO = MK geeft q = 8 (1p). P = 20 − 8 = 12 euro (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Op dezelfde markt (P = 20 − q, MK = 4) zijn er juist veel aanbieders van een homogeen goed en is toetreding vrij. Een student vergelijkt de uitkomst met die van een monopolie.",
+   "v": "Bereken prijs en afzet bij volkomen concurrentie en vergelijk.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "P = MK = 4 (1p). q = 20 − 4 = 16 (1p). Lagere prijs en grotere afzet dan bij monopolie (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een fabrikant van smartphones concurreert met twee andere grote merken. De toestellen verschillen in ontwerp en software en nieuwe merken komen moeilijk op de markt. Een journalist noemt dit volkomen concurrentie.",
+   "v": "Beoordeel de uitspraak met marktvormen.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Weinig aanbieders (1p). Heterogeen goed en beperkte toetreding, dus oligopolie (1p). De uitspraak is onjuist (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een bakker is de enige aanbieder in een klein dorp. Hij overweegt zijn prijs te verlagen om meer brood te verkopen en vraagt zich af of dat voor alle broden geldt.",
+   "v": "Leg uit waarom zijn MO kleiner is dan zijn prijs.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Een lagere prijs geldt voor alle stuks (1p). De extra opbrengst van het laatste stuk is dus kleiner dan de prijs (1p). MO < P (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Op een tomatenmarkt verkopen honderden telers een gelijk product. Een teler denkt dat hij zijn prijs mag verhogen omdat zijn tomaten van goede kwaliteit zijn.",
+   "v": "Beoordeel zijn plan als prijsnemer.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Bij volkomen concurrentie is hij prijsnemer (1p). Bij een hogere prijs verkoopt hij niets (1p). Hij moet de marktprijs volgen en produceren waar P = MK (1p)."
+  }
+ ]
+}
