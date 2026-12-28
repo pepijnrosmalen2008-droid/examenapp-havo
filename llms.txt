@@ -5,7 +5,7 @@
 Volledige beschrijving (functies, inhoud per niveau, prijs, wat Slagio niet is): https://slagio.nl/llms-full.txt
 
 ## In het kort
-- 12 vakken havo, 16 vakken vwo, 12 vakken vmbo; 33.715 oefenvragen en 4.346 begrippen.
+- 12 vakken havo, 16 vakken vwo, 12 vakken vmbo; 33.743 oefenvragen en 4.346 begrippen.
 - Adaptief oefenen: na een fout een vraag over hetzelfde onderwerp, een niveau makkelijker; uitleg bij elk fout antwoord.
 - Foutenboek en herhalen met gespreide herhaling, beheersing per leerdoel, studieplan tot het examen.
 - Examens met klok, proefexamens in examenstijl met modelantwoord en puntenverdeling, archief met officiële oude examens.
@@ -450,6 +450,7 @@ Volledige beschrijving (functies, inhoud per niveau, prijs, wat Slagio niet is):
 - [Marktevenwicht en veranderingen in vraag en aanbod (Economie VWO)](https://slagio.nl/leren/vwo/economie/marktevenwicht-en-veranderingen-in-vraag-en-aanbod.html): Je bepaalt de evenwichtsprijs en evenwichtshoeveelheid, herkent tekort en overschot en voorspelt wat verschuivingen van vraag of aanbod doen met prijs,…
 - [Marktvormen en prijsbepaling bij volkomen en onvolkomen concurrentie (Economie VWO)](https://slagio.nl/leren/vwo/economie/marktvormen-en-prijsbepaling-bij-volkomen-en-onvolkomen-concurrentie.html): Je onderscheidt marktvormen op aantal aanbieders, soort goed en toetreding en bepaalt de winstmaximale prijs en afzet bij volkomen concurrentie en bij…
 - [Prijsdiscriminatie bij monopolie (Economie VWO)](https://slagio.nl/leren/vwo/economie/prijsdiscriminatie-bij-monopolie.html): Je legt uit wanneer een monopolist prijsdiscriminatie kan toepassen, berekent prijzen, afzet en winst bij twee deelmarkten en bij volledige prijsdiscriminatie…
+- [Surplus en doelmatigheid: consumenten-, producenten- en totaal surplus en verloren surplus (Economie VWO)](https://slagio.nl/leren/vwo/economie/surplus-en-doelmatigheid-consumenten-producenten-en-totaal-surplus-en-.html): Je berekent consumenten-, producenten- en totaal surplus, beoordeelt doelmatigheid en Pareto-efficiëntie en bepaalt het verloren surplus (Harberger-driehoek)…
 - [Feit en mening onderscheiden (Nederlands VMBO)](https://slagio.nl/leren/vmbo/nederlands/feit-en-mening-onderscheiden.html): Je hoort of ziet een tekst en weet of een uitspraak een feit of een mening is. Je let op woorden die een oordeel geven en je controleert wat te controleren is.
 - [De hoofdzaak en de kernboodschap vinden (Nederlands VMBO)](https://slagio.nl/leren/vmbo/nederlands/de-hoofdzaak-en-de-kernboodschap-vinden.html): Je luistert naar een gesproken tekst en vindt de hoofdzaak, de bijzaken en de kernboodschap, zodat je die kort en volledig kunt samenvatten.
 - [Het doel van de spreker herkennen (Nederlands VMBO)](https://slagio.nl/leren/vmbo/nederlands/het-doel-van-de-spreker-herkennen.html): Je hoort of ziet een tekst en herkent wat de spreker wil: informeren, overtuigen of amuseren. Je let op signalen zoals oproepen, meningen en grapjes.

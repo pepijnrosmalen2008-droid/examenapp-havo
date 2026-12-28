@@ -1,0 +1,703 @@
+{
+ "id": "D10",
+ "lo": "ec.D.10",
+ "gs": 2,
+ "naam": "Surplus en doelmatigheid: consumenten-, producenten- en totaal surplus en verloren surplus",
+ "beschrijving": "Je berekent consumenten-, producenten- en totaal surplus, beoordeelt doelmatigheid en Pareto-efficiëntie en bepaalt het verloren surplus (Harberger-driehoek) bij marktmacht.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Consumentensurplus",
+  "Producentensurplus",
+  "Totaal surplus en doelmatigheid",
+  "Marktmacht en verloren surplus",
+  "Verdeling van het surplus"
+ ],
+ "sam": "Het consumentensurplus is betalingsbereidheid min prijs, het producentensurplus prijs min minimumprijs. Samen vormen ze het totale surplus, dat bij evenwicht onder volkomen concurrentie maximaal is: de uitkomst is dan doelmatig en Pareto-efficiënt. Marktmacht verlaagt de afzet en het totale surplus; het verloren surplus (de Harberger-driehoek) valt niemand toe en het surplus verschuift naar de aanbieder.",
+ "begrippen": [
+  {
+   "t": "Consumentensurplus",
+   "d": "Betalingsbereidheid min prijs, opgeteld over vragers."
+  },
+  {
+   "t": "Producentensurplus",
+   "d": "Prijs min minimumprijs, opgeteld over aanbieders."
+  },
+  {
+   "t": "Totaal surplus",
+   "d": "Consumenten- plus producentensurplus."
+  },
+  {
+   "t": "Doelmatigheid",
+   "d": "Alle winstgevende ruil is benut."
+  },
+  {
+   "t": "Pareto-efficiëntie",
+   "d": "Niemand kan verbeteren zonder een ander te schaden."
+  },
+  {
+   "t": "Verloren surplus",
+   "d": "Surplus dat niemand meer toevalt."
+  },
+  {
+   "t": "Harberger-driehoek",
+   "d": "Oppervlak van het verloren surplus."
+  },
+  {
+   "t": "Marktmacht",
+   "d": "Invloed op de prijs."
+  },
+  {
+   "t": "Evenwichtsprijs",
+   "d": "Prijs waarbij vraag en aanbod gelijk zijn."
+  },
+  {
+   "t": "Afromen",
+   "d": "Surplus van afnemers naar de aanbieder halen."
+  },
+  {
+   "t": "Betalingsbereidheid",
+   "d": "Maximale prijs voor een afnemer."
+  },
+  {
+   "t": "Minimumprijs",
+   "d": "Laagste prijs waarvoor een aanbieder verkoopt."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Hoe noem je het verschil tussen betalingsbereidheid en prijs, opgeteld over vragers?",
+   "o": [
+    "producentensurplus",
+    "consumentensurplus",
+    "verloren surplus",
+    "totale opbrengst"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Surplus is een oppervlakte: consumentensurplus ligt onder de vraaglijn en boven de prijs, producentensurplus boven de aanbodlijn en onder de prijs. Het verloren surplus is de driehoek tussen de monopolie- en de concurrentieuitkomst.",
+   "uo": [
+    "Koos je producentensurplus? Dan is dat het verschil voor aanbieders. Voor vragers is het consumentensurplus. Zo hoort het: vrager.",
+    "Klopt: vrager, dus het antwoord is consumentensurplus.",
+    "Koos je verloren surplus? Dan is dat het verlies door marktmacht. Voor vragers is het consumentensurplus. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je totale opbrengst? Dan is dat prijs maal afzet. Voor vragers is het consumentensurplus. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe noem je het verschil tussen betalingsbereidheid en prijs, opgeteld over vragers?"
+  },
+  {
+   "v": "Hoe noem je het verschil tussen de prijs en de minimumprijs van aanbieders, opgeteld?",
+   "o": [
+    "consumentensurplus",
+    "verloren surplus",
+    "winst",
+    "producentensurplus"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Surplus is een oppervlakte: consumentensurplus ligt onder de vraaglijn en boven de prijs, producentensurplus boven de aanbodlijn en onder de prijs. Het verloren surplus is de driehoek tussen de monopolie- en de concurrentieuitkomst.",
+   "uo": [
+    "Koos je consumentensurplus? Dan is dat het verschil voor vragers. Voor aanbieders is het producentensurplus. Zo hoort het: aanbieder.",
+    "Koos je verloren surplus? Dan is dat het verlies door marktmacht. Voor aanbieders is het producentensurplus. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je winst? Dan is dat niet hetzelfde als surplus. Voor aanbieders is het producentensurplus. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: aanbieder, dus het antwoord is producentensurplus."
+   ],
+   "uh": "Hoe noem je het verschil tussen de prijs en de minimumprijs van aanbieders, opgeteld?"
+  },
+  {
+   "v": "Hoe bereken je het totale surplus?",
+   "o": [
+    "consumentensurplus plus producentensurplus",
+    "consumentensurplus min het producentensurplus",
+    "prijs maal afzet",
+    "totale opbrengst min kosten"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 2,
+   "u": "Surplus is een oppervlakte: consumentensurplus ligt onder de vraaglijn en boven de prijs, producentensurplus boven de aanbodlijn en onder de prijs. Het verloren surplus is de driehoek tussen de monopolie- en de concurrentieuitkomst.",
+   "uo": [
+    "Klopt: som, dus het antwoord is consumentensurplus plus producentensurplus.",
+    "Koos je consumentensurplus min het producentensurplus? Dan trek je dan af. Het totaal is de som. Zo hoort het: som.",
+    "Koos je prijs maal afzet? Dan is dat de totale opbrengst. Het totaal is de som van CS en PS. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je totale opbrengst min kosten? Dan is dat de winst. Het totaal is de som van CS en PS. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe bereken je het totale surplus?"
+  },
+  {
+   "v": "Wanneer is het totale surplus maximaal?",
+   "o": [
+    "bij een monopolie met hoge prijs en lage afzet",
+    "bij een prijs van nul",
+    "bij het marktevenwicht bij volkomen concurrentie",
+    "bij een maximumprijs"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 2,
+   "u": "Surplus is een oppervlakte: consumentensurplus ligt onder de vraaglijn en boven de prijs, producentensurplus boven de aanbodlijn en onder de prijs. Het verloren surplus is de driehoek tussen de monopolie- en de concurrentieuitkomst.",
+   "uo": [
+    "Koos je bij een monopolie met hoge prijs en lage afzet? Dan is het totale surplus daar lager. Het maximum is bij evenwicht.",
+    "Koos je bij een prijs van nul? Dan is dat niet zo. Het maximum is bij evenwicht. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: evenwicht, dus het antwoord is bij het marktevenwicht bij volkomen concurrentie.",
+    "Koos je bij een maximumprijs? Dan is het totale surplus daar lager. Het maximum is bij evenwicht. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wanneer is het totale surplus maximaal?"
+  },
+  {
+   "v": "Hoe heet de driehoek die het surplusverlies door marktmacht aangeeft?",
+   "o": [
+    "Lorenz-driehoek",
+    "Harberger-driehoek",
+    "Pareto-driehoek",
+    "Budgetdriehoek"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 3,
+   "u": "Surplus is een oppervlakte: consumentensurplus ligt onder de vraaglijn en boven de prijs, producentensurplus boven de aanbodlijn en onder de prijs. Het verloren surplus is de driehoek tussen de monopolie- en de concurrentieuitkomst.",
+   "uo": [
+    "Koos je Lorenz-driehoek? Dan is dat een ongelijkheidsmaat. Het surplusverlies is de Harberger-driehoek. Zo hoort het: dead weight loss.",
+    "Klopt: dead weight loss, dus het antwoord is Harberger-driehoek.",
+    "Koos je Pareto-driehoek? Dan is dat geen vaste term. Het surplusverlies is de Harberger-driehoek. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je Budgetdriehoek? Dan is dat geen vaste term. Het surplusverlies is de Harberger-driehoek. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe heet de driehoek die het surplusverlies door marktmacht aangeeft?"
+  },
+  {
+   "v": "Wie krijgt bij een monopolie een groter deel van het surplus?",
+   "o": [
+    "de consument",
+    "de overheid",
+    "niemand",
+    "de aanbieder"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 4,
+   "u": "Surplus is een oppervlakte: consumentensurplus ligt onder de vraaglijn en boven de prijs, producentensurplus boven de aanbodlijn en onder de prijs. Het verloren surplus is de driehoek tussen de monopolie- en de concurrentieuitkomst.",
+   "uo": [
+    "Koos je de consument? Dan krijg je die minder. De aanbieder krijgt meer. Zo hoort het: verdeling.",
+    "Koos je de overheid? Dan is dat niet het geval. De aanbieder krijgt meer. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je niemand? Dan is dat niet zo. De aanbieder krijgt meer. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: verdeling, dus het antwoord is de aanbieder. Dit is de juiste stap in de som."
+   ],
+   "uh": "Wie krijgt bij een monopolie een groter deel van het surplus?"
+  },
+  {
+   "v": "Wat betekent Pareto-efficiënt?",
+   "o": [
+    "niemand kan beter af worden zonder dat een ander slechter af is",
+    "iedereen heeft precies evenveel surplus en inkomen als ieder ander",
+    "de prijs is nul",
+    "het surplus is nul"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 2,
+   "u": "Surplus is een oppervlakte: consumentensurplus ligt onder de vraaglijn en boven de prijs, producentensurplus boven de aanbodlijn en onder de prijs. Het verloren surplus is de driehoek tussen de monopolie- en de concurrentieuitkomst.",
+   "uo": [
+    "Klopt: Pareto, dus het antwoord is niemand kan beter af worden zonder dat een ander slechter af is.",
+    "Koos je iedereen heeft precies evenveel surplus en inkomen als ieder ander? Dan is dat gelijkheid. Pareto gaat over niet verbeterbaar.",
+    "Koos je de prijs is nul? Dan is dat niet zo. Pareto gaat over niet verbeterbaar. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het surplus is nul? Dan is dat niet zo. Pareto gaat over niet verbeterbaar. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat betekent Pareto-efficiënt?"
+  },
+  {
+   "v": "Een vrager wil maximaal 10 euro betalen en betaalt 7. Hoeveel consumentensurplus heeft hij?",
+   "o": [
+    "17 euro",
+    "7 euro",
+    "3 euro",
+    "10 euro"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Surplus is een oppervlakte: consumentensurplus ligt onder de vraaglijn en boven de prijs, producentensurplus boven de aanbodlijn en onder de prijs. Het verloren surplus is de driehoek tussen de monopolie- en de concurrentieuitkomst.",
+   "uo": [
+    "Koos je 17 euro? Dan tel je op. CS = 10 − 7 = 3. Zo hoort het: 10 − 7.",
+    "Koos je 7 euro? Dan is dat de prijs. CS = 10 − 7 = 3. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 10 − 7, dus het antwoord is 3 euro. Dit is de juiste stap in de som.",
+    "Koos je 10 euro? Dan is dat de bereidheid. CS = 10 − 7 = 3. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een vrager wil maximaal 10 euro betalen en betaalt 7. Hoeveel consumentensurplus heeft hij?",
+   "ctx": "Het consumentensurplus is het verschil tussen de betalingsbereidheid van vragers en de marktprijs die ze betalen, opgeteld over alle vragers die kopen. In de grafiek is het de driehoek onder de vraaglijn en boven de marktprijs."
+  },
+  {
+   "v": "Waar ligt het consumentensurplus in de grafiek?",
+   "o": [
+    "boven de vraaglijn en boven de prijs",
+    "onder de vraaglijn en boven de prijs",
+    "onder de aanbodlijn",
+    "boven de aanbodlijn onder de prijs"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Surplus is een oppervlakte: consumentensurplus ligt onder de vraaglijn en boven de prijs, producentensurplus boven de aanbodlijn en onder de prijs. Het verloren surplus is de driehoek tussen de monopolie- en de concurrentieuitkomst.",
+   "uo": [
+    "Koos je boven de vraaglijn en boven de prijs? Dan is dat niet zo. Het ligt eronder en boven de prijs. Zo hoort het: driehoek.",
+    "Klopt: driehoek, dus het antwoord is onder de vraaglijn en boven de prijs.",
+    "Koos je onder de aanbodlijn? Dan is dat niet zo. Het ligt onder de vraaglijn en boven de prijs. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je boven de aanbodlijn onder de prijs? Dan is dat het producentensurplus. CS ligt onder de vraag. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waar ligt het consumentensurplus in de grafiek?",
+   "ctx": "Het consumentensurplus is het verschil tussen de betalingsbereidheid van vragers en de marktprijs die ze betalen, opgeteld over alle vragers die kopen. In de grafiek is het de driehoek onder de vraaglijn en boven de marktprijs."
+  },
+  {
+   "v": "Een aanbieder wil minstens 4 euro ontvangen en krijgt 12. Hoeveel producentensurplus is dat?",
+   "o": [
+    "16 euro",
+    "4 euro",
+    "12 euro",
+    "8 euro"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Surplus is een oppervlakte: consumentensurplus ligt onder de vraaglijn en boven de prijs, producentensurplus boven de aanbodlijn en onder de prijs. Het verloren surplus is de driehoek tussen de monopolie- en de concurrentieuitkomst.",
+   "uo": [
+    "Koos je 16 euro? Dan tel je op. PS = 12 − 4 = 8. Zo hoort het: 12 − 4.",
+    "Koos je 4 euro? Dan is dat de minimumprijs. PS = 12 − 4 = 8. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 12 euro? Dan is dat de prijs. PS = 12 − 4 = 8. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 12 − 4, dus het antwoord is 8 euro. Dit is de juiste stap in de som."
+   ],
+   "uh": "Een aanbieder wil minstens 4 euro ontvangen en krijgt 12. Hoeveel producentensurplus is dat?",
+   "ctx": "Het producentensurplus is het verschil tussen de marktprijs en de prijs waartegen aanbieders bereid zijn aan te bieden (hun marginale kosten), opgeteld over alle verkochte eenheden. In de grafiek is het de driehoek boven de aanbodlijn en onder de marktprijs."
+  },
+  {
+   "v": "Waar ligt het producentensurplus in de grafiek?",
+   "o": [
+    "boven de aanbodlijn en onder de prijs",
+    "onder de aanbodlijn en onder de marktprijs",
+    "boven de vraaglijn",
+    "onder de vraaglijn boven de prijs"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 1,
+   "u": "Surplus is een oppervlakte: consumentensurplus ligt onder de vraaglijn en boven de prijs, producentensurplus boven de aanbodlijn en onder de prijs. Het verloren surplus is de driehoek tussen de monopolie- en de concurrentieuitkomst.",
+   "uo": [
+    "Klopt: driehoek, dus het antwoord is boven de aanbodlijn en onder de prijs.",
+    "Koos je onder de aanbodlijn en onder de marktprijs? Dan is dat niet zo. Het ligt erboven en onder de prijs. Zo hoort het: driehoek.",
+    "Koos je boven de vraaglijn? Dan is dat niet zo. Het ligt boven de aanbodlijn. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je onder de vraaglijn boven de prijs? Dan is dat het consumentensurplus. PS ligt boven de aanbodlijn. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waar ligt het producentensurplus in de grafiek?",
+   "ctx": "Het producentensurplus is het verschil tussen de marktprijs en de prijs waartegen aanbieders bereid zijn aan te bieden (hun marginale kosten), opgeteld over alle verkochte eenheden. In de grafiek is het de driehoek boven de aanbodlijn en onder de marktprijs."
+  },
+  {
+   "v": "CS = 32 en PS = 32. Hoe groot is het totale surplus?",
+   "o": [
+    "0",
+    "32",
+    "64",
+    "1 024"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Surplus is een oppervlakte: consumentensurplus ligt onder de vraaglijn en boven de prijs, producentensurplus boven de aanbodlijn en onder de prijs. Het verloren surplus is de driehoek tussen de monopolie- en de concurrentieuitkomst.",
+   "uo": [
+    "Koos je 0? Dan trek je af. Totaal = 32 + 32 = 64. Zo hoort het: 32 + 32.",
+    "Koos je 32? Dan neem je een van beide. Totaal = 64. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 32 + 32, dus het antwoord is 64. Dit is de juiste stap in de som.",
+    "Koos je 1 024? Dan vermenigvuldig je. Totaal = 64. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "CS = 32 en PS = 32. Hoe groot is het totale surplus?",
+   "ctx": "Het totale surplus is de som van het consumentensurplus en het producentensurplus. Bij marktevenwicht bij volkomen concurrentie is het totale surplus maximaal. Dan is de uitkomst doelmatig en Pareto-efficiënt: niemand kan beter worden zonder dat een ander slechter af is."
+  },
+  {
+   "v": "Waarom is een uitkomst met maximaal totaal surplus doelmatig?",
+   "o": [
+    "omdat de prijs voor alle afnemers daardoor precies nul is geworden bij evenwicht",
+    "alle ruil met winst voor beide partijen heeft plaatsgevonden",
+    "omdat iedereen evenveel krijgt",
+    "omdat de aanbieder maximale winst heeft"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Surplus is een oppervlakte: consumentensurplus ligt onder de vraaglijn en boven de prijs, producentensurplus boven de aanbodlijn en onder de prijs. Het verloren surplus is de driehoek tussen de monopolie- en de concurrentieuitkomst.",
+   "uo": [
+    "Koos je omdat de prijs voor alle afnemers daardoor precies nul is geworden bij evenwicht? Dan is dat niet de reden. Alle winstgevende ruil is benut.",
+    "Klopt: doelmatig, dus het antwoord is alle ruil met winst voor beide partijen heeft plaatsgevonden.",
+    "Koos je omdat iedereen evenveel krijgt? Dan is dat gelijkheid. Doelmatig is alle winstgevende ruil. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de aanbieder maximale winst heeft? Dan is dat niet de maatstaf. Het gaat om het totaal. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is een uitkomst met maximaal totaal surplus doelmatig?",
+   "ctx": "Het totale surplus is de som van het consumentensurplus en het producentensurplus. Bij marktevenwicht bij volkomen concurrentie is het totale surplus maximaal. Dan is de uitkomst doelmatig en Pareto-efficiënt: niemand kan beter worden zonder dat een ander slechter af is."
+  },
+  {
+   "v": "Waarom daalt het totale surplus bij een monopolie?",
+   "o": [
+    "omdat de prijs lager is en de afzet daardoor groter wordt",
+    "omdat de kosten stijgen",
+    "omdat de vraag verdwijnt",
+    "er wordt minder verhandeld dan bij evenwicht"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Surplus is een oppervlakte: consumentensurplus ligt onder de vraaglijn en boven de prijs, producentensurplus boven de aanbodlijn en onder de prijs. Het verloren surplus is de driehoek tussen de monopolie- en de concurrentieuitkomst.",
+   "uo": [
+    "Koos je omdat de prijs lager is en de afzet daardoor groter wordt? Dan is dat niet zo. De prijs is hoger. Zo hoort het: minder.",
+    "Koos je omdat de kosten stijgen? Dan is dat niet zo. Er wordt minder verhandeld. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de vraag verdwijnt? Dan is dat niet zo. Er wordt minder verhandeld. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: minder, dus het antwoord is er wordt minder verhandeld dan bij evenwicht."
+   ],
+   "uh": "Waarom daalt het totale surplus bij een monopolie?",
+   "ctx": "Bij marktmacht verkoopt de aanbieder minder tegen een hogere prijs. Daardoor daalt het totale surplus. Het verloren surplus (de Harberger-driehoek, dead weight loss) is het deel van het surplus dat bij concurrentie bestond maar nu niemand meer toevalt."
+  },
+  {
+   "v": "Wat is het verloren surplus?",
+   "o": [
+    "surplus dat bij concurrentie bestond maar nu niemand toevalt",
+    "de extra winst die de monopolist maakt boven zijn marginale kosten uit",
+    "het consumentensurplus",
+    "de belasting"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 3,
+   "u": "Surplus is een oppervlakte: consumentensurplus ligt onder de vraaglijn en boven de prijs, producentensurplus boven de aanbodlijn en onder de prijs. Het verloren surplus is de driehoek tussen de monopolie- en de concurrentieuitkomst.",
+   "uo": [
+    "Klopt: dwl, dus het antwoord is surplus dat bij concurrentie bestond maar nu niemand toevalt.",
+    "Koos je de extra winst die de monopolist maakt boven zijn marginale kosten uit? Dan is dat niet zo. Het is surplus dat niemand toevalt.",
+    "Koos je het consumentensurplus? Dan is dat niet zo. Het is surplus dat verdwijnt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de belasting? Dan is dat niet zo. Het is surplus dat verdwijnt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat is het verloren surplus?",
+   "ctx": "Bij marktmacht verkoopt de aanbieder minder tegen een hogere prijs. Daardoor daalt het totale surplus. Het verloren surplus (de Harberger-driehoek, dead weight loss) is het deel van het surplus dat bij concurrentie bestond maar nu niemand meer toevalt."
+  },
+  {
+   "v": "Wat gebeurt er bij marktmacht met het consumentensurplus?",
+   "o": [
+    "het stijgt sterk",
+    "het blijft gelijk",
+    "het daalt sterk",
+    "het wordt nooit nul"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Surplus is een oppervlakte: consumentensurplus ligt onder de vraaglijn en boven de prijs, producentensurplus boven de aanbodlijn en onder de prijs. Het verloren surplus is de driehoek tussen de monopolie- en de concurrentieuitkomst.",
+   "uo": [
+    "Koos je het stijgt sterk? Dan is dat het tegendeel. Het daalt. Zo hoort het: verdeling.",
+    "Koos je het blijft gelijk? Dan is dat niet zo. Het daalt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: verdeling, dus het antwoord is het daalt sterk.",
+    "Koos je het wordt nooit nul? Dan is dat niet de vraag. Het daalt sterk. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat gebeurt er bij marktmacht met het consumentensurplus?",
+   "ctx": "Marktmacht verandert ook de verdeling: de aanbieder krijgt een groter deel van het surplus, het consumentensurplus daalt sterk, en een deel verdwijnt helemaal. Prijsdiscriminatie roomt een deel van het consumentensurplus af."
+  },
+  {
+   "v": "Hoeveel consumentensurplus ontstaat in dit evenwicht?",
+   "o": [
+    "64 euro in totaal",
+    "32 euro",
+    "96 euro",
+    "16 euro"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 0,
+   "u": "Surplus is een oppervlakte: consumentensurplus ligt onder de vraaglijn en boven de prijs, producentensurplus boven de aanbodlijn en onder de prijs. Het verloren surplus is de driehoek tussen de monopolie- en de concurrentieuitkomst.",
+   "uo": [
+    "Koos je 64 euro in totaal? Dan is dat het totaal. CS = ½ × 8 × 8 = 32. Zo hoort het: ½ × 8 × (20 − 12).",
+    "Klopt: ½ × 8 × (20 − 12), dus het antwoord is 32 euro.",
+    "Koos je 96 euro? Dan is dat niet zo. CS = ½ × 8 × 8 = 32. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 16 euro? Dan is dat niet zo. CS = 32. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel consumentensurplus ontstaat in dit evenwicht?",
+   "ctx": "Op een markt is de vraag P = 20 − q en het aanbod P = 4 + q (P in euro, q in stuks). Het evenwicht ligt bij P = 12 en q = 8."
+  },
+  {
+   "v": "Wat levert het evenwicht de aanbieders op aan surplus?",
+   "o": [
+    "64 euro in totaal",
+    "48 euro",
+    "96 euro",
+    "32 euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Surplus is een oppervlakte: consumentensurplus ligt onder de vraaglijn en boven de prijs, producentensurplus boven de aanbodlijn en onder de prijs. Het verloren surplus is de driehoek tussen de monopolie- en de concurrentieuitkomst.",
+   "uo": [
+    "Koos je 64 euro in totaal? Dan is dat het totaal. PS = ½ × 8 × 8 = 32. Zo hoort het: ½ × 8 × (12 − 4).",
+    "Koos je 48 euro? Dan is dat niet zo. PS = 32. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 96 euro? Dan is dat niet zo. PS = 32. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: ½ × 8 × (12 − 4), dus het antwoord is 32 euro."
+   ],
+   "uh": "Wat levert het evenwicht de aanbieders op aan surplus?",
+   "ctx": "Op een markt is de vraag P = 20 − q en het aanbod P = 4 + q (P in euro, q in stuks). Het evenwicht ligt bij P = 12 en q = 8."
+  },
+  {
+   "v": "Hoe groot is het totale surplus bij evenwicht?",
+   "o": [
+    "64 euro",
+    "32 euro",
+    "96 euro",
+    "128 euro"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Surplus is een oppervlakte: consumentensurplus ligt onder de vraaglijn en boven de prijs, producentensurplus boven de aanbodlijn en onder de prijs. Het verloren surplus is de driehoek tussen de monopolie- en de concurrentieuitkomst.",
+   "uo": [
+    "Klopt: 32 + 32, dus het antwoord is 64 euro. Dit is de juiste stap in de som.",
+    "Koos je 32 euro? Dan is dat maar de helft. Totaal = 64. Zo hoort het: 32 + 32.",
+    "Koos je 96 euro? Dan is dat niet zo. Totaal = 64. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 128 euro? Dan is dat niet zo. Totaal = 64. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe groot is het totale surplus bij evenwicht?",
+   "ctx": "Op een markt is de vraag P = 20 − q en het aanbod P = 4 + q (P in euro, q in stuks). Het evenwicht ligt bij P = 12 en q = 8."
+  },
+  {
+   "v": "Wat gebeurt er met het totale surplus als de aanbieder minder dan 8 stuks verkoopt?",
+   "o": [
+    "het totale surplus stijgt",
+    "het totale surplus blijft 64",
+    "het totale surplus daalt",
+    "het totale surplus wordt 128"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 2,
+   "u": "Surplus is een oppervlakte: consumentensurplus ligt onder de vraaglijn en boven de prijs, producentensurplus boven de aanbodlijn en onder de prijs. Het verloren surplus is de driehoek tussen de monopolie- en de concurrentieuitkomst.",
+   "uo": [
+    "Koos je het totale surplus stijgt? Dan is dat niet zo. Er gaat winstgevende ruil verloren. Zo hoort het: minder ruil.",
+    "Koos je het totale surplus blijft 64? Dan is dat niet zo. Het daalt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: minder ruil, dus het antwoord is het totale surplus daalt.",
+    "Koos je het totale surplus wordt 128? Dan is dat niet zo. Het daalt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat gebeurt er met het totale surplus als de aanbieder minder dan 8 stuks verkoopt?",
+   "ctx": "Op een markt is de vraag P = 20 − q en het aanbod P = 4 + q (P in euro, q in stuks). Het evenwicht ligt bij P = 12 en q = 8."
+  },
+  {
+   "v": "Hoeveel consumentensurplus is er bij volkomen concurrentie (P = 4, q = 16)?",
+   "o": [
+    "64 euro in totaal",
+    "128 euro",
+    "32 euro",
+    "256 euro"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 0,
+   "u": "Surplus is een oppervlakte: consumentensurplus ligt onder de vraaglijn en boven de prijs, producentensurplus boven de aanbodlijn en onder de prijs. Het verloren surplus is de driehoek tussen de monopolie- en de concurrentieuitkomst.",
+   "uo": [
+    "Koos je 64 euro in totaal? Dan is dat niet zo. CS = ½ × 16 × 16 = 128. Zo hoort het: ½ × 16 × 16.",
+    "Klopt: ½ × 16 × 16, dus het antwoord is 128 euro. Dit is de juiste stap in de som.",
+    "Koos je 32 euro? Dan is dat het CS bij monopolie. Bij concurrentie 128. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 256 euro? Dan is dat niet zo. CS = 128. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel consumentensurplus is er bij volkomen concurrentie (P = 4, q = 16)?",
+   "ctx": "Een monopolist heeft constante marginale kosten van 4 euro en staat tegenover de vraag P = 20 − q. Bij volkomen concurrentie zou P = 4 en q = 16 gelden. De monopolist kiest q = 8 en P = 12."
+  },
+  {
+   "v": "Hoeveel consumentensurplus is er bij de monopolie (P = 12, q = 8)?",
+   "o": [
+    "128 euro",
+    "64 euro",
+    "96 euro",
+    "32 euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 0,
+   "u": "Surplus is een oppervlakte: consumentensurplus ligt onder de vraaglijn en boven de prijs, producentensurplus boven de aanbodlijn en onder de prijs. Het verloren surplus is de driehoek tussen de monopolie- en de concurrentieuitkomst.",
+   "uo": [
+    "Koos je 128 euro? Dan is dat bij concurrentie. Bij monopolie 32. Zo hoort het: ½ × 8 × 8.",
+    "Koos je 64 euro? Dan is dat niet zo. CS = ½ × 8 × 8 = 32. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 96 euro? Dan is dat niet zo. CS = 32. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: ½ × 8 × 8, dus het antwoord is 32 euro. Dit is de juiste stap in de som."
+   ],
+   "uh": "Hoeveel consumentensurplus is er bij de monopolie (P = 12, q = 8)?",
+   "ctx": "Een monopolist heeft constante marginale kosten van 4 euro en staat tegenover de vraag P = 20 − q. Bij volkomen concurrentie zou P = 4 en q = 16 gelden. De monopolist kiest q = 8 en P = 12."
+  },
+  {
+   "v": "Hoeveel producentensurplus (winst) maakt de monopolist?",
+   "o": [
+    "64 euro",
+    "96 euro",
+    "32 euro",
+    "128 euro"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 1,
+   "u": "Surplus is een oppervlakte: consumentensurplus ligt onder de vraaglijn en boven de prijs, producentensurplus boven de aanbodlijn en onder de prijs. Het verloren surplus is de driehoek tussen de monopolie- en de concurrentieuitkomst.",
+   "uo": [
+    "Klopt: (12 − 4) × 8, dus het antwoord is 64 euro. Dit is de juiste stap in de som.",
+    "Koos je 96 euro? Dan is dat de TO. PS = 8 × 8 = 64. Zo hoort het: (12 − 4) × 8.",
+    "Koos je 32 euro? Dan is dat het CS. PS = 64. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 128 euro? Dan is dat niet zo. PS = 64. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel producentensurplus (winst) maakt de monopolist?",
+   "ctx": "Een monopolist heeft constante marginale kosten van 4 euro en staat tegenover de vraag P = 20 − q. Bij volkomen concurrentie zou P = 4 en q = 16 gelden. De monopolist kiest q = 8 en P = 12."
+  },
+  {
+   "v": "Hoe groot is het verloren surplus door de monopolie?",
+   "o": [
+    "64 euro",
+    "96 euro",
+    "32 euro",
+    "128 euro"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Surplus is een oppervlakte: consumentensurplus ligt onder de vraaglijn en boven de prijs, producentensurplus boven de aanbodlijn en onder de prijs. Het verloren surplus is de driehoek tussen de monopolie- en de concurrentieuitkomst.",
+   "uo": [
+    "Koos je 64 euro? Dan is dat het PS. Verloren surplus = 128 − 96 = 32. Zo hoort het: 128 − 96.",
+    "Koos je 96 euro? Dan is dat het totaal bij monopolie. Verloren = 32. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 128 − 96, dus het antwoord is 32 euro. Dit is de juiste stap in de som.",
+    "Koos je 128 euro? Dan is dat het totaal bij concurrentie. Verloren = 32. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe groot is het verloren surplus door de monopolie?",
+   "ctx": "Een monopolist heeft constante marginale kosten van 4 euro en staat tegenover de vraag P = 20 − q. Bij volkomen concurrentie zou P = 4 en q = 16 gelden. De monopolist kiest q = 8 en P = 12."
+  },
+  {
+   "v": "Hoe verandert de verdeling van het surplus door de monopolie?",
+   "o": [
+    "de afnemers krijgen meer surplus en de aanbieder minder",
+    "de aanbieder krijgt meer, de afnemers veel minder",
+    "het surplus blijft evenredig verdeeld",
+    "niemand krijgt iets"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Surplus is een oppervlakte: consumentensurplus ligt onder de vraaglijn en boven de prijs, producentensurplus boven de aanbodlijn en onder de prijs. Het verloren surplus is de driehoek tussen de monopolie- en de concurrentieuitkomst.",
+   "uo": [
+    "Koos je de afnemers krijgen meer surplus en de aanbieder minder? Dan is dat het tegendeel. De aanbieder krijgt meer. Zo hoort het: afromen.",
+    "Klopt: afromen, dus het antwoord is de aanbieder krijgt meer, de afnemers veel minder.",
+    "Koos je het surplus blijft evenredig verdeeld? Dan is dat niet zo. De aanbieder krijgt meer. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je niemand krijgt iets? Dan is dat niet zo. De aanbieder krijgt meer. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe verandert de verdeling van het surplus door de monopolie?",
+   "ctx": "Een monopolist heeft constante marginale kosten van 4 euro en staat tegenover de vraag P = 20 − q. Bij volkomen concurrentie zou P = 4 en q = 16 gelden. De monopolist kiest q = 8 en P = 12."
+  },
+  {
+   "v": "Hoeveel consumentensurplus heeft Ali bij dit kaartje?",
+   "o": [
+    "7 euro",
+    "6 euro",
+    "10 euro",
+    "3 euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 0,
+   "u": "Surplus is een oppervlakte: consumentensurplus ligt onder de vraaglijn en boven de prijs, producentensurplus boven de aanbodlijn en onder de prijs. Het verloren surplus is de driehoek tussen de monopolie- en de concurrentieuitkomst.",
+   "uo": [
+    "Koos je 7 euro? Dan is dat de prijs die hij betaalt. Zijn surplus is 10 − 7 = 3. Zo hoort het: 10 − 7.",
+    "Koos je 6 euro? Dan is dat het PS-verschil. CS = 10 − 7 = 3. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 10 euro? Dan is dat de bereidheid. CS = 3. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 10 − 7, dus het antwoord is 3 euro. Dit is de juiste stap in de som."
+   ],
+   "uh": "Hoeveel consumentensurplus heeft Ali bij dit kaartje?",
+   "ctx": "Ali wil maximaal 10 euro betalen voor een kaartje en betaalt 7 euro. De aanbieder wil minstens 4 euro ontvangen voor dat ene kaartje."
+  },
+  {
+   "v": "Hoeveel producentensurplus heeft de aanbieder bij dit kaartje?",
+   "o": [
+    "3 euro",
+    "4 euro in totaal",
+    "7 euro",
+    "6 euro"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 1,
+   "u": "Surplus is een oppervlakte: consumentensurplus ligt onder de vraaglijn en boven de prijs, producentensurplus boven de aanbodlijn en onder de prijs. Het verloren surplus is de driehoek tussen de monopolie- en de concurrentieuitkomst.",
+   "uo": [
+    "Klopt: 7 − 4, dus het antwoord is 3 euro. Dit is de juiste stap in de som.",
+    "Koos je 4 euro in totaal? Dan is dat de minimumprijs. PS = 7 − 4 = 3. Zo hoort het: 7 − 4.",
+    "Koos je 7 euro? Dan is dat de prijs. PS = 3. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 6 euro? Dan is dat het totaal. PS = 3. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel producentensurplus heeft de aanbieder bij dit kaartje?",
+   "ctx": "Ali wil maximaal 10 euro betalen voor een kaartje en betaalt 7 euro. De aanbieder wil minstens 4 euro ontvangen voor dat ene kaartje."
+  },
+  {
+   "v": "Hoe groot is het totale surplus van dit ene kaartje, en hangt het af van de prijs?",
+   "o": [
+    "3 euro, afhankelijk van de prijs",
+    "7 euro, afhankelijk van de prijs",
+    "6 euro, onafhankelijk van de prijs",
+    "10 euro, onafhankelijk van de prijs"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 2,
+   "u": "Surplus is een oppervlakte: consumentensurplus ligt onder de vraaglijn en boven de prijs, producentensurplus boven de aanbodlijn en onder de prijs. Het verloren surplus is de driehoek tussen de monopolie- en de concurrentieuitkomst.",
+   "uo": [
+    "Koos je 3 euro, afhankelijk van de prijs? Dan is dat niet zo. Totaal = 6. Zo hoort het: 10 − 4.",
+    "Koos je 7 euro, afhankelijk van de prijs? Dan is dat niet zo. Totaal = 6. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 10 − 4, dus het antwoord is 6 euro, onafhankelijk van de prijs.",
+    "Koos je 10 euro, onafhankelijk van de prijs? Dan is dat de bereidheid. Totaal = 6. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe groot is het totale surplus van dit ene kaartje, en hangt het af van de prijs?",
+   "ctx": "Ali wil maximaal 10 euro betalen voor een kaartje en betaalt 7 euro. De aanbieder wil minstens 4 euro ontvangen voor dat ene kaartje."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Op een markt is de vraag P = 20 − q en het aanbod P = 4 + q (P in euro, q in stuks). Het evenwicht ligt bij P = 12 en q = 8. Een student wil de welvaart van de markt in kaart brengen.",
+   "v": "Bereken het consumentensurplus, het producentensurplus en het totale surplus.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "CS = ½ × 8 × 8 = 32 (1p). PS = ½ × 8 × 8 = 32 (1p). Totaal 64 euro (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een monopolist heeft constante marginale kosten van 4 euro en staat tegenover de vraag P = 20 − q. Bij volkomen concurrentie zou P = 4 en q = 16 gelden. De monopolist kiest q = 8 en P = 12.",
+   "v": "Bereken het totale surplus bij concurrentie en bij monopolie en het verloren surplus.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Concurrentie: ½ × 16 × 16 = 128 (1p). Monopolie: CS 32 + winst 64 = 96 (1p). Verloren surplus 128 − 96 = 32 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een monopolist heeft constante marginale kosten van 4 euro en staat tegenover de vraag P = 20 − q. Hij kiest q = 8 en P = 12. Een beleidsmaker zegt dat alleen de afnemers verliezen.",
+   "v": "Beoordeel de uitspraak met de verdeling van het surplus.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Aanbieder wint: winst 64 (1p). Afnemers verliezen: CS daalt van 128 naar 32 (1p). Ook een deel gaat verloren (32), dus de uitspraak is onvolledig (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Ali wil maximaal 10 euro betalen voor een kaartje en betaalt 7 euro. De aanbieder wil minstens 4 euro ontvangen voor dat ene kaartje. Een docent vraagt wat de prijs met het surplus doet.",
+   "v": "Bereken CS, PS en het totaal en leg de rol van de prijs uit.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "CS = 3 en PS = 3 (1p). Totaal 6 (1p). De prijs verdeelt het surplus, het totaal is onafhankelijk van de prijs (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een student zegt dat een markt Pareto-efficiënt is als iedereen evenveel krijgt. Zijn docent legt uit dat Pareto-efficiëntie iets anders betekent.",
+   "v": "Beoordeel die uitspraak.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Pareto-efficiënt betekent dat niemand beter kan worden zonder dat een ander slechter af is (1p). Het zegt niets over gelijke verdeling (1p). Bij maximaal totaal surplus is de uitkomst Pareto-efficiënt (1p)."
+  }
+ ]
+}
