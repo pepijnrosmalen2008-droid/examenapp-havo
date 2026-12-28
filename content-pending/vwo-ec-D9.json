@@ -1,0 +1,682 @@
+{
+ "id": "D9",
+ "lo": "ec.D.9",
+ "gs": 2,
+ "naam": "Prijsdiscriminatie bij monopolie",
+ "beschrijving": "Je legt uit wanneer een monopolist prijsdiscriminatie kan toepassen, berekent prijzen, afzet en winst bij twee deelmarkten en bij volledige prijsdiscriminatie en beoordeelt de gevolgen voor afnemers en winst.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Voorwaarden voor prijsdiscriminatie",
+  "Twee deelmarkten",
+  "Prijs en winst vergelijken",
+  "Volledige prijsdiscriminatie",
+  "Gevolgen voor afnemers"
+ ],
+ "sam": "Prijsdiscriminatie is verschillende prijzen voor hetzelfde goed bij gelijke kosten. Het vraagt marktmacht, een splitsbare markt met groepen van verschillende prijsgevoeligheid en geen doorverkoop. De monopolist kiest per deelmarkt de afzet waar MO = MK. Bij volledige prijsdiscriminatie betaalt iedereen zijn betalingsbereidheid en is het consumentensurplus nul; de winst stijgt.",
+ "begrippen": [
+  {
+   "t": "Prijsdiscriminatie",
+   "d": "Verschillende prijzen voor hetzelfde goed bij gelijke kosten."
+  },
+  {
+   "t": "Marktmacht",
+   "d": "Vermogen om de prijs te beïnvloeden."
+  },
+  {
+   "t": "Deelmarkt",
+   "d": "Groep afnemers met een eigen vraaglijn."
+  },
+  {
+   "t": "Doorverkoop",
+   "d": "Verkopen van gekocht goed aan een andere groep."
+  },
+  {
+   "t": "Prijsgevoeligheid",
+   "d": "Hoe sterk de vraag reageert op de prijs."
+  },
+  {
+   "t": "Afromen",
+   "d": "Surplus van afnemers naar de aanbieder halen."
+  },
+  {
+   "t": "Volledige prijsdiscriminatie",
+   "d": "Elke afnemer betaalt zijn betalingsbereidheid."
+  },
+  {
+   "t": "Consumentensurplus",
+   "d": "Verschil tussen betalingsbereidheid en prijs."
+  },
+  {
+   "t": "Marginale kosten",
+   "d": "Extra kosten van één eenheid meer."
+  },
+  {
+   "t": "Marginale opbrengst",
+   "d": "Extra opbrengst van één eenheid meer."
+  },
+  {
+   "t": "Betalingsbereidheid",
+   "d": "Maximale prijs die een afnemer wil betalen."
+  },
+  {
+   "t": "Monopolist",
+   "d": "Enige aanbieder op een markt."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Wat is prijsdiscriminatie?",
+   "o": [
+    "een hogere prijs door hogere kosten (verkeerde bewerking)",
+    "verschillende prijzen voor hetzelfde goed bij gelijke kosten",
+    "een prijs onder de kosten (eenheid vergeten)",
+    "een vaste prijs voor iedereen (andere stap)"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Prijsdiscriminatie loont als de monopolist de markt kan splitsen en de groepen een verschillende prijsgevoeligheid hebben. Per deelmarkt kies je q waar MO = MK.",
+   "uo": [
+    "Koos je een hogere prijs door hogere kosten (verkeerde bewerking)? Dan is dat geen discriminatie. Hier zijn de kosten gelijk. Zo hoort het: verschil.",
+    "Klopt: verschil, dus het antwoord is verschillende prijzen voor hetzelfde goed bij gelijke kosten.",
+    "Koos je een prijs onder de kosten (eenheid vergeten)? Dan is dat niet zo. Het gaat om verschillende prijzen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een vaste prijs voor iedereen (andere stap)? Dan is dat het tegendeel. Er zijn verschillende prijzen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat is prijsdiscriminatie?"
+  },
+  {
+   "v": "Welke marktvorm heeft de macht om prijsdiscriminatie toe te passen?",
+   "o": [
+    "volkomen concurrentie",
+    "een markt zonder aanbieders",
+    "een markt met alleen prijsnemers",
+    "een monopolie"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Prijsdiscriminatie loont als de monopolist de markt kan splitsen en de groepen een verschillende prijsgevoeligheid hebben. Per deelmarkt kies je q waar MO = MK.",
+   "uo": [
+    "Koos je volkomen concurrentie? Dan heef je die geen macht. Prijsdiscriminatie vraagt marktmacht. Zo hoort het: macht.",
+    "Koos je een markt zonder aanbieders? Dan bestaa je niet. Het gaat om marktmacht. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een markt met alleen prijsnemers? Dan heef je die geen macht. Prijsdiscriminatie vraagt marktmacht. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: macht, dus het antwoord is een monopolie. Dit is de juiste stap in de som."
+   ],
+   "uh": "Welke marktvorm heeft de macht om prijsdiscriminatie toe te passen?"
+  },
+  {
+   "v": "Wat moet onmogelijk zijn tussen de groepen voor prijsdiscriminatie?",
+   "o": [
+    "doorverkoop van de goedkope naar de dure groep",
+    "het kopen van het goed (verkeerde bewerking)",
+    "het vragen van een prijs (eenheid vergeten)",
+    "het meten van de vraag (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 0,
+   "u": "Prijsdiscriminatie loont als de monopolist de markt kan splitsen en de groepen een verschillende prijsgevoeligheid hebben. Per deelmarkt kies je q waar MO = MK.",
+   "uo": [
+    "Klopt: doorverkoop, dus het antwoord is doorverkoop van de goedkope naar de dure groep.",
+    "Koos je het kopen van het goed (verkeerde bewerking)? Dan is dat niet zo. Doorverkoop moet onmogelijk zijn. Zo hoort het: doorverkoop.",
+    "Koos je het vragen van een prijs (eenheid vergeten)? Dan is dat niet zo. Doorverkoop moet onmogelijk zijn. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het meten van de vraag (andere stap)? Dan is dat niet zo. Doorverkoop moet onmogelijk zijn. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat moet onmogelijk zijn tussen de groepen voor prijsdiscriminatie?"
+  },
+  {
+   "v": "Welke groep betaalt bij prijsdiscriminatie de hoogste prijs?",
+   "o": [
+    "de groep met de meest prijsgevoelige vraag (verkeerde bewerking)",
+    "de kleinste groep altijd (eenheid vergeten)",
+    "de groep met de minst prijsgevoelige vraag",
+    "de groep met de laagste kosten (andere stap)"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 1,
+   "u": "Prijsdiscriminatie loont als de monopolist de markt kan splitsen en de groepen een verschillende prijsgevoeligheid hebben. Per deelmarkt kies je q waar MO = MK.",
+   "uo": [
+    "Koos je de groep met de meest prijsgevoelige vraag (verkeerde bewerking)? Dan betaal je die de laagste prijs. De minst gevoelige betaalt het meest.",
+    "Koos je de kleinste groep altijd (eenheid vergeten)? Dan is dat niet de maatstaf. Het gaat om prijsgevoeligheid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: inelastisch, dus het antwoord is de groep met de minst prijsgevoelige vraag.",
+    "Koos je de groep met de laagste kosten (andere stap)? Dan is dat niet de maatstaf. Het gaat om prijsgevoeligheid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke groep betaalt bij prijsdiscriminatie de hoogste prijs?"
+  },
+  {
+   "v": "Waar kiest de monopolist per deelmarkt de afzet?",
+   "o": [
+    "waar P = MK",
+    "waar MO = MK",
+    "waar de vraag nul is",
+    "waar de prijs maximaal is"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 1,
+   "u": "Prijsdiscriminatie loont als de monopolist de markt kan splitsen en de groepen een verschillende prijsgevoeligheid hebben. Per deelmarkt kies je q waar MO = MK.",
+   "uo": [
+    "Koos je waar P = MK? Dan is dat bij concurrentie. Hij kiest MO = MK. Zo hoort het: MO = MK.",
+    "Klopt: MO = MK, dus het antwoord is waar MO = MK. Dit is de juiste stap in de som.",
+    "Koos je waar de vraag nul is? Dan is dat niet zo. Hij kiest MO = MK. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je waar de prijs maximaal is? Dan is dat niet zo. Hij kiest MO = MK. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waar kiest de monopolist per deelmarkt de afzet?"
+  },
+  {
+   "v": "Wat vraagt de monopolist bij volledige prijsdiscriminatie van elke afnemer?",
+   "o": [
+    "de marginale kosten",
+    "een gelijke prijs voor iedereen",
+    "de gemiddelde prijs",
+    "diens betalingsbereidheid"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 3,
+   "u": "Prijsdiscriminatie loont als de monopolist de markt kan splitsen en de groepen een verschillende prijsgevoeligheid hebben. Per deelmarkt kies je q waar MO = MK.",
+   "uo": [
+    "Koos je de marginale kosten? Dan is dat niet zo. Hij vraagt de betalingsbereidheid. Zo hoort het: maximum.",
+    "Koos je een gelijke prijs voor iedereen? Dan is dat geen discriminatie. Hij vraagt de betalingsbereidheid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de gemiddelde prijs? Dan is dat niet zo. Hij vraagt de betalingsbereidheid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: maximum, dus het antwoord is diens betalingsbereidheid."
+   ],
+   "uh": "Wat vraagt de monopolist bij volledige prijsdiscriminatie van elke afnemer?"
+  },
+  {
+   "v": "Wat gebeurt er met de winst van de aanbieder door prijsdiscriminatie?",
+   "o": [
+    "die stijgt of blijft minstens gelijk",
+    "die daalt altijd (verkeerde bewerking)",
+    "die verdwijnt (eenheid vergeten)",
+    "die wordt altijd nul (andere stap)"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 4,
+   "u": "Prijsdiscriminatie loont als de monopolist de markt kan splitsen en de groepen een verschillende prijsgevoeligheid hebben. Per deelmarkt kies je q waar MO = MK.",
+   "uo": [
+    "Klopt: winst, dus het antwoord is die stijgt of blijft minstens gelijk.",
+    "Koos je die daalt altijd (verkeerde bewerking)? Dan is dat niet zo. De winst stijgt. Zo hoort het: winst.",
+    "Koos je die verdwijnt (eenheid vergeten)? Dan is dat niet zo. De winst stijgt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je die wordt altijd nul (andere stap)? Dan is dat niet zo. De winst stijgt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat gebeurt er met de winst van de aanbieder door prijsdiscriminatie?"
+  },
+  {
+   "v": "Waarom werkt prijsdiscriminatie niet als groepen elkaars goed kunnen doorverkopen?",
+   "o": [
+    "omdat de kosten verschillen (verkeerde bewerking)",
+    "omdat de vraag nul is (eenheid vergeten)",
+    "de goedkoop gekochte goederen worden doorverkocht aan de dure groep",
+    "omdat er veel aanbieders zijn (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Prijsdiscriminatie loont als de monopolist de markt kan splitsen en de groepen een verschillende prijsgevoeligheid hebben. Per deelmarkt kies je q waar MO = MK.",
+   "uo": [
+    "Koos je omdat de kosten verschillen (verkeerde bewerking)? Dan is dat niet de reden. Doorverkoop ondermijnt de prijsverschillen. Zo hoort het: arbitrage.",
+    "Koos je omdat de vraag nul is (eenheid vergeten)? Dan is dat niet de reden. Doorverkoop ondermijnt de prijsverschillen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: arbitrage, dus het antwoord is de goedkoop gekochte goederen worden doorverkocht aan de dure groep.",
+    "Koos je omdat er veel aanbieders zijn (andere stap)? Dan is dat niet de reden. Doorverkoop ondermijnt de prijsverschillen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom werkt prijsdiscriminatie niet als groepen elkaars goed kunnen doorverkopen?",
+   "ctx": "Prijsdiscriminatie is het vragen van verschillende prijzen voor hetzelfde goed aan verschillende afnemers, terwijl de kosten gelijk zijn. Het kan alleen als de aanbieder marktmacht heeft, de markt kan splitsen in groepen met een verschillende prijsgevoeligheid en doorverkoop tussen de groepen onmogelijk is."
+  },
+  {
+   "v": "Waarom vraagt een museum voor studenten een lagere prijs dan voor volwassenen?",
+   "o": [
+    "omdat studenten het museum minder kosten (verkeerde bewerking)",
+    "studenten reageren gevoeliger op de prijs en kunnen worden herkend",
+    "omdat studenten het museum bezitten (eenheid vergeten)",
+    "omdat studenten geen vraag hebben (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Prijsdiscriminatie loont als de monopolist de markt kan splitsen en de groepen een verschillende prijsgevoeligheid hebben. Per deelmarkt kies je q waar MO = MK.",
+   "uo": [
+    "Koos je omdat studenten het museum minder kosten (verkeerde bewerking)? Dan is dat niet zo. De kosten zijn gelijk. Zo hoort het: prijsgevoelig.",
+    "Klopt: prijsgevoelig, dus het antwoord is studenten reageren gevoeliger op de prijs en kunnen worden herkend.",
+    "Koos je omdat studenten het museum bezitten (eenheid vergeten)? Dan is dat niet zo. Het gaat om prijsgevoeligheid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat studenten geen vraag hebben (andere stap)? Dan is dat niet zo. Het gaat om prijsgevoeligheid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom vraagt een museum voor studenten een lagere prijs dan voor volwassenen?",
+   "ctx": "Prijsdiscriminatie is het vragen van verschillende prijzen voor hetzelfde goed aan verschillende afnemers, terwijl de kosten gelijk zijn. Het kan alleen als de aanbieder marktmacht heeft, de markt kan splitsen in groepen met een verschillende prijsgevoeligheid en doorverkoop tussen de groepen onmogelijk is."
+  },
+  {
+   "v": "Welke groep krijgt een lagere prijs?",
+   "o": [
+    "de groep met een minder prijsgevoelige vraag",
+    "de groep met een lagere betalingsbereidheid per se",
+    "de groep die het eerst komt",
+    "de groep met een meer prijsgevoelige vraag"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Prijsdiscriminatie loont als de monopolist de markt kan splitsen en de groepen een verschillende prijsgevoeligheid hebben. Per deelmarkt kies je q waar MO = MK.",
+   "uo": [
+    "Koos je de groep met een minder prijsgevoelige vraag? Dan betaal je die juist meer. Gevoelige groepen krijgen een lagere prijs.",
+    "Koos je de groep met een lagere betalingsbereidheid per se? Dan is dat niet de maatstaf. Het gaat om prijsgevoeligheid.",
+    "Koos je de groep die het eerst komt? Dan is dat niet de maatstaf. Het gaat om prijsgevoeligheid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: elastisch, dus het antwoord is de groep met een meer prijsgevoelige vraag."
+   ],
+   "uh": "Welke groep krijgt een lagere prijs?",
+   "ctx": "Bij twee deelmarkten bepaalt de monopolist voor elke deelmarkt de afzet waar MO = MK en leest hij de prijs af op de vraaglijn van die deelmarkt. De groep met de minst prijsgevoelige (meest inelastische) vraag betaalt de hoogste prijs."
+  },
+  {
+   "v": "Hoeveel deelmarkten kan een monopolist hebben bij prijsdiscriminatie?",
+   "o": [
+    "twee of meer deelmarkten met elk een eigen vraaglijn",
+    "altijd één (verkeerde bewerking)",
+    "geen (eenheid vergeten)",
+    "precies honderd (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 1,
+   "u": "Prijsdiscriminatie loont als de monopolist de markt kan splitsen en de groepen een verschillende prijsgevoeligheid hebben. Per deelmarkt kies je q waar MO = MK.",
+   "uo": [
+    "Klopt: splitsen, dus het antwoord is twee of meer deelmarkten met elk een eigen vraaglijn.",
+    "Koos je altijd één (verkeerde bewerking)? Dan is dat geen discriminatie. Er zijn twee of meer. Zo hoort het: splitsen.",
+    "Koos je geen (eenheid vergeten)? Dan is dat niet zo. Er zijn twee of meer. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je precies honderd (andere stap)? Dan is dat niet zo. Het zijn er twee of meer. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel deelmarkten kan een monopolist hebben bij prijsdiscriminatie?",
+   "ctx": "Bij twee deelmarkten bepaalt de monopolist voor elke deelmarkt de afzet waar MO = MK en leest hij de prijs af op de vraaglijn van die deelmarkt. De groep met de minst prijsgevoelige (meest inelastische) vraag betaalt de hoogste prijs."
+  },
+  {
+   "v": "Waarom levert splitsen meer winst op dan één prijs?",
+   "o": [
+    "omdat de kosten dalen (verkeerde bewerking)",
+    "omdat de vraag verdwijnt (eenheid vergeten)",
+    "elke groep betaalt een prijs dichter bij haar betalingsbereidheid",
+    "omdat er minder wordt verkocht (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Prijsdiscriminatie loont als de monopolist de markt kan splitsen en de groepen een verschillende prijsgevoeligheid hebben. Per deelmarkt kies je q waar MO = MK.",
+   "uo": [
+    "Koos je omdat de kosten dalen (verkeerde bewerking)? Dan is dat niet de reden. Elke groep betaalt dichter bij haar bereidheid. Zo hoort het: afromen.",
+    "Koos je omdat de vraag verdwijnt (eenheid vergeten)? Dan is dat niet de reden. Elke groep betaalt dichter bij haar bereidheid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: afromen, dus het antwoord is elke groep betaalt een prijs dichter bij haar betalingsbereidheid.",
+    "Koos je omdat er minder wordt verkocht (andere stap)? Dan is dat niet de reden. Elke groep betaalt dichter bij haar bereidheid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom levert splitsen meer winst op dan één prijs?",
+   "ctx": "Door te splitsen kan de monopolist een hogere totale winst maken dan met één prijs voor iedereen. Met één prijs gaat een deel van de betalingsbereidheid van de groepen verloren: sommige groepen betalen minder dan ze willen, andere haken af."
+  },
+  {
+   "v": "Wat gebeurt er bij één prijs voor beide groepen met de betalingsbereidheid?",
+   "o": [
+    "alles wordt afgeroomd (verkeerde bewerking)",
+    "een deel gaat verloren, omdat sommigen minder betalen of afhaken",
+    "niets verandert (eenheid vergeten)",
+    "de vraag stijgt (andere stap)"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Prijsdiscriminatie loont als de monopolist de markt kan splitsen en de groepen een verschillende prijsgevoeligheid hebben. Per deelmarkt kies je q waar MO = MK.",
+   "uo": [
+    "Koos je alles wordt afgeroomd (verkeerde bewerking)? Dan is dat bij volledige discriminatie. Bij één prijs gaat een deel verloren. Zo hoort het: verloren.",
+    "Klopt: verloren, dus het antwoord is een deel gaat verloren, omdat sommigen minder betalen of afhaken.",
+    "Koos je niets verandert (eenheid vergeten)? Dan is dat niet zo. Een deel gaat verloren. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de vraag stijgt (andere stap)? Dan is dat niet zo. Een deel gaat verloren. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat gebeurt er bij één prijs voor beide groepen met de betalingsbereidheid?",
+   "ctx": "Door te splitsen kan de monopolist een hogere totale winst maken dan met één prijs voor iedereen. Met één prijs gaat een deel van de betalingsbereidheid van de groepen verloren: sommige groepen betalen minder dan ze willen, andere haken af."
+  },
+  {
+   "v": "Wat is het consumentensurplus bij volledige prijsdiscriminatie?",
+   "o": [
+    "maximaal",
+    "gelijk aan de winst",
+    "negatief",
+    "nul"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Prijsdiscriminatie loont als de monopolist de markt kan splitsen en de groepen een verschillende prijsgevoeligheid hebben. Per deelmarkt kies je q waar MO = MK.",
+   "uo": [
+    "Koos je maximaal? Dan is dat bij een prijs van nul. Hier is het nul. Zo hoort het: alles weg.",
+    "Koos je gelijk aan de winst? Dan is dat niet zo. Het is nul. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je negatief? Dan is dat niet mogelijk. Het is nul. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: alles weg, dus het antwoord is nul. Dit is de juiste stap in de som."
+   ],
+   "uh": "Wat is het consumentensurplus bij volledige prijsdiscriminatie?",
+   "ctx": "Bij volledige prijsdiscriminatie rekent de monopolist elke afnemer precies diens betalingsbereidheid. Hij verkoopt dan door tot de betalingsbereidheid gelijk is aan de MK. Het consumentensurplus is nul: alles gaat naar de aanbieder."
+  },
+  {
+   "v": "Tot welke afzet verkoopt de monopolist bij volledige prijsdiscriminatie door?",
+   "o": [
+    "tot de betalingsbereidheid gelijk is aan de MK",
+    "tot MO gelijk is aan MK (verkeerde bewerking)",
+    "tot de prijs nul is (eenheid vergeten)",
+    "tot de vraag oneindig is (andere stap)"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 3,
+   "u": "Prijsdiscriminatie loont als de monopolist de markt kan splitsen en de groepen een verschillende prijsgevoeligheid hebben. Per deelmarkt kies je q waar MO = MK.",
+   "uo": [
+    "Klopt: efficiënt, dus het antwoord is tot de betalingsbereidheid gelijk is aan de MK.",
+    "Koos je tot MO gelijk is aan MK (verkeerde bewerking)? Dan is dat bij één prijs. Hier is het betalingsbereidheid = MK. Zo hoort het: efficiënt.",
+    "Koos je tot de prijs nul is (eenheid vergeten)? Dan is dat niet zo. Hij verkoopt tot bereidheid = MK. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je tot de vraag oneindig is (andere stap)? Dan is dat niet zo. Hij verkoopt tot bereidheid = MK. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Tot welke afzet verkoopt de monopolist bij volledige prijsdiscriminatie door?",
+   "ctx": "Bij volledige prijsdiscriminatie rekent de monopolist elke afnemer precies diens betalingsbereidheid. Hij verkoopt dan door tot de betalingsbereidheid gelijk is aan de MK. Het consumentensurplus is nul: alles gaat naar de aanbieder."
+  },
+  {
+   "v": "Wie profiteert mogelijk van prijsdiscriminatie?",
+   "o": [
+    "alleen de afnemers met de hoogste bereidheid (verkeerde bewerking)",
+    "niemand (eenheid vergeten)",
+    "afnemers die anders niet zouden kopen en een lagere prijs krijgen",
+    "alleen concurrenten (andere stap)"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Prijsdiscriminatie loont als de monopolist de markt kan splitsen en de groepen een verschillende prijsgevoeligheid hebben. Per deelmarkt kies je q waar MO = MK.",
+   "uo": [
+    "Koos je alleen de afnemers met de hoogste bereidheid (verkeerde bewerking)? Dan is dat niet zo. Zij betalen juist meer. Zo hoort het: toegang.",
+    "Koos je niemand (eenheid vergeten)? Dan is dat niet zo. Sommigen kunnen nu kopen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: toegang, dus het antwoord is afnemers die anders niet zouden kopen en een lagere prijs krijgen.",
+    "Koos je alleen concurrenten (andere stap)? Dan is dat niet zo. Sommige afnemers profiteren. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wie profiteert mogelijk van prijsdiscriminatie?",
+   "ctx": "Prijsdiscriminatie verhoogt de winst van de aanbieder. Sommige afnemers betalen minder dan bij één prijs en sommigen, die anders niet zouden kopen, kopen nu wel; de afnemers met de hoogste betalingsbereidheid betalen meer. Het surplus verschuift naar de aanbieder."
+  },
+  {
+   "v": "Bij welke afzet en prijs bedient de bioscoop volwassenen?",
+   "o": [
+    "16 bezoekers tegen 4 euro (verkeerde bewerking)",
+    "8 bezoekers tegen 12 euro",
+    "4 bezoekers tegen 8 euro (eenheid vergeten)",
+    "8 bezoekers tegen 8 euro (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "Prijsdiscriminatie loont als de monopolist de markt kan splitsen en de groepen een verschillende prijsgevoeligheid hebben. Per deelmarkt kies je q waar MO = MK.",
+   "uo": [
+    "Koos je 16 bezoekers tegen 4 euro (verkeerde bewerking)? Dan is dat bij P = MK. De monopolist kiest MO = MK: 8 bij 12. Zo hoort het: 20 − 2q = 4.",
+    "Klopt: 20 − 2q = 4, dus het antwoord is 8 bezoekers tegen 12 euro.",
+    "Koos je 4 bezoekers tegen 8 euro (eenheid vergeten)? Dan is dat voor studenten. Volwassenen: 8 bij 12. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 8 bezoekers tegen 8 euro (andere stap)? Dan is dat niet zo. P = 20 − 8 = 12. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bij welke afzet en prijs bedient de bioscoop volwassenen?",
+   "ctx": "Een bioscoop heeft marginale kosten van 4 euro per bezoeker. De vraag van volwassenen is P = 20 − q en die van studenten P = 12 − q (P in euro, q in bezoekers per voorstelling). Studentenpassen worden gecontroleerd."
+  },
+  {
+   "v": "Studenten hebben vraag P = 12 − q. Welke prijs en afzet kiest de directeur voor hen?",
+   "o": [
+    "8 bezoekers tegen 12 euro",
+    "8 bezoekers tegen 4 euro",
+    "4 bezoekers tegen 12 euro",
+    "4 bezoekers tegen 8 euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Prijsdiscriminatie loont als de monopolist de markt kan splitsen en de groepen een verschillende prijsgevoeligheid hebben. Per deelmarkt kies je q waar MO = MK.",
+   "uo": [
+    "Koos je 8 bezoekers tegen 12 euro? Dan is dat voor volwassenen. Studenten: 4 bij 8. Zo hoort het: 12 − 2q = 4.",
+    "Koos je 8 bezoekers tegen 4 euro? Dan is dat niet zo. 12 − 2q = 4 geeft q = 4. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 4 bezoekers tegen 12 euro? Dan is dat niet zo. P = 12 − 4 = 8. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 12 − 2q = 4, dus het antwoord is 4 bezoekers tegen 8 euro."
+   ],
+   "uh": "Studenten hebben vraag P = 12 − q. Welke prijs en afzet kiest de directeur voor hen?",
+   "ctx": "Een bioscoop heeft marginale kosten van 4 euro per bezoeker. De vraag van volwassenen is P = 20 − q en die van studenten P = 12 − q (P in euro, q in bezoekers per voorstelling). Studentenpassen worden gecontroleerd."
+  },
+  {
+   "v": "Hoeveel winst maakt de bioscoop op volwassenen?",
+   "o": [
+    "64 euro",
+    "96 euro (verkeerde bewerking)",
+    "32 euro (eenheid vergeten)",
+    "48 euro (andere stap)"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Prijsdiscriminatie loont als de monopolist de markt kan splitsen en de groepen een verschillende prijsgevoeligheid hebben. Per deelmarkt kies je q waar MO = MK.",
+   "uo": [
+    "Klopt: (12 − 4) × 8, dus het antwoord is 64 euro. Dit is de juiste stap in de som.",
+    "Koos je 96 euro (verkeerde bewerking)? Dan is dat de TO. Winst = 8 × 8 = 64. Zo hoort het: (12 − 4) × 8.",
+    "Koos je 32 euro (eenheid vergeten)? Dan is dat niet zo. Winst = 8 × 8 = 64. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 48 euro (andere stap)? Dan is dat niet zo. Winst = 64. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel winst maakt de bioscoop op volwassenen?",
+   "ctx": "Een bioscoop heeft marginale kosten van 4 euro per bezoeker. De vraag van volwassenen is P = 20 − q en die van studenten P = 12 − q (P in euro, q in bezoekers per voorstelling). Studentenpassen worden gecontroleerd."
+  },
+  {
+   "v": "Studenten betalen 8 euro en komen met 4. Hoe groot is de winst op die groep?",
+   "o": [
+    "32 euro (verkeerde bewerking)",
+    "64 euro (eenheid vergeten)",
+    "16 euro",
+    "8 euro (andere stap)"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 2,
+   "u": "Prijsdiscriminatie loont als de monopolist de markt kan splitsen en de groepen een verschillende prijsgevoeligheid hebben. Per deelmarkt kies je q waar MO = MK.",
+   "uo": [
+    "Koos je 32 euro (verkeerde bewerking)? Dan is dat de TO. Winst = 4 × 4 = 16. Zo hoort het: (8 − 4) × 4.",
+    "Koos je 64 euro (eenheid vergeten)? Dan is dat de winst op volwassenen. Studenten: 16. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: (8 − 4) × 4, dus het antwoord is 16 euro. Dit is de juiste stap in de som.",
+    "Koos je 8 euro (andere stap)? Dan is dat niet zo. Winst = 16. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Studenten betalen 8 euro en komen met 4. Hoe groot is de winst op die groep?",
+   "ctx": "Een bioscoop heeft marginale kosten van 4 euro per bezoeker. De vraag van volwassenen is P = 20 − q en die van studenten P = 12 − q (P in euro, q in bezoekers per voorstelling). Studentenpassen worden gecontroleerd."
+  },
+  {
+   "v": "Hoe hoog is de totale winst met prijsdiscriminatie?",
+   "o": [
+    "64 euro (verkeerde bewerking)",
+    "80 euro",
+    "16 euro (eenheid vergeten)",
+    "72 euro (andere stap)"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 2,
+   "u": "Prijsdiscriminatie loont als de monopolist de markt kan splitsen en de groepen een verschillende prijsgevoeligheid hebben. Per deelmarkt kies je q waar MO = MK.",
+   "uo": [
+    "Koos je 64 euro (verkeerde bewerking)? Dan neem je alleen volwassenen. Totaal 64 + 16 = 80. Zo hoort het: 64 + 16.",
+    "Klopt: 64 + 16, dus het antwoord is 80 euro. Dit is de juiste stap in de som.",
+    "Koos je 16 euro (eenheid vergeten)? Dan neem je alleen studenten. Totaal 64 + 16 = 80. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 72 euro (andere stap)? Dan is dat de winst bij één prijs. Totaal met splitsen is 80. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe hoog is de totale winst met prijsdiscriminatie?",
+   "ctx": "Een bioscoop heeft marginale kosten van 4 euro per bezoeker. De vraag van volwassenen is P = 20 − q en die van studenten P = 12 − q (P in euro, q in bezoekers per voorstelling). Studentenpassen worden gecontroleerd."
+  },
+  {
+   "v": "Welke prijs en afzet kiest de bioscoop bij één prijs voor iedereen?",
+   "o": [
+    "12 euro en 8 bezoekers (verkeerde bewerking)",
+    "8 euro en 4 bezoekers (eenheid vergeten)",
+    "4 euro en 24 bezoekers (andere stap)",
+    "10 euro en 12 bezoekers"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Prijsdiscriminatie loont als de monopolist de markt kan splitsen en de groepen een verschillende prijsgevoeligheid hebben. Per deelmarkt kies je q waar MO = MK.",
+   "uo": [
+    "Koos je 12 euro en 8 bezoekers (verkeerde bewerking)? Dan is dat de volwassenenprijs. Bij één prijs: 10 en 12. Zo hoort het: 16 − q = 4.",
+    "Koos je 8 euro en 4 bezoekers (eenheid vergeten)? Dan is dat de studentenprijs. Bij één prijs: 10 en 12. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 4 euro en 24 bezoekers (andere stap)? Dan is dat niet zo. Bij één prijs: 10 en 12. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 16 − q = 4, dus het antwoord is 10 euro en 12 bezoekers."
+   ],
+   "uh": "Welke prijs en afzet kiest de bioscoop bij één prijs voor iedereen?",
+   "ctx": "Dezelfde bioscoop vraagt aan iedereen dezelfde prijs. De totale vraag is dan P = 16 − q/2 voor prijzen tot 12 euro, met marginale kosten van 4 euro."
+  },
+  {
+   "v": "Hoeveel winst maakt de bioscoop bij één prijs?",
+   "o": [
+    "72 euro",
+    "80 euro",
+    "120 euro",
+    "48 euro"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Prijsdiscriminatie loont als de monopolist de markt kan splitsen en de groepen een verschillende prijsgevoeligheid hebben. Per deelmarkt kies je q waar MO = MK.",
+   "uo": [
+    "Klopt: (10 − 4) × 12, dus het antwoord is 72 euro. Dit is de juiste stap in de som.",
+    "Koos je 80 euro? Dan is dat de winst met splitsen. Bij één prijs 72. Zo hoort het: (10 − 4) × 12.",
+    "Koos je 120 euro? Dan is dat de TO. Winst = 6 × 12 = 72. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 48 euro? Dan is dat niet zo. Winst = 72. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel winst maakt de bioscoop bij één prijs?",
+   "ctx": "Dezelfde bioscoop vraagt aan iedereen dezelfde prijs. De totale vraag is dan P = 16 − q/2 voor prijzen tot 12 euro, met marginale kosten van 4 euro."
+  },
+  {
+   "v": "Waarom is de winst met splitsen (80) hoger dan bij één prijs (72)?",
+   "o": [
+    "omdat de kosten dalen",
+    "omdat er minder bezoekers komen",
+    "elke groep betaalt een prijs dichter bij haar betalingsbereidheid",
+    "omdat de prijs voor iedereen stijgt"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 2,
+   "u": "Prijsdiscriminatie loont als de monopolist de markt kan splitsen en de groepen een verschillende prijsgevoeligheid hebben. Per deelmarkt kies je q waar MO = MK.",
+   "uo": [
+    "Koos je omdat de kosten dalen? Dan is dat niet zo. De kosten zijn gelijk. Zo hoort het: afromen.",
+    "Koos je omdat er minder bezoekers komen? Dan is dat niet de reden. Er komen er evenveel (12). Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: afromen, dus het antwoord is elke groep betaalt een prijs dichter bij haar betalingsbereidheid.",
+    "Koos je omdat de prijs voor iedereen stijgt? Dan is dat niet zo. Studenten betalen minder. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is de winst met splitsen (80) hoger dan bij één prijs (72)?",
+   "ctx": "Dezelfde bioscoop vraagt aan iedereen dezelfde prijs. De totale vraag is dan P = 16 − q/2 voor prijzen tot 12 euro, met marginale kosten van 4 euro."
+  },
+  {
+   "v": "Wat is de beste enkele prijs voor Ali, Bo en Cas, en hoeveel winst levert die op?",
+   "o": [
+    "10 euro met een winst van 6 euro",
+    "8 euro met een winst van 8 euro",
+    "6 euro met een winst van 6 euro",
+    "4 euro met een winst van 0 euro"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Prijsdiscriminatie loont als de monopolist de markt kan splitsen en de groepen een verschillende prijsgevoeligheid hebben. Per deelmarkt kies je q waar MO = MK.",
+   "uo": [
+    "Koos je 10 euro met een winst van 6 euro? Dan verkoop je hij dan alleen aan Ali. 8 euro levert meer op. Zo hoort het: 2 × (8 − 4).",
+    "Klopt: 2 × (8 − 4), dus het antwoord is 8 euro met een winst van 8 euro.",
+    "Koos je 6 euro met een winst van 6 euro? Dan verkoop je hij aan drie voor 18 min 12 = 6. 8 euro levert 8 op. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 4 euro met een winst van 0 euro? Dan lever je dat niets op. 8 euro levert 8 op. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat is de beste enkele prijs voor Ali, Bo en Cas, en hoeveel winst levert die op?",
+   "ctx": "Een monopolist verkoopt één eenheid per klant met marginale kosten van 4 euro. Ali wil maximaal 10 euro betalen, Bo maximaal 8 euro en Cas maximaal 6 euro."
+  },
+  {
+   "v": "Hoeveel winst maakt hij met volledige prijsdiscriminatie?",
+   "o": [
+    "8 euro",
+    "24 euro",
+    "18 euro",
+    "12 euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "Prijsdiscriminatie loont als de monopolist de markt kan splitsen en de groepen een verschillende prijsgevoeligheid hebben. Per deelmarkt kies je q waar MO = MK.",
+   "uo": [
+    "Koos je 8 euro? Dan is dat de winst bij één prijs. Bij volledige discriminatie is het 12. Zo hoort het: 24 − 12.",
+    "Koos je 24 euro? Dan is dat de TO. De kosten van 12 gaan eraf: 12. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 18 euro? Dan is dat de TO bij 6 euro. Volledige discriminatie geeft 12. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 24 − 12, dus het antwoord is 12 euro. Dit is de juiste stap in de som."
+   ],
+   "uh": "Hoeveel winst maakt hij met volledige prijsdiscriminatie?",
+   "ctx": "Een monopolist verkoopt één eenheid per klant met marginale kosten van 4 euro. Ali wil maximaal 10 euro betalen, Bo maximaal 8 euro en Cas maximaal 6 euro."
+  },
+  {
+   "v": "Hoeveel consumentensurplus houdt Ali over bij volledige prijsdiscriminatie?",
+   "o": [
+    "nul",
+    "2 euro",
+    "10 euro",
+    "4 euro"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "Prijsdiscriminatie loont als de monopolist de markt kan splitsen en de groepen een verschillende prijsgevoeligheid hebben. Per deelmarkt kies je q waar MO = MK.",
+   "uo": [
+    "Klopt: alles afgeroomd, dus het antwoord is nul. Dit is de juiste stap in de som.",
+    "Koos je 2 euro? Dan is dat bij één prijs van 8. Bij volledige discriminatie is het nul. Zo hoort het: alles afgeroomd.",
+    "Koos je 10 euro? Dan is dat niet zo. Het is nul. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 4 euro? Dan is dat niet zo. Het is nul. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel consumentensurplus houdt Ali over bij volledige prijsdiscriminatie?",
+   "ctx": "Een monopolist verkoopt één eenheid per klant met marginale kosten van 4 euro. Ali wil maximaal 10 euro betalen, Bo maximaal 8 euro en Cas maximaal 6 euro."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een bioscoop heeft marginale kosten van 4 euro per bezoeker. De vraag van volwassenen is P = 20 − q en die van studenten P = 12 − q (P in euro, q in bezoekers per voorstelling). Studentenpassen worden gecontroleerd. De directeur overweegt twee prijzen.",
+   "v": "Bereken prijs, afzet en winst per deelmarkt en de totale winst.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Volwassenen: q = 8, P = 12, winst 64 (1p). Studenten: q = 4, P = 8, winst 16 (1p). Totaal 80 euro (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Dezelfde bioscoop vraagt aan iedereen dezelfde prijs. De totale vraag is dan P = 16 − q/2 voor prijzen tot 12 euro, met marginale kosten van 4 euro. De directeur vergelijkt die winst met die van prijsdiscriminatie.",
+   "v": "Bereken de winst bij één prijs en vergelijk met 80.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "MO = 16 − q = 4 geeft q = 12 en P = 10 (1p). Winst = 6 × 12 = 72 (1p). Prijsdiscriminatie (80) levert meer op dan één prijs (72) (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een monopolist verkoopt één eenheid per klant met marginale kosten van 4 euro. Ali wil maximaal 10 euro betalen, Bo maximaal 8 euro en Cas maximaal 6 euro. Hij kan de bereidheid van elke klant precies inschatten.",
+   "v": "Bereken de winst bij de beste enkele prijs en bij volledige prijsdiscriminatie.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Beste enkele prijs 8 euro: 2 × 4 = 8 winst (1p). Volledig: 10 + 8 + 6 − 12 = 12 winst (1p). Hogere winst en consumentensurplus nul (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een ziekenhuis vraagt aan particulier verzekerden een hogere prijs dan aan publiek verzekerden voor dezelfde behandeling. Een patiëntenorganisatie noemt dit onrechtvaardig.",
+   "v": "Noem twee voorwaarden voor prijsdiscriminatie en leg uit waarom groepen verschillend betalen.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Marktmacht en doorverkoop onmogelijk (1p). Groepen met verschillende prijsgevoeligheid (1p). De minst gevoelige groep betaalt het meest (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een student beweert dat prijsdiscriminatie altijd slecht is voor alle afnemers. Zijn docent wijst op de studentenkorting.",
+   "v": "Beoordeel die uitspraak.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Studenten betalen minder en kopen zo mogelijk nu wel (1p). Volwassenen betalen meer (1p). De uitspraak is onjuist: voor sommige afnemers is het gunstig (1p)."
+  }
+ ]
+}
