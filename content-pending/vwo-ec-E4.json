@@ -1,0 +1,640 @@
+{
+ "id": "E4",
+ "lo": "ec.E.4",
+ "gs": 2,
+ "naam": "Nominale en reële grootheden: reële rente en inflatie",
+ "beschrijving": "Je onderscheidt nominale en reële grootheden, rekent een nominaal bedrag om naar een reëel bedrag met een prijsindex en bepaalt de reële rente en de reële groei.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Nominaal en reëel",
+  "Omrekenen met een prijsindex",
+  "Reële groei",
+  "Reële rente",
+  "Nominale en reële grootheden in situaties"
+ ],
+ "sam": "Nominale grootheden zijn uitgedrukt in geld van dat moment, reële grootheden zijn gecorrigeerd voor prijsveranderingen en meten koopkracht. Je rekent om met reëel = nominaal gedeeld door de prijsindex maal 100. Reële groei en reële rente zijn bij benadering de nominale waarde min de inflatie. Bij vergelijkingen over de tijd gebruik je reële grootheden.",
+ "begrippen": [
+  {
+   "t": "Nominaal",
+   "d": "In geld van dat moment, zonder prijscorrectie."
+  },
+  {
+   "t": "Reëel",
+   "d": "Gecorrigeerd voor prijsveranderingen."
+  },
+  {
+   "t": "Prijsindex",
+   "d": "Meet de prijsontwikkeling ten opzichte van het basisjaar."
+  },
+  {
+   "t": "Inflatie",
+   "d": "Algemene prijsstijging."
+  },
+  {
+   "t": "Reële groei",
+   "d": "Nominale groei gecorrigeerd voor inflatie."
+  },
+  {
+   "t": "Reële rente",
+   "d": "Nominale rente gecorrigeerd voor inflatie."
+  },
+  {
+   "t": "Koopkracht",
+   "d": "Wat je met geld kunt kopen."
+  },
+  {
+   "t": "Basisjaar",
+   "d": "Jaar met prijsindex 100."
+  },
+  {
+   "t": "Nominaal inkomen",
+   "d": "Inkomen in euro van dat moment."
+  },
+  {
+   "t": "Reëel inkomen",
+   "d": "Inkomen gecorrigeerd voor prijzen."
+  },
+  {
+   "t": "Bbp",
+   "d": "Waarde van de productie in een land."
+  },
+  {
+   "t": "Deflatie",
+   "d": "Algemene prijsdaling."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Een grootheid in geld van dat moment, zonder correctie voor prijzen. Hoe heet dat?",
+   "o": [
+    "reëel",
+    "nominaal",
+    "relatief",
+    "marginaal"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Reëel = nominaal gedeeld door de prijsindex maal 100. Reële groei is ongeveer nominale groei min inflatie. Reële rente is ongeveer nominale rente min inflatie.",
+   "uo": [
+    "Koos je reëel? Dan is dat gecorrigeerd voor prijzen. Zonder correctie is nominaal. Zo hoort het: geld nu.",
+    "Klopt: geld nu, dus het antwoord is nominaal. Dit is de juiste stap in de som.",
+    "Koos je relatief? Dan is dat een vergelijking. Zonder correctie is nominaal. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je marginaal? Dan is dat het extra. Zonder correctie is nominaal. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een grootheid in geld van dat moment, zonder correctie voor prijzen. Hoe heet dat?"
+  },
+  {
+   "v": "Een grootheid gecorrigeerd voor prijsveranderingen. Hoe heet dat?",
+   "o": [
+    "nominaal",
+    "absoluut",
+    "gemiddeld",
+    "reëel"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Reëel = nominaal gedeeld door de prijsindex maal 100. Reële groei is ongeveer nominale groei min inflatie. Reële rente is ongeveer nominale rente min inflatie.",
+   "uo": [
+    "Koos je nominaal? Dan is dat zonder correctie. Gecorrigeerd is reëel. Zo hoort het: koopkracht.",
+    "Koos je absoluut? Dan is dat niet gecorrigeerd. Gecorrigeerd is reëel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je gemiddeld? Dan is dat geen correctie. Gecorrigeerd is reëel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: koopkracht, dus het antwoord is reëel. Dit is de juiste stap in de som."
+   ],
+   "uh": "Een grootheid gecorrigeerd voor prijsveranderingen. Hoe heet dat?"
+  },
+  {
+   "v": "Hoe reken je nominaal om naar reëel?",
+   "o": [
+    "nominaal delen door de prijsindex maal 100",
+    "nominaal maal de prijsindex gedeeld door honderd",
+    "nominaal plus de prijsindex",
+    "nominaal min de prijsindex"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Reëel = nominaal gedeeld door de prijsindex maal 100. Reële groei is ongeveer nominale groei min inflatie. Reële rente is ongeveer nominale rente min inflatie.",
+   "uo": [
+    "Klopt: delen, dus het antwoord is nominaal delen door de prijsindex maal 100.",
+    "Koos je nominaal maal de prijsindex gedeeld door honderd? Dan vermenigvuldig je dan. Je deelt door de prijsindex. Zo hoort het: delen.",
+    "Koos je nominaal plus de prijsindex? Dan tel je dan op. Je deelt door de prijsindex. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je nominaal min de prijsindex? Dan trek je dan af. Je deelt door de prijsindex. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe reken je nominaal om naar reëel?"
+  },
+  {
+   "v": "Het nominale inkomen stijgt 10% bij 10% inflatie. Hoe groot is de reële groei ongeveer?",
+   "o": [
+    "ongeveer 10%",
+    "ongeveer 20%",
+    "ongeveer 0%",
+    "ongeveer −10%"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 2,
+   "u": "Reëel = nominaal gedeeld door de prijsindex maal 100. Reële groei is ongeveer nominale groei min inflatie. Reële rente is ongeveer nominale rente min inflatie.",
+   "uo": [
+    "Koos je ongeveer 10%? Dan is dat de nominale groei. De reële groei is 10 − 10 = 0. Zo hoort het: 10 − 10.",
+    "Koos je ongeveer 20%? Dan tel je op. De reële groei is 10 − 10 = 0. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 10 − 10, dus het antwoord is ongeveer 0%. Dit is de juiste stap in de som.",
+    "Koos je ongeveer −10%? Dan is dat niet zo. 10 − 10 = 0. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Het nominale inkomen stijgt 10% bij 10% inflatie. Hoe groot is de reële groei ongeveer?"
+  },
+  {
+   "v": "Hoe luidt de reële rente bij benadering?",
+   "o": [
+    "nominale rente plus inflatie",
+    "nominale rente min inflatie",
+    "inflatie min nominale rente",
+    "nominale rente gedeeld door inflatie"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 3,
+   "u": "Reëel = nominaal gedeeld door de prijsindex maal 100. Reële groei is ongeveer nominale groei min inflatie. Reële rente is ongeveer nominale rente min inflatie.",
+   "uo": [
+    "Koos je nominale rente plus inflatie? Dan tel je dan op. Het is rente min inflatie. Zo hoort het: benadering.",
+    "Klopt: benadering, dus het antwoord is nominale rente min inflatie.",
+    "Koos je inflatie min nominale rente? Dan draai je om. Het is nominale rente min inflatie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je nominale rente gedeeld door inflatie? Dan deel je dan. Het is rente min inflatie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe luidt de reële rente bij benadering?"
+  },
+  {
+   "v": "Waarom gebruik je reële grootheden bij vergelijkingen over de tijd?",
+   "o": [
+    "omdat nominale bedragen in de loop van de tijd nooit veranderen",
+    "omdat reële bedragen altijd stijgen",
+    "omdat prijzen vaststaan",
+    "nominale bedragen stijgen ook door inflatie"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 4,
+   "u": "Reëel = nominaal gedeeld door de prijsindex maal 100. Reële groei is ongeveer nominale groei min inflatie. Reële rente is ongeveer nominale rente min inflatie.",
+   "uo": [
+    "Koos je omdat nominale bedragen in de loop van de tijd nooit veranderen? Dan is dat niet zo. Ze stijgen door inflatie.",
+    "Koos je omdat reële bedragen altijd stijgen? Dan is dat niet zo. Nominale bedragen stijgen door inflatie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat prijzen vaststaan? Dan is dat niet zo. Nominale bedragen stijgen door inflatie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: inflatie, dus het antwoord is nominale bedragen stijgen ook door inflatie."
+   ],
+   "uh": "Waarom gebruik je reële grootheden bij vergelijkingen over de tijd?"
+  },
+  {
+   "v": "Wat meet een reëel inkomen?",
+   "o": [
+    "de koopkracht",
+    "alleen het bedrag op de loonstrook",
+    "het aantal werkuren",
+    "de belasting"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 0,
+   "u": "Reëel = nominaal gedeeld door de prijsindex maal 100. Reële groei is ongeveer nominale groei min inflatie. Reële rente is ongeveer nominale rente min inflatie.",
+   "uo": [
+    "Klopt: koopkracht, dus het antwoord is de koopkracht.",
+    "Koos je alleen het bedrag op de loonstrook? Dan is dat nominaal. Reëel meet koopkracht. Zo hoort het: koopkracht.",
+    "Koos je het aantal werkuren? Dan is dat niet zo. Reëel meet koopkracht. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de belasting? Dan is dat niet zo. Reëel meet koopkracht. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat meet een reëel inkomen?"
+  },
+  {
+   "v": "Waarom zegt een nominale stijging niet alles over de welvaart?",
+   "o": [
+    "omdat nominale bedragen verdwijnen",
+    "omdat nominale bedragen altijd dalen",
+    "de prijzen kunnen ook gestegen zijn",
+    "omdat nominale bedragen reëel zijn"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Reëel = nominaal gedeeld door de prijsindex maal 100. Reële groei is ongeveer nominale groei min inflatie. Reële rente is ongeveer nominale rente min inflatie.",
+   "uo": [
+    "Koos je omdat nominale bedragen verdwijnen? Dan is dat niet zo. De prijzen kunnen ook gestegen zijn. Zo hoort het: prijzen.",
+    "Koos je omdat nominale bedragen altijd dalen? Dan is dat niet zo. De prijzen kunnen ook gestegen zijn. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: prijzen, dus het antwoord is de prijzen kunnen ook gestegen zijn.",
+    "Koos je omdat nominale bedragen reëel zijn? Dan is dat niet zo. De prijzen kunnen ook gestegen zijn. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom zegt een nominale stijging niet alles over de welvaart?",
+   "ctx": "Een nominale grootheid is uitgedrukt in geld van dat moment, zonder correctie voor prijsveranderingen. Een reële grootheid is gecorrigeerd voor prijsveranderingen en meet wat je er werkelijk mee kunt kopen: de koopkracht."
+  },
+  {
+   "v": "Bij prijsindex 125 is nominaal 2 500 euro hoeveel reëel?",
+   "o": [
+    "31 250 euro",
+    "2 000 euro",
+    "2 375 euro",
+    "2 625 euro"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Reëel = nominaal gedeeld door de prijsindex maal 100. Reële groei is ongeveer nominale groei min inflatie. Reële rente is ongeveer nominale rente min inflatie.",
+   "uo": [
+    "Koos je 31 250 euro? Dan vermenigvuldig je. Reëel = 2 500 : 1,25 = 2 000. Zo hoort het: 2 500 : 1,25.",
+    "Klopt: 2 500 : 1,25, dus het antwoord is 2 000 euro.",
+    "Koos je 2 375 euro? Dan trek je 125 af. Reëel = 2 500 : 1,25 = 2 000. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 2 625 euro? Dan tel je 125 erbij. Reëel = 2 500 : 1,25 = 2 000. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bij prijsindex 125 is nominaal 2 500 euro hoeveel reëel?",
+   "ctx": "Je rekent om van nominaal naar reëel door te delen door de prijsindex en te vermenigvuldigen met 100: reëel = nominaal : prijsindex × 100. Bij een prijsindex van 110 is 2 200 euro nominaal gelijk aan 2 000 euro reëel (in prijzen van het basisjaar)."
+  },
+  {
+   "v": "Wat betekent een prijsindex van 110 ten opzichte van het basisjaar?",
+   "o": [
+    "de prijzen zijn 110% lager dan in het basisjaar",
+    "de prijzen zijn gelijk",
+    "de prijzen zijn 110 euro hoger",
+    "de prijzen zijn 10% hoger dan in het basisjaar"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Reëel = nominaal gedeeld door de prijsindex maal 100. Reële groei is ongeveer nominale groei min inflatie. Reële rente is ongeveer nominale rente min inflatie.",
+   "uo": [
+    "Koos je de prijzen zijn 110% lager dan in het basisjaar? Dan is dat niet zo. Ze zijn 10% hoger. Zo hoort het: 110.",
+    "Koos je de prijzen zijn gelijk? Dan is dat niet zo. Ze zijn 10% hoger. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de prijzen zijn 110 euro hoger? Dan is dat niet zo. Ze zijn 10% hoger. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 110, dus het antwoord is de prijzen zijn 10% hoger dan in het basisjaar."
+   ],
+   "uh": "Wat betekent een prijsindex van 110 ten opzichte van het basisjaar?",
+   "ctx": "Je rekent om van nominaal naar reëel door te delen door de prijsindex en te vermenigvuldigen met 100: reëel = nominaal : prijsindex × 100. Bij een prijsindex van 110 is 2 200 euro nominaal gelijk aan 2 000 euro reëel (in prijzen van het basisjaar)."
+  },
+  {
+   "v": "Nominale groei 8% en inflatie 3%. Hoe groot is de reële groei ongeveer?",
+   "o": [
+    "ongeveer 5%",
+    "ongeveer 11%",
+    "ongeveer 8%",
+    "ongeveer 3%"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Reëel = nominaal gedeeld door de prijsindex maal 100. Reële groei is ongeveer nominale groei min inflatie. Reële rente is ongeveer nominale rente min inflatie.",
+   "uo": [
+    "Klopt: 8 − 3, dus het antwoord is ongeveer 5%. Dit is de juiste stap in de som.",
+    "Koos je ongeveer 11%? Dan tel je op. De reële groei is 8 − 3 = 5. Zo hoort het: 8 − 3.",
+    "Koos je ongeveer 8%? Dan is dat de nominale groei. De reële groei is 5. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ongeveer 3%? Dan is dat de inflatie. De reële groei is 5. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Nominale groei 8% en inflatie 3%. Hoe groot is de reële groei ongeveer?",
+   "ctx": "Reële groei is de groei na correctie voor prijsstijging. Een nominaal inkomen dat 10% stijgt bij 10% inflatie, groeit reëel niet. Bij benadering geldt: reële groei ≈ nominale groei min inflatie."
+  },
+  {
+   "v": "Nominale groei 2% en inflatie 4%. Wat zegt dat over de reële groei?",
+   "o": [
+    "ze is positief",
+    "ze is nul",
+    "ze is negatief, ongeveer −2%",
+    "ze is positief, ongeveer 6%"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Reëel = nominaal gedeeld door de prijsindex maal 100. Reële groei is ongeveer nominale groei min inflatie. Reële rente is ongeveer nominale rente min inflatie.",
+   "uo": [
+    "Koos je ze is positief? Dan is dat niet zo. 2 − 4 is negatief. Zo hoort het: 2 − 4.",
+    "Koos je ze is nul? Dan is dat niet zo. 2 − 4 = −2. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 2 − 4, dus het antwoord is ze is negatief, ongeveer −2%.",
+    "Koos je ze is positief, ongeveer 6%? Dan tel je op. 2 − 4 = −2. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Nominale groei 2% en inflatie 4%. Wat zegt dat over de reële groei?",
+   "ctx": "Reële groei is de groei na correctie voor prijsstijging. Een nominaal inkomen dat 10% stijgt bij 10% inflatie, groeit reëel niet. Bij benadering geldt: reële groei ≈ nominale groei min inflatie."
+  },
+  {
+   "v": "Nominale rente 6%, inflatie 2%. Hoe groot is de reële rente ongeveer?",
+   "o": [
+    "ongeveer 12%",
+    "ongeveer 4%",
+    "ongeveer 6%",
+    "ongeveer 3%"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Reëel = nominaal gedeeld door de prijsindex maal 100. Reële groei is ongeveer nominale groei min inflatie. Reële rente is ongeveer nominale rente min inflatie.",
+   "uo": [
+    "Koos je ongeveer 12%? Dan tel je op. De reële rente is 6 − 2 = 4. Zo hoort het: 6 − 2.",
+    "Klopt: 6 − 2, dus het antwoord is ongeveer 4%. Dit is de juiste stap in de som.",
+    "Koos je ongeveer 6%? Dan is dat de nominale rente. De reële is 4. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ongeveer 3%? Dan deel je. De reële rente is 6 − 2 = 4. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Nominale rente 6%, inflatie 2%. Hoe groot is de reële rente ongeveer?",
+   "ctx": "De reële rente is de rente gecorrigeerd voor inflatie en meet de werkelijke groei van koopkracht van gespaard geld. Bij benadering is reële rente ≈ nominale rente min inflatie. Precies: (1 + nominale rente) : (1 + inflatie) − 1."
+  },
+  {
+   "v": "Spaarders krijgen 2% terwijl de prijzen 3% stijgen. Hoe verandert hun koopkracht ongeveer?",
+   "o": [
+    "ze stijgt met ongeveer 1%",
+    "ze stijgt met ongeveer 5%",
+    "ze blijft gelijk op 2%",
+    "ze daalt met ongeveer 1%"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Reëel = nominaal gedeeld door de prijsindex maal 100. Reële groei is ongeveer nominale groei min inflatie. Reële rente is ongeveer nominale rente min inflatie.",
+   "uo": [
+    "Koos je ze stijgt met ongeveer 1%? Dan vergeet je het teken. Het is 2 − 3 = −1. Zo hoort het: 2 − 3.",
+    "Koos je ze stijgt met ongeveer 5%? Dan tel je op. De reële rente is 2 − 3 = −1. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze blijft gelijk op 2%? Dan is dat de nominale rente. De koopkracht daalt met 1. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 2 − 3, dus het antwoord is ze daalt met ongeveer 1%."
+   ],
+   "uh": "Spaarders krijgen 2% terwijl de prijzen 3% stijgen. Hoe verandert hun koopkracht ongeveer?",
+   "ctx": "De reële rente is de rente gecorrigeerd voor inflatie en meet de werkelijke groei van koopkracht van gespaard geld. Bij benadering is reële rente ≈ nominale rente min inflatie. Precies: (1 + nominale rente) : (1 + inflatie) − 1."
+  },
+  {
+   "v": "Een nominaal bbp stijgt 5% bij 5% inflatie. Wat gebeurt er met de productie?",
+   "o": [
+    "die verandert reëel niet",
+    "die stijgt reëel met 5% omdat de bedragen hoger zijn",
+    "die daalt 5%",
+    "die verdubbelt"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "Reëel = nominaal gedeeld door de prijsindex maal 100. Reële groei is ongeveer nominale groei min inflatie. Reële rente is ongeveer nominale rente min inflatie.",
+   "uo": [
+    "Klopt: 0%, dus het antwoord is die verandert reëel niet.",
+    "Koos je die stijgt reëel met 5% omdat de bedragen hoger zijn? Dan is dat de nominale groei. Reëel is er geen groei. Zo hoort het: 0%.",
+    "Koos je die daalt 5%? Dan is dat niet zo. Reëel is er geen groei. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je die verdubbelt? Dan is dat niet zo. Reëel is er geen groei. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een nominaal bbp stijgt 5% bij 5% inflatie. Wat gebeurt er met de productie?",
+   "ctx": "Bij vergelijkingen over tijd moet je reële grootheden gebruiken, omdat nominale bedragen ook stijgen door inflatie. Een stijgend nominaal bbp betekent niet per se meer productie. Wie sparen of lonen beoordeelt, kijkt naar de reële uitkomst."
+  },
+  {
+   "v": "Hoeveel is het loon van 2 200 euro reëel waard in prijzen van het basisjaar?",
+   "o": [
+    "24 200 euro",
+    "2 090 euro",
+    "2 000 euro",
+    "2 310 euro"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 1,
+   "u": "Reëel = nominaal gedeeld door de prijsindex maal 100. Reële groei is ongeveer nominale groei min inflatie. Reële rente is ongeveer nominale rente min inflatie.",
+   "uo": [
+    "Koos je 24 200 euro? Dan vermenigvuldig je. Reëel = 2 200 : 1,10 = 2 000. Zo hoort het: 2 200 : 1,10.",
+    "Koos je 2 090 euro? Dan trek je 110 af. Reëel = 2 200 : 1,10 = 2 000. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 2 200 : 1,10, dus het antwoord is 2 000 euro.",
+    "Koos je 2 310 euro? Dan tel je 110 erbij. Reëel = 2 200 : 1,10 = 2 000. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel is het loon van 2 200 euro reëel waard in prijzen van het basisjaar?",
+   "ctx": "Het nominale loon van een werknemer stijgt van 2 000 naar 2 200 euro per maand (+10%). Tegelijk stijgt de prijsindex van 100 naar 110."
+  },
+  {
+   "v": "Hoe groot is de reële groei van het loon?",
+   "o": [
+    "10%",
+    "0%",
+    "20%",
+    "−10%"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 2,
+   "u": "Reëel = nominaal gedeeld door de prijsindex maal 100. Reële groei is ongeveer nominale groei min inflatie. Reële rente is ongeveer nominale rente min inflatie.",
+   "uo": [
+    "Koos je 10%? Dan is dat de nominale groei. Reëel is het loon gelijk gebleven. Zo hoort het: 2 000 naar 2 000.",
+    "Klopt: 2 000 naar 2 000, dus het antwoord is 0%. Dit is de juiste stap in de som.",
+    "Koos je 20%? Dan tel je op. Reëel is het loon gelijk gebleven. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je −10%? Dan is dat niet zo. Reëel is er geen verandering. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe groot is de reële groei van het loon?",
+   "ctx": "Het nominale loon van een werknemer stijgt van 2 000 naar 2 200 euro per maand (+10%). Tegelijk stijgt de prijsindex van 100 naar 110."
+  },
+  {
+   "v": "Wat concludeert de werknemer over zijn koopkracht?",
+   "o": [
+    "zijn koopkracht is met 10% gestegen",
+    "zijn koopkracht is met 10% gedaald",
+    "zijn koopkracht is verdubbeld",
+    "zijn koopkracht is gelijk gebleven"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Reëel = nominaal gedeeld door de prijsindex maal 100. Reële groei is ongeveer nominale groei min inflatie. Reële rente is ongeveer nominale rente min inflatie.",
+   "uo": [
+    "Koos je zijn koopkracht is met 10% gestegen? Dan is dat de nominale stijging. De koopkracht is gelijk gebleven. Zo hoort het: geen reële groei.",
+    "Koos je zijn koopkracht is met 10% gedaald? Dan is dat niet zo. De koopkracht is gelijk gebleven. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je zijn koopkracht is verdubbeld? Dan is dat niet zo. De koopkracht is gelijk gebleven. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: geen reële groei, dus het antwoord is zijn koopkracht is gelijk gebleven."
+   ],
+   "uh": "Wat concludeert de werknemer over zijn koopkracht?",
+   "ctx": "Het nominale loon van een werknemer stijgt van 2 000 naar 2 200 euro per maand (+10%). Tegelijk stijgt de prijsindex van 100 naar 110."
+  },
+  {
+   "v": "Op de eerste rekening staat 1 000 euro. Hoeveel is dat na een jaar nominaal?",
+   "o": [
+    "1 060 euro",
+    "1 006 euro",
+    "1 600 euro",
+    "1 040 euro"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "Reëel = nominaal gedeeld door de prijsindex maal 100. Reële groei is ongeveer nominale groei min inflatie. Reële rente is ongeveer nominale rente min inflatie.",
+   "uo": [
+    "Klopt: 1 000 × 1,06, dus het antwoord is 1 060 euro.",
+    "Koos je 1 006 euro? Dan neem je 0,6%. Nominaal is 1 000 × 1,06 = 1 060. Zo hoort het: 1 000 × 1,06.",
+    "Koos je 1 600 euro? Dan neem je 60%. Nominaal is 1 000 × 1,06 = 1 060. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 1 040 euro? Dan is dat de reële rente van ongeveer 4%. Nominaal 1 060. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Op de eerste rekening staat 1 000 euro. Hoeveel is dat na een jaar nominaal?",
+   "ctx": "Een spaarrekening geeft 6% nominale rente per jaar. De inflatie is 2%. Een andere spaarrekening geeft 2% rente terwijl de inflatie 3% is."
+  },
+  {
+   "v": "Dat bedrag van 1 060 euro: wat is het ongeveer reëel waard bij 2% inflatie?",
+   "o": [
+    "ongeveer 1 081 euro",
+    "ongeveer 1 058 euro",
+    "ongeveer 1 039 euro",
+    "ongeveer 1 000 euro"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Reëel = nominaal gedeeld door de prijsindex maal 100. Reële groei is ongeveer nominale groei min inflatie. Reële rente is ongeveer nominale rente min inflatie.",
+   "uo": [
+    "Koos je ongeveer 1 081 euro? Dan vermenigvuldig je. Reëel = 1 060 : 1,02 ≈ 1 039. Zo hoort het: 1 060 : 1,02.",
+    "Koos je ongeveer 1 058 euro? Dan trek je 2 af. Reëel = 1 060 : 1,02 ≈ 1 039. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 1 060 : 1,02, dus het antwoord is ongeveer 1 039 euro.",
+    "Koos je ongeveer 1 000 euro? Dan is dat het beginbedrag. Reëel = 1 060 : 1,02 ≈ 1 039. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Dat bedrag van 1 060 euro: wat is het ongeveer reëel waard bij 2% inflatie?",
+   "ctx": "Een spaarrekening geeft 6% nominale rente per jaar. De inflatie is 2%. Een andere spaarrekening geeft 2% rente terwijl de inflatie 3% is."
+  },
+  {
+   "v": "Welke rekening is voor de spaarder in koopkracht beter?",
+   "o": [
+    "de tweede, want 2% is laag en veilig",
+    "de eerste, met een positieve reële rente",
+    "ze zijn gelijk",
+    "geen van beide"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Reëel = nominaal gedeeld door de prijsindex maal 100. Reële groei is ongeveer nominale groei min inflatie. Reële rente is ongeveer nominale rente min inflatie.",
+   "uo": [
+    "Koos je de tweede, want 2% is laag en veilig? Dan is dat niet zo. De reële rente is negatief. Zo hoort het: 4 tegen −1.",
+    "Klopt: 4 tegen −1, dus het antwoord is de eerste, met een positieve reële rente.",
+    "Koos je ze zijn gelijk? Dan is dat niet zo. 4% tegen −1%. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je geen van beide? Dan is dat niet zo. De eerste groeit in koopkracht. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke rekening is voor de spaarder in koopkracht beter?",
+   "ctx": "Een spaarrekening geeft 6% nominale rente per jaar. De inflatie is 2%. Een andere spaarrekening geeft 2% rente terwijl de inflatie 3% is."
+  },
+  {
+   "v": "Hoeveel is het bbp van 550 miljard reëel waard in prijzen van het basisjaar?",
+   "o": [
+    "6 050 miljard euro",
+    "495 miljard euro",
+    "550 miljard euro",
+    "500 miljard euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Reëel = nominaal gedeeld door de prijsindex maal 100. Reële groei is ongeveer nominale groei min inflatie. Reële rente is ongeveer nominale rente min inflatie.",
+   "uo": [
+    "Koos je 6 050 miljard euro? Dan vermenigvuldig je. Reëel = 550 : 1,10 = 500. Zo hoort het: 550 : 1,10.",
+    "Koos je 495 miljard euro? Dan trek je 10% af. Reëel = 550 : 1,10 = 500. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 550 miljard euro? Dan is dat het nominale bedrag. Reëel = 500. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 550 : 1,10, dus het antwoord is 500 miljard euro."
+   ],
+   "uh": "Hoeveel is het bbp van 550 miljard reëel waard in prijzen van het basisjaar?",
+   "ctx": "Het nominale bbp van een land stijgt van 500 naar 550 miljard euro. De prijsindex stijgt in dezelfde periode van 100 naar 110. In het basisjaar is de prijsindex 100."
+  },
+  {
+   "v": "Hoe groot is de reële groei van het bbp?",
+   "o": [
+    "0%",
+    "10%",
+    "50%",
+    "−10%"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Reëel = nominaal gedeeld door de prijsindex maal 100. Reële groei is ongeveer nominale groei min inflatie. Reële rente is ongeveer nominale rente min inflatie.",
+   "uo": [
+    "Klopt: 500 naar 500, dus het antwoord is 0%. Dit is de juiste stap in de som.",
+    "Koos je 10%? Dan is dat de nominale groei. Reëel is er geen groei. Zo hoort het: 500 naar 500.",
+    "Koos je 50%? Dan neem je het verschil in absolute bedragen. Reëel is er geen groei. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je −10%? Dan is dat niet zo. Reëel is er geen groei. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe groot is de reële groei van het bbp?",
+   "ctx": "Het nominale bbp van een land stijgt van 500 naar 550 miljard euro. De prijsindex stijgt in dezelfde periode van 100 naar 110. In het basisjaar is de prijsindex 100."
+  },
+  {
+   "v": "Wat zegt het nominaal stijgende bbp over de productie?",
+   "o": [
+    "de productie is met 10% gestegen omdat het bbp 10% hoger is",
+    "de productie is gedaald",
+    "niets, want de stijging is alleen inflatie",
+    "de productie is verdubbeld"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Reëel = nominaal gedeeld door de prijsindex maal 100. Reële groei is ongeveer nominale groei min inflatie. Reële rente is ongeveer nominale rente min inflatie.",
+   "uo": [
+    "Koos je de productie is met 10% gestegen omdat het bbp 10% hoger is? Dan is dat niet zo. De stijging komt van de prijzen.",
+    "Koos je de productie is gedaald? Dan is dat niet zo. De productie is gelijk gebleven. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: alleen prijzen, dus het antwoord is niets, want de stijging is alleen inflatie.",
+    "Koos je de productie is verdubbeld? Dan is dat niet zo. De productie is gelijk gebleven. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat zegt het nominaal stijgende bbp over de productie?",
+   "ctx": "Het nominale bbp van een land stijgt van 500 naar 550 miljard euro. De prijsindex stijgt in dezelfde periode van 100 naar 110. In het basisjaar is de prijsindex 100."
+  },
+  {
+   "v": "Precieze reële rente bij 5% nominaal en 2% inflatie: ongeveer?",
+   "o": [
+    "3%",
+    "2,94%",
+    "7,05%",
+    "2,5%"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Reëel = nominaal gedeeld door de prijsindex maal 100. Reële groei is ongeveer nominale groei min inflatie. Reële rente is ongeveer nominale rente min inflatie.",
+   "uo": [
+    "Koos je 3%? Dan is dat de benadering. De precieze waarde is 2,94%. Zo hoort het: 1,05 : 1,02 − 1.",
+    "Klopt: 1,05 : 1,02 − 1, dus het antwoord is 2,94%. Dit is de juiste stap in de som.",
+    "Koos je 7,05%? Dan tel je op. De precieze waarde is 2,94%. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 2,5%? Dan is dat niet zo. De precieze waarde is 2,94%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Precieze reële rente bij 5% nominaal en 2% inflatie: ongeveer?",
+   "ctx": "De reële rente is de rente gecorrigeerd voor inflatie en meet de werkelijke groei van koopkracht van gespaard geld. Bij benadering is reële rente ≈ nominale rente min inflatie. Precies: (1 + nominale rente) : (1 + inflatie) − 1."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Het nominale loon van een werknemer stijgt van 2 000 naar 2 200 euro per maand (+10%). Tegelijk stijgt de prijsindex van 100 naar 110. De werknemer is blij met zijn loonsverhoging.",
+   "v": "Bereken het reële loon en beoordeel de koopkracht.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "2 200 : 1,10 = 2 000 (1p). Reële groei 0% (1p). De koopkracht is gelijk gebleven (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een spaarrekening geeft 6% nominale rente per jaar. De inflatie is 2%. Een andere spaarrekening geeft 2% rente terwijl de inflatie 3% is. Een spaarder wil de beste kiezen.",
+   "v": "Bereken de reële rente van beide en vergelijk.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Eerste: 6 − 2 = 4% (1p). Tweede: 2 − 3 = −1% (1p). De eerste vergroot koopkracht, de tweede verkleint die (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Het nominale bbp van een land stijgt van 500 naar 550 miljard euro. De prijsindex stijgt in dezelfde periode van 100 naar 110. In het basisjaar is de prijsindex 100. Een politicus zegt dat de economie 10% is gegroeid.",
+   "v": "Beoordeel de uitspraak met het reële bbp.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Reëel bbp = 550 : 1,10 = 500 (1p). Reële groei 0% (1p). De uitspraak is onjuist: het is alleen inflatie (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een bank biedt 5% nominale rente. De verwachte inflatie is 2%. Een klant rekent met de benadering, een ander met de precieze formule.",
+   "v": "Bereken de reële rente met beide methoden.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Benadering: 5 − 2 = 3% (1p). Precies: 1,05 : 1,02 − 1 = 2,94% (1p). Het verschil is klein (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een student zegt dat loon en prijzen altijd even snel stijgen, dus dat het verschil tussen nominaal en reëel niet bestaat. Zijn docent wijst op jaren waarin het loon achterblijft.",
+   "v": "Beoordeel die uitspraak.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Nominaal en reëel verschillen zodra loon en prijzen niet even snel stijgen (1p). Dan wijkt de koopkracht af van het nominale bedrag (1p). De uitspraak is onjuist (1p)."
+  }
+ ]
+}
