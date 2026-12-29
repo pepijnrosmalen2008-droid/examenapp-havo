@@ -1,0 +1,682 @@
+{
+ "id": "E3",
+ "lo": "ec.E.3",
+ "gs": 2,
+ "naam": "Financiële sector en financieel risico: bemiddeling, wanbetaling en informatieasymmetrie",
+ "beschrijving": "Je legt uit hoe de financiële sector tussen spaarders en investeerders bemiddelt en risico verschuift, hoe wanbetaling en informatieasymmetrie de rente beïnvloeden en wat onverwachte inflatie doet met leners en uitleners.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Bemiddeling door de financiële sector",
+  "Risico spreiden en verschuiven",
+  "Wanbetaling",
+  "Informatieasymmetrie",
+  "Inflatierisico"
+ ],
+ "sam": "De financiële sector bemiddelt tussen spaarders en investeerders en verschuift risico van wie dat wil afstaan naar wie het wil dragen. Door veel leningen te spreiden daalt het risico per lening; een risico-opslag dekt de verwachte wanbetaling. Informatieasymmetrie kan goede leners doen afhaken en het risico verhogen. Onverwachte inflatie verschuift koopkracht van uitleners naar leners.",
+ "begrippen": [
+  {
+   "t": "Financiële sector",
+   "d": "Banken, verzekeraars en beleggers die bemiddelen."
+  },
+  {
+   "t": "Bemiddeling",
+   "d": "Spaarders en geldvragers bij elkaar brengen."
+  },
+  {
+   "t": "Risico spreiden",
+   "d": "Veel verschillende leningen verstrekken."
+  },
+  {
+   "t": "Wanbetaling",
+   "d": "Een lening niet terugbetalen."
+  },
+  {
+   "t": "Risico-opslag",
+   "d": "Extra rente voor het risico."
+  },
+  {
+   "t": "Informatieasymmetrie",
+   "d": "De ene partij weet meer dan de andere."
+  },
+  {
+   "t": "Verzekering",
+   "d": "Risico overdragen tegen premie."
+  },
+  {
+   "t": "Portefeuille",
+   "d": "Alle leningen of beleggingen samen."
+  },
+  {
+   "t": "Inflatierisico",
+   "d": "Risico dat geld minder waard wordt."
+  },
+  {
+   "t": "Reële rente",
+   "d": "Nominale rente min inflatie."
+  },
+  {
+   "t": "Onderpand",
+   "d": "Zekerheid bij een lening."
+  },
+  {
+   "t": "Premie",
+   "d": "Prijs voor een verzekering."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Wie brengt de financiële sector bij elkaar?",
+   "o": [
+    "alleen bedrijven die goederen maken en die goederen aan winkels verkopen",
+    "spaarders en investeerders of consumenten die geld nodig hebben",
+    "alleen de overheid",
+    "alleen werknemers"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "De financiële sector bemiddelt en verschuift risico. Wanbetaling en informatieasymmetrie maken leningen duurder; onverwachte inflatie verschuift koopkracht van uitleners naar leners.",
+   "uo": [
+    "Koos je alleen bedrijven die goederen maken en die goederen aan winkels verkopen? Dan is dat niet zo. Het gaat om spaarders en geldvragers.",
+    "Klopt: bemiddeling, dus het antwoord is spaarders en investeerders of consumenten die geld nodig hebben.",
+    "Koos je alleen de overheid? Dan is dat niet zo. Het gaat om spaarders en geldvragers. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je alleen werknemers? Dan is dat niet zo. Het gaat om spaarders en geldvragers. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wie brengt de financiële sector bij elkaar?"
+  },
+  {
+   "v": "Wat doet een bank met het risico van leningen?",
+   "o": [
+    "ze geeft het hele risico door aan elke spaarder afzonderlijk, en houdt zelf niets",
+    "ze verwijdert het risico helemaal",
+    "ze negeert het risico",
+    "ze draagt het risico, zodat spaarders een veilig tegoed hebben"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "De financiële sector bemiddelt en verschuift risico. Wanbetaling en informatieasymmetrie maken leningen duurder; onverwachte inflatie verschuift koopkracht van uitleners naar leners.",
+   "uo": [
+    "Koos je ze geeft het hele risico door aan elke spaarder afzonderlijk, en houdt zelf niets? Dan is dat het tegendeel. De bank draagt het risico.",
+    "Koos je ze verwijdert het risico helemaal? Dan is dat niet zo. De bank draagt het risico. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze negeert het risico? Dan is dat niet zo. De bank draagt het risico. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: risico, dus het antwoord is ze draagt het risico, zodat spaarders een veilig tegoed hebben."
+   ],
+   "uh": "Wat doet een bank met het risico van leningen?"
+  },
+  {
+   "v": "Wat betekent spreiden van leningen?",
+   "o": [
+    "veel verschillende leningen verstrekken",
+    "één grote lening verstrekken aan de allerbeste klant",
+    "alleen aan vrienden lenen",
+    "geen leningen verstrekken"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "De financiële sector bemiddelt en verschuift risico. Wanbetaling en informatieasymmetrie maken leningen duurder; onverwachte inflatie verschuift koopkracht van uitleners naar leners.",
+   "uo": [
+    "Klopt: spreiden, dus het antwoord is veel verschillende leningen verstrekken.",
+    "Koos je één grote lening verstrekken aan de allerbeste klant? Dan is dat het tegendeel. Spreiden is veel leningen. Zo hoort het: spreiden.",
+    "Koos je alleen aan vrienden lenen? Dan is dat niet zo. Spreiden is veel leningen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je geen leningen verstrekken? Dan is dat niet zo. Spreiden is veel leningen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat betekent spreiden van leningen?"
+  },
+  {
+   "v": "Wat is wanbetaling?",
+   "o": [
+    "een lening vervroegd aflossen",
+    "een lening afsluiten",
+    "een lening niet terugbetalen",
+    "rente ontvangen"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 2,
+   "u": "De financiële sector bemiddelt en verschuift risico. Wanbetaling en informatieasymmetrie maken leningen duurder; onverwachte inflatie verschuift koopkracht van uitleners naar leners.",
+   "uo": [
+    "Koos je een lening vervroegd aflossen? Dan is dat het tegendeel. Wanbetaling is niet terugbetalen. Zo hoort het: niet terug.",
+    "Koos je een lening afsluiten? Dan is dat niet zo. Wanbetaling is niet terugbetalen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: niet terug, dus het antwoord is een lening niet terugbetalen.",
+    "Koos je rente ontvangen? Dan is dat niet zo. Wanbetaling is niet terugbetalen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat is wanbetaling?"
+  },
+  {
+   "v": "De ene partij weet meer dan de andere. Hoe heet dat?",
+   "o": [
+    "liquiditeit",
+    "informatieasymmetrie",
+    "inflatie",
+    "spreiding"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 3,
+   "u": "De financiële sector bemiddelt en verschuift risico. Wanbetaling en informatieasymmetrie maken leningen duurder; onverwachte inflatie verschuift koopkracht van uitleners naar leners.",
+   "uo": [
+    "Koos je liquiditeit? Dan is dat snel omzetbaar. Dit is informatieasymmetrie. Zo hoort het: verschil in kennis.",
+    "Klopt: verschil in kennis, dus het antwoord is informatieasymmetrie.",
+    "Koos je inflatie? Dan is dat prijsstijging. Dit is informatieasymmetrie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je spreiding? Dan is dat verdelen van risico. Dit is informatieasymmetrie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "De ene partij weet meer dan de andere. Hoe heet dat?"
+  },
+  {
+   "v": "Wie profiteert van onverwacht hoge inflatie bij een lening met vaste rente?",
+   "o": [
+    "de uitlener",
+    "de bank altijd",
+    "niemand",
+    "de lener"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 4,
+   "u": "De financiële sector bemiddelt en verschuift risico. Wanbetaling en informatieasymmetrie maken leningen duurder; onverwachte inflatie verschuift koopkracht van uitleners naar leners.",
+   "uo": [
+    "Koos je de uitlener? Dan verlies je die koopkracht. De lener profiteert. Zo hoort het: lener.",
+    "Koos je de bank altijd? Dan is dat niet zo. De lener profiteert. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je niemand? Dan is dat niet zo. De lener profiteert. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: lener, dus het antwoord is de lener. Dit is de juiste stap in de som."
+   ],
+   "uh": "Wie profiteert van onverwacht hoge inflatie bij een lening met vaste rente?"
+  },
+  {
+   "v": "Hoe compenseert een bank de kans op wanbetaling?",
+   "o": [
+    "met een risico-opslag in de rente",
+    "met een lagere rente",
+    "met geen rente",
+    "door minder te lenen aan iedereen"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 2,
+   "u": "De financiële sector bemiddelt en verschuift risico. Wanbetaling en informatieasymmetrie maken leningen duurder; onverwachte inflatie verschuift koopkracht van uitleners naar leners.",
+   "uo": [
+    "Klopt: opslag, dus het antwoord is met een risico-opslag in de rente.",
+    "Koos je met een lagere rente? Dan is dat het tegendeel. Ze vraagt een risico-opslag. Zo hoort het: opslag.",
+    "Koos je met geen rente? Dan is dat niet zo. Ze vraagt een risico-opslag. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je door minder te lenen aan iedereen? Dan is dat niet de compensatie. Ze vraagt een risico-opslag. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe compenseert een bank de kans op wanbetaling?"
+  },
+  {
+   "v": "Waarom is bemiddeling door een bank handig voor een spaarder?",
+   "o": [
+    "omdat de bank bij bemiddelen helemaal geen kosten heeft en dus altijd winst maakt",
+    "omdat de rente altijd nul is",
+    "de spaarder hoeft zelf geen lener te zoeken",
+    "omdat de overheid alles regelt"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "De financiële sector bemiddelt en verschuift risico. Wanbetaling en informatieasymmetrie maken leningen duurder; onverwachte inflatie verschuift koopkracht van uitleners naar leners.",
+   "uo": [
+    "Koos je omdat de bank bij bemiddelen helemaal geen kosten heeft en dus altijd winst maakt? Dan is dat niet de reden. De spaarder hoeft niet te zoeken.",
+    "Koos je omdat de rente altijd nul is? Dan is dat niet zo. De spaarder hoeft niet te zoeken. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: zoektijd, dus het antwoord is de spaarder hoeft zelf geen lener te zoeken.",
+    "Koos je omdat de overheid alles regelt? Dan is dat niet de reden. De spaarder hoeft niet te zoeken. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is bemiddeling door een bank handig voor een spaarder?",
+   "ctx": "De financiële sector (banken, verzekeraars, beleggingsfondsen) bemiddelt tussen spaarders die geld over hebben en investeerders of consumenten die geld nodig hebben. Zo komt spaargeld terecht bij wie er productieve investeringen mee doet."
+  },
+  {
+   "v": "Wat gebeurt er met spaargeld via de financiële sector?",
+   "o": [
+    "het verdwijnt uit de economie en wordt niet meer gebruikt",
+    "het komt bij investeerders die er productieve investeringen mee doen",
+    "het blijft altijd ongebruikt",
+    "het gaat naar de overheid alleen"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "De financiële sector bemiddelt en verschuift risico. Wanbetaling en informatieasymmetrie maken leningen duurder; onverwachte inflatie verschuift koopkracht van uitleners naar leners.",
+   "uo": [
+    "Koos je het verdwijnt uit de economie en wordt niet meer gebruikt? Dan is dat niet zo. Het komt bij investeerders. Zo hoort het: investeren.",
+    "Klopt: investeren, dus het antwoord is het komt bij investeerders die er productieve investeringen mee doen.",
+    "Koos je het blijft altijd ongebruikt? Dan is dat niet zo. Het komt bij investeerders. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het gaat naar de overheid alleen? Dan is dat niet zo. Het komt bij investeerders. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat gebeurt er met spaargeld via de financiële sector?",
+   "ctx": "De financiële sector (banken, verzekeraars, beleggingsfondsen) bemiddelt tussen spaarders die geld over hebben en investeerders of consumenten die geld nodig hebben. Zo komt spaargeld terecht bij wie er productieve investeringen mee doet."
+  },
+  {
+   "v": "Hoe verschuift een verzekeraar risico?",
+   "o": [
+    "van wie risico wil dragen naar wie het wil afstaan",
+    "ze verwijdert het risico volledig uit de economie",
+    "ze maakt het risico voor iedereen bijna altijd een stuk groter",
+    "van wie risico wil afstaan naar wie het tegen premie draagt"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "De financiële sector bemiddelt en verschuift risico. Wanbetaling en informatieasymmetrie maken leningen duurder; onverwachte inflatie verschuift koopkracht van uitleners naar leners.",
+   "uo": [
+    "Koos je van wie risico wil dragen naar wie het wil afstaan? Dan is dat omgekeerd. Het gaat van afstaan naar dragen. Zo hoort het: premie.",
+    "Koos je ze verwijdert het risico volledig uit de economie? Dan is dat niet zo. Ze draagt het over tegen premie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze maakt het risico voor iedereen bijna altijd een stuk groter? Dan is dat niet het doel. Ze draagt het over. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: premie, dus het antwoord is van wie risico wil afstaan naar wie het tegen premie draagt."
+   ],
+   "uh": "Hoe verschuift een verzekeraar risico?",
+   "ctx": "Een bank verschuift ook risico: de spaarder krijgt een veilig tegoed, terwijl de bank het risico draagt dat leners niet terugbetalen. Door veel leningen te spreiden, daalt het risico per lening. Een verzekeraar neemt risico over van wie dat niet wil dragen tegen een premie."
+  },
+  {
+   "v": "Waarom daalt het risico per lening door spreiding?",
+   "o": [
+    "verliezen op enkele leners worden gecompenseerd door vele anderen",
+    "omdat leners bij een bank nooit meer wanbetalen omdat ze verplicht zijn te betalen",
+    "omdat de rente nul is",
+    "omdat de bank sluit"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 1,
+   "u": "De financiële sector bemiddelt en verschuift risico. Wanbetaling en informatieasymmetrie maken leningen duurder; onverwachte inflatie verschuift koopkracht van uitleners naar leners.",
+   "uo": [
+    "Klopt: spreiding, dus het antwoord is verliezen op enkele leners worden gecompenseerd door vele anderen.",
+    "Koos je omdat leners bij een bank nooit meer wanbetalen omdat ze verplicht zijn te betalen? Dan is dat niet zo. Enkele verliezen worden opgevangen.",
+    "Koos je omdat de rente nul is? Dan is dat niet de reden. Verliezen worden opgevangen door de rest. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de bank sluit? Dan is dat niet de reden. Verliezen worden opgevangen door de rest. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom daalt het risico per lening door spreiding?",
+   "ctx": "Een bank verschuift ook risico: de spaarder krijgt een veilig tegoed, terwijl de bank het risico draagt dat leners niet terugbetalen. Door veel leningen te spreiden, daalt het risico per lening. Een verzekeraar neemt risico over van wie dat niet wil dragen tegen een premie."
+  },
+  {
+   "v": "Wat moet de risico-opslag dekken?",
+   "o": [
+    "alleen de inflatie die de bank verwacht",
+    "de loonkosten van de bank",
+    "de verwachte verliezen op de hele portefeuille",
+    "de winst van de spaarders"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "De financiële sector bemiddelt en verschuift risico. Wanbetaling en informatieasymmetrie maken leningen duurder; onverwachte inflatie verschuift koopkracht van uitleners naar leners.",
+   "uo": [
+    "Koos je alleen de inflatie die de bank verwacht? Dan is dat niet zo. De opslag dekt verwachte verliezen. Zo hoort het: portefeuille.",
+    "Koos je de loonkosten van de bank? Dan is dat niet de reden. De opslag dekt verwachte verliezen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: portefeuille, dus het antwoord is de verwachte verliezen op de hele portefeuille.",
+    "Koos je de winst van de spaarders? Dan is dat niet de reden. De opslag dekt verwachte verliezen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat moet de risico-opslag dekken?",
+   "ctx": "Wanbetaling is het niet terugbetalen van een lening. De kans erop maakt leningen riskanter; de bank compenseert dat met een risico-opslag in de rente. De opslag moet de verwachte verliezen op de hele portefeuille dekken."
+  },
+  {
+   "v": "Bij een grotere kans op wanbetaling wordt de rente?",
+   "o": [
+    "lager",
+    "hoger",
+    "negatief",
+    "gelijk"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "De financiële sector bemiddelt en verschuift risico. Wanbetaling en informatieasymmetrie maken leningen duurder; onverwachte inflatie verschuift koopkracht van uitleners naar leners.",
+   "uo": [
+    "Koos je lager? Dan is dat het tegendeel. Meer kans geeft een hogere rente. Zo hoort het: kans.",
+    "Klopt: kans, dus het antwoord is hoger. Dit is de juiste stap in de som.",
+    "Koos je negatief? Dan is dat niet zo. Meer kans geeft een hogere rente. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je gelijk? Dan is dat niet zo. Meer kans geeft een hogere rente. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bij een grotere kans op wanbetaling wordt de rente?",
+   "ctx": "Wanbetaling is het niet terugbetalen van een lening. De kans erop maakt leningen riskanter; de bank compenseert dat met een risico-opslag in de rente. De opslag moet de verwachte verliezen op de hele portefeuille dekken."
+  },
+  {
+   "v": "Wie weet in een lening beter of terugbetaling lukt?",
+   "o": [
+    "de bank",
+    "de overheid",
+    "de spaarder",
+    "de lener"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "De financiële sector bemiddelt en verschuift risico. Wanbetaling en informatieasymmetrie maken leningen duurder; onverwachte inflatie verschuift koopkracht van uitleners naar leners.",
+   "uo": [
+    "Koos je de bank? Dan weet je die minder. De lener weet het beter. Zo hoort het: weet meer.",
+    "Koos je de overheid? Dan is dat niet zo. De lener weet het beter. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de spaarder? Dan is dat niet zo. De lener weet het beter. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: weet meer, dus het antwoord is de lener. Dit is de juiste stap in de som."
+   ],
+   "uh": "Wie weet in een lening beter of terugbetaling lukt?",
+   "ctx": "Informatieasymmetrie betekent dat de ene partij meer weet dan de andere. Een lener weet beter dan de bank of hij kan terugbetalen. Kan de bank goede en slechte leners niet onderscheiden, dan vraagt ze een gemiddelde, hoge rente; goede leners haken dan af, waardoor het gemiddelde risico stijgt."
+  },
+  {
+   "v": "Wat gebeurt er als goede leners vanwege een gemiddelde rente afhaken?",
+   "o": [
+    "het gemiddelde risico stijgt",
+    "het gemiddelde risico daalt doordat alleen goede leners blijven",
+    "de rente daalt automatisch",
+    "er verandert niets"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 3,
+   "u": "De financiële sector bemiddelt en verschuift risico. Wanbetaling en informatieasymmetrie maken leningen duurder; onverwachte inflatie verschuift koopkracht van uitleners naar leners.",
+   "uo": [
+    "Klopt: selectie, dus het antwoord is het gemiddelde risico stijgt.",
+    "Koos je het gemiddelde risico daalt doordat alleen goede leners blijven? Dan is dat het tegendeel. Het stijgt. Zo hoort het: selectie.",
+    "Koos je de rente daalt automatisch? Dan is dat niet zo. Het risico stijgt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je er verandert niets? Dan is dat niet zo. Het risico stijgt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat gebeurt er als goede leners vanwege een gemiddelde rente afhaken?",
+   "ctx": "Informatieasymmetrie betekent dat de ene partij meer weet dan de andere. Een lener weet beter dan de bank of hij kan terugbetalen. Kan de bank goede en slechte leners niet onderscheiden, dan vraagt ze een gemiddelde, hoge rente; goede leners haken dan af, waardoor het gemiddelde risico stijgt."
+  },
+  {
+   "v": "Wat doet onverwachte inflatie met de koopkracht van de terugbetaling?",
+   "o": [
+    "die is juist meer waard dan de uitlener had verwacht",
+    "die verandert niet",
+    "die is minder waard dan verwacht",
+    "die wordt nul"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "De financiële sector bemiddelt en verschuift risico. Wanbetaling en informatieasymmetrie maken leningen duurder; onverwachte inflatie verschuift koopkracht van uitleners naar leners.",
+   "uo": [
+    "Koos je die is juist meer waard dan de uitlener had verwacht? Dan is dat het tegendeel. Ze is minder waard. Zo hoort het: minder waard.",
+    "Koos je die verandert niet? Dan is dat niet zo. Ze is minder waard. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: minder waard, dus het antwoord is die is minder waard dan verwacht.",
+    "Koos je die wordt nul? Dan is dat niet zo. Ze is minder waard. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat doet onverwachte inflatie met de koopkracht van de terugbetaling?",
+   "ctx": "Onverwachte inflatie verschuift koopkracht van uitleners naar leners: wat teruggegeven wordt is minder waard dan verwacht. Daarom compenseren uitleners voor verwachte inflatie met een hogere rente, en voorzichtige aanbieders eisen een extra opslag bij onzekerheid."
+  },
+  {
+   "v": "Waarom vraagt een uitlener een extra opslag bij onzekere inflatie?",
+   "o": [
+    "omdat leners graag extra rente willen betalen aan de bank",
+    "de kans bestaat dat de terugbetaling minder waard is dan verwacht",
+    "omdat de overheid dat eist",
+    "omdat de rente verboden is"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 4,
+   "u": "De financiële sector bemiddelt en verschuift risico. Wanbetaling en informatieasymmetrie maken leningen duurder; onverwachte inflatie verschuift koopkracht van uitleners naar leners.",
+   "uo": [
+    "Koos je omdat leners graag extra rente willen betalen aan de bank? Dan is dat niet de reden. De uitlener wil zekerheid.",
+    "Klopt: onzeker, dus het antwoord is de kans bestaat dat de terugbetaling minder waard is dan verwacht.",
+    "Koos je omdat de overheid dat eist? Dan is dat niet de reden. De uitlener wil zekerheid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de rente verboden is? Dan is dat niet de reden. De uitlener wil zekerheid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom vraagt een uitlener een extra opslag bij onzekere inflatie?",
+   "ctx": "Onverwachte inflatie verschuift koopkracht van uitleners naar leners: wat teruggegeven wordt is minder waard dan verwacht. Daarom compenseren uitleners voor verwachte inflatie met een hogere rente, en voorzichtige aanbieders eisen een extra opslag bij onzekerheid."
+  },
+  {
+   "v": "Hoeveel euro ontvangt de bank terug van de 97 leners die wel betalen?",
+   "o": [
+    "100 000 euro",
+    "105 000 euro",
+    "97 000 euro",
+    "101 850 euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "De financiële sector bemiddelt en verschuift risico. Wanbetaling en informatieasymmetrie maken leningen duurder; onverwachte inflatie verschuift koopkracht van uitleners naar leners.",
+   "uo": [
+    "Koos je 100 000 euro? Dan is dat het uitgeleende bedrag. 97 × 1 050 = 101 850. Zo hoort het: 97 × 1 050.",
+    "Koos je 105 000 euro? Dan neem je alle 100 leners. 97 × 1 050 = 101 850. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 97 000 euro? Dan vergeet je de rente. 97 × 1 050 = 101 850. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 97 × 1 050, dus het antwoord is 101 850 euro."
+   ],
+   "uh": "Hoeveel euro ontvangt de bank terug van de 97 leners die wel betalen?",
+   "ctx": "Een bank leent 100 000 euro uit aan 100 verschillende leners (1 000 euro elk) tegen 5% rente. Gemiddeld betalen 3 van de 100 leners hun lening en rente niet terug."
+  },
+  {
+   "v": "Wat is de winst van de bank voordat kosten worden afgetrokken?",
+   "o": [
+    "1 850 euro",
+    "5 000 euro",
+    "101 850 euro",
+    "3 000 euro"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "De financiële sector bemiddelt en verschuift risico. Wanbetaling en informatieasymmetrie maken leningen duurder; onverwachte inflatie verschuift koopkracht van uitleners naar leners.",
+   "uo": [
+    "Klopt: 101 850 − 100 000, dus het antwoord is 1 850 euro.",
+    "Koos je 5 000 euro? Dan is dat de rente zonder wanbetaling. De winst is 101 850 − 100 000 = 1 850. Zo hoort het: 101 850 − 100 000.",
+    "Koos je 101 850 euro? Dan is dat de terugbetaling. De winst is 1 850. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 3 000 euro? Dan is dat het verlies op de wanbetalers. De winst is 1 850. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat is de winst van de bank voordat kosten worden afgetrokken?",
+   "ctx": "Een bank leent 100 000 euro uit aan 100 verschillende leners (1 000 euro elk) tegen 5% rente. Gemiddeld betalen 3 van de 100 leners hun lening en rente niet terug."
+  },
+  {
+   "v": "Waarom lukt het de bank winst te maken ondanks drie wanbetalers?",
+   "o": [
+    "omdat wanbetalers uiteindelijk toch altijd terugbetalen aan de bank, ook na jaren",
+    "omdat de bank bij bemiddelen helemaal geen kosten heeft en dus altijd winst maakt",
+    "de rente van 5% over alle leners dekt het verlies op enkele",
+    "omdat de rente nul is"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 1,
+   "u": "De financiële sector bemiddelt en verschuift risico. Wanbetaling en informatieasymmetrie maken leningen duurder; onverwachte inflatie verschuift koopkracht van uitleners naar leners.",
+   "uo": [
+    "Koos je omdat wanbetalers uiteindelijk toch altijd terugbetalen aan de bank, ook na jaren? Dan is dat niet zo. De rente dekt het verlies.",
+    "Koos je omdat de bank bij bemiddelen helemaal geen kosten heeft en dus altijd winst maakt? Dan is dat niet de reden. De rente dekt het verlies.",
+    "Klopt: spreiding, dus het antwoord is de rente van 5% over alle leners dekt het verlies op enkele.",
+    "Koos je omdat de rente nul is? Dan is dat niet zo. De rente dekt het verlies. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom lukt het de bank winst te maken ondanks drie wanbetalers?",
+   "ctx": "Een bank leent 100 000 euro uit aan 100 verschillende leners (1 000 euro elk) tegen 5% rente. Gemiddeld betalen 3 van de 100 leners hun lening en rente niet terug."
+  },
+  {
+   "v": "Wat gebeurt er met de winst als meer dan 5 leners niet terugbetalen?",
+   "o": [
+    "de winst stijgt omdat er meer rente binnenkomt",
+    "de winst wordt negatief",
+    "de winst blijft gelijk",
+    "de bank wordt rijker"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 2,
+   "u": "De financiële sector bemiddelt en verschuift risico. Wanbetaling en informatieasymmetrie maken leningen duurder; onverwachte inflatie verschuift koopkracht van uitleners naar leners.",
+   "uo": [
+    "Koos je de winst stijgt omdat er meer rente binnenkomt? Dan is dat niet zo. Het verlies groeit. Zo hoort het: te veel.",
+    "Klopt: te veel, dus het antwoord is de winst wordt negatief.",
+    "Koos je de winst blijft gelijk? Dan is dat niet zo. Het verlies groeit. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de bank wordt rijker? Dan is dat niet zo. Het verlies groeit. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat gebeurt er met de winst als meer dan 5 leners niet terugbetalen?",
+   "ctx": "Een bank leent 100 000 euro uit aan 100 verschillende leners (1 000 euro elk) tegen 5% rente. Gemiddeld betalen 3 van de 100 leners hun lening en rente niet terug."
+  },
+  {
+   "v": "Welk verschijnsel zie je als goede leners naar een andere bank gaan?",
+   "o": [
+    "de samenstelling van de leners wordt juist veiliger",
+    "de rente daalt vanzelf",
+    "de bank heeft meer informatie",
+    "de samenstelling van de leners wordt riskanter"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "De financiële sector bemiddelt en verschuift risico. Wanbetaling en informatieasymmetrie maken leningen duurder; onverwachte inflatie verschuift koopkracht van uitleners naar leners.",
+   "uo": [
+    "Koos je de samenstelling van de leners wordt juist veiliger? Dan is dat het tegendeel. Vooral risicovolle leners blijven over.",
+    "Koos je de rente daalt vanzelf? Dan is dat niet zo. De rente moet juist hoger. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de bank heeft meer informatie? Dan is dat niet zo. De bank weet nog steeds niet wie goed is. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: selectie, dus het antwoord is de samenstelling van de leners wordt riskanter."
+   ],
+   "uh": "Welk verschijnsel zie je als goede leners naar een andere bank gaan?",
+   "ctx": "Een bank kan goede en slechte leners niet van elkaar onderscheiden en vraagt daarom aan iedereen 8% rente. Goede leners vinden dat te duur en gaan naar een andere bank; vooral risicovolle leners blijven over."
+  },
+  {
+   "v": "Waarom vraagt de bank 8% aan iedereen?",
+   "o": [
+    "ze kan goede en slechte leners niet onderscheiden",
+    "omdat alle leners volgens haar even riskant zijn en dat weet ze",
+    "omdat de inflatie dat vraagt",
+    "omdat de staat het vraagt"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "De financiële sector bemiddelt en verschuift risico. Wanbetaling en informatieasymmetrie maken leningen duurder; onverwachte inflatie verschuift koopkracht van uitleners naar leners.",
+   "uo": [
+    "Klopt: asymmetrie, dus het antwoord is ze kan goede en slechte leners niet onderscheiden.",
+    "Koos je omdat alle leners volgens haar even riskant zijn en dat weet ze? Dan is dat niet zo. Ze kent het onderscheid niet.",
+    "Koos je omdat de inflatie dat vraagt? Dan is dat niet de reden. Ze kent het onderscheid niet. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de staat het vraagt? Dan is dat niet de reden. Ze kent het onderscheid niet. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom vraagt de bank 8% aan iedereen?",
+   "ctx": "Een bank kan goede en slechte leners niet van elkaar onderscheiden en vraagt daarom aan iedereen 8% rente. Goede leners vinden dat te duur en gaan naar een andere bank; vooral risicovolle leners blijven over."
+  },
+  {
+   "v": "Hoe kan de bank het probleem verkleinen?",
+   "o": [
+    "door nog hogere rente voor alle leners tegelijk te vragen",
+    "door niet meer te lenen aan iemand",
+    "door informatie te verzamelen en onderpand te vragen",
+    "door de rente te verlagen voor slechte leners"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "De financiële sector bemiddelt en verschuift risico. Wanbetaling en informatieasymmetrie maken leningen duurder; onverwachte inflatie verschuift koopkracht van uitleners naar leners.",
+   "uo": [
+    "Koos je door nog hogere rente voor alle leners tegelijk te vragen? Dan vererger je dat het probleem. Informatie helpt.",
+    "Koos je door niet meer te lenen aan iemand? Dan los je dat het probleem niet op. Informatie helpt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: informatie, dus het antwoord is door informatie te verzamelen en onderpand te vragen.",
+    "Koos je door de rente te verlagen voor slechte leners? Dan is dat niet de oplossing. Informatie helpt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe kan de bank het probleem verkleinen?",
+   "ctx": "Een bank kan goede en slechte leners niet van elkaar onderscheiden en vraagt daarom aan iedereen 8% rente. Goede leners vinden dat te duur en gaan naar een andere bank; vooral risicovolle leners blijven over."
+  },
+  {
+   "v": "Hoeveel is de reële rente voor de uitlener ongeveer bij 4% rente en 5% inflatie?",
+   "o": [
+    "ongeveer 9%",
+    "ongeveer −1%",
+    "ongeveer 4%",
+    "ongeveer 2%"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "De financiële sector bemiddelt en verschuift risico. Wanbetaling en informatieasymmetrie maken leningen duurder; onverwachte inflatie verschuift koopkracht van uitleners naar leners.",
+   "uo": [
+    "Koos je ongeveer 9%? Dan tel je op. De reële rente is 4 − 5 = −1. Zo hoort het: 4 − 5.",
+    "Klopt: 4 − 5, dus het antwoord is ongeveer −1%. Dit is de juiste stap in de som.",
+    "Koos je ongeveer 4%? Dan is dat de nominale rente. De reële rente is −1. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ongeveer 2%? Dan is dat de verwachte reële rente. De werkelijke is −1. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel is de reële rente voor de uitlener ongeveer bij 4% rente en 5% inflatie?",
+   "ctx": "Een lening van 1 000 euro loopt een jaar tegen een vaste rente van 4%. Bij het afsluiten verwachtten beide partijen 2% inflatie, maar de inflatie blijkt 5% te zijn."
+  },
+  {
+   "v": "Wie profiteert van de hogere inflatie in dit voorbeeld?",
+   "o": [
+    "de uitlener, want hij krijgt meer geld terug dan hij uitleende",
+    "niemand, want de rente staat vast",
+    "beiden even veel",
+    "de lener, want hij betaalt terug in minder waardevol geld"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "De financiële sector bemiddelt en verschuift risico. Wanbetaling en informatieasymmetrie maken leningen duurder; onverwachte inflatie verschuift koopkracht van uitleners naar leners.",
+   "uo": [
+    "Koos je de uitlener, want hij krijgt meer geld terug dan hij uitleende? Dan is dat niet zo. De lener profiteert. Zo hoort het: lener.",
+    "Koos je niemand, want de rente staat vast? Dan is dat niet zo. De lener profiteert. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je beiden even veel? Dan is dat niet zo. De lener profiteert. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: lener, dus het antwoord is de lener, want hij betaalt terug in minder waardevol geld."
+   ],
+   "uh": "Wie profiteert van de hogere inflatie in dit voorbeeld?",
+   "ctx": "Een lening van 1 000 euro loopt een jaar tegen een vaste rente van 4%. Bij het afsluiten verwachtten beide partijen 2% inflatie, maar de inflatie blijkt 5% te zijn."
+  },
+  {
+   "v": "Welke reële rente verwachtten beide partijen bij het afsluiten ongeveer?",
+   "o": [
+    "ongeveer 2%",
+    "ongeveer −1%",
+    "ongeveer 6%",
+    "ongeveer 4%"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "De financiële sector bemiddelt en verschuift risico. Wanbetaling en informatieasymmetrie maken leningen duurder; onverwachte inflatie verschuift koopkracht van uitleners naar leners.",
+   "uo": [
+    "Klopt: 4 − 2, dus het antwoord is ongeveer 2%. Dit is de juiste stap in de som.",
+    "Koos je ongeveer −1%? Dan is dat de werkelijke. Verwacht was 4 − 2 = 2. Zo hoort het: 4 − 2.",
+    "Koos je ongeveer 6%? Dan tel je op. Verwacht was 4 − 2 = 2. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ongeveer 4%? Dan is dat de nominale rente. Verwacht was 2. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke reële rente verwachtten beide partijen bij het afsluiten ongeveer?",
+   "ctx": "Een lening van 1 000 euro loopt een jaar tegen een vaste rente van 4%. Bij het afsluiten verwachtten beide partijen 2% inflatie, maar de inflatie blijkt 5% te zijn."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een bank leent 100 000 euro uit aan 100 verschillende leners (1 000 euro elk) tegen 5% rente. Gemiddeld betalen 3 van de 100 leners hun lening en rente niet terug. Een directeur vraagt of dit rendabel is.",
+   "v": "Bereken de winst van de bank voor kosten en leg de rol van spreiding uit.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "97 × 1 050 = 101 850 (1p). Winst 1 850 euro (1p). Door spreiding dekt de rente van allen het verlies op enkele leners (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een bank kan goede en slechte leners niet van elkaar onderscheiden en vraagt daarom aan iedereen 8% rente. Goede leners vinden dat te duur en gaan naar een andere bank; vooral risicovolle leners blijven over.",
+   "v": "Leg het probleem uit en noem één oplossing.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Informatieasymmetrie: de lener weet meer (1p). Goede leners haken af, het gemiddelde risico stijgt (1p). Oplossing: informatie verzamelen of onderpand vragen (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een lening van 1 000 euro loopt een jaar tegen een vaste rente van 4%. Bij het afsluiten verwachtten beide partijen 2% inflatie, maar de inflatie blijkt 5% te zijn.",
+   "v": "Bereken de verwachte en werkelijke reële rente en beoordeel wie profiteert.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Verwacht 4 − 2 = 2% (1p). Werkelijk 4 − 5 = −1% (1p). De lener profiteert, de uitlener verliest koopkracht (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een spaarder wil niet zelf een lener zoeken en kiest een bank. Een verzekeraar neemt ondertussen risico’s over van bedrijven die dat niet willen dragen.",
+   "v": "Beschrijf wat de financiële sector hier bemiddelt en verschuift.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "De bank bemiddelt tussen spaarder en lener (1p). De verzekeraar verschuift risico naar wie het wil dragen (1p). De sector spreidt risico en bespaart zoektijd (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een student zegt dat een bank nooit geld kan verliezen als ze alleen aan veilig ogende klanten leent. Zijn docent wijst op informatieasymmetrie en wanbetaling.",
+   "v": "Beoordeel die uitspraak.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "De bank kan niet alles weten over leners (1p). Wanbetaling blijft mogelijk, ook bij spreiding (1p). De uitspraak is onjuist; daarom vraagt ze een risico-opslag (1p)."
+  }
+ ]
+}
