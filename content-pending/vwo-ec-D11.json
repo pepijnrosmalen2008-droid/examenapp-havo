@@ -1,0 +1,724 @@
+{
+ "id": "D11",
+ "lo": "ec.D.11",
+ "gs": 2,
+ "naam": "Overheidsingrijpen: heffingen, subsidies, minimum- en maximumprijzen en octrooien",
+ "beschrijving": "Je bepaalt het effect van een heffing, subsidie, maximumprijs of minimumprijs op prijs, hoeveelheid en surplus, berekent de lastverdeling en beoordeelt de gevolgen van octrooien.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Heffingen en lastverdeling",
+  "Subsidies",
+  "Maximumprijs",
+  "Minimumprijs",
+  "Octrooien en verloren surplus"
+ ],
+ "sam": "Een heffing verschuift de aanbodlijn omhoog, waardoor kopers meer betalen, aanbieders netto minder ontvangen en de hoeveelheid daalt; de last is verdeeld over beide. Een subsidie werkt omgekeerd. Een maximumprijs onder het evenwicht geeft een tekort, een minimumprijs erboven een overschot, en verhandeld wordt de kortste kant. Een octrooi geeft een tijdelijk alleenrecht: een prikkel tot innovatie, maar ook marktmacht en verloren surplus.",
+ "begrippen": [
+  {
+   "t": "Heffing",
+   "d": "Bedrag per eenheid dat aan de overheid wordt betaald."
+  },
+  {
+   "t": "Subsidie",
+   "d": "Bedrag per eenheid van de overheid aan aanbieders."
+  },
+  {
+   "t": "Lastverdeling",
+   "d": "Verdeling van de heffing over kopers en aanbieders."
+  },
+  {
+   "t": "Maximumprijs",
+   "d": "Wettelijke bovengrens voor de prijs."
+  },
+  {
+   "t": "Minimumprijs",
+   "d": "Wettelijke ondergrens voor de prijs."
+  },
+  {
+   "t": "Tekort",
+   "d": "Qv groter dan Qa."
+  },
+  {
+   "t": "Overschot",
+   "d": "Qa groter dan Qv."
+  },
+  {
+   "t": "Zwarte markt",
+   "d": "Illegale handel boven de maximumprijs."
+  },
+  {
+   "t": "Octrooi",
+   "d": "Tijdelijk alleenrecht op een uitvinding."
+  },
+  {
+   "t": "Verloren surplus",
+   "d": "Surplus dat niemand toevalt."
+  },
+  {
+   "t": "Heffingsopbrengst",
+   "d": "Heffing maal verhandelde hoeveelheid."
+  },
+  {
+   "t": "Innovatie",
+   "d": "Vernieuwing van producten of processen."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Wat doet een heffing per eenheid met de aanbodlijn?",
+   "o": [
+    "ze verschuift omlaag (naar rechts)",
+    "ze verschuift omhoog (naar links)",
+    "ze blijft gelijk",
+    "ze wordt dalend"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Bij een heffing of subsidie verschuift de aanbodlijn met het bedrag per stuk. Bij prijsregulering bepaalt de kortste kant van de markt (de laagste van Qv en Qa) wat er verhandeld wordt.",
+   "uo": [
+    "Koos je ze verschuift omlaag (naar rechts)? Dan is dat bij een subsidie. Een heffing verschuift omhoog. Zo hoort het: heffing.",
+    "Klopt: heffing, dus het antwoord is ze verschuift omhoog (naar links).",
+    "Koos je ze blijft gelijk? Dan is dat niet zo. De kosten stijgen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze wordt dalend? Dan is dat niet zo. Ze blijft stijgend. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat doet een heffing per eenheid met de aanbodlijn?"
+  },
+  {
+   "v": "De overheid geeft aanbieders per stuk een bijdrage. Hoe ligt de aanbodlijn dan?",
+   "o": [
+    "ze verschuift omhoog (naar links)",
+    "ze blijft gelijk",
+    "ze wordt dalend",
+    "ze verschuift omlaag (naar rechts)"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Bij een heffing of subsidie verschuift de aanbodlijn met het bedrag per stuk. Bij prijsregulering bepaalt de kortste kant van de markt (de laagste van Qv en Qa) wat er verhandeld wordt.",
+   "uo": [
+    "Koos je ze verschuift omhoog (naar links)? Dan is dat bij een heffing. Een subsidie verschuift omlaag. Zo hoort het: subsidie.",
+    "Koos je ze blijft gelijk? Dan is dat niet zo. De kosten dalen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze wordt dalend? Dan is dat niet zo. Ze blijft stijgend. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: subsidie, dus het antwoord is ze verschuift omlaag (naar rechts)."
+   ],
+   "uh": "De overheid geeft aanbieders per stuk een bijdrage. Hoe ligt de aanbodlijn dan?"
+  },
+  {
+   "v": "Een maximumprijs ligt onder de evenwichtsprijs. Wat ontstaat er?",
+   "o": [
+    "een tekort",
+    "een overschot",
+    "evenwicht",
+    "een hogere prijs"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 2,
+   "u": "Bij een heffing of subsidie verschuift de aanbodlijn met het bedrag per stuk. Bij prijsregulering bepaalt de kortste kant van de markt (de laagste van Qv en Qa) wat er verhandeld wordt.",
+   "uo": [
+    "Klopt: tekort, dus het antwoord is een tekort. Dit is de juiste stap in de som.",
+    "Koos je een overschot? Dan is dat bij een minimumprijs. Een maximumprijs onder evenwicht geeft een tekort. Zo hoort het: tekort.",
+    "Koos je evenwicht? Dan is dat niet zo. Er ontstaat een tekort. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een hogere prijs? Dan is dat niet zo. De prijs is begrensd. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een maximumprijs ligt onder de evenwichtsprijs. Wat ontstaat er?"
+  },
+  {
+   "v": "Een minimumprijs ligt boven de evenwichtsprijs. Wat ontstaat er?",
+   "o": [
+    "een tekort",
+    "evenwicht",
+    "een overschot",
+    "een lagere prijs"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 3,
+   "u": "Bij een heffing of subsidie verschuift de aanbodlijn met het bedrag per stuk. Bij prijsregulering bepaalt de kortste kant van de markt (de laagste van Qv en Qa) wat er verhandeld wordt.",
+   "uo": [
+    "Koos je een tekort? Dan is dat bij een maximumprijs. Een minimumprijs boven evenwicht geeft een overschot. Zo hoort het: overschot.",
+    "Koos je evenwicht? Dan is dat niet zo. Er ontstaat een overschot. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: overschot, dus het antwoord is een overschot.",
+    "Koos je een lagere prijs? Dan is dat niet zo. De prijs is begrensd. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een minimumprijs ligt boven de evenwichtsprijs. Wat ontstaat er?"
+  },
+  {
+   "v": "Een uitvinder krijgt een tijdelijk alleenrecht. Hoe heet dat recht?",
+   "o": [
+    "een subsidie op elke uitvinding die ooit is gedaan",
+    "een octrooi",
+    "een maximumprijs voor alle producten",
+    "een heffing op elke verkochte eenheid"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 4,
+   "u": "Bij een heffing of subsidie verschuift de aanbodlijn met het bedrag per stuk. Bij prijsregulering bepaalt de kortste kant van de markt (de laagste van Qv en Qa) wat er verhandeld wordt.",
+   "uo": [
+    "Koos je een subsidie op elke uitvinding die ooit is gedaan? Dan is dat geen octrooi. Het is een alleenrecht. Zo hoort het: alleenrecht.",
+    "Klopt: alleenrecht, dus het antwoord is een octrooi.",
+    "Koos je een maximumprijs voor alle producten? Dan is dat geen octrooi. Het is een alleenrecht. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een heffing op elke verkochte eenheid? Dan is dat geen octrooi. Het is een alleenrecht. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een uitvinder krijgt een tijdelijk alleenrecht. Hoe heet dat recht?"
+  },
+  {
+   "v": "Wie ontvangt de heffingsopbrengst?",
+   "o": [
+    "de aanbieders",
+    "de kopers",
+    "niemand",
+    "de overheid"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Bij een heffing of subsidie verschuift de aanbodlijn met het bedrag per stuk. Bij prijsregulering bepaalt de kortste kant van de markt (de laagste van Qv en Qa) wat er verhandeld wordt.",
+   "uo": [
+    "Koos je de aanbieders? Dan ontvangen die juist minder netto. De overheid ontvangt de opbrengst. Zo hoort het: overheid.",
+    "Koos je de kopers? Dan betalen die juist meer. De overheid ontvangt de opbrengst. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je niemand? Dan is dat niet zo. De overheid ontvangt de opbrengst. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: overheid, dus het antwoord is de overheid. Dit is de juiste stap in de som."
+   ],
+   "uh": "Wie ontvangt de heffingsopbrengst?"
+  },
+  {
+   "v": "Wat gebeurt er vaak bij een tekort door een maximumprijs?",
+   "o": [
+    "wachtrijen of een zwarte markt",
+    "overvloed aan aanbod",
+    "lagere kosten voor aanbieders",
+    "hogere winst voor alle kopers"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 2,
+   "u": "Bij een heffing of subsidie verschuift de aanbodlijn met het bedrag per stuk. Bij prijsregulering bepaalt de kortste kant van de markt (de laagste van Qv en Qa) wat er verhandeld wordt.",
+   "uo": [
+    "Klopt: tekort, dus het antwoord is wachtrijen of een zwarte markt.",
+    "Koos je overvloed aan aanbod? Dan is dat het tegendeel. Er is een tekort. Zo hoort het: tekort.",
+    "Koos je lagere kosten voor aanbieders? Dan is dat niet het gevolg. Er is een tekort. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je hogere winst voor alle kopers? Dan is dat niet zo. Er is een tekort. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat gebeurt er vaak bij een tekort door een maximumprijs?"
+  },
+  {
+   "v": "Waarom daalt de verhandelde hoeveelheid bij een heffing?",
+   "o": [
+    "omdat de vraag verdwijnt",
+    "omdat de aanbieders stoppen",
+    "de prijs voor kopers stijgt, dus ze kopen minder",
+    "omdat de heffing gratis is"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Bij een heffing of subsidie verschuift de aanbodlijn met het bedrag per stuk. Bij prijsregulering bepaalt de kortste kant van de markt (de laagste van Qv en Qa) wat er verhandeld wordt.",
+   "uo": [
+    "Koos je omdat de vraag verdwijnt? Dan is dat niet de reden. Kopers betalen meer en kopen minder. Zo hoort het: prijs.",
+    "Koos je omdat de aanbieders stoppen? Dan is dat niet de reden. De prijs stijgt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: prijs, dus het antwoord is de prijs voor kopers stijgt, dus ze kopen minder.",
+    "Koos je omdat de heffing gratis is? Dan is dat niet zo. Kopers betalen meer. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom daalt de verhandelde hoeveelheid bij een heffing?",
+   "ctx": "Een heffing per eenheid verschuift de aanbodlijn omhoog met het bedrag van de heffing. Daardoor stijgt de prijs die kopers betalen en daalt de prijs die aanbieders netto ontvangen. De heffingsopbrengst voor de overheid is de heffing maal de verhandelde hoeveelheid; de hoeveelheid daalt."
+  },
+  {
+   "v": "Wie draagt de last van een heffing?",
+   "o": [
+    "alleen de aanbieders",
+    "kopers en aanbieders samen, afhankelijk van de elasticiteit",
+    "alleen de kopers",
+    "alleen de overheid"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Bij een heffing of subsidie verschuift de aanbodlijn met het bedrag per stuk. Bij prijsregulering bepaalt de kortste kant van de markt (de laagste van Qv en Qa) wat er verhandeld wordt.",
+   "uo": [
+    "Koos je alleen de aanbieders? Dan is dat niet zo. Ook kopers betalen meer. Zo hoort het: verdeling.",
+    "Klopt: verdeling, dus het antwoord is kopers en aanbieders samen, afhankelijk van de elasticiteit.",
+    "Koos je alleen de kopers? Dan is dat niet zo. Ook aanbieders ontvangen minder. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je alleen de overheid? Dan is dat niet zo. Kopers en aanbieders dragen de last. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wie draagt de last van een heffing?",
+   "ctx": "Een heffing per eenheid verschuift de aanbodlijn omhoog met het bedrag van de heffing. Daardoor stijgt de prijs die kopers betalen en daalt de prijs die aanbieders netto ontvangen. De heffingsopbrengst voor de overheid is de heffing maal de verhandelde hoeveelheid; de hoeveelheid daalt."
+  },
+  {
+   "v": "Wat gebeurt er met de prijs voor kopers bij een subsidie?",
+   "o": [
+    "die stijgt",
+    "die blijft gelijk",
+    "die wordt altijd nul",
+    "die daalt"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Bij een heffing of subsidie verschuift de aanbodlijn met het bedrag per stuk. Bij prijsregulering bepaalt de kortste kant van de markt (de laagste van Qv en Qa) wat er verhandeld wordt.",
+   "uo": [
+    "Koos je die stijgt? Dan is dat bij een heffing. Bij een subsidie daalt hij. Zo hoort het: subsidie.",
+    "Koos je die blijft gelijk? Dan is dat niet zo. Hij daalt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je die wordt altijd nul? Dan is dat niet zo. Hij daalt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: subsidie, dus het antwoord is die daalt. Dit is de juiste stap in de som."
+   ],
+   "uh": "Wat gebeurt er met de prijs voor kopers bij een subsidie?",
+   "ctx": "Een subsidie per eenheid verschuift de aanbodlijn omlaag met het subsidiebedrag. Kopers betalen minder, aanbieders ontvangen netto meer en de hoeveelheid stijgt. De overheid betaalt subsidie maal de verhandelde hoeveelheid."
+  },
+  {
+   "v": "Wie betaalt de subsidie?",
+   "o": [
+    "de overheid, uit belastingopbrengsten",
+    "de aanbieders zelf",
+    "de kopers per stuk",
+    "niemand"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 1,
+   "u": "Bij een heffing of subsidie verschuift de aanbodlijn met het bedrag per stuk. Bij prijsregulering bepaalt de kortste kant van de markt (de laagste van Qv en Qa) wat er verhandeld wordt.",
+   "uo": [
+    "Klopt: overheid, dus het antwoord is de overheid, uit belastingopbrengsten.",
+    "Koos je de aanbieders zelf? Dan is dat niet zo. De overheid betaalt. Zo hoort het: overheid.",
+    "Koos je de kopers per stuk? Dan is dat niet zo. De overheid betaalt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je niemand? Dan is dat niet zo. De overheid betaalt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wie betaalt de subsidie?",
+   "ctx": "Een subsidie per eenheid verschuift de aanbodlijn omlaag met het subsidiebedrag. Kopers betalen minder, aanbieders ontvangen netto meer en de hoeveelheid stijgt. De overheid betaalt subsidie maal de verhandelde hoeveelheid."
+  },
+  {
+   "v": "Welke hoeveelheid wordt verhandeld bij een maximumprijs onder het evenwicht?",
+   "o": [
+    "de gevraagde hoeveelheid",
+    "de evenwichtshoeveelheid",
+    "de aangeboden hoeveelheid",
+    "niets"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Bij een heffing of subsidie verschuift de aanbodlijn met het bedrag per stuk. Bij prijsregulering bepaalt de kortste kant van de markt (de laagste van Qv en Qa) wat er verhandeld wordt.",
+   "uo": [
+    "Koos je de gevraagde hoeveelheid? Dan is dat de grotere kant. Verhandeld wordt de aangeboden hoeveelheid. Zo hoort het: kortste kant.",
+    "Koos je de evenwichtshoeveelheid? Dan is dat zonder ingreep. Verhandeld wordt de aangeboden hoeveelheid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: kortste kant, dus het antwoord is de aangeboden hoeveelheid.",
+    "Koos je niets? Dan is dat niet zo. Er wordt aangeboden hoeveelheid verhandeld. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke hoeveelheid wordt verhandeld bij een maximumprijs onder het evenwicht?",
+   "ctx": "Een maximumprijs onder de evenwichtsprijs veroorzaakt een tekort: de gevraagde hoeveelheid is groter dan de aangeboden. Er wordt de aangeboden hoeveelheid verhandeld, vaak met wachtrijen of een zwarte markt. Het totale surplus daalt."
+  },
+  {
+   "v": "Welke hoeveelheid wordt verhandeld bij een minimumprijs boven het evenwicht?",
+   "o": [
+    "de aangeboden hoeveelheid",
+    "de gevraagde hoeveelheid",
+    "de evenwichtshoeveelheid",
+    "niets"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Bij een heffing of subsidie verschuift de aanbodlijn met het bedrag per stuk. Bij prijsregulering bepaalt de kortste kant van de markt (de laagste van Qv en Qa) wat er verhandeld wordt.",
+   "uo": [
+    "Koos je de aangeboden hoeveelheid? Dan is dat de grotere kant. Verhandeld wordt de gevraagde hoeveelheid. Zo hoort het: kortste kant.",
+    "Klopt: kortste kant, dus het antwoord is de gevraagde hoeveelheid.",
+    "Koos je de evenwichtshoeveelheid? Dan is dat zonder ingreep. Verhandeld wordt de gevraagde hoeveelheid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je niets? Dan is dat niet zo. Er wordt de gevraagde hoeveelheid verhandeld. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke hoeveelheid wordt verhandeld bij een minimumprijs boven het evenwicht?",
+   "ctx": "Een minimumprijs boven de evenwichtsprijs veroorzaakt een overschot: de aangeboden hoeveelheid is groter dan de gevraagde. Er wordt de gevraagde hoeveelheid verhandeld; aanbieders profiteren per stuk, maar sommigen blijven met onverkochte voorraad zitten."
+  },
+  {
+   "v": "Wie profiteert per stuk van een minimumprijs?",
+   "o": [
+    "de kopers",
+    "de overheid",
+    "niemand",
+    "de aanbieders die kunnen verkopen"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Bij een heffing of subsidie verschuift de aanbodlijn met het bedrag per stuk. Bij prijsregulering bepaalt de kortste kant van de markt (de laagste van Qv en Qa) wat er verhandeld wordt.",
+   "uo": [
+    "Koos je de kopers? Dan betalen die meer. Aanbieders profiteren per stuk. Zo hoort het: prijs omhoog.",
+    "Koos je de overheid? Dan is dat niet zo. Aanbieders die verkopen profiteren. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je niemand? Dan is dat niet zo. Aanbieders die verkopen profiteren. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: prijs omhoog, dus het antwoord is de aanbieders die kunnen verkopen."
+   ],
+   "uh": "Wie profiteert per stuk van een minimumprijs?",
+   "ctx": "Een minimumprijs boven de evenwichtsprijs veroorzaakt een overschot: de aangeboden hoeveelheid is groter dan de gevraagde. Er wordt de gevraagde hoeveelheid verhandeld; aanbieders profiteren per stuk, maar sommigen blijven met onverkochte voorraad zitten."
+  },
+  {
+   "v": "Waarom geeft de overheid octrooien?",
+   "o": [
+    "om innovatie te belonen en investeren aantrekkelijk te maken",
+    "om de prijs te verlagen",
+    "om concurrentie te vergroten",
+    "om kopers te belasten"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "Bij een heffing of subsidie verschuift de aanbodlijn met het bedrag per stuk. Bij prijsregulering bepaalt de kortste kant van de markt (de laagste van Qv en Qa) wat er verhandeld wordt.",
+   "uo": [
+    "Klopt: innovatie, dus het antwoord is om innovatie te belonen en investeren aantrekkelijk te maken.",
+    "Koos je om de prijs te verlagen? Dan is dat niet het doel. Het gaat om een prikkel tot innovatie. Zo hoort het: innovatie.",
+    "Koos je om concurrentie te vergroten? Dan is dat het tegendeel. Het gaat om een prikkel tot innovatie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je om kopers te belasten? Dan is dat niet het doel. Het gaat om een prikkel tot innovatie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom geeft de overheid octrooien?",
+   "ctx": "Een octrooi geeft een uitvinder tijdelijk het alleenrecht op een product. Daardoor ontstaat marktmacht met een hogere prijs en lagere afzet, wat verloren surplus oplevert. Het voordeel is de prikkel om te investeren in innovatie, die zonder bescherming makkelijk gekopieerd wordt."
+  },
+  {
+   "v": "Welk nadeel heeft een octrooi voor afnemers?",
+   "o": [
+    "een lagere prijs",
+    "meer concurrentie",
+    "een hogere prijs en lagere afzet door marktmacht",
+    "meer keuze"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Bij een heffing of subsidie verschuift de aanbodlijn met het bedrag per stuk. Bij prijsregulering bepaalt de kortste kant van de markt (de laagste van Qv en Qa) wat er verhandeld wordt.",
+   "uo": [
+    "Koos je een lagere prijs? Dan is dat niet zo. De prijs is hoger. Zo hoort het: marktmacht.",
+    "Koos je meer concurrentie? Dan is dat niet zo. Er is minder concurrentie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: marktmacht, dus het antwoord is een hogere prijs en lagere afzet door marktmacht.",
+    "Koos je meer keuze? Dan is dat niet zo. Er is minder concurrentie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk nadeel heeft een octrooi voor afnemers?",
+   "ctx": "Een octrooi geeft een uitvinder tijdelijk het alleenrecht op een product. Daardoor ontstaat marktmacht met een hogere prijs en lagere afzet, wat verloren surplus oplevert. Het voordeel is de prikkel om te investeren in innovatie, die zonder bescherming makkelijk gekopieerd wordt."
+  },
+  {
+   "v": "Welke prijs betalen kopers na de heffing?",
+   "o": [
+    "10 euro in totaal",
+    "13 euro",
+    "8 euro",
+    "15 euro"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 0,
+   "u": "Bij een heffing of subsidie verschuift de aanbodlijn met het bedrag per stuk. Bij prijsregulering bepaalt de kortste kant van de markt (de laagste van Qv en Qa) wat er verhandeld wordt.",
+   "uo": [
+    "Koos je 10 euro in totaal? Dan is dat de oude prijs. Nu P = 13. Zo hoort het: −2P + 40 = 3P − 25.",
+    "Klopt: −2P + 40 = 3P − 25, dus het antwoord is 13 euro.",
+    "Koos je 8 euro? Dan is dat wat aanbieders netto ontvangen. Kopers betalen 13. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 15 euro? Dan is dat niet zo. P = 13. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke prijs betalen kopers na de heffing?",
+   "ctx": "De vraag is Qv = −2P + 40 en het aanbod Qa = 3P − 10 (P in euro, Q in stuks). Het evenwicht ligt bij P = 10 en Q = 20. De overheid legt de aanbieders een heffing van 5 euro per stuk op; het nieuwe aanbod is Qa = 3P − 25."
+  },
+  {
+   "v": "Hoeveel stuks worden na de heffing verhandeld?",
+   "o": [
+    "20 stuks in totaal",
+    "26 stuks",
+    "13 stuks",
+    "14 stuks"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 0,
+   "u": "Bij een heffing of subsidie verschuift de aanbodlijn met het bedrag per stuk. Bij prijsregulering bepaalt de kortste kant van de markt (de laagste van Qv en Qa) wat er verhandeld wordt.",
+   "uo": [
+    "Koos je 20 stuks in totaal? Dan is dat de oude hoeveelheid. Nu Q = 14. Zo hoort het: −26 + 40.",
+    "Koos je 26 stuks? Dan is dat niet zo. Q = 14. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 13 stuks? Dan is dat de prijs. Q = 14. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: −26 + 40, dus het antwoord is 14 stuks. Dit is de juiste stap in de som."
+   ],
+   "uh": "Hoeveel stuks worden na de heffing verhandeld?",
+   "ctx": "De vraag is Qv = −2P + 40 en het aanbod Qa = 3P − 10 (P in euro, Q in stuks). Het evenwicht ligt bij P = 10 en Q = 20. De overheid legt de aanbieders een heffing van 5 euro per stuk op; het nieuwe aanbod is Qa = 3P − 25."
+  },
+  {
+   "v": "Hoeveel ontvangt de overheid aan heffing?",
+   "o": [
+    "70 euro",
+    "100 euro",
+    "50 euro",
+    "14 euro"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 0,
+   "u": "Bij een heffing of subsidie verschuift de aanbodlijn met het bedrag per stuk. Bij prijsregulering bepaalt de kortste kant van de markt (de laagste van Qv en Qa) wat er verhandeld wordt.",
+   "uo": [
+    "Klopt: 5 × 14, dus het antwoord is 70 euro. Dit is de juiste stap in de som.",
+    "Koos je 100 euro? Dan neem je de oude hoeveelheid. Opbrengst = 5 × 14 = 70. Zo hoort het: 5 × 14.",
+    "Koos je 50 euro? Dan is dat niet zo. 5 × 14 = 70. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 14 euro? Dan is dat de hoeveelheid. Opbrengst = 70. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel ontvangt de overheid aan heffing?",
+   "ctx": "De vraag is Qv = −2P + 40 en het aanbod Qa = 3P − 10 (P in euro, Q in stuks). Het evenwicht ligt bij P = 10 en Q = 20. De overheid legt de aanbieders een heffing van 5 euro per stuk op; het nieuwe aanbod is Qa = 3P − 25."
+  },
+  {
+   "v": "Hoeveel euro per stuk ontvangen aanbieders netto na de heffing?",
+   "o": [
+    "13 euro",
+    "10 euro",
+    "8 euro",
+    "5 euro"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 0,
+   "u": "Bij een heffing of subsidie verschuift de aanbodlijn met het bedrag per stuk. Bij prijsregulering bepaalt de kortste kant van de markt (de laagste van Qv en Qa) wat er verhandeld wordt.",
+   "uo": [
+    "Koos je 13 euro? Dan is dat de prijs voor kopers. Netto 13 − 5 = 8. Zo hoort het: 13 − 5.",
+    "Koos je 10 euro? Dan is dat de oude prijs. Netto 8. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 13 − 5, dus het antwoord is 8 euro. Dit is de juiste stap in de som.",
+    "Koos je 5 euro? Dan is dat de heffing. Netto 8. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel euro per stuk ontvangen aanbieders netto na de heffing?",
+   "ctx": "De vraag is Qv = −2P + 40 en het aanbod Qa = 3P − 10 (P in euro, Q in stuks). Het evenwicht ligt bij P = 10 en Q = 20. De overheid legt de aanbieders een heffing van 5 euro per stuk op; het nieuwe aanbod is Qa = 3P − 25."
+  },
+  {
+   "v": "Hoe is de last van de heffing verdeeld?",
+   "o": [
+    "kopers dragen 5 euro, aanbieders niets in totaal",
+    "kopers dragen 3 euro per stuk, aanbieders 2 euro per stuk",
+    "aanbieders dragen 5 euro, kopers niets",
+    "kopers dragen 2 euro, aanbieders 3 euro"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 0,
+   "u": "Bij een heffing of subsidie verschuift de aanbodlijn met het bedrag per stuk. Bij prijsregulering bepaalt de kortste kant van de markt (de laagste van Qv en Qa) wat er verhandeld wordt.",
+   "uo": [
+    "Koos je kopers dragen 5 euro, aanbieders niets in totaal? Dan is dat niet zo. Kopers 3 en aanbieders 2. Zo hoort het: 13 − 10 en 10 − 8.",
+    "Klopt: 13 − 10 en 10 − 8, dus het antwoord is kopers dragen 3 euro per stuk, aanbieders 2 euro per stuk.",
+    "Koos je aanbieders dragen 5 euro, kopers niets? Dan is dat niet zo. Kopers 3 en aanbieders 2. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je kopers dragen 2 euro, aanbieders 3 euro? Dan verwissel je ze. Kopers 3 en aanbieders 2. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe is de last van de heffing verdeeld?",
+   "ctx": "De vraag is Qv = −2P + 40 en het aanbod Qa = 3P − 10 (P in euro, Q in stuks). Het evenwicht ligt bij P = 10 en Q = 20. De overheid legt de aanbieders een heffing van 5 euro per stuk op; het nieuwe aanbod is Qa = 3P − 25."
+  },
+  {
+   "v": "Welke prijs betalen kopers nadat de subsidie is ingevoerd?",
+   "o": [
+    "10 euro",
+    "12 euro",
+    "5 euro",
+    "7 euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Bij een heffing of subsidie verschuift de aanbodlijn met het bedrag per stuk. Bij prijsregulering bepaalt de kortste kant van de markt (de laagste van Qv en Qa) wat er verhandeld wordt.",
+   "uo": [
+    "Koos je 10 euro? Dan is dat de oude prijs. Nu P = 7. Zo hoort het: −2P + 40 = 3P + 5.",
+    "Koos je 12 euro? Dan is dat wat aanbieders netto ontvangen. Kopers betalen 7. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 5 euro? Dan is dat de subsidie. P = 7. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: −2P + 40 = 3P + 5, dus het antwoord is 7 euro."
+   ],
+   "uh": "Welke prijs betalen kopers nadat de subsidie is ingevoerd?",
+   "ctx": "Op dezelfde markt (Qv = −2P + 40, Qa = 3P − 10) geeft de overheid een subsidie van 5 euro per stuk aan de aanbieders. Het nieuwe aanbod is Qa = 3P + 5."
+  },
+  {
+   "v": "Hoeveel stuks worden na de subsidie verhandeld?",
+   "o": [
+    "26 stuks",
+    "20 stuks in totaal",
+    "14 stuks",
+    "30 stuks"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 1,
+   "u": "Bij een heffing of subsidie verschuift de aanbodlijn met het bedrag per stuk. Bij prijsregulering bepaalt de kortste kant van de markt (de laagste van Qv en Qa) wat er verhandeld wordt.",
+   "uo": [
+    "Klopt: −14 + 40, dus het antwoord is 26 stuks. Dit is de juiste stap in de som.",
+    "Koos je 20 stuks in totaal? Dan is dat de oude hoeveelheid. Nu Q = 26. Zo hoort het: −14 + 40.",
+    "Koos je 14 stuks? Dan is dat de hoeveelheid bij de heffing. Nu Q = 26. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 30 stuks? Dan is dat niet zo. Q = 26. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel stuks worden na de subsidie verhandeld?",
+   "ctx": "Op dezelfde markt (Qv = −2P + 40, Qa = 3P − 10) geeft de overheid een subsidie van 5 euro per stuk aan de aanbieders. Het nieuwe aanbod is Qa = 3P + 5."
+  },
+  {
+   "v": "Hoeveel betaalt de overheid aan subsidie?",
+   "o": [
+    "100 euro in totaal",
+    "70 euro",
+    "130 euro",
+    "26 euro"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 1,
+   "u": "Bij een heffing of subsidie verschuift de aanbodlijn met het bedrag per stuk. Bij prijsregulering bepaalt de kortste kant van de markt (de laagste van Qv en Qa) wat er verhandeld wordt.",
+   "uo": [
+    "Koos je 100 euro in totaal? Dan neem je de oude hoeveelheid. Subsidie = 5 × 26 = 130. Zo hoort het: 5 × 26.",
+    "Koos je 70 euro? Dan is dat de heffingsopbrengst. Subsidie = 130. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 5 × 26, dus het antwoord is 130 euro. Dit is de juiste stap in de som.",
+    "Koos je 26 euro? Dan is dat de hoeveelheid. Subsidie = 130. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel betaalt de overheid aan subsidie?",
+   "ctx": "Op dezelfde markt (Qv = −2P + 40, Qa = 3P − 10) geeft de overheid een subsidie van 5 euro per stuk aan de aanbieders. Het nieuwe aanbod is Qa = 3P + 5."
+  },
+  {
+   "v": "Kopers mogen maximaal 8 euro betalen. Hoeveel stuks vragen ze?",
+   "o": [
+    "14 stuks in totaal",
+    "24 stuks",
+    "20 stuks",
+    "32 stuks"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 2,
+   "u": "Bij een heffing of subsidie verschuift de aanbodlijn met het bedrag per stuk. Bij prijsregulering bepaalt de kortste kant van de markt (de laagste van Qv en Qa) wat er verhandeld wordt.",
+   "uo": [
+    "Koos je 14 stuks in totaal? Dan is dat de aangeboden hoeveelheid. Gevraagd wordt 24. Zo hoort het: −16 + 40.",
+    "Klopt: −16 + 40, dus het antwoord is 24 stuks. Dit is de juiste stap in de som.",
+    "Koos je 20 stuks? Dan is dat de evenwichtshoeveelheid. Gevraagd wordt 24. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 32 stuks? Dan is dat niet zo. Qv = 24. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Kopers mogen maximaal 8 euro betalen. Hoeveel stuks vragen ze?",
+   "ctx": "Op dezelfde markt (Qv = −2P + 40, Qa = 3P − 10) stelt de overheid een maximumprijs van 8 euro in. Bij een minimumprijs van 12 euro zou een ander effect optreden."
+  },
+  {
+   "v": "Hoe groot is het tekort bij een maximumprijs van 8 euro?",
+   "o": [
+    "14 stuks in totaal",
+    "38 stuks",
+    "0 stuks",
+    "10 stuks"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Bij een heffing of subsidie verschuift de aanbodlijn met het bedrag per stuk. Bij prijsregulering bepaalt de kortste kant van de markt (de laagste van Qv en Qa) wat er verhandeld wordt.",
+   "uo": [
+    "Koos je 14 stuks in totaal? Dan is dat de aangeboden hoeveelheid. Het tekort is 24 − 14 = 10. Zo hoort het: 24 − 14.",
+    "Koos je 38 stuks? Dan tel je op. Het tekort is 24 − 14 = 10. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 0 stuks? Dan is dat niet zo. Het tekort is 10. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 24 − 14, dus het antwoord is 10 stuks. Dit is de juiste stap in de som."
+   ],
+   "uh": "Hoe groot is het tekort bij een maximumprijs van 8 euro?",
+   "ctx": "Op dezelfde markt (Qv = −2P + 40, Qa = 3P − 10) stelt de overheid een maximumprijs van 8 euro in. Bij een minimumprijs van 12 euro zou een ander effect optreden."
+  },
+  {
+   "v": "Bij een bodemprijs van 12 euro bieden aanbieders hoeveel stuks aan?",
+   "o": [
+    "26 stuks",
+    "16 stuks in totaal",
+    "20 stuks",
+    "36 stuks"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "Bij een heffing of subsidie verschuift de aanbodlijn met het bedrag per stuk. Bij prijsregulering bepaalt de kortste kant van de markt (de laagste van Qv en Qa) wat er verhandeld wordt.",
+   "uo": [
+    "Klopt: 36 − 10, dus het antwoord is 26 stuks. Dit is de juiste stap in de som.",
+    "Koos je 16 stuks in totaal? Dan is dat de gevraagde hoeveelheid. Aangeboden wordt 26. Zo hoort het: 36 − 10.",
+    "Koos je 20 stuks? Dan is dat de evenwichtshoeveelheid. Aangeboden wordt 26. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 36 stuks? Dan is dat 3P. Qa = 36 − 10 = 26. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bij een bodemprijs van 12 euro bieden aanbieders hoeveel stuks aan?",
+   "ctx": "Op dezelfde markt (Qv = −2P + 40, Qa = 3P − 10) stelt de overheid een maximumprijs van 8 euro in. Bij een minimumprijs van 12 euro zou een ander effect optreden."
+  },
+  {
+   "v": "Hoeveel blijft er onverkocht bij een minimumprijs van 12 euro?",
+   "o": [
+    "16 stuks in totaal",
+    "42 stuks",
+    "10 stuks",
+    "0 stuks"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Bij een heffing of subsidie verschuift de aanbodlijn met het bedrag per stuk. Bij prijsregulering bepaalt de kortste kant van de markt (de laagste van Qv en Qa) wat er verhandeld wordt.",
+   "uo": [
+    "Koos je 16 stuks in totaal? Dan is dat de gevraagde hoeveelheid. Het overschot is 26 − 16 = 10. Zo hoort het: 26 − 16.",
+    "Koos je 42 stuks? Dan tel je op. Het overschot is 26 − 16 = 10. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 26 − 16, dus het antwoord is 10 stuks. Dit is de juiste stap in de som.",
+    "Koos je 0 stuks? Dan is dat niet zo. Het overschot is 10. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel blijft er onverkocht bij een minimumprijs van 12 euro?",
+   "ctx": "Op dezelfde markt (Qv = −2P + 40, Qa = 3P − 10) stelt de overheid een maximumprijs van 8 euro in. Bij een minimumprijs van 12 euro zou een ander effect optreden."
+  },
+  {
+   "v": "Hoe groot is het verloren surplus van de heffing?",
+   "o": [
+    "70 euro in totaal",
+    "15 euro",
+    "30 euro",
+    "5 euro"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Bij een heffing of subsidie verschuift de aanbodlijn met het bedrag per stuk. Bij prijsregulering bepaalt de kortste kant van de markt (de laagste van Qv en Qa) wat er verhandeld wordt.",
+   "uo": [
+    "Koos je 70 euro in totaal? Dan is dat de heffingsopbrengst. Verloren surplus = ½ × 5 × 6 = 15. Zo hoort het: ½ × 5 × 6.",
+    "Klopt: ½ × 5 × 6, dus het antwoord is 15 euro. Dit is de juiste stap in de som.",
+    "Koos je 30 euro? Dan vergeet je de helft. Verloren surplus = ½ × 5 × 6 = 15. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 5 euro? Dan is dat de heffing. Verloren surplus = 15. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe groot is het verloren surplus van de heffing?",
+   "ctx": "De vraag is Qv = −2P + 40 en het aanbod Qa = 3P − 10 (P in euro, Q in stuks). Het evenwicht ligt bij P = 10 en Q = 20. De overheid legt de aanbieders een heffing van 5 euro per stuk op; het nieuwe aanbod is Qa = 3P − 25."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "De vraag is Qv = −2P + 40 en het aanbod Qa = 3P − 10 (P in euro, Q in stuks). De overheid legt de aanbieders een heffing van 5 euro per stuk op; het nieuwe aanbod is Qa = 3P − 25. Een beleidsmedewerker wil de gevolgen weten.",
+   "v": "Bereken de nieuwe prijs, hoeveelheid en de heffingsopbrengst.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "−2P + 40 = 3P − 25 geeft P = 13 (1p). Q = 14 (1p). Opbrengst 5 × 14 = 70 euro (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Op dezelfde markt geeft de overheid een subsidie van 5 euro per stuk aan de aanbieders. Het nieuwe aanbod is Qa = 3P + 5. Een journalist beweert dat de subsidie de prijs voor kopers niet verandert.",
+   "v": "Bereken de nieuwe prijs en hoeveelheid en beoordeel de uitspraak.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "P = 7 en Q = 26 (1p). De prijs voor kopers daalt van 10 naar 7 (1p). De uitspraak is onjuist (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Op de markt met Qv = −2P + 40 en Qa = 3P − 10 stelt de overheid een maximumprijs van 8 euro in om kopers te beschermen. Een raadslid vindt dat iedereen daar beter van wordt.",
+   "v": "Bereken tekort en verhandelde hoeveelheid en beoordeel de uitspraak.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Qv = 24, Qa = 14: tekort 10 (1p). Er wordt 14 verhandeld (1p). Niet iedereen wint: er ontstaat een tekort en wachtrijen (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Op dezelfde markt stelt de overheid een minimumprijs van 12 euro in om aanbieders te steunen. Een boer is er blij mee, een winkelier niet.",
+   "v": "Bereken het overschot en leg uit wie wint en wie verliest.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Qa = 26, Qv = 16: overschot 10 (1p). Aanbieders die verkopen winnen per stuk (1p). Kopers betalen meer en kopen minder, sommige aanbieders blijven zitten met voorraad (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een farmaceutisch bedrijf krijgt voor een nieuw medicijn een octrooi van twintig jaar. Patiëntenorganisaties klagen over de hoge prijs, het bedrijf wijst op de kosten van onderzoek.",
+   "v": "Geef een voordeel en een nadeel van het octrooi.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Voordeel: prikkel tot innovatie (1p). Nadeel: marktmacht met een hogere prijs en lagere afzet (1p). Daardoor ontstaat verloren surplus (1p)."
+  }
+ ]
+}
