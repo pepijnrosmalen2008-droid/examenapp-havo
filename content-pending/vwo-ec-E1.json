@@ -1,0 +1,640 @@
+{
+ "id": "E1",
+ "lo": "ec.E.1",
+ "gs": 2,
+ "naam": "Intertemporele ruil: sparen, lenen en de prijs van tijd",
+ "beschrijving": "Je legt uit dat sparen en lenen betekent: bestedingen in de tijd verschuiven, vergelijkt je eigen prijs van tijd met de marktrente en bepaalt of iemand spaart of leent.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Sparen en lenen als ruil over de tijd",
+  "Individuele prijs van tijd",
+  "Marktprijs van tijd: de rente",
+  "Sparen of lenen: de afweging",
+  "Eindwaarde en contante waarde"
+ ],
+ "sam": "Intertemporele ruil is ruil van consumptie over de tijd: wie spaart stelt uit, wie leent haalt naar voren. De individuele prijs van tijd komt voort uit tijdsvoorkeur; de marktprijs van tijd is de rente. Je spaart als de rente hoger is dan je prijs van uitstel en leent als ze lager is dan je prijs van haast. Eindwaarde en contante waarde vergelijken bedragen op verschillende momenten.",
+ "begrippen": [
+  {
+   "t": "Intertemporele ruil",
+   "d": "Ruil van consumptie op verschillende momenten."
+  },
+  {
+   "t": "Sparen",
+   "d": "Consumptie uitstellen naar later."
+  },
+  {
+   "t": "Lenen",
+   "d": "Consumptie naar voren halen."
+  },
+  {
+   "t": "Tijdsvoorkeur",
+   "d": "Hoe sterk iemand nu boven later waardeert."
+  },
+  {
+   "t": "Individuele prijs van tijd",
+   "d": "Rendement dat iemand wil om uit te stellen of te betalen om te lenen."
+  },
+  {
+   "t": "Marktprijs van tijd",
+   "d": "De rente op de kapitaalmarkt."
+  },
+  {
+   "t": "Rente",
+   "d": "Vergoeding voor het uitlenen van geld."
+  },
+  {
+   "t": "Eindwaarde",
+   "d": "Bedrag maal (1 + r)ⁿ."
+  },
+  {
+   "t": "Contante waarde",
+   "d": "Toekomstig bedrag gedeeld door (1 + r)ⁿ."
+  },
+  {
+   "t": "Rente-op-rente",
+   "d": "Rente die ook rente oplevert."
+  },
+  {
+   "t": "Koopkracht",
+   "d": "Wat je met geld kunt kopen."
+  },
+  {
+   "t": "Kapitaalmarkt",
+   "d": "Markt waar geld wordt aangeboden en gevraagd."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Een spaarder verschuift zijn bestedingen. In welke richting?",
+   "o": [
+    "hij haalt consumptie naar voren",
+    "naar de toekomst, hij stelt uit",
+    "hij laat consumptie verdwijnen",
+    "hij consumeert meer dan zijn inkomen"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Vergelijk steeds twee prijzen: wat iemand minimaal wil hebben (of maximaal wil betalen) voor tijd en de marktrente. Is de marktrente hoger dan je eigen prijs van uitstel, dan spaar je; is ze lager dan je eigen prijs van haast, dan leen je.",
+   "uo": [
+    "Koos je hij haalt consumptie naar voren? Dan is dat wat een lener doet. Een spaarder stelt uit. Zo hoort het: uitstel.",
+    "Klopt: uitstel, dus het antwoord is naar de toekomst, hij stelt uit.",
+    "Koos je hij laat consumptie verdwijnen? Dan is dat niet zo. Hij stelt uit. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je hij consumeert meer dan zijn inkomen? Dan is dat een lener. Een spaarder stelt uit. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een spaarder verschuift zijn bestedingen. In welke richting?"
+  },
+  {
+   "v": "Een lener verschuift zijn bestedingen. In welke richting?",
+   "o": [
+    "hij stelt consumptie uit",
+    "hij consumeert minder dan zijn inkomen",
+    "hij ruilt niet",
+    "naar het heden, hij haalt naar voren"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Vergelijk steeds twee prijzen: wat iemand minimaal wil hebben (of maximaal wil betalen) voor tijd en de marktrente. Is de marktrente hoger dan je eigen prijs van uitstel, dan spaar je; is ze lager dan je eigen prijs van haast, dan leen je.",
+   "uo": [
+    "Koos je hij stelt consumptie uit? Dan is dat wat een spaarder doet. Een lener haalt naar voren. Zo hoort het: naar voren.",
+    "Koos je hij consumeert minder dan zijn inkomen? Dan is dat een spaarder. Een lener haalt naar voren. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je hij ruilt niet? Dan is dat niet zo. Lenen is ruil over de tijd. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: naar voren, dus het antwoord is naar het heden, hij haalt naar voren."
+   ],
+   "uh": "Een lener verschuift zijn bestedingen. In welke richting?"
+  },
+  {
+   "v": "Iemand waardeert consumptie nu veel hoger dan later. Welk begrip past hierbij?",
+   "o": [
+    "tijdsvoorkeur",
+    "risico-aversie",
+    "liquiditeit",
+    "inflatie"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Vergelijk steeds twee prijzen: wat iemand minimaal wil hebben (of maximaal wil betalen) voor tijd en de marktrente. Is de marktrente hoger dan je eigen prijs van uitstel, dan spaar je; is ze lager dan je eigen prijs van haast, dan leen je.",
+   "uo": [
+    "Klopt: voorkeur, dus het antwoord is tijdsvoorkeur. Dit is de juiste stap in de som.",
+    "Koos je risico-aversie? Dan is dat de afkeer van risico. De waardering van nu tegenover later is tijdsvoorkeur. Zo hoort het: voorkeur.",
+    "Koos je liquiditeit? Dan is dat hoe snel iets te verzilveren is. De waardering van nu tegenover later is tijdsvoorkeur.",
+    "Koos je inflatie? Dan is dat algemene prijsstijging. De waardering van nu tegenover later is tijdsvoorkeur. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Iemand waardeert consumptie nu veel hoger dan later. Welk begrip past hierbij?"
+  },
+  {
+   "v": "Op de kapitaalmarkt ontstaat een prijs voor het lenen van geld. Welke is dat?",
+   "o": [
+    "de inflatie",
+    "het loon",
+    "de rente",
+    "de winst"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 2,
+   "u": "Vergelijk steeds twee prijzen: wat iemand minimaal wil hebben (of maximaal wil betalen) voor tijd en de marktrente. Is de marktrente hoger dan je eigen prijs van uitstel, dan spaar je; is ze lager dan je eigen prijs van haast, dan leen je.",
+   "uo": [
+    "Koos je de inflatie? Dan is dat een prijsstijging. De marktprijs van tijd is de rente. Zo hoort het: rente.",
+    "Koos je het loon? Dan is dat de beloning voor arbeid. De marktprijs van tijd is de rente. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: rente, dus het antwoord is de rente. Dit is de juiste stap in de som.",
+    "Koos je de winst? Dan is dat de beloning voor de ondernemer. De marktprijs van tijd is de rente. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Op de kapitaalmarkt ontstaat een prijs voor het lenen van geld. Welke is dat?"
+  },
+  {
+   "v": "Iemands individuele prijs van uitstel is lager dan de rente. Wat doet hij?",
+   "o": [
+    "hij leent",
+    "hij spaart",
+    "hij doet niets",
+    "hij consumeert alles nu"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 3,
+   "u": "Vergelijk steeds twee prijzen: wat iemand minimaal wil hebben (of maximaal wil betalen) voor tijd en de marktrente. Is de marktrente hoger dan je eigen prijs van uitstel, dan spaar je; is ze lager dan je eigen prijs van haast, dan leen je.",
+   "uo": [
+    "Koos je hij leent? Dan is dat bij een te hoge individuele prijs. Hier spaart hij. Zo hoort het: sparen.",
+    "Klopt: sparen, dus het antwoord is hij spaart. Dit is de juiste stap in de som.",
+    "Koos je hij doet niets? Dan is dat niet logisch. Hij krijgt meer dan hij wil. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je hij consumeert alles nu? Dan is dat niet zo. Hij spaart. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Iemands individuele prijs van uitstel is lager dan de rente. Wat doet hij?"
+  },
+  {
+   "v": "Iemands individuele prijs van haast is hoger dan de rente. Wat doet hij?",
+   "o": [
+    "hij spaart",
+    "hij doet niets",
+    "hij stopt met consumeren",
+    "hij leent"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 3,
+   "u": "Vergelijk steeds twee prijzen: wat iemand minimaal wil hebben (of maximaal wil betalen) voor tijd en de marktrente. Is de marktrente hoger dan je eigen prijs van uitstel, dan spaar je; is ze lager dan je eigen prijs van haast, dan leen je.",
+   "uo": [
+    "Koos je hij spaart? Dan is dat bij een lage prijs. Hier leent hij. Zo hoort het: lenen.",
+    "Koos je hij doet niets? Dan is dat niet logisch. Lenen is goedkoper dan zijn bereidheid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je hij stopt met consumeren? Dan is dat niet zo. Hij leent. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: lenen, dus het antwoord is hij leent. Dit is de juiste stap in de som."
+   ],
+   "uh": "Iemands individuele prijs van haast is hoger dan de rente. Wat doet hij?"
+  },
+  {
+   "v": "Hoeveel is 1 000 euro bij 5% rente na één jaar waard?",
+   "o": [
+    "1 050 euro",
+    "1 005 euro",
+    "1 500 euro",
+    "950 euro"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 4,
+   "u": "Vergelijk steeds twee prijzen: wat iemand minimaal wil hebben (of maximaal wil betalen) voor tijd en de marktrente. Is de marktrente hoger dan je eigen prijs van uitstel, dan spaar je; is ze lager dan je eigen prijs van haast, dan leen je.",
+   "uo": [
+    "Klopt: 1 000 × 1,05, dus het antwoord is 1 050 euro.",
+    "Koos je 1 005 euro? Dan neem je 0,5%. 5% is 0,05, dus 1 050. Zo hoort het: 1 000 × 1,05.",
+    "Koos je 1 500 euro? Dan neem je 50%. 5% is 0,05, dus 1 050. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 950 euro? Dan trek je rente af. Je krijgt rente erbij: 1 050. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel is 1 000 euro bij 5% rente na één jaar waard?"
+  },
+  {
+   "v": "Waarom is lenen een vorm van ruil over de tijd?",
+   "o": [
+    "omdat je het geleende bedrag later helemaal niet terugbetaalt",
+    "omdat je geld krijgt zonder voorwaarden",
+    "je ruilt consumptie nu tegen minder consumptie later",
+    "omdat de overheid betaalt"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Vergelijk steeds twee prijzen: wat iemand minimaal wil hebben (of maximaal wil betalen) voor tijd en de marktrente. Is de marktrente hoger dan je eigen prijs van uitstel, dan spaar je; is ze lager dan je eigen prijs van haast, dan leen je.",
+   "uo": [
+    "Koos je omdat je het geleende bedrag later helemaal niet terugbetaalt? Dan is dat niet zo. Je betaalt later terug. Zo hoort het: terugbetalen.",
+    "Koos je omdat je geld krijgt zonder voorwaarden? Dan is dat niet zo. Je betaalt later terug. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: terugbetalen, dus het antwoord is je ruilt consumptie nu tegen minder consumptie later.",
+    "Koos je omdat de overheid betaalt? Dan is dat niet zo. Je betaalt later terug. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is lenen een vorm van ruil over de tijd?",
+   "ctx": "Intertemporele ruil is ruil over de tijd: je ruilt consumptie nu tegen consumptie later. Wie spaart, stelt consumptie uit en schuift koopkracht naar de toekomst. Wie leent, haalt consumptie naar voren en schuift koopkracht uit de toekomst naar nu."
+  },
+  {
+   "v": "Waarom verschilt de individuele prijs van tijd per persoon?",
+   "o": [
+    "omdat de rente voor iedereen steeds anders is vastgesteld",
+    "mensen hebben een verschillende tijdsvoorkeur",
+    "omdat prijzen vastliggen",
+    "omdat banken verschillen"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Vergelijk steeds twee prijzen: wat iemand minimaal wil hebben (of maximaal wil betalen) voor tijd en de marktrente. Is de marktrente hoger dan je eigen prijs van uitstel, dan spaar je; is ze lager dan je eigen prijs van haast, dan leen je.",
+   "uo": [
+    "Koos je omdat de rente voor iedereen steeds anders is vastgesteld? Dan is dat niet de reden. Tijdsvoorkeur verschilt per persoon.",
+    "Klopt: ongeduld, dus het antwoord is mensen hebben een verschillende tijdsvoorkeur.",
+    "Koos je omdat prijzen vastliggen? Dan is dat niet de reden. Tijdsvoorkeur verschilt per persoon. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat banken verschillen? Dan is dat niet de reden. Tijdsvoorkeur verschilt per persoon. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom verschilt de individuele prijs van tijd per persoon?",
+   "ctx": "De individuele prijs van tijd is het rendement dat iemand minimaal wil hebben om consumptie uit te stellen (spaarder), of het maximale rendement dat hij wil betalen om nu al te kunnen consumeren (lener). Die verschilt per persoon door tijdsvoorkeur: de één is ongeduldiger dan de ander."
+  },
+  {
+   "v": "Wat betekent een hoge individuele prijs van uitstel?",
+   "o": [
+    "iemand is juist heel geduldig en wil weinig rendement om te wachten",
+    "iemand spaart graag",
+    "iemand heeft veel geld",
+    "iemand is ongeduldig en wil veel rendement om te wachten"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Vergelijk steeds twee prijzen: wat iemand minimaal wil hebben (of maximaal wil betalen) voor tijd en de marktrente. Is de marktrente hoger dan je eigen prijs van uitstel, dan spaar je; is ze lager dan je eigen prijs van haast, dan leen je.",
+   "uo": [
+    "Koos je iemand is juist heel geduldig en wil weinig rendement om te wachten? Dan is dat het tegendeel. Een hoge prijs betekent ongeduld.",
+    "Koos je iemand spaart graag? Dan is dat niet de betekenis. Een hoge prijs betekent ongeduld. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je iemand heeft veel geld? Dan is dat niet de betekenis. Een hoge prijs betekent ongeduld. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: ongeduld, dus het antwoord is iemand is ongeduldig en wil veel rendement om te wachten."
+   ],
+   "uh": "Wat betekent een hoge individuele prijs van uitstel?",
+   "ctx": "De individuele prijs van tijd is het rendement dat iemand minimaal wil hebben om consumptie uit te stellen (spaarder), of het maximale rendement dat hij wil betalen om nu al te kunnen consumeren (lener). Die verschilt per persoon door tijdsvoorkeur: de één is ongeduldiger dan de ander."
+  },
+  {
+   "v": "Waarom is de rente voor een spaarder een gegeven prijs?",
+   "o": [
+    "op de kapitaalmarkt bepalen vraag en aanbod van geld de rente",
+    "omdat elke spaarder voor zichzelf de rente kan bepalen bij zijn bank",
+    "omdat de rente altijd nul is",
+    "omdat banken niets verdienen"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Vergelijk steeds twee prijzen: wat iemand minimaal wil hebben (of maximaal wil betalen) voor tijd en de marktrente. Is de marktrente hoger dan je eigen prijs van uitstel, dan spaar je; is ze lager dan je eigen prijs van haast, dan leen je.",
+   "uo": [
+    "Klopt: markt, dus het antwoord is op de kapitaalmarkt bepalen vraag en aanbod van geld de rente.",
+    "Koos je omdat elke spaarder voor zichzelf de rente kan bepalen bij zijn bank? Dan is dat niet zo. De markt bepaalt de rente.",
+    "Koos je omdat de rente altijd nul is? Dan is dat niet zo. De markt bepaalt de rente. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat banken niets verdienen? Dan is dat niet zo. De markt bepaalt de rente. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is de rente voor een spaarder een gegeven prijs?",
+   "ctx": "De marktprijs van tijd is de rente: de vergoeding voor het uitlenen van geld. Op de kapitaalmarkt wordt de rente bepaald door vraag naar en aanbod van geld; ze geldt voor iedereen als gegeven prijs."
+  },
+  {
+   "v": "Wat gebeurt er met de rente als meer mensen willen sparen en minder lenen?",
+   "o": [
+    "de rente stijgt",
+    "de rente blijft gelijk",
+    "de rente daalt",
+    "de rente verdwijnt"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Vergelijk steeds twee prijzen: wat iemand minimaal wil hebben (of maximaal wil betalen) voor tijd en de marktrente. Is de marktrente hoger dan je eigen prijs van uitstel, dan spaar je; is ze lager dan je eigen prijs van haast, dan leen je.",
+   "uo": [
+    "Koos je de rente stijgt? Dan is dat bij meer vraag naar geld. Meer aanbod verlaagt de rente. Zo hoort het: aanbod omhoog.",
+    "Koos je de rente blijft gelijk? Dan is dat niet zo. Ze daalt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: aanbod omhoog, dus het antwoord is de rente daalt.",
+    "Koos je de rente verdwijnt? Dan is dat niet zo. Ze daalt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat gebeurt er met de rente als meer mensen willen sparen en minder lenen?",
+   "ctx": "De marktprijs van tijd is de rente: de vergoeding voor het uitlenen van geld. Op de kapitaalmarkt wordt de rente bepaald door vraag naar en aanbod van geld; ze geldt voor iedereen als gegeven prijs."
+  },
+  {
+   "v": "Iemand wil minstens 4% voor uitstel en de markt biedt 5%. Hoe handelt hij?",
+   "o": [
+    "hij leent",
+    "hij spaart",
+    "hij doet niets",
+    "hij consumeert alles nu"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Vergelijk steeds twee prijzen: wat iemand minimaal wil hebben (of maximaal wil betalen) voor tijd en de marktrente. Is de marktrente hoger dan je eigen prijs van uitstel, dan spaar je; is ze lager dan je eigen prijs van haast, dan leen je.",
+   "uo": [
+    "Koos je hij leent? Dan is dat niet zo. 5% is hoger dan 4%, dus sparen. Zo hoort het: 5 > 4.",
+    "Klopt: 5 > 4, dus het antwoord is hij spaart. Dit is de juiste stap in de som.",
+    "Koos je hij doet niets? Dan is dat niet logisch. Hij krijgt meer dan hij wil. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je hij consumeert alles nu? Dan is dat niet zo. Hij spaart. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Iemand wil minstens 4% voor uitstel en de markt biedt 5%. Hoe handelt hij?",
+   "ctx": "Een persoon spaart als de marktrente hoger is dan zijn individuele prijs van uitstel: hij krijgt meer dan hij minimaal wil. Hij leent als de marktrente lager is dan zijn individuele prijs van haast: hij betaalt minder dan hij maximaal wil betalen. Is de rente gelijk aan zijn prijs, dan is hij indifferent."
+  },
+  {
+   "v": "Iemand wil maximaal 10% betalen om nu te kopen, de markt vraagt 5%. Hoe handelt hij?",
+   "o": [
+    "hij spaart",
+    "hij doet niets",
+    "hij betaalt meer dan 10%",
+    "hij leent"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Vergelijk steeds twee prijzen: wat iemand minimaal wil hebben (of maximaal wil betalen) voor tijd en de marktrente. Is de marktrente hoger dan je eigen prijs van uitstel, dan spaar je; is ze lager dan je eigen prijs van haast, dan leen je.",
+   "uo": [
+    "Koos je hij spaart? Dan is dat niet zo. 5% is lager dan zijn maximum, dus lenen. Zo hoort het: 5 < 10.",
+    "Koos je hij doet niets? Dan is dat niet logisch. Lenen is goedkoop. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je hij betaalt meer dan 10%? Dan is dat niet zo. Hij leent tegen 5%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 5 < 10, dus het antwoord is hij leent. Dit is de juiste stap in de som."
+   ],
+   "uh": "Iemand wil maximaal 10% betalen om nu te kopen, de markt vraagt 5%. Hoe handelt hij?",
+   "ctx": "Een persoon spaart als de marktrente hoger is dan zijn individuele prijs van uitstel: hij krijgt meer dan hij minimaal wil. Hij leent als de marktrente lager is dan zijn individuele prijs van haast: hij betaalt minder dan hij maximaal wil betalen. Is de rente gelijk aan zijn prijs, dan is hij indifferent."
+  },
+  {
+   "v": "Hoeveel is 1 000 euro bij 5% rente na twee jaar waard?",
+   "o": [
+    "1 102,50 euro",
+    "1 100 euro",
+    "1 050 euro",
+    "1 010 euro"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "Vergelijk steeds twee prijzen: wat iemand minimaal wil hebben (of maximaal wil betalen) voor tijd en de marktrente. Is de marktrente hoger dan je eigen prijs van uitstel, dan spaar je; is ze lager dan je eigen prijs van haast, dan leen je.",
+   "uo": [
+    "Klopt: 1 000 × 1,05², dus het antwoord is 1 102,50 euro.",
+    "Koos je 1 100 euro? Dan tel je 5% twee keer op zonder rente op rente. Het is 1 102,50. Zo hoort het: 1 000 × 1,05².",
+    "Koos je 1 050 euro? Dan is dat na één jaar. Na twee jaar 1 102,50. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 1 010 euro? Dan neem je 0,5%. Na twee jaar 1 102,50. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel is 1 000 euro bij 5% rente na twee jaar waard?",
+   "ctx": "De eindwaarde van een bedrag K bij rente r na n jaar is K × (1 + r)ⁿ; de contante waarde is het bedrag dat je nu moet hebben om na n jaar een bepaald bedrag te hebben: K : (1 + r)ⁿ. Zo vergelijk je bedragen op verschillende momenten."
+  },
+  {
+   "v": "Wat is de contante waarde van 1 050 euro over een jaar bij 5% rente?",
+   "o": [
+    "1 100 euro",
+    "950 euro",
+    "1 000 euro",
+    "1 050 euro"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Vergelijk steeds twee prijzen: wat iemand minimaal wil hebben (of maximaal wil betalen) voor tijd en de marktrente. Is de marktrente hoger dan je eigen prijs van uitstel, dan spaar je; is ze lager dan je eigen prijs van haast, dan leen je.",
+   "uo": [
+    "Koos je 1 100 euro? Dan tel je rente erbij. Deel door 1,05: 1 000. Zo hoort het: 1 050 : 1,05.",
+    "Koos je 950 euro? Dan trek je 100 af. Deel door 1,05: 1 000. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 1 050 : 1,05, dus het antwoord is 1 000 euro.",
+    "Koos je 1 050 euro? Dan is dat het toekomstige bedrag. Deel door 1,05: 1 000. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat is de contante waarde van 1 050 euro over een jaar bij 5% rente?",
+   "ctx": "De eindwaarde van een bedrag K bij rente r na n jaar is K × (1 + r)ⁿ; de contante waarde is het bedrag dat je nu moet hebben om na n jaar een bepaald bedrag te hebben: K : (1 + r)ⁿ. Zo vergelijk je bedragen op verschillende momenten."
+  },
+  {
+   "v": "Wat doet Anna met haar 1 000 euro?",
+   "o": [
+    "ze leent, want 5% is meer dan haar 3%",
+    "ze spaart, want 5% is meer dan haar 3%",
+    "ze geeft alles nu uit",
+    "ze doet niets"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Vergelijk steeds twee prijzen: wat iemand minimaal wil hebben (of maximaal wil betalen) voor tijd en de marktrente. Is de marktrente hoger dan je eigen prijs van uitstel, dan spaar je; is ze lager dan je eigen prijs van haast, dan leen je.",
+   "uo": [
+    "Koos je ze leent, want 5% is meer dan haar 3%? Dan leen je ze niet. Spaart ze, want de rente is hoger. Zo hoort het: 5 > 3.",
+    "Klopt: 5 > 3, dus het antwoord is ze spaart, want 5% is meer dan haar 3%.",
+    "Koos je ze geeft alles nu uit? Dan is dat niet logisch. Ze krijgt meer dan ze minimaal wil. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze doet niets? Dan is dat niet logisch. Ze krijgt meer dan ze minimaal wil. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat doet Anna met haar 1 000 euro?",
+   "ctx": "Anna wil minimaal 3% rendement om 1 000 euro een jaar uit te stellen. Bas wil nu 1 000 euro uitgeven en wil daarvoor maximaal 12% betalen. De marktrente voor sparen en lenen is 5%."
+  },
+  {
+   "v": "Wat doet Bas?",
+   "o": [
+    "hij spaart, want 5% is minder dan 12%",
+    "hij betaalt 12% rente",
+    "hij doet niets",
+    "hij leent, want 5% is minder dan zijn maximum van 12%"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "Vergelijk steeds twee prijzen: wat iemand minimaal wil hebben (of maximaal wil betalen) voor tijd en de marktrente. Is de marktrente hoger dan je eigen prijs van uitstel, dan spaar je; is ze lager dan je eigen prijs van haast, dan leen je.",
+   "uo": [
+    "Koos je hij spaart, want 5% is minder dan 12%? Dan spaar je hij niet. Hij leent, want lenen is goedkoper dan zijn bereidheid.",
+    "Koos je hij betaalt 12% rente? Dan is dat niet zo. Hij betaalt 5%. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je hij doet niets? Dan is dat niet logisch. Hij heeft baat bij lenen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 5 < 12, dus het antwoord is hij leent, want 5% is minder dan zijn maximum van 12%."
+   ],
+   "uh": "Wat doet Bas?",
+   "ctx": "Anna wil minimaal 3% rendement om 1 000 euro een jaar uit te stellen. Bas wil nu 1 000 euro uitgeven en wil daarvoor maximaal 12% betalen. De marktrente voor sparen en lenen is 5%."
+  },
+  {
+   "v": "Hoeveel winst haalt Anna uit sparen ten opzichte van haar eigen prijs?",
+   "o": [
+    "2 procentpunt extra rendement",
+    "5 procentpunt extra rendement bij sparen",
+    "8 procentpunt",
+    "3 procentpunt"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "Vergelijk steeds twee prijzen: wat iemand minimaal wil hebben (of maximaal wil betalen) voor tijd en de marktrente. Is de marktrente hoger dan je eigen prijs van uitstel, dan spaar je; is ze lager dan je eigen prijs van haast, dan leen je.",
+   "uo": [
+    "Klopt: 5 − 3, dus het antwoord is 2 procentpunt extra rendement.",
+    "Koos je 5 procentpunt extra rendement bij sparen? Dan is dat de rente. Het verschil is 5 − 3 = 2. Zo hoort het: 5 − 3.",
+    "Koos je 8 procentpunt? Dan tel je op. Het verschil is 5 − 3 = 2. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 3 procentpunt? Dan is dat haar eigen prijs. Het verschil is 2. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel winst haalt Anna uit sparen ten opzichte van haar eigen prijs?",
+   "ctx": "Anna wil minimaal 3% rendement om 1 000 euro een jaar uit te stellen. Bas wil nu 1 000 euro uitgeven en wil daarvoor maximaal 12% betalen. De marktrente voor sparen en lenen is 5%."
+  },
+  {
+   "v": "Hoeveel voordeel heeft Bas van lenen tegen de rente van 5%?",
+   "o": [
+    "5 procentpunt",
+    "17 procentpunt",
+    "7 procentpunt lager dan zijn maximum",
+    "12 procentpunt"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Vergelijk steeds twee prijzen: wat iemand minimaal wil hebben (of maximaal wil betalen) voor tijd en de marktrente. Is de marktrente hoger dan je eigen prijs van uitstel, dan spaar je; is ze lager dan je eigen prijs van haast, dan leen je.",
+   "uo": [
+    "Koos je 5 procentpunt? Dan is dat de rente. Het voordeel is 12 − 5 = 7. Zo hoort het: 12 − 5.",
+    "Koos je 17 procentpunt? Dan tel je op. Het voordeel is 12 − 5 = 7. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 12 − 5, dus het antwoord is 7 procentpunt lager dan zijn maximum.",
+    "Koos je 12 procentpunt? Dan is dat zijn maximum. Het voordeel is 7. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel voordeel heeft Bas van lenen tegen de rente van 5%?",
+   "ctx": "Anna wil minimaal 3% rendement om 1 000 euro een jaar uit te stellen. Bas wil nu 1 000 euro uitgeven en wil daarvoor maximaal 12% betalen. De marktrente voor sparen en lenen is 5%."
+  },
+  {
+   "v": "Wat doet Carla, gegeven haar 8% en de rente van 5%?",
+   "o": [
+    "ze spaart, want sparen levert 5% op",
+    "ze leent als ze moet, want ze wil nu consumeren en lenen kost 5%",
+    "ze doet niets, want 8% is te hoog",
+    "ze betaalt 8% rente"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "Vergelijk steeds twee prijzen: wat iemand minimaal wil hebben (of maximaal wil betalen) voor tijd en de marktrente. Is de marktrente hoger dan je eigen prijs van uitstel, dan spaar je; is ze lager dan je eigen prijs van haast, dan leen je.",
+   "uo": [
+    "Koos je ze spaart, want sparen levert 5% op? Dan spaar je ze niet. Ze is ongeduldig en wil nu. Zo hoort het: haast.",
+    "Klopt: haast, dus het antwoord is ze leent als ze moet, want ze wil nu consumeren en lenen kost 5%.",
+    "Koos je ze doet niets, want 8% is te hoog? Dan is dat niet zo. De rente is slechts 5%. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze betaalt 8% rente? Dan is dat niet zo. Ze betaalt de marktrente van 5%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat doet Carla, gegeven haar 8% en de rente van 5%?",
+   "ctx": "Carla heeft 1 000 euro en wil een reis maken. Ze wil de reis nu en zou er maximaal 8% rente voor over hebben als ze moest lenen. De marktrente is 5%."
+  },
+  {
+   "v": "Wat zegt Carla’s maximum van 8% over haar tijdsvoorkeur?",
+   "o": [
+    "ze is juist erg geduldig en wil nauwelijks rendement",
+    "ze heeft geen voorkeur",
+    "ze heeft veel spaargeld",
+    "ze is ongeduldig en waardeert consumptie nu hoog"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Vergelijk steeds twee prijzen: wat iemand minimaal wil hebben (of maximaal wil betalen) voor tijd en de marktrente. Is de marktrente hoger dan je eigen prijs van uitstel, dan spaar je; is ze lager dan je eigen prijs van haast, dan leen je.",
+   "uo": [
+    "Koos je ze is juist erg geduldig en wil nauwelijks rendement? Dan is dat het tegendeel. Ze wil nu. Zo hoort het: ongeduld.",
+    "Koos je ze heeft geen voorkeur? Dan is dat niet zo. Ze wil nu. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze heeft veel spaargeld? Dan is dat niet de betekenis. Ze is ongeduldig. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: ongeduld, dus het antwoord is ze is ongeduldig en waardeert consumptie nu hoog."
+   ],
+   "uh": "Wat zegt Carla’s maximum van 8% over haar tijdsvoorkeur?",
+   "ctx": "Carla heeft 1 000 euro en wil een reis maken. Ze wil de reis nu en zou er maximaal 8% rente voor over hebben als ze moest lenen. De marktrente is 5%."
+  },
+  {
+   "v": "Hoeveel heeft Dirk na twee jaar?",
+   "o": [
+    "1 102,50 euro",
+    "1 100 euro",
+    "1 050 euro",
+    "1 010 euro"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Vergelijk steeds twee prijzen: wat iemand minimaal wil hebben (of maximaal wil betalen) voor tijd en de marktrente. Is de marktrente hoger dan je eigen prijs van uitstel, dan spaar je; is ze lager dan je eigen prijs van haast, dan leen je.",
+   "uo": [
+    "Klopt: 1 000 × 1,05², dus het antwoord is 1 102,50 euro.",
+    "Koos je 1 100 euro? Dan tel je 5% twee keer op zonder rente op rente. Het is 1 102,50. Zo hoort het: 1 000 × 1,05².",
+    "Koos je 1 050 euro? Dan is dat na één jaar. Het is 1 102,50. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 1 010 euro? Dan neem je 0,5%. Het is 1 102,50. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel heeft Dirk na twee jaar?",
+   "ctx": "Dirk zet 1 000 euro op een spaarrekening tegen 5% rente per jaar. Hij laat het twee jaar staan en rente-op-rente wordt bijgeschreven."
+  },
+  {
+   "v": "Hoeveel rente-op-rente zit in het resultaat van Dirk?",
+   "o": [
+    "102,50 euro",
+    "50 euro",
+    "2,50 euro",
+    "5 euro"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Vergelijk steeds twee prijzen: wat iemand minimaal wil hebben (of maximaal wil betalen) voor tijd en de marktrente. Is de marktrente hoger dan je eigen prijs van uitstel, dan spaar je; is ze lager dan je eigen prijs van haast, dan leen je.",
+   "uo": [
+    "Koos je 102,50 euro? Dan is dat alle rente. De rente-op-rente is 2,50. Zo hoort het: 1 102,50 − 1 100.",
+    "Koos je 50 euro? Dan is dat de rente van het eerste jaar. De rente-op-rente is 2,50. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 1 102,50 − 1 100, dus het antwoord is 2,50 euro.",
+    "Koos je 5 euro? Dan is dat niet zo. De rente-op-rente is 2,50. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel rente-op-rente zit in het resultaat van Dirk?",
+   "ctx": "Dirk zet 1 000 euro op een spaarrekening tegen 5% rente per jaar. Hij laat het twee jaar staan en rente-op-rente wordt bijgeschreven."
+  },
+  {
+   "v": "Wat moet Dirk nu hebben om over twee jaar 1 102,50 euro te hebben bij 5%?",
+   "o": [
+    "1 050 euro",
+    "1 000 euro",
+    "1 102,50 euro",
+    "1 100 euro"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Vergelijk steeds twee prijzen: wat iemand minimaal wil hebben (of maximaal wil betalen) voor tijd en de marktrente. Is de marktrente hoger dan je eigen prijs van uitstel, dan spaar je; is ze lager dan je eigen prijs van haast, dan leen je.",
+   "uo": [
+    "Koos je 1 050 euro? Dan is dat niet zo. 1 102,50 : 1,05² = 1 000. Zo hoort het: 1 102,50 : 1,05².",
+    "Klopt: 1 102,50 : 1,05², dus het antwoord is 1 000 euro.",
+    "Koos je 1 102,50 euro? Dan is dat het toekomstige bedrag. De contante waarde is 1 000. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 1 100 euro? Dan is dat niet zo. 1 102,50 : 1,05² = 1 000. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat moet Dirk nu hebben om over twee jaar 1 102,50 euro te hebben bij 5%?",
+   "ctx": "Dirk zet 1 000 euro op een spaarrekening tegen 5% rente per jaar. Hij laat het twee jaar staan en rente-op-rente wordt bijgeschreven."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Anna wil minimaal 3% rendement om 1 000 euro een jaar uit te stellen. Bas wil nu 1 000 euro uitgeven en wil daarvoor maximaal 12% betalen. De marktrente voor sparen en lenen is 5%. Beiden vragen zich af wat verstandig is.",
+   "v": "Leg uit wat Anna en Bas doen en waarom.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Anna: 5% > 3%, dus sparen (1p). Bas: 5% < 12%, dus lenen (1p). Beiden verschuiven consumptie over de tijd met de rente als prijs (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Carla heeft 1 000 euro en wil een reis maken. Ze wil de reis nu en zou er maximaal 8% rente voor over hebben als ze moest lenen. De marktrente is 5%. Een vriend adviseert haar te sparen.",
+   "v": "Beoordeel dit advies met de individuele prijs van tijd.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Haar prijs van haast (8%) ligt boven de rente (5%) (1p). Lenen of nu uitgeven past bij haar tijdsvoorkeur (1p). Het advies past niet bij haar voorkeur (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Dirk zet 1 000 euro op een spaarrekening tegen 5% rente per jaar. Hij laat het twee jaar staan en rente-op-rente wordt bijgeschreven. Zijn buurman denkt dat het resultaat gewoon 1 100 euro is.",
+   "v": "Bereken de eindwaarde na twee jaar.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "1 000 × 1,05² (1p). Na twee jaar 1 102,50 euro (1p). Daarvan is 2,50 rente-op-rente (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een student zegt dat sparen alleen zin heeft voor mensen met veel geld, en dat lenen altijd slecht is. Een medestudent wijst op tijdsvoorkeur en op de rol van de rente in beide keuzes.",
+   "v": "Beoordeel beide uitspraken met intertemporele ruil.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Sparen en lenen verschuiven consumptie over de tijd (1p). Wie ongeduldig is, leent als de rente lager ligt dan zijn bereidheid (1p). Beide uitspraken zijn te eenzijdig (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "De marktrente daalt van 5% naar 2%. Anna wil minimaal 3% voor uitstel en Bas wil maximaal 12% betalen om te lenen.",
+   "v": "Beschrijf wat er verandert voor Anna en Bas.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Anna spaart niet meer, want 2% < 3% (1p). Bas blijft lenen en lenen wordt goedkoper (1p). De spaarbereidheid daalt en de leenvraag stijgt (1p)."
+  }
+ ]
+}
