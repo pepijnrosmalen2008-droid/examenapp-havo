@@ -1,0 +1,661 @@
+{
+ "id": "E2",
+ "lo": "ec.E.2",
+ "gs": 2,
+ "naam": "Rente: tijdsvoorkeur, risico-aversie en verschillende rentes",
+ "beschrijving": "Je legt uit waarom rente bestaat als beloning voor uitstel, risico en inflatie, hoe tijdsvoorkeur en risico-aversie het aanbod van en de vraag naar geld bepalen en waarom rentes verschillen naar risico, looptijd en liquiditeit.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Rente als beloning",
+  "Tijdsvoorkeur en risico-aversie",
+  "Rente en risico",
+  "Looptijd en liquiditeit",
+  "Verschillende soorten leningen"
+ ],
+ "sam": "Rente is de beloning voor het uitstellen van consumptie, een vergoeding voor risico en een compensatie voor inflatie. Tijdsvoorkeur en risico-aversie bepalen wie spaart en leent. Een riskantere lening, een langere looptijd of een lagere liquiditeit geeft een hogere rente; daarom is de rente op een staatsobligatie lager dan op een bedrijfslening of consumentenkrediet.",
+ "begrippen": [
+  {
+   "t": "Rente",
+   "d": "Beloning voor uitstel, risico en inflatie."
+  },
+  {
+   "t": "Tijdsvoorkeur",
+   "d": "Voorkeur voor consumptie nu boven later."
+  },
+  {
+   "t": "Risico-aversie",
+   "d": "Afkeer van risico."
+  },
+  {
+   "t": "Risico-opslag",
+   "d": "Extra rente voor een riskantere lening."
+  },
+  {
+   "t": "Wanbetaling",
+   "d": "Niet terugbetalen van een lening."
+  },
+  {
+   "t": "Liquiditeit",
+   "d": "Snel zonder verlies in geld om te zetten."
+  },
+  {
+   "t": "Looptijd",
+   "d": "Duur van een lening."
+  },
+  {
+   "t": "Staatsobligatie",
+   "d": "Lening aan de staat."
+  },
+  {
+   "t": "Bedrijfslening",
+   "d": "Lening aan een bedrijf."
+  },
+  {
+   "t": "Consumentenkrediet",
+   "d": "Lening aan een consument."
+  },
+  {
+   "t": "Inflatiecompensatie",
+   "d": "Rente-onderdeel voor koopkrachtverlies."
+  },
+  {
+   "t": "Kapitaalmarkt",
+   "d": "Markt voor geld en leningen."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Waarvoor is rente onder andere een beloning?",
+   "o": [
+    "voor het produceren van goederen",
+    "voor het uitstellen van consumptie",
+    "voor het verhogen van alle prijzen in de winkels",
+    "voor het betalen van belasting"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Een rente bestaat uit een beloning voor uitstel, een vergoeding voor risico en een compensatie voor inflatie. Hoe hoger het risico, de looptijd of de onzekerheid, hoe hoger de rente.",
+   "uo": [
+    "Koos je voor het produceren van goederen? Dan is dat winst of loon. Rente beloont uitstel. Zo hoort het: uitstel.",
+    "Klopt: uitstel, dus het antwoord is voor het uitstellen van consumptie.",
+    "Koos je voor het verhogen van alle prijzen in de winkels? Dan is dat niet de reden. Rente beloont uitstel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je voor het betalen van belasting? Dan is dat niet de reden. Rente beloont uitstel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarvoor is rente onder andere een beloning?"
+  },
+  {
+   "v": "Waarvoor vergoedt rente de uitlener nog meer?",
+   "o": [
+    "voor het uitgeven van geld",
+    "voor het zoeken en vinden van een geschikte bank",
+    "voor de loonkosten",
+    "voor het dragen van risico en inflatie"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Een rente bestaat uit een beloning voor uitstel, een vergoeding voor risico en een compensatie voor inflatie. Hoe hoger het risico, de looptijd of de onzekerheid, hoe hoger de rente.",
+   "uo": [
+    "Koos je voor het uitgeven van geld? Dan is dat niet de reden. Rente vergoedt risico en inflatie. Zo hoort het: risico.",
+    "Koos je voor het zoeken en vinden van een geschikte bank? Dan is dat niet de reden. Rente vergoedt risico en inflatie.",
+    "Koos je voor de loonkosten? Dan is dat niet de reden. Rente vergoedt risico en inflatie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: risico, dus het antwoord is voor het dragen van risico en inflatie."
+   ],
+   "uh": "Waarvoor vergoedt rente de uitlener nog meer?"
+  },
+  {
+   "v": "Iemand is ongeduldig en wil veel rente om te sparen. Wat heeft hij?",
+   "o": [
+    "een hoge tijdsvoorkeur",
+    "een lage tijdsvoorkeur, dus veel geduld",
+    "veel risico-aversie",
+    "veel liquiditeit"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Een rente bestaat uit een beloning voor uitstel, een vergoeding voor risico en een compensatie voor inflatie. Hoe hoger het risico, de looptijd of de onzekerheid, hoe hoger de rente.",
+   "uo": [
+    "Klopt: tijdsvoorkeur, dus het antwoord is een hoge tijdsvoorkeur.",
+    "Koos je een lage tijdsvoorkeur, dus veel geduld? Dan is dat geduld. Veel rente eisen past bij ongeduld. Zo hoort het: tijdsvoorkeur.",
+    "Koos je veel risico-aversie? Dan is dat afkeer van risico. Dit gaat om ongeduld. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je veel liquiditeit? Dan is dat niet zo. Dit gaat om ongeduld. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Iemand is ongeduldig en wil veel rente om te sparen. Wat heeft hij?"
+  },
+  {
+   "v": "Iemand mijdt risico zoveel mogelijk. Hoe noem je dat?",
+   "o": [
+    "tijdsvoorkeur voor het heden",
+    "liquiditeit",
+    "risico-aversie",
+    "inflatie"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 1,
+   "u": "Een rente bestaat uit een beloning voor uitstel, een vergoeding voor risico en een compensatie voor inflatie. Hoe hoger het risico, de looptijd of de onzekerheid, hoe hoger de rente.",
+   "uo": [
+    "Koos je tijdsvoorkeur voor het heden? Dan is dat de voorkeur voor nu boven later. Dit is risico-aversie. Zo hoort het: afkeer.",
+    "Koos je liquiditeit? Dan is dat hoe snel iets te verzilveren is. Dit is risico-aversie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: afkeer, dus het antwoord is risico-aversie. Dit is de juiste stap in de som.",
+    "Koos je inflatie? Dan is dat een prijsstijging. Dit is risico-aversie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Iemand mijdt risico zoveel mogelijk. Hoe noem je dat?"
+  },
+  {
+   "v": "Een lening is riskanter. Wat gebeurt er met de rente?",
+   "o": [
+    "de rente is lager",
+    "de rente is hoger",
+    "de rente blijft gelijk",
+    "de rente verdwijnt"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 2,
+   "u": "Een rente bestaat uit een beloning voor uitstel, een vergoeding voor risico en een compensatie voor inflatie. Hoe hoger het risico, de looptijd of de onzekerheid, hoe hoger de rente.",
+   "uo": [
+    "Koos je de rente is lager? Dan is dat het tegendeel. Meer risico geeft een hogere rente. Zo hoort het: risico-opslag.",
+    "Klopt: risico-opslag, dus het antwoord is de rente is hoger.",
+    "Koos je de rente blijft gelijk? Dan is dat niet zo. Meer risico geeft een hogere rente. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de rente verdwijnt? Dan is dat niet zo. Meer risico geeft een hogere rente. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een lening is riskanter. Wat gebeurt er met de rente?"
+  },
+  {
+   "v": "Wat betekent liquiditeit?",
+   "o": [
+    "hoe hoog de rente is",
+    "hoeveel risico er is",
+    "hoe lang een lening loopt",
+    "hoe snel iets zonder verlies in geld om te zetten is"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 3,
+   "u": "Een rente bestaat uit een beloning voor uitstel, een vergoeding voor risico en een compensatie voor inflatie. Hoe hoger het risico, de looptijd of de onzekerheid, hoe hoger de rente.",
+   "uo": [
+    "Koos je hoe hoog de rente is? Dan is dat niet zo. Het gaat om snel omzetbaar. Zo hoort het: snel.",
+    "Koos je hoeveel risico er is? Dan is dat niet zo. Het gaat om snel omzetbaar. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je hoe lang een lening loopt? Dan is dat de looptijd. Liquiditeit is snelheid van omzetten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: snel, dus het antwoord is hoe snel iets zonder verlies in geld om te zetten is."
+   ],
+   "uh": "Wat betekent liquiditeit?"
+  },
+  {
+   "v": "Welke lener is meestal het veiligst?",
+   "o": [
+    "de staat van een stabiel land",
+    "een consument met een kleine buffer",
+    "een beginnend bedrijf",
+    "een bedrijf zonder winst"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 4,
+   "u": "Een rente bestaat uit een beloning voor uitstel, een vergoeding voor risico en een compensatie voor inflatie. Hoe hoger het risico, de looptijd of de onzekerheid, hoe hoger de rente.",
+   "uo": [
+    "Klopt: staat, dus het antwoord is de staat van een stabiel land.",
+    "Koos je een consument met een kleine buffer? Dan is dat meestal het riskantst. De staat is veiliger. Zo hoort het: staat.",
+    "Koos je een beginnend bedrijf? Dan is dat riskanter. De staat is veiliger. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een bedrijf zonder winst? Dan is dat riskanter. De staat is veiliger. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke lener is meestal het veiligst?"
+  },
+  {
+   "v": "Wat zit er allemaal in de rente die een lener betaalt?",
+   "o": [
+    "alleen winst van de bank",
+    "alleen compensatie voor inflatie",
+    "beloning voor uitstel, vergoeding voor risico en compensatie voor inflatie",
+    "alleen belasting"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Een rente bestaat uit een beloning voor uitstel, een vergoeding voor risico en een compensatie voor inflatie. Hoe hoger het risico, de looptijd of de onzekerheid, hoe hoger de rente.",
+   "uo": [
+    "Koos je alleen winst van de bank? Dan is dat niet het geval. Er zitten drie delen in. Zo hoort het: drie delen.",
+    "Koos je alleen compensatie voor inflatie? Dan is dat maar een deel. Er zijn drie delen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: drie delen, dus het antwoord is beloning voor uitstel, vergoeding voor risico en compensatie voor inflatie.",
+    "Koos je alleen belasting? Dan is dat niet zo. Er zitten drie delen in. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat zit er allemaal in de rente die een lener betaalt?",
+   "ctx": "Rente is de beloning voor het uitstellen van consumptie (sparen), de vergoeding voor het dragen van risico (lenen aan een partij die mogelijk niet terugbetaalt) en de compensatie voor inflatie. Samen vormen ze de rente die een lener betaalt."
+  },
+  {
+   "v": "Waarom hoort inflatiecompensatie bij de rente?",
+   "o": [
+    "omdat inflatie de rente verlaagt tot nul",
+    "geld verliest koopkracht, dus de uitlener wil dat vergoed krijgen",
+    "omdat de bank het zo wil en daar zelf het meeste aan verdient",
+    "omdat de overheid het verplicht"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Een rente bestaat uit een beloning voor uitstel, een vergoeding voor risico en een compensatie voor inflatie. Hoe hoger het risico, de looptijd of de onzekerheid, hoe hoger de rente.",
+   "uo": [
+    "Koos je omdat inflatie de rente verlaagt tot nul? Dan is dat niet zo. De uitlener wil compensatie. Zo hoort het: koopkracht.",
+    "Klopt: koopkracht, dus het antwoord is geld verliest koopkracht, dus de uitlener wil dat vergoed krijgen.",
+    "Koos je omdat de bank het zo wil en daar zelf het meeste aan verdient? Dan is dat niet de reden. Het gaat om koopkracht.",
+    "Koos je omdat de overheid het verplicht? Dan is dat niet de reden. Het gaat om koopkracht. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom hoort inflatiecompensatie bij de rente?",
+   "ctx": "Rente is de beloning voor het uitstellen van consumptie (sparen), de vergoeding voor het dragen van risico (lenen aan een partij die mogelijk niet terugbetaalt) en de compensatie voor inflatie. Samen vormen ze de rente die een lener betaalt."
+  },
+  {
+   "v": "Wie vraagt een hogere vergoeding voor een riskante lening?",
+   "o": [
+    "iemand zonder enige risico-aversie",
+    "iemand zonder geld",
+    "iemand met lage tijdsvoorkeur",
+    "iemand met veel risico-aversie"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Een rente bestaat uit een beloning voor uitstel, een vergoeding voor risico en een compensatie voor inflatie. Hoe hoger het risico, de looptijd of de onzekerheid, hoe hoger de rente.",
+   "uo": [
+    "Koos je iemand zonder enige risico-aversie? Dan vraag je die juist minder. De avers persoon vraagt meer. Zo hoort het: avers.",
+    "Koos je iemand zonder geld? Dan is dat niet de maatstaf. Het gaat om risico-aversie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je iemand met lage tijdsvoorkeur? Dan is dat niet de maatstaf. Het gaat om risico-aversie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: avers, dus het antwoord is iemand met veel risico-aversie."
+   ],
+   "uh": "Wie vraagt een hogere vergoeding voor een riskante lening?",
+   "ctx": "Tijdsvoorkeur bepaalt hoeveel beloning iemand wil voor uitstel: wie ongeduldig is, wil een hoge rente om te sparen. Risico-aversie bepaalt hoe sterk iemand risico mijdt: wie risico-avers is, vraagt een hogere vergoeding voor een riskante lening of kiest een veilige belegging."
+  },
+  {
+   "v": "Wat zegt een lage tijdsvoorkeur over iemands spaargedrag?",
+   "o": [
+    "hij is geduldig en spaart al bij een lage rente",
+    "hij is ongeduldig en wil snel rendement zien",
+    "hij leent altijd",
+    "hij spaart nooit"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 1,
+   "u": "Een rente bestaat uit een beloning voor uitstel, een vergoeding voor risico en een compensatie voor inflatie. Hoe hoger het risico, de looptijd of de onzekerheid, hoe hoger de rente.",
+   "uo": [
+    "Klopt: geduld, dus het antwoord is hij is geduldig en spaart al bij een lage rente.",
+    "Koos je hij is ongeduldig en wil snel rendement zien? Dan is dat het tegendeel. Lage voorkeur is geduld. Zo hoort het: geduld.",
+    "Koos je hij leent altijd? Dan is dat niet zo. Hij spaart bij lage rente. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je hij spaart nooit? Dan is dat niet zo. Hij spaart bij lage rente. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat zegt een lage tijdsvoorkeur over iemands spaargedrag?",
+   "ctx": "Tijdsvoorkeur bepaalt hoeveel beloning iemand wil voor uitstel: wie ongeduldig is, wil een hoge rente om te sparen. Risico-aversie bepaalt hoe sterk iemand risico mijdt: wie risico-avers is, vraagt een hogere vergoeding voor een riskante lening of kiest een veilige belegging."
+  },
+  {
+   "v": "Waarom is consumentenkrediet duurder dan een staatsobligatie?",
+   "o": [
+    "omdat de staat meer rente vraagt",
+    "omdat consumenten rijker zijn",
+    "de kans op wanbetaling is groter, dus de risico-opslag hoger",
+    "omdat de looptijd langer is"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Een rente bestaat uit een beloning voor uitstel, een vergoeding voor risico en een compensatie voor inflatie. Hoe hoger het risico, de looptijd of de onzekerheid, hoe hoger de rente.",
+   "uo": [
+    "Koos je omdat de staat meer rente vraagt? Dan is dat niet zo. De risico-opslag is hoger bij consumenten. Zo hoort het: wanbetaling.",
+    "Koos je omdat consumenten rijker zijn? Dan is dat niet zo. De kans op wanbetaling is groter. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: wanbetaling, dus het antwoord is de kans op wanbetaling is groter, dus de risico-opslag hoger.",
+    "Koos je omdat de looptijd langer is? Dan is dat niet de reden. De risico-opslag is hoger. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is consumentenkrediet duurder dan een staatsobligatie?",
+   "ctx": "Een lening aan een partij met een grotere kans op wanbetaling is riskanter, dus verlangt de uitlener een hogere rente (risico-opslag). Staatsobligaties van stabiele landen zijn veilig en hebben een lage rente; consumentenkrediet is riskanter en heeft een hoge rente."
+  },
+  {
+   "v": "Wat verwacht je van de rente op een lening aan een zeer stabiel land?",
+   "o": [
+    "een zeer hoge rente",
+    "een lage rente",
+    "een negatieve rente van meer dan 10%",
+    "geen rente"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 2,
+   "u": "Een rente bestaat uit een beloning voor uitstel, een vergoeding voor risico en een compensatie voor inflatie. Hoe hoger het risico, de looptijd of de onzekerheid, hoe hoger de rente.",
+   "uo": [
+    "Koos je een zeer hoge rente? Dan is dat bij risico. Een stabiel land heeft een lage rente. Zo hoort het: veilig.",
+    "Klopt: veilig, dus het antwoord is een lage rente. Dit is de juiste stap in de som.",
+    "Koos je een negatieve rente van meer dan 10%? Dan is dat niet gebruikelijk. Een stabiel land heeft een lage rente. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je geen rente? Dan is dat niet zo. Het is een lage rente. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat verwacht je van de rente op een lening aan een zeer stabiel land?",
+   "ctx": "Een lening aan een partij met een grotere kans op wanbetaling is riskanter, dus verlangt de uitlener een hogere rente (risico-opslag). Staatsobligaties van stabiele landen zijn veilig en hebben een lage rente; consumentenkrediet is riskanter en heeft een hoge rente."
+  },
+  {
+   "v": "Waarom vraagt een langere looptijd vaak een hogere rente?",
+   "o": [
+    "omdat het geld sneller beschikbaar is",
+    "omdat de bank dat leuk vindt",
+    "omdat de lening kleiner is",
+    "er is meer onzekerheid over inflatie en rente"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Een rente bestaat uit een beloning voor uitstel, een vergoeding voor risico en een compensatie voor inflatie. Hoe hoger het risico, de looptijd of de onzekerheid, hoe hoger de rente.",
+   "uo": [
+    "Koos je omdat het geld sneller beschikbaar is? Dan is dat het tegendeel. Er is meer onzekerheid. Zo hoort het: looptijd.",
+    "Koos je omdat de bank dat leuk vindt? Dan is dat niet de reden. Er is meer onzekerheid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de lening kleiner is? Dan is dat niet de reden. Er is meer onzekerheid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: looptijd, dus het antwoord is er is meer onzekerheid over inflatie en rente."
+   ],
+   "uh": "Waarom vraagt een langere looptijd vaak een hogere rente?",
+   "ctx": "Een langere looptijd betekent meer onzekerheid over inflatie en rente, dus vaak een hogere rente. Liquiditeit is de mate waarin je iets snel en zonder verlies in geld kunt omzetten: een minder liquide belegging vraagt een extra vergoeding."
+  },
+  {
+   "v": "Wat vraagt een weinig liquide belegging extra?",
+   "o": [
+    "een vergoeding voor het niet snel kunnen verzilveren",
+    "een lagere rente dan een liquide belegging",
+    "een negatieve rente",
+    "geen vergoeding"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 3,
+   "u": "Een rente bestaat uit een beloning voor uitstel, een vergoeding voor risico en een compensatie voor inflatie. Hoe hoger het risico, de looptijd of de onzekerheid, hoe hoger de rente.",
+   "uo": [
+    "Klopt: premie, dus het antwoord is een vergoeding voor het niet snel kunnen verzilveren.",
+    "Koos je een lagere rente dan een liquide belegging? Dan is dat het tegendeel. Er is een vergoeding nodig. Zo hoort het: premie.",
+    "Koos je een negatieve rente? Dan is dat niet zo. Er is een vergoeding nodig. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je geen vergoeding? Dan is dat niet zo. Er is een vergoeding nodig. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat vraagt een weinig liquide belegging extra?",
+   "ctx": "Een langere looptijd betekent meer onzekerheid over inflatie en rente, dus vaak een hogere rente. Liquiditeit is de mate waarin je iets snel en zonder verlies in geld kunt omzetten: een minder liquide belegging vraagt een extra vergoeding."
+  },
+  {
+   "v": "Waarom bestaat er geen ene rente?",
+   "o": [
+    "omdat banken elkaars leningen niet kunnen beoordelen of vergelijken",
+    "omdat de overheid dat verbiedt",
+    "leningen verschillen in risico, looptijd en liquiditeit",
+    "omdat rente nooit verandert"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Een rente bestaat uit een beloning voor uitstel, een vergoeding voor risico en een compensatie voor inflatie. Hoe hoger het risico, de looptijd of de onzekerheid, hoe hoger de rente.",
+   "uo": [
+    "Koos je omdat banken elkaars leningen niet kunnen beoordelen of vergelijken? Dan is dat niet de reden. Leningen verschillen.",
+    "Koos je omdat de overheid dat verbiedt? Dan is dat niet de reden. Leningen verschillen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: verschillen, dus het antwoord is leningen verschillen in risico, looptijd en liquiditeit.",
+    "Koos je omdat rente nooit verandert? Dan is dat niet zo. Leningen verschillen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom bestaat er geen ene rente?",
+   "ctx": "Staatsobligaties, bedrijfsleningen en consumentenkrediet hebben verschillende rentes: de staat is meestal de veiligste lener, bedrijven lopen meer risico en consumenten met een kleine buffer het meest. Zo bestaat er geen ene rente, maar een reeks rentes."
+  },
+  {
+   "v": "Hoe hoog is de rente voor de risicovolle starter ongeveer?",
+   "o": [
+    "2 procent",
+    "5%",
+    "3,5%",
+    "6%"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 0,
+   "u": "Een rente bestaat uit een beloning voor uitstel, een vergoeding voor risico en een compensatie voor inflatie. Hoe hoger het risico, de looptijd of de onzekerheid, hoe hoger de rente.",
+   "uo": [
+    "Koos je 2 procent? Dan neem je alleen de basis. Samen is het 2% + 3% = 5%. Zo hoort het: 2% + 3%.",
+    "Klopt: 2% + 3%, dus het antwoord is 5%. Dit is de juiste stap in de som.",
+    "Koos je 3,5%? Dan neem je alleen de opslag. Samen is het 5%. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 6%? Dan tel je inflatie nog eens op. De inflatiecompensatie zit al in de 2%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe hoog is de rente voor de risicovolle starter ongeveer?",
+   "ctx": "Een bank rekent een basisrente van 2% voor een veilige lening en een risico-opslag van 3% voor een risicovolle starter. De verwachte inflatie is 2% en in die 2% zit al de compensatie voor inflatie."
+  },
+  {
+   "v": "Waarom betaalt de starter meer dan de veilige lener?",
+   "o": [
+    "omdat hij minder geduld heeft",
+    "omdat de inflatie hoger is voor hem",
+    "omdat de bank zijn geld nodig heeft",
+    "hij loopt een grotere kans op wanbetaling, dus een risico-opslag"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Een rente bestaat uit een beloning voor uitstel, een vergoeding voor risico en een compensatie voor inflatie. Hoe hoger het risico, de looptijd of de onzekerheid, hoe hoger de rente.",
+   "uo": [
+    "Koos je omdat hij minder geduld heeft? Dan is dat niet de reden. Het is een risico-opslag. Zo hoort het: opslag.",
+    "Koos je omdat de inflatie hoger is voor hem? Dan is dat niet zo. Het is een risico-opslag. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de bank zijn geld nodig heeft? Dan is dat niet de reden. Het is een risico-opslag. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: opslag, dus het antwoord is hij loopt een grotere kans op wanbetaling, dus een risico-opslag."
+   ],
+   "uh": "Waarom betaalt de starter meer dan de veilige lener?",
+   "ctx": "Een bank rekent een basisrente van 2% voor een veilige lening en een risico-opslag van 3% voor een risicovolle starter. De verwachte inflatie is 2% en in die 2% zit al de compensatie voor inflatie."
+  },
+  {
+   "v": "Welk deel van de rente van de veilige lener compenseert de verwachte inflatie?",
+   "o": [
+    "2 procentpunt",
+    "3,5 procentpunt",
+    "5,0 procentpunt",
+    "0 procentpunt"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 0,
+   "u": "Een rente bestaat uit een beloning voor uitstel, een vergoeding voor risico en een compensatie voor inflatie. Hoe hoger het risico, de looptijd of de onzekerheid, hoe hoger de rente.",
+   "uo": [
+    "Klopt: 2% inflatie, dus het antwoord is 2 procentpunt.",
+    "Koos je 3,5 procentpunt? Dan is dat de risico-opslag. De inflatiecompensatie is 2. Zo hoort het: 2% inflatie.",
+    "Koos je 5,0 procentpunt? Dan is dat de rente van de starter. De compensatie is 2. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 0 procentpunt? Dan is dat niet zo. De compensatie is 2. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk deel van de rente van de veilige lener compenseert de verwachte inflatie?",
+   "ctx": "Een bank rekent een basisrente van 2% voor een veilige lening en een risico-opslag van 3% voor een risicovolle starter. De verwachte inflatie is 2% en in die 2% zit al de compensatie voor inflatie."
+  },
+  {
+   "v": "Welke lening heeft de hoogste rente en waarom?",
+   "o": [
+    "de staatsobligatie, door het hoogste risico",
+    "de bedrijfslening, door het hoogste risico",
+    "consumentenkrediet, door het hoogste risico",
+    "alle drie gelijk"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Een rente bestaat uit een beloning voor uitstel, een vergoeding voor risico en een compensatie voor inflatie. Hoe hoger het risico, de looptijd of de onzekerheid, hoe hoger de rente.",
+   "uo": [
+    "Koos je de staatsobligatie, door het hoogste risico? Dan is dat de veiligste. De hoogste rente is bij consumentenkrediet.",
+    "Koos je de bedrijfslening, door het hoogste risico? Dan heef je die 4%. Consumentenkrediet heeft 10%. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 10%, dus het antwoord is consumentenkrediet, door het hoogste risico.",
+    "Koos je alle drie gelijk? Dan zijn ze niet gelijk. De risico’s verschillen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke lening heeft de hoogste rente en waarom?",
+   "ctx": "De rente op een staatsobligatie is 2%, op een bedrijfslening 4% en op consumentenkrediet 10%. Alle leningen hebben dezelfde looptijd van één jaar."
+  },
+  {
+   "v": "Hoeveel hoger is de rente op consumentenkrediet dan op een staatsobligatie?",
+   "o": [
+    "12 procentpunt",
+    "8 procentpunt",
+    "2 procentpunt",
+    "6 procentpunt"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Een rente bestaat uit een beloning voor uitstel, een vergoeding voor risico en een compensatie voor inflatie. Hoe hoger het risico, de looptijd of de onzekerheid, hoe hoger de rente.",
+   "uo": [
+    "Koos je 12 procentpunt? Dan tel je op. Het verschil is 10 − 2 = 8. Zo hoort het: 10 − 2.",
+    "Klopt: 10 − 2, dus het antwoord is 8 procentpunt. Dit is de juiste stap in de som.",
+    "Koos je 2 procentpunt? Dan is dat de rente zelf. Het verschil is 8. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 6 procentpunt? Dan is dat niet zo. Het verschil is 10 − 2 = 8. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel hoger is de rente op consumentenkrediet dan op een staatsobligatie?",
+   "ctx": "De rente op een staatsobligatie is 2%, op een bedrijfslening 4% en op consumentenkrediet 10%. Alle leningen hebben dezelfde looptijd van één jaar."
+  },
+  {
+   "v": "Wat verklaart het verschil tussen 4% en 2%?",
+   "o": [
+    "de bedrijfslening is veiliger dan de staat en daarom goedkoper",
+    "de looptijd is anders",
+    "de inflatie is anders",
+    "de bedrijfslening is riskanter dan de staat"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Een rente bestaat uit een beloning voor uitstel, een vergoeding voor risico en een compensatie voor inflatie. Hoe hoger het risico, de looptijd of de onzekerheid, hoe hoger de rente.",
+   "uo": [
+    "Koos je de bedrijfslening is veiliger dan de staat en daarom goedkoper? Dan is dat niet zo. Ze is riskanter. Zo hoort het: risico.",
+    "Koos je de looptijd is anders? Dan is dat niet zo. Ze zijn gelijk. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de inflatie is anders? Dan is dat niet zo. De inflatie is gelijk. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: risico, dus het antwoord is de bedrijfslening is riskanter dan de staat."
+   ],
+   "uh": "Wat verklaart het verschil tussen 4% en 2%?",
+   "ctx": "De rente op een staatsobligatie is 2%, op een bedrijfslening 4% en op consumentenkrediet 10%. Alle leningen hebben dezelfde looptijd van één jaar."
+  },
+  {
+   "v": "Hoeveel extra rente krijgt de spaarder voor het vastzetten van vijf jaar?",
+   "o": [
+    "2 procentpunt",
+    "3,5 procentpunt",
+    "1 procentpunt",
+    "4,5 procentpunt"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "Een rente bestaat uit een beloning voor uitstel, een vergoeding voor risico en een compensatie voor inflatie. Hoe hoger het risico, de looptijd of de onzekerheid, hoe hoger de rente.",
+   "uo": [
+    "Klopt: 3 − 1, dus het antwoord is 2 procentpunt. Dit is de juiste stap in de som.",
+    "Koos je 3,5 procentpunt? Dan is dat de rente zelf. Het verschil is 2. Zo hoort het: 3 − 1.",
+    "Koos je 1 procentpunt? Dan is dat de rente op de spaarrekening. Het verschil is 2. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 4,5 procentpunt? Dan tel je op. Het verschil is 3 − 1 = 2. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel extra rente krijgt de spaarder voor het vastzetten van vijf jaar?",
+   "ctx": "Een spaarrekening met direct opneembaar geld biedt 1% rente, een deposito dat vijf jaar vastzit biedt 3% rente. Beide zijn bij dezelfde veilige bank."
+  },
+  {
+   "v": "Waarom is het deposito beter betaald?",
+   "o": [
+    "omdat de bank bij het deposito onveiliger is dan bij sparen",
+    "omdat het risico bij het deposito veel hoger is",
+    "het geld is vijf jaar niet liquide en de looptijd is langer",
+    "omdat de inflatie verdwijnt"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Een rente bestaat uit een beloning voor uitstel, een vergoeding voor risico en een compensatie voor inflatie. Hoe hoger het risico, de looptijd of de onzekerheid, hoe hoger de rente.",
+   "uo": [
+    "Koos je omdat de bank bij het deposito onveiliger is dan bij sparen? Dan is dat niet zo. Beide zijn bij dezelfde veilige bank.",
+    "Koos je omdat het risico bij het deposito veel hoger is? Dan is dat niet zo. De bank is hetzelfde. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: liquiditeit, dus het antwoord is het geld is vijf jaar niet liquide en de looptijd is langer.",
+    "Koos je omdat de inflatie verdwijnt? Dan is dat niet zo. Het gaat om liquiditeit en looptijd. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is het deposito beter betaald?",
+   "ctx": "Een spaarrekening met direct opneembaar geld biedt 1% rente, een deposito dat vijf jaar vastzit biedt 3% rente. Beide zijn bij dezelfde veilige bank."
+  },
+  {
+   "v": "Welke spaarder kiest eerder voor het deposito?",
+   "o": [
+    "een ongeduldige spaarder die snel geld nodig heeft",
+    "een geduldige spaarder met een lage tijdsvoorkeur",
+    "een spaarder die alles direct uitgeeft",
+    "een spaarder die niet wil sparen"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "Een rente bestaat uit een beloning voor uitstel, een vergoeding voor risico en een compensatie voor inflatie. Hoe hoger het risico, de looptijd of de onzekerheid, hoe hoger de rente.",
+   "uo": [
+    "Koos je een ongeduldige spaarder die snel geld nodig heeft? Dan kies je die liever de spaarrekening. De geduldige kiest het deposito.",
+    "Klopt: geduld, dus het antwoord is een geduldige spaarder met een lage tijdsvoorkeur.",
+    "Koos je een spaarder die alles direct uitgeeft? Dan kies je die niet voor vastzetten. De geduldige kiest het deposito.",
+    "Koos je een spaarder die niet wil sparen? Dan kies je die geen deposito. De geduldige kiest het deposito. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke spaarder kiest eerder voor het deposito?",
+   "ctx": "Een spaarrekening met direct opneembaar geld biedt 1% rente, een deposito dat vijf jaar vastzit biedt 3% rente. Beide zijn bij dezelfde veilige bank."
+  },
+  {
+   "v": "Wie vraagt bij gelijke leningen een hogere risicopremie: een risico-avers of een risiconeutraal persoon?",
+   "o": [
+    "de risiconeutrale persoon",
+    "beiden evenveel",
+    "niemand",
+    "de risico-averse persoon"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Een rente bestaat uit een beloning voor uitstel, een vergoeding voor risico en een compensatie voor inflatie. Hoe hoger het risico, de looptijd of de onzekerheid, hoe hoger de rente.",
+   "uo": [
+    "Koos je de risiconeutrale persoon? Dan vraag je die minder. De averse vraagt meer. Zo hoort het: avers.",
+    "Koos je beiden evenveel? Dan is dat niet zo. De averse vraagt meer. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je niemand? Dan is dat niet zo. De averse vraagt meer. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: avers, dus het antwoord is de risico-averse persoon."
+   ],
+   "uh": "Wie vraagt bij gelijke leningen een hogere risicopremie: een risico-avers of een risiconeutraal persoon?",
+   "ctx": "Tijdsvoorkeur bepaalt hoeveel beloning iemand wil voor uitstel: wie ongeduldig is, wil een hoge rente om te sparen. Risico-aversie bepaalt hoe sterk iemand risico mijdt: wie risico-avers is, vraagt een hogere vergoeding voor een riskante lening of kiest een veilige belegging."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een bank rekent een basisrente van 2% voor een veilige lening en een risico-opslag van 3% voor een risicovolle starter. De verwachte inflatie is 2% en in die 2% zit al de compensatie voor inflatie. Een klant vraagt waarom de starter meer betaalt.",
+   "v": "Bereken de rente voor de starter en verklaar het verschil.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "2% + 3% = 5% (1p). De opslag vergoedt het risico op wanbetaling (1p). De veilige lener betaalt alleen de basisrente met inflatiecompensatie (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "De rente op een staatsobligatie is 2%, op een bedrijfslening 4% en op consumentenkrediet 10%. Alle leningen hebben dezelfde looptijd van één jaar. Een leerling vraagt waarom ze niet gelijk zijn.",
+   "v": "Verklaar de verschillen in rente.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "De risico’s verschillen (1p). De staat is het veiligst, consumenten het riskantst (1p). Een hogere kans op wanbetaling geeft een hogere risico-opslag (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een spaarrekening met direct opneembaar geld biedt 1% rente, een deposito dat vijf jaar vastzit biedt 3% rente. Beide zijn bij dezelfde veilige bank. Een spaarder twijfelt.",
+   "v": "Verklaar het verschil in rente en geef aan wie het deposito kiest.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Het deposito is minder liquide en heeft een langere looptijd (1p). Dat vraagt extra vergoeding van 2 procentpunt (1p). Een geduldige spaarder met lage tijdsvoorkeur kiest het deposito (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Twee spaarders hebben dezelfde 10 000 euro. Eén wil absoluut geen risico en kiest een veilige staatsobligatie. De ander accepteert risico en leent aan een startend bedrijf voor een hogere rente.",
+   "v": "Verklaar hun keuzes met risico-aversie.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "De eerste is risico-avers en kiest veilig en lage rente (1p). De tweede accepteert risico voor een hogere vergoeding (1p). Rente bevat een vergoeding voor risico (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een bank zegt dat de rente op leningen altijd gelijk moet zijn, omdat geld overal dezelfde waarde heeft. Een econoom is het hier niet mee eens.",
+   "v": "Beoordeel de uitspraak.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Rente bestaat uit uitstel, risico en inflatie (1p). Risico, looptijd en liquiditeit verschillen per lening (1p). De uitspraak is onjuist: er bestaan meerdere rentes (1p)."
+  }
+ ]
+}
