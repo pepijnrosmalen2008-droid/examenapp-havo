@@ -534,7 +534,7 @@
   - [x] C3 · ec.C.3 Specialisatie en internationale handel: de productiemogelijkhedenkromme · kromme lezen, op/binnen/buiten, opportuniteitskosten en technologie, consumptie na handel
   - [x] C4 · ec.C.4 Arbeidsdeling: voordelen en nadelen · vormen, voordelen en nadelen, productiviteit berekenen, arbeidsdeling en ruil
   - [x] C5 · ec.C.5 Geld: functies, soorten geld en ruilhandel · functies van geld, geld en ruilhandel, eigenschappen en soorten, inflatie en koopkracht
-- [ ] **VWO · Economie** (`ec`) · domein D — Markt
+- [x] **VWO · Economie** (`ec`) · domein D — Markt (11 van 11 leerdoelen op v2)
   - [x] D1 · ec.D.1 Vraag: betalingsbereidheid, individuele en collectieve vraaglijn en verschuivingen · betalingsbereidheid, individuele en collectieve vraaglijn, langs of verschuiving, substituut en complement
   - [x] D2 · ec.D.2 Prijselasticiteit van de vraag en de totale opbrengst · totale opbrengst, elasticiteit berekenen, elastisch en inelastisch, effect op omzet, casussen
   - [x] D3 · ec.D.3 Inkomenselasticiteit, kruislingse elasticiteit, substituten en complementen · Ey berekenen, inferieur normaal luxe, kruislingse elasticiteit, substituut en complement, toepassingen
