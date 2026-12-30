@@ -1,0 +1,661 @@
+{
+ "id": "E7",
+ "lo": "ec.E.7",
+ "gs": 2,
+ "naam": "Levensloop en pensioenen: omslagstelsel, kapitaaldekking en intergenerationele ruil",
+ "beschrijving": "Je beschrijft hoe gezinnen over hun levensloop sparen en lenen, vergelijkt omslagstelsel en kapitaaldekkingsstelsel, onderscheidt waardevaste en welvaartsvaste pensioenen en legt intergenerationele ruil uit.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Levensloop en consumptie",
+  "Omslagstelsel",
+  "Kapitaaldekkingsstelsel",
+  "Waardevast en welvaartsvast",
+  "Intergenerationele ruil en vergrijzing"
+ ],
+ "sam": "Gezinnen verdelen consumptie over de levensloop. In een omslagstelsel betalen de werkenden de pensioenen van nu: intergenerationele ruil die door vergrijzing onder druk komt. In een kapitaaldekkingsstelsel spaart iedereen voor zichzelf en hangt het pensioen af van beleggingsrendement en inflatie. Een waardevast pensioen stijgt met de prijzen, een welvaartsvast pensioen met de lonen.",
+ "begrippen": [
+  {
+   "t": "Levensloop",
+   "d": "Opeenvolgende levensfasen met verschillend inkomen."
+  },
+  {
+   "t": "Omslagstelsel",
+   "d": "Werkenden betalen pensioenen van nu."
+  },
+  {
+   "t": "Kapitaaldekkingsstelsel",
+   "d": "Eigen opgebouwd kapitaal betaalt het pensioen."
+  },
+  {
+   "t": "Waardevast pensioen",
+   "d": "Stijgt met de prijzen."
+  },
+  {
+   "t": "Welvaartsvast pensioen",
+   "d": "Stijgt met de lonen."
+  },
+  {
+   "t": "Intergenerationele ruil",
+   "d": "Ruil tussen generaties."
+  },
+  {
+   "t": "Vergrijzing",
+   "d": "Meer ouderen ten opzichte van werkenden."
+  },
+  {
+   "t": "Premie",
+   "d": "Betaling voor pensioen of verzekering."
+  },
+  {
+   "t": "Pensioen",
+   "d": "Inkomen na het werkzame leven."
+  },
+  {
+   "t": "Beleggingsrendement",
+   "d": "Opbrengst van belegd kapitaal."
+  },
+  {
+   "t": "Inflatie",
+   "d": "Algemene prijsstijging."
+  },
+  {
+   "t": "Loongroei",
+   "d": "Stijging van lonen."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Wat doet een gezin over de levensloop met zijn consumptie?",
+   "o": [
+    "het consumeert in elke levensfase precies zijn inkomen van dat moment",
+    "het verdeelt consumptie gelijkmatiger dan het inkomen",
+    "het consumeert alles op jonge leeftijd",
+    "het consumeert nooit"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Omslag: werkenden betalen de pensioenen van nu (ruil tussen generaties). Kapitaaldekking: je spaart voor jezelf. Vergrijzing raakt het omslagstelsel direct; beleggingsrendement raakt kapitaaldekking.",
+   "uo": [
+    "Koos je het consumeert in elke levensfase precies zijn inkomen van dat moment? Dan is dat niet zo. Het verdeelt gelijkmatiger.",
+    "Klopt: spreiden, dus het antwoord is het verdeelt consumptie gelijkmatiger dan het inkomen.",
+    "Koos je het consumeert alles op jonge leeftijd? Dan is dat niet zo. Het verdeelt gelijkmatiger. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het consumeert nooit? Dan is dat niet zo. Het verdeelt gelijkmatiger. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat doet een gezin over de levensloop met zijn consumptie?"
+  },
+  {
+   "v": "Wie betaalt in een omslagstelsel de pensioenen van nu?",
+   "o": [
+    "de gepensioneerden zelf uit eigen kapitaal",
+    "alleen de overheid uit niets",
+    "de bank",
+    "de werkenden van nu met hun premies"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Omslag: werkenden betalen de pensioenen van nu (ruil tussen generaties). Kapitaaldekking: je spaart voor jezelf. Vergrijzing raakt het omslagstelsel direct; beleggingsrendement raakt kapitaaldekking.",
+   "uo": [
+    "Koos je de gepensioneerden zelf uit eigen kapitaal? Dan is dat kapitaaldekking. Bij omslag betalen werkenden. Zo hoort het: omslag.",
+    "Koos je alleen de overheid uit niets? Dan is dat niet zo. Werkenden betalen premies. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de bank? Dan is dat niet zo. Werkenden betalen premies. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: omslag, dus het antwoord is de werkenden van nu met hun premies."
+   ],
+   "uh": "Wie betaalt in een omslagstelsel de pensioenen van nu?"
+  },
+  {
+   "v": "Waaruit wordt een pensioen in een kapitaaldekkingsstelsel betaald?",
+   "o": [
+    "uit het eigen opgebouwde kapitaal plus rendement",
+    "uit de premies van de werkenden van dat moment",
+    "uit belasting die de buren speciaal voor hem betalen",
+    "uit niets"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 2,
+   "u": "Omslag: werkenden betalen de pensioenen van nu (ruil tussen generaties). Kapitaaldekking: je spaart voor jezelf. Vergrijzing raakt het omslagstelsel direct; beleggingsrendement raakt kapitaaldekking.",
+   "uo": [
+    "Klopt: spaarpot, dus het antwoord is uit het eigen opgebouwde kapitaal plus rendement.",
+    "Koos je uit de premies van de werkenden van dat moment? Dan is dat omslag. Bij kapitaaldekking is het eigen kapitaal. Zo hoort het: spaarpot.",
+    "Koos je uit belasting die de buren speciaal voor hem betalen? Dan is dat niet zo. Het is eigen kapitaal. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je uit niets? Dan is dat niet zo. Het is eigen kapitaal. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waaruit wordt een pensioen in een kapitaaldekkingsstelsel betaald?"
+  },
+  {
+   "v": "Een pensioen dat meestijgt met de prijzen. Hoe heet dat?",
+   "o": [
+    "welvaartsvast",
+    "vastrentend",
+    "waardevast",
+    "inflatievrij"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 3,
+   "u": "Omslag: werkenden betalen de pensioenen van nu (ruil tussen generaties). Kapitaaldekking: je spaart voor jezelf. Vergrijzing raakt het omslagstelsel direct; beleggingsrendement raakt kapitaaldekking.",
+   "uo": [
+    "Koos je welvaartsvast? Dan stijg je dat met de lonen. Met prijzen is waardevast. Zo hoort het: prijzen.",
+    "Koos je vastrentend? Dan is dat geen term hier. Met prijzen is waardevast. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: prijzen, dus het antwoord is waardevast. Dit is de juiste stap in de som.",
+    "Koos je inflatievrij? Dan is dat geen term hier. Met prijzen is waardevast. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een pensioen dat meestijgt met de prijzen. Hoe heet dat?"
+  },
+  {
+   "v": "Pensioenen groeien mee met de loonstijging in de economie. Welk soort pensioen is dat?",
+   "o": [
+    "waardevast",
+    "welvaartsvast",
+    "vastrentend",
+    "inflatievrij"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 3,
+   "u": "Omslag: werkenden betalen de pensioenen van nu (ruil tussen generaties). Kapitaaldekking: je spaart voor jezelf. Vergrijzing raakt het omslagstelsel direct; beleggingsrendement raakt kapitaaldekking.",
+   "uo": [
+    "Koos je waardevast? Dan stijg je dat met de prijzen. Met lonen is welvaartsvast. Zo hoort het: lonen.",
+    "Klopt: lonen, dus het antwoord is welvaartsvast. Dit is de juiste stap in de som.",
+    "Koos je vastrentend? Dan is dat geen term hier. Met lonen is welvaartsvast. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je inflatievrij? Dan is dat geen term hier. Met lonen is welvaartsvast. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Pensioenen groeien mee met de loonstijging in de economie. Welk soort pensioen is dat?"
+  },
+  {
+   "v": "Jongeren betalen voor ouderen in de verwachting dat dit later terugkomt. Hoe heet dat?",
+   "o": [
+    "ruil binnen één generatie",
+    "ruil tussen landen",
+    "ruil tussen bedrijven",
+    "intergenerationele ruil"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 4,
+   "u": "Omslag: werkenden betalen de pensioenen van nu (ruil tussen generaties). Kapitaaldekking: je spaart voor jezelf. Vergrijzing raakt het omslagstelsel direct; beleggingsrendement raakt kapitaaldekking.",
+   "uo": [
+    "Koos je ruil binnen één generatie? Dan is dat niet zo. Het gaat om tussen generaties. Zo hoort het: generaties.",
+    "Koos je ruil tussen landen? Dan is dat niet zo. Het gaat om generaties. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ruil tussen bedrijven? Dan is dat niet zo. Het gaat om generaties. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: generaties, dus het antwoord is intergenerationele ruil."
+   ],
+   "uh": "Jongeren betalen voor ouderen in de verwachting dat dit later terugkomt. Hoe heet dat?"
+  },
+  {
+   "v": "Wat betekent vergrijzing voor het aantal werkenden per gepensioneerde?",
+   "o": [
+    "het daalt",
+    "het stijgt",
+    "het blijft gelijk",
+    "het wordt nul"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 4,
+   "u": "Omslag: werkenden betalen de pensioenen van nu (ruil tussen generaties). Kapitaaldekking: je spaart voor jezelf. Vergrijzing raakt het omslagstelsel direct; beleggingsrendement raakt kapitaaldekking.",
+   "uo": [
+    "Klopt: minder werkenden, dus het antwoord is het daalt.",
+    "Koos je het stijgt? Dan is dat het tegendeel. Het daalt. Zo hoort het: minder werkenden.",
+    "Koos je het blijft gelijk? Dan is dat niet zo. Het daalt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het wordt nul? Dan is dat niet zo. Het daalt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat betekent vergrijzing voor het aantal werkenden per gepensioneerde?"
+  },
+  {
+   "v": "Waarom lenen jongeren vaak en sparen werkenden?",
+   "o": [
+    "omdat ze niets willen en toch alles graag nu hebben",
+    "omdat de rente nul is",
+    "ze willen consumptie over hun leven verdelen",
+    "omdat de overheid het verplicht"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Omslag: werkenden betalen de pensioenen van nu (ruil tussen generaties). Kapitaaldekking: je spaart voor jezelf. Vergrijzing raakt het omslagstelsel direct; beleggingsrendement raakt kapitaaldekking.",
+   "uo": [
+    "Koos je omdat ze niets willen en toch alles graag nu hebben? Dan is dat niet zo. Ze verdelen consumptie. Zo hoort het: levensloop.",
+    "Koos je omdat de rente nul is? Dan is dat niet de reden. Ze verdelen consumptie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: levensloop, dus het antwoord is ze willen consumptie over hun leven verdelen.",
+    "Koos je omdat de overheid het verplicht? Dan is dat niet de reden. Ze verdelen consumptie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom lenen jongeren vaak en sparen werkenden?",
+   "ctx": "Over de levensloop verschuiven gezinnen consumptie: jong leen of studeer je, in de werkzame periode spaar je en na pensionering verbruik je spaargeld of pensioen. Zo verdeelt een gezin zijn consumptie over de tijd, meer gelijkmatig dan het inkomen."
+  },
+  {
+   "v": "Waarom is een omslagstelsel een ruil tussen generaties?",
+   "o": [
+    "omdat iedereen in dit stelsel voor zijn eigen pensioen spaart",
+    "de ene generatie betaalt voor de andere, in de verwachting dat dit later terugkomt",
+    "omdat er geen premie is",
+    "omdat de generaties dezelfde zijn"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Omslag: werkenden betalen de pensioenen van nu (ruil tussen generaties). Kapitaaldekking: je spaart voor jezelf. Vergrijzing raakt het omslagstelsel direct; beleggingsrendement raakt kapitaaldekking.",
+   "uo": [
+    "Koos je omdat iedereen in dit stelsel voor zijn eigen pensioen spaart? Dan is dat kapitaaldekking. Omslag is ruil tussen generaties.",
+    "Klopt: ruil, dus het antwoord is de ene generatie betaalt voor de andere, in de verwachting dat dit later terugkomt.",
+    "Koos je omdat er geen premie is? Dan is dat niet zo. Er worden premies betaald. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de generaties dezelfde zijn? Dan is dat niet zo. Het zijn verschillende generaties. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is een omslagstelsel een ruil tussen generaties?",
+   "ctx": "In een omslagstelsel betalen de werkenden van nu met hun premies de pensioenen van de gepensioneerden van nu. Er is geen eigen kapitaal opgebouwd; de pensioenen zijn afhankelijk van het aantal werkenden en hun lonen. Het is een ruil tussen generaties."
+  },
+  {
+   "v": "Waarvan hangt het pensioen in een omslagstelsel af?",
+   "o": [
+    "van het eigen spaarkapitaal",
+    "van de weersverwachting en de grondstofprijzen in dat jaar",
+    "van de rente op spaarrekeningen",
+    "van het aantal werkenden en hun lonen"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Omslag: werkenden betalen de pensioenen van nu (ruil tussen generaties). Kapitaaldekking: je spaart voor jezelf. Vergrijzing raakt het omslagstelsel direct; beleggingsrendement raakt kapitaaldekking.",
+   "uo": [
+    "Koos je van het eigen spaarkapitaal? Dan is dat kapitaaldekking. Bij omslag hangt het af van werkenden. Zo hoort het: werkenden.",
+    "Koos je van de weersverwachting en de grondstofprijzen in dat jaar? Dan is dat niet zo. Het hangt af van werkenden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je van de rente op spaarrekeningen? Dan is dat niet zo. Het hangt af van werkenden. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: werkenden, dus het antwoord is van het aantal werkenden en hun lonen."
+   ],
+   "uh": "Waarvan hangt het pensioen in een omslagstelsel af?",
+   "ctx": "In een omslagstelsel betalen de werkenden van nu met hun premies de pensioenen van de gepensioneerden van nu. Er is geen eigen kapitaal opgebouwd; de pensioenen zijn afhankelijk van het aantal werkenden en hun lonen. Het is een ruil tussen generaties."
+  },
+  {
+   "v": "Welk voordeel heeft kapitaaldekking bij vergrijzing?",
+   "o": [
+    "het is minder afhankelijk van de leeftijdsopbouw",
+    "het is helemaal vrij van elk risico, ook bij inflatie",
+    "het heeft geen premies nodig",
+    "het stijgt altijd mee met lonen"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Omslag: werkenden betalen de pensioenen van nu (ruil tussen generaties). Kapitaaldekking: je spaart voor jezelf. Vergrijzing raakt het omslagstelsel direct; beleggingsrendement raakt kapitaaldekking.",
+   "uo": [
+    "Klopt: minder gevoelig, dus het antwoord is het is minder afhankelijk van de leeftijdsopbouw.",
+    "Koos je het is helemaal vrij van elk risico, ook bij inflatie? Dan is dat niet zo. Rendement en inflatie spelen mee. Zo hoort het: minder gevoelig.",
+    "Koos je het heeft geen premies nodig? Dan is dat niet zo. Er wordt gespaard. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het stijgt altijd mee met lonen? Dan is dat niet zo. Het hangt af van rendement. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk voordeel heeft kapitaaldekking bij vergrijzing?",
+   "ctx": "In een kapitaaldekkingsstelsel spaart en belegt elke werkende voor zijn eigen pensioen. Het pensioen wordt betaald uit het opgebouwde kapitaal plus rendement. Het stelsel is minder afhankelijk van de leeftijdsopbouw, maar wel van beleggingsrendement en inflatie."
+  },
+  {
+   "v": "Welk risico loopt een kapitaaldekkingsstelsel?",
+   "o": [
+    "vergrijzing van de bevolking en minder werkenden per gepensioneerde",
+    "te veel werkenden",
+    "tegenvallend beleggingsrendement of inflatie",
+    "te hoge premies van anderen"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Omslag: werkenden betalen de pensioenen van nu (ruil tussen generaties). Kapitaaldekking: je spaart voor jezelf. Vergrijzing raakt het omslagstelsel direct; beleggingsrendement raakt kapitaaldekking.",
+   "uo": [
+    "Koos je vergrijzing van de bevolking en minder werkenden per gepensioneerde? Dan is dat het risico bij omslag. Bij kapitaaldekking is het rendement.",
+    "Koos je te veel werkenden? Dan is dat niet het risico. Het risico is rendement. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: rendement, dus het antwoord is tegenvallend beleggingsrendement of inflatie.",
+    "Koos je te hoge premies van anderen? Dan is dat niet zo. Het risico is rendement. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk risico loopt een kapitaaldekkingsstelsel?",
+   "ctx": "In een kapitaaldekkingsstelsel spaart en belegt elke werkende voor zijn eigen pensioen. Het pensioen wordt betaald uit het opgebouwde kapitaal plus rendement. Het stelsel is minder afhankelijk van de leeftijdsopbouw, maar wel van beleggingsrendement en inflatie."
+  },
+  {
+   "v": "Wanneer is een welvaartsvast pensioen duurder dan een waardevast pensioen?",
+   "o": [
+    "als de prijzen sneller stijgen dan de lonen, dan juist",
+    "als de lonen sneller stijgen dan de prijzen",
+    "altijd",
+    "nooit"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Omslag: werkenden betalen de pensioenen van nu (ruil tussen generaties). Kapitaaldekking: je spaart voor jezelf. Vergrijzing raakt het omslagstelsel direct; beleggingsrendement raakt kapitaaldekking.",
+   "uo": [
+    "Koos je als de prijzen sneller stijgen dan de lonen, dan juist? Dan is dat het tegendeel. Dan is waardevast duurder. Zo hoort het: loon > prijs.",
+    "Klopt: loon > prijs, dus het antwoord is als de lonen sneller stijgen dan de prijzen.",
+    "Koos je altijd? Dan is dat niet zo. Alleen bij loongroei boven inflatie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je nooit? Dan is dat niet zo. Het hangt van loongroei af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wanneer is een welvaartsvast pensioen duurder dan een waardevast pensioen?",
+   "ctx": "Een waardevast pensioen stijgt mee met de prijzen (inflatie), zodat de koopkracht gelijk blijft. Een welvaartsvast pensioen stijgt mee met de lonen, zodat de gepensioneerde meedeelt in de welvaartsgroei. Bij loongroei boven inflatie is welvaartsvast duurder dan waardevast."
+  },
+  {
+   "v": "Waarom blijft de koopkracht bij een waardevast pensioen gelijk?",
+   "o": [
+    "het stijgt mee met de lonen en de welvaartsgroei",
+    "het daalt mee met de prijzen",
+    "het blijft nominaal gelijk",
+    "het stijgt mee met de prijzen"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Omslag: werkenden betalen de pensioenen van nu (ruil tussen generaties). Kapitaaldekking: je spaart voor jezelf. Vergrijzing raakt het omslagstelsel direct; beleggingsrendement raakt kapitaaldekking.",
+   "uo": [
+    "Koos je het stijgt mee met de lonen en de welvaartsgroei? Dan is dat welvaartsvast. Waardevast volgt de prijzen. Zo hoort het: prijzen.",
+    "Koos je het daalt mee met de prijzen? Dan is dat niet zo. Het stijgt mee. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het blijft nominaal gelijk? Dan is dat niet zo. Het stijgt mee met prijzen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: prijzen, dus het antwoord is het stijgt mee met de prijzen."
+   ],
+   "uh": "Waarom blijft de koopkracht bij een waardevast pensioen gelijk?",
+   "ctx": "Een waardevast pensioen stijgt mee met de prijzen (inflatie), zodat de koopkracht gelijk blijft. Een welvaartsvast pensioen stijgt mee met de lonen, zodat de gepensioneerde meedeelt in de welvaartsgroei. Bij loongroei boven inflatie is welvaartsvast duurder dan waardevast."
+  },
+  {
+   "v": "Wat gebeurt er bij vergrijzing met een omslagstelsel?",
+   "o": [
+    "het komt onder druk: premies stijgen of pensioenen dalen",
+    "het wordt goedkoper voor werkenden en gepensioneerden samen",
+    "er verandert niets",
+    "het verdwijnt vanzelf"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "Omslag: werkenden betalen de pensioenen van nu (ruil tussen generaties). Kapitaaldekking: je spaart voor jezelf. Vergrijzing raakt het omslagstelsel direct; beleggingsrendement raakt kapitaaldekking.",
+   "uo": [
+    "Klopt: druk, dus het antwoord is het komt onder druk: premies stijgen of pensioenen dalen.",
+    "Koos je het wordt goedkoper voor werkenden en gepensioneerden samen? Dan is dat het tegendeel. Het komt onder druk. Zo hoort het: druk.",
+    "Koos je er verandert niets? Dan is dat niet zo. Het komt onder druk. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het verdwijnt vanzelf? Dan is dat niet zo. Het komt onder druk. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat gebeurt er bij vergrijzing met een omslagstelsel?",
+   "ctx": "Intergenerationele ruil is ruil tussen generaties: jongeren betalen nu voor ouderen, in de verwachting dat de volgende generatie later voor hen betaalt. Door vergrijzing, minder werkenden per gepensioneerde, komt dit stelsel onder druk: premies stijgen of pensioenen dalen."
+  },
+  {
+   "v": "Waarom is intergenerationele ruil afhankelijk van vertrouwen?",
+   "o": [
+    "omdat er voor generaties geen enkel contract bestaat of kan bestaan",
+    "omdat banken het eisen",
+    "jongeren moeten erop vertrouwen dat de volgende generatie later betaalt",
+    "omdat de rente nul is"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Omslag: werkenden betalen de pensioenen van nu (ruil tussen generaties). Kapitaaldekking: je spaart voor jezelf. Vergrijzing raakt het omslagstelsel direct; beleggingsrendement raakt kapitaaldekking.",
+   "uo": [
+    "Koos je omdat er voor generaties geen enkel contract bestaat of kan bestaan? Dan is dat niet de reden. Het gaat om vertrouwen in later.",
+    "Koos je omdat banken het eisen? Dan is dat niet zo. Het gaat om vertrouwen in later. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: vertrouwen, dus het antwoord is jongeren moeten erop vertrouwen dat de volgende generatie later betaalt.",
+    "Koos je omdat de rente nul is? Dan is dat niet zo. Het gaat om vertrouwen in later. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is intergenerationele ruil afhankelijk van vertrouwen?",
+   "ctx": "Intergenerationele ruil is ruil tussen generaties: jongeren betalen nu voor ouderen, in de verwachting dat de volgende generatie later voor hen betaalt. Door vergrijzing, minder werkenden per gepensioneerde, komt dit stelsel onder druk: premies stijgen of pensioenen dalen."
+  },
+  {
+   "v": "Hoeveel premie betaalt elke werkende per maand?",
+   "o": [
+    "1 600 euro",
+    "400 euro",
+    "6 400 euro",
+    "800 euro"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "Omslag: werkenden betalen de pensioenen van nu (ruil tussen generaties). Kapitaaldekking: je spaart voor jezelf. Vergrijzing raakt het omslagstelsel direct; beleggingsrendement raakt kapitaaldekking.",
+   "uo": [
+    "Koos je 1 600 euro? Dan is dat het pensioen. De premie is 1 600 : 4 = 400. Zo hoort het: 1 600 : 4.",
+    "Klopt: 1 600 : 4, dus het antwoord is 400 euro. Dit is de juiste stap in de som.",
+    "Koos je 6 400 euro? Dan vermenigvuldig je. De premie is 400. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 800 euro? Dan neem je 2 werkenden. De premie is 400. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel premie betaalt elke werkende per maand?",
+   "ctx": "In een omslagstelsel zijn er 4 werkenden per gepensioneerde. Elke gepensioneerde krijgt 1 600 euro per maand pensioen, betaald uit premies van de werkenden."
+  },
+  {
+   "v": "Hoeveel premie betaalt elke werkende bij 2 werkenden per gepensioneerde?",
+   "o": [
+    "400 euro",
+    "3 200 euro",
+    "1 600 euro",
+    "800 euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Omslag: werkenden betalen de pensioenen van nu (ruil tussen generaties). Kapitaaldekking: je spaart voor jezelf. Vergrijzing raakt het omslagstelsel direct; beleggingsrendement raakt kapitaaldekking.",
+   "uo": [
+    "Koos je 400 euro? Dan is dat bij 4 werkenden. Nu 1 600 : 2 = 800. Zo hoort het: 1 600 : 2.",
+    "Koos je 3 200 euro? Dan vermenigvuldig je. De premie is 800. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 1 600 euro? Dan is dat het pensioen. De premie is 800. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 1 600 : 2, dus het antwoord is 800 euro. Dit is de juiste stap in de som."
+   ],
+   "uh": "Hoeveel premie betaalt elke werkende bij 2 werkenden per gepensioneerde?",
+   "ctx": "Door vergrijzing zijn er over 30 jaar nog maar 2 werkenden per gepensioneerde. Het pensioen blijft 1 600 euro per maand."
+  },
+  {
+   "v": "Door de vergrijzing veranderen de lasten van werkenden. Hoe?",
+   "o": [
+    "de premie verdubbelt van 400 naar 800 euro",
+    "de premie halveert",
+    "de premie blijft 400 euro",
+    "de premie wordt 1 600 euro per werkende"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Omslag: werkenden betalen de pensioenen van nu (ruil tussen generaties). Kapitaaldekking: je spaart voor jezelf. Vergrijzing raakt het omslagstelsel direct; beleggingsrendement raakt kapitaaldekking.",
+   "uo": [
+    "Klopt: dubbel, dus het antwoord is de premie verdubbelt van 400 naar 800 euro.",
+    "Koos je de premie halveert? Dan is dat het tegendeel. De premie verdubbelt. Zo hoort het: dubbel.",
+    "Koos je de premie blijft 400 euro? Dan is dat niet zo. De premie verdubbelt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de premie wordt 1 600 euro per werkende? Dan is dat niet zo. De premie is 800. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Door de vergrijzing veranderen de lasten van werkenden. Hoe?",
+   "ctx": "Door vergrijzing zijn er over 30 jaar nog maar 2 werkenden per gepensioneerde. Het pensioen blijft 1 600 euro per maand."
+  },
+  {
+   "v": "De premie blijft 400 euro. Hoe past het pensioen zich dan aan?",
+   "o": [
+    "het pensioen stijgt naar 3 200 euro per maand",
+    "het pensioen blijft 1 600 euro",
+    "het pensioen daalt naar 800 euro per maand",
+    "het pensioen verdwijnt"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Omslag: werkenden betalen de pensioenen van nu (ruil tussen generaties). Kapitaaldekking: je spaart voor jezelf. Vergrijzing raakt het omslagstelsel direct; beleggingsrendement raakt kapitaaldekking.",
+   "uo": [
+    "Koos je het pensioen stijgt naar 3 200 euro per maand? Dan is dat niet zo. Het pensioen daalt naar 800. Zo hoort het: 400 × 2.",
+    "Koos je het pensioen blijft 1 600 euro? Dan is dat niet mogelijk zonder meer premie. Het daalt naar 800. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 400 × 2, dus het antwoord is het pensioen daalt naar 800 euro per maand.",
+    "Koos je het pensioen verdwijnt? Dan is dat niet zo. Het daalt naar 800. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "De premie blijft 400 euro. Hoe past het pensioen zich dan aan?",
+   "ctx": "Door vergrijzing zijn er over 30 jaar nog maar 2 werkenden per gepensioneerde. Het pensioen blijft 1 600 euro per maand."
+  },
+  {
+   "v": "Hoeveel pensioen per jaar kan de werknemer opnemen?",
+   "o": [
+    "9 600 000 euro",
+    "24 000 euro",
+    "2 000 euro",
+    "480 000 euro"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 2,
+   "u": "Omslag: werkenden betalen de pensioenen van nu (ruil tussen generaties). Kapitaaldekking: je spaart voor jezelf. Vergrijzing raakt het omslagstelsel direct; beleggingsrendement raakt kapitaaldekking.",
+   "uo": [
+    "Koos je 9 600 000 euro? Dan vermenigvuldig je. Per jaar is 480 000 : 20 = 24 000. Zo hoort het: 480 000 : 20.",
+    "Klopt: 480 000 : 20, dus het antwoord is 24 000 euro.",
+    "Koos je 2 000 euro? Dan is dat per maand. Per jaar is het 24 000. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 480 000 euro? Dan is dat het kapitaal. Per jaar is het 24 000. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel pensioen per jaar kan de werknemer opnemen?",
+   "ctx": "Een werknemer spaart 40 jaar en heeft bij pensionering 480 000 euro opgebouwd. Hij verwacht 20 jaar pensioen. Voor de eenvoud rekent hij zonder rente en inflatie."
+  },
+  {
+   "v": "Hoeveel pensioen per maand kan hij opnemen?",
+   "o": [
+    "24 000 euro",
+    "288 000 euro",
+    "1 600 euro",
+    "2 000 euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Omslag: werkenden betalen de pensioenen van nu (ruil tussen generaties). Kapitaaldekking: je spaart voor jezelf. Vergrijzing raakt het omslagstelsel direct; beleggingsrendement raakt kapitaaldekking.",
+   "uo": [
+    "Koos je 24 000 euro? Dan is dat per jaar. Per maand is het 2 000. Zo hoort het: 24 000 : 12.",
+    "Koos je 288 000 euro? Dan vermenigvuldig je. Per maand is het 2 000. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 1 600 euro? Dan is dat het omslagpensioen. Per maand is het 2 000. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 24 000 : 12, dus het antwoord is 2 000 euro. Dit is de juiste stap in de som."
+   ],
+   "uh": "Hoeveel pensioen per maand kan hij opnemen?",
+   "ctx": "Een werknemer spaart 40 jaar en heeft bij pensionering 480 000 euro opgebouwd. Hij verwacht 20 jaar pensioen. Voor de eenvoud rekent hij zonder rente en inflatie."
+  },
+  {
+   "v": "Wat gebeurt er met de koopkracht van dit pensioen als er inflatie is?",
+   "o": [
+    "de koopkracht daalt, omdat het kapitaal niet meegroeit",
+    "de koopkracht stijgt doordat het pensioen vanzelf meegroeit",
+    "de koopkracht blijft gelijk",
+    "het pensioen verdubbelt"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Omslag: werkenden betalen de pensioenen van nu (ruil tussen generaties). Kapitaaldekking: je spaart voor jezelf. Vergrijzing raakt het omslagstelsel direct; beleggingsrendement raakt kapitaaldekking.",
+   "uo": [
+    "Klopt: inflatie, dus het antwoord is de koopkracht daalt, omdat het kapitaal niet meegroeit.",
+    "Koos je de koopkracht stijgt doordat het pensioen vanzelf meegroeit? Dan is dat niet zo. Ze daalt. Zo hoort het: inflatie.",
+    "Koos je de koopkracht blijft gelijk? Dan is dat niet zo. Ze daalt zonder indexatie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het pensioen verdubbelt? Dan is dat niet zo. De koopkracht daalt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat gebeurt er met de koopkracht van dit pensioen als er inflatie is?",
+   "ctx": "Een werknemer spaart 40 jaar en heeft bij pensionering 480 000 euro opgebouwd. Hij verwacht 20 jaar pensioen. Voor de eenvoud rekent hij zonder rente en inflatie."
+  },
+  {
+   "v": "Pensioen 1 000 euro. Prijzen +2% en lonen +3%. Wat is het welvaartsvaste pensioen?",
+   "o": [
+    "1 020 euro",
+    "1 050 euro",
+    "1 030 euro",
+    "1 000 euro"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Omslag: werkenden betalen de pensioenen van nu (ruil tussen generaties). Kapitaaldekking: je spaart voor jezelf. Vergrijzing raakt het omslagstelsel direct; beleggingsrendement raakt kapitaaldekking.",
+   "uo": [
+    "Koos je 1 020 euro? Dan is dat het waardevaste pensioen. Welvaartsvast is 1 030. Zo hoort het: 1 000 × 1,03.",
+    "Koos je 1 050 euro? Dan tel je op. Welvaartsvast is 1 030. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 1 000 × 1,03, dus het antwoord is 1 030 euro.",
+    "Koos je 1 000 euro? Dan is dat ongewijzigd. Welvaartsvast is 1 030. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Pensioen 1 000 euro. Prijzen +2% en lonen +3%. Wat is het welvaartsvaste pensioen?",
+   "ctx": "Een waardevast pensioen stijgt mee met de prijzen (inflatie), zodat de koopkracht gelijk blijft. Een welvaartsvast pensioen stijgt mee met de lonen, zodat de gepensioneerde meedeelt in de welvaartsgroei. Bij loongroei boven inflatie is welvaartsvast duurder dan waardevast."
+  },
+  {
+   "v": "Een pensioen van 1 000 euro volgt de prijzen (+2%) en niet de lonen (+3%). Hoeveel wordt het?",
+   "o": [
+    "1 030 euro",
+    "1 020 euro",
+    "1 005 euro",
+    "1 200 euro"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Omslag: werkenden betalen de pensioenen van nu (ruil tussen generaties). Kapitaaldekking: je spaart voor jezelf. Vergrijzing raakt het omslagstelsel direct; beleggingsrendement raakt kapitaaldekking.",
+   "uo": [
+    "Koos je 1 030 euro? Dan is dat het welvaartsvaste pensioen. Waardevast is 1 020. Zo hoort het: 1 000 × 1,02.",
+    "Klopt: 1 000 × 1,02, dus het antwoord is 1 020 euro.",
+    "Koos je 1 005 euro? Dan neem je 0,5%. Waardevast is 1 020. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 1 200 euro? Dan neem je 20%. Waardevast is 1 020. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een pensioen van 1 000 euro volgt de prijzen (+2%) en niet de lonen (+3%). Hoeveel wordt het?",
+   "ctx": "Een waardevast pensioen stijgt mee met de prijzen (inflatie), zodat de koopkracht gelijk blijft. Een welvaartsvast pensioen stijgt mee met de lonen, zodat de gepensioneerde meedeelt in de welvaartsgroei. Bij loongroei boven inflatie is welvaartsvast duurder dan waardevast."
+  },
+  {
+   "v": "Een student leent, een werknemer spaart, een gepensioneerde verbruikt. Wat laat dit zien?",
+   "o": [
+    "iedereen consumeert in elke levensfase precies evenveel",
+    "alleen werkenden consumeren",
+    "er is geen ruil over de tijd",
+    "consumptie wordt over de levensloop gespreid"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 0,
+   "u": "Omslag: werkenden betalen de pensioenen van nu (ruil tussen generaties). Kapitaaldekking: je spaart voor jezelf. Vergrijzing raakt het omslagstelsel direct; beleggingsrendement raakt kapitaaldekking.",
+   "uo": [
+    "Koos je iedereen consumeert in elke levensfase precies evenveel? Dan is dat niet zo. Het gaat om spreiding. Zo hoort het: levensloop.",
+    "Koos je alleen werkenden consumeren? Dan is dat niet zo. Het gaat om spreiding. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je er is geen ruil over de tijd? Dan is dat niet zo. Het is ruil over de tijd. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: levensloop, dus het antwoord is consumptie wordt over de levensloop gespreid."
+   ],
+   "uh": "Een student leent, een werknemer spaart, een gepensioneerde verbruikt. Wat laat dit zien?",
+   "ctx": "Over de levensloop verschuiven gezinnen consumptie: jong leen of studeer je, in de werkzame periode spaar je en na pensionering verbruik je spaargeld of pensioen. Zo verdeelt een gezin zijn consumptie over de tijd, meer gelijkmatig dan het inkomen."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "In een omslagstelsel zijn er 4 werkenden per gepensioneerde. Elke gepensioneerde krijgt 1 600 euro per maand pensioen, betaald uit premies van de werkenden. Door vergrijzing zijn er over 30 jaar nog maar 2 werkenden per gepensioneerde. Het pensioen blijft 1 600 euro per maand.",
+   "v": "Bereken de premie per werkende nu en na de vergrijzing.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Nu 1 600 : 4 = 400 (1p). Later 1 600 : 2 = 800 (1p). De premie verdubbelt (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "In een omslagstelsel zijn er 4 werkenden per gepensioneerde. Elke gepensioneerde krijgt 1 600 euro per maand. Door vergrijzing zijn er over 30 jaar 2 werkenden per gepensioneerde. De politiek wil de premie van 400 euro niet verhogen.",
+   "v": "Bereken het pensioen bij een gelijke premie en leg uit wat het betekent.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Pensioen = 2 × 400 = 800 (1p). Het pensioen halveert (1p). Vergrijzing zet het omslagstelsel onder druk (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een werknemer spaart 40 jaar en heeft bij pensionering 480 000 euro opgebouwd. Hij verwacht 20 jaar pensioen. Voor de eenvoud rekent hij zonder rente en inflatie. Zijn buurman, in een omslagstelsel, vindt dit onzeker.",
+   "v": "Bereken het pensioen per maand en noem één risico van kapitaaldekking.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "480 000 : 20 : 12 = 2 000 (1p). Risico: beleggingsrendement of inflatie (1p). Kapitaaldekking is minder afhankelijk van vergrijzing (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een pensioenfonds belooft een pensioen van 1 000 euro. De prijzen stijgen 2% en de lonen 3%. Een gepensioneerde zegt dat zijn pensioen ook 3% moet stijgen.",
+   "v": "Bereken waardevast en welvaartsvast en beoordeel de uitspraak.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Waardevast 1 020, welvaartsvast 1 030 (1p). Welke regeling geldt bepaalt het pensioen (1p). Alleen bij een welvaartsvaste regeling stijgt het met 3% (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een student zegt dat het omslagstelsel een vorm van sparen is voor je eigen pensioen. Zijn docent zegt dat het ruil tussen generaties is.",
+   "v": "Beoordeel de uitspraak van de student.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "In een omslagstelsel is er geen eigen kapitaal (1p). Werkenden betalen de pensioenen van nu (1p). De uitspraak is onjuist: het is intergenerationele ruil (1p)."
+  }
+ ]
+}
