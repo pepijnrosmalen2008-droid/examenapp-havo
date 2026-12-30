@@ -1,0 +1,661 @@
+{
+ "id": "E6",
+ "lo": "ec.E.6",
+ "gs": 2,
+ "naam": "De overheid ruilt over de tijd: staatsschuld, begrotingstekort en belastingspreiding",
+ "beschrijving": "Je legt uit hoe de overheid met een tekort en schuld ruil over de tijd toepast, berekent staatsschuldquote en tekort als percentage van het bbp, kent de eisen van het Stabiliteits- en groeipact en verklaart belastingspreiding.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Begrotingstekort en staatsschuld",
+  "Staatsschuldquote en tekortnorm",
+  "Het Stabiliteits- en groeipact",
+  "Het tekort als uitgestelde belasting",
+  "Belastingspreiding"
+ ],
+ "sam": "Een begrotingstekort is een stroom die de staatsschuld, een voorraad, verhoogt. Tekort en schuldquote druk je uit als percentage van het bbp; het Stabiliteits- en groeipact eist maximaal 3% tekort en 60% schuld. Een tekort is uitgestelde belastingheffing. Belastingspreiding verdeelt een tijdelijke uitgave over jaren en beperkt zo het welvaartsverlies van belasting.",
+ "begrippen": [
+  {
+   "t": "Begrotingssaldo",
+   "d": "Ontvangsten min uitgaven van de overheid."
+  },
+  {
+   "t": "Begrotingstekort",
+   "d": "Negatief begrotingssaldo."
+  },
+  {
+   "t": "Staatsschuld",
+   "d": "Opgebouwde schuld van de overheid."
+  },
+  {
+   "t": "Staatsschuldquote",
+   "d": "Staatsschuld als percentage van het bbp."
+  },
+  {
+   "t": "Stabiliteits- en groeipact",
+   "d": "Afspraken: tekort maximaal 3% en schuld maximaal 60% van het bbp."
+  },
+  {
+   "t": "Uitgestelde belasting",
+   "d": "Tekort dat later door belasting wordt betaald."
+  },
+  {
+   "t": "Belastingspreiding",
+   "d": "Een uitgave over meerdere jaren financieren."
+  },
+  {
+   "t": "Welvaartsverlies",
+   "d": "Verlies door belastingheffing."
+  },
+  {
+   "t": "Voorraad",
+   "d": "Gemeten op één moment."
+  },
+  {
+   "t": "Stroom",
+   "d": "Gemeten over een periode."
+  },
+  {
+   "t": "Bbp",
+   "d": "Waarde van de productie."
+  },
+  {
+   "t": "Intertemporele ruil",
+   "d": "Ruil over de tijd."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Hoe heet het saldo als de overheid meer uitgeeft dan ze ontvangt?",
+   "o": [
+    "begrotingsoverschot",
+    "begrotingstekort",
+    "staatsschuld",
+    "inflatie"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Het tekort is een stroom per jaar, de staatsschuld een voorraad. Beide druk je uit als percentage van het bbp. Normen: tekort maximaal 3% en schuld maximaal 60% van het bbp.",
+   "uo": [
+    "Koos je begrotingsoverschot? Dan is dat meer ontvangsten. Meer uitgaven is een tekort. Zo hoort het: tekort.",
+    "Klopt: tekort, dus het antwoord is begrotingstekort.",
+    "Koos je staatsschuld? Dan is dat de opgebouwde voorraad. Meer uitgaven is een tekort. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je inflatie? Dan is dat prijsstijging. Meer uitgaven is een tekort. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe heet het saldo als de overheid meer uitgeeft dan ze ontvangt?"
+  },
+  {
+   "v": "Wat gebeurt er met de staatsschuld bij een tekort?",
+   "o": [
+    "ze daalt",
+    "ze blijft gelijk",
+    "ze verdwijnt",
+    "ze stijgt"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Het tekort is een stroom per jaar, de staatsschuld een voorraad. Beide druk je uit als percentage van het bbp. Normen: tekort maximaal 3% en schuld maximaal 60% van het bbp.",
+   "uo": [
+    "Koos je ze daalt? Dan is dat bij een overschot. Bij een tekort stijgt ze. Zo hoort het: erbij.",
+    "Koos je ze blijft gelijk? Dan is dat niet zo. Ze stijgt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze verdwijnt? Dan is dat niet zo. Ze stijgt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: erbij, dus het antwoord is ze stijgt. Dit is de juiste stap in de som."
+   ],
+   "uh": "Wat gebeurt er met de staatsschuld bij een tekort?"
+  },
+  {
+   "v": "Is het begrotingstekort een voorraad of een stroom?",
+   "o": [
+    "een stroom per jaar",
+    "een voorraad op één moment",
+    "beide",
+    "geen van beide"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 0,
+   "u": "Het tekort is een stroom per jaar, de staatsschuld een voorraad. Beide druk je uit als percentage van het bbp. Normen: tekort maximaal 3% en schuld maximaal 60% van het bbp.",
+   "uo": [
+    "Klopt: stroom, dus het antwoord is een stroom per jaar.",
+    "Koos je een voorraad op één moment? Dan is dat de staatsschuld. Het tekort is een stroom. Zo hoort het: stroom.",
+    "Koos je beide? Dan is dat niet zo. Het tekort is een stroom. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je geen van beide? Dan is dat niet zo. Het tekort is een stroom. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Is het begrotingstekort een voorraad of een stroom?"
+  },
+  {
+   "v": "Waarop druk je tekort en schuld uit om te vergelijken?",
+   "o": [
+    "het aantal inwoners van het land in dat jaar",
+    "de rente",
+    "het percentage van het bbp",
+    "de inflatie"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 1,
+   "u": "Het tekort is een stroom per jaar, de staatsschuld een voorraad. Beide druk je uit als percentage van het bbp. Normen: tekort maximaal 3% en schuld maximaal 60% van het bbp.",
+   "uo": [
+    "Koos je het aantal inwoners van het land in dat jaar? Dan is dat niet de maatstaf. Het is het percentage van het bbp. Zo hoort het: bbp.",
+    "Koos je de rente? Dan is dat niet de maatstaf. Het is het percentage van het bbp. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: bbp, dus het antwoord is het percentage van het bbp.",
+    "Koos je de inflatie? Dan is dat niet de maatstaf. Het is het percentage van het bbp. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarop druk je tekort en schuld uit om te vergelijken?"
+  },
+  {
+   "v": "Hoe hoog mag volgens het pact het begrotingstekort maximaal zijn?",
+   "o": [
+    "6% van het bbp",
+    "3% van het bbp",
+    "60% van het bbp",
+    "0% van het bbp"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 2,
+   "u": "Het tekort is een stroom per jaar, de staatsschuld een voorraad. Beide druk je uit als percentage van het bbp. Normen: tekort maximaal 3% en schuld maximaal 60% van het bbp.",
+   "uo": [
+    "Koos je 6% van het bbp? Dan is dat te hoog. De norm is 3%. Zo hoort het: 3.",
+    "Klopt: 3, dus het antwoord is 3% van het bbp. Dit is de juiste stap in de som.",
+    "Koos je 60% van het bbp? Dan is dat de schuldnorm. De tekortnorm is 3%. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 0% van het bbp? Dan is dat niet de norm. De norm is 3%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe hoog mag volgens het pact het begrotingstekort maximaal zijn?"
+  },
+  {
+   "v": "Een land heeft een schuldquote van 75%. Wat zegt het pact?",
+   "o": [
+    "de schuld is laag genoeg, de norm is 90%",
+    "de schuld is te laag, de norm is 100%",
+    "de norm is 30%, dus het is te hoog",
+    "de schuld is te hoog, de norm is 60%"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 2,
+   "u": "Het tekort is een stroom per jaar, de staatsschuld een voorraad. Beide druk je uit als percentage van het bbp. Normen: tekort maximaal 3% en schuld maximaal 60% van het bbp.",
+   "uo": [
+    "Koos je de schuld is laag genoeg, de norm is 90%? Dan is dat niet de norm. De schuldnorm is 60%. Zo hoort het: 60.",
+    "Koos je de schuld is te laag, de norm is 100%? Dan is dat niet de norm. De schuldnorm is 60%. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de norm is 30%, dus het is te hoog? Dan is dat niet de norm. De norm is 60%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 60, dus het antwoord is de schuld is te hoog, de norm is 60%."
+   ],
+   "uh": "Een land heeft een schuldquote van 75%. Wat zegt het pact?"
+  },
+  {
+   "v": "Wat is belastingspreiding?",
+   "o": [
+    "een tijdelijke uitgave over meerdere jaren spreiden",
+    "een tijdelijke uitgave in één jaar met hoge belasting betalen",
+    "de belasting verbieden",
+    "de belasting verdubbelen"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 4,
+   "u": "Het tekort is een stroom per jaar, de staatsschuld een voorraad. Beide druk je uit als percentage van het bbp. Normen: tekort maximaal 3% en schuld maximaal 60% van het bbp.",
+   "uo": [
+    "Klopt: spreiden, dus het antwoord is een tijdelijke uitgave over meerdere jaren spreiden.",
+    "Koos je een tijdelijke uitgave in één jaar met hoge belasting betalen? Dan is dat het tegendeel. Spreiden is over meerdere jaren.",
+    "Koos je de belasting verbieden? Dan is dat niet zo. Spreiden is over meerdere jaren. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de belasting verdubbelen? Dan is dat niet zo. Spreiden is over meerdere jaren. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat is belastingspreiding?"
+  },
+  {
+   "v": "Waarom stijgt de staatsschuld bij een tekort?",
+   "o": [
+    "omdat de overheid dan juist minder uitgeeft dan ze ontvangt",
+    "omdat de belasting stijgt",
+    "de overheid leent het ontbrekende bedrag",
+    "omdat het bbp daalt"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Het tekort is een stroom per jaar, de staatsschuld een voorraad. Beide druk je uit als percentage van het bbp. Normen: tekort maximaal 3% en schuld maximaal 60% van het bbp.",
+   "uo": [
+    "Koos je omdat de overheid dan juist minder uitgeeft dan ze ontvangt? Dan is dat niet zo. De overheid leent. Zo hoort het: lenen.",
+    "Koos je omdat de belasting stijgt? Dan is dat niet zo. De overheid leent. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: lenen, dus het antwoord is de overheid leent het ontbrekende bedrag.",
+    "Koos je omdat het bbp daalt? Dan is dat niet de reden. De overheid leent. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom stijgt de staatsschuld bij een tekort?",
+   "ctx": "Het begrotingssaldo is de ontvangsten min de uitgaven van de overheid. Een negatief saldo is een begrotingstekort; de overheid leent dan en de staatsschuld stijgt. Het tekort is een stroom per jaar, de staatsschuld een voorraad."
+  },
+  {
+   "v": "Waarom druk je tekort en schuld uit in procenten van het bbp?",
+   "o": [
+    "omdat bedragen in euro in de statistieken niet bestaan",
+    "zo kun je landen en jaren vergelijken",
+    "omdat het bbp altijd 100 is",
+    "omdat de overheid dat eist"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Het tekort is een stroom per jaar, de staatsschuld een voorraad. Beide druk je uit als percentage van het bbp. Normen: tekort maximaal 3% en schuld maximaal 60% van het bbp.",
+   "uo": [
+    "Koos je omdat bedragen in euro in de statistieken niet bestaan? Dan is dat niet zo. Zo kun je vergelijken. Zo hoort het: vergelijken.",
+    "Klopt: vergelijken, dus het antwoord is zo kun je landen en jaren vergelijken.",
+    "Koos je omdat het bbp altijd 100 is? Dan is dat niet zo. Zo kun je vergelijken. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de overheid dat eist? Dan is dat niet de reden. Zo kun je vergelijken. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom druk je tekort en schuld uit in procenten van het bbp?",
+   "ctx": "Tekort en schuld druk je uit als percentage van het bbp, zodat je landen en jaren kunt vergelijken. Het tekort als percentage van het bbp is tekort : bbp × 100, de staatsschuldquote is staatsschuld : bbp × 100."
+  },
+  {
+   "v": "Een tekort van 12 bij een bbp van 400. Hoe groot is het tekort in procenten van het bbp?",
+   "o": [
+    "33%",
+    "0,3%",
+    "388%",
+    "3%"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Het tekort is een stroom per jaar, de staatsschuld een voorraad. Beide druk je uit als percentage van het bbp. Normen: tekort maximaal 3% en schuld maximaal 60% van het bbp.",
+   "uo": [
+    "Koos je 33%? Dan draai je de breuk om. Het is 12 : 400 = 3%. Zo hoort het: 12 : 400.",
+    "Koos je 0,3%? Dan neem je de verkeerde macht. Het is 3%. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 388%? Dan trek je af. Het is 12 : 400 = 3%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 12 : 400, dus het antwoord is 3%. Dit is de juiste stap in de som."
+   ],
+   "uh": "Een tekort van 12 bij een bbp van 400. Hoe groot is het tekort in procenten van het bbp?",
+   "ctx": "Tekort en schuld druk je uit als percentage van het bbp, zodat je landen en jaren kunt vergelijken. Het tekort als percentage van het bbp is tekort : bbp × 100, de staatsschuldquote is staatsschuld : bbp × 100."
+  },
+  {
+   "v": "Waarom stelt het pact normen voor tekort en schuld?",
+   "o": [
+    "om te grote schulden van lidstaten te voorkomen",
+    "om de rente op staatsleningen voor alle landen te verhogen",
+    "om belasting af te schaffen",
+    "om het bbp te verlagen"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Het tekort is een stroom per jaar, de staatsschuld een voorraad. Beide druk je uit als percentage van het bbp. Normen: tekort maximaal 3% en schuld maximaal 60% van het bbp.",
+   "uo": [
+    "Klopt: stabiliteit, dus het antwoord is om te grote schulden van lidstaten te voorkomen.",
+    "Koos je om de rente op staatsleningen voor alle landen te verhogen? Dan is dat niet het doel. Het gaat om schulden voorkomen.",
+    "Koos je om belasting af te schaffen? Dan is dat niet het doel. Het gaat om schulden voorkomen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je om het bbp te verlagen? Dan is dat niet het doel. Het gaat om schulden voorkomen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom stelt het pact normen voor tekort en schuld?",
+   "ctx": "Het Stabiliteits- en groeipact eist dat het begrotingstekort niet boven 3 procent van het bbp komt en dat de staatsschuldquote niet meer dan 60 procent van het bbp bedraagt. Zo wil men voorkomen dat lidstaten te veel schulden opbouwen."
+  },
+  {
+   "v": "Een land heeft een tekort van 4% van het bbp. Wat is het oordeel volgens het pact?",
+   "o": [
+    "het voldoet aan de norm",
+    "het schendt de schuldnorm van 60%",
+    "het overschrijdt de norm van 3%",
+    "het heeft een overschot"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Het tekort is een stroom per jaar, de staatsschuld een voorraad. Beide druk je uit als percentage van het bbp. Normen: tekort maximaal 3% en schuld maximaal 60% van het bbp.",
+   "uo": [
+    "Koos je het voldoet aan de norm? Dan is dat niet zo. 4 is hoger dan 3. Zo hoort het: 4 > 3.",
+    "Koos je het schendt de schuldnorm van 60%? Dan is dat een andere norm. Het gaat om de tekortnorm. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 4 > 3, dus het antwoord is het overschrijdt de norm van 3%.",
+    "Koos je het heeft een overschot? Dan is dat niet zo. Het heeft een tekort. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een land heeft een tekort van 4% van het bbp. Wat is het oordeel volgens het pact?",
+   "ctx": "Het Stabiliteits- en groeipact eist dat het begrotingstekort niet boven 3 procent van het bbp komt en dat de staatsschuldquote niet meer dan 60 procent van het bbp bedraagt. Zo wil men voorkomen dat lidstaten te veel schulden opbouwen."
+  },
+  {
+   "v": "Waarom is een tekort een uitgestelde belastingheffing?",
+   "o": [
+    "omdat de overheid de lening nooit hoeft terug te betalen",
+    "de overheid moet later belasting heffen voor rente en aflossing",
+    "omdat de overheid niet leent",
+    "omdat belasting verdwijnt"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Het tekort is een stroom per jaar, de staatsschuld een voorraad. Beide druk je uit als percentage van het bbp. Normen: tekort maximaal 3% en schuld maximaal 60% van het bbp.",
+   "uo": [
+    "Koos je omdat de overheid de lening nooit hoeft terug te betalen? Dan is dat niet zo. Later is belasting nodig. Zo hoort het: later.",
+    "Klopt: later, dus het antwoord is de overheid moet later belasting heffen voor rente en aflossing.",
+    "Koos je omdat de overheid niet leent? Dan is dat niet zo. Ze leent nu. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat belasting verdwijnt? Dan is dat niet zo. Later is belasting nodig. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is een tekort een uitgestelde belastingheffing?",
+   "ctx": "Een tekort is uitgestelde belastingheffing: de overheid leent nu en moet later belasting heffen om rente en aflossing te betalen. De overheid ruilt dus over de tijd, net als een gezin dat leent, maar kan lenen tegen lagere rente en kan belasting heffen."
+  },
+  {
+   "v": "Wat is het verschil met een gezin dat leent?",
+   "o": [
+    "de overheid kan nooit lenen en moet altijd sparen",
+    "het gezin kan belasting heffen",
+    "er is geen verschil",
+    "de overheid kan belasting heffen om terug te betalen"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Het tekort is een stroom per jaar, de staatsschuld een voorraad. Beide druk je uit als percentage van het bbp. Normen: tekort maximaal 3% en schuld maximaal 60% van het bbp.",
+   "uo": [
+    "Koos je de overheid kan nooit lenen en moet altijd sparen? Dan is dat niet zo. Ze leent vaak goedkoop. Zo hoort het: belasting.",
+    "Koos je het gezin kan belasting heffen? Dan is dat niet zo. De overheid kan dat. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je er is geen verschil? Dan is dat niet zo. De overheid kan belasting heffen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: belasting, dus het antwoord is de overheid kan belasting heffen om terug te betalen."
+   ],
+   "uh": "Wat is het verschil met een gezin dat leent?",
+   "ctx": "Een tekort is uitgestelde belastingheffing: de overheid leent nu en moet later belasting heffen om rente en aflossing te betalen. De overheid ruilt dus over de tijd, net als een gezin dat leent, maar kan lenen tegen lagere rente en kan belasting heffen."
+  },
+  {
+   "v": "Waarom is spreiden van belasting gunstiger dan een piek?",
+   "o": [
+    "het welvaartsverlies stijgt meer dan evenredig met het tarief",
+    "omdat de belasting dan helemaal niet meer nodig is",
+    "omdat de rente nul wordt",
+    "omdat de overheid dan juist minder uitgeeft dan ze ontvangt"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "Het tekort is een stroom per jaar, de staatsschuld een voorraad. Beide druk je uit als percentage van het bbp. Normen: tekort maximaal 3% en schuld maximaal 60% van het bbp.",
+   "uo": [
+    "Klopt: kwadratisch, dus het antwoord is het welvaartsverlies stijgt meer dan evenredig met het tarief.",
+    "Koos je omdat de belasting dan helemaal niet meer nodig is? Dan is dat niet zo. Het verlies stijgt meer dan evenredig.",
+    "Koos je omdat de rente nul wordt? Dan is dat niet zo. Het verlies stijgt meer dan evenredig. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de overheid dan juist minder uitgeeft dan ze ontvangt? Dan is dat niet zo. Het verlies stijgt meer dan evenredig."
+   ],
+   "uh": "Waarom is spreiden van belasting gunstiger dan een piek?",
+   "ctx": "Belastingspreiding betekent dat de overheid een tijdelijke hoge uitgave niet in één jaar met hoge belasting dekt, maar via leningen over meerdere jaren spreidt. Omdat het welvaartsverlies van belasting meer dan evenredig stijgt met het tarief, is spreiden gunstiger dan een piek."
+  },
+  {
+   "v": "Wat gebeurt er bij een tijdelijke piekuitgave volgens belastingspreiding?",
+   "o": [
+    "de overheid verhoogt eenmalig de belasting sterk om alles te betalen",
+    "de overheid geeft niets uit",
+    "de overheid leent en spreidt de kosten over jaren",
+    "de overheid stopt met lenen"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Het tekort is een stroom per jaar, de staatsschuld een voorraad. Beide druk je uit als percentage van het bbp. Normen: tekort maximaal 3% en schuld maximaal 60% van het bbp.",
+   "uo": [
+    "Koos je de overheid verhoogt eenmalig de belasting sterk om alles te betalen? Dan is dat het tegendeel. Ze spreidt. Zo hoort het: lenen.",
+    "Koos je de overheid geeft niets uit? Dan is dat niet zo. Ze leent en spreidt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: lenen, dus het antwoord is de overheid leent en spreidt de kosten over jaren.",
+    "Koos je de overheid stopt met lenen? Dan is dat niet zo. Ze leent en spreidt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat gebeurt er bij een tijdelijke piekuitgave volgens belastingspreiding?",
+   "ctx": "Belastingspreiding betekent dat de overheid een tijdelijke hoge uitgave niet in één jaar met hoge belasting dekt, maar via leningen over meerdere jaren spreidt. Omdat het welvaartsverlies van belasting meer dan evenredig stijgt met het tarief, is spreiden gunstiger dan een piek."
+  },
+  {
+   "v": "Hoe hoog is het tekort als percentage van het bbp?",
+   "o": [
+    "35%",
+    "3,5%",
+    "0,35%",
+    "28%"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "Het tekort is een stroom per jaar, de staatsschuld een voorraad. Beide druk je uit als percentage van het bbp. Normen: tekort maximaal 3% en schuld maximaal 60% van het bbp.",
+   "uo": [
+    "Koos je 35%? Dan neem je de verkeerde macht. Het is 28 : 800 = 3,5%. Zo hoort het: 28 : 800.",
+    "Klopt: 28 : 800, dus het antwoord is 3,5%. Dit is de juiste stap in de som.",
+    "Koos je 0,35%? Dan neem je de verkeerde macht. Het is 3,5%. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 28%? Dan is dat het bedrag. Het is 28 : 800 = 3,5%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe hoog is het tekort als percentage van het bbp?",
+   "ctx": "Een land heeft een bbp van 800 miljard euro, een staatsschuld van 440 miljard euro en dit jaar een begrotingstekort van 28 miljard euro."
+  },
+  {
+   "v": "Hoe hoog is de staatsschuldquote?",
+   "o": [
+    "5,5%",
+    "440%",
+    "60%",
+    "55%"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Het tekort is een stroom per jaar, de staatsschuld een voorraad. Beide druk je uit als percentage van het bbp. Normen: tekort maximaal 3% en schuld maximaal 60% van het bbp.",
+   "uo": [
+    "Koos je 5,5%? Dan neem je de verkeerde macht. Het is 440 : 800 = 55%. Zo hoort het: 440 : 800.",
+    "Koos je 440%? Dan is dat het bedrag. De quote is 55%. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 60%? Dan is dat de norm. De quote is 55%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 440 : 800, dus het antwoord is 55%. Dit is de juiste stap in de som."
+   ],
+   "uh": "Hoe hoog is de staatsschuldquote?",
+   "ctx": "Een land heeft een bbp van 800 miljard euro, een staatsschuld van 440 miljard euro en dit jaar een begrotingstekort van 28 miljard euro."
+  },
+  {
+   "v": "Voldoet het land aan de tekortnorm?",
+   "o": [
+    "nee, 3,5% is hoger dan 3%",
+    "ja, 3,5% is lager dan 3%",
+    "ja, de schuld is lager dan 60%",
+    "niet te bepalen"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Het tekort is een stroom per jaar, de staatsschuld een voorraad. Beide druk je uit als percentage van het bbp. Normen: tekort maximaal 3% en schuld maximaal 60% van het bbp.",
+   "uo": [
+    "Klopt: 3,5 > 3, dus het antwoord is nee, 3,5% is hoger dan 3%.",
+    "Koos je ja, 3,5% is lager dan 3%? Dan is dat niet zo. 3,5 is hoger dan 3. Zo hoort het: 3,5 > 3.",
+    "Koos je ja, de schuld is lager dan 60%? Dan is dat een andere norm. De tekortnorm is overschreden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je niet te bepalen? Dan is dat niet zo. 3,5 > 3. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Voldoet het land aan de tekortnorm?",
+   "ctx": "Een land heeft een bbp van 800 miljard euro, een staatsschuld van 440 miljard euro en dit jaar een begrotingstekort van 28 miljard euro."
+  },
+  {
+   "v": "Is een schuldquote van 55% toelaatbaar volgens het pact?",
+   "o": [
+    "nee, 55% is hoger dan 60%",
+    "nee, want het tekort is te hoog",
+    "ja, 55% is lager dan 60%",
+    "niet te bepalen"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 2,
+   "u": "Het tekort is een stroom per jaar, de staatsschuld een voorraad. Beide druk je uit als percentage van het bbp. Normen: tekort maximaal 3% en schuld maximaal 60% van het bbp.",
+   "uo": [
+    "Koos je nee, 55% is hoger dan 60%? Dan is dat niet zo. 55 is lager. Zo hoort het: 55 < 60.",
+    "Koos je nee, want het tekort is te hoog? Dan is dat een andere norm. Voor de schuldnorm is 55 < 60. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 55 < 60, dus het antwoord is ja, 55% is lager dan 60%.",
+    "Koos je niet te bepalen? Dan is dat niet zo. 55 < 60. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Is een schuldquote van 55% toelaatbaar volgens het pact?",
+   "ctx": "Een land heeft een bbp van 800 miljard euro, een staatsschuld van 440 miljard euro en dit jaar een begrotingstekort van 28 miljard euro."
+  },
+  {
+   "v": "Hoe hoog is de staatsschuld aan het eind van het jaar?",
+   "o": [
+    "412 miljard euro",
+    "468 miljard euro",
+    "440 miljard euro",
+    "28 miljard euro"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 0,
+   "u": "Het tekort is een stroom per jaar, de staatsschuld een voorraad. Beide druk je uit als percentage van het bbp. Normen: tekort maximaal 3% en schuld maximaal 60% van het bbp.",
+   "uo": [
+    "Koos je 412 miljard euro? Dan trek je af. Eind = 440 + 28 = 468. Zo hoort het: 440 + 28.",
+    "Klopt: 440 + 28, dus het antwoord is 468 miljard euro.",
+    "Koos je 440 miljard euro? Dan is dat het begin. Eind = 468. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 28 miljard euro? Dan is dat het tekort. Eind = 468. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe hoog is de staatsschuld aan het eind van het jaar?",
+   "ctx": "Een land heeft een bbp van 800 miljard euro, een staatsschuld van 440 miljard euro en dit jaar een begrotingstekort van 28 miljard euro."
+  },
+  {
+   "v": "Hoe hoog is het tekort als percentage van het bbp?",
+   "o": [
+    "25%",
+    "15%",
+    "0,25%",
+    "2,5%"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Het tekort is een stroom per jaar, de staatsschuld een voorraad. Beide druk je uit als percentage van het bbp. Normen: tekort maximaal 3% en schuld maximaal 60% van het bbp.",
+   "uo": [
+    "Koos je 25%? Dan neem je de verkeerde macht. Het is 15 : 600 = 2,5%. Zo hoort het: 15 : 600.",
+    "Koos je 15%? Dan is dat het bedrag. Het is 2,5%. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 0,25%? Dan neem je de verkeerde macht. Het is 2,5%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 15 : 600, dus het antwoord is 2,5%. Dit is de juiste stap in de som."
+   ],
+   "uh": "Hoe hoog is het tekort als percentage van het bbp?",
+   "ctx": "Een land heeft een bbp van 600 miljard euro. Het begrotingstekort is 15 miljard euro en de staatsschuld 330 miljard euro."
+  },
+  {
+   "v": "Hoe hoog is de staatsschuldquote?",
+   "o": [
+    "55%",
+    "5,5%",
+    "330%",
+    "60%"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 1,
+   "u": "Het tekort is een stroom per jaar, de staatsschuld een voorraad. Beide druk je uit als percentage van het bbp. Normen: tekort maximaal 3% en schuld maximaal 60% van het bbp.",
+   "uo": [
+    "Klopt: 330 : 600, dus het antwoord is 55%. Dit is de juiste stap in de som.",
+    "Koos je 5,5%? Dan neem je de verkeerde macht. Het is 330 : 600 = 55%. Zo hoort het: 330 : 600.",
+    "Koos je 330%? Dan is dat het bedrag. De quote is 55%. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 60%? Dan is dat de norm. De quote is 55%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe hoog is de staatsschuldquote?",
+   "ctx": "Een land heeft een bbp van 600 miljard euro. Het begrotingstekort is 15 miljard euro en de staatsschuld 330 miljard euro."
+  },
+  {
+   "v": "Wat kost het welvaartsverlies als de 90 miljard in één jaar met 20% belasting wordt betaald?",
+   "o": [
+    "2 eenheden bij één jaar",
+    "1 eenheid",
+    "4 eenheden",
+    "8 eenheden"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Het tekort is een stroom per jaar, de staatsschuld een voorraad. Beide druk je uit als percentage van het bbp. Normen: tekort maximaal 3% en schuld maximaal 60% van het bbp.",
+   "uo": [
+    "Koos je 2 eenheden bij één jaar? Dan neem je de helft. Het verlies is 4. Zo hoort het: 20² = 400 → 4.",
+    "Koos je 1 eenheid? Dan is dat bij 10%. Bij 20% is het 4. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 20² = 400 → 4, dus het antwoord is 4 eenheden.",
+    "Koos je 8 eenheden? Dan is dat niet zo. Het verlies is 4. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat kost het welvaartsverlies als de 90 miljard in één jaar met 20% belasting wordt betaald?",
+   "ctx": "Een regering moet eenmalig 90 miljard euro uitgeven voor een dijkverbetering. Het welvaartsverlies van belasting is in dit model gelijk aan het kwadraat van het tarief: een belasting van 10% kost 1 eenheid, een belasting van 20% kost 4 eenheden."
+  },
+  {
+   "v": "Wat kost het totale welvaartsverlies als hetzelfde bedrag over twee jaar met 10% per jaar wordt betaald?",
+   "o": [
+    "4 eenheden bij twee jaar",
+    "2 eenheden",
+    "1 eenheid",
+    "8 eenheden"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Het tekort is een stroom per jaar, de staatsschuld een voorraad. Beide druk je uit als percentage van het bbp. Normen: tekort maximaal 3% en schuld maximaal 60% van het bbp.",
+   "uo": [
+    "Koos je 4 eenheden bij twee jaar? Dan is dat bij één keer 20%. Bij spreiden 2. Zo hoort het: 1 + 1.",
+    "Klopt: 1 + 1, dus het antwoord is 2 eenheden. Dit is de juiste stap in de som.",
+    "Koos je 1 eenheid? Dan neem je één jaar. Over twee jaar 2. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 8 eenheden? Dan is dat niet zo. Totaal is 2. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat kost het totale welvaartsverlies als hetzelfde bedrag over twee jaar met 10% per jaar wordt betaald?",
+   "ctx": "Een regering moet eenmalig 90 miljard euro uitgeven voor een dijkverbetering. Het welvaartsverlies van belasting is in dit model gelijk aan het kwadraat van het tarief: een belasting van 10% kost 1 eenheid, een belasting van 20% kost 4 eenheden."
+  },
+  {
+   "v": "Welke conclusie volgt uit het model voor de dijkverbetering?",
+   "o": [
+    "spreiden vergroot het verlies doordat leningen duur zijn",
+    "spreiden maakt geen verschil",
+    "een piek in één jaar is beter",
+    "spreiden over twee jaar halveert het verlies"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Het tekort is een stroom per jaar, de staatsschuld een voorraad. Beide druk je uit als percentage van het bbp. Normen: tekort maximaal 3% en schuld maximaal 60% van het bbp.",
+   "uo": [
+    "Koos je spreiden vergroot het verlies doordat leningen duur zijn? Dan is dat het tegendeel. Het verlies halveert. Zo hoort het: 4 → 2.",
+    "Koos je spreiden maakt geen verschil? Dan is dat niet zo. Het halveert. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een piek in één jaar is beter? Dan is dat niet zo. Spreiden is beter. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 4 → 2, dus het antwoord is spreiden over twee jaar halveert het verlies."
+   ],
+   "uh": "Welke conclusie volgt uit het model voor de dijkverbetering?",
+   "ctx": "Een regering moet eenmalig 90 miljard euro uitgeven voor een dijkverbetering. Het welvaartsverlies van belasting is in dit model gelijk aan het kwadraat van het tarief: een belasting van 10% kost 1 eenheid, een belasting van 20% kost 4 eenheden."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een land heeft een bbp van 800 miljard euro, een staatsschuld van 440 miljard euro en dit jaar een begrotingstekort van 28 miljard euro. De minister vraagt of het land aan het pact voldoet en wil dat precies uitgerekend zien.",
+   "v": "Bereken tekort en schuldquote als percentage van het bbp en beoordeel de normen.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Tekort 28 : 800 = 3,5% (1p). Schuldquote 440 : 800 = 55% (1p). Tekortnorm van 3% overschreden, schuldnorm van 60% gehaald (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een land heeft een bbp van 600 miljard euro. Het begrotingstekort is 15 miljard euro en de staatsschuld 330 miljard euro. Een journalist zegt dat het land de norm overschrijdt omdat de schuld zo hoog is.",
+   "v": "Beoordeel de uitspraak met berekeningen.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Tekort 2,5% van het bbp (1p). Schuld 55% van het bbp (1p). Beide onder de normen, de uitspraak is onjuist (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een regering moet eenmalig 90 miljard euro uitgeven voor een dijkverbetering. Het welvaartsverlies van belasting is in dit model gelijk aan het kwadraat van het tarief: een belasting van 10% kost 1 eenheid, een belasting van 20% kost 4 eenheden.",
+   "v": "Vergelijk betalen in één jaar (20%) met spreiden over twee jaar (10% per jaar).",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Eén jaar: 4 eenheden (1p). Twee jaar: 1 + 1 = 2 eenheden (1p). Belastingspreiding halveert het verlies (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een student zegt dat de overheid, net als een gezin, nooit mag lenen. Zijn docent wijst op uitgestelde belastingheffing en belastingspreiding.",
+   "v": "Beoordeel die uitspraak.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Lenen is ruil over de tijd: belasting later (1p). Spreiden van tijdelijke uitgaven verlaagt het welvaartsverlies (1p). De uitspraak is te stellig, maar de normen begrenzen schulden (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "De staatsschuld is 400 miljard euro en het tekort 20 miljard euro. Een commentator zegt in het nieuws dat de schuld ’met 20 procent’ stijgt. Een econoom reageert dat dat niet klopt.",
+   "v": "Bereken de nieuwe schuld en de procentuele stijging en beoordeel de uitspraak.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Nieuwe schuld 420 (1p). Stijging 20 : 400 = 5% (1p). De uitspraak is onjuist: 20 is geen 20 procent (1p)."
+  }
+ ]
+}
