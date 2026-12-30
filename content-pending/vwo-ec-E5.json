@@ -1,0 +1,661 @@
+{
+ "id": "E5",
+ "lo": "ec.E.5",
+ "gs": 2,
+ "naam": "Investeringen, kapitaalvorming en voorraad- en stroomgrootheden",
+ "beschrijving": "Je legt uit waarom investeren een ruil over de tijd is, onderscheidt publiek en privaat kapitaal, beoordeelt of een investering loont en onderscheidt voorraad- en stroomgrootheden zoals kapitaal en investeringen.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Investeren als ruil over de tijd",
+  "Publiek en privaat kapitaal",
+  "Investeringsbeslissing: rendement en rente",
+  "Voorraad en stroom",
+  "Kapitaalvorming in cijfers"
+ ],
+ "sam": "Investeren is ruil over de tijd: nu opofferen voor meer opbrengst later. Er is publiek kapitaal (wegen), privaat kapitaal (machines) en menselijk kapitaal (kennis). Een investering loont als het rendement hoger is dan de rente. Kapitaalvoorraad, vermogen en staatsschuld zijn voorraden; investering, inkomen en tekort zijn stromen, en voorraad eind is voorraad begin plus stroom.",
+ "begrippen": [
+  {
+   "t": "Investering",
+   "d": "Nu opofferen voor meer opbrengst later."
+  },
+  {
+   "t": "Kapitaalvorming",
+   "d": "Groei van de kapitaalvoorraad."
+  },
+  {
+   "t": "Publiek kapitaal",
+   "d": "Kapitaal van de overheid, zoals wegen."
+  },
+  {
+   "t": "Privaat kapitaal",
+   "d": "Kapitaal van bedrijven en gezinnen."
+  },
+  {
+   "t": "Menselijk kapitaal",
+   "d": "Kennis en vaardigheden van mensen."
+  },
+  {
+   "t": "Kapitaalgoederen",
+   "d": "Machines en gebouwen voor productie."
+  },
+  {
+   "t": "Rendement",
+   "d": "Opbrengst per jaar gedeeld door het bedrag."
+  },
+  {
+   "t": "Voorraadgrootheid",
+   "d": "Gemeten op één moment."
+  },
+  {
+   "t": "Stroomgrootheid",
+   "d": "Gemeten over een periode."
+  },
+  {
+   "t": "Netto-investering",
+   "d": "Bruto-investering min afschrijving."
+  },
+  {
+   "t": "Afschrijving",
+   "d": "Waardeverlies van kapitaal."
+  },
+  {
+   "t": "Kapitaalvoorraad",
+   "d": "Totaal aan kapitaal op een moment."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Waarom is investeren ruil over de tijd?",
+   "o": [
+    "omdat je bij investeren niets hoeft op te geven aan consumptie",
+    "je offert nu iets op voor meer opbrengst later",
+    "omdat de opbrengst direct komt",
+    "omdat investeren gratis is"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Investeer als het verwachte rendement hoger is dan de rente (de prijs van tijd). Kapitaal en schuld zijn voorraden; investeren en een tekort zijn stromen.",
+   "uo": [
+    "Koos je omdat je bij investeren niets hoeft op te geven aan consumptie? Dan is dat niet zo. Je offert nu iets op. Zo hoort het: later.",
+    "Klopt: later, dus het antwoord is je offert nu iets op voor meer opbrengst later.",
+    "Koos je omdat de opbrengst direct komt? Dan is dat niet zo. De opbrengst komt later. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat investeren gratis is? Dan is dat niet zo. Je offert nu iets op. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is investeren ruil over de tijd?"
+  },
+  {
+   "v": "Een dijk, een school en een snelweg zijn voorbeelden van?",
+   "o": [
+    "privaat kapitaal",
+    "financieel kapitaal",
+    "menselijk kapitaal",
+    "publiek kapitaal"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Investeer als het verwachte rendement hoger is dan de rente (de prijs van tijd). Kapitaal en schuld zijn voorraden; investeren en een tekort zijn stromen.",
+   "uo": [
+    "Koos je privaat kapitaal? Dan is dat van bedrijven en gezinnen. Dit is publiek. Zo hoort het: overheid.",
+    "Koos je financieel kapitaal? Dan is dat geld voor financiering. Dit is publiek kapitaal. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je menselijk kapitaal? Dan is dat kennis van mensen. Dit is publiek kapitaal. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: overheid, dus het antwoord is publiek kapitaal."
+   ],
+   "uh": "Een dijk, een school en een snelweg zijn voorbeelden van?"
+  },
+  {
+   "v": "Kennis en vaardigheden van werknemers noem je?",
+   "o": [
+    "menselijk kapitaal",
+    "publiek kapitaal",
+    "kapitaalgoederen",
+    "financieel kapitaal"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Investeer als het verwachte rendement hoger is dan de rente (de prijs van tijd). Kapitaal en schuld zijn voorraden; investeren en een tekort zijn stromen.",
+   "uo": [
+    "Klopt: kennis, dus het antwoord is menselijk kapitaal.",
+    "Koos je publiek kapitaal? Dan is dat van de overheid. Kennis is menselijk kapitaal. Zo hoort het: kennis.",
+    "Koos je kapitaalgoederen? Dan zijn dat machines en gebouwen. Kennis is menselijk kapitaal. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je financieel kapitaal? Dan is dat geld. Kennis is menselijk kapitaal. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Kennis en vaardigheden van werknemers noem je?"
+  },
+  {
+   "v": "Wanneer loont een investering volgens de vuistregel?",
+   "o": [
+    "als het rendement lager is dan de rente die je moet betalen",
+    "als de rente nul is",
+    "als het rendement hoger is dan de rente",
+    "altijd"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 2,
+   "u": "Investeer als het verwachte rendement hoger is dan de rente (de prijs van tijd). Kapitaal en schuld zijn voorraden; investeren en een tekort zijn stromen.",
+   "uo": [
+    "Koos je als het rendement lager is dan de rente die je moet betalen? Dan is dat het tegendeel. Rendement moet hoger zijn.",
+    "Koos je als de rente nul is? Dan is dat niet de regel. Rendement moet hoger zijn dan rente. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: vuistregel, dus het antwoord is als het rendement hoger is dan de rente.",
+    "Koos je altijd? Dan is dat niet zo. Rendement moet hoger zijn dan rente. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wanneer loont een investering volgens de vuistregel?"
+  },
+  {
+   "v": "Wordt de kapitaalvoorraad op één moment of over een periode gemeten?",
+   "o": [
+    "over een periode, het is een stroom",
+    "op één moment, het is een voorraad",
+    "over een jaar, als inkomen",
+    "het hangt van de bank af"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 3,
+   "u": "Investeer als het verwachte rendement hoger is dan de rente (de prijs van tijd). Kapitaal en schuld zijn voorraden; investeren en een tekort zijn stromen.",
+   "uo": [
+    "Koos je over een periode, het is een stroom? Dan is dat een stroom. Kapitaalvoorraad is een voorraad. Zo hoort het: moment.",
+    "Klopt: moment, dus het antwoord is op één moment, het is een voorraad.",
+    "Koos je over een jaar, als inkomen? Dan is dat een stroom. Kapitaalvoorraad is een voorraad. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het hangt van de bank af? Dan is dat niet zo. Het is een voorraad. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wordt de kapitaalvoorraad op één moment of over een periode gemeten?"
+  },
+  {
+   "v": "Wordt een investering op één moment of over een periode gemeten?",
+   "o": [
+    "op één moment, want investeren is een vermogen",
+    "het is een vermogen",
+    "het is een schuld",
+    "over een periode, het is een stroom"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 3,
+   "u": "Investeer als het verwachte rendement hoger is dan de rente (de prijs van tijd). Kapitaal en schuld zijn voorraden; investeren en een tekort zijn stromen.",
+   "uo": [
+    "Koos je op één moment, want investeren is een vermogen? Dan is dat een voorraad. Investering is een stroom. Zo hoort het: periode.",
+    "Koos je het is een vermogen? Dan is dat een voorraad. Investering is een stroom. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het is een schuld? Dan is dat een voorraad. Investering is een stroom. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: periode, dus het antwoord is over een periode, het is een stroom."
+   ],
+   "uh": "Wordt een investering op één moment of over een periode gemeten?"
+  },
+  {
+   "v": "Wat is de netto-investering?",
+   "o": [
+    "bruto-investering min afschrijving",
+    "bruto-investering plus afschrijving",
+    "alleen de afschrijving",
+    "de rente op de lening"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 4,
+   "u": "Investeer als het verwachte rendement hoger is dan de rente (de prijs van tijd). Kapitaal en schuld zijn voorraden; investeren en een tekort zijn stromen.",
+   "uo": [
+    "Klopt: netto, dus het antwoord is bruto-investering min afschrijving.",
+    "Koos je bruto-investering plus afschrijving? Dan tel je dan op. Netto is min afschrijving. Zo hoort het: netto.",
+    "Koos je alleen de afschrijving? Dan is dat niet zo. Netto is bruto min afschrijving. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de rente op de lening? Dan is dat niet zo. Netto is bruto min afschrijving. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat is de netto-investering?"
+  },
+  {
+   "v": "Wat betekent kapitaalvorming?",
+   "o": [
+    "de kapitaalvoorraad daalt doordat er geld wordt uitgegeven",
+    "er wordt meer geconsumeerd",
+    "de kapitaalvoorraad groeit door investeringen",
+    "de rente stijgt altijd"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Investeer als het verwachte rendement hoger is dan de rente (de prijs van tijd). Kapitaal en schuld zijn voorraden; investeren en een tekort zijn stromen.",
+   "uo": [
+    "Koos je de kapitaalvoorraad daalt doordat er geld wordt uitgegeven? Dan is dat het tegendeel. De voorraad groeit. Zo hoort het: groei.",
+    "Koos je er wordt meer geconsumeerd? Dan is dat niet zo. Er wordt geïnvesteerd. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: groei, dus het antwoord is de kapitaalvoorraad groeit door investeringen.",
+    "Koos je de rente stijgt altijd? Dan is dat niet zo. De voorraad groeit. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat betekent kapitaalvorming?",
+   "ctx": "Investeren is nu opofferen (geld uitgeven aan kapitaalgoederen of opleiding) om later meer te kunnen opbrengen. Het is dus ruil over de tijd: lagere consumptie nu tegen hogere productie later. Zo ontstaat kapitaalvorming: de groei van de kapitaalvoorraad."
+  },
+  {
+   "v": "Waarom is een weg publiek kapitaal?",
+   "o": [
+    "omdat hij van een bedrijf is dat er tol voor vraagt",
+    "de overheid legt hem aan en iedereen gebruikt hem",
+    "omdat hij gratis is",
+    "omdat er niemand op rijdt"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Investeer als het verwachte rendement hoger is dan de rente (de prijs van tijd). Kapitaal en schuld zijn voorraden; investeren en een tekort zijn stromen.",
+   "uo": [
+    "Koos je omdat hij van een bedrijf is dat er tol voor vraagt? Dan is dat niet zo. De overheid legt hem aan. Zo hoort het: overheid.",
+    "Klopt: overheid, dus het antwoord is de overheid legt hem aan en iedereen gebruikt hem.",
+    "Koos je omdat hij gratis is? Dan is dat niet de reden. De overheid legt hem aan. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat er niemand op rijdt? Dan is dat niet zo. De overheid legt hem aan. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is een weg publiek kapitaal?",
+   "ctx": "Publiek kapitaal is kapitaal van de overheid, zoals wegen, dijken en scholen. Privaat kapitaal is van bedrijven en gezinnen: machines en gebouwen (kapitaalgoederen) en menselijk kapitaal, de kennis en vaardigheden van mensen. Beide verhogen de productiecapaciteit."
+  },
+  {
+   "v": "Waarom is een opleiding een investering?",
+   "o": [
+    "omdat ze niets kost en toch een hoger loon oplevert",
+    "omdat het loon meteen stijgt",
+    "omdat de rente nul is",
+    "je offert nu tijd en geld op voor een hoger loon later"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Investeer als het verwachte rendement hoger is dan de rente (de prijs van tijd). Kapitaal en schuld zijn voorraden; investeren en een tekort zijn stromen.",
+   "uo": [
+    "Koos je omdat ze niets kost en toch een hoger loon oplevert? Dan is dat niet zo. Je offert nu iets op. Zo hoort het: menselijk.",
+    "Koos je omdat het loon meteen stijgt? Dan is dat niet zo. Het loon stijgt later. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de rente nul is? Dan is dat niet de reden. Je offert nu iets op. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: menselijk, dus het antwoord is je offert nu tijd en geld op voor een hoger loon later."
+   ],
+   "uh": "Waarom is een opleiding een investering?",
+   "ctx": "Publiek kapitaal is kapitaal van de overheid, zoals wegen, dijken en scholen. Privaat kapitaal is van bedrijven en gezinnen: machines en gebouwen (kapitaalgoederen) en menselijk kapitaal, de kennis en vaardigheden van mensen. Beide verhogen de productiecapaciteit."
+  },
+  {
+   "v": "Hoe bereken je het rendement van een investering?",
+   "o": [
+    "de opbrengst per jaar gedeeld door het bedrag",
+    "de opbrengst per jaar maal het bedrag dat is uitgegeven",
+    "het bedrag min de opbrengst",
+    "de rente gedeeld door het bedrag"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Investeer als het verwachte rendement hoger is dan de rente (de prijs van tijd). Kapitaal en schuld zijn voorraden; investeren en een tekort zijn stromen.",
+   "uo": [
+    "Klopt: delen, dus het antwoord is de opbrengst per jaar gedeeld door het bedrag.",
+    "Koos je de opbrengst per jaar maal het bedrag dat is uitgegeven? Dan vermenigvuldig je dan. Je deelt. Zo hoort het: delen.",
+    "Koos je het bedrag min de opbrengst? Dan trek je dan af. Je deelt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de rente gedeeld door het bedrag? Dan is dat niet zo. Je deelt de opbrengst. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe bereken je het rendement van een investering?",
+   "ctx": "Een investering loont als het verwachte rendement hoger is dan de rente, de prijs van tijd. Het rendement is de opbrengst per jaar gedeeld door het geïnvesteerde bedrag. Is de rente hoger dan het rendement, dan blijft sparen of een lening aflossen aantrekkelijker."
+  },
+  {
+   "v": "Waarom is de rente de maatstaf voor het rendement?",
+   "o": [
+    "omdat de bank dat voor elke investering verplicht stelt",
+    "omdat de rente altijd gelijk is",
+    "sparen of aflossen levert die rente op, dat is het alternatief",
+    "omdat de overheid dat bepaalt"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Investeer als het verwachte rendement hoger is dan de rente (de prijs van tijd). Kapitaal en schuld zijn voorraden; investeren en een tekort zijn stromen.",
+   "uo": [
+    "Koos je omdat de bank dat voor elke investering verplicht stelt? Dan is dat niet de reden. De rente is het alternatief.",
+    "Koos je omdat de rente altijd gelijk is? Dan is dat niet zo. De rente is het alternatief. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: alternatief, dus het antwoord is sparen of aflossen levert die rente op, dat is het alternatief.",
+    "Koos je omdat de overheid dat bepaalt? Dan is dat niet de reden. De rente is het alternatief. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is de rente de maatstaf voor het rendement?",
+   "ctx": "Een investering loont als het verwachte rendement hoger is dan de rente, de prijs van tijd. Het rendement is de opbrengst per jaar gedeeld door het geïnvesteerde bedrag. Is de rente hoger dan het rendement, dan blijft sparen of een lening aflossen aantrekkelijker."
+  },
+  {
+   "v": "Waarom is de staatsschuld een voorraad en het begrotingstekort een stroom?",
+   "o": [
+    "omdat beide over een heel jaar worden gemeten door de overheid",
+    "de schuld is een bedrag op een moment, het tekort is wat per jaar erbij komt",
+    "omdat beide op een moment gemeten worden",
+    "omdat het tekort een voorraad is"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Investeer als het verwachte rendement hoger is dan de rente (de prijs van tijd). Kapitaal en schuld zijn voorraden; investeren en een tekort zijn stromen.",
+   "uo": [
+    "Koos je omdat beide over een heel jaar worden gemeten door de overheid? Dan is dat niet zo. De schuld is op een moment.",
+    "Klopt: moment of periode, dus het antwoord is de schuld is een bedrag op een moment, het tekort is wat per jaar erbij komt.",
+    "Koos je omdat beide op een moment gemeten worden? Dan is dat niet zo. Het tekort is per jaar. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat het tekort een voorraad is? Dan is dat niet zo. Het tekort is een stroom. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is de staatsschuld een voorraad en het begrotingstekort een stroom?",
+   "ctx": "Een voorraadgrootheid wordt gemeten op één moment, zoals de kapitaalvoorraad, het vermogen of de staatsschuld. Een stroomgrootheid wordt gemeten over een periode, zoals investeringen, inkomen of het begrotingstekort. Een stroom verandert een voorraad: voorraad eind = voorraad begin + stroom."
+  },
+  {
+   "v": "Voorraad begin 500 en stroom 30. Hoeveel is de voorraad aan het eind?",
+   "o": [
+    "470",
+    "15 000",
+    "30",
+    "530"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Investeer als het verwachte rendement hoger is dan de rente (de prijs van tijd). Kapitaal en schuld zijn voorraden; investeren en een tekort zijn stromen.",
+   "uo": [
+    "Koos je 470? Dan trek je af. Eind = 500 + 30 = 530. Zo hoort het: 500 + 30.",
+    "Koos je 15 000? Dan vermenigvuldig je. Eind = 500 + 30 = 530. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 30? Dan is dat de stroom. Eind = 500 + 30 = 530. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 500 + 30, dus het antwoord is 530. Dit is de juiste stap in de som."
+   ],
+   "uh": "Voorraad begin 500 en stroom 30. Hoeveel is de voorraad aan het eind?",
+   "ctx": "Een voorraadgrootheid wordt gemeten op één moment, zoals de kapitaalvoorraad, het vermogen of de staatsschuld. Een stroomgrootheid wordt gemeten over een periode, zoals investeringen, inkomen of het begrotingstekort. Een stroom verandert een voorraad: voorraad eind = voorraad begin + stroom."
+  },
+  {
+   "v": "Bruto-investering gelijk aan afschrijving. Wat gebeurt er met de kapitaalvoorraad?",
+   "o": [
+    "ze blijft gelijk",
+    "ze groeit",
+    "ze krimpt",
+    "ze verdubbelt"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "Investeer als het verwachte rendement hoger is dan de rente (de prijs van tijd). Kapitaal en schuld zijn voorraden; investeren en een tekort zijn stromen.",
+   "uo": [
+    "Klopt: nul, dus het antwoord is ze blijft gelijk. Dit is de juiste stap in de som.",
+    "Koos je ze groeit? Dan is dat bij een positieve netto-investering. Hier blijft ze gelijk. Zo hoort het: nul.",
+    "Koos je ze krimpt? Dan is dat bij een negatieve netto-investering. Hier blijft ze gelijk. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze verdubbelt? Dan is dat niet zo. Ze blijft gelijk. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bruto-investering gelijk aan afschrijving. Wat gebeurt er met de kapitaalvoorraad?",
+   "ctx": "Netto-investering is bruto-investering min afschrijving. De kapitaalvoorraad groeit alleen als de netto-investering positief is. Bij bruto-investering gelijk aan de afschrijving blijft de kapitaalvoorraad gelijk."
+  },
+  {
+   "v": "Er wordt minder geïnvesteerd dan er afschrijft. Wat doet de kapitaalvoorraad?",
+   "o": [
+    "ze groeit",
+    "ze blijft gelijk",
+    "ze krimpt",
+    "ze verdubbelt"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Investeer als het verwachte rendement hoger is dan de rente (de prijs van tijd). Kapitaal en schuld zijn voorraden; investeren en een tekort zijn stromen.",
+   "uo": [
+    "Koos je ze groeit? Dan is dat het tegendeel. Ze krimpt. Zo hoort het: negatief.",
+    "Koos je ze blijft gelijk? Dan is dat niet zo. Ze krimpt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: negatief, dus het antwoord is ze krimpt. Dit is de juiste stap in de som.",
+    "Koos je ze verdubbelt? Dan is dat niet zo. Ze krimpt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Er wordt minder geïnvesteerd dan er afschrijft. Wat doet de kapitaalvoorraad?",
+   "ctx": "Netto-investering is bruto-investering min afschrijving. De kapitaalvoorraad groeit alleen als de netto-investering positief is. Bij bruto-investering gelijk aan de afschrijving blijft de kapitaalvoorraad gelijk."
+  },
+  {
+   "v": "Hoe groot is het rendement van de oven per jaar?",
+   "o": [
+    "5%",
+    "8%",
+    "80%",
+    "12,5%"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 2,
+   "u": "Investeer als het verwachte rendement hoger is dan de rente (de prijs van tijd). Kapitaal en schuld zijn voorraden; investeren en een tekort zijn stromen.",
+   "uo": [
+    "Koos je 5%? Dan is dat de rente. Het rendement is 4 000 : 50 000 = 8%. Zo hoort het: 4 000 : 50 000.",
+    "Klopt: 4 000 : 50 000, dus het antwoord is 8%. Dit is de juiste stap in de som.",
+    "Koos je 80%? Dan is dat niet zo. 4 000 : 50 000 = 8%. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 12,5%? Dan draai je de breuk om. Het rendement is 8%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe groot is het rendement van de oven per jaar?",
+   "ctx": "Een bakker overweegt een oven van 50 000 euro die 4 000 euro extra winst per jaar oplevert. De bank leent tegen 5% rente."
+  },
+  {
+   "v": "Moet de bakker de oven kopen volgens de vuistregel?",
+   "o": [
+    "nee, want 8% is lager dan de rente van de bank",
+    "nee, want investeren is altijd duur",
+    "het maakt niet uit",
+    "ja, 8% is hoger dan de rente van 5%"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Investeer als het verwachte rendement hoger is dan de rente (de prijs van tijd). Kapitaal en schuld zijn voorraden; investeren en een tekort zijn stromen.",
+   "uo": [
+    "Koos je nee, want 8% is lager dan de rente van de bank? Dan is dat niet zo. 8 is hoger dan 5. Zo hoort het: 8 > 5.",
+    "Koos je nee, want investeren is altijd duur? Dan is dat niet de regel. 8 is hoger dan 5. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het maakt niet uit? Dan is dat niet zo. Het rendement is hoger. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 8 > 5, dus het antwoord is ja, 8% is hoger dan de rente van 5%."
+   ],
+   "uh": "Moet de bakker de oven kopen volgens de vuistregel?",
+   "ctx": "Een bakker overweegt een oven van 50 000 euro die 4 000 euro extra winst per jaar oplevert. De bank leent tegen 5% rente."
+  },
+  {
+   "v": "De bakker leent 50 000 euro tegen 5%. Hoeveel rente is dat per jaar?",
+   "o": [
+    "2 500 euro",
+    "4 000 euro",
+    "250 euro",
+    "50 000 euro"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Investeer als het verwachte rendement hoger is dan de rente (de prijs van tijd). Kapitaal en schuld zijn voorraden; investeren en een tekort zijn stromen.",
+   "uo": [
+    "Klopt: 5% van 50 000, dus het antwoord is 2 500 euro.",
+    "Koos je 4 000 euro? Dan is dat de extra winst. De rente is 2 500. Zo hoort het: 5% van 50 000.",
+    "Koos je 250 euro? Dan neem je 0,5%. De rente is 2 500. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 50 000 euro? Dan is dat het bedrag. De rente is 2 500. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "De bakker leent 50 000 euro tegen 5%. Hoeveel rente is dat per jaar?",
+   "ctx": "Een bakker overweegt een oven van 50 000 euro die 4 000 euro extra winst per jaar oplevert. De bank leent tegen 5% rente."
+  },
+  {
+   "v": "Wat blijft er van de extra winst over als de rente is betaald?",
+   "o": [
+    "4 000 euro",
+    "6 500 euro",
+    "1 500 euro",
+    "2 500 euro"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 2,
+   "u": "Investeer als het verwachte rendement hoger is dan de rente (de prijs van tijd). Kapitaal en schuld zijn voorraden; investeren en een tekort zijn stromen.",
+   "uo": [
+    "Koos je 4 000 euro? Dan is dat voor de rente. Na de rente blijft 1 500. Zo hoort het: 4 000 − 2 500.",
+    "Koos je 6 500 euro? Dan tel je op. Na de rente blijft 1 500. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 4 000 − 2 500, dus het antwoord is 1 500 euro.",
+    "Koos je 2 500 euro? Dan is dat de rente. Er blijft 1 500. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat blijft er van de extra winst over als de rente is betaald?",
+   "ctx": "Een bakker overweegt een oven van 50 000 euro die 4 000 euro extra winst per jaar oplevert. De bank leent tegen 5% rente."
+  },
+  {
+   "v": "Hoeveel is de netto-investering van het land?",
+   "o": [
+    "140 miljard euro",
+    "60 miljard euro",
+    "100 miljard euro",
+    "40 miljard euro"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Investeer als het verwachte rendement hoger is dan de rente (de prijs van tijd). Kapitaal en schuld zijn voorraden; investeren en een tekort zijn stromen.",
+   "uo": [
+    "Koos je 140 miljard euro? Dan tel je op. Netto = 100 − 40 = 60. Zo hoort het: 100 − 40.",
+    "Klopt: 100 − 40, dus het antwoord is 60 miljard euro.",
+    "Koos je 100 miljard euro? Dan is dat de bruto-investering. Netto = 60. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 40 miljard euro? Dan is dat de afschrijving. Netto = 60. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel is de netto-investering van het land?",
+   "ctx": "Een land heeft een kapitaalvoorraad van 1 000 miljard euro. Dit jaar investeert het bruto 100 miljard euro en de afschrijving is 40 miljard euro."
+  },
+  {
+   "v": "Hoe groot is de kapitaalvoorraad aan het eind van het jaar?",
+   "o": [
+    "1 100 miljard euro",
+    "1 140 miljard euro",
+    "940 miljard euro",
+    "1 060 miljard euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "Investeer als het verwachte rendement hoger is dan de rente (de prijs van tijd). Kapitaal en schuld zijn voorraden; investeren en een tekort zijn stromen.",
+   "uo": [
+    "Koos je 1 100 miljard euro? Dan neem je de bruto-investering. Eind = 1 000 + 60 = 1 060. Zo hoort het: 1 000 + 60.",
+    "Koos je 1 140 miljard euro? Dan tel je alles op. Eind = 1 060. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 940 miljard euro? Dan trek je af. Eind = 1 060. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 1 000 + 60, dus het antwoord is 1 060 miljard euro."
+   ],
+   "uh": "Hoe groot is de kapitaalvoorraad aan het eind van het jaar?",
+   "ctx": "Een land heeft een kapitaalvoorraad van 1 000 miljard euro. Dit jaar investeert het bruto 100 miljard euro en de afschrijving is 40 miljard euro."
+  },
+  {
+   "v": "Welke grootheid is de kapitaalvoorraad en welke de investering?",
+   "o": [
+    "kapitaalvoorraad is een voorraad, investering is een stroom",
+    "beide zijn voorraden",
+    "beide zijn stromen",
+    "kapitaalvoorraad is een stroom, investering een voorraad"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "Investeer als het verwachte rendement hoger is dan de rente (de prijs van tijd). Kapitaal en schuld zijn voorraden; investeren en een tekort zijn stromen.",
+   "uo": [
+    "Klopt: voorraad en stroom, dus het antwoord is kapitaalvoorraad is een voorraad, investering is een stroom.",
+    "Koos je beide zijn voorraden? Dan is dat niet zo. Investering is een stroom. Zo hoort het: voorraad en stroom.",
+    "Koos je beide zijn stromen? Dan is dat niet zo. De kapitaalvoorraad is een voorraad. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je kapitaalvoorraad is een stroom, investering een voorraad? Dan verwissel je ze. Kapitaalvoorraad is voorraad. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke grootheid is de kapitaalvoorraad en welke de investering?",
+   "ctx": "Een land heeft een kapitaalvoorraad van 1 000 miljard euro. Dit jaar investeert het bruto 100 miljard euro en de afschrijving is 40 miljard euro."
+  },
+  {
+   "v": "Welke vorm van kapitaal is de nieuwe weg van de gemeente?",
+   "o": [
+    "privaat kapitaal",
+    "menselijk kapitaal",
+    "publiek kapitaal",
+    "financieel kapitaal"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 1,
+   "u": "Investeer als het verwachte rendement hoger is dan de rente (de prijs van tijd). Kapitaal en schuld zijn voorraden; investeren en een tekort zijn stromen.",
+   "uo": [
+    "Koos je privaat kapitaal? Dan is dat van bedrijven en gezinnen. De weg is publiek. Zo hoort het: overheid.",
+    "Koos je menselijk kapitaal? Dan is dat kennis. De weg is publiek. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: overheid, dus het antwoord is publiek kapitaal.",
+    "Koos je financieel kapitaal? Dan is dat geld. De weg is publiek. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke vorm van kapitaal is de nieuwe weg van de gemeente?",
+   "ctx": "Een gemeente legt een nieuwe weg aan van 20 miljoen euro. Een student volgt een studie van vier jaar die 40 000 euro kost en later een hoger loon oplevert."
+  },
+  {
+   "v": "Welke vorm van kapitaal is de studie van de student?",
+   "o": [
+    "publiek kapitaal",
+    "menselijk kapitaal",
+    "kapitaalgoederen",
+    "financieel kapitaal"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "Investeer als het verwachte rendement hoger is dan de rente (de prijs van tijd). Kapitaal en schuld zijn voorraden; investeren en een tekort zijn stromen.",
+   "uo": [
+    "Koos je publiek kapitaal? Dan is dat van de overheid. De studie is menselijk kapitaal. Zo hoort het: kennis.",
+    "Klopt: kennis, dus het antwoord is menselijk kapitaal.",
+    "Koos je kapitaalgoederen? Dan zijn dat machines. De studie is menselijk kapitaal. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je financieel kapitaal? Dan is dat geld. De studie is menselijk kapitaal. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke vorm van kapitaal is de studie van de student?",
+   "ctx": "Een gemeente legt een nieuwe weg aan van 20 miljoen euro. Een student volgt een studie van vier jaar die 40 000 euro kost en later een hoger loon oplevert."
+  },
+  {
+   "v": "Waarom is de studie ruil over de tijd?",
+   "o": [
+    "omdat het loon meteen na het begin van de studie hoger is dan daarvoor",
+    "omdat de studie niets kost",
+    "omdat de student sparen verbiedt",
+    "de student offert nu 40 000 euro en tijd op voor een hoger loon later"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 0,
+   "u": "Investeer als het verwachte rendement hoger is dan de rente (de prijs van tijd). Kapitaal en schuld zijn voorraden; investeren en een tekort zijn stromen.",
+   "uo": [
+    "Koos je omdat het loon meteen na het begin van de studie hoger is dan daarvoor? Dan is dat niet zo. Het loon is later hoger.",
+    "Koos je omdat de studie niets kost? Dan is dat niet zo. Ze kost 40 000 euro. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de student sparen verbiedt? Dan is dat niet de reden. Hij offert nu iets op. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: uitstel, dus het antwoord is de student offert nu 40 000 euro en tijd op voor een hoger loon later."
+   ],
+   "uh": "Waarom is de studie ruil over de tijd?",
+   "ctx": "Een gemeente legt een nieuwe weg aan van 20 miljoen euro. Een student volgt een studie van vier jaar die 40 000 euro kost en later een hoger loon oplevert."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een bakker overweegt een oven van 50 000 euro die 4 000 euro extra winst per jaar oplevert. De bank leent tegen 5% rente. Zijn partner twijfelt of dit loont en wil het eerst narekenen.",
+   "v": "Bereken het rendement en beoordeel de investering.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Rendement 4 000 : 50 000 = 8% (1p). Rente 5% (1p). Rendement hoger dan rente, dus de investering loont (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een land heeft een kapitaalvoorraad van 1 000 miljard euro. Dit jaar investeert het bruto 100 miljard euro en de afschrijving is 40 miljard euro. Een minister zegt dat de kapitaalvoorraad met 100 miljard groeit.",
+   "v": "Bereken de kapitaalvoorraad aan het eind en beoordeel de uitspraak.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Netto-investering 100 − 40 = 60 (1p). Eindvoorraad 1 060 (1p). De uitspraak is onjuist: de afschrijving gaat eraf (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een gemeente legt een nieuwe weg aan van 20 miljoen euro. Een student volgt een studie van vier jaar die 40 000 euro kost en later een hoger loon oplevert. Een docent wil beide als voorbeeld van investeren gebruiken.",
+   "v": "Beschrijf beide als investering en noem de vorm van kapitaal.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Weg: publiek kapitaal (1p). Studie: menselijk kapitaal (1p). Beide offeren nu iets op voor later meer opbrengst (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "De staatsschuld is 400 miljard euro. Dit jaar is het begrotingstekort 20 miljard euro. Een journalist noemt beide getallen ‘schuld’.",
+   "v": "Leg uit welke grootheid een voorraad en welke een stroom is en bereken de schuld aan het eind.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Staatsschuld is een voorraad, tekort een stroom (1p). Eindschuld 400 + 20 = 420 (1p). De journalist verwart voorraad en stroom (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een student zegt dat investeren altijd loont omdat het later iets oplevert. Zijn docent wijst op rente en rendement en vraagt om een voorbeeld waarbij het niet loont.",
+   "v": "Beoordeel de uitspraak.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Investeren loont als het rendement hoger is dan de rente (1p). Ook de kosten nu tellen mee (1p). De uitspraak is onjuist: niet elke investering loont (1p)."
+  }
+ ]
+}
