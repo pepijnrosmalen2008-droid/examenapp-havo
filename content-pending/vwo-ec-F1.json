@@ -1,0 +1,661 @@
+{
+ "id": "F1",
+ "lo": "ec.F.1",
+ "gs": 2,
+ "naam": "Speltheorie: pay-off matrix, spelboom, simultaan, sequentieel en herhaald spel",
+ "beschrijving": "Je leest een pay-off matrix en een spelboom, onderscheidt simultane, sequentiële en herhaalde spellen, legt uit waarom informatie voor spelers telt en bepaalt de uitkomst van eenvoudige spellen.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Spelers, strategieën en pay-offs",
+  "De pay-off matrix",
+  "De spelboom",
+  "Simultaan, sequentieel en herhaald",
+  "Informatie in een spel"
+ ],
+ "sam": "Speltheorie analyseert keuzes die afhangen van wat anderen doen. Een spel heeft spelers, strategieën en pay-offs. Een pay-off matrix toont de uitkomsten bij tegelijk kiezen (simultaan), een spelboom de volgorde bij na elkaar kiezen (sequentieel), en een herhaald spel wordt meerdere keren gespeeld. Een spelboom los je van achteren naar voren op; informatie van de spelers bepaalt hun keuzes.",
+ "begrippen": [
+  {
+   "t": "Speltheorie",
+   "d": "Analyse van keuzes die afhangen van wat anderen doen."
+  },
+  {
+   "t": "Speler",
+   "d": "Deelnemer die een keuze maakt."
+  },
+  {
+   "t": "Strategie",
+   "d": "Keuzemogelijkheid van een speler."
+  },
+  {
+   "t": "Pay-off",
+   "d": "Uitkomst voor een speler bij een combinatie."
+  },
+  {
+   "t": "Pay-off matrix",
+   "d": "Tabel met uitkomsten per combinatie."
+  },
+  {
+   "t": "Spelboom",
+   "d": "Beslisboom met de volgorde van keuzes."
+  },
+  {
+   "t": "Simultaan spel",
+   "d": "Spelers kiezen tegelijk."
+  },
+  {
+   "t": "Sequentieel spel",
+   "d": "Spelers kiezen na elkaar."
+  },
+  {
+   "t": "Herhaald spel",
+   "d": "Hetzelfde spel meerdere keren."
+  },
+  {
+   "t": "Informatie",
+   "d": "Wat spelers weten van regels en pay-offs."
+  },
+  {
+   "t": "Achteruit redeneren",
+   "d": "Spelboom oplossen van achteren naar voren."
+  },
+  {
+   "t": "Toetreding",
+   "d": "Starten op een markt."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Hoe heten de uitkomsten (zoals winst) in een spel?",
+   "o": [
+    "strategieën",
+    "pay-offs",
+    "spelers",
+    "knopen"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Lees een pay-off matrix cel voor cel: de eerste waarde is de uitkomst voor de rij-speler, de tweede voor de kolom-speler. Bij een spelboom los je van achteren naar voren op: wat doet de laatste speler?",
+   "uo": [
+    "Koos je strategieën? Dan zijn dat de keuzes. De uitkomsten zijn pay-offs. Zo hoort het: uitkomsten.",
+    "Klopt: uitkomsten, dus het antwoord is pay-offs. Dit is de juiste stap in de som.",
+    "Koos je spelers? Dan zijn dat de deelnemers. De uitkomsten zijn pay-offs. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je knopen? Dan zijn dat beslismomenten. De uitkomsten zijn pay-offs. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe heten de uitkomsten (zoals winst) in een spel?"
+  },
+  {
+   "v": "Hoe heten de keuzemogelijkheden van een speler?",
+   "o": [
+    "pay-offs voor elke combinatie",
+    "evenwichten",
+    "spelregels",
+    "strategieën"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Lees een pay-off matrix cel voor cel: de eerste waarde is de uitkomst voor de rij-speler, de tweede voor de kolom-speler. Bij een spelboom los je van achteren naar voren op: wat doet de laatste speler?",
+   "uo": [
+    "Koos je pay-offs voor elke combinatie? Dan zijn dat de uitkomsten. De keuzes zijn strategieën. Zo hoort het: keuzes.",
+    "Koos je evenwichten? Dan zijn dat uitkomsten van het spel. De keuzes zijn strategieën. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je spelregels? Dan zijn dat de afspraken. De keuzes zijn strategieën. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: keuzes, dus het antwoord is strategieën. Dit is de juiste stap in de som."
+   ],
+   "uh": "Hoe heten de keuzemogelijkheden van een speler?"
+  },
+  {
+   "v": "Wat staat in elke cel van een pay-off matrix?",
+   "o": [
+    "de pay-offs van beide spelers bij die combinatie",
+    "alleen de strategie van de rij-speler, zonder uitkomst",
+    "de volgorde van de keuzes",
+    "de regels van het spel"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Lees een pay-off matrix cel voor cel: de eerste waarde is de uitkomst voor de rij-speler, de tweede voor de kolom-speler. Bij een spelboom los je van achteren naar voren op: wat doet de laatste speler?",
+   "uo": [
+    "Klopt: cel, dus het antwoord is de pay-offs van beide spelers bij die combinatie.",
+    "Koos je alleen de strategie van de rij-speler, zonder uitkomst? Dan is dat niet zo. Er staan pay-offs. Zo hoort het: cel.",
+    "Koos je de volgorde van de keuzes? Dan is dat de spelboom. In de matrix staan pay-offs. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de regels van het spel? Dan is dat niet zo. In de matrix staan pay-offs. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat staat in elke cel van een pay-off matrix?"
+  },
+  {
+   "v": "Welke voorstelling past bij spelers die na elkaar kiezen?",
+   "o": [
+    "een pay-off matrix zonder volgorde",
+    "een staafdiagram",
+    "een spelboom",
+    "een vraaglijn"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 2,
+   "u": "Lees een pay-off matrix cel voor cel: de eerste waarde is de uitkomst voor de rij-speler, de tweede voor de kolom-speler. Bij een spelboom los je van achteren naar voren op: wat doet de laatste speler?",
+   "uo": [
+    "Koos je een pay-off matrix zonder volgorde? Dan is dat voor tegelijk kiezen. Na elkaar kiezen is een spelboom. Zo hoort het: volgorde.",
+    "Koos je een staafdiagram? Dan is dat geen speltheorie. Na elkaar kiezen is een spelboom. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: volgorde, dus het antwoord is een spelboom. Dit is de juiste stap in de som.",
+    "Koos je een vraaglijn? Dan is dat geen speltheorie. Na elkaar kiezen is een spelboom. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke voorstelling past bij spelers die na elkaar kiezen?"
+  },
+  {
+   "v": "Spelers kiezen tegelijk zonder te weten wat de ander kiest. Welk spel is dat?",
+   "o": [
+    "een sequentieel spel",
+    "een simultaan spel",
+    "een herhaald spel",
+    "een spelboom"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 3,
+   "u": "Lees een pay-off matrix cel voor cel: de eerste waarde is de uitkomst voor de rij-speler, de tweede voor de kolom-speler. Bij een spelboom los je van achteren naar voren op: wat doet de laatste speler?",
+   "uo": [
+    "Koos je een sequentieel spel? Dan kiezen spelers daar na elkaar. Tegelijk is simultaan. Zo hoort het: tegelijk.",
+    "Klopt: tegelijk, dus het antwoord is een simultaan spel.",
+    "Koos je een herhaald spel? Dan is dat meermaals spelen. Tegelijk is simultaan. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een spelboom? Dan is dat een voorstelling. Tegelijk is simultaan. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Spelers kiezen tegelijk zonder te weten wat de ander kiest. Welk spel is dat?"
+  },
+  {
+   "v": "De ene speler kiest eerst en de ander ziet dat. Welk spel is dat?",
+   "o": [
+    "een simultaan spel",
+    "een herhaald spel",
+    "een kartel van aanbieders",
+    "een sequentieel spel"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 3,
+   "u": "Lees een pay-off matrix cel voor cel: de eerste waarde is de uitkomst voor de rij-speler, de tweede voor de kolom-speler. Bij een spelboom los je van achteren naar voren op: wat doet de laatste speler?",
+   "uo": [
+    "Koos je een simultaan spel? Dan kiezen spelers daar tegelijk. Na elkaar is sequentieel. Zo hoort het: na elkaar.",
+    "Koos je een herhaald spel? Dan is dat meermaals spelen. Na elkaar is sequentieel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een kartel van aanbieders? Dan is dat geen spel. Na elkaar is sequentieel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: na elkaar, dus het antwoord is een sequentieel spel."
+   ],
+   "uh": "De ene speler kiest eerst en de ander ziet dat. Welk spel is dat?"
+  },
+  {
+   "v": "Alle spelers kennen dezelfde regels en pay-offs. Welke informatie is dat?",
+   "o": [
+    "gelijke informatie",
+    "alleen de eerste speler weet alles",
+    "niemand kent de regels",
+    "de spelers kiezen hetzelfde"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 4,
+   "u": "Lees een pay-off matrix cel voor cel: de eerste waarde is de uitkomst voor de rij-speler, de tweede voor de kolom-speler. Bij een spelboom los je van achteren naar voren op: wat doet de laatste speler?",
+   "uo": [
+    "Klopt: gelijk, dus het antwoord is gelijke informatie.",
+    "Koos je alleen de eerste speler weet alles? Dan is dat niet zo. Alle spelers weten hetzelfde. Zo hoort het: gelijk.",
+    "Koos je niemand kent de regels? Dan is dat niet zo. Alle spelers weten hetzelfde. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de spelers kiezen hetzelfde? Dan is dat niet zo. Het gaat om wat ze weten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Alle spelers kennen dezelfde regels en pay-offs. Welke informatie is dat?"
+  },
+  {
+   "v": "Waarom is een markt met weinig aanbieders een spel?",
+   "o": [
+    "omdat bedrijven in zo’n markt helemaal niet kiezen",
+    "omdat de prijs vastligt",
+    "de winst van elk bedrijf hangt af van wat de ander kiest",
+    "omdat de overheid meespeelt"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Lees een pay-off matrix cel voor cel: de eerste waarde is de uitkomst voor de rij-speler, de tweede voor de kolom-speler. Bij een spelboom los je van achteren naar voren op: wat doet de laatste speler?",
+   "uo": [
+    "Koos je omdat bedrijven in zo’n markt helemaal niet kiezen? Dan is dat niet zo. Ze kiezen, afhankelijk van de ander. Zo hoort het: afhankelijk.",
+    "Koos je omdat de prijs vastligt? Dan is dat niet zo. De winst hangt af van de ander. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: afhankelijk, dus het antwoord is de winst van elk bedrijf hangt af van wat de ander kiest.",
+    "Koos je omdat de overheid meespeelt? Dan is dat niet de reden. De winst hangt af van de ander. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is een markt met weinig aanbieders een spel?",
+   "ctx": "Een spel heeft spelers, strategieën (keuzes) en pay-offs (uitkomsten, bijvoorbeeld winst). Speltheorie analyseert hoe spelers kiezen als de uitkomst van hun keuze afhangt van wat anderen doen. Bedrijven op een markt met weinig aanbieders spelen zo’n spel."
+  },
+  {
+   "v": "In een cel staat (5, 3). Wat betekent dat?",
+   "o": [
+    "de rij-speler krijgt 3 en de kolom-speler krijgt 5 euro",
+    "de rij-speler krijgt 5 en de kolom-speler 3",
+    "beide spelers krijgen 8",
+    "het verschil is 3"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Lees een pay-off matrix cel voor cel: de eerste waarde is de uitkomst voor de rij-speler, de tweede voor de kolom-speler. Bij een spelboom los je van achteren naar voren op: wat doet de laatste speler?",
+   "uo": [
+    "Koos je de rij-speler krijgt 3 en de kolom-speler krijgt 5 euro? Dan is dat omgekeerd. Eerst de rij-speler: 5. Zo hoort het: volgorde.",
+    "Klopt: volgorde, dus het antwoord is de rij-speler krijgt 5 en de kolom-speler 3.",
+    "Koos je beide spelers krijgen 8? Dan is dat niet zo. Het zijn aparte pay-offs. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het verschil is 3? Dan is dat niet zo. Het zijn aparte pay-offs. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "In een cel staat (5, 3). Wat betekent dat?",
+   "ctx": "Een pay-off matrix toont de uitkomsten bij elke combinatie van strategieën. In elke cel staat eerst de pay-off van de rij-speler en dan die van de kolom-speler. Zo zie je direct wat elke combinatie oplevert voor beide."
+  },
+  {
+   "v": "Waarom helpt een matrix bij simultane spellen?",
+   "o": [
+    "omdat de volgorde van de keuzes er duidelijk in staat",
+    "omdat iedereen hetzelfde kiest",
+    "omdat er maar één speler is",
+    "je ziet de uitkomst bij elke combinatie van keuzes"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Lees een pay-off matrix cel voor cel: de eerste waarde is de uitkomst voor de rij-speler, de tweede voor de kolom-speler. Bij een spelboom los je van achteren naar voren op: wat doet de laatste speler?",
+   "uo": [
+    "Koos je omdat de volgorde van de keuzes er duidelijk in staat? Dan is dat de spelboom. Een matrix toont combinaties. Zo hoort het: overzicht.",
+    "Koos je omdat iedereen hetzelfde kiest? Dan is dat niet zo. Een matrix toont combinaties. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat er maar één speler is? Dan is dat niet zo. Een matrix toont combinaties. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: overzicht, dus het antwoord is je ziet de uitkomst bij elke combinatie van keuzes."
+   ],
+   "uh": "Waarom helpt een matrix bij simultane spellen?",
+   "ctx": "Een pay-off matrix toont de uitkomsten bij elke combinatie van strategieën. In elke cel staat eerst de pay-off van de rij-speler en dan die van de kolom-speler. Zo zie je direct wat elke combinatie oplevert voor beide."
+  },
+  {
+   "v": "Wat staat aan het eind van de takken van een spelboom?",
+   "o": [
+    "de pay-offs",
+    "de regels",
+    "de strategieën",
+    "de spelers"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Lees een pay-off matrix cel voor cel: de eerste waarde is de uitkomst voor de rij-speler, de tweede voor de kolom-speler. Bij een spelboom los je van achteren naar voren op: wat doet de laatste speler?",
+   "uo": [
+    "Klopt: eind, dus het antwoord is de pay-offs. Dit is de juiste stap in de som.",
+    "Koos je de regels? Dan is dat niet zo. Aan het eind staan pay-offs. Zo hoort het: eind.",
+    "Koos je de strategieën? Dan zijn dat de takken zelf. Aan het eind staan pay-offs. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de spelers? Dan is dat niet zo. Aan het eind staan pay-offs. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat staat aan het eind van de takken van een spelboom?",
+   "ctx": "Een spelboom (beslisboom) toont de volgorde van keuzes. Elke knoop is een beslismoment van een speler, de takken zijn de keuzes en aan het eind staan de pay-offs. Hij past bij spellen waarin de spelers na elkaar kiezen."
+  },
+  {
+   "v": "Waarom lost men een spelboom van achteren naar voren op?",
+   "o": [
+    "omdat de eerste speler van niets in het spel iets weet",
+    "omdat de boom omgekeerd is",
+    "de laatste speler kiest eerst het beste voor zichzelf, de eerste speler anticipeert daarop",
+    "omdat pay-offs verdwijnen"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Lees een pay-off matrix cel voor cel: de eerste waarde is de uitkomst voor de rij-speler, de tweede voor de kolom-speler. Bij een spelboom los je van achteren naar voren op: wat doet de laatste speler?",
+   "uo": [
+    "Koos je omdat de eerste speler van niets in het spel iets weet? Dan is dat niet de reden. De eerste speler anticipeert.",
+    "Koos je omdat de boom omgekeerd is? Dan is dat niet de reden. De eerste speler anticipeert. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: anticiperen, dus het antwoord is de laatste speler kiest eerst het beste voor zichzelf, de eerste speler anticipeert daarop.",
+    "Koos je omdat pay-offs verdwijnen? Dan is dat niet zo. De eerste speler anticipeert. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom lost men een spelboom van achteren naar voren op?",
+   "ctx": "Een spelboom (beslisboom) toont de volgorde van keuzes. Elke knoop is een beslismoment van een speler, de takken zijn de keuzes en aan het eind staan de pay-offs. Hij past bij spellen waarin de spelers na elkaar kiezen."
+  },
+  {
+   "v": "Wanneer kies je voor een herhaald spel als model?",
+   "o": [
+    "als spelers het spel maar één keer spelen en dan stoppen",
+    "als hetzelfde spel meerdere keren gespeeld wordt",
+    "als de spelers tegelijk kiezen",
+    "als er geen pay-offs zijn"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Lees een pay-off matrix cel voor cel: de eerste waarde is de uitkomst voor de rij-speler, de tweede voor de kolom-speler. Bij een spelboom los je van achteren naar voren op: wat doet de laatste speler?",
+   "uo": [
+    "Koos je als spelers het spel maar één keer spelen en dan stoppen? Dan is dat een eenmalig spel. Herhaald is meermaals.",
+    "Klopt: herhaling, dus het antwoord is als hetzelfde spel meerdere keren gespeeld wordt.",
+    "Koos je als de spelers tegelijk kiezen? Dan is dat niet de maatstaf. Herhaald is meermaals. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je als er geen pay-offs zijn? Dan is dat niet zo. Herhaald is meermaals. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wanneer kies je voor een herhaald spel als model?",
+   "ctx": "In een simultaan spel kiezen spelers tegelijk, zonder te weten wat de ander kiest. In een sequentieel spel kiest de ene speler eerst en ziet de ander dat. In een herhaald spel wordt hetzelfde spel meerdere keren gespeeld, zodat eerdere keuzes de latere kunnen beïnvloeden."
+  },
+  {
+   "v": "Waarom kunnen eerdere keuzes de latere beïnvloeden bij herhaling?",
+   "o": [
+    "omdat de pay-offs na elke ronde steeds verder dalen",
+    "omdat de regels veranderen",
+    "omdat er geen strategieën zijn",
+    "spelers onthouden wat de ander deed"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Lees een pay-off matrix cel voor cel: de eerste waarde is de uitkomst voor de rij-speler, de tweede voor de kolom-speler. Bij een spelboom los je van achteren naar voren op: wat doet de laatste speler?",
+   "uo": [
+    "Koos je omdat de pay-offs na elke ronde steeds verder dalen? Dan is dat niet de reden. Spelers onthouden. Zo hoort het: geheugen.",
+    "Koos je omdat de regels veranderen? Dan is dat niet de reden. Spelers onthouden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat er geen strategieën zijn? Dan is dat niet zo. Spelers onthouden. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: geheugen, dus het antwoord is spelers onthouden wat de ander deed."
+   ],
+   "uh": "Waarom kunnen eerdere keuzes de latere beïnvloeden bij herhaling?",
+   "ctx": "In een simultaan spel kiezen spelers tegelijk, zonder te weten wat de ander kiest. In een sequentieel spel kiest de ene speler eerst en ziet de ander dat. In een herhaald spel wordt hetzelfde spel meerdere keren gespeeld, zodat eerdere keuzes de latere kunnen beïnvloeden."
+  },
+  {
+   "v": "Een speler weet minder dan zijn tegenstander. Welke invloed heeft dat?",
+   "o": [
+    "de keuzes en de uitkomst kunnen veranderen",
+    "er verandert niets aan wat de spelers kiezen",
+    "het spel stopt",
+    "de pay-offs worden nul"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "Lees een pay-off matrix cel voor cel: de eerste waarde is de uitkomst voor de rij-speler, de tweede voor de kolom-speler. Bij een spelboom los je van achteren naar voren op: wat doet de laatste speler?",
+   "uo": [
+    "Klopt: informatie, dus het antwoord is de keuzes en de uitkomst kunnen veranderen.",
+    "Koos je er verandert niets aan wat de spelers kiezen? Dan is dat niet zo. De keuzes kunnen veranderen. Zo hoort het: informatie.",
+    "Koos je het spel stopt? Dan is dat niet zo. De keuzes kunnen veranderen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de pay-offs worden nul? Dan is dat niet zo. De keuzes kunnen veranderen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een speler weet minder dan zijn tegenstander. Welke invloed heeft dat?",
+   "ctx": "Het belang van informatie: spelers hebben voldoende informatie als ze de regels en pay-offs kennen, en gelijke informatie als alle spelers hetzelfde weten. Verschillen in informatie veranderen de keuzes en de uitkomst."
+  },
+  {
+   "v": "A kiest hoog terwijl B laag kiest. Wat levert dat op?",
+   "o": [
+    "A krijgt 8 en B krijgt 1 miljoen euro, omgekeerd",
+    "A en B krijgen 5 miljoen euro",
+    "A krijgt 1 en B krijgt 8 miljoen euro",
+    "A en B krijgen 3 miljoen euro"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 1,
+   "u": "Lees een pay-off matrix cel voor cel: de eerste waarde is de uitkomst voor de rij-speler, de tweede voor de kolom-speler. Bij een spelboom los je van achteren naar voren op: wat doet de laatste speler?",
+   "uo": [
+    "Koos je A krijgt 8 en B krijgt 1 miljoen euro, omgekeerd? Dan is dat omgekeerd. Rij-speler A: 1. Zo hoort het: (1, 8).",
+    "Koos je A en B krijgen 5 miljoen euro? Dan is dat (hoog, hoog). Hier is het (1, 8). Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: (1, 8), dus het antwoord is A krijgt 1 en B krijgt 8 miljoen euro.",
+    "Koos je A en B krijgen 3 miljoen euro? Dan is dat (laag, laag). Hier is het (1, 8). Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "A kiest hoog terwijl B laag kiest. Wat levert dat op?",
+   "ctx": "Twee bedrijven, A en B, kiezen tegelijk een hoge of lage prijs. In de matrix staat in elke cel de winst (A, B) in miljoen euro: (hoog, hoog) 5 en 5; (hoog, laag) 1 voor A en 8 voor B; (laag, hoog) 8 voor A en 1 voor B; (laag, laag) 3 en 3."
+  },
+  {
+   "v": "Beide bedrijven kiezen laag. Wat verdienen ze?",
+   "o": [
+    "beide krijgen 5 miljoen euro",
+    "beide krijgen 3 miljoen euro",
+    "A krijgt 8 en B krijgt 1 miljoen euro",
+    "beide krijgen 1 miljoen euro"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "Lees een pay-off matrix cel voor cel: de eerste waarde is de uitkomst voor de rij-speler, de tweede voor de kolom-speler. Bij een spelboom los je van achteren naar voren op: wat doet de laatste speler?",
+   "uo": [
+    "Koos je beide krijgen 5 miljoen euro? Dan is dat (hoog, hoog). Hier is het (3, 3). Zo hoort het: (3, 3).",
+    "Klopt: (3, 3), dus het antwoord is beide krijgen 3 miljoen euro.",
+    "Koos je A krijgt 8 en B krijgt 1 miljoen euro? Dan is dat een andere cel. Hier is het (3, 3). Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je beide krijgen 1 miljoen euro? Dan is dat niet zo. Hier is het (3, 3). Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Beide bedrijven kiezen laag. Wat verdienen ze?",
+   "ctx": "Twee bedrijven, A en B, kiezen tegelijk een hoge of lage prijs. In de matrix staat in elke cel de winst (A, B) in miljoen euro: (hoog, hoog) 5 en 5; (hoog, laag) 1 voor A en 8 voor B; (laag, hoog) 8 voor A en 1 voor B; (laag, laag) 3 en 3."
+  },
+  {
+   "v": "In welke combinatie is de totale winst van A en B samen het hoogst?",
+   "o": [
+    "laag, laag: samen 6 miljoen euro winst",
+    "hoog, laag: 9 miljoen euro",
+    "laag, hoog: 9 miljoen euro",
+    "hoog, hoog: 10 miljoen euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Lees een pay-off matrix cel voor cel: de eerste waarde is de uitkomst voor de rij-speler, de tweede voor de kolom-speler. Bij een spelboom los je van achteren naar voren op: wat doet de laatste speler?",
+   "uo": [
+    "Koos je laag, laag: samen 6 miljoen euro winst? Dan is dat lager. Hoog, hoog geeft 10. Zo hoort het: 5 + 5.",
+    "Koos je hoog, laag: 9 miljoen euro? Dan is dat 1 + 8. Hoog, hoog geeft 10. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je laag, hoog: 9 miljoen euro? Dan is dat 8 + 1. Hoog, hoog geeft 10. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 5 + 5, dus het antwoord is hoog, hoog: 10 miljoen euro."
+   ],
+   "uh": "In welke combinatie is de totale winst van A en B samen het hoogst?",
+   "ctx": "Twee bedrijven, A en B, kiezen tegelijk een hoge of lage prijs. In de matrix staat in elke cel de winst (A, B) in miljoen euro: (hoog, hoog) 5 en 5; (hoog, laag) 1 voor A en 8 voor B; (laag, hoog) 8 voor A en 1 voor B; (laag, laag) 3 en 3."
+  },
+  {
+   "v": "Is dit een simultaan of een sequentieel spel?",
+   "o": [
+    "simultaan, ze kiezen tegelijk",
+    "sequentieel, want A kiest eerst en B daarna",
+    "herhaald, ze kiezen elke dag",
+    "geen spel"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "Lees een pay-off matrix cel voor cel: de eerste waarde is de uitkomst voor de rij-speler, de tweede voor de kolom-speler. Bij een spelboom los je van achteren naar voren op: wat doet de laatste speler?",
+   "uo": [
+    "Klopt: tegelijk, dus het antwoord is simultaan, ze kiezen tegelijk.",
+    "Koos je sequentieel, want A kiest eerst en B daarna? Dan is dat niet zo. Ze kiezen tegelijk. Zo hoort het: tegelijk.",
+    "Koos je herhaald, ze kiezen elke dag? Dan is dat niet de vraag. Ze kiezen tegelijk. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je geen spel? Dan is het wel een spel. Het is simultaan. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Is dit een simultaan of een sequentieel spel?",
+   "ctx": "Twee bedrijven, A en B, kiezen tegelijk een hoge of lage prijs. In de matrix staat in elke cel de winst (A, B) in miljoen euro: (hoog, hoog) 5 en 5; (hoog, laag) 1 voor A en 8 voor B; (laag, hoog) 8 voor A en 1 voor B; (laag, laag) 3 en 3."
+  },
+  {
+   "v": "Wat doet B als A toetreedt en B de pay-offs 4 (accommoderen) en 1 (prijzenoorlog) heeft?",
+   "o": [
+    "B start een prijzenoorlog, want dat is strijdbaar",
+    "B doet niets",
+    "B accommodeert, want 4 is meer dan 1",
+    "B verlaat de markt"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 2,
+   "u": "Lees een pay-off matrix cel voor cel: de eerste waarde is de uitkomst voor de rij-speler, de tweede voor de kolom-speler. Bij een spelboom los je van achteren naar voren op: wat doet de laatste speler?",
+   "uo": [
+    "Koos je B start een prijzenoorlog, want dat is strijdbaar? Dan is dat niet zo. 1 is minder dan 4. Zo hoort het: 4 > 1.",
+    "Koos je B doet niets? Dan is dat niet logisch. Accommoderen geeft 4. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 4 > 1, dus het antwoord is B accommodeert, want 4 is meer dan 1.",
+    "Koos je B verlaat de markt? Dan is dat niet zo. B accommodeert. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat doet B als A toetreedt en B de pay-offs 4 (accommoderen) en 1 (prijzenoorlog) heeft?",
+   "ctx": "Een nieuw bedrijf A besluit of het toetreedt tot een markt. Bedrijf B, dat er al zit, reageert daarna met een prijzenoorlog of door te accommoderen. Pay-offs (A, B): niet toetreden 0 en 8; toetreden en accommoderen 4 en 4; toetreden en prijzenoorlog −2 en 1."
+  },
+  {
+   "v": "Wat doet A als hij verwacht dat B accommodeert?",
+   "o": [
+    "A treedt niet toe, want 0 is veiliger",
+    "A treedt toe, want 4 is meer dan 0",
+    "A kiest willekeurig",
+    "A start een prijzenoorlog"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 2,
+   "u": "Lees een pay-off matrix cel voor cel: de eerste waarde is de uitkomst voor de rij-speler, de tweede voor de kolom-speler. Bij een spelboom los je van achteren naar voren op: wat doet de laatste speler?",
+   "uo": [
+    "Koos je A treedt niet toe, want 0 is veiliger? Dan is dat niet zo. 4 is meer dan 0. Zo hoort het: 4 > 0.",
+    "Klopt: 4 > 0, dus het antwoord is A treedt toe, want 4 is meer dan 0.",
+    "Koos je A kiest willekeurig? Dan is dat niet logisch. Toetreden geeft 4. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je A start een prijzenoorlog? Dan is dat niet zo. A treedt toe. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat doet A als hij verwacht dat B accommodeert?",
+   "ctx": "Een nieuw bedrijf A besluit of het toetreedt tot een markt. Bedrijf B, dat er al zit, reageert daarna met een prijzenoorlog of door te accommoderen. Pay-offs (A, B): niet toetreden 0 en 8; toetreden en accommoderen 4 en 4; toetreden en prijzenoorlog −2 en 1."
+  },
+  {
+   "v": "Wat is de uitkomst van dit sequentiële spel?",
+   "o": [
+    "A treedt niet toe: 0 en 8",
+    "A treedt toe en B start prijzenoorlog: −2 en 1",
+    "A en B krijgen allebei 8",
+    "A treedt toe en B accommodeert: 4 en 4"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "Lees een pay-off matrix cel voor cel: de eerste waarde is de uitkomst voor de rij-speler, de tweede voor de kolom-speler. Bij een spelboom los je van achteren naar voren op: wat doet de laatste speler?",
+   "uo": [
+    "Koos je A treedt niet toe: 0 en 8? Dan is dat niet zo. A treedt toe. Zo hoort het: achteruit redeneren.",
+    "Koos je A treedt toe en B start prijzenoorlog: −2 en 1? Dan is dat niet zo. B accommodeert. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je A en B krijgen allebei 8? Dan is dat niet zo. De uitkomst is 4 en 4. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: achteruit redeneren, dus het antwoord is A treedt toe en B accommodeert: 4 en 4."
+   ],
+   "uh": "Wat is de uitkomst van dit sequentiële spel?",
+   "ctx": "Een nieuw bedrijf A besluit of het toetreedt tot een markt. Bedrijf B, dat er al zit, reageert daarna met een prijzenoorlog of door te accommoderen. Pay-offs (A, B): niet toetreden 0 en 8; toetreden en accommoderen 4 en 4; toetreden en prijzenoorlog −2 en 1."
+  },
+  {
+   "v": "Waarom lost men dit spel op van achteren naar voren?",
+   "o": [
+    "A moet eerst bedenken hoe B zal reageren",
+    "omdat B in dit spel als eerste kiest en A volgt",
+    "omdat de pay-offs achteraan staan",
+    "omdat B niets doet"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Lees een pay-off matrix cel voor cel: de eerste waarde is de uitkomst voor de rij-speler, de tweede voor de kolom-speler. Bij een spelboom los je van achteren naar voren op: wat doet de laatste speler?",
+   "uo": [
+    "Klopt: anticiperen, dus het antwoord is A moet eerst bedenken hoe B zal reageren.",
+    "Koos je omdat B in dit spel als eerste kiest en A volgt? Dan is dat niet zo. A kiest eerst. Zo hoort het: anticiperen.",
+    "Koos je omdat de pay-offs achteraan staan? Dan is dat niet de reden. A anticipeert. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat B niets doet? Dan is dat niet zo. B reageert. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom lost men dit spel op van achteren naar voren?",
+   "ctx": "Een nieuw bedrijf A besluit of het toetreedt tot een markt. Bedrijf B, dat er al zit, reageert daarna met een prijzenoorlog of door te accommoderen. Pay-offs (A, B): niet toetreden 0 en 8; toetreden en accommoderen 4 en 4; toetreden en prijzenoorlog −2 en 1."
+  },
+  {
+   "v": "Welk soort spel spelen de bedrijven nu?",
+   "o": [
+    "een eenmalig simultaan spel",
+    "een sequentieel spel zonder herhaling",
+    "een herhaald spel zonder einddatum",
+    "een spel zonder pay-offs"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Lees een pay-off matrix cel voor cel: de eerste waarde is de uitkomst voor de rij-speler, de tweede voor de kolom-speler. Bij een spelboom los je van achteren naar voren op: wat doet de laatste speler?",
+   "uo": [
+    "Koos je een eenmalig simultaan spel? Dan is dat niet zo. Ze spelen herhaaldelijk. Zo hoort het: herhaald.",
+    "Koos je een sequentieel spel zonder herhaling? Dan is dat niet zo. Ze herhalen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: herhaald, dus het antwoord is een herhaald spel zonder einddatum.",
+    "Koos je een spel zonder pay-offs? Dan is dat niet zo. Er zijn pay-offs. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk soort spel spelen de bedrijven nu?",
+   "ctx": "Twee bedrijven spelen het prijsspel uit de matrix elke maand opnieuw, zonder einddatum. Ze onthouden wat de ander eerder koos."
+  },
+  {
+   "v": "Waarom kan een bedrijf bij herhaling zijn gedrag aanpassen?",
+   "o": [
+    "omdat de pay-offs voor beide bedrijven steeds veranderen",
+    "het onthoudt wat de ander eerder koos",
+    "omdat er geen concurrentie is",
+    "omdat de spelregels verdwijnen"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Lees een pay-off matrix cel voor cel: de eerste waarde is de uitkomst voor de rij-speler, de tweede voor de kolom-speler. Bij een spelboom los je van achteren naar voren op: wat doet de laatste speler?",
+   "uo": [
+    "Koos je omdat de pay-offs voor beide bedrijven steeds veranderen? Dan is dat niet de reden. Het onthoudt wat de ander deed.",
+    "Klopt: geheugen, dus het antwoord is het onthoudt wat de ander eerder koos.",
+    "Koos je omdat er geen concurrentie is? Dan is dat niet zo. Het onthoudt wat de ander deed. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de spelregels verdwijnen? Dan is dat niet zo. Het onthoudt wat de ander deed. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom kan een bedrijf bij herhaling zijn gedrag aanpassen?",
+   "ctx": "Twee bedrijven spelen het prijsspel uit de matrix elke maand opnieuw, zonder einddatum. Ze onthouden wat de ander eerder koos."
+  },
+  {
+   "v": "Welk effect heeft het onthouden van eerdere keuzes op het spel?",
+   "o": [
+    "er verandert niets aan de uitkomst van het spel",
+    "het spel wordt eenmalig",
+    "de pay-offs worden nul",
+    "de uitkomst kan van die van een eenmalig spel afwijken"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Lees een pay-off matrix cel voor cel: de eerste waarde is de uitkomst voor de rij-speler, de tweede voor de kolom-speler. Bij een spelboom los je van achteren naar voren op: wat doet de laatste speler?",
+   "uo": [
+    "Koos je er verandert niets aan de uitkomst van het spel? Dan is dat niet zo. De uitkomst kan afwijken. Zo hoort het: herhaling.",
+    "Koos je het spel wordt eenmalig? Dan is dat niet zo. Het blijft herhaald. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de pay-offs worden nul? Dan is dat niet zo. De uitkomst kan afwijken. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: herhaling, dus het antwoord is de uitkomst kan van die van een eenmalig spel afwijken."
+   ],
+   "uh": "Welk effect heeft het onthouden van eerdere keuzes op het spel?",
+   "ctx": "Twee bedrijven spelen het prijsspel uit de matrix elke maand opnieuw, zonder einddatum. Ze onthouden wat de ander eerder koos."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Twee bedrijven, A en B, kiezen tegelijk een hoge of lage prijs. In de matrix staat in elke cel de winst (A, B) in miljoen euro: (hoog, hoog) 5 en 5; (hoog, laag) 1 voor A en 8 voor B; (laag, hoog) 8 voor A en 1 voor B; (laag, laag) 3 en 3.",
+   "v": "Geef de uitkomst bij (laag, hoog) en bij (hoog, hoog) en leg uit waarom dit een simultaan spel is.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "(laag, hoog): A 8 en B 1 (1p). (hoog, hoog): 5 en 5 (1p). Ze kiezen tegelijk zonder de keuze van de ander te kennen (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een nieuw bedrijf A besluit of het toetreedt tot een markt. Bedrijf B, dat er al zit, reageert daarna met een prijzenoorlog of door te accommoderen. Pay-offs (A, B): niet toetreden 0 en 8; toetreden en accommoderen 4 en 4; toetreden en prijzenoorlog −2 en 1. Een analist wil de spelboom oplossen.",
+   "v": "Los de spelboom van achteren naar voren op en geef de uitkomst.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Als A toetreedt kiest B accommoderen (4 > 1) (1p). A verwacht 4 en kiest toetreden (4 > 0) (1p). Uitkomst: toetreden en accommoderen, 4 en 4 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Twee bedrijven spelen het prijsspel uit de matrix elke maand opnieuw, zonder einddatum. Ze onthouden wat de ander eerder koos. Een leerling zegt dat dit hetzelfde is als een eenmalig spel.",
+   "v": "Beoordeel de uitspraak.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Het is een herhaald spel (1p). Eerdere keuzes kunnen latere beïnvloeden (1p). De uitspraak is onjuist (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "In een spel is de pay-off in een cel (6, 2). Een student zegt dat dit betekent dat de kolom-speler 6 krijgt. De docent vraagt hoe je een cel leest en wijst op de volgorde van de getallen.",
+   "v": "Beoordeel de uitspraak.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Eerst staat de pay-off van de rij-speler (1p). De rij-speler krijgt 6 (1p). De uitspraak is onjuist (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Twee spelers kiezen na elkaar. De eerste kiest links of rechts, de tweede kiest daarna omhoog of omlaag. De tweede ziet de keuze van de eerste.",
+   "v": "Welke voorstelling past het best en waarom?",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Een spelboom (1p). Het is een sequentieel spel met een volgorde (1p). Een matrix toont de volgorde niet (1p)."
+  }
+ ]
+}
