@@ -546,7 +546,7 @@
   - [x] D9 · ec.D.9 Prijsdiscriminatie bij monopolie · voorwaarden, twee deelmarkten, winst met en zonder splitsen, volledige discriminatie, gevolgen voor afnemers
   - [x] D10 · ec.D.10 Surplus en doelmatigheid: consumenten-, producenten- en totaal surplus en verloren surplus · consumentensurplus, producentensurplus, totaal surplus en Pareto, marktmacht en verloren surplus, verdeling
   - [x] D11 · ec.D.11 Overheidsingrijpen: heffingen, subsidies, minimum- en maximumprijzen en octrooien · heffing en lastverdeling, subsidie, maximum- en minimumprijs, octrooien
-- [ ] **VWO · Economie** (`ec`) · domein E — Ruilen over de tijd
+- [x] **VWO · Economie** (`ec`) · domein E — Ruilen over de tijd (7 van 7 leerdoelen op v2)
   - [x] E1 · ec.E.1 Intertemporele ruil: sparen, lenen en de prijs van tijd · sparen en lenen, individuele prijs van tijd, marktrente, eindwaarde en contante waarde, rente en gedrag
   - [x] E2 · ec.E.2 Rente: tijdsvoorkeur, risico-aversie en verschillende rentes · rente als beloning, risico en leningen, looptijd en liquiditeit, verschillende rentes
   - [x] E3 · ec.E.3 Financiële sector en financieel risico: bemiddeling, wanbetaling en informatieasymmetrie · bemiddeling en risico, wanbetaling en spreiding in cijfers, informatieasymmetrie, inflatierisico
