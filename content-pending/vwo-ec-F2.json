@@ -1,0 +1,661 @@
+{
+ "id": "F2",
+ "lo": "ec.F.2",
+ "gs": 2,
+ "naam": "Nash-evenwicht, dominante strategie en het gevangenendilemma",
+ "beschrijving": "Je bepaalt beste reacties, dominante strategieën en Nash-evenwichten in een matrix, herkent een gevangenendilemma en legt uit waarom een Nash-evenwicht suboptimaal kan zijn.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Beste reactie",
+  "Dominante strategie",
+  "Nash-evenwicht",
+  "Gevangenendilemma",
+  "Spellen zonder dominante strategie"
+ ],
+ "sam": "Een beste reactie is de strategie met de hoogste pay-off gegeven de keuze van de ander. Een dominante strategie is altijd het beste. Een Nash-evenwicht is een combinatie waarin geen speler eenzijdig wil afwijken. In een gevangenendilemma hebben beide spelers een dominante strategie en is het Nash-evenwicht slechter dan een andere uitkomst; in een coördinatiespel zijn er vaak meerdere evenwichten.",
+ "begrippen": [
+  {
+   "t": "Beste reactie",
+   "d": "Strategie met de hoogste pay-off gegeven de keuze van de ander."
+  },
+  {
+   "t": "Dominante strategie",
+   "d": "Strategie die altijd het beste is."
+  },
+  {
+   "t": "Nash-evenwicht",
+   "d": "Combinatie waarbij niemand eenzijdig wil afwijken."
+  },
+  {
+   "t": "Gevangenendilemma",
+   "d": "Dominante strategieën leiden tot een slechtere uitkomst."
+  },
+  {
+   "t": "Suboptimaal evenwicht",
+   "d": "Evenwicht dat slechter is dan een andere uitkomst."
+  },
+  {
+   "t": "Pay-off matrix",
+   "d": "Tabel met uitkomsten per combinatie."
+  },
+  {
+   "t": "Coördinatiespel",
+   "d": "Spelers willen dezelfde keuze maken."
+  },
+  {
+   "t": "Eenzijdig afwijken",
+   "d": "Alleen jijzelf verandert van keuze."
+  },
+  {
+   "t": "Rationeel gedrag",
+   "d": "Kiezen wat voor jezelf het beste is."
+  },
+  {
+   "t": "Pay-off",
+   "d": "Uitkomst voor een speler."
+  },
+  {
+   "t": "Strategie",
+   "d": "Keuzemogelijkheid."
+  },
+  {
+   "t": "Simultaan spel",
+   "d": "Tegelijk kiezen."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Een speler kiest de strategie met de hoogste pay-off bij een gegeven keuze van de ander. Hoe heet dat?",
+   "o": [
+    "een dominante strategie",
+    "een beste reactie",
+    "een Nash-evenwicht",
+    "een gevangenendilemma"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Zoek per speler de beste reactie op elke keuze van de ander. Een dominante strategie is altijd de beste, een Nash-evenwicht is een combinatie waarin geen speler wil afwijken.",
+   "uo": [
+    "Koos je een dominante strategie? Dan is dat altijd het beste. Dit is een beste reactie. Zo hoort het: beste.",
+    "Klopt: beste, dus het antwoord is een beste reactie.",
+    "Koos je een Nash-evenwicht? Dan is dat een combinatie. Dit is een beste reactie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een gevangenendilemma? Dan is dat een soort spel. Dit is een beste reactie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een speler kiest de strategie met de hoogste pay-off bij een gegeven keuze van de ander. Hoe heet dat?"
+  },
+  {
+   "v": "Welke strategie is voor een speler altijd het beste, wat de ander ook kiest?",
+   "o": [
+    "een beste reactie op één keuze",
+    "een Nash-evenwicht",
+    "een suboptimale strategie",
+    "een dominante strategie"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Zoek per speler de beste reactie op elke keuze van de ander. Een dominante strategie is altijd de beste, een Nash-evenwicht is een combinatie waarin geen speler wil afwijken.",
+   "uo": [
+    "Koos je een beste reactie op één keuze? Dan is dat niet altijd. Dominant is altijd. Zo hoort het: altijd.",
+    "Koos je een Nash-evenwicht? Dan is dat een combinatie. Dominant is altijd het beste. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een suboptimale strategie? Dan is dat niet zo. Dominant is altijd het beste. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: altijd, dus het antwoord is een dominante strategie."
+   ],
+   "uh": "Welke strategie is voor een speler altijd het beste, wat de ander ook kiest?"
+  },
+  {
+   "v": "Wat kenmerkt een Nash-evenwicht?",
+   "o": [
+    "geen speler wil eenzijdig afwijken",
+    "beide spelers hebben de hoogste mogelijke pay-off",
+    "de spelers werken samen",
+    "de pay-offs zijn gelijk"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 2,
+   "u": "Zoek per speler de beste reactie op elke keuze van de ander. Een dominante strategie is altijd de beste, een Nash-evenwicht is een combinatie waarin geen speler wil afwijken.",
+   "uo": [
+    "Klopt: afwijken, dus het antwoord is geen speler wil eenzijdig afwijken.",
+    "Koos je beide spelers hebben de hoogste mogelijke pay-off? Dan is dat niet vereist. Het gaat om niet afwijken. Zo hoort het: afwijken.",
+    "Koos je de spelers werken samen? Dan is dat niet vereist. Het gaat om niet afwijken. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de pay-offs zijn gelijk? Dan is dat niet vereist. Het gaat om niet afwijken. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat kenmerkt een Nash-evenwicht?"
+  },
+  {
+   "v": "Wat kenmerkt een gevangenendilemma?",
+   "o": [
+    "een uitkomst die altijd het beste is voor beide spelers samen",
+    "geen enkele strategie",
+    "een dominante strategie die tot een voor beiden slechtere uitkomst leidt",
+    "een spel zonder pay-offs"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 3,
+   "u": "Zoek per speler de beste reactie op elke keuze van de ander. Een dominante strategie is altijd de beste, een Nash-evenwicht is een combinatie waarin geen speler wil afwijken.",
+   "uo": [
+    "Koos je een uitkomst die altijd het beste is voor beide spelers samen? Dan is dat niet zo. Het resultaat is slechter. Zo hoort het: dilemma.",
+    "Koos je geen enkele strategie? Dan is dat niet zo. Elke speler heeft een dominante strategie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: dilemma, dus het antwoord is een dominante strategie die tot een voor beiden slechtere uitkomst leidt.",
+    "Koos je een spel zonder pay-offs? Dan is dat niet zo. Er zijn pay-offs. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat kenmerkt een gevangenendilemma?"
+  },
+  {
+   "v": "Wat doet een speler met een dominante strategie?",
+   "o": [
+    "wachten op de keuze van de ander voordat je kiest",
+    "die kiezen, ook zonder de keuze van de ander te kennen",
+    "willekeurig kiezen",
+    "de andere strategie kiezen"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 1,
+   "u": "Zoek per speler de beste reactie op elke keuze van de ander. Een dominante strategie is altijd de beste, een Nash-evenwicht is een combinatie waarin geen speler wil afwijken.",
+   "uo": [
+    "Koos je wachten op de keuze van de ander voordat je kiest? Dan is dat niet nodig. De dominante strategie is altijd goed.",
+    "Klopt: kiezen, dus het antwoord is die kiezen, ook zonder de keuze van de ander te kennen.",
+    "Koos je willekeurig kiezen? Dan is dat niet logisch. Hij kiest de dominante strategie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de andere strategie kiezen? Dan is dat niet zo. Hij kiest de dominante. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat doet een speler met een dominante strategie?"
+  },
+  {
+   "v": "Kan een spel meerdere Nash-evenwichten hebben?",
+   "o": [
+    "nee, altijd precies één",
+    "nee, nooit",
+    "alleen als er een dominante strategie is",
+    "ja, bijvoorbeeld een coördinatiespel"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 4,
+   "u": "Zoek per speler de beste reactie op elke keuze van de ander. Een dominante strategie is altijd de beste, een Nash-evenwicht is een combinatie waarin geen speler wil afwijken.",
+   "uo": [
+    "Koos je nee, altijd precies één? Dan is dat niet zo. Er kunnen er meerdere zijn. Zo hoort het: meerdere.",
+    "Koos je nee, nooit? Dan is dat niet zo. Er kunnen er meerdere zijn. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je alleen als er een dominante strategie is? Dan is dat niet zo. Er kunnen er meerdere zijn. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: meerdere, dus het antwoord is ja, bijvoorbeeld een coördinatiespel."
+   ],
+   "uh": "Kan een spel meerdere Nash-evenwichten hebben?"
+  },
+  {
+   "v": "Heeft elk spel een dominante strategie?",
+   "o": [
+    "nee, niet elk spel",
+    "ja, altijd",
+    "ja, voor elke speler",
+    "alleen herhaalde spellen"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 4,
+   "u": "Zoek per speler de beste reactie op elke keuze van de ander. Een dominante strategie is altijd de beste, een Nash-evenwicht is een combinatie waarin geen speler wil afwijken.",
+   "uo": [
+    "Klopt: niet altijd, dus het antwoord is nee, niet elk spel.",
+    "Koos je ja, altijd? Dan is dat niet zo. Niet elk spel heeft er een. Zo hoort het: niet altijd.",
+    "Koos je ja, voor elke speler? Dan is dat niet zo. Niet elk spel heeft er een. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je alleen herhaalde spellen? Dan is dat niet zo. Niet elk spel heeft er een. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Heeft elk spel een dominante strategie?"
+  },
+  {
+   "v": "Waarom bepaal je een beste reactie per keuze van de ander?",
+   "o": [
+    "omdat de pay-offs voor alle spelers altijd gelijk zijn",
+    "omdat er maar één keuze is",
+    "de beste keuze hangt af van wat de ander doet",
+    "omdat de ander in het spel niets kiest en dus niet telt"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Zoek per speler de beste reactie op elke keuze van de ander. Een dominante strategie is altijd de beste, een Nash-evenwicht is een combinatie waarin geen speler wil afwijken.",
+   "uo": [
+    "Koos je omdat de pay-offs voor alle spelers altijd gelijk zijn? Dan is dat niet zo. De beste keuze hangt van de ander af.",
+    "Koos je omdat er maar één keuze is? Dan is dat niet zo. De beste keuze hangt van de ander af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: afhankelijk, dus het antwoord is de beste keuze hangt af van wat de ander doet.",
+    "Koos je omdat de ander in het spel niets kiest en dus niet telt? Dan is dat niet zo. De beste keuze hangt van de ander af."
+   ],
+   "uh": "Waarom bepaal je een beste reactie per keuze van de ander?",
+   "ctx": "Een beste reactie is de strategie met de hoogste pay-off, gegeven wat de ander kiest. Je bepaalt haar voor elke mogelijke keuze van de ander door in de matrix de pay-offs van de eigen speler te vergelijken."
+  },
+  {
+   "v": "Waarom hoeft een speler met een dominante strategie niet te weten wat de ander kiest?",
+   "o": [
+    "omdat de ander in het spel niets kiest en dus niet telt",
+    "de strategie is altijd het beste",
+    "omdat de pay-offs nul zijn",
+    "omdat de ander hetzelfde doet"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Zoek per speler de beste reactie op elke keuze van de ander. Een dominante strategie is altijd de beste, een Nash-evenwicht is een combinatie waarin geen speler wil afwijken.",
+   "uo": [
+    "Koos je omdat de ander in het spel niets kiest en dus niet telt? Dan is dat niet zo. De strategie is altijd het beste.",
+    "Klopt: altijd, dus het antwoord is de strategie is altijd het beste.",
+    "Koos je omdat de pay-offs nul zijn? Dan is dat niet zo. De strategie is altijd het beste. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de ander hetzelfde doet? Dan is dat niet de reden. De strategie is altijd het beste. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom hoeft een speler met een dominante strategie niet te weten wat de ander kiest?",
+   "ctx": "Een dominante strategie is een strategie die voor een speler de hoogste pay-off geeft, wat de ander ook kiest. Heeft een speler een dominante strategie, dan zal hij die kiezen, ook zonder te weten wat de ander doet."
+  },
+  {
+   "v": "Kan een speler een dominante strategie hebben terwijl de ander er geen heeft?",
+   "o": [
+    "nee, altijd allebei of geen",
+    "nee, nooit",
+    "alleen bij een gevangenendilemma",
+    "ja, dat kan"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Zoek per speler de beste reactie op elke keuze van de ander. Een dominante strategie is altijd de beste, een Nash-evenwicht is een combinatie waarin geen speler wil afwijken.",
+   "uo": [
+    "Koos je nee, altijd allebei of geen? Dan is dat niet zo. Het kan. Zo hoort het: kan.",
+    "Koos je nee, nooit? Dan is dat niet zo. Het kan. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je alleen bij een gevangenendilemma? Dan is dat niet zo. Het kan. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: kan, dus het antwoord is ja, dat kan. Dit is de juiste stap in de som."
+   ],
+   "uh": "Kan een speler een dominante strategie hebben terwijl de ander er geen heeft?",
+   "ctx": "Een dominante strategie is een strategie die voor een speler de hoogste pay-off geeft, wat de ander ook kiest. Heeft een speler een dominante strategie, dan zal hij die kiezen, ook zonder te weten wat de ander doet."
+  },
+  {
+   "v": "Hoe controleer je of een cel een Nash-evenwicht is?",
+   "o": [
+    "kijk of elke speler eenzijdig kan verbeteren",
+    "kijk of de pay-offs in de cel erg hoog zijn voor beide",
+    "kijk of de pay-offs gelijk zijn",
+    "kijk naar het aantal spelers"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Zoek per speler de beste reactie op elke keuze van de ander. Een dominante strategie is altijd de beste, een Nash-evenwicht is een combinatie waarin geen speler wil afwijken.",
+   "uo": [
+    "Klopt: controle, dus het antwoord is kijk of elke speler eenzijdig kan verbeteren.",
+    "Koos je kijk of de pay-offs in de cel erg hoog zijn voor beide? Dan is dat niet de controle. Je kijkt naar afwijken. Zo hoort het: controle.",
+    "Koos je kijk of de pay-offs gelijk zijn? Dan is dat niet de controle. Je kijkt naar afwijken. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je kijk naar het aantal spelers? Dan is dat niet de controle. Je kijkt naar afwijken. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe controleer je of een cel een Nash-evenwicht is?",
+   "ctx": "Een Nash-evenwicht is een combinatie van strategieën waarin geen enkele speler zijn pay-off kan verhogen door eenzijdig af te wijken. Beide strategieën zijn dan beste reacties op elkaar. Je vindt het door in elke cel te controleren of afwijken loont."
+  },
+  {
+   "v": "Waarom zijn de strategieën in een Nash-evenwicht beste reacties op elkaar?",
+   "o": [
+    "omdat ze samenwerken en de winst eerlijk delen",
+    "omdat ze hetzelfde kiezen",
+    "elke speler kiest het beste gegeven de ander",
+    "omdat de pay-offs gelijk zijn"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Zoek per speler de beste reactie op elke keuze van de ander. Een dominante strategie is altijd de beste, een Nash-evenwicht is een combinatie waarin geen speler wil afwijken.",
+   "uo": [
+    "Koos je omdat ze samenwerken en de winst eerlijk delen? Dan is dat niet de reden. Ieder kiest het beste gegeven de ander.",
+    "Koos je omdat ze hetzelfde kiezen? Dan is dat niet zo. Ieder kiest het beste gegeven de ander. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: wederzijds, dus het antwoord is elke speler kiest het beste gegeven de ander.",
+    "Koos je omdat de pay-offs gelijk zijn? Dan is dat niet zo. Ieder kiest het beste gegeven de ander. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom zijn de strategieën in een Nash-evenwicht beste reacties op elkaar?",
+   "ctx": "Een Nash-evenwicht is een combinatie van strategieën waarin geen enkele speler zijn pay-off kan verhogen door eenzijdig af te wijken. Beide strategieën zijn dan beste reacties op elkaar. Je vindt het door in elke cel te controleren of afwijken loont."
+  },
+  {
+   "v": "Waarom is een gevangenendilemma een dilemma?",
+   "o": [
+    "omdat de spelers in dit spel helemaal niet kunnen kiezen",
+    "individueel rationeel gedrag leidt tot een slechtere uitkomst voor beiden",
+    "omdat de pay-offs gelijk zijn",
+    "omdat er geen evenwicht is"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Zoek per speler de beste reactie op elke keuze van de ander. Een dominante strategie is altijd de beste, een Nash-evenwicht is een combinatie waarin geen speler wil afwijken.",
+   "uo": [
+    "Koos je omdat de spelers in dit spel helemaal niet kunnen kiezen? Dan is dat niet zo. Ze kiezen rationeel. Zo hoort het: dilemma.",
+    "Klopt: dilemma, dus het antwoord is individueel rationeel gedrag leidt tot een slechtere uitkomst voor beiden.",
+    "Koos je omdat de pay-offs gelijk zijn? Dan is dat niet zo. De uitkomst is slechter voor beiden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat er geen evenwicht is? Dan is dat niet zo. Er is een Nash-evenwicht. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is een gevangenendilemma een dilemma?",
+   "ctx": "In een gevangenendilemma heeft elke speler een dominante strategie en leidt het Nash-evenwicht tot een uitkomst die voor beiden slechter is dan een andere beschikbare uitkomst. Individueel rationeel gedrag leidt dus tot een suboptimale uitkomst."
+  },
+  {
+   "v": "Welke situatie in de economie is een gevangenendilemma?",
+   "o": [
+    "twee aanbieders die samenwerken en samen de prijs vastzetten",
+    "een aanbieder zonder concurrenten",
+    "een consument die spaart",
+    "twee aanbieders die door prijsverlagingen beiden minder verdienen"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Zoek per speler de beste reactie op elke keuze van de ander. Een dominante strategie is altijd de beste, een Nash-evenwicht is een combinatie waarin geen speler wil afwijken.",
+   "uo": [
+    "Koos je twee aanbieders die samenwerken en samen de prijs vastzetten? Dan is dat geen dilemma. Het dilemma is concurreren.",
+    "Koos je een aanbieder zonder concurrenten? Dan is dat geen spel. Het dilemma heeft twee spelers. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een consument die spaart? Dan is dat geen dilemma. Het dilemma heeft twee spelers. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: prijzen, dus het antwoord is twee aanbieders die door prijsverlagingen beiden minder verdienen."
+   ],
+   "uh": "Welke situatie in de economie is een gevangenendilemma?",
+   "ctx": "In een gevangenendilemma heeft elke speler een dominante strategie en leidt het Nash-evenwicht tot een uitkomst die voor beiden slechter is dan een andere beschikbare uitkomst. Individueel rationeel gedrag leidt dus tot een suboptimale uitkomst."
+  },
+  {
+   "v": "Spelers willen hetzelfde kiezen. Welk soort spel is dat?",
+   "o": [
+    "een coördinatiespel",
+    "een gevangenendilemma",
+    "een sequentieel spel",
+    "een spel met één speler"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "Zoek per speler de beste reactie op elke keuze van de ander. Een dominante strategie is altijd de beste, een Nash-evenwicht is een combinatie waarin geen speler wil afwijken.",
+   "uo": [
+    "Klopt: dezelfde, dus het antwoord is een coördinatiespel.",
+    "Koos je een gevangenendilemma? Dan is dat een ander spel. Dit is een coördinatiespel. Zo hoort het: dezelfde.",
+    "Koos je een sequentieel spel? Dan is dat een ander type. Dit is een coördinatiespel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een spel met één speler? Dan is dat geen spel. Dit is een coördinatiespel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Spelers willen hetzelfde kiezen. Welk soort spel is dat?",
+   "ctx": "Niet elk spel heeft een dominante strategie. In een coördinatiespel zijn er vaak meerdere Nash-evenwichten: de beste keuze hangt af van wat de ander kiest. Dan is het de vraag welk evenwicht ontstaat en kunnen afspraken helpen."
+  },
+  {
+   "v": "B kiest een hoge prijs. Wat kiest A dan het best?",
+   "o": [
+    "hoog, want 5 is meer dan 8",
+    "hoog, want samen is het meer",
+    "laag, want 8 is meer dan 5",
+    "het maakt niet uit"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 0,
+   "u": "Zoek per speler de beste reactie op elke keuze van de ander. Een dominante strategie is altijd de beste, een Nash-evenwicht is een combinatie waarin geen speler wil afwijken.",
+   "uo": [
+    "Koos je hoog, want 5 is meer dan 8? Dan is dat niet zo. 8 is meer dan 5. Zo hoort het: 8 > 5.",
+    "Koos je hoog, want samen is het meer? Dan is dat niet de maatstaf. Eigen pay-off telt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 8 > 5, dus het antwoord is laag, want 8 is meer dan 5.",
+    "Koos je het maakt niet uit? Dan is dat niet zo. 8 > 5. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "B kiest een hoge prijs. Wat kiest A dan het best?",
+   "ctx": "Twee bedrijven, A en B, kiezen tegelijk een hoge of lage prijs. Winst (A, B) in miljoen euro: (hoog, hoog) 5 en 5; (hoog, laag) 1 en 8; (laag, hoog) 8 en 1; (laag, laag) 3 en 3."
+  },
+  {
+   "v": "Stel dat B laag kiest. Wat is voor A de beste prijs?",
+   "o": [
+    "hoog, want 1 is meer dan 3",
+    "laag, want 3 is meer dan 1",
+    "hoog, want het spiegelt B",
+    "het maakt niet uit"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 0,
+   "u": "Zoek per speler de beste reactie op elke keuze van de ander. Een dominante strategie is altijd de beste, een Nash-evenwicht is een combinatie waarin geen speler wil afwijken.",
+   "uo": [
+    "Koos je hoog, want 1 is meer dan 3? Dan is dat niet zo. 3 is meer dan 1. Zo hoort het: 3 > 1.",
+    "Klopt: 3 > 1, dus het antwoord is laag, want 3 is meer dan 1.",
+    "Koos je hoog, want het spiegelt B? Dan is dat niet de maatstaf. 3 > 1. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het maakt niet uit? Dan is dat niet zo. 3 > 1. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Stel dat B laag kiest. Wat is voor A de beste prijs?",
+   "ctx": "Twee bedrijven, A en B, kiezen tegelijk een hoge of lage prijs. Winst (A, B) in miljoen euro: (hoog, hoog) 5 en 5; (hoog, laag) 1 en 8; (laag, hoog) 8 en 1; (laag, laag) 3 en 3."
+  },
+  {
+   "v": "Welke strategie is dominant voor A?",
+   "o": [
+    "hoog",
+    "geen",
+    "hoog en laag allebei",
+    "laag"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Zoek per speler de beste reactie op elke keuze van de ander. Een dominante strategie is altijd de beste, een Nash-evenwicht is een combinatie waarin geen speler wil afwijken.",
+   "uo": [
+    "Koos je hoog? Dan is dat niet dominant. Laag is altijd beter. Zo hoort het: altijd.",
+    "Koos je geen? Dan is dat niet zo. Laag is altijd beter. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je hoog en laag allebei? Dan is dat niet zo. Alleen laag is dominant. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: altijd, dus het antwoord is laag. Dit is de juiste stap in de som."
+   ],
+   "uh": "Welke strategie is dominant voor A?",
+   "ctx": "Twee bedrijven, A en B, kiezen tegelijk een hoge of lage prijs. Winst (A, B) in miljoen euro: (hoog, hoog) 5 en 5; (hoog, laag) 1 en 8; (laag, hoog) 8 en 1; (laag, laag) 3 en 3."
+  },
+  {
+   "v": "Welke combinatie is het Nash-evenwicht van dit spel?",
+   "o": [
+    "laag, laag met 3 en 3",
+    "hoog, hoog met 5 en 5",
+    "hoog, laag met 1 en 8",
+    "laag, hoog met 8 en 1"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Zoek per speler de beste reactie op elke keuze van de ander. Een dominante strategie is altijd de beste, een Nash-evenwicht is een combinatie waarin geen speler wil afwijken.",
+   "uo": [
+    "Klopt: beide dominant, dus het antwoord is laag, laag met 3 en 3.",
+    "Koos je hoog, hoog met 5 en 5? Dan is dat niet stabiel. Beide willen afwijken naar laag. Zo hoort het: beide dominant.",
+    "Koos je hoog, laag met 1 en 8? Dan is dat niet zo. A wil afwijken naar laag. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je laag, hoog met 8 en 1? Dan is dat niet zo. B wil afwijken naar laag. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke combinatie is het Nash-evenwicht van dit spel?",
+   "ctx": "Twee bedrijven, A en B, kiezen tegelijk een hoge of lage prijs. Winst (A, B) in miljoen euro: (hoog, hoog) 5 en 5; (hoog, laag) 1 en 8; (laag, hoog) 8 en 1; (laag, laag) 3 en 3."
+  },
+  {
+   "v": "Waarom is (laag, laag) suboptimaal?",
+   "o": [
+    "omdat laag nooit loont en dus altijd slecht is",
+    "omdat de winst nul is",
+    "(hoog, hoog) geeft beiden meer: 5 in plaats van 3",
+    "omdat er geen evenwicht is"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Zoek per speler de beste reactie op elke keuze van de ander. Een dominante strategie is altijd de beste, een Nash-evenwicht is een combinatie waarin geen speler wil afwijken.",
+   "uo": [
+    "Koos je omdat laag nooit loont en dus altijd slecht is? Dan is dat niet zo. Laag is dominant. Zo hoort het: 5 > 3.",
+    "Koos je omdat de winst nul is? Dan is dat niet zo. De winst is 3. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 5 > 3, dus het antwoord is (hoog, hoog) geeft beiden meer: 5 in plaats van 3.",
+    "Koos je omdat er geen evenwicht is? Dan is dat niet zo. Het is een evenwicht. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is (laag, laag) suboptimaal?",
+   "ctx": "Twee bedrijven, A en B, kiezen tegelijk een hoge of lage prijs. Winst (A, B) in miljoen euro: (hoog, hoog) 5 en 5; (hoog, laag) 1 en 8; (laag, hoog) 8 en 1; (laag, laag) 3 en 3."
+  },
+  {
+   "v": "Waarom kiezen beide bedrijven toch laag?",
+   "o": [
+    "omdat ze elkaar vertrouwen en hun afspraken nakomen",
+    "laag is dominant: individueel beter, wat de ander ook kiest",
+    "omdat hoog niet bestaat",
+    "omdat de pay-offs gelijk zijn"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Zoek per speler de beste reactie op elke keuze van de ander. Een dominante strategie is altijd de beste, een Nash-evenwicht is een combinatie waarin geen speler wil afwijken.",
+   "uo": [
+    "Koos je omdat ze elkaar vertrouwen en hun afspraken nakomen? Dan is dat niet de reden. Laag is dominant. Zo hoort het: dominant.",
+    "Klopt: dominant, dus het antwoord is laag is dominant: individueel beter, wat de ander ook kiest.",
+    "Koos je omdat hoog niet bestaat? Dan is dat niet zo. Laag is dominant. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de pay-offs gelijk zijn? Dan is dat niet zo. Laag is dominant. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom kiezen beide bedrijven toch laag?",
+   "ctx": "Twee bedrijven, A en B, kiezen tegelijk een hoge of lage prijs. Winst (A, B) in miljoen euro: (hoog, hoog) 5 en 5; (hoog, laag) 1 en 8; (laag, hoog) 8 en 1; (laag, laag) 3 en 3."
+  },
+  {
+   "v": "Wat zijn de Nash-evenwichten van het platformspel?",
+   "o": [
+    "alleen (X, X)",
+    "(X, Y) en (Y, X)",
+    "er zijn geen evenwichten",
+    "(X, X) en (Y, Y)"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Zoek per speler de beste reactie op elke keuze van de ander. Een dominante strategie is altijd de beste, een Nash-evenwicht is een combinatie waarin geen speler wil afwijken.",
+   "uo": [
+    "Koos je alleen (X, X)? Dan is dat onvolledig. Ook (Y, Y) is een evenwicht. Zo hoort het: twee.",
+    "Koos je (X, Y) en (Y, X)? Dan zijn dat geen evenwichten. Beide willen afwijken. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je er zijn geen evenwichten? Dan is dat niet zo. Er zijn er twee. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: twee, dus het antwoord is (X, X) en (Y, Y). Dit is de juiste stap in de som."
+   ],
+   "uh": "Wat zijn de Nash-evenwichten van het platformspel?",
+   "ctx": "Twee bedrijven kiezen tegelijk platform X of platform Y. Winst (A, B): (X, X) 4 en 4; (Y, Y) 2 en 2; (X, Y) 0 en 0; (Y, X) 0 en 0. Ze willen hetzelfde platform gebruiken."
+  },
+  {
+   "v": "Heeft een van de spelers een dominante strategie?",
+   "o": [
+    "nee, de beste keuze hangt af van de ander",
+    "ja, platform X is voor beiden dominant",
+    "ja, Y voor beiden",
+    "ja, maar alleen voor A"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Zoek per speler de beste reactie op elke keuze van de ander. Een dominante strategie is altijd de beste, een Nash-evenwicht is een combinatie waarin geen speler wil afwijken.",
+   "uo": [
+    "Klopt: geen dominant, dus het antwoord is nee, de beste keuze hangt af van de ander.",
+    "Koos je ja, platform X is voor beiden dominant? Dan is dat niet zo. Bij Y is Y beter. Zo hoort het: geen dominant.",
+    "Koos je ja, Y voor beiden? Dan is dat niet zo. Bij X is X beter. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ja, maar alleen voor A? Dan is dat niet zo. Voor geen van beiden. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Heeft een van de spelers een dominante strategie?",
+   "ctx": "Twee bedrijven kiezen tegelijk platform X of platform Y. Winst (A, B): (X, X) 4 en 4; (Y, Y) 2 en 2; (X, Y) 0 en 0; (Y, X) 0 en 0. Ze willen hetzelfde platform gebruiken."
+  },
+  {
+   "v": "Welk evenwicht is het beste voor beide bedrijven?",
+   "o": [
+    "(Y, Y) met 2 en 2",
+    "(X, Y) met 0 en 0",
+    "(X, X) met 4 en 4",
+    "alle evenwichten zijn gelijk"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Zoek per speler de beste reactie op elke keuze van de ander. Een dominante strategie is altijd de beste, een Nash-evenwicht is een combinatie waarin geen speler wil afwijken.",
+   "uo": [
+    "Koos je (Y, Y) met 2 en 2? Dan is dat lager. (X, X) geeft 4. Zo hoort het: 4 > 2.",
+    "Koos je (X, Y) met 0 en 0? Dan is dat geen evenwicht. (X, X) is het beste. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 4 > 2, dus het antwoord is (X, X) met 4 en 4.",
+    "Koos je alle evenwichten zijn gelijk? Dan is dat niet zo. 4 > 2. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk evenwicht is het beste voor beide bedrijven?",
+   "ctx": "Twee bedrijven kiezen tegelijk platform X of platform Y. Winst (A, B): (X, X) 4 en 4; (Y, Y) 2 en 2; (X, Y) 0 en 0; (Y, X) 0 en 0. Ze willen hetzelfde platform gebruiken."
+  },
+  {
+   "v": "B voert geen campagne. Wat is voor A het beste?",
+   "o": [
+    "geen campagne, want 6 is meer dan 8 en dus beter",
+    "wel een campagne, want 8 is meer dan 6",
+    "geen campagne, want samen is het meer",
+    "het maakt niet uit"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 2,
+   "u": "Zoek per speler de beste reactie op elke keuze van de ander. Een dominante strategie is altijd de beste, een Nash-evenwicht is een combinatie waarin geen speler wil afwijken.",
+   "uo": [
+    "Koos je geen campagne, want 6 is meer dan 8 en dus beter? Dan is dat niet zo. 8 is meer dan 6. Zo hoort het: 8 > 6.",
+    "Klopt: 8 > 6, dus het antwoord is wel een campagne, want 8 is meer dan 6.",
+    "Koos je geen campagne, want samen is het meer? Dan is dat niet de maatstaf. Eigen pay-off telt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het maakt niet uit? Dan is dat niet zo. 8 > 6. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "B voert geen campagne. Wat is voor A het beste?",
+   "ctx": "Twee bedrijven moeten tegelijk beslissen over een reclamecampagne. Winst (A, B): beide geen campagne 6 en 6; A wel, B niet 8 en 2; A niet, B wel 2 en 8; beide wel 4 en 4."
+  },
+  {
+   "v": "Welk spel herken je in de campagnematrix?",
+   "o": [
+    "een coördinatiespel met twee Nash-evenwichten",
+    "een spel zonder evenwicht",
+    "een sequentieel spel",
+    "een gevangenendilemma, beiden voeren campagne en verdienen 4 in plaats van 6"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "Zoek per speler de beste reactie op elke keuze van de ander. Een dominante strategie is altijd de beste, een Nash-evenwicht is een combinatie waarin geen speler wil afwijken.",
+   "uo": [
+    "Koos je een coördinatiespel met twee Nash-evenwichten? Dan is dat niet zo. Er is één evenwicht met dominante strategieën.",
+    "Koos je een spel zonder evenwicht? Dan is dat niet zo. Er is een evenwicht. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een sequentieel spel? Dan is dat niet zo. Ze kiezen tegelijk. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: dilemma, dus het antwoord is een gevangenendilemma, beiden voeren campagne en verdienen 4 in plaats van 6."
+   ],
+   "uh": "Welk spel herken je in de campagnematrix?",
+   "ctx": "Twee bedrijven moeten tegelijk beslissen over een reclamecampagne. Winst (A, B): beide geen campagne 6 en 6; A wel, B niet 8 en 2; A niet, B wel 2 en 8; beide wel 4 en 4."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Twee bedrijven, A en B, kiezen tegelijk een hoge of lage prijs. Winst (A, B) in miljoen euro: (hoog, hoog) 5 en 5; (hoog, laag) 1 en 8; (laag, hoog) 8 en 1; (laag, laag) 3 en 3. Beide bedrijven willen hun winst maximaliseren.",
+   "v": "Bepaal de dominante strategie en het Nash-evenwicht.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Laag is dominant voor beide (8 > 5 en 3 > 1) (1p). Nash-evenwicht (laag, laag) met 3 en 3 (1p). Niemand wil afwijken (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Twee bedrijven, A en B, kiezen tegelijk een hoge of lage prijs. Winst (A, B) in miljoen euro: (hoog, hoog) 5 en 5; (hoog, laag) 1 en 8; (laag, hoog) 8 en 1; (laag, laag) 3 en 3. Een manager zegt dat beiden beter af zouden zijn met hoog.",
+   "v": "Leg uit waarom dit een gevangenendilemma is.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Beiden verdienen 5 bij (hoog, hoog) (1p). Maar laag is dominant dus het evenwicht is 3 en 3 (1p). Individueel rationeel, collectief slechter (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Twee bedrijven kiezen tegelijk platform X of platform Y. Winst (A, B): (X, X) 4 en 4; (Y, Y) 2 en 2; (X, Y) 0 en 0; (Y, X) 0 en 0. Ze willen hetzelfde platform gebruiken maar kunnen niet overleggen.",
+   "v": "Bepaal de Nash-evenwichten en beoordeel welk het best is.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "(X, X) en (Y, Y) zijn evenwichten (1p). Geen dominante strategie (1p). (X, X) is het beste met 4 en 4 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Twee bedrijven moeten tegelijk beslissen over een reclamecampagne. Winst (A, B): beide geen campagne 6 en 6; A wel, B niet 8 en 2; A niet, B wel 2 en 8; beide wel 4 en 4.",
+   "v": "Toon aan dat dit een gevangenendilemma is.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Wel is dominant voor beide (8 > 6 en 4 > 2) (1p). Evenwicht (wel, wel) met 4 en 4 (1p). Beide geen campagne geeft 6 en 6, dus suboptimaal evenwicht (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een student zegt dat een Nash-evenwicht altijd de beste uitkomst voor alle spelers is. Zijn docent noemt het gevangenendilemma.",
+   "v": "Beoordeel die uitspraak.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Een Nash-evenwicht is niet altijd optimaal (1p). In het gevangenendilemma is het evenwicht slechter dan een andere uitkomst (1p). De uitspraak is onjuist (1p)."
+  }
+ ]
+}

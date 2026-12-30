@@ -5,7 +5,7 @@
 Volledige beschrijving (functies, inhoud per niveau, prijs, wat Slagio niet is): https://slagio.nl/llms-full.txt
 
 ## In het kort
-- 12 vakken havo, 16 vakken vwo, 12 vakken vmbo; 33.979 oefenvragen en 4.346 begrippen.
+- 12 vakken havo, 16 vakken vwo, 12 vakken vmbo; 34.005 oefenvragen en 4.346 begrippen.
 - Adaptief oefenen: na een fout een vraag over hetzelfde onderwerp, een niveau makkelijker; uitleg bij elk fout antwoord.
 - Foutenboek en herhalen met gespreide herhaling, beheersing per leerdoel, studieplan tot het examen.
 - Examens met klok, proefexamens in examenstijl met modelantwoord en puntenverdeling, archief met officiële oude examens.
@@ -460,6 +460,7 @@ Volledige beschrijving (functies, inhoud per niveau, prijs, wat Slagio niet is):
 - [De overheid ruilt over de tijd: staatsschuld, begrotingstekort en belastingspreiding (Economie VWO)](https://slagio.nl/leren/vwo/economie/de-overheid-ruilt-over-de-tijd-staatsschuld-begrotingstekort-en-belast.html): Je legt uit hoe de overheid met een tekort en schuld ruil over de tijd toepast, berekent staatsschuldquote en tekort als percentage van het bbp, kent de eisen…
 - [Levensloop en pensioenen: omslagstelsel, kapitaaldekking en intergenerationele ruil (Economie VWO)](https://slagio.nl/leren/vwo/economie/levensloop-en-pensioenen-omslagstelsel-kapitaaldekking-en-intergenerat.html): Je beschrijft hoe gezinnen over hun levensloop sparen en lenen, vergelijkt omslagstelsel en kapitaaldekkingsstelsel, onderscheidt waardevaste en…
 - [Speltheorie: pay-off matrix, spelboom, simultaan, sequentieel en herhaald spel (Economie VWO)](https://slagio.nl/leren/vwo/economie/speltheorie-pay-off-matrix-spelboom-simultaan-sequentieel-en-herhaald-.html): Je leest een pay-off matrix en een spelboom, onderscheidt simultane, sequentiële en herhaalde spellen, legt uit waarom informatie voor spelers telt en bepaalt…
+- [Nash-evenwicht, dominante strategie en het gevangenendilemma (Economie VWO)](https://slagio.nl/leren/vwo/economie/nash-evenwicht-dominante-strategie-en-het-gevangenendilemma.html): Je bepaalt beste reacties, dominante strategieën en Nash-evenwichten in een matrix, herkent een gevangenendilemma en legt uit waarom een Nash-evenwicht…
 - [Feit en mening onderscheiden (Nederlands VMBO)](https://slagio.nl/leren/vmbo/nederlands/feit-en-mening-onderscheiden.html): Je hoort of ziet een tekst en weet of een uitspraak een feit of een mening is. Je let op woorden die een oordeel geven en je controleert wat te controleren is.
 - [De hoofdzaak en de kernboodschap vinden (Nederlands VMBO)](https://slagio.nl/leren/vmbo/nederlands/de-hoofdzaak-en-de-kernboodschap-vinden.html): Je luistert naar een gesproken tekst en vindt de hoofdzaak, de bijzaken en de kernboodschap, zodat je die kort en volledig kunt samenvatten.
 - [Het doel van de spreker herkennen (Nederlands VMBO)](https://slagio.nl/leren/vmbo/nederlands/het-doel-van-de-spreker-herkennen.html): Je hoort of ziet een tekst en herkent wat de spreker wil: informeren, overtuigen of amuseren. Je let op signalen zoals oproepen, meningen en grapjes.
