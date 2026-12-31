@@ -1,0 +1,682 @@
+{
+ "id": "F5",
+ "lo": "ec.F.5",
+ "gs": 2,
+ "naam": "Suboptimale situaties: beroving, free-riders en externe effecten",
+ "beschrijving": "Je herkent een berovingsprobleem bij verzonken kosten, legt uit waarom meeliften bij collectieve goederen een dominante strategie kan zijn en beoordeelt externe effecten en hoe ze worden geïnternaliseerd.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Berovingsprobleem en verzonken kosten",
+  "Individueel en collectief belang",
+  "Meeliften",
+  "Externe effecten",
+  "Internaliseren"
+ ],
+ "sam": "Verzonken kosten kunnen een berovingsprobleem geven: na een specifieke investering kan de ander de voorwaarden verslechteren, waardoor men niet investeert. Bij collectieve goederen botst individueel en collectief belang; niet bijdragen (meeliften) is dominant en het evenwicht is suboptimaal. Externe effecten worden niet vergoed: te veel productie bij negatieve, te weinig bij positieve; internaliseren gebeurt met een heffing of subsidie.",
+ "begrippen": [
+  {
+   "t": "Verzonken kosten",
+   "d": "Kosten die niet terug te draaien zijn."
+  },
+  {
+   "t": "Berovingsprobleem",
+   "d": "Na investering verslechteren de voorwaarden."
+  },
+  {
+   "t": "Collectief belang",
+   "d": "Belang van de hele groep."
+  },
+  {
+   "t": "Individueel belang",
+   "d": "Belang van één persoon."
+  },
+  {
+   "t": "Meeliften",
+   "d": "Profiteren zonder bij te dragen."
+  },
+  {
+   "t": "Free-rider",
+   "d": "Meeliftende deelnemer."
+  },
+  {
+   "t": "Extern effect",
+   "d": "Gevolg voor een buitenstaander zonder vergoeding."
+  },
+  {
+   "t": "Negatief extern effect",
+   "d": "Kosten voor anderen."
+  },
+  {
+   "t": "Positief extern effect",
+   "d": "Baten voor anderen."
+  },
+  {
+   "t": "Internaliseren",
+   "d": "Extern effect in het besluit opnemen."
+  },
+  {
+   "t": "Heffing",
+   "d": "Prijs voor schade, per eenheid."
+  },
+  {
+   "t": "Subsidie",
+   "d": "Bijdrage voor baten voor anderen."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Wat zijn verzonken kosten?",
+   "o": [
+    "kosten die nog moeten komen",
+    "kosten die al gemaakt zijn en niet terug te draaien",
+    "kosten die je kunt terugkrijgen",
+    "kosten van de overheid"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Bij beroving zijn de kosten al gemaakt (verzonken) en kan de ander je daarna drukken. Bij meeliften is niet bijdragen dominant. Externe effecten worden geïnternaliseerd door ze in de prijs of het besluit mee te nemen.",
+   "uo": [
+    "Koos je kosten die nog moeten komen? Dan is dat niet zo. Verzonken kosten zijn al gemaakt. Zo hoort het: onomkeerbaar.",
+    "Klopt: onomkeerbaar, dus het antwoord is kosten die al gemaakt zijn en niet terug te draaien.",
+    "Koos je kosten die je kunt terugkrijgen? Dan is dat het tegendeel. Ze zijn onomkeerbaar. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je kosten van de overheid? Dan is dat niet zo. Ze zijn onomkeerbaar. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat zijn verzonken kosten?"
+  },
+  {
+   "v": "De ander kan na jouw specifieke investering de voorwaarden verslechteren. Welk probleem is dat?",
+   "o": [
+    "een meeliftprobleem",
+    "een extern effect",
+    "een liquiditeitsprobleem",
+    "een berovingsprobleem"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Bij beroving zijn de kosten al gemaakt (verzonken) en kan de ander je daarna drukken. Bij meeliften is niet bijdragen dominant. Externe effecten worden geïnternaliseerd door ze in de prijs of het besluit mee te nemen.",
+   "uo": [
+    "Koos je een meeliftprobleem? Dan is dat een ander probleem. Hier is het beroving. Zo hoort het: beroving.",
+    "Koos je een extern effect? Dan is dat een ander begrip. Hier is het beroving. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een liquiditeitsprobleem? Dan is dat een ander begrip. Hier is het beroving. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: beroving, dus het antwoord is een berovingsprobleem."
+   ],
+   "uh": "De ander kan na jouw specifieke investering de voorwaarden verslechteren. Welk probleem is dat?"
+  },
+  {
+   "v": "Wat botst bij een collectief goed?",
+   "o": [
+    "het individuele en het collectieve belang",
+    "de prijs en de kwaliteit",
+    "vraag en aanbod",
+    "inkomen en uitgaven"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Bij beroving zijn de kosten al gemaakt (verzonken) en kan de ander je daarna drukken. Bij meeliften is niet bijdragen dominant. Externe effecten worden geïnternaliseerd door ze in de prijs of het besluit mee te nemen.",
+   "uo": [
+    "Klopt: botsing, dus het antwoord is het individuele en het collectieve belang.",
+    "Koos je de prijs en de kwaliteit? Dan is dat niet de botsing. Het gaat om individueel en collectief belang. Zo hoort het: botsing.",
+    "Koos je vraag en aanbod? Dan is dat niet de botsing. Het gaat om individueel en collectief belang. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je inkomen en uitgaven? Dan is dat niet de botsing. Het gaat om individueel en collectief belang. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat botst bij een collectief goed?"
+  },
+  {
+   "v": "Iemand profiteert van een collectief goed zonder bij te dragen. Hoe heet dat gedrag?",
+   "o": [
+    "beroving",
+    "internaliseren",
+    "meeliften",
+    "zelfbinding"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 2,
+   "u": "Bij beroving zijn de kosten al gemaakt (verzonken) en kan de ander je daarna drukken. Bij meeliften is niet bijdragen dominant. Externe effecten worden geïnternaliseerd door ze in de prijs of het besluit mee te nemen.",
+   "uo": [
+    "Koos je beroving? Dan is dat een ander begrip. Dit is meeliften. Zo hoort het: free-rider.",
+    "Koos je internaliseren? Dan is dat een ander begrip. Dit is meeliften. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: free-rider, dus het antwoord is meeliften. Dit is de juiste stap in de som.",
+    "Koos je zelfbinding? Dan is dat een ander begrip. Dit is meeliften. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Iemand profiteert van een collectief goed zonder bij te dragen. Hoe heet dat gedrag?"
+  },
+  {
+   "v": "Een gevolg voor een buitenstaander wordt niet vergoed. Hoe heet dat?",
+   "o": [
+    "een heffing",
+    "een extern effect",
+    "een verzonken kost",
+    "een subsidie"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 3,
+   "u": "Bij beroving zijn de kosten al gemaakt (verzonken) en kan de ander je daarna drukken. Bij meeliften is niet bijdragen dominant. Externe effecten worden geïnternaliseerd door ze in de prijs of het besluit mee te nemen.",
+   "uo": [
+    "Koos je een heffing? Dan is dat een prijs voor schade. Dit is een extern effect. Zo hoort het: extern.",
+    "Klopt: extern, dus het antwoord is een extern effect.",
+    "Koos je een verzonken kost? Dan is dat een andere kost. Dit is een extern effect. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een subsidie? Dan is dat een bijdrage. Dit is een extern effect. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een gevolg voor een buitenstaander wordt niet vergoed. Hoe heet dat?"
+  },
+  {
+   "v": "De veroorzaker neemt het externe effect mee in zijn eigen besluit. Hoe heet dat?",
+   "o": [
+    "externaliseren",
+    "meeliften",
+    "beroven",
+    "internaliseren"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 4,
+   "u": "Bij beroving zijn de kosten al gemaakt (verzonken) en kan de ander je daarna drukken. Bij meeliften is niet bijdragen dominant. Externe effecten worden geïnternaliseerd door ze in de prijs of het besluit mee te nemen.",
+   "uo": [
+    "Koos je externaliseren? Dan is dat het tegendeel. Dit is internaliseren. Zo hoort het: intern maken.",
+    "Koos je meeliften? Dan is dat een ander begrip. Dit is internaliseren. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je beroven? Dan is dat een ander begrip. Dit is internaliseren. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: intern maken, dus het antwoord is internaliseren."
+   ],
+   "uh": "De veroorzaker neemt het externe effect mee in zijn eigen besluit. Hoe heet dat?"
+  },
+  {
+   "v": "Is vervuiling een positief of negatief extern effect?",
+   "o": [
+    "negatief, het legt kosten op anderen",
+    "positief, het geeft anderen baten",
+    "geen extern effect",
+    "positief, het verlaagt de prijs"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 3,
+   "u": "Bij beroving zijn de kosten al gemaakt (verzonken) en kan de ander je daarna drukken. Bij meeliften is niet bijdragen dominant. Externe effecten worden geïnternaliseerd door ze in de prijs of het besluit mee te nemen.",
+   "uo": [
+    "Klopt: vervuiling, dus het antwoord is negatief, het legt kosten op anderen.",
+    "Koos je positief, het geeft anderen baten? Dan is dat het tegendeel. Vervuiling is negatief. Zo hoort het: vervuiling.",
+    "Koos je geen extern effect? Dan is dat niet zo. Het is een negatief extern effect. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je positief, het verlaagt de prijs? Dan is dat niet zo. Het is een negatief extern effect. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Is vervuiling een positief of negatief extern effect?"
+  },
+  {
+   "v": "Waarom investeert iemand niet als hij een berovingsprobleem voorziet?",
+   "o": [
+    "omdat investeren in deze situatie voor bedrijven verboden is",
+    "omdat er geen kosten zijn",
+    "hij verwacht na de investering slechter te worden behandeld",
+    "omdat de ander veel biedt"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Bij beroving zijn de kosten al gemaakt (verzonken) en kan de ander je daarna drukken. Bij meeliften is niet bijdragen dominant. Externe effecten worden geïnternaliseerd door ze in de prijs of het besluit mee te nemen.",
+   "uo": [
+    "Koos je omdat investeren in deze situatie voor bedrijven verboden is? Dan is dat niet de reden. Hij verwacht slechtere voorwaarden.",
+    "Koos je omdat er geen kosten zijn? Dan is dat niet zo. Er zijn verzonken kosten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: anticiperen, dus het antwoord is hij verwacht na de investering slechter te worden behandeld.",
+    "Koos je omdat de ander veel biedt? Dan is dat het tegendeel. De ander biedt later minder. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom investeert iemand niet als hij een berovingsprobleem voorziet?",
+   "ctx": "Verzonken kosten zijn kosten die al gemaakt zijn en niet kunnen worden teruggedraaid omdat de investering specifiek is voor één relatie. Daardoor ontstaat een berovingsprobleem: na de investering kan de ander de voorwaarden verslechteren. Wie dat voorziet, investeert niet."
+  },
+  {
+   "v": "Waarom is een machine die alleen voor één klant werkt een risico?",
+   "o": [
+    "omdat de machine voor elk bedrijf veel te duur is",
+    "de waarde buiten die klant is laag, dus de klant kan drukken",
+    "omdat er geen klant is",
+    "omdat de machine gratis is"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 0,
+   "u": "Bij beroving zijn de kosten al gemaakt (verzonken) en kan de ander je daarna drukken. Bij meeliften is niet bijdragen dominant. Externe effecten worden geïnternaliseerd door ze in de prijs of het besluit mee te nemen.",
+   "uo": [
+    "Koos je omdat de machine voor elk bedrijf veel te duur is? Dan is dat niet de reden. De alternatieve waarde is laag. Zo hoort het: specifiek.",
+    "Klopt: specifiek, dus het antwoord is de waarde buiten die klant is laag, dus de klant kan drukken.",
+    "Koos je omdat er geen klant is? Dan is dat niet zo. De klant kan drukken. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de machine gratis is? Dan is dat niet zo. De alternatieve waarde is laag. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is een machine die alleen voor één klant werkt een risico?",
+   "ctx": "Verzonken kosten zijn kosten die al gemaakt zijn en niet kunnen worden teruggedraaid omdat de investering specifiek is voor één relatie. Daardoor ontstaat een berovingsprobleem: na de investering kan de ander de voorwaarden verslechteren. Wie dat voorziet, investeert niet."
+  },
+  {
+   "v": "Waarom bereiken individuen niet vanzelf het collectieve optimum?",
+   "o": [
+    "omdat de baten voor de hele groep kleiner zijn dan de kosten",
+    "omdat de groep te groot is",
+    "omdat niemand het goed wil",
+    "voor elk individu is bijdragen niet de beste keuze"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Bij beroving zijn de kosten al gemaakt (verzonken) en kan de ander je daarna drukken. Bij meeliften is niet bijdragen dominant. Externe effecten worden geïnternaliseerd door ze in de prijs of het besluit mee te nemen.",
+   "uo": [
+    "Koos je omdat de baten voor de hele groep kleiner zijn dan de kosten? Dan is dat niet zo. De baten zijn groter. Zo hoort het: individueel.",
+    "Koos je omdat de groep te groot is? Dan is dat niet de kern. Het gaat om individueel belang. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat niemand het goed wil? Dan is dat niet zo. Het individuele belang botst. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: individueel, dus het antwoord is voor elk individu is bijdragen niet de beste keuze."
+   ],
+   "uh": "Waarom bereiken individuen niet vanzelf het collectieve optimum?",
+   "ctx": "Bij collectieve goederen kan het individuele belang botsen met het collectieve: voor de groep zijn de baten groter dan de kosten, maar voor elk individu is bijdragen niet de beste keuze. Het resultaat is een suboptimale uitkomst."
+  },
+  {
+   "v": "Wat gebeurt er als niet bijdragen dominant is?",
+   "o": [
+    "niemand draagt bij en de uitkomst is suboptimaal",
+    "iedereen draagt bij en de baten zijn groot",
+    "de overheid verdwijnt",
+    "het goed wordt gratis"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Bij beroving zijn de kosten al gemaakt (verzonken) en kan de ander je daarna drukken. Bij meeliften is niet bijdragen dominant. Externe effecten worden geïnternaliseerd door ze in de prijs of het besluit mee te nemen.",
+   "uo": [
+    "Klopt: dilemma, dus het antwoord is niemand draagt bij en de uitkomst is suboptimaal.",
+    "Koos je iedereen draagt bij en de baten zijn groot? Dan is dat het tegendeel. Niemand draagt bij. Zo hoort het: dilemma.",
+    "Koos je de overheid verdwijnt? Dan is dat niet zo. Niemand draagt bij. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het goed wordt gratis? Dan is dat niet zo. Niemand draagt bij. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat gebeurt er als niet bijdragen dominant is?",
+   "ctx": "Meeliften (free-riden) is profiteren van een collectief goed zonder bij te dragen. Als niet bijdragen voor elk individu een dominante strategie is, leveren spelers geen bijdrage, hoewel iedereen beter af zou zijn bij bijdragen. Het is een gevangenendilemma."
+  },
+  {
+   "v": "Welk soort spel is meeliften bij collectieve goederen?",
+   "o": [
+    "een coördinatiespel",
+    "een sequentieel spel",
+    "een gevangenendilemma",
+    "een eenmalig spel zonder pay-offs"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Bij beroving zijn de kosten al gemaakt (verzonken) en kan de ander je daarna drukken. Bij meeliften is niet bijdragen dominant. Externe effecten worden geïnternaliseerd door ze in de prijs of het besluit mee te nemen.",
+   "uo": [
+    "Koos je een coördinatiespel? Dan is dat een ander type. Meeliften is een gevangenendilemma. Zo hoort het: dilemma.",
+    "Koos je een sequentieel spel? Dan is dat niet de soort. Meeliften is een gevangenendilemma. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: dilemma, dus het antwoord is een gevangenendilemma.",
+    "Koos je een eenmalig spel zonder pay-offs? Dan is dat niet zo. Meeliften is een gevangenendilemma. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk soort spel is meeliften bij collectieve goederen?",
+   "ctx": "Meeliften (free-riden) is profiteren van een collectief goed zonder bij te dragen. Als niet bijdragen voor elk individu een dominante strategie is, leveren spelers geen bijdrage, hoewel iedereen beter af zou zijn bij bijdragen. Het is een gevangenendilemma."
+  },
+  {
+   "v": "Een negatief extern effect. Wat doet de markt met de hoeveelheid?",
+   "o": [
+    "er wordt te weinig geproduceerd",
+    "er wordt te veel geproduceerd",
+    "er wordt precies genoeg geproduceerd",
+    "er wordt niets geproduceerd"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Bij beroving zijn de kosten al gemaakt (verzonken) en kan de ander je daarna drukken. Bij meeliften is niet bijdragen dominant. Externe effecten worden geïnternaliseerd door ze in de prijs of het besluit mee te nemen.",
+   "uo": [
+    "Koos je er wordt te weinig geproduceerd? Dan is dat bij een positief effect. Hier te veel. Zo hoort het: te veel.",
+    "Klopt: te veel, dus het antwoord is er wordt te veel geproduceerd.",
+    "Koos je er wordt precies genoeg geproduceerd? Dan is dat niet zo. Het is te veel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je er wordt niets geproduceerd? Dan is dat niet zo. Het is te veel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een negatief extern effect. Wat doet de markt met de hoeveelheid?",
+   "ctx": "Een extern effect is een gevolg van een activiteit voor een buitenstaander, zonder dat daarvoor wordt betaald of vergoed. Een negatief extern effect (vervuiling) legt kosten op anderen; een positief extern effect (vaccinatie) geeft anderen baten. De markt houdt er geen rekening mee en levert te veel (negatief) of te weinig (positief)."
+  },
+  {
+   "v": "Vaccinatie beschermt ook anderen zonder vergoeding. Hoe is de marktproductie?",
+   "o": [
+    "er wordt te veel geproduceerd",
+    "er wordt precies genoeg geproduceerd",
+    "er wordt niets geproduceerd",
+    "er wordt te weinig geproduceerd"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Bij beroving zijn de kosten al gemaakt (verzonken) en kan de ander je daarna drukken. Bij meeliften is niet bijdragen dominant. Externe effecten worden geïnternaliseerd door ze in de prijs of het besluit mee te nemen.",
+   "uo": [
+    "Koos je er wordt te veel geproduceerd? Dan is dat bij een negatief effect. Hier te weinig. Zo hoort het: te weinig.",
+    "Koos je er wordt precies genoeg geproduceerd? Dan is dat niet zo. Het is te weinig. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je er wordt niets geproduceerd? Dan is dat niet zo. Het is te weinig. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: te weinig, dus het antwoord is er wordt te weinig geproduceerd."
+   ],
+   "uh": "Vaccinatie beschermt ook anderen zonder vergoeding. Hoe is de marktproductie?",
+   "ctx": "Een extern effect is een gevolg van een activiteit voor een buitenstaander, zonder dat daarvoor wordt betaald of vergoed. Een negatief extern effect (vervuiling) legt kosten op anderen; een positief extern effect (vaccinatie) geeft anderen baten. De markt houdt er geen rekening mee en levert te veel (negatief) of te weinig (positief)."
+  },
+  {
+   "v": "Hoe internaliseer je een negatief extern effect?",
+   "o": [
+    "met een heffing gelijk aan de externe kosten",
+    "met een subsidie voor de veroorzaker",
+    "door niets te doen",
+    "door de prijs te verlagen"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "Bij beroving zijn de kosten al gemaakt (verzonken) en kan de ander je daarna drukken. Bij meeliften is niet bijdragen dominant. Externe effecten worden geïnternaliseerd door ze in de prijs of het besluit mee te nemen.",
+   "uo": [
+    "Klopt: heffing, dus het antwoord is met een heffing gelijk aan de externe kosten.",
+    "Koos je met een subsidie voor de veroorzaker? Dan is dat bij een positief effect. Voor negatief is een heffing. Zo hoort het: heffing.",
+    "Koos je door niets te doen? Dan is dat niet zo. Er is een heffing nodig. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je door de prijs te verlagen? Dan is dat niet zo. Er is een heffing nodig. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe internaliseer je een negatief extern effect?",
+   "ctx": "Internaliseren is het extern effect alsnog in het besluit van de veroorzaker opnemen. Bij negatieve effecten gebeurt dat met een heffing gelijk aan de externe kosten, regulering of eigendomsrechten; bij positieve effecten met een subsidie of door het goed collectief te regelen."
+  },
+  {
+   "v": "Welk middel past bij een extern effect dat anderen baten geeft?",
+   "o": [
+    "met een heffing",
+    "door de prijs te verhogen",
+    "met een subsidie",
+    "door niets te doen"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Bij beroving zijn de kosten al gemaakt (verzonken) en kan de ander je daarna drukken. Bij meeliften is niet bijdragen dominant. Externe effecten worden geïnternaliseerd door ze in de prijs of het besluit mee te nemen.",
+   "uo": [
+    "Koos je met een heffing? Dan is dat bij een negatief effect. Voor positief is een subsidie. Zo hoort het: subsidie.",
+    "Koos je door de prijs te verhogen? Dan is dat niet zo. Er is een subsidie nodig. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: subsidie, dus het antwoord is met een subsidie.",
+    "Koos je door niets te doen? Dan is dat niet zo. Er is een subsidie nodig. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk middel past bij een extern effect dat anderen baten geeft?",
+   "ctx": "Internaliseren is het extern effect alsnog in het besluit van de veroorzaker opnemen. Bij negatieve effecten gebeurt dat met een heffing gelijk aan de externe kosten, regulering of eigendomsrechten; bij positieve effecten met een subsidie of door het goed collectief te regelen."
+  },
+  {
+   "v": "B betaalt na de investering maar 40. Hoeveel verliest A?",
+   "o": [
+    "110",
+    "60",
+    "40",
+    "150"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 0,
+   "u": "Bij beroving zijn de kosten al gemaakt (verzonken) en kan de ander je daarna drukken. Bij meeliften is niet bijdragen dominant. Externe effecten worden geïnternaliseerd door ze in de prijs of het besluit mee te nemen.",
+   "uo": [
+    "Koos je 110? Dan tel je op. Het verlies is 100 − 40 = 60. Zo hoort het: 100 − 40.",
+    "Klopt: 100 − 40, dus het antwoord is 60. Dit is de juiste stap in de som.",
+    "Koos je 40? Dan is dat de ontvangst. Het verlies is 60. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 150? Dan is dat de afgesproken opbrengst. Het verlies is 60. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "B betaalt na de investering maar 40. Hoeveel verliest A?",
+   "ctx": "Bedrijf A investeert 100 in een machine die alleen voor bedrijf B werkt (alternatieve waarde 20). Als B de overeengekomen prijs betaalt, levert dit A 150 op. Na de investering biedt B maar 40."
+  },
+  {
+   "v": "Wat doet A als hij dit voorziet?",
+   "o": [
+    "A investeert toch",
+    "A vraagt meer aan B zonder zekerheid",
+    "A koopt de machine dubbel",
+    "A investeert niet"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 0,
+   "u": "Bij beroving zijn de kosten al gemaakt (verzonken) en kan de ander je daarna drukken. Bij meeliften is niet bijdragen dominant. Externe effecten worden geïnternaliseerd door ze in de prijs of het besluit mee te nemen.",
+   "uo": [
+    "Koos je A investeert toch? Dan is dat niet logisch. A verwacht verlies. Zo hoort het: anticiperen.",
+    "Koos je A vraagt meer aan B zonder zekerheid? Dan is dat niet zo. A investeert niet zonder zekerheid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je A koopt de machine dubbel? Dan is dat niet logisch. A investeert niet. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: anticiperen, dus het antwoord is A investeert niet."
+   ],
+   "uh": "Wat doet A als hij dit voorziet?",
+   "ctx": "Bedrijf A investeert 100 in een machine die alleen voor bedrijf B werkt (alternatieve waarde 20). Als B de overeengekomen prijs betaalt, levert dit A 150 op. Na de investering biedt B maar 40."
+  },
+  {
+   "v": "Hoeveel gezamenlijk surplus gaat verloren als A niet investeert?",
+   "o": [
+    "50",
+    "100",
+    "150",
+    "20"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 0,
+   "u": "Bij beroving zijn de kosten al gemaakt (verzonken) en kan de ander je daarna drukken. Bij meeliften is niet bijdragen dominant. Externe effecten worden geïnternaliseerd door ze in de prijs of het besluit mee te nemen.",
+   "uo": [
+    "Klopt: 150 − 100, dus het antwoord is 50. Dit is de juiste stap in de som.",
+    "Koos je 100? Dan is dat de investering. Het verloren surplus is 50. Zo hoort het: 150 − 100.",
+    "Koos je 150? Dan is dat de opbrengst. Het verloren surplus is 50. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 20? Dan is dat de alternatieve waarde. Het verloren surplus is 50. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel gezamenlijk surplus gaat verloren als A niet investeert?",
+   "ctx": "Bedrijf A investeert 100 in een machine die alleen voor bedrijf B werkt (alternatieve waarde 20). Als B de overeengekomen prijs betaalt, levert dit A 150 op. Na de investering biedt B maar 40."
+  },
+  {
+   "v": "Hoe kan het berovingsprobleem worden verkleind?",
+   "o": [
+    "door nog meer te investeren in dezelfde machine",
+    "door de machine goedkoper te maken",
+    "door een contract met afspraken die de investering beschermen",
+    "door niets te doen"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Bij beroving zijn de kosten al gemaakt (verzonken) en kan de ander je daarna drukken. Bij meeliften is niet bijdragen dominant. Externe effecten worden geïnternaliseerd door ze in de prijs of het besluit mee te nemen.",
+   "uo": [
+    "Koos je door nog meer te investeren in dezelfde machine? Dan is dat niet de oplossing. Een contract beschermt. Zo hoort het: contract.",
+    "Koos je door de machine goedkoper te maken? Dan is dat niet de oplossing. Een contract beschermt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: contract, dus het antwoord is door een contract met afspraken die de investering beschermen.",
+    "Koos je door niets te doen? Dan is dat niet de oplossing. Een contract beschermt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe kan het berovingsprobleem worden verkleind?",
+   "ctx": "Bedrijf A investeert 100 in een machine die alleen voor bedrijf B werkt (alternatieve waarde 20). Als B de overeengekomen prijs betaalt, levert dit A 150 op. Na de investering biedt B maar 40."
+  },
+  {
+   "v": "Welke strategie is voor A altijd het beste?",
+   "o": [
+    "bijdragen",
+    "niet bijdragen",
+    "het maakt niet uit",
+    "afhankelijk van B"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 2,
+   "u": "Bij beroving zijn de kosten al gemaakt (verzonken) en kan de ander je daarna drukken. Bij meeliften is niet bijdragen dominant. Externe effecten worden geïnternaliseerd door ze in de prijs of het besluit mee te nemen.",
+   "uo": [
+    "Koos je bijdragen? Dan is dat niet dominant. Niet bijdragen is altijd beter. Zo hoort het: 5 > 4 en 0 > −1.",
+    "Klopt: 5 > 4 en 0 > −1, dus het antwoord is niet bijdragen.",
+    "Koos je het maakt niet uit? Dan is dat niet zo. Niet bijdragen is dominant. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je afhankelijk van B? Dan is dat niet zo. Niet bijdragen is altijd beter. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke strategie is voor A altijd het beste?",
+   "ctx": "Twee buren kunnen elk 6 bijdragen aan een dijk. Elke bijdrage levert beide buren 5 baat op. Pay-offs (A, B): beiden bijdragen 4 en 4; A bijdragen, B niet −1 en 5; A niet, B wel 5 en −1; niemand 0 en 0."
+  },
+  {
+   "v": "Welke combinatie is het Nash-evenwicht?",
+   "o": [
+    "beiden dragen bij: 4 en 4",
+    "A draagt bij, B niet: −1 en 5",
+    "A niet, B wel: 5 en −1",
+    "niemand draagt bij: 0 en 0"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Bij beroving zijn de kosten al gemaakt (verzonken) en kan de ander je daarna drukken. Bij meeliften is niet bijdragen dominant. Externe effecten worden geïnternaliseerd door ze in de prijs of het besluit mee te nemen.",
+   "uo": [
+    "Koos je beiden dragen bij: 4 en 4? Dan is dat niet stabiel. Beide willen afwijken. Zo hoort het: beide dominant.",
+    "Koos je A draagt bij, B niet: −1 en 5? Dan is dat niet zo. A wil niet bijdragen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je A niet, B wel: 5 en −1? Dan is dat niet zo. B wil niet bijdragen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: beide dominant, dus het antwoord is niemand draagt bij: 0 en 0."
+   ],
+   "uh": "Welke combinatie is het Nash-evenwicht?",
+   "ctx": "Twee buren kunnen elk 6 bijdragen aan een dijk. Elke bijdrage levert beide buren 5 baat op. Pay-offs (A, B): beiden bijdragen 4 en 4; A bijdragen, B niet −1 en 5; A niet, B wel 5 en −1; niemand 0 en 0."
+  },
+  {
+   "v": "Waarom is het Nash-evenwicht suboptimaal?",
+   "o": [
+    "bijdragen geeft beiden 4 in plaats van 0",
+    "omdat de dijk voor de buren helemaal niet nodig is",
+    "omdat de kosten nul zijn",
+    "omdat er geen evenwicht is"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 1,
+   "u": "Bij beroving zijn de kosten al gemaakt (verzonken) en kan de ander je daarna drukken. Bij meeliften is niet bijdragen dominant. Externe effecten worden geïnternaliseerd door ze in de prijs of het besluit mee te nemen.",
+   "uo": [
+    "Klopt: 4 > 0, dus het antwoord is bijdragen geeft beiden 4 in plaats van 0.",
+    "Koos je omdat de dijk voor de buren helemaal niet nodig is? Dan is dat niet zo. De baten zijn groot. Zo hoort het: 4 > 0.",
+    "Koos je omdat de kosten nul zijn? Dan is dat niet zo. De kosten zijn 6. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat er geen evenwicht is? Dan is dat niet zo. Er is een evenwicht. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is het Nash-evenwicht suboptimaal?",
+   "ctx": "Twee buren kunnen elk 6 bijdragen aan een dijk. Elke bijdrage levert beide buren 5 baat op. Pay-offs (A, B): beiden bijdragen 4 en 4; A bijdragen, B niet −1 en 5; A niet, B wel 5 en −1; niemand 0 en 0."
+  },
+  {
+   "v": "Welke hoeveelheid levert de markt zonder ingreep?",
+   "o": [
+    "8 stuks",
+    "16 stuks",
+    "12 stuks",
+    "20 stuks"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Bij beroving zijn de kosten al gemaakt (verzonken) en kan de ander je daarna drukken. Bij meeliften is niet bijdragen dominant. Externe effecten worden geïnternaliseerd door ze in de prijs of het besluit mee te nemen.",
+   "uo": [
+    "Koos je 8 stuks? Dan is dat de maatschappelijk optimale hoeveelheid. De markt levert 12. Zo hoort het: 20 − q = 8.",
+    "Koos je 16 stuks? Dan is dat niet zo. 20 − q = 8 geeft 12. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 20 − q = 8, dus het antwoord is 12 stuks. Dit is de juiste stap in de som.",
+    "Koos je 20 stuks? Dan is dat niet zo. De markt levert 12. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke hoeveelheid levert de markt zonder ingreep?",
+   "ctx": "Een fabriek veroorzaakt per stuk 4 euro vervuilingsschade voor omwonenden. De private marginale kosten zijn 8 euro. De vraag is P = 20 − q."
+  },
+  {
+   "v": "Welke hoeveelheid is maatschappelijk optimaal?",
+   "o": [
+    "12 stuks",
+    "8 stuks",
+    "4 stuks",
+    "16 stuks"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Bij beroving zijn de kosten al gemaakt (verzonken) en kan de ander je daarna drukken. Bij meeliften is niet bijdragen dominant. Externe effecten worden geïnternaliseerd door ze in de prijs of het besluit mee te nemen.",
+   "uo": [
+    "Koos je 12 stuks? Dan is dat de marktuitkomst. Maatschappelijk optimaal is 8. Zo hoort het: 20 − q = 12.",
+    "Klopt: 20 − q = 12, dus het antwoord is 8 stuks. Dit is de juiste stap in de som.",
+    "Koos je 4 stuks? Dan is dat niet zo. 20 − q = 12 geeft 8. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 16 stuks? Dan is dat niet zo. Maatschappelijk optimaal is 8. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke hoeveelheid is maatschappelijk optimaal?",
+   "ctx": "Een fabriek veroorzaakt per stuk 4 euro vervuilingsschade voor omwonenden. De private marginale kosten zijn 8 euro. De vraag is P = 20 − q."
+  },
+  {
+   "v": "Welke heffing per stuk internaliseert de vervuiling?",
+   "o": [
+    "8 euro",
+    "12 euro",
+    "2 euro",
+    "4 euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Bij beroving zijn de kosten al gemaakt (verzonken) en kan de ander je daarna drukken. Bij meeliften is niet bijdragen dominant. Externe effecten worden geïnternaliseerd door ze in de prijs of het besluit mee te nemen.",
+   "uo": [
+    "Koos je 8 euro? Dan is dat de private kosten. De heffing is 4. Zo hoort het: externe schade.",
+    "Koos je 12 euro? Dan is dat de sociale kosten. De heffing is 4. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 2 euro? Dan is dat niet zo. De heffing is 4. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: externe schade, dus het antwoord is 4 euro. Dit is de juiste stap in de som."
+   ],
+   "uh": "Welke heffing per stuk internaliseert de vervuiling?",
+   "ctx": "Een fabriek veroorzaakt per stuk 4 euro vervuilingsschade voor omwonenden. De private marginale kosten zijn 8 euro. De vraag is P = 20 − q."
+  },
+  {
+   "v": "Hoe groot is het verloren surplus door het extern effect?",
+   "o": [
+    "8 euro",
+    "16 euro",
+    "4 euro",
+    "48 euro"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "Bij beroving zijn de kosten al gemaakt (verzonken) en kan de ander je daarna drukken. Bij meeliften is niet bijdragen dominant. Externe effecten worden geïnternaliseerd door ze in de prijs of het besluit mee te nemen.",
+   "uo": [
+    "Klopt: ½ × 4 × 4, dus het antwoord is 8 euro. Dit is de juiste stap in de som.",
+    "Koos je 16 euro? Dan vergeet je de helft. Verloren surplus = ½ × 4 × 4 = 8. Zo hoort het: ½ × 4 × 4.",
+    "Koos je 4 euro? Dan is dat de schade per stuk. Verloren surplus = 8. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 48 euro? Dan is dat niet zo. Verloren surplus = 8. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe groot is het verloren surplus door het extern effect?",
+   "ctx": "Een fabriek veroorzaakt per stuk 4 euro vervuilingsschade voor omwonenden. De private marginale kosten zijn 8 euro. De vraag is P = 20 − q."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Bedrijf A investeert 100 in een machine die alleen voor bedrijf B werkt (alternatieve waarde 20). Als B de overeengekomen prijs betaalt, levert dit A 150 op. Na de investering biedt B maar 40. A wil weten wat hij daarvan moet leren.",
+   "v": "Leg uit wat er mis gaat en wat A daarom doet.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Berovingsprobleem: A krijgt 40 voor een investering van 100 (1p). A voorziet dit en investeert niet (1p). Surplus van 50 gaat verloren (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Twee buren kunnen elk 6 bijdragen aan een dijk. Elke bijdrage levert beide buren 5 baat op. Pay-offs (A, B): beiden bijdragen 4 en 4; A bijdragen, B niet −1 en 5; A niet, B wel 5 en −1; niemand 0 en 0.",
+   "v": "Bepaal het evenwicht en verklaar waarom het suboptimaal is.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Niet bijdragen is dominant (5 > 4 en 0 > −1) (1p). Evenwicht 0 en 0 (1p). Bijdragen geeft beiden 4, dus suboptimaal (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een fabriek veroorzaakt per stuk 4 euro vervuilingsschade voor omwonenden. De private marginale kosten zijn 8 euro. De vraag is P = 20 − q.",
+   "v": "Bereken de marktuitkomst en de maatschappelijk optimale hoeveelheid.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Markt: q = 12 (1p). Optimaal: 20 − q = 12 geeft q = 8 (1p). Een heffing van 4 per stuk internaliseert het effect (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een student zegt dat een markt altijd de maatschappelijk beste hoeveelheid levert. Zijn docent wijst op vervuiling door een fabriek bij een rivier en vraagt om een voorbeeld.",
+   "v": "Beoordeel de uitspraak.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Bij een extern effect houdt de markt geen rekening met de kosten voor anderen (1p). De hoeveelheid is te groot bij negatieve effecten (1p). De uitspraak is onjuist (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een gemeente wil vaccineren stimuleren. Elke gevaccineerde beschermt ook anderen, maar krijgt dat zelf niet vergoed. De gemeenteraad twijfelt of ingrijpen nodig is.",
+   "v": "Leg uit waarom er te weinig wordt gevaccineerd en wat de overheid kan doen.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Positief extern effect: baten voor anderen (1p). Markt levert te weinig (1p). Subsidie internaliseert het effect (1p)."
+  }
+ ]
+}
