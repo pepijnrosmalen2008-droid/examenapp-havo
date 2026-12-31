@@ -1,0 +1,662 @@
+{
+ "id": "G2",
+ "lo": "ec.G.2",
+ "gs": 2,
+ "naam": "Asymmetrische informatie en transactiekosten",
+ "beschrijving": "Je legt uit dat onvolledige informatie transactiekosten veroorzaakt, herkent informatieasymmetrie tussen partijen en beredeneert wat die doet met prijs, kwaliteit en het functioneren van een markt.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Onvolledige informatie en transactiekosten",
+  "Soorten transactiekosten",
+  "Informatieasymmetrie",
+  "Gevolgen voor prijs en kwaliteit",
+  "Oplossingen: signalen en keurmerken"
+ ],
+ "sam": "Onvolledige informatie veroorzaakt transactiekosten: zoek-, onderhandelings-, contract- en controlekosten. Bij informatieasymmetrie weet de ene partij meer dan de andere. Kopers betalen de gemiddelde kwaliteit, goede verkopers haken af en de gemiddelde kwaliteit daalt. Signalen en screening verkleinen de achterstand.",
+ "begrippen": [
+  {
+   "t": "Transactiekosten",
+   "d": "Kosten van het tot stand brengen en naleven van een ruil."
+  },
+  {
+   "t": "Zoekkosten",
+   "d": "Kosten van het zoeken naar informatie en partners."
+  },
+  {
+   "t": "Onderhandelingskosten",
+   "d": "Kosten van het maken van afspraken."
+  },
+  {
+   "t": "Contractkosten",
+   "d": "Kosten van het vastleggen van afspraken in een contract."
+  },
+  {
+   "t": "Controlekosten",
+   "d": "Kosten van het nagaan van de naleving."
+  },
+  {
+   "t": "Onvolledige informatie",
+   "d": "Partijen weten niet alles over prijs of kwaliteit."
+  },
+  {
+   "t": "Informatieasymmetrie",
+   "d": "De ene partij weet meer dan de andere."
+  },
+  {
+   "t": "Informatievoorsprong",
+   "d": "Voordeel van de partij die meer weet."
+  },
+  {
+   "t": "Gemiddelde kwaliteit",
+   "d": "Kwaliteit waar de koper van uitgaat."
+  },
+  {
+   "t": "Signaal",
+   "d": "Handeling van de verkoper die kwaliteit zichtbaar maakt."
+  },
+  {
+   "t": "Screening",
+   "d": "Door de koper zelf informatie verzamelen."
+  },
+  {
+   "t": "Keurmerk",
+   "d": "Teken dat een onafhankelijke partij de kwaliteit bevestigt."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Welke omschrijving past bij transactiekosten?",
+   "o": [
+    "de kosten van de grondstoffen voor een product",
+    "de kosten van het tot stand brengen en naleven van een ruil",
+    "het bedrag dat een koper uiteindelijk voor het product betaalt",
+    "de winst die een verkoper maakt op een verkoop"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Transactiekosten zijn kosten van zoeken, onderhandelen en controleren. Bij informatieasymmetrie weet een partij meer dan de ander. Een koper die de kwaliteit niet kan zien, betaalt de gemiddelde kwaliteit.",
+   "uo": [
+    "Koos je de kosten van de grondstoffen voor een product? Dan zijn dat productiekosten. Transactiekosten gaan over het ruilen zelf.",
+    "Klopt: ruilkosten, dus het antwoord is de kosten van het tot stand brengen en naleven van een ruil.",
+    "Koos je het bedrag dat een koper uiteindelijk voor het product betaalt? Dan is dat de prijs. Transactiekosten komen daar bovenop.",
+    "Koos je de winst die een verkoper maakt op een verkoop? Dan is dat de winst. Transactiekosten zijn kosten van de ruil."
+   ],
+   "uh": "Welke omschrijving past bij transactiekosten?"
+  },
+  {
+   "v": "Welke kosten horen bij het zoeken naar een goede leverancier?",
+   "o": [
+    "controlekosten omdat een afspraak nagegaan moet worden",
+    "afschrijvingskosten die bij een machine horen",
+    "belastingen op de verkoop van een product",
+    "zoekkosten"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Transactiekosten zijn kosten van zoeken, onderhandelen en controleren. Bij informatieasymmetrie weet een partij meer dan de ander. Een koper die de kwaliteit niet kan zien, betaalt de gemiddelde kwaliteit.",
+   "uo": [
+    "Koos je controlekosten omdat een afspraak nagegaan moet worden? Dan is dat een andere soort kosten. Zoeken noemen we zoekkosten.",
+    "Koos je afschrijvingskosten die bij een machine horen? Dan horen bij productie. Zoeken van informatie heet zoekkosten.",
+    "Koos je belastingen op de verkoop van een product? Dan is dat een overheidsheffing. Zoeken van informatie heet zoekkosten.",
+    "Klopt: zoeken, dus het antwoord is zoekkosten. Dit is de juiste stap in de som."
+   ],
+   "uh": "Welke kosten horen bij het zoeken naar een goede leverancier?"
+  },
+  {
+   "v": "Welke kosten ontstaan bij het nagaan of de ander zich aan de afspraak houdt?",
+   "o": [
+    "controlekosten",
+    "zoekkosten bij het vinden van een geschikte partner",
+    "onderhandelingskosten bij het sluiten van het contract",
+    "de kosten van de verzending van een pakket"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Transactiekosten zijn kosten van zoeken, onderhandelen en controleren. Bij informatieasymmetrie weet een partij meer dan de ander. Een koper die de kwaliteit niet kan zien, betaalt de gemiddelde kwaliteit.",
+   "uo": [
+    "Klopt: controle, dus het antwoord is controlekosten.",
+    "Koos je zoekkosten bij het vinden van een geschikte partner? Dan gaa je dat om het vinden van informatie. Nagaan heet controlekosten.",
+    "Koos je onderhandelingskosten bij het sluiten van het contract? Dan gaa je dat om het maken van afspraken. Nagaan heet controlekosten.",
+    "Koos je de kosten van de verzending van een pakket? Dan zijn dat gewone leveringskosten. Nagaan heet controlekosten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke kosten ontstaan bij het nagaan of de ander zich aan de afspraak houdt?"
+  },
+  {
+   "v": "Wanneer is er sprake van informatieasymmetrie?",
+   "o": [
+    "als beide partijen precies dezelfde informatie hebben",
+    "als de prijs van het product plotseling stijgt",
+    "als de ene partij meer weet dan de andere partij",
+    "als er maar één aanbieder op de markt is"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 2,
+   "u": "Transactiekosten zijn kosten van zoeken, onderhandelen en controleren. Bij informatieasymmetrie weet een partij meer dan de ander. Een koper die de kwaliteit niet kan zien, betaalt de gemiddelde kwaliteit.",
+   "uo": [
+    "Koos je als beide partijen precies dezelfde informatie hebben? Dan is er juist symmetrie. Asymmetrie betekent een verschil in kennis.",
+    "Koos je als de prijs van het product plotseling stijgt? Dan heef je dat met de prijs te maken. Asymmetrie gaat over informatie.",
+    "Klopt: ongelijke informatie, dus het antwoord is als de ene partij meer weet dan de andere partij.",
+    "Koos je als er maar één aanbieder op de markt is? Dan is dat monopolie. Asymmetrie gaat over informatie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wanneer is er sprake van informatieasymmetrie?"
+  },
+  {
+   "v": "Wat betaalt een koper die de kwaliteit niet kan zien, gemiddeld?",
+   "o": [
+    "altijd de prijs van de beste kwaliteit op de markt",
+    "de prijs van de gemiddelde kwaliteit",
+    "altijd de prijs van de slechtste kwaliteit op de markt",
+    "de prijs die de verkoper nodig heeft om winst te maken"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 3,
+   "u": "Transactiekosten zijn kosten van zoeken, onderhandelen en controleren. Bij informatieasymmetrie weet een partij meer dan de ander. Een koper die de kwaliteit niet kan zien, betaalt de gemiddelde kwaliteit.",
+   "uo": [
+    "Koos je altijd de prijs van de beste kwaliteit op de markt? Dan is dat te gunstig voor de verkoper. Hij gaat uit van de gemiddelde kwaliteit.",
+    "Klopt: gemiddeld, dus het antwoord is de prijs van de gemiddelde kwaliteit.",
+    "Koos je altijd de prijs van de slechtste kwaliteit op de markt? Dan zou hij dan te weinig bieden voor goede producten. Hij gaat uit van de gemiddelde kwaliteit.",
+    "Koos je de prijs die de verkoper nodig heeft om winst te maken? Dan ken je de koper die kosten niet eens. Hij gaat uit van de gemiddelde kwaliteit."
+   ],
+   "uh": "Wat betaalt een koper die de kwaliteit niet kan zien, gemiddeld?"
+  },
+  {
+   "v": "Welk middel laat een verkoper met een goed product de kwaliteit zien?",
+   "o": [
+    "een hogere prijs zonder toelichting op de kwaliteit",
+    "een advertentie met alleen een foto van het product",
+    "een bericht dat het product binnenkort uitverkocht is",
+    "een garantie of keurmerk dat de kwaliteit zichtbaar maakt"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 4,
+   "u": "Transactiekosten zijn kosten van zoeken, onderhandelen en controleren. Bij informatieasymmetrie weet een partij meer dan de ander. Een koper die de kwaliteit niet kan zien, betaalt de gemiddelde kwaliteit.",
+   "uo": [
+    "Koos je een hogere prijs zonder toelichting op de kwaliteit? Dan zeg je een prijs op zich niets over kwaliteit. Een signaal toont de kwaliteit.",
+    "Koos je een advertentie met alleen een foto van het product? Dan kan iedere verkoper plaatsen, ook bij slechte kwaliteit. Een signaal is lastig na te doen.",
+    "Koos je een bericht dat het product binnenkort uitverkocht is? Dan zeg je niets over kwaliteit. Een signaal toont de kwaliteit.",
+    "Klopt: signaal, dus het antwoord is een garantie of keurmerk dat de kwaliteit zichtbaar maakt."
+   ],
+   "uh": "Welk middel laat een verkoper met een goed product de kwaliteit zien?"
+  },
+  {
+   "v": "Waarom ontstaan er transactiekosten bij onvolledige informatie?",
+   "o": [
+    "informatie zoeken en controleren kost tijd en geld",
+    "omdat de prijs altijd te hoog wordt vastgesteld",
+    "omdat de overheid belasting heft op elke ruil",
+    "omdat producenten hun kosten niet kunnen berekenen"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 0,
+   "u": "Transactiekosten zijn kosten van zoeken, onderhandelen en controleren. Bij informatieasymmetrie weet een partij meer dan de ander. Een koper die de kwaliteit niet kan zien, betaalt de gemiddelde kwaliteit.",
+   "uo": [
+    "Klopt: kosten, dus het antwoord is informatie zoeken en controleren kost tijd en geld.",
+    "Koos je omdat de prijs altijd te hoog wordt vastgesteld? Dan is dat niet de oorzaak. De kosten ontstaan door het zoeken naar informatie.",
+    "Koos je omdat de overheid belasting heft op elke ruil? Dan is dat een belasting. Transactiekosten ontstaan door ontbrekende informatie.",
+    "Koos je omdat producenten hun kosten niet kunnen berekenen? Dan is dat een ander probleem. Transactiekosten ontstaan door ontbrekende informatie."
+   ],
+   "uh": "Waarom ontstaan er transactiekosten bij onvolledige informatie?",
+   "ctx": "Bij onvolledige informatie weten partijen niet alles over prijs, kwaliteit of betrouwbaarheid. Informatie verzamelen kost tijd en geld. Die kosten van het tot stand brengen en naleven van een ruil heten transactiekosten."
+  },
+  {
+   "v": "Wat gebeurt er met de transactiekosten als informatie makkelijker te vinden is?",
+   "o": [
+    "ze stijgen, want er is meer informatie om te verwerken",
+    "ze blijven gelijk, omdat de ruil zelf niets verandert",
+    "ze dalen, want het zoeken kost minder tijd en geld",
+    "ze verdwijnen volledig, ook de controlekosten"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Transactiekosten zijn kosten van zoeken, onderhandelen en controleren. Bij informatieasymmetrie weet een partij meer dan de ander. Een koper die de kwaliteit niet kan zien, betaalt de gemiddelde kwaliteit.",
+   "uo": [
+    "Koos je ze stijgen, want er is meer informatie om te verwerken? Dan is dat niet het gevolg. Makkelijker zoeken verlaagt de kosten.",
+    "Koos je ze blijven gelijk, omdat de ruil zelf niets verandert? Dan is dat niet zo. Makkelijker zoeken verlaagt de zoekkosten.",
+    "Klopt: dalen, dus het antwoord is ze dalen, want het zoeken kost minder tijd en geld.",
+    "Koos je ze verdwijnen volledig, ook de controlekosten? Dan verdwijnen niet alle kosten. Ze dalen alleen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat gebeurt er met de transactiekosten als informatie makkelijker te vinden is?",
+   "ctx": "Bij onvolledige informatie weten partijen niet alles over prijs, kwaliteit of betrouwbaarheid. Informatie verzamelen kost tijd en geld. Die kosten van het tot stand brengen en naleven van een ruil heten transactiekosten."
+  },
+  {
+   "v": "Een bedrijf laat een contract door een jurist opstellen. Welke kosten zijn dat?",
+   "o": [
+    "zoekkosten omdat het bedrijf informatie verzamelt",
+    "onderhandelings- en contractkosten",
+    "controlekosten omdat de naleving gecontroleerd wordt",
+    "productiekosten omdat het bedrijf iets maakt"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Transactiekosten zijn kosten van zoeken, onderhandelen en controleren. Bij informatieasymmetrie weet een partij meer dan de ander. Een koper die de kwaliteit niet kan zien, betaalt de gemiddelde kwaliteit.",
+   "uo": [
+    "Koos je zoekkosten omdat het bedrijf informatie verzamelt? Dan is dat het zoeken naar informatie. Een contract opstellen valt onder contractkosten.",
+    "Klopt: contract, dus het antwoord is onderhandelings- en contractkosten.",
+    "Koos je controlekosten omdat de naleving gecontroleerd wordt? Dan is dat het nagaan van afspraken. Het opstellen valt onder contractkosten.",
+    "Koos je productiekosten omdat het bedrijf iets maakt? Dan is dat niet het geval. Een contract opstellen valt onder contractkosten."
+   ],
+   "uh": "Een bedrijf laat een contract door een jurist opstellen. Welke kosten zijn dat?",
+   "ctx": "Transactiekosten zijn er in drie vormen: zoekkosten (informatie en partners zoeken), onderhandelings- en contractkosten (afspraken maken en vastleggen) en controlekosten (nagaan of de ander zich aan de afspraak houdt)."
+  },
+  {
+   "v": "Een inkoper bezoekt elk kwartaal de fabriek van een leverancier. Welke kosten zijn dat?",
+   "o": [
+    "zoekkosten omdat hij zoekt naar een nieuwe leverancier",
+    "onderhandelingskosten omdat hij prijzen afspreekt",
+    "transportkosten omdat hij moet reizen",
+    "controlekosten"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Transactiekosten zijn kosten van zoeken, onderhandelen en controleren. Bij informatieasymmetrie weet een partij meer dan de ander. Een koper die de kwaliteit niet kan zien, betaalt de gemiddelde kwaliteit.",
+   "uo": [
+    "Koos je zoekkosten omdat hij zoekt naar een nieuwe leverancier? Dan zoek je hij geen nieuwe leverancier. Het nagaan van afspraken is controle.",
+    "Koos je onderhandelingskosten omdat hij prijzen afspreekt? Dan is er geen onderhandeling. Het nagaan van afspraken is controle.",
+    "Koos je transportkosten omdat hij moet reizen? Dan is reizen niet het doel. Het nagaan van afspraken is controle. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: nagaan, dus het antwoord is controlekosten. Dit is de juiste stap in de som."
+   ],
+   "uh": "Een inkoper bezoekt elk kwartaal de fabriek van een leverancier. Welke kosten zijn dat?",
+   "ctx": "Transactiekosten zijn er in drie vormen: zoekkosten (informatie en partners zoeken), onderhandelings- en contractkosten (afspraken maken en vastleggen) en controlekosten (nagaan of de ander zich aan de afspraak houdt)."
+  },
+  {
+   "v": "Wie heeft bij een tweedehands auto meestal de informatievoorsprong?",
+   "o": [
+    "de verkoper, die de gebreken kent",
+    "de koper, die de auto nog niet gebruikt heeft",
+    "de overheid, die de wegenbelasting int",
+    "de fabrikant, die de auto vijf jaar geleden maakte"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Transactiekosten zijn kosten van zoeken, onderhandelen en controleren. Bij informatieasymmetrie weet een partij meer dan de ander. Een koper die de kwaliteit niet kan zien, betaalt de gemiddelde kwaliteit.",
+   "uo": [
+    "Klopt: verkoper, dus het antwoord is de verkoper, die de gebreken kent.",
+    "Koos je de koper, die de auto nog niet gebruikt heeft? Dan ken je de koper de gebreken niet. De verkoper heeft de voorsprong.",
+    "Koos je de overheid, die de wegenbelasting int? Dan weet je de overheid niet meer over de auto. De verkoper heeft de voorsprong.",
+    "Koos je de fabrikant, die de auto vijf jaar geleden maakte? Dan weet je de fabrikant niets van het gebruik. De verkoper heeft de voorsprong."
+   ],
+   "uh": "Wie heeft bij een tweedehands auto meestal de informatievoorsprong?",
+   "ctx": "Bij informatieasymmetrie weet de ene partij meer dan de andere over de kwaliteit of het gedrag. De verkoper van een tweedehands auto kent de gebreken, de koper meestal niet. De partij met voorsprong kan dat voordeel gebruiken."
+  },
+  {
+   "v": "Waarom is informatieasymmetrie een probleem voor de partij met de achterstand?",
+   "o": [
+    "hij krijgt automatisch altijd korting op de prijs",
+    "hij heeft een vast voordeel op de verkoper",
+    "hij kan de kwaliteit niet beoordelen en riskeert te veel te betalen",
+    "hij hoeft geen enkele kosten voor informatie te maken"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Transactiekosten zijn kosten van zoeken, onderhandelen en controleren. Bij informatieasymmetrie weet een partij meer dan de ander. Een koper die de kwaliteit niet kan zien, betaalt de gemiddelde kwaliteit.",
+   "uo": [
+    "Koos je hij krijgt automatisch altijd korting op de prijs? Dan is dat niet het geval. Met achterstand loopt hij een risico.",
+    "Koos je hij heeft een vast voordeel op de verkoper? Dan is dat het tegendeel. De verkoper heeft het voordeel. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: achterstand, dus het antwoord is hij kan de kwaliteit niet beoordelen en riskeert te veel te betalen.",
+    "Koos je hij hoeft geen enkele kosten voor informatie te maken? Dan maak je hij juist extra kosten om informatie te zoeken."
+   ],
+   "uh": "Waarom is informatieasymmetrie een probleem voor de partij met de achterstand?",
+   "ctx": "Bij informatieasymmetrie weet de ene partij meer dan de andere over de kwaliteit of het gedrag. De verkoper van een tweedehands auto kent de gebreken, de koper meestal niet. De partij met voorsprong kan dat voordeel gebruiken."
+  },
+  {
+   "v": "Waarom haken verkopers van goede producten af als kopers de kwaliteit niet zien?",
+   "o": [
+    "omdat goede producten niet verkocht mogen worden",
+    "ze krijgen de gemiddelde prijs, die lager is dan de waarde",
+    "omdat de kosten van goede producten altijd lager zijn",
+    "omdat kopers alleen de slechte producten bezoeken"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Transactiekosten zijn kosten van zoeken, onderhandelen en controleren. Bij informatieasymmetrie weet een partij meer dan de ander. Een koper die de kwaliteit niet kan zien, betaalt de gemiddelde kwaliteit.",
+   "uo": [
+    "Koos je omdat goede producten niet verkocht mogen worden? Dan bestaa je zo'n regel niet. Ze krijgen een prijs die te laag is.",
+    "Klopt: afhaken, dus het antwoord is ze krijgen de gemiddelde prijs, die lager is dan de waarde.",
+    "Koos je omdat de kosten van goede producten altijd lager zijn? Dan is dat niet de reden. Ze krijgen een prijs die te laag is.",
+    "Koos je omdat kopers alleen de slechte producten bezoeken? Dan is dat niet de oorzaak. Ze krijgen een prijs die te laag is."
+   ],
+   "uh": "Waarom haken verkopers van goede producten af als kopers de kwaliteit niet zien?",
+   "ctx": "Als kopers de kwaliteit niet kunnen zien, betalen ze de gemiddelde kwaliteit. Verkopers van goede producten krijgen dan te weinig en haken af. De gemiddelde kwaliteit daalt en de markt kan zelfs kleiner worden of verdwijnen."
+  },
+  {
+   "v": "Wat gebeurt er met de gemiddelde kwaliteit als de goede verkopers afhaken?",
+   "o": [
+    "de gemiddelde kwaliteit stijgt omdat de overblijvers beter zijn",
+    "de gemiddelde kwaliteit blijft precies hetzelfde",
+    "de gemiddelde kwaliteit is niet meer te bepalen",
+    "de gemiddelde kwaliteit daalt"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Transactiekosten zijn kosten van zoeken, onderhandelen en controleren. Bij informatieasymmetrie weet een partij meer dan de ander. Een koper die de kwaliteit niet kan zien, betaalt de gemiddelde kwaliteit.",
+   "uo": [
+    "Koos je de gemiddelde kwaliteit stijgt omdat de overblijvers beter zijn? Dan blijven juist de slechtere producten over. De kwaliteit daalt.",
+    "Koos je de gemiddelde kwaliteit blijft precies hetzelfde? Dan verander je de samenstelling. De kwaliteit daalt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de gemiddelde kwaliteit is niet meer te bepalen? Dan blijf je ze bepaalbaar. De kwaliteit daalt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: daalt, dus het antwoord is de gemiddelde kwaliteit daalt."
+   ],
+   "uh": "Wat gebeurt er met de gemiddelde kwaliteit als de goede verkopers afhaken?",
+   "ctx": "Als kopers de kwaliteit niet kunnen zien, betalen ze de gemiddelde kwaliteit. Verkopers van goede producten krijgen dan te weinig en haken af. De gemiddelde kwaliteit daalt en de markt kan zelfs kleiner worden of verdwijnen."
+  },
+  {
+   "v": "Waarom is een garantie een goed signaal van kwaliteit?",
+   "o": [
+    "een verkoper met een slecht product kan zich die garantie niet veroorloven",
+    "elke verkoper kan een garantie even goedkoop geven",
+    "een garantie verhoogt altijd de prijs van de producten",
+    "een garantie is verplicht in de wet voor alle producten"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "Transactiekosten zijn kosten van zoeken, onderhandelen en controleren. Bij informatieasymmetrie weet een partij meer dan de ander. Een koper die de kwaliteit niet kan zien, betaalt de gemiddelde kwaliteit.",
+   "uo": [
+    "Klopt: signaal, dus het antwoord is een verkoper met een slecht product kan zich die garantie niet veroorloven.",
+    "Koos je elke verkoper kan een garantie even goedkoop geven? Dan zou een garantie dan niets onderscheiden. Een signaal moet voor slechte verkopers duur zijn.",
+    "Koos je een garantie verhoogt altijd de prijs van de producten? Dan gaa je het niet om de prijsstijging. Een signaal moet kwaliteit aantonen.",
+    "Koos je een garantie is verplicht in de wet voor alle producten? Dan zou iedereen hem moeten geven en zegt hij niets over kwaliteit."
+   ],
+   "uh": "Waarom is een garantie een goed signaal van kwaliteit?",
+   "ctx": "Een garantie, een keurmerk of een goede reputatie zijn signalen: een verkoper met een goed product laat zien dat hij zich dat kan veroorloven. Een koper kan ook zelf informatie zoeken, zoals een keuring laten uitvoeren (screening)."
+  },
+  {
+   "v": "Welke handeling is screening door de koper?",
+   "o": [
+    "het tonen van een keurmerk door de verkoper",
+    "het verlagen van de prijs door de verkoper",
+    "zelf informatie verzamelen, bijvoorbeeld een keuring laten doen",
+    "het vragen om een garantie bij de aankoop"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Transactiekosten zijn kosten van zoeken, onderhandelen en controleren. Bij informatieasymmetrie weet een partij meer dan de ander. Een koper die de kwaliteit niet kan zien, betaalt de gemiddelde kwaliteit.",
+   "uo": [
+    "Koos je het tonen van een keurmerk door de verkoper? Dan is dat een signaal van de verkoper. Screening doet de koper. Zo hoort het: keuren.",
+    "Koos je het verlagen van de prijs door de verkoper? Dan is dat een prijsmaatregel. Screening doet de koper. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: keuren, dus het antwoord is zelf informatie verzamelen, bijvoorbeeld een keuring laten doen.",
+    "Koos je het vragen om een garantie bij de aankoop? Dan is dat vragen om een signaal. Screening is zelf onderzoek doen."
+   ],
+   "uh": "Welke handeling is screening door de koper?",
+   "ctx": "Een garantie, een keurmerk of een goede reputatie zijn signalen: een verkoper met een goed product laat zien dat hij zich dat kan veroorloven. Een koper kan ook zelf informatie zoeken, zoals een keuring laten uitvoeren (screening)."
+  },
+  {
+   "v": "Hoe hoog zijn de transactiekosten van Marit in euro?",
+   "o": [
+    "80 euro in totaal, alleen de kosten van de keuring",
+    "170 euro in totaal",
+    "90 euro in totaal, alleen de waarde van de tijd",
+    "1 200 euro in totaal, omdat 6 × 15 × 80 wordt vermenigvuldigd"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "Transactiekosten zijn kosten van zoeken, onderhandelen en controleren. Bij informatieasymmetrie weet een partij meer dan de ander. Een koper die de kwaliteit niet kan zien, betaalt de gemiddelde kwaliteit.",
+   "uo": [
+    "Koos je 80 euro in totaal, alleen de kosten van de keuring? Dan mis je de tijdskosten van de koper: 6 uur × 15 euro = 90 euro komt erbij.",
+    "Klopt: 80 + 6 × 15, dus het antwoord is 170 euro in totaal.",
+    "Koos je 90 euro in totaal, alleen de waarde van de tijd? Dan zijn de keuringskosten van 80 euro niet meegeteld. De totale kosten zijn 80 + 90 = 170.",
+    "Koos je 1 200 euro in totaal, omdat 6 × 15 × 80 wordt vermenigvuldigd? Dan is dat een rekenfout met vermenigvuldigen. De totale kosten zijn 80 + 90 = 170."
+   ],
+   "uh": "Hoe hoog zijn de transactiekosten van Marit in euro?",
+   "ctx": "Marit zoekt een tweedehands scooter. Ze kijkt op drie websites, belt twee verkopers en laat de scooter keuren voor 80 euro. Ze besteedt daar in totaal zes uur aan, die ze op 15 euro per uur waardeert."
+  },
+  {
+   "v": "Welke kosten zijn het bellen en zoeken op websites van Marit?",
+   "o": [
+    "controlekosten, omdat ze afspraken nagaat",
+    "contractkosten, omdat ze een overeenkomst opstelt",
+    "productiekosten, omdat ze iets maakt",
+    "zoekkosten"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Transactiekosten zijn kosten van zoeken, onderhandelen en controleren. Bij informatieasymmetrie weet een partij meer dan de ander. Een koper die de kwaliteit niet kan zien, betaalt de gemiddelde kwaliteit.",
+   "uo": [
+    "Koos je controlekosten, omdat ze afspraken nagaat? Dan gaa je het niet om nagaan. Zoeken en bellen zijn zoekkosten. Zo hoort het: zoeken.",
+    "Koos je contractkosten, omdat ze een overeenkomst opstelt? Dan stel je ze geen contract op. Zoeken en bellen zijn zoekkosten.",
+    "Koos je productiekosten, omdat ze iets maakt? Dan maak je ze niets. Zoeken en bellen zijn zoekkosten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: zoeken, dus het antwoord is zoekkosten. Dit is de juiste stap in de som."
+   ],
+   "uh": "Welke kosten zijn het bellen en zoeken op websites van Marit?",
+   "ctx": "Marit zoekt een tweedehands scooter. Ze kijkt op drie websites, belt twee verkopers en laat de scooter keuren voor 80 euro. Ze besteedt daar in totaal zes uur aan, die ze op 15 euro per uur waardeert."
+  },
+  {
+   "v": "Waarom laat Marit de scooter keuren?",
+   "o": [
+    "om de informatieachterstand over de kwaliteit te verkleinen",
+    "om de verkoper een hogere prijs te laten vragen",
+    "om transactiekosten te vermijden die ze anders niet maakt",
+    "omdat een keuring wettelijk altijd verplicht is"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 0,
+   "u": "Transactiekosten zijn kosten van zoeken, onderhandelen en controleren. Bij informatieasymmetrie weet een partij meer dan de ander. Een koper die de kwaliteit niet kan zien, betaalt de gemiddelde kwaliteit.",
+   "uo": [
+    "Klopt: screening, dus het antwoord is om de informatieachterstand over de kwaliteit te verkleinen.",
+    "Koos je om de verkoper een hogere prijs te laten vragen? Dan verlaag je dat het risico voor haar, niet de prijs. Ze wil informatie.",
+    "Koos je om transactiekosten te vermijden die ze anders niet maakt? Dan kos je de keuring zelf geld. Ze wil informatie.",
+    "Koos je omdat een keuring wettelijk altijd verplicht is? Dan is dat niet zo. Ze wil informatie over de kwaliteit. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom laat Marit de scooter keuren?",
+   "ctx": "Marit zoekt een tweedehands scooter. Ze kijkt op drie websites, belt twee verkopers en laat de scooter keuren voor 80 euro. Ze besteedt daar in totaal zes uur aan, die ze op 15 euro per uur waardeert."
+  },
+  {
+   "v": "Wat is de verwachte waarde van een auto voor een koper die het verschil niet ziet?",
+   "o": [
+    "10 000 euro, de waarde van een goede auto",
+    "4 000 euro, de waarde van een slechte auto",
+    "7 000 euro",
+    "14 000 euro, de som van beide waarden"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Transactiekosten zijn kosten van zoeken, onderhandelen en controleren. Bij informatieasymmetrie weet een partij meer dan de ander. Een koper die de kwaliteit niet kan zien, betaalt de gemiddelde kwaliteit.",
+   "uo": [
+    "Koos je 10 000 euro, de waarde van een goede auto? Dan is dat de goede auto. Hij weegt beide soorten. Zo hoort het: 0,5 × 10 000 + 0,5 × 4 000.",
+    "Koos je 4 000 euro, de waarde van een slechte auto? Dan is dat de slechte auto. Hij weegt beide soorten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 0,5 × 10 000 + 0,5 × 4 000, dus het antwoord is 7 000 euro.",
+    "Koos je 14 000 euro, de som van beide waarden? Dan tel je op in plaats van te middelen. Het gemiddelde is 7 000. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat is de verwachte waarde van een auto voor een koper die het verschil niet ziet?",
+   "ctx": "Op een markt voor tweedehands auto's is de helft van de auto's goed (waarde 10 000 euro) en de helft slecht (waarde 4 000 euro). Kopers kunnen het verschil niet zien, verkopers wel. Goede verkopers willen minstens 8 000 euro."
+  },
+  {
+   "v": "Wat gebeurt er met de goede verkopers als kopers 7 000 euro bieden?",
+   "o": [
+    "ze verkopen graag, want 7 000 is meer dan 4 000",
+    "ze haken af, want ze willen minstens 8 000 euro",
+    "ze verlagen hun grens naar 4 000 euro",
+    "ze verkopen alleen aan kopers die in contanten betalen"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Transactiekosten zijn kosten van zoeken, onderhandelen en controleren. Bij informatieasymmetrie weet een partij meer dan de ander. Een koper die de kwaliteit niet kan zien, betaalt de gemiddelde kwaliteit.",
+   "uo": [
+    "Koos je ze verkopen graag, want 7 000 is meer dan 4 000? Dan is dat niet hun grens. Ze willen minstens 8 000 euro. Zo hoort het: afhaken.",
+    "Klopt: afhaken, dus het antwoord is ze haken af, want ze willen minstens 8 000 euro.",
+    "Koos je ze verlagen hun grens naar 4 000 euro? Dan is dat niet logisch. Ze willen minstens 8 000 euro. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze verkopen alleen aan kopers die in contanten betalen? Dan speel je dat geen rol. Ze willen minstens 8 000 euro."
+   ],
+   "uh": "Wat gebeurt er met de goede verkopers als kopers 7 000 euro bieden?",
+   "ctx": "Op een markt voor tweedehands auto's is de helft van de auto's goed (waarde 10 000 euro) en de helft slecht (waarde 4 000 euro). Kopers kunnen het verschil niet zien, verkopers wel. Goede verkopers willen minstens 8 000 euro."
+  },
+  {
+   "v": "Welke auto's blijven over op de markt nadat de goede verkopers zijn afgehaakt?",
+   "o": [
+    "alleen de goede auto's met een waarde van 10 000 euro",
+    "evenveel goede als slechte auto's, zoals eerst",
+    "geen enkele auto, de markt verdwijnt altijd direct",
+    "alleen de slechte auto's met een waarde van 4 000 euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "Transactiekosten zijn kosten van zoeken, onderhandelen en controleren. Bij informatieasymmetrie weet een partij meer dan de ander. Een koper die de kwaliteit niet kan zien, betaalt de gemiddelde kwaliteit.",
+   "uo": [
+    "Koos je alleen de goede auto's met een waarde van 10 000 euro? Dan haken de goede verkopers juist af. Alleen slechte blijven.",
+    "Koos je evenveel goede als slechte auto's, zoals eerst? Dan is die verdeling verstoord. Alleen slechte blijven. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je geen enkele auto, de markt verdwijnt altijd direct? Dan blijven de slechte nog over. Daardoor daalt de kwaliteit.",
+    "Klopt: slecht, dus het antwoord is alleen de slechte auto's met een waarde van 4 000 euro."
+   ],
+   "uh": "Welke auto's blijven over op de markt nadat de goede verkopers zijn afgehaakt?",
+   "ctx": "Op een markt voor tweedehands auto's is de helft van de auto's goed (waarde 10 000 euro) en de helft slecht (waarde 4 000 euro). Kopers kunnen het verschil niet zien, verkopers wel. Goede verkopers willen minstens 8 000 euro."
+  },
+  {
+   "v": "Welke partij heeft hier de informatievoorsprong?",
+   "o": [
+    "de klant, die zijn gezondheid kent",
+    "de verzekeraar, die de gezondheid van de klant kent",
+    "de overheid, die zorgkosten betaalt",
+    "de arts, die de verzekering uitvoert"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Transactiekosten zijn kosten van zoeken, onderhandelen en controleren. Bij informatieasymmetrie weet een partij meer dan de ander. Een koper die de kwaliteit niet kan zien, betaalt de gemiddelde kwaliteit.",
+   "uo": [
+    "Klopt: klant, dus het antwoord is de klant, die zijn gezondheid kent.",
+    "Koos je de verzekeraar, die de gezondheid van de klant kent? Dan ken je die de klant niet. Hij weet het bij het afsluiten niet.",
+    "Koos je de overheid, die zorgkosten betaalt? Dan is die niet betrokken bij het contract. De klant weet het. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de arts, die de verzekering uitvoert? Dan verzeker je die niet. De klant weet meer. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke partij heeft hier de informatievoorsprong?",
+   "ctx": "Een zorgverzekeraar biedt een verzekering aan zonder gezondheidsvragen. Mensen die weten dat ze vaak naar de dokter gaan, nemen de verzekering eerder dan gezonde mensen. De verzekeraar weet dat niet bij het afsluiten."
+  },
+  {
+   "v": "Wat gebeurt er met de gemiddelde zorgkosten van de verzekerden?",
+   "o": [
+    "ze dalen, want vooral gezonde mensen verzekeren zich",
+    "ze blijven gelijk aan het landelijk gemiddelde",
+    "ze stijgen, want vooral mensen met hoge zorgkosten verzekeren zich",
+    "ze verdwijnen, want er zijn geen klanten"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Transactiekosten zijn kosten van zoeken, onderhandelen en controleren. Bij informatieasymmetrie weet een partij meer dan de ander. Een koper die de kwaliteit niet kan zien, betaalt de gemiddelde kwaliteit.",
+   "uo": [
+    "Koos je ze dalen, want vooral gezonde mensen verzekeren zich? Dan is dat het tegendeel. Vooral mensen met hoge kosten nemen de polis.",
+    "Koos je ze blijven gelijk aan het landelijk gemiddelde? Dan is de groep niet representatief. De kosten stijgen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: stijgen, dus het antwoord is ze stijgen, want vooral mensen met hoge zorgkosten verzekeren zich.",
+    "Koos je ze verdwijnen, want er zijn geen klanten? Dan blijf je er een groep klanten over. De kosten stijgen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat gebeurt er met de gemiddelde zorgkosten van de verzekerden?",
+   "ctx": "Een zorgverzekeraar biedt een verzekering aan zonder gezondheidsvragen. Mensen die weten dat ze vaak naar de dokter gaan, nemen de verzekering eerder dan gezonde mensen. De verzekeraar weet dat niet bij het afsluiten."
+  },
+  {
+   "v": "Hoe kan de verzekeraar de informatieachterstand verkleinen?",
+   "o": [
+    "door de premie voor iedereen met 1 euro te verlagen",
+    "met gezondheidsvragen of een keuring bij het afsluiten",
+    "door geen enkele klant meer te accepteren",
+    "door de polis in de krant aan te prijzen"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Transactiekosten zijn kosten van zoeken, onderhandelen en controleren. Bij informatieasymmetrie weet een partij meer dan de ander. Een koper die de kwaliteit niet kan zien, betaalt de gemiddelde kwaliteit.",
+   "uo": [
+    "Koos je door de premie voor iedereen met 1 euro te verlagen? Dan verklein je dat de achterstand niet. Hij moet informatie krijgen.",
+    "Klopt: screening, dus het antwoord is met gezondheidsvragen of een keuring bij het afsluiten.",
+    "Koos je door geen enkele klant meer te accepteren? Dan is dat geen oplossing. Hij moet informatie krijgen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je door de polis in de krant aan te prijzen? Dan lever je dat geen informatie op. Hij moet informatie krijgen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe kan de verzekeraar de informatieachterstand verkleinen?",
+   "ctx": "Een zorgverzekeraar biedt een verzekering aan zonder gezondheidsvragen. Mensen die weten dat ze vaak naar de dokter gaan, nemen de verzekering eerder dan gezonde mensen. De verzekeraar weet dat niet bij het afsluiten."
+  },
+  {
+   "v": "Welke extra kosten maakt de verzekeraar als hij vragen stelt of keuringen eist?",
+   "o": [
+    "afschrijvingskosten op gebouwen",
+    "loonkosten in de productie",
+    "belastingen op de polis",
+    "zoek- en controlekosten"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Transactiekosten zijn kosten van zoeken, onderhandelen en controleren. Bij informatieasymmetrie weet een partij meer dan de ander. Een koper die de kwaliteit niet kan zien, betaalt de gemiddelde kwaliteit.",
+   "uo": [
+    "Koos je afschrijvingskosten op gebouwen? Dan horen die bij kapitaalgoederen. Vragen en keuren zijn zoek- en controlekosten.",
+    "Koos je loonkosten in de productie? Dan horen die bij productie. Vragen en keuren zijn zoek- en controlekosten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je belastingen op de polis? Dan is dat een heffing. Vragen en keuren zijn zoek- en controlekosten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: kosten, dus het antwoord is zoek- en controlekosten."
+   ],
+   "uh": "Welke extra kosten maakt de verzekeraar als hij vragen stelt of keuringen eist?",
+   "ctx": "Een zorgverzekeraar biedt een verzekering aan zonder gezondheidsvragen. Mensen die weten dat ze vaak naar de dokter gaan, nemen de verzekering eerder dan gezonde mensen. De verzekeraar weet dat niet bij het afsluiten."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Marit zoekt een tweedehands scooter. Ze kijkt op drie websites, belt twee verkopers en laat de scooter keuren voor 80 euro. Ze besteedt daar zes uur aan, die ze op 15 euro per uur waardeert. Ze noemt dit \"tijd die ik anders niet kwijt zou zijn\".",
+   "v": "Bereken de transactiekosten en noem een soort.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "80 + 6 × 15 = 170 euro (1p). Zoekkosten voor het zoeken en bellen (1p). De keuring verkleint de informatieachterstand (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Op een markt voor tweedehands auto's is de helft goed (waarde 10 000 euro) en de helft slecht (waarde 4 000 euro). Kopers kunnen het verschil niet zien, verkopers wel. Goede verkopers willen minstens 8 000 euro. Een koper bedenkt wat hij wil bieden.",
+   "v": "Bereken het bod van de koper en leg uit wat er met de markt gebeurt.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "0,5 × 10 000 + 0,5 × 4 000 = 7 000 (1p). Goede verkopers willen minstens 8 000 en haken af (1p). De gemiddelde kwaliteit daalt (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een zorgverzekeraar biedt een verzekering aan zonder gezondheidsvragen. Mensen die weten dat ze vaak naar de dokter gaan, nemen de verzekering eerder dan gezonde mensen. De verzekeraar weet dat niet bij het afsluiten en stelt de premie op het landelijke gemiddelde.",
+   "v": "Leg uit waarom dit een probleem is en geef een oplossing.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "De klant weet meer dan de verzekeraar (1p). Vooral mensen met hoge zorgkosten verzekeren zich, kosten stijgen (1p). Oplossing: vragen of keuring, screening (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een winkel geeft op zijn tweedehands laptops twee jaar garantie, terwijl concurrenten geen garantie geven. De eigenaar zegt dat dit hem veel kan kosten als de laptops niet deugen, maar dat klanten meer vertrouwen krijgen.",
+   "v": "Leg uit waarom de garantie een signaal is.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Een verkoper met slechte laptops kan zich de garantie niet veroorloven (1p). Het toont kwaliteit aan de kopers (1p). Daarmee verkleint hij de informatieachterstand (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Twee bedrijven sluiten een contract over de levering van machineonderdelen. Het ene bedrijf zet er een jurist op en laat elke maand bij de leverancier controleren of de afgesproken kwaliteit wordt geleverd. Dit kost veel tijd en geld.",
+   "v": "Noem twee soorten transactiekosten die hier voorkomen.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Contractkosten voor de jurist en het contract (1p). Controlekosten voor het nagaan van de kwaliteit (1p). Beide horen bij onvolledige informatie en wantrouwen (1p)."
+  }
+ ]
+}
