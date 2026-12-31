@@ -1,0 +1,661 @@
+{
+ "id": "F3",
+ "lo": "ec.F.3",
+ "gs": 2,
+ "naam": "Herhaalde spellen, reputatie en sociale normen",
+ "beschrijving": "Je legt uit waarom samenwerking in een herhaald spel een evenwicht kan zijn, hoe reputatie en sociale normen de pay-offs veranderen en wanneer samenwerken loont.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Herhaling en samenwerking",
+  "Straffen en belonen",
+  "Reputatie",
+  "Sociale normen",
+  "Rekenen aan samenwerken"
+ ],
+ "sam": "In een herhaald spel kan samenwerking een evenwicht zijn omdat afwijken later wordt bestraft. Een strategie als oog om oog kopieert de keuze van de ander. Reputatie en sociale normen verlagen de pay-off van afwijken. Samenwerken loont als de totale opbrengst groter is dan de eenmalige winst van afwijken plus de lagere opbrengst na de straf; meer resterende rondes versterken dat.",
+ "begrippen": [
+  {
+   "t": "Herhaald spel",
+   "d": "Hetzelfde spel meerdere keren."
+  },
+  {
+   "t": "Oog om oog",
+   "d": "Kopieer de vorige keuze van de ander."
+  },
+  {
+   "t": "Straf",
+   "d": "Latere vergelding voor afwijken."
+  },
+  {
+   "t": "Reputatie",
+   "d": "Verwachting op grond van gedrag."
+  },
+  {
+   "t": "Sociale norm",
+   "d": "Ongeschreven regel over gewenst gedrag."
+  },
+  {
+   "t": "Samenwerking",
+   "d": "Beide kiezen de samenwerkende optie."
+  },
+  {
+   "t": "Afwijken",
+   "d": "Eenzijdig anders kiezen."
+  },
+  {
+   "t": "Evenwicht",
+   "d": "Combinatie waarbij niemand wil afwijken."
+  },
+  {
+   "t": "Pay-off",
+   "d": "Uitkomst voor een speler."
+  },
+  {
+   "t": "Onbepaald spel",
+   "d": "Einde van het spel onbekend."
+  },
+  {
+   "t": "Schaamte",
+   "d": "Gevoel bij overtreden van een norm."
+  },
+  {
+   "t": "Toekomstige opbrengst",
+   "d": "Opbrengst in latere rondes."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Hoe heet het spel waarbij dezelfde spelers elkaar meerdere keren ontmoeten?",
+   "o": [
+    "een eenmalig spel",
+    "een herhaald spel",
+    "een sequentieel spel",
+    "een spelboom"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Bij een onbepaald herhaald spel kan de dreiging van straf in toekomstige rondes samenwerking lonend maken. Vergelijk de totale opbrengst van samenwerken met afwijken en de straf daarna.",
+   "uo": [
+    "Koos je een eenmalig spel? Dan is dat het tegendeel. Dezelfde spelers vaker is herhaald. Zo hoort het: herhaald.",
+    "Klopt: herhaald, dus het antwoord is een herhaald spel.",
+    "Koos je een sequentieel spel? Dan is dat volgorde in één spel. Meerdere keren is herhaald. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een spelboom? Dan is dat een voorstelling. Meerdere keren is herhaald. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe heet het spel waarbij dezelfde spelers elkaar meerdere keren ontmoeten?"
+  },
+  {
+   "v": "Waarom kan samenwerking in een herhaald spel een evenwicht zijn?",
+   "o": [
+    "omdat de pay-offs altijd gelijk zijn",
+    "omdat er geen spelers zijn",
+    "omdat afwijken verboden is",
+    "afwijken kan later worden bestraft"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Bij een onbepaald herhaald spel kan de dreiging van straf in toekomstige rondes samenwerking lonend maken. Vergelijk de totale opbrengst van samenwerken met afwijken en de straf daarna.",
+   "uo": [
+    "Koos je omdat de pay-offs altijd gelijk zijn? Dan is dat niet zo. Afwijken kan worden bestraft. Zo hoort het: straf.",
+    "Koos je omdat er geen spelers zijn? Dan is dat niet zo. Afwijken kan worden bestraft. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat afwijken verboden is? Dan is dat niet de reden. Afwijken kan worden bestraft. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: straf, dus het antwoord is afwijken kan later worden bestraft."
+   ],
+   "uh": "Waarom kan samenwerking in een herhaald spel een evenwicht zijn?"
+  },
+  {
+   "v": "Hoe begint de strategie ‘oog om oog’?",
+   "o": [
+    "met samenwerken",
+    "met afwijken",
+    "met willekeurig kiezen",
+    "met wachten"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Bij een onbepaald herhaald spel kan de dreiging van straf in toekomstige rondes samenwerking lonend maken. Vergelijk de totale opbrengst van samenwerken met afwijken en de straf daarna.",
+   "uo": [
+    "Klopt: begin goed, dus het antwoord is met samenwerken.",
+    "Koos je met afwijken? Dan is dat niet zo. Ze begint met samenwerken. Zo hoort het: begin goed.",
+    "Koos je met willekeurig kiezen? Dan is dat niet zo. Ze begint met samenwerken. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je met wachten? Dan is dat niet zo. Ze begint met samenwerken. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe begint de strategie ‘oog om oog’?"
+  },
+  {
+   "v": "Wat is reputatie?",
+   "o": [
+    "de pay-off in de matrix voor elke combinatie",
+    "het aantal rondes",
+    "wat anderen van je verwachten door je eerdere gedrag",
+    "een wettelijke regel"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 2,
+   "u": "Bij een onbepaald herhaald spel kan de dreiging van straf in toekomstige rondes samenwerking lonend maken. Vergelijk de totale opbrengst van samenwerken met afwijken en de straf daarna.",
+   "uo": [
+    "Koos je de pay-off in de matrix voor elke combinatie? Dan is dat niet zo. Reputatie is verwachting. Zo hoort het: verwachting.",
+    "Koos je het aantal rondes? Dan is dat niet zo. Reputatie is verwachting. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: verwachting, dus het antwoord is wat anderen van je verwachten door je eerdere gedrag.",
+    "Koos je een wettelijke regel? Dan is dat niet zo. Reputatie is verwachting. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat is reputatie?"
+  },
+  {
+   "v": "Wat zijn sociale normen?",
+   "o": [
+    "wettelijke straffen die een rechter oplegt",
+    "ongeschreven regels over gewenst gedrag",
+    "contracten tussen bedrijven",
+    "prijsafspraken"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 3,
+   "u": "Bij een onbepaald herhaald spel kan de dreiging van straf in toekomstige rondes samenwerking lonend maken. Vergelijk de totale opbrengst van samenwerken met afwijken en de straf daarna.",
+   "uo": [
+    "Koos je wettelijke straffen die een rechter oplegt? Dan zijn dat geschreven regels. Normen zijn ongeschreven. Zo hoort het: ongeschreven.",
+    "Klopt: ongeschreven, dus het antwoord is ongeschreven regels over gewenst gedrag.",
+    "Koos je contracten tussen bedrijven? Dan zijn dat geschreven afspraken. Normen zijn ongeschreven. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je prijsafspraken? Dan zijn dat geen normen. Normen zijn ongeschreven regels. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat zijn sociale normen?"
+  },
+  {
+   "v": "Wat doet een sociale norm met de pay-off van afwijken?",
+   "o": [
+    "die wordt hoger",
+    "die blijft gelijk",
+    "die verdwijnt",
+    "die wordt lager"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 3,
+   "u": "Bij een onbepaald herhaald spel kan de dreiging van straf in toekomstige rondes samenwerking lonend maken. Vergelijk de totale opbrengst van samenwerken met afwijken en de straf daarna.",
+   "uo": [
+    "Koos je die wordt hoger? Dan is dat het tegendeel. Ze wordt lager. Zo hoort het: schaamte.",
+    "Koos je die blijft gelijk? Dan is dat niet zo. Ze wordt lager. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je die verdwijnt? Dan is dat niet zo. Ze wordt lager. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: schaamte, dus het antwoord is die wordt lager."
+   ],
+   "uh": "Wat doet een sociale norm met de pay-off van afwijken?"
+  },
+  {
+   "v": "Wat telt zwaarder voor samenwerking: meer of minder resterende rondes?",
+   "o": [
+    "meer resterende rondes",
+    "minder resterende rondes",
+    "het maakt niet uit",
+    "alleen de eerste ronde"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 4,
+   "u": "Bij een onbepaald herhaald spel kan de dreiging van straf in toekomstige rondes samenwerking lonend maken. Vergelijk de totale opbrengst van samenwerken met afwijken en de straf daarna.",
+   "uo": [
+    "Klopt: toekomst, dus het antwoord is meer resterende rondes.",
+    "Koos je minder resterende rondes? Dan is dat het tegendeel. Meer rondes maakt samenwerken lonender. Zo hoort het: toekomst.",
+    "Koos je het maakt niet uit? Dan is dat niet zo. Meer rondes telt zwaarder. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je alleen de eerste ronde? Dan is dat niet zo. Meer rondes telt zwaarder. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat telt zwaarder voor samenwerking: meer of minder resterende rondes?"
+  },
+  {
+   "v": "Waarom is afwijken in een eenmalig spel dominant maar in een herhaald spel niet altijd?",
+   "o": [
+    "omdat de pay-offs veranderen zonder reden",
+    "omdat de spelers elkaar vergeten",
+    "afwijken kan later worden gestraft",
+    "omdat afwijken nooit meer loont"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Bij een onbepaald herhaald spel kan de dreiging van straf in toekomstige rondes samenwerking lonend maken. Vergelijk de totale opbrengst van samenwerken met afwijken en de straf daarna.",
+   "uo": [
+    "Koos je omdat de pay-offs veranderen zonder reden? Dan is dat niet de reden. Afwijken kan gestraft worden. Zo hoort het: toekomst.",
+    "Koos je omdat de spelers elkaar vergeten? Dan is dat het tegendeel. Ze onthouden. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: toekomst, dus het antwoord is afwijken kan later worden gestraft.",
+    "Koos je omdat afwijken nooit meer loont? Dan is dat niet zo. Het hangt af van de straf. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is afwijken in een eenmalig spel dominant maar in een herhaald spel niet altijd?",
+   "ctx": "In een eenmalig gevangenendilemma is afwijken dominant. In een herhaald spel spelen dezelfde spelers elkaar opnieuw tegen, zodat een keuze nu invloed heeft op wat de ander later doet. Daardoor kan samenwerking een evenwicht worden."
+  },
+  {
+   "v": "Wat doet een speler met ‘oog om oog’ als de ander afwijkt?",
+   "o": [
+    "hij blijft altijd samenwerken, wat de ander ook doet",
+    "hij kopieert de afwijking in de volgende ronde",
+    "hij verlaat het spel",
+    "hij kiest willekeurig"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Bij een onbepaald herhaald spel kan de dreiging van straf in toekomstige rondes samenwerking lonend maken. Vergelijk de totale opbrengst van samenwerken met afwijken en de straf daarna.",
+   "uo": [
+    "Koos je hij blijft altijd samenwerken, wat de ander ook doet? Dan is dat niet zo. Hij kopieert. Zo hoort het: kopiëren.",
+    "Klopt: kopiëren, dus het antwoord is hij kopieert de afwijking in de volgende ronde.",
+    "Koos je hij verlaat het spel? Dan is dat niet zo. Hij kopieert. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je hij kiest willekeurig? Dan is dat niet zo. Hij kopieert. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat doet een speler met ‘oog om oog’ als de ander afwijkt?",
+   "ctx": "Een strategie als ‘oog om oog’ (tit-for-tat) werkt zo: begin met samenwerken en kopieer daarna wat de ander de vorige ronde deed. Een strengere variant straft voor altijd na één afwijking. De dreiging van straf maakt afwijken onaantrekkelijk."
+  },
+  {
+   "v": "Waarom maakt de dreiging van straf afwijken onaantrekkelijk?",
+   "o": [
+    "omdat de straf direct in dezelfde ronde komt",
+    "omdat er geen winst is",
+    "omdat de spelers dezelfde zijn",
+    "de winst van afwijken wordt later teniet gedaan"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Bij een onbepaald herhaald spel kan de dreiging van straf in toekomstige rondes samenwerking lonend maken. Vergelijk de totale opbrengst van samenwerken met afwijken en de straf daarna.",
+   "uo": [
+    "Koos je omdat de straf direct in dezelfde ronde komt? Dan is dat niet de reden. De straf komt later. Zo hoort het: straf.",
+    "Koos je omdat er geen winst is? Dan is dat niet zo. Er is korte winst. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de spelers dezelfde zijn? Dan is dat niet de reden. De straf neemt de winst weg. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: straf, dus het antwoord is de winst van afwijken wordt later teniet gedaan."
+   ],
+   "uh": "Waarom maakt de dreiging van straf afwijken onaantrekkelijk?",
+   "ctx": "Een strategie als ‘oog om oog’ (tit-for-tat) werkt zo: begin met samenwerken en kopieer daarna wat de ander de vorige ronde deed. Een strengere variant straft voor altijd na één afwijking. De dreiging van straf maakt afwijken onaantrekkelijk."
+  },
+  {
+   "v": "Hoe beïnvloedt reputatie de pay-offs?",
+   "o": [
+    "wie afwijkt verliest later opbrengsten",
+    "wie afwijkt wint altijd en op elk moment",
+    "reputatie heeft geen effect",
+    "alleen de eerste ronde telt"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Bij een onbepaald herhaald spel kan de dreiging van straf in toekomstige rondes samenwerking lonend maken. Vergelijk de totale opbrengst van samenwerken met afwijken en de straf daarna.",
+   "uo": [
+    "Klopt: toekomst, dus het antwoord is wie afwijkt verliest later opbrengsten.",
+    "Koos je wie afwijkt wint altijd en op elk moment? Dan is dat niet zo. Hij verliest later. Zo hoort het: toekomst.",
+    "Koos je reputatie heeft geen effect? Dan is dat niet zo. Ze verandert de pay-offs. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je alleen de eerste ronde telt? Dan is dat niet zo. De toekomst telt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe beïnvloedt reputatie de pay-offs?",
+   "ctx": "Reputatie is wat anderen op grond van je eerdere gedrag van je verwachten. Wie bekendstaat als betrouwbaar, kan rekenen op samenwerking in het vervolg; wie afwijkt, verliest zijn reputatie en daarmee toekomstige opbrengsten. Reputatie verandert dus de pay-offs over de tijd."
+  },
+  {
+   "v": "Waarom zijn betrouwbare bedrijven in het voordeel?",
+   "o": [
+    "omdat ze minder winst maken en dus goedkoper zijn",
+    "omdat ze geen concurrentie hebben",
+    "anderen werken graag met hen samen",
+    "omdat ze nooit afwijken in niets"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Bij een onbepaald herhaald spel kan de dreiging van straf in toekomstige rondes samenwerking lonend maken. Vergelijk de totale opbrengst van samenwerken met afwijken en de straf daarna.",
+   "uo": [
+    "Koos je omdat ze minder winst maken en dus goedkoper zijn? Dan is dat niet zo. Ze krijgen meer samenwerking. Zo hoort het: vertrouwen.",
+    "Koos je omdat ze geen concurrentie hebben? Dan is dat niet de reden. Ze krijgen meer samenwerking. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: vertrouwen, dus het antwoord is anderen werken graag met hen samen.",
+    "Koos je omdat ze nooit afwijken in niets? Dan is dat niet de reden. Ze krijgen meer samenwerking. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom zijn betrouwbare bedrijven in het voordeel?",
+   "ctx": "Reputatie is wat anderen op grond van je eerdere gedrag van je verwachten. Wie bekendstaat als betrouwbaar, kan rekenen op samenwerking in het vervolg; wie afwijkt, verliest zijn reputatie en daarmee toekomstige opbrengsten. Reputatie verandert dus de pay-offs over de tijd."
+  },
+  {
+   "v": "Hoe kan een sociale norm een gevangenendilemma oplossen?",
+   "o": [
+    "door de pay-offs voor afwijken juist te verhogen",
+    "afwijken wordt minder aantrekkelijk door schaamte",
+    "door het spel te beëindigen",
+    "door de spelers te verwisselen"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Bij een onbepaald herhaald spel kan de dreiging van straf in toekomstige rondes samenwerking lonend maken. Vergelijk de totale opbrengst van samenwerken met afwijken en de straf daarna.",
+   "uo": [
+    "Koos je door de pay-offs voor afwijken juist te verhogen? Dan is dat het tegendeel. Afwijken wordt minder aantrekkelijk.",
+    "Klopt: schaamte, dus het antwoord is afwijken wordt minder aantrekkelijk door schaamte.",
+    "Koos je door het spel te beëindigen? Dan is dat niet de oplossing. Afwijken wordt minder aantrekkelijk. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je door de spelers te verwisselen? Dan is dat niet de oplossing. Afwijken wordt minder aantrekkelijk. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe kan een sociale norm een gevangenendilemma oplossen?",
+   "ctx": "Sociale normen zijn ongeschreven regels over gewenst gedrag. Wie ze overtreedt, voelt schaamte of wordt afgekeurd. Daarmee veranderen de pay-offs in de matrix: afwijken wordt minder aantrekkelijk en samenwerking kan het evenwicht worden."
+  },
+  {
+   "v": "Welke straf bestaat bij een sociale norm?",
+   "o": [
+    "alleen een boete",
+    "geen straf",
+    "verbanning uit het land",
+    "afkeuring of schaamte"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Bij een onbepaald herhaald spel kan de dreiging van straf in toekomstige rondes samenwerking lonend maken. Vergelijk de totale opbrengst van samenwerken met afwijken en de straf daarna.",
+   "uo": [
+    "Koos je alleen een boete? Dan is dat een wettelijke straf. Hier is het afkeuring of schaamte. Zo hoort het: sociaal.",
+    "Koos je geen straf? Dan is dat niet zo. Er is afkeuring. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je verbanning uit het land? Dan is dat niet de norm. Het is afkeuring of schaamte. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: sociaal, dus het antwoord is afkeuring of schaamte."
+   ],
+   "uh": "Welke straf bestaat bij een sociale norm?",
+   "ctx": "Sociale normen zijn ongeschreven regels over gewenst gedrag. Wie ze overtreedt, voelt schaamte of wordt afgekeurd. Daarmee veranderen de pay-offs in de matrix: afwijken wordt minder aantrekkelijk en samenwerking kan het evenwicht worden."
+  },
+  {
+   "v": "Wanneer loont samenwerken?",
+   "o": [
+    "als de totale opbrengst groter is dan afwijken plus straf",
+    "als afwijken altijd meer geeft dan samenwerken",
+    "als er één ronde is",
+    "als de pay-offs nul zijn"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "Bij een onbepaald herhaald spel kan de dreiging van straf in toekomstige rondes samenwerking lonend maken. Vergelijk de totale opbrengst van samenwerken met afwijken en de straf daarna.",
+   "uo": [
+    "Klopt: vergelijken, dus het antwoord is als de totale opbrengst groter is dan afwijken plus straf.",
+    "Koos je als afwijken altijd meer geeft dan samenwerken? Dan is dat het tegendeel. Samenwerken moet meer geven. Zo hoort het: vergelijken.",
+    "Koos je als er één ronde is? Dan is dat niet zo. Dan loont afwijken. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je als de pay-offs nul zijn? Dan is dat niet zo. Je vergelijkt totalen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wanneer loont samenwerken?",
+   "ctx": "Samenwerken loont als de totale opbrengst van samenwerken groter is dan de eenmalige winst van afwijken plus de lagere opbrengst na de straf. Hoe meer rondes er nog komen en hoe zwaarder de straf, hoe sterker de prikkel om samen te werken."
+  },
+  {
+   "v": "Hoe beïnvloeden meer resterende rondes de keuze?",
+   "o": [
+    "afwijken wordt lonender",
+    "er verandert niets aan de keuze van de spelers",
+    "samenwerken wordt lonender",
+    "het spel wordt eenmalig"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Bij een onbepaald herhaald spel kan de dreiging van straf in toekomstige rondes samenwerking lonend maken. Vergelijk de totale opbrengst van samenwerken met afwijken en de straf daarna.",
+   "uo": [
+    "Koos je afwijken wordt lonender? Dan is dat het tegendeel. Samenwerken wordt lonender. Zo hoort het: toekomst.",
+    "Koos je er verandert niets aan de keuze van de spelers? Dan is dat niet zo. De toekomst weegt zwaarder. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: toekomst, dus het antwoord is samenwerken wordt lonender.",
+    "Koos je het spel wordt eenmalig? Dan is dat niet zo. Het blijft herhaald. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe beïnvloeden meer resterende rondes de keuze?",
+   "ctx": "Samenwerken loont als de totale opbrengst van samenwerken groter is dan de eenmalige winst van afwijken plus de lagere opbrengst na de straf. Hoe meer rondes er nog komen en hoe zwaarder de straf, hoe sterker de prikkel om samen te werken."
+  },
+  {
+   "v": "Welke uitkomst heeft het eenmalige spel als beide bedrijven afwijken?",
+   "o": [
+    "5 en 5 miljoen euro",
+    "3 en 3",
+    "8 en 1",
+    "1 en 8"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 0,
+   "u": "Bij een onbepaald herhaald spel kan de dreiging van straf in toekomstige rondes samenwerking lonend maken. Vergelijk de totale opbrengst van samenwerken met afwijken en de straf daarna.",
+   "uo": [
+    "Koos je 5 en 5 miljoen euro? Dan is dat samenwerken. Beide afwijken is 3 en 3. Zo hoort het: laag, laag.",
+    "Klopt: laag, laag, dus het antwoord is 3 en 3. Dit is de juiste stap in de som.",
+    "Koos je 8 en 1? Dan is dat een ongelijke combinatie. Beide afwijken is 3 en 3. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 1 en 8? Dan is dat een ongelijke combinatie. Beide afwijken is 3 en 3. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke uitkomst heeft het eenmalige spel als beide bedrijven afwijken?",
+   "ctx": "Twee bedrijven spelen elke maand een prijsspel. Pay-offs (A, B) in miljoen euro: samenwerken (hoge prijs) beiden 5 en 5; A wijkt af en B werkt samen: 8 en 1; beide afwijken: 3 en 3. Ze weten niet wanneer het spel stopt."
+  },
+  {
+   "v": "Waarom kan samenwerken (5 en 5) nu toch lonen terwijl ze niet weten wanneer het spel stopt?",
+   "o": [
+    "omdat afwijken in dit spel altijd verboden en strafbaar is",
+    "omdat de pay-offs veranderen",
+    "omdat het spel eenmalig is",
+    "er komen waarschijnlijk nog veel rondes waarin afwijken wordt bestraft"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 0,
+   "u": "Bij een onbepaald herhaald spel kan de dreiging van straf in toekomstige rondes samenwerking lonend maken. Vergelijk de totale opbrengst van samenwerken met afwijken en de straf daarna.",
+   "uo": [
+    "Koos je omdat afwijken in dit spel altijd verboden en strafbaar is? Dan is dat niet de reden. Het gaat om toekomstige straf.",
+    "Koos je omdat de pay-offs veranderen? Dan is dat niet de reden. Het gaat om toekomstige straf. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat het spel eenmalig is? Dan is dat niet zo. Het is herhaald. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: onbepaald, dus het antwoord is er komen waarschijnlijk nog veel rondes waarin afwijken wordt bestraft."
+   ],
+   "uh": "Waarom kan samenwerken (5 en 5) nu toch lonen terwijl ze niet weten wanneer het spel stopt?",
+   "ctx": "Twee bedrijven spelen elke maand een prijsspel. Pay-offs (A, B) in miljoen euro: samenwerken (hoge prijs) beiden 5 en 5; A wijkt af en B werkt samen: 8 en 1; beide afwijken: 3 en 3. Ze weten niet wanneer het spel stopt."
+  },
+  {
+   "v": "Hoeveel krijgt A over 3 rondes bij samenwerken?",
+   "o": [
+    "15",
+    "14",
+    "9",
+    "8"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Bij een onbepaald herhaald spel kan de dreiging van straf in toekomstige rondes samenwerking lonend maken. Vergelijk de totale opbrengst van samenwerken met afwijken en de straf daarna.",
+   "uo": [
+    "Klopt: 3 × 5, dus het antwoord is 15. Dit is de juiste stap in de som.",
+    "Koos je 14? Dan is dat afwijken in ronde 1. Samenwerken geeft 15. Zo hoort het: 3 × 5.",
+    "Koos je 9? Dan is dat 3 × 3. Samenwerken geeft 15. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 8? Dan is dat de winst van afwijken in één ronde. Samenwerken geeft 15. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel krijgt A over 3 rondes bij samenwerken?",
+   "ctx": "A overweegt in ronde 1 af te wijken. Daarna werkt B niet meer samen: beide krijgen vanaf dan 3 per ronde. Samenwerken geeft 5 per ronde. Er zijn nog 3 rondes te spelen."
+  },
+  {
+   "v": "Hoeveel krijgt A over 3 rondes als hij in ronde 1 afwijkt?",
+   "o": [
+    "15",
+    "9",
+    "14",
+    "24"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Bij een onbepaald herhaald spel kan de dreiging van straf in toekomstige rondes samenwerking lonend maken. Vergelijk de totale opbrengst van samenwerken met afwijken en de straf daarna.",
+   "uo": [
+    "Koos je 15? Dan is dat samenwerken. Afwijken geeft 14. Zo hoort het: 8 + 3 + 3.",
+    "Koos je 9? Dan is dat 3 × 3. Afwijken geeft 8 + 3 + 3 = 14. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 8 + 3 + 3, dus het antwoord is 14. Dit is de juiste stap in de som.",
+    "Koos je 24? Dan is dat 3 × 8. Afwijken geeft 14. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel krijgt A over 3 rondes als hij in ronde 1 afwijkt?",
+   "ctx": "A overweegt in ronde 1 af te wijken. Daarna werkt B niet meer samen: beide krijgen vanaf dan 3 per ronde. Samenwerken geeft 5 per ronde. Er zijn nog 3 rondes te spelen."
+  },
+  {
+   "v": "Wat kiest A bij 3 resterende rondes?",
+   "o": [
+    "afwijken, want 14 is meer dan 15 en dus beter",
+    "samenwerken, want 15 is meer dan 14",
+    "afwijken, want 8 is meer dan 5",
+    "het maakt niet uit"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Bij een onbepaald herhaald spel kan de dreiging van straf in toekomstige rondes samenwerking lonend maken. Vergelijk de totale opbrengst van samenwerken met afwijken en de straf daarna.",
+   "uo": [
+    "Koos je afwijken, want 14 is meer dan 15 en dus beter? Dan is dat niet zo. 15 is meer dan 14. Zo hoort het: 15 > 14.",
+    "Klopt: 15 > 14, dus het antwoord is samenwerken, want 15 is meer dan 14.",
+    "Koos je afwijken, want 8 is meer dan 5? Dan is dat alleen de eerste ronde. Over 3 rondes is samenwerken beter. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het maakt niet uit? Dan is dat niet zo. 15 > 14. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat kiest A bij 3 resterende rondes?",
+   "ctx": "A overweegt in ronde 1 af te wijken. Daarna werkt B niet meer samen: beide krijgen vanaf dan 3 per ronde. Samenwerken geeft 5 per ronde. Er zijn nog 3 rondes te spelen."
+  },
+  {
+   "v": "Wat kiest A als er nog maar 2 rondes zijn?",
+   "o": [
+    "samenwerken, want 10 is meer dan 11 en dat is beter",
+    "samenwerken, want straf is zwaar",
+    "het maakt niet uit",
+    "afwijken, want 8 + 3 = 11 is meer dan 10"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Bij een onbepaald herhaald spel kan de dreiging van straf in toekomstige rondes samenwerking lonend maken. Vergelijk de totale opbrengst van samenwerken met afwijken en de straf daarna.",
+   "uo": [
+    "Koos je samenwerken, want 10 is meer dan 11 en dat is beter? Dan is dat niet zo. 11 is meer dan 10. Zo hoort het: 11 > 10.",
+    "Koos je samenwerken, want straf is zwaar? Dan is dat niet de berekening. 11 > 10. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het maakt niet uit? Dan is dat niet zo. 11 > 10. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 11 > 10, dus het antwoord is afwijken, want 8 + 3 = 11 is meer dan 10."
+   ],
+   "uh": "Wat kiest A als er nog maar 2 rondes zijn?",
+   "ctx": "A overweegt in ronde 1 af te wijken. Daarna werkt B niet meer samen: beide krijgen vanaf dan 3 per ronde. Samenwerken geeft 5 per ronde. Er zijn nog 3 rondes te spelen."
+  },
+  {
+   "v": "Welke rol speelt reputatie in het dorp?",
+   "o": [
+    "wie afwijkt verliest de hulp van de buren",
+    "wie afwijkt krijgt van de buren juist extra hulp",
+    "reputatie speelt geen rol",
+    "alleen de beek telt"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Bij een onbepaald herhaald spel kan de dreiging van straf in toekomstige rondes samenwerking lonend maken. Vergelijk de totale opbrengst van samenwerken met afwijken en de straf daarna.",
+   "uo": [
+    "Klopt: verlies, dus het antwoord is wie afwijkt verliest de hulp van de buren.",
+    "Koos je wie afwijkt krijgt van de buren juist extra hulp? Dan is dat niet zo. Hij verliest hulp. Zo hoort het: verlies.",
+    "Koos je reputatie speelt geen rol? Dan is dat niet zo. Ze verandert de keuze. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je alleen de beek telt? Dan is dat niet zo. Ook de buren tellen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke rol speelt reputatie in het dorp?",
+   "ctx": "In een dorp delen twee boeren een beek. Wie meer water neemt, krijgt kortstondig meer opbrengst maar wordt door de dorpsgenoten gemeden. Zo’n afwijkende boer verliest later hulp van de buren."
+  },
+  {
+   "v": "Welke sociale norm blijkt uit het voorbeeld?",
+   "o": [
+    "zoveel mogelijk water nemen voor jezelf",
+    "water verkopen",
+    "niet meer water nemen dan je deel",
+    "de beek privatiseren"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Bij een onbepaald herhaald spel kan de dreiging van straf in toekomstige rondes samenwerking lonend maken. Vergelijk de totale opbrengst van samenwerken met afwijken en de straf daarna.",
+   "uo": [
+    "Koos je zoveel mogelijk water nemen voor jezelf? Dan is dat het tegendeel. De norm is matigen. Zo hoort het: gemeenschappelijk.",
+    "Koos je water verkopen? Dan is dat niet zo. De norm is matigen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: gemeenschappelijk, dus het antwoord is niet meer water nemen dan je deel.",
+    "Koos je de beek privatiseren? Dan is dat niet zo. De norm is matigen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke sociale norm blijkt uit het voorbeeld?",
+   "ctx": "In een dorp delen twee boeren een beek. Wie meer water neemt, krijgt kortstondig meer opbrengst maar wordt door de dorpsgenoten gemeden. Zo’n afwijkende boer verliest later hulp van de buren."
+  },
+  {
+   "v": "Waarom neemt een boer minder water dan hij kan?",
+   "o": [
+    "omdat de beek bijna helemaal leeg is geraakt",
+    "gemeden worden kost hem later meer dan de extra opbrengst",
+    "omdat water duur is",
+    "omdat de buren altijd geven"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Bij een onbepaald herhaald spel kan de dreiging van straf in toekomstige rondes samenwerking lonend maken. Vergelijk de totale opbrengst van samenwerken met afwijken en de straf daarna.",
+   "uo": [
+    "Koos je omdat de beek bijna helemaal leeg is geraakt? Dan is dat niet de reden. Hij ziet de straf. Zo hoort het: straf.",
+    "Klopt: straf, dus het antwoord is gemeden worden kost hem later meer dan de extra opbrengst.",
+    "Koos je omdat water duur is? Dan is dat niet de reden. Hij ziet de straf. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de buren altijd geven? Dan is dat niet de reden. Hij ziet de straf. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom neemt een boer minder water dan hij kan?",
+   "ctx": "In een dorp delen twee boeren een beek. Wie meer water neemt, krijgt kortstondig meer opbrengst maar wordt door de dorpsgenoten gemeden. Zo’n afwijkende boer verliest later hulp van de buren."
+  },
+  {
+   "v": "Welke straf ziet A na afwijken in ronde 1?",
+   "o": [
+    "B geeft A in de volgende ronden extra winst",
+    "het spel stopt",
+    "A en B krijgen 5 per ronde",
+    "B werkt niet meer samen en beide krijgen 3 per ronde"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Bij een onbepaald herhaald spel kan de dreiging van straf in toekomstige rondes samenwerking lonend maken. Vergelijk de totale opbrengst van samenwerken met afwijken en de straf daarna.",
+   "uo": [
+    "Koos je B geeft A in de volgende ronden extra winst? Dan is dat niet zo. B straft. Zo hoort het: straf.",
+    "Koos je het spel stopt? Dan is dat niet zo. Het gaat door met 3 per ronde. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je A en B krijgen 5 per ronde? Dan is dat samenwerken. De straf is 3 per ronde. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: straf, dus het antwoord is B werkt niet meer samen en beide krijgen 3 per ronde."
+   ],
+   "uh": "Welke straf ziet A na afwijken in ronde 1?",
+   "ctx": "A overweegt in ronde 1 af te wijken. Daarna werkt B niet meer samen: beide krijgen vanaf dan 3 per ronde. Samenwerken geeft 5 per ronde. Er zijn nog 3 rondes te spelen."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Twee bedrijven spelen elke maand een prijsspel. Pay-offs (A, B) in miljoen euro: samenwerken (hoge prijs) beiden 5 en 5; A wijkt af en B werkt samen: 8 en 1; beide afwijken: 3 en 3. Ze weten niet wanneer het spel stopt.",
+   "v": "Leg uit waarom samenwerking hier een evenwicht kan zijn.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Afwijken levert eenmalig 8 op (1p). Daarna kan B bestraffen met 3 per ronde (1p). Toekomstige opbrengsten maken samenwerken lonend (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "A overweegt in ronde 1 af te wijken. Daarna werkt B niet meer samen: beide krijgen vanaf dan 3 per ronde. Samenwerken geeft 5 per ronde. Er zijn nog 3 rondes te spelen.",
+   "v": "Bereken welke keuze loont bij 3 en bij 2 resterende rondes.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Bij 3 rondes: 15 tegen 8 + 3 + 3 = 14, samenwerken (1p). Bij 2 rondes: 10 tegen 8 + 3 = 11, afwijken (1p). Meer rondes maakt samenwerken lonender (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "In een dorp delen twee boeren een beek. Wie meer water neemt, krijgt kortstondig meer opbrengst maar wordt door de dorpsgenoten gemeden. Zo’n afwijkende boer verliest later hulp van de buren.",
+   "v": "Beschrijf de rol van reputatie en sociale norm.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Afwijken kost reputatie en latere hulp (1p). De norm om te matigen maakt afwijken minder aantrekkelijk (1p). Samenwerking blijft zo behouden (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een student zegt dat spelers in een gevangenendilemma altijd afwijken, ook als ze elkaar elke maand weer treffen. Zijn docent wijst op straf in latere rondes.",
+   "v": "Beoordeel de uitspraak.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Bij herhaling kan afwijken worden bestraft (1p). Samenwerking kan dan een evenwicht zijn (1p). De uitspraak is te stellig, alleen in een eenmalig spel dominant (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Twee winkeliers spreken af hun prijzen niet te verlagen. Een van beiden twijfelt omdat hij door te verlagen veel klanten kan winnen, maar de ander kan hem later terugpakken.",
+   "v": "Leg uit waarom de afspraak zonder contract kan standhouden.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Herhaald spel: vergelding is mogelijk (1p). Reputatie van betrouwbaarheid telt (1p). Toekomstige opbrengsten wegen zwaarder dan eenmalig voordeel (1p)."
+  }
+ ]
+}
