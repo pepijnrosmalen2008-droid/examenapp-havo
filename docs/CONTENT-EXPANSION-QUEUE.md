@@ -554,7 +554,7 @@
   - [x] E5 · ec.E.5 Investeringen, kapitaalvorming en voorraad- en stroomgrootheden · investeren als ruil over de tijd, rendement tegenover rente, voorraad en stroom, netto-investering
   - [x] E6 · ec.E.6 De overheid ruilt over de tijd: staatsschuld, begrotingstekort en belastingspreiding · tekort en schuld, pact en normen, uitgestelde belasting, belastingspreiding, rekenen met bbp
   - [x] E7 · ec.E.7 Levensloop en pensioenen: omslagstelsel, kapitaaldekking en intergenerationele ruil · omslag en kapitaaldekking, vergrijzing, waardevast en welvaartsvast, levensloop en intergenerationele ruil
-- [ ] **VWO · Economie** (`ec`) · domein F — Samenwerken en onderhandelen
+- [x] **VWO · Economie** (`ec`) · domein F — Samenwerken en onderhandelen (5 van 5 leerdoelen op v2)
   - [x] F1 · ec.F.1 Speltheorie: pay-off matrix, spelboom, simultaan, sequentieel en herhaald spel · pay-off matrix, spelboom en achteruit redeneren, soorten spellen, informatie
   - [x] F2 · ec.F.2 Nash-evenwicht, dominante strategie en het gevangenendilemma · beste reactie en dominante strategie, Nash-evenwicht en gevangenendilemma, coördinatiespel, evenwicht zoeken
   - [x] F3 · ec.F.3 Herhaalde spellen, reputatie en sociale normen · herhaling en straf, reputatie en sociale normen, rekenen aan samenwerken, afspraken zonder contract
