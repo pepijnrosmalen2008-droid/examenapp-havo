@@ -1,0 +1,682 @@
+{
+ "id": "F4",
+ "lo": "ec.F.4",
+ "gs": 2,
+ "naam": "Zelfbinding, geloofwaardige dreigingen en de afruil tussen binding en flexibiliteit",
+ "beschrijving": "Je legt uit waarom een dreiging niet geloofwaardig is als uitvoeren de dreiger schaadt, hoe zelfbinding een dreiging of belofte geloofwaardig maakt en wat de afruil is tussen binding en flexibiliteit.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Geloofwaardige en ongeloofwaardige dreiging",
+  "Zelfbinding",
+  "Zelfbinding in een spelboom",
+  "Binding en flexibiliteit",
+  "Voorbeelden uit de praktijk"
+ ],
+ "sam": "Een dreiging is geloofwaardig als uitvoeren voor de dreiger zelf de beste keuze is; anders negeert de ander haar. Zelfbinding beperkt je eigen keuzes of verandert je pay-offs, zodat een dreiging of belofte wel geloofwaardig wordt, bijvoorbeeld via een onomkeerbare investering of een contract met boete. Binding geeft zekerheid maar kost flexibiliteit.",
+ "begrippen": [
+  {
+   "t": "Dreiging",
+   "d": "Aangekondigde reactie bij ongewenst gedrag."
+  },
+  {
+   "t": "Geloofwaardige dreiging",
+   "d": "Uitvoeren is voor de dreiger zelf het beste."
+  },
+  {
+   "t": "Zelfbinding",
+   "d": "Eigen keuzes beperken of pay-offs veranderen."
+  },
+  {
+   "t": "Onomkeerbare investering",
+   "d": "Investering die niet terug te draaien is."
+  },
+  {
+   "t": "Prijzenoorlog",
+   "d": "Elkaar onderbieden met prijsverlagingen."
+  },
+  {
+   "t": "Toetreding",
+   "d": "Starten op een markt."
+  },
+  {
+   "t": "Boete",
+   "d": "Straf bij verbreking van een afspraak."
+  },
+  {
+   "t": "Binding",
+   "d": "Gebonden zijn aan een afspraak."
+  },
+  {
+   "t": "Flexibiliteit",
+   "d": "Kunnen aanpassen aan veranderingen."
+  },
+  {
+   "t": "Kartelafspraak",
+   "d": "Afspraak tussen aanbieders."
+  },
+  {
+   "t": "Handelsverdrag",
+   "d": "Afspraak tussen landen over handel."
+  },
+  {
+   "t": "Verwachting",
+   "d": "Wat de ander verwacht dat je doet."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Wanneer is een dreiging geloofwaardig?",
+   "o": [
+    "als de dreiger boos is en dat duidelijk laat merken",
+    "als uitvoeren voor de dreiger zelf het beste is",
+    "als de dreiging luid wordt uitgesproken",
+    "als de ander bang is"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Een dreiging is alleen geloofwaardig als uitvoeren voor de dreiger zelf de beste keuze is. Zelfbinding verandert zijn pay-offs of zijn keuzemogelijkheden, zodat de dreiging wel geloofwaardig wordt.",
+   "uo": [
+    "Koos je als de dreiger boos is en dat duidelijk laat merken? Dan is dat niet de maatstaf. Uitvoeren moet het beste zijn.",
+    "Klopt: eigenbelang, dus het antwoord is als uitvoeren voor de dreiger zelf het beste is.",
+    "Koos je als de dreiging luid wordt uitgesproken? Dan is dat niet de maatstaf. Uitvoeren moet het beste zijn. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je als de ander bang is? Dan is dat niet de maatstaf. Uitvoeren moet het beste zijn. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wanneer is een dreiging geloofwaardig?"
+  },
+  {
+   "v": "Wat doet de ander met een dreiging die de dreiger zelf schaadt?",
+   "o": [
+    "hij geeft meteen toe aan de eisen van de dreiger",
+    "hij vertrekt",
+    "hij dreigt terug",
+    "hij negeert haar"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Een dreiging is alleen geloofwaardig als uitvoeren voor de dreiger zelf de beste keuze is. Zelfbinding verandert zijn pay-offs of zijn keuzemogelijkheden, zodat de dreiging wel geloofwaardig wordt.",
+   "uo": [
+    "Koos je hij geeft meteen toe aan de eisen van de dreiger? Dan is dat niet logisch. Hij weet dat het bluf is. Zo hoort het: bluf.",
+    "Koos je hij vertrekt? Dan is dat niet logisch. Hij negeert haar. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je hij dreigt terug? Dan is dat niet de gevolgtrekking. Hij negeert haar. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: bluf, dus het antwoord is hij negeert haar. Dit is de juiste stap in de som."
+   ],
+   "uh": "Wat doet de ander met een dreiging die de dreiger zelf schaadt?"
+  },
+  {
+   "v": "Een bedrijf beperkt zijn eigen keuzes om een dreiging geloofwaardig te maken. Hoe heet dat?",
+   "o": [
+    "zelfbinding",
+    "de ander binden aan een regel die jij bepaalt",
+    "toetreding",
+    "prijsdiscriminatie"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Een dreiging is alleen geloofwaardig als uitvoeren voor de dreiger zelf de beste keuze is. Zelfbinding verandert zijn pay-offs of zijn keuzemogelijkheden, zodat de dreiging wel geloofwaardig wordt.",
+   "uo": [
+    "Klopt: binden, dus het antwoord is zelfbinding. Dit is de juiste stap in de som.",
+    "Koos je de ander binden aan een regel die jij bepaalt? Dan is dat niet zo. Je bindt jezelf. Zo hoort het: binden.",
+    "Koos je toetreding? Dan is dat niet zo. Het is zelfbinding. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je prijsdiscriminatie? Dan is dat niet zo. Het is zelfbinding. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een bedrijf beperkt zijn eigen keuzes om een dreiging geloofwaardig te maken. Hoe heet dat?"
+  },
+  {
+   "v": "Waarom bindt een speler zichzelf?",
+   "o": [
+    "om minder keuzes te hebben dan de tegenstander",
+    "om te verliezen",
+    "om een dreiging of belofte geloofwaardig te maken",
+    "om de ander te misleiden"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 1,
+   "u": "Een dreiging is alleen geloofwaardig als uitvoeren voor de dreiger zelf de beste keuze is. Zelfbinding verandert zijn pay-offs of zijn keuzemogelijkheden, zodat de dreiging wel geloofwaardig wordt.",
+   "uo": [
+    "Koos je om minder keuzes te hebben dan de tegenstander? Dan is dat geen doel. Het doel is geloofwaardigheid. Zo hoort het: geloofwaardig.",
+    "Koos je om te verliezen? Dan is dat niet zo. Het doel is geloofwaardigheid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: geloofwaardig, dus het antwoord is om een dreiging of belofte geloofwaardig te maken.",
+    "Koos je om de ander te misleiden? Dan is dat niet het doel. Het doel is geloofwaardigheid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom bindt een speler zichzelf?"
+  },
+  {
+   "v": "Wat doet een speler die eerst kiest en zich bindt?",
+   "o": [
+    "hij wacht eerst af wat de tweede speler gaat kiezen",
+    "hij verandert wat de tweede speler verwacht",
+    "hij kiest willekeurig",
+    "hij verlaat het spel"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 2,
+   "u": "Een dreiging is alleen geloofwaardig als uitvoeren voor de dreiger zelf de beste keuze is. Zelfbinding verandert zijn pay-offs of zijn keuzemogelijkheden, zodat de dreiging wel geloofwaardig wordt.",
+   "uo": [
+    "Koos je hij wacht eerst af wat de tweede speler gaat kiezen? Dan is dat niet zo. Hij bindt zich eerst. Zo hoort het: verwachting.",
+    "Klopt: verwachting, dus het antwoord is hij verandert wat de tweede speler verwacht.",
+    "Koos je hij kiest willekeurig? Dan is dat niet zo. Hij verandert de verwachting. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je hij verlaat het spel? Dan is dat niet zo. Hij bindt zich eerst. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat doet een speler die eerst kiest en zich bindt?"
+  },
+  {
+   "v": "Wat levert binding op, en wat kost het?",
+   "o": [
+    "flexibiliteit, maar minder zekerheid",
+    "alleen voordelen en geen enkel nadeel",
+    "alleen nadelen",
+    "zekerheid, maar minder flexibiliteit"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 3,
+   "u": "Een dreiging is alleen geloofwaardig als uitvoeren voor de dreiger zelf de beste keuze is. Zelfbinding verandert zijn pay-offs of zijn keuzemogelijkheden, zodat de dreiging wel geloofwaardig wordt.",
+   "uo": [
+    "Koos je flexibiliteit, maar minder zekerheid? Dan is dat omgekeerd. Binding geeft zekerheid. Zo hoort het: afruil.",
+    "Koos je alleen voordelen en geen enkel nadeel? Dan is dat niet zo. Er is een afruil. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je alleen nadelen? Dan is dat niet zo. Er is een afruil. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: afruil, dus het antwoord is zekerheid, maar minder flexibiliteit."
+   ],
+   "uh": "Wat levert binding op, en wat kost het?"
+  },
+  {
+   "v": "Welke afspraak is een voorbeeld van binding?",
+   "o": [
+    "een vast arbeidscontract met opzegboete",
+    "een vrijblijvend gesprek zonder enige afspraak",
+    "een mondelinge hint",
+    "een spelboom"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 4,
+   "u": "Een dreiging is alleen geloofwaardig als uitvoeren voor de dreiger zelf de beste keuze is. Zelfbinding verandert zijn pay-offs of zijn keuzemogelijkheden, zodat de dreiging wel geloofwaardig wordt.",
+   "uo": [
+    "Klopt: contract, dus het antwoord is een vast arbeidscontract met opzegboete.",
+    "Koos je een vrijblijvend gesprek zonder enige afspraak? Dan is dat geen binding. Een contract met boete is binding. Zo hoort het: contract.",
+    "Koos je een mondelinge hint? Dan is dat geen binding. Een contract met boete is binding. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een spelboom? Dan is dat een voorstelling. Een contract met boete is binding. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke afspraak is een voorbeeld van binding?"
+  },
+  {
+   "v": "Waarom is de dreiging van een prijzenoorlog bij toetreding niet geloofwaardig als accommoderen beter is?",
+   "o": [
+    "omdat de dreiger geen prijzen heeft",
+    "omdat de ander niet bang is",
+    "uitvoeren schaadt de dreiger zelf",
+    "omdat toetreden verboden is"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Een dreiging is alleen geloofwaardig als uitvoeren voor de dreiger zelf de beste keuze is. Zelfbinding verandert zijn pay-offs of zijn keuzemogelijkheden, zodat de dreiging wel geloofwaardig wordt.",
+   "uo": [
+    "Koos je omdat de dreiger geen prijzen heeft? Dan is dat niet de reden. Uitvoeren schaadt hemzelf. Zo hoort het: schade.",
+    "Koos je omdat de ander niet bang is? Dan is dat niet de reden. Uitvoeren schaadt hemzelf. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: schade, dus het antwoord is uitvoeren schaadt de dreiger zelf.",
+    "Koos je omdat toetreden verboden is? Dan is dat niet de reden. Uitvoeren schaadt hemzelf. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is de dreiging van een prijzenoorlog bij toetreding niet geloofwaardig als accommoderen beter is?",
+   "ctx": "Een dreiging is geloofwaardig als de dreiger er zelf beter van wordt de dreiging uit te voeren zodra het erop aankomt. Is uitvoeren voor hemzelf slechter dan toegeven, dan weet de ander dat het bluf is en negeert hij de dreiging."
+  },
+  {
+   "v": "Welk voorbeeld is een zelfbinding?",
+   "o": [
+    "een investering die je altijd kunt terugdraaien",
+    "een investering die niet te verkopen is",
+    "een mondelinge belofte",
+    "niets doen"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Een dreiging is alleen geloofwaardig als uitvoeren voor de dreiger zelf de beste keuze is. Zelfbinding verandert zijn pay-offs of zijn keuzemogelijkheden, zodat de dreiging wel geloofwaardig wordt.",
+   "uo": [
+    "Koos je een investering die je altijd kunt terugdraaien? Dan is dat geen binding. Zelfbinding is onomkeerbaar. Zo hoort het: onomkeerbaar.",
+    "Klopt: onomkeerbaar, dus het antwoord is een investering die niet te verkopen is.",
+    "Koos je een mondelinge belofte? Dan is dat geen binding. Zelfbinding is onomkeerbaar. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je niets doen? Dan is dat geen binding. Zelfbinding is onomkeerbaar. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk voorbeeld is een zelfbinding?",
+   "ctx": "Zelfbinding is het beperken van je eigen keuzemogelijkheden of het veranderen van je eigen pay-offs, zodat een belofte of dreiging wel geloofwaardig wordt. Je bindt jezelf, bijvoorbeeld door een investering die je niet kunt terugdraaien of door een contract met een boete."
+  },
+  {
+   "v": "Waarom werkt een contract met boete als zelfbinding?",
+   "o": [
+    "omdat contracten in de economie verboden zijn",
+    "omdat de boete nul is",
+    "omdat het contract geheim is",
+    "de boete verlaagt de pay-off van breken"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Een dreiging is alleen geloofwaardig als uitvoeren voor de dreiger zelf de beste keuze is. Zelfbinding verandert zijn pay-offs of zijn keuzemogelijkheden, zodat de dreiging wel geloofwaardig wordt.",
+   "uo": [
+    "Koos je omdat contracten in de economie verboden zijn? Dan is dat niet zo. De boete verlaagt de pay-off van breken. Zo hoort het: boete.",
+    "Koos je omdat de boete nul is? Dan is dat niet zo. De boete verlaagt de pay-off van breken. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat het contract geheim is? Dan is dat niet de reden. De boete werkt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: boete, dus het antwoord is de boete verlaagt de pay-off van breken."
+   ],
+   "uh": "Waarom werkt een contract met boete als zelfbinding?",
+   "ctx": "Zelfbinding is het beperken van je eigen keuzemogelijkheden of het veranderen van je eigen pay-offs, zodat een belofte of dreiging wel geloofwaardig wordt. Je bindt jezelf, bijvoorbeeld door een investering die je niet kunt terugdraaien of door een contract met een boete."
+  },
+  {
+   "v": "Waarom kan zelfbinding een voordeel zijn voor wie eerst kiest?",
+   "o": [
+    "de ander past zijn keuze aan het gebonden gedrag aan",
+    "omdat hij meer keuzes houdt dan voorheen",
+    "omdat de ander niets kan doen",
+    "omdat de pay-offs verdwijnen"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Een dreiging is alleen geloofwaardig als uitvoeren voor de dreiger zelf de beste keuze is. Zelfbinding verandert zijn pay-offs of zijn keuzemogelijkheden, zodat de dreiging wel geloofwaardig wordt.",
+   "uo": [
+    "Klopt: anticiperen, dus het antwoord is de ander past zijn keuze aan het gebonden gedrag aan.",
+    "Koos je omdat hij meer keuzes houdt dan voorheen? Dan is dat het tegendeel. Hij beperkt zijn keuzes. Zo hoort het: anticiperen.",
+    "Koos je omdat de ander niets kan doen? Dan is dat niet de reden. De ander past aan. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de pay-offs verdwijnen? Dan is dat niet zo. De ander past aan. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom kan zelfbinding een voordeel zijn voor wie eerst kiest?",
+   "ctx": "In een sequentieel spel kan een speler die eerst kiest zich binden, zodat de tweede speler zijn keuze erop aanpast. Door het binden verandert de pay-off van de eerste speler in de latere keuze; de uitkomst kan voor hem beter worden, ook al lijkt vastzetten een nadeel."
+  },
+  {
+   "v": "Hoe kan minder keuze toch een voordeel zijn?",
+   "o": [
+    "omdat minder keuze op zichzelf al een voordeel is",
+    "omdat de ander er niets van merkt",
+    "omdat de ander daar rekening mee houdt",
+    "omdat de pay-offs gelijk blijven"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Een dreiging is alleen geloofwaardig als uitvoeren voor de dreiger zelf de beste keuze is. Zelfbinding verandert zijn pay-offs of zijn keuzemogelijkheden, zodat de dreiging wel geloofwaardig wordt.",
+   "uo": [
+    "Koos je omdat minder keuze op zichzelf al een voordeel is? Dan is dat niet zo. Het werkt door de verwachting van de ander.",
+    "Koos je omdat de ander er niets van merkt? Dan is dat niet zo. De ander houdt er rekening mee. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: verwachting, dus het antwoord is omdat de ander daar rekening mee houdt.",
+    "Koos je omdat de pay-offs gelijk blijven? Dan is dat niet de reden. De ander houdt er rekening mee. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe kan minder keuze toch een voordeel zijn?",
+   "ctx": "In een sequentieel spel kan een speler die eerst kiest zich binden, zodat de tweede speler zijn keuze erop aanpast. Door het binden verandert de pay-off van de eerste speler in de latere keuze; de uitkomst kan voor hem beter worden, ook al lijkt vastzetten een nadeel."
+  },
+  {
+   "v": "Welk nadeel heeft een langlopende afspraak?",
+   "o": [
+    "je hebt altijd te veel zekerheid en dat is vervelend",
+    "je kunt niet aanpassen als de omstandigheden veranderen",
+    "je betaalt nooit boete",
+    "je verliest je reputatie"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Een dreiging is alleen geloofwaardig als uitvoeren voor de dreiger zelf de beste keuze is. Zelfbinding verandert zijn pay-offs of zijn keuzemogelijkheden, zodat de dreiging wel geloofwaardig wordt.",
+   "uo": [
+    "Koos je je hebt altijd te veel zekerheid en dat is vervelend? Dan is dat geen nadeel. Het nadeel is gebrek aan flexibiliteit.",
+    "Klopt: star, dus het antwoord is je kunt niet aanpassen als de omstandigheden veranderen.",
+    "Koos je je betaalt nooit boete? Dan is dat niet zo. Het nadeel is gebrek aan flexibiliteit. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je je verliest je reputatie? Dan is dat niet het nadeel. Het nadeel is gebrek aan flexibiliteit. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk nadeel heeft een langlopende afspraak?",
+   "ctx": "Binding geeft zekerheid en geloofwaardigheid, maar kost flexibiliteit: je kunt niet meer aanpassen als de omstandigheden veranderen. Dit speelt bij langdurige relaties, zoals arbeidsrelaties, kartelafspraken en internationale handel."
+  },
+  {
+   "v": "In welke relaties speelt de afruil tussen binding en flexibiliteit?",
+   "o": [
+    "alleen eenmalige koopjes zonder vervolg",
+    "alleen spelboom-spellen",
+    "alleen sparen",
+    "arbeidsrelaties, kartelafspraken en internationale handel"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Een dreiging is alleen geloofwaardig als uitvoeren voor de dreiger zelf de beste keuze is. Zelfbinding verandert zijn pay-offs of zijn keuzemogelijkheden, zodat de dreiging wel geloofwaardig wordt.",
+   "uo": [
+    "Koos je alleen eenmalige koopjes zonder vervolg? Dan is dat niet zo. Het gaat om langdurige relaties. Zo hoort het: langdurig.",
+    "Koos je alleen spelboom-spellen? Dan is dat niet zo. Het gaat om langdurige relaties. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je alleen sparen? Dan is dat niet zo. Het gaat om langdurige relaties. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: langdurig, dus het antwoord is arbeidsrelaties, kartelafspraken en internationale handel."
+   ],
+   "uh": "In welke relaties speelt de afruil tussen binding en flexibiliteit?",
+   "ctx": "Binding geeft zekerheid en geloofwaardigheid, maar kost flexibiliteit: je kunt niet meer aanpassen als de omstandigheden veranderen. Dit speelt bij langdurige relaties, zoals arbeidsrelaties, kartelafspraken en internationale handel."
+  },
+  {
+   "v": "Wat maakt een belofte geloofwaardig in een contract?",
+   "o": [
+    "een boete bij verbreking",
+    "een vriendelijke toon",
+    "een kortere looptijd",
+    "een handdruk zonder papier"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "Een dreiging is alleen geloofwaardig als uitvoeren voor de dreiger zelf de beste keuze is. Zelfbinding verandert zijn pay-offs of zijn keuzemogelijkheden, zodat de dreiging wel geloofwaardig wordt.",
+   "uo": [
+    "Klopt: boete, dus het antwoord is een boete bij verbreking.",
+    "Koos je een vriendelijke toon? Dan is dat niet zo. Een boete maakt het geloofwaardig. Zo hoort het: boete.",
+    "Koos je een kortere looptijd? Dan is dat niet de reden. Een boete maakt het geloofwaardig. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een handdruk zonder papier? Dan is dat niet zo. Een boete maakt het geloofwaardig. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat maakt een belofte geloofwaardig in een contract?",
+   "ctx": "Bij een vast contract met een boete bij verbreking wordt een belofte geloofwaardig. Een arbeidscontract geeft werknemer en werkgever zekerheid, maar maakt aanpassing duurder. Een handelsverdrag maakt toezeggingen geloofwaardig, maar beperkt het beleid van landen."
+  },
+  {
+   "v": "Welk nadeel heeft een handelsverdrag voor landen?",
+   "o": [
+    "het kost de landen geen geld en geen vrijheid",
+    "het maakt handel onmogelijk",
+    "het beperkt het beleid van de landen",
+    "het heeft geen effect"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Een dreiging is alleen geloofwaardig als uitvoeren voor de dreiger zelf de beste keuze is. Zelfbinding verandert zijn pay-offs of zijn keuzemogelijkheden, zodat de dreiging wel geloofwaardig wordt.",
+   "uo": [
+    "Koos je het kost de landen geen geld en geen vrijheid? Dan is dat geen nadeel. Het beperkt het beleid. Zo hoort het: minder vrijheid.",
+    "Koos je het maakt handel onmogelijk? Dan is dat niet zo. Het beperkt het beleid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: minder vrijheid, dus het antwoord is het beperkt het beleid van de landen.",
+    "Koos je het heeft geen effect? Dan is dat niet zo. Het beperkt het beleid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk nadeel heeft een handelsverdrag voor landen?",
+   "ctx": "Bij een vast contract met een boete bij verbreking wordt een belofte geloofwaardig. Een arbeidscontract geeft werknemer en werkgever zekerheid, maar maakt aanpassing duurder. Een handelsverdrag maakt toezeggingen geloofwaardig, maar beperkt het beleid van landen."
+  },
+  {
+   "v": "Wat kiest B als A is toegetreden?",
+   "o": [
+    "prijzenoorlog, want dat dreigt hij",
+    "accommoderen, want 4 is meer dan 1",
+    "niets, want hij moet stoppen",
+    "prijzenoorlog, want −2 voor A is mooi"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 0,
+   "u": "Een dreiging is alleen geloofwaardig als uitvoeren voor de dreiger zelf de beste keuze is. Zelfbinding verandert zijn pay-offs of zijn keuzemogelijkheden, zodat de dreiging wel geloofwaardig wordt.",
+   "uo": [
+    "Koos je prijzenoorlog, want dat dreigt hij? Dan is dat niet zo. 1 is minder dan 4. Zo hoort het: 4 > 1.",
+    "Klopt: 4 > 1, dus het antwoord is accommoderen, want 4 is meer dan 1.",
+    "Koos je niets, want hij moet stoppen? Dan is dat niet zo. Hij accommodeert. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je prijzenoorlog, want −2 voor A is mooi? Dan is dat niet de maatstaf. B kijkt naar eigen pay-off. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat kiest B als A is toegetreden?",
+   "ctx": "Bedrijf A beslist of het toetreedt tot een markt. Bedrijf B, dat er al zit, dreigt met een prijzenoorlog. Pay-offs (A, B): niet toetreden 0 en 8; toetreden en B accommodeert 4 en 4; toetreden en B prijzenoorlog −2 en 1."
+  },
+  {
+   "v": "Wat doet A met de dreiging van B?",
+   "o": [
+    "A blijft weg uit angst voor de prijzenoorlog van B",
+    "A start zelf een prijzenoorlog",
+    "A wacht op B",
+    "A treedt toe, want de dreiging is niet geloofwaardig"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 0,
+   "u": "Een dreiging is alleen geloofwaardig als uitvoeren voor de dreiger zelf de beste keuze is. Zelfbinding verandert zijn pay-offs of zijn keuzemogelijkheden, zodat de dreiging wel geloofwaardig wordt.",
+   "uo": [
+    "Koos je A blijft weg uit angst voor de prijzenoorlog van B? Dan is dat niet zo. De dreiging is bluf. Zo hoort het: toetreden.",
+    "Koos je A start zelf een prijzenoorlog? Dan is dat niet zo. A treedt toe. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je A wacht op B? Dan is dat niet zo. A treedt toe. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: toetreden, dus het antwoord is A treedt toe, want de dreiging is niet geloofwaardig."
+   ],
+   "uh": "Wat doet A met de dreiging van B?",
+   "ctx": "Bedrijf A beslist of het toetreedt tot een markt. Bedrijf B, dat er al zit, dreigt met een prijzenoorlog. Pay-offs (A, B): niet toetreden 0 en 8; toetreden en B accommodeert 4 en 4; toetreden en B prijzenoorlog −2 en 1."
+  },
+  {
+   "v": "Hoe groot is de pay-off van B in de uitkomst zonder zelfbinding?",
+   "o": [
+    "4 miljoen euro",
+    "8 miljoen euro",
+    "1 miljoen euro",
+    "2 miljoen euro"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 0,
+   "u": "Een dreiging is alleen geloofwaardig als uitvoeren voor de dreiger zelf de beste keuze is. Zelfbinding verandert zijn pay-offs of zijn keuzemogelijkheden, zodat de dreiging wel geloofwaardig wordt.",
+   "uo": [
+    "Klopt: accommoderen, dus het antwoord is 4 miljoen euro.",
+    "Koos je 8 miljoen euro? Dan is dat als A niet toetreedt. In de uitkomst is B 4. Zo hoort het: accommoderen.",
+    "Koos je 1 miljoen euro? Dan is dat prijzenoorlog. In de uitkomst is B 4. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 2 miljoen euro? Dan is dat niet zo. In de uitkomst is B 4. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe groot is de pay-off van B in de uitkomst zonder zelfbinding?",
+   "ctx": "Bedrijf A beslist of het toetreedt tot een markt. Bedrijf B, dat er al zit, dreigt met een prijzenoorlog. Pay-offs (A, B): niet toetreden 0 en 8; toetreden en B accommodeert 4 en 4; toetreden en B prijzenoorlog −2 en 1."
+  },
+  {
+   "v": "Wat kiest B als A is toegetreden, na het bouwen van extra capaciteit?",
+   "o": [
+    "accommoderen, want 2 is meer dan 4 en dus beter",
+    "niets doen",
+    "prijzenoorlog, want 4 is meer dan 2",
+    "de capaciteit verkopen"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 2,
+   "u": "Een dreiging is alleen geloofwaardig als uitvoeren voor de dreiger zelf de beste keuze is. Zelfbinding verandert zijn pay-offs of zijn keuzemogelijkheden, zodat de dreiging wel geloofwaardig wordt.",
+   "uo": [
+    "Koos je accommoderen, want 2 is meer dan 4 en dus beter? Dan is dat niet zo. 4 is meer dan 2. Zo hoort het: 4 > 2.",
+    "Koos je niets doen? Dan is dat niet zo. B kiest prijzenoorlog. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 4 > 2, dus het antwoord is prijzenoorlog, want 4 is meer dan 2.",
+    "Koos je de capaciteit verkopen? Dan is dat niet mogelijk. De investering is onomkeerbaar. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat kiest B als A is toegetreden, na het bouwen van extra capaciteit?",
+   "ctx": "Bedrijf B bouwt vooraf extra capaciteit voor 2 miljoen euro, die niet terug te verkopen is. Daardoor is een prijzenoorlog voor B voordeliger geworden. Pay-offs (A, B): niet toetreden 0 en 6; toetreden en B accommodeert 4 en 2; toetreden en B prijzenoorlog −2 en 4."
+  },
+  {
+   "v": "Wat doet A nu hij dit voorziet?",
+   "o": [
+    "A treedt toe, want 4 is meer dan 0 en dus beter",
+    "A treedt niet toe, want 0 is meer dan −2",
+    "A start een prijzenoorlog",
+    "A twijfelt en kiest willekeurig"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 2,
+   "u": "Een dreiging is alleen geloofwaardig als uitvoeren voor de dreiger zelf de beste keuze is. Zelfbinding verandert zijn pay-offs of zijn keuzemogelijkheden, zodat de dreiging wel geloofwaardig wordt.",
+   "uo": [
+    "Koos je A treedt toe, want 4 is meer dan 0 en dus beter? Dan is dat niet zo. Hij verwacht een prijzenoorlog. Zo hoort het: 0 > −2.",
+    "Klopt: 0 > −2, dus het antwoord is A treedt niet toe, want 0 is meer dan −2.",
+    "Koos je A start een prijzenoorlog? Dan is dat niet zo. A blijft weg. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je A twijfelt en kiest willekeurig? Dan is dat niet logisch. A blijft weg. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat doet A nu hij dit voorziet?",
+   "ctx": "Bedrijf B bouwt vooraf extra capaciteit voor 2 miljoen euro, die niet terug te verkopen is. Daardoor is een prijzenoorlog voor B voordeliger geworden. Pay-offs (A, B): niet toetreden 0 en 6; toetreden en B accommodeert 4 en 2; toetreden en B prijzenoorlog −2 en 4."
+  },
+  {
+   "v": "Welke uitkomst volgt na de zelfbinding?",
+   "o": [
+    "toetreden en accommoderen: 4 en 2",
+    "toetreden en prijzenoorlog: −2 en 4",
+    "niet toetreden: 0 en 8",
+    "niet toetreden: 0 en 6"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Een dreiging is alleen geloofwaardig als uitvoeren voor de dreiger zelf de beste keuze is. Zelfbinding verandert zijn pay-offs of zijn keuzemogelijkheden, zodat de dreiging wel geloofwaardig wordt.",
+   "uo": [
+    "Koos je toetreden en accommoderen: 4 en 2? Dan is dat niet zo. A blijft weg. Zo hoort het: weg.",
+    "Koos je toetreden en prijzenoorlog: −2 en 4? Dan is dat niet zo. A blijft weg. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je niet toetreden: 0 en 8? Dan is dat zonder kosten. De uitkomst is 0 en 6. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: weg, dus het antwoord is niet toetreden: 0 en 6."
+   ],
+   "uh": "Welke uitkomst volgt na de zelfbinding?",
+   "ctx": "Bedrijf B bouwt vooraf extra capaciteit voor 2 miljoen euro, die niet terug te verkopen is. Daardoor is een prijzenoorlog voor B voordeliger geworden. Pay-offs (A, B): niet toetreden 0 en 6; toetreden en B accommodeert 4 en 2; toetreden en B prijzenoorlog −2 en 4."
+  },
+  {
+   "v": "Waarom is zelfbinding voor B lonend?",
+   "o": [
+    "B krijgt 6 in plaats van 4",
+    "omdat B na binden meer keuzes heeft dan eerst",
+    "omdat A meer verdient",
+    "omdat de kosten nul zijn"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Een dreiging is alleen geloofwaardig als uitvoeren voor de dreiger zelf de beste keuze is. Zelfbinding verandert zijn pay-offs of zijn keuzemogelijkheden, zodat de dreiging wel geloofwaardig wordt.",
+   "uo": [
+    "Klopt: 6 > 4, dus het antwoord is B krijgt 6 in plaats van 4.",
+    "Koos je omdat B na binden meer keuzes heeft dan eerst? Dan is dat niet zo. B heeft minder keuzes. Zo hoort het: 6 > 4.",
+    "Koos je omdat A meer verdient? Dan is dat niet zo. A verdient 0. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de kosten nul zijn? Dan is dat niet zo. De kosten zijn 2. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is zelfbinding voor B lonend?",
+   "ctx": "Bedrijf B bouwt vooraf extra capaciteit voor 2 miljoen euro, die niet terug te verkopen is. Daardoor is een prijzenoorlog voor B voordeliger geworden. Pay-offs (A, B): niet toetreden 0 en 6; toetreden en B accommodeert 4 en 2; toetreden en B prijzenoorlog −2 en 4."
+  },
+  {
+   "v": "Wat levert het vaste contract beide partijen op?",
+   "o": [
+    "veel flexibiliteit om snel te veranderen",
+    "geen opzegboete",
+    "zekerheid voor beide partijen",
+    "een lagere productie"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Een dreiging is alleen geloofwaardig als uitvoeren voor de dreiger zelf de beste keuze is. Zelfbinding verandert zijn pay-offs of zijn keuzemogelijkheden, zodat de dreiging wel geloofwaardig wordt.",
+   "uo": [
+    "Koos je veel flexibiliteit om snel te veranderen? Dan is dat het tegendeel. Het geeft zekerheid. Zo hoort het: zeker.",
+    "Koos je geen opzegboete? Dan is dat niet zo. Er is een hoge boete. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: zeker, dus het antwoord is zekerheid voor beide partijen.",
+    "Koos je een lagere productie? Dan is dat geen voordeel. Het voordeel is zekerheid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat levert het vaste contract beide partijen op?",
+   "ctx": "Een werkgever en een werknemer overwegen een vast contract van vijf jaar met een hoge opzegboete. Beide zijn dan zeker van elkaar, maar ze kunnen niet snel van afspraak veranderen als de markt verandert."
+  },
+  {
+   "v": "Wat gaat er mis als de markt verandert terwijl het contract loopt?",
+   "o": [
+    "te veel flexibiliteit om iets vast te leggen",
+    "aanpassing aan de markt is duur",
+    "te weinig zekerheid",
+    "geen kosten bij verbreken"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Een dreiging is alleen geloofwaardig als uitvoeren voor de dreiger zelf de beste keuze is. Zelfbinding verandert zijn pay-offs of zijn keuzemogelijkheden, zodat de dreiging wel geloofwaardig wordt.",
+   "uo": [
+    "Koos je te veel flexibiliteit om iets vast te leggen? Dan is dat het tegendeel. Het is star. Zo hoort het: star.",
+    "Klopt: star, dus het antwoord is aanpassing aan de markt is duur.",
+    "Koos je te weinig zekerheid? Dan is dat niet zo. Het geeft zekerheid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je geen kosten bij verbreken? Dan is dat niet zo. Er is een boete. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat gaat er mis als de markt verandert terwijl het contract loopt?",
+   "ctx": "Een werkgever en een werknemer overwegen een vast contract van vijf jaar met een hoge opzegboete. Beide zijn dan zeker van elkaar, maar ze kunnen niet snel van afspraak veranderen als de markt verandert."
+  },
+  {
+   "v": "Waarom kiezen partijen toch voor zo’n contract?",
+   "o": [
+    "omdat flexibiliteit voor hen helemaal niets waard is",
+    "omdat het verplicht is",
+    "omdat de markt nooit verandert",
+    "de zekerheid weegt zwaarder dan de flexibiliteit"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "Een dreiging is alleen geloofwaardig als uitvoeren voor de dreiger zelf de beste keuze is. Zelfbinding verandert zijn pay-offs of zijn keuzemogelijkheden, zodat de dreiging wel geloofwaardig wordt.",
+   "uo": [
+    "Koos je omdat flexibiliteit voor hen helemaal niets waard is? Dan is dat niet de reden. De zekerheid weegt zwaarder. Zo hoort het: afruil.",
+    "Koos je omdat het verplicht is? Dan is dat niet de reden. De zekerheid weegt zwaarder. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de markt nooit verandert? Dan is dat niet de reden. De zekerheid weegt zwaarder. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: afruil, dus het antwoord is de zekerheid weegt zwaarder dan de flexibiliteit."
+   ],
+   "uh": "Waarom kiezen partijen toch voor zo’n contract?",
+   "ctx": "Een werkgever en een werknemer overwegen een vast contract van vijf jaar met een hoge opzegboete. Beide zijn dan zeker van elkaar, maar ze kunnen niet snel van afspraak veranderen als de markt verandert."
+  },
+  {
+   "v": "In welk type relatie speelt deze afruil?",
+   "o": [
+    "een arbeidsrelatie",
+    "een eenmalige aankoop",
+    "een spelboom zonder partijen",
+    "een belastingaangifte"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Een dreiging is alleen geloofwaardig als uitvoeren voor de dreiger zelf de beste keuze is. Zelfbinding verandert zijn pay-offs of zijn keuzemogelijkheden, zodat de dreiging wel geloofwaardig wordt.",
+   "uo": [
+    "Klopt: arbeid, dus het antwoord is een arbeidsrelatie.",
+    "Koos je een eenmalige aankoop? Dan is dat niet langdurig. Het is een arbeidsrelatie. Zo hoort het: arbeid.",
+    "Koos je een spelboom zonder partijen? Dan is dat niet zo. Het is een arbeidsrelatie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een belastingaangifte? Dan is dat geen relatie tussen partijen. Het is een arbeidsrelatie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "In welk type relatie speelt deze afruil?",
+   "ctx": "Een werkgever en een werknemer overwegen een vast contract van vijf jaar met een hoge opzegboete. Beide zijn dan zeker van elkaar, maar ze kunnen niet snel van afspraak veranderen als de markt verandert."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Bedrijf A beslist of het toetreedt tot een markt. Bedrijf B, dat er al zit, dreigt met een prijzenoorlog. Pay-offs (A, B): niet toetreden 0 en 8; toetreden en B accommodeert 4 en 4; toetreden en B prijzenoorlog −2 en 1.",
+   "v": "Leg uit waarom de dreiging van B niet geloofwaardig is.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Als A toetreedt kiest B accommoderen (4 > 1) (1p). Uitvoeren van de dreiging schaadt B zelf (1p). A weet dat en treedt toe (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Bedrijf B bouwt vooraf extra capaciteit voor 2 miljoen euro, die niet terug te verkopen is. Daardoor is een prijzenoorlog voor B voordeliger geworden. Pay-offs (A, B): niet toetreden 0 en 6; toetreden en B accommodeert 4 en 2; toetreden en B prijzenoorlog −2 en 4.",
+   "v": "Leg uit hoe zelfbinding de uitkomst verandert en wat B ermee wint.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Na toetreding kiest B prijzenoorlog (4 > 2) (1p). A blijft weg (0 > −2) (1p). B krijgt 6 in plaats van 4 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een werkgever en een werknemer overwegen een vast contract van vijf jaar met een hoge opzegboete. Beide zijn dan zeker van elkaar, maar ze kunnen niet snel van afspraak veranderen als de markt verandert.",
+   "v": "Beschrijf de afruil tussen binding en flexibiliteit.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Binding geeft zekerheid (1p). Het kost flexibiliteit (1p). Beide partijen wegen die afruil tegen elkaar af (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een student zegt dat zelfbinding altijd nadelig is, omdat je minder keuzes hebt. Zijn docent wijst op het toetredingsspel.",
+   "v": "Beoordeel de uitspraak.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Zelfbinding verandert de verwachting van de ander (1p). In het voorbeeld levert het B meer op (6 tegen 4) (1p). De uitspraak is onjuist (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Twee landen sluiten een handelsverdrag waarin ze beloven geen importheffingen te verhogen. Een minister vindt dat de overheid hiermee te veel vrijheid inlevert.",
+   "v": "Beoordeel het verdrag met binding en flexibiliteit.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Het verdrag maakt de belofte geloofwaardig (1p). Het beperkt de beleidsruimte (1p). Er is een afruil tussen zekerheid en flexibiliteit (1p)."
+  }
+ ]
+}
