@@ -139,6 +139,17 @@
    "verwacht": 110,
    "laag": 70,
    "hoog": 170,
+   "uitkomst": 86,
+   "raak": true,
+   "afwijking": -24
+  },
+  {
+   "gedaan": "2026-12-31",
+   "voor": "2027-01-07",
+   "metriek": "betrokken dagbezoeken per week",
+   "verwacht": 100,
+   "laag": 60,
+   "hoog": 160,
    "uitkomst": null,
    "raak": null
   }
@@ -239,12 +250,13 @@
   {
    "gestart": "2026-12-24",
    "status": "loopt",
-   "resultaat": "",
+   "resultaat": "Tussenstand 24 tot 30 december: 1 van 46.",
    "titel": "Meet wie na de kerstvakantie terugkomt",
    "hypothese": "Leerlingen die vóór de vakantie oefenden komen na de vakantie terug, vooral wie een toets plande.",
-   "actie": "Geen actie nodig van jou. Ik tel in de week van 4 tot 10 januari hoeveel van de 37 apparaten van 10 tot 16 december en van de 9 van deze week weer een bewuste actie doen.",
-   "meting": "Aantal van deze 46 apparaten met minstens één bewuste actie tussen 4 en 10 januari (eigen telling).",
-   "doel": "Minstens 5 van de 46 komen terug met een actie (nu 0 van 37 in de week na de piek)."
+   "actie": "Geen actie nodig van jou. Ik tel in de week van 4 tot 10 januari hoeveel van de 46 apparaten (10 tot 23 december) weer een bewuste actie doen.",
+   "meting": "Aantal van de 46 apparaten met minstens één bewuste actie tussen 4 en 10 januari (eigen telling); in de vakantieweek 24 tot 30 december kwam er 1 terug.",
+   "doel": "Minstens 5 van de 46 komen terug met een actie.",
+   "bijgewerkt": "2026-12-31"
   }
  ],
  "backlog": [
@@ -455,8 +467,8 @@
    "waarom": "Bezoekers die zo'n leerdoel openen krijgen geen pagina; twee meldingen deze week.",
    "bewijs": "31 leerdoelen havo sk met `binas` als string (sk.C.C4='48', sk.C.C5='57, 58', sk.D.D3='66D'); vak.js:916 `d.binas&&d.binas.length?...d.binas.map(...)`; duFind (state.js:384) geeft het leerdoel terug aan openDomein; js_error 'd.binas.map is not a function' op 26 nov (sc-leerdoelen) en 1 dec (sc-detail).",
    "voorstel": "In vak.js:916 `const b=Array.isArray(d.binas)?d.binas:(d.binas?String(d.binas).split(/\\s*,\\s*/):[])` gebruiken en daarover mappen; ook leerdoel-ID's met een letter ('66D') netjes tonen. Controleer met `ldRender`-pagina's van sk C4 en D3 in een browser en bump de SW-cache.",
-   "notitie": "Correctie 24 dec: 31 leerdoelen = 23 natuurkunde en 8 aardrijkskunde (niet alleen aardrijkskunde). Zelf nagespeeld op de live site: natuurkunde A1 en aardrijkskunde C4 geven de fout. 5 meldingen op 5 apparaten in de week van 17 tot 23 december.",
-   "bijgewerkt": "2026-12-24"
+   "notitie": "31 dec: opnieuw nagespeeld op de live site (natuurkunde A1, aardrijkskunde C4 crashen). 3 meldingen van één apparaat in 24 tot 30 dec.",
+   "bijgewerkt": "2026-12-31"
   },
   {
    "id": "B-18",
@@ -468,7 +480,9 @@
    "titel": "Labels achter foute opties verwijderen en de poort uitbreiden",
    "waarom": "Een label dat alleen bij foute opties staat verraadt het goede antwoord; de scores en de beheersing per leerdoel worden daardoor te hoog.",
    "bewijs": "vmbo wi: 107 van 621 vragen met '(verkeerde bewerking)', '(eenheid vergeten)', '(andere stap)' achter alle drie de foute opties, 0 keer in het goede antwoord; modules B6, C1 tot D6. vwo wb: 47 opties '(andere stap)' in A5 tot B5. Voorbeeld vmbo wi C3: '3² + 4²' met '49 (verkeerde bewerking)'.",
-   "voorstel": "Haal met een script het achtervoegsel '(verkeerde bewerking)', '(eenheid vergeten)' en '(andere stap)' uit alle opties, herschrijf afleiders die daardoor kaal of dubbel worden, voeg dezelfde controle als harde poort toe aan check-leerdoel.mjs en docs/ROUTINE-CONTENT-PROMPT.md, draai split-data.js en build-leren.mjs en bump de SW-cache."
+   "voorstel": "Haal met een script het achtervoegsel '(verkeerde bewerking)', '(eenheid vergeten)' en '(andere stap)' uit alle opties, herschrijf afleiders die daardoor kaal of dubbel worden, voeg dezelfde controle als harde poort toe aan check-leerdoel.mjs en docs/ROUTINE-CONTENT-PROMPT.md, draai split-data.js en build-leren.mjs en bump de SW-cache.",
+   "notitie": "31 dec: de routine maakt geen labels meer vanaf vwo ec D10 (28 dec); 1 519 oude vragen (4 462 opties) blijven: havo be 546, havo ec 454, vwo ec 365, vmbo wi 107, vwo wb 47. Poort nog niet toegevoegd.",
+   "bijgewerkt": "2026-12-31"
   },
   {
    "id": "B-19",
