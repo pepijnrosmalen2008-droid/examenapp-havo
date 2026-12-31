@@ -1,0 +1,640 @@
+{
+ "id": "G1",
+ "lo": "ec.G.1",
+ "gs": 2,
+ "naam": "Risico en risicoaversie: onzeker voorval, kans en omvang",
+ "beschrijving": "Je beschrijft een risico met kans en omvang, berekent een verwachte waarde, legt uit wat risicoaversie is en waarom partijen daarin verschillen en verzekeren kunnen kiezen.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Risico: kans en omvang",
+  "Verwachte waarde",
+  "Risicoaversie",
+  "Verschillen in risicohouding",
+  "Verzekeren en spreiden"
+ ],
+ "sam": "Een risico bestaat uit de kans op een onzeker voorval en de omvang van het gevolg. De verwachte waarde is het met kansen gewogen gemiddelde. Een risico-avers persoon kiest een zeker bedrag boven een gok met dezelfde verwachte waarde en betaalt een premie voor zekerheid; risiconeutrale personen letten alleen op de verwachte waarde. Een verzekeraar draagt risico door te spreiden.",
+ "begrippen": [
+  {
+   "t": "Risico",
+   "d": "Kans op een onzeker voorval en de omvang van het gevolg."
+  },
+  {
+   "t": "Onzeker voorval",
+   "d": "Gebeurtenis die kan optreden of niet."
+  },
+  {
+   "t": "Kans",
+   "d": "Waarschijnlijkheid van het voorval."
+  },
+  {
+   "t": "Omvang",
+   "d": "Grootte van het gevolg."
+  },
+  {
+   "t": "Verwachte waarde",
+   "d": "Gemiddelde uitkomst gewogen met kansen."
+  },
+  {
+   "t": "Risicoaversie",
+   "d": "Afkeer van risico."
+  },
+  {
+   "t": "Risiconeutraal",
+   "d": "Let alleen op de verwachte waarde."
+  },
+  {
+   "t": "Risicozoekend",
+   "d": "Houdt van risico."
+  },
+  {
+   "t": "Verzekering",
+   "d": "Risico verschuiven tegen premie."
+  },
+  {
+   "t": "Premie",
+   "d": "Prijs voor een verzekering."
+  },
+  {
+   "t": "Spreiding",
+   "d": "Risico over veel partijen verdelen."
+  },
+  {
+   "t": "Zekerheid",
+   "d": "Geen onzekere uitkomst."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Waaruit bestaat een risico?",
+   "o": [
+    "alleen uit de kans dat het voorval plaatsvindt",
+    "uit de kans op een voorval en de omvang van het gevolg",
+    "alleen uit de omvang van het gevolg zelf",
+    "uit de prijs en de hoeveelheid van een product"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Het risico bestaat uit de kans op een onzeker voorval en de omvang van het gevolg. Verwachte waarde = kans maal uitkomst, opgeteld over alle uitkomsten. Een risico-avers persoon betaalt een premie om zekerheid te krijgen.",
+   "uo": [
+    "Koos je alleen uit de kans dat het voorval plaatsvindt? Dan is dat te weinig. Ook de omvang telt. Zo hoort het: kans en omvang.",
+    "Klopt: kans en omvang, dus het antwoord is uit de kans op een voorval en de omvang van het gevolg.",
+    "Koos je alleen uit de omvang van het gevolg zelf? Dan is dat te weinig. Ook de kans telt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je uit de prijs en de hoeveelheid van een product? Dan is dat niet zo. Het zijn kans en omvang. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waaruit bestaat een risico?"
+  },
+  {
+   "v": "Wat is een onzeker voorval?",
+   "o": [
+    "iets dat zeker gaat gebeuren in de toekomst",
+    "iets dat volgens de wet nooit kan gebeuren",
+    "een vaste uitgave die elke maand terugkomt",
+    "iets dat kan gebeuren maar niet zeker is"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Het risico bestaat uit de kans op een onzeker voorval en de omvang van het gevolg. Verwachte waarde = kans maal uitkomst, opgeteld over alle uitkomsten. Een risico-avers persoon betaalt een premie om zekerheid te krijgen.",
+   "uo": [
+    "Koos je iets dat zeker gaat gebeuren in de toekomst? Dan is dat het tegendeel. Het is onzeker. Zo hoort het: onzeker.",
+    "Koos je iets dat volgens de wet nooit kan gebeuren? Dan is dat het tegendeel. Het is onzeker. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een vaste uitgave die elke maand terugkomt? Dan is dat niet zo. Het is onzeker. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: onzeker, dus het antwoord is iets dat kan gebeuren maar niet zeker is."
+   ],
+   "uh": "Wat is een onzeker voorval?"
+  },
+  {
+   "v": "Hoe bereken je de verwachte waarde?",
+   "o": [
+    "elke uitkomst maal zijn kans, opgeteld",
+    "alleen de hoogste uitkomst nemen zonder kans",
+    "alleen de laagste uitkomst nemen zonder kans",
+    "de uitkomsten door elkaar delen zonder kans"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Het risico bestaat uit de kans op een onzeker voorval en de omvang van het gevolg. Verwachte waarde = kans maal uitkomst, opgeteld over alle uitkomsten. Een risico-avers persoon betaalt een premie om zekerheid te krijgen.",
+   "uo": [
+    "Klopt: kans × uitkomst, dus het antwoord is elke uitkomst maal zijn kans, opgeteld.",
+    "Koos je alleen de hoogste uitkomst nemen zonder kans? Dan is dat niet zo. Je weegt met kansen. Zo hoort het: kans × uitkomst.",
+    "Koos je alleen de laagste uitkomst nemen zonder kans? Dan is dat niet zo. Je weegt met kansen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de uitkomsten door elkaar delen zonder kans? Dan is dat niet zo. Je weegt met kansen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe bereken je de verwachte waarde?"
+  },
+  {
+   "v": "Een persoon kiest liever een zeker bedrag dan een gok met dezelfde verwachte waarde. Wat is hij?",
+   "o": [
+    "risiconeutraal, want hij let op gemiddelde",
+    "risicozoekend, want hij houdt van de gok",
+    "risico-avers",
+    "onverschillig voor elke uitkomst"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 2,
+   "u": "Het risico bestaat uit de kans op een onzeker voorval en de omvang van het gevolg. Verwachte waarde = kans maal uitkomst, opgeteld over alle uitkomsten. Een risico-avers persoon betaalt een premie om zekerheid te krijgen.",
+   "uo": [
+    "Koos je risiconeutraal, want hij let op gemiddelde? Dan let die alleen op de verwachte waarde. Dit is risico-avers. Zo hoort het: zekerheid.",
+    "Koos je risicozoekend, want hij houdt van de gok? Dan kies je die juist de gok. Dit is risico-avers. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: zekerheid, dus het antwoord is risico-avers. Dit is de juiste stap in de som.",
+    "Koos je onverschillig voor elke uitkomst? Dan is dat niet de term. Dit is risico-avers. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een persoon kiest liever een zeker bedrag dan een gok met dezelfde verwachte waarde. Wat is hij?"
+  },
+  {
+   "v": "Wie let alleen op de verwachte waarde?",
+   "o": [
+    "een risico-avers persoon",
+    "een risiconeutraal persoon",
+    "een risicozoekend persoon",
+    "niemand"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 3,
+   "u": "Het risico bestaat uit de kans op een onzeker voorval en de omvang van het gevolg. Verwachte waarde = kans maal uitkomst, opgeteld over alle uitkomsten. Een risico-avers persoon betaalt een premie om zekerheid te krijgen.",
+   "uo": [
+    "Koos je een risico-avers persoon? Dan vraag je die extra voor risico. Neutraal let op verwachte waarde. Zo hoort het: neutraal.",
+    "Klopt: neutraal, dus het antwoord is een risiconeutraal persoon.",
+    "Koos je een risicozoekend persoon? Dan is dat een andere houding. Neutraal let op verwachte waarde. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je niemand? Dan is dat niet zo. Een risiconeutraal persoon doet dat. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wie let alleen op de verwachte waarde?"
+  },
+  {
+   "v": "Wat doet een verzekering met het risico?",
+   "o": [
+    "ze maakt het risico juist groter voor de klant",
+    "ze laat het risico volledig uit de wereld verdwijnen",
+    "ze negeert het risico en geeft het door aan niemand",
+    "ze verschuift het naar de verzekeraar"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 4,
+   "u": "Het risico bestaat uit de kans op een onzeker voorval en de omvang van het gevolg. Verwachte waarde = kans maal uitkomst, opgeteld over alle uitkomsten. Een risico-avers persoon betaalt een premie om zekerheid te krijgen.",
+   "uo": [
+    "Koos je ze maakt het risico juist groter voor de klant? Dan is dat niet het doel. Ze verschuift het. Zo hoort het: verschuiven.",
+    "Koos je ze laat het risico volledig uit de wereld verdwijnen? Dan is dat niet zo. Ze verschuift het. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze negeert het risico en geeft het door aan niemand? Dan is dat niet zo. Ze verschuift het. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: verschuiven, dus het antwoord is ze verschuift het naar de verzekeraar."
+   ],
+   "uh": "Wat doet een verzekering met het risico?"
+  },
+  {
+   "v": "Waarom kan een verzekeraar risico dragen?",
+   "o": [
+    "door het te spreiden over veel klanten",
+    "omdat hij zelf nooit schade hoeft te betalen",
+    "omdat de klanten geen enkele premie betalen",
+    "omdat de overheid alle schade altijd vergoedt"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 4,
+   "u": "Het risico bestaat uit de kans op een onzeker voorval en de omvang van het gevolg. Verwachte waarde = kans maal uitkomst, opgeteld over alle uitkomsten. Een risico-avers persoon betaalt een premie om zekerheid te krijgen.",
+   "uo": [
+    "Klopt: spreiden, dus het antwoord is door het te spreiden over veel klanten.",
+    "Koos je omdat hij zelf nooit schade hoeft te betalen? Dan is dat niet zo. Hij spreidt. Zo hoort het: spreiden.",
+    "Koos je omdat de klanten geen enkele premie betalen? Dan is dat niet zo. Hij spreidt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de overheid alle schade altijd vergoedt? Dan is dat niet zo. Hij spreidt. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom kan een verzekeraar risico dragen?"
+  },
+  {
+   "v": "Een groot risico: hoge kans of grote omvang?",
+   "o": [
+    "alleen de kans, de omvang doet er niet toe",
+    "alleen de omvang, de kans doet er niet toe",
+    "beide samen bepalen hoe groot het risico is",
+    "de prijs die je betaalt voor het voorval"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Het risico bestaat uit de kans op een onzeker voorval en de omvang van het gevolg. Verwachte waarde = kans maal uitkomst, opgeteld over alle uitkomsten. Een risico-avers persoon betaalt een premie om zekerheid te krijgen.",
+   "uo": [
+    "Koos je alleen de kans, de omvang doet er niet toe? Dan is dat te weinig. Ook de omvang telt. Zo hoort het: twee kenmerken.",
+    "Koos je alleen de omvang, de kans doet er niet toe? Dan is dat te weinig. Ook de kans telt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: twee kenmerken, dus het antwoord is beide samen bepalen hoe groot het risico is.",
+    "Koos je de prijs die je betaalt voor het voorval? Dan is dat niet zo. Kans en omvang bepalen het. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een groot risico: hoge kans of grote omvang?",
+   "ctx": "Een risico ontstaat bij een beslissing in een situatie van onzekerheid: een onzeker voorval kan gebeuren of niet. Het risico heeft twee kenmerken: de kans dat het voorval optreedt en de omvang van het gevolg (de schade of de winst)."
+  },
+  {
+   "v": "Een munt geeft bij kop 100 en bij munt 0. Welk bedrag verwacht je gemiddeld per worp?",
+   "o": [
+    "100 euro",
+    "50 euro",
+    "0 euro",
+    "150 euro"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Het risico bestaat uit de kans op een onzeker voorval en de omvang van het gevolg. Verwachte waarde = kans maal uitkomst, opgeteld over alle uitkomsten. Een risico-avers persoon betaalt een premie om zekerheid te krijgen.",
+   "uo": [
+    "Koos je 100 euro? Dan is dat de hoogste uitkomst. De verwachte waarde is 50. Zo hoort het: 0,5 × 100.",
+    "Klopt: 0,5 × 100, dus het antwoord is 50 euro. Dit is de juiste stap in de som.",
+    "Koos je 0 euro? Dan is dat de laagste uitkomst. De verwachte waarde is 50. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 150 euro? Dan tel je op. De verwachte waarde is 50. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een munt geeft bij kop 100 en bij munt 0. Welk bedrag verwacht je gemiddeld per worp?",
+   "ctx": "De verwachte waarde is het gemiddelde resultaat op lange termijn: je vermenigvuldigt elke mogelijke uitkomst met zijn kans en telt op. Bij 50% kans op 100 en 50% kans op 0 is de verwachte waarde 0,5 × 100 + 0,5 × 0 = 50."
+  },
+  {
+   "v": "Een lot levert met 20% kans 200 euro en anders niets. Wat is de waarde van dit lot gemiddeld?",
+   "o": [
+    "200 euro",
+    "160 euro",
+    "100 euro",
+    "40 euro"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Het risico bestaat uit de kans op een onzeker voorval en de omvang van het gevolg. Verwachte waarde = kans maal uitkomst, opgeteld over alle uitkomsten. Een risico-avers persoon betaalt een premie om zekerheid te krijgen.",
+   "uo": [
+    "Koos je 200 euro? Dan is dat de grote uitkomst. De verwachte waarde is 40. Zo hoort het: 0,2 × 200.",
+    "Koos je 160 euro? Dan neem je de kans verkeerd. De verwachte waarde is 40. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 100 euro? Dan neem je het gemiddelde van de uitkomsten. De verwachte waarde is 40. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 0,2 × 200, dus het antwoord is 40 euro. Dit is de juiste stap in de som."
+   ],
+   "uh": "Een lot levert met 20% kans 200 euro en anders niets. Wat is de waarde van dit lot gemiddeld?",
+   "ctx": "De verwachte waarde is het gemiddelde resultaat op lange termijn: je vermenigvuldigt elke mogelijke uitkomst met zijn kans en telt op. Bij 50% kans op 100 en 50% kans op 0 is de verwachte waarde 0,5 × 100 + 0,5 × 0 = 50."
+  },
+  {
+   "v": "Waarom betaalt een risico-avers persoon een premie?",
+   "o": [
+    "hij wil zekerheid, ook als dat iets kost",
+    "omdat hij het fijn vindt om geld uit te geven",
+    "omdat de premie voor hem helemaal gratis is",
+    "omdat de verwachte waarde van het spel stijgt"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Het risico bestaat uit de kans op een onzeker voorval en de omvang van het gevolg. Verwachte waarde = kans maal uitkomst, opgeteld over alle uitkomsten. Een risico-avers persoon betaalt een premie om zekerheid te krijgen.",
+   "uo": [
+    "Klopt: zekerheid, dus het antwoord is hij wil zekerheid, ook als dat iets kost.",
+    "Koos je omdat hij het fijn vindt om geld uit te geven? Dan is dat niet zo. Hij wil zekerheid. Zo hoort het: zekerheid.",
+    "Koos je omdat de premie voor hem helemaal gratis is? Dan is dat niet zo. Hij betaalt voor zekerheid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de verwachte waarde van het spel stijgt? Dan is dat niet zo. Hij wil zekerheid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom betaalt een risico-avers persoon een premie?",
+   "ctx": "Risicoaversie is de afkeer van risico: een risico-avers persoon geeft de voorkeur aan een zeker bedrag boven een onzekere uitkomst met dezelfde verwachte waarde. Hij is bereid te betalen voor zekerheid, bijvoorbeeld via een verzekeringspremie."
+  },
+  {
+   "v": "Wat kiest een risico-avers persoon tussen 50 zeker en 50% op 100?",
+   "o": [
+    "de gok op 100 euro met kans op niets",
+    "het maakt voor hem niet uit welke hij kiest",
+    "de zekere 50 euro",
+    "geen van beide, hij weigert te kiezen"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Het risico bestaat uit de kans op een onzeker voorval en de omvang van het gevolg. Verwachte waarde = kans maal uitkomst, opgeteld over alle uitkomsten. Een risico-avers persoon betaalt een premie om zekerheid te krijgen.",
+   "uo": [
+    "Koos je de gok op 100 euro met kans op niets? Dan is dat risico zoeken. Hij kiest de zekere 50. Zo hoort het: zeker.",
+    "Koos je het maakt voor hem niet uit welke hij kiest? Dan is dat risiconeutraal. Hij kiest zekerheid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: zeker, dus het antwoord is de zekere 50 euro.",
+    "Koos je geen van beide, hij weigert te kiezen? Dan is dat niet zo. Hij kiest de zekere 50. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat kiest een risico-avers persoon tussen 50 zeker en 50% op 100?",
+   "ctx": "Risicoaversie is de afkeer van risico: een risico-avers persoon geeft de voorkeur aan een zeker bedrag boven een onzekere uitkomst met dezelfde verwachte waarde. Hij is bereid te betalen voor zekerheid, bijvoorbeeld via een verzekeringspremie."
+  },
+  {
+   "v": "Waardoor verschillen mensen in risicohouding?",
+   "o": [
+    "alleen door de leeftijd van de persoon zelf",
+    "door vermogen, inkomen, ervaring en karakter",
+    "door de prijs van de betreffende verzekering",
+    "door het weer op het moment van beslissen"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Het risico bestaat uit de kans op een onzeker voorval en de omvang van het gevolg. Verwachte waarde = kans maal uitkomst, opgeteld over alle uitkomsten. Een risico-avers persoon betaalt een premie om zekerheid te krijgen.",
+   "uo": [
+    "Koos je alleen door de leeftijd van de persoon zelf? Dan is dat te beperkt. Meerdere factoren spelen mee. Zo hoort het: verschil.",
+    "Klopt: verschil, dus het antwoord is door vermogen, inkomen, ervaring en karakter.",
+    "Koos je door de prijs van de betreffende verzekering? Dan is dat niet zo. Meerdere factoren spelen mee. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je door het weer op het moment van beslissen? Dan is dat niet zo. Meerdere factoren spelen mee. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waardoor verschillen mensen in risicohouding?",
+   "ctx": "Mensen en bedrijven verschillen in risicohouding. Een risiconeutraal persoon let alleen op de verwachte waarde. Een risico-avers persoon vraagt een vergoeding voor risico. Verschillen ontstaan door vermogen, inkomen, ervaring en karakter."
+  },
+  {
+   "v": "Wie kan eerder een risico dragen: een rijke of een arme?",
+   "o": [
+    "de arme, want hij heeft minder te verliezen",
+    "ze dragen het even makkelijk, vermogen telt niet",
+    "geen van beiden kan enig risico dragen",
+    "de rijke, een verlies raakt hem minder"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Het risico bestaat uit de kans op een onzeker voorval en de omvang van het gevolg. Verwachte waarde = kans maal uitkomst, opgeteld over alle uitkomsten. Een risico-avers persoon betaalt een premie om zekerheid te krijgen.",
+   "uo": [
+    "Koos je de arme, want hij heeft minder te verliezen? Dan is dat niet de maatstaf. De rijke draagt eerder. Zo hoort het: vermogen.",
+    "Koos je ze dragen het even makkelijk, vermogen telt niet? Dan is dat niet zo. De rijke draagt eerder. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je geen van beiden kan enig risico dragen? Dan is dat niet zo. De rijke draagt eerder. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: vermogen, dus het antwoord is de rijke, een verlies raakt hem minder."
+   ],
+   "uh": "Wie kan eerder een risico dragen: een rijke of een arme?",
+   "ctx": "Mensen en bedrijven verschillen in risicohouding. Een risiconeutraal persoon let alleen op de verwachte waarde. Een risico-avers persoon vraagt een vergoeding voor risico. Verschillen ontstaan door vermogen, inkomen, ervaring en karakter."
+  },
+  {
+   "v": "Waarom is de premie hoger dan de verwachte schade?",
+   "o": [
+    "de verzekeraar maakt kosten en draagt risico",
+    "omdat de verzekeraar bijna nooit iets uitkeert",
+    "omdat de schade voor elke klant even hoog is",
+    "omdat de premie een vast bedrag per jaar is"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "Het risico bestaat uit de kans op een onzeker voorval en de omvang van het gevolg. Verwachte waarde = kans maal uitkomst, opgeteld over alle uitkomsten. Een risico-avers persoon betaalt een premie om zekerheid te krijgen.",
+   "uo": [
+    "Klopt: kosten, dus het antwoord is de verzekeraar maakt kosten en draagt risico.",
+    "Koos je omdat de verzekeraar bijna nooit iets uitkeert? Dan is dat niet zo. Hij maakt kosten en draagt risico. Zo hoort het: kosten.",
+    "Koos je omdat de schade voor elke klant even hoog is? Dan is dat niet de reden. Hij maakt kosten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de premie een vast bedrag per jaar is? Dan is dat niet de reden. Hij maakt kosten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is de premie hoger dan de verwachte schade?",
+   "ctx": "Een verzekering verschuift risico van een risico-avers persoon naar een verzekeraar die het risico kan spreiden over veel klanten. De premie is hoger dan de verwachte schade, omdat de verzekeraar kosten maakt en risico draagt."
+  },
+  {
+   "v": "Waarom koopt een risico-avers persoon toch een verzekering?",
+   "o": [
+    "omdat de verzekering voor hem gratis is",
+    "omdat hij juist graag extra risico loopt",
+    "hij wil zekerheid en neemt een hogere premie voor lief",
+    "omdat de verzekeraar er altijd geld aan verliest"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Het risico bestaat uit de kans op een onzeker voorval en de omvang van het gevolg. Verwachte waarde = kans maal uitkomst, opgeteld over alle uitkomsten. Een risico-avers persoon betaalt een premie om zekerheid te krijgen.",
+   "uo": [
+    "Koos je omdat de verzekering voor hem gratis is? Dan is dat niet zo. Hij betaalt voor zekerheid. Zo hoort het: zekerheid.",
+    "Koos je omdat hij juist graag extra risico loopt? Dan is dat het tegendeel. Hij is risico-avers. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: zekerheid, dus het antwoord is hij wil zekerheid en neemt een hogere premie voor lief.",
+    "Koos je omdat de verzekeraar er altijd geld aan verliest? Dan is dat niet de reden. Hij wil zekerheid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom koopt een risico-avers persoon toch een verzekering?",
+   "ctx": "Een verzekering verschuift risico van een risico-avers persoon naar een verzekeraar die het risico kan spreiden over veel klanten. De premie is hoger dan de verwachte schade, omdat de verzekeraar kosten maakt en risico draagt."
+  },
+  {
+   "v": "Hoe groot is de verwachte waarde van het spel?",
+   "o": [
+    "72,5 euro per spel, het gemiddelde van 45 en 100",
+    "50 euro per spel gemiddeld",
+    "45 euro per spel, het zekere alternatief",
+    "25 euro per spel, kans maal de helft"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "Het risico bestaat uit de kans op een onzeker voorval en de omvang van het gevolg. Verwachte waarde = kans maal uitkomst, opgeteld over alle uitkomsten. Een risico-avers persoon betaalt een premie om zekerheid te krijgen.",
+   "uo": [
+    "Koos je 72,5 euro per spel, het gemiddelde van 45 en 100? Dan neem je het zekere bedrag mee in de berekening. De verwachte waarde is 50.",
+    "Klopt: 0,5 × 100, dus het antwoord is 50 euro per spel gemiddeld.",
+    "Koos je 45 euro per spel, het zekere alternatief? Dan is dat het zekere bedrag, niet het spel. De verwachte waarde is 50.",
+    "Koos je 25 euro per spel, kans maal de helft? Dan deel je de uitkomst nog eens door twee. De verwachte waarde is 50. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe groot is de verwachte waarde van het spel?",
+   "ctx": "Op een schoolfeest wordt een spel aangeboden: met 50% kans win je 100 euro en met 50% kans win je niets (0 euro). Je mag ook kiezen voor een zeker bedrag van 45 euro in plaats van mee te spelen."
+  },
+  {
+   "v": "Wat kiest een risico-avers persoon tussen het spel en 45 euro zeker?",
+   "o": [
+    "het spel, ongeacht wat hij daarvan verwacht",
+    "geen van beide, hij laat de keuze achterwege",
+    "hij laat de kans aan een ander over",
+    "mogelijk de 45 euro zeker"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Het risico bestaat uit de kans op een onzeker voorval en de omvang van het gevolg. Verwachte waarde = kans maal uitkomst, opgeteld over alle uitkomsten. Een risico-avers persoon betaalt een premie om zekerheid te krijgen.",
+   "uo": [
+    "Koos je het spel, ongeacht wat hij daarvan verwacht? Dan is dat niet zo. Hij kan de zekerheid kiezen. Zo hoort het: zekerheid.",
+    "Koos je geen van beide, hij laat de keuze achterwege? Dan is dat niet zo. Hij kiest zekerheid. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je hij laat de kans aan een ander over? Dan is dat niet de vraag. Hij kiest zekerheid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: zekerheid, dus het antwoord is mogelijk de 45 euro zeker."
+   ],
+   "uh": "Wat kiest een risico-avers persoon tussen het spel en 45 euro zeker?",
+   "ctx": "Op een schoolfeest wordt een spel aangeboden: met 50% kans win je 100 euro en met 50% kans win je niets (0 euro). Je mag ook kiezen voor een zeker bedrag van 45 euro in plaats van mee te spelen."
+  },
+  {
+   "v": "Welke houding past bij iemand die het spel kiest boven 50 zeker?",
+   "o": [
+    "risicozoekend of neutraal",
+    "risico-avers, want hij kiest liever het spel",
+    "verzekerd, want hij heeft het risico afgedekt",
+    "onverschillig voor geld en voor uitkomsten"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "Het risico bestaat uit de kans op een onzeker voorval en de omvang van het gevolg. Verwachte waarde = kans maal uitkomst, opgeteld over alle uitkomsten. Een risico-avers persoon betaalt een premie om zekerheid te krijgen.",
+   "uo": [
+    "Klopt: houding, dus het antwoord is risicozoekend of neutraal.",
+    "Koos je risico-avers, want hij kiest liever het spel? Dan kies je die de zekerheid. Hier is het zoeken of neutraal. Zo hoort het: houding.",
+    "Koos je verzekerd, want hij heeft het risico afgedekt? Dan is dat geen houding. Het is zoeken of neutraal. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je onverschillig voor geld en voor uitkomsten? Dan is dat niet zo. Het is zoeken of neutraal. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke houding past bij iemand die het spel kiest boven 50 zeker?",
+   "ctx": "Op een schoolfeest wordt een spel aangeboden: met 50% kans win je 100 euro en met 50% kans win je niets (0 euro). Je mag ook kiezen voor een zeker bedrag van 45 euro in plaats van mee te spelen."
+  },
+  {
+   "v": "Hoe hoog is de verwachte schade per jaar?",
+   "o": [
+    "100 000 euro",
+    "1 200 euro",
+    "1 000 euro per jaar",
+    "2 000 euro per jaar"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 1,
+   "u": "Het risico bestaat uit de kans op een onzeker voorval en de omvang van het gevolg. Verwachte waarde = kans maal uitkomst, opgeteld over alle uitkomsten. Een risico-avers persoon betaalt een premie om zekerheid te krijgen.",
+   "uo": [
+    "Koos je 100 000 euro? Dan is dat de omvang. De verwachte schade is 1 000. Zo hoort het: 1% × 100 000.",
+    "Koos je 1 200 euro? Dan is dat de premie. De verwachte schade is 1 000. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 1% × 100 000, dus het antwoord is 1 000 euro per jaar.",
+    "Koos je 2 000 euro per jaar? Dan is dat niet zo. De verwachte schade is 1 000. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe hoog is de verwachte schade per jaar?",
+   "ctx": "Een huis van 200 000 euro heeft jaarlijks 1% kans op brandschade van 100 000 euro. Een verzekeraar vraagt 1 200 euro premie per jaar."
+  },
+  {
+   "v": "Hoeveel meer is de premie dan de verwachte schade?",
+   "o": [
+    "1 000 euro per jaar",
+    "200 euro per jaar",
+    "2 200 euro per jaar",
+    "100 000 euro per jaar"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Het risico bestaat uit de kans op een onzeker voorval en de omvang van het gevolg. Verwachte waarde = kans maal uitkomst, opgeteld over alle uitkomsten. Een risico-avers persoon betaalt een premie om zekerheid te krijgen.",
+   "uo": [
+    "Koos je 1 000 euro per jaar? Dan is dat de verwachte schade. Het verschil is 200. Zo hoort het: 1 200 − 1 000.",
+    "Klopt: 1 200 − 1 000, dus het antwoord is 200 euro per jaar.",
+    "Koos je 2 200 euro per jaar? Dan tel je op. Het verschil is 200. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 100 000 euro per jaar? Dan is dat de omvang. Het verschil is 200. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel meer is de premie dan de verwachte schade?",
+   "ctx": "Een huis van 200 000 euro heeft jaarlijks 1% kans op brandschade van 100 000 euro. Een verzekeraar vraagt 1 200 euro premie per jaar."
+  },
+  {
+   "v": "Waarom neemt een risico-averse huiseigenaar de verzekering toch?",
+   "o": [
+    "omdat de premie veel lager is dan de verwachte schade",
+    "omdat de kans op brand bijna 100% is",
+    "omdat de verzekeraar nooit zelf iets verliest",
+    "hij wil de kans op een schade van 100 000 euro afdekken"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Het risico bestaat uit de kans op een onzeker voorval en de omvang van het gevolg. Verwachte waarde = kans maal uitkomst, opgeteld over alle uitkomsten. Een risico-avers persoon betaalt een premie om zekerheid te krijgen.",
+   "uo": [
+    "Koos je omdat de premie veel lager is dan de verwachte schade? Dan is dat niet de reden. Hij wil zekerheid. Zo hoort het: zekerheid.",
+    "Koos je omdat de kans op brand bijna 100% is? Dan is dat niet zo. De kans is 1%. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de verzekeraar nooit zelf iets verliest? Dan is dat niet de reden. Hij wil zekerheid. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: zekerheid, dus het antwoord is hij wil de kans op een schade van 100 000 euro afdekken."
+   ],
+   "uh": "Waarom neemt een risico-averse huiseigenaar de verzekering toch?",
+   "ctx": "Een huis van 200 000 euro heeft jaarlijks 1% kans op brandschade van 100 000 euro. Een verzekeraar vraagt 1 200 euro premie per jaar."
+  },
+  {
+   "v": "Hoe groot is de verwachte opbrengst van de productlancering?",
+   "o": [
+    "140 000 euro per lancering",
+    "500 000 euro per lancering",
+    "400 000 euro per lancering",
+    "260 000 euro per lancering"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 1,
+   "u": "Het risico bestaat uit de kans op een onzeker voorval en de omvang van het gevolg. Verwachte waarde = kans maal uitkomst, opgeteld over alle uitkomsten. Een risico-avers persoon betaalt een premie om zekerheid te krijgen.",
+   "uo": [
+    "Klopt: 0,4 × 500 000 − 0,6 × 100 000, dus het antwoord is 140 000 euro per lancering.",
+    "Koos je 500 000 euro per lancering? Dan is dat de grote uitkomst. De verwachte opbrengst is 140 000. Zo hoort het: 0,4 × 500 000 − 0,6 × 100 000.",
+    "Koos je 400 000 euro per lancering? Dan is dat niet zo. 200 000 − 60 000 = 140 000. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 260 000 euro per lancering? Dan is dat niet zo. De verwachte opbrengst is 140 000. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe groot is de verwachte opbrengst van de productlancering?",
+   "ctx": "Een ondernemer overweegt een nieuw product te lanceren. Bij succes (kans 40%) levert het 500 000 euro op, bij mislukken (kans 60%) −100 000 euro."
+  },
+  {
+   "v": "Wie lanceert het product eerder?",
+   "o": [
+    "een zeer risico-averse ondernemer met weinig buffer",
+    "niemand, want elk product is te riskant",
+    "een risiconeutrale ondernemer, want 140 000 is positief",
+    "iedereen even snel, ongeacht de risicohouding"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Het risico bestaat uit de kans op een onzeker voorval en de omvang van het gevolg. Verwachte waarde = kans maal uitkomst, opgeteld over alle uitkomsten. Een risico-avers persoon betaalt een premie om zekerheid te krijgen.",
+   "uo": [
+    "Koos je een zeer risico-averse ondernemer met weinig buffer? Dan kies je die eerder niet te lanceren. Een neutrale lanceert eerder.",
+    "Koos je niemand, want elk product is te riskant? Dan is dat niet zo. Een neutrale lanceert. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: neutraal, dus het antwoord is een risiconeutrale ondernemer, want 140 000 is positief.",
+    "Koos je iedereen even snel, ongeacht de risicohouding? Dan is dat niet zo. Het verschilt per houding. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wie lanceert het product eerder?",
+   "ctx": "Een ondernemer overweegt een nieuw product te lanceren. Bij succes (kans 40%) levert het 500 000 euro op, bij mislukken (kans 60%) −100 000 euro."
+  },
+  {
+   "v": "Waarom aarzelt een risico-averse ondernemer ondanks de positieve verwachte waarde?",
+   "o": [
+    "omdat de verwachte waarde in feite negatief is",
+    "hij vreest het verlies van 100 000 euro",
+    "omdat de kans op succes precies 100% is",
+    "omdat hij juist op zoek is naar risico"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Het risico bestaat uit de kans op een onzeker voorval en de omvang van het gevolg. Verwachte waarde = kans maal uitkomst, opgeteld over alle uitkomsten. Een risico-avers persoon betaalt een premie om zekerheid te krijgen.",
+   "uo": [
+    "Koos je omdat de verwachte waarde in feite negatief is? Dan is dat niet zo. Ze is positief. Zo hoort het: verliesangst.",
+    "Klopt: verliesangst, dus het antwoord is hij vreest het verlies van 100 000 euro.",
+    "Koos je omdat de kans op succes precies 100% is? Dan is dat niet zo. De kans is 40%. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat hij juist op zoek is naar risico? Dan is dat niet zo. Hij is avers. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom aarzelt een risico-averse ondernemer ondanks de positieve verwachte waarde?",
+   "ctx": "Een ondernemer overweegt een nieuw product te lanceren. Bij succes (kans 40%) levert het 500 000 euro op, bij mislukken (kans 60%) −100 000 euro."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een spel geeft met 50% kans 100 euro en met 50% kans 0 euro. Alternatief: een zeker bedrag van 45 euro. Een leerling vraagt of 45 euro zeker beter is dan het spel, terwijl de verwachte waarde van het spel nog niet is uitgerekend.",
+   "v": "Bereken de verwachte waarde en leg uit wie het spel en wie de 45 euro kiest.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "0,5 × 100 = 50 (1p). Risico-avers kiest 45 zeker (1p). Risiconeutraal of zoekend kiest het spel (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een huis van 200 000 euro heeft jaarlijks 1% kans op brandschade van 100 000 euro. Een verzekeraar vraagt 1 200 euro premie per jaar. Een eigenaar twijfelt of hij een verzekering moet afsluiten, omdat de premie hoger lijkt dan wat hij gemiddeld aan schade verwacht.",
+   "v": "Bereken de verwachte schade en verklaar waarom de premie hoger is.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "1% × 100 000 = 1 000 (1p). Premie 1 200: verzekeraar maakt kosten en draagt risico (1p). Een risico-avers persoon neemt dit voor lief (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een ondernemer overweegt een nieuw product te lanceren. Bij succes (kans 40%) levert het 500 000 euro op, bij mislukken (kans 60%) −100 000 euro. De ondernemer hoort van een collega dat hij het product beter niet kan lanceren, omdat zijn buffer klein is.",
+   "v": "Bereken de verwachte waarde en leg uit waarom een risico-averse ondernemer toch kan aarzelen.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "0,4 × 500 000 − 0,6 × 100 000 = 140 000 (1p). Positief verwacht rendement (1p). Risico-avers: vreest het verlies van 100 000 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een student zegt dat iedereen een verzekering moet nemen omdat een verwachte schade altijd negatief is. Zijn docent noemt risicohouding en premie en zegt dat het verschil tussen verwachte schade en premie de kosten van de verzekeraar en het gedragen risico dekt.",
+   "v": "Beoordeel de uitspraak.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Premie is hoger dan verwachte schade (1p). Alleen een risico-avers persoon neemt de verzekering (1p). De uitspraak is te stellig (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Twee mensen krijgen dezelfde keuze: zeker 50 of 50% op 100. De een kiest 50 zeker, de ander het spel. Beiden kennen de kansen precies, maar nemen toch een andere beslissing in dezelfde situatie.",
+   "v": "Verklaar het verschil en noem twee oorzaken.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Verschil in risicohouding (1p). Risico-avers kiest zekerheid, de ander niet (1p). Oorzaken: vermogen, inkomen, ervaring of karakter (1p)."
+  }
+ ]
+}
