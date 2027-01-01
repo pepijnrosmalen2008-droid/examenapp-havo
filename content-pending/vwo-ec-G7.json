@@ -1,0 +1,641 @@
+{
+ "id": "G7",
+ "lo": "ec.G.7",
+ "gs": 2,
+ "naam": "Beleggen: risico en rendement, obligaties en aandelen",
+ "beschrijving": "Je legt uit dat een hoger risico bij beleggen samengaat met een hoger verwacht rendement en vergelijkt obligaties en aandelen op risico, inkomsten en verwacht rendement.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Rendement en risico",
+  "Risico en verwacht rendement",
+  "Obligaties",
+  "Aandelen",
+  "Vergelijking en keuze"
+ ],
+ "sam": "Bij beleggen hoort een hoger risico bij een hoger verwacht rendement: de risicopremie. Een obligatie is een schuldbewijs met een vaste coupon en aflossing en een laag risico. Een aandeel is een eigendomsbewijs met dividend en koerswinst of koersverlies, een hoger risico en een hoger verwacht rendement. Spreiding verkleint het risico.",
+ "begrippen": [
+  {
+   "t": "Rendement",
+   "d": "Opbrengst als percentage van het ingelegde bedrag."
+  },
+  {
+   "t": "Verwacht rendement",
+   "d": "Gemiddeld rendement gewogen met kansen."
+  },
+  {
+   "t": "Risicopremie",
+   "d": "Extra verwacht rendement voor extra risico."
+  },
+  {
+   "t": "Obligatie",
+   "d": "Schuldbewijs met vaste rente en aflossing."
+  },
+  {
+   "t": "Coupon",
+   "d": "Vaste rente op een obligatie."
+  },
+  {
+   "t": "Aflossing",
+   "d": "Terugbetaling van het geleende bedrag."
+  },
+  {
+   "t": "Aandeel",
+   "d": "Eigendomsbewijs van een deel van een bedrijf."
+  },
+  {
+   "t": "Dividend",
+   "d": "Deel van de winst dat aan aandeelhouders wordt uitgekeerd."
+  },
+  {
+   "t": "Koerswinst",
+   "d": "Winst door een gestegen koers."
+  },
+  {
+   "t": "Koersverlies",
+   "d": "Verlies door een gedaalde koers."
+  },
+  {
+   "t": "Spreiding",
+   "d": "Beleggen in meerdere beleggingen om risico te verkleinen."
+  },
+  {
+   "t": "Risicohouding",
+   "d": "Bereidheid om risico te nemen."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Waaruit bestaat het rendement van een aandeel?",
+   "o": [
+    "alleen uit de vaste rente die elk jaar gelijk is",
+    "uit dividend en koerswinst of koersverlies",
+    "uit het bedrag dat de belegger oorspronkelijk heeft ingelegd",
+    "alleen uit belastingen die een bedrijf betaalt aan de overheid"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Een belegger eist een hogere vergoeding voor meer risico. Obligaties geven een vaste rente en zijn minder riskant, aandelen geven dividend en koerswinst of koersverlies en zijn riskanter met een hoger verwacht rendement.",
+   "uo": [
+    "Koos je alleen uit de vaste rente die elk jaar gelijk is? Dan is dat het rendement van een obligatie. Aandelen geven dividend en koersverandering.",
+    "Klopt: rendement, dus het antwoord is uit dividend en koerswinst of koersverlies.",
+    "Koos je uit het bedrag dat de belegger oorspronkelijk heeft ingelegd? Dan is dat het inleg en geen opbrengst. Aandelen geven dividend en koersverandering.",
+    "Koos je alleen uit belastingen die een bedrijf betaalt aan de overheid? Dan is dat geen opbrengst voor de aandeelhouder. Aandelen geven dividend en koersverandering."
+   ],
+   "uh": "Waaruit bestaat het rendement van een aandeel?"
+  },
+  {
+   "v": "Welk verwacht rendement hoort bij een hoger risico bij beleggen?",
+   "o": [
+    "een lager verwacht rendement voor de belegger",
+    "een verwacht rendement van precies nul procent",
+    "een zekere uitkomst voor de belegger",
+    "een hoger verwacht rendement als vergoeding"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Een belegger eist een hogere vergoeding voor meer risico. Obligaties geven een vaste rente en zijn minder riskant, aandelen geven dividend en koerswinst of koersverlies en zijn riskanter met een hoger verwacht rendement.",
+   "uo": [
+    "Koos je een lager verwacht rendement voor de belegger? Dan keer je dat de relatie om: meer risico vraagt juist meer. Zo hoort het: risicopremie.",
+    "Koos je een verwacht rendement van precies nul procent? Dan bestaa je er geen vaste nulregel voor het rendement bij risico.",
+    "Koos je een zekere uitkomst voor de belegger? Dan is zekerheid het tegendeel van een hoog risico. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: risicopremie, dus het antwoord is een hoger verwacht rendement als vergoeding."
+   ],
+   "uh": "Welk verwacht rendement hoort bij een hoger risico bij beleggen?"
+  },
+  {
+   "v": "Welke opbrengst ontvangt de houder van een obligatie periodiek?",
+   "o": [
+    "een vaste rente, de coupon",
+    "een dividend dat elk jaar met de winst schommelt",
+    "een aandeel in de winst van het hele bedrijf",
+    "een korting op producten van het bedrijf"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 2,
+   "u": "Een belegger eist een hogere vergoeding voor meer risico. Obligaties geven een vaste rente en zijn minder riskant, aandelen geven dividend en koerswinst of koersverlies en zijn riskanter met een hoger verwacht rendement.",
+   "uo": [
+    "Klopt: coupon, dus het antwoord is een vaste rente, de coupon.",
+    "Koos je een dividend dat elk jaar met de winst schommelt? Dan is dat bij aandelen. Een obligatie geeft een vaste rente.",
+    "Koos je een aandeel in de winst van het hele bedrijf? Dan is dat bij aandelen. Een obligatie geeft een vaste rente. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een korting op producten van het bedrijf? Dan is dat geen opbrengst van een obligatie. Een obligatie geeft een vaste rente."
+   ],
+   "uh": "Welke opbrengst ontvangt de houder van een obligatie periodiek?"
+  },
+  {
+   "v": "Welke omschrijving past bij een aandeel?",
+   "o": [
+    "een lening van de belegger aan de overheid met vaste rente",
+    "een verzekering tegen verlies op de beurs voor beleggers",
+    "een eigendomsbewijs van een deel van een bedrijf",
+    "een spaarrekening bij een bank met een vaste rente"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 3,
+   "u": "Een belegger eist een hogere vergoeding voor meer risico. Obligaties geven een vaste rente en zijn minder riskant, aandelen geven dividend en koerswinst of koersverlies en zijn riskanter met een hoger verwacht rendement.",
+   "uo": [
+    "Koos je een lening van de belegger aan de overheid met vaste rente? Dan is dat een obligatie. Een aandeel is eigendom.",
+    "Koos je een verzekering tegen verlies op de beurs voor beleggers? Dan is dat geen aandeel. Een aandeel is eigendom. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: eigenaar, dus het antwoord is een eigendomsbewijs van een deel van een bedrijf.",
+    "Koos je een spaarrekening bij een bank met een vaste rente? Dan is dat geen aandeel. Een aandeel is eigendom. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke omschrijving past bij een aandeel?"
+  },
+  {
+   "v": "Wie krijgt bij faillissement van een bedrijf het eerst zijn geld terug?",
+   "o": [
+    "de aandeelhouders, omdat zij eigenaar van het bedrijf zijn",
+    "de obligatiehouders, omdat zij een vordering hebben",
+    "de belegger die als laatste is ingestapt op de beurs",
+    "de oprichter van het bedrijf die het aandeel bezit"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 3,
+   "u": "Een belegger eist een hogere vergoeding voor meer risico. Obligaties geven een vaste rente en zijn minder riskant, aandelen geven dividend en koerswinst of koersverlies en zijn riskanter met een hoger verwacht rendement.",
+   "uo": [
+    "Koos je de aandeelhouders, omdat zij eigenaar van het bedrijf zijn? Dan zijn zij juist als laatste aan de beurt. Obligatiehouders hebben een vordering.",
+    "Klopt: volgorde, dus het antwoord is de obligatiehouders, omdat zij een vordering hebben.",
+    "Koos je de belegger die als laatste is ingestapt op de beurs? Dan speel je het moment van instappen geen rol. Obligatiehouders hebben een vordering.",
+    "Koos je de oprichter van het bedrijf die het aandeel bezit? Dan heef je die geen voorrang. Obligatiehouders hebben een vordering."
+   ],
+   "uh": "Wie krijgt bij faillissement van een bedrijf het eerst zijn geld terug?"
+  },
+  {
+   "v": "Welke belegging past bij iemand die vooral zekerheid zoekt?",
+   "o": [
+    "een aandeel dat sterk kan schommelen in waarde",
+    "een belegging zonder enige informatie over het bedrijf",
+    "een aandeel van een klein bedrijf dat net is gestart",
+    "een obligatie met een vaste rente"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 4,
+   "u": "Een belegger eist een hogere vergoeding voor meer risico. Obligaties geven een vaste rente en zijn minder riskant, aandelen geven dividend en koerswinst of koersverlies en zijn riskanter met een hoger verwacht rendement.",
+   "uo": [
+    "Koos je een aandeel dat sterk kan schommelen in waarde? Dan is dat risicovol. Zekerheid past bij een obligatie. Zo hoort het: zekerheid.",
+    "Koos je een belegging zonder enige informatie over het bedrijf? Dan is dat geen zekerheid. Zekerheid past bij een obligatie.",
+    "Koos je een aandeel van een klein bedrijf dat net is gestart? Dan is dat risicovol. Zekerheid past bij een obligatie. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: zekerheid, dus het antwoord is een obligatie met een vaste rente."
+   ],
+   "uh": "Welke belegging past bij iemand die vooral zekerheid zoekt?"
+  },
+  {
+   "v": "Een aandeel van 100 euro is na een jaar inclusief dividend 110 euro waard. Wat is het rendement?",
+   "o": [
+    "10%",
+    "110%",
+    "1%",
+    "100%"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 0,
+   "u": "Een belegger eist een hogere vergoeding voor meer risico. Obligaties geven een vaste rente en zijn minder riskant, aandelen geven dividend en koerswinst of koersverlies en zijn riskanter met een hoger verwacht rendement.",
+   "uo": [
+    "Klopt: 10/100, dus het antwoord is 10%. Dit is de juiste stap in de som.",
+    "Koos je 110%? Dan is dat de totale waarde en niet het rendement. Het rendement is 10%. Zo hoort het: 10/100.",
+    "Koos je 1%? Dan is dat een rekenfout met de komma. Het rendement is 10%. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 100%? Dan is dat de inleg als percentage. Het rendement is 10%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een aandeel van 100 euro is na een jaar inclusief dividend 110 euro waard. Wat is het rendement?",
+   "ctx": "Het rendement van een belegging is de opbrengst (rente of dividend plus koerswinst of koersverlies) als percentage van het ingelegde bedrag. Het verwachte rendement is het gemiddelde rendement, gewogen met de kansen."
+  },
+  {
+   "v": "Waarom is het verwachte rendement een gewogen gemiddelde?",
+   "o": [
+    "omdat alle uitkomsten even waarschijnlijk zijn",
+    "omdat alleen de beste uitkomst telt",
+    "de uitkomsten hebben verschillende kansen",
+    "omdat de belegger de uitkomst zelf bepaalt"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Een belegger eist een hogere vergoeding voor meer risico. Obligaties geven een vaste rente en zijn minder riskant, aandelen geven dividend en koerswinst of koersverlies en zijn riskanter met een hoger verwacht rendement.",
+   "uo": [
+    "Koos je omdat alle uitkomsten even waarschijnlijk zijn? Dan is dat niet nodig bij een gewogen gemiddelde. De kansen verschillen.",
+    "Koos je omdat alleen de beste uitkomst telt? Dan is dat niet zo. Alle uitkomsten tellen mee met hun kans. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: kans, dus het antwoord is de uitkomsten hebben verschillende kansen.",
+    "Koos je omdat de belegger de uitkomst zelf bepaalt? Dan bepaal je hij die niet. De kansen verschillen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is het verwachte rendement een gewogen gemiddelde?",
+   "ctx": "Het rendement van een belegging is de opbrengst (rente of dividend plus koerswinst of koersverlies) als percentage van het ingelegde bedrag. Het verwachte rendement is het gemiddelde rendement, gewogen met de kansen."
+  },
+  {
+   "v": "Waarom eist een risico-avers belegger meer rendement bij meer risico?",
+   "o": [
+    "omdat meer risico altijd en zeker leidt tot meer winst",
+    "als vergoeding voor het extra risico dat hij draagt",
+    "omdat hij van risico houdt en graag verlies lijdt",
+    "omdat de overheid hogere rendementen voorschrijft"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Een belegger eist een hogere vergoeding voor meer risico. Obligaties geven een vaste rente en zijn minder riskant, aandelen geven dividend en koerswinst of koersverlies en zijn riskanter met een hoger verwacht rendement.",
+   "uo": [
+    "Koos je omdat meer risico altijd en zeker leidt tot meer winst? Dan is dat niet zeker. Het is een vergoeding voor het risico.",
+    "Klopt: risicopremie, dus het antwoord is als vergoeding voor het extra risico dat hij draagt.",
+    "Koos je omdat hij van risico houdt en graag verlies lijdt? Dan is dat niet het geval. Het is een vergoeding voor het risico.",
+    "Koos je omdat de overheid hogere rendementen voorschrijft? Dan schrijf je zij dat niet voor. Het is een vergoeding voor het risico."
+   ],
+   "uh": "Waarom eist een risico-avers belegger meer rendement bij meer risico?",
+   "ctx": "Bij beleggen hangen risico en verwacht rendement samen: een risico-avers belegger neemt meer risico alleen als hij daarvoor een hoger verwacht rendement krijgt. Dat extra rendement heet risicopremie."
+  },
+  {
+   "v": "Welke omschrijving past bij risicopremie?",
+   "o": [
+    "de prijs die de belegger betaalt voor een verzekering",
+    "het verlies dat een belegger gemiddeld verwacht te lijden op zijn geld",
+    "de belasting op de winst van een belegging",
+    "het extra verwachte rendement boven een veilige belegging"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Een belegger eist een hogere vergoeding voor meer risico. Obligaties geven een vaste rente en zijn minder riskant, aandelen geven dividend en koerswinst of koersverlies en zijn riskanter met een hoger verwacht rendement.",
+   "uo": [
+    "Koos je de prijs die de belegger betaalt voor een verzekering? Dan is dat een premie bij verzekeren. Risicopremie is extra rendement.",
+    "Koos je het verlies dat een belegger gemiddeld verwacht te lijden op zijn geld? Dan is dat geen premie. Risicopremie is extra rendement.",
+    "Koos je de belasting op de winst van een belegging? Dan is dat een belasting. Risicopremie is extra rendement. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: premie, dus het antwoord is het extra verwachte rendement boven een veilige belegging."
+   ],
+   "uh": "Welke omschrijving past bij risicopremie?",
+   "ctx": "Bij beleggen hangen risico en verwacht rendement samen: een risico-avers belegger neemt meer risico alleen als hij daarvoor een hoger verwacht rendement krijgt. Dat extra rendement heet risicopremie."
+  },
+  {
+   "v": "Waarom is een obligatie minder riskant dan een aandeel?",
+   "o": [
+    "de rente en aflossing staan vast, tenzij de uitgever failliet gaat",
+    "omdat de koers van een obligatie tijdens de looptijd nooit verandert",
+    "omdat een obligatie een eigendomsbewijs van het bedrijf zelf is",
+    "omdat obligaties geen enkele rente betalen aan de belegger die ze koopt"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Een belegger eist een hogere vergoeding voor meer risico. Obligaties geven een vaste rente en zijn minder riskant, aandelen geven dividend en koerswinst of koersverlies en zijn riskanter met een hoger verwacht rendement.",
+   "uo": [
+    "Klopt: vast, dus het antwoord is de rente en aflossing staan vast, tenzij de uitgever failliet gaat.",
+    "Koos je omdat de koers van een obligatie tijdens de looptijd nooit verandert? Dan kan de koers van een obligatie wel veranderen. De rente en aflossing staan vast.",
+    "Koos je omdat een obligatie een eigendomsbewijs van het bedrijf zelf is? Dan is dat een aandeel. De rente en aflossing staan vast.",
+    "Koos je omdat obligaties geen enkele rente betalen aan de belegger die ze koopt? Dan betalen ze wel rente. De rente en aflossing staan vast."
+   ],
+   "uh": "Waarom is een obligatie minder riskant dan een aandeel?",
+   "ctx": "Een obligatie is een schuldbewijs: de belegger leent geld aan een bedrijf of overheid. Hij ontvangt een vaste rente (coupon) en krijgt op de einddatum het geleende bedrag terug. Het risico is klein, tenzij de uitgever failliet gaat."
+  },
+  {
+   "v": "Wat krijgt de obligatiehouder op de einddatum?",
+   "o": [
+    "het dubbele van het geleende bedrag als beloning",
+    "een aandeel in het bedrijf als beloning voor het lenen",
+    "het geleende bedrag terug, tenzij de uitgever failliet is",
+    "alleen het dividend van dat laatste jaar van de looptijd"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Een belegger eist een hogere vergoeding voor meer risico. Obligaties geven een vaste rente en zijn minder riskant, aandelen geven dividend en koerswinst of koersverlies en zijn riskanter met een hoger verwacht rendement.",
+   "uo": [
+    "Koos je het dubbele van het geleende bedrag als beloning? Dan is dat meer dan de afspraak. Hij krijgt alleen het geleende bedrag terug.",
+    "Koos je een aandeel in het bedrijf als beloning voor het lenen? Dan is dat geen onderdeel van een obligatie. Hij krijgt het geleende bedrag terug.",
+    "Klopt: aflossing, dus het antwoord is het geleende bedrag terug, tenzij de uitgever failliet is.",
+    "Koos je alleen het dividend van dat laatste jaar van de looptijd? Dan is dat bij aandelen. Hij krijgt het geleende bedrag terug."
+   ],
+   "uh": "Wat krijgt de obligatiehouder op de einddatum?",
+   "ctx": "Een obligatie is een schuldbewijs: de belegger leent geld aan een bedrijf of overheid. Hij ontvangt een vaste rente (coupon) en krijgt op de einddatum het geleende bedrag terug. Het risico is klein, tenzij de uitgever failliet gaat."
+  },
+  {
+   "v": "Waarom is een aandeel riskanter dan een obligatie?",
+   "o": [
+    "omdat een aandeel een vaste rente betaalt die lager is dan bij een obligatie",
+    "dividend en koers kunnen schommelen en vallen bij faillissement het laatst",
+    "omdat een aandeel geen eigendom van een bedrijf is",
+    "omdat de aandeelhouder als eerste wordt terugbetaald"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Een belegger eist een hogere vergoeding voor meer risico. Obligaties geven een vaste rente en zijn minder riskant, aandelen geven dividend en koerswinst of koersverlies en zijn riskanter met een hoger verwacht rendement.",
+   "uo": [
+    "Koos je omdat een aandeel een vaste rente betaalt die lager is dan bij een obligatie? Dan betaal je een aandeel geen vaste rente. Dividend en koers schommelen.",
+    "Klopt: schommelt, dus het antwoord is dividend en koers kunnen schommelen en vallen bij faillissement het laatst.",
+    "Koos je omdat een aandeel geen eigendom van een bedrijf is? Dan is dat wel eigendom. Dividend en koers schommelen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de aandeelhouder als eerste wordt terugbetaald? Dan is hij juist als laatste aan de beurt. Dividend en koers schommelen."
+   ],
+   "uh": "Waarom is een aandeel riskanter dan een obligatie?",
+   "ctx": "Een aandeel is een eigendomsbewijs van een deel van een bedrijf. De aandeelhouder ontvangt dividend, dat elk jaar anders kan zijn, en maakt koerswinst of koersverlies. Bij een faillissement is hij als laatste aan de beurt."
+  },
+  {
+   "v": "Waarom kan het dividend elk jaar verschillen?",
+   "o": [
+    "omdat de wet elk jaar een ander bedrag voorschrijft",
+    "omdat de rente bij de bank elk jaar verandert",
+    "omdat de belegger het bedrag zelf vaststelt",
+    "het hangt af van de winst en het beleid van het bedrijf"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Een belegger eist een hogere vergoeding voor meer risico. Obligaties geven een vaste rente en zijn minder riskant, aandelen geven dividend en koerswinst of koersverlies en zijn riskanter met een hoger verwacht rendement.",
+   "uo": [
+    "Koos je omdat de wet elk jaar een ander bedrag voorschrijft? Dan schrijf je de wet dat niet voor. Het hangt van de winst af.",
+    "Koos je omdat de rente bij de bank elk jaar verandert? Dan is dat een andere grootheid. Het hangt van de winst af. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de belegger het bedrag zelf vaststelt? Dan stel je hij dat niet vast. Het hangt van de winst af. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: winst, dus het antwoord is het hangt af van de winst en het beleid van het bedrijf."
+   ],
+   "uh": "Waarom kan het dividend elk jaar verschillen?",
+   "ctx": "Een aandeel is een eigendomsbewijs van een deel van een bedrijf. De aandeelhouder ontvangt dividend, dat elk jaar anders kan zijn, en maakt koerswinst of koersverlies. Bij een faillissement is hij als laatste aan de beurt."
+  },
+  {
+   "v": "Hoe verkleint spreiding het risico van een belegger?",
+   "o": [
+    "verlies op één belegging wordt gedeeltelijk gecompenseerd door andere",
+    "alle geld in één belegging steken verkleint het risico van de belegger duidelijk",
+    "spreiding verhoogt het verwachte rendement zeker",
+    "spreiding is alleen nuttig voor beleggers die obligaties kopen"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "Een belegger eist een hogere vergoeding voor meer risico. Obligaties geven een vaste rente en zijn minder riskant, aandelen geven dividend en koerswinst of koersverlies en zijn riskanter met een hoger verwacht rendement.",
+   "uo": [
+    "Klopt: spreiden, dus het antwoord is verlies op één belegging wordt gedeeltelijk gecompenseerd door andere.",
+    "Koos je alle geld in één belegging steken verkleint het risico van de belegger duidelijk? Dan vergroo je dat het risico. Spreiding verdeelt het over meer beleggingen.",
+    "Koos je spreiding verhoogt het verwachte rendement zeker? Dan is dat niet het doel. Spreiding verkleint het risico. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je spreiding is alleen nuttig voor beleggers die obligaties kopen? Dan is dat te beperkt. Spreiding verkleint het risico bij alle beleggingen."
+   ],
+   "uh": "Hoe verkleint spreiding het risico van een belegger?",
+   "ctx": "Een belegger kiest op basis van zijn risicohouding en beleggingsdoel. Obligaties passen bij wie zekerheid zoekt, aandelen bij wie meer risico voor meer verwacht rendement aandurft. Spreiding over meerdere beleggingen verkleint het risico."
+  },
+  {
+   "v": "Welke belegging past bij iemand die meer risico voor meer verwacht rendement aandurft?",
+   "o": [
+    "een spaarbrief met vaste rente en garantie",
+    "een obligatie van een stabiele overheid",
+    "aandelen",
+    "een verzekering met een laag eigen risico"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Een belegger eist een hogere vergoeding voor meer risico. Obligaties geven een vaste rente en zijn minder riskant, aandelen geven dividend en koerswinst of koersverlies en zijn riskanter met een hoger verwacht rendement.",
+   "uo": [
+    "Koos je een spaarbrief met vaste rente en garantie? Dan is dat een zekere belegging. Meer risico past bij aandelen. Zo hoort het: aandelen.",
+    "Koos je een obligatie van een stabiele overheid? Dan is dat een zekere belegging. Meer risico past bij aandelen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: aandelen, dus het antwoord is aandelen. Dit is de juiste stap in de som.",
+    "Koos je een verzekering met een laag eigen risico? Dan is dat geen belegging. Meer risico past bij aandelen. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke belegging past bij iemand die meer risico voor meer verwacht rendement aandurft?",
+   "ctx": "Een belegger kiest op basis van zijn risicohouding en beleggingsdoel. Obligaties passen bij wie zekerheid zoekt, aandelen bij wie meer risico voor meer verwacht rendement aandurft. Spreiding over meerdere beleggingen verkleint het risico."
+  },
+  {
+   "v": "Hoeveel rente ontvangt de obligatiehouder per jaar?",
+   "o": [
+    "4 euro",
+    "40 euro",
+    "400 euro",
+    "1 040 euro"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 2,
+   "u": "Een belegger eist een hogere vergoeding voor meer risico. Obligaties geven een vaste rente en zijn minder riskant, aandelen geven dividend en koerswinst of koersverlies en zijn riskanter met een hoger verwacht rendement.",
+   "uo": [
+    "Koos je 4 euro? Dan reken je met 0,4%. De rente is 40 euro. Zo hoort het: 4% × 1 000.",
+    "Klopt: 4% × 1 000, dus het antwoord is 40 euro. Dit is de juiste stap in de som.",
+    "Koos je 400 euro? Dan reken je met 40%. De rente is 40 euro. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 1 040 euro? Dan is dat het bedrag inclusief aflossing. De rente is 40 euro. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel rente ontvangt de obligatiehouder per jaar?",
+   "ctx": "Een obligatie heeft een nominale waarde van 1 000 euro en een couponrente van 4% per jaar. Na een looptijd van vijf jaar krijgt de houder 1 000 euro terug, tenzij de uitgever failliet is gegaan."
+  },
+  {
+   "v": "Hoeveel ontvangt de houder in totaal aan rente over vijf jaar?",
+   "o": [
+    "40 euro",
+    "1 200 euro",
+    "2 000 euro",
+    "200 euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Een belegger eist een hogere vergoeding voor meer risico. Obligaties geven een vaste rente en zijn minder riskant, aandelen geven dividend en koerswinst of koersverlies en zijn riskanter met een hoger verwacht rendement.",
+   "uo": [
+    "Koos je 40 euro? Dan is dat de rente van één jaar. Over vijf jaar is het 200 euro. Zo hoort het: 5 × 40.",
+    "Koos je 1 200 euro? Dan tel je de aflossing erbij op. De rente is 200 euro. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 2 000 euro? Dan reken je 40% over vijf jaar. De rente is 200 euro. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 5 × 40, dus het antwoord is 200 euro. Dit is de juiste stap in de som."
+   ],
+   "uh": "Hoeveel ontvangt de houder in totaal aan rente over vijf jaar?",
+   "ctx": "Een obligatie heeft een nominale waarde van 1 000 euro en een couponrente van 4% per jaar. Na een looptijd van vijf jaar krijgt de houder 1 000 euro terug, tenzij de uitgever failliet is gegaan."
+  },
+  {
+   "v": "Wanneer krijgt de houder de 1 000 euro niet terug?",
+   "o": [
+    "als de uitgever failliet gaat en niet kan aflossen",
+    "als de belegger de rente gedurende de looptijd niet heeft opgenomen",
+    "als de koers van de obligatie tussendoor tijdelijk daalt op de beurs",
+    "als de looptijd van vijf jaar inmiddels is verstreken"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Een belegger eist een hogere vergoeding voor meer risico. Obligaties geven een vaste rente en zijn minder riskant, aandelen geven dividend en koerswinst of koersverlies en zijn riskanter met een hoger verwacht rendement.",
+   "uo": [
+    "Klopt: faillissement, dus het antwoord is als de uitgever failliet gaat en niet kan aflossen.",
+    "Koos je als de belegger de rente gedurende de looptijd niet heeft opgenomen? Dan heef je dat met aflossing niets te maken. Aflossing lukt niet bij faillissement.",
+    "Koos je als de koers van de obligatie tussendoor tijdelijk daalt op de beurs? Dan blijf je de aflossing op de einddatum gelijk. Aflossing lukt niet bij faillissement.",
+    "Koos je als de looptijd van vijf jaar inmiddels is verstreken? Dan is dat juist de afgesproken looptijd. Aflossing lukt niet bij faillissement."
+   ],
+   "uh": "Wanneer krijgt de houder de 1 000 euro niet terug?",
+   "ctx": "Een obligatie heeft een nominale waarde van 1 000 euro en een couponrente van 4% per jaar. Na een looptijd van vijf jaar krijgt de houder 1 000 euro terug, tenzij de uitgever failliet is gegaan."
+  },
+  {
+   "v": "Hoe hoog is het rendement als de koers stijgt tot 110 euro?",
+   "o": [
+    "10%",
+    "3%",
+    "13%",
+    "−7%"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 0,
+   "u": "Een belegger eist een hogere vergoeding voor meer risico. Obligaties geven een vaste rente en zijn minder riskant, aandelen geven dividend en koerswinst of koersverlies en zijn riskanter met een hoger verwacht rendement.",
+   "uo": [
+    "Koos je 10%? Dan is dat zonder het dividend. Het rendement is 13%. Zo hoort het: (110 − 100 + 3)/100.",
+    "Koos je 3%? Dan is dat alleen het dividend. Het rendement is 13%. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: (110 − 100 + 3)/100, dus het antwoord is 13%.",
+    "Koos je −7%? Dan is dat het rendement bij koers 90. Bij 110 is het 13%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe hoog is het rendement als de koers stijgt tot 110 euro?",
+   "ctx": "Een aandeel kost nu 100 euro en keert over een jaar 3 euro dividend uit. Over een jaar is de koers met 60% kans 110 euro en met 40% kans 90 euro."
+  },
+  {
+   "v": "Bereken het rendement bij een koers van 90 euro na een jaar.",
+   "o": [
+    "−10%",
+    "−7%",
+    "13%",
+    "3%"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 0,
+   "u": "Een belegger eist een hogere vergoeding voor meer risico. Obligaties geven een vaste rente en zijn minder riskant, aandelen geven dividend en koerswinst of koersverlies en zijn riskanter met een hoger verwacht rendement.",
+   "uo": [
+    "Koos je −10%? Dan is dat zonder het dividend. Het rendement is −7%. Zo hoort het: (90 − 100 + 3)/100.",
+    "Klopt: (90 − 100 + 3)/100, dus het antwoord is −7%. Dit is de juiste stap in de som.",
+    "Koos je 13%? Dan is dat het rendement bij koers 110. Bij 90 is het −7%. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 3%? Dan is dat alleen het dividend. Het rendement is −7%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Bereken het rendement bij een koers van 90 euro na een jaar.",
+   "ctx": "Een aandeel kost nu 100 euro en keert over een jaar 3 euro dividend uit. Over een jaar is de koers met 60% kans 110 euro en met 40% kans 90 euro."
+  },
+  {
+   "v": "Hoe hoog is het verwachte rendement van het aandeel?",
+   "o": [
+    "3%",
+    "13%",
+    "3% plus 10%",
+    "5%"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Een belegger eist een hogere vergoeding voor meer risico. Obligaties geven een vaste rente en zijn minder riskant, aandelen geven dividend en koerswinst of koersverlies en zijn riskanter met een hoger verwacht rendement.",
+   "uo": [
+    "Koos je 3%? Dan is dat alleen het dividend. Het verwachte rendement is 5%. Zo hoort het: 0,6 × 13% + 0,4 × −7%.",
+    "Koos je 13%? Dan is dat alleen het gunstige geval. Het verwachte rendement is 5%. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 3% plus 10%? Dan tel je onjuist op en laat de kansen weg. Het verwachte rendement is 5%. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 0,6 × 13% + 0,4 × −7%, dus het antwoord is 5%."
+   ],
+   "uh": "Hoe hoog is het verwachte rendement van het aandeel?",
+   "ctx": "Een aandeel kost nu 100 euro en keert over een jaar 3 euro dividend uit. Over een jaar is de koers met 60% kans 110 euro en met 40% kans 90 euro."
+  },
+  {
+   "v": "Hoe groot is de risicopremie van aandelen in deze situatie?",
+   "o": [
+    "1 procentpunt",
+    "5 procentpunt, het hele verwachte rendement",
+    "9 procentpunt, de som van 4 en 5",
+    "0 procentpunt, omdat risico niets kost"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 1,
+   "u": "Een belegger eist een hogere vergoeding voor meer risico. Obligaties geven een vaste rente en zijn minder riskant, aandelen geven dividend en koerswinst of koersverlies en zijn riskanter met een hoger verwacht rendement.",
+   "uo": [
+    "Klopt: 5% − 4%, dus het antwoord is 1 procentpunt. Dit is de juiste stap in de som.",
+    "Koos je 5 procentpunt, het hele verwachte rendement? Dan is dat het volledige verwachte rendement. De premie is 5% − 4% = 1.",
+    "Koos je 9 procentpunt, de som van 4 en 5? Dan tel je de twee rendementen op. De premie is 1 procentpunt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 0 procentpunt, omdat risico niets kost? Dan is dat niet zo omdat aandelen meer opleveren. De premie is 1 procentpunt."
+   ],
+   "uh": "Hoe groot is de risicopremie van aandelen in deze situatie?",
+   "ctx": "Een belegger heeft 10 000 euro en twijfelt tussen obligaties met een vaste rente van 4% en aandelen met een verwacht rendement van 5% en schommelingen van tientallen procenten per jaar."
+  },
+  {
+   "v": "Welke belegger kiest eerder voor aandelen dan voor obligaties?",
+   "o": [
+    "een belegger die al zijn geld volgend jaar weer nodig heeft",
+    "een belegger die onder geen beding verlies wil lijden op zijn geld",
+    "een belegger die risico kan dragen voor een hoger verwacht rendement",
+    "een belegger die alleen een vaste rente wil ontvangen op zijn geld"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Een belegger eist een hogere vergoeding voor meer risico. Obligaties geven een vaste rente en zijn minder riskant, aandelen geven dividend en koerswinst of koersverlies en zijn riskanter met een hoger verwacht rendement.",
+   "uo": [
+    "Koos je een belegger die al zijn geld volgend jaar weer nodig heeft? Dan heef je die op korte termijn liquide middelen nodig. Aandelen passen bij wie risico kan dragen.",
+    "Koos je een belegger die onder geen beding verlies wil lijden op zijn geld? Dan wil die elk verlies uitsluiten en dat kan bij aandelen niet. Aandelen passen bij wie risico kan dragen.",
+    "Klopt: risicohouding, dus het antwoord is een belegger die risico kan dragen voor een hoger verwacht rendement.",
+    "Koos je een belegger die alleen een vaste rente wil ontvangen op zijn geld? Dan wil die obligaties. Aandelen passen bij wie risico kan dragen."
+   ],
+   "uh": "Welke belegger kiest eerder voor aandelen dan voor obligaties?",
+   "ctx": "Een belegger heeft 10 000 euro en twijfelt tussen obligaties met een vaste rente van 4% en aandelen met een verwacht rendement van 5% en schommelingen van tientallen procenten per jaar."
+  },
+  {
+   "v": "Waarom is een verwacht rendement van 5% geen garantie voor de belegger?",
+   "o": [
+    "omdat 5% lager is dan de rente van de obligatie van 4%",
+    "het werkelijke rendement kan sterk afwijken van het verwachte",
+    "omdat aandelen voor beleggers nooit enig rendement opleveren",
+    "omdat het verwachte rendement elk jaar gelijk is"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Een belegger eist een hogere vergoeding voor meer risico. Obligaties geven een vaste rente en zijn minder riskant, aandelen geven dividend en koerswinst of koersverlies en zijn riskanter met een hoger verwacht rendement.",
+   "uo": [
+    "Koos je omdat 5% lager is dan de rente van de obligatie van 4%? Dan is 5% hoger dan 4%. Het werkelijke rendement kan afwijken.",
+    "Klopt: schommeling, dus het antwoord is het werkelijke rendement kan sterk afwijken van het verwachte.",
+    "Koos je omdat aandelen voor beleggers nooit enig rendement opleveren? Dan leveren ze gemiddeld rendement op. Het werkelijke rendement kan afwijken.",
+    "Koos je omdat het verwachte rendement elk jaar gelijk is? Dan is het werkelijke rendement dat niet. Het kan afwijken. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom is een verwacht rendement van 5% geen garantie voor de belegger?",
+   "ctx": "Een belegger heeft 10 000 euro en twijfelt tussen obligaties met een vaste rente van 4% en aandelen met een verwacht rendement van 5% en schommelingen van tientallen procenten per jaar."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een obligatie heeft een nominale waarde van 1 000 euro en een couponrente van 4% per jaar. Na een looptijd van vijf jaar krijgt de houder 1 000 euro terug, tenzij de uitgever failliet is gegaan. Een belegger vraagt zich af hoeveel hij in totaal ontvangt en waarom dat zeker lijkt.",
+   "v": "Bereken de totale rente over vijf jaar en noem het belangrijkste risico.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "4% × 1 000 = 40 per jaar, over vijf jaar 200 euro (1p). Aflossing van 1 000 euro op de einddatum (1p). Risico: faillissement van de uitgever (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een aandeel kost nu 100 euro en keert over een jaar 3 euro dividend uit. Over een jaar is de koers met 60% kans 110 euro en met 40% kans 90 euro. Een belegger wil weten of dit aandeel beter is dan een obligatie met 4% rente.",
+   "v": "Bereken het verwachte rendement en vergelijk met de obligatie.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Rendement 13% en −7% (1p). Verwacht 0,6 × 13 + 0,4 × −7 = 5% (1p). Hoger dan 4% maar met meer risico: risicopremie 1 procentpunt (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een belegger heeft 10 000 euro en twijfelt tussen obligaties met een vaste rente van 4% en aandelen met een verwacht rendement van 5% en schommelingen van tientallen procenten per jaar. Hij heeft het geld over vijf jaar nodig voor een huis.",
+   "v": "Leg uit welk middel bij zijn situatie past en waarom.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Aandelen hebben meer risico en hoger verwacht rendement (1p). Obligaties geven zekerheid (1p). Met een doel over vijf jaar past meer zekerheid of spreiding bij zijn risicohouding (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een student zegt dat aandelen altijd beter zijn dan obligaties, omdat het verwachte rendement hoger is. Een docent wijst op de schommelingen in de koers en op de volgorde bij faillissement.",
+   "v": "Beoordeel de uitspraak.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Hoger verwacht rendement hoort bij hoger risico (1p). Aandeelhouders zijn bij faillissement als laatste aan de beurt (1p). De uitspraak is te stellig: het hangt af van risicohouding en doel (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een belegger verdeelt zijn geld over aandelen van tien verschillende bedrijven in plaats van alles in één bedrijf te steken. Een vriend zegt dat dit zijn verwachte rendement niet verhoogt.",
+   "v": "Leg uit wat de belegger hiermee bereikt.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Spreiding verkleint het risico (1p). Verlies bij één bedrijf wordt deels gecompenseerd door andere (1p). Het verwachte rendement verandert niet noodzakelijk, het risico daalt (1p)."
+  }
+ ]
+}
