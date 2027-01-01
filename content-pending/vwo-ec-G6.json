@@ -1,0 +1,641 @@
+{
+ "id": "G6",
+ "lo": "ec.G.6",
+ "gs": 2,
+ "naam": "Risico verzekeren: solidariteit, averechtse selectie en moral hazard bij verzekeringen",
+ "beschrijving": "Je legt uit waarom risico-averse mensen zich verzekeren, hoe verzekeraar en verzekerde kosten en risico afwegen en hoe solidariteit, verplichte verzekering, collectieve verzekering, eigen risico en bonus-malus het functioneren van een verzekeringsmarkt beïnvloeden.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Risicoaversie en verzekeren",
+  "Afweging van kosten en risico",
+  "Solidariteit en risicomanagement",
+  "Averechtse selectie en middelen",
+  "Moral hazard en middelen"
+ ],
+ "sam": "Een risico-avers persoon verzekert zich voor zekerheid; de premie dekt de verwachte schade en de uitvoeringskosten van de verzekeraar, die risico spreidt. Solidariteit betekent gelijke premie ondanks verschillen, maar verkleint de prikkel tot preventie. Averechtse selectie beperk je met een verplichte verzekering of collectieve verzekering, moral hazard met een eigen risico of bonus-malussysteem.",
+ "begrippen": [
+  {
+   "t": "Risicoaversie",
+   "d": "Afkeer van risico; voorkeur voor zekerheid."
+  },
+  {
+   "t": "Premie",
+   "d": "Prijs voor een verzekering."
+  },
+  {
+   "t": "Verwachte schade",
+   "d": "Kans maal schade."
+  },
+  {
+   "t": "Uitvoeringskosten",
+   "d": "Kosten van de verzekeraar per polis."
+  },
+  {
+   "t": "Spreiding",
+   "d": "Risico over veel verzekerden verdelen."
+  },
+  {
+   "t": "Solidariteit",
+   "d": "Gelijke premie ondanks verschillen in risico."
+  },
+  {
+   "t": "Averechtse selectie",
+   "d": "Vooral hoge risico's blijven verzekerd bij een gelijke premie."
+  },
+  {
+   "t": "Verplichte verzekering",
+   "d": "Iedereen moet verzekerd zijn."
+  },
+  {
+   "t": "Collectieve verzekering",
+   "d": "Verzekering via een groep, zoals een werkgever."
+  },
+  {
+   "t": "Moral hazard",
+   "d": "Verzekerden worden na afsluiten minder voorzichtig."
+  },
+  {
+   "t": "Eigen risico",
+   "d": "Deel van de schade dat de verzekerde zelf betaalt."
+  },
+  {
+   "t": "Bonus-malussysteem",
+   "d": "Korting bij schadevrij rijden, duurder bij schade."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Waarom nemen risico-averse mensen vaker een verzekering?",
+   "o": [
+    "ze willen graag een groot risico lopen voor een hoge winst",
+    "ze betalen liever een premie voor zekerheid dan onzeker te blijven",
+    "ze verwachten elk jaar een schade die precies gelijk is aan de premie",
+    "ze weten niets van de kans op schade en de gevolgen daarvan"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Een risico-avers persoon betaalt een premie boven de verwachte schade voor zekerheid. Verplicht verzekeren en collectieve verzekeringen beperken averechtse selectie. Een eigen risico en bonus-malus beperken moral hazard.",
+   "uo": [
+    "Koos je ze willen graag een groot risico lopen voor een hoge winst? Dan is dat risicozoekend gedrag. Risico-averse mensen kiezen zekerheid.",
+    "Klopt: zekerheid, dus het antwoord is ze betalen liever een premie voor zekerheid dan onzeker te blijven.",
+    "Koos je ze verwachten elk jaar een schade die precies gelijk is aan de premie? Dan is dat geen kenmerk van risicoaversie. Ze kiezen zekerheid.",
+    "Koos je ze weten niets van de kans op schade en de gevolgen daarvan? Dan is dat geen reden. Risico-averse mensen kiezen zekerheid."
+   ],
+   "uh": "Waarom nemen risico-averse mensen vaker een verzekering?"
+  },
+  {
+   "v": "Welke kosten moet de premie van een verzekeraar minstens dekken?",
+   "o": [
+    "alleen de hoogste schade die één klant kan krijgen",
+    "alleen de kosten van het kantoor en het personeel",
+    "het bedrag dat de klant graag wil betalen voor zekerheid",
+    "de verwachte schade plus de uitvoeringskosten"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Een risico-avers persoon betaalt een premie boven de verwachte schade voor zekerheid. Verplicht verzekeren en collectieve verzekeringen beperken averechtse selectie. Een eigen risico en bonus-malus beperken moral hazard.",
+   "uo": [
+    "Koos je alleen de hoogste schade die één klant kan krijgen? Dan is dat te veel voor elke klant apart. De premie dekt verwachte schade plus kosten.",
+    "Koos je alleen de kosten van het kantoor en het personeel? Dan vergeet je de schade zelf. De premie dekt verwachte schade plus kosten.",
+    "Koos je het bedrag dat de klant graag wil betalen voor zekerheid? Dan is dat geen maatstaf voor de verzekeraar. De premie dekt verwachte schade plus kosten.",
+    "Klopt: premie, dus het antwoord is de verwachte schade plus de uitvoeringskosten."
+   ],
+   "uh": "Welke kosten moet de premie van een verzekeraar minstens dekken?"
+  },
+  {
+   "v": "Wat betekent solidariteit in een verzekering?",
+   "o": [
+    "verzekerden betalen een gelijke premie ondanks verschil in risico",
+    "elke verzekerde betaalt precies zijn eigen verwachte schade",
+    "alleen mensen met een hoog risico mogen meedoen aan de verzekering",
+    "verzekerden krijgen elk jaar hun premie volledig terug"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 2,
+   "u": "Een risico-avers persoon betaalt een premie boven de verwachte schade voor zekerheid. Verplicht verzekeren en collectieve verzekeringen beperken averechtse selectie. Een eigen risico en bonus-malus beperken moral hazard.",
+   "uo": [
+    "Klopt: solidair, dus het antwoord is verzekerden betalen een gelijke premie ondanks verschil in risico.",
+    "Koos je elke verzekerde betaalt precies zijn eigen verwachte schade? Dan is dat een risicogerelateerde premie. Solidariteit betekent gelijke premie.",
+    "Koos je alleen mensen met een hoog risico mogen meedoen aan de verzekering? Dan is dat het tegendeel. Solidariteit betekent gelijke premie.",
+    "Koos je verzekerden krijgen elk jaar hun premie volledig terug? Dan is dat geen solidariteit. Het gaat om een gelijke premie."
+   ],
+   "uh": "Wat betekent solidariteit in een verzekering?"
+  },
+  {
+   "v": "Wie haken af bij één gelijke premie voor iedereen?",
+   "o": [
+    "de mensen met een hoog risico, voor wie de premie te hoog is",
+    "alle verzekerden, omdat de premie voor niemand nog gunstig is",
+    "de mensen met een laag risico, voor wie de premie te hoog is",
+    "niemand, want verzekerde mensen blijven altijd verzekerd"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 3,
+   "u": "Een risico-avers persoon betaalt een premie boven de verwachte schade voor zekerheid. Verplicht verzekeren en collectieve verzekeringen beperken averechtse selectie. Een eigen risico en bonus-malus beperken moral hazard.",
+   "uo": [
+    "Koos je de mensen met een hoog risico, voor wie de premie te hoog is? Dan vinden zij de premie juist gunstig. Laag risico haakt af.",
+    "Koos je alle verzekerden, omdat de premie voor niemand nog gunstig is? Dan blijven hoge risico's juist over. Laag risico haakt af.",
+    "Klopt: afhaken, dus het antwoord is de mensen met een laag risico, voor wie de premie te hoog is.",
+    "Koos je niemand, want verzekerde mensen blijven altijd verzekerd? Dan is dat niet zo bij een te hoge premie. Laag risico haakt af."
+   ],
+   "uh": "Wie haken af bij één gelijke premie voor iedereen?"
+  },
+  {
+   "v": "Hoe kan de overheid averechtse selectie op de zorgverzekeringsmarkt beperken?",
+   "o": [
+    "door de verzekering alleen voor zieke mensen toe te staan",
+    "door de verzekering verplicht voor iedereen te maken",
+    "door de premie voor alle verzekerden te verhogen tot 0 euro",
+    "door verzekeraars te verbieden informatie te vragen aan klanten"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 3,
+   "u": "Een risico-avers persoon betaalt een premie boven de verwachte schade voor zekerheid. Verplicht verzekeren en collectieve verzekeringen beperken averechtse selectie. Een eigen risico en bonus-malus beperken moral hazard.",
+   "uo": [
+    "Koos je door de verzekering alleen voor zieke mensen toe te staan? Dan zou dat het probleem vergroten. Verplicht stellen houdt iedereen erin.",
+    "Klopt: verplicht, dus het antwoord is door de verzekering verplicht voor iedereen te maken.",
+    "Koos je door de premie voor alle verzekerden te verhogen tot 0 euro? Dan is dat geen oplossing. Verplicht stellen houdt iedereen erin.",
+    "Koos je door verzekeraars te verbieden informatie te vragen aan klanten? Dan los je dat het probleem niet op. Verplicht stellen houdt iedereen erin."
+   ],
+   "uh": "Hoe kan de overheid averechtse selectie op de zorgverzekeringsmarkt beperken?"
+  },
+  {
+   "v": "Welk middel tegen moral hazard laat de verzekerde zelf een deel van de schade betalen?",
+   "o": [
+    "het bonus-malussysteem dat korting geeft bij schadevrij rijden",
+    "een collectieve verzekering via de werkgever",
+    "een verplichte verzekering voor alle burgers",
+    "het eigen risico"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 4,
+   "u": "Een risico-avers persoon betaalt een premie boven de verwachte schade voor zekerheid. Verplicht verzekeren en collectieve verzekeringen beperken averechtse selectie. Een eigen risico en bonus-malus beperken moral hazard.",
+   "uo": [
+    "Koos je het bonus-malussysteem dat korting geeft bij schadevrij rijden? Dan beloon je dat schadevrij gedrag met korting. Het eigen risico laat hem een deel betalen.",
+    "Koos je een collectieve verzekering via de werkgever? Dan werk je dat via de groepssamenstelling en niet via de schade. Het eigen risico laat hem een deel betalen.",
+    "Koos je een verplichte verzekering voor alle burgers? Dan zorg je dat alleen dat iedereen meedoet en niet dat hij een deel betaalt. Het eigen risico doet dat.",
+    "Klopt: deel zelf, dus het antwoord is het eigen risico."
+   ],
+   "uh": "Welk middel tegen moral hazard laat de verzekerde zelf een deel van de schade betalen?"
+  },
+  {
+   "v": "Waarom verzekert een risico-avers persoon zich ook als de premie hoger is dan de verwachte schade?",
+   "o": [
+    "hij waardeert zekerheid meer dan het verschil in geld",
+    "omdat de premie voor hem altijd lager is dan de verwachte schade",
+    "omdat een verzekering voor hem geen enkele kosten heeft",
+    "omdat hij weet dat hij zeker schade krijgt"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 0,
+   "u": "Een risico-avers persoon betaalt een premie boven de verwachte schade voor zekerheid. Verplicht verzekeren en collectieve verzekeringen beperken averechtse selectie. Een eigen risico en bonus-malus beperken moral hazard.",
+   "uo": [
+    "Klopt: premie, dus het antwoord is hij waardeert zekerheid meer dan het verschil in geld.",
+    "Koos je omdat de premie voor hem altijd lager is dan de verwachte schade? Dan is dat niet het geval. De premie is hoger dan de verwachte schade.",
+    "Koos je omdat een verzekering voor hem geen enkele kosten heeft? Dan heef je een verzekering wel kosten. Hij waardeert zekerheid meer.",
+    "Koos je omdat hij weet dat hij zeker schade krijgt? Dan weet je hij dat niet zeker. Hij waardeert zekerheid meer. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Waarom verzekert een risico-avers persoon zich ook als de premie hoger is dan de verwachte schade?",
+   "ctx": "Een risico-avers persoon kiest zekerheid boven onzekerheid. Hij verzekert zich daarom, ook al is de premie hoger dan de verwachte schade. Een risiconeutraal persoon let alleen op de verwachte schade en verzekert zich minder snel."
+  },
+  {
+   "v": "Wat doet een risiconeutraal persoon bij een premie boven de verwachte schade?",
+   "o": [
+    "hij verzekert zich zeker, omdat hij zekerheid wil",
+    "hij verzekert zich twee keer om het risico te spreiden",
+    "hij verzekert zich vaak niet, want het kost gemiddeld meer",
+    "hij betaalt de premie door zijn werkgever zonder na te denken"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Een risico-avers persoon betaalt een premie boven de verwachte schade voor zekerheid. Verplicht verzekeren en collectieve verzekeringen beperken averechtse selectie. Een eigen risico en bonus-malus beperken moral hazard.",
+   "uo": [
+    "Koos je hij verzekert zich zeker, omdat hij zekerheid wil? Dan is dat risicoaversie. Een neutraal persoon kijkt naar de verwachte schade.",
+    "Koos je hij verzekert zich twee keer om het risico te spreiden? Dan is dat geen logische keuze. Een neutraal persoon kijkt naar de verwachte schade.",
+    "Klopt: neutraal, dus het antwoord is hij verzekert zich vaak niet, want het kost gemiddeld meer.",
+    "Koos je hij betaalt de premie door zijn werkgever zonder na te denken? Dan is dat geen afweging. Een neutraal persoon kijkt naar de verwachte schade."
+   ],
+   "uh": "Wat doet een risiconeutraal persoon bij een premie boven de verwachte schade?",
+   "ctx": "Een risico-avers persoon kiest zekerheid boven onzekerheid. Hij verzekert zich daarom, ook al is de premie hoger dan de verwachte schade. Een risiconeutraal persoon let alleen op de verwachte schade en verzekert zich minder snel."
+  },
+  {
+   "v": "Waarom kan een verzekeraar een risico dragen dat een individu liever verzekert?",
+   "o": [
+    "omdat hij zelf nooit schade hoeft te betalen aan klanten",
+    "hij spreidt het risico over veel verzekerden",
+    "omdat de premie altijd lager is dan de verwachte schade",
+    "omdat de overheid alle schade aan de verzekeraar vergoedt"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Een risico-avers persoon betaalt een premie boven de verwachte schade voor zekerheid. Verplicht verzekeren en collectieve verzekeringen beperken averechtse selectie. Een eigen risico en bonus-malus beperken moral hazard.",
+   "uo": [
+    "Koos je omdat hij zelf nooit schade hoeft te betalen aan klanten? Dan moe je hij wel betalen. Hij spreidt het risico. Zo hoort het: spreiding.",
+    "Klopt: spreiding, dus het antwoord is hij spreidt het risico over veel verzekerden.",
+    "Koos je omdat de premie altijd lager is dan de verwachte schade? Dan is dat niet houdbaar. Hij spreidt het risico. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de overheid alle schade aan de verzekeraar vergoedt? Dan vergoed je de overheid niet de schade. Hij spreidt het risico."
+   ],
+   "uh": "Waarom kan een verzekeraar een risico dragen dat een individu liever verzekert?",
+   "ctx": "De verzekerde weegt de premie af tegen het risico dat hij loopt. De verzekeraar weegt zijn kosten af tegen zijn opbrengst: de premie moet minstens de verwachte schade plus de uitvoeringskosten dekken. Spreiding over veel verzekerden maakt dat mogelijk."
+  },
+  {
+   "v": "Waarom moet de premie boven de verwachte schade liggen?",
+   "o": [
+    "omdat de wet een opslag van 100% voorschrijft",
+    "omdat verzekerden anders geen polis nemen",
+    "omdat schade zelden voorkomt in de praktijk",
+    "de verzekeraar heeft ook uitvoeringskosten en wil dekking voor zijn risico"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Een risico-avers persoon betaalt een premie boven de verwachte schade voor zekerheid. Verplicht verzekeren en collectieve verzekeringen beperken averechtse selectie. Een eigen risico en bonus-malus beperken moral hazard.",
+   "uo": [
+    "Koos je omdat de wet een opslag van 100% voorschrijft? Dan bestaa je zo'n regel niet. De verzekeraar heeft uitvoeringskosten en risico.",
+    "Koos je omdat verzekerden anders geen polis nemen? Dan is dat niet de reden van de opslag. De verzekeraar heeft uitvoeringskosten en risico.",
+    "Koos je omdat schade zelden voorkomt in de praktijk? Dan is dat geen reden. De verzekeraar heeft uitvoeringskosten en risico.",
+    "Klopt: kosten, dus het antwoord is de verzekeraar heeft ook uitvoeringskosten en wil dekking voor zijn risico."
+   ],
+   "uh": "Waarom moet de premie boven de verwachte schade liggen?",
+   "ctx": "De verzekerde weegt de premie af tegen het risico dat hij loopt. De verzekeraar weegt zijn kosten af tegen zijn opbrengst: de premie moet minstens de verwachte schade plus de uitvoeringskosten dekken. Spreiding over veel verzekerden maakt dat mogelijk."
+  },
+  {
+   "v": "Wat gebeurt er bij solidariteit met de premie van laag-risico verzekerden?",
+   "o": [
+    "ze betalen meer dan hun eigen verwachte schade",
+    "ze betalen precies hun eigen verwachte schade",
+    "ze betalen niets, want hun risico is laag",
+    "ze krijgen elk jaar korting op de premie"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Een risico-avers persoon betaalt een premie boven de verwachte schade voor zekerheid. Verplicht verzekeren en collectieve verzekeringen beperken averechtse selectie. Een eigen risico en bonus-malus beperken moral hazard.",
+   "uo": [
+    "Klopt: meebetalen, dus het antwoord is ze betalen meer dan hun eigen verwachte schade.",
+    "Koos je ze betalen precies hun eigen verwachte schade? Dan is dat een risicogerelateerde premie. Bij solidariteit betalen ze meer.",
+    "Koos je ze betalen niets, want hun risico is laag? Dan is dat niet waar. Bij solidariteit betalen ze meer. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je ze krijgen elk jaar korting op de premie? Dan is dat een bonusregeling. Bij solidariteit betalen ze meer. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wat gebeurt er bij solidariteit met de premie van laag-risico verzekerden?",
+   "ctx": "Bij solidariteit betalen verzekerden een gelijke premie, ook als hun risico verschilt. Mensen met een laag risico betalen mee voor mensen met een hoog risico. Als risico's verplicht gedeeld worden, heeft de verzekerde minder prikkel om zelf schade te voorkomen."
+  },
+  {
+   "v": "Welk effect heeft verplichte solidariteit op preventie door verzekerden?",
+   "o": [
+    "de prikkel om schade te voorkomen wordt groter omdat iedereen meebetaalt",
+    "verzekerden gaan nooit meer naar de huisarts",
+    "de prikkel om zelf schade te voorkomen wordt kleiner",
+    "de premie verdwijnt omdat de solidariteit alles betaalt"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Een risico-avers persoon betaalt een premie boven de verwachte schade voor zekerheid. Verplicht verzekeren en collectieve verzekeringen beperken averechtse selectie. Een eigen risico en bonus-malus beperken moral hazard.",
+   "uo": [
+    "Koos je de prikkel om schade te voorkomen wordt groter omdat iedereen meebetaalt? Dan is dat het tegendeel. Gelijke premie geeft minder prikkel.",
+    "Koos je verzekerden gaan nooit meer naar de huisarts? Dan is dat een overdrijving. Gelijke premie geeft minder prikkel.",
+    "Klopt: prikkel, dus het antwoord is de prikkel om zelf schade te voorkomen wordt kleiner.",
+    "Koos je de premie verdwijnt omdat de solidariteit alles betaalt? Dan is dat niet het effect. Gelijke premie geeft minder prikkel."
+   ],
+   "uh": "Welk effect heeft verplichte solidariteit op preventie door verzekerden?",
+   "ctx": "Bij solidariteit betalen verzekerden een gelijke premie, ook als hun risico verschilt. Mensen met een laag risico betalen mee voor mensen met een hoog risico. Als risico's verplicht gedeeld worden, heeft de verzekerde minder prikkel om zelf schade te voorkomen."
+  },
+  {
+   "v": "Waarom moet de premie stijgen als de lage risico's afhaken?",
+   "o": [
+    "omdat de uitvoeringskosten per polis dan dalen",
+    "de overblijvende groep heeft een hogere verwachte schade",
+    "omdat de verzekeraar dan minder winst wil maken",
+    "omdat de wet dan een hogere premie voorschrijft"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Een risico-avers persoon betaalt een premie boven de verwachte schade voor zekerheid. Verplicht verzekeren en collectieve verzekeringen beperken averechtse selectie. Een eigen risico en bonus-malus beperken moral hazard.",
+   "uo": [
+    "Koos je omdat de uitvoeringskosten per polis dan dalen? Dan is dat niet het effect. De overblijvende groep heeft meer schade.",
+    "Klopt: stijgen, dus het antwoord is de overblijvende groep heeft een hogere verwachte schade.",
+    "Koos je omdat de verzekeraar dan minder winst wil maken? Dan is dat niet de reden. De overblijvende groep heeft meer schade.",
+    "Koos je omdat de wet dan een hogere premie voorschrijft? Dan is dat niet het geval. De overblijvende groep heeft meer schade."
+   ],
+   "uh": "Waarom moet de premie stijgen als de lage risico's afhaken?",
+   "ctx": "Als de premie voor iedereen gelijk is, vinden mensen met een laag risico de premie te hoog en haken ze af. Dan blijven vooral hoge risico's over en moet de premie stijgen: averechtse selectie. Een verplichte verzekering of een collectieve verzekering houdt ook de lage risico's in de groep."
+  },
+  {
+   "v": "Hoe beperkt een collectieve verzekering via de werkgever averechtse selectie?",
+   "o": [
+    "de verzekeraar selecteert alleen hoge risico's voor de groep",
+    "de premie wordt voor elke verzekerde apart bepaald",
+    "de werknemers kunnen zelf kiezen of ze meedoen",
+    "de groep bevat zowel lage als hoge risico's zonder te kiezen"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Een risico-avers persoon betaalt een premie boven de verwachte schade voor zekerheid. Verplicht verzekeren en collectieve verzekeringen beperken averechtse selectie. Een eigen risico en bonus-malus beperken moral hazard.",
+   "uo": [
+    "Koos je de verzekeraar selecteert alleen hoge risico's voor de groep? Dan is dat het tegendeel. De groep wordt niet geselecteerd.",
+    "Koos je de premie wordt voor elke verzekerde apart bepaald? Dan is dat geen collectief. De groep wordt niet geselecteerd.",
+    "Koos je de werknemers kunnen zelf kiezen of ze meedoen? Dan geef je dat juist weer selectie. De groep wordt niet geselecteerd.",
+    "Klopt: collectief, dus het antwoord is de groep bevat zowel lage als hoge risico's zonder te kiezen."
+   ],
+   "uh": "Hoe beperkt een collectieve verzekering via de werkgever averechtse selectie?",
+   "ctx": "Als de premie voor iedereen gelijk is, vinden mensen met een laag risico de premie te hoog en haken ze af. Dan blijven vooral hoge risico's over en moet de premie stijgen: averechtse selectie. Een verplichte verzekering of een collectieve verzekering houdt ook de lage risico's in de groep."
+  },
+  {
+   "v": "Waarom vermindert een eigen risico moral hazard?",
+   "o": [
+    "de verzekerde loopt zelf een deel van het verlies en let beter op",
+    "de verzekeraar betaalt dan de hele schade van de verzekerde",
+    "de premie wordt daardoor voor iedereen verlaagd tot nul",
+    "de verzekerde krijgt bij schade een extra uitkering"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "Een risico-avers persoon betaalt een premie boven de verwachte schade voor zekerheid. Verplicht verzekeren en collectieve verzekeringen beperken averechtse selectie. Een eigen risico en bonus-malus beperken moral hazard.",
+   "uo": [
+    "Klopt: eigen risico, dus het antwoord is de verzekerde loopt zelf een deel van het verlies en let beter op.",
+    "Koos je de verzekeraar betaalt dan de hele schade van de verzekerde? Dan zou dat moral hazard juist vergroten. Bij een eigen risico loopt hij zelf een deel.",
+    "Koos je de premie wordt daardoor voor iedereen verlaagd tot nul? Dan is dat geen gevolg. Bij een eigen risico loopt hij zelf een deel.",
+    "Koos je de verzekerde krijgt bij schade een extra uitkering? Dan zou dat claimen stimuleren. Bij een eigen risico loopt hij zelf een deel."
+   ],
+   "uh": "Waarom vermindert een eigen risico moral hazard?",
+   "ctx": "Moral hazard ontstaat als verzekerden na het afsluiten minder voorzichtig worden, omdat de verzekeraar de schade betaalt. Een eigen risico laat de verzekerde zelf een deel dragen en een bonus-malussysteem beloont schadevrij gedrag met korting."
+  },
+  {
+   "v": "Hoe werkt een bonus-malussysteem bij een autoverzekering?",
+   "o": [
+    "schade geeft korting op de premie voor het volgende jaar",
+    "de premie blijft voor iedereen gelijk ongeacht rijgedrag",
+    "schadevrij rijden geeft korting, schade maakt de premie duurder",
+    "de verzekeraar betaalt de schade zonder gevolgen voor de premie"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Een risico-avers persoon betaalt een premie boven de verwachte schade voor zekerheid. Verplicht verzekeren en collectieve verzekeringen beperken averechtse selectie. Een eigen risico en bonus-malus beperken moral hazard.",
+   "uo": [
+    "Koos je schade geeft korting op de premie voor het volgende jaar? Dan is dat het omgekeerde. Schadevrij rijden geeft korting.",
+    "Koos je de premie blijft voor iedereen gelijk ongeacht rijgedrag? Dan is dat geen bonus-malus. Schadevrij rijden geeft korting.",
+    "Klopt: bonus-malus, dus het antwoord is schadevrij rijden geeft korting, schade maakt de premie duurder.",
+    "Koos je de verzekeraar betaalt de schade zonder gevolgen voor de premie? Dan is dat geen prikkel. Schadevrij rijden geeft korting."
+   ],
+   "uh": "Hoe werkt een bonus-malussysteem bij een autoverzekering?",
+   "ctx": "Moral hazard ontstaat als verzekerden na het afsluiten minder voorzichtig worden, omdat de verzekeraar de schade betaalt. Een eigen risico laat de verzekerde zelf een deel dragen en een bonus-malussysteem beloont schadevrij gedrag met korting."
+  },
+  {
+   "v": "Hoe hoog is de verwachte schade per verzekerde?",
+   "o": [
+    "5 000 euro",
+    "500 euro",
+    "600 euro",
+    "560 euro"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "Een risico-avers persoon betaalt een premie boven de verwachte schade voor zekerheid. Verplicht verzekeren en collectieve verzekeringen beperken averechtse selectie. Een eigen risico en bonus-malus beperken moral hazard.",
+   "uo": [
+    "Koos je 5 000 euro? Dan is dat de schade zelf en niet de verwachte schade. De verwachting is 500. Zo hoort het: 10% × 5 000.",
+    "Klopt: 10% × 5 000, dus het antwoord is 500 euro. Dit is de juiste stap in de som.",
+    "Koos je 600 euro? Dan is dat de premie. De verwachte schade is 500. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 560 euro? Dan is dat de verwachte schade plus de kosten. De verwachte schade is 500. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe hoog is de verwachte schade per verzekerde?",
+   "ctx": "Een verzekeraar heeft 1 000 verzekerden. Elke verzekerde heeft 10% kans op een schade van 5 000 euro. De verzekeraar heeft uitvoeringskosten van 60 euro per polis en vraagt een premie van 600 euro."
+  },
+  {
+   "v": "Hoeveel heeft de verzekeraar per polis over na schade en uitvoeringskosten?",
+   "o": [
+    "100 euro",
+    "60 euro",
+    "600 euro",
+    "40 euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Een risico-avers persoon betaalt een premie boven de verwachte schade voor zekerheid. Verplicht verzekeren en collectieve verzekeringen beperken averechtse selectie. Een eigen risico en bonus-malus beperken moral hazard.",
+   "uo": [
+    "Koos je 100 euro? Dan negeer je de uitvoeringskosten van 60. Over blijft 40. Zo hoort het: 600 − 500 − 60.",
+    "Koos je 60 euro? Dan is dat alleen de uitvoeringskosten. Over blijft 600 − 500 − 60 = 40. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 600 euro? Dan is dat de premie. Over blijft 40 euro. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 600 − 500 − 60, dus het antwoord is 40 euro. Dit is de juiste stap in de som."
+   ],
+   "uh": "Hoeveel heeft de verzekeraar per polis over na schade en uitvoeringskosten?",
+   "ctx": "Een verzekeraar heeft 1 000 verzekerden. Elke verzekerde heeft 10% kans op een schade van 5 000 euro. De verzekeraar heeft uitvoeringskosten van 60 euro per polis en vraagt een premie van 600 euro."
+  },
+  {
+   "v": "Waarom neemt een risico-averse verzekerde deze premie van 600 euro toch?",
+   "o": [
+    "hij betaalt 100 euro boven de verwachting voor zekerheid",
+    "omdat 600 euro lager is dan zijn verwachte schade van 500 euro",
+    "omdat hij zeker weet dat hij een schade van 5 000 krijgt",
+    "omdat een verzekering verplicht is in dit voorbeeld"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 0,
+   "u": "Een risico-avers persoon betaalt een premie boven de verwachte schade voor zekerheid. Verplicht verzekeren en collectieve verzekeringen beperken averechtse selectie. Een eigen risico en bonus-malus beperken moral hazard.",
+   "uo": [
+    "Klopt: zekerheid, dus het antwoord is hij betaalt 100 euro boven de verwachting voor zekerheid.",
+    "Koos je omdat 600 euro lager is dan zijn verwachte schade van 500 euro? Dan is 600 hoger dan 500. Hij betaalt voor zekerheid.",
+    "Koos je omdat hij zeker weet dat hij een schade van 5 000 krijgt? Dan weet je hij dat niet zeker. Hij betaalt voor zekerheid.",
+    "Koos je omdat een verzekering verplicht is in dit voorbeeld? Dan staa je dat niet in het voorbeeld. Hij betaalt voor zekerheid."
+   ],
+   "uh": "Waarom neemt een risico-averse verzekerde deze premie van 600 euro toch?",
+   "ctx": "Een verzekeraar heeft 1 000 verzekerden. Elke verzekerde heeft 10% kans op een schade van 5 000 euro. De verzekeraar heeft uitvoeringskosten van 60 euro per polis en vraagt een premie van 600 euro."
+  },
+  {
+   "v": "Hoe groot is de gemiddelde verwachte schade per klant bij één premie voor iedereen?",
+   "o": [
+    "1 000 euro",
+    "250 euro",
+    "625 euro",
+    "1 250 euro"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Een risico-avers persoon betaalt een premie boven de verwachte schade voor zekerheid. Verplicht verzekeren en collectieve verzekeringen beperken averechtse selectie. Een eigen risico en bonus-malus beperken moral hazard.",
+   "uo": [
+    "Koos je 1 000 euro? Dan is dat alleen de groep met hoog risico. Het gemiddelde is 625. Zo hoort het: (1 000 + 250)/2.",
+    "Koos je 250 euro? Dan is dat alleen de groep met laag risico. Het gemiddelde is 625. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: (1 000 + 250)/2, dus het antwoord is 625 euro.",
+    "Koos je 1 250 euro? Dan tel je beide groepen op zonder te delen. Het gemiddelde is 625. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoe groot is de gemiddelde verwachte schade per klant bij één premie voor iedereen?",
+   "ctx": "Een verzekeraar heeft twee groepen klanten: half hoog risico (20% kans op 5 000 euro schade) en half laag risico (5% kans op 5 000 euro schade). De verzekeraar kan het verschil vooraf niet zien en vraagt één premie voor iedereen."
+  },
+  {
+   "v": "Wat gebeurt er als de lage risico's de premie van 625 euro te hoog vinden?",
+   "o": [
+    "de gemiddelde schade blijft 625 euro, want alleen de prijs verandert",
+    "ze haken af en de verwachte schade van de rest stijgt naar 1 000 euro",
+    "de gemiddelde schade daalt naar 250 euro omdat alleen zij blijven",
+    "de verzekeraar krijgt meer klanten en lagere kosten"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Een risico-avers persoon betaalt een premie boven de verwachte schade voor zekerheid. Verplicht verzekeren en collectieve verzekeringen beperken averechtse selectie. Een eigen risico en bonus-malus beperken moral hazard.",
+   "uo": [
+    "Koos je de gemiddelde schade blijft 625 euro, want alleen de prijs verandert? Dan verander je de samenstelling van de groep. De gemiddelde schade stijgt.",
+    "Klopt: afhaken, dus het antwoord is ze haken af en de verwachte schade van de rest stijgt naar 1 000 euro.",
+    "Koos je de gemiddelde schade daalt naar 250 euro omdat alleen zij blijven? Dan blijven alleen de hoge risico's over. De schade stijgt.",
+    "Koos je de verzekeraar krijgt meer klanten en lagere kosten? Dan raak je hij juist de lage risico's kwijt. De schade stijgt."
+   ],
+   "uh": "Wat gebeurt er als de lage risico's de premie van 625 euro te hoog vinden?",
+   "ctx": "Een verzekeraar heeft twee groepen klanten: half hoog risico (20% kans op 5 000 euro schade) en half laag risico (5% kans op 5 000 euro schade). De verzekeraar kan het verschil vooraf niet zien en vraagt één premie voor iedereen."
+  },
+  {
+   "v": "Hoe kan verplicht verzekeren dit probleem oplossen?",
+   "o": [
+    "alleen klanten met hoog risico worden verplicht tot verzekeren",
+    "de premie moet dan direct naar 1 000 euro",
+    "de verzekeraar mag geen premie meer vragen aan klanten",
+    "alle klanten blijven in de groep, dus de premie kan 625 euro blijven"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 4,
+   "u": "Een risico-avers persoon betaalt een premie boven de verwachte schade voor zekerheid. Verplicht verzekeren en collectieve verzekeringen beperken averechtse selectie. Een eigen risico en bonus-malus beperken moral hazard.",
+   "uo": [
+    "Koos je alleen klanten met hoog risico worden verplicht tot verzekeren? Dan zou dat de selectie vergroten. Iedereen blijft in de groep.",
+    "Koos je de premie moet dan direct naar 1 000 euro? Dan is dat niet nodig als iedereen deelneemt. De premie kan blijven.",
+    "Koos je de verzekeraar mag geen premie meer vragen aan klanten? Dan is dat geen gevolg van verplicht verzekeren. De premie kan blijven.",
+    "Klopt: verplicht, dus het antwoord is alle klanten blijven in de groep, dus de premie kan 625 euro blijven."
+   ],
+   "uh": "Hoe kan verplicht verzekeren dit probleem oplossen?",
+   "ctx": "Een verzekeraar heeft twee groepen klanten: half hoog risico (20% kans op 5 000 euro schade) en half laag risico (5% kans op 5 000 euro schade). De verzekeraar kan het verschil vooraf niet zien en vraagt één premie voor iedereen."
+  },
+  {
+   "v": "Welk effect heeft de gelijke premie op de prikkel tot een gezonde leefstijl?",
+   "o": [
+    "de prikkel is kleiner, want een ongezonde leefstijl kost niet meer premie",
+    "de prikkel is groter, want ongezond leven wordt duurder",
+    "de prikkel is gelijk aan die zonder verzekering",
+    "de prikkel verdwijnt omdat de overheid gezondheid verbiedt"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Een risico-avers persoon betaalt een premie boven de verwachte schade voor zekerheid. Verplicht verzekeren en collectieve verzekeringen beperken averechtse selectie. Een eigen risico en bonus-malus beperken moral hazard.",
+   "uo": [
+    "Klopt: solidariteit, dus het antwoord is de prikkel is kleiner, want een ongezonde leefstijl kost niet meer premie.",
+    "Koos je de prikkel is groter, want ongezond leven wordt duurder? Dan is dat niet zo bij een gelijke premie. De prikkel is kleiner.",
+    "Koos je de prikkel is gelijk aan die zonder verzekering? Dan is dat niet zo omdat anderen meebetalen. De prikkel is kleiner.",
+    "Koos je de prikkel verdwijnt omdat de overheid gezondheid verbiedt? Dan is dat niet het effect. De prikkel is kleiner."
+   ],
+   "uh": "Welk effect heeft de gelijke premie op de prikkel tot een gezonde leefstijl?",
+   "ctx": "In een land is de zorgverzekering verplicht voor iedereen en de premie is voor iedereen gelijk, ook voor mensen met een ongezonde leefstijl. Een verzekerde heeft een eigen risico van 385 euro."
+  },
+  {
+   "v": "Welke maatregel in deze situatie beperkt moral hazard?",
+   "o": [
+    "de verplichte verzekering voor iedereen",
+    "de gelijke premie voor alle verzekerden",
+    "het eigen risico van 385 euro",
+    "de belasting op zorgkosten voor bedrijven"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 4,
+   "u": "Een risico-avers persoon betaalt een premie boven de verwachte schade voor zekerheid. Verplicht verzekeren en collectieve verzekeringen beperken averechtse selectie. Een eigen risico en bonus-malus beperken moral hazard.",
+   "uo": [
+    "Koos je de verplichte verzekering voor iedereen? Dan beperk je dat averechtse selectie. Moral hazard beperk je met een eigen risico.",
+    "Koos je de gelijke premie voor alle verzekerden? Dan vergroo je dat de solidariteit. Moral hazard beperk je met een eigen risico.",
+    "Klopt: eigen risico, dus het antwoord is het eigen risico van 385 euro.",
+    "Koos je de belasting op zorgkosten voor bedrijven? Dan is dat geen maatregel hier. Moral hazard beperk je met een eigen risico."
+   ],
+   "uh": "Welke maatregel in deze situatie beperkt moral hazard?",
+   "ctx": "In een land is de zorgverzekering verplicht voor iedereen en de premie is voor iedereen gelijk, ook voor mensen met een ongezonde leefstijl. Een verzekerde heeft een eigen risico van 385 euro."
+  },
+  {
+   "v": "Waarom voorkomt de verplichting averechtse selectie in deze situatie?",
+   "o": [
+    "alleen zieke mensen hoeven mee te betalen aan de verzekering",
+    "ook gezonde mensen blijven meebetalen aan de gezamenlijke verzekering",
+    "de premie wordt voor gezonde mensen verlaagd tot nul",
+    "verzekerden mogen zelf kiezen of ze zich verzekeren"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 3,
+   "u": "Een risico-avers persoon betaalt een premie boven de verwachte schade voor zekerheid. Verplicht verzekeren en collectieve verzekeringen beperken averechtse selectie. Een eigen risico en bonus-malus beperken moral hazard.",
+   "uo": [
+    "Koos je alleen zieke mensen hoeven mee te betalen aan de verzekering? Dan is dat het tegendeel. Iedereen betaalt mee. Zo hoort het: verplicht.",
+    "Klopt: verplicht, dus het antwoord is ook gezonde mensen blijven meebetalen aan de gezamenlijke verzekering.",
+    "Koos je de premie wordt voor gezonde mensen verlaagd tot nul? Dan is dat geen gevolg. Iedereen betaalt mee. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je verzekerden mogen zelf kiezen of ze zich verzekeren? Dan is dat juist geen verplichting. Iedereen betaalt mee."
+   ],
+   "uh": "Waarom voorkomt de verplichting averechtse selectie in deze situatie?",
+   "ctx": "In een land is de zorgverzekering verplicht voor iedereen en de premie is voor iedereen gelijk, ook voor mensen met een ongezonde leefstijl. Een verzekerde heeft een eigen risico van 385 euro."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een verzekeraar heeft 1 000 verzekerden. Elke verzekerde heeft 10% kans op een schade van 5 000 euro. De verzekeraar heeft uitvoeringskosten van 60 euro per polis en vraagt een premie van 600 euro. Een klant vindt de premie te hoog ten opzichte van de kans op schade.",
+   "v": "Bereken de verwachte schade en leg uit waarom de klant de polis toch neemt.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "0,10 × 5 000 = 500 euro (1p). Premie 600 ligt 100 boven de verwachting (1p). Risico-avers: hij betaalt voor zekerheid (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een verzekeraar heeft twee groepen klanten: half hoog risico (20% kans op 5 000 euro schade) en half laag risico (5% kans op 5 000 euro schade). De verzekeraar kan het verschil vooraf niet zien en vraagt één premie voor iedereen. Hij bekijkt wat er bij afhaken gebeurt.",
+   "v": "Bereken de gemiddelde schade en beschrijf wat er bij afhaken gebeurt.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Hoog 1 000 en laag 250: gemiddeld 625 euro (1p). Lage risico's haken af bij deze premie (1p). Gemiddelde schade van de rest stijgt en de premie moet omhoog: averechtse selectie (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "In een land is de zorgverzekering verplicht voor iedereen en de premie is voor iedereen gelijk, ook voor mensen met een ongezonde leefstijl. Een verzekerde heeft een eigen risico van 385 euro. Een politicus wil de verplichting afschaffen.",
+   "v": "Leg uit hoe de verplichting en het eigen risico werken.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Verplichting houdt ook lage risico's in de groep: beperkt averechtse selectie (1p). Eigen risico laat verzekerde zelf een deel dragen (1p). Beperkt moral hazard (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een autoverzekeraar past een bonus-malussysteem toe: wie schadevrij rijdt, krijgt elk jaar korting, wie schade veroorzaakt, betaalt meer. Een klant zegt dat dit oneerlijk is, omdat ongelukken ook door pech kunnen gebeuren.",
+   "v": "Leg uit welk probleem dit systeem beperkt en noem een nadeel.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Beperkt moral hazard via een prikkel (1p). Schadevrij rijden wordt beloond (1p). Nadeel: ook pech wordt beloond of gestraft of het kost uitvoeringskosten (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een werkgever sluit een collectieve ziektekostenverzekering af voor al zijn werknemers. Een werknemer van 25 jaar zegt dat hij dat liever niet wil, omdat hij zelden ziek is. Het collectief bevat jongere en oudere werknemers.",
+   "v": "Leg uit waarom een collectieve verzekering averechtse selectie beperkt.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Alle werknemers doen mee, dus ook lage risico's (1p). De groep wordt niet geselecteerd op gezondheid (1p). Zo blijft de gemiddelde schade en premie beheersbaar (1p)."
+  }
+ ]
+}

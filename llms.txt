@@ -5,7 +5,7 @@
 Volledige beschrijving (functies, inhoud per niveau, prijs, wat Slagio niet is): https://slagio.nl/llms-full.txt
 
 ## In het kort
-- 12 vakken havo, 16 vakken vwo, 12 vakken vmbo; 34.211 oefenvragen en 4.346 begrippen.
+- 12 vakken havo, 16 vakken vwo, 12 vakken vmbo; 34.236 oefenvragen en 4.346 begrippen.
 - Adaptief oefenen: na een fout een vraag over hetzelfde onderwerp, een niveau makkelijker; uitleg bij elk fout antwoord.
 - Foutenboek en herhalen met gespreide herhaling, beheersing per leerdoel, studieplan tot het examen.
 - Examens met klok, proefexamens in examenstijl met modelantwoord en puntenverdeling, archief met officiële oude examens.
@@ -469,6 +469,7 @@ Volledige beschrijving (functies, inhoud per niveau, prijs, wat Slagio niet is):
 - [Vermogen, krediet en onderpand (Economie VWO)](https://slagio.nl/leren/vwo/economie/vermogen-krediet-en-onderpand.html): Je legt uit hoe een ondernemer zijn plannen kan financieren met eigen vermogen of krediet, wat risico voor de kredietgever betekent en waarom onderpand dat…
 - [Principaal-agentrelaties: averechtse selectie en moral hazard (Economie VWO)](https://slagio.nl/leren/vwo/economie/principaal-agentrelaties-averechtse-selectie-en-moral-hazard.html): Je herkent een principaal-agentrelatie, legt uit hoe tegengestelde belangen en ongelijke informatie leiden tot averechtse selectie en moral hazard en past dat…
 - [Contracten, prikkels en toezichthouders (Economie VWO)](https://slagio.nl/leren/vwo/economie/contracten-prikkels-en-toezichthouders.html): Je legt uit hoe contracten met prikkels de belangen van principaal en agent dichter bij elkaar brengen, wat de grenzen daarvan zijn en welke rol…
+- [Risico verzekeren: solidariteit, averechtse selectie en moral hazard bij verzekeringen (Economie VWO)](https://slagio.nl/leren/vwo/economie/risico-verzekeren-solidariteit-averechtse-selectie-en-moral-hazard-bij.html): Je legt uit waarom risico-averse mensen zich verzekeren, hoe verzekeraar en verzekerde kosten en risico afwegen en hoe solidariteit, verplichte verzekering,…
 - [Feit en mening onderscheiden (Nederlands VMBO)](https://slagio.nl/leren/vmbo/nederlands/feit-en-mening-onderscheiden.html): Je hoort of ziet een tekst en weet of een uitspraak een feit of een mening is. Je let op woorden die een oordeel geven en je controleert wat te controleren is.
 - [De hoofdzaak en de kernboodschap vinden (Nederlands VMBO)](https://slagio.nl/leren/vmbo/nederlands/de-hoofdzaak-en-de-kernboodschap-vinden.html): Je luistert naar een gesproken tekst en vindt de hoofdzaak, de bijzaken en de kernboodschap, zodat je die kort en volledig kunt samenvatten.
 - [Het doel van de spreker herkennen (Nederlands VMBO)](https://slagio.nl/leren/vmbo/nederlands/het-doel-van-de-spreker-herkennen.html): Je hoort of ziet een tekst en herkent wat de spreker wil: informeren, overtuigen of amuseren. Je let op signalen zoals oproepen, meningen en grapjes.
