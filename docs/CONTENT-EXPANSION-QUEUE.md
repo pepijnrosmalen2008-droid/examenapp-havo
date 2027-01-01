@@ -560,7 +560,7 @@
   - [x] F3 · ec.F.3 Herhaalde spellen, reputatie en sociale normen · herhaling en straf, reputatie en sociale normen, rekenen aan samenwerken, afspraken zonder contract
   - [x] F4 · ec.F.4 Zelfbinding, geloofwaardige dreigingen en de afruil tussen binding en flexibiliteit · ongeloofwaardige dreiging, zelfbinding met onomkeerbare investering, binding en flexibiliteit, voorbeelden
   - [x] F5 · ec.F.5 Suboptimale situaties: beroving, free-riders en externe effecten · beroving en verzonken kosten, meeliften, externe effecten, internaliseren
-- [ ] **VWO · Economie** (`ec`) · domein G — Risico en informatie
+- [x] **VWO · Economie** (`ec`) · domein G — Risico en informatie (5 van 5 leerdoelen op v2)
   - [x] G1 · ec.G.1 Risico en risicoaversie: onzeker voorval, kans en omvang · Kans en omvang van een risico, verwachte waarde, risicoaversie en verzekeren
   - [x] G2 · ec.G.2 Asymmetrische informatie en transactiekosten · Transactiekosten, informatieasymmetrie, gemiddelde kwaliteit, signalen en screening
   - [x] G3 · ec.G.3 Vermogen, krediet en onderpand · Eigen en vreemd vermogen, risico van wanbetaling, verwachte terugbetaling en onderpand
