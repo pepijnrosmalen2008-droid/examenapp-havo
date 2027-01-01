@@ -1,0 +1,641 @@
+{
+ "id": "G3",
+ "lo": "ec.G.3",
+ "gs": 2,
+ "naam": "Vermogen, krediet en onderpand",
+ "beschrijving": "Je legt uit hoe een ondernemer zijn plannen kan financieren met eigen vermogen of krediet, wat risico voor de kredietgever betekent en waarom onderpand dat risico verkleint.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Eigen en vreemd vermogen",
+  "Krediet, rente en risico",
+  "De kredietgever en zijn informatie",
+  "Onderpand als zekerheid",
+  "Keuze van de ondernemer"
+ ],
+ "sam": "Een ondernemer financiert met eigen of vreemd vermogen. Krediet moet terug met rente en brengt het risico van wanbetaling. De kredietgever weet minder over de kans op succes en vraagt zekerheden zoals een bedrijfsplan en onderpand. Onderpand verkleint zijn verlies en toont vertrouwen.",
+ "begrippen": [
+  {
+   "t": "Eigen vermogen",
+   "d": "Geld van de eigenaar of aandeelhouders, zonder verplichte terugbetaling."
+  },
+  {
+   "t": "Vreemd vermogen",
+   "d": "Geleend geld dat terugbetaald moet worden."
+  },
+  {
+   "t": "Krediet",
+   "d": "Lening van een kredietgever tegen rente."
+  },
+  {
+   "t": "Rente",
+   "d": "Vergoeding voor het lenen van geld."
+  },
+  {
+   "t": "Aflossing",
+   "d": "Terugbetaling van het geleende bedrag."
+  },
+  {
+   "t": "Kredietgever",
+   "d": "Partij die krediet verstrekt, zoals een bank."
+  },
+  {
+   "t": "Risico van wanbetaling",
+   "d": "Kans dat een lening niet terugbetaald wordt."
+  },
+  {
+   "t": "Onderpand",
+   "d": "Bezit waarop de kredietgever beslag mag leggen bij wanbetaling."
+  },
+  {
+   "t": "Zekerheid",
+   "d": "Waarborg voor de kredietgever, zoals onderpand."
+  },
+  {
+   "t": "Aandeelhouder",
+   "d": "Eigenaar van een deel van een onderneming."
+  },
+  {
+   "t": "Faillissement",
+   "d": "Bedrijf kan schulden niet meer betalen."
+  },
+  {
+   "t": "Zeggenschap",
+   "d": "Invloed op het beleid van de onderneming."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Welke omschrijving past bij vreemd vermogen van een bedrijf?",
+   "o": [
+    "geld dat de eigenaar zelf in het bedrijf stopt zonder terugbetaling",
+    "geld dat van anderen geleend is en terugbetaald moet worden",
+    "de waarde van alle machines en gebouwen samen",
+    "winst die het bedrijf in een jaar behaald heeft"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Eigen vermogen is geld van de ondernemer of van aandeelhouders en kent geen vaste vergoeding. Vreemd vermogen (krediet) moet terug met rente. Onderpand geeft de kredietgever recht op een bezit als de lening niet wordt terugbetaald.",
+   "uo": [
+    "Koos je geld dat de eigenaar zelf in het bedrijf stopt zonder terugbetaling? Dan is dat eigen vermogen. Vreemd vermogen is van derden en moet terug.",
+    "Klopt: geleend, dus het antwoord is geld dat van anderen geleend is en terugbetaald moet worden.",
+    "Koos je de waarde van alle machines en gebouwen samen? Dan gaa je het daar om bezittingen, niet om herkomst van geld. Vreemd vermogen is geleend.",
+    "Koos je winst die het bedrijf in een jaar behaald heeft? Dan is dat een resultaat en geen financiering van buiten. Vreemd vermogen is geleend."
+   ],
+   "uh": "Welke omschrijving past bij vreemd vermogen van een bedrijf?"
+  },
+  {
+   "v": "Wie draagt bij een faillissement het eerst het verlies?",
+   "o": [
+    "de kredietgevers, zoals de bank die de lening verstrekte aan het bedrijf",
+    "de leveranciers die hun goederen al eerder geleverd hadden",
+    "de overheid die eerder belasting over de winst heeft geheven",
+    "de eigen-vermogenverschaffers, zoals de aandeelhouders"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Eigen vermogen is geld van de ondernemer of van aandeelhouders en kent geen vaste vergoeding. Vreemd vermogen (krediet) moet terug met rente. Onderpand geeft de kredietgever recht op een bezit als de lening niet wordt terugbetaald.",
+   "uo": [
+    "Koos je de kredietgevers, zoals de bank die de lening verstrekte aan het bedrijf? Dan komen die juist eerder aan bod. Eerst dragen aandeelhouders het verlies.",
+    "Koos je de leveranciers die hun goederen al eerder geleverd hadden? Dan hebben zij dan nog niets geleverd en lopen ze niets mis. Aandeelhouders dragen het eerst.",
+    "Koos je de overheid die eerder belasting over de winst heeft geheven? Dan is de overheid niet de eerste die verlies draagt. Aandeelhouders dragen het eerst.",
+    "Klopt: eerst eigen, dus het antwoord is de eigen-vermogenverschaffers, zoals de aandeelhouders."
+   ],
+   "uh": "Wie draagt bij een faillissement het eerst het verlies?"
+  },
+  {
+   "v": "Waarom vraagt een bank een hogere rente bij een risicovoller project?",
+   "o": [
+    "omdat zij meer kans loopt dat zij niet alles terugkrijgt",
+    "omdat de bank dan meer kosten heeft voor kantoorruimte",
+    "omdat de wet een hogere rente voor elk project voorschrijft",
+    "omdat het project altijd meer winst oplevert dan verwacht"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Eigen vermogen is geld van de ondernemer of van aandeelhouders en kent geen vaste vergoeding. Vreemd vermogen (krediet) moet terug met rente. Onderpand geeft de kredietgever recht op een bezit als de lening niet wordt terugbetaald.",
+   "uo": [
+    "Klopt: risico, dus het antwoord is omdat zij meer kans loopt dat zij niet alles terugkrijgt.",
+    "Koos je omdat de bank dan meer kosten heeft voor kantoorruimte? Dan heef je dat met risico niets te maken. De rente vergoedt het risico van wanbetaling.",
+    "Koos je omdat de wet een hogere rente voor elk project voorschrijft? Dan bestaa je zo'n regel niet. De rente vergoedt het risico van wanbetaling.",
+    "Koos je omdat het project altijd meer winst oplevert dan verwacht? Dan is dat niet zeker. De rente vergoedt het risico van wanbetaling."
+   ],
+   "uh": "Waarom vraagt een bank een hogere rente bij een risicovoller project?"
+  },
+  {
+   "v": "Wie weet meestal meer over de kans op succes van het project?",
+   "o": [
+    "de kredietgever, omdat hij veel projecten ziet",
+    "de overheid, die alle bedrijven volgt",
+    "de ondernemer",
+    "de leverancier, die de oven levert"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 2,
+   "u": "Eigen vermogen is geld van de ondernemer of van aandeelhouders en kent geen vaste vergoeding. Vreemd vermogen (krediet) moet terug met rente. Onderpand geeft de kredietgever recht op een bezit als de lening niet wordt terugbetaald.",
+   "uo": [
+    "Koos je de kredietgever, omdat hij veel projecten ziet? Dan ken je die het project niet van binnen. De ondernemer weet meer.",
+    "Koos je de overheid, die alle bedrijven volgt? Dan volg je die individuele projecten niet. De ondernemer weet meer. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: voorsprong, dus het antwoord is de ondernemer.",
+    "Koos je de leverancier, die de oven levert? Dan ken je die niet de financiële plannen. De ondernemer weet meer. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wie weet meestal meer over de kans op succes van het project?"
+  },
+  {
+   "v": "Welke omschrijving past bij onderpand?",
+   "o": [
+    "een extra rente die de ondernemer vooraf aan de bank betaalt",
+    "een bezit waarop de kredietgever beslag mag leggen bij wanbetaling",
+    "een verzekering die de bank bij de overheid zelf afsluit",
+    "het bedrag dat de bank aan een klant maximaal wil lenen"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 3,
+   "u": "Eigen vermogen is geld van de ondernemer of van aandeelhouders en kent geen vaste vergoeding. Vreemd vermogen (krediet) moet terug met rente. Onderpand geeft de kredietgever recht op een bezit als de lening niet wordt terugbetaald.",
+   "uo": [
+    "Koos je een extra rente die de ondernemer vooraf aan de bank betaalt? Dan is dat geen bezit. Onderpand is een zekerheid in de vorm van een bezit.",
+    "Klopt: zekerheid, dus het antwoord is een bezit waarop de kredietgever beslag mag leggen bij wanbetaling.",
+    "Koos je een verzekering die de bank bij de overheid zelf afsluit? Dan is dat een verzekering. Onderpand is een bezit van de ondernemer.",
+    "Koos je het bedrag dat de bank aan een klant maximaal wil lenen? Dan is dat een leenlimiet. Onderpand is een bezit van de ondernemer."
+   ],
+   "uh": "Welke omschrijving past bij onderpand?"
+  },
+  {
+   "v": "Waarin verschilt eigen vermogen van krediet bij de betaling?",
+   "o": [
+    "de verschaffer krijgt altijd een vaste rente",
+    "het moet na een jaar volledig worden terugbetaald",
+    "het is altijd goedkoper dan een lening van de bank",
+    "er is geen verplichte vaste betaling aan de verschaffer"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 4,
+   "u": "Eigen vermogen is geld van de ondernemer of van aandeelhouders en kent geen vaste vergoeding. Vreemd vermogen (krediet) moet terug met rente. Onderpand geeft de kredietgever recht op een bezit als de lening niet wordt terugbetaald.",
+   "uo": [
+    "Koos je de verschaffer krijgt altijd een vaste rente? Dan is dat krediet. Bij eigen vermogen is er geen vaste vergoeding.",
+    "Koos je het moet na een jaar volledig worden terugbetaald? Dan is dat bij krediet. Eigen vermogen hoeft niet terug. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je het is altijd goedkoper dan een lening van de bank? Dan is dat niet zeker. Aandeelhouders eisen soms een hoog rendement.",
+    "Klopt: geen verplichting, dus het antwoord is er is geen verplichte vaste betaling aan de verschaffer."
+   ],
+   "uh": "Waarin verschilt eigen vermogen van krediet bij de betaling?"
+  },
+  {
+   "v": "Waarom is financiering met eigen vermogen minder riskant voor de onderneming zelf?",
+   "o": [
+    "er hoeft geen rente en aflossing betaald te worden",
+    "omdat eigen vermogen altijd gratis is voor de onderneming",
+    "omdat de bank bij eigen vermogen de controle overneemt",
+    "omdat eigen vermogen alleen door de overheid verstrekt wordt"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 0,
+   "u": "Eigen vermogen is geld van de ondernemer of van aandeelhouders en kent geen vaste vergoeding. Vreemd vermogen (krediet) moet terug met rente. Onderpand geeft de kredietgever recht op een bezit als de lening niet wordt terugbetaald.",
+   "uo": [
+    "Klopt: geen verplichting, dus het antwoord is er hoeft geen rente en aflossing betaald te worden.",
+    "Koos je omdat eigen vermogen altijd gratis is voor de onderneming? Dan vragen aandeelhouders meestal een rendement. Het risico zit in het ontbreken van de verplichting.",
+    "Koos je omdat de bank bij eigen vermogen de controle overneemt? Dan is dat niet zo. Er is geen verplichte betaling. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat eigen vermogen alleen door de overheid verstrekt wordt? Dan kom je eigen vermogen van eigenaren en aandeelhouders. Er is geen verplichte betaling."
+   ],
+   "uh": "Waarom is financiering met eigen vermogen minder riskant voor de onderneming zelf?",
+   "ctx": "Een ondernemer kan een investering financieren met eigen vermogen (eigen geld en inbreng van aandeelhouders) of met vreemd vermogen (krediet van een bank). Eigen vermogen kent geen vaste terugbetaling, vreemd vermogen wel."
+  },
+  {
+   "v": "Een ondernemer leent 60 000 euro tegen 5% rente. Hoeveel rente betaalt hij na een jaar?",
+   "o": [
+    "300 euro, want de rente is 0,5% van het bedrag",
+    "63 000 euro, want dat is de som van lening en rente",
+    "3 000 euro",
+    "12 000 euro, want je deelt 60 000 door 5"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Eigen vermogen is geld van de ondernemer of van aandeelhouders en kent geen vaste vergoeding. Vreemd vermogen (krediet) moet terug met rente. Onderpand geeft de kredietgever recht op een bezit als de lening niet wordt terugbetaald.",
+   "uo": [
+    "Koos je 300 euro, want de rente is 0,5% van het bedrag? Dan reken je met 0,5% in plaats van 5%. De rente is 3 000 euro.",
+    "Koos je 63 000 euro, want dat is de som van lening en rente? Dan is dat het totaal inclusief de lening. De rente zelf is 3 000.",
+    "Klopt: 5% × 60 000, dus het antwoord is 3 000 euro. Dit is de juiste stap in de som.",
+    "Koos je 12 000 euro, want je deelt 60 000 door 5? Dan deel je in plaats van het percentage te nemen. De rente is 3 000."
+   ],
+   "uh": "Een ondernemer leent 60 000 euro tegen 5% rente. Hoeveel rente betaalt hij na een jaar?",
+   "ctx": "Een ondernemer kan een investering financieren met eigen vermogen (eigen geld en inbreng van aandeelhouders) of met vreemd vermogen (krediet van een bank). Eigen vermogen kent geen vaste terugbetaling, vreemd vermogen wel."
+  },
+  {
+   "v": "Waarom komen kredietgevers vaak eerder aan bod dan aandeelhouders bij een faillissement?",
+   "o": [
+    "omdat aandeelhouders nooit iets uitgekeerd kunnen krijgen",
+    "zij hebben een vaste vordering op het bedrijf",
+    "omdat banken de wet mogen overtreden in die situatie",
+    "omdat aandeelhouders de lening zelf verstrekt hebben"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Eigen vermogen is geld van de ondernemer of van aandeelhouders en kent geen vaste vergoeding. Vreemd vermogen (krediet) moet terug met rente. Onderpand geeft de kredietgever recht op een bezit als de lening niet wordt terugbetaald.",
+   "uo": [
+    "Koos je omdat aandeelhouders nooit iets uitgekeerd kunnen krijgen? Dan krijgen ze soms wel iets als er iets overblijft. Kredietgevers hebben een vaste vordering.",
+    "Klopt: vordering, dus het antwoord is zij hebben een vaste vordering op het bedrijf.",
+    "Koos je omdat banken de wet mogen overtreden in die situatie? Dan is dat niet het geval. Ze hebben een vaste vordering.",
+    "Koos je omdat aandeelhouders de lening zelf verstrekt hebben? Dan is dat niet zo. Kredietgevers hebben een vaste vordering."
+   ],
+   "uh": "Waarom komen kredietgevers vaak eerder aan bod dan aandeelhouders bij een faillissement?",
+   "ctx": "Een kredietgever krijgt rente en aflossing, maar loopt risico dat de ondernemer niet terugbetaalt. Hoe groter dat risico, hoe hoger de rente die hij vraagt. Bij een faillissement komen kredietgevers vaak eerder aan bod dan aandeelhouders."
+  },
+  {
+   "v": "Hoe reageert de rente als het risico van wanbetaling toeneemt?",
+   "o": [
+    "de kredietgever vraagt een lagere rente om te lokken",
+    "de rente blijft gelijk omdat risico geen rol speelt",
+    "de kredietgever betaalt rente aan de ondernemer",
+    "de kredietgever vraagt een hogere rente"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Eigen vermogen is geld van de ondernemer of van aandeelhouders en kent geen vaste vergoeding. Vreemd vermogen (krediet) moet terug met rente. Onderpand geeft de kredietgever recht op een bezit als de lening niet wordt terugbetaald.",
+   "uo": [
+    "Koos je de kredietgever vraagt een lagere rente om te lokken? Dan zou dat zijn verlies vergroten. Hij vraagt juist meer.",
+    "Koos je de rente blijft gelijk omdat risico geen rol speelt? Dan speel je risico wel een rol. De rente stijgt. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de kredietgever betaalt rente aan de ondernemer? Dan draai je dat de rolverdeling om. De ondernemer betaalt hogere rente.",
+    "Klopt: hoger, dus het antwoord is de kredietgever vraagt een hogere rente."
+   ],
+   "uh": "Hoe reageert de rente als het risico van wanbetaling toeneemt?",
+   "ctx": "Een kredietgever krijgt rente en aflossing, maar loopt risico dat de ondernemer niet terugbetaalt. Hoe groter dat risico, hoe hoger de rente die hij vraagt. Bij een faillissement komen kredietgevers vaak eerder aan bod dan aandeelhouders."
+  },
+  {
+   "v": "Waarom vraagt de bank om een bedrijfsplan?",
+   "o": [
+    "zij weet minder dan de ondernemer en wil informatie over de kans op succes",
+    "omdat de bank zelf het bedrijf wil overnemen",
+    "omdat de wet voor elke lening een bedrijfsplan eist",
+    "omdat de bank de rente daarmee kan verlagen tot nul"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Eigen vermogen is geld van de ondernemer of van aandeelhouders en kent geen vaste vergoeding. Vreemd vermogen (krediet) moet terug met rente. Onderpand geeft de kredietgever recht op een bezit als de lening niet wordt terugbetaald.",
+   "uo": [
+    "Klopt: informatie, dus het antwoord is zij weet minder dan de ondernemer en wil informatie over de kans op succes.",
+    "Koos je omdat de bank zelf het bedrijf wil overnemen? Dan is dat niet het doel. Ze wil informatie over de kans op succes.",
+    "Koos je omdat de wet voor elke lening een bedrijfsplan eist? Dan bestaa je zo'n algemene eis niet. Ze wil informatie over de kans op succes.",
+    "Koos je omdat de bank de rente daarmee kan verlagen tot nul? Dan is dat geen gevolg. Ze wil informatie over de kans op succes."
+   ],
+   "uh": "Waarom vraagt de bank om een bedrijfsplan?",
+   "ctx": "De kredietgever weet minder dan de ondernemer over de kans dat het project slaagt: informatieasymmetrie. Hij kan het niet precies controleren en vraagt daarom zekerheden, zoals een bedrijfsplan, een verklaring van de accountant of onderpand."
+  },
+  {
+   "v": "Welke kosten maakt de bank als zij het project laat controleren?",
+   "o": [
+    "productiekosten bij het maken van een product",
+    "afschrijvingskosten op haar kantoor",
+    "controlekosten",
+    "verzekeringskosten voor haar personeel"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Eigen vermogen is geld van de ondernemer of van aandeelhouders en kent geen vaste vergoeding. Vreemd vermogen (krediet) moet terug met rente. Onderpand geeft de kredietgever recht op een bezit als de lening niet wordt terugbetaald.",
+   "uo": [
+    "Koos je productiekosten bij het maken van een product? Dan hoor je dat bij productie. Controleren zijn controlekosten.",
+    "Koos je afschrijvingskosten op haar kantoor? Dan hoor je dat bij kapitaalgoederen. Controleren zijn controlekosten. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: controle, dus het antwoord is controlekosten.",
+    "Koos je verzekeringskosten voor haar personeel? Dan horen die bij personeel. Controleren zijn controlekosten. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welke kosten maakt de bank als zij het project laat controleren?",
+   "ctx": "De kredietgever weet minder dan de ondernemer over de kans dat het project slaagt: informatieasymmetrie. Hij kan het niet precies controleren en vraagt daarom zekerheden, zoals een bedrijfsplan, een verklaring van de accountant of onderpand."
+  },
+  {
+   "v": "Waarom verkleint onderpand het verlies van de bank bij wanbetaling?",
+   "o": [
+    "de bank hoeft de lening nooit meer terug te vorderen",
+    "de bank kan het bezit verkopen en de lening daarmee terugkrijgen",
+    "de ondernemer betaalt dan automatisch minder rente",
+    "de overheid betaalt het verschil aan de bank"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Eigen vermogen is geld van de ondernemer of van aandeelhouders en kent geen vaste vergoeding. Vreemd vermogen (krediet) moet terug met rente. Onderpand geeft de kredietgever recht op een bezit als de lening niet wordt terugbetaald.",
+   "uo": [
+    "Koos je de bank hoeft de lening nooit meer terug te vorderen? Dan blijf je de vordering bestaan. De bank verhaalt het op het onderpand.",
+    "Klopt: verhalen, dus het antwoord is de bank kan het bezit verkopen en de lening daarmee terugkrijgen.",
+    "Koos je de ondernemer betaalt dan automatisch minder rente? Dan is dat niet het directe effect. De bank verhaalt het op het onderpand.",
+    "Koos je de overheid betaalt het verschil aan de bank? Dan doe je de overheid dat niet. De bank verhaalt het op het onderpand."
+   ],
+   "uh": "Waarom verkleint onderpand het verlies van de bank bij wanbetaling?",
+   "ctx": "Onderpand is een bezit, zoals een huis of machine, waarop de kredietgever beslag mag leggen als de lening niet wordt terugbetaald. Het verkleint het verlies van de bank en toont dat de ondernemer zelf iets te verliezen heeft."
+  },
+  {
+   "v": "Waarom is onderpand ook een signaal van de ondernemer?",
+   "o": [
+    "hij toont dat hij helemaal geen geld nodig heeft van de bank",
+    "hij toont dat het project zeker slaagt zonder risico",
+    "hij toont dat de bank de controle volledig overneemt",
+    "hij toont dat hij zelf iets te verliezen heeft en dus vertrouwen heeft"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Eigen vermogen is geld van de ondernemer of van aandeelhouders en kent geen vaste vergoeding. Vreemd vermogen (krediet) moet terug met rente. Onderpand geeft de kredietgever recht op een bezit als de lening niet wordt terugbetaald.",
+   "uo": [
+    "Koos je hij toont dat hij helemaal geen geld nodig heeft van de bank? Dan vraag je hij juist geld. Onderpand toont zijn vertrouwen.",
+    "Koos je hij toont dat het project zeker slaagt zonder risico? Dan kan hij dat nooit zeker weten. Onderpand toont vertrouwen.",
+    "Koos je hij toont dat de bank de controle volledig overneemt? Dan blijf je de controle zoals die was. Onderpand toont vertrouwen.",
+    "Klopt: signaal, dus het antwoord is hij toont dat hij zelf iets te verliezen heeft en dus vertrouwen heeft."
+   ],
+   "uh": "Waarom is onderpand ook een signaal van de ondernemer?",
+   "ctx": "Onderpand is een bezit, zoals een huis of machine, waarop de kredietgever beslag mag leggen als de lening niet wordt terugbetaald. Het verkleint het verlies van de bank en toont dat de ondernemer zelf iets te verliezen heeft."
+  },
+  {
+   "v": "Waarom kiest een ondernemer soms voor krediet in plaats van aandeelhouders?",
+   "o": [
+    "krediet kan goedkoper zijn en de eigenaar blijft de zeggenschap houden",
+    "omdat krediet in veel gevallen nooit terugbetaald hoeft te worden",
+    "omdat krediet voor een ondernemer altijd zonder rente verstrekt wordt",
+    "omdat banken bij een lening nooit enige zekerheid eisen van ondernemers"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "Eigen vermogen is geld van de ondernemer of van aandeelhouders en kent geen vaste vergoeding. Vreemd vermogen (krediet) moet terug met rente. Onderpand geeft de kredietgever recht op een bezit als de lening niet wordt terugbetaald.",
+   "uo": [
+    "Klopt: keuze, dus het antwoord is krediet kan goedkoper zijn en de eigenaar blijft de zeggenschap houden.",
+    "Koos je omdat krediet in veel gevallen nooit terugbetaald hoeft te worden? Dan moe je krediet wel terug. Het voordeel zit in kosten en zeggenschap.",
+    "Koos je omdat krediet voor een ondernemer altijd zonder rente verstrekt wordt? Dan is er wel rente. Het voordeel zit in kosten en zeggenschap.",
+    "Koos je omdat banken bij een lening nooit enige zekerheid eisen van ondernemers? Dan eisen banken dat juist vaak. Het voordeel zit in kosten en zeggenschap."
+   ],
+   "uh": "Waarom kiest een ondernemer soms voor krediet in plaats van aandeelhouders?",
+   "ctx": "Een ondernemer kiest tussen financieringsvormen op basis van kosten, risico en zeggenschap. Eigen vermogen is duurder als aandeelhouders een hoog rendement eisen, maar het kent geen verplichte betaling. Krediet is goedkoper maar brengt het risico van wanbetaling."
+  },
+  {
+   "v": "Welk nadeel heeft krediet ten opzichte van eigen vermogen?",
+   "o": [
+    "de aandeelhouders mogen meebeslissen over het beleid",
+    "het bedrijf krijgt minder geld dan nodig is",
+    "de rente en aflossing moeten betaald worden, ook bij tegenvallers",
+    "er is geen enkele controle op de uitgaven"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Eigen vermogen is geld van de ondernemer of van aandeelhouders en kent geen vaste vergoeding. Vreemd vermogen (krediet) moet terug met rente. Onderpand geeft de kredietgever recht op een bezit als de lening niet wordt terugbetaald.",
+   "uo": [
+    "Koos je de aandeelhouders mogen meebeslissen over het beleid? Dan is dat bij eigen vermogen. Het nadeel van krediet is de verplichte betaling.",
+    "Koos je het bedrijf krijgt minder geld dan nodig is? Dan is dat geen kenmerk van de vorm. Het nadeel is de verplichte betaling.",
+    "Klopt: verplichting, dus het antwoord is de rente en aflossing moeten betaald worden, ook bij tegenvallers.",
+    "Koos je er is geen enkele controle op de uitgaven? Dan is er bij krediet juist controle. Het nadeel is de verplichte betaling."
+   ],
+   "uh": "Welk nadeel heeft krediet ten opzichte van eigen vermogen?",
+   "ctx": "Een ondernemer kiest tussen financieringsvormen op basis van kosten, risico en zeggenschap. Eigen vermogen is duurder als aandeelhouders een hoog rendement eisen, maar het kent geen verplichte betaling. Krediet is goedkoper maar brengt het risico van wanbetaling."
+  },
+  {
+   "v": "Hoeveel procent van de investering financiert Jansen met krediet?",
+   "o": [
+    "40%",
+    "60%",
+    "6%",
+    "63,6%"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 0,
+   "u": "Eigen vermogen is geld van de ondernemer of van aandeelhouders en kent geen vaste vergoeding. Vreemd vermogen (krediet) moet terug met rente. Onderpand geeft de kredietgever recht op een bezit als de lening niet wordt terugbetaald.",
+   "uo": [
+    "Koos je 40%? Dan noem je het eigen vermogen: 40 000 van de 100 000. Zo hoort het: 60 000 / 100 000.",
+    "Klopt: 60 000 / 100 000, dus het antwoord is 60%. Dit is de juiste stap in de som.",
+    "Koos je 6%? Dan verwar je de rente met het aandeel in de financiering. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 63,6%? Dan neem je het totaal dat terugbetaald wordt als percentage; 60 000 van 100 000 is het aandeel. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel procent van de investering financiert Jansen met krediet?",
+   "ctx": "Bakker Jansen wil een nieuwe oven kopen van 100 000 euro. Hij heeft 40 000 euro eigen geld en leent 60 000 euro bij een bank tegen 6% rente. Na een jaar moet hij 63 600 euro terugbetalen."
+  },
+  {
+   "v": "Hoeveel rente betaalt Jansen na een jaar?",
+   "o": [
+    "6 000 euro",
+    "63 600 euro",
+    "360 euro",
+    "3 600 euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Eigen vermogen is geld van de ondernemer of van aandeelhouders en kent geen vaste vergoeding. Vreemd vermogen (krediet) moet terug met rente. Onderpand geeft de kredietgever recht op een bezit als de lening niet wordt terugbetaald.",
+   "uo": [
+    "Koos je 6 000 euro? Dan reken je 10% in plaats van 6%. De rente is 3 600 euro. Zo hoort het: 63 600 − 60 000.",
+    "Koos je 63 600 euro? Dan is dat het totaal inclusief de lening. De rente is 3 600 euro. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 360 euro? Dan reken je met 0,6% in plaats van 6%. De rente is 3 600 euro. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 63 600 − 60 000, dus het antwoord is 3 600 euro."
+   ],
+   "uh": "Hoeveel rente betaalt Jansen na een jaar?",
+   "ctx": "Bakker Jansen wil een nieuwe oven kopen van 100 000 euro. Hij heeft 40 000 euro eigen geld en leent 60 000 euro bij een bank tegen 6% rente. Na een jaar moet hij 63 600 euro terugbetalen."
+  },
+  {
+   "v": "Welk voordeel heeft zijn eigen inbreng van 40 000 euro voor de bank?",
+   "o": [
+    "de ondernemer loopt zelf ook risico bij mislukken",
+    "de bank hoeft geen rente meer te vragen",
+    "de bank hoeft niets meer te controleren",
+    "de lening wordt automatisch door de overheid gedekt"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 0,
+   "u": "Eigen vermogen is geld van de ondernemer of van aandeelhouders en kent geen vaste vergoeding. Vreemd vermogen (krediet) moet terug met rente. Onderpand geeft de kredietgever recht op een bezit als de lening niet wordt terugbetaald.",
+   "uo": [
+    "Klopt: inbreng, dus het antwoord is de ondernemer loopt zelf ook risico bij mislukken.",
+    "Koos je de bank hoeft geen rente meer te vragen? Dan blijf je rente nodig omdat de bank nog steeds geld uitleent aan het bedrijf.",
+    "Koos je de bank hoeft niets meer te controleren? Dan blijf je controle zinvol, want de bank weet nog steeds minder dan hij.",
+    "Koos je de lening wordt automatisch door de overheid gedekt? Dan is dat niet aan de orde bij een gewone lening. Zijn inbreng laat zien dat hij risico loopt."
+   ],
+   "uh": "Welk voordeel heeft zijn eigen inbreng van 40 000 euro voor de bank?",
+   "ctx": "Bakker Jansen wil een nieuwe oven kopen van 100 000 euro. Hij heeft 40 000 euro eigen geld en leent 60 000 euro bij een bank tegen 6% rente. Na een jaar moet hij 63 600 euro terugbetalen."
+  },
+  {
+   "v": "Hoe hoog is de verwachte terugbetaling aan de bank zonder onderpand?",
+   "o": [
+    "63 600 euro, het succesgeval",
+    "30 000 euro, het mislukkingsgeval",
+    "56 880 euro",
+    "46 800 euro, gemiddelde van beide"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 1,
+   "u": "Eigen vermogen is geld van de ondernemer of van aandeelhouders en kent geen vaste vergoeding. Vreemd vermogen (krediet) moet terug met rente. Onderpand geeft de kredietgever recht op een bezit als de lening niet wordt terugbetaald.",
+   "uo": [
+    "Koos je 63 600 euro, het succesgeval? Dan noem je alleen het succesgeval, terwijl ook mislukken kan. Zo hoort het: 0,8 × 63 600 + 0,2 × 30 000.",
+    "Koos je 30 000 euro, het mislukkingsgeval? Dan noem je alleen de uitkomst bij mislukken, terwijl succes waarschijnlijker is.",
+    "Klopt: 0,8 × 63 600 + 0,2 × 30 000, dus het antwoord is 56 880 euro.",
+    "Koos je 46 800 euro, gemiddelde van beide? Dan middel je de twee uitkomsten zonder de kansen van 80% en 20% te gebruiken."
+   ],
+   "uh": "Hoe hoog is de verwachte terugbetaling aan de bank zonder onderpand?",
+   "ctx": "Een bank leent 60 000 euro tegen 6% rente. De kans op succes van het project is 80%: dan wordt 63 600 euro terugbetaald. Bij mislukken (kans 20%) levert het project nog maar 30 000 euro op."
+  },
+  {
+   "v": "Heeft de bank zonder onderpand een verwacht verlies of winst op de lening van 60 000?",
+   "o": [
+    "verwachte winst van 3 600 euro",
+    "verwacht verlies van 3 120 euro",
+    "verwachte winst van 3 120 euro",
+    "geen verlies en geen winst"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "Eigen vermogen is geld van de ondernemer of van aandeelhouders en kent geen vaste vergoeding. Vreemd vermogen (krediet) moet terug met rente. Onderpand geeft de kredietgever recht op een bezit als de lening niet wordt terugbetaald.",
+   "uo": [
+    "Koos je verwachte winst van 3 600 euro? Dan is dat alleen de rente bij succes. De verwachting is een verlies van 3 120.",
+    "Klopt: 56 880 − 60 000, dus het antwoord is verwacht verlies van 3 120 euro.",
+    "Koos je verwachte winst van 3 120 euro? Dan heb je het teken omgedraaid. De verwachting is een verlies van 3 120. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je geen verlies en geen winst? Dan is dat niet zo. De verwachting is een verlies van 3 120. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Heeft de bank zonder onderpand een verwacht verlies of winst op de lening van 60 000?",
+   "ctx": "Een bank leent 60 000 euro tegen 6% rente. De kans op succes van het project is 80%: dan wordt 63 600 euro terugbetaald. Bij mislukken (kans 20%) levert het project nog maar 30 000 euro op."
+  },
+  {
+   "v": "Welke conclusie trekt de bank uit dit resultaat over de lening?",
+   "o": [
+    "zij leent graag omdat succes zeer waarschijnlijk is",
+    "zij leent alleen als de ondernemer niets betaalt",
+    "zij laat de rente liever dalen tot 0%",
+    "zonder aanvullende zekerheid of hogere rente wil zij niet lenen"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Eigen vermogen is geld van de ondernemer of van aandeelhouders en kent geen vaste vergoeding. Vreemd vermogen (krediet) moet terug met rente. Onderpand geeft de kredietgever recht op een bezit als de lening niet wordt terugbetaald.",
+   "uo": [
+    "Koos je zij leent graag omdat succes zeer waarschijnlijk is? Dan maak je 20% kans op mislukken het verwachte resultaat negatief. Zij wil zekerheid.",
+    "Koos je zij leent alleen als de ondernemer niets betaalt? Dan is dat geen logische conclusie. Zij wil zekerheid of hogere rente.",
+    "Koos je zij laat de rente liever dalen tot 0%? Dan zou dat haar verlies vergroten. Zij wil zekerheid of hogere rente. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: weigeren, dus het antwoord is zonder aanvullende zekerheid of hogere rente wil zij niet lenen."
+   ],
+   "uh": "Welke conclusie trekt de bank uit dit resultaat over de lening?",
+   "ctx": "Een bank leent 60 000 euro tegen 6% rente. De kans op succes van het project is 80%: dan wordt 63 600 euro terugbetaald. Bij mislukken (kans 20%) levert het project nog maar 30 000 euro op."
+  },
+  {
+   "v": "Hoe hoog is de verwachte terugbetaling aan de bank mét onderpand?",
+   "o": [
+    "63 600 euro",
+    "56 880 euro, zoals zonder onderpand",
+    "50 000 euro, de waarde van het onderpand",
+    "30 000 euro, het projectresultaat"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "Eigen vermogen is geld van de ondernemer of van aandeelhouders en kent geen vaste vergoeding. Vreemd vermogen (krediet) moet terug met rente. Onderpand geeft de kredietgever recht op een bezit als de lening niet wordt terugbetaald.",
+   "uo": [
+    "Klopt: in beide gevallen volledig terug, dus het antwoord is 63 600 euro.",
+    "Koos je 56 880 euro, zoals zonder onderpand? Dan hoor je bij de situatie zonder onderpand, waar mislukken verlies kost.",
+    "Koos je 50 000 euro, de waarde van het onderpand? Dan noem je alleen de waarde van de woning, terwijl de lening plus rente terugkomt.",
+    "Koos je 30 000 euro, het projectresultaat? Dan noem je het projectresultaat bij mislukken, maar de bank verhaalt meer op het onderpand."
+   ],
+   "uh": "Hoe hoog is de verwachte terugbetaling aan de bank mét onderpand?",
+   "ctx": "Dezelfde bank eist nu onderpand: de woning van de ondernemer met een waarde van 50 000 euro. Bij mislukken kan de bank die woning verkopen en de lening volledig terugkrijgen, ook de rente."
+  },
+  {
+   "v": "Hoe groot is de winst van de bank op de lening mét onderpand?",
+   "o": [
+    "verlies van 3 120 euro",
+    "56 880 euro",
+    "3 600 euro",
+    "geen winst, alleen de uitgeleende 60 000 euro terug"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Eigen vermogen is geld van de ondernemer of van aandeelhouders en kent geen vaste vergoeding. Vreemd vermogen (krediet) moet terug met rente. Onderpand geeft de kredietgever recht op een bezit als de lening niet wordt terugbetaald.",
+   "uo": [
+    "Koos je verlies van 3 120 euro? Dan is dat de situatie zonder onderpand. Met onderpand is het winst van 3 600. Zo hoort het: 63 600 − 60 000.",
+    "Koos je 56 880 euro? Dan is dat de verwachte terugbetaling zonder onderpand. Met onderpand is het winst van 3 600. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 63 600 − 60 000, dus het antwoord is 3 600 euro.",
+    "Koos je geen winst, alleen de uitgeleende 60 000 euro terug? Dan tel je de rente niet mee. Rente is winst: 3 600 euro."
+   ],
+   "uh": "Hoe groot is de winst van de bank op de lening mét onderpand?",
+   "ctx": "Dezelfde bank eist nu onderpand: de woning van de ondernemer met een waarde van 50 000 euro. Bij mislukken kan de bank die woning verkopen en de lening volledig terugkrijgen, ook de rente."
+  },
+  {
+   "v": "Waarom neemt de ondernemer het onderpand voor lief?",
+   "o": [
+    "omdat hij zijn woning eigenlijk graag zou willen verliezen",
+    "anders krijgt hij geen krediet en kan hij de oven niet kopen",
+    "omdat onderpand de rente altijd tot nul verlaagt voor ondernemers",
+    "omdat de woning voor de bank geen enkele waarde vertegenwoordigt"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Eigen vermogen is geld van de ondernemer of van aandeelhouders en kent geen vaste vergoeding. Vreemd vermogen (krediet) moet terug met rente. Onderpand geeft de kredietgever recht op een bezit als de lening niet wordt terugbetaald.",
+   "uo": [
+    "Koos je omdat hij zijn woning eigenlijk graag zou willen verliezen? Dan is dat niet waarschijnlijk. Hij accepteert het om krediet te krijgen.",
+    "Klopt: voorwaarde, dus het antwoord is anders krijgt hij geen krediet en kan hij de oven niet kopen.",
+    "Koos je omdat onderpand de rente altijd tot nul verlaagt voor ondernemers? Dan is dat niet het geval. Hij accepteert het om krediet te krijgen.",
+    "Koos je omdat de woning voor de bank geen enkele waarde vertegenwoordigt? Dan heef je de woning juist waarde. Hij accepteert het om krediet te krijgen."
+   ],
+   "uh": "Waarom neemt de ondernemer het onderpand voor lief?",
+   "ctx": "Dezelfde bank eist nu onderpand: de woning van de ondernemer met een waarde van 50 000 euro. Bij mislukken kan de bank die woning verkopen en de lening volledig terugkrijgen, ook de rente."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Bakker Jansen wil een nieuwe oven kopen van 100 000 euro. Hij heeft 40 000 euro eigen geld en leent 60 000 euro bij een bank tegen 6% rente. Na een jaar moet hij 63 600 euro terugbetalen. Hij twijfelt of hij niet liever meer leent.",
+   "v": "Bereken de rente en het aandeel vreemd vermogen.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Rente 63 600 − 60 000 = 3 600 euro (1p). Aandeel vreemd vermogen 60 000 / 100 000 = 60% (1p). Het eigen vermogen is 40% (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een bank leent 60 000 euro tegen 6% rente. De kans op succes van het project is 80%: dan wordt 63 600 euro terugbetaald. Bij mislukken (kans 20%) levert het project nog maar 30 000 euro op. De bank bekijkt of lenen verstandig is zonder aanvullende zekerheid.",
+   "v": "Bereken de verwachte terugbetaling en beoordeel de lening.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "0,8 × 63 600 + 0,2 × 30 000 = 56 880 (1p). Dat is lager dan 60 000: verwacht verlies (1p). Zonder zekerheid of hogere rente leent de bank niet (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Dezelfde bank eist nu onderpand: de woning van de ondernemer met een waarde van 50 000 euro. Bij mislukken kan de bank die woning verkopen en de lening volledig terugkrijgen, ook de rente. De ondernemer vindt dat een zware eis.",
+   "v": "Leg uit hoe onderpand de lening voor de bank verandert.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Bij mislukken verhaalt de bank op het onderpand (1p). De terugbetaling is altijd 63 600 (1p). Het verwachte resultaat is winst van 3 600 (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een ondernemer overweegt een uitbreiding met 200 000 euro. Een vriend zegt dat hij beter aandeelhouders kan zoeken, want dan hoeft hij niets terug te betalen. Een bank zegt dat krediet goedkoper is, maar dat hij zekerheden moet bieden.",
+   "v": "Noem een voor- en nadeel van krediet ten opzichte van aandeelhouders.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Voordeel: goedkoper of eigenaar houdt zeggenschap (1p). Nadeel: vaste rente en aflossing (1p). Krediet brengt het risico van wanbetaling (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "De bank kan de kans op succes van het project niet precies controleren, terwijl de ondernemer er veel meer over weet. De bank vraagt daarom een bedrijfsplan en onderpand, ook al kost dat tijd en geld.",
+   "v": "Leg uit waarom de bank deze eisen stelt.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Informatieasymmetrie: de ondernemer weet meer (1p). Bedrijfsplan verkleint de achterstand, kost controlekosten (1p). Onderpand beperkt het verlies bij wanbetaling (1p)."
+  }
+ ]
+}
