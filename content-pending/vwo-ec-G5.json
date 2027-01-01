@@ -1,0 +1,641 @@
+{
+ "id": "G5",
+ "lo": "ec.G.5",
+ "gs": 2,
+ "naam": "Contracten, prikkels en toezichthouders",
+ "beschrijving": "Je legt uit hoe contracten met prikkels de belangen van principaal en agent dichter bij elkaar brengen, wat de grenzen daarvan zijn en welke rol toezichthouders spelen bij informatieproblemen.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Contracten en afspraken",
+  "Prikkels: bonus, eigen risico, onderpand",
+  "Kosten en grenzen van prikkels",
+  "Toezichthouders",
+  "Toepassing en afweging"
+ ],
+ "sam": "Een contract met prikkels laat de agent meedelen in succes of verlies, zodat belangen dichter bij elkaar komen. Toezichthouders controleren namens anderen en maken informatie openbaar. Een prestatiebeloning of bonus-malus verkleint het belangenconflict, onderpand en een eigen risico prikkelen tot zorgvuldig gedrag. Transparantie en toezicht (AFM, DNB, ACM) verkleinen de informatieachterstand. Prikkels en toezicht kosten geld en lossen niet alles op.",
+ "begrippen": [
+  {
+   "t": "Contract",
+   "d": "Afspraken over prestatie, beloning en gevolgen."
+  },
+  {
+   "t": "Prikkel",
+   "d": "Beloning of straf die gedrag stuurt."
+  },
+  {
+   "t": "Prestatiebeloning",
+   "d": "Bonus gekoppeld aan resultaat."
+  },
+  {
+   "t": "Bonus-malus",
+   "d": "Korting bij schadevrij rijden, duurder bij schade."
+  },
+  {
+   "t": "Eigen risico",
+   "d": "Deel van de schade dat de verzekerde zelf draagt."
+  },
+  {
+   "t": "Onderpand",
+   "d": "Bezit als zekerheid bij een lening."
+  },
+  {
+   "t": "Toezichthouder",
+   "d": "Instantie die namens anderen controleert of regels gevolgd worden."
+  },
+  {
+   "t": "AFM (financiële markten)",
+   "d": "Autoriteit Financiële Markten, toezicht op gedrag op financiële markten."
+  },
+  {
+   "t": "DNB (banken en verzekeraars)",
+   "d": "De Nederlandsche Bank, toezicht op soliditeit van banken en verzekeraars."
+  },
+  {
+   "t": "ACM (concurrentie)",
+   "d": "Autoriteit Consument & Markt, toezicht op concurrentie."
+  },
+  {
+   "t": "Transparantie",
+   "d": "Informatie openbaar maken."
+  },
+  {
+   "t": "Belangenconflict",
+   "d": "Belangen die tegen elkaar ingaan."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Waarvoor dient een contract in een principaal-agentrelatie?",
+   "o": [
+    "om de agent elke vorm van vrijheid uit handen te nemen",
+    "om afspraken over prestatie en beloning vast te leggen",
+    "om de principaal te beschermen tegen alle mogelijke schade",
+    "om de prijs van producten voor alle kopers vast te stellen"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Een contract met prikkels laat de agent meedelen in succes of verlies, zodat zijn belang dichter bij dat van de principaal komt. Een toezichthouder controleert namens anderen en maakt informatie openbaar. Toezicht en prikkels kosten geld en lossen niet alles op.",
+   "uo": [
+    "Koos je om de agent elke vorm van vrijheid uit handen te nemen? Dan beperk je een contract niet alle vrijheid. Het legt afspraken over prestatie en beloning vast.",
+    "Klopt: afspraken, dus het antwoord is om afspraken over prestatie en beloning vast te leggen.",
+    "Koos je om de principaal te beschermen tegen alle mogelijke schade? Dan kan dat niet volledig. Het contract legt afspraken over prestatie en beloning vast.",
+    "Koos je om de prijs van producten voor alle kopers vast te stellen? Dan is dat een prijsmaatregel. Een contract legt afspraken over prestatie en beloning vast."
+   ],
+   "uh": "Waarvoor dient een contract in een principaal-agentrelatie?"
+  },
+  {
+   "v": "Welke prikkel geeft een bonus gekoppeld aan omzet aan een verkoper?",
+   "o": [
+    "hij krijgt een vast bedrag onafhankelijk van zijn werk",
+    "hij verliest zijn baan zodra hij een verkoop haalt",
+    "hij krijgt minder werk en een lagere norm opgelegd",
+    "hij deelt mee in het resultaat en zet zich meer in"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 1,
+   "u": "Een contract met prikkels laat de agent meedelen in succes of verlies, zodat zijn belang dichter bij dat van de principaal komt. Een toezichthouder controleert namens anderen en maakt informatie openbaar. Toezicht en prikkels kosten geld en lossen niet alles op.",
+   "uo": [
+    "Koos je hij krijgt een vast bedrag onafhankelijk van zijn werk? Dan is dat geen prikkel. Bij een bonus deelt hij mee in het resultaat.",
+    "Koos je hij verliest zijn baan zodra hij een verkoop haalt? Dan is dat geen gevolg van de bonus. Bij een bonus deelt hij mee in het resultaat.",
+    "Koos je hij krijgt minder werk en een lagere norm opgelegd? Dan is dat niet het effect van een bonus. Bij een bonus deelt hij mee in het resultaat.",
+    "Klopt: inzet, dus het antwoord is hij deelt mee in het resultaat en zet zich meer in."
+   ],
+   "uh": "Welke prikkel geeft een bonus gekoppeld aan omzet aan een verkoper?"
+  },
+  {
+   "v": "Welke prikkel bestaat er bij een eigen risico voor de verzekerde?",
+   "o": [
+    "hij betaalt zelf een deel en let beter op kosten",
+    "hij krijgt bij elke claim een extra uitkering erbij",
+    "hij hoeft bij schade helemaal niets meer te betalen",
+    "hij betaalt een hogere premie naarmate hij minder claimt"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Een contract met prikkels laat de agent meedelen in succes of verlies, zodat zijn belang dichter bij dat van de principaal komt. Een toezichthouder controleert namens anderen en maakt informatie openbaar. Toezicht en prikkels kosten geld en lossen niet alles op.",
+   "uo": [
+    "Klopt: deel zelf, dus het antwoord is hij betaalt zelf een deel en let beter op kosten.",
+    "Koos je hij krijgt bij elke claim een extra uitkering erbij? Dan zou dat claimen juist stimuleren. Een eigen risico laat hem zelf een deel betalen.",
+    "Koos je hij hoeft bij schade helemaal niets meer te betalen? Dan zou dat moral hazard vergroten. Een eigen risico laat hem zelf een deel betalen.",
+    "Koos je hij betaalt een hogere premie naarmate hij minder claimt? Dan werk je het andersom. Een eigen risico laat hem zelf een deel betalen."
+   ],
+   "uh": "Welke prikkel bestaat er bij een eigen risico voor de verzekerde?"
+  },
+  {
+   "v": "Wat doet een te hoge bonus soms met het gedrag van een verkoper?",
+   "o": [
+    "hij werkt minder hard omdat het loon toch hoog genoeg is voor hem",
+    "hij zegt zijn baan op om bij de concurrent te gaan werken",
+    "hij richt zich op korte-termijnresultaat ten koste van klanten",
+    "hij besteedt alle tijd aan het bijhouden van zijn administratie op kantoor"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 2,
+   "u": "Een contract met prikkels laat de agent meedelen in succes of verlies, zodat zijn belang dichter bij dat van de principaal komt. Een toezichthouder controleert namens anderen en maakt informatie openbaar. Toezicht en prikkels kosten geld en lossen niet alles op.",
+   "uo": [
+    "Koos je hij werkt minder hard omdat het loon toch hoog genoeg is voor hem? Dan is dat niet het typische risico. Een te hoge bonus stimuleert korte-termijngedrag.",
+    "Koos je hij zegt zijn baan op om bij de concurrent te gaan werken? Dan is dat een andere keuze. Een te hoge bonus stimuleert korte-termijngedrag.",
+    "Klopt: grens, dus het antwoord is hij richt zich op korte-termijnresultaat ten koste van klanten.",
+    "Koos je hij besteedt alle tijd aan het bijhouden van zijn administratie op kantoor? Dan is dat geen gevolg van een bonus. Een te hoge bonus stimuleert korte-termijngedrag."
+   ],
+   "uh": "Wat doet een te hoge bonus soms met het gedrag van een verkoper?"
+  },
+  {
+   "v": "Welke toezichthouder let op de soliditeit van banken en verzekeraars?",
+   "o": [
+    "de Autoriteit Consument & Markt (ACM) die op concurrentie let",
+    "De Nederlandsche Bank (DNB)",
+    "de Belastingdienst die belasting int van bedrijven",
+    "de Kamer van Koophandel die bedrijven inschrijft"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 3,
+   "u": "Een contract met prikkels laat de agent meedelen in succes of verlies, zodat zijn belang dichter bij dat van de principaal komt. Een toezichthouder controleert namens anderen en maakt informatie openbaar. Toezicht en prikkels kosten geld en lossen niet alles op.",
+   "uo": [
+    "Koos je de Autoriteit Consument & Markt (ACM) die op concurrentie let? Dan let die op eerlijke concurrentie. DNB kijkt naar de soliditeit van banken.",
+    "Klopt: DNB, dus het antwoord is De Nederlandsche Bank (DNB).",
+    "Koos je de Belastingdienst die belasting int van bedrijven? Dan heef je die een andere taak. DNB kijkt naar de soliditeit van banken.",
+    "Koos je de Kamer van Koophandel die bedrijven inschrijft? Dan schrijf je die bedrijven in. DNB kijkt naar de soliditeit van banken."
+   ],
+   "uh": "Welke toezichthouder let op de soliditeit van banken en verzekeraars?"
+  },
+  {
+   "v": "Welke toezichthouder let op het gedrag van partijen op financiële markten?",
+   "o": [
+    "de Autoriteit Consument & Markt (ACM) voor concurrentie",
+    "het Centraal Bureau voor de Statistiek (CBS)",
+    "de Raad van State die wetten beoordeelt",
+    "de Autoriteit Financiële Markten (AFM)"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 3,
+   "u": "Een contract met prikkels laat de agent meedelen in succes of verlies, zodat zijn belang dichter bij dat van de principaal komt. Een toezichthouder controleert namens anderen en maakt informatie openbaar. Toezicht en prikkels kosten geld en lossen niet alles op.",
+   "uo": [
+    "Koos je de Autoriteit Consument & Markt (ACM) voor concurrentie? Dan let die op concurrentie en niet op financieel gedrag. De AFM kijkt naar gedrag op financiële markten.",
+    "Koos je het Centraal Bureau voor de Statistiek (CBS)? Dan maak je het CBS cijfers en houdt geen toezicht. De AFM kijkt naar gedrag op financiële markten.",
+    "Koos je de Raad van State die wetten beoordeelt? Dan beoordeel je die wetten. De AFM kijkt naar gedrag op financiële markten.",
+    "Klopt: AFM, dus het antwoord is de Autoriteit Financiële Markten (AFM)."
+   ],
+   "uh": "Welke toezichthouder let op het gedrag van partijen op financiële markten?"
+  },
+  {
+   "v": "Waarom brengt een prestatiebeloning de belangen dichter bij elkaar?",
+   "o": [
+    "de agent deelt mee in het resultaat waar de principaal om geeft",
+    "omdat de agent dan precies hetzelfde salaris als de principaal krijgt",
+    "omdat het contract alle onzekerheid voor de agent wegneemt",
+    "omdat de principaal de agent daarmee kan vervangen door een machine"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 0,
+   "u": "Een contract met prikkels laat de agent meedelen in succes of verlies, zodat zijn belang dichter bij dat van de principaal komt. Een toezichthouder controleert namens anderen en maakt informatie openbaar. Toezicht en prikkels kosten geld en lossen niet alles op.",
+   "uo": [
+    "Klopt: belang, dus het antwoord is de agent deelt mee in het resultaat waar de principaal om geeft.",
+    "Koos je omdat de agent dan precies hetzelfde salaris als de principaal krijgt? Dan is dat niet het mechanisme. De agent deelt mee in het resultaat.",
+    "Koos je omdat het contract alle onzekerheid voor de agent wegneemt? Dan blijf je er onzekerheid bestaan. De agent deelt mee in het resultaat.",
+    "Koos je omdat de principaal de agent daarmee kan vervangen door een machine? Dan speel je dat hier niet. De agent deelt mee in het resultaat."
+   ],
+   "uh": "Waarom brengt een prestatiebeloning de belangen dichter bij elkaar?",
+   "ctx": "Een contract legt afspraken vast over prestatie, beloning en gevolgen. Een goed contract geeft de agent een reden om te doen wat de principaal wil: hij deelt mee in het resultaat. Dat verkleint de tegenstelling tussen hun belangen."
+  },
+  {
+   "v": "Waarom is een contract nooit volledig?",
+   "o": [
+    "omdat juristen meestal geen tijd hebben om alle contracten goed te maken",
+    "omdat de wet het vastleggen van afspraken in een contract verbiedt",
+    "niet alle toekomstige situaties en gedrag zijn vooraf vast te leggen",
+    "omdat principalen liever geen schriftelijke afspraken met agenten maken"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Een contract met prikkels laat de agent meedelen in succes of verlies, zodat zijn belang dichter bij dat van de principaal komt. Een toezichthouder controleert namens anderen en maakt informatie openbaar. Toezicht en prikkels kosten geld en lossen niet alles op.",
+   "uo": [
+    "Koos je omdat juristen meestal geen tijd hebben om alle contracten goed te maken? Dan is tijd niet de kern. Niet alles is vooraf te voorzien of te controleren.",
+    "Koos je omdat de wet het vastleggen van afspraken in een contract verbiedt? Dan bestaa je zo'n verbod niet. Niet alles is vooraf te voorzien of te controleren.",
+    "Klopt: onvolledig, dus het antwoord is niet alle toekomstige situaties en gedrag zijn vooraf vast te leggen.",
+    "Koos je omdat principalen liever geen schriftelijke afspraken met agenten maken? Dan is dat niet de reden. Niet alles is vooraf te voorzien of te controleren."
+   ],
+   "uh": "Waarom is een contract nooit volledig?",
+   "ctx": "Een contract legt afspraken vast over prestatie, beloning en gevolgen. Een goed contract geeft de agent een reden om te doen wat de principaal wil: hij deelt mee in het resultaat. Dat verkleint de tegenstelling tussen hun belangen."
+  },
+  {
+   "v": "Hoe werkt bonus-malus bij schadevrij rijden als prikkel?",
+   "o": [
+    "schade levert korting op en schadevrij rijden niets",
+    "schadevrij rijden geeft korting, schade maakt de premie duurder",
+    "de premie blijft gelijk ongeacht het rijgedrag",
+    "de verzekeraar betaalt de schade volledig en laat de premie zakken"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Een contract met prikkels laat de agent meedelen in succes of verlies, zodat zijn belang dichter bij dat van de principaal komt. Een toezichthouder controleert namens anderen en maakt informatie openbaar. Toezicht en prikkels kosten geld en lossen niet alles op.",
+   "uo": [
+    "Koos je schade levert korting op en schadevrij rijden niets? Dan is het omgedraaid. Bij schadevrij rijden krijg je korting.",
+    "Klopt: bonus-malus, dus het antwoord is schadevrij rijden geeft korting, schade maakt de premie duurder.",
+    "Koos je de premie blijft gelijk ongeacht het rijgedrag? Dan is er dan geen prikkel. Bij bonus-malus hangt de premie af van schade.",
+    "Koos je de verzekeraar betaalt de schade volledig en laat de premie zakken? Dan is dat geen prikkel. Bij bonus-malus hangt de premie af van schade."
+   ],
+   "uh": "Hoe werkt bonus-malus bij schadevrij rijden als prikkel?",
+   "ctx": "Prikkels zijn beloningen of straffen die gedrag sturen. Voorbeelden zijn een bonus gekoppeld aan omzet, een eigen risico bij een verzekering, onderpand bij een lening en een korting op de premie bij schadevrij rijden (bonus-malus)."
+  },
+  {
+   "v": "Waarom is onderpand een prikkel tegen moral hazard?",
+   "o": [
+    "omdat de bank de lening daardoor bij mislukking volledig kwijtscheldt",
+    "omdat onderpand de rente voor elke ondernemer automatisch verlaagt",
+    "omdat de ondernemer dan geen schriftelijk contract meer nodig heeft",
+    "de ondernemer verliest zelf iets als het project mislukt"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Een contract met prikkels laat de agent meedelen in succes of verlies, zodat zijn belang dichter bij dat van de principaal komt. Een toezichthouder controleert namens anderen en maakt informatie openbaar. Toezicht en prikkels kosten geld en lossen niet alles op.",
+   "uo": [
+    "Koos je omdat de bank de lening daardoor bij mislukking volledig kwijtscheldt? Dan doe je de bank dat niet. De ondernemer verliest zelf iets.",
+    "Koos je omdat onderpand de rente voor elke ondernemer automatisch verlaagt? Dan is dat niet het mechanisme. De ondernemer verliest zelf iets.",
+    "Koos je omdat de ondernemer dan geen schriftelijk contract meer nodig heeft? Dan blijf je het contract nodig. De ondernemer verliest zelf iets.",
+    "Klopt: verlies, dus het antwoord is de ondernemer verliest zelf iets als het project mislukt."
+   ],
+   "uh": "Waarom is onderpand een prikkel tegen moral hazard?",
+   "ctx": "Prikkels zijn beloningen of straffen die gedrag sturen. Voorbeelden zijn een bonus gekoppeld aan omzet, een eigen risico bij een verzekering, onderpand bij een lening en een korting op de premie bij schadevrij rijden (bonus-malus)."
+  },
+  {
+   "v": "Waarom is veel controle niet altijd verstandig voor de principaal?",
+   "o": [
+    "controle kost geld en kan wantrouwen tussen partijen geven",
+    "omdat controle de agent in elke situatie juist luier maakt dan eerst",
+    "omdat controle de wet in sommige landen verbiedt",
+    "omdat de agent dan meer bonus ontvangt dan in het contract afgesproken was"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Een contract met prikkels laat de agent meedelen in succes of verlies, zodat zijn belang dichter bij dat van de principaal komt. Een toezichthouder controleert namens anderen en maakt informatie openbaar. Toezicht en prikkels kosten geld en lossen niet alles op.",
+   "uo": [
+    "Klopt: kosten, dus het antwoord is controle kost geld en kan wantrouwen tussen partijen geven.",
+    "Koos je omdat controle de agent in elke situatie juist luier maakt dan eerst? Dan is dat niet het algemene effect. Controle kost geld en geeft wantrouwen.",
+    "Koos je omdat controle de wet in sommige landen verbiedt? Dan is dat niet zo. Controle kost geld en geeft wantrouwen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de agent dan meer bonus ontvangt dan in het contract afgesproken was? Dan is dat geen gevolg. Controle kost geld en geeft wantrouwen."
+   ],
+   "uh": "Waarom is veel controle niet altijd verstandig voor de principaal?",
+   "ctx": "Prikkels en controle kosten geld en werken niet perfect. Een te hoge bonus kan tot korte-termijngedrag leiden, te veel controle tot wantrouwen en hoge kosten. De principaal weegt de kosten af tegen de baten."
+  },
+  {
+   "v": "Waarom weegt de principaal kosten en baten van prikkels af?",
+   "o": [
+    "omdat prikkels altijd gratis zijn voor de principaal",
+    "omdat prikkels nooit enig effect hebben op gedrag",
+    "prikkels en controle kosten geld en werken niet perfect",
+    "omdat de wet de afweging voor elk contract voorschrijft"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Een contract met prikkels laat de agent meedelen in succes of verlies, zodat zijn belang dichter bij dat van de principaal komt. Een toezichthouder controleert namens anderen en maakt informatie openbaar. Toezicht en prikkels kosten geld en lossen niet alles op.",
+   "uo": [
+    "Koos je omdat prikkels altijd gratis zijn voor de principaal? Dan kosten prikkels juist geld. De principaal weegt kosten tegen baten.",
+    "Koos je omdat prikkels nooit enig effect hebben op gedrag? Dan hebben ze wel effect. De principaal weegt kosten tegen baten.",
+    "Klopt: afweging, dus het antwoord is prikkels en controle kosten geld en werken niet perfect.",
+    "Koos je omdat de wet de afweging voor elk contract voorschrijft? Dan is dat niet verplicht. De principaal weegt kosten tegen baten."
+   ],
+   "uh": "Waarom weegt de principaal kosten en baten van prikkels af?",
+   "ctx": "Prikkels en controle kosten geld en werken niet perfect. Een te hoge bonus kan tot korte-termijngedrag leiden, te veel controle tot wantrouwen en hoge kosten. De principaal weegt de kosten af tegen de baten."
+  },
+  {
+   "v": "Wat doet een toezichthouder als de AFM?",
+   "o": [
+    "ze bepaalt de prijs van beleggingsproducten voor iedereen in het land",
+    "ze controleert regels en maakt informatie voor de markt openbaar",
+    "ze verkoopt zelf beleggingsproducten aan consumenten en bedrijven",
+    "ze garandeert dat iedere belegger op de markt altijd winst maakt"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Een contract met prikkels laat de agent meedelen in succes of verlies, zodat zijn belang dichter bij dat van de principaal komt. Een toezichthouder controleert namens anderen en maakt informatie openbaar. Toezicht en prikkels kosten geld en lossen niet alles op.",
+   "uo": [
+    "Koos je ze bepaalt de prijs van beleggingsproducten voor iedereen in het land? Dan bepaal je de AFM geen prijzen. Ze controleert regels en maakt informatie openbaar.",
+    "Klopt: toezicht, dus het antwoord is ze controleert regels en maakt informatie voor de markt openbaar.",
+    "Koos je ze verkoopt zelf beleggingsproducten aan consumenten en bedrijven? Dan verkoop je ze zelf niets. Ze controleert regels en maakt informatie openbaar.",
+    "Koos je ze garandeert dat iedere belegger op de markt altijd winst maakt? Dan garandeer je ze geen winst. Ze controleert regels en maakt informatie openbaar."
+   ],
+   "uh": "Wat doet een toezichthouder als de AFM?",
+   "ctx": "Een toezichthouder controleert namens anderen of partijen zich aan regels houden en maakt informatie openbaar. De AFM let op gedrag op financiële markten, DNB op de soliditeit van banken en verzekeraars en de ACM op eerlijke concurrentie."
+  },
+  {
+   "v": "Waarom is toezicht bij banken belangrijk voor klanten?",
+   "o": [
+    "omdat banken dan nooit meer failliet kunnen gaan door het toezicht",
+    "omdat klanten dan geen rente meer hoeven te betalen aan de bank",
+    "omdat banken dan geen enkele winst meer mogen maken van de overheid",
+    "klanten kunnen zelf de soliditeit van een bank slecht beoordelen"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Een contract met prikkels laat de agent meedelen in succes of verlies, zodat zijn belang dichter bij dat van de principaal komt. Een toezichthouder controleert namens anderen en maakt informatie openbaar. Toezicht en prikkels kosten geld en lossen niet alles op.",
+   "uo": [
+    "Koos je omdat banken dan nooit meer failliet kunnen gaan door het toezicht? Dan kan toezicht een faillissement niet volledig uitsluiten. Klanten kunnen de bank zelf slecht beoordelen.",
+    "Koos je omdat klanten dan geen rente meer hoeven te betalen aan de bank? Dan is dat niet het doel van toezicht. Klanten kunnen de bank zelf slecht beoordelen.",
+    "Koos je omdat banken dan geen enkele winst meer mogen maken van de overheid? Dan is winst niet verboden. Klanten kunnen de bank zelf slecht beoordelen.",
+    "Klopt: achterstand, dus het antwoord is klanten kunnen zelf de soliditeit van een bank slecht beoordelen."
+   ],
+   "uh": "Waarom is toezicht bij banken belangrijk voor klanten?",
+   "ctx": "Een toezichthouder controleert namens anderen of partijen zich aan regels houden en maakt informatie openbaar. De AFM let op gedrag op financiële markten, DNB op de soliditeit van banken en verzekeraars en de ACM op eerlijke concurrentie."
+  },
+  {
+   "v": "Welk nadeel heeft toezicht voor de overheid en bedrijven?",
+   "o": [
+    "het kost geld en vindt niet elk probleem",
+    "het maakt de markt veel minder transparant voor kopers",
+    "het verhoogt automatisch de winst van alle bedrijven",
+    "het verbiedt alle verkoop van financiële producten"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "Een contract met prikkels laat de agent meedelen in succes of verlies, zodat zijn belang dichter bij dat van de principaal komt. Een toezichthouder controleert namens anderen en maakt informatie openbaar. Toezicht en prikkels kosten geld en lossen niet alles op.",
+   "uo": [
+    "Klopt: kosten, dus het antwoord is het kost geld en vindt niet elk probleem.",
+    "Koos je het maakt de markt veel minder transparant voor kopers? Dan maak je toezicht de markt juist transparanter. Het kost geld en mist problemen.",
+    "Koos je het verhoogt automatisch de winst van alle bedrijven? Dan is dat geen gevolg van toezicht. Het kost geld en mist problemen.",
+    "Koos je het verbiedt alle verkoop van financiële producten? Dan verbied je het niet alle verkoop. Het kost geld en mist problemen."
+   ],
+   "uh": "Welk nadeel heeft toezicht voor de overheid en bedrijven?",
+   "ctx": "Toezicht verkleint informatieasymmetrie voor consumenten en beleggers en vergroot het vertrouwen in een markt. Het kost ook geld en niet elk probleem wordt gevonden. Partijen blijven zelf verantwoordelijk voor hun keuzes."
+  },
+  {
+   "v": "Waarom blijven partijen zelf verantwoordelijk voor hun keuzes?",
+   "o": [
+    "omdat toezicht alle risico's voor partijen volledig wegneemt",
+    "omdat partijen van toezichthouders geen enkele informatie krijgen",
+    "toezicht voorkomt niet elk probleem en geeft geen garantie",
+    "omdat de overheid alle schade altijd volledig vergoedt aan partijen"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Een contract met prikkels laat de agent meedelen in succes of verlies, zodat zijn belang dichter bij dat van de principaal komt. Een toezichthouder controleert namens anderen en maakt informatie openbaar. Toezicht en prikkels kosten geld en lossen niet alles op.",
+   "uo": [
+    "Koos je omdat toezicht alle risico's voor partijen volledig wegneemt? Dan neem je toezicht niet alle risico's weg. Het geeft geen garantie.",
+    "Koos je omdat partijen van toezichthouders geen enkele informatie krijgen? Dan krijgen ze juist meer informatie. Toezicht geeft geen garantie.",
+    "Klopt: verantwoordelijk, dus het antwoord is toezicht voorkomt niet elk probleem en geeft geen garantie.",
+    "Koos je omdat de overheid alle schade altijd volledig vergoedt aan partijen? Dan vergoed je de overheid niet alle schade. Toezicht geeft geen garantie."
+   ],
+   "uh": "Waarom blijven partijen zelf verantwoordelijk voor hun keuzes?",
+   "ctx": "Toezicht verkleint informatieasymmetrie voor consumenten en beleggers en vergroot het vertrouwen in een markt. Het kost ook geld en niet elk probleem wordt gevonden. Partijen blijven zelf verantwoordelijk voor hun keuzes."
+  },
+  {
+   "v": "Hoeveel bonus krijgt de verkoper per maand bij 40 000 euro omzet?",
+   "o": [
+    "200 euro",
+    "2 000 euro",
+    "4 000 euro",
+    "20 000 euro"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "Een contract met prikkels laat de agent meedelen in succes of verlies, zodat zijn belang dichter bij dat van de principaal komt. Een toezichthouder controleert namens anderen en maakt informatie openbaar. Toezicht en prikkels kosten geld en lossen niet alles op.",
+   "uo": [
+    "Koos je 200 euro? Dan reken je met 0,5% in plaats van 5%. De bonus is 2 000. Zo hoort het: 5% × 40 000.",
+    "Klopt: 5% × 40 000, dus het antwoord is 2 000 euro. Dit is de juiste stap in de som.",
+    "Koos je 4 000 euro? Dan is dat het totale inkomen met salaris erbij. De bonus is 2 000. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 20 000 euro? Dan neem je de omzet zonder bonus als bonus. De bonus is 2 000. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel bonus krijgt de verkoper per maand bij 40 000 euro omzet?",
+   "ctx": "Een verkoper krijgt een vast salaris van 2 000 euro per maand en daarbovenop 5% van zijn omzet. Zonder bonus zou hij 20 000 euro omzet per maand halen, met bonus 40 000 euro. Het bedrijf houdt 30% van de omzet als winst over."
+  },
+  {
+   "v": "Wat is de extra winst van het bedrijf door de hogere omzet?",
+   "o": [
+    "12 000 euro",
+    "2 000 euro",
+    "20 000 euro",
+    "6 000 euro"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Een contract met prikkels laat de agent meedelen in succes of verlies, zodat zijn belang dichter bij dat van de principaal komt. Een toezichthouder controleert namens anderen en maakt informatie openbaar. Toezicht en prikkels kosten geld en lossen niet alles op.",
+   "uo": [
+    "Koos je 12 000 euro? Dan is dat 30% van de totale omzet van 40 000. De extra omzet is 20 000. Zo hoort het: 30% × 20 000.",
+    "Koos je 2 000 euro? Dan is dat alleen de bonus die extra kosten geeft. De winst is 30% van 20 000. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je 20 000 euro? Dan noem je de extra omzet in plaats van de winst. De winst is 30% van 20 000. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: 30% × 20 000, dus het antwoord is 6 000 euro."
+   ],
+   "uh": "Wat is de extra winst van het bedrijf door de hogere omzet?",
+   "ctx": "Een verkoper krijgt een vast salaris van 2 000 euro per maand en daarbovenop 5% van zijn omzet. Zonder bonus zou hij 20 000 euro omzet per maand halen, met bonus 40 000 euro. Het bedrijf houdt 30% van de omzet als winst over."
+  },
+  {
+   "v": "Loont de bonus voor het bedrijf?",
+   "o": [
+    "ja, de extra winst van 6 000 is hoger dan de bonus van 2 000",
+    "nee, want de bonus is hoger dan de extra winst",
+    "nee, omdat een bonus nooit iets oplevert",
+    "dat is niet te berekenen zonder de prijzen van klanten"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 2,
+   "u": "Een contract met prikkels laat de agent meedelen in succes of verlies, zodat zijn belang dichter bij dat van de principaal komt. Een toezichthouder controleert namens anderen en maakt informatie openbaar. Toezicht en prikkels kosten geld en lossen niet alles op.",
+   "uo": [
+    "Klopt: afweging, dus het antwoord is ja, de extra winst van 6 000 is hoger dan de bonus van 2 000.",
+    "Koos je nee, want de bonus is hoger dan de extra winst? Dan is de extra winst groter dan de bonus. 6 000 is meer dan 2 000.",
+    "Koos je nee, omdat een bonus nooit iets oplevert? Dan is dat niet juist: hier levert de bonus meer op dan hij kost. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je dat is niet te berekenen zonder de prijzen van klanten? Dan is dat wel te berekenen met de gegeven omzet en winstmarge."
+   ],
+   "uh": "Loont de bonus voor het bedrijf?",
+   "ctx": "Een verkoper krijgt een vast salaris van 2 000 euro per maand en daarbovenop 5% van zijn omzet. Zonder bonus zou hij 20 000 euro omzet per maand halen, met bonus 40 000 euro. Het bedrijf houdt 30% van de omzet als winst over."
+  },
+  {
+   "v": "Hoeveel betaalt de verzekeraar van de schade van 1 000 euro?",
+   "o": [
+    "385 euro",
+    "1 000 euro",
+    "615 euro",
+    "1 385 euro"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 1,
+   "u": "Een contract met prikkels laat de agent meedelen in succes of verlies, zodat zijn belang dichter bij dat van de principaal komt. Een toezichthouder controleert namens anderen en maakt informatie openbaar. Toezicht en prikkels kosten geld en lossen niet alles op.",
+   "uo": [
+    "Koos je 385 euro? Dan is dat het eigen risico dat de verzekerde zelf betaalt. De verzekeraar betaalt de rest. Zo hoort het: 1 000 − 385.",
+    "Koos je 1 000 euro? Dan is dat de hele schade. De verzekeraar trekt het eigen risico eraf. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: 1 000 − 385, dus het antwoord is 615 euro. Dit is de juiste stap in de som.",
+    "Koos je 1 385 euro? Dan tel je het eigen risico erbij op in plaats van af te trekken. De verzekeraar betaalt 615. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Hoeveel betaalt de verzekeraar van de schade van 1 000 euro?",
+   "ctx": "Een verzekerde heeft een autoschade van 1 000 euro. Zijn polis kent een eigen risico van 385 euro. De verzekeraar betaalt de rest van de schade."
+  },
+  {
+   "v": "Welke prikkel geeft dit eigen risico aan de verzekerde?",
+   "o": [
+    "hij krijgt 385 euro extra voor elke schade die hij meldt",
+    "hij is zelf 385 euro kwijt en let dus beter op",
+    "hij hoeft geen enkele premie meer te betalen",
+    "hij kan de schade volledig doorschuiven naar de bank"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 1,
+   "u": "Een contract met prikkels laat de agent meedelen in succes of verlies, zodat zijn belang dichter bij dat van de principaal komt. Een toezichthouder controleert namens anderen en maakt informatie openbaar. Toezicht en prikkels kosten geld en lossen niet alles op.",
+   "uo": [
+    "Koos je hij krijgt 385 euro extra voor elke schade die hij meldt? Dan zou claimen dan gestimuleerd worden. Het eigen risico laat hem zelf betalen.",
+    "Klopt: prikkel, dus het antwoord is hij is zelf 385 euro kwijt en let dus beter op.",
+    "Koos je hij hoeft geen enkele premie meer te betalen? Dan is dat geen gevolg van het eigen risico. Het eigen risico laat hem zelf betalen.",
+    "Koos je hij kan de schade volledig doorschuiven naar de bank? Dan doe je de bank niet mee in deze relatie. Het eigen risico laat hem zelf betalen."
+   ],
+   "uh": "Welke prikkel geeft dit eigen risico aan de verzekerde?",
+   "ctx": "Een verzekerde heeft een autoschade van 1 000 euro. Zijn polis kent een eigen risico van 385 euro. De verzekeraar betaalt de rest van de schade."
+  },
+  {
+   "v": "Welk probleem verkleint het eigen risico?",
+   "o": [
+    "averechtse selectie, omdat het de keuze vooraf bepaalt bij aanmelding",
+    "informatieasymmetrie bij de verzekeraar, die volledig verdwijnt",
+    "het risico van inflatie in de zorgkosten van de komende jaren",
+    "moral hazard, omdat hij na het contract voorzichtiger wordt"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 3,
+   "u": "Een contract met prikkels laat de agent meedelen in succes of verlies, zodat zijn belang dichter bij dat van de principaal komt. Een toezichthouder controleert namens anderen en maakt informatie openbaar. Toezicht en prikkels kosten geld en lossen niet alles op.",
+   "uo": [
+    "Koos je averechtse selectie, omdat het de keuze vooraf bepaalt bij aanmelding? Dan speel je dat vooraf bij verborgen eigenschappen. Het eigen risico werkt na het contract.",
+    "Koos je informatieasymmetrie bij de verzekeraar, die volledig verdwijnt? Dan verdwijn je die niet volledig. Het eigen risico werkt op gedrag na het contract.",
+    "Koos je het risico van inflatie in de zorgkosten van de komende jaren? Dan heef je inflatie een andere oorzaak. Het eigen risico werkt op gedrag na het contract.",
+    "Klopt: moral hazard, dus het antwoord is moral hazard, omdat hij na het contract voorzichtiger wordt."
+   ],
+   "uh": "Welk probleem verkleint het eigen risico?",
+   "ctx": "Een verzekerde heeft een autoschade van 1 000 euro. Zijn polis kent een eigen risico van 385 euro. De verzekeraar betaalt de rest van de schade."
+  },
+  {
+   "v": "Welk belangenconflict heeft de adviseur in deze situatie?",
+   "o": [
+    "hij verdient aan verkoop, terwijl de klant een passend product wil",
+    "hij en de klant willen precies hetzelfde resultaat van het advies",
+    "de klant verdient zelf ook aan de provisie van de adviseur",
+    "de toezichthouder verdient aan elk product dat de adviseur verkoopt"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 0,
+   "u": "Een contract met prikkels laat de agent meedelen in succes of verlies, zodat zijn belang dichter bij dat van de principaal komt. Een toezichthouder controleert namens anderen en maakt informatie openbaar. Toezicht en prikkels kosten geld en lossen niet alles op.",
+   "uo": [
+    "Klopt: belangenconflict, dus het antwoord is hij verdient aan verkoop, terwijl de klant een passend product wil.",
+    "Koos je hij en de klant willen precies hetzelfde resultaat van het advies? Dan zouden de belangen dan niet tegenstrijdig zijn. Hij verdient aan verkoop.",
+    "Koos je de klant verdient zelf ook aan de provisie van de adviseur? Dan krijg je de klant geen provisie. De adviseur verdient aan verkoop.",
+    "Koos je de toezichthouder verdient aan elk product dat de adviseur verkoopt? Dan verdien je een toezichthouder niet aan verkoop. De adviseur verdient aan verkoop."
+   ],
+   "uh": "Welk belangenconflict heeft de adviseur in deze situatie?",
+   "ctx": "Een beleggingsadviseur krijgt een provisie op elk product dat hij verkoopt, ongeacht of het bij de klant past. Een toezichthouder vraagt adviseurs nu om openbaar te maken welke provisie zij ontvangen."
+  },
+  {
+   "v": "Hoe helpt het openbaar maken van provisies de klant?",
+   "o": [
+    "de klant krijgt daardoor de provisie zelf van de adviseur uitgekeerd",
+    "de adviseur hoeft geen advies meer te geven",
+    "hij ziet de prikkel van de adviseur en kan advies beter beoordelen",
+    "de klant betaalt geen kosten meer voor de producten"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Een contract met prikkels laat de agent meedelen in succes of verlies, zodat zijn belang dichter bij dat van de principaal komt. Een toezichthouder controleert namens anderen en maakt informatie openbaar. Toezicht en prikkels kosten geld en lossen niet alles op.",
+   "uo": [
+    "Koos je de klant krijgt daardoor de provisie zelf van de adviseur uitgekeerd? Dan keer je de adviseur de provisie niet uit aan de klant. Openbaarheid geeft informatie.",
+    "Koos je de adviseur hoeft geen advies meer te geven? Dan blijf je advies nodig. Openbaarheid geeft informatie. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: transparantie, dus het antwoord is hij ziet de prikkel van de adviseur en kan advies beter beoordelen.",
+    "Koos je de klant betaalt geen kosten meer voor de producten? Dan verander je de prijs niet. Openbaarheid geeft informatie."
+   ],
+   "uh": "Hoe helpt het openbaar maken van provisies de klant?",
+   "ctx": "Een beleggingsadviseur krijgt een provisie op elk product dat hij verkoopt, ongeacht of het bij de klant past. Een toezichthouder vraagt adviseurs nu om openbaar te maken welke provisie zij ontvangen."
+  },
+  {
+   "v": "Wat blijft een beperking van deze maatregel?",
+   "o": [
+    "de adviseur mag na de maatregel geen enkel product meer verkopen",
+    "de klant moet nog steeds zelf kiezen en kan het toch verkeerd beoordelen",
+    "de toezichthouder kan alle fouten volledig voorkomen",
+    "de provisie wordt volledig afgeschaft door de maatregel"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Een contract met prikkels laat de agent meedelen in succes of verlies, zodat zijn belang dichter bij dat van de principaal komt. Een toezichthouder controleert namens anderen en maakt informatie openbaar. Toezicht en prikkels kosten geld en lossen niet alles op.",
+   "uo": [
+    "Koos je de adviseur mag na de maatregel geen enkel product meer verkopen? Dan mag hij nog steeds verkopen. De klant blijft zelf kiezen.",
+    "Klopt: grens, dus het antwoord is de klant moet nog steeds zelf kiezen en kan het toch verkeerd beoordelen.",
+    "Koos je de toezichthouder kan alle fouten volledig voorkomen? Dan kan toezicht niet alle fouten voorkomen. De klant blijft zelf kiezen.",
+    "Koos je de provisie wordt volledig afgeschaft door de maatregel? Dan word je de provisie alleen openbaar gemaakt. De klant blijft zelf kiezen."
+   ],
+   "uh": "Wat blijft een beperking van deze maatregel?",
+   "ctx": "Een beleggingsadviseur krijgt een provisie op elk product dat hij verkoopt, ongeacht of het bij de klant past. Een toezichthouder vraagt adviseurs nu om openbaar te maken welke provisie zij ontvangen."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een verkoper krijgt een vast salaris van 2 000 euro per maand en daarbovenop 5% van zijn omzet. Zonder bonus zou hij 20 000 euro omzet per maand halen, met bonus 40 000 euro. Het bedrijf houdt 30% van de omzet als winst over. De directeur twijfelt of de bonusregeling loont.",
+   "v": "Bereken de bonus en de extra winst en beoordeel de regeling.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Bonus 5% × 40 000 = 2 000 euro (1p). Extra winst 30% × 20 000 = 6 000 euro (1p). Extra winst is hoger dan de bonus: de regeling loont (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een verzekerde heeft een autoschade van 1 000 euro. Zijn polis kent een eigen risico van 385 euro. De verzekeraar betaalt de rest van de schade. Een vriend zegt dat een eigen risico alleen de verzekerde benadeelt.",
+   "v": "Bereken wat de verzekeraar betaalt en leg de functie van het eigen risico uit.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "1 000 − 385 = 615 euro (1p). Eigen risico geeft een prikkel om zorgvuldig te zijn (1p). Het verkleint moral hazard (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een beleggingsadviseur krijgt een provisie op elk product dat hij verkoopt, ongeacht of het bij de klant past. Een toezichthouder vraagt adviseurs nu om openbaar te maken welke provisie zij ontvangen. Klanten weten meestal weinig van beleggen.",
+   "v": "Leg uit welk probleem dit is en hoe openbaarheid helpt.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Belangenconflict en informatieasymmetrie (1p). De klant ziet de prikkel van de adviseur (1p). Hij kan het advies beter beoordelen (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een bedrijf wil een nieuwe verkoper beoordelen op een bonus die volledig afhangt van de omzet van één maand. De directeur vreest dat de verkoper klanten onder druk gaat zetten, maar een te lage bonus geeft weinig inzet.",
+   "v": "Noem een voor- en nadeel van een hoge bonus.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Voordeel: verkoper deelt mee in het resultaat en zet zich meer in (1p). Nadeel: korte-termijngedrag ten koste van klanten (1p). De principaal weegt kosten en baten af (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Na een bankencrisis wordt het toezicht op banken verscherpt en moeten banken meer informatie openbaar maken. Een econoom zegt dat toezicht veel geld kost, maar een klant zegt dat hij de financiële positie van een bank niet zelf kan beoordelen.",
+   "v": "Leg uit waarom toezicht toch nuttig is en wat een beperking is.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Klanten kunnen de soliditeit niet zelf beoordelen, toezicht verkleint de achterstand (1p). Het vergroot het vertrouwen (1p). Beperking: kost geld en voorkomt niet elk probleem (1p)."
+  }
+ ]
+}
