@@ -1,0 +1,641 @@
+{
+ "id": "G4",
+ "lo": "ec.G.4",
+ "gs": 2,
+ "naam": "Principaal-agentrelaties: averechtse selectie en moral hazard",
+ "beschrijving": "Je herkent een principaal-agentrelatie, legt uit hoe tegengestelde belangen en ongelijke informatie leiden tot averechtse selectie en moral hazard en past dat toe op verzekeringen, krediet en arbeid.",
+ "ceStatus": "CE",
+ "binas": "",
+ "val": "",
+ "onderwerpen": [
+  "Principaal en agent",
+  "Tegengestelde belangen en informatie",
+  "Averechtse selectie",
+  "Moral hazard",
+  "Voorbeelden uit de praktijk"
+ ],
+ "sam": "Bij een principaal-agentrelatie laat de principaal de agent iets doen, terwijl belangen en informatie verschillen. Averechtse selectie ontstaat vooraf door verborgen eigenschappen, moral hazard na het contract door verborgen gedrag. Screening, eigen risico, onderpand en bonussen zijn middelen, maar kosten geld.",
+ "begrippen": [
+  {
+   "t": "Principaal",
+   "d": "Opdrachtgever die iets door een ander laat doen."
+  },
+  {
+   "t": "Agent",
+   "d": "Opdrachtnemer die voor de principaal handelt."
+  },
+  {
+   "t": "Principaal-agentrelatie",
+   "d": "Relatie tussen opdrachtgever en opdrachtnemer met verschillende belangen en informatie."
+  },
+  {
+   "t": "Tegengestelde belangen",
+   "d": "Belangen die niet samenvallen."
+  },
+  {
+   "t": "Informatieasymmetrie",
+   "d": "De ene partij weet meer dan de andere."
+  },
+  {
+   "t": "Averechtse selectie",
+   "d": "Vooraf verborgen eigenschappen trekken de verkeerde partijen aan."
+  },
+  {
+   "t": "Moral hazard",
+   "d": "Na het contract verandert verborgen gedrag ten nadele van de principaal."
+  },
+  {
+   "t": "Verborgen eigenschap",
+   "d": "Kenmerk van de agent dat de principaal niet kent."
+  },
+  {
+   "t": "Verborgen gedrag",
+   "d": "Handelen van de agent dat de principaal niet ziet."
+  },
+  {
+   "t": "Eigen risico",
+   "d": "Deel van de schade dat de verzekerde zelf draagt."
+  },
+  {
+   "t": "Prikkel",
+   "d": "Beloning of straf die gedrag stuurt."
+  },
+  {
+   "t": "Screening",
+   "d": "Door de principaal zelf informatie verzamelen."
+  }
+ ],
+ "sv": [
+  {
+   "v": "Wie is de principaal in de relatie tussen een werkgever en zijn werknemer?",
+   "o": [
+    "de werknemer, die de taak uitvoert voor de werkgever",
+    "de werkgever, die de taak laat uitvoeren",
+    "de overheid, die toezicht op arbeid houdt in het land",
+    "de vakbond, die namens de werknemers onderhandelt"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 0,
+   "u": "Bij een principaal-agentrelatie laat de principaal een agent iets doen. Averechtse selectie speelt vóór het contract (verborgen eigenschappen). Moral hazard speelt erna (verborgen gedrag). Maak dat onderscheid in je antwoord.",
+   "uo": [
+    "Koos je de werknemer, die de taak uitvoert voor de werkgever? Dan is dat de agent. De principaal is de opdrachtgever. Zo hoort het: opdrachtgever.",
+    "Klopt: opdrachtgever, dus het antwoord is de werkgever, die de taak laat uitvoeren.",
+    "Koos je de overheid, die toezicht op arbeid houdt in het land? Dan speel je de overheid hier geen rol. De principaal is de opdrachtgever.",
+    "Koos je de vakbond, die namens de werknemers onderhandelt? Dan is die geen partij in dit contract. De principaal is de opdrachtgever."
+   ],
+   "uh": "Wie is de principaal in de relatie tussen een werkgever en zijn werknemer?"
+  },
+  {
+   "v": "Wie is de agent bij een lening van een bank aan een ondernemer?",
+   "o": [
+    "de bank, die het geld beschikbaar stelt aan de klant",
+    "de accountant, die de jaarrekening controleert",
+    "de Nederlandsche Bank, die toezicht houdt op banken",
+    "de ondernemer, die met het geld handelt"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 0,
+   "u": "Bij een principaal-agentrelatie laat de principaal een agent iets doen. Averechtse selectie speelt vóór het contract (verborgen eigenschappen). Moral hazard speelt erna (verborgen gedrag). Maak dat onderscheid in je antwoord.",
+   "uo": [
+    "Koos je de bank, die het geld beschikbaar stelt aan de klant? Dan is de bank de principaal. De agent voert uit. Zo hoort het: uitvoerder.",
+    "Koos je de accountant, die de jaarrekening controleert? Dan is hij geen partij bij de lening. De agent voert uit. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je de Nederlandsche Bank, die toezicht houdt op banken? Dan is zij een toezichthouder. De agent voert uit. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: uitvoerder, dus het antwoord is de ondernemer, die met het geld handelt."
+   ],
+   "uh": "Wie is de agent bij een lening van een bank aan een ondernemer?"
+  },
+  {
+   "v": "Waarom heeft de agent vaak een informatievoorsprong op de principaal?",
+   "o": [
+    "hij kent zijn eigen eigenschappen en gedrag beter",
+    "de principaal weet van tevoren alles over zijn agent en diens werk",
+    "de agent beschikt meestal over meer geld dan zijn principaal",
+    "de agent werkt meestal in dezelfde sector als de principaal"
+   ],
+   "c": 0,
+   "d": 1,
+   "s": 1,
+   "u": "Bij een principaal-agentrelatie laat de principaal een agent iets doen. Averechtse selectie speelt vóór het contract (verborgen eigenschappen). Moral hazard speelt erna (verborgen gedrag). Maak dat onderscheid in je antwoord.",
+   "uo": [
+    "Klopt: voorsprong, dus het antwoord is hij kent zijn eigen eigenschappen en gedrag beter.",
+    "Koos je de principaal weet van tevoren alles over zijn agent en diens werk? Dan zou er dan geen asymmetrie zijn. De agent weet meer over zichzelf.",
+    "Koos je de agent beschikt meestal over meer geld dan zijn principaal? Dan gaa je het om informatie en niet om geld. De agent weet meer over zichzelf.",
+    "Koos je de agent werkt meestal in dezelfde sector als de principaal? Dan is sector hier niet bepalend. De agent weet meer over zichzelf."
+   ],
+   "uh": "Waarom heeft de agent vaak een informatievoorsprong op de principaal?"
+  },
+  {
+   "v": "Wanneer speelt averechtse selectie?",
+   "o": [
+    "na het sluiten van het contract, bij verborgen gedrag van de agent",
+    "bij het beëindigen van het contract, als het klaar is",
+    "vóór het sluiten van het contract, bij verborgen eigenschappen",
+    "bij de belastingaangifte over de opbrengst van het contract"
+   ],
+   "c": 2,
+   "d": 1,
+   "s": 2,
+   "u": "Bij een principaal-agentrelatie laat de principaal een agent iets doen. Averechtse selectie speelt vóór het contract (verborgen eigenschappen). Moral hazard speelt erna (verborgen gedrag). Maak dat onderscheid in je antwoord.",
+   "uo": [
+    "Koos je na het sluiten van het contract, bij verborgen gedrag van de agent? Dan hoor je dat bij moral hazard. Averechtse selectie speelt vooraf.",
+    "Koos je bij het beëindigen van het contract, als het klaar is? Dan is dat niet het moment. Averechtse selectie speelt vooraf.",
+    "Klopt: voor, dus het antwoord is vóór het sluiten van het contract, bij verborgen eigenschappen.",
+    "Koos je bij de belastingaangifte over de opbrengst van het contract? Dan is dat geen economisch moment. Averechtse selectie speelt vooraf."
+   ],
+   "uh": "Wanneer speelt averechtse selectie?"
+  },
+  {
+   "v": "Wanneer speelt moral hazard?",
+   "o": [
+    "vóór het sluiten van het contract, bij verborgen eigenschappen",
+    "na het sluiten van het contract, bij verborgen gedrag",
+    "tijdens de onderhandelingen over de prijs van het product",
+    "alleen als de principaal de agent nooit ontmoet"
+   ],
+   "c": 1,
+   "d": 1,
+   "s": 3,
+   "u": "Bij een principaal-agentrelatie laat de principaal een agent iets doen. Averechtse selectie speelt vóór het contract (verborgen eigenschappen). Moral hazard speelt erna (verborgen gedrag). Maak dat onderscheid in je antwoord.",
+   "uo": [
+    "Koos je vóór het sluiten van het contract, bij verborgen eigenschappen? Dan hoor je dat bij averechtse selectie. Moral hazard speelt erna.",
+    "Klopt: na, dus het antwoord is na het sluiten van het contract, bij verborgen gedrag.",
+    "Koos je tijdens de onderhandelingen over de prijs van het product? Dan is dat niet het moment. Moral hazard speelt erna.",
+    "Koos je alleen als de principaal de agent nooit ontmoet? Dan is dat niet het criterium. Moral hazard speelt erna. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Wanneer speelt moral hazard?"
+  },
+  {
+   "v": "Wat is een eigen risico bij een zorgverzekering voor de verzekerde?",
+   "o": [
+    "een extra premie die hij elke maand bovenop de gewone premie betaalt",
+    "een korting op de premie voor elke claim die hij indient",
+    "een wettelijke straf voor verzekerden met te veel claims per jaar",
+    "een prikkel om minder te claimen en zorgvuldiger te zijn"
+   ],
+   "c": 3,
+   "d": 1,
+   "s": 4,
+   "u": "Bij een principaal-agentrelatie laat de principaal een agent iets doen. Averechtse selectie speelt vóór het contract (verborgen eigenschappen). Moral hazard speelt erna (verborgen gedrag). Maak dat onderscheid in je antwoord.",
+   "uo": [
+    "Koos je een extra premie die hij elke maand bovenop de gewone premie betaalt? Dan is dat een premie. Een eigen risico is een prikkel.",
+    "Koos je een korting op de premie voor elke claim die hij indient? Dan zou dat claimen juist aantrekkelijk maken. Een eigen risico is een prikkel.",
+    "Koos je een wettelijke straf voor verzekerden met te veel claims per jaar? Dan is dat geen straf. Een eigen risico is een prikkel.",
+    "Klopt: prikkel, dus het antwoord is een prikkel om minder te claimen en zorgvuldiger te zijn."
+   ],
+   "uh": "Wat is een eigen risico bij een zorgverzekering voor de verzekerde?"
+  },
+  {
+   "v": "Een vermogensverschaffer geeft geld aan een ondernemer. Wie is de agent?",
+   "o": [
+    "de ondernemer, die met het geld werkt",
+    "de vermogensverschaffer, die het geld inbrengt",
+    "de bank, die de rekening beheert voor het bedrijf",
+    "de belastinginspecteur, die de winst controleert"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 0,
+   "u": "Bij een principaal-agentrelatie laat de principaal een agent iets doen. Averechtse selectie speelt vóór het contract (verborgen eigenschappen). Moral hazard speelt erna (verborgen gedrag). Maak dat onderscheid in je antwoord.",
+   "uo": [
+    "Klopt: agent, dus het antwoord is de ondernemer, die met het geld werkt.",
+    "Koos je de vermogensverschaffer, die het geld inbrengt? Dan is dat de principaal. De agent voert uit. Zo hoort het: agent.",
+    "Koos je de bank, die de rekening beheert voor het bedrijf? Dan is de bank niet de partij in deze relatie. De agent voert uit.",
+    "Koos je de belastinginspecteur, die de winst controleert? Dan is die geen partij in de relatie. De agent voert uit. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Een vermogensverschaffer geeft geld aan een ondernemer. Wie is de agent?",
+   "ctx": "In een principaal-agentrelatie laat de principaal (opdrachtgever) de agent (opdrachtnemer) iets voor zich doen. Voorbeelden: werkgever en werknemer, vermogensverschaffer en ondernemer, kredietgever en kredietnemer."
+  },
+  {
+   "v": "Waarom is een werkgever een principaal ten opzichte van zijn werknemer?",
+   "o": [
+    "omdat hij over het werk altijd meer weet dan zijn werknemer",
+    "omdat hij zelf nooit een taak uitvoert in het bedrijf waar hij werkt",
+    "hij geeft opdracht en betaalt voor het werk van de werknemer",
+    "omdat hij zelf de wet over arbeid en contracten heeft opgesteld"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 0,
+   "u": "Bij een principaal-agentrelatie laat de principaal een agent iets doen. Averechtse selectie speelt vóór het contract (verborgen eigenschappen). Moral hazard speelt erna (verborgen gedrag). Maak dat onderscheid in je antwoord.",
+   "uo": [
+    "Koos je omdat hij over het werk altijd meer weet dan zijn werknemer? Dan is informatie niet het criterium. De principaal is de opdrachtgever.",
+    "Koos je omdat hij zelf nooit een taak uitvoert in het bedrijf waar hij werkt? Dan is dat niet het criterium. De principaal is de opdrachtgever.",
+    "Klopt: opdrachtgever, dus het antwoord is hij geeft opdracht en betaalt voor het werk van de werknemer.",
+    "Koos je omdat hij zelf de wet over arbeid en contracten heeft opgesteld? Dan doe je een werkgever dat niet. De principaal is de opdrachtgever."
+   ],
+   "uh": "Waarom is een werkgever een principaal ten opzichte van zijn werknemer?",
+   "ctx": "In een principaal-agentrelatie laat de principaal (opdrachtgever) de agent (opdrachtnemer) iets voor zich doen. Voorbeelden: werkgever en werknemer, vermogensverschaffer en ondernemer, kredietgever en kredietnemer."
+  },
+  {
+   "v": "Waarom kan een principaal zijn agent niet volledig controleren?",
+   "o": [
+    "omdat de wet elke vorm van controle volledig en altijd verbiedt",
+    "controleren kost veel geld en het gedrag is niet altijd zichtbaar",
+    "omdat de agent altijd precies doet wat hem gevraagd wordt door de principaal",
+    "omdat de principaal helemaal geen belang bij de uitkomst van het werk heeft"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 1,
+   "u": "Bij een principaal-agentrelatie laat de principaal een agent iets doen. Averechtse selectie speelt vóór het contract (verborgen eigenschappen). Moral hazard speelt erna (verborgen gedrag). Maak dat onderscheid in je antwoord.",
+   "uo": [
+    "Koos je omdat de wet elke vorm van controle volledig en altijd verbiedt? Dan bestaa je zo'n verbod niet. Controleren is duur en niet altijd mogelijk.",
+    "Klopt: controle, dus het antwoord is controleren kost veel geld en het gedrag is niet altijd zichtbaar.",
+    "Koos je omdat de agent altijd precies doet wat hem gevraagd wordt door de principaal? Dan zou controle dan niet nodig zijn. Controleren is duur en niet altijd mogelijk.",
+    "Koos je omdat de principaal helemaal geen belang bij de uitkomst van het werk heeft? Dan heef je hij juist belang. Controleren is duur en niet altijd mogelijk."
+   ],
+   "uh": "Waarom kan een principaal zijn agent niet volledig controleren?",
+   "ctx": "De belangen van principaal en agent lopen vaak uiteen en de principaal kan de agent niet volledig controleren. De agent weet meer over zijn eigenschappen en gedrag dan de principaal: informatieasymmetrie."
+  },
+  {
+   "v": "Wat betekent het als belangen van principaal en agent tegengesteld zijn?",
+   "o": [
+    "de partijen willen precies hetzelfde resultaat bereiken",
+    "de partijen hebben geen enkel contact met elkaar",
+    "de partijen betalen dezelfde prijs voor het product",
+    "wat de een wil, is niet altijd goed voor de ander"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 1,
+   "u": "Bij een principaal-agentrelatie laat de principaal een agent iets doen. Averechtse selectie speelt vóór het contract (verborgen eigenschappen). Moral hazard speelt erna (verborgen gedrag). Maak dat onderscheid in je antwoord.",
+   "uo": [
+    "Koos je de partijen willen precies hetzelfde resultaat bereiken? Dan zouden de belangen dan gelijk zijn. Tegengesteld betekent uiteenlopend.",
+    "Koos je de partijen hebben geen enkel contact met elkaar? Dan is contact geen criterium. Tegengesteld betekent uiteenlopend.",
+    "Koos je de partijen betalen dezelfde prijs voor het product? Dan heef je dat met prijs niets te maken. Tegengesteld betekent uiteenlopend.",
+    "Klopt: tegengesteld, dus het antwoord is wat de een wil, is niet altijd goed voor de ander."
+   ],
+   "uh": "Wat betekent het als belangen van principaal en agent tegengesteld zijn?",
+   "ctx": "De belangen van principaal en agent lopen vaak uiteen en de principaal kan de agent niet volledig controleren. De agent weet meer over zijn eigenschappen en gedrag dan de principaal: informatieasymmetrie."
+  },
+  {
+   "v": "Waarom trekt één premie voor iedereen vooral riskante klanten aan?",
+   "o": [
+    "voor hen is de premie relatief gunstig, voor voorzichtige klanten te hoog",
+    "omdat riskante klanten over meer geld beschikken om een premie te betalen dan anderen",
+    "omdat de verzekeraar bewust alleen riskante klanten uitnodigt voor een polis",
+    "omdat de premie speciaal voor riskante klanten op maat is vastgesteld door de verzekeraar"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 2,
+   "u": "Bij een principaal-agentrelatie laat de principaal een agent iets doen. Averechtse selectie speelt vóór het contract (verborgen eigenschappen). Moral hazard speelt erna (verborgen gedrag). Maak dat onderscheid in je antwoord.",
+   "uo": [
+    "Klopt: selectie, dus het antwoord is voor hen is de premie relatief gunstig, voor voorzichtige klanten te hoog.",
+    "Koos je omdat riskante klanten over meer geld beschikken om een premie te betalen dan anderen? Dan is dat geen reden. De premie is voor hen juist gunstig.",
+    "Koos je omdat de verzekeraar bewust alleen riskante klanten uitnodigt voor een polis? Dan nodig je hij iedereen uit. De premie is voor hen gunstig.",
+    "Koos je omdat de premie speciaal voor riskante klanten op maat is vastgesteld door de verzekeraar? Dan is de premie voor iedereen gelijk. Ze is voor hen gunstig."
+   ],
+   "uh": "Waarom trekt één premie voor iedereen vooral riskante klanten aan?",
+   "ctx": "Averechtse selectie ontstaat vóór het sluiten van een contract, als de principaal de verborgen eigenschappen van de agent niet kent. Daardoor trekt een aanbod juist de partijen aan die voor de principaal het minst gunstig zijn."
+  },
+  {
+   "v": "Welke oplossing past bij averechtse selectie?",
+   "o": [
+    "de klant na het sluiten van het contract intensief laten controleren",
+    "de premie voor iedereen gelijk houden en geen enkele vraag stellen aan klanten",
+    "informatie zoeken vooraf, zoals gezondheidsvragen of een keuring",
+    "de klant vragen de polisvoorwaarden niet te lezen voordat hij tekent"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 2,
+   "u": "Bij een principaal-agentrelatie laat de principaal een agent iets doen. Averechtse selectie speelt vóór het contract (verborgen eigenschappen). Moral hazard speelt erna (verborgen gedrag). Maak dat onderscheid in je antwoord.",
+   "uo": [
+    "Koos je de klant na het sluiten van het contract intensief laten controleren? Dan hoor je dat bij moral hazard. Averechtse selectie los je vooraf op.",
+    "Koos je de premie voor iedereen gelijk houden en geen enkele vraag stellen aan klanten? Dan vererger je dat het probleem. Averechtse selectie los je vooraf op.",
+    "Klopt: screening, dus het antwoord is informatie zoeken vooraf, zoals gezondheidsvragen of een keuring.",
+    "Koos je de klant vragen de polisvoorwaarden niet te lezen voordat hij tekent? Dan geef je dat geen informatie. Averechtse selectie los je vooraf op."
+   ],
+   "uh": "Welke oplossing past bij averechtse selectie?",
+   "ctx": "Averechtse selectie ontstaat vóór het sluiten van een contract, als de principaal de verborgen eigenschappen van de agent niet kent. Daardoor trekt een aanbod juist de partijen aan die voor de principaal het minst gunstig zijn."
+  },
+  {
+   "v": "Wat gebeurt er met het gedrag van iemand die goed verzekerd is?",
+   "o": [
+    "hij wordt altijd en overal veel voorzichtiger dan hij voorheen was",
+    "hij kan minder voorzichtig worden omdat een ander de schade betaalt",
+    "zijn gedrag verandert nooit door het hebben van een verzekering",
+    "hij gaat vaker en langer naar het buitenland op vakantie"
+   ],
+   "c": 1,
+   "d": 2,
+   "s": 3,
+   "u": "Bij een principaal-agentrelatie laat de principaal een agent iets doen. Averechtse selectie speelt vóór het contract (verborgen eigenschappen). Moral hazard speelt erna (verborgen gedrag). Maak dat onderscheid in je antwoord.",
+   "uo": [
+    "Koos je hij wordt altijd en overal veel voorzichtiger dan hij voorheen was? Dan is dat meestal niet het effect. Verzekerd zijn kan minder voorzichtig maken.",
+    "Klopt: minder alert, dus het antwoord is hij kan minder voorzichtig worden omdat een ander de schade betaalt.",
+    "Koos je zijn gedrag verandert nooit door het hebben van een verzekering? Dan is dat niet het idee van moral hazard. Verzekerd zijn kan minder voorzichtig maken.",
+    "Koos je hij gaat vaker en langer naar het buitenland op vakantie? Dan heef je dat niets met risico te maken. Verzekerd zijn kan minder voorzichtig maken."
+   ],
+   "uh": "Wat gebeurt er met het gedrag van iemand die goed verzekerd is?",
+   "ctx": "Moral hazard ontstaat na het sluiten van het contract: de agent kan zijn gedrag aanpassen zonder dat de principaal dat ziet. Wie verzekerd is, let bijvoorbeeld minder op. De principaal draagt dan een deel van het risico van dat gedrag."
+  },
+  {
+   "v": "Waarom kan de principaal moral hazard moeilijk voorkomen?",
+   "o": [
+    "omdat het gedrag al vóór het contract bekend is",
+    "omdat de agent geen voordeel heeft van ander gedrag",
+    "omdat de wet gedrag nooit mag controleren",
+    "hij ziet het gedrag na het contract niet altijd"
+   ],
+   "c": 3,
+   "d": 2,
+   "s": 3,
+   "u": "Bij een principaal-agentrelatie laat de principaal een agent iets doen. Averechtse selectie speelt vóór het contract (verborgen eigenschappen). Moral hazard speelt erna (verborgen gedrag). Maak dat onderscheid in je antwoord.",
+   "uo": [
+    "Koos je omdat het gedrag al vóór het contract bekend is? Dan speel je moral hazard erna. Hij ziet gedrag niet altijd. Zo hoort het: onzichtbaar.",
+    "Koos je omdat de agent geen voordeel heeft van ander gedrag? Dan heef je hij dat wel. Hij ziet gedrag niet altijd. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de wet gedrag nooit mag controleren? Dan bestaa je zo'n verbod niet. Hij ziet gedrag niet altijd. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel.",
+    "Klopt: onzichtbaar, dus het antwoord is hij ziet het gedrag na het contract niet altijd."
+   ],
+   "uh": "Waarom kan de principaal moral hazard moeilijk voorkomen?",
+   "ctx": "Moral hazard ontstaat na het sluiten van het contract: de agent kan zijn gedrag aanpassen zonder dat de principaal dat ziet. Wie verzekerd is, let bijvoorbeeld minder op. De principaal draagt dan een deel van het risico van dat gedrag."
+  },
+  {
+   "v": "Hoe kan een werkgever moral hazard verkleinen?",
+   "o": [
+    "met een bonus gekoppeld aan resultaat en controle op prestaties",
+    "door het salaris volledig onafhankelijk van het resultaat te maken",
+    "door nooit meer te controleren wat werknemers de hele dag doen",
+    "door het aantal werknemers in het bedrijf snel te verdubbelen"
+   ],
+   "c": 0,
+   "d": 2,
+   "s": 4,
+   "u": "Bij een principaal-agentrelatie laat de principaal een agent iets doen. Averechtse selectie speelt vóór het contract (verborgen eigenschappen). Moral hazard speelt erna (verborgen gedrag). Maak dat onderscheid in je antwoord.",
+   "uo": [
+    "Klopt: prikkel, dus het antwoord is met een bonus gekoppeld aan resultaat en controle op prestaties.",
+    "Koos je door het salaris volledig onafhankelijk van het resultaat te maken? Dan vererger je dat het probleem. Een bonus koppelt beloning aan resultaat.",
+    "Koos je door nooit meer te controleren wat werknemers de hele dag doen? Dan vergroo je dat de kans op luiheid. Een bonus koppelt beloning aan resultaat.",
+    "Koos je door het aantal werknemers in het bedrijf snel te verdubbelen? Dan los je dat het gedragsprobleem niet op. Een bonus koppelt beloning aan resultaat."
+   ],
+   "uh": "Hoe kan een werkgever moral hazard verkleinen?",
+   "ctx": "Een verzekeraar, bank of werkgever moet rekening houden met beide problemen. Hij kan informatie zoeken (screening), prikkels inbouwen zoals een eigen risico of een bonus, en gedrag controleren, maar dat kost geld."
+  },
+  {
+   "v": "Waarom kost het oplossen van deze problemen geld?",
+   "o": [
+    "omdat de wet daarvoor een heffing voorschrijft",
+    "omdat agenten altijd duurder worden bij controle",
+    "informatie zoeken en controleren zijn transactiekosten",
+    "omdat principalen nooit informatie nodig hebben"
+   ],
+   "c": 2,
+   "d": 2,
+   "s": 4,
+   "u": "Bij een principaal-agentrelatie laat de principaal een agent iets doen. Averechtse selectie speelt vóór het contract (verborgen eigenschappen). Moral hazard speelt erna (verborgen gedrag). Maak dat onderscheid in je antwoord.",
+   "uo": [
+    "Koos je omdat de wet daarvoor een heffing voorschrijft? Dan bestaa je zo'n heffing niet. Het zijn zoek- en controlekosten.",
+    "Koos je omdat agenten altijd duurder worden bij controle? Dan is dat niet de oorzaak. Het zijn zoek- en controlekosten.",
+    "Klopt: kosten, dus het antwoord is informatie zoeken en controleren zijn transactiekosten.",
+    "Koos je omdat principalen nooit informatie nodig hebben? Dan hebben ze die juist nodig. Het zijn zoek- en controlekosten."
+   ],
+   "uh": "Waarom kost het oplossen van deze problemen geld?",
+   "ctx": "Een verzekeraar, bank of werkgever moet rekening houden met beide problemen. Hij kan informatie zoeken (screening), prikkels inbouwen zoals een eigen risico of een bonus, en gedrag controleren, maar dat kost geld."
+  },
+  {
+   "v": "Welk probleem beschrijft deze situatie?",
+   "o": [
+    "moral hazard: klanten gaan na het contract anders rijden",
+    "averechtse selectie: vooral riskante klanten nemen de polis",
+    "een monopolie van de verzekeraar op de markt",
+    "een te lage inflatie in de autoverzekeringsmarkt"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 2,
+   "u": "Bij een principaal-agentrelatie laat de principaal een agent iets doen. Averechtse selectie speelt vóór het contract (verborgen eigenschappen). Moral hazard speelt erna (verborgen gedrag). Maak dat onderscheid in je antwoord.",
+   "uo": [
+    "Koos je moral hazard: klanten gaan na het contract anders rijden? Dan speel je dat na het contract. Hier ontstaat het voor het contract.",
+    "Klopt: selectie, dus het antwoord is averechtse selectie: vooral riskante klanten nemen de polis.",
+    "Koos je een monopolie van de verzekeraar op de markt? Dan gaa je het niet om marktmacht. Het is een probleem van verborgen eigenschappen.",
+    "Koos je een te lage inflatie in de autoverzekeringsmarkt? Dan heef je dat met prijzen in het algemeen te maken. Het is averechtse selectie."
+   ],
+   "uh": "Welk probleem beschrijft deze situatie?",
+   "ctx": "Een autoverzekeraar biedt één premie aan voor alle klanten. Voorzichtige bestuurders vinden de premie te hoog en nemen geen polis. Roekeloze bestuurders vinden de premie juist laag en sluiten wel een polis af."
+  },
+  {
+   "v": "Wat gebeurt er met de gemiddelde schade van de klanten die een polis nemen?",
+   "o": [
+    "ze daalt, omdat vooral voorzichtige bestuurders verzekerd zijn",
+    "ze blijft gelijk aan het landelijk gemiddelde",
+    "ze verdwijnt, want verzekerden veroorzaken geen schade",
+    "ze stijgt, omdat vooral roekeloze bestuurders verzekerd zijn"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 2,
+   "u": "Bij een principaal-agentrelatie laat de principaal een agent iets doen. Averechtse selectie speelt vóór het contract (verborgen eigenschappen). Moral hazard speelt erna (verborgen gedrag). Maak dat onderscheid in je antwoord.",
+   "uo": [
+    "Koos je ze daalt, omdat vooral voorzichtige bestuurders verzekerd zijn? Dan is dat het tegendeel. Vooral roekeloze klanten nemen de polis.",
+    "Koos je ze blijft gelijk aan het landelijk gemiddelde? Dan is de groep niet representatief. Vooral roekeloze klanten nemen de polis.",
+    "Koos je ze verdwijnt, want verzekerden veroorzaken geen schade? Dan veroorzaken ze nog steeds schade. De gemiddelde schade stijgt.",
+    "Klopt: stijgt, dus het antwoord is ze stijgt, omdat vooral roekeloze bestuurders verzekerd zijn."
+   ],
+   "uh": "Wat gebeurt er met de gemiddelde schade van de klanten die een polis nemen?",
+   "ctx": "Een autoverzekeraar biedt één premie aan voor alle klanten. Voorzichtige bestuurders vinden de premie te hoog en nemen geen polis. Roekeloze bestuurders vinden de premie juist laag en sluiten wel een polis af."
+  },
+  {
+   "v": "Hoe kan de verzekeraar dit probleem verkleinen?",
+   "o": [
+    "met vragen over rijgedrag en premies die bij het risico passen",
+    "door voor alle klanten de premie te verlagen",
+    "door geen enkele klant meer aan te nemen",
+    "door de polis alleen aan voorzichtige bestuurders aan te bieden"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 4,
+   "u": "Bij een principaal-agentrelatie laat de principaal een agent iets doen. Averechtse selectie speelt vóór het contract (verborgen eigenschappen). Moral hazard speelt erna (verborgen gedrag). Maak dat onderscheid in je antwoord.",
+   "uo": [
+    "Klopt: screening, dus het antwoord is met vragen over rijgedrag en premies die bij het risico passen.",
+    "Koos je door voor alle klanten de premie te verlagen? Dan trek je dat nog meer riskante klanten aan. Hij moet onderscheid kunnen maken.",
+    "Koos je door geen enkele klant meer aan te nemen? Dan is dat geen oplossing. Hij moet onderscheid kunnen maken. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je door de polis alleen aan voorzichtige bestuurders aan te bieden? Dan ken je hij hun eigenschappen niet vooraf. Hij moet onderscheid kunnen maken."
+   ],
+   "uh": "Hoe kan de verzekeraar dit probleem verkleinen?",
+   "ctx": "Een autoverzekeraar biedt één premie aan voor alle klanten. Voorzichtige bestuurders vinden de premie te hoog en nemen geen polis. Roekeloze bestuurders vinden de premie juist laag en sluiten wel een polis af."
+  },
+  {
+   "v": "Welk probleem beschrijft deze situatie met de werknemer?",
+   "o": [
+    "averechtse selectie: hij werd verkeerd uitgekozen",
+    "een verboden prijsafspraak tussen werknemers",
+    "moral hazard: zijn gedrag verandert na het contract",
+    "een toename van de arbeidsproductiviteit"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Bij een principaal-agentrelatie laat de principaal een agent iets doen. Averechtse selectie speelt vóór het contract (verborgen eigenschappen). Moral hazard speelt erna (verborgen gedrag). Maak dat onderscheid in je antwoord.",
+   "uo": [
+    "Koos je averechtse selectie: hij werd verkeerd uitgekozen? Dan gaa je het om gedrag na het contract. Het is moral hazard.",
+    "Koos je een verboden prijsafspraak tussen werknemers? Dan is dat geen kartel. Het gaat om gedrag na het contract. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Klopt: moral hazard, dus het antwoord is moral hazard: zijn gedrag verandert na het contract.",
+    "Koos je een toename van de arbeidsproductiviteit? Dan daal je zijn inzet juist. Het gaat om gedrag na het contract. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk probleem beschrijft deze situatie met de werknemer?",
+   "ctx": "Een werknemer heeft een contract met een vast salaris en wordt nauwelijks gecontroleerd. Een collega ziet dat hij sindsdien veel langer pauzeert en vaker privé surft tijdens werktijd."
+  },
+  {
+   "v": "Hoe kan de werkgever de inzet van deze werknemer vergroten?",
+   "o": [
+    "het vaste salaris verhogen zonder enige voorwaarde aan resultaat te verbinden",
+    "een deel van het salaris koppelen aan resultaat en prestaties meten",
+    "de werknemer nooit meer laten controleren op wat hij doet",
+    "de werknemer elk jaar meer betaalde vrije dagen geven"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Bij een principaal-agentrelatie laat de principaal een agent iets doen. Averechtse selectie speelt vóór het contract (verborgen eigenschappen). Moral hazard speelt erna (verborgen gedrag). Maak dat onderscheid in je antwoord.",
+   "uo": [
+    "Koos je het vaste salaris verhogen zonder enige voorwaarde aan resultaat te verbinden? Dan verander je dat de prikkel niet. Koppel beloning aan resultaat.",
+    "Klopt: prikkel, dus het antwoord is een deel van het salaris koppelen aan resultaat en prestaties meten.",
+    "Koos je de werknemer nooit meer laten controleren op wat hij doet? Dan maak je dat het probleem erger. Koppel beloning aan resultaat.",
+    "Koos je de werknemer elk jaar meer betaalde vrije dagen geven? Dan vergroo je dat de inzet niet. Koppel beloning aan resultaat."
+   ],
+   "uh": "Hoe kan de werkgever de inzet van deze werknemer vergroten?",
+   "ctx": "Een werknemer heeft een contract met een vast salaris en wordt nauwelijks gecontroleerd. Een collega ziet dat hij sindsdien veel langer pauzeert en vaker privé surft tijdens werktijd."
+  },
+  {
+   "v": "Waarom merkt de werkgever dit niet meteen?",
+   "o": [
+    "omdat de werknemer geen loon meer ontvangt",
+    "omdat de werkgever de werknemer nooit aannam",
+    "omdat de werknemer minder uren werkt volgens contract",
+    "het gedrag is niet zichtbaar en controle kost geld"
+   ],
+   "c": 3,
+   "d": 3,
+   "s": 1,
+   "u": "Bij een principaal-agentrelatie laat de principaal een agent iets doen. Averechtse selectie speelt vóór het contract (verborgen eigenschappen). Moral hazard speelt erna (verborgen gedrag). Maak dat onderscheid in je antwoord.",
+   "uo": [
+    "Koos je omdat de werknemer geen loon meer ontvangt? Dan ontvang je hij nog steeds loon. Het gedrag is verborgen. Zo hoort het: verborgen.",
+    "Koos je omdat de werkgever de werknemer nooit aannam? Dan is dat niet waar. Het gedrag is verborgen. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je omdat de werknemer minder uren werkt volgens contract? Dan werk je hij volgens contract. Het gedrag is verborgen.",
+    "Klopt: verborgen, dus het antwoord is het gedrag is niet zichtbaar en controle kost geld."
+   ],
+   "uh": "Waarom merkt de werkgever dit niet meteen?",
+   "ctx": "Een werknemer heeft een contract met een vast salaris en wordt nauwelijks gecontroleerd. Een collega ziet dat hij sindsdien veel langer pauzeert en vaker privé surft tijdens werktijd."
+  },
+  {
+   "v": "Welk probleem beschrijft deze situatie met de ondernemer?",
+   "o": [
+    "moral hazard: hij neemt na het contract meer risico",
+    "averechtse selectie: hij werd verkeerd uitgekozen",
+    "risicoaversie: hij kiest zekerheid boven winst",
+    "een kredietbeperking door de overheid"
+   ],
+   "c": 0,
+   "d": 3,
+   "s": 3,
+   "u": "Bij een principaal-agentrelatie laat de principaal een agent iets doen. Averechtse selectie speelt vóór het contract (verborgen eigenschappen). Moral hazard speelt erna (verborgen gedrag). Maak dat onderscheid in je antwoord.",
+   "uo": [
+    "Klopt: moral hazard, dus het antwoord is moral hazard: hij neemt na het contract meer risico.",
+    "Koos je averechtse selectie: hij werd verkeerd uitgekozen? Dan gaa je het om gedrag na het contract. Het is moral hazard.",
+    "Koos je risicoaversie: hij kiest zekerheid boven winst? Dan kies je hij juist meer risico. Het is moral hazard. Controleer zo’n antwoord altijd door het in te vullen of met een schets.",
+    "Koos je een kredietbeperking door de overheid? Dan is dat geen overheidsmaatregel. Het is moral hazard. Schrijf eerst op wat gegeven is en wat gevraagd wordt, en kies dan de regel."
+   ],
+   "uh": "Welk probleem beschrijft deze situatie met de ondernemer?",
+   "ctx": "Een bank heeft een lening verstrekt aan een ondernemer met een laag risico. Na het contract start hij een veel riskanter project, omdat bij succes de winst voor hem is en bij mislukking het verlies deels voor de bank."
+  },
+  {
+   "v": "Waarom neemt hij een riskanter project?",
+   "o": [
+    "omdat hij de rente op de lening zelf wil laten verhogen door de bank",
+    "omdat de bank hem contractueel verplicht tot riskanter gedrag",
+    "bij succes is de winst voor hem, bij mislukking draagt de bank een deel",
+    "omdat riskante projecten altijd en zeker slagen en nooit mislukken"
+   ],
+   "c": 2,
+   "d": 3,
+   "s": 3,
+   "u": "Bij een principaal-agentrelatie laat de principaal een agent iets doen. Averechtse selectie speelt vóór het contract (verborgen eigenschappen). Moral hazard speelt erna (verborgen gedrag). Maak dat onderscheid in je antwoord.",
+   "uo": [
+    "Koos je omdat hij de rente op de lening zelf wil laten verhogen door de bank? Dan is dat niet de reden. De winst is voor hem, verlies deels voor de bank.",
+    "Koos je omdat de bank hem contractueel verplicht tot riskanter gedrag? Dan is dat niet zo. De winst is voor hem, verlies deels voor de bank.",
+    "Klopt: prikkel, dus het antwoord is bij succes is de winst voor hem, bij mislukking draagt de bank een deel.",
+    "Koos je omdat riskante projecten altijd en zeker slagen en nooit mislukken? Dan slagen ze niet altijd. De winst is voor hem, verlies deels voor de bank."
+   ],
+   "uh": "Waarom neemt hij een riskanter project?",
+   "ctx": "Een bank heeft een lening verstrekt aan een ondernemer met een laag risico. Na het contract start hij een veel riskanter project, omdat bij succes de winst voor hem is en bij mislukking het verlies deels voor de bank."
+  },
+  {
+   "v": "Welke maatregel beperkt dit gedrag?",
+   "o": [
+    "de rente voor alle ondernemers tot nul procent verlagen om te lokken",
+    "onderpand of voorwaarden in het contract en controle op het gebruik",
+    "de bank nooit meer laten informeren over de voortgang van het project",
+    "het contract zonder enige afspraken of voorwaarden laten verlopen"
+   ],
+   "c": 1,
+   "d": 3,
+   "s": 4,
+   "u": "Bij een principaal-agentrelatie laat de principaal een agent iets doen. Averechtse selectie speelt vóór het contract (verborgen eigenschappen). Moral hazard speelt erna (verborgen gedrag). Maak dat onderscheid in je antwoord.",
+   "uo": [
+    "Koos je de rente voor alle ondernemers tot nul procent verlagen om te lokken? Dan vergroo je dat de prikkel tot risico. Onderpand en voorwaarden helpen.",
+    "Klopt: prikkel, dus het antwoord is onderpand of voorwaarden in het contract en controle op het gebruik.",
+    "Koos je de bank nooit meer laten informeren over de voortgang van het project? Dan maak je dat het probleem erger. Onderpand en voorwaarden helpen.",
+    "Koos je het contract zonder enige afspraken of voorwaarden laten verlopen? Dan geef je dat geen controle. Onderpand en voorwaarden helpen."
+   ],
+   "uh": "Welke maatregel beperkt dit gedrag?",
+   "ctx": "Een bank heeft een lening verstrekt aan een ondernemer met een laag risico. Na het contract start hij een veel riskanter project, omdat bij succes de winst voor hem is en bij mislukking het verlies deels voor de bank."
+  }
+ ],
+ "oe": [
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een autoverzekeraar biedt één premie aan voor alle klanten. Voorzichtige bestuurders vinden de premie te hoog en nemen geen polis. Roekeloze bestuurders vinden de premie juist laag en sluiten wel een polis af. De verzekeraar merkt dat de schade hoger is dan verwacht.",
+   "v": "Leg uit welk probleem dit is en waarom de schade stijgt.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Averechtse selectie: verborgen eigenschappen vooraf (1p). Vooral riskante klanten nemen de polis (1p). Daardoor stijgt de gemiddelde schade (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een werknemer heeft een contract met een vast salaris en wordt nauwelijks gecontroleerd. Een collega ziet dat hij sindsdien veel langer pauzeert en vaker privé surft tijdens werktijd. De werkgever kan dat niet continu controleren.",
+   "v": "Leg uit welk probleem dit is en geef een oplossing.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Moral hazard: gedrag verandert na het contract (1p). De werkgever ziet het gedrag niet altijd (1p). Oplossing: bonus gekoppeld aan resultaat of controle (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een bank heeft een lening verstrekt aan een ondernemer met een laag risico. Na het contract start hij een veel riskanter project, omdat bij succes de winst voor hem is en bij mislukking het verlies deels voor de bank. De bank kan het project niet direct volgen.",
+   "v": "Leg uit waarom de ondernemer dit doet en wat de bank kan doen.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Bij succes is de winst voor hem en verlies deels voor de bank (1p). Het is moral hazard (1p). Onderpand of voorwaarden en controle (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een student zegt dat averechtse selectie en moral hazard hetzelfde zijn, omdat beide met verborgen informatie te maken hebben. De docent wijst op het moment waarop het probleem ontstaat en op wat er verborgen is.",
+   "v": "Beoordeel de uitspraak en noem het verschil.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Beide komen uit informatieasymmetrie (1p). Averechtse selectie vooraf, verborgen eigenschappen (1p). Moral hazard na het contract, verborgen gedrag (1p)."
+  },
+  {
+   "bron": "Examenstijl",
+   "ctx": "Een ziektekostenverzekeraar vraagt bij het afsluiten gezondheidsvragen en werkt met een eigen risico van 385 euro. Een verzekerde zegt dat dit onnodig is, omdat iedereen toch zelf naar een arts gaat wanneer het nodig is.",
+   "v": "Leg uit welk probleem elk middel aanpakt.",
+   "o": [
+    ""
+   ],
+   "c": 0,
+   "u": "Gezondheidsvragen pakken averechtse selectie vooraf aan (1p). Het eigen risico geeft een prikkel tegen moral hazard (1p). Beide kosten geld en verkleinen de informatieachterstand (1p)."
+  }
+ ]
+}
